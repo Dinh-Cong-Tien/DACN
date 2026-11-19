@@ -12,7 +12,7 @@ import { ActionLink, PageHeader, Section } from './shared/PageKit';
 import { useReschedulePlan, useStudyPlan } from '@/shared/api/learner';
 import { errorMessage } from '@/shared/api/client';
 import { toast } from '@/shared/stores/uiStore';
-import { PlanProgress, SessionBoard, type LessonLink } from './course/CourseSessions';
+import { PlanProgress, SessionBoard, type BoardView, type LessonLink } from './course/CourseSessions';
 import { Books3DIcon, OwlMascotIcon, VideoBadgeIcon, BlueCirclePlayIcon } from '@/shared/components/media/EdmicroIcons';
 
 /** Nhãn đầu trang theo mục chính (TOEIC / VSTEP / THPT) và nhóm trong mục; `muc` = tham số tab ở trang Khoá học */
@@ -79,7 +79,7 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
   const allOpen = open.size === course.sections.length;
   // Cách xem: theo buổi (lịch học) hoặc theo chương
   const [mode, setMode] = React.useState<'sessions' | 'chapters'>('sessions');
-  const [view, setView] = React.useState<'grid' | 'list'>('grid');
+  const [view, setView] = React.useState<BoardView>('roadmap');
   const { data: plan, isLoading: planLoading } = useStudyPlan(course.id);
   const reschedule = useReschedulePlan();
   const tracked = isStudent && !!plan?.enrolled;

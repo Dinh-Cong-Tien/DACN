@@ -1,12 +1,12 @@
 /**
  * Khoá học chia theo BUỔI (trang /courses/:slug, chế độ "Theo buổi"):
- * - SessionBoard: thẻ từng buổi gom theo tháng (lưới / danh sách), tự cuộn tới buổi hôm nay.
+ * - SessionBoard: các buổi dạng roadmap (đường dọc nối mốc từng buổi, thẻ so le 2 bên) hoặc dạng lưới; tự cuộn tới buổi hôm nay.
  * - PlanProgress: cột Tiến độ học (ngày còn lại, cúp, chặng, buổi so với kế hoạch, Xếp lại lịch, buổi hôm nay).
  * Dữ liệu: GET /catalog/courses/:id/plan (khách xem lịch mẫu từ hôm nay; học viên có tiến độ thật).
  */
 import React, { useEffect, useMemo, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { AlertCircle, CalendarClock, CheckCircle2, ChevronRight, LayoutGrid, List, Lock, Play, RotateCcw, Trophy } from 'lucide-react';
+import { AlertCircle, CalendarClock, Check, CheckCircle2, ChevronRight, LayoutGrid, Lock, Milestone, Play, RotateCcw, Trophy } from 'lucide-react';
 import { Button, Skeleton } from '@/shared/components/ui';
 import type { StudyPlan, StudySession } from '@/shared/api/learner';
 import { cn } from '@/shared/utils';
@@ -36,21 +36,21 @@ const STATE_STYLE: Record<StudySession['state'], { card: string; badge: string; 
   upcoming: { card: 'border-slate-200 bg-white', badge: 'bg-slate-100 text-slate-700', note: 'text-slate-500' },
 };
 
-const SessionCard: React.FC<{ s: StudySession; link: LessonLink; tracked: boolean; compact?: boolean }> = ({ s, link, tracked, compact }) => {
+const SessionCard: React.FC<{ s: StudySession; link: LessonLink; tracked: boolean; roadmap?: boolean }> = ({ s, link, tracked, roadmap }) => {
   const st = STATE_STYLE[tracked ? s.state : 'upcoming'];
   const skills = [...new Set(s.lessons.map((l) => (l.skill ? SKILL[l.skill] : TYPE[l.type])).filter(Boolean))] as string[];
   const next = s.lessons.find((l) => !l.completed);
   const nextHref = next ? link(next.id) : null;
   return (
-    <div id={`buoi-${s.no}`} className={cn('rounded-xl border p-4 flex flex-col gap-3 scroll-mt-28', st.card, compact && 'md:flex-row md:items-start md:gap-6')}>
-      <div className={cn('flex items-center gap-2', compact && 'md:w-40 md:shrink-0 md:flex-col md:items-start md:gap-1')}>
+    <div id={roadmap ? undefined : `buoi-${s.no}`} className={cn('rounded-xl border p-4 flex flex-col gap-3 scroll-mt-28', st.card)}>
+      <div className="flex items-center gap-2">
         <span className={cn('inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-xs font-bold', st.badge)}>
           Buổi {s.no}
           {tracked && s.state === 'done' && <CheckCircle2 className="w-3.5 h-3.5" />}
           {tracked && s.state === 'missed' && <AlertCircle className="w-3.5 h-3.5" />}
         </span>
-        {tracked && <span className="text-sm font-semibold text-slate-800">{dayLabel(s.date)}</span>}
-        <span className={cn('ml-auto inline-flex items-center gap-1 text-xs font-semibold tabular-nums', s.cups ? 'text-amber-600' : 'text-slate-400', compact && 'md:ml-0')}>
+        {tracked && <span className={cn('text-sm font-semibold text-slate-800', roadmap && 'md:hidden')}>{dayLabel(s.date)}</span>}
+        <span className={cn('ml-auto inline-flex items-center gap-1 text-xs font-semibold tabular-nums', s.cups ? 'text-amber-600' : 'text-slate-400')}>
           <Trophy className="w-3.5 h-3.5" /> {s.cups}/{s.total}
         </span>
       </div>
@@ -86,7 +86,7 @@ const SessionCard: React.FC<{ s: StudySession; link: LessonLink; tracked: boolea
       </div>
 
       {tracked && (s.state !== 'upcoming' || s.cups > 0) && (
-        <div className={cn('flex items-center justify-between gap-2 text-xs', compact && 'md:w-40 md:shrink-0 md:flex-col md:items-end')}>
+        <div className="flex items-center justify-between gap-2 text-xs">
           <span className={st.note}>
             {s.state === 'done' && `Hoàn thành ${fullDate(s.completedAt!)}`}
             {s.state === 'missed' && 'Chưa hoàn thành buổi học này'}
@@ -104,8 +104,76 @@ const SessionCard: React.FC<{ s: StudySession; link: LessonLink; tracked: boolea
   );
 };
 
+const NODE: Record<StudySession['state'], string> = {
+  done: 'bg-emerald-600 text-white',
+  missed: 'bg-amber-500 text-white',
+  today: 'bg-indigo-600 text-white ring-4 ring-indigo-600/20',
+  upcoming: 'bg-white text-slate-600 border-2 border-slate-300',
+};
+
+/**
+ * Roadmap: đường dọc (giữa trên máy tính, mép trái trên điện thoại), mỗi buổi một mốc tròn đánh số,
+ * thẻ buổi so le trái/phải, phía đối diện ghi ngày học. Đoạn đường của buổi đã xong tô xanh.
+ */
+const Roadmap: React.FC<{ groups: { label: string; sessions: StudySession[] }[]; link: LessonLink; tracked: boolean }> = ({ groups, link, tracked }) => {
+  let idx = 0;
+  const seg = (on: boolean) => <span aria-hidden className={cn('absolute top-0 bottom-0 left-5 md:left-1/2 w-0.5 -translate-x-1/2', on ? 'bg-emerald-500' : 'bg-slate-200')} />;
+  return (
+    <ol className="relative">
+      {groups.map((g, gi) => {
+        const prevDone = tracked && gi > 0 && groups[gi - 1].sessions.at(-1)?.state === 'done';
+        return (
+          <React.Fragment key={`${g.label}-${gi}`}>
+            <li className={cn('relative flex pl-12 md:pl-0 md:justify-center', gi === 0 ? 'pb-3' : 'py-3')}>
+              {gi > 0 && seg(!!prevDone)}
+              <span className="relative z-10 inline-flex items-center rounded-full border border-slate-200 bg-white px-3.5 py-1 text-xs font-semibold text-slate-600 shadow-sm">{g.label}</span>
+            </li>
+            {g.sessions.map((s) => {
+              const left = idx++ % 2 === 0;
+              const state = tracked ? s.state : 'upcoming';
+              return (
+                <li key={s.no} id={`buoi-${s.no}`} className="relative grid md:grid-cols-2 pl-12 md:pl-0 py-3 scroll-mt-28">
+                  {seg(tracked && s.state === 'done')}
+                  <span className={cn('absolute z-10 left-5 md:left-1/2 top-6 -translate-x-1/2 flex h-10 w-10 items-center justify-center rounded-full text-sm font-bold tabular-nums shadow-sm', NODE[state])}>
+                    {state === 'done' ? <Check className="h-5 w-5 stroke-[3]" /> : s.no}
+                  </span>
+                  {/* Phía đối diện thẻ (máy tính): ngày học hoặc thời lượng */}
+                  <div className={cn('hidden md:flex flex-col pt-5', left ? 'order-2 pl-10 items-start' : 'order-1 pr-10 items-end text-right')}>
+                    {tracked ? (
+                      <>
+                        <span className={cn('font-display text-lg font-bold', state === 'today' ? 'text-indigo-700' : 'text-slate-800')}>{dayLabel(s.date)}</span>
+                        <span className="text-xs text-slate-500">{state === 'today' ? 'Hôm nay' : `Buổi ${s.no} · ${s.durationMin} phút`}</span>
+                      </>
+                    ) : (
+                      <>
+                        <span className="font-display text-lg font-bold text-slate-800">Buổi {s.no}</span>
+                        <span className="text-xs text-slate-500">
+                          {s.total} bài · {s.durationMin} phút
+                        </span>
+                      </>
+                    )}
+                  </div>
+                  <div className={cn(left ? 'md:order-1 md:pr-10' : 'md:order-2 md:pl-10')}>
+                    <SessionCard s={s} link={link} tracked={tracked} roadmap />
+                  </div>
+                </li>
+              );
+            })}
+          </React.Fragment>
+        );
+      })}
+      <li className="relative flex pl-12 md:pl-0 md:justify-center pt-3">
+        <span className="relative z-10 inline-flex items-center gap-1.5 rounded-full bg-slate-900 px-3.5 py-1 text-xs font-semibold text-white">
+          <Trophy className="h-3.5 w-3.5" /> Hoàn thành khoá học
+        </span>
+      </li>
+    </ol>
+  );
+};
+
 /** Danh sách buổi gom theo tháng. tracked=false (khách / chưa học khoá): không hiện ngày & trạng thái */
-export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link: LessonLink; tracked: boolean; view: 'grid' | 'list'; onView: (v: 'grid' | 'list') => void }> = ({ plan, loading, link, tracked, view, onView }) => {
+export type BoardView = 'roadmap' | 'grid';
+export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link: LessonLink; tracked: boolean; view: BoardView; onView: (v: BoardView) => void }> = ({ plan, loading, link, tracked, view, onView }) => {
   const scrolled = useRef<string | null>(null);
   useEffect(() => {
     if (!plan || !tracked || scrolled.current === plan.course.id) return;
@@ -135,8 +203,8 @@ export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link:
         <div className="inline-flex rounded-lg border border-slate-900/15 p-0.5" role="radiogroup" aria-label="Kiểu hiển thị">
           {(
             [
+              { v: 'roadmap', icon: Milestone, label: 'Dạng lộ trình' },
               { v: 'grid', icon: LayoutGrid, label: 'Dạng lưới' },
-              { v: 'list', icon: List, label: 'Dạng danh sách' },
             ] as const
           ).map(({ v, icon: Icon, label }) => (
             <button key={v} type="button" role="radio" aria-checked={view === v} aria-label={label} title={label} onClick={() => onView(v)} className={cn('p-1.5 rounded-md transition-colors', view === v ? 'bg-slate-900/[0.08] text-slate-900' : 'text-slate-500 hover:text-slate-900')}>
@@ -146,20 +214,24 @@ export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link:
         </div>
       </div>
       {loading && <Skeleton className="h-64 w-full" />}
-      {groups.map((g, gi) => (
-        <section key={`${g.label}-${gi}`}>
-          <div className="flex items-center gap-3 mb-3">
-            <span className="h-px flex-1 bg-slate-900/10" />
-            <h3 className="text-xs font-semibold text-slate-500">{g.label}</h3>
-            <span className="h-px flex-1 bg-slate-900/10" />
-          </div>
-          <div className={cn('grid gap-3', view === 'grid' ? 'sm:grid-cols-2' : 'grid-cols-1')}>
-            {g.sessions.map((s) => (
-              <SessionCard key={s.no} s={s} link={link} tracked={tracked} compact={view === 'list'} />
-            ))}
-          </div>
-        </section>
-      ))}
+      {view === 'roadmap' ? (
+        <Roadmap groups={groups} link={link} tracked={tracked} />
+      ) : (
+        groups.map((g, gi) => (
+          <section key={`${g.label}-${gi}`}>
+            <div className="flex items-center gap-3 mb-3">
+              <span className="h-px flex-1 bg-slate-900/10" />
+              <h3 className="text-xs font-semibold text-slate-500">{g.label}</h3>
+              <span className="h-px flex-1 bg-slate-900/10" />
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {g.sessions.map((s) => (
+                <SessionCard key={s.no} s={s} link={link} tracked={tracked} />
+              ))}
+            </div>
+          </section>
+        ))
+      )}
     </div>
   );
 };
