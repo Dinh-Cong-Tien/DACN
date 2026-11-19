@@ -36,6 +36,21 @@ const STATE_STYLE: Record<StudySession['state'], { card: string; badge: string; 
   upcoming: { card: 'border-slate-200 bg-white', badge: 'bg-slate-100 text-slate-700', note: 'text-slate-500' },
 };
 
+type PlanLesson = StudySession['lessons'][number];
+/** Bài tập lẻ ("Bài tập s/es 2", "Bài tập ed 3"…) — bài luyện Part, bài viết/nói, ôn tập, kiểm tra vẫn hiện riêng */
+const isPractice = (l: PlanLesson) => /^bài tập\b/i.test(l.title);
+/** Gộp ≥ 2 bài tập trong buổi thành 1 dòng "Bài tập" đặt ở vị trí bài tập đầu tiên */
+const rows = (lessons: PlanLesson[]): ({ kind: 'lesson'; lesson: PlanLesson } | { kind: 'practice'; items: PlanLesson[] })[] => {
+  const practice = lessons.filter(isPractice);
+  if (practice.length < 2) return lessons.map((lesson) => ({ kind: 'lesson', lesson }));
+  const out: ({ kind: 'lesson'; lesson: PlanLesson } | { kind: 'practice'; items: PlanLesson[] })[] = [];
+  for (const l of lessons) {
+    if (!isPractice(l)) out.push({ kind: 'lesson', lesson: l });
+    else if (l === practice[0]) out.push({ kind: 'practice', items: practice });
+  }
+  return out;
+};
+
 const SessionCard: React.FC<{ s: StudySession; link: LessonLink; tracked: boolean; roadmap?: boolean }> = ({ s, link, tracked, roadmap }) => {
   const st = STATE_STYLE[tracked ? s.state : 'upcoming'];
   const skills = [...new Set(s.lessons.map((l) => (l.skill ? SKILL[l.skill] : TYPE[l.type])).filter(Boolean))] as string[];
@@ -57,7 +72,32 @@ const SessionCard: React.FC<{ s: StudySession; link: LessonLink; tracked: boolea
 
       <div className="flex-1 min-w-0 space-y-2">
         <ul className="space-y-1.5">
-          {s.lessons.map((l) => {
+          {rows(s.lessons).map((row) => {
+            if (row.kind === 'practice') {
+              // Gộp các bài tập trong buổi thành 1 dòng: mở bài tập chưa làm đầu tiên
+              const done = row.items.filter((l) => l.completed).length;
+              const target = row.items.find((l) => !l.completed) ?? row.items[0];
+              const href = link(target.id);
+              const all = done === row.items.length;
+              return (
+                <li key={`bt-${target.id}`} className="flex items-start gap-2 text-[13px] leading-snug">
+                  <span className={cn('mt-1.5 w-1.5 h-1.5 rounded-full shrink-0', all ? 'bg-emerald-500' : 'bg-slate-300')} />
+                  {href ? (
+                    <Link to={href} className={cn('hover:underline underline-offset-2', all ? 'text-slate-500' : 'text-slate-800')}>
+                      Bài tập
+                    </Link>
+                  ) : (
+                    <span className="inline-flex items-start gap-1 text-slate-400" title="Mở sau khi học xong bài trước">
+                      Bài tập <Lock className="w-3 h-3 mt-0.5 shrink-0" />
+                    </span>
+                  )}
+                  <span className="text-[12px] text-slate-500 tabular-nums">
+                    · {row.items.length} bài{done > 0 && !all ? `, xong ${done}` : ''}
+                  </span>
+                </li>
+              );
+            }
+            const l = row.lesson;
             const href = link(l.id);
             return (
               <li key={l.id} className="flex items-start gap-2 text-[13px] leading-snug">
