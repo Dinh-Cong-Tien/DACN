@@ -157,73 +157,92 @@ const NODE: Record<StudySession['state'], string> = {
   done: 'bg-emerald-600 text-white',
   missed: 'bg-amber-500 text-white',
   today: 'bg-indigo-600 text-white ring-4 ring-indigo-600/20',
-  upcoming: 'bg-white text-slate-600 border-2 border-slate-300',
+  upcoming: 'bg-white text-slate-500 border-2 border-slate-300',
 };
 
-/**
- * Roadmap: đường dọc (giữa trên máy tính, mép trái trên điện thoại), mỗi buổi một mốc tròn đánh số,
- * thẻ buổi so le trái/phải, phía đối diện ghi ngày học. Đoạn đường của buổi đã xong tô xanh.
- */
+/** Đoạn đường dọc trong cột mốc (nối liền giữa các hàng; xanh = đoạn đã đi qua) */
+const Rail: React.FC<{ on?: boolean; top?: boolean; bottom?: boolean; children?: React.ReactNode }> = ({ on, top = true, bottom = true, children }) => (
+  <div className="relative flex justify-center">
+    <span aria-hidden className={cn('absolute left-1/2 w-0.5 -translate-x-1/2', top ? 'top-0' : 'top-6', bottom ? 'bottom-0' : 'h-6', on ? 'bg-emerald-500' : 'bg-slate-200')} />
+    {children}
+  </div>
+);
+
 type StageGroup = { label: string; sessions: StudySession[] };
 /** Dòng phụ của cột mốc chặng: đã xong / ngày dự kiến xong (theo lịch) / số buổi */
 const stageNote = (g: StageGroup, tracked: boolean) => {
   const last = g.sessions.at(-1)!;
-  if (!tracked) return `${g.sessions.length} buổi`;
-  if (g.sessions.every((x) => x.state === 'done')) return `Đã hoàn thành · ${g.sessions.length} buổi`;
-  return `${g.sessions.length} buổi · dự kiến xong ${dayLabel(last.date)}`;
+  if (!tracked) return `${g.sessions.length} buổi · ${g.sessions.reduce((t, x) => t + x.total, 0)} bài`;
+  if (g.sessions.every((x) => x.state === 'done')) return 'Đã hoàn thành';
+  return `Dự kiến xong ${dayLabel(last.date)}`;
 };
 
+/**
+ * Roadmap dạng timeline một phía: [ngày học] [đường + mốc] [thẻ buổi].
+ * Mỗi chặng mở đầu bằng cột mốc có thanh tiến độ riêng; cuối đường là mốc Hoàn thành khoá học.
+ */
 const Roadmap: React.FC<{ groups: StageGroup[]; link: LessonLink; tracked: boolean; onChapter?: (sectionId: string) => void }> = ({ groups, link, tracked, onChapter }) => {
-  let idx = 0;
-  const seg = (on: boolean) => <span aria-hidden className={cn('absolute top-0 bottom-0 left-5 md:left-1/2 w-0.5 -translate-x-1/2', on ? 'bg-emerald-500' : 'bg-slate-200')} />;
+  const rowCls = 'grid grid-cols-[40px_1fr] gap-x-3 md:grid-cols-[92px_40px_1fr] md:gap-x-4';
+  const all = groups.flatMap((g) => g.sessions);
+  const courseDone = tracked && all.length > 0 && all.every((x) => x.state === 'done');
   return (
-    <ol className="relative">
+    <ol>
       {groups.map((g, gi) => {
-        const prevDone = tracked && gi > 0 && groups[gi - 1].sessions.at(-1)?.state === 'done';
+        const doneCount = tracked ? g.sessions.filter((x) => x.state === 'done').length : 0;
+        const stageDone = tracked && doneCount === g.sessions.length;
+        const prevDone = gi > 0 && tracked && groups[gi - 1].sessions.every((x) => x.state === 'done');
         return (
           <React.Fragment key={`${g.label}-${gi}`}>
             {/* Cột mốc chặng */}
-            <li className={cn('relative flex pl-12 md:pl-0 md:justify-center', gi === 0 ? 'pb-4' : 'py-4')}>
-              {gi > 0 && seg(!!prevDone)}
-              {(() => {
-                const done = tracked && g.sessions.every((x) => x.state === 'done');
-                return (
-                  <span className={cn('relative z-10 inline-flex items-center gap-2.5 rounded-xl border px-4 py-2 shadow-sm', done ? 'border-emerald-500/40 bg-emerald-50' : 'border-slate-200 bg-white')}>
-                    <Flag className={cn('h-4 w-4 shrink-0', done ? 'text-emerald-600' : 'text-amber-600')} />
-                    <span className="text-left">
-                      <span className="block text-[13px] font-bold leading-tight text-slate-900">{g.label}</span>
-                      <span className="block text-[11px] text-slate-500">{stageNote(g, tracked)}</span>
-                    </span>
-                  </span>
-                );
-              })()}
+            <li className={rowCls}>
+              <div className="hidden md:block" />
+              <Rail on={prevDone} top={gi > 0}>
+                <span className={cn('relative z-10 mt-4 flex h-10 w-10 items-center justify-center rounded-xl shadow-sm', stageDone ? 'bg-emerald-600 text-white' : 'bg-slate-900 text-white')}>
+                  <Flag className="h-4 w-4" />
+                </span>
+              </Rail>
+              <div className="py-3">
+                <div className={cn('rounded-xl border px-4 py-3', stageDone ? 'border-emerald-500/30 bg-emerald-500/[0.06]' : 'border-slate-200 bg-white')}>
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+                    <h3 className="font-display text-[15px] font-bold text-slate-900">{g.label}</h3>
+                    <span className="text-xs text-slate-500">{stageNote(g, tracked)}</span>
+                  </div>
+                  {tracked && (
+                    <div className="mt-2.5 flex items-center gap-3">
+                      <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-100">
+                        <div className="h-full rounded-full bg-emerald-500" style={{ width: `${(doneCount / g.sessions.length) * 100}%` }} />
+                      </div>
+                      <span className="text-[11px] font-semibold tabular-nums text-slate-600">
+                        {doneCount}/{g.sessions.length} buổi
+                      </span>
+                    </div>
+                  )}
+                </div>
+              </div>
             </li>
+
             {g.sessions.map((s) => {
-              const left = idx++ % 2 === 0;
               const state = tracked ? s.state : 'upcoming';
               return (
-                <li key={s.no} id={`buoi-${s.no}`} className="relative grid md:grid-cols-2 pl-12 md:pl-0 py-3 scroll-mt-28">
-                  {seg(tracked && s.state === 'done')}
-                  <span className={cn('absolute z-10 left-5 md:left-1/2 top-6 -translate-x-1/2 flex h-10 w-10 items-center justify-center rounded-full text-sm font-bold tabular-nums shadow-sm', NODE[state])}>
-                    {state === 'done' ? <Check className="h-5 w-5 stroke-[3]" /> : s.no}
-                  </span>
-                  {/* Phía đối diện thẻ (máy tính): ngày học hoặc thời lượng */}
-                  <div className={cn('hidden md:flex flex-col pt-5', left ? 'order-2 pl-10 items-start' : 'order-1 pr-10 items-end text-right')}>
+                <li key={s.no} id={`buoi-${s.no}`} className={cn(rowCls, 'scroll-mt-28')}>
+                  {/* Cột ngày (máy tính) */}
+                  <div className="hidden md:flex flex-col items-end pt-5 text-right">
                     {tracked ? (
                       <>
-                        <span className={cn('font-display text-lg font-bold', state === 'today' ? 'text-indigo-700' : 'text-slate-800')}>{dayLabel(s.date)}</span>
-                        <span className="text-xs text-slate-500">{state === 'today' ? 'Hôm nay' : `Buổi ${s.no} · ${s.durationMin} phút`}</span>
+                        <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{WEEKDAY[new Date(`${s.date}T00:00:00`).getDay()]}</span>
+                        <span className={cn('font-display text-lg font-bold leading-tight tabular-nums', state === 'today' ? 'text-indigo-700' : 'text-slate-800')}>{dayLabel(s.date).slice(4)}</span>
+                        {state === 'today' && <span className="mt-1 rounded-full bg-indigo-600 px-2 py-0.5 text-[10px] font-bold text-white">Hôm nay</span>}
                       </>
                     ) : (
-                      <>
-                        <span className="font-display text-lg font-bold text-slate-800">Buổi {s.no}</span>
-                        <span className="text-xs text-slate-500">
-                          {s.total} bài · {s.durationMin} phút
-                        </span>
-                      </>
+                      <span className="text-xs text-slate-500">{s.durationMin} phút</span>
                     )}
                   </div>
-                  <div className={cn(left ? 'md:order-1 md:pr-10' : 'md:order-2 md:pl-10')}>
+                  <Rail on={tracked && s.state === 'done'}>
+                    <span className={cn('relative z-10 mt-4 flex h-10 w-10 items-center justify-center rounded-full text-sm font-bold tabular-nums shadow-sm', NODE[state])}>
+                      {state === 'done' ? <Check className="h-5 w-5 stroke-[3]" /> : s.no}
+                    </span>
+                  </Rail>
+                  <div className="min-w-0 py-2">
                     <SessionCard s={s} link={link} tracked={tracked} roadmap onChapter={onChapter} />
                   </div>
                 </li>
@@ -232,10 +251,18 @@ const Roadmap: React.FC<{ groups: StageGroup[]; link: LessonLink; tracked: boole
           </React.Fragment>
         );
       })}
-      <li className="relative flex pl-12 md:pl-0 md:justify-center pt-3">
-        <span className="relative z-10 inline-flex items-center gap-1.5 rounded-full bg-slate-900 px-3.5 py-1 text-xs font-semibold text-white">
-          <Trophy className="h-3.5 w-3.5" /> Hoàn thành khoá học
-        </span>
+      {/* Đích: hoàn thành khoá học */}
+      <li className={rowCls}>
+        <div className="hidden md:block" />
+        <Rail on={courseDone} bottom={false}>
+          <span className={cn('relative z-10 mt-4 flex h-10 w-10 items-center justify-center rounded-full shadow-sm', courseDone ? 'bg-emerald-600 text-white' : 'bg-amber-500 text-white')}>
+            <Trophy className="h-5 w-5" />
+          </span>
+        </Rail>
+        <div className="py-5">
+          <p className="font-display text-[15px] font-bold text-slate-900">Hoàn thành khoá học</p>
+          <p className="text-xs text-slate-500">{tracked && all.length ? (courseDone ? 'Bạn đã hoàn thành toàn bộ lộ trình.' : `Dự kiến ${dayLabel(all.at(-1)!.date)} nếu học đúng lịch`) : `${all.length} buổi theo thứ tự`}</p>
+        </div>
       </li>
     </ol>
   );

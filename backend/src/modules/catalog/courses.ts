@@ -70,7 +70,8 @@ function lessonStates(c: CourseRow, progress: Map<string, LessonProgress>, logge
   let prevDone = true;
   flat.forEach((l, i) => {
     const completed = progress.get(l.id)?.status === 'COMPLETED';
-    const locked = loggedIn ? c.isSequential && !prevDone && i > 0 : i > 0 && !l.isFreePreview;
+    // Bài đã hoàn thành luôn mở (ôn lại) — kể cả khi thứ tự khoá đổi và bài trước chưa học
+    const locked = loggedIn ? c.isSequential && !prevDone && i > 0 && !completed : i > 0 && !l.isFreePreview;
     states.set(l.id, { completed, locked: locked && !l.isFreePreview, positionSec: progress.get(l.id)?.lastPositionSec });
     prevDone = completed;
   });

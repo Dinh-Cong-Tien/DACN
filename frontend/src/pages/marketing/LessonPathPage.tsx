@@ -237,7 +237,7 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
                     <div className="flex items-center gap-4">
                       <Books3DIcon size={56} className="transition-transform group-hover:scale-105" />
                       <div>
-                        <h2 id={sec.id} className="font-display text-lg font-bold text-[#1b6e7e] transition-colors group-hover:text-[#13535f] sm:text-xl">
+                        <h2 id={sec.id} className="font-display text-lg font-bold text-slate-900 transition-colors group-hover:text-indigo-700 sm:text-xl">
                           {sec.title}
                         </h2>
                         <p className="mt-0.5 text-xs font-medium text-slate-400 sm:text-sm">
@@ -248,7 +248,7 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
                     </div>
 
                     <div className="flex items-center gap-3 self-end sm:self-center">
-                      <div className="h-3 w-32 overflow-hidden rounded-full bg-slate-100 sm:w-56">
+                      <div className="h-2 w-32 overflow-hidden rounded-full bg-slate-100 sm:w-56">
                         <div
                           className="h-full rounded-full bg-[#00d284] transition-all duration-500"
                           style={{ width: `${secPercent}%` }}
@@ -276,7 +276,7 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
                         </button>
                       )}
                       {/* Vertical timeline line connecting nodes */}
-                      <div className="absolute bottom-6 left-[28px] top-7 w-[2px] bg-sky-100 sm:left-[36px]" />
+                      <div className="absolute bottom-6 left-[28px] top-7 w-[2px] bg-slate-200 sm:left-[36px]" />
                       <ol className="relative space-y-3">
                         {sec.lessons.map((l, li) => (
                           <LessonRow
@@ -374,14 +374,14 @@ const LessonRow: React.FC<{ lesson: Lesson; n: number; last: boolean; state: Row
 
       {/* Thông tin bài học */}
       <div className="min-w-0 flex-1">
-        <h3 className={cn('text-[15px] font-semibold leading-snug transition-colors', isCurrent ? 'font-bold text-sky-950' : locked ? 'text-slate-400' : 'text-slate-800 group-hover:text-sky-700')}>
+        <h3 className={cn('text-[15px] font-semibold leading-snug transition-colors', isCurrent ? 'font-bold text-slate-900' : locked ? 'text-slate-400' : 'text-slate-800 group-hover:text-indigo-700')}>
           {lesson.title}
         </h3>
         <div className="mt-1 flex items-center gap-1.5 text-xs font-semibold text-sky-700">
           <BlueCirclePlayIcon size={14} />
           <span>{subLabel}</span>
           {lesson.durationMin > 0 && <span className="text-[11px] font-normal text-slate-400">· {lesson.durationMin} phút</span>}
-          {session && <span className="ml-1 rounded-md bg-slate-900/[0.05] px-1.5 py-0.5 text-[11px] font-semibold text-slate-600">Buổi {session}</span>}
+          {session && <span className="ml-1 rounded-md border border-slate-900/15 px-1.5 py-px text-[11px] font-semibold text-slate-600">Buổi {session}</span>}
         </div>
       </div>
 
@@ -411,7 +411,7 @@ const LessonRow: React.FC<{ lesson: Lesson; n: number; last: boolean; state: Row
 
   const cls = cn(
     'group relative flex items-center gap-3.5 sm:gap-4 rounded-xl p-2.5 sm:p-3 transition-all',
-    isCurrent ? 'bg-sky-50/70 ring-1 ring-inset ring-sky-200' : !locked && 'hover:bg-sky-50/40'
+    isCurrent ? 'bg-indigo-500/10 ring-1 ring-inset ring-indigo-500/30' : !locked && 'hover:bg-slate-900/[0.03]'
   );
 
   return (
