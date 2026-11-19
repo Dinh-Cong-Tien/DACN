@@ -59,6 +59,7 @@ export async function buildPlan(userId: string | null, courseId: string) {
           id: true,
           title: true,
           partNo: true,
+          partTitle: true,
           lessonSections: { where: { deletedAt: null, status: 'PUBLISHED' }, orderBy: { orderIndex: 'asc' }, select: { id: true, title: true, type: true, skill: true, durationMin: true } },
         },
       },
@@ -77,7 +78,7 @@ export async function buildPlan(userId: string | null, courseId: string) {
 
   // Gom bài thành buổi
   type L = (typeof course.courseSectionCourses)[number]['lessonSections'][number];
-  const groups: { sectionTitle: string; partNo: number; lessons: L[] }[] = [];
+  const groups: { sectionId: string; sectionTitle: string; partNo: number; partTitle: string | null; lessons: L[] }[] = [];
   for (const s of course.courseSectionCourses) {
     let cur: L[] = [];
     let mins = 0;
@@ -86,14 +87,14 @@ export async function buildPlan(userId: string | null, courseId: string) {
       // Bài cuối chặng (thường là bài ôn/kiểm tra) được gộp nếu chỉ vượt ≤ 50% → tránh buổi chỉ có 1 bài lẻ
       const lastFits = j === s.lessonSections.length - 1 && mins + d <= goal.minutesPerDay * 1.5;
       if (cur.length && mins + d > goal.minutesPerDay && !lastFits) {
-        groups.push({ sectionTitle: s.title, partNo: s.partNo, lessons: cur });
+        groups.push({ sectionId: s.id, sectionTitle: s.title, partNo: s.partNo, partTitle: s.partTitle, lessons: cur });
         cur = [];
         mins = 0;
       }
       cur.push(l);
       mins += d;
     }
-    if (cur.length) groups.push({ sectionTitle: s.title, partNo: s.partNo, lessons: cur });
+    if (cur.length) groups.push({ sectionId: s.id, sectionTitle: s.title, partNo: s.partNo, partTitle: s.partTitle, lessons: cur });
   }
 
   const days = new Set(goal.studyDays);
@@ -106,7 +107,7 @@ export async function buildPlan(userId: string | null, courseId: string) {
     const isDone = cups === lessons.length;
     const completedAt = isDone ? lessons.map((l) => l.completedAt!).sort().at(-1)! : null;
     const state = isDone ? 'done' : date < today ? 'missed' : date === today ? 'today' : 'upcoming';
-    return { no: i + 1, date, sectionTitle: g.sectionTitle, partNo: g.partNo, durationMin: lessons.reduce((a, l) => a + (l.durationMin || 10), 0), lessons, cups, total: lessons.length, completedAt, state };
+    return { no: i + 1, date, sectionId: g.sectionId, sectionTitle: g.sectionTitle, partNo: g.partNo, partTitle: g.partTitle, durationMin: lessons.reduce((a, l) => a + (l.durationMin || 10), 0), lessons, cups, total: lessons.length, completedAt, state };
   });
 
   const sectionsTotal = course.courseSectionCourses.filter((s) => s.lessonSections.length).length;

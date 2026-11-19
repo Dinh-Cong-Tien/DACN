@@ -514,8 +514,10 @@ export type StudySessionState = 'done' | 'missed' | 'today' | 'upcoming';
 export type StudySession = {
   no: number;
   date: string;
+  sectionId: string;
   sectionTitle: string;
   partNo: number;
+  partTitle: string | null;
   durationMin: number;
   lessons: { id: string; title: string; type: string; skill: string | null; durationMin: number; completed: boolean; completedAt: string | null }[];
   cups: number;

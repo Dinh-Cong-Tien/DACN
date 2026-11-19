@@ -6,7 +6,7 @@
  */
 import React, { useEffect, useMemo, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { AlertCircle, CalendarClock, Check, CheckCircle2, ChevronRight, LayoutGrid, Lock, Milestone, Play, RotateCcw, Trophy } from 'lucide-react';
+import { AlertCircle, BookOpen, CalendarClock, Check, CheckCircle2, ChevronRight, Flag, LayoutGrid, Lock, Milestone, Play, RotateCcw, Trophy } from 'lucide-react';
 import { Button, Skeleton } from '@/shared/components/ui';
 import type { StudyPlan, StudySession } from '@/shared/api/learner';
 import { cn } from '@/shared/utils';
@@ -18,7 +18,6 @@ const TYPE: Record<string, string> = { QUIZ: 'Bài tập', CHECKPOINT: 'Kiểm t
 const d = (s: string) => new Date(`${s}T00:00:00`);
 export const dayLabel = (s: string) => `${WEEKDAY[d(s).getDay()]}, ${String(d(s).getDate()).padStart(2, '0')}/${String(d(s).getMonth() + 1).padStart(2, '0')}`;
 const fullDate = (iso: string) => new Date(iso).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit', year: 'numeric' });
-const monthLabel = (s: string) => `Tháng ${d(s).getMonth() + 1} năm ${d(s).getFullYear()}`;
 const daysText = (days: number[]) => {
   const sorted = [...days].sort((a, b) => a - b);
   const name = (n: number) => (n === 7 ? 'CN' : `T${n + 1}`);
@@ -51,7 +50,7 @@ const rows = (lessons: PlanLesson[]): ({ kind: 'lesson'; lesson: PlanLesson } | 
   return out;
 };
 
-const SessionCard: React.FC<{ s: StudySession; link: LessonLink; tracked: boolean; roadmap?: boolean }> = ({ s, link, tracked, roadmap }) => {
+const SessionCard: React.FC<{ s: StudySession; link: LessonLink; tracked: boolean; roadmap?: boolean; onChapter?: (sectionId: string) => void }> = ({ s, link, tracked, roadmap, onChapter }) => {
   const st = STATE_STYLE[tracked ? s.state : 'upcoming'];
   const skills = [...new Set(s.lessons.map((l) => (l.skill ? SKILL[l.skill] : TYPE[l.type])).filter(Boolean))] as string[];
   const next = s.lessons.find((l) => !l.completed);
@@ -71,6 +70,16 @@ const SessionCard: React.FC<{ s: StudySession; link: LessonLink; tracked: boolea
       </div>
 
       <div className="flex-1 min-w-0 space-y-2">
+        {/* Buổi thuộc chương nào → bấm để mở chương đó ở chế độ Theo chương */}
+        {onChapter ? (
+          <button type="button" onClick={() => onChapter(s.sectionId)} className="group/ch inline-flex max-w-full items-center gap-1 text-left text-[12px] font-semibold text-slate-500 hover:text-indigo-700">
+            <BookOpen className="h-3.5 w-3.5 shrink-0" />
+            <span className="truncate">{s.sectionTitle}</span>
+            <ChevronRight className="h-3.5 w-3.5 shrink-0 opacity-0 transition-opacity group-hover/ch:opacity-100" />
+          </button>
+        ) : (
+          <p className="truncate text-[12px] font-semibold text-slate-500">{s.sectionTitle}</p>
+        )}
         <ul className="space-y-1.5">
           {rows(s.lessons).map((row) => {
             if (row.kind === 'practice') {
@@ -155,7 +164,16 @@ const NODE: Record<StudySession['state'], string> = {
  * Roadmap: đường dọc (giữa trên máy tính, mép trái trên điện thoại), mỗi buổi một mốc tròn đánh số,
  * thẻ buổi so le trái/phải, phía đối diện ghi ngày học. Đoạn đường của buổi đã xong tô xanh.
  */
-const Roadmap: React.FC<{ groups: { label: string; sessions: StudySession[] }[]; link: LessonLink; tracked: boolean }> = ({ groups, link, tracked }) => {
+type StageGroup = { label: string; sessions: StudySession[] };
+/** Dòng phụ của cột mốc chặng: đã xong / ngày dự kiến xong (theo lịch) / số buổi */
+const stageNote = (g: StageGroup, tracked: boolean) => {
+  const last = g.sessions.at(-1)!;
+  if (!tracked) return `${g.sessions.length} buổi`;
+  if (g.sessions.every((x) => x.state === 'done')) return `Đã hoàn thành · ${g.sessions.length} buổi`;
+  return `${g.sessions.length} buổi · dự kiến xong ${dayLabel(last.date)}`;
+};
+
+const Roadmap: React.FC<{ groups: StageGroup[]; link: LessonLink; tracked: boolean; onChapter?: (sectionId: string) => void }> = ({ groups, link, tracked, onChapter }) => {
   let idx = 0;
   const seg = (on: boolean) => <span aria-hidden className={cn('absolute top-0 bottom-0 left-5 md:left-1/2 w-0.5 -translate-x-1/2', on ? 'bg-emerald-500' : 'bg-slate-200')} />;
   return (
@@ -164,9 +182,21 @@ const Roadmap: React.FC<{ groups: { label: string; sessions: StudySession[] }[];
         const prevDone = tracked && gi > 0 && groups[gi - 1].sessions.at(-1)?.state === 'done';
         return (
           <React.Fragment key={`${g.label}-${gi}`}>
-            <li className={cn('relative flex pl-12 md:pl-0 md:justify-center', gi === 0 ? 'pb-3' : 'py-3')}>
+            {/* Cột mốc chặng */}
+            <li className={cn('relative flex pl-12 md:pl-0 md:justify-center', gi === 0 ? 'pb-4' : 'py-4')}>
               {gi > 0 && seg(!!prevDone)}
-              <span className="relative z-10 inline-flex items-center rounded-full border border-slate-200 bg-white px-3.5 py-1 text-xs font-semibold text-slate-600 shadow-sm">{g.label}</span>
+              {(() => {
+                const done = tracked && g.sessions.every((x) => x.state === 'done');
+                return (
+                  <span className={cn('relative z-10 inline-flex items-center gap-2.5 rounded-xl border px-4 py-2 shadow-sm', done ? 'border-emerald-500/40 bg-emerald-50' : 'border-slate-200 bg-white')}>
+                    <Flag className={cn('h-4 w-4 shrink-0', done ? 'text-emerald-600' : 'text-amber-600')} />
+                    <span className="text-left">
+                      <span className="block text-[13px] font-bold leading-tight text-slate-900">{g.label}</span>
+                      <span className="block text-[11px] text-slate-500">{stageNote(g, tracked)}</span>
+                    </span>
+                  </span>
+                );
+              })()}
             </li>
             {g.sessions.map((s) => {
               const left = idx++ % 2 === 0;
@@ -194,7 +224,7 @@ const Roadmap: React.FC<{ groups: { label: string; sessions: StudySession[] }[];
                     )}
                   </div>
                   <div className={cn(left ? 'md:order-1 md:pr-10' : 'md:order-2 md:pl-10')}>
-                    <SessionCard s={s} link={link} tracked={tracked} roadmap />
+                    <SessionCard s={s} link={link} tracked={tracked} roadmap onChapter={onChapter} />
                   </div>
                 </li>
               );
@@ -211,9 +241,17 @@ const Roadmap: React.FC<{ groups: { label: string; sessions: StudySession[] }[];
   );
 };
 
-/** Danh sách buổi gom theo tháng. tracked=false (khách / chưa học khoá): không hiện ngày & trạng thái */
+/** Danh sách buổi gom theo chặng. tracked=false (khách / chưa học khoá): không hiện ngày & trạng thái */
 export type BoardView = 'roadmap' | 'grid';
-export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link: LessonLink; tracked: boolean; view: BoardView; onView: (v: BoardView) => void }> = ({ plan, loading, link, tracked, view, onView }) => {
+export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link: LessonLink; tracked: boolean; view: BoardView; onView: (v: BoardView) => void; onChapter?: (sectionId: string) => void }> = ({
+  plan,
+  loading,
+  link,
+  tracked,
+  view,
+  onView,
+  onChapter,
+}) => {
   const scrolled = useRef<string | null>(null);
   useEffect(() => {
     if (!plan || !tracked || scrolled.current === plan.course.id) return;
@@ -223,10 +261,10 @@ export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link:
   }, [plan, tracked]);
 
   const groups = useMemo(() => {
-    const out: { label: string; sessions: StudySession[] }[] = [];
+    const out: StageGroup[] = [];
     for (const s of plan?.sessions ?? []) {
-      // Đã học: gom theo tháng (có ngày) · chưa học: gom theo chương của khoá
-      const label = tracked ? monthLabel(s.date) : s.sectionTitle;
+      // Gom theo chặng của khoá (Chặng 1 · Phát âm…) — mỗi chặng là một cột mốc trên lộ trình
+      const label = s.partTitle ?? s.sectionTitle;
       if (out.at(-1)?.label !== label) out.push({ label, sessions: [] });
       out.at(-1)!.sessions.push(s);
     }
@@ -255,18 +293,19 @@ export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link:
       </div>
       {loading && <Skeleton className="h-64 w-full" />}
       {view === 'roadmap' ? (
-        <Roadmap groups={groups} link={link} tracked={tracked} />
+        <Roadmap groups={groups} link={link} tracked={tracked} onChapter={onChapter} />
       ) : (
         groups.map((g, gi) => (
           <section key={`${g.label}-${gi}`}>
             <div className="flex items-center gap-3 mb-3">
-              <span className="h-px flex-1 bg-slate-900/10" />
-              <h3 className="text-xs font-semibold text-slate-500">{g.label}</h3>
+              <Flag className="h-4 w-4 shrink-0 text-amber-600" />
+              <h3 className="text-[13px] font-bold text-slate-800">{g.label}</h3>
+              <span className="text-[11px] text-slate-500">{stageNote(g, tracked)}</span>
               <span className="h-px flex-1 bg-slate-900/10" />
             </div>
             <div className="grid gap-3 sm:grid-cols-2">
               {g.sessions.map((s) => (
-                <SessionCard key={s.no} s={s} link={link} tracked={tracked} />
+                <SessionCard key={s.no} s={s} link={link} tracked={tracked} onChapter={onChapter} />
               ))}
             </div>
           </section>

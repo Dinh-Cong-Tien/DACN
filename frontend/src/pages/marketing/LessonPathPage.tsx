@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link, Navigate, useParams } from 'react-router-dom';
+import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { ArrowRight, CalendarDays, Check, ChevronDown, ChevronRight, Layers, Lock } from 'lucide-react';
 import { courseHref, useCourse, useCourses } from '@/shared/api/catalog';
 import { COURSE_PART_NOTE } from '@/shared/constants/public';
@@ -76,7 +76,15 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
   const [open, setOpen] = React.useState<Set<string>>(() => new Set(currentSec ? [currentSec] : []));
   const allOpen = open.size === course.sections.length;
   // Cách xem: theo buổi (lịch học) hoặc theo chương
-  const [mode, setMode] = React.useState<'sessions' | 'chapters'>('sessions');
+  // ?xem=chuong giữ chế độ Theo chương khi tải lại / gửi link
+  const [params, setParams] = useSearchParams();
+  const mode: 'sessions' | 'chapters' = params.get('xem') === 'chuong' ? 'chapters' : 'sessions';
+  const setMode = (m: 'sessions' | 'chapters') => {
+    const next = new URLSearchParams(params);
+    if (m === 'chapters') next.set('xem', 'chuong');
+    else next.delete('xem');
+    setParams(next, { replace: true });
+  };
   const [view, setView] = React.useState<BoardView>('roadmap');
   const { data: plan, isLoading: planLoading } = useStudyPlan(course.id);
   const reschedule = useReschedulePlan();
@@ -87,6 +95,22 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
     if (!l) return null;
     if (isStudent) return l.isLocked ? null : lessonUrl(l);
     return gate(lessonUrl(l), l.isFree ? '/auth/register' : '/auth/login');
+  };
+  // Nối 2 chế độ xem: bài → buổi, chương → khoảng buổi; nhảy qua lại và cuộn tới đúng chỗ
+  const sessionOf = new Map((plan?.sessions ?? []).flatMap((x) => x.lessons.map((l) => [l.id, x.no] as const)));
+  const sessionRange = (sectionId: string) => {
+    const nos = (plan?.sessions ?? []).filter((x) => x.sectionId === sectionId).map((x) => x.no);
+    return nos.length ? (nos.length === 1 ? `Buổi ${nos[0]}` : `Buổi ${nos[0]}–${nos.at(-1)}`) : null;
+  };
+  const scrollTo = (id: string) => setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120);
+  const openChapter = (sectionId: string) => {
+    setOpen((prev) => new Set(prev).add(sectionId));
+    setMode('chapters');
+    scrollTo(`chuong-${sectionId}`);
+  };
+  const openSession = (no: number) => {
+    setMode('sessions');
+    scrollTo(`buoi-${no}`);
   };
   const doReschedule = () =>
     reschedule.mutate(course.id, {
@@ -178,7 +202,7 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
               ))}
             </div>
             {mode === 'sessions' ? (
-              <SessionBoard plan={plan} loading={planLoading} link={sessionLink} tracked={tracked} view={view} onView={setView} />
+              <SessionBoard plan={plan} loading={planLoading} link={sessionLink} tracked={tracked} view={view} onView={setView} onChapter={openChapter} />
             ) : (
             <>
             <div className="flex items-center justify-between gap-3">
@@ -203,7 +227,7 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
                     {COURSE_PART_NOTE[sec.part!] && <p className="mt-1 text-[14px] text-slate-600">{COURSE_PART_NOTE[sec.part!]}</p>}
                   </div>
                 )}
-                <section aria-labelledby={sec.id} className="rounded-2xl border border-slate-200/80 bg-white p-4 sm:p-5 shadow-sm transition-all hover:shadow-md">
+                <section id={`chuong-${sec.id}`} aria-labelledby={sec.id} className="scroll-mt-28 rounded-2xl border border-slate-200/80 bg-white p-4 sm:p-5 shadow-sm transition-all hover:shadow-md">
                   <button
                     type="button"
                     aria-expanded={isOpen}
@@ -218,6 +242,7 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
                         </h2>
                         <p className="mt-0.5 text-xs font-medium text-slate-400 sm:text-sm">
                           {sec.lessons.length} {sec.lessons.length === 1 ? 'lesson' : 'lessons'}
+                          {sessionRange(sec.id) && <span className="text-slate-500"> · {sessionRange(sec.id)}</span>}
                         </p>
                       </div>
                     </div>
@@ -238,6 +263,18 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
 
                   {isOpen && (
                     <div className="relative mt-4 border-t border-slate-100 pl-2 pt-4 sm:pl-4">
+                      {sessionRange(sec.id) && (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            const first = plan?.sessions.find((x) => x.sectionId === sec.id);
+                            if (first) openSession(first.no);
+                          }}
+                          className="mb-3 inline-flex items-center gap-1.5 text-[13px] font-semibold text-indigo-700 hover:underline underline-offset-2"
+                        >
+                          <CalendarDays className="h-4 w-4" /> Chương này học trong {sessionRange(sec.id)} · xem trên lộ trình
+                        </button>
+                      )}
                       {/* Vertical timeline line connecting nodes */}
                       <div className="absolute bottom-6 left-[28px] top-7 w-[2px] bg-sky-100 sm:left-[36px]" />
                       <ol className="relative space-y-3">
@@ -247,6 +284,7 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
                             lesson={l}
                             n={numberOf(l)}
                             last={li === sec.lessons.length - 1}
+                            session={sessionOf.get(l.id)}
                             state={!isStudent ? 'guest' : l.isCompleted ? 'done' : l.id === current.id ? 'current' : l.isLocked ? 'locked' : 'open'}
                             to={isStudent ? lessonUrl(l) : gate(lessonUrl(l), l.isFree ? '/auth/register' : '/auth/login')}
                           />
@@ -316,7 +354,7 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
 type RowState = 'done' | 'current' | 'open' | 'locked' | 'guest';
 
 /** Dòng bài học theo style Edmicro TOEIC với mascot/video badge tròn và timeline nối dọc */
-const LessonRow: React.FC<{ lesson: Lesson; n: number; last: boolean; state: RowState; to: string }> = ({ lesson, n, last, state, to }) => {
+const LessonRow: React.FC<{ lesson: Lesson; n: number; last: boolean; state: RowState; to: string; session?: number }> = ({ lesson, n, last, state, to, session }) => {
   const locked = state === 'locked';
   const isDone = state === 'done';
   const isCurrent = state === 'current';
@@ -343,6 +381,7 @@ const LessonRow: React.FC<{ lesson: Lesson; n: number; last: boolean; state: Row
           <BlueCirclePlayIcon size={14} />
           <span>{subLabel}</span>
           {lesson.durationMin > 0 && <span className="text-[11px] font-normal text-slate-400">· {lesson.durationMin} phút</span>}
+          {session && <span className="ml-1 rounded-md bg-slate-900/[0.05] px-1.5 py-0.5 text-[11px] font-semibold text-slate-600">Buổi {session}</span>}
         </div>
       </div>
 
