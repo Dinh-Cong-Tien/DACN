@@ -1,9 +1,10 @@
 /**
- * Lịch học theo buổi cho khoá học đã đăng ký (Study Plan).
+ * Lịch học theo buổi của một khoá (hiện ở trang khoá học /courses/:slug).
  *
  * - Bài học của khoá xếp theo thứ tự, gom thành "buổi": tổng thời lượng ≤ số phút/ngày trong mục tiêu,
  *   mỗi buổi ít nhất 1 bài, không gộp 2 chặng (section) vào 1 buổi.
- * - Buổi được đặt vào các ngày học trong tuần của mục tiêu (studyDays 1=T2..7=CN), bắt đầu từ ngày đăng ký khoá.
+ * - Buổi được đặt vào các ngày học trong tuần của mục tiêu (studyDays 1=T2..7=CN), bắt đầu từ ngày đăng ký khoá
+ *   (khách / chưa đăng ký: tính từ hôm nay, lịch mặc định T2–T6, 60 phút/ngày).
  * - "Xếp lại lịch": các buổi chưa xong (từ buổi chưa hoàn thành đầu tiên) dời sang bắt đầu từ hôm nay.
  *   Lưu ở users.settings.studyPlans[courseId] = [{ from: số buổi, start: 'YYYY-MM-DD' }] → không cần đổi schema.
  * - Cúp: mỗi bài hoàn thành = 1 cúp.
@@ -36,39 +37,14 @@ function nthStudyDay(start: string, n: number, days: Set<number>) {
   return d;
 }
 
-async function loadGoal(userId: string) {
-  const g = await prisma.learningGoal.findFirst({ where: { userId, isActive: true } });
+async function loadGoal(userId: string | null) {
+  const g = userId ? await prisma.learningGoal.findFirst({ where: { userId, isActive: true } }) : null;
   const studyDays = g?.studyDays?.length ? g.studyDays : [1, 2, 3, 4, 5];
   return { studyDays, minutesPerDay: g?.minutesPerDay ?? 60, targetDate: g?.targetDate ? g.targetDate.toISOString().slice(0, 10) : null, hasGoal: !!g };
 }
 
-/** Khoá học đã đăng ký (mới học gần nhất trước) */
-studyPlanRouter.get(
-  '/study-plan',
-  handler(async (req) => {
-    const userId = me(req).id;
-    const rows = await prisma.courseEnrollment.findMany({
-      where: { userId, course: { deletedAt: null } },
-      orderBy: { updatedAt: 'desc' },
-      include: { course: { select: { id: true, slug: true, title: true, track: true, level: true, coverUrl: true, themeGradient: true, lessonsCount: true, durationMin: true } } },
-    });
-    return {
-      goal: await loadGoal(userId),
-      courses: rows.map((r) => ({
-        ...r.course,
-        progressPct: Number(r.progressPct),
-        currentLessonId: r.currentLessonId,
-        enrolledAt: vnDateStr(r.createdAt),
-        lastStudiedAt: r.updatedAt.toISOString(),
-        completedAt: r.completedAt?.toISOString() ?? null,
-      })),
-    };
-  })
-);
-
-async function buildPlan(userId: string, courseId: string) {
-  const enr = await prisma.courseEnrollment.findUnique({ where: { userId_courseId: { userId, courseId } } });
-  if (!enr) throw notFound('Khoá học đã đăng ký');
+export async function buildPlan(userId: string | null, courseId: string) {
+  const enr = userId ? await prisma.courseEnrollment.findUnique({ where: { userId_courseId: { userId, courseId } } }) : null;
   const course = await prisma.course.findFirst({
     where: { id: courseId, deletedAt: null },
     select: {
@@ -90,13 +66,13 @@ async function buildPlan(userId: string, courseId: string) {
   });
   if (!course) throw notFound('Khoá học');
   const goal = await loadGoal(userId);
-  const user = await prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true } });
-  const segs: Segment[] = ((user.settings as PlanSettings)?.studyPlans?.[courseId] ?? []).slice().sort((a, b) => a.from - b.from);
-  const startDate = vnDateStr(enr.createdAt);
+  const user = enr && userId ? await prisma.user.findUnique({ where: { id: userId }, select: { settings: true } }) : null;
+  const segs: Segment[] = ((user?.settings as PlanSettings | undefined)?.studyPlans?.[courseId] ?? []).slice().sort((a, b) => a.from - b.from);
+  const startDate = enr ? vnDateStr(enr.createdAt) : vnDateStr();
   const segments: Segment[] = segs[0]?.from === 0 ? segs : [{ from: 0, start: startDate }, ...segs];
 
   const lessonIds = course.courseSectionCourses.flatMap((s) => s.lessonSections.map((l) => l.id));
-  const progress = await prisma.lessonProgress.findMany({ where: { userId, lessonId: { in: lessonIds } }, select: { lessonId: true, status: true, completedAt: true } });
+  const progress = userId ? await prisma.lessonProgress.findMany({ where: { userId, lessonId: { in: lessonIds } }, select: { lessonId: true, status: true, completedAt: true } }) : [];
   const done = new Map(progress.filter((p) => p.status === 'COMPLETED').map((p) => [p.lessonId, p.completedAt]));
 
   // Gom bài thành buổi
@@ -142,6 +118,7 @@ async function buildPlan(userId: string, courseId: string) {
   return {
     course: { id: course.id, slug: course.slug, title: course.title, track: course.track, level: course.level },
     goal,
+    enrolled: !!enr,
     today,
     startDate,
     rescheduled: segs.length > 0,
@@ -166,11 +143,6 @@ async function buildPlan(userId: string, courseId: string) {
   };
 }
 
-studyPlanRouter.get(
-  '/study-plan/:courseId',
-  handler(async (req) => buildPlan(me(req).id, pid(req, 'courseId')))
-);
-
 /** Dời các buổi chưa hoàn thành sang bắt đầu từ hôm nay */
 studyPlanRouter.post(
   '/study-plan/:courseId/reschedule',
@@ -178,6 +150,7 @@ studyPlanRouter.post(
     const userId = me(req).id;
     const courseId = pid(req, 'courseId');
     const plan = await buildPlan(userId, courseId);
+    if (!plan.enrolled) throw notFound('Khoá học đã đăng ký');
     const from = (plan.stats.nextSession ?? plan.sessions.length + 1) - 1;
     const user = await prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true } });
     const settings = (user.settings ?? {}) as PlanSettings & Record<string, unknown>;

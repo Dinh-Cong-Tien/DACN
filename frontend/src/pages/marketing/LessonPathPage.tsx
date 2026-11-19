@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { ArrowRight, Check, ChevronDown, ChevronRight, Lock } from 'lucide-react';
+import { ArrowRight, CalendarDays, Check, ChevronDown, ChevronRight, Layers, Lock } from 'lucide-react';
 import { courseHref, useCourse, useCourses } from '@/shared/api/catalog';
 import { COURSE_PART_NOTE } from '@/shared/constants/public';
 import { SkeletonCard } from '@/shared/components/ui';
@@ -9,6 +9,10 @@ import { useAuthStore } from '@/shared/stores/authStore';
 import { cn, stageOf } from '@/shared/utils';
 import { TRACK_LABEL, type Course, type Lesson } from '@/shared/types';
 import { ActionLink, PageHeader, Section } from './shared/PageKit';
+import { useReschedulePlan, useStudyPlan } from '@/shared/api/learner';
+import { errorMessage } from '@/shared/api/client';
+import { toast } from '@/shared/stores/uiStore';
+import { PlanProgress, SessionBoard, type LessonLink } from './course/CourseSessions';
 import { Books3DIcon, OwlMascotIcon, VideoBadgeIcon, BlueCirclePlayIcon } from '@/shared/components/media/EdmicroIcons';
 
 /** Nhãn đầu trang theo mục chính (TOEIC / VSTEP / THPT) và nhóm trong mục; `muc` = tham số tab ở trang Khoá học */
@@ -33,7 +37,9 @@ const getLessonSubLabel = (l: Lesson) => {
 const STEPS = ['Học bài: xem video bài giảng, ôn ý chính và kiến thức trong bài, bấm vào từ để tra nghĩa.', 'Làm bài tập ngay sau bài, đúng từ 70% để hoàn thành bài.', 'Bài tiếp theo tự mở. Cuối mỗi chặng có bài kiểm tra hoặc Review.'];
 
 /**
- * Trang một mục Khoá học (/courses/:slug): danh sách bài đánh số từ Bài 1, chia theo chặng.
+ * Trang một mục Khoá học (/courses/:slug): 2 cách xem
+ * - Theo buổi (mặc định): bài gom thành Buổi 1, 2… theo số phút/ngày; học viên có ngày học, cúp, tiến độ so với kế hoạch.
+ * - Theo chương: danh sách bài đánh số từ Bài 1, chia theo chặng.
  * Học viên thấy bài đã học / đang học / còn khoá; khách bấm bài sẽ được đưa tới đăng ký hoặc đăng nhập.
  */
 export const LessonPathPage: React.FC = () => {
@@ -71,6 +77,24 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
   const currentSec = course.sections.find((s) => s.lessons.some((l) => l.id === current?.id))?.id ?? course.sections[0]?.id;
   const [open, setOpen] = React.useState<Set<string>>(() => new Set(currentSec ? [currentSec] : []));
   const allOpen = open.size === course.sections.length;
+  // Cách xem: theo buổi (lịch học) hoặc theo chương
+  const [mode, setMode] = React.useState<'sessions' | 'chapters'>('sessions');
+  const [view, setView] = React.useState<'grid' | 'list'>('grid');
+  const { data: plan, isLoading: planLoading } = useStudyPlan(course.id);
+  const reschedule = useReschedulePlan();
+  const tracked = isStudent && !!plan?.enrolled;
+  const byId = new Map(all.map((l) => [l.id, l]));
+  const sessionLink: LessonLink = (id) => {
+    const l = byId.get(id);
+    if (!l) return null;
+    if (isStudent) return l.isLocked ? null : lessonUrl(l);
+    return gate(lessonUrl(l), l.isFree ? '/auth/register' : '/auth/login');
+  };
+  const doReschedule = () =>
+    reschedule.mutate(course.id, {
+      onSuccess: () => toast.success('Đã xếp lại lịch', 'Các buổi chưa hoàn thành bắt đầu lại từ hôm nay.'),
+      onError: (e) => toast.error('Chưa xếp lại được lịch', errorMessage(e)),
+    });
   const toggle = (id: string) =>
     setOpen((prev) => {
       const next = new Set(prev);
@@ -151,6 +175,22 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
       <Section innerClassName="py-12 md:py-16">
         <div className="grid items-start gap-12 lg:grid-cols-[1fr_300px]">
           <div className="space-y-6">
+            <div role="tablist" aria-label="Cách xem khoá học" className="flex gap-1 border-b border-slate-200">
+              {(
+                [
+                  { k: 'sessions', label: 'Theo buổi', icon: CalendarDays },
+                  { k: 'chapters', label: 'Theo chương', icon: Layers },
+                ] as const
+              ).map(({ k, label, icon: Icon }) => (
+                <button key={k} type="button" role="tab" aria-selected={mode === k} onClick={() => setMode(k)} className={cn('relative -mb-px inline-flex items-center gap-2 border-b-2 px-4 py-2.5 text-sm font-semibold transition-colors', mode === k ? 'border-indigo-600 text-indigo-700' : 'border-transparent text-slate-500 hover:text-slate-800')}>
+                  <Icon className="h-4 w-4" /> {label}
+                </button>
+              ))}
+            </div>
+            {mode === 'sessions' ? (
+              <SessionBoard plan={plan} loading={planLoading} link={sessionLink} tracked={tracked} view={view} onView={setView} />
+            ) : (
+            <>
             <div className="flex items-center justify-between gap-3">
               <p className="text-[13px] text-slate-500">
                 {course.sections.length} {staged ? 'chương' : 'chặng'} · bấm tên chương để xem bài
@@ -228,9 +268,12 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
                 </React.Fragment>
               );
             })}
+            </>
+            )}
           </div>
 
           <aside className="space-y-4 lg:sticky lg:top-24">
+            {mode === 'sessions' && tracked && plan && <PlanProgress plan={plan} link={sessionLink} onReschedule={doReschedule} rescheduling={reschedule.isPending} />}
             {others.length > 0 && (
             <div className="rounded-2xl border border-slate-200 bg-white p-2">
               <p className="px-3 pb-1 pt-2 text-[12px] text-slate-500">Khoá khác trong mục {copy.track}</p>

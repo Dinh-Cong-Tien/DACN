@@ -13,6 +13,7 @@ import { toCues } from './lesson-transcript';
 import { toExercises } from './lesson-exercises';
 import { gradeLessonAssignments } from './lesson-assignments';
 import { ratingOf } from './counts';
+import { buildPlan } from '../learner/study-plan';
 
 export const coursesRouter = Router();
 
@@ -208,6 +209,16 @@ const progressBody = z.object({
  * POST /catalog/lessons/:id/progress (đăng nhập)
  * start → ghi danh khoá + IN_PROGRESS; position → lưu vị trí video; complete → COMPLETED, cập nhật % khoá, XP, streak.
  */
+/** Lịch học theo buổi của khoá (khách xem được; học viên có tiến độ + ngày theo mục tiêu) */
+coursesRouter.get(
+  '/courses/:id/plan',
+  optionalAuth,
+  handler(async (req) => {
+    if (!isUuid(String(req.params.id))) throw notFound('Khoá học');
+    return buildPlan(req.user?.id ?? null, String(req.params.id));
+  })
+);
+
 coursesRouter.post(
   '/lessons/:id/progress',
   auth,

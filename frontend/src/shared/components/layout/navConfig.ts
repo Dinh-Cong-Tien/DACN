@@ -9,7 +9,7 @@ export const STUDENT_NAV: NavGroup[] = [
     items: [
       { to: '/', label: 'Trang chủ', icon: Home, end: true },
       { to: '/app/learning-path', label: 'Lộ trình', icon: Compass },
-      { to: '/app/courses', label: 'Khoá học', icon: PlayCircle },
+      { to: '/courses', label: 'Khoá học', icon: PlayCircle },
       { to: '/app/practice', label: 'Luyện tập', icon: Layers },
     ],
   },
@@ -64,7 +64,6 @@ export interface MenuLink {
 /** Mục học tập cá nhân, hiện đầu menu Công cụ khi học viên đã đăng nhập */
 export const STUDENT_TOOLS: MenuLink[] = [
   { to: '/app/learning-path', label: 'Lộ trình học', icon: Compass, desc: 'Lộ trình theo ngày thi của bạn', group: 'Học tập của bạn' },
-  { to: '/app/courses', label: 'Khoá học của tôi', icon: PlayCircle, desc: 'Lịch học theo buổi, học tiếp bài đang dở', group: 'Học tập của bạn' },
   { to: '/app/mistakes', label: 'Sổ tay lỗi sai', icon: NotebookPen, desc: 'Câu làm sai được lưu để làm lại', group: 'Học tập của bạn' },
   { to: '/app/review', label: 'Lịch ôn ngắt quãng', icon: CalendarClock, desc: 'Ôn đúng lúc sắp quên', group: 'Học tập của bạn' },
   { to: '/app/progress', label: 'Tiến độ & Phân tích', icon: TrendingUp, desc: 'Điểm thi thử, % đúng từng Part', group: 'Học tập của bạn' },
@@ -113,8 +112,7 @@ export const PUBLIC_NAV: PublicNavItem[] = [
     label: 'Khoá học',
     icon: PlayCircle,
     children: [
-      { to: '/app/courses', label: 'Khoá học của tôi', icon: CalendarClock, desc: 'Lịch học theo buổi, học tiếp bài đang dở', group: 'Học tập của bạn', studentOnly: true },
-      { to: '/courses?muc=toeic', label: 'Khoá học TOEIC', group: 'Chọn khoá học', icon: Briefcase, desc: 'Nền tảng, Listening Part 1–4, Reading Part 5–7' },
+      { to: '/courses?muc=toeic', label: 'Khoá học TOEIC', icon: Briefcase, desc: 'Nền tảng, Listening Part 1–4, Reading Part 5–7' },
       { to: '/courses?muc=vstep', label: 'Khoá học VSTEP', icon: GraduationCap, desc: 'Nền tảng, Nghe, Đọc, Viết, Nói' },
       { to: '/courses?muc=thpt', label: 'Tiếng Anh THPT', icon: School, desc: 'Lớp 10, 11, 12 theo SGK Global Success' },
     ],

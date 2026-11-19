@@ -508,24 +508,8 @@ export async function uploadAvatar(file: File): Promise<string> {
   return res.data.data.url;
 }
 
-// ---------------- Lịch học theo buổi (Study Plan) ----------------
+// ---------------- Khoá học theo buổi (trang /courses/:slug) ----------------
 export type StudyPlanGoal = { studyDays: number[]; minutesPerDay: number; targetDate: string | null; hasGoal: boolean };
-export type MyCourse = {
-  id: string;
-  slug: string;
-  title: string;
-  track: string | null;
-  level: string | null;
-  coverUrl: string | null;
-  themeGradient: string | null;
-  lessonsCount: number;
-  durationMin: number;
-  progressPct: number;
-  currentLessonId: string | null;
-  enrolledAt: string;
-  lastStudiedAt: string;
-  completedAt: string | null;
-};
 export type StudySessionState = 'done' | 'missed' | 'today' | 'upcoming';
 export type StudySession = {
   no: number;
@@ -542,6 +526,8 @@ export type StudySession = {
 export type StudyPlan = {
   course: { id: string; slug: string; title: string; track: string | null; level: string | null };
   goal: StudyPlanGoal;
+  /** Học viên đã học khoá (có ngày theo lịch + tiến độ) */
+  enrolled: boolean;
   today: string;
   startDate: string;
   rescheduled: boolean;
@@ -563,13 +549,15 @@ export type StudyPlan = {
     nextSession: number | null;
   };
 };
-export const useMyCourses = () => useQuery({ queryKey: ['learner', 'study-plan', 'courses'], queryFn: () => api.get<{ goal: StudyPlanGoal; courses: MyCourse[] }>('/learner/study-plan'), enabled: useAuthed() });
-export const useStudyPlan = (courseId?: string) =>
-  useQuery({ queryKey: ['learner', 'study-plan', courseId], queryFn: () => api.get<StudyPlan>(`/learner/study-plan/${courseId}`), enabled: useAuthed() && !!courseId });
+/** Khách xem được (lịch mẫu); học viên kèm tiến độ — key gồm id người dùng để đổi tài khoản không dùng nhầm cache */
+export const useStudyPlan = (courseId?: string) => {
+  const uid = useAuthStore((st) => st.user?.id ?? 'guest');
+  return useQuery({ queryKey: ['learner', 'study-plan', courseId, uid], queryFn: () => api.get<StudyPlan>(`/catalog/courses/${courseId}/plan`), enabled: !!courseId });
+};
 export function useReschedulePlan() {
   const qc = useQueryClient();
   return useMutation({
     mutationFn: (courseId: string) => api.post<StudyPlan>(`/learner/study-plan/${courseId}/reschedule`),
-    onSuccess: (plan) => qc.setQueryData(['learner', 'study-plan', plan.course.id], plan),
+    onSuccess: (plan) => qc.invalidateQueries({ queryKey: ['learner', 'study-plan', plan.course.id] }),
   });
 }
