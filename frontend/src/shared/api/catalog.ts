@@ -93,6 +93,8 @@ export const useLessonProgress = () => {
   return useMutation({
     mutationFn: ({ lessonId, ...body }: LessonProgressBody & { lessonId: string }) => catalogApi.lessonProgress(lessonId, body),
     onSuccess: (_d, v) => {
+      // Lịch học theo buổi: mở bài (ghi danh) hoặc hoàn thành bài đều làm thay đổi
+      if (v.action !== 'position') qc.invalidateQueries({ queryKey: ['learner', 'study-plan'] });
       if (v.action === 'complete') {
         qc.invalidateQueries({ queryKey: ['catalog', 'courses'] });
         qc.invalidateQueries({ queryKey: ['catalog', 'course'] });

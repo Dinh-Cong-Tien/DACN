@@ -7,6 +7,7 @@ import { pathRouter } from './path';
 import { AVATAR_DIR, LESSON_VIDEO_DIR, practiceRouter, UPLOAD_DIR } from './practice';
 import { progressRouter } from './progress';
 import { studyRouter } from './study';
+import { studyPlanRouter } from './study-plan';
 
 /**
  * /api/v1/learner — chức năng cơ bản phía học viên (mọi route cần đăng nhập).
@@ -21,6 +22,7 @@ learnerRouter.use('/avatars', express.static(AVATAR_DIR, { fallthrough: false, m
 learnerRouter.use('/lesson-videos', express.static(LESSON_VIDEO_DIR, { fallthrough: false, maxAge: '7d' }));
 learnerRouter.use(auth);
 learnerRouter.use(pathRouter);
+learnerRouter.use(studyPlanRouter);
 learnerRouter.use(attemptsRouter);
 learnerRouter.use(studyRouter);
 learnerRouter.use(progressRouter);

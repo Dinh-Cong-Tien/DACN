@@ -507,3 +507,69 @@ export async function uploadAvatar(file: File): Promise<string> {
   const res = await http.post<{ data: { url: string } }>('/learner/uploads/avatar', blob, { headers: { 'Content-Type': 'image/jpeg' } });
   return res.data.data.url;
 }
+
+// ---------------- Lịch học theo buổi (Study Plan) ----------------
+export type StudyPlanGoal = { studyDays: number[]; minutesPerDay: number; targetDate: string | null; hasGoal: boolean };
+export type MyCourse = {
+  id: string;
+  slug: string;
+  title: string;
+  track: string | null;
+  level: string | null;
+  coverUrl: string | null;
+  themeGradient: string | null;
+  lessonsCount: number;
+  durationMin: number;
+  progressPct: number;
+  currentLessonId: string | null;
+  enrolledAt: string;
+  lastStudiedAt: string;
+  completedAt: string | null;
+};
+export type StudySessionState = 'done' | 'missed' | 'today' | 'upcoming';
+export type StudySession = {
+  no: number;
+  date: string;
+  sectionTitle: string;
+  partNo: number;
+  durationMin: number;
+  lessons: { id: string; title: string; type: string; skill: string | null; durationMin: number; completed: boolean; completedAt: string | null }[];
+  cups: number;
+  total: number;
+  completedAt: string | null;
+  state: StudySessionState;
+};
+export type StudyPlan = {
+  course: { id: string; slug: string; title: string; track: string | null; level: string | null };
+  goal: StudyPlanGoal;
+  today: string;
+  startDate: string;
+  rescheduled: boolean;
+  sessions: StudySession[];
+  stats: {
+    daysLeft: number;
+    totalDays: number;
+    endDate: string;
+    cups: number;
+    cupsTotal: number;
+    sectionsDone: number;
+    sectionsTotal: number;
+    sessionsDone: number;
+    sessionsTotal: number;
+    plannedByToday: number;
+    missed: number;
+    behindPct: number;
+    todaySession: number | null;
+    nextSession: number | null;
+  };
+};
+export const useMyCourses = () => useQuery({ queryKey: ['learner', 'study-plan', 'courses'], queryFn: () => api.get<{ goal: StudyPlanGoal; courses: MyCourse[] }>('/learner/study-plan'), enabled: useAuthed() });
+export const useStudyPlan = (courseId?: string) =>
+  useQuery({ queryKey: ['learner', 'study-plan', courseId], queryFn: () => api.get<StudyPlan>(`/learner/study-plan/${courseId}`), enabled: useAuthed() && !!courseId });
+export function useReschedulePlan() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (courseId: string) => api.post<StudyPlan>(`/learner/study-plan/${courseId}/reschedule`),
+    onSuccess: (plan) => qc.setQueryData(['learner', 'study-plan', plan.course.id], plan),
+  });
+}
