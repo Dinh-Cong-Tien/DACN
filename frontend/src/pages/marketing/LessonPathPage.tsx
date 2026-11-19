@@ -8,7 +8,7 @@ import { useDocumentTitle, useGate } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { cn, stageOf } from '@/shared/utils';
 import { TRACK_LABEL, type Course, type Lesson } from '@/shared/types';
-import { ActionLink, PageHeader, Section } from './shared/PageKit';
+import { ActionLink } from './shared/PageKit';
 import { useReschedulePlan, useStudyPlan } from '@/shared/api/learner';
 import { errorMessage } from '@/shared/api/client';
 import { toast } from '@/shared/stores/uiStore';
@@ -22,8 +22,6 @@ const copyOf = (c: Course): { eyebrow: string; title: React.ReactNode; track: st
   track: c.track ? TRACK_LABEL[c.track] : 'Khoá học',
   muc: (c.track ?? 'TOEIC').toLowerCase(),
 });
-
-const TYPE_LABEL: Record<Lesson['type'], string> = { VIDEO: 'Video', READING: 'Tài liệu', QUIZ: 'Bài kiểm tra' };
 
 const getLessonSubLabel = (l: Lesson) => {
   if (l.type === 'QUIZ') return 'Quiz';
@@ -104,76 +102,68 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
     });
 
   const primary = isStudent ? (
-    <ActionLink to={lessonUrl(current)} size="lg" icon={<ArrowRight className="w-4 h-4" />}>
+    <ActionLink to={lessonUrl(current)} icon={<ArrowRight className="w-4 h-4" />} className="shrink-0">
       {doneCount === 0 ? 'Bắt đầu Bài 1' : doneCount === all.length ? 'Xem lại từ Bài 1' : `Học tiếp Bài ${numberOf(current)}`}
     </ActionLink>
   ) : (
-    <ActionLink to={gate(lessonUrl(all[0]), '/auth/register')} size="lg" icon={<ArrowRight className="w-4 h-4" />}>
+    <ActionLink to={gate(lessonUrl(all[0]), '/auth/register')} icon={<ArrowRight className="w-4 h-4" />}>
       Học Bài 1 miễn phí
     </ActionLink>
   );
 
   return (
     <div className="bg-page">
-      <PageHeader
-        crumbs={[{ label: 'Trang chủ', to: '/' }, { label: 'Khoá học', to: '/courses' }, { label: copy.track, to: `/courses?muc=${copy.muc}` }, { label: course.title }]}
-        eyebrow={copy.eyebrow}
-        title={copy.title}
-        lead={course.description}
-        facts={[
-          { value: String(all.length), label: 'Bài học' },
-          ...(staged ? [{ value: String(parts.length), label: 'Chặng' }, { value: String(course.sections.length), label: 'Chương' }] : [{ value: String(course.sections.length), label: 'Chặng' }]),
-          { value: `${Math.round(totalMin / 60)} giờ`, label: 'Tổng thời lượng' },
-          { value: course.level, label: 'Trình độ' },
-        ]}
-        actions={
-          <>
-            {primary}
-            <ActionLink to="/courses" variant="secondary" size="lg">
-              Các khoá khác
-            </ActionLink>
-          </>
-        }
-        aside={
-          isStudent ? (
-            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_18px_50px_-30px_rgba(16,24,40,0.35)] lg:ml-auto lg:max-w-sm">
-              <p className="text-[13px] text-slate-500">Tiến độ của bạn</p>
-              <p className="mt-1 font-display text-3xl font-bold tabular-nums text-slate-900">
-                {doneCount}
-                <span className="text-lg font-semibold text-slate-400">/{all.length} bài</span>
-              </p>
-              <div className="mt-3 h-2 overflow-hidden rounded-full bg-slate-900/[0.07]">
-                <div className="h-full rounded-full bg-emerald-500" style={{ width: `${(doneCount / all.length) * 100}%` }} />
+      {/* Đầu trang gọn kiểu ứng dụng học: tên khoá, số liệu, tiến độ — trọng tâm là roadmap các buổi bên dưới */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-16">
+        <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-[13px] text-slate-500">
+          {[{ label: 'Khoá học', to: '/courses' }, { label: copy.track, to: `/courses?muc=${copy.muc}` }].map((c) => (
+            <React.Fragment key={c.label}>
+              <Link to={c.to} className="hover:text-slate-900 hover:underline underline-offset-2">
+                {c.label}
+              </Link>
+              <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
+            </React.Fragment>
+          ))}
+          <span className="text-slate-700">{course.title}</span>
+        </nav>
+
+        <div className="mt-3 flex flex-col gap-5 rounded-2xl border border-slate-200 bg-white p-5 lg:flex-row lg:items-center">
+          <div className="min-w-0 flex-1">
+            <p className="text-xs font-semibold text-amber-700">{copy.eyebrow}</p>
+            <h1 className="mt-1 font-display text-2xl font-bold tracking-tight text-slate-900 md:text-[1.75rem]">{course.title}</h1>
+            <p className="mt-1 text-[13px] text-slate-500">
+              {all.length} bài · {plan ? `${plan.sessions.length} buổi · ` : ''}
+              {staged ? `${parts.length} chặng · ` : ''}
+              {Math.round(totalMin / 60)} giờ · {course.level}
+            </p>
+          </div>
+          {isStudent ? (
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center lg:w-[420px]">
+              <div className="flex-1">
+                <div className="flex justify-between text-xs">
+                  <span className="text-slate-500">Đã học</span>
+                  <span className="font-semibold tabular-nums text-slate-900">
+                    {doneCount}/{all.length} bài
+                  </span>
+                </div>
+                <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-slate-900/[0.07]">
+                  <div className="h-full rounded-full bg-emerald-500" style={{ width: `${(doneCount / Math.max(1, all.length)) * 100}%` }} />
+                </div>
               </div>
-              <div className="mt-5 border-t border-slate-200 pt-5">
-                <p className="text-[12px] text-slate-500">Bài tiếp theo</p>
-                <Link to={lessonUrl(current)} className="mt-1 block font-semibold leading-snug text-slate-900 hover:text-indigo-700">
-                  Bài {numberOf(current)}. {current.title}
-                </Link>
-                <p className="mt-1 text-[13px] text-slate-500">
-                  {TYPE_LABEL[current.type]} · {current.durationMin} phút
-                </p>
-              </div>
+              {primary}
             </div>
           ) : (
-            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_18px_50px_-30px_rgba(16,24,40,0.35)] lg:ml-auto lg:max-w-sm">
-              <p className="font-semibold text-slate-900">Học theo thứ tự</p>
-              <ol className="mt-4 space-y-4">
-                {STEPS.map((t, i) => (
-                  <li key={t} className="flex gap-3 text-[14px] leading-relaxed text-slate-600">
-                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-900/[0.06] text-[12px] font-bold text-slate-700">{i + 1}</span>
-                    {t}
-                  </li>
-                ))}
-              </ol>
-              <p className="mt-5 border-t border-slate-200 pt-4 text-[13px] text-slate-500">Lộ trình miễn phí, chỉ cần tạo tài khoản để lưu tiến độ.</p>
+            <div className="flex flex-wrap gap-2">
+              {primary}
+              <ActionLink to="/courses" variant="secondary">
+                Các khoá khác
+              </ActionLink>
             </div>
-          )
-        }
-      />
+          )}
+        </div>
 
-      <Section innerClassName="py-12 md:py-16">
-        <div className="grid items-start gap-12 lg:grid-cols-[1fr_300px]">
+        <div className="mt-6">
+        <div className="grid items-start gap-8 lg:grid-cols-[1fr_300px]">
           <div className="space-y-6">
             <div role="tablist" aria-label="Cách xem khoá học" className="flex gap-1 border-b border-slate-200">
               {(
@@ -273,6 +263,20 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
           </div>
 
           <aside className="space-y-4 lg:sticky lg:top-24">
+            {!isStudent && (
+              <div className="rounded-2xl border border-slate-200 bg-white p-5">
+                <p className="font-semibold text-slate-900">Học theo thứ tự</p>
+                <ol className="mt-3 space-y-3">
+                  {STEPS.map((t, i) => (
+                    <li key={t} className="flex gap-3 text-[13px] leading-relaxed text-slate-600">
+                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-slate-900/[0.06] text-[11px] font-bold text-slate-700">{i + 1}</span>
+                      {t}
+                    </li>
+                  ))}
+                </ol>
+                <p className="mt-4 border-t border-slate-200 pt-3 text-xs text-slate-500">Lộ trình miễn phí, chỉ cần tạo tài khoản để lưu tiến độ.</p>
+              </div>
+            )}
             {mode === 'sessions' && tracked && plan && <PlanProgress plan={plan} link={sessionLink} onReschedule={doReschedule} rescheduling={reschedule.isPending} />}
             {others.length > 0 && (
             <div className="rounded-2xl border border-slate-200 bg-white p-2">
@@ -303,7 +307,8 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
             </div>
           </aside>
         </div>
-      </Section>
+        </div>
+      </div>
     </div>
   );
 };
