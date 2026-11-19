@@ -7,6 +7,7 @@
  */
 import { Prisma, type CourseCategory, type CourseTrack } from '@prisma/client';
 import { prisma } from './lib';
+import { applyCourseOrder } from './course-order';
 
 type Merge = { slug: string; keep: string; title: string; description: string; track: CourseTrack; category: CourseCategory; stages: [string, string][] };
 
@@ -119,6 +120,8 @@ export async function mergeCourses(): Promise<string[]> {
     );
     if (sources.length) log.push(`${m.title}: gộp ${sources.length + 1} khoá → ${m.stages.length} chặng`);
   }
+  // Thứ tự học: phát âm trước (course-order.ts)
+  log.push(...(await applyCourseOrder()));
   return log;
 }
 

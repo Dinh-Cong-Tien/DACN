@@ -8,7 +8,7 @@ const ED = "Chọn cách phát âm đúng của đuôi -ed";
 export const TESTS: AuthoredTest[] = [
   {
     lessonId: '7d770e78-e745-4f01-a999-c3b9f600f129',
-    title: 'Ôn tập chặng 1',
+    title: 'Ôn tập phát âm và từ loại',
     prompt: "Chọn đáp án đúng",
     type: 'phoneme',
     questions: [

@@ -2,10 +2,10 @@ import type { AuthoredTest } from './types';
 
 /** Khoá VSTEP: Phát âm, Từ vựng, Viết — đề kiểm tra soạn riêng (không lấy lại bài tập trong bài học). */
 export const TESTS: AuthoredTest[] = [
-  // ───────────── Phát âm và từ loại cơ bản — Ôn tập chặng 1 ─────────────
+  // ───────────── Từ loại cơ bản — Ôn tập phát âm và từ loại ─────────────
   {
     lessonId: "f175e971-152c-4245-b01f-16c00c8f73ef",
-    title: "Ôn tập chặng 1",
+    title: "Ôn tập phát âm và từ loại",
     prompt: "Chọn đáp án đúng",
     type: "phoneme",
     questions: [
