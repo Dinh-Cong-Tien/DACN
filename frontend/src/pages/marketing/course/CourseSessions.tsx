@@ -1,12 +1,12 @@
 /**
  * Khoá học chia theo BUỔI (trang /courses/:slug, chế độ "Theo buổi"):
- * - SessionBoard: các buổi dạng roadmap (đường dọc nối mốc từng buổi, thẻ so le 2 bên) hoặc dạng lưới; tự cuộn tới buổi hôm nay.
+ * - SessionBoard: các buổi dạng roadmap (đường dọc nối mốc từng buổi, [ngày | mốc | thẻ buổi], gom theo tháng) hoặc dạng lưới; tự cuộn tới buổi hôm nay.
  * - PlanProgress: cột Tiến độ học (ngày còn lại, cúp, chặng, buổi so với kế hoạch, Xếp lại lịch, buổi hôm nay).
  * Dữ liệu: GET /catalog/courses/:id/plan (khách xem lịch mẫu từ hôm nay; học viên có tiến độ thật).
  */
-import React, { useEffect, useMemo, useRef } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { AlertCircle, BookOpen, CalendarClock, CalendarDays, Check, CheckCircle2, ChevronRight, LayoutGrid, Lock, Milestone, Play, RotateCcw, Trophy } from 'lucide-react';
+import { AlertCircle, BookOpen, CalendarClock, CalendarDays, Check, CheckCircle2, ChevronDown, ChevronRight, Circle, Clock, LayoutGrid, Lock, Milestone, Play, PlayCircle, RotateCcw, Trophy } from 'lucide-react';
 import { Button, Skeleton } from '@/shared/components/ui';
 import type { StudyPlan, StudySession } from '@/shared/api/learner';
 import { cn } from '@/shared/utils';
@@ -50,106 +50,108 @@ const rows = (lessons: PlanLesson[]): ({ kind: 'lesson'; lesson: PlanLesson } | 
   return out;
 };
 
-const SessionCard: React.FC<{ s: StudySession; link: LessonLink; tracked: boolean; roadmap?: boolean; onChapter?: (sectionId: string) => void }> = ({ s, link, tracked, roadmap, onChapter }) => {
-  const st = STATE_STYLE[tracked ? s.state : 'upcoming'];
+const STATUS: Record<StudySession['state'], { label: string; pill: string; accent: string }> = {
+  done: { label: 'Đã hoàn thành', pill: 'bg-emerald-500/10 text-emerald-700', accent: 'bg-emerald-500' },
+  missed: { label: 'Chưa hoàn thành', pill: 'bg-amber-500/10 text-amber-700', accent: 'bg-amber-500' },
+  today: { label: 'Hôm nay', pill: 'bg-indigo-600 text-white', accent: 'bg-indigo-600' },
+  upcoming: { label: 'Sắp tới', pill: 'bg-slate-100 text-slate-600', accent: 'bg-slate-300' },
+};
+/** Số dòng bài hiện sẵn trong thẻ roadmap; còn lại bấm "Xem thêm" */
+const PREVIEW = 3;
+
+/** Thẻ buổi trên roadmap: tiêu đề + trạng thái, chương, danh sách bài (thu gọn được), kỹ năng, nút học */
+const SessionCard: React.FC<{ s: StudySession; link: LessonLink; tracked: boolean; onChapter?: (sectionId: string) => void }> = ({ s, link, tracked, onChapter }) => {
+  const [open, setOpen] = useState(false);
+  const state = tracked ? s.state : 'upcoming';
+  const stt = STATUS[state];
   const skills = [...new Set(s.lessons.map((l) => (l.skill ? SKILL[l.skill] : TYPE[l.type])).filter(Boolean))] as string[];
+  const list = rows(s.lessons);
+  const visible = open ? list : list.slice(0, PREVIEW);
   const next = s.lessons.find((l) => !l.completed);
   const nextHref = next ? link(next.id) : null;
+  const cta = tracked && nextHref && (state === 'today' || state === 'missed');
+
   return (
-    <div id={roadmap ? undefined : `buoi-${s.no}`} className={cn('rounded-xl border p-4 flex flex-col gap-3 scroll-mt-28', st.card)}>
-      <div className="flex items-center gap-2">
-        <span className={cn('inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-xs font-bold', st.badge)}>
-          Buổi {s.no}
-          {tracked && s.state === 'done' && <CheckCircle2 className="w-3.5 h-3.5" />}
-          {tracked && s.state === 'missed' && <AlertCircle className="w-3.5 h-3.5" />}
-        </span>
-        {tracked && <span className={cn('text-sm font-semibold text-slate-800', roadmap && 'md:hidden')}>{dayLabel(s.date)}</span>}
-        <span className={cn('ml-auto inline-flex items-center gap-1 text-xs font-semibold tabular-nums', s.cups ? 'text-amber-600' : 'text-slate-400')}>
-          <Trophy className="w-3.5 h-3.5" /> {s.cups}/{s.total}
-        </span>
-      </div>
+    <article className={cn('relative overflow-hidden rounded-xl border bg-white py-4 pl-5 pr-4 transition-shadow hover:shadow-sm', state === 'today' ? 'border-indigo-500/60 shadow-sm ring-4 ring-indigo-500/10' : 'border-slate-200')}>
+      <span aria-hidden className={cn('absolute inset-y-0 left-0 w-1', tracked ? stt.accent : 'bg-slate-200')} />
 
-      <div className="flex-1 min-w-0 space-y-2">
-        {/* Buổi thuộc chương nào → bấm để mở chương đó ở chế độ Theo chương */}
-        {onChapter ? (
-          <button type="button" onClick={() => onChapter(s.sectionId)} className="group/ch inline-flex max-w-full items-center gap-1 text-left text-[12px] font-semibold text-slate-500 hover:text-indigo-700">
-            <BookOpen className="h-3.5 w-3.5 shrink-0" />
-            <span className="truncate">{s.sectionTitle}</span>
-            <ChevronRight className="h-3.5 w-3.5 shrink-0 opacity-0 transition-opacity group-hover/ch:opacity-100" />
-          </button>
-        ) : (
-          <p className="truncate text-[12px] font-semibold text-slate-500">{s.sectionTitle}</p>
-        )}
-        <ul className="space-y-1.5">
-          {rows(s.lessons).map((row) => {
-            if (row.kind === 'practice') {
-              // Gộp các bài tập trong buổi thành 1 dòng: mở bài tập chưa làm đầu tiên
-              const done = row.items.filter((l) => l.completed).length;
-              const target = row.items.find((l) => !l.completed) ?? row.items[0];
-              const href = link(target.id);
-              const all = done === row.items.length;
-              return (
-                <li key={`bt-${target.id}`} className="flex items-start gap-2 text-[13px] leading-snug">
-                  <span className={cn('mt-1.5 w-1.5 h-1.5 rounded-full shrink-0', all ? 'bg-emerald-500' : 'bg-slate-300')} />
-                  {href ? (
-                    <Link to={href} className={cn('hover:underline underline-offset-2', all ? 'text-slate-500' : 'text-slate-800')}>
-                      Bài tập
-                    </Link>
-                  ) : (
-                    <span className="inline-flex items-start gap-1 text-slate-400" title="Mở sau khi học xong bài trước">
-                      Bài tập <Lock className="w-3 h-3 mt-0.5 shrink-0" />
-                    </span>
-                  )}
-                  <span className="text-[12px] text-slate-500 tabular-nums">
-                    · {row.items.length} bài{done > 0 && !all ? `, xong ${done}` : ''}
-                  </span>
-                </li>
-              );
-            }
-            const l = row.lesson;
-            const href = link(l.id);
-            return (
-              <li key={l.id} className="flex items-start gap-2 text-[13px] leading-snug">
-                <span className={cn('mt-1.5 w-1.5 h-1.5 rounded-full shrink-0', l.completed ? 'bg-emerald-500' : 'bg-slate-300')} />
-                {href ? (
-                  <Link to={href} className={cn('hover:underline underline-offset-2', l.completed ? 'text-slate-500' : 'text-slate-800')}>
-                    {l.title}
-                  </Link>
-                ) : (
-                  <span className="inline-flex items-start gap-1 text-slate-400" title="Mở sau khi học xong bài trước">
-                    {l.title} <Lock className="w-3 h-3 mt-0.5 shrink-0" />
-                  </span>
-                )}
-              </li>
-            );
-          })}
-        </ul>
-        <div className="flex flex-wrap gap-1.5">
-          {skills.map((k) => (
-            <span key={k} className="rounded-md border border-slate-900/15 px-2 py-0.5 text-[11px] font-medium text-slate-600">
-              {k}
-            </span>
-          ))}
-          <span className="px-1 py-0.5 text-[11px] text-slate-400">{s.durationMin} phút</span>
-        </div>
-      </div>
-
-      {tracked && (s.state !== 'upcoming' || s.cups > 0) && (
-        <div className="flex items-center justify-between gap-2 text-xs">
-          <span className={st.note}>
-            {s.state === 'done' && `Hoàn thành ${fullDate(s.completedAt!)}`}
-            {s.state === 'missed' && 'Chưa hoàn thành buổi học này'}
-            {s.state === 'today' && 'Buổi học hôm nay'}
-            {s.state === 'upcoming' && 'Đã học trước một phần'}
+      <header className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+        <h4 className="font-display text-[15px] font-bold text-slate-900">Buổi {s.no}</h4>
+        {tracked && <span className={cn('rounded-full px-2 py-0.5 text-[11px] font-semibold', stt.pill)}>{stt.label}</span>}
+        {tracked && <span className="text-xs text-slate-500 md:hidden">{dayLabel(s.date)}</span>}
+        <span className="ml-auto inline-flex items-center gap-3 text-xs tabular-nums text-slate-500">
+          <span className="inline-flex items-center gap-1">
+            <Clock className="h-3.5 w-3.5" /> {s.durationMin} phút
           </span>
-          {nextHref && (s.state === 'today' || s.state === 'missed') && (
-            <Link to={nextHref} className="inline-flex items-center gap-1 font-semibold text-indigo-700 hover:underline">
-              Học tiếp <ChevronRight className="w-3.5 h-3.5" />
+          <span className={cn('inline-flex items-center gap-1 font-semibold', s.cups ? 'text-amber-600' : 'text-slate-400')} title="Cúp đạt được / số bài">
+            <Trophy className="h-3.5 w-3.5" /> {s.cups}/{s.total}
+          </span>
+        </span>
+      </header>
+
+      {/* Buổi thuộc chương nào → bấm để mở chương đó ở chế độ Theo chương */}
+      {onChapter ? (
+        <button type="button" onClick={() => onChapter(s.sectionId)} className="group/ch mt-1 inline-flex max-w-full items-center gap-1 text-left text-xs text-slate-500 hover:text-indigo-700">
+          <BookOpen className="h-3.5 w-3.5 shrink-0" />
+          <span className="truncate">{s.sectionTitle}</span>
+          <ChevronRight className="h-3.5 w-3.5 shrink-0 opacity-0 transition-opacity group-hover/ch:opacity-100" />
+        </button>
+      ) : (
+        <p className="mt-1 truncate text-xs text-slate-500">{s.sectionTitle}</p>
+      )}
+
+      <ul className="mt-3 divide-y divide-slate-100 overflow-hidden rounded-lg border border-slate-100">
+        {visible.map((row) => {
+          const items = row.kind === 'practice' ? row.items : [row.lesson];
+          const doneN = items.filter((l) => l.completed).length;
+          const done = doneN === items.length;
+          const target = items.find((l) => !l.completed) ?? items[0];
+          const href = link(target.id);
+          const current = tracked && !!next && items.includes(next) && !!href;
+          const title = row.kind === 'practice' ? 'Bài tập' : row.lesson.title;
+          const meta = row.kind === 'practice' ? `${items.length} bài${doneN && !done ? ` · xong ${doneN}` : ''}` : `${row.lesson.durationMin} phút`;
+          const Icon = done ? CheckCircle2 : !href ? Lock : current ? PlayCircle : Circle;
+          return (
+            <li key={target.id} className={cn('flex items-center gap-3 px-3 py-2 text-[13px]', current && 'bg-indigo-500/[0.06]')}>
+              <Icon className={cn('h-4 w-4 shrink-0', done ? 'text-emerald-600' : current ? 'text-indigo-600' : 'text-slate-400', !href && !done && 'h-3.5 w-3.5')} />
+              {href ? (
+                <Link to={href} title={title} className={cn('min-w-0 flex-1 truncate hover:underline underline-offset-2', done ? 'text-slate-500' : current ? 'font-semibold text-slate-900' : 'text-slate-700')}>
+                  {title}
+                </Link>
+              ) : (
+                <span title={`${title} — mở sau khi học xong bài trước`} className="min-w-0 flex-1 truncate text-slate-400">
+                  {title}
+                </span>
+              )}
+              <span className="shrink-0 text-[11px] tabular-nums text-slate-400">{meta}</span>
+            </li>
+          );
+        })}
+      </ul>
+      {list.length > PREVIEW && (
+        <button type="button" onClick={() => setOpen((v) => !v)} className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-slate-600 hover:text-slate-900">
+          <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', open && 'rotate-180')} />
+          {open ? 'Thu gọn' : `Xem thêm ${list.length - PREVIEW} mục`}
+        </button>
+      )}
+
+      <footer className="mt-3 flex flex-wrap items-center gap-2">
+        {skills.map((k) => (
+          <span key={k} className="rounded-full border border-slate-900/10 px-2.5 py-0.5 text-[11px] font-medium text-slate-600">
+            {k}
+          </span>
+        ))}
+        <span className="ml-auto flex items-center gap-3 text-xs">
+          {tracked && state === 'done' && s.completedAt && <span className="text-emerald-700">Hoàn thành {fullDate(s.completedAt)}</span>}
+          {tracked && state === 'upcoming' && s.cups > 0 && <span className="text-slate-500">Đã học trước một phần</span>}
+          {cta && (
+            <Link to={nextHref!} className={cn('inline-flex items-center gap-1 rounded-lg px-3 py-1.5 font-semibold transition-colors', state === 'today' ? 'bg-indigo-600 text-white hover:bg-indigo-700' : 'border border-amber-500/40 text-amber-700 hover:bg-amber-500/10')}>
+              {state === 'today' ? 'Vào học' : 'Học bù'} <ChevronRight className="h-3.5 w-3.5" />
             </Link>
           )}
-        </div>
-      )}
-    </div>
+        </span>
+      </footer>
+    </article>
   );
 };
 
@@ -321,7 +323,7 @@ const Roadmap: React.FC<{ groups: StageGroup[]; link: LessonLink; tracked: boole
                     </span>
                   </Rail>
                   <div className="min-w-0 py-2">
-                    <SessionCard s={s} link={link} tracked={tracked} roadmap onChapter={onChapter} />
+                    <SessionCard s={s} link={link} tracked={tracked} onChapter={onChapter} />
                   </div>
                 </li>
               );
