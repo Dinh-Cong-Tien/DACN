@@ -13,7 +13,7 @@ import { cn, stageOf } from '@/shared/utils';
 import { Accent, ActionLink, PageHeader, Section } from './shared/PageKit';
 
 /** Một mục Khoá học: ảnh, mô tả, các chặng theo thứ tự; học viên thấy tiến độ và bài đang học */
-const TrackRow: React.FC<{ course: Course; isStudent: boolean }> = ({ course: c, isStudent }) => {
+const TrackRow: React.FC<{ course: Course; no: number; isStudent: boolean }> = ({ course: c, no, isStudent }) => {
   const gate = useGate();
   const all = c.sections.flatMap((s) => s.lessons);
   const done = all.filter((l) => l.isCompleted).length;
@@ -39,7 +39,7 @@ const TrackRow: React.FC<{ course: Course; isStudent: boolean }> = ({ course: c,
         </RevealPhoto>
       </Link>
       <div className="flex min-w-0 flex-col py-1">
-        <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-slate-500">{[c.track && TRACK_LABEL[c.track], c.trackGroup].filter(Boolean).join(' · ')}</p>
+        <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-slate-500">{[c.track && TRACK_LABEL[c.track], `Khoá ${no}`].filter(Boolean).join(' · ')}</p>
         <h3 className="mt-1 font-display text-2xl font-bold text-slate-900 md:text-[1.7rem]">
           <Link to={courseHref(c)} className="hover:text-indigo-700">
             {c.title}
@@ -122,13 +122,13 @@ const TrackRow: React.FC<{ course: Course; isStudent: boolean }> = ({ course: c,
 
 /**
  * Khoá học chia 3 mục chính (?muc=toeic | vstep | thpt):
- * - TOEIC, VSTEP: mỗi kỳ thi một khoá trọn gói, các chặng theo đúng cấu trúc đề (nền tảng → từng phần thi).
+ * - TOEIC, VSTEP: mỗi kỳ thi có thể có nhiều khoá (Khoá 1, Khoá 2…), các chặng theo đúng cấu trúc đề (nền tảng → từng phần thi).
  * - Tiếng Anh THPT: Lớp 10 / 11 / 12 theo SGK Global Success, mỗi Unit có từ vựng, ngữ pháp, bài tập và Review.
  * Trong mỗi mục, khoá xếp theo nhóm (trackGroup) và thứ tự học.
  */
 const TRACKS: { key: CourseTrack; param: string; icon: React.ElementType; title: string; lead: string }[] = [
-  { key: 'TOEIC', param: 'toeic', icon: Briefcase, title: 'TOEIC', lead: 'Một khoá trọn gói theo đúng cấu trúc đề: nền tảng, phát âm, rồi Listening Part 1–4 và Reading Part 5–7.' },
-  { key: 'VSTEP', param: 'vstep', icon: GraduationCap, title: 'VSTEP', lead: 'Một khoá trọn gói đủ 4 kỹ năng của đề thi: nền tảng, ngữ pháp, Nghe, Đọc, Viết, Nói.' },
+  { key: 'TOEIC', param: 'toeic', icon: Briefcase, title: 'TOEIC', lead: 'Các khoá TOEIC theo đúng cấu trúc đề: nền tảng, phát âm, rồi Listening Part 1–4 và Reading Part 5–7.' },
+  { key: 'VSTEP', param: 'vstep', icon: GraduationCap, title: 'VSTEP', lead: 'Các khoá VSTEP đủ 4 kỹ năng của đề thi: nền tảng, ngữ pháp, Nghe, Đọc, Viết, Nói.' },
   { key: 'THPT', param: 'thpt', icon: School, title: 'Tiếng Anh THPT', lead: 'Bám sát SGK Global Success lớp 10, 11, 12: từ vựng và ngữ pháp từng Unit, bài tập và Review sau các cụm Unit.' },
 ];
 const PARAMS = TRACKS.map((t) => t.param);
@@ -197,14 +197,14 @@ export const CoursesPage: React.FC = () => {
           {groups.map((g, gi) => (
             <section key={g.name} aria-labelledby={`g-${gi}`}>
               <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-indigo-700">
-                {track.title} · Phần {gi + 1}
+                {track.title} · {g.items.length} khoá học
               </p>
               <h2 id={`g-${gi}`} className="mt-1 font-display text-2xl font-extrabold tracking-tight text-slate-900 md:text-[1.9rem]">
                 {g.name}
               </h2>
               <div className="mt-6 space-y-6">
                 {g.items.map((c) => (
-                  <TrackRow key={c.id} course={c} isStudent={isStudent} />
+                  <TrackRow key={c.id} course={c} no={inTrack.indexOf(c) + 1} isStudent={isStudent} />
                 ))}
               </div>
             </section>
