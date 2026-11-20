@@ -358,6 +358,9 @@ export interface DailyActivity {
 
 // ---------- TEACHER ----------
 export interface ClassRoom {
+  /** Học viên: STT + mã học viên của mình trong lớp (T203A1-07) */
+  myNo?: number;
+  myCode?: string;
   /** Học viên đang trong lớp (chỉ trả cho giáo viên/trưởng bộ môn/admin) — đếm học viên khác nhau khi gộp lớp */
   studentIds?: string[];
   /** Số lượt đã điểm danh (để tính chuyên cần gộp theo trọng số) */
@@ -413,6 +416,10 @@ export interface ClassCourseProgress {
 
 export interface ClassStudent {
   id: string;
+  /** STT trong lớp (1, 2, 3…) */
+  memberNo?: number;
+  /** Mã học viên trong lớp = mã lớp + STT, vd T203A1-07 */
+  studentCode?: string;
   name: string;
   initials: string;
   avatarUrl?: string;

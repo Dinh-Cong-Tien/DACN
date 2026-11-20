@@ -8,7 +8,7 @@ import { prisma } from '../../lib/prisma';
 import { badRequest, conflict, forbidden, handler, me, notFound, parse } from '../../core/http';
 import { iso } from '../../core/dto';
 import { classGradient, classMetrics } from '../../core/metrics';
-import { classCourseSelect, courseOfClass, enrollClassCourse, trackOfClass } from '../catalog/class-track';
+import { classCourseSelect, courseOfClass, enrollClassCourse, memberCode, trackOfClass } from '../catalog/class-track';
 
 export const classesRouter = Router();
 
@@ -20,12 +20,15 @@ async function myMembership(classId: string, userId: string) {
 }
 
 /** ClassRoom — số liệu theo định nghĩa chung core/metrics.ts (khớp với giáo viên, trưởng bộ môn, admin) */
-async function toClassRoom(c: Class & { teacher: { fullName: string }; course?: Parameters<typeof courseOfClass>[0]['course'] }) {
+async function toClassRoom(c: Class & { teacher: { fullName: string }; course?: Parameters<typeof courseOfClass>[0]['course'] }, memberNo?: number) {
   const m = (await classMetrics([c])).get(c.id)!;
   return {
     id: c.id,
     name: c.name,
     code: c.code,
+    // STT + mã học viên của tôi trong lớp (T203A1-07)
+    myNo: memberNo,
+    myCode: memberNo ? memberCode(c.code, memberNo) : undefined,
     examType: c.examType,
     track: trackOfClass(c),
     course: courseOfClass(c),
@@ -123,7 +126,7 @@ classesRouter.get(
       include: { class: { include: { teacher: { select: { fullName: true } }, course: classCourseSelect } } },
       orderBy: { joinedAt: 'desc' },
     });
-    return Promise.all(rows.map((r) => toClassRoom(r.class)));
+    return Promise.all(rows.map((r) => toClassRoom(r.class, r.memberNo)));
   })
 );
 
@@ -141,8 +144,8 @@ classesRouter.post(
       const n = await prisma.classMember.count({ where: { classId: c.id, status: 'ACTIVE' } });
       if (n >= c.maxStudents) throw badRequest('Lớp đã đủ sĩ số', 'CLASS_FULL');
     }
-    await prisma.$transaction(async (tx) => {
-      await tx.classMember.upsert({
+    const joined = await prisma.$transaction(async (tx) => {
+      const member = await tx.classMember.upsert({
         where: { classId_studentId: { classId: c.id, studentId: userId } },
         create: { classId: c.id, studentId: userId },
         update: { status: 'ACTIVE', joinedAt: new Date() },
@@ -153,8 +156,9 @@ classesRouter.post(
       const open = await tx.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: 'OPEN' }, select: { id: true } });
       if (open.length) await tx.assignmentSubmission.createMany({ data: open.map((a) => ({ assignmentId: a.id, studentId: userId })), skipDuplicates: true });
       await tx.notification.create({ data: { userId: c.teacherId, type: 'CLASS', title: `Học viên mới vào lớp ${c.name}`, message: `${(await tx.user.findUniqueOrThrow({ where: { id: userId } })).fullName} đã tham gia bằng mã mời.`, link: `/teacher/classes/${c.id}` } });
+      return member;
     });
-    return toClassRoom(c);
+    return toClassRoom(c, joined.memberNo);
   })
 );
 
@@ -171,7 +175,7 @@ classesRouter.get(
   '/classes/:id',
   handler(async (req) => {
     const userId = me(req).id;
-    await myMembership(pid(req), userId);
+    const mine = await myMembership(pid(req), userId);
     const c = await prisma.class.findUniqueOrThrow({ where: { id: pid(req) }, include: { teacher: { select: { fullName: true, avatarUrl: true, email: true } } } });
     const [announcements, materials, assignments, sessions] = await Promise.all([
       prisma.classAnnouncement.findMany({ where: { classId: c.id, deletedAt: null }, orderBy: [{ isPinned: 'desc' }, { createdAt: 'desc' }] }),
@@ -194,7 +198,7 @@ classesRouter.get(
       })
       .filter((x): x is NonNullable<typeof x> => !!x);
     return {
-      class: { ...(await toClassRoom(c)), teacherAvatarUrl: c.teacher.avatarUrl ?? undefined, teacherEmail: c.teacher.email },
+      class: { ...(await toClassRoom(c, mine.memberNo)), teacherAvatarUrl: c.teacher.avatarUrl ?? undefined, teacherEmail: c.teacher.email },
       announcements: announcements.map((a) => ({ id: a.id, classId: a.classId, title: a.title, body: a.body, createdAt: a.createdAt.toISOString(), pinned: a.isPinned, readCount: a.readCount })),
       materials: materials.map(toMaterial),
       assignments: await Promise.all(assignments.map(toAssignment)),

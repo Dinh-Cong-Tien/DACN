@@ -48,7 +48,7 @@ import { toExercises } from '../catalog/lesson-exercises';
 import { parseSubtitles } from '../catalog/lesson-transcript';
 import { applyExercisesText, exercisesToText } from '../catalog/lesson-exercise-text';
 import { byTitleNatural, levelLabel } from '../catalog/mappers';
-import { CLASS_TRACK, classCourseData, classCourseProgress, classCourseSelect, classTrackData, enrollClassCourse, nextClassCode, CLASS_LEVEL, codeWithLevel } from '../catalog/class-track';
+import { CLASS_TRACK, classCourseData, classCourseProgress, classCourseSelect, classTrackData, enrollClassCourse, nextClassCode, CLASS_LEVEL, codeWithLevel, memberCode } from '../catalog/class-track';
 
 export const teacherRouter = Router();
 
@@ -1187,7 +1187,7 @@ teacherRouter.get(
     const c = await assertClass(me(req), P(req));
     const [assignments, students, subs] = await Promise.all([
       prisma.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: { not: 'DRAFT' } }, orderBy: [{ dueAt: 'asc' }, { createdAt: 'asc' }] }),
-      prisma.classMember.findMany({ where: { classId: c.id, status: 'ACTIVE' }, include: { student: { select: { id: true, fullName: true, avatarUrl: true, email: true } } }, orderBy: { joinedAt: 'asc' } }),
+      prisma.classMember.findMany({ where: { classId: c.id, status: 'ACTIVE' }, include: { student: { select: { id: true, fullName: true, avatarUrl: true, email: true } } }, orderBy: { memberNo: 'asc' } }),
       prisma.assignmentSubmission.findMany({ where: { assignment: { classId: c.id, deletedAt: null, status: { not: 'DRAFT' } } }, select: { assignmentId: true, studentId: true, status: true, score: true } }),
     ]);
     const scores: Record<string, Record<string, number | null>> = {};
@@ -1238,7 +1238,7 @@ teacherRouter.get(
       exam: exams[c.examType],
       exams,
       assignments: assignments.map((a) => ({ id: a.id, title: a.title, type: a.type, maxScore: Number(a.maxScore), dueDate: iso(a.dueAt), status: a.status })),
-      students: students.map((m) => ({ id: m.student.id, name: m.student.fullName, avatarUrl: m.student.avatarUrl ?? undefined, email: m.student.email, status: m.riskLevel })),
+      students: students.map((m) => ({ id: m.student.id, memberNo: m.memberNo, studentCode: memberCode(c.code, m.memberNo), name: m.student.fullName, avatarUrl: m.student.avatarUrl ?? undefined, email: m.student.email, status: m.riskLevel })),
       scores,
       states,
     };

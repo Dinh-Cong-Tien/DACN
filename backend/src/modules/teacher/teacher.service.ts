@@ -7,7 +7,7 @@ import { prisma } from '../../lib/prisma';
 import { forbidden, notFound, type AuthUser } from '../../core/http';
 import { iso, num, ymd } from '../../core/dto';
 import { aggregateStudents, classGradient, classMetrics, marksOf, rateOf, riskLevel, round1, syncRiskCache } from '../../core/metrics';
-import { courseOfClass, trackOfClass } from '../catalog/class-track';
+import { courseOfClass, memberCode, trackOfClass } from '../catalog/class-track';
 
 // ---------------- Quyền sở hữu ----------------
 
@@ -156,12 +156,18 @@ export async function toClassStudents(classIds: string[], _examType?: 'TOEIC' | 
   const agg = aggregateStudents(await classMetrics(classes));
   const users = await prisma.user.findMany({ where: { id: { in: [...agg.keys()] } } });
   const byId = new Map(users.map((u) => [u.id, u]));
-  return [...agg.entries()]
+  // STT + mã học viên trong lớp (nhiều lớp: lấy lớp có mã nhỏ nhất)
+  const seats = new Map<string, { memberNo: number; studentCode: string }>();
+  for (const m of await prisma.classMember.findMany({ where: { classId: { in: classIds }, studentId: { in: [...agg.keys()] } }, select: { studentId: true, memberNo: true, class: { select: { code: true } } }, orderBy: { class: { code: 'asc' } } }))
+    if (!seats.has(m.studentId)) seats.set(m.studentId, { memberNo: m.memberNo, studentCode: memberCode(m.class.code, m.memberNo) });
+  const rows = [...agg.entries()]
     .filter(([id]) => byId.has(id))
     .map(([id, v]) => {
       const user = byId.get(id)!;
       return {
         id,
+        memberNo: seats.get(id)?.memberNo,
+        studentCode: seats.get(id)?.studentCode,
         name: user.fullName,
         initials: initialsOf(user.fullName),
         avatarUrl: user.avatarUrl ?? undefined,
@@ -175,6 +181,8 @@ export async function toClassStudents(classIds: string[], _examType?: 'TOEIC' | 
         classIds: v.classIds,
       };
     });
+  // một lớp: xếp theo STT như sổ lớp
+  return classIds.length === 1 ? rows.sort((a, b) => (a.memberNo ?? 9999) - (b.memberNo ?? 9999)) : rows;
 }
 
 export function toSession(s: ClassSession & { class?: Pick<Class, 'name'> | null }) {

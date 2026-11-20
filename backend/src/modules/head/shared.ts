@@ -5,6 +5,7 @@
 import { Prisma, type Class, type ExamType, type User, type UserRole } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { forbidden } from '../../core/http';
+import { memberCode } from '../catalog/class-track';
 import { iso, num, planOf, ymd } from '../../core/dto';
 import { classGradient, classMetrics, rateOf, round1, type ClassMetrics } from '../../core/metrics';
 import { classCourseSelect, courseOfClass, trackOfClass } from '../catalog/class-track';
@@ -92,13 +93,15 @@ export async function deptStudents(classes: Pick<Class, 'id' | 'examType'>[]) {
   const stats = await classStats(classes);
   const members = await prisma.classMember.findMany({
     where: { classId: { in: classes.map((c) => c.id) }, status: 'ACTIVE' },
-    include: { student: true },
-    orderBy: { joinedAt: 'asc' },
+    include: { student: true, class: { select: { code: true } } },
+    orderBy: [{ classId: 'asc' }, { memberNo: 'asc' }],
   });
   return members.map((m) => {
     const p = stats.get(m.classId)?.perStudent.get(m.studentId);
     return {
       id: m.student.id,
+      memberNo: m.memberNo,
+      studentCode: memberCode(m.class.code, m.memberNo),
       name: m.student.fullName,
       initials: initials(m.student.fullName),
       avatarUrl: m.student.avatarUrl ?? undefined,

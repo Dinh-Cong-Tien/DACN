@@ -108,7 +108,7 @@ export interface SessionDetail extends TSession {
 export interface Gradebook {
   classId: string;
   assignments: { id: string; title: string; type: AssignmentType; maxScore: number; dueDate?: string; status: string }[];
-  students: { id: string; name: string; avatarUrl?: string; email: string; status: 'GOOD' | 'WARNING' | 'RISK' }[];
+  students: { id: string; memberNo: number; studentCode: string; name: string; avatarUrl?: string; email: string; status: 'GOOD' | 'WARNING' | 'RISK' }[];
   /** điểm đã chấm, null = chưa có điểm */
   scores: Record<string, Record<string, number | null>>;
   /** trạng thái bài nộp: TODO | SUBMITTED | LATE | GRADED | MISSED */

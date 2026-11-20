@@ -29,7 +29,7 @@ export const HeadStudentsPage: React.FC = () => {
   const clsOf = (id: string) => DEPT_CLASSES.find((c) => c.id === id) ?? ({ id, name: '—', teacherName: '—' } as HeadClass);
 
   const scope = DEPT_STUDENTS.filter((s) => classId === 'ALL' || s.classId === classId);
-  const list = scope.filter((s) => (status === 'ALL' || s.status === status) && (s.name.toLowerCase().includes(q.toLowerCase()) || s.email.includes(q.toLowerCase())));
+  const list = scope.filter((s) => (status === 'ALL' || s.status === status) && (s.name.toLowerCase().includes(q.toLowerCase()) || s.email.includes(q.toLowerCase()) || !!s.studentCode?.toLowerCase().includes(q.toLowerCase())));
   const risk = DEPT_STUDENTS.filter((s) => s.status === 'RISK');
   const key = (s: DeptStudent) => `${s.id}:${s.classId}`;
   const remind = async (rows: DeptStudent[]) => {
@@ -121,7 +121,10 @@ export const HeadStudentsPage: React.FC = () => {
                           <Link to={staffPath(`/students/${s.id}`)} className="block whitespace-nowrap font-medium text-slate-900 hover:text-indigo-700">
                             {s.name}
                           </Link>
-                          <span className="block text-[12px] text-slate-500">{s.email}</span>
+                          <span className="block text-[12px] text-slate-500">
+                            {s.studentCode && <b className="font-semibold tabular-nums text-slate-700">{s.studentCode} · </b>}
+                            {s.email}
+                          </span>
                         </span>
                       </span>
                     </td>

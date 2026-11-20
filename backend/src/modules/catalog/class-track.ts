@@ -74,6 +74,9 @@ export async function nextClassCode(tx: Prisma.TransactionClient | typeof prisma
   return `${prefix}${Math.max(200, ...used) + 1}${level}`;
 }
 
+/** Mã học viên trong lớp = mã lớp + STT 2 chữ số: T203A1 + 7 → "T203A1-07" (đổi trình độ lớp thì mã đi theo mã lớp mới) */
+export const memberCode = (classCode: string, memberNo: number) => `${classCode}-${String(memberNo).padStart(2, '0')}`;
+
 /** Đổi trình độ lớp → mã lớp (= tên lớp) đổi phần trình độ, giữ số thứ tự: T203A1 → T203B1 */
 export const codeWithLevel = (code: string, level: string) => {
   const p = splitClassCode(code);

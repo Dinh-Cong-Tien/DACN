@@ -118,6 +118,14 @@ export const StudentClassesPage: React.FC = () => {
             <p className="text-[12px] text-slate-500">{c.course?.title ?? c.examType}</p>
             <h2 className="mt-0.5 text-[17px] font-semibold text-slate-900">{c.name}</h2>
             <dl className="mt-3 space-y-1 text-[13px]">
+              {c.myCode && (
+                <div className="flex gap-2">
+                  <dt className="w-20 shrink-0 text-slate-500">Mã học viên</dt>
+                  <dd className="font-semibold tabular-nums text-slate-900">
+                    {c.myCode} <span className="font-normal text-slate-500">· STT {String(c.myNo).padStart(2, '0')}</span>
+                  </dd>
+                </div>
+              )}
               <div className="flex gap-2">
                 <dt className="w-20 shrink-0 text-slate-500">Giáo viên</dt>
                 <dd className="text-slate-800">{c.teacherName}</dd>

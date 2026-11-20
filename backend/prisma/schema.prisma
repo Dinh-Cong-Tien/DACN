@@ -1279,11 +1279,14 @@ model ClassMember {
   student User @relation("ClassMember_student", fields: [studentId], references: [id], onDelete: Cascade)
   status String @default("ACTIVE") @db.VarChar(8)
   riskLevel String @default("GOOD") @db.VarChar(8) @map("risk_level")
+  /// STT trong lớp (1, 2, 3…) — trigger class_members_assign_no tự cấp; mã học viên của lớp = mã lớp + STT (T203A1-01)
+  memberNo Int @default(dbgenerated()) @db.SmallInt @map("member_no")
   joinedAt DateTime @default(now()) @db.Timestamptz(6) @map("joined_at")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
 
   @@unique([classId, studentId])
+  @@unique([classId, memberNo])
   @@index([studentId])
   @@map("class_members")
 }

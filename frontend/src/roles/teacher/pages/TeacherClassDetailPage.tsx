@@ -487,6 +487,7 @@ export const TeacherClassDetailPage: React.FC = () => {
               <thead className={tbl.thead}>
                 <tr>
                   <th className={cn(tbl.th, 'w-12 text-right')}>STT</th>
+                  <th className={tbl.th}>Mã học viên</th>
                   <th className={tbl.th}>Học viên</th>
                   <th className={cn(tbl.th, 'text-right')}>Điểm TB</th>
                   <th className={cn(tbl.th, 'w-48')}>Hoàn thành bài tập</th>
@@ -498,7 +499,8 @@ export const TeacherClassDetailPage: React.FC = () => {
               <tbody>
                 {students.filter((x) => stuView === 'all' || x.status !== 'GOOD').map((r, i) => (
                   <tr key={r.id} className={tbl.tr}>
-                    <td className={cn(tbl.td, 'text-right tabular-nums text-slate-400')}>{i + 1}</td>
+                    <td className={cn(tbl.td, 'text-right tabular-nums text-slate-500')}>{String(r.memberNo ?? i + 1).padStart(2, '0')}</td>
+                    <td className={cn(tbl.td, 'whitespace-nowrap font-semibold tabular-nums text-slate-800')}>{r.studentCode ?? '—'}</td>
                     <td className={tbl.td}>
                       <span className="flex items-center gap-2.5">
                         <Avatar name={r.name} src={r.avatarUrl} size="sm" />

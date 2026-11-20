@@ -125,7 +125,10 @@ const ExamSheet: React.FC<{ type: ExamKey; className: string; students: Gradeboo
                   <td className={cn(tbl.td, 'sticky left-0 bg-white')}>
                     <span className="flex items-center gap-2.5">
                       <Avatar name={st.name} src={st.avatarUrl} size="xs" />
-                      <span className="whitespace-nowrap font-medium text-slate-900">{st.name}</span>
+                      <span className="whitespace-nowrap">
+                        <span className="block font-medium text-slate-900">{st.name}</span>
+                        <span className="block text-[11px] tabular-nums text-slate-500">{st.studentCode}</span>
+                      </span>
                     </span>
                   </td>
                   {cfg.skills.map((k) => {
@@ -314,7 +317,10 @@ export const TeacherGradebookPage: React.FC = () => {
                         <td className={cn(tbl.td, 'sticky left-0 bg-white')}>
                           <span className="flex items-center gap-2.5">
                             <Avatar name={st.name} src={st.avatarUrl} size="xs" />
-                            <span className="whitespace-nowrap font-medium text-slate-900">{st.name}</span>
+                            <span className="whitespace-nowrap">
+                              <span className="block font-medium text-slate-900">{st.name}</span>
+                              <span className="block text-[11px] tabular-nums text-slate-500">{st.studentCode}</span>
+                            </span>
                           </span>
                         </td>
                         {cols.map((a) => {
