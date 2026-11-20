@@ -9,7 +9,7 @@ import { useHeadClasses } from '@/shared/api/head';
 import { addDays, isoDate } from '@/shared/constants/teacher';
 import { CLASS_TRACKS } from '@/shared/constants/staff';
 import type { AssignmentTarget, ClassRoom, Course, CourseTrack } from '@/shared/types';
-import { cn, staffPath } from '@/shared/utils';
+import { cn, staffPath, roomText } from '@/shared/utils';
 import { Meter, TBtn, TPageHead, tbl } from '../components/TeacherKit';
 import { TEmpty, TError, TLoading } from '../components/TeacherState';
 import { OpenClassDialog } from '../components/OpenClassDialog';
@@ -161,8 +161,7 @@ const CourseClassesView: React.FC<ViewProps> = ({ mode, classes, loading, nextOf
                             </td>
                             {!teacher && <td className={cn(tbl.td, 'whitespace-nowrap text-slate-700')}>{x.teacherName}</td>}
                             <td className={cn(tbl.td, 'whitespace-nowrap text-slate-600')}>
-                              {x.schedule || 'Chưa có lịch'}
-                              {x.room ? ` · ${x.room}` : ''}
+                              {x.schedule || 'Chưa có lịch'} · {roomText(x.room)}
                             </td>
                             <td className={cn(tbl.td, 'text-right tabular-nums')}>{x.studentsCount}</td>
                             {teacher && (

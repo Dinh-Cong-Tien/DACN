@@ -1238,7 +1238,7 @@ teacherRouter.get(
       exam: exams[c.examType],
       exams,
       assignments: assignments.map((a) => ({ id: a.id, title: a.title, type: a.type, maxScore: Number(a.maxScore), dueDate: iso(a.dueAt), status: a.status })),
-      students: students.map((m) => ({ id: m.student.id, memberNo: m.memberNo, studentCode: memberCode(c.code, m.memberNo), name: m.student.fullName, avatarUrl: m.student.avatarUrl ?? undefined, email: m.student.email, status: m.riskLevel })),
+      students: students.map((m) => ({ id: m.student.id, memberNo: m.memberNo, studentCode: memberCode(c.code, m.memberNo, m.student.fullName), name: m.student.fullName, avatarUrl: m.student.avatarUrl ?? undefined, email: m.student.email, status: m.riskLevel })),
       scores,
       states,
     };

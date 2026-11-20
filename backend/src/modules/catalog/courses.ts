@@ -129,12 +129,12 @@ async function myClassesOf(userId: string | undefined, courseIds: string[]) {
   if (!userId || !courseIds.length) return out;
   const rows = await prisma.classMember.findMany({
     where: { studentId: userId, status: 'ACTIVE', class: { courseId: { in: courseIds }, deletedAt: null, isArchived: false } },
-    select: { memberNo: true, class: { select: { id: true, code: true, courseId: true } } },
+    select: { memberNo: true, student: { select: { fullName: true } }, class: { select: { id: true, code: true, courseId: true } } },
     orderBy: { class: { code: 'asc' } },
   });
   for (const r of rows) {
     const list = out.get(r.class.courseId!) ?? [];
-    list.push({ id: r.class.id, code: r.class.code, memberNo: r.memberNo, studentCode: memberCode(r.class.code, r.memberNo) });
+    list.push({ id: r.class.id, code: r.class.code, memberNo: r.memberNo, studentCode: memberCode(r.class.code, r.memberNo, r.student.fullName) });
     out.set(r.class.courseId!, list);
   }
   return out;

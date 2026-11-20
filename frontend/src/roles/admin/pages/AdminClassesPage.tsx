@@ -13,6 +13,7 @@ import { Figures, Status, TPageHead } from '@/roles/teacher/components/TeacherKi
 import { distinctStudents } from '@/shared/constants/staff';
 import { CLASS_LEVEL_OPTIONS, CLASS_TRACK_OPTIONS, classTrack, classTrackLabel, courseOptions } from '@/shared/constants/staff';
 import { useCourses } from '@/shared/api/catalog';
+import { roomText } from '@/shared/utils';
 
 type Row = HeadClass & { locked?: boolean; teacherId: string; trackKey: string; courseKey: string };
 const EMPTY: Row[] = [];
@@ -58,7 +59,7 @@ export const AdminClassesPage: React.FC = () => {
               {r.name}
             </Link>
             <p className="text-[12px] text-slate-500">
-              {r.schedule} · {r.room}
+              {r.schedule} · {roomText(r.room)}
             </p>
           </div>
         </div>
@@ -123,7 +124,7 @@ export const AdminClassesPage: React.FC = () => {
           { key: 'level', label: 'Trình độ lớp (cuối mã lớp, vd T203A1)', type: 'select', required: true, options: CLASS_LEVEL_OPTIONS },
           { key: 'teacherId', label: 'Giáo viên phụ trách', type: 'select', required: true, options: teacherList.filter((t) => t.status === 'ACTIVE').map((t) => ({ value: t.id, label: t.name })) },
           { key: 'schedule', label: 'Lịch học', placeholder: 'T2 – T4 · 19:00' },
-          { key: 'room', label: 'Phòng / hình thức', placeholder: 'Phòng 302 hoặc Online · Google Meet' },
+          { key: 'room', label: 'Link phòng học online', placeholder: 'https://meet.google.com/… hoặc link Zoom' },
         ]}
         rowActions={(r) => [
           { label: 'Xem chi tiết lớp', icon: <Eye />, onClick: () => navigate(`/admin/classes/${r.id}`) },

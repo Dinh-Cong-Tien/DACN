@@ -68,7 +68,7 @@ export const OpenClassDialog: React.FC<{ open: boolean; course?: string; onClose
         />
         <Select label="Trình độ lớp" required placeholder="Chọn trình độ" options={CLASS_LEVEL_OPTIONS} value={form.level} onChange={(e) => setForm((f) => ({ ...f, level: e.target.value }))} hint="Phần cuối mã lớp, vd T203A1" />
         <Input label="Lịch học" required placeholder="VD: T2 – T4 – T6 · 19:00" value={form.schedule} onChange={(e) => setForm((f) => ({ ...f, schedule: e.target.value }))} error={error} />
-        <Input label="Phòng học" placeholder="VD: Phòng 302 hoặc Online" value={form.room} onChange={(e) => setForm((f) => ({ ...f, room: e.target.value }))} />
+        <Input label="Link phòng học online" placeholder="https://meet.google.com/… hoặc link Zoom" value={form.room} onChange={(e) => setForm((f) => ({ ...f, room: e.target.value }))} />
       </div>
     </Modal>
   );

@@ -8,7 +8,7 @@ import { headApi, useHeadReviews, useHeadTeacher } from '@/shared/api/head';
 import { errorMessage } from '@/shared/api/client';
 import { addDaysLocal, distinctStudents, mondayOf, pooledAttendance, weekdayCode, ymdLocal } from '@/shared/constants/staff';
 import { Avatar, Modal, Textarea } from '@/shared/components/ui';
-import { cn, formatDate, staffPath } from '@/shared/utils';
+import { cn, formatDate, staffPath, roomText } from '@/shared/utils';
 import { CLASS_BAR, DAY_NAME, Figures, Meter, Panel, PanelLink, Status, TBtn, classTone, tbl } from '@/roles/teacher/components/TeacherKit';
 import { ObservationActions, ObserveDialog, Stars } from './HeadClassDetailPage';
 import { appLocale } from '@/shared/i18n';
@@ -145,7 +145,7 @@ export const HeadTeacherDetailPage: React.FC = () => {
                             {c.name}
                           </Link>
                           <p className="text-[12px] text-slate-500">
-                            {c.schedule || 'Chưa xếp lịch'} · {c.room || 'Chưa xếp phòng'}
+                            {c.schedule || 'Chưa xếp lịch'} · {roomText(c.room)}
                           </p>
                         </td>
                         <td className={cn(tbl.td, 'text-right tabular-nums')}>{c.studentsCount}</td>
@@ -215,7 +215,7 @@ export const HeadTeacherDetailPage: React.FC = () => {
                       {DAY_NAME[w.day]} · {w.time}
                     </p>
                     <p className="text-sm font-medium text-slate-900">{w.cls.name}</p>
-                    <p className="text-[12px] text-slate-500">{w.cls.room ?? ''}</p>
+                    <p className="text-[12px] text-slate-500">{roomText(w.cls.room)}</p>
                   </li>
                 ))}
               </ul>

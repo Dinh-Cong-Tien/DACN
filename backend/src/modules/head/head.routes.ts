@@ -448,7 +448,7 @@ headRouter.get(
   })
 );
 
-/** Trùng phòng: 2 buổi cùng ngày, cùng phòng, khoảng giờ giao nhau */
+/** Trùng phòng (lớp online): 2 buổi của 2 lớp khác nhau cùng ngày, cùng link phòng học, khoảng giờ giao nhau */
 async function roomConflicts(scope: string[] | null, from: Date, to: Date) {
   const sessions = await prisma.classSession.findMany({
     where: { sessionDate: { gte: from, lt: to }, status: { not: 'CANCELLED' }, class: classWhere(scope) },
@@ -461,7 +461,7 @@ async function roomConflicts(scope: string[] | null, from: Date, to: Date) {
       const b = sessions[j];
       const roomA = (a.room ?? a.class.room ?? '').trim().toLowerCase();
       const roomB = (b.room ?? b.class.room ?? '').trim().toLowerCase();
-      if (!roomA || roomA !== roomB || /online/.test(roomA) || a.sessionDate.getTime() !== b.sessionDate.getTime()) continue;
+      if (!/^https?:\/\//.test(roomA) || roomA !== roomB || a.class.id === b.class.id || a.sessionDate.getTime() !== b.sessionDate.getTime()) continue;
       if (a.startTime < b.endTime && b.startTime < a.endTime)
         out.push({
           date: a.sessionDate.toISOString().slice(0, 10),

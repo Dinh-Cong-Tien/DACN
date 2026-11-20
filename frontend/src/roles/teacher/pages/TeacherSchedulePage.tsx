@@ -1,15 +1,16 @@
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { CalendarDays, ChevronLeft, ChevronRight, ClipboardCheck, Clock, MapPin, NotebookPen, Users } from 'lucide-react';
+import { CalendarDays, ChevronLeft, ChevronRight, ClipboardCheck, Clock, NotebookPen, Users } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
 import { errorMessage } from '@/shared/api/client';
 import { teacherApi, useSessions, useTeacherClasses, useTeacherMutation } from '@/shared/api/teacher';
 import type { ClassSession } from '@/shared/types';
-import { cn, sessionState } from '@/shared/utils';
+import { cn, sessionState, roomText } from '@/shared/utils';
 import { CLASS_BAR, Panel, Status, TBtn, TPageHead, classTone, inputCls } from '../components/TeacherKit';
 import { TError } from '../components/TeacherState';
 import { appLocale } from '@/shared/i18n';
+import { OnlineRoom } from '@/shared/components/ui';
 
 const WEEKDAYS = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ nhật'];
 const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -132,7 +133,7 @@ export const TeacherSchedulePage: React.FC = () => {
                           </p>
                           <p className={cn('mt-0.5 text-[13px] font-semibold leading-snug text-slate-900', s.status === 'CANCELLED' && 'line-through')}>{c.name}</p>
                           {s.topic && <p className="mt-0.5 line-clamp-2 text-[11px] leading-snug text-slate-600">{s.topic}</p>}
-                          <p className="mt-1 text-[11px] text-slate-500">{s.status === 'DONE' ? (s.attendance ? `Có mặt ${presentRate(s)}%` : 'Đã dạy') : s.status === 'CANCELLED' ? 'Nghỉ' : s.room}</p>
+                          <p className="mt-1 text-[11px] text-slate-500">{s.status === 'DONE' ? (s.attendance ? `Có mặt ${presentRate(s)}%` : 'Đã dạy') : s.status === 'CANCELLED' ? 'Nghỉ' : roomText(s.room)}</p>
                         </button>
                       );
                     })}
@@ -149,9 +150,7 @@ export const TeacherSchedulePage: React.FC = () => {
               <div className="flex items-center gap-2.5 text-slate-700">
                 <Clock className="h-4 w-4 text-slate-400" /> {selected.start} – {selected.end}
               </div>
-              <div className="flex items-center gap-2.5 text-slate-700">
-                <MapPin className="h-4 w-4 text-slate-400" /> {selected.room || cls?.room || '—'}
-              </div>
+              <OnlineRoom room={selected.room || cls?.room} className="text-slate-700" linkClassName="text-indigo-700" />
               {cls && (
                 <div className="flex items-center gap-2.5 text-slate-700">
                   <Users className="h-4 w-4 text-slate-400" /> {cls.studentsCount} học viên · mã lớp {cls.code}

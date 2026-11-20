@@ -180,3 +180,28 @@ export function isLowPowerDevice(): boolean {
   if ((nav.deviceMemory ?? 8) <= 4) return true;
   return false;
 }
+
+/**
+ * Phòng học của lớp — các lớp học online: ô "phòng" lưu link phòng học (Google Meet / Zoom / Teams).
+ * Link → { label: "Google Meet", href }; chữ bắt đầu "Online…" giữ nguyên; dữ liệu cũ kiểu "Phòng 401" / trống → "Online".
+ */
+export const roomInfo = (room?: string | null): { label: string; href?: string } => {
+  const r = room?.trim() ?? '';
+  if (/^https?:\/\//i.test(r)) {
+    const host = (() => {
+      try {
+        return new URL(r).hostname.replace(/^www\./, '');
+      } catch {
+        return '';
+      }
+    })();
+    const app = /meet\.google\./.test(host) ? 'Google Meet' : /zoom\./.test(host) ? 'Zoom' : /teams\.(microsoft|live)\./.test(host) ? 'Microsoft Teams' : host || 'Phòng học online';
+    return { label: app, href: r };
+  }
+  return { label: /^online/i.test(r) ? r : 'Online' };
+};
+/** Nhãn ngắn cho dòng thông tin lớp: "Online · Google Meet" */
+export const roomText = (room?: string | null) => {
+  const { label, href } = roomInfo(room);
+  return href ? `Online · ${label}` : label;
+};

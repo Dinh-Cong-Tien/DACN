@@ -74,8 +74,17 @@ export async function nextClassCode(tx: Prisma.TransactionClient | typeof prisma
   return `${prefix}${Math.max(200, ...used) + 1}${level}`;
 }
 
-/** Mã học viên trong lớp = mã lớp + STT 2 chữ số: T203A1 + 7 → "T203A1-07" (đổi trình độ lớp thì mã đi theo mã lớp mới) */
-export const memberCode = (classCode: string, memberNo: number) => `${classCode}-${String(memberNo).padStart(2, '0')}`;
+/** Tên gọi (bỏ họ): "Lương Gia Bảo" → "Gia Bảo"; tên 1 chữ giữ nguyên */
+export const givenName = (fullName: string) => {
+  const parts = fullName.trim().split(/\s+/);
+  return parts.length > 1 ? parts.slice(1).join(' ') : parts[0] ?? '';
+};
+
+/**
+ * Mã học viên trong lớp = mã lớp . STT 2 chữ số . tên gọi: T202A2 + 1 + "Lương Gia Bảo" → "T202A2.01.Gia Bảo".
+ * Đổi trình độ lớp thì mã đi theo mã lớp mới; đổi tên tài khoản thì phần tên đổi theo.
+ */
+export const memberCode = (classCode: string, memberNo: number, fullName: string) => `${classCode}.${String(memberNo).padStart(2, '0')}.${givenName(fullName)}`;
 
 /** Đổi trình độ lớp → mã lớp (= tên lớp) đổi phần trình độ, giữ số thứ tự: T203A1 → T203B1 */
 export const codeWithLevel = (code: string, level: string) => {

@@ -14,21 +14,21 @@ export const classesRouter = Router();
 
 
 async function myMembership(classId: string, userId: string) {
-  const m = await prisma.classMember.findUnique({ where: { classId_studentId: { classId, studentId: userId } } });
+  const m = await prisma.classMember.findUnique({ where: { classId_studentId: { classId, studentId: userId } }, include: { student: { select: { fullName: true } } } });
   if (!m || m.status !== 'ACTIVE') throw forbidden('Bạn không ở trong lớp này');
   return m;
 }
 
 /** ClassRoom — số liệu theo định nghĩa chung core/metrics.ts (khớp với giáo viên, trưởng bộ môn, admin) */
-async function toClassRoom(c: Class & { teacher: { fullName: string }; course?: Parameters<typeof courseOfClass>[0]['course'] }, memberNo?: number) {
+async function toClassRoom(c: Class & { teacher: { fullName: string }; course?: Parameters<typeof courseOfClass>[0]['course'] }, me?: { memberNo: number; fullName: string }) {
   const m = (await classMetrics([c])).get(c.id)!;
   return {
     id: c.id,
     name: c.name,
     code: c.code,
     // STT + mã học viên của tôi trong lớp (T203A1-07)
-    myNo: memberNo,
-    myCode: memberNo ? memberCode(c.code, memberNo) : undefined,
+    myNo: me?.memberNo,
+    myCode: me ? memberCode(c.code, me.memberNo, me.fullName) : undefined,
     examType: c.examType,
     track: trackOfClass(c),
     course: courseOfClass(c),
@@ -123,10 +123,10 @@ classesRouter.get(
   handler(async (req) => {
     const rows = await prisma.classMember.findMany({
       where: { studentId: me(req).id, status: 'ACTIVE', class: { deletedAt: null } },
-      include: { class: { include: { teacher: { select: { fullName: true } }, course: classCourseSelect } } },
+      include: { student: { select: { fullName: true } }, class: { include: { teacher: { select: { fullName: true } }, course: classCourseSelect } } },
       orderBy: { joinedAt: 'desc' },
     });
-    return Promise.all(rows.map((r) => toClassRoom(r.class, r.memberNo)));
+    return Promise.all(rows.map((r) => toClassRoom(r.class, { memberNo: r.memberNo, fullName: r.student.fullName })));
   })
 );
 
@@ -146,6 +146,7 @@ classesRouter.post(
     }
     const joined = await prisma.$transaction(async (tx) => {
       const member = await tx.classMember.upsert({
+        include: { student: { select: { fullName: true } } },
         where: { classId_studentId: { classId: c.id, studentId: userId } },
         create: { classId: c.id, studentId: userId },
         update: { status: 'ACTIVE', joinedAt: new Date() },
@@ -158,7 +159,7 @@ classesRouter.post(
       await tx.notification.create({ data: { userId: c.teacherId, type: 'CLASS', title: `Học viên mới vào lớp ${c.name}`, message: `${(await tx.user.findUniqueOrThrow({ where: { id: userId } })).fullName} đã tham gia bằng mã mời.`, link: `/teacher/classes/${c.id}` } });
       return member;
     });
-    return toClassRoom(c, joined.memberNo);
+    return toClassRoom(c, { memberNo: joined.memberNo, fullName: joined.student.fullName });
   })
 );
 
@@ -198,7 +199,7 @@ classesRouter.get(
       })
       .filter((x): x is NonNullable<typeof x> => !!x);
     return {
-      class: { ...(await toClassRoom(c, mine.memberNo)), teacherAvatarUrl: c.teacher.avatarUrl ?? undefined, teacherEmail: c.teacher.email },
+      class: { ...(await toClassRoom(c, { memberNo: mine.memberNo, fullName: mine.student.fullName })), teacherAvatarUrl: c.teacher.avatarUrl ?? undefined, teacherEmail: c.teacher.email },
       announcements: announcements.map((a) => ({ id: a.id, classId: a.classId, title: a.title, body: a.body, createdAt: a.createdAt.toISOString(), pinned: a.isPinned, readCount: a.readCount })),
       materials: materials.map(toMaterial),
       assignments: await Promise.all(assignments.map(toAssignment)),

@@ -10,7 +10,7 @@ import { useAuthStore } from '@/shared/stores/authStore';
 import { useAppealAssignment, useJoinClass, useMyAssignments, useMyClasses, type ClassDetailDto } from '@/shared/api/learner';
 import type { Assignment, Material, MyAssignmentState } from '@/shared/types';
 import { assignmentHref, cn, formatDate, formatDateTime } from '@/shared/utils';
-import { Button, Modal, PageHeader, Textarea } from '@/shared/components/ui';
+import { Button, Modal, PageHeader, Textarea, OnlineRoom } from '@/shared/components/ui';
 import { fileHref } from '@/shared/api/teacher';
 
 type Row = Assignment & { me: MyAssignmentState };
@@ -122,7 +122,7 @@ export const StudentClassesPage: React.FC = () => {
                 <div className="flex gap-2">
                   <dt className="w-20 shrink-0 text-slate-500">Mã học viên</dt>
                   <dd className="font-semibold tabular-nums text-slate-900">
-                    {c.myCode} <span className="font-normal text-slate-500">· STT {String(c.myNo).padStart(2, '0')}</span>
+                    {c.myCode}
                   </dd>
                 </div>
               )}
@@ -134,12 +134,12 @@ export const StudentClassesPage: React.FC = () => {
                 <dt className="w-20 shrink-0 text-slate-500">Lịch học</dt>
                 <dd className="text-slate-800">{c.schedule}</dd>
               </div>
-              {c.room && (
-                <div className="flex gap-2">
-                  <dt className="w-20 shrink-0 text-slate-500">Phòng</dt>
-                  <dd className="text-slate-800">{c.room}</dd>
-                </div>
-              )}
+              <div className="flex gap-2">
+                <dt className="w-20 shrink-0 text-slate-500">Hình thức</dt>
+                <dd className="text-slate-800">
+                  <OnlineRoom room={c.room} linkClassName="text-indigo-700" />
+                </dd>
+              </div>
               <div className="flex gap-2">
                 <dt className="w-20 shrink-0 text-slate-500">Bài cần làm</dt>
                 <dd className="text-slate-800">{groups.TODO.filter((r) => r.classId === c.id).length}</dd>

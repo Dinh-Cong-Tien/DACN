@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { CalendarDays, ChevronRight, ClipboardCheck, ClipboardList, Eye, MapPin, MessageSquare, Star, TrendingUp, Users, ArrowLeft } from 'lucide-react';
+import { CalendarDays, ChevronRight, ClipboardCheck, ClipboardList, Eye, MessageSquare, Star, TrendingUp, Users, ArrowLeft } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
 import type { ClassObservation, ClassStudent } from '@/shared/types';
@@ -9,8 +9,8 @@ import { errorMessage } from '@/shared/api/client';
 import { ASSIGNMENT_TYPE_LABEL, partLabel } from '@/shared/constants/staff';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { HBarChart, LineChart } from '@/shared/components/charts/Charts';
-import { cn, formatDate, sessionState, timeAgo, staffPath, formatNumber } from '@/shared/utils';
-import { Avatar, Input, Modal, Textarea } from '@/shared/components/ui';
+import { cn, formatDate, sessionState, timeAgo, staffPath, formatNumber, roomText } from '@/shared/utils';
+import { Avatar, Input, Modal, Textarea, OnlineRoom } from '@/shared/components/ui';
 import { Figures, Meter, Panel, Status, TBtn, TTabs, tbl, type StatusTone, CompletionMeter } from '@/roles/teacher/components/TeacherKit';
 import { classIssue } from './HeadClassesPage';
 import { ClassLeaderboardPanel } from '@/roles/teacher/components/ClassLeaderboard';
@@ -181,7 +181,7 @@ export const ObserveDialog: React.FC<{ open: boolean; onClose: () => void; class
             <>
               <p className="text-[12px] text-slate-500">Buổi được chọn</p>
               <p className="mt-0.5 font-medium text-slate-900">
-                {formatDate(session.date)} · {session.start}–{session.end} · {session.room}
+                {formatDate(session.date)} · {session.start}–{session.end} · {roomText(session.room)}
               </p>
               <p className="text-slate-600">{session.topic}</p>
             </>
@@ -269,9 +269,7 @@ export const HeadClassDetailPage: React.FC = () => {
               <span className="inline-flex items-center gap-1.5">
                 <CalendarDays className="h-4 w-4" /> {cls.schedule || 'Chưa xếp lịch'}
               </span>
-              <span className="inline-flex items-center gap-1.5">
-                <MapPin className="h-4 w-4" /> {cls.room || 'Chưa xếp phòng'}
-              </span>
+              <OnlineRoom room={cls.room} linkClassName="text-white" />
               <span className="inline-flex items-center gap-1.5">
                 <Users className="h-4 w-4" /> {cls.studentsCount} học viên · mở ngày {formatDate(cls.createdAt)}
               </span>

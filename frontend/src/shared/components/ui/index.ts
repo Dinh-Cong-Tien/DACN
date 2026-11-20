@@ -6,3 +6,4 @@ export * from './data';
 export * from './command-palette';
 export * from './brand-mark';
 export * from './named-icon';
+export * from './online-room';

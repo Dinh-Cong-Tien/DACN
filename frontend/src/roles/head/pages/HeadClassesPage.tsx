@@ -9,7 +9,7 @@ import { errorMessage } from '@/shared/api/client';
 import { addDaysLocal, distinctStudents, pooledAttendance, ymdLocal } from '@/shared/constants/staff';
 import { Avatar, Input, Modal, Select } from '@/shared/components/ui';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
-import { cn, staffPath } from '@/shared/utils';
+import { cn, staffPath, roomText } from '@/shared/utils';
 import { Figures, Meter, Panel, TBtn, TPageHead, inputCls } from '@/roles/teacher/components/TeacherKit';
 import type { CourseTrack } from '@/shared/types';
 import { CLASS_LEVEL_OPTIONS, CLASS_TRACKS, classTrack, classTrackLabel, courseOptions } from '@/shared/constants/staff';
@@ -171,7 +171,7 @@ export const HeadClassesPage: React.FC = () => {
                     <h3 className="font-display text-xl font-extrabold leading-tight">{c.name}</h3>
                     <p className="mt-0.5 truncate text-[13px] text-slate-200">{c.course?.title ?? 'Chưa gắn khoá học'}</p>
                     <p className="text-[12px] text-slate-300">
-                      {c.schedule} · {c.room}
+                      {c.schedule} · {roomText(c.room)}
                     </p>
                   </div>
                 </Link>
@@ -264,7 +264,7 @@ export const HeadClassesPage: React.FC = () => {
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             <Input label="Lịch học" required error={error} placeholder="VD: T2 – T4 – T6 · 19:00" value={form.schedule} onChange={(e) => setForm((f) => ({ ...f, schedule: e.target.value }))} />
-            <Input label="Phòng học" placeholder="VD: Phòng 302 hoặc Online" value={form.room} onChange={(e) => setForm((f) => ({ ...f, room: e.target.value }))} />
+            <Input label="Link phòng học online" placeholder="https://meet.google.com/… hoặc link Zoom" value={form.room} onChange={(e) => setForm((f) => ({ ...f, room: e.target.value }))} />
           </div>
         </div>
       </Modal>

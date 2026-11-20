@@ -1,13 +1,13 @@
 import { academicTerm } from '@/shared/constants/staff';
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { AlarmClock, CalendarDays, ChevronRight, ClipboardCheck, ClipboardList, Clock, FileWarning, MapPin, Megaphone, NotebookPen, PenTool, School, UserRoundX, Users } from 'lucide-react';
+import { AlarmClock, CalendarDays, ChevronRight, ClipboardCheck, ClipboardList, Clock, FileWarning, Megaphone, NotebookPen, PenTool, School, UserRoundX, Users } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { useTeacherAssignments, useTeacherDashboard } from '@/shared/api/teacher';
-import { cn, formatDateTime } from '@/shared/utils';
+import { cn, formatDateTime, roomText } from '@/shared/utils';
 import { riskReason } from '@/shared/constants/teacher';
-import { Avatar } from '@/shared/components/ui';
+import { Avatar, OnlineRoom } from '@/shared/components/ui';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { CLASS_BAR, Figures, GradientTail, IconTile, Meter, Panel, PanelLink, Status, TBtn, classTone, type Tone } from '../components/TeacherKit';
 import { TError, TLoading } from '../components/TeacherState';
@@ -113,9 +113,7 @@ export const TeacherDashboardPage: React.FC = () => {
                   <span className="inline-flex items-center gap-1.5">
                     <Clock className="h-4 w-4" /> {nextSession.start} – {nextSession.end}
                   </span>
-                  <span className="inline-flex items-center gap-1.5">
-                    <MapPin className="h-4 w-4" /> {nextSession.room || nextClass?.room || '—'}
-                  </span>
+                  <OnlineRoom room={nextSession.room || nextClass?.room} linkClassName="text-white" />
                   {nextClass && (
                     <span className="inline-flex items-center gap-1.5">
                       <Users className="h-4 w-4" /> {nextClass.studentsCount} học viên
@@ -275,7 +273,7 @@ export const TeacherDashboardPage: React.FC = () => {
               <div className="p-4">
                 <h3 className="font-display font-bold text-slate-900 group-hover:text-indigo-700">{c.name}</h3>
                 <p className="mt-0.5 text-[12px] text-slate-500">
-                  {c.schedule || 'Chưa có lịch'}{c.room ? ` · ${c.room}` : ''}
+                  {c.schedule || 'Chưa có lịch'} · {roomText(c.room)}
                 </p>
                 <div className="mt-3 grid grid-cols-3 gap-2 text-center">
                   {[

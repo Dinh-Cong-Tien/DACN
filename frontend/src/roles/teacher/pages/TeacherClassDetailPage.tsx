@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
-import { Archive, Ban, CalendarDays, CalendarPlus, ChevronRight, ClipboardCheck, Copy, ClipboardList, ExternalLink, Link2, MapPin, Megaphone, Pencil, Pin, PinOff, RefreshCw, RotateCcw, Trash2, TrendingUp, UserMinus, UserPlus, Upload, FileText, Users, Video, Music, File, Sheet, BarChart3 } from 'lucide-react';
+import { Archive, Ban, CalendarDays, CalendarPlus, ChevronRight, ClipboardCheck, Copy, ClipboardList, ExternalLink, Link2, Megaphone, Pencil, Pin, PinOff, RefreshCw, RotateCcw, Trash2, TrendingUp, UserMinus, UserPlus, Upload, FileText, Users, Video, Music, File, Sheet, BarChart3 } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
 import { errorMessage } from '@/shared/api/client';
@@ -11,7 +11,7 @@ import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { BarChart } from '@/shared/components/charts/Charts';
 import { presentRate } from './TeacherSchedulePage';
 import { cn, formatDate, formatDateTime, sessionState, timeAgo, formatNumber } from '@/shared/utils';
-import { Avatar, ConfirmDialog, Input, Modal, Select, Textarea } from '@/shared/components/ui';
+import { Avatar, ConfirmDialog, Input, Modal, Select, Textarea, OnlineRoom } from '@/shared/components/ui';
 import { Figures, IconTile, Meter, Panel, Status, TBtn, TTabs, inputCls, tbl, type StatusTone, CompletionMeter } from '../components/TeacherKit';
 import { TEmpty, TError, TLoading } from '../components/TeacherState';
 import { ClassLeaderboardPanel } from '../components/ClassLeaderboard';
@@ -283,11 +283,7 @@ export const TeacherClassDetailPage: React.FC = () => {
               <span className="inline-flex items-center gap-1.5">
                 <CalendarDays className="h-4 w-4" /> {cls.schedule || 'Chưa có lịch'}
               </span>
-              {cls.room && (
-                <span className="inline-flex items-center gap-1.5">
-                  <MapPin className="h-4 w-4" /> {cls.room}
-                </span>
-              )}
+              <OnlineRoom room={cls.room} linkClassName="text-white" />
               <span className="inline-flex items-center gap-1.5">
                 <Users className="h-4 w-4" /> {cls.studentsCount} học viên · mở ngày {formatDate(cls.createdAt)}
               </span>
@@ -817,7 +813,7 @@ export const TeacherClassDetailPage: React.FC = () => {
               />
             </div>
             <Input label="Lịch học" placeholder="T2 – T4 – T6 · 19:00" value={classForm.schedule ?? ''} onChange={(e) => setClassForm({ ...classForm, schedule: e.target.value })} />
-            <Input label="Phòng" value={classForm.room ?? ''} onChange={(e) => setClassForm({ ...classForm, room: e.target.value })} />
+            <Input label="Link phòng học online" placeholder="https://meet.google.com/… hoặc link Zoom" hint="Lớp học online — học viên bấm Vào phòng học để mở link" value={classForm.room ?? ''} onChange={(e) => setClassForm({ ...classForm, room: e.target.value })} />
             {cls.course ? (
               <Select label="Trình độ lớp" options={CLASS_LEVEL_OPTIONS} value={classForm.level ?? ''} placeholder="Chọn trình độ" onChange={(e) => setClassForm({ ...classForm, level: e.target.value })} hint={`Mã lớp đổi theo, vd ${cls.code.replace(/(A1|A2|B1|B2|C1|C2)$/, '')}${classForm.level || 'B1'}`} />
             ) : (
@@ -855,7 +851,7 @@ export const TeacherClassDetailPage: React.FC = () => {
           <Input label="Bắt đầu" type="time" required value={sessionForm.start} onChange={(e) => setSessionForm({ ...sessionForm, start: e.target.value })} />
           <Input label="Kết thúc" type="time" required value={sessionForm.end} onChange={(e) => setSessionForm({ ...sessionForm, end: e.target.value })} />
           <div className="sm:col-span-3">
-            <Input label="Phòng" placeholder={cls.room ?? 'Mặc định theo phòng của lớp'} value={sessionForm.room ?? ''} onChange={(e) => setSessionForm({ ...sessionForm, room: e.target.value })} />
+            <Input label="Link phòng học online (buổi này)" placeholder={cls.room || 'Mặc định theo link phòng của lớp'} value={sessionForm.room ?? ''} onChange={(e) => setSessionForm({ ...sessionForm, room: e.target.value })} />
           </div>
           <div className="sm:col-span-3">
             <Input label="Giáo án / chủ đề" value={sessionForm.topic ?? ''} onChange={(e) => setSessionForm({ ...sessionForm, topic: e.target.value })} />

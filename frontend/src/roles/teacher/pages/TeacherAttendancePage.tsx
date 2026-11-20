@@ -7,7 +7,7 @@ import { errorMessage } from '@/shared/api/client';
 import { teacherApi, useSessionDetail, useSessions, useTeacherClasses, useTeacherMutation } from '@/shared/api/teacher';
 import { ATTENDANCE_LABEL, addDays, isoDate } from '@/shared/constants/teacher';
 import type { AttendanceMark } from '@/shared/types';
-import { cn } from '@/shared/utils';
+import { cn, roomText } from '@/shared/utils';
 import { Avatar } from '@/shared/components/ui';
 import { Figures, Panel, TBtn, TPageHead, inputCls, tbl } from '../components/TeacherKit';
 import { TEmpty, TError, TLoading } from '../components/TeacherState';
@@ -96,7 +96,7 @@ export const TeacherAttendancePage: React.FC = () => {
       <TPageHead
         crumbs={[{ label: 'Lịch dạy', to: '/teacher/schedule' }, { label: 'Điểm danh' }]}
         title="Điểm danh"
-        sub={`${cls?.name ?? session.className ?? ''} · ${dm(session.date)} · ${session.start}–${session.end}${session.room ? ` · ${session.room}` : ''}`}
+        sub={`${cls?.name ?? session.className ?? ''} · ${dm(session.date)} · ${session.start}–${session.end} · ${roomText(session.room)}`}
         actions={
           <select value={session.id} onChange={(e) => navigate(`/teacher/attendance/${e.target.value}`)} className={cn(inputCls, 'w-72 max-w-full')} aria-label="Chọn buổi học">
             {classes.map((c) => {

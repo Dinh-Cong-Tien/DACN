@@ -4,7 +4,7 @@ import { AlertTriangle, ChevronLeft, ChevronRight, Eye } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { useHeadClasses, useHeadObservations, useHeadSchedule, useHeadTeachers, type HeadClass, type SessionRow } from '@/shared/api/head';
 import { Avatar } from '@/shared/components/ui';
-import { cn, formatDate, staffPath } from '@/shared/utils';
+import { cn, formatDate, staffPath, roomInfo, roomText } from '@/shared/utils';
 import { CLASS_BAR, Panel, Status, TBtn, TPageHead, classTone, inputCls } from '@/roles/teacher/components/TeacherKit';
 import { ObserveDialog } from './HeadClassDetailPage';
 
@@ -22,7 +22,8 @@ const toMin = (t: string) => Number(t.slice(0, 2)) * 60 + Number(t.slice(3, 5));
 type Slot = Pick<SessionRow, 'id' | 'classId' | 'date' | 'start' | 'end' | 'room' | 'status'>;
 /** Các cặp buổi trùng phòng: cùng ngày, cùng phòng (không tính học online), thời gian giao nhau */
 export function roomConflicts<T extends Slot>(sessions: T[]): [T, T][] {
-  const live = sessions.filter((s) => s.status !== 'CANCELLED' && s.room && !s.room.startsWith('Online'));
+  // lớp online: trùng khi 2 lớp khác nhau dùng cùng một link phòng học trong cùng khung giờ
+  const live = sessions.filter((s) => s.status !== 'CANCELLED' && !!roomInfo(s.room).href);
   const out: [T, T][] = [];
   live.forEach((a, i) =>
     live.slice(i + 1).forEach((b) => {
@@ -122,7 +123,7 @@ export const HeadSchedulePage: React.FC = () => {
             <ul className="mt-1 space-y-0.5 text-rose-700">
               {conflicts.slice(0, 4).map(([a, b]) => (
                 <li key={a.id + b.id}>
-                  {dm(a.date)} · {a.room} · {a.start}: {clsOf(a.classId).name} ({clsOf(a.classId).teacherName}) và {clsOf(b.classId).name} ({clsOf(b.classId).teacherName})
+                  {dm(a.date)} · {roomText(a.room)} · {a.start}: {clsOf(a.classId).name} ({clsOf(a.classId).teacherName}) và {clsOf(b.classId).name} ({clsOf(b.classId).teacherName})
                 </li>
               ))}
             </ul>
@@ -158,7 +159,7 @@ export const HeadSchedulePage: React.FC = () => {
                           </p>
                           <p className={cn('mt-0.5 text-[13px] font-semibold leading-snug text-slate-900', s.status === 'CANCELLED' && 'line-through')}>{c.name}</p>
                           <p className="text-[11px] text-slate-500">{s.teacher ?? c.teacherName}</p>
-                          <p className={cn('text-[11px]', clash ? 'font-semibold text-rose-600' : 'text-slate-500')}>{clash ? `Trùng ${s.room}` : s.room}</p>
+                          <p className={cn('text-[11px]', clash ? 'font-semibold text-rose-600' : 'text-slate-500')}>{clash ? 'Trùng link phòng học' : roomText(s.room)}</p>
                         </Link>
                       );
                     })}

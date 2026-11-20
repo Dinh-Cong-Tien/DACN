@@ -159,7 +159,7 @@ export async function toClassStudents(classIds: string[], _examType?: 'TOEIC' | 
   // STT + mã học viên trong lớp (nhiều lớp: lấy lớp có mã nhỏ nhất)
   const seats = new Map<string, { memberNo: number; studentCode: string }>();
   for (const m of await prisma.classMember.findMany({ where: { classId: { in: classIds }, studentId: { in: [...agg.keys()] } }, select: { studentId: true, memberNo: true, class: { select: { code: true } } }, orderBy: { class: { code: 'asc' } } }))
-    if (!seats.has(m.studentId)) seats.set(m.studentId, { memberNo: m.memberNo, studentCode: memberCode(m.class.code, m.memberNo) });
+    if (!seats.has(m.studentId)) seats.set(m.studentId, { memberNo: m.memberNo, studentCode: memberCode(m.class.code, m.memberNo, byId.get(m.studentId)?.fullName ?? '') });
   const rows = [...agg.entries()]
     .filter(([id]) => byId.has(id))
     .map(([id, v]) => {

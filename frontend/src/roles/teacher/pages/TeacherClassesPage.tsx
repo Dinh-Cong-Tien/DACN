@@ -7,7 +7,7 @@ import { errorMessage } from '@/shared/api/client';
 import { teacherApi, useArchivedClasses, useLibCourses, useSessions, useTeacherClasses, useTeacherMutation, type TClassRoom } from '@/shared/api/teacher';
 import { addDays, isoDate } from '@/shared/constants/teacher';
 import type { CourseTrack } from '@/shared/types';
-import { cn } from '@/shared/utils';
+import { cn, roomText } from '@/shared/utils';
 import { Meter, Panel, TBtn, TPageHead, TTabs, inputCls } from '../components/TeacherKit';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { TError, TLoading } from '../components/TeacherState';
@@ -84,8 +84,7 @@ export const TeacherClassesPage: React.FC = () => {
           <div className="absolute inset-x-4 bottom-3 text-white">
             <h3 className="font-display text-xl font-extrabold leading-tight">{c.name}</h3>
             <p className="mt-0.5 text-[13px] text-slate-200">
-              {c.schedule || 'Chưa có lịch'}
-              {c.room ? ` · ${c.room}` : ''}
+              {c.schedule || 'Chưa có lịch'} · {roomText(c.room)}
             </p>
           </div>
         </Link>

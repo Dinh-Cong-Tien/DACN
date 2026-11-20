@@ -101,7 +101,7 @@ export async function deptStudents(classes: Pick<Class, 'id' | 'examType'>[]) {
     return {
       id: m.student.id,
       memberNo: m.memberNo,
-      studentCode: memberCode(m.class.code, m.memberNo),
+      studentCode: memberCode(m.class.code, m.memberNo, m.student.fullName),
       name: m.student.fullName,
       initials: initials(m.student.fullName),
       avatarUrl: m.student.avatarUrl ?? undefined,
