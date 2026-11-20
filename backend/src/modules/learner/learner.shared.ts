@@ -5,6 +5,7 @@
 import type { ExamPart, ExamType, Passage, Prisma, PrismaClient, Question, SkillType } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { badRequest, notFound } from '../../core/http';
+import { realTranscript, scriptOf } from './listening-script';
 
 export type Tx = Prisma.TransactionClient | PrismaClient;
 
@@ -94,6 +95,8 @@ export function toIQuestion(q: QWithPassage, withKey: boolean) {
     correctAnswer: withKey ? (q.type === 'SINGLE_CHOICE' || q.type === 'TRUE_FALSE_NOT_GIVEN' ? { key: correctKeyOf(q) } : correctKeyOf(q)) : '',
     explanation: withKey ? q.explanationMd : null,
     translationVi: withKey ? q.translationVi : undefined,
+    // Script nghe theo từng câu trong audio — chỉ khi đã có đáp án (xem lại bài / phản hồi luyện tập)
+    script: withKey && isListeningPart(q.part) ? scriptOf(q) : undefined,
     difficulty: difficultyOf(q.irtB),
     tags: q.tagIds,
     audioUrl: q.audioUrl ?? undefined,
@@ -108,7 +111,7 @@ export function toIQuestion(q: QWithPassage, withKey: boolean) {
           partOrSkill: p.part ? partToFe(p.part) : partToFe(q.part),
           title: p.title,
           content: p.contentMd ?? '',
-          transcript: withKey ? (p.transcript ?? undefined) : undefined,
+          transcript: withKey ? (realTranscript(p.transcript) ?? undefined) : undefined,
           // P1/P2 không có passage nên media nằm trên câu hỏi; P3/P4 media nằm ở passage
           audioUrl: p.audioUrl ?? q.audioUrl ?? null,
           imageUrl: p.imageUrl ?? q.imageUrl ?? null,

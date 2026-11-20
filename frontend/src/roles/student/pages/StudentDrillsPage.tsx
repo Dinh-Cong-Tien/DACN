@@ -10,6 +10,7 @@ import { getCorrectKey } from '@/shared/utils';
 import { useQueryClient } from '@tanstack/react-query';
 import type { IQuestion, MistakeCause } from '@/shared/types';
 import { cn } from '@/shared/utils';
+import { VocabCapture } from '@/shared/components/vocab/VocabCapture';
 import { toast } from '@/shared/stores/uiStore';
 
 const SIZES = [5, 10, 15];
@@ -103,6 +104,7 @@ export const StudentDrillsPage: React.FC = () => {
         <Button variant="ghost" size="sm" leftIcon={<ArrowLeft className="w-4 h-4" />} onClick={() => setQuestions(null)}>
           Tạo bộ khác
         </Button>
+        <VocabCapture barClassName="mx-auto max-w-3xl">
         <PracticeEngine
           title="Luyện điểm yếu"
           questions={questions}
@@ -110,6 +112,7 @@ export const StudentDrillsPage: React.FC = () => {
           onMistakeRecorded={(qid, key) => wrong.current.set(qid, key)}
           onFinishPractice={() => void finish()}
         />
+        </VocabCapture>
       </div>
     );
   }

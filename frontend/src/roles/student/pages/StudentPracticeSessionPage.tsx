@@ -6,6 +6,7 @@ import { PracticeEngine } from '@/engines';
 import { toast } from '@/shared/stores/uiStore';
 import { errorMessage } from '@/shared/api/client';
 import { startAttempt, submitAttempt, usePartsInfo, type AttemptPayload } from '@/shared/api/learner';
+import { VocabCapture } from '@/shared/components/vocab/VocabCapture';
 import { getCorrectKey } from '@/shared/utils';
 
 /** Số câu mỗi phiên luyện (Part có bài đọc/hội thoại lấy trọn nhóm câu) */
@@ -68,6 +69,7 @@ export const StudentPracticeSessionPage: React.FC = () => {
       ) : !session ? (
         <p className="text-sm text-slate-500">Đang chọn câu hỏi…</p>
       ) : (
+        <VocabCapture barClassName="mx-auto max-w-3xl">
         <PracticeEngine
           key={session.attempt.id}
           title={title}
@@ -80,6 +82,7 @@ export const StudentPracticeSessionPage: React.FC = () => {
           }}
           onFinishPractice={finish}
         />
+        </VocabCapture>
       )}
     </div>
   );

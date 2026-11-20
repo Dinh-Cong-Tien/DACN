@@ -9,6 +9,7 @@ import { progressRouter } from './progress';
 import { studyRouter } from './study';
 import { studyPlanRouter } from './study-plan';
 import { readingRouter } from './reading';
+import { examStudyRouter } from './exam-study';
 
 /**
  * /api/v1/learner — chức năng cơ bản phía học viên (mọi route cần đăng nhập).
@@ -26,6 +27,7 @@ learnerRouter.use(pathRouter);
 learnerRouter.use(studyPlanRouter);
 learnerRouter.use(attemptsRouter);
 learnerRouter.use(readingRouter);
+learnerRouter.use(examStudyRouter);
 learnerRouter.use(studyRouter);
 learnerRouter.use(progressRouter);
 learnerRouter.use(classesRouter);

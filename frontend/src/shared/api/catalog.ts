@@ -24,7 +24,7 @@ export type CourseDetail = Course & { currentLessonId?: string | null; enrolled?
 export type TestDetail = MockTestSummary & { kind?: string; partCounts?: { partId: string; title?: string; count: number }[] };
 export type TestPaper = IMockTest & { questions: (IQuestion & { questionNo?: number })[] };
 export type PracticeQuestion = IQuestion & { taskConfig?: Record<string, unknown>; rubric?: unknown; sampleAnswer?: string };
-export type PracticeCheck = { questionId: string; isCorrect: boolean; correctAnswer: unknown; explanation?: string | null; translationVi?: string | null };
+export type PracticeCheck = { questionId: string; isCorrect: boolean; correctAnswer: unknown; explanation?: string | null; translationVi?: string | null; script?: IQuestion['script'] };
 export type DictationItem = { id: string; title: string | null; level?: string | null; transcript?: string; segments?: { text: string; startMs?: number; endMs?: number }[] };
 export type GrammarDetail = GrammarTopic & { questionsCount?: number };
 /** Mô tả một phần thi + số câu luyện tập có trong ngân hàng */
@@ -138,7 +138,7 @@ export async function revealAnswers<T extends IQuestion>(qs: T[]): Promise<T[]> 
   const byId = new Map(res.map((r) => [r.questionId, r]));
   return qs.map((q) => {
     const r = byId.get(q.id);
-    return r ? { ...q, correctAnswer: (r.correctAnswer ?? '') as IQuestion['correctAnswer'], explanation: r.explanation ?? null, translationVi: r.translationVi ?? undefined } : q;
+    return r ? { ...q, correctAnswer: (r.correctAnswer ?? '') as IQuestion['correctAnswer'], explanation: r.explanation ?? null, translationVi: r.translationVi ?? undefined, script: r.script ?? null } : q;
   });
 }
 

@@ -1,7 +1,9 @@
 import React, { useMemo, useState } from 'react';
 import { fireConfetti } from '@/shared/components/motion/confetti';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
-import { Clock, RotateCcw, BookmarkPlus, Share2, Flag, CheckCircle2, XCircle } from 'lucide-react';
+import { Clock, RotateCcw, BookmarkPlus, Share2, Flag, CheckCircle2, XCircle, Headphones } from 'lucide-react';
+import { VocabCapture } from '@/shared/components/vocab/VocabCapture';
+import { ExamStudyCard } from '@/roles/student/components/ExamStudyCard';
 import { useDocumentTitle } from '@/shared/hooks';
 import { Badge, Button, Card, CardHeader, PageHeader, RingProgress, Tabs, EmptyState } from '@/shared/components/ui';
 import { QuestionRenderer } from '@/engines';
@@ -31,6 +33,8 @@ export const StudentExamResultPage: React.FC = () => {
   const attemptId = attemptParam ?? latest.data?.items[0]?.id;
   const { data: payload, isLoading, error } = useAttempt(attemptId);
   const [tab, setTab] = useState('wrong');
+  // Script nghe: mặc định ẩn, mỗi câu có nút Ẩn/Hiện; nút ở đầu danh sách mở / đóng tất cả
+  const [allScripts, setAllScripts] = useState(false);
   const test = payload?.test;
   const setup = payload?.attempt.setup;
   const practice = setup?.mode === 'PRACTICE' || (!!payload && payload.attempt.mode !== 'FULL');
@@ -83,6 +87,7 @@ export const StudentExamResultPage: React.FC = () => {
   const wrong = questions.filter((q) => result.answers[q.id] !== getCorrectKey(q));
   const flaggedQ = questions.filter((q) => result.flagged.includes(q.id));
   const list = tab === 'all' ? questions : tab === 'wrong' ? wrong : flaggedQ;
+  const hasScript = list.some((q) => q.script?.length);
   // Điểm từng kỹ năng (đề full): TOEIC Nghe/Đọc thang 495; VSTEP 4 kỹ năng thang 10
   const skillScores: { label: string; value?: number; max: number }[] = practice
     ? []
@@ -221,6 +226,9 @@ export const StudentExamResultPage: React.FC = () => {
         </div>
       </section>
 
+      <VocabCapture>
+      <ExamStudyCard attemptId={attemptId} enabled={test.examType === 'TOEIC' && !pending} />
+
       <Card hard className="animate-fade-up" padding="none">
         <div className="p-5 border-b-2 border-slate-900/10 flex flex-col md:flex-row md:items-center justify-between gap-3">
           <CardHeader title="Xem lại bài làm" subtitle="Đáp án đúng, giải thích chi tiết và phân loại lỗi" icon={<CheckCircle2 />} className="mb-0" />
@@ -235,6 +243,11 @@ export const StudentExamResultPage: React.FC = () => {
                 { key: 'flag', label: 'Đánh dấu', icon: <Flag />, count: flaggedQ.length },
               ]}
             />
+            {hasScript && (
+              <Button size="sm" variant={allScripts ? 'primary' : 'outline'} leftIcon={<Headphones className="w-4 h-4" />} onClick={() => setAllScripts((v) => !v)} aria-pressed={allScripts}>
+                {allScripts ? 'Ẩn tất cả script' : 'Hiện tất cả script'}
+              </Button>
+            )}
             <Button size="sm" variant="soft" leftIcon={<BookmarkPlus className="w-4 h-4" />} onClick={() => navigate('/app/mistakes')}>
               Lưu lỗi sai
             </Button>
@@ -256,12 +269,13 @@ export const StudentExamResultPage: React.FC = () => {
                     </Badge>
                   )}
                 </div>
-                <QuestionRenderer question={q} index={questions.indexOf(q)} selectedAnswer={result.answers[q.id]} onSelectAnswer={() => undefined} showExplanation isReadOnly hideAudio />
+                <QuestionRenderer question={q} index={questions.indexOf(q)} selectedAnswer={result.answers[q.id]} onSelectAnswer={() => undefined} showExplanation isReadOnly hideAudio scriptOpen={allScripts} />
               </div>
             ))
           )}
         </div>
       </Card>
+      </VocabCapture>
     </div>
   );
 };

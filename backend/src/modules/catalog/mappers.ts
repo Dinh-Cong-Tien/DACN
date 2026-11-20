@@ -3,6 +3,7 @@
  * VocabTopic, VocabWord, GrammarTopic, DictionaryEntry) và IQuestion/IPassage/IMockTest của @toeic-vstep/shared.
  */
 import type { ExamPart, ExamType, MockTest, Passage, Prisma, Question, SrsCard, Word } from '@prisma/client';
+import { scriptOf } from '../learner/listening-script';
 import { num } from '../../core/dto';
 
 // ---------- Part ----------
@@ -107,6 +108,7 @@ export function toQuestion(q: QuestionWithPassage, tagSlugs: Map<string, string>
     correctAnswer: reveal ? (correct?.keys?.length === 1 ? { key: correct.keys[0] } : (correct?.keys ?? correct?.text ?? '')) : '',
     explanation: reveal ? q.explanationMd : null,
     translationVi: reveal ? q.translationVi : undefined,
+    script: reveal && /^TOEIC_P[1-4]$/.test(q.part) ? scriptOf(q) : undefined,
     difficulty: difficulty(q.irtB),
     tags: q.tagIds.map((t) => tagSlugs.get(t)).filter((x): x is string => !!x),
     passageId: passage?.id ?? null,

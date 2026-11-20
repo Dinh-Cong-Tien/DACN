@@ -10,6 +10,7 @@ import { api, errorMessage } from '@/shared/api/client';
 import { useMistakes, useMyWords, useReviewDue } from '@/shared/api/learner';
 import { useQueryClient } from '@tanstack/react-query';
 import { cn, formatDate } from '@/shared/utils';
+import { VocabCapture } from '@/shared/components/vocab/VocabCapture';
 import { toast } from '@/shared/stores/uiStore';
 
 const SM2_STEPS = [
@@ -65,6 +66,7 @@ export const StudentReviewPage: React.FC = () => {
         <Button variant="ghost" size="sm" leftIcon={<ArrowLeft className="w-4 h-4" />} onClick={() => setReviewing(false)}>
           Về lịch ôn
         </Button>
+        <VocabCapture barClassName="mx-auto max-w-3xl">
         <PracticeEngine
           title="Ôn tập câu sai hôm nay"
           questions={dueMistakes.map((m) => m.question)}
@@ -72,6 +74,7 @@ export const StudentReviewPage: React.FC = () => {
           onMistakeRecorded={(qid) => wrongIds.current.add(qid)}
           onFinishPractice={(s) => void finishReview({ correct: s.total - wrongIds.current.size, total: s.total })}
         />
+        </VocabCapture>
       </div>
     );
   }

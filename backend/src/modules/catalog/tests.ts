@@ -8,6 +8,8 @@ import { isUuid } from './courses';
 import { completedAttempts } from './counts';
 import { byTitleNatural, PART_TITLE, partId, partsOf, sortPartIds, toPassage, toQuestion, toTestSummary, type QuestionWithPassage } from './mappers';
 import { TOEIC_PARTS_INFO, VSTEP_PARTS_INFO } from './parts-info';
+import { isListeningPart } from '../learner/learner.shared';
+import { scriptOf } from '../learner/listening-script';
 
 export const testsRouter = Router();
 
@@ -217,7 +219,7 @@ testsRouter.post(
       z.object({ answers: z.array(z.object({ questionId: z.string().uuid(), answer: z.union([z.string(), z.array(z.string())]).nullable() })).min(1).max(200) }),
       req.body
     );
-    const rows = await prisma.question.findMany({ where: { id: { in: body.answers.map((a) => a.questionId) }, deletedAt: null } });
+    const rows = await prisma.question.findMany({ where: { id: { in: body.answers.map((a) => a.questionId) }, deletedAt: null }, include: { passage: { select: { transcript: true } } } });
     const byId = new Map(rows.map((r) => [r.id, r]));
     return body.answers.map((a) => {
       const qn = byId.get(a.questionId);
@@ -235,6 +237,8 @@ testsRouter.post(
         correctAnswer: ans.keys.length === 1 ? ans.keys[0] : ans.keys.length ? ans.keys : ans.text,
         explanation: qn.explanationMd,
         translationVi: qn.translationVi,
+        // Script nghe theo từng câu trong audio (Part 1–4) — hiện cùng lời giải
+        script: isListeningPart(qn.part) ? scriptOf(qn) : null,
       };
     });
   })

@@ -130,7 +130,7 @@ const submitBody = saveBody.extend({ clientInfo: z.record(z.unknown()).optional(
 const questionInclude = { passage: true } as const;
 
 /** Lấy câu hỏi theo thứ tự snapshot */
-async function loadOrdered(order: OrderItem[]) {
+export async function loadOrdered(order: OrderItem[]) {
   const ids = order.map((o) => o.questionId);
   const qs = await prisma.question.findMany({ where: { id: { in: ids } }, include: questionInclude });
   return { ids, qs };

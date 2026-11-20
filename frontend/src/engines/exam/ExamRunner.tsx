@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { IMockTest, IQuestion } from '@toeic-vstep/shared';
-import { Clock, Flag, Send, ChevronLeft, ChevronRight, AlertTriangle, Maximize2, Minimize2, Grid3X3, X, ArrowLeft, ArrowRight, Volume2, Play } from 'lucide-react';
+import { Clock, Flag, Send, AlertTriangle, Maximize2, Minimize2, Grid3X3, X, ArrowLeft, ArrowRight, Volume2, Play } from 'lucide-react';
 import { QuestionRenderer, PassageBlock } from './QuestionRenderer';
 import { cn, formatClock } from '@/shared/utils';
 import { Button, Modal, Logo, Badge } from '@/shared/components/ui';
@@ -442,10 +442,8 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
             )
           )}
 
+          {/* Như đề thi thật: chuyển câu bằng Bảng câu hỏi (bấm số câu), không có nút Câu trước / Câu tiếp */}
           <div className="flex items-center justify-between gap-3 bg-white p-3 rounded-xl border border-slate-200 shadow-[0_8px_24px_-12px_rgba(16,24,40,0.25)] sticky bottom-4 z-10">
-            <Button variant="outline" size="sm" disabled={currentIndex === 0} onClick={() => setCurrentIndex((i) => i - 1)} leftIcon={<ChevronLeft className="w-4 h-4" />}>
-              <span className="hidden sm:inline">Câu trước</span>
-            </Button>
             <button
               onClick={toggleFlag}
               className={cn(
@@ -456,18 +454,12 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
               <Flag className={cn('w-4 h-4', current && flagged.has(current.id) && 'fill-amber-500')} />
               <span className="hidden sm:inline">{current && flagged.has(current.id) ? 'Đã đánh dấu' : 'Đánh dấu xem lại'}</span>
             </button>
-            {currentIndex === allQuestions.length - 1 ? (
-              <Button size="sm" variant="success" onClick={() => setConfirmOpen(true)} rightIcon={<Send className="w-4 h-4" />}>
-                Nộp bài
-              </Button>
-            ) : (
-              <Button size="sm" onClick={() => setCurrentIndex((i) => i + 1)} rightIcon={<ChevronRight className="w-4 h-4" />}>
-                <span className="hidden sm:inline">Câu tiếp</span>
-              </Button>
-            )}
+            <Button size="sm" variant={currentIndex === allQuestions.length - 1 ? 'success' : 'outline'} onClick={() => setConfirmOpen(true)} rightIcon={<Send className="w-4 h-4" />}>
+              Nộp bài
+            </Button>
           </div>
           <p className="text-center text-[11px] text-slate-400">
-            Phím tắt: <ArrowLeft className="inline h-3 w-3 align-[-1px]" aria-label="mũi tên trái" /> <ArrowRight className="inline h-3 w-3 align-[-1px]" aria-label="mũi tên phải" /> chuyển câu · <b>A B C D</b> chọn đáp án · <b>F</b> đánh dấu
+            Chọn số câu ở <b>Bảng câu hỏi</b> để chuyển câu · Phím tắt: <ArrowLeft className="inline h-3 w-3 align-[-1px]" aria-label="mũi tên trái" /> <ArrowRight className="inline h-3 w-3 align-[-1px]" aria-label="mũi tên phải" /> · <b>A B C D</b> chọn đáp án · <b>F</b> đánh dấu
           </p>
         </div>
 

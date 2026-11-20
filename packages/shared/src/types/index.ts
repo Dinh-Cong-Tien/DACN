@@ -80,6 +80,17 @@ export interface IQuestion {
   passageId?: string | null;
   passage?: IPassage | null;
   orderInPassage?: number;
+  /** Bản dịch câu hỏi + phương án (chỉ khi xem lại bài) */
+  translationVi?: string | null;
+  /** Script nghe theo từng câu được đọc trong audio (chỉ khi xem lại bài): P1 4 câu mô tả, P2 câu hỏi + 3 câu đáp, P3/P4 lời thoại */
+  script?: IScriptLine[] | null;
+}
+
+export interface IScriptLine {
+  /** (A) / Câu hỏi / Man / Woman */
+  label?: string;
+  en: string;
+  vi?: string;
 }
 
 export interface IPassage {

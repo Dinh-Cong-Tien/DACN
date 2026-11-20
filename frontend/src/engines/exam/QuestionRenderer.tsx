@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { createPortal } from 'react-dom';
 import { IQuestion } from '@toeic-vstep/shared';
-import { BookmarkPlus, CheckCircle2, XCircle, FileText, Flag, Lightbulb, Image as ImageIcon, Volume2 } from 'lucide-react';
+import { BookmarkPlus, CheckCircle2, ChevronDown, XCircle, FileText, Flag, Lightbulb, Image as ImageIcon, Volume2, Headphones } from 'lucide-react';
 import { cn, getCorrectKey } from '@/shared/utils';
 import { AudioPlayer } from '@/shared/components/media/AudioPlayer';
 import { SpeakPlayer } from '@/shared/components/media/SpeakPlayer';
@@ -29,6 +29,8 @@ export interface QuestionRendererProps {
   hideMeta?: boolean;
   /** Ẩn thanh phát audio (đề thi thật không cho nghe lại — cả khi xem lại bài) */
   hideAudio?: boolean;
+  /** Khung Script nghe (khi hiện lời giải) mở sẵn — trang xem lại có nút Ẩn/Hiện tất cả */
+  scriptOpen?: boolean;
   className?: string;
 }
 
@@ -242,6 +244,67 @@ export const PassageBlock: React.FC<{ passage: NonNullable<IQuestion['passage']>
   </div>
 );
 
+/** Các đoạn trích script trong lời giải ("Script: \"…\"") → dùng tô dòng căn cứ trong khung script */
+const quotesOf = (text?: string | null) => [...(text ?? '').matchAll(/["“]([^"”]{10,})["”]/g)].map((m) => m[1].toLowerCase());
+const wordsOf = (t: string) => t.toLowerCase().replace(/[^a-z0-9' ]/g, ' ').split(/\s+/).filter((w) => w.length > 2);
+const isEvidence = (line: string, quotes: string[]) => {
+  const lw = wordsOf(line);
+  if (lw.length < 3) return false;
+  return quotes.some((q) => {
+    const qw = new Set(wordsOf(q));
+    const hit = lw.filter((w) => qw.has(w)).length;
+    return hit / lw.length >= 0.6 || (qw.size >= 4 && hit / qw.size >= 0.7);
+  });
+};
+
+/**
+ * Script nghe theo từng câu trong audio (P1: 4 câu mô tả · P2: câu hỏi + 3 câu đáp · P3/P4: lời thoại), có nút Ẩn/Hiện.
+ * Dòng chứa đáp án đúng (P1/P2) hoặc câu được trích làm căn cứ trong lời giải (P3/P4) được tô nổi.
+ */
+const ScriptPanel: React.FC<{ question: IQuestion; correctKey: string; open?: boolean }> = ({ question, correctKey, open: openProp = false }) => {
+  const [open, setOpen] = useState(openProp);
+  React.useEffect(() => setOpen(openProp), [openProp]);
+  const lines = question.script ?? [];
+  const quotes = quotesOf(question.explanation);
+  const conversation = /^PART_[34]$/.test(question.partOrSkill);
+  return (
+    <div className="rounded-2xl border border-slate-200 bg-white">
+      <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left">
+        <span className="flex min-w-0 items-center gap-2 whitespace-nowrap text-sm font-semibold text-slate-800">
+          <Headphones className="h-4 w-4 shrink-0 text-indigo-600" /> Script nghe
+          <span className="truncate font-normal text-slate-400 max-sm:hidden">· {conversation ? `${lines.length} câu thoại` : `${lines.length} câu được đọc`}</span>
+        </span>
+        <span className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-xs font-semibold text-slate-500">
+          {open ? 'Ẩn script' : 'Hiện script'}
+          <ChevronDown className={cn('h-4 w-4 transition-transform', open && 'rotate-180')} />
+        </span>
+      </button>
+      {open && (
+        <ol className="space-y-1 border-t border-slate-100 px-3 py-3">
+          {lines.map((l, i) => {
+            const correctLine = l.label === `(${correctKey})`;
+            const evidence = !correctLine && conversation && isEvidence(l.en, quotes);
+            return (
+              <li key={i} className={cn('flex gap-3 rounded-lg px-2 py-1.5 text-sm leading-relaxed', correctLine && 'bg-emerald-500/10', evidence && 'bg-amber-500/10')}>
+                {l.label ? (
+                  <span className={cn('w-12 shrink-0 pt-0.5 text-xs font-semibold sm:w-16', correctLine ? 'text-emerald-700' : 'text-slate-400')}>{l.label}</span>
+                ) : (
+                  <span className="w-6 shrink-0 pt-0.5 text-right text-xs tabular-nums text-slate-300">{i + 1}</span>
+                )}
+                <span className="min-w-0">
+                  <span className="text-slate-800">{l.en}</span>
+                  {l.vi && <span className="block text-[13px] text-slate-500">{l.vi}</span>}
+                  {evidence && <span className="mt-0.5 block text-[11px] font-semibold text-amber-700">Căn cứ trong lời giải</span>}
+                </span>
+              </li>
+            );
+          })}
+        </ol>
+      )}
+    </div>
+  );
+};
+
 export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   question,
   index,
@@ -255,6 +318,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   variant = 'default',
   hideMeta = false,
   hideAudio = false,
+  scriptOpen = false,
   className,
 }) => {
   const plain = variant === 'plain';
@@ -339,6 +403,8 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
           );
         })}
       </div>
+
+      {showExplanation && !!question.script?.length && <ScriptPanel question={question} correctKey={correctKey} open={scriptOpen} />}
 
       {showExplanation && (
         <div className={cn('rounded-2xl border p-4 md:p-5 text-sm animate-fade-up', isCorrect ? 'bg-emerald-50/60 border-emerald-200' : 'bg-amber-50/60 border-amber-200')}>

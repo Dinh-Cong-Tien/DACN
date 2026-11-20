@@ -583,12 +583,13 @@ readingRouter.post(
   handler(async (req) => {
     const userId = me(req).id;
     const body = parse(z.object({ word: z.string().trim().min(1).max(60), sentence: z.string().trim().max(600).default(''), meaning: z.string().trim().max(300).optional() }), req.body);
-    const head = body.word.toLowerCase().replace(/[^a-z'-]/g, '');
-    if (!head) throw badRequest('Từ không hợp lệ');
+    // từ hoặc cụm từ (tối đa 6 từ): "take over", "in charge of"
+    const head = body.word.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z' -]/g, ' ').replace(/\s+/g, ' ').trim();
+    if (!head || head.split(' ').length > 6) throw badRequest('Chỉ lưu một từ hoặc cụm từ ngắn (tối đa 6 từ)');
     let word = await prisma.word.findFirst({ where: { headword: { equals: head, mode: 'insensitive' } }, orderBy: { topicId: 'asc' }, select: { id: true, headword: true, meaningVi: true } });
     if (!word) {
       if (!body.meaning) throw notFound(`Từ "${head}" chưa có trong từ điển — nhập nghĩa để lưu`);
-      word = await prisma.word.create({ data: { headword: head, pos: 'word', meaningVi: body.meaning, exampleEn: body.sentence || null, topicId: null }, select: { id: true, headword: true, meaningVi: true } });
+      word = await prisma.word.create({ data: { headword: head, pos: head.includes(' ') ? 'phrase' : 'word', meaningVi: body.meaning, exampleEn: body.sentence || null, topicId: null }, select: { id: true, headword: true, meaningVi: true } });
     }
     await prisma.srsCard.upsert({ where: { userId_wordId: { userId, wordId: word.id } }, create: { userId, wordId: word.id }, update: {} });
     const user = await prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true } });
@@ -597,5 +598,27 @@ readingRouter.post(
     const list = [entry, ...savedWordsOf(settings).filter((w) => w.wordId !== word!.id)].slice(0, 300);
     await prisma.user.update({ where: { id: userId }, data: { settings: { ...settings, readingWords: list } as Prisma.InputJsonValue } });
     return entry;
+  })
+);
+
+/** GET /learner/reading/words — toàn bộ từ / cụm từ đã lưu (để tô sáng trong bài đọc, script, lời giải) */
+readingRouter.get(
+  '/reading/words',
+  handler(async (req) => {
+    const user = await prisma.user.findUniqueOrThrow({ where: { id: me(req).id }, select: { settings: true } });
+    return savedWordsOf(user.settings);
+  })
+);
+
+/** DELETE /learner/reading/words/:wordId — bỏ tô sáng (xoá khỏi danh sách đã lưu; thẻ ôn SRS giữ nguyên) */
+readingRouter.delete(
+  '/reading/words/:wordId',
+  handler(async (req) => {
+    const userId = me(req).id;
+    const user = await prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true } });
+    const settings = (user.settings ?? {}) as Record<string, unknown>;
+    const list = savedWordsOf(settings).filter((w) => w.wordId !== req.params.wordId);
+    await prisma.user.update({ where: { id: userId }, data: { settings: { ...settings, readingWords: list } as Prisma.InputJsonValue } });
+    return { ok: true };
   })
 );
