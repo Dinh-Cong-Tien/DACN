@@ -1,16 +1,16 @@
 /**
- * Xem lại bài làm sau khi nộp (trang kết quả):
- *  - Bảng câu hỏi (cột phải, dính khi cuộn; điện thoại: nút nổi mở bảng) — mỗi số câu tô theo Đúng / Sai / Chưa trả lời,
- *    bấm để nhảy thẳng tới câu đó (vd. câu 100), hoặc gõ số câu.
- *  - Lọc: Tất cả / Sai / Chưa trả lời / Đánh dấu.
- *  - Câu chung đoạn (Part 3/4/6/7) gom một khung: đoạn văn / ảnh hiện một lần, các câu bên dưới — không lồng nhiều tầng khung.
+ * Xem lại bài làm sau khi nộp (trang kết quả) — kiểu phòng thi: mỗi lần hiện MỘT câu
+ * (câu chung đoạn Part 3/4/6/7 hiện cả nhóm, đoạn văn / ảnh một lần):
+ *  - Bảng câu hỏi (cột phải, dính khi cuộn; điện thoại: nút nổi mở bảng): số câu tô Đúng / Sai / Chưa trả lời,
+ *    ô đang xem viền đậm; bấm số → chuyển ngay tới câu đó, không phải cuộn tìm. Ô "Đến câu" để gõ số.
+ *  - Lọc Tất cả / Sai / Chưa trả lời / Đánh dấu: các ô ngoài bộ lọc mờ đi; nút ‹ › và phím ← → đi qua các câu trong bộ lọc.
  */
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { IMockTestSection, IQuestion } from '@toeic-vstep/shared';
-import { BookmarkPlus, Flag, Grid3x3, Headphones, X } from 'lucide-react';
+import { BookmarkPlus, ChevronLeft, ChevronRight, Flag, Grid3x3, Headphones, X } from 'lucide-react';
 import { AnswerStatus, PassageBlock, QuestionRenderer } from '@/engines';
-import { Button, EmptyState, Tabs } from '@/shared/components/ui';
+import { Button, EmptyState } from '@/shared/components/ui';
 import { cn, getCorrectKey } from '@/shared/utils';
 
 type Filter = 'all' | 'wrong' | 'blank' | 'flag';
@@ -29,10 +29,16 @@ const CELL: Record<Status, string> = {
   blank: 'border border-dashed border-slate-300 text-slate-500',
 };
 
+interface Group {
+  key: string;
+  section: string;
+  passage?: IQuestion['passage'];
+  items: IQuestion[];
+}
+
 export const ExamReview: React.FC<Props> = ({ sections, answers, flagged, onOpenMistakes }) => {
   const questions = useMemo(() => sections.flatMap((s) => s.questions), [sections]);
   const numberOf = useMemo(() => new Map(questions.map((q, i) => [q.id, i + 1])), [questions]);
-  const sectionOf = useMemo(() => new Map(sections.flatMap((s) => s.questions.map((q) => [q.id, s.name] as const))), [sections]);
   const flagSet = useMemo(() => new Set(flagged), [flagged]);
   const statusOf = (q: IQuestion): Status => (!answers[q.id] ? 'blank' : answers[q.id] === getCorrectKey(q) ? 'ok' : 'bad');
   const counts = useMemo(() => {
@@ -42,65 +48,92 @@ export const ExamReview: React.FC<Props> = ({ sections, answers, flagged, onOpen
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [questions, answers]);
 
+  // Nhóm câu theo đoạn (cả đề, không phụ thuộc bộ lọc → xem đủ ngữ cảnh của đoạn)
+  const groups = useMemo(() => {
+    const out: Group[] = [];
+    for (const s of sections)
+      for (const q of s.questions) {
+        const last = out[out.length - 1];
+        if (q.passage?.id && last?.passage?.id === q.passage.id && last.section === s.name) last.items.push(q);
+        else out.push({ key: q.id, section: s.name, passage: q.passage, items: [q] });
+      }
+    return out;
+  }, [sections]);
+  const groupOf = useMemo(() => new Map(groups.flatMap((g, gi) => g.items.map((q) => [q.id, gi] as const))), [groups]);
+
   const [filter, setFilter] = useState<Filter>(() => (counts.bad > 0 ? 'wrong' : 'all'));
+  const inFilter = (q: IQuestion) => (filter === 'all' ? true : filter === 'wrong' ? statusOf(q) === 'bad' : filter === 'blank' ? statusOf(q) === 'blank' : flagSet.has(q.id));
+  const filtered = questions.filter(inFilter);
+
+  const [current, setCurrent] = useState<string | undefined>(() => (questions.find(inFilter) ?? questions[0])?.id);
   const [allScripts, setAllScripts] = useState(false);
-  const [active, setActive] = useState<string>();
-  const [jump, setJump] = useState<string>();
   const [sheet, setSheet] = useState(false);
   const [goto, setGoto] = useState('');
+  const topRef = useRef<HTMLDivElement>(null);
+  const paletteRef = useRef<HTMLDivElement>(null);
+  const scrollOnChange = useRef(false);
 
-  const inFilter = (q: IQuestion) => (filter === 'all' ? true : filter === 'wrong' ? statusOf(q) === 'bad' : filter === 'blank' ? statusOf(q) === 'blank' : flagSet.has(q.id));
-  const list = questions.filter(inFilter);
-  const hasScript = list.some((q) => q.script?.lines?.length);
+  const cur = current ? questions.find((q) => q.id === current) : undefined;
+  const group = cur ? groups[groupOf.get(cur.id) ?? 0] : undefined;
 
-  // câu chung đoạn liên tiếp → một khung
-  const groups = useMemo(() => {
-    const out: { key: string; section: string; passage?: IQuestion['passage']; items: IQuestion[] }[] = [];
-    for (const q of list) {
-      const last = out[out.length - 1];
-      if (q.passage?.id && last?.passage?.id === q.passage.id) last.items.push(q);
-      else out.push({ key: q.id, section: sectionOf.get(q.id) ?? '', passage: q.passage, items: [q] });
-    }
-    return out;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [list.map((q) => q.id).join(',')]);
-
-  /** Nhảy tới câu: câu đang bị lọc ẩn → chuyển sang Tất cả rồi cuộn tới */
+  /** Chuyển tới câu: hiện nhóm của câu, cuộn lên đầu khung xem (câu sau trong nhóm → cuộn tới đúng câu) */
   const goTo = (id: string) => {
-    const q = questions.find((x) => x.id === id);
-    if (!q) return;
-    if (!inFilter(q)) setFilter('all');
-    setJump(id);
+    scrollOnChange.current = true;
+    setCurrent(id);
     setSheet(false);
   };
   useEffect(() => {
-    if (!jump) return;
-    const t = setTimeout(() => {
-      const el = document.getElementById(`rq-${jump}`);
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        setActive(jump);
-      }
-      setJump(undefined);
-    }, 30);
-    return () => clearTimeout(t);
-  }, [jump, filter]);
+    if (!scrollOnChange.current || !cur || !group) return;
+    scrollOnChange.current = false;
+    const first = group.items[0].id === cur.id;
+    const el = first ? topRef.current : document.getElementById(`rq-${cur.id}`);
+    const y = (el?.getBoundingClientRect().top ?? 0) + window.scrollY - 88;
+    if (Math.abs(window.scrollY - y) > 4) window.scrollTo({ top: Math.max(0, y) });
+  }, [cur, group]);
 
-  // câu đang xem (tô viền trong bảng câu hỏi) theo vị trí cuộn
-  const listRef = useRef<HTMLDivElement>(null);
+  // ô đang xem luôn nằm trong vùng nhìn thấy của bảng câu hỏi (bảng tự cuộn)
   useEffect(() => {
-    const root = listRef.current;
-    if (!root || typeof IntersectionObserver === 'undefined') return;
-    const io = new IntersectionObserver(
-      (entries) => {
-        const top = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
-        if (top) setActive(top.target.id.slice(3));
-      },
-      { rootMargin: '-96px 0px -60% 0px' }
-    );
-    root.querySelectorAll('[data-rq]').forEach((el) => io.observe(el));
-    return () => io.disconnect();
-  }, [groups]);
+    const box = paletteRef.current;
+    const cell = box?.querySelector<HTMLElement>(`[data-q="${current}"]`);
+    if (!box || !cell) return;
+    const top = cell.offsetTop - box.offsetTop;
+    if (top < box.scrollTop + 8 || top > box.scrollTop + box.clientHeight - 40) box.scrollTo({ top: top - box.clientHeight / 2 });
+  }, [current]);
+
+  // đổi bộ lọc: câu đang xem không thuộc bộ lọc → sang câu đầu tiên của bộ lọc
+  const changeFilter = (f: Filter) => {
+    setFilter(f);
+    const ok = (q: IQuestion) => (f === 'all' ? true : f === 'wrong' ? statusOf(q) === 'bad' : f === 'blank' ? statusOf(q) === 'blank' : flagSet.has(q.id));
+    if (cur && ok(cur)) return;
+    const first = questions.find(ok);
+    if (first) goTo(first.id);
+  };
+
+  // ‹ ›: câu trước / sau trong bộ lọc, bỏ qua câu cùng nhóm đang hiện
+  const step = (dir: 1 | -1) => {
+    if (!cur) return;
+    const gi = groupOf.get(cur.id) ?? 0;
+    const idx = questions.indexOf(cur);
+    const pool = dir === 1 ? questions.slice(idx + 1) : questions.slice(0, idx).reverse();
+    const next = pool.find((q) => inFilter(q) && groupOf.get(q.id) !== gi);
+    // lùi về nhóm trước → mở câu đầu tiên (trong bộ lọc) của nhóm đó
+    if (next) goTo(dir === -1 ? (groups[groupOf.get(next.id)!].items.find(inFilter) ?? next).id : next.id);
+  };
+  const hasPrev = !!cur && questions.slice(0, questions.indexOf(cur)).some((q) => inFilter(q) && groupOf.get(q.id) !== groupOf.get(cur.id));
+  const hasNext = !!cur && questions.slice(questions.indexOf(cur) + 1).some((q) => inFilter(q) && groupOf.get(q.id) !== groupOf.get(cur.id));
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement;
+      if (t.closest('input, textarea, select, [contenteditable="true"]') || e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key === 'ArrowRight') step(1);
+      else if (e.key === 'ArrowLeft') step(-1);
+      else return;
+      e.preventDefault();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  });
 
   const submitGoto = (e: React.FormEvent) => {
     e.preventDefault();
@@ -111,54 +144,87 @@ export const ExamReview: React.FC<Props> = ({ sections, answers, flagged, onOpen
     }
   };
 
-  const palette = (
-    <div className="space-y-4">
-      <form onSubmit={submitGoto} className="flex items-center gap-2">
-        <label htmlFor="rq-goto" className="text-xs font-medium text-slate-600">
-          Đến câu
-        </label>
-        <input
-          id="rq-goto"
-          inputMode="numeric"
-          value={goto}
-          onChange={(e) => setGoto(e.target.value.replace(/\D/g, '').slice(0, 3))}
-          placeholder={`1–${questions.length}`}
-          className="h-8 w-20 rounded-md border border-slate-200 bg-white px-2 text-sm tabular-nums text-slate-900 outline-none focus:border-slate-500"
-        />
-        <Button type="submit" size="xs" variant="outline" disabled={!goto}>
-          Đi
-        </Button>
-      </form>
-      {sections.map((s) => (
-        <div key={s.id}>
-          <p className="mb-1.5 truncate text-[11px] font-semibold uppercase tracking-wide text-slate-500" title={s.name}>
-            {s.name}
-          </p>
-          <div className="grid grid-cols-8 gap-1 lg:grid-cols-7 xl:grid-cols-8">
-            {s.questions.map((q) => {
-              const st = statusOf(q);
-              const dim = !inFilter(q);
-              return (
-                <button
-                  key={q.id}
-                  type="button"
-                  onClick={() => goTo(q.id)}
-                  title={`Câu ${numberOf.get(q.id)} · ${st === 'ok' ? 'Đúng' : st === 'bad' ? `Sai, chọn ${answers[q.id]}` : 'Chưa trả lời'}${flagSet.has(q.id) ? ' · Đã đánh dấu' : ''}`}
-                  className={cn(
-                    'relative flex h-7 items-center justify-center rounded-md text-[11px] font-semibold tabular-nums transition-[opacity,box-shadow]',
-                    CELL[st],
-                    dim && 'opacity-40',
-                    active === q.id && 'ring-2 ring-slate-900 ring-offset-1 ring-offset-white'
-                  )}
-                >
-                  {numberOf.get(q.id)}
-                  {flagSet.has(q.id) && <span className="absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full bg-amber-500" />}
-                </button>
-              );
-            })}
-          </div>
+  const filters: { key: Filter; label: string; count: number }[] = [
+    { key: 'all', label: 'Tất cả', count: questions.length },
+    { key: 'wrong', label: 'Sai', count: counts.bad },
+    { key: 'blank', label: 'Chưa trả lời', count: counts.blank },
+    { key: 'flag', label: 'Đánh dấu', count: flagged.length },
+  ];
+
+  const palette = (scrollable: boolean) => (
+    <div className="flex min-h-0 flex-col">
+      <div className="space-y-3 border-b border-slate-200 pb-3">
+        <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label="Lọc câu">
+          {filters.map((f) => (
+            <button
+              key={f.key}
+              type="button"
+              role="radio"
+              aria-checked={filter === f.key}
+              onClick={() => changeFilter(f.key)}
+              className={cn(
+                'flex items-center justify-between rounded-md border px-2.5 py-1.5 text-xs font-medium transition-colors',
+                filter === f.key ? 'qr-info qr-tint qr-ink border-2 font-semibold' : 'border-slate-200 text-slate-600 hover:border-slate-400'
+              )}
+            >
+              {f.label}
+              <span className="tabular-nums opacity-80">{f.count}</span>
+            </button>
+          ))}
         </div>
-      ))}
+        <form onSubmit={submitGoto} className="flex items-center gap-2">
+          <label htmlFor="rq-goto" className="text-xs font-medium text-slate-600">
+            Đến câu
+          </label>
+          <input
+            id="rq-goto"
+            inputMode="numeric"
+            value={goto}
+            onChange={(e) => setGoto(e.target.value.replace(/\D/g, '').slice(0, 3))}
+            placeholder={`1–${questions.length}`}
+            className="h-8 min-w-0 flex-1 rounded-md border border-slate-200 bg-white px-2 text-sm tabular-nums text-slate-900 outline-none focus:border-slate-500"
+          />
+          <Button type="submit" size="xs" variant="outline" disabled={!goto}>
+            Đi
+          </Button>
+        </form>
+      </div>
+      <div ref={scrollable ? paletteRef : undefined} className={cn('space-y-3 py-3', scrollable && 'min-h-0 flex-1 overflow-y-auto pr-1 [scrollbar-width:thin]')}>
+        {sections.map((s) => (
+          <div key={s.id}>
+            <p className="mb-1.5 truncate text-[11px] font-semibold uppercase tracking-wide text-slate-500" title={s.name}>
+              {s.name}
+            </p>
+            <div className="grid grid-cols-8 gap-1">
+              {s.questions.map((q) => {
+                const st = statusOf(q);
+                const on = current === q.id;
+                const sameGroup = !on && !!cur && groupOf.get(q.id) === groupOf.get(cur.id);
+                return (
+                  <button
+                    key={q.id}
+                    type="button"
+                    data-q={q.id}
+                    onClick={() => goTo(q.id)}
+                    aria-current={on ? 'true' : undefined}
+                    title={`Câu ${numberOf.get(q.id)} · ${st === 'ok' ? 'Đúng' : st === 'bad' ? `Sai, chọn ${answers[q.id]}` : 'Chưa trả lời'}${flagSet.has(q.id) ? ' · Đã đánh dấu' : ''}`}
+                    className={cn(
+                      'relative flex h-7 items-center justify-center rounded-md text-[11px] font-semibold tabular-nums',
+                      CELL[st],
+                      !inFilter(q) && !on && 'opacity-35',
+                      on && 'outline outline-2 outline-offset-1 outline-indigo-500',
+                      sameGroup && 'outline outline-1 outline-offset-1 outline-indigo-400/60'
+                    )}
+                  >
+                    {numberOf.get(q.id)}
+                    {flagSet.has(q.id) && <span className="absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full bg-amber-500" />}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        ))}
+      </div>
       <ul className="flex flex-wrap gap-x-3 gap-y-1 border-t border-slate-200 pt-3 text-[11px] text-slate-600">
         <li className="flex items-center gap-1.5">
           <span className={cn('h-3 w-3 rounded', CELL.ok)} /> Đúng {counts.ok}
@@ -176,31 +242,23 @@ export const ExamReview: React.FC<Props> = ({ sections, answers, flagged, onOpen
     </div>
   );
 
-  let lastSection = '';
+  const posInFilter = cur ? filtered.indexOf(cur) : -1;
+  const range = group ? (group.items.length > 1 ? `Câu ${numberOf.get(group.items[0].id)}–${numberOf.get(group.items[group.items.length - 1].id)}` : `Câu ${numberOf.get(group.items[0].id)}`) : '';
+  const showPassage = !!group?.passage && (group.passage.imageUrl || group.passage.content || group.passage.title);
+
   return (
     <section aria-labelledby="review-title">
-      <div className="mb-4 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+      <div className="mb-4 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
         <div>
           <h2 id="review-title" className="text-lg font-semibold text-slate-900">
             Xem lại bài làm
           </h2>
-          <p className="text-sm text-slate-500">Bấm số câu ở Bảng câu hỏi để chuyển nhanh tới câu cần xem.</p>
+          <p className="text-sm text-slate-500">Chọn số câu ở Bảng câu hỏi để xem · phím ← → chuyển câu</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <Tabs
-            variant="pill"
-            value={filter}
-            onChange={(k) => setFilter(k as Filter)}
-            items={[
-              { key: 'all', label: 'Tất cả', count: questions.length },
-              { key: 'wrong', label: 'Sai', count: counts.bad },
-              { key: 'blank', label: 'Chưa trả lời', count: counts.blank },
-              { key: 'flag', label: 'Đánh dấu', icon: <Flag />, count: flagged.length },
-            ]}
-          />
-          {hasScript && (
+          {questions.some((q) => q.script?.lines?.length) && (
             <Button size="sm" variant={allScripts ? 'primary' : 'outline'} leftIcon={<Headphones className="h-4 w-4" />} onClick={() => setAllScripts((v) => !v)} aria-pressed={allScripts}>
-              {allScripts ? 'Ẩn tất cả script' : 'Hiện tất cả script'}
+              {allScripts ? 'Ẩn script' : 'Luôn mở script'}
             </Button>
           )}
           {onOpenMistakes && (
@@ -211,94 +269,99 @@ export const ExamReview: React.FC<Props> = ({ sections, answers, flagged, onOpen
         </div>
       </div>
 
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_280px]">
-        <div ref={listRef} className="min-w-0 space-y-5">
-          {list.length === 0 ? (
-            <EmptyState
-              title="Không có câu nào"
-              description={filter === 'wrong' ? 'Bạn không chọn sai câu nào.' : filter === 'blank' ? 'Bạn đã trả lời tất cả các câu.' : 'Bạn chưa đánh dấu câu nào trong bài thi.'}
-              compact
-            />
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_300px]">
+        <div ref={topRef} className="min-w-0">
+          {!group || !cur ? (
+            <EmptyState title="Không có câu nào" compact />
           ) : (
-            groups.map((g) => {
-              const head = g.section !== lastSection ? g.section : '';
-              lastSection = g.section;
-              const showPassage = !!g.passage && (g.passage.imageUrl || g.passage.content || g.passage.title);
-              return (
-                <React.Fragment key={g.key}>
-                  {head && <h3 className="pt-2 text-sm font-semibold text-slate-700">{head}</h3>}
-                  <article className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-                    {showPassage && (
-                      <div className="border-b border-slate-200 p-4 md:p-5">
-                        <PassageBlock passage={g.passage!} hideAudio bare />
-                      </div>
-                    )}
-                    {g.items.map((q) => (
-                      <div key={q.id} id={`rq-${q.id}`} data-rq className="scroll-mt-24 p-4 md:p-5 [&+&]:border-t [&+&]:border-slate-200">
-                        <QuestionRenderer
-                          question={q}
-                          index={(numberOf.get(q.id) ?? 1) - 1}
-                          selectedAnswer={answers[q.id]}
-                          onSelectAnswer={() => undefined}
-                          showExplanation
-                          isReadOnly
-                          hideAudio
-                          hidePassage
-                          variant="bare"
-                          scriptOpen={allScripts}
-                          status={
-                            <span className="flex flex-col items-end gap-1">
-                              <AnswerStatus selected={answers[q.id]} correctKey={getCorrectKey(q)} />
-                              {flagSet.has(q.id) && (
-                                <span className="qr-warn qr-ink inline-flex items-center gap-1 text-[11px] font-semibold">
-                                  <Flag className="h-3 w-3" /> Đã đánh dấu
-                                </span>
-                              )}
-                            </span>
-                          }
-                        />
-                      </div>
-                    ))}
-                  </article>
-                </React.Fragment>
-              );
-            })
+            <article className="overflow-hidden rounded-xl border border-slate-200 bg-white">
+              {/* thanh điều hướng của khung xem */}
+              <div className="flex items-center justify-between gap-3 border-b border-slate-200 px-4 py-2.5">
+                <div className="min-w-0">
+                  <p className="truncate text-sm font-semibold text-slate-900">
+                    {range} <span className="font-normal text-slate-500">· {group.section}</span>
+                  </p>
+                  <p className="text-[11px] text-slate-500">
+                    {posInFilter >= 0 ? `${posInFilter + 1}/${filtered.length} câu trong mục "${filters.find((f) => f.key === filter)!.label}"` : `Câu này không thuộc mục "${filters.find((f) => f.key === filter)!.label}"`}
+                  </p>
+                </div>
+                <div className="flex shrink-0 items-center gap-1">
+                  <Button size="xs" variant="outline" onClick={() => step(-1)} disabled={!hasPrev} aria-label="Câu trước" leftIcon={<ChevronLeft className="h-4 w-4" />}>
+                    <span className="max-sm:hidden">Trước</span>
+                  </Button>
+                  <Button size="xs" variant="outline" onClick={() => step(1)} disabled={!hasNext} aria-label="Câu sau" rightIcon={<ChevronRight className="h-4 w-4" />}>
+                    <span className="max-sm:hidden">Sau</span>
+                  </Button>
+                </div>
+              </div>
+              {showPassage && (
+                <div className="border-b border-slate-200 p-4 md:p-5">
+                  <PassageBlock key={group.key} passage={group.passage!} hideAudio bare full />
+                </div>
+              )}
+              {group.items.map((q) => (
+                <div key={q.id} id={`rq-${q.id}`} className={cn('p-4 md:p-5 [&+&]:border-t [&+&]:border-slate-200', group.items.length > 1 && q.id === cur.id && 'bg-indigo-500/[0.04]')}>
+                  <QuestionRenderer
+                    question={q}
+                    index={(numberOf.get(q.id) ?? 1) - 1}
+                    selectedAnswer={answers[q.id]}
+                    onSelectAnswer={() => undefined}
+                    showExplanation
+                    isReadOnly
+                    hideAudio
+                    hidePassage
+                    variant="bare"
+                    scriptOpen={allScripts}
+                    status={
+                      <span className="flex flex-col items-end gap-1">
+                        <AnswerStatus selected={answers[q.id]} correctKey={getCorrectKey(q)} />
+                        {flagSet.has(q.id) && (
+                          <span className="qr-warn qr-ink inline-flex items-center gap-1 text-[11px] font-semibold">
+                            <Flag className="h-3 w-3" /> Đã đánh dấu
+                          </span>
+                        )}
+                      </span>
+                    }
+                  />
+                </div>
+              ))}
+            </article>
           )}
         </div>
 
-        {/* Bảng câu hỏi: cột phải dính khi cuộn (màn rộng) */}
+        {/* Bảng câu hỏi: dính khi cuộn, phần số câu tự cuộn bên trong */}
         <aside className="hidden lg:block">
-          <div className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto rounded-xl border border-slate-200 bg-white p-4">
+          <div className="sticky top-24 flex max-h-[calc(100vh-7.5rem)] flex-col rounded-xl border border-slate-200 bg-white p-4">
             <p className="mb-3 text-sm font-semibold text-slate-900">Bảng câu hỏi</p>
-            {palette}
+            {palette(true)}
           </div>
         </aside>
       </div>
 
-      {/* Điện thoại / máy tính bảng: nút nổi (góc trái, tránh nút chat) mở bảng câu hỏi — portal ra body vì khung trang có transform */}
+      {/* Điện thoại / máy tính bảng: nút nổi (góc trái, tránh nút chat) — portal ra body vì khung trang có transform */}
       {createPortal(
         <>
-      <button
-        type="button"
-        onClick={() => setSheet(true)}
-        className="fixed bottom-20 left-4 z-40 inline-flex items-center gap-2 rounded-full bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white shadow-lg lg:hidden"
-      >
-        <Grid3x3 className="h-4 w-4" /> Bảng câu hỏi
-      </button>
-      {sheet && (
-        <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-label="Bảng câu hỏi">
-          <button type="button" aria-label="Đóng" className="absolute inset-0 bg-black/40" onClick={() => setSheet(false)} />
-          <div className="absolute inset-x-0 bottom-0 max-h-[75vh] overflow-y-auto rounded-t-2xl bg-white p-4 pb-8">
-            <div className="mb-3 flex items-center justify-between">
-              <p className="text-sm font-semibold text-slate-900">Bảng câu hỏi</p>
-              <button type="button" onClick={() => setSheet(false)} className="rounded-md p-1 text-slate-500 hover:bg-slate-100" aria-label="Đóng">
-                <X className="h-4 w-4" />
-              </button>
+          <button
+            type="button"
+            onClick={() => setSheet(true)}
+            className="fixed bottom-20 left-4 z-40 inline-flex items-center gap-2 rounded-full bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white shadow-lg lg:hidden"
+          >
+            <Grid3x3 className="h-4 w-4" /> Bảng câu hỏi{cur ? ` · ${numberOf.get(cur.id)}` : ''}
+          </button>
+          {sheet && (
+            <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-label="Bảng câu hỏi">
+              <button type="button" aria-label="Đóng" className="absolute inset-0 bg-black/40" onClick={() => setSheet(false)} />
+              <div className="absolute inset-x-0 bottom-0 max-h-[80vh] overflow-y-auto rounded-t-2xl bg-white p-4 pb-8">
+                <div className="mb-3 flex items-center justify-between">
+                  <p className="text-sm font-semibold text-slate-900">Bảng câu hỏi</p>
+                  <button type="button" onClick={() => setSheet(false)} className="rounded-md p-1 text-slate-500 hover:bg-slate-100" aria-label="Đóng">
+                    <X className="h-4 w-4" />
+                  </button>
+                </div>
+                {palette(false)}
+              </div>
             </div>
-            {palette}
-          </div>
-        </div>
-      )}
+          )}
         </>,
         document.body
       )}
