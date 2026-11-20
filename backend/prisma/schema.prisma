@@ -865,6 +865,8 @@ model Question {
   correctAnswer Json? @map("correct_answer")
   explanationMd String? @map("explanation_md")
   translationVi String? @map("translation_vi")
+  /// Lời đọc chép từ audio của câu (Part 1/2 — mỗi câu một file audio riêng)
+  transcript String?
   audioUrl String? @map("audio_url")
   imageUrl String? @map("image_url")
   taskConfig Json? @map("task_config")

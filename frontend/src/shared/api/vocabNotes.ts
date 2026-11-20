@@ -105,3 +105,23 @@ export const useExamStudy = (attemptId?: string, enabled = true) =>
     enabled: !!attemptId && enabled,
     staleTime: 5 * 60_000,
   });
+
+/** Nghĩa của từ / cụm từ bôi đen: từ điển OrbiLingo trước, không có thì dịch máy (GET /learner/translate) */
+export interface Translation {
+  text: string;
+  word?: string;
+  ipa?: string | null;
+  pos?: string | null;
+  meaningVi: string | null;
+  meaningEn?: string | null;
+  source: 'dictionary' | 'machine' | 'none';
+}
+const trCache = new Map<string, Translation>();
+export async function translateText(text: string): Promise<Translation | null> {
+  const k = text.toLowerCase();
+  const hit = trCache.get(k);
+  if (hit) return hit;
+  const r = await api.get<Translation>('/learner/translate', { q: text }).catch(() => null);
+  if (r?.meaningVi) trCache.set(k, r);
+  return r;
+}

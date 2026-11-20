@@ -14,6 +14,7 @@ import { toast } from '@/shared/stores/uiStore';
 import { errorMessage } from '@/shared/api/client';
 import { submitAttempt, type AttemptPayload } from '@/shared/api/learner';
 import { startReadingSession, useInvalidateReading, useReadingOverview, type P7Type, type ReadingKind, type ReadingSessionInput } from '@/shared/api/reading';
+import { VocabCapture } from '@/shared/components/vocab/VocabCapture';
 import { getCorrectKey } from '@/shared/utils';
 
 type Cfg = { input: ReadingSessionInput | null; title: string; pace: number; back: { label: string; to: string }; skim?: boolean };
@@ -107,6 +108,7 @@ export const StudentReadingSessionPage: React.FC = () => {
       ) : !session ? (
         <p className="text-sm text-slate-500">Đang chọn câu hỏi…</p>
       ) : (
+        <VocabCapture barClassName="mx-auto max-w-3xl">
         <PracticeEngine
           key={session.attempt.id}
           title={cfg.title}
@@ -114,7 +116,6 @@ export const StudentReadingSessionPage: React.FC = () => {
           exitTo="/app/reading"
           paceSec={cfg.pace}
           skim={cfg.skim}
-          wordLookup={kind !== 'P5_TOPIC'}
           onSkimTimed={(id, t) => finds.current.set(id, t.findMs)}
           onAnswerTimed={(id, ms) => times.current.set(id, ms)}
           onMistakeRecorded={(qid, key) => wrong.current.set(qid, key)}
@@ -155,6 +156,7 @@ export const StudentReadingSessionPage: React.FC = () => {
             </>
           )}
         />
+        </VocabCapture>
       )}
     </div>
   );

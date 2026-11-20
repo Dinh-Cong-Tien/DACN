@@ -257,49 +257,73 @@ const isEvidence = (line: string, quotes: string[]) => {
   });
 };
 
+/** Độ giống nhau (tỉ lệ từ chung) giữa dòng đọc câu hỏi trong audio và đề câu hỏi */
+const overlap = (a: string, b: string) => {
+  const A = wordsOf(a);
+  const B = new Set(wordsOf(b));
+  return A.length ? A.filter((w) => B.has(w)).length / Math.max(A.length, B.size) : 0;
+};
+
 /**
- * Script nghe theo từng câu trong audio (P1: 4 câu mô tả · P2: câu hỏi + 3 câu đáp · P3/P4: lời thoại), có nút Ẩn/Hiện.
- * Dòng chứa đáp án đúng (P1/P2) hoặc câu được trích làm căn cứ trong lời giải (P3/P4) được tô nổi.
+ * Script = lời đọc trong chính file audio của câu (P1: 4 câu mô tả · P2: câu hỏi + 3 câu đáp · P3/P4: lời thoại + phần đọc câu hỏi).
+ * Mỗi câu có nút Mở / Ẩn riêng. Tô nổi: dòng đáp án đúng (P1/P2), câu được trích làm căn cứ trong lời giải và dòng đọc câu hỏi đang xem (P3/P4).
  */
-const ScriptPanel: React.FC<{ question: IQuestion; correctKey: string; open?: boolean }> = ({ question, correctKey, open: openProp = false }) => {
+const ScriptPanel: React.FC<{ question: IQuestion; correctKey: string; index?: number; open?: boolean }> = ({ question, correctKey, index, open: openProp = false }) => {
   const [open, setOpen] = useState(openProp);
   React.useEffect(() => setOpen(openProp), [openProp]);
-  const lines = question.script ?? [];
+  const script = question.script;
+  if (!script?.lines.length) return null;
   const quotes = quotesOf(question.explanation);
   const conversation = /^PART_[34]$/.test(question.partOrSkill);
+  const talk = script.lines.filter((l) => l.kind !== 'question' || !conversation);
+  const asks = conversation ? script.lines.filter((l) => l.kind === 'question') : [];
+  // dòng đọc câu hỏi khớp nhất với câu đang xem
+  let mine = -1;
+  let best = 0.45;
+  asks.forEach((l, i) => {
+    const o = overlap(l.en, question.stem);
+    if (o > best) [best, mine] = [o, i];
+  });
+  const row = (l: NonNullable<IQuestion['script']>['lines'][number], i: number, current = false) => {
+    const correctLine = l.label === `(${correctKey})`;
+    const evidence = !correctLine && conversation && l.kind !== 'question' && isEvidence(l.en, quotes);
+    return (
+      <li key={i} className={cn('flex gap-3 rounded-lg px-2 py-1.5 text-sm leading-relaxed', correctLine && 'bg-emerald-500/10', evidence && 'bg-amber-500/10', current && 'bg-indigo-500/10')}>
+        {l.label ? (
+          <span className={cn('w-14 shrink-0 pt-0.5 text-xs font-semibold sm:w-16', correctLine ? 'text-emerald-700' : current ? 'text-indigo-700' : 'text-slate-400')}>{l.label}</span>
+        ) : (
+          <span className="w-6 shrink-0 pt-0.5 text-right text-xs tabular-nums text-slate-300">{i + 1}</span>
+        )}
+        <span className="min-w-0">
+          <span className="text-slate-800">{l.en}</span>
+          {l.vi && <span className="block text-[13px] text-slate-500">{l.vi}</span>}
+          {evidence && <span className="mt-0.5 block text-[11px] font-semibold text-amber-700">Căn cứ trong lời giải</span>}
+          {current && <span className="mt-0.5 block text-[11px] font-semibold text-indigo-700">Câu bạn đang xem</span>}
+        </span>
+      </li>
+    );
+  };
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white">
-      <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left">
-        <span className="flex min-w-0 items-center gap-2 whitespace-nowrap text-sm font-semibold text-slate-800">
-          <Headphones className="h-4 w-4 shrink-0 text-indigo-600" /> Script nghe
-          <span className="truncate font-normal text-slate-400 max-sm:hidden">· {conversation ? `${lines.length} câu thoại` : `${lines.length} câu được đọc`}</span>
+    <div className="rounded-2xl border border-slate-200 bg-white" data-script-panel>
+      <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3">
+        <span className="flex min-w-0 items-center gap-2 text-sm font-semibold text-slate-800">
+          <Headphones className="h-4 w-4 shrink-0 text-indigo-600" /> Script audio{index !== undefined ? ` · câu ${index + 1}` : ''}
+          <span className="font-normal text-slate-400 max-sm:hidden">· {script.source === 'audio' ? 'chép từ file nghe' : 'theo câu hỏi và đáp án'}</span>
         </span>
-        <span className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-xs font-semibold text-slate-500">
-          {open ? 'Ẩn script' : 'Hiện script'}
-          <ChevronDown className={cn('h-4 w-4 transition-transform', open && 'rotate-180')} />
-        </span>
-      </button>
+        <Button size="xs" variant={open ? 'soft' : 'outline'} onClick={() => setOpen((o) => !o)} aria-expanded={open} rightIcon={<ChevronDown className={cn('h-3.5 w-3.5 transition-transform', open && 'rotate-180')} />}>
+          {open ? 'Ẩn script' : 'Mở script'}
+        </Button>
+      </div>
       {open && (
-        <ol className="space-y-1 border-t border-slate-100 px-3 py-3">
-          {lines.map((l, i) => {
-            const correctLine = l.label === `(${correctKey})`;
-            const evidence = !correctLine && conversation && isEvidence(l.en, quotes);
-            return (
-              <li key={i} className={cn('flex gap-3 rounded-lg px-2 py-1.5 text-sm leading-relaxed', correctLine && 'bg-emerald-500/10', evidence && 'bg-amber-500/10')}>
-                {l.label ? (
-                  <span className={cn('w-12 shrink-0 pt-0.5 text-xs font-semibold sm:w-16', correctLine ? 'text-emerald-700' : 'text-slate-400')}>{l.label}</span>
-                ) : (
-                  <span className="w-6 shrink-0 pt-0.5 text-right text-xs tabular-nums text-slate-300">{i + 1}</span>
-                )}
-                <span className="min-w-0">
-                  <span className="text-slate-800">{l.en}</span>
-                  {l.vi && <span className="block text-[13px] text-slate-500">{l.vi}</span>}
-                  {evidence && <span className="mt-0.5 block text-[11px] font-semibold text-amber-700">Căn cứ trong lời giải</span>}
-                </span>
-              </li>
-            );
-          })}
-        </ol>
+        <div className="border-t border-slate-100 px-3 py-3">
+          <ol className="space-y-1">{talk.map((l, i) => row(l, i))}</ol>
+          {asks.length > 0 && (
+            <>
+              <p className="mb-1 mt-3 px-2 text-[11px] font-semibold uppercase tracking-wide text-slate-400">Phần đọc câu hỏi trong audio</p>
+              <ol className="space-y-1">{asks.map((l, i) => row(l, 100 + i, i === mine))}</ol>
+            </>
+          )}
+        </div>
       )}
     </div>
   );
@@ -404,7 +428,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
         })}
       </div>
 
-      {showExplanation && !!question.script?.length && <ScriptPanel question={question} correctKey={correctKey} open={scriptOpen} />}
+      {showExplanation && !!question.script?.lines?.length && <ScriptPanel question={question} correctKey={correctKey} index={index} open={scriptOpen} />}
 
       {showExplanation && (
         <div className={cn('rounded-2xl border p-4 md:p-5 text-sm animate-fade-up', isCorrect ? 'bg-emerald-50/60 border-emerald-200' : 'bg-amber-50/60 border-amber-200')}>

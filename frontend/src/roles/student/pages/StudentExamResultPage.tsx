@@ -87,7 +87,7 @@ export const StudentExamResultPage: React.FC = () => {
   const wrong = questions.filter((q) => result.answers[q.id] !== getCorrectKey(q));
   const flaggedQ = questions.filter((q) => result.flagged.includes(q.id));
   const list = tab === 'all' ? questions : tab === 'wrong' ? wrong : flaggedQ;
-  const hasScript = list.some((q) => q.script?.length);
+  const hasScript = list.some((q) => q.script?.lines?.length);
   // Điểm từng kỹ năng (đề full): TOEIC Nghe/Đọc thang 495; VSTEP 4 kỹ năng thang 10
   const skillScores: { label: string; value?: number; max: number }[] = practice
     ? []

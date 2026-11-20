@@ -82,15 +82,22 @@ export interface IQuestion {
   orderInPassage?: number;
   /** Bản dịch câu hỏi + phương án (chỉ khi xem lại bài) */
   translationVi?: string | null;
-  /** Script nghe theo từng câu được đọc trong audio (chỉ khi xem lại bài): P1 4 câu mô tả, P2 câu hỏi + 3 câu đáp, P3/P4 lời thoại */
-  script?: IScriptLine[] | null;
+  /** Script nghe = lời đọc trong audio của câu (chỉ khi xem lại bài): P1 4 câu mô tả, P2 câu hỏi + 3 câu đáp, P3/P4 lời thoại + phần đọc câu hỏi */
+  script?: IScript | null;
+}
+
+export interface IScript {
+  /** audio = chép từ file audio của câu; text = dựng từ câu hỏi + phương án (câu chưa có bản chép audio) */
+  source: 'audio' | 'text';
+  lines: IScriptLine[];
 }
 
 export interface IScriptLine {
-  /** (A) / Câu hỏi / Man / Woman */
+  /** (A) / Câu hỏi / Câu 32 / Man / Woman */
   label?: string;
   en: string;
   vi?: string;
+  kind?: 'question' | 'option' | 'talk';
 }
 
 export interface IPassage {
