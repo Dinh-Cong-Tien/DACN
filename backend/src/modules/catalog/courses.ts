@@ -90,7 +90,6 @@ function toCourse(c: CourseRow, i: number, states: Map<string, { completed: bool
   return {
     id: c.id,
     slug: c.slug,
-    code: c.code ?? undefined,
     title: c.title,
     category: c.category,
     examType: c.examType ?? undefined,

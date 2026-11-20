@@ -153,10 +153,7 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
 
         <div className="mt-3 flex flex-col gap-5 rounded-2xl border border-slate-200 bg-white p-5 lg:flex-row lg:items-center">
           <div className="min-w-0 flex-1">
-            <p className="flex flex-wrap items-center gap-2 text-xs font-semibold text-amber-700">
-              {copy.eyebrow}
-              {course.code && <span className="rounded-md border border-slate-900/15 px-1.5 py-px text-[11px] font-medium text-slate-600">Mã khoá <b className="text-slate-900">{course.code}</b></span>}
-            </p>
+            <p className="text-xs font-semibold text-amber-700">{copy.eyebrow}</p>
             <h1 className="mt-1 font-display text-2xl font-bold tracking-tight text-slate-900 md:text-[1.75rem]">{course.title}</h1>
             <p className="mt-1 text-[13px] text-slate-500">
               {all.length} bài · {plan ? `${plan.sessions.length} buổi · ` : ''}

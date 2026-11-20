@@ -107,7 +107,7 @@ const CourseClassesView: React.FC<ViewProps> = ({ mode, classes, loading, nextOf
                 <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-slate-100 text-[13px] font-semibold tabular-nums text-slate-600">{i + 1}</span>
                 <div className="min-w-0">
                   <h2 className="text-[16px] font-semibold text-slate-900">{c.title}</h2>
-                  <p className="mt-0.5 text-[13px] text-slate-500">{[c.code, c.trackGroup, c.level, `${c.lessonsCount} bài`, `${list.length} lớp`, `${students} học viên`].filter(Boolean).join(' · ')}</p>
+                  <p className="mt-0.5 text-[13px] text-slate-500">{[c.trackGroup, c.level, `${c.lessonsCount} bài`, `${list.length} lớp`, `${students} học viên`].filter(Boolean).join(' · ')}</p>
                 </div>
               </div>
               <div className="flex shrink-0 items-center gap-2">
