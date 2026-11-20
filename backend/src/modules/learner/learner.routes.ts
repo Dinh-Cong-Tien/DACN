@@ -9,7 +9,6 @@ import { progressRouter } from './progress';
 import { studyRouter } from './study';
 import { studyPlanRouter } from './study-plan';
 import { readingRouter } from './reading';
-import { examStudyRouter } from './exam-study';
 import { translateRouter } from './translate';
 
 /**
@@ -28,7 +27,6 @@ learnerRouter.use(pathRouter);
 learnerRouter.use(studyPlanRouter);
 learnerRouter.use(attemptsRouter);
 learnerRouter.use(readingRouter);
-learnerRouter.use(examStudyRouter);
 learnerRouter.use(translateRouter);
 learnerRouter.use(studyRouter);
 learnerRouter.use(progressRouter);

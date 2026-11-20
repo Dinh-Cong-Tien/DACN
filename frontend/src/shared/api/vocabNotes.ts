@@ -1,7 +1,6 @@
 /**
- * Ghi chú từ vựng khi xem lại bài + Từ vựng & ngữ pháp theo Part của đề đã làm.
+ * Ghi chú từ vựng khi xem lại bài (bôi đen → nghĩa → lưu sổ từ, tô sáng từ đã lưu).
  *   GET/POST/DELETE /learner/reading/words  — sổ từ (kèm câu chứa từ), dùng để tô sáng
- *   GET /learner/attempts/:id/study        — từ vựng + ngữ pháp lấy từ nội dung đề, theo từng Part
  */
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useAuthStore } from '@/shared/stores/authStore';
@@ -71,57 +70,6 @@ export async function lookupWord(text: string): Promise<DictEntry | null> {
   return null;
 }
 
-export interface StudySense {
-  pos: string;
-  meaningVi: string;
-  level: string | null;
-}
-export interface StudyContext {
-  text: string;
-  /** dạng từ xuất hiện trong câu (booked, files…) */
-  form: string;
-  /** từ loại đoán theo từ đứng trước (n / v) */
-  pos?: string;
-}
-export interface StudyWord {
-  wordId: string;
-  word: string;
-  pos: string;
-  ipa: string | null;
-  /** multi = từ nhiều nghĩa (học nghĩa theo câu trong đề) · new = từ / cụm từ mới (B2+) */
-  kind: 'multi' | 'new';
-  level: string | null;
-  count: number;
-  senses: StudySense[];
-  contexts: StudyContext[];
-}
-export interface StudyGrammar {
-  key: string;
-  name: string;
-  slug: string | null;
-  count: number;
-  /** question = chủ điểm câu hỏi Part 5 · text = cấu trúc xuất hiện trong văn bản đề */
-  source: 'question' | 'text';
-  examples: { text: string; match?: string }[];
-}
-export interface ExamStudyPart {
-  part: string;
-  name: string;
-  sentences: number;
-  multiCount: number;
-  newCount: number;
-  words: StudyWord[];
-  grammar: StudyGrammar[];
-}
-
-export const useExamStudy = (attemptId?: string, enabled = true) =>
-  useQuery({
-    queryKey: ['learner', 'attempt-study', attemptId],
-    queryFn: () => api.get<{ parts: ExamStudyPart[] }>(`/learner/attempts/${attemptId}/study`),
-    enabled: !!attemptId && enabled,
-    staleTime: 5 * 60_000,
-  });
-
 /** Nghĩa của từ / cụm từ bôi đen: từ điển OrbiLingo trước, không có thì dịch máy (GET /learner/translate) */
 export interface Translation {
   text: string;
@@ -142,26 +90,3 @@ export async function translateText(text: string): Promise<Translation | null> {
   return r;
 }
 
-/** Dịch câu ví dụ trong đề (để chọn nghĩa đúng ngữ cảnh) — tối đa 3 yêu cầu cùng lúc, có cache */
-const sentenceCache = new Map<string, Promise<string | null>>();
-let running = 0;
-const waiting: (() => void)[] = [];
-const slot = () => (running < 3 ? Promise.resolve() : new Promise<void>((r) => waiting.push(r)));
-export function translateSentence(text: string): Promise<string | null> {
-  const k = text.trim();
-  const hit = sentenceCache.get(k);
-  if (hit) return hit;
-  const p = slot().then(async () => {
-    running++;
-    try {
-      const r = await api.get<Translation>('/learner/translate', { q: k.slice(0, 320) }).catch(() => null);
-      return r?.meaningVi ?? null;
-    } finally {
-      running--;
-      waiting.shift()?.();
-    }
-  });
-  sentenceCache.set(k, p);
-  p.then((v) => v === null && sentenceCache.delete(k));
-  return p;
-}

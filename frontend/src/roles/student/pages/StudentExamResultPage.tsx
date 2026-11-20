@@ -3,7 +3,6 @@ import { fireConfetti } from '@/shared/components/motion/confetti';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import { Clock, RotateCcw, Share2, Flag, CheckCircle2, XCircle } from 'lucide-react';
 import { VocabCapture } from '@/shared/components/vocab/VocabCapture';
-import { ExamStudyCard } from '@/roles/student/components/ExamStudyCard';
 import { ExamReview } from '@/roles/student/components/ExamReview';
 import { useDocumentTitle } from '@/shared/hooks';
 import { Button, PageHeader, RingProgress, EmptyState } from '@/shared/components/ui';
@@ -222,7 +221,6 @@ export const StudentExamResultPage: React.FC = () => {
       </section>
 
       <VocabCapture>
-      <ExamStudyCard attemptId={attemptId} enabled={test.examType === 'TOEIC' && !pending} />
 
       <ExamReview sections={test.sections} answers={result.answers} flagged={result.flagged} onOpenMistakes={() => navigate('/app/mistakes')} />
       </VocabCapture>

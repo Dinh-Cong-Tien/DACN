@@ -7,9 +7,35 @@ import { Router } from 'express';
 import { z } from 'zod';
 import { prisma } from '../../lib/prisma';
 import { handler, parse } from '../../core/http';
-import { lemmas } from './exam-study';
 
 export const translateRouter = Router();
+
+const IRREG: Record<string, string> = {
+  went: 'go', gone: 'go', took: 'take', taken: 'take', made: 'make', bought: 'buy', brought: 'bring', sent: 'send', spent: 'spend', built: 'build', left: 'leave', held: 'hold', kept: 'keep', met: 'meet', paid: 'pay', sold: 'sell', told: 'tell', thought: 'think', caught: 'catch', taught: 'teach', found: 'find', given: 'give', gave: 'give', written: 'write', wrote: 'write', chosen: 'choose', chose: 'choose', drove: 'drive', driven: 'drive', ran: 'run', began: 'begin', begun: 'begin', shown: 'show', grew: 'grow', grown: 'grow', knew: 'know', known: 'know', fell: 'fall', fallen: 'fall', led: 'lead', lent: 'lend', lost: 'lose', rose: 'rise', risen: 'rise', saw: 'see', seen: 'see', spoke: 'speak', spoken: 'speak', stood: 'stand', understood: 'understand', won: 'win', wore: 'wear', worn: 'wear', children: 'child', fees: 'fee', supplies: 'supply',
+};
+
+/** Các dạng gốc có thể của một từ: elevators → elevator, scheduled → schedule, went → go */
+export function lemmas(w: string): string[] {
+  const out = [w];
+  const add = (x: string) => x.length > 2 && !out.includes(x) && out.push(x);
+  if (IRREG[w]) add(IRREG[w]);
+  if (w.endsWith('ies')) add(w.slice(0, -3) + 'y');
+  if (w.endsWith('es')) add(w.slice(0, -2));
+  if (w.endsWith('s') && !w.endsWith('ss')) add(w.slice(0, -1));
+  if (w.endsWith('ied')) add(w.slice(0, -3) + 'y');
+  if (w.endsWith('ed')) {
+    add(w.slice(0, -2));
+    add(w.slice(0, -1));
+    if (/(.)\1ed$/.test(w)) add(w.slice(0, -3));
+  }
+  if (w.endsWith('ing')) {
+    add(w.slice(0, -3));
+    add(w.slice(0, -3) + 'e');
+    if (/(.)\1ing$/.test(w)) add(w.slice(0, -4));
+  }
+  return out;
+}
+
 
 type Result = { text: string; word?: string; ipa?: string | null; pos?: string | null; meaningVi: string | null; meaningEn?: string | null; source: 'dictionary' | 'machine' | 'none' };
 
