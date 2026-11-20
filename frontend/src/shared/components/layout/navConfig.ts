@@ -1,4 +1,4 @@
-import { Home, Compass, Layers, FileText, AlertTriangle, RotateCcw, BookOpen, GraduationCap, PlayCircle, Headphones, Target, TrendingUp, Bookmark, Trophy, Award, PenTool, Mic, Calculator, FolderOpen, Newspaper, Tag, Briefcase, Wrench, Database, BookMarked, CalendarClock, NotebookPen, PenLine, PencilLine, School } from 'lucide-react';
+import { Home, BookOpenCheck, Compass, Layers, FileText, AlertTriangle, RotateCcw, BookOpen, GraduationCap, PlayCircle, Headphones, Target, TrendingUp, Bookmark, Trophy, Award, PenTool, Mic, Calculator, FolderOpen, Newspaper, Tag, Briefcase, Wrench, Database, BookMarked, CalendarClock, NotebookPen, PenLine, PencilLine, School } from 'lucide-react';
 import type React from 'react';
 import type { NavGroup } from './AppShell';
 
@@ -18,6 +18,7 @@ export const STUDENT_NAV: NavGroup[] = [
     items: [
       { to: '/app/mistakes', label: 'Sổ tay lỗi sai', icon: AlertTriangle },
       { to: '/app/review', label: 'Lịch ôn ngắt quãng', icon: RotateCcw },
+      { to: '/app/reading', label: 'Luyện Reading TOEIC', icon: BookOpenCheck },
       { to: '/app/drills', label: 'Luyện điểm yếu', icon: Target },
       { to: '/app/dictation', label: 'Nghe chép chính tả', icon: Headphones },
       { to: '/app/vocabulary', label: 'Từ vựng & Flashcard', icon: BookOpen },
@@ -91,6 +92,7 @@ export const PUBLIC_NAV: PublicNavItem[] = [
       { to: '/mock-tests?exam=TOEIC', appTo: '/app/mock-tests?exam=TOEIC', label: 'Đề thi thử TOEIC', icon: FileText, desc: 'Làm full đề hoặc chọn Part, tự đặt thời gian' },
       { to: '/app/dictation', label: 'Nghe chép chính tả', icon: Headphones, desc: 'Luyện nghe Part 2–4 từng câu' },
       { to: '/app/vocabulary', label: 'Từ vựng TOEIC', icon: BookOpen, desc: 'Flashcard theo chủ đề, ôn ngắt quãng' },
+      { to: '/app/reading', label: 'Luyện Reading', icon: BookOpenCheck, desc: 'Điểm ước tính, Part 5 theo chủ điểm, Speed Part 5' },
       { to: '/app/grammar', label: 'Ngữ pháp Part 5–6', icon: BookMarked, desc: 'Chủ điểm hay ra kèm bài tập' },
       { to: '/app/drills', label: 'Luyện điểm yếu', icon: Target, desc: 'Câu hỏi theo dạng bạn hay sai' },
     ],

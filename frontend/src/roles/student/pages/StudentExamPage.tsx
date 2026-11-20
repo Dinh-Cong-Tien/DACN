@@ -154,12 +154,13 @@ export const StudentExamPage: React.FC = () => {
         // Làm tiếp: thời gian đã làm lưu lần cuối (thời gian thoát ra ngoài không bị tính)
         initialElapsedSec={payload.attempt.timeSpentSec ?? 0}
         onTick={(sec) => (elapsedRef.current = sec)}
-        onSaveAnswer={(questionId, key) => pending.current.set(questionId, { ...pending.current.get(questionId), questionId, selectedKey: key })}
+        onSaveAnswer={(questionId, key, timeMs) => pending.current.set(questionId, { ...pending.current.get(questionId), questionId, selectedKey: key, timeSpentMs: timeMs })}
         onToggleFlag={(questionId, isFlagged, key) => pending.current.set(questionId, { ...pending.current.get(questionId), questionId, selectedKey: key ?? pending.current.get(questionId)?.selectedKey ?? null, isFlagged })}
         onSubmitExam={(r) => {
           pending.current.clear();
           submittedRef.current = true;
-          const answers: SaveAnswerItem[] = Object.entries(r.answers).map(([questionId, selectedKey]) => ({ questionId, selectedKey, isFlagged: r.flagged.includes(questionId) || undefined }));
+          // kèm thời gian đã ở trên từng câu (thống kê nhịp giây / câu theo Part)
+          const answers: SaveAnswerItem[] = Object.entries(r.answers).map(([questionId, selectedKey]) => ({ questionId, selectedKey, isFlagged: r.flagged.includes(questionId) || undefined, timeSpentMs: r.timeMs[questionId] ? Math.round(r.timeMs[questionId]) : undefined }));
           submit.mutate(
             { id: payload.attempt.id, answers, timeSpentSec: r.timeSpentSec },
             {

@@ -27,6 +27,10 @@ import { StudentProfilePage } from '@/roles/student/pages/StudentProfilePage';
 import { StudentSettingsPage } from '@/roles/student/pages/StudentSettingsPage';
 import { StudentClassesPage } from '@/roles/student/pages/StudentClassesPage';
 import { NotificationsPage } from '@/roles/common/NotificationsPage';
+import { StudentReadingPage } from '@/roles/student/pages/reading/StudentReadingPage';
+import { StudentReadingTopicsPage } from '@/roles/student/pages/reading/StudentReadingTopicsPage';
+import { StudentReadingSessionPage } from '@/roles/student/pages/reading/StudentReadingSessionPage';
+import { StudentReadingSpeedPage } from '@/roles/student/pages/reading/StudentReadingSpeedPage';
 
 export const studentRoutes: RouteObject[] = [
   {
@@ -58,6 +62,11 @@ export const studentRoutes: RouteObject[] = [
               { path: 'mistakes', element: <StudentMistakesPage /> },
               { path: 'review', element: <StudentReviewPage /> },
               { path: 'drills', element: <StudentDrillsPage /> },
+              // Luyện Reading TOEIC chuyên sâu (Part 5 / 6 / 7)
+              { path: 'reading', element: <StudentReadingPage /> },
+              { path: 'reading/part-5', element: <StudentReadingTopicsPage /> },
+              { path: 'reading/luyen', element: <StudentReadingSessionPage /> },
+              { path: 'reading/speed', element: <StudentReadingSpeedPage /> },
               { path: 'dictation', element: <StudentDictationPage /> },
               { path: 'vocabulary', element: <StudentVocabularyPage /> },
               { path: 'vocabulary/flashcards', element: <StudentFlashcardPage /> },

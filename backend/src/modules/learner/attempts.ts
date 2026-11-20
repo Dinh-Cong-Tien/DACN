@@ -165,7 +165,7 @@ async function pickPracticeQuestions(parts: ExamPart[], perPart: number, examTyp
 }
 
 /** Trạng thái lượt làm + đề (ẩn đáp án) — dùng cho cả start và resume */
-async function attemptPayload(attemptId: string, userId: string) {
+export async function attemptPayload(attemptId: string, userId: string) {
   const at = await prisma.examAttempt.findUnique({ where: { id: attemptId }, include: { test: true, attemptAnswerAttempts: true } });
   if (!at || at.userId !== userId) throw notFound('Lượt làm bài');
   const order = at.questionOrder as unknown as OrderItem[];

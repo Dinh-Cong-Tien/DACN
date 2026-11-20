@@ -1,0 +1,96 @@
+/**
+ * Luyện Reading TOEIC chuyên sâu — /api/v1/learner/reading (backend/src/modules/learner/reading.ts).
+ * Phiên Reading là lượt làm bài thường: nộp bằng submitAttempt, xem lại bằng useAttempt.
+ */
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { useAuthStore } from '@/shared/stores/authStore';
+import { api } from './client';
+import type { AttemptPayload } from './learner';
+
+export type ReadingPart = 'PART_5' | 'PART_6' | 'PART_7';
+export type ReadingKind = 'P5_TOPIC' | 'P5_SPEED';
+
+export interface ReadingPartStat {
+  part: ReadingPart;
+  answered: number;
+  correct: number;
+  /** % đúng của tối đa 200 câu gần nhất; null = chưa làm */
+  accuracy: number | null;
+  /** giây / câu trung bình (chỉ câu có đo thời gian) */
+  avgSec: number | null;
+  timed: number;
+  /** % câu làm chậm hơn nhịp chuẩn */
+  slowPct: number | null;
+  /** nhịp chuẩn giây / câu */
+  targetSec: number;
+}
+export interface ReadingEstimate {
+  /** null = chưa đủ 20 câu Reading */
+  score: number | null;
+  answered: number;
+  needed?: number;
+  low?: number;
+  high?: number;
+  raw?: number;
+  confidence?: 'LOW' | 'MEDIUM' | 'HIGH';
+  next?: { target: number; needCorrect: number; focusPart: ReadingPart } | null;
+  /** số câu mất trên 100 câu thật theo từng Part (đã xếp giảm dần) */
+  lost?: { part: ReadingPart; lost: number; accuracy: number }[];
+}
+export interface ReadingTopic {
+  key: string;
+  tagId: string;
+  title: string;
+  category: string;
+  questions: number;
+  answered: number;
+  correct: number;
+  accuracy: number | null;
+  avgSec: number | null;
+}
+export interface ReadingSessionRow {
+  attemptId: string;
+  kind: ReadingKind;
+  tag?: string;
+  label: string;
+  correct: number;
+  total: number;
+  timeSec: number;
+  limitSec: number | null;
+  date: string | null;
+}
+export interface ReadingOverview {
+  estimate: ReadingEstimate;
+  parts: ReadingPartStat[];
+  topics: ReadingTopic[];
+  weakTopics: ReadingTopic[];
+  speed: { best: ReadingSessionRow | null; recent: ReadingSessionRow[] };
+  recent: ReadingSessionRow[];
+  pace: Record<ReadingPart, number>;
+}
+
+export type ReadingSessionInput = { kind: 'P5_TOPIC'; tag: string; count?: number } | { kind: 'P5_SPEED'; count: 15 | 30 };
+
+const KEY = ['learner', 'reading', 'overview'] as const;
+
+export const useReadingOverview = () => {
+  const authed = !!useAuthStore((s) => s.user && s.token);
+  return useQuery({ queryKey: KEY, queryFn: () => api.get<ReadingOverview>('/learner/reading/overview'), enabled: authed, staleTime: 30_000 });
+};
+
+export const startReadingSession = (body: ReadingSessionInput) => api.post<AttemptPayload>('/learner/reading/sessions', body);
+
+/** Gọi sau khi nộp phiên Reading để trang tổng quan cập nhật điểm ước tính / chủ điểm */
+export const useInvalidateReading = () => {
+  const qc = useQueryClient();
+  return () => qc.invalidateQueries({ queryKey: ['learner', 'reading'] });
+};
+
+export const useStartReadingSession = () => useMutation({ mutationFn: startReadingSession });
+
+/** Tên hiển thị các Part Reading */
+export const PART_LABEL: Record<ReadingPart, { name: string; vi: string }> = {
+  PART_5: { name: 'Part 5', vi: 'Hoàn thành câu' },
+  PART_6: { name: 'Part 6', vi: 'Hoàn thành đoạn văn' },
+  PART_7: { name: 'Part 7', vi: 'Đọc hiểu' },
+};

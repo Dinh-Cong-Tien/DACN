@@ -8,6 +8,7 @@ import { AVATAR_DIR, LESSON_VIDEO_DIR, practiceRouter, UPLOAD_DIR } from './prac
 import { progressRouter } from './progress';
 import { studyRouter } from './study';
 import { studyPlanRouter } from './study-plan';
+import { readingRouter } from './reading';
 
 /**
  * /api/v1/learner — chức năng cơ bản phía học viên (mọi route cần đăng nhập).
@@ -24,6 +25,7 @@ learnerRouter.use(auth);
 learnerRouter.use(pathRouter);
 learnerRouter.use(studyPlanRouter);
 learnerRouter.use(attemptsRouter);
+learnerRouter.use(readingRouter);
 learnerRouter.use(studyRouter);
 learnerRouter.use(progressRouter);
 learnerRouter.use(classesRouter);

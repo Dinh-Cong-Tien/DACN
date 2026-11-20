@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Layers, ArrowRight, Target, Zap, CheckCircle2, Headphones, BookOpen } from 'lucide-react';
+import { Layers, ArrowRight, BookOpenCheck, Target, Zap, CheckCircle2, Headphones, BookOpen } from 'lucide-react';
 import { useDocumentTitle, useParamState } from '@/shared/hooks';
 import { Badge, Card, CardHeader, PageHeader, ProgressBar, Tabs, StatCard } from '@/shared/components/ui';
 import { Stagger } from '@/shared/components/motion';
@@ -48,6 +48,20 @@ export const StudentPracticePage: React.FC = () => {
         <StatCard label="Câu đã luyện" value={progress?.totals.questions ?? 0} icon={<CheckCircle2 />} tone="violet" />
         <StatCard label="Lỗi sai cần ôn" value={progress?.totals.mistakesOpen ?? 0} icon={<Zap />} tone="amber" />
       </Stagger>
+
+      {/* Lối vào Luyện Reading chuyên sâu (Part 5 / 6 / 7) */}
+      {tab === 'TOEIC' && (
+        <Link to="/app/reading" className="group mb-6 flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-400">
+          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-600/10 text-indigo-700">
+            <BookOpenCheck className="h-5 w-5" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-semibold text-slate-900">Luyện Reading TOEIC chuyên sâu</span>
+            <span className="block text-[13px] text-slate-500">Điểm Reading ước tính, Part 5 theo chủ điểm, Speed Part 5 — luyện đúng chỗ đang mất điểm.</span>
+          </span>
+          <ArrowRight className="h-5 w-5 shrink-0 text-slate-400 transition-transform group-hover:translate-x-0.5" />
+        </Link>
+      )}
 
       <div className="grid grid-cols-1 xl:grid-cols-[1fr_320px] gap-6">
         <div>

@@ -21,6 +21,8 @@ export const StudentPracticeSessionPage: React.FC = () => {
   const [session, setSession] = useState<AttemptPayload | null>(null);
   const [error, setError] = useState<string | null>(null);
   const wrongKeys = useRef(new Map<string, string>());
+  // thời gian trả lời từng câu (ms) → attempt_answers.time_spent_ms (thống kê nhịp giây / câu)
+  const times = useRef(new Map<string, number>());
   const submitted = useRef(false);
 
   // Mỗi lần vào trang = một lượt luyện (exam_attempts mode PART_SESSION); câu sai được ghi vào Sổ tay lỗi sai khi kết thúc
@@ -29,6 +31,7 @@ export const StudentPracticeSessionPage: React.FC = () => {
     setSession(null);
     setError(null);
     wrongKeys.current.clear();
+    times.current.clear();
     submitted.current = false;
     startAttempt({ parts: [part], questionCount: SESSION_SIZE, examType: part.startsWith('VSTEP') ? 'VSTEP' : 'TOEIC' })
       .then((r) => alive && setSession(r))
@@ -44,7 +47,7 @@ export const StudentPracticeSessionPage: React.FC = () => {
     if (!session || submitted.current) return;
     submitted.current = true;
     // Câu không sai = chọn đúng đáp án (PracticeEngine bắt buộc trả lời mới sang câu)
-    const answers = questions.map((q) => ({ questionId: q.id, selectedKey: wrongKeys.current.get(q.id) ?? getCorrectKey(q) }));
+    const answers = questions.map((q) => ({ questionId: q.id, selectedKey: wrongKeys.current.get(q.id) ?? getCorrectKey(q), timeSpentMs: times.current.get(q.id) }));
     submitAttempt(session.attempt.id, answers)
       .then((r) => r.xpGained && toast.success('Đã lưu kết quả luyện tập', `+${r.xpGained} điểm nỗ lực.`))
       .catch((e) => toast.error('Chưa lưu được kết quả', errorMessage(e)));
@@ -70,6 +73,7 @@ export const StudentPracticeSessionPage: React.FC = () => {
           title={title}
           questions={questions}
           exitTo="/app/practice"
+          onAnswerTimed={(id, ms) => times.current.set(id, ms)}
           onMistakeRecorded={(qid, key) => {
             wrongKeys.current.set(qid, key);
             toast.warning('Đã lưu vào Sổ tay lỗi sai', 'Câu này sẽ xuất hiện trong lịch ôn ngắt quãng.');
