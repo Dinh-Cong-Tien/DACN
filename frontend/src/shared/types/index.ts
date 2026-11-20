@@ -286,7 +286,7 @@ export interface GrammarTopic {
   level: string;
   category: string;
   summary: string;
-  rules: { title: string; detail: string; example: string }[];
+  rules: { title: string; detail: string; example: string; commonErrors?: string[] }[];
   questionsCount: number;
   progress: number;
 }

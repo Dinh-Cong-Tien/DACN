@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { GraduationCap, ChevronLeft, ChevronRight, Lightbulb, Target, CheckCircle2, BookOpen } from 'lucide-react';
+import { GraduationCap, ChevronLeft, ChevronRight, Lightbulb, AlertTriangle, Target, CheckCircle2, BookOpen } from 'lucide-react';
 import { useGrammarTopics } from '@/shared/api/learner';
 import type { GrammarTopic } from '@/shared/types';
 import { cn } from '@/shared/utils';
@@ -38,7 +38,18 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
                 <span className="w-10 h-10 rounded-xl bg-indigo-600 border-2 border-slate-900 text-white font-display font-extrabold text-base flex items-center justify-center shrink-0 shadow-hard-sm">{i + 1}</span>
                 <div className="flex-1">
                   <h3 className="font-display font-bold text-slate-900 text-lg">{r.title}</h3>
-                  <p className="text-sm text-slate-700 mt-1 leading-relaxed">{r.detail}</p>
+                  <p className="text-sm text-slate-700 mt-1 leading-relaxed">
+                    {/* `công thức` → khối công thức */}
+                    {r.detail.split(/`([^`]+)`/).map((part, k) =>
+                      k % 2 ? (
+                        <code key={k} className="mx-0.5 rounded-md bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[13px] font-semibold text-slate-900">
+                          {part}
+                        </code>
+                      ) : (
+                        <React.Fragment key={k}>{part}</React.Fragment>
+                      )
+                    )}
+                  </p>
                   {/* Chỉ hiện khối Ví dụ khi quy tắc có ví dụ (tránh khối "Ví dụ:" trống) */}
                   {r.example?.trim() && (
                     <div className="mt-3 rounded-xl bg-amber-100 border-2 border-slate-900 p-3 text-sm text-slate-900 flex items-start gap-2 shadow-hard-sm">
@@ -46,6 +57,18 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
                       <span>
                         <b>Ví dụ:</b> <i>{r.example}</i>
                       </span>
+                    </div>
+                  )}
+                  {Array.isArray(r.commonErrors) && r.commonErrors.length > 0 && (
+                    <div className="mt-3 text-sm">
+                      <p className="inline-flex items-center gap-1.5 font-semibold text-rose-700">
+                        <AlertTriangle className="w-4 h-4" /> Lỗi hay gặp
+                      </p>
+                      <ul className="mt-1 list-disc space-y-0.5 pl-6 text-slate-700">
+                        {r.commonErrors.map((e) => (
+                          <li key={e}>{e}</li>
+                        ))}
+                      </ul>
                     </div>
                   )}
                 </div>
