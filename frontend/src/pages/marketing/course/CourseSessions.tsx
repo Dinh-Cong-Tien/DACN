@@ -153,6 +153,86 @@ const SessionCard: React.FC<{ s: StudySession; link: LessonLink; tracked: boolea
   );
 };
 
+const TILE: Record<StudySession['state'], string> = {
+  done: 'bg-emerald-500/[0.09]',
+  missed: 'bg-amber-500/[0.09]',
+  today: 'bg-indigo-600/[0.07] ring-1 ring-inset ring-indigo-600/60',
+  upcoming: 'bg-slate-100',
+};
+const TILE_MAX = 2;
+
+/** Thẻ buổi gọn cho dạng lưới: tối đa 2 dòng bài, 1 chip kỹ năng, 1 dòng trạng thái */
+const SessionTile: React.FC<{ s: StudySession; link: LessonLink; tracked: boolean }> = ({ s, link, tracked }) => {
+  const state = tracked ? s.state : 'upcoming';
+  const st = STATE_STYLE[state];
+  const skills = [...new Set(s.lessons.map((l) => (l.skill ? SKILL[l.skill] : TYPE[l.type])).filter(Boolean))] as string[];
+  const list = rows(s.lessons);
+  const shown = list.slice(0, TILE_MAX);
+  const more = list.slice(TILE_MAX).reduce((t, r) => t + (r.kind === 'practice' ? r.items.length : 1), 0);
+  const next = s.lessons.find((l) => !l.completed);
+  const nextHref = next ? link(next.id) : null;
+  const note = !tracked
+    ? `${s.durationMin} phút`
+    : { done: s.completedAt ? `Hoàn thành ${fullDate(s.completedAt)}` : 'Đã hoàn thành', missed: 'Bạn chưa hoàn thành buổi học này', today: 'Buổi học hôm nay', upcoming: s.cups > 0 ? 'Đã học trước một phần' : `${s.durationMin} phút` }[state];
+
+  return (
+    <div id={`buoi-${s.no}`} className={cn('flex min-w-0 scroll-mt-28 flex-col gap-3 rounded-2xl p-4', TILE[state])}>
+      <div className="flex items-center gap-2">
+        <span className={cn('inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-xs font-bold', st.badge)}>
+          Buổi {s.no}
+          {state === 'done' && <CheckCircle2 className="h-3.5 w-3.5" />}
+          {state === 'missed' && <AlertCircle className="h-3.5 w-3.5" />}
+        </span>
+        {tracked && <span className="truncate text-[13px] font-semibold text-slate-800">{dayLabel(s.date)}</span>}
+        <span className={cn('ml-auto inline-flex shrink-0 items-center gap-1 text-xs font-semibold tabular-nums', s.cups ? 'text-amber-600' : 'text-slate-400')}>
+          <Trophy className="h-3.5 w-3.5" /> {s.cups}/{s.total}
+        </span>
+      </div>
+
+      <ul className="space-y-1.5">
+        {shown.map((row) => {
+          const items = row.kind === 'practice' ? row.items : [row.lesson];
+          const done = items.every((l) => l.completed);
+          const target = items.find((l) => !l.completed) ?? items[0];
+          const href = link(target.id);
+          const title = row.kind === 'practice' ? `Bài tập · ${row.items.length} bài` : row.lesson.title;
+          return (
+            <li key={target.id} className="flex items-center gap-2 text-[13px]">
+              <span className={cn('h-1.5 w-1.5 shrink-0 rounded-full', done ? 'bg-emerald-500' : state === 'missed' ? 'bg-amber-500' : 'bg-indigo-500')} />
+              {href ? (
+                <Link to={href} title={title} className={cn('truncate hover:underline underline-offset-2', done ? 'text-slate-500' : 'text-slate-700')}>
+                  {title}
+                </Link>
+              ) : (
+                <span title={`${title} — mở sau khi học xong bài trước`} className="truncate text-slate-400">
+                  {title}
+                </span>
+              )}
+            </li>
+          );
+        })}
+        {more > 0 && <li className="pl-3.5 text-xs text-slate-500">+{more} bài nữa</li>}
+      </ul>
+
+      {skills.length > 0 && (
+        <span className="self-start rounded-full border border-slate-900/10 bg-white px-3 py-1 text-xs font-medium text-slate-700">
+          {skills[0]}
+          {skills.length > 1 && ` +${skills.length - 1} kỹ năng`}
+        </span>
+      )}
+
+      <div className="mt-auto flex items-center justify-between gap-2 text-xs">
+        <span className={tracked ? st.note : 'text-slate-500'}>{note}</span>
+        {tracked && nextHref && (state === 'today' || state === 'missed') && (
+          <Link to={nextHref} className="inline-flex shrink-0 items-center gap-0.5 font-semibold text-indigo-700 hover:underline">
+            Học <ChevronRight className="h-3.5 w-3.5" />
+          </Link>
+        )}
+      </div>
+    </div>
+  );
+};
+
 const NODE: Record<StudySession['state'], string> = {
   done: 'bg-emerald-600 text-white',
   missed: 'bg-amber-500 text-white',
@@ -324,15 +404,15 @@ export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link:
       ) : (
         groups.map((g, gi) => (
           <section key={`${g.label}-${gi}`}>
-            <div className="flex items-center gap-3 mb-3">
+            <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1">
               <Flag className="h-4 w-4 shrink-0 text-amber-600" />
               <h3 className="text-[13px] font-bold text-slate-800">{g.label}</h3>
               <span className="text-[11px] text-slate-500">{stageNote(g, tracked)}</span>
-              <span className="h-px flex-1 bg-slate-900/10" />
+              <span className="hidden h-px flex-1 bg-slate-900/10 sm:block" />
             </div>
-            <div className="grid gap-3 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {g.sessions.map((s) => (
-                <SessionCard key={s.no} s={s} link={link} tracked={tracked} onChapter={onChapter} />
+                <SessionTile key={s.no} s={s} link={link} tracked={tracked} />
               ))}
             </div>
           </section>
