@@ -26,10 +26,16 @@ interface PracticeEngineProps {
   onAnswerTimed?: (questionId: string, ms: number) => void;
   /** Hiện đồng hồ từng câu so với nhịp chuẩn (giây / câu), vd luyện Reading */
   paceSec?: number;
+  /**
+   * Đọc lướt – tìm nhanh: đoạn văn ẩn tới khi bấm "Mở đoạn văn" (đọc câu hỏi trước); mở rồi giữ nguyên cho các câu cùng đoạn.
+   * findMs = thời gian từ lúc mở đoạn văn tới khi chọn đáp án (câu đầu của đoạn), hoặc từ lúc hiện câu (câu sau).
+   */
+  skim?: boolean;
+  onSkimTimed?: (questionId: string, t: { readMs: number; findMs: number }) => void;
 }
 
 /** Engine luyện tập: phản hồi tức thì, giải thích, ghi nhận lỗi sai, màn hình tổng kết */
-export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện tập', questions, onMistakeRecorded, onFinishPractice, exitTo = '/app/practice', finishActions, finishNote, allowFlagReport = true, allowRetry = true, onAnswerTimed, paceSec }) => {
+export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện tập', questions, onMistakeRecorded, onFinishPractice, exitTo = '/app/practice', finishActions, finishNote, allowFlagReport = true, allowRetry = true, onAnswerTimed, paceSec, skim = false, onSkimTimed }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedKey, setSelectedKey] = useState<string | undefined>();
   const [isAnswered, setIsAnswered] = useState(false);
@@ -69,6 +75,11 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
     const t = setInterval(() => setQSec(Math.floor((Date.now() - shownAt.current - hiddenMs.current) / 1000)), 1000);
     return () => clearInterval(t);
   }, [paceSec, isAnswered, finished, currentIndex]);
+  // Đọc lướt: đoạn văn đã mở (theo passage id) + thời điểm mở
+  const [revealed, setRevealed] = useState<Record<string, number>>({});
+  const skimPassage = skim ? currentQ?.passage ?? null : null;
+  const skimHidden = !!skimPassage?.id && !revealed[skimPassage.id];
+  const reveal = () => skimPassage?.id && setRevealed((r) => ({ ...r, [skimPassage.id!]: Date.now() }));
   const groupedPassage = useMemo(
     () => (currentQ?.passage && questions.filter((q) => q.passage?.id === currentQ.passage?.id).length > 1 ? currentQ.passage : null),
     [currentQ, questions]
@@ -95,6 +106,11 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
     const ms = Math.max(0, Date.now() - shownAt.current - hiddenMs.current);
     setLockedSec(Math.round(ms / 1000));
     onAnswerTimed?.(currentQ.id, ms);
+    if (skim && currentQ.passage?.id) {
+      const at = revealed[currentQ.passage.id] ?? Date.now();
+      const from = Math.max(at, shownAt.current);
+      onSkimTimed?.(currentQ.id, { readMs: Math.max(0, at - shownAt.current), findMs: Math.max(0, Date.now() - from) });
+    }
     const ok = key === getCorrectKey(currentQ);
     if (ok) {
       setCorrectIds((c) => [...c, currentQ.id]);
@@ -123,6 +139,7 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
   };
 
   const restart = () => {
+    setRevealed({});
     setCurrentIndex(0);
     setSelectedKey(undefined);
     setIsAnswered(false);
@@ -226,11 +243,35 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
         <ProgressBar value={((currentIndex + (isAnswered ? 1 : 0)) / total) * 100} size="sm" className="mt-3" />
       </Card>
 
-      {groupedPassage && <PassageBlock passage={groupedPassage} />}
+      {skim && skimPassage ? (
+        skimHidden ? (
+          // Đọc câu hỏi trước, xác định từ khoá rồi mới mở đoạn văn để dò
+          <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-5 text-center">
+            <p className="text-sm font-semibold text-slate-900">Đọc câu hỏi bên dưới và gạch từ khoá cần tìm</p>
+            <p className="mt-1 text-xs text-slate-500">Đoạn văn đang ẩn. Mở ra khi bạn đã biết mình cần dò thông tin gì — đồng hồ tìm đáp án bắt đầu từ lúc mở.</p>
+            <Button size="sm" className="mt-3" onClick={reveal}>
+              Mở đoạn văn
+            </Button>
+          </div>
+        ) : (
+          <PassageBlock passage={skimPassage} />
+        )
+      ) : (
+        groupedPassage && <PassageBlock passage={groupedPassage} />
+      )}
 
       {currentQ && (
         <div key={currentQ.id} className="animate-slide-in-right">
-          <QuestionRenderer question={currentQ} index={currentIndex} selectedAnswer={selectedKey} onSelectAnswer={handleSelect} showExplanation={isAnswered} isReadOnly={isAnswered} hidePassage={!!groupedPassage} allowFlagReport={allowFlagReport} />
+          <QuestionRenderer
+            question={currentQ}
+            index={currentIndex}
+            selectedAnswer={selectedKey}
+            onSelectAnswer={(k) => (skimHidden ? toast.info('Mở đoạn văn trước', 'Bấm "Mở đoạn văn" để dò thông tin rồi chọn đáp án.') : handleSelect(k))}
+            showExplanation={isAnswered}
+            isReadOnly={isAnswered}
+            hidePassage={skim ? !!skimPassage : !!groupedPassage}
+            allowFlagReport={allowFlagReport}
+          />
         </div>
       )}
 

@@ -15,6 +15,7 @@ import { prisma } from '../../lib/prisma';
 import { badRequest, handler, me, parse } from '../../core/http';
 import { partToFe, toeicScaled } from './learner.shared';
 import { attemptPayload } from './attempts';
+import { P7_TYPES, P7_TYPE_META, VI_ONLY_PREFIX, type P7Type } from './reading-types';
 
 export const readingRouter = Router();
 
@@ -32,9 +33,10 @@ const VOCAB_TAGS: { slug: string; title: string }[] = [
   { slug: 'vocab-basic', title: 'Từ vựng cơ bản' },
 ];
 
-export const READING_KINDS = ['P5_TOPIC', 'P5_SPEED'] as const;
+export const READING_KINDS = ['P5_TOPIC', 'P5_SPEED', 'P7_TYPE', 'P7_MULTI', 'P7_SKIM', 'P6_TEXT'] as const;
 export type ReadingKind = (typeof READING_KINDS)[number];
-export type ReadingMeta = { kind: ReadingKind; tag?: string; label: string };
+/** skim = chế độ đọc lướt (ẩn đoạn văn tới khi học viên đọc xong câu hỏi) */
+export type ReadingMeta = { kind: ReadingKind; tag?: string; label: string; skim?: boolean };
 export const readingMetaOf = (clientInfo: unknown): ReadingMeta | null => {
   const r = (clientInfo as { reading?: ReadingMeta } | null)?.reading;
   return r && typeof r.kind === 'string' ? r : null;
@@ -210,11 +212,71 @@ async function readingAttempts(userId: string, take = 60) {
     }));
 }
 
+/** Dạng câu Part 7: số câu trong kho (chỉ đoạn văn tiếng Anh) + độ chính xác / nhịp của tôi */
+async function p7TypeStats(userId: string) {
+  const tags = await prisma.skillTag.findMany({ where: { slug: { in: P7_TYPES.map((t) => P7_TYPE_META[t].slug) } }, select: { id: true, slug: true } });
+  const tagOf = new Map(tags.map((t) => [t.slug, t.id]));
+  const tagIds = tags.map((t) => t.id);
+  if (!tagIds.length) return [];
+  const viLike = VI_ONLY_PREFIX + '%';
+  const [pool, mine] = await Promise.all([
+    prisma.$queryRaw<{ tag: string; n: number }[]>`
+      SELECT t::text AS tag, count(*)::int AS n
+      FROM questions q JOIN passages p ON p.id = q.passage_id CROSS JOIN LATERAL unnest(q.tag_ids) AS t
+      WHERE q.part = 'TOEIC_P7' AND q.status = 'PUBLISHED' AND q.deleted_at IS NULL AND p.deleted_at IS NULL
+        AND p.content_md NOT LIKE ${viLike} AND t = ANY(${tagIds}::uuid[])
+      GROUP BY t`,
+    prisma.$queryRaw<{ tag: string; answered: number; correct: number; avg_ms: number | null }[]>`
+      SELECT t::text AS tag, count(*)::int AS answered, count(*) FILTER (WHERE aa.is_correct)::int AS correct,
+             (avg(aa.time_spent_ms) FILTER (WHERE aa.time_spent_ms > 0))::float AS avg_ms
+      FROM attempt_answers aa JOIN exam_attempts ea ON ea.id = aa.attempt_id JOIN questions q ON q.id = aa.question_id
+      CROSS JOIN LATERAL unnest(q.tag_ids) AS t
+      WHERE ea.user_id = ${userId}::uuid AND ea.status IN ('COMPLETED', 'GRADING') AND q.part = 'TOEIC_P7'
+        AND aa.is_correct IS NOT NULL AND aa.selected IS NOT NULL AND t = ANY(${tagIds}::uuid[])
+      GROUP BY t`,
+  ]);
+  const poolBy = new Map(pool.map((r) => [r.tag, r.n]));
+  const mineBy = new Map(mine.map((r) => [r.tag, r]));
+  return P7_TYPES.filter((t) => tagOf.has(P7_TYPE_META[t].slug)).map((type) => {
+    const tagId = tagOf.get(P7_TYPE_META[type].slug)!;
+    const m = mineBy.get(tagId);
+    return {
+      type,
+      tagId,
+      name: P7_TYPE_META[type].name,
+      hint: P7_TYPE_META[type].hint,
+      questions: poolBy.get(tagId) ?? 0,
+      answered: m?.answered ?? 0,
+      correct: m?.correct ?? 0,
+      accuracy: m?.answered ? Math.round((m.correct / m.answered) * 100) : null,
+      avgSec: m?.avg_ms ? Math.round(m.avg_ms / 100) / 10 : null,
+    };
+  });
+}
+
+/** Số văn bản trong một đoạn: các văn bản ngăn bằng dòng '---' (đoạn kép = 2, đoạn ba = 3) */
+export const docsOf = (md: string) => md.split(/\n\s*---\s*\n/).length;
+
+/** Kho đoạn văn tiếng Anh dùng để luyện: Part 6, Part 7 đoạn đơn, đoạn kép, đoạn ba */
+async function passagePool() {
+  const ps = await prisma.passage.findMany({
+    where: { deletedAt: null, part: { in: ['TOEIC_P6', 'TOEIC_P7'] }, NOT: { contentMd: { startsWith: VI_ONLY_PREFIX } }, questionPassages: { some: { status: 'PUBLISHED', deletedAt: null } } },
+    select: { part: true, contentMd: true, _count: { select: { questionPassages: { where: { status: 'PUBLISHED', deletedAt: null } } } } },
+  });
+  const sum = (f: (p: (typeof ps)[number]) => boolean) => ps.filter(f).reduce((a, p) => ({ passages: a.passages + 1, questions: a.questions + p._count.questionPassages }), { passages: 0, questions: 0 });
+  return {
+    p6: sum((p) => p.part === 'TOEIC_P6'),
+    single: sum((p) => p.part === 'TOEIC_P7' && docsOf(p.contentMd ?? '') <= 1),
+    double: sum((p) => p.part === 'TOEIC_P7' && docsOf(p.contentMd ?? '') === 2),
+    triple: sum((p) => p.part === 'TOEIC_P7' && docsOf(p.contentMd ?? '') >= 3),
+  };
+}
+
 readingRouter.get(
   '/reading/overview',
   handler(async (req) => {
     const userId = me(req).id;
-    const [parts, topics, history] = await Promise.all([partStats(userId), topicStats(userId), readingAttempts(userId)]);
+    const [parts, topics, history, p7Types, pool] = await Promise.all([partStats(userId), topicStats(userId), readingAttempts(userId), p7TypeStats(userId), passagePool()]);
     const speed = history.filter((h) => h.kind === 'P5_SPEED');
     // Kỷ lục: tỉ lệ đúng cao nhất, bằng nhau thì nhanh hơn (giây / câu thấp hơn)
     const best = [...speed].sort((a, b) => b.correct / b.total - a.correct / a.total || a.timeSec / a.total - b.timeSec / b.total)[0] ?? null;
@@ -227,6 +289,8 @@ readingRouter.get(
       parts: parts.map((p) => ({ ...p, part: partToFe(p.part) })),
       topics,
       weakTopics,
+      p7Types,
+      pool,
       speed: { best, recent: speed.slice(0, 8) },
       recent: history.slice(0, 8),
       pace: Object.fromEntries(READING_PARTS.map((p) => [partToFe(p), PACE_SEC[p]])),
@@ -241,6 +305,14 @@ const sessionBody = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('P5_TOPIC'), tag: z.string().uuid(), count: z.number().int().min(5).max(30).default(10) }),
   /** Speed Part 5: 15 hoặc 30 câu, 20 giây / câu, chấm khi nộp */
   z.object({ kind: z.literal('P5_SPEED'), count: z.union([z.literal(15), z.literal(30)]).default(30) }),
+  /** Part 7 theo dạng câu hỏi (chỉ câu thuộc dạng đó, gom theo đoạn văn) */
+  z.object({ kind: z.literal('P7_TYPE'), type: z.enum(P7_TYPES), count: z.number().int().min(5).max(20).default(10) }),
+  /** Part 7 đoạn kép / ba: trọn bộ câu của mỗi đoạn */
+  z.object({ kind: z.literal('P7_MULTI'), docs: z.union([z.literal(2), z.literal(3)]).optional(), sets: z.number().int().min(1).max(4).default(2) }),
+  /** Đọc lướt – tìm nhanh: đoạn đơn Part 7, đọc câu hỏi trước rồi mới mở đoạn văn */
+  z.object({ kind: z.literal('P7_SKIM'), passages: z.number().int().min(2).max(5).default(3) }),
+  /** Part 6 hoàn thành đoạn văn (chỉ đoạn có văn bản tiếng Anh) */
+  z.object({ kind: z.literal('P6_TEXT'), passages: z.number().int().min(2).max(6).default(4) }),
 ]);
 
 /**
@@ -260,6 +332,60 @@ async function pickPrioritized(userId: string, poolIds: string[], count: number)
   const wrong = shuffle(poolIds.filter((id) => by.get(id)?.wrong));
   const right = poolIds.filter((id) => by.has(id) && !by.get(id)!.wrong).sort((a, b) => (by.get(a)!.last?.getTime() ?? 0) - (by.get(b)!.last?.getTime() ?? 0));
   return [...fresh, ...wrong, ...right].slice(0, count);
+}
+
+/** Giữ câu cùng đoạn văn liền nhau, đúng thứ tự trong đoạn (theo thứ tự đoạn xuất hiện đầu tiên) */
+async function groupByPassage(ids: string[]) {
+  const qs = await prisma.question.findMany({ where: { id: { in: ids } }, select: { id: true, passageId: true, orderInPassage: true } });
+  const by = new Map(qs.map((q) => [q.id, q]));
+  const first = new Map<string, number>();
+  ids.forEach((id, i) => {
+    const k = by.get(id)?.passageId ?? id;
+    if (!first.has(k)) first.set(k, i);
+  });
+  return [...ids].sort((a, b) => {
+    const qa = by.get(a);
+    const qb = by.get(b);
+    return first.get(qa?.passageId ?? a)! - first.get(qb?.passageId ?? b)! || (qa?.orderInPassage ?? 0) - (qb?.orderInPassage ?? 0);
+  });
+}
+
+/**
+ * Chọn N đoạn văn (lấy trọn câu của đoạn): ưu tiên đoạn còn câu chưa làm, rồi đoạn có câu từng sai, rồi đoạn làm lâu nhất.
+ * Chỉ đoạn văn tiếng Anh; `docs` = 'single' (đoạn đơn) | 2 | 3 | 'multi' (2 hoặc 3 văn bản) | bỏ trống = mọi đoạn.
+ */
+async function pickPassages(userId: string, where: Prisma.QuestionWhereInput, n: number, docs?: 'single' | 2 | 3 | 'multi') {
+  const rows = await prisma.question.findMany({
+    where: { ...where, status: 'PUBLISHED', deletedAt: null, passageId: { not: null }, NOT: { passage: { contentMd: { startsWith: VI_ONLY_PREFIX } } } },
+    select: { id: true, passageId: true, orderInPassage: true, passage: { select: { contentMd: true } } },
+  });
+  const groups = new Map<string, { id: string; o: number }[]>();
+  for (const r of rows) {
+    const d = docsOf(r.passage?.contentMd ?? '');
+    if (docs === 'single' && d > 1) continue;
+    if (docs === 'multi' && d < 2) continue;
+    if (typeof docs === 'number' && d !== docs) continue;
+    const g = groups.get(r.passageId!) ?? [];
+    g.push({ id: r.id, o: r.orderInPassage ?? 0 });
+    groups.set(r.passageId!, g);
+  }
+  const all = [...groups.values()].flat().map((x) => x.id);
+  if (!all.length) return [];
+  const seen = await prisma.$queryRaw<{ question_id: string; wrong: boolean; last: Date | null }[]>`
+    SELECT aa.question_id::text AS question_id, bool_or(aa.is_correct = false) AS wrong, max(COALESCE(aa.answered_at, ea.submitted_at)) AS last
+    FROM attempt_answers aa JOIN exam_attempts ea ON ea.id = aa.attempt_id
+    WHERE ea.user_id = ${userId}::uuid AND aa.question_id = ANY(${all}::uuid[]) AND aa.selected IS NOT NULL
+    GROUP BY aa.question_id`;
+  const by = new Map(seen.map((x) => [x.question_id, x]));
+  const scored = [...groups.values()].map((g) => {
+    const fresh = g.filter((x) => !by.has(x.id)).length;
+    const wrong = g.filter((x) => by.get(x.id)?.wrong).length;
+    const last = Math.max(0, ...g.map((x) => by.get(x.id)?.last?.getTime() ?? 0));
+    // 0 = còn câu mới, 1 = có câu từng sai, 2 = đã làm hết đúng (làm lâu nhất trước)
+    return { g, rank: fresh ? 0 : wrong ? 1 : 2, last, r: Math.random() };
+  });
+  scored.sort((a, b) => a.rank - b.rank || (a.rank === 2 ? a.last - b.last : a.r - b.r));
+  return scored.slice(0, n).flatMap((x) => x.g.sort((a, b) => a.o - b.o).map((q) => q.id));
 }
 
 /** Tạo lượt làm bài cho phiên Reading (dùng chung bảng exam_attempts, chấm bằng POST /attempts/:id/submit) */
@@ -302,6 +428,32 @@ readingRouter.post(
       const ids = await pickPrioritized(userId, pool.map((q) => q.id), body.count);
       // PART_SESSION: trả kèm đáp án để chấm ngay từng câu (PracticeEngine)
       return createReadingAttempt({ userId, questionIds: ids, mode: 'PART_SESSION', timeLimitSec: null, meta: { kind: 'P5_TOPIC', tag: tag.id, label }, userAgent: ua });
+    }
+
+    if (body.kind === 'P7_TYPE') {
+      const meta = P7_TYPE_META[body.type as P7Type];
+      const tag = await prisma.skillTag.findUnique({ where: { slug: meta.slug }, select: { id: true } });
+      if (!tag) throw badRequest('Chưa gắn dạng câu hỏi Part 7 — chạy prisma/seed/p7-question-types.ts');
+      const pool = await prisma.question.findMany({
+        // bỏ bài đọc sơ cấp A1–A2 (không đúng độ khó TOEIC)
+        where: { part: 'TOEIC_P7', status: 'PUBLISHED', deletedAt: null, tagIds: { has: tag.id }, passageId: { not: null }, NOT: [{ passage: { contentMd: { startsWith: VI_ONLY_PREFIX } } }, { level: { in: ['A1', 'A2'] } }] },
+        select: { id: true },
+      });
+      const ids = await groupByPassage(await pickPrioritized(userId, pool.map((q) => q.id), body.count));
+      return createReadingAttempt({ userId, questionIds: ids, mode: 'PART_SESSION', timeLimitSec: null, meta: { kind: 'P7_TYPE', tag: tag.id, label: `Part 7 · ${meta.name}` }, userAgent: ua });
+    }
+    if (body.kind === 'P7_MULTI') {
+      const ids = await pickPassages(userId, { part: 'TOEIC_P7' }, body.sets, body.docs ?? 'multi');
+      const label = body.docs === 3 ? 'Part 7 · Đoạn ba' : body.docs === 2 ? 'Part 7 · Đoạn kép' : 'Part 7 · Đoạn kép / ba';
+      return createReadingAttempt({ userId, questionIds: ids, mode: 'PART_SESSION', timeLimitSec: null, meta: { kind: 'P7_MULTI', label: `${label} · ${body.sets} bộ` }, userAgent: ua });
+    }
+    if (body.kind === 'P7_SKIM') {
+      const ids = await pickPassages(userId, { part: 'TOEIC_P7', OR: [{ level: null }, { level: { notIn: ['A1', 'A2'] } }] }, body.passages, 'single');
+      return createReadingAttempt({ userId, questionIds: ids, mode: 'PART_SESSION', timeLimitSec: null, meta: { kind: 'P7_SKIM', label: `Đọc lướt – tìm nhanh · ${body.passages} đoạn`, skim: true }, userAgent: ua });
+    }
+    if (body.kind === 'P6_TEXT') {
+      const ids = await pickPassages(userId, { part: 'TOEIC_P6' }, body.passages);
+      return createReadingAttempt({ userId, questionIds: ids, mode: 'PART_SESSION', timeLimitSec: null, meta: { kind: 'P6_TEXT', label: `Part 6 · ${body.passages} đoạn văn` }, userAgent: ua });
     }
 
     // P5_SPEED — ưu tiên câu Part 5 trong đề thật (đúng định dạng đề), thiếu thì lấy thêm từ kho bài tập Part 5

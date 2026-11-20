@@ -8,7 +8,8 @@ import { api } from './client';
 import type { AttemptPayload } from './learner';
 
 export type ReadingPart = 'PART_5' | 'PART_6' | 'PART_7';
-export type ReadingKind = 'P5_TOPIC' | 'P5_SPEED';
+export type ReadingKind = 'P5_TOPIC' | 'P5_SPEED' | 'P7_TYPE' | 'P7_MULTI' | 'P7_SKIM' | 'P6_TEXT';
+export type P7Type = 'MAIN_IDEA' | 'DETAIL' | 'FACT' | 'INFERENCE' | 'NOT_TRUE' | 'VOCAB' | 'INSERT' | 'INTENT' | 'CROSS_REF';
 
 export interface ReadingPartStat {
   part: ReadingPart;
@@ -48,6 +49,19 @@ export interface ReadingTopic {
   accuracy: number | null;
   avgSec: number | null;
 }
+export interface P7TypeStat {
+  type: P7Type;
+  tagId: string;
+  name: string;
+  /** mẹo làm dạng câu này */
+  hint: string;
+  questions: number;
+  answered: number;
+  correct: number;
+  accuracy: number | null;
+  avgSec: number | null;
+}
+type PoolCount = { passages: number; questions: number };
 export interface ReadingSessionRow {
   attemptId: string;
   kind: ReadingKind;
@@ -64,12 +78,22 @@ export interface ReadingOverview {
   parts: ReadingPartStat[];
   topics: ReadingTopic[];
   weakTopics: ReadingTopic[];
+  /** dạng câu hỏi Part 7 */
+  p7Types: P7TypeStat[];
+  /** kho đoạn văn tiếng Anh: Part 6, Part 7 đoạn đơn / kép / ba */
+  pool: { p6: PoolCount; single: PoolCount; double: PoolCount; triple: PoolCount };
   speed: { best: ReadingSessionRow | null; recent: ReadingSessionRow[] };
   recent: ReadingSessionRow[];
   pace: Record<ReadingPart, number>;
 }
 
-export type ReadingSessionInput = { kind: 'P5_TOPIC'; tag: string; count?: number } | { kind: 'P5_SPEED'; count: 15 | 30 };
+export type ReadingSessionInput =
+  | { kind: 'P5_TOPIC'; tag: string; count?: number }
+  | { kind: 'P5_SPEED'; count: 15 | 30 }
+  | { kind: 'P7_TYPE'; type: P7Type; count?: number }
+  | { kind: 'P7_MULTI'; docs?: 2 | 3; sets?: number }
+  | { kind: 'P7_SKIM'; passages?: number }
+  | { kind: 'P6_TEXT'; passages?: number };
 
 const KEY = ['learner', 'reading', 'overview'] as const;
 

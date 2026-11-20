@@ -31,6 +31,7 @@ import { StudentReadingPage } from '@/roles/student/pages/reading/StudentReading
 import { StudentReadingTopicsPage } from '@/roles/student/pages/reading/StudentReadingTopicsPage';
 import { StudentReadingSessionPage } from '@/roles/student/pages/reading/StudentReadingSessionPage';
 import { StudentReadingSpeedPage } from '@/roles/student/pages/reading/StudentReadingSpeedPage';
+import { StudentReadingPart7Page } from '@/roles/student/pages/reading/StudentReadingPart7Page';
 
 export const studentRoutes: RouteObject[] = [
   {
@@ -67,6 +68,7 @@ export const studentRoutes: RouteObject[] = [
               { path: 'reading/part-5', element: <StudentReadingTopicsPage /> },
               { path: 'reading/luyen', element: <StudentReadingSessionPage /> },
               { path: 'reading/speed', element: <StudentReadingSpeedPage /> },
+              { path: 'reading/part-7', element: <StudentReadingPart7Page /> },
               { path: 'dictation', element: <StudentDictationPage /> },
               { path: 'vocabulary', element: <StudentVocabularyPage /> },
               { path: 'vocabulary/flashcards', element: <StudentFlashcardPage /> },

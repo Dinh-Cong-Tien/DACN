@@ -13,7 +13,7 @@ import { cn } from '@/shared/utils';
 import { AccuracyBar, PaceTag, fmtDay, fmtDuration } from './readingUi';
 
 /** Luyện từng Part: Part 5 vào trang chủ điểm; Part 6 / 7 dùng phiên luyện Part sẵn có */
-const PART_LINK: Record<ReadingPart, string> = { PART_5: '/app/reading/part-5', PART_6: '/app/practice/session/PART_6', PART_7: '/app/practice/session/PART_7' };
+const PART_LINK: Record<ReadingPart, string> = { PART_5: '/app/reading/part-5', PART_6: '/app/reading/luyen?kind=P6_TEXT&n=4', PART_7: '/app/reading/part-7' };
 const CONF: Record<string, string> = { LOW: 'Độ tin cậy thấp', MEDIUM: 'Độ tin cậy vừa', HIGH: 'Độ tin cậy cao' };
 
 const EstimateCard: React.FC<{ o: ReadingOverview }> = ({ o }) => {
@@ -98,8 +98,8 @@ const PartsTable: React.FC<{ o: ReadingOverview }> = ({ o }) => (
 const TOOLS = [
   { to: '/app/reading/part-5', icon: ListChecks, title: 'Part 5 theo chủ điểm', desc: 'Chọn chủ điểm ngữ pháp / từ vựng, 10 câu kèm giải thích, xem độ chính xác từng chủ điểm.' },
   { to: '/app/reading/speed', icon: Zap, title: 'Speed Part 5', desc: '30 câu trong 10 phút (20 giây / câu) như đề thật, chấm khi nộp, so với kỷ lục.' },
-  { to: '/app/practice/session/PART_6', icon: Layers, title: 'Part 6 · Hoàn thành đoạn văn', desc: 'Điền từ, câu vào đoạn email / thông báo; luyện theo nhóm 4 câu.' },
-  { to: '/app/practice/session/PART_7', icon: Newspaper, title: 'Part 7 · Đọc hiểu', desc: 'Đoạn đơn, đoạn kép; đọc và trả lời nhóm câu hỏi.' },
+  { to: '/app/reading/luyen?kind=P6_TEXT&n=4', icon: Layers, title: 'Part 6 · Hoàn thành đoạn văn', desc: '4 đoạn văn, mỗi đoạn 4 chỗ trống: ngữ pháp, từ vựng, từ nối và chọn câu phù hợp.' },
+  { to: '/app/reading/part-7', icon: Newspaper, title: 'Part 7 chuyên sâu', desc: 'Luyện theo 9 dạng câu hỏi, đoạn kép / đoạn ba, đọc lướt – tìm nhanh.' },
 ];
 
 const SpeedCard: React.FC<{ o: ReadingOverview }> = ({ o }) => {
@@ -134,7 +134,7 @@ const SpeedCard: React.FC<{ o: ReadingOverview }> = ({ o }) => {
   );
 };
 
-const KIND_LABEL: Record<string, string> = { P5_TOPIC: 'Chủ điểm', P5_SPEED: 'Speed' };
+const KIND_LABEL: Record<string, string> = { P5_TOPIC: 'Chủ điểm', P5_SPEED: 'Speed', P7_TYPE: 'Dạng câu', P7_MULTI: 'Đoạn kép', P7_SKIM: 'Đọc lướt', P6_TEXT: 'Part 6' };
 const RecentCard: React.FC<{ rows: ReadingSessionRow[] }> = ({ rows }) => (
   <section className="rounded-2xl border border-slate-200 bg-white">
     <p className="border-b border-slate-200 px-5 py-3 font-semibold text-slate-900">Phiên gần đây</p>

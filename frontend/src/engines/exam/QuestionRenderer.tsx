@@ -46,6 +46,51 @@ const PART_LABEL: Record<string, string> = {
 
 /** hideAudio: phòng thi tự phát audio ẩn (ExamRunner), không hiện thanh phát.
  *  full: dùng ở cột trái của bố cục chia đôi — ảnh lớn hơn, đoạn văn không giới hạn chiều cao (cột tự cuộn) */
+/** Đoạn văn Reading: văn bản ngăn bằng dòng '---' (đoạn kép / ba Part 7) → tab "Văn bản 1 / 2 / 3"; dòng **Nhãn** đầu văn bản
+ *  làm tên tab; chỗ trống Part 6 "-- (1) --" hiện thành ô đánh số */
+const DOC_SPLIT = /\n\s*---\s*\n/;
+const PassageText: React.FC<{ content: string; full?: boolean }> = ({ content, full }) => {
+  const docs = content.split(DOC_SPLIT).map((d) => {
+    const m = /^\s*\*\*(.+?)\*\*\s*\n/.exec(d);
+    return { label: m?.[1], body: m ? d.slice(m[0].length).trim() : d.trim() };
+  });
+  const [tab, setTab] = useState(0);
+  const cur = docs[Math.min(tab, docs.length - 1)];
+  const render = (t: string) =>
+    t.split(/(-- \(\d+\) --)/).map((part, i) => {
+      const m = /-- \((\d+)\) --/.exec(part);
+      return m ? (
+        <span key={i} className="mx-0.5 inline-flex min-w-[2.5rem] items-center justify-center rounded-md border border-dashed border-indigo-500/60 bg-indigo-500/10 px-1.5 text-xs font-bold text-indigo-700">
+          ({m[1]})
+        </span>
+      ) : (
+        <React.Fragment key={i}>{part}</React.Fragment>
+      );
+    });
+  const body = (t: string) => <div className={cn('text-sm text-slate-700 leading-relaxed whitespace-pre-line font-medium', !full && 'max-h-72 overflow-y-auto pr-2')}>{render(t)}</div>;
+  if (docs.length < 2)
+    return (
+      <>
+        {cur.label && <p className="text-xs font-bold uppercase tracking-wide text-slate-500">{cur.label}</p>}
+        {body(cur.body)}
+      </>
+    );
+  return (
+    <div>
+      <div className="mb-3 flex flex-wrap gap-1.5" role="tablist" aria-label="Các văn bản">
+        {docs.map((d, i) => (
+          <button key={i} type="button" role="tab" aria-selected={i === tab} onClick={() => setTab(i)} className={cn('rounded-lg border px-2.5 py-1 text-xs font-semibold transition-colors', i === tab ? 'border-slate-900 bg-slate-900 text-white' : 'border-slate-200 bg-white text-slate-600 hover:border-slate-400')}>
+            Văn bản {i + 1}
+            {d.label ? ` · ${d.label}` : ''}
+          </button>
+        ))}
+      </div>
+      {body(cur.body)}
+      <p className="mt-2 text-[11px] text-slate-400">Đoạn {docs.length === 3 ? 'ba' : 'kép'}: có câu cần đối chiếu thông tin giữa các văn bản.</p>
+    </div>
+  );
+};
+
 export const PassageBlock: React.FC<{ passage: NonNullable<IQuestion['passage']>; examMode?: boolean; className?: string; full?: boolean; hideAudio?: boolean }> = ({ passage, examMode, className, full, hideAudio }) => (
   <div className={cn('rounded-2xl border border-slate-200 bg-slate-50/70 p-4 md:p-5 space-y-3 animate-fade-in', className)}>
     {passage.title && (
@@ -70,7 +115,7 @@ export const PassageBlock: React.FC<{ passage: NonNullable<IQuestion['passage']>
         </span>
       </div>
     )}
-    {passage.content && <div className={cn('text-sm text-slate-700 leading-relaxed whitespace-pre-line font-medium', !full && 'max-h-72 overflow-y-auto pr-2')}>{passage.content}</div>}
+    {passage.content && <PassageText key={passage.id} content={passage.content} full={full} />}
   </div>
 );
 
