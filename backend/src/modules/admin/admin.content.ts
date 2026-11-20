@@ -72,10 +72,11 @@ contentRouter.get(
           title: c.title,
           type: 'COURSE' as const,
           slug: c.slug,
+          code: c.code ?? undefined,
           status: c.status,
           category: c.category,
           trackGroup: c.trackGroup ?? undefined,
-          meta: `${c.trackGroup ? `${c.trackGroup} · ` : ''}${stats.get(c.id)?.lessons ?? 0} bài · ${fmtK(stats.get(c.id)?.students ?? 0)} học viên`,
+          meta: `${c.code ? `${c.code} · ` : ''}${c.trackGroup ? `${c.trackGroup} · ` : ''}${stats.get(c.id)?.lessons ?? 0} bài · ${fmtK(stats.get(c.id)?.students ?? 0)} học viên`,
           children: c.courseSectionCourses.map((s) => ({
             id: s.id,
             title: s.title,
@@ -94,6 +95,7 @@ contentRouter.get(
 const courseRow = (c: Prisma.CourseGetPayload<{ include: { author: { select: { fullName: true } } } }>, s?: { lessons: number; minutes: number; students: number }) => ({
   id: c.id,
   slug: c.slug,
+  code: c.code ?? undefined,
   title: c.title,
   category: c.category,
   examType: c.examType ?? undefined,
@@ -126,6 +128,14 @@ contentRouter.get(
 const courseBody = z.object({
   title: z.string().trim().min(2).max(200),
   slug: z.string().trim().max(140).optional(),
+  /** Mã khoá (TOEIC-01…); bỏ trống khi tạo → CSDL tự cấp mã kế tiếp trong mục */
+  code: z
+    .string()
+    .trim()
+    .toUpperCase()
+    .regex(/^[A-Z0-9][A-Z0-9-]{1,15}$/, 'Mã khoá chỉ gồm chữ, số, dấu gạch ngang (2–16 ký tự)')
+    .nullish()
+    .transform((v) => v || undefined),
   category: z.enum(['FOUNDATION', 'GRAMMAR', 'VOCABULARY', 'SKILL', 'EXAM_PREP']),
   examType: EXAM.nullish(),
   /** Mục chính trong menu Khoá học + nhóm trong mục */
@@ -140,10 +150,17 @@ const courseBody = z.object({
   isFree: z.boolean().optional(),
   status: CONTENT_STATUS.optional(),
 });
+/** Mã khoá không trùng khoá khác (kể cả khoá đã xoá vẫn giữ mã) */
+const assertCodeFree = async (code: string | undefined, selfId?: string) => {
+  if (!code) return;
+  const other = await prisma.course.findFirst({ where: { code, ...(selfId ? { id: { not: selfId } } : {}) }, select: { title: true } });
+  if (other) throw conflict(`Mã khoá ${code} đã dùng cho khoá "${other.title}"`);
+};
 contentRouter.post(
   '/courses',
   handler(async (req) => {
     const b = parse(courseBody, req.body);
+    await assertCodeFree(b.code);
     const c = await prisma.course.create({
       data: { ...b, slug: b.slug ? slugify(b.slug) : uniqueSlug(b.title), authorId: me(req).id, publishedAt: b.status === 'PUBLISHED' ? new Date() : null },
       include: { author: { select: { fullName: true } } },
@@ -158,6 +175,7 @@ contentRouter.patch(
     const b = parse(courseBody.partial(), req.body);
     const cur = await prisma.course.findFirst({ where: { id: idOf(req), deletedAt: null }, select: { id: true } });
     if (!cur) throw notFound('Khoá học');
+    await assertCodeFree(b.code, cur.id);
     if ((b.status === 'PENDING_REVIEW' || b.status === 'PUBLISHED') && !(await courseStats([cur.id])).get(cur.id)?.lessons) throw badRequest('Khoá học chưa có bài học nào, hãy thêm bài trước khi gửi duyệt');
     const c = await prisma.course.update({
       where: { id: idOf(req) },

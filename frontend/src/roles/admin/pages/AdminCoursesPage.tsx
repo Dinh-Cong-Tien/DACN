@@ -81,9 +81,10 @@ export const AdminCoursesPage: React.FC = () => {
   const [category, setCategory] = useState('FOUNDATION');
   const [track, setTrack] = useState('TOEIC');
   const [group, setGroup] = useState('');
+  const [newCode, setNewCode] = useState('');
   const [saving, setSaving] = useState(false);
   const [deleting, setDeleting] = useState<AdminTreeNode | null>(null);
-  const [info, setInfo] = useState({ description: '', coverUrl: '', isFree: false, track: '', trackGroup: '' });
+  const [info, setInfo] = useState({ description: '', coverUrl: '', isFree: false, track: '', trackGroup: '', code: '' });
   const [lessonDlg, setLessonDlg] = useState<{ sectionId: string; lesson: TreeLesson | null } | null>(null);
   const [deletingLesson, setDeletingLesson] = useState<TreeLesson | null>(null);
   const [busy, setBusy] = useState(false);
@@ -115,17 +116,19 @@ export const AdminCoursesPage: React.FC = () => {
       setNewType(TYPE_META[node.type].child ?? 'SECTION');
       if (node.type === 'CATEGORY') setTrack(node.track ?? 'TOEIC');
       setGroup('');
+      setNewCode('');
       setMode({ kind: 'add', node });
     } else {
       setNewType('COURSE');
       setGroup('');
+      setNewCode('');
       setMode({ kind: 'add', node: { id: '__root', title: 'root', type: 'CATEGORY' } });
     }
   };
   const openEdit = (node: AdminTreeNode) => {
     setTitle(node.title);
     const c = coursesQ.data?.find((x) => x.id === node.id);
-    setInfo({ description: c?.description ?? '', coverUrl: c?.coverUrl ?? '', isFree: !!c?.isFree, track: node.track ?? c?.track ?? '', trackGroup: node.trackGroup ?? c?.trackGroup ?? '' });
+    setInfo({ description: c?.description ?? '', coverUrl: c?.coverUrl ?? '', isFree: !!c?.isFree, track: node.track ?? c?.track ?? '', trackGroup: node.trackGroup ?? c?.trackGroup ?? '', code: node.code ?? c?.code ?? '' });
     setMode({ kind: 'edit', node });
   };
 
@@ -137,16 +140,16 @@ export const AdminCoursesPage: React.FC = () => {
       if (mode.kind === 'edit') {
         if (mode.node.type === 'COURSE') {
           if (info.coverUrl.trim() && !/^https?:\/\//i.test(info.coverUrl.trim())) throw new Error('Link ảnh bìa phải bắt đầu bằng http(s)://');
-          await adminApi.updateCourse(mode.node.id, { title: name, description: info.description.trim(), coverUrl: info.coverUrl.trim() || null, isFree: info.isFree, track: info.track || null, trackGroup: info.trackGroup.trim() || null });
+          await adminApi.updateCourse(mode.node.id, { title: name, description: info.description.trim(), coverUrl: info.coverUrl.trim() || null, isFree: info.isFree, track: info.track || null, trackGroup: info.trackGroup.trim() || null, code: info.code.trim() || undefined });
         }
         else if (mode.node.type === 'SECTION') await adminApi.updateSection(mode.node.id, { title: name });
         toast.success('Đã cập nhật', `"${name}" đã được lưu.`);
       } else if (newType === 'COURSE') {
         const t = mode.node.type === 'CATEGORY' && mode.node.id !== '__root' ? mode.node.track : track;
-        const c = await adminApi.createCourse({ title: name, category, track: t ?? null, trackGroup: group.trim() || null, examType: t === 'TOEIC' || t === 'VSTEP' ? t : null, status: 'DRAFT' });
+        const c = await adminApi.createCourse({ title: name, category, track: t ?? null, trackGroup: group.trim() || null, code: newCode.trim() || undefined, examType: t === 'TOEIC' || t === 'VSTEP' ? t : null, status: 'DRAFT' });
         setOpen((o) => new Set(o).add(`track-${t ?? 'none'}`));
         setSelectedId(c.id);
-        toast.success('Đã thêm khoá học', `"${name}" được tạo ở trạng thái nháp.`);
+        toast.success('Đã thêm khoá học', `"${name}" (mã ${c.code ?? '—'}) được tạo ở trạng thái nháp.`);
       } else {
         await adminApi.createSection({ courseId: mode.node.id, title: name });
         setOpen((o) => new Set(o).add(mode.node.id));
@@ -426,6 +429,7 @@ export const AdminCoursesPage: React.FC = () => {
               <div className="grid gap-3 sm:grid-cols-2">
                 <Select label="Mục chính" value={info.track} onChange={(e) => setInfo((x) => ({ ...x, track: e.target.value }))} options={[{ value: '', label: 'Chưa xếp mục' }, ...TRACKS]} />
                 <Input label="Nhóm trong mục" placeholder="vd Listening · Part 1–4, Lớp 10" value={info.trackGroup} onChange={(e) => setInfo((x) => ({ ...x, trackGroup: e.target.value }))} />
+                <Input label="Mã khoá" placeholder="vd TOEIC-02" value={info.code} onChange={(e) => setInfo((x) => ({ ...x, code: e.target.value.toUpperCase() }))} hint="Mỗi khoá một mã riêng, không trùng khoá khác" />
               </div>
               <Switch checked={info.isFree} onChange={(v) => setInfo((x) => ({ ...x, isFree: v }))} label="Khoá học miễn phí" description="Tắt để chỉ tài khoản VIP học được" />
             </>
@@ -436,6 +440,7 @@ export const AdminCoursesPage: React.FC = () => {
               <div className="grid gap-3 sm:grid-cols-2">
                 <Input label="Nhóm trong mục" placeholder="vd Reading · Part 5–7" value={group} onChange={(e) => setGroup(e.target.value)} />
                 <Select label="Loại khoá" value={category} onChange={(e) => setCategory(e.target.value)} options={CATEGORIES} />
+                <Input label="Mã khoá" placeholder="Để trống để tự cấp mã" value={newCode} onChange={(e) => setNewCode(e.target.value.toUpperCase())} hint="Tự cấp theo mục: TOEIC-02, VSTEP-02…" />
               </div>
             </>
           )}

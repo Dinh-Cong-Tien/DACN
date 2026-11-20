@@ -250,6 +250,8 @@ export interface LibCourse {
   /** Mục chính (TOEIC / VSTEP / THPT) và nhóm trong mục */
   track?: string;
   trackGroup?: string;
+  /** Mã khoá học (TOEIC-01…) */
+  code?: string;
   level?: string;
   coverUrl?: string;
   lessonsCount: number;

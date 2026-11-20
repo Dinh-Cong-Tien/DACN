@@ -588,6 +588,8 @@ model MediaFile {
 model Course {
   id String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
   slug String @db.VarChar(140)
+  /// Mã khoá học (TOEIC-01, VSTEP-01, THPT-01…) — trigger courses_assign_code tự cấp khi tạo khoá
+  code String? @unique @db.VarChar(16)
   title String @db.VarChar(200)
   category CourseCategory
   examType ExamType? @map("exam_type")

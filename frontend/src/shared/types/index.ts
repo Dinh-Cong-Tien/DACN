@@ -144,6 +144,8 @@ export interface Course {
   track?: CourseTrack;
   /** Nhóm trong mục chính (vd "Listening · Part 1–4", "Lớp 10") */
   trackGroup?: string;
+  /** Mã khoá học (TOEIC-01, VSTEP-01, THPT-01…) */
+  code?: string;
   /** Học tuần tự (xong bài trước mới mở bài sau); khoá ôn thi = false */
   isSequential?: boolean;
   level: string;
@@ -388,6 +390,7 @@ export interface ClassRoom {
 export interface ClassCourse {
   id: string;
   slug: string;
+  code?: string;
   title: string;
   track?: CourseTrack;
   trackGroup?: string;
