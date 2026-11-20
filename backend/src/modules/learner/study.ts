@@ -206,10 +206,12 @@ studyRouter.post(
       z.object({ word: z.string().trim().min(1).max(80), meaning: z.string().trim().min(1).max(500), example: z.string().trim().max(500).optional(), pos: z.string().trim().max(12).optional() }),
       req.body
     );
-    const existing = await prisma.word.findFirst({ where: { headword: { equals: body.word, mode: 'insensitive' } }, orderBy: { topicId: 'asc' } });
+    // từ điển chung trước, rồi từ riêng của chính học viên; từ mới tạo thuộc riêng người tạo (không lẫn vào từ điển chung)
+    const find = (createdById: string | null) => prisma.word.findFirst({ where: { headword: { equals: body.word, mode: 'insensitive' }, createdById }, orderBy: { topicId: 'asc' } });
+    const existing = (await find(null)) ?? (await find(userId));
     const word =
       existing ??
-      (await prisma.word.create({ data: { headword: body.word, pos: body.pos || 'word', meaningVi: body.meaning, exampleEn: body.example || null, topicId: null } }));
+      (await prisma.word.create({ data: { headword: body.word, pos: body.pos || 'word', meaningVi: body.meaning, exampleEn: body.example || null, topicId: null, createdById: userId } }));
     const card = await prisma.srsCard.upsert({
       where: { userId_wordId: { userId, wordId: word.id } },
       create: { userId, wordId: word.id },

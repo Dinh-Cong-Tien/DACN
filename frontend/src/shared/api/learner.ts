@@ -280,7 +280,11 @@ export const saveAnswers = (id: string, answers: SaveAnswerItem[], timeSpentSec?
 export const submitAttempt = (id: string, answers: SaveAnswerItem[], timeSpentSec?: number) =>
   api.post<AttemptPayload>(`/learner/attempts/${id}/submit`, { answers, timeSpentSec });
 
-export const useAttempt = (id?: string) => useQuery({ queryKey: K.attempt(id ?? ''), queryFn: () => api.get<AttemptPayload>(`/learner/attempts/${id}`), enabled: !!id && useAuthed(), staleTime: 0 });
+// useAuthed() gọi trước, không đặt sau && — nếu không, số hook đổi khi id từ undefined → có giá trị (React báo sai thứ tự hook, trang sập)
+export const useAttempt = (id?: string) => {
+  const authed = useAuthed();
+  return useQuery({ queryKey: K.attempt(id ?? ''), queryFn: () => api.get<AttemptPayload>(`/learner/attempts/${id}`), enabled: !!id && authed, staleTime: 0 });
+};
 export function useStartAttempt() {
   return useMutation({ mutationFn: startAttempt });
 }
@@ -338,12 +342,14 @@ export function useReview() {
 
 // ---------- Từ vựng ----------
 export const useVocabTopics = () => useQuery({ queryKey: K.vocabTopics, queryFn: () => api.get<VocabTopic[]>('/learner/vocab/topics') , enabled: useAuthed() });
-export const useVocabWords = (topic?: string) =>
-  useQuery({
+export const useVocabWords = (topic?: string) => {
+  const authed = useAuthed();
+  return useQuery({
     queryKey: K.vocabWords(topic ?? ''),
     queryFn: () => api.get<{ topic: { id: string; slug: string; name: string; icon: string; total: number }; words: VocabWordDto[] }>(`/learner/vocab/topics/${topic}/words`),
-    enabled: !!topic && useAuthed(),
+    enabled: !!topic && authed,
   });
+};
 export const useMyWords = () => useQuery({ queryKey: K.myWords, queryFn: () => api.get<VocabWordDto[]>('/learner/vocab/my-words'), enabled: useAuthed() });
 export function useLearnWords() {
   const qc = useQueryClient();
@@ -364,7 +370,10 @@ export const useLeaderboard = (period: 'week' | 'month' | 'all' = 'week') =>
 
 // ---------- Lớp & bài tập ----------
 export const useMyClasses = () => useQuery({ queryKey: K.classes, queryFn: () => api.get<ClassRoomDto[]>('/learner/classes'), enabled: useAuthed() });
-export const useClassDetail = (id?: string) => useQuery({ queryKey: K.classDetail(id ?? ''), queryFn: () => api.get<ClassDetailDto>(`/learner/classes/${id}`), enabled: !!id && useAuthed() });
+export const useClassDetail = (id?: string) => {
+  const authed = useAuthed();
+  return useQuery({ queryKey: K.classDetail(id ?? ''), queryFn: () => api.get<ClassDetailDto>(`/learner/classes/${id}`), enabled: !!id && authed });
+};
 export const useMyAssignments = () => useQuery({ queryKey: K.assignments, queryFn: () => api.get<MyAssignmentsDto>('/learner/assignments'), enabled: useAuthed() });
 /** Phúc khảo bài Viết / Nói đã có điểm */
 export function useAppealAssignment() {

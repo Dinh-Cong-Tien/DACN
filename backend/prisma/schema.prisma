@@ -770,12 +770,15 @@ model Word {
   audioUrl String? @map("audio_url")
   imageUrl String? @map("image_url")
   level CefrLevel?
+  /// Từ học viên tự thêm (nghĩa tự nhập / dịch máy): chỉ của người đó, không thuộc từ điển chung. null = từ điển chung
+  createdById String? @db.Uuid @map("created_by_id")
   orderInTopic Int? @db.SmallInt @map("order_in_topic")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
   srsCardWords SrsCard[] @relation("SrsCard_word")
 
   @@index([topicId])
+  @@index([createdById])
   @@map("words")
 }
 

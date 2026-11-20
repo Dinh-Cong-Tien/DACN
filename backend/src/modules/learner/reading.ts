@@ -586,10 +586,13 @@ readingRouter.post(
     // từ hoặc cụm từ (tối đa 6 từ): "take over", "in charge of"
     const head = body.word.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z' -]/g, ' ').replace(/\s+/g, ' ').trim();
     if (!head || head.split(' ').length > 6) throw badRequest('Chỉ lưu một từ hoặc cụm từ ngắn (tối đa 6 từ)');
-    let word = await prisma.word.findFirst({ where: { headword: { equals: head, mode: 'insensitive' } }, orderBy: { topicId: 'asc' }, select: { id: true, headword: true, meaningVi: true } });
+    // từ điển chung trước; không có thì từ riêng của chính học viên (từ học viên khác tự thêm không dùng chung)
+    const find = (createdById: string | null) =>
+      prisma.word.findFirst({ where: { headword: { equals: head, mode: 'insensitive' }, createdById }, orderBy: { topicId: 'asc' }, select: { id: true, headword: true, meaningVi: true } });
+    let word = (await find(null)) ?? (await find(userId));
     if (!word) {
       if (!body.meaning) throw notFound(`Từ "${head}" chưa có trong từ điển — nhập nghĩa để lưu`);
-      word = await prisma.word.create({ data: { headword: head, pos: head.includes(' ') ? 'phrase' : 'word', meaningVi: body.meaning, exampleEn: body.sentence || null, topicId: null }, select: { id: true, headword: true, meaningVi: true } });
+      word = await prisma.word.create({ data: { headword: head, pos: head.includes(' ') ? 'phrase' : 'word', meaningVi: body.meaning, exampleEn: body.sentence || null, topicId: null, createdById: userId }, select: { id: true, headword: true, meaningVi: true } });
     }
     await prisma.srsCard.upsert({ where: { userId_wordId: { userId, wordId: word.id } }, create: { userId, wordId: word.id }, update: {} });
     const user = await prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true } });

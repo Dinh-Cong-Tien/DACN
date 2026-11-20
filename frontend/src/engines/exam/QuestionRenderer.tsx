@@ -392,7 +392,8 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
         </div>}
       </div>
 
-      <div className="space-y-2.5">
+      {/* phương án của câu chưa trả lời: không cho bôi đen tra nghĩa (tránh lộ đáp án câu từ vựng) */}
+      <div className="space-y-2.5" data-vocab-skip={!showExplanation && !isReadOnly ? '' : undefined}>
         {question.options.map((opt, i) => {
           const isSelected = selectedAnswer === opt.key;
           let style = 'border-slate-200 hover:border-indigo-300 hover:bg-indigo-50/40 text-slate-700 hover:translate-x-0.5';

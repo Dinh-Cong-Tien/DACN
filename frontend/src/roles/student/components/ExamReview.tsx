@@ -125,7 +125,9 @@ export const ExamReview: React.FC<Props> = ({ sections, answers, flagged, onOpen
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
-      if (t.closest('input, textarea, select, [contenteditable="true"]') || e.altKey || e.ctrlKey || e.metaKey) return;
+      // không bắt phím khi đang gõ, khi giữ Shift (Shift + mũi tên để bôi đen tra nghĩa), khi đang có vùng bôi đen, hoặc trong nhóm nút lọc
+      if (t.closest('input, textarea, select, [contenteditable="true"], [role="radiogroup"]') || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      if (window.getSelection && !window.getSelection()?.isCollapsed) return;
       if (e.key === 'ArrowRight') step(1);
       else if (e.key === 'ArrowLeft') step(-1);
       else return;

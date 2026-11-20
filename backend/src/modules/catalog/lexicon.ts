@@ -74,7 +74,7 @@ lexiconRouter.get(
     const term = q.q.toLowerCase();
     const rows = await prisma.$queryRaw<{ id: string }[]>`
       SELECT id FROM words
-      WHERE lower(headword) LIKE ${term + '%'} OR headword % ${term}
+      WHERE created_by_id IS NULL AND (lower(headword) LIKE ${term + '%'} OR headword % ${term})
       ORDER BY (lower(headword) = ${term}) DESC, (lower(headword) LIKE ${term + '%'}) DESC, similarity(headword, ${term}) DESC, length(headword)
       LIMIT ${q.limit * 3}`;
     const words = await prisma.word.findMany({ where: { id: { in: rows.map((r) => r.id) } } });

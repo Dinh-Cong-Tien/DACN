@@ -221,9 +221,22 @@ testsRouter.post(
     );
     const rows = await prisma.question.findMany({ where: { id: { in: body.answers.map((a) => a.questionId) }, deletedAt: null }, include: { passage: { select: { transcript: true } } } });
     const byId = new Map(rows.map((r) => [r.id, r]));
+    // Câu đang nằm trong một lượt thi chưa nộp (trừ phiên luyện Part — vốn đã có đáp án) → không trả đáp án / lời giải / script,
+    // tránh lấy mã câu từ đề đang làm rồi gọi endpoint công khai này để xem đáp án
+    const ids = rows.map((r) => r.id);
+    const locked = new Set(
+      ids.length
+        ? (
+            await prisma.$queryRaw<{ id: string }[]>`
+              SELECT DISTINCT (e->>'questionId') AS id
+              FROM exam_attempts a, jsonb_array_elements(a.question_order) e
+              WHERE a.status = 'IN_PROGRESS' AND a.mode <> 'PART_SESSION' AND (e->>'questionId') = ANY(${ids}::text[])`
+          ).map((r) => r.id)
+        : []
+    );
     return body.answers.map((a) => {
       const qn = byId.get(a.questionId);
-      if (!qn) return { questionId: a.questionId, isCorrect: false, correctAnswer: null, explanation: null };
+      if (!qn || locked.has(qn.id)) return { questionId: a.questionId, isCorrect: false, correctAnswer: null, explanation: null };
       const ans = answerOf(qn.correctAnswer);
       const given = (Array.isArray(a.answer) ? a.answer : a.answer ? [a.answer] : []).map((x) => x.trim());
       const isCorrect = ans.keys.length

@@ -6,7 +6,8 @@
 import { Router } from 'express';
 import { z } from 'zod';
 import { prisma } from '../../lib/prisma';
-import { handler, parse } from '../../core/http';
+import { handler, me, parse } from '../../core/http';
+import { limits, rateLimit } from '../../middleware/rate-limit';
 
 export const translateRouter = Router();
 
@@ -73,6 +74,7 @@ async function machine(q: string): Promise<string | null> {
 
 translateRouter.get(
   '/translate',
+  rateLimit('translate', limits.translate, { key: (req) => me(req).id, message: 'Bạn tra nghĩa quá nhanh, thử lại sau ít giây.' }),
   handler(async (req) => {
     const { q } = parse(z.object({ q: z.string().trim().min(1).max(320) }), req.query);
     const text = q.replace(/[’]/g, "'").replace(/\s+/g, ' ').trim();
@@ -83,7 +85,7 @@ translateRouter.get(
     const tries = key.split(' ').length > 6 ? [] : key.includes(' ') ? [key] : lemmas(key.replace(/[^a-z'-]/g, ''));
     for (const w of tries) {
       if (!w) continue;
-      const rows = await prisma.word.findMany({ where: { headword: { equals: w, mode: 'insensitive' } }, select: { headword: true, pos: true, ipaUs: true, ipaUk: true, meaningVi: true, meaningEn: true }, orderBy: { topicId: 'asc' }, take: 4 });
+      const rows = await prisma.word.findMany({ where: { headword: { equals: w, mode: 'insensitive' }, createdById: null }, select: { headword: true, pos: true, ipaUs: true, ipaUk: true, meaningVi: true, meaningEn: true }, orderBy: { topicId: 'asc' }, take: 4 });
       if (rows.length) {
         const meaning = [...new Set(rows.map((r) => r.meaningVi))].join('; ');
         return remember(key, { text, word: rows[0].headword, ipa: rows[0].ipaUs ?? rows[0].ipaUk, pos: [...new Set(rows.map((r) => r.pos))].join('/'), meaningVi: meaning, meaningEn: rows[0].meaningEn, source: 'dictionary' });

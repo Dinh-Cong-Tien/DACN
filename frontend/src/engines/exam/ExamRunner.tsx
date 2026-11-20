@@ -149,6 +149,9 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (confirmOpen || exitOpen) return;
+      // đang gõ bài Viết / ô nhập, hoặc giữ phím bổ trợ → không bắt phím tắt (gõ "a" không được chọn đáp án A, "f" không đánh dấu)
+      const t = e.target as HTMLElement | null;
+      if (t?.closest?.('input, textarea, select, [contenteditable="true"]') || e.altKey || e.ctrlKey || e.metaKey) return;
       const k = e.key.toUpperCase();
       if (e.key === 'ArrowRight') setCurrentIndex((i) => Math.min(allQuestions.length - 1, i + 1));
       if (e.key === 'ArrowLeft') setCurrentIndex((i) => Math.max(0, i - 1));

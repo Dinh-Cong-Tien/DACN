@@ -10,7 +10,7 @@ import { cn } from '@/shared/utils';
 import { Button } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
 import { errorMessage } from '@/shared/api/client';
-import { removeWord, saveWord, translateText, useInvalidateSavedWords, useSavedWords, type SavedWord, type Translation } from '@/shared/api/vocabNotes';
+import { lemmasOf, removeWord, saveWord, translateText, useInvalidateSavedWords, useSavedWords, type SavedWord, type Translation } from '@/shared/api/vocabNotes';
 import './VocabCapture.css';
 
 type Pick = { text: string; sentence: string; x: number; top: number; bottom: number };
@@ -232,6 +232,9 @@ export const VocabCapture: React.FC<{ children: React.ReactNode; className?: str
       if (!sel || sel.isCollapsed || !sel.rangeCount || !ref.current) return;
       const range = sel.getRangeAt(0);
       if (!ref.current.contains(range.commonAncestorContainer)) return;
+      // vùng không tra (phương án của câu chưa trả lời, thanh gợi ý…) → bỏ qua
+      const el = (n: Node) => (n.nodeType === Node.TEXT_NODE ? n.parentElement : (n as Element));
+      if (el(range.startContainer)?.closest('[data-vocab-skip]') || el(range.endContainer)?.closest('[data-vocab-skip]')) return;
       const raw = sel.toString();
       const text = normalize(raw);
       if (!text || text.length < 2 || text.length > 60 || text.split(' ').length > 6 || !/[a-z]{2}/i.test(text)) return;
@@ -248,7 +251,8 @@ export const VocabCapture: React.FC<{ children: React.ReactNode; className?: str
     };
     const onKeyUp = (e: KeyboardEvent) => e.shiftKey && later();
     const onDown = (e: Event) => !(e.target as HTMLElement | null)?.closest?.('[data-vocab-popover]') && setPick(null);
-    const onScroll = () => setPick(null);
+    // đang gõ nghĩa trong khung (bàn phím ảo trên điện thoại làm trang cuộn) → giữ khung
+    const onScroll = () => !document.activeElement?.closest('[data-vocab-popover]') && setPick(null);
     document.addEventListener('mouseup', later);
     document.addEventListener('touchend', later);
     document.addEventListener('keyup', onKeyUp);
@@ -266,7 +270,12 @@ export const VocabCapture: React.FC<{ children: React.ReactNode; className?: str
     };
   }, []);
 
-  const savedOf = (text: string) => saved?.find((w) => w.word.toLowerCase() === text.toLowerCase());
+  // khớp cả dạng biến đổi: bôi "elevators" vẫn nhận ra từ đã lưu "elevator"
+  const savedOf = (text: string) => {
+    const t = text.toLowerCase();
+    const forms = t.includes(' ') ? [t] : lemmasOf(t);
+    return saved?.find((w) => forms.includes(w.word.toLowerCase()));
+  };
 
   return (
     <div ref={ref} className={className}>

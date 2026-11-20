@@ -24,6 +24,8 @@ export const limits = {
   refresh: { max: envNum('RATE_LIMIT_REFRESH_PER_5MIN', 120), windowMs: 5 * 60_000 },
   /** Tra từ điển của khách (chưa đăng nhập) theo IP */
   guestDictionary: { max: envNum('RATE_LIMIT_GUEST_DICT_PER_MIN', 30), windowMs: 60_000 },
+  /** Tra nghĩa khi bôi đen (có dịch máy qua dịch vụ ngoài) — theo từng học viên */
+  translate: { max: envNum('RATE_LIMIT_TRANSLATE_PER_MIN', 60), windowMs: 60_000 },
   /** Chat hỗ trợ / liên hệ / nhận bản tin của khách theo IP */
   guestForms: { max: envNum('RATE_LIMIT_GUEST_FORMS_PER_10MIN', 20), windowMs: 10 * 60_000 },
 } as const;

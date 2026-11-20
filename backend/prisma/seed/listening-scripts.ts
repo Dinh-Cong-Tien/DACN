@@ -28,11 +28,13 @@ export async function applyListeningScripts(): Promise<string> {
 
   const tr = readJson<Record<string, string>>('listening-transcripts.json') ?? {};
   let t = 0;
+  // truyền mẫu regex làm tham số: viết thẳng '\s' trong template literal JS sẽ thành chữ 's'
+  const LABELLED = String.raw`^\s*(Man|Woman|M|W|Speaker|Narrator)\s*\d*\s*:`;
   for (const [url, text] of Object.entries(tr)) {
     t += await prisma.$executeRaw`
       UPDATE passages SET transcript = ${text}, updated_at = now()
       WHERE audio_url = ${url} AND part IN ('TOEIC_P3', 'TOEIC_P4') AND transcript IS DISTINCT FROM ${text}
-        AND (transcript IS NULL OR transcript !~ '^\s*(Man|Woman|M|W)\s*:')`;
+        AND (transcript IS NULL OR transcript !~ ${LABELLED})`;
   }
   out.push(`Lời thoại Part 3/4: cập nhật ${t} đoạn (${Object.keys(tr).length} audio)`);
 
