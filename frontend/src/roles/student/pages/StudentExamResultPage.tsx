@@ -1,12 +1,12 @@
-import React, { useMemo, useState } from 'react';
+import React, { useMemo } from 'react';
 import { fireConfetti } from '@/shared/components/motion/confetti';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
-import { Clock, RotateCcw, BookmarkPlus, Share2, Flag, CheckCircle2, XCircle, Headphones } from 'lucide-react';
+import { Clock, RotateCcw, Share2, Flag, CheckCircle2, XCircle } from 'lucide-react';
 import { VocabCapture } from '@/shared/components/vocab/VocabCapture';
 import { ExamStudyCard } from '@/roles/student/components/ExamStudyCard';
+import { ExamReview } from '@/roles/student/components/ExamReview';
 import { useDocumentTitle } from '@/shared/hooks';
-import { Badge, Button, Card, CardHeader, PageHeader, RingProgress, Tabs, EmptyState } from '@/shared/components/ui';
-import { QuestionRenderer } from '@/engines';
+import { Button, PageHeader, RingProgress, EmptyState } from '@/shared/components/ui';
 import { useAttempt, useAttempts } from '@/shared/api/learner';
 import { errorMessage } from '@/shared/api/client';
 import { toast } from '@/shared/stores/uiStore';
@@ -32,9 +32,6 @@ export const StudentExamResultPage: React.FC = () => {
   const latest = useAttempts({ testId: id, pageSize: 1 }, !attemptParam);
   const attemptId = attemptParam ?? latest.data?.items[0]?.id;
   const { data: payload, isLoading, error } = useAttempt(attemptId);
-  const [tab, setTab] = useState('wrong');
-  // Script nghe: mặc định ẩn, mỗi câu có nút Ẩn/Hiện; nút ở đầu danh sách mở / đóng tất cả
-  const [allScripts, setAllScripts] = useState(false);
   const test = payload?.test;
   const setup = payload?.attempt.setup;
   const practice = setup?.mode === 'PRACTICE' || (!!payload && payload.attempt.mode !== 'FULL');
@@ -86,8 +83,6 @@ export const StudentExamResultPage: React.FC = () => {
   const maxScore = practice ? result.total : payload.result!.summary.maxScore || (isVstep ? 10 : 990);
   const wrong = questions.filter((q) => result.answers[q.id] !== getCorrectKey(q));
   const flaggedQ = questions.filter((q) => result.flagged.includes(q.id));
-  const list = tab === 'all' ? questions : tab === 'wrong' ? wrong : flaggedQ;
-  const hasScript = list.some((q) => q.script?.lines?.length);
   // Điểm từng kỹ năng (đề full): TOEIC Nghe/Đọc thang 495; VSTEP 4 kỹ năng thang 10
   const skillScores: { label: string; value?: number; max: number }[] = practice
     ? []
@@ -183,7 +178,7 @@ export const StudentExamResultPage: React.FC = () => {
             <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-slate-200 bg-slate-200 sm:grid-cols-4">
               {[
                 { icon: CheckCircle2, label: 'Câu đúng', value: `${result.correctCount}/${result.total}`, hint: `${pct}% chính xác` },
-                { icon: XCircle, label: 'Câu sai', value: String(wrongAnswered), hint: `${blank} câu bỏ trống` },
+                { icon: XCircle, label: 'Câu sai', value: String(wrongAnswered), hint: `${blank} câu chưa trả lời` },
                 { icon: Clock, label: 'Thời gian', value: formatDuration(result.timeSpentSec), hint: `${Math.round(result.timeSpentSec / Math.max(1, result.total))}s / câu` },
                 { icon: Flag, label: 'Đánh dấu', value: String(flaggedQ.length), hint: 'câu cần xem lại' },
               ].map((s) => (
@@ -229,52 +224,7 @@ export const StudentExamResultPage: React.FC = () => {
       <VocabCapture>
       <ExamStudyCard attemptId={attemptId} enabled={test.examType === 'TOEIC' && !pending} />
 
-      <Card hard className="animate-fade-up" padding="none">
-        <div className="p-5 border-b-2 border-slate-900/10 flex flex-col md:flex-row md:items-center justify-between gap-3">
-          <CardHeader title="Xem lại bài làm" subtitle="Đáp án đúng, giải thích chi tiết và phân loại lỗi" icon={<CheckCircle2 />} className="mb-0" />
-          <div className="flex items-center gap-2 flex-wrap">
-            <Tabs
-              variant="pill"
-              value={tab}
-              onChange={setTab}
-              items={[
-                { key: 'all', label: 'Tất cả', count: questions.length },
-                { key: 'wrong', label: 'Câu sai', count: wrong.length },
-                { key: 'flag', label: 'Đánh dấu', icon: <Flag />, count: flaggedQ.length },
-              ]}
-            />
-            {hasScript && (
-              <Button size="sm" variant={allScripts ? 'primary' : 'outline'} leftIcon={<Headphones className="w-4 h-4" />} onClick={() => setAllScripts((v) => !v)} aria-pressed={allScripts}>
-                {allScripts ? 'Ẩn tất cả script' : 'Hiện tất cả script'}
-              </Button>
-            )}
-            <Button size="sm" variant="soft" leftIcon={<BookmarkPlus className="w-4 h-4" />} onClick={() => navigate('/app/mistakes')}>
-              Lưu lỗi sai
-            </Button>
-          </div>
-        </div>
-        <div className="p-5 space-y-5 bg-paper">
-          {list.length === 0 ? (
-            <EmptyState title="Không có câu nào" description={tab === 'wrong' ? 'Bạn không sai câu nào. Xuất sắc!' : 'Bạn chưa đánh dấu câu nào trong bài thi.'} compact />
-          ) : (
-            list.map((q, i) => (
-              <div key={q.id} className="animate-fade-up" style={{ animationDelay: `${i * 40}ms` }}>
-                <div className="flex items-center gap-2 mb-2">
-                  <Badge tone={result.answers[q.id] === getCorrectKey(q) ? 'emerald' : 'violet'} solid size="xs">
-                    {result.answers[q.id] ? (result.answers[q.id] === getCorrectKey(q) ? 'Đúng' : `Bạn chọn ${result.answers[q.id]}`) : 'Bỏ trống'}
-                  </Badge>
-                  {result.flagged.includes(q.id) && (
-                    <Badge tone="amber" size="xs" icon={<Flag className="w-3 h-3" />}>
-                      Đã đánh dấu
-                    </Badge>
-                  )}
-                </div>
-                <QuestionRenderer question={q} index={questions.indexOf(q)} selectedAnswer={result.answers[q.id]} onSelectAnswer={() => undefined} showExplanation isReadOnly hideAudio scriptOpen={allScripts} />
-              </div>
-            ))
-          )}
-        </div>
-      </Card>
+      <ExamReview sections={test.sections} answers={result.answers} flagged={result.flagged} onOpenMistakes={() => navigate('/app/mistakes')} />
       </VocabCapture>
     </div>
   );

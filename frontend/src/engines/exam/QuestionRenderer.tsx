@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { createPortal } from 'react-dom';
 import { IQuestion } from '@toeic-vstep/shared';
-import { BookmarkPlus, CheckCircle2, ChevronDown, XCircle, FileText, Flag, Lightbulb, Image as ImageIcon, Volume2, Headphones } from 'lucide-react';
+import { BookmarkPlus, CheckCircle2, ChevronDown, MinusCircle, XCircle, FileText, Flag, Lightbulb, Image as ImageIcon, Volume2, Headphones } from 'lucide-react';
 import { cn, getCorrectKey } from '@/shared/utils';
 import { AudioPlayer } from '@/shared/components/media/AudioPlayer';
 import { SpeakPlayer } from '@/shared/components/media/SpeakPlayer';
@@ -9,6 +9,7 @@ import { Badge, Button } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { api, errorMessage } from '@/shared/api/client';
+import './QuestionRenderer.css';
 
 /** Nhãn chủ điểm dạng chữ; bỏ id kỹ thuật (UUID của skill_tags) trả về từ API */
 const readableTags = (tags?: string[]) => (tags ?? []).filter((t) => !/^[0-9a-f]{8}-[0-9a-f]{4}-/i.test(t));
@@ -23,8 +24,11 @@ export interface QuestionRendererProps {
   examMode?: boolean; // audio chỉ phát 1 lần, không tua
   hidePassage?: boolean; // khi passage đã render ở ngoài (nhóm câu)
   allowFlagReport?: boolean;
-  /** plain: viền mảnh, không bóng cứng (trang marketing); mặc định giữ kiểu của khu luyện tập */
-  variant?: 'default' | 'plain';
+  /** plain: viền mảnh, không bóng cứng (trang marketing); bare: không khung (đặt trong khung có sẵn — trang xem lại bài);
+   *  mặc định giữ kiểu của khu luyện tập */
+  variant?: 'default' | 'plain' | 'bare';
+  /** Nhãn trạng thái ở góc phải dòng câu hỏi (trang xem lại: Đúng / Sai / Chưa trả lời) */
+  status?: React.ReactNode;
   /** Ẩn nhãn Part/level (khi tiêu đề Part đã hiện ở ngoài) */
   hideMeta?: boolean;
   /** Ẩn thanh phát audio (đề thi thật không cho nghe lại — cả khi xem lại bài) */
@@ -216,8 +220,8 @@ const PassageText: React.FC<{ content: string; full?: boolean; lookup?: boolean 
   );
 };
 
-export const PassageBlock: React.FC<{ passage: NonNullable<IQuestion['passage']>; examMode?: boolean; className?: string; full?: boolean; hideAudio?: boolean; lookup?: boolean }> = ({ passage, examMode, className, full, hideAudio, lookup }) => (
-  <div className={cn('rounded-2xl border border-slate-200 bg-slate-50/70 p-4 md:p-5 space-y-3 animate-fade-in', className)}>
+export const PassageBlock: React.FC<{ passage: NonNullable<IQuestion['passage']>; examMode?: boolean; className?: string; full?: boolean; hideAudio?: boolean; lookup?: boolean; bare?: boolean }> = ({ passage, examMode, className, full, hideAudio, lookup, bare }) => (
+  <div className={cn(bare ? 'space-y-3' : 'rounded-2xl border border-slate-200 bg-slate-50/70 p-4 md:p-5 space-y-3 animate-fade-in', className)}>
     {passage.title && (
       <h4 className="font-bold text-slate-800 text-sm flex items-center gap-2">
         <FileText className="w-4 h-4 text-indigo-600" />
@@ -288,23 +292,23 @@ const ScriptPanel: React.FC<{ question: IQuestion; correctKey: string; index?: n
     const correctLine = l.label === `(${correctKey})`;
     const evidence = !correctLine && conversation && l.kind !== 'question' && isEvidence(l.en, quotes);
     return (
-      <li key={i} className={cn('flex gap-3 rounded-lg px-2 py-1.5 text-sm leading-relaxed', correctLine && 'bg-emerald-500/10', evidence && 'bg-amber-500/10', current && 'bg-indigo-500/10')}>
+      <li key={i} className={cn('flex gap-3 rounded-lg px-2 py-1.5 text-sm leading-relaxed', correctLine && 'qr-ok qr-tint', evidence && 'qr-warn qr-tint', current && 'qr-info qr-tint')}>
         {l.label ? (
-          <span className={cn('w-14 shrink-0 pt-0.5 text-xs font-semibold sm:w-16', correctLine ? 'text-emerald-700' : current ? 'text-indigo-700' : 'text-slate-400')}>{l.label}</span>
+          <span className={cn('w-14 shrink-0 pt-0.5 text-xs font-semibold sm:w-16', correctLine ? 'qr-ink' : current ? 'qr-ink' : 'text-slate-500')}>{l.label}</span>
         ) : (
-          <span className="w-6 shrink-0 pt-0.5 text-right text-xs tabular-nums text-slate-300">{i + 1}</span>
+          <span className="w-6 shrink-0 pt-0.5 text-right text-xs tabular-nums text-slate-400">{i + 1}</span>
         )}
         <span className="min-w-0">
           <span className="text-slate-800">{l.en}</span>
-          {l.vi && <span className="block text-[13px] text-slate-500">{l.vi}</span>}
-          {evidence && <span className="mt-0.5 block text-[11px] font-semibold text-amber-700">Căn cứ trong lời giải</span>}
-          {current && <span className="mt-0.5 block text-[11px] font-semibold text-indigo-700">Câu bạn đang xem</span>}
+          {l.vi && <span className="block text-[13px] text-slate-600">{l.vi}</span>}
+          {evidence && <span className="qr-ink mt-0.5 block text-[11px] font-semibold">Căn cứ trong lời giải</span>}
+          {current && <span className="qr-ink mt-0.5 block text-[11px] font-semibold">Câu bạn đang xem</span>}
         </span>
       </li>
     );
   };
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white" data-script-panel>
+    <div className="rounded-xl border border-slate-200 bg-white" data-script-panel>
       <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3">
         <span className="flex min-w-0 items-center gap-2 text-sm font-semibold text-slate-800">
           <Headphones className="h-4 w-4 shrink-0 text-indigo-600" /> Script audio{index !== undefined ? ` · câu ${index + 1}` : ''}
@@ -343,9 +347,11 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   hideMeta = false,
   hideAudio = false,
   scriptOpen = false,
+  status,
   className,
 }) => {
-  const plain = variant === 'plain';
+  const bare = variant === 'bare';
+  const plain = variant === 'plain' || bare;
   const correctKey = getCorrectKey(question);
   const isCorrect = selectedAnswer === correctKey;
   const [reported, setReported] = useState(false);
@@ -365,15 +371,16 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   };
 
   return (
-    <div className={cn(plain ? 'bg-white rounded-xl border border-slate-200 p-5 md:p-6 space-y-5' : 'bg-white rounded-3xl border-2 border-slate-900 p-5 md:p-7 shadow-hard space-y-5', className)} key={question.id}>
-      {!hidePassage && question.passage && <PassageBlock passage={question.passage} examMode={examMode} hideAudio={hideAudio} />}
+    <div className={cn(bare ? 'space-y-4' : plain ? 'bg-white rounded-xl border border-slate-200 p-5 md:p-6 space-y-5' : 'bg-white rounded-3xl border-2 border-slate-900 p-5 md:p-7 shadow-hard space-y-5', className)} key={question.id}>
+      {!hidePassage && question.passage && <PassageBlock passage={question.passage} examMode={examMode} hideAudio={hideAudio} bare={bare} />}
 
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-start gap-3 min-w-0">
           {index !== undefined && (plain ? <span className="pt-1.5 text-base md:text-lg font-semibold tabular-nums text-slate-400 shrink-0">{index + 1}.</span> : <span className="w-9 h-9 rounded-xl bg-slate-900 text-amber-300 font-black text-sm flex items-center justify-center shrink-0 border-2 border-slate-900">{index + 1}</span>)}
           <h3 className="text-base md:text-lg font-bold text-slate-900 leading-snug pt-1.5">{question.stem}</h3>
         </div>
-        {!hideMeta && <div className="flex flex-col items-end gap-1.5 shrink-0">
+        {status && <div className="shrink-0 pt-1">{status}</div>}
+        {!hideMeta && !status && <div className="flex flex-col items-end gap-1.5 shrink-0">
           <Badge tone="indigo" size="xs">
             {PART_LABEL[question.partOrSkill] ?? question.partOrSkill}
           </Badge>
@@ -399,14 +406,16 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
             circle = plain ? 'bg-indigo-600 text-white' : 'bg-slate-900 text-amber-300';
           }
           if (showExplanation) {
+            // đáp án đúng: viền + nền xanh; đáp án học viên chọn sai: viền + nền đỏ, có dấu X; còn lại: giữ chữ đọc được
             if (opt.key === correctKey) {
-              style = 'border-emerald-500 bg-emerald-50 text-emerald-900 font-semibold';
-              circle = 'bg-emerald-600 text-white';
+              style = 'qr-ok qr-tint border-2 text-slate-900 font-semibold';
+              circle = 'qr-dot';
             } else if (isSelected && !isCorrect) {
-              style = 'border-rose-400 bg-rose-50 text-rose-900 animate-shake';
-              circle = 'bg-rose-600 text-white';
+              style = 'qr-bad qr-tint border-2 text-slate-900';
+              circle = 'qr-dot';
             } else {
-              style = 'border-slate-200 text-slate-400 opacity-70';
+              style = 'border-slate-200 text-slate-600';
+              circle = plain ? 'border border-slate-300 text-slate-500' : 'bg-slate-100 text-slate-500';
             }
           }
           return (
@@ -421,8 +430,18 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                 <span className={cn('rounded-full flex items-center justify-center text-xs shrink-0 transition-all duration-300', plain ? 'w-7 h-7 font-semibold' : 'w-8 h-8 font-black', circle)}>{opt.key}</span>
                 <span className="leading-snug">{opt.text}</span>
               </div>
-              {showExplanation && opt.key === correctKey && <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 animate-pop" />}
-              {showExplanation && isSelected && !isCorrect && <XCircle className="w-5 h-5 text-rose-600 shrink-0 animate-pop" />}
+              {showExplanation && opt.key === correctKey && (
+                <span className="qr-ink flex shrink-0 items-center gap-1.5 text-xs font-semibold">
+                  <span className="max-sm:hidden">{isSelected ? 'Bạn chọn · Đúng' : 'Đáp án đúng'}</span>
+                  <CheckCircle2 className="h-5 w-5" />
+                </span>
+              )}
+              {showExplanation && isSelected && !isCorrect && (
+                <span className="qr-ink flex shrink-0 items-center gap-1.5 text-xs font-semibold">
+                  <span className="max-sm:hidden">Bạn chọn</span>
+                  <XCircle className="h-5 w-5" />
+                </span>
+              )}
             </button>
           );
         })}
@@ -431,20 +450,20 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
       {showExplanation && !!question.script?.lines?.length && <ScriptPanel question={question} correctKey={correctKey} index={index} open={scriptOpen} />}
 
       {showExplanation && (
-        <div className={cn('rounded-2xl border p-4 md:p-5 text-sm animate-fade-up', isCorrect ? 'bg-emerald-50/60 border-emerald-200' : 'bg-amber-50/60 border-amber-200')}>
+        <div className={cn('qr-edge rounded-xl border border-slate-200 bg-slate-50 p-4 md:p-5 text-sm', isCorrect ? 'qr-ok' : selectedAnswer ? 'qr-bad' : 'qr-warn')}>
           <div className="flex items-center justify-between gap-3 mb-2">
-            <p className={cn('font-bold flex items-center gap-2', isCorrect ? 'text-emerald-800' : 'text-amber-800')}>
+            <p className="qr-ink font-bold flex items-center gap-2">
               <Lightbulb className="w-4 h-4" />
-              {isCorrect ? 'Chính xác! Giải thích chi tiết' : `Đáp án đúng là ${correctKey}`}
+              {isCorrect ? 'Chính xác · Giải thích' : selectedAnswer ? `Bạn chọn ${selectedAnswer} · Đáp án đúng là ${correctKey}` : `Bạn chưa trả lời · Đáp án đúng là ${correctKey}`}
             </p>
             {allowFlagReport && (
-              <button onClick={report} disabled={reported} className="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 hover:text-rose-600 disabled:opacity-60 transition">
+              <button onClick={report} disabled={reported} className="inline-flex shrink-0 items-center gap-1 text-[11px] font-semibold text-slate-500 hover:text-rose-600 disabled:opacity-60 transition">
                 <Flag className="w-3.5 h-3.5" />
                 {reported ? 'Đã báo cáo' : 'Báo lỗi câu hỏi'}
               </button>
             )}
           </div>
-          <p className="leading-relaxed text-slate-700 whitespace-pre-line">{question.explanation ?? 'Chưa có lời giải cho câu hỏi này.'}</p>
+          <p className="leading-relaxed text-slate-800 whitespace-pre-line">{question.explanation ?? 'Chưa có lời giải cho câu hỏi này.'}</p>
           {readableTags(question.tags).length > 0 && (
             <div className="flex flex-wrap gap-1.5 mt-3 pt-3 border-t border-black/5">
               {readableTags(question.tags).map((t) => (
@@ -459,3 +478,19 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
     </div>
   );
 };
+
+/** Nhãn trạng thái câu khi xem lại bài: Đúng / Sai (bạn chọn X) / Chưa trả lời */
+export const AnswerStatus: React.FC<{ selected?: string; correctKey: string }> = ({ selected, correctKey }) =>
+  !selected ? (
+    <span className="inline-flex items-center gap-1 rounded-full border border-slate-300 px-2 py-0.5 text-[11px] font-semibold text-slate-600">
+      <MinusCircle className="h-3.5 w-3.5" /> Chưa trả lời
+    </span>
+  ) : selected === correctKey ? (
+    <span className="qr-ok qr-tint qr-ink inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-semibold">
+      <CheckCircle2 className="h-3.5 w-3.5" /> Đúng
+    </span>
+  ) : (
+    <span className="qr-bad qr-tint qr-ink inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-semibold">
+      <XCircle className="h-3.5 w-3.5" /> Sai · chọn {selected}
+    </span>
+  );

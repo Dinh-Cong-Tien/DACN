@@ -1,8 +1,10 @@
 /**
  * GET /learner/attempts/:id/study — Từ vựng & ngữ pháp lấy từ chính nội dung đề đã làm, theo từng Part
  * (không xếp mức độ khó):
- *  - Từ vựng: từ / cụm từ trong từ điển TOEIC xuất hiện ở câu hỏi, phương án, đoạn văn, script nghe của Part đó
- *    (đếm số lần gặp, kèm câu ví dụ trong đề). Bỏ các từ quá thông dụng.
+ *  - Từ vựng: chỉ giữ 2 loại (không đưa từ cũ / dễ):
+ *      multi = từ nhiều nghĩa (từ điển có ≥ 2 nghĩa khác nhau) — kèm các câu trong đề chứa từ và từ loại đoán theo câu,
+ *              để học nghĩa của từ theo đúng ngữ cảnh đã gặp (FE dịch câu, chọn nghĩa khớp);
+ *      new   = từ / cụm từ mới: từ một nghĩa mức B2 trở lên, cụm từ (trừ A1–A2).
  *  - Ngữ pháp: chủ điểm của câu Part 5 (skill tag ngữ pháp) + cấu trúc nhận diện trong văn bản đề
  *    (bị động, hoàn thành, điều kiện, mệnh đề quan hệ, so sánh, câu hỏi đuôi…), kèm câu ví dụ trong đề.
  */
@@ -17,8 +19,39 @@ import { VI_ONLY_PREFIX } from './reading-types';
 
 export const examStudyRouter = Router();
 
-type Entry = { wordId: string; word: string; pos: string; ipa: string | null; meaningVi: string };
+type Sense = { pos: string; meanings: string[]; level: string | null; row: string; split: boolean };
+type Entry = { wordId: string; word: string; pos: string; ipa: string | null; meaningVi: string; senses: Sense[]; minLevel: string | null };
 type Dict = { single: Map<string, Entry>; phrases: Entry[] };
+
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const VI_STOP = new Set('sự việc người cái làm được có của cho một các những bị vào ra lại nhau'.split(' '));
+const viTokens = (m: string) => m.toLowerCase().replace(/[()]/g, ' ').split(/[\s,;/]+/).filter((t) => t.length > 1 && !VI_STOP.has(t));
+
+const posSet = (p: string) => new Set(p.split('/').map((x) => x.trim()).filter(Boolean));
+/** Gom các dòng từ điển của một headword thành các nghĩa thật sự khác nhau:
+ *  - chung chữ chính ("đặt chỗ" / "đặt trước") → một nghĩa;
+ *  - cùng từ loại ("căng tin" / "nhà ăn" đều n) → coi là đồng nghĩa, gộp — trừ khi chính dòng từ điển tách nghĩa bằng "/"
+ *    ("thuật ngữ/điều khoản") → giữ 2 nghĩa. Khác từ loại (plant: trồng v / nhà máy n) → nghĩa khác. */
+function addSense(senses: Sense[], pos: string, meaning: string, level: string | null, row: string) {
+  // "hội chợ/công bằng" (n/adj) → 2 nghĩa; "lên (xe/tàu)" giữ nguyên vì dấu / nằm trong ngoặc
+  const outside = meaning.replace(/\([^)]*\)/g, '');
+  const parts = outside.includes('/') ? meaning.split(/\/(?![^(]*\))/).map((x) => x.trim()).filter(Boolean) : [meaning.trim()];
+  const poss = pos.split('/');
+  const split = parts.length > 1;
+  parts.forEach((m, i) => {
+    const p = parts.length === poss.length ? poss[i] : pos;
+    const toks = new Set(viTokens(m));
+    const ps = posSet(p);
+    const same =
+      senses.find((x) => x.meanings.some((mm) => mm === m || viTokens(mm).some((t) => toks.has(t)))) ??
+      senses.find((x) => [...posSet(x.pos)].some((q) => ps.has(q)) && !(split && x.split) && !(x.split && x.row === row));
+    if (same) {
+      if (!same.meanings.includes(m)) same.meanings.push(m);
+      same.pos = [...new Set([...posSet(same.pos), ...ps])].join('/');
+      if (level && (!same.level || LEVELS.indexOf(level) < LEVELS.indexOf(same.level))) same.level = level;
+    } else senses.push({ pos: [...ps].join('/'), meanings: [m], level, row, split });
+  });
+}
 
 // ---------- Từ điển (cache 10 phút) ----------
 let dictCache: { at: number; dict: Dict } | null = null;
@@ -26,7 +59,7 @@ async function dictionary(): Promise<Dict> {
   if (dictCache && Date.now() - dictCache.at < 600_000) return dictCache.dict;
   const rows = await prisma.word.findMany({
     where: { OR: [{ topic: { examType: 'TOEIC' } }, { topicId: null }] },
-    select: { id: true, headword: true, pos: true, ipaUs: true, ipaUk: true, meaningVi: true, topicId: true },
+    select: { id: true, headword: true, pos: true, ipaUs: true, ipaUk: true, meaningVi: true, level: true, topicId: true },
     orderBy: [{ topicId: 'asc' }],
   });
   const single = new Map<string, Entry>();
@@ -34,19 +67,44 @@ async function dictionary(): Promise<Dict> {
   for (const r of rows) {
     const h = r.headword.toLowerCase().trim();
     if (!h || !r.meaningVi) continue;
-    const e: Entry = { wordId: r.id, word: r.headword, pos: r.pos, ipa: r.ipaUs ?? r.ipaUk ?? null, meaningVi: r.meaningVi };
     const target = h.includes(' ') ? phrases : single;
-    const prev = target.get(h);
-    // nhiều mục cùng từ (n / v) → gộp nghĩa
-    if (prev) {
-      if (!prev.pos.split('/').includes(r.pos)) prev.pos = `${prev.pos}/${r.pos}`;
-      if (!prev.meaningVi.includes(r.meaningVi) && prev.meaningVi.length < 120) prev.meaningVi = `${prev.meaningVi}; ${r.meaningVi}`;
-    } else target.set(h, e);
+    let e = target.get(h);
+    if (!e) {
+      e = { wordId: r.id, word: r.headword, pos: r.pos, ipa: r.ipaUs ?? r.ipaUk ?? null, meaningVi: r.meaningVi, senses: [], minLevel: null };
+      target.set(h, e);
+    }
+    if (!e.ipa) e.ipa = r.ipaUs ?? r.ipaUk ?? null;
+    addSense(e.senses, r.pos, r.meaningVi, r.level, r.id);
+    if (r.level && (!e.minLevel || LEVELS.indexOf(r.level) < LEVELS.indexOf(e.minLevel))) e.minLevel = r.level;
+  }
+  for (const e of [...single.values(), ...phrases.values()]) {
+    e.pos = [...new Set(e.senses.flatMap((x) => x.pos.split('/')))].join('/');
+    e.meaningVi = e.senses.map((x) => x.meanings.join(', ')).join('; ');
   }
   const dict = { single, phrases: [...phrases.values()].filter((p) => p.word.split(' ').length <= 5) };
   dictCache = { at: Date.now(), dict };
   return dict;
 }
+
+/** Loại từ cần học: nhiều nghĩa / mới; null = từ cũ, dễ → bỏ.
+ *  new: từ một nghĩa mức B2+; cụm động từ (phr / v) từ B1 (hoặc chưa xếp mức); cụm danh từ ghép từ B2 */
+const kindOf = (e: Entry): 'multi' | 'new' | null => {
+  if (e.senses.length >= 2) return 'multi';
+  const lv = e.minLevel ? LEVELS.indexOf(e.minLevel) : -1;
+  if (e.word.includes(' ')) return /phr|v/.test(e.pos) ? (lv === -1 || lv >= 2 ? 'new' : null) : lv >= 3 ? 'new' : null;
+  return lv >= 3 ? 'new' : null;
+};
+
+/** Đoán từ loại của từ trong câu theo từ đứng trước (a / the / my → danh từ; to / will / can → động từ) */
+const DET = new Set('a an the my your his her our their its this that these those some any each every no another several many few'.split(' '));
+const AUX = new Set("to will 'll would can could should must might may please don't doesn't didn't won't can't cannot i we you they".split(' '));
+const guessPos = (prev: string | undefined, tok: string): string | undefined => {
+  if (!prev) return undefined;
+  if (DET.has(prev) || /'s$/.test(prev)) return 'n';
+  if (AUX.has(prev)) return 'v';
+  if (/^(?:is|are|was|were|be|been|being|am)$/.test(prev) && /(?:ed|en)$/.test(tok)) return 'v';
+  return undefined;
+};
 
 /** Từ quá thông dụng — không đưa vào danh sách học */
 const STOP = new Set(
@@ -111,7 +169,9 @@ const sentencesOf = (t: string) =>
   clean(t)
     .split(/\n+|(?<=[.!?])\s+(?=["'A-Z(])/)
     .map((s) => s.replace(/\s+/g, ' ').trim())
-    .filter((s) => s.length > 3 && /[a-z]/i.test(s) && !/[à-ỹđ]/i.test(s));
+    .filter((s) => s.length > 3 && /[a-z]/i.test(s) && !/[à-ỹđ]/i.test(s))
+    // bỏ phần đọc số câu ("Question 32: …") — chỉ giữ nội dung câu hỏi
+    .map((s) => s.replace(/^(?:Question|Number)\s+\d+\s*[:.]\s*/i, ''));
 
 examStudyRouter.get(
   '/attempts/:id/study',
@@ -174,12 +234,17 @@ examStudyRouter.get(
       .map((p) => {
         const { sentences, tagCount } = parts.get(p)!;
         const uniq = [...new Set(sentences)];
-        // ---- từ vựng
-        const found = new Map<string, Entry & { count: number; example: string }>();
-        const hit = (e: Entry, s: string) => {
-          const f = found.get(e.wordId);
-          if (f) f.count++;
-          else found.set(e.wordId, { ...e, count: 1, example: s.slice(0, 240) });
+        // ---- từ vựng: chỉ từ nhiều nghĩa + từ mới; mỗi từ giữ tối đa 3 câu khác nhau trong đề (kèm từ loại đoán theo câu)
+        type Found = Entry & { kind: 'multi' | 'new'; count: number; contexts: { text: string; form: string; pos?: string }[] };
+        const found = new Map<string, Found>();
+        const hit = (e: Entry, s: string, form: string, pos?: string) => {
+          const kind = kindOf(e);
+          if (!kind) return;
+          let f = found.get(e.wordId);
+          if (!f) found.set(e.wordId, (f = { ...e, kind, count: 0, contexts: [] }));
+          f.count++;
+          const norm = (t: string) => t.toLowerCase().replace(/[^a-z ]/g, '').trim();
+          if (f.contexts.length < 3 && !f.contexts.some((c) => norm(c.text) === norm(s))) f.contexts.push({ text: s.replace(/\s+\d{1,3}\.?$/, '').slice(0, 260), form, pos });
         };
         for (const s of uniq) {
           const low = ` ${s.toLowerCase().replace(/[^a-z' ]/g, ' ').replace(/\s+/g, ' ')} `;
@@ -187,24 +252,44 @@ examStudyRouter.get(
           for (const ph of dict.phrases) {
             const h = ph.word.toLowerCase();
             if (low.includes(` ${h} `)) {
-              hit(ph, s);
+              hit(ph, s, ph.word);
               h.split(' ').forEach((w) => inPhrase.add(w));
             }
           }
-          for (const tok of low.split(' ')) {
+          const toks = low.trim().split(' ');
+          toks.forEach((tok, i) => {
             const w = tok.replace(/^'+|'+$/g, '').replace(/'s$/, '');
-            if (w.length < 3 || STOP.has(w) || inPhrase.has(w)) continue;
+            if (w.length < 3 || STOP.has(w) || inPhrase.has(w)) return;
             for (const l of lemmas(w)) {
               if (STOP.has(l)) break;
               const e = dict.single.get(l);
               if (e) {
-                hit(e, s);
+                hit(e, s, w, guessPos(toks[i - 1], w));
                 break;
               }
             }
-          }
+          });
         }
-        const words = [...found.values()].sort((a, b) => b.count - a.count || a.word.localeCompare(b.word));
+        const rank = (a: Found, b: Found) => b.count - a.count || a.word.localeCompare(b.word);
+        const multi = [...found.values()].filter((f) => f.kind === 'multi').sort(rank);
+        const fits = (f: Found) => {
+          const ps = posSet(f.pos);
+          const guessed = f.contexts.filter((c) => c.pos);
+          return f.word.includes(' ') || !guessed.length || guessed.length < f.contexts.length || guessed.some((c) => ps.has(c.pos!) || (c.pos === 'v' && [...ps].some((q) => q.startsWith('v'))));
+        };
+        // từ mới: bỏ nếu mọi câu đều cho thấy từ loại khác nghĩa trong từ điển (bag "đóng bao" v, nhưng đề dùng danh từ)
+        const fresh = [...found.values()].filter((f) => f.kind === 'new' && fits(f)).sort(rank);
+        const words = [...multi.slice(0, 80), ...fresh.slice(0, 80)].map((f) => ({
+          wordId: f.wordId,
+          word: f.word,
+          ipa: f.ipa,
+          pos: f.pos,
+          kind: f.kind,
+          level: f.minLevel,
+          count: f.count,
+          senses: f.senses.map((x) => ({ pos: x.pos, meaningVi: x.meanings.join(', '), level: x.level })),
+          contexts: f.contexts,
+        }));
         // ---- ngữ pháp: chủ điểm câu Part 5 trước, rồi cấu trúc nhận diện trong văn bản
         const grammar: { key: string; name: string; slug: string | null; count: number; source: 'question' | 'text'; examples: { text: string; match?: string }[] }[] = [];
         for (const [t, c] of [...tagCount.entries()].sort((a, b) => b[1].n - a[1].n)) {
@@ -223,7 +308,7 @@ examStudyRouter.get(
           if (n) grammar.push({ key: r.key, name: r.name, slug: r.slug, count: n, source: 'text', examples: ex });
         }
         const fe = partToFe(p);
-        return { part: fe, name: PART_NAME[fe] ?? fe, sentences: uniq.length, totalWords: words.length, words: words.slice(0, 120), grammar };
+        return { part: fe, name: PART_NAME[fe] ?? fe, sentences: uniq.length, multiCount: multi.length, newCount: fresh.length, words, grammar };
       });
     return { parts: out };
   })

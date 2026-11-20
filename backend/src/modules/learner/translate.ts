@@ -1,5 +1,5 @@
 /**
- * GET /learner/translate?q=… — nghĩa tiếng Việt của từ / cụm từ học viên bôi đen khi xem lại bài.
+ * GET /learner/translate?q=… — nghĩa tiếng Việt của từ / cụm từ học viên bôi đen khi xem lại bài (và dịch câu ví dụ ≤ 320 ký tự).
  *   1) Từ điển OrbiLingo (khớp đúng, rồi dạng gốc: elevators → elevator) — có phiên âm, từ loại
  *   2) Không có trong từ điển → dịch máy (Google dict-chrome, dự phòng MyMemory); cache trong bộ nhớ
  */
@@ -48,12 +48,13 @@ async function machine(q: string): Promise<string | null> {
 translateRouter.get(
   '/translate',
   handler(async (req) => {
-    const { q } = parse(z.object({ q: z.string().trim().min(1).max(120) }), req.query);
+    const { q } = parse(z.object({ q: z.string().trim().min(1).max(320) }), req.query);
     const text = q.replace(/[’]/g, "'").replace(/\s+/g, ' ').trim();
     const key = text.toLowerCase();
     const hit = cache.get(key);
     if (hit) return hit;
-    const tries = key.includes(' ') ? [key] : lemmas(key.replace(/[^a-z'-]/g, ''));
+    // câu dài (dịch câu ví dụ trong đề) → dịch máy luôn
+    const tries = key.split(' ').length > 6 ? [] : key.includes(' ') ? [key] : lemmas(key.replace(/[^a-z'-]/g, ''));
     for (const w of tries) {
       if (!w) continue;
       const rows = await prisma.word.findMany({ where: { headword: { equals: w, mode: 'insensitive' } }, select: { headword: true, pos: true, ipaUs: true, ipaUk: true, meaningVi: true, meaningEn: true }, orderBy: { topicId: 'asc' }, take: 4 });

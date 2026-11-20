@@ -1,0 +1,46 @@
+/*
+ * Màu trạng thái khi xem lại bài (đúng / sai / lời giải) — đủ tương phản ở cả chế độ sáng và tối.
+ * Không dùng nền pastel bg-*-50 (chế độ tối giữ bảng màu gốc → khối sáng chói, chữ bị chìm).
+ */
+.qr-ok {
+  --qr: 4 120 87;
+}
+.qr-bad {
+  --qr: 190 18 60;
+}
+.qr-warn {
+  --qr: 161 98 7;
+}
+.qr-info {
+  --qr: 67 56 202;
+}
+.dark .qr-ok {
+  --qr: 74 222 160;
+}
+.dark .qr-bad {
+  --qr: 253 128 150;
+}
+.dark .qr-warn {
+  --qr: 252 200 80;
+}
+.dark .qr-info {
+  --qr: 165 160 255;
+}
+
+.qr-tint {
+  background-color: rgb(var(--qr) / 0.08);
+  border-color: rgb(var(--qr) / 0.55);
+}
+.dark .qr-tint {
+  background-color: rgb(var(--qr) / 0.1);
+}
+.qr-ink {
+  color: rgb(var(--qr));
+}
+.qr-dot {
+  background-color: rgb(var(--qr));
+  color: rgb(var(--surface));
+}
+.qr-edge {
+  border-left: 3px solid rgb(var(--qr));
+}

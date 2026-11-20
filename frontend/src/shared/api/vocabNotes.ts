@@ -71,14 +71,29 @@ export async function lookupWord(text: string): Promise<DictEntry | null> {
   return null;
 }
 
+export interface StudySense {
+  pos: string;
+  meaningVi: string;
+  level: string | null;
+}
+export interface StudyContext {
+  text: string;
+  /** dạng từ xuất hiện trong câu (booked, files…) */
+  form: string;
+  /** từ loại đoán theo từ đứng trước (n / v) */
+  pos?: string;
+}
 export interface StudyWord {
   wordId: string;
   word: string;
   pos: string;
   ipa: string | null;
-  meaningVi: string;
+  /** multi = từ nhiều nghĩa (học nghĩa theo câu trong đề) · new = từ / cụm từ mới (B2+) */
+  kind: 'multi' | 'new';
+  level: string | null;
   count: number;
-  example: string;
+  senses: StudySense[];
+  contexts: StudyContext[];
 }
 export interface StudyGrammar {
   key: string;
@@ -93,7 +108,8 @@ export interface ExamStudyPart {
   part: string;
   name: string;
   sentences: number;
-  totalWords: number;
+  multiCount: number;
+  newCount: number;
   words: StudyWord[];
   grammar: StudyGrammar[];
 }
@@ -124,4 +140,28 @@ export async function translateText(text: string): Promise<Translation | null> {
   const r = await api.get<Translation>('/learner/translate', { q: text }).catch(() => null);
   if (r?.meaningVi) trCache.set(k, r);
   return r;
+}
+
+/** Dịch câu ví dụ trong đề (để chọn nghĩa đúng ngữ cảnh) — tối đa 3 yêu cầu cùng lúc, có cache */
+const sentenceCache = new Map<string, Promise<string | null>>();
+let running = 0;
+const waiting: (() => void)[] = [];
+const slot = () => (running < 3 ? Promise.resolve() : new Promise<void>((r) => waiting.push(r)));
+export function translateSentence(text: string): Promise<string | null> {
+  const k = text.trim();
+  const hit = sentenceCache.get(k);
+  if (hit) return hit;
+  const p = slot().then(async () => {
+    running++;
+    try {
+      const r = await api.get<Translation>('/learner/translate', { q: k.slice(0, 320) }).catch(() => null);
+      return r?.meaningVi ?? null;
+    } finally {
+      running--;
+      waiting.shift()?.();
+    }
+  });
+  sentenceCache.set(k, p);
+  p.then((v) => v === null && sentenceCache.delete(k));
+  return p;
 }
