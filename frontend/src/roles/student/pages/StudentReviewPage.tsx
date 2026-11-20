@@ -29,6 +29,8 @@ export const StudentReviewPage: React.FC = () => {
   const { data: myWords = [] } = useMyWords();
   const dueMistakes = due?.mistakes ?? [];
   const dueVocab = due?.words ?? [];
+  // tổng đến hạn đếm đủ ở backend (danh sách chỉ tải tối đa 100 thẻ)
+  const dueTotal = due?.totalDue ?? dueMistakes.length + dueVocab.length;
   const wrongIds = useRef(new Set<string>());
 
   const upcoming = useMemo(() => {
@@ -87,9 +89,9 @@ export const StudentReviewPage: React.FC = () => {
       />
 
       <Stagger className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6" step={70}>
-        <StatCard label="Cần ôn hôm nay" value={dueMistakes.length + dueVocab.length} icon={<RotateCcw />} tone="violet" />
-        <StatCard label="Câu sai" value={dueMistakes.length} icon={<AlertTriangle />} tone="amber" />
-        <StatCard label="Từ vựng" value={dueVocab.length} icon={<BookOpen />} tone="indigo" />
+        <StatCard label="Cần ôn hôm nay" value={dueTotal} icon={<RotateCcw />} tone="violet" />
+        <StatCard label="Câu sai" value={due?.dueMistakes ?? dueMistakes.length} icon={<AlertTriangle />} tone="amber" />
+        <StatCard label="Từ vựng" value={due?.dueWords ?? dueVocab.length} icon={<BookOpen />} tone="indigo" />
         <StatCard label="7 ngày tới" value={due?.upcoming7d ?? upcoming.reduce((a, d) => a + d.mistakes + d.vocab, 0)} icon={<CalendarDays />} tone="sky" />
       </Stagger>
 
@@ -99,8 +101,8 @@ export const StudentReviewPage: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-[1fr_200px]">
               <div className="p-6 space-y-3">
                 <span className="sticker tilt-1 !bg-amber-300">Hôm nay · {formatDate(new Date().toISOString())}</span>
-                <h2 className="font-display text-2xl md:text-3xl font-extrabold leading-tight">{dueMistakes.length + dueVocab.length} mục đang chờ bạn</h2>
-                <p className="text-sm text-indigo-100">Ước tính {Math.max(5, Math.round((dueMistakes.length + dueVocab.length) * 1.5))} phút. Hoàn thành để giữ chuỗi chuyên cần.</p>
+                <h2 className="font-display text-2xl md:text-3xl font-extrabold leading-tight">{dueTotal} mục đang chờ bạn</h2>
+                <p className="text-sm text-indigo-100">Ước tính {Math.max(5, Math.round(dueTotal * 1.5))} phút. Hoàn thành để giữ chuỗi chuyên cần.</p>
                 <div className="flex gap-2 flex-wrap pt-1">
                   <Button variant="white" leftIcon={<Play className="w-4 h-4" />} disabled={dueMistakes.length === 0} onClick={() => setReviewing(true)}>
                     Ôn câu sai

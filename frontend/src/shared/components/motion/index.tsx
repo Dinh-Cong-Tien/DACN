@@ -15,11 +15,12 @@ interface RevealProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 
 /** Hiện phần tử với animation khi cuộn tới viewport */
+/** min-w-0 mặc định: Reveal / Stagger hay làm ô lưới — chữ truncate bên trong không đẩy ô rộng quá màn hình điện thoại */
 export const Reveal: React.FC<RevealProps> = ({ animation = 'fade-up', delay = 0, className, style, children, as = 'div', ...rest }) => {
   const { ref, inView } = useInView<HTMLDivElement>();
   const Tag = as as unknown as React.ElementType;
   return (
-    <Tag ref={ref} className={cn(inView ? `animate-${animation}` : 'opacity-0', className)} style={{ animationDelay: `${delay}ms`, ...style }} {...rest}>
+    <Tag ref={ref} className={cn('min-w-0', inView ? `animate-${animation}` : 'opacity-0', className)} style={{ animationDelay: `${delay}ms`, ...style }} {...rest}>
       {children}
     </Tag>
   );
@@ -42,7 +43,7 @@ export const Stagger: React.FC<StaggerProps> = ({ animation = 'fade-up', step = 
         if (!isValidElement(child)) return child;
         const el = child as React.ReactElement<{ className?: string; style?: React.CSSProperties }>;
         return cloneElement(el, {
-          className: cn(el.props.className, active ? `animate-${animation}` : 'opacity-0'),
+          className: cn('min-w-0', el.props.className, active ? `animate-${animation}` : 'opacity-0'),
           style: { ...(el.props.style ?? {}), animationDelay: `${initialDelay + i * step}ms` },
         });
       })}

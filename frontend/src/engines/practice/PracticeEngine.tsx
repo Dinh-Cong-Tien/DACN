@@ -1,6 +1,6 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { IQuestion } from '@toeic-vstep/shared';
-import { ArrowRight, RotateCcw, AlertCircle, Trophy, Target, Zap, BookmarkPlus, Home, Flame } from 'lucide-react';
+import { ArrowRight, RotateCcw, AlertCircle, Trophy, Target, Zap, BookmarkPlus, Home, Flame, Timer } from 'lucide-react';
 import { QuestionRenderer, PassageBlock } from '../exam/QuestionRenderer';
 import { cn, getCorrectKey } from '@/shared/utils';
 import { Button, Badge, Card, RingProgress, ProgressBar } from '@/shared/components/ui';
@@ -22,10 +22,14 @@ interface PracticeEngineProps {
   allowFlagReport?: boolean;
   /** Nút "Làm lại câu này" sau khi xem đáp án (tắt với bài có chấm đạt / không đạt) */
   allowRetry?: boolean;
+  /** Thời gian từ lúc hiện câu tới lần chọn đáp án đầu tiên (ms) — để lưu attempt_answers.time_spent_ms */
+  onAnswerTimed?: (questionId: string, ms: number) => void;
+  /** Hiện đồng hồ từng câu so với nhịp chuẩn (giây / câu), vd luyện Reading */
+  paceSec?: number;
 }
 
 /** Engine luyện tập: phản hồi tức thì, giải thích, ghi nhận lỗi sai, màn hình tổng kết */
-export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện tập', questions, onMistakeRecorded, onFinishPractice, exitTo = '/app/practice', finishActions, finishNote, allowFlagReport = true, allowRetry = true }) => {
+export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện tập', questions, onMistakeRecorded, onFinishPractice, exitTo = '/app/practice', finishActions, finishNote, allowFlagReport = true, allowRetry = true, onAnswerTimed, paceSec }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedKey, setSelectedKey] = useState<string | undefined>();
   const [isAnswered, setIsAnswered] = useState(false);
@@ -37,6 +41,34 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
 
   const currentQ = questions[currentIndex];
   const total = questions.length;
+  // Đo thời gian mỗi câu: tính từ lúc câu hiện ra tới lần chọn đầu tiên; tab ẩn không tính
+  const shownAt = useRef(Date.now());
+  const hiddenMs = useRef(0);
+  const [qSec, setQSec] = useState(0);
+  const [lockedSec, setLockedSec] = useState<number | null>(null);
+  useEffect(() => {
+    shownAt.current = Date.now();
+    hiddenMs.current = 0;
+    setQSec(0);
+    setLockedSec(null);
+  }, [currentIndex]);
+  useEffect(() => {
+    let hiddenAt = 0;
+    const onVis = () => {
+      if (document.visibilityState === 'hidden') hiddenAt = Date.now();
+      else if (hiddenAt) {
+        hiddenMs.current += Date.now() - hiddenAt;
+        hiddenAt = 0;
+      }
+    };
+    document.addEventListener('visibilitychange', onVis);
+    return () => document.removeEventListener('visibilitychange', onVis);
+  }, []);
+  useEffect(() => {
+    if (!paceSec || isAnswered || finished) return;
+    const t = setInterval(() => setQSec(Math.floor((Date.now() - shownAt.current - hiddenMs.current) / 1000)), 1000);
+    return () => clearInterval(t);
+  }, [paceSec, isAnswered, finished, currentIndex]);
   const groupedPassage = useMemo(
     () => (currentQ?.passage && questions.filter((q) => q.passage?.id === currentQ.passage?.id).length > 1 ? currentQ.passage : null),
     [currentQ, questions]
@@ -60,6 +92,9 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
     setIsAnswered(true);
     // chỉ tính lần trả lời đầu tiên của mỗi câu (làm lại câu không cộng điểm thêm)
     if (correctIds.includes(currentQ.id) || mistakes.includes(currentQ.id)) return;
+    const ms = Math.max(0, Date.now() - shownAt.current - hiddenMs.current);
+    setLockedSec(Math.round(ms / 1000));
+    onAnswerTimed?.(currentQ.id, ms);
     const ok = key === getCorrectKey(currentQ);
     if (ok) {
       setCorrectIds((c) => [...c, currentQ.id]);
@@ -174,6 +209,11 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
             </Badge>
           </div>
           <div className="flex items-center gap-2">
+            {paceSec ? (
+              <Badge tone={(lockedSec ?? qSec) > paceSec ? ((lockedSec ?? qSec) > paceSec * 1.5 ? 'rose' : 'amber') : 'slate'} icon={<Timer className="w-3 h-3" />} className="tabular-nums" title={`Nhịp chuẩn ${paceSec} giây / câu`}>
+                {lockedSec ?? qSec}s / {paceSec}s
+              </Badge>
+            ) : null}
             {combo >= 2 && (
               <Badge tone="amber" solid icon={<Flame className="w-3 h-3" />} className="animate-pop">
                 Combo x{combo}

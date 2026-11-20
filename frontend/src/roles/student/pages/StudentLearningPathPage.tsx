@@ -120,7 +120,8 @@ export const StudentLearningPathPage: React.FC = () => {
                     </div>
                     <div className="relative pl-3 sm:pl-6 pr-4 py-4">
                       {/* Đường nối timeline giữa các bài */}
-                      <div className="absolute left-[33px] sm:left-[45px] top-6 bottom-6 w-[2px] bg-sky-100 -z-0" />
+                      {/* tâm biểu tượng 44px = padding khung (12 / 24px) + padding dòng (12 / 16px) + 22px → đường 2px đặt ở 45 / 61px */}
+                      <div className="absolute left-[45px] sm:left-[61px] top-6 bottom-6 w-[2px] bg-slate-200 -z-0" />
                       <ul className="relative space-y-3">
                         {m.items.map((it, ii) => {
                           const meta = TYPE_META[it.type];
@@ -128,7 +129,7 @@ export const StudentLearningPathPage: React.FC = () => {
                           const isDone = it.status === 'DONE';
                           const isCurrent = it.status === 'CURRENT';
                           const inner = (
-                            <div className={cn('flex items-center gap-3.5 sm:gap-4 px-3 sm:px-4 py-3 rounded-2xl transition-all', !itemLocked && 'hover:bg-sky-50/50 hover:translate-x-0.5', isCurrent && 'bg-sky-50/80 ring-1 ring-inset ring-sky-200')}>
+                            <div className={cn('flex items-center gap-3.5 sm:gap-4 px-3 sm:px-4 py-3 rounded-2xl transition-all', !itemLocked && 'hover:bg-sky-500/[0.06] hover:translate-x-0.5', isCurrent && 'bg-sky-500/10 ring-1 ring-inset ring-sky-500/30')}>
                               {/* Mascot / Video Node */}
                               <div className="relative shrink-0">
                                 {meta.subLabel === 'Video' ? <VideoBadgeIcon size={44} /> : <OwlMascotIcon size={44} />}
@@ -139,14 +140,18 @@ export const StudentLearningPathPage: React.FC = () => {
                                 )}
                               </div>
                               <div className="flex-1 min-w-0">
-                                <p className={cn('text-sm font-semibold truncate', isCurrent ? 'font-bold text-sky-950' : itemLocked ? 'text-slate-400' : 'text-slate-900')}>{it.title}</p>
+                                <p className={cn('text-sm font-semibold truncate', isCurrent ? 'font-bold text-slate-900' : itemLocked ? 'text-slate-400' : 'text-slate-900')}>{it.title}</p>
                                 <div className="flex items-center gap-2 mt-1 text-xs font-semibold text-sky-700 flex-wrap">
                                   <span className="inline-flex items-center gap-1">
                                     <BlueCirclePlayIcon size={13} />
                                     {meta.subLabel}
                                   </span>
-                                  <span className="text-slate-300">·</span>
-                                  <span className="text-slate-500 font-normal">{it.skill}</span>
+                                  {it.skill && (
+                                    <>
+                                      <span className="text-slate-300">·</span>
+                                      <span className="text-slate-500 font-normal">{it.skill}</span>
+                                    </>
+                                  )}
                                   <span className="text-slate-300">·</span>
                                   <span className="flex items-center gap-0.5 text-slate-400 font-normal">
                                     <Clock className="w-3 h-3" /> {it.durationMin} phút

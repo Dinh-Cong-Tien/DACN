@@ -39,12 +39,15 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
                 <div className="flex-1">
                   <h3 className="font-display font-bold text-slate-900 text-lg">{r.title}</h3>
                   <p className="text-sm text-slate-700 mt-1 leading-relaxed">{r.detail}</p>
-                  <div className="mt-3 rounded-xl bg-amber-100 border-2 border-slate-900 p-3 text-sm text-slate-900 flex items-start gap-2 shadow-hard-sm">
-                    <Lightbulb className="w-4 h-4 mt-0.5 shrink-0" />
-                    <span>
-                      <b>Ví dụ:</b> <i>{r.example}</i>
-                    </span>
-                  </div>
+                  {/* Chỉ hiện khối Ví dụ khi quy tắc có ví dụ (tránh khối "Ví dụ:" trống) */}
+                  {r.example?.trim() && (
+                    <div className="mt-3 rounded-xl bg-amber-100 border-2 border-slate-900 p-3 text-sm text-slate-900 flex items-start gap-2 shadow-hard-sm">
+                      <Lightbulb className="w-4 h-4 mt-0.5 shrink-0" />
+                      <span>
+                        <b>Ví dụ:</b> <i>{r.example}</i>
+                      </span>
+                    </div>
+                  )}
                 </div>
               </div>
             </Card>

@@ -34,6 +34,7 @@ export const StudentDashboardPage: React.FC = () => {
   const { data: fullHistory } = useAttempts({ mode: 'FULL', pageSize: 20 });
   const dueMistakes = due?.mistakes ?? [];
   const dueVocab = due?.words ?? [];
+  const dueTotal = due?.totalDue ?? dueMistakes.length + dueVocab.length;
   const LEARNING_PATH = path?.milestones ?? [];
   // Chưa có lộ trình → gợi ý đặt mục tiêu
   const milestone = LEARNING_PATH.find((m) => m.status === 'CURRENT') ?? LEARNING_PATH[0] ?? { title: 'Chặng khởi động', subtitle: 'Chưa có lộ trình', description: 'Đặt mục tiêu và làm bài xếp lớp để hệ thống lập lộ trình học riêng cho bạn.', progress: 0, items: [] };
@@ -57,7 +58,7 @@ export const StudentDashboardPage: React.FC = () => {
   return (
     <div className="space-y-10">
       {/* ===== Chào + số liệu hôm nay (một dải, không hộp màu) ===== */}
-      <section className="grid lg:grid-cols-[1.2fr_1fr] gap-8 items-end animate-fade-up">
+      <section className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-8 items-end animate-fade-up">
         <div className="space-y-4">
           {/* Lời chào dùng họ tên đầy đủ: gọi trống tên cuối ("Anh ơi") dễ hiểu nhầm thành đại từ, nghe suồng sã */}
           <p className="text-sm font-bold text-indigo-700">
@@ -96,7 +97,7 @@ export const StudentDashboardPage: React.FC = () => {
           {[
             { label: 'Chuỗi ngày học', value: user?.streak ?? 0, suffix: 'ngày', icon: <Flame className="w-4 h-4 text-violet-500 fill-violet-500" />, sub: `Dài nhất ${progress?.totals.longestStreak ?? 0} ngày` },
             { label: 'Điểm gần nhất', value: lastFull?.score ?? null, suffix: goalExam === 'VSTEP' ? '/10' : '/990', icon: <Trophy className="w-4 h-4 text-amber-500" />, sub: lastFull?.testTitle ?? 'Chưa làm đề full' },
-            { label: 'Cần ôn hôm nay', value: dueMistakes.length + dueVocab.length, suffix: 'mục', icon: <RotateCcw className="w-4 h-4 text-indigo-600" />, sub: 'theo lịch SM-2' },
+            { label: 'Cần ôn hôm nay', value: dueTotal, suffix: 'mục', icon: <RotateCcw className="w-4 h-4 text-indigo-600" />, sub: 'theo lịch SM-2' },
           ].map((s) => (
             <div key={s.label} className="px-4 py-4">
               <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500">
@@ -114,7 +115,7 @@ export const StudentDashboardPage: React.FC = () => {
       </section>
 
       {/* ===== Tiếp tục học (khối nhấn duy nhất) + điểm thi thử ===== */}
-      <section className="grid lg:grid-cols-[1.6fr_1fr] gap-6">
+      <section className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-6">
         <Reveal>
           <div className="relative overflow-hidden rounded-3xl bg-indigo-600 text-white grid md:grid-cols-[1fr_300px] min-h-[300px]">
             <div aria-hidden className="absolute inset-0 bg-dots opacity-15" />
@@ -196,7 +197,7 @@ export const StudentDashboardPage: React.FC = () => {
             Kho đề <ChevronRight className="w-4 h-4" />
           </Link>
         </div>
-        <Stagger className="grid md:grid-cols-3 gap-5">
+        <Stagger className="grid grid-cols-1 md:grid-cols-3 gap-5">
           {suggested.map((t) => (
             <Link key={t.id} to={`/app/mock-tests/${t.id}`} className="group block rounded-3xl overflow-hidden bg-white border border-slate-900/10 card-hover">
               <div className="relative">
@@ -220,7 +221,7 @@ export const StudentDashboardPage: React.FC = () => {
       </section>
 
       {/* ===== Hoạt động · Cần ôn · Huy hiệu ===== */}
-      <section className="grid lg:grid-cols-3 gap-6">
+      <section className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <Reveal>
           <Card className="h-full">
             <div className="flex items-start justify-between mb-5">
@@ -272,7 +273,7 @@ export const StudentDashboardPage: React.FC = () => {
                 </li>
               ))}
             </ul>
-            {dueMistakes.length + dueVocab.length > 5 && <p className="text-xs text-slate-500 mt-2">+{dueMistakes.length + dueVocab.length - 5} mục khác</p>}
+            {dueTotal > 5 && <p className="text-xs text-slate-500 mt-2">+{dueTotal - 5} mục khác</p>}
           </Card>
         </Reveal>
 
@@ -314,7 +315,7 @@ export const StudentDashboardPage: React.FC = () => {
       </section>
 
       {/* ===== Chuyên cần + bạn học ===== */}
-      <section className="grid lg:grid-cols-[1.6fr_1fr] gap-6">
+      <section className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-6">
         <Reveal>
           <Card>
             <div className="flex items-start justify-between mb-5">

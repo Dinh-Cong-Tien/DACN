@@ -123,6 +123,9 @@ export type MistakeDto = Mistake & { note?: string; cardId?: string };
 export type VocabWordDto = VocabWord & { isLearning?: boolean; cardId?: string; topicId?: string; ipaUk?: string; meaningEn?: string; exampleVi?: string; imageUrl?: string; audioUrl?: string };
 export interface ReviewDue {
   totalDue: number;
+  /** số thẻ câu sai / từ vựng đến hạn (đếm đủ, không bị giới hạn bởi limit) */
+  dueMistakes?: number;
+  dueWords?: number;
   upcoming7d: number;
   words: VocabWordDto[];
   mistakes: MistakeDto[];

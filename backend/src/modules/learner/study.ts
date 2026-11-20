@@ -233,12 +233,17 @@ studyRouter.get(
       orderBy: { nextReviewAt: 'asc' },
       take: limit,
     });
-    const [totalDue, upcoming] = await Promise.all([
-      prisma.srsCard.count({ where: { userId, status: { not: 'SUSPENDED' }, nextReviewAt: { lte: now } } }),
+    const dueWhere = { userId, status: { not: 'SUSPENDED' as const }, nextReviewAt: { lte: now } };
+    // Đếm đủ số thẻ đến hạn (danh sách chỉ trả `limit` thẻ) — các trang hiện tổng phải dùng số này
+    const [totalDue, dueMistakes, upcoming] = await Promise.all([
+      prisma.srsCard.count({ where: dueWhere }),
+      prisma.srsCard.count({ where: { ...dueWhere, mistakeId: { not: null } } }),
       prisma.srsCard.count({ where: { userId, status: { not: 'SUSPENDED' }, nextReviewAt: { gt: now, lte: new Date(now.getTime() + 7 * 86400_000) } } }),
     ]);
     return {
       totalDue,
+      dueMistakes,
+      dueWords: totalDue - dueMistakes,
       upcoming7d: upcoming,
       words: cards.filter((c) => c.word).map((c) => toVocabWord(c.word!, c)),
       mistakes: cards.filter((c) => c.mistake).map((c) => toMistake(c.mistake!)),

@@ -13,13 +13,16 @@ export interface ExamResultPayload {
   correctCount: number;
   total: number;
   bySection: { name: string; correct: number; total: number }[];
+  /** Thời gian đã ở trên từng câu (ms, cộng dồn các lần quay lại; tab ẩn không tính) */
+  timeMs: Record<string, number>;
 }
 
 interface ExamRunnerProps {
   test: IMockTest;
   onSubmitExam: (result: ExamResultPayload) => void;
   onExit?: () => void;
-  onSaveAnswer?: (questionId: string, key: string) => void;
+  /** timeMs = thời gian đã ở trên câu tính tới lúc chọn (ms) */
+  onSaveAnswer?: (questionId: string, key: string, timeMs?: number) => void;
   /** Đánh dấu/bỏ đánh dấu câu (để tự lưu cùng đáp án) */
   onToggleFlag?: (questionId: string, flagged: boolean, key?: string) => void;
   /** Làm tiếp lượt đang dở: đáp án, cờ và thời gian đã trôi qua (giây) */
@@ -28,10 +31,19 @@ interface ExamRunnerProps {
   initialElapsedSec?: number;
   /** Báo số giây đã làm mỗi giây (để tự lưu — vào lại làm tiếp đúng thời gian còn lại) */
   onTick?: (elapsedSec: number) => void;
+  /** Nhịp chuẩn (giây / câu): hiện đồng hồ từng câu, đổi màu khi chậm — luyện tốc độ Reading */
+  paceSec?: number;
 }
 
+/** Đồng hồ từng câu so với nhịp chuẩn (ExamRunner render lại mỗi giây theo đồng hồ chung) */
+const PaceChip: React.FC<{ sec: number; pace: number }> = ({ sec, pace }) => (
+  <span className={cn('inline-flex items-center gap-1 rounded-md px-2 py-0.5 tabular-nums', sec > pace * 1.5 ? 'bg-rose-100 text-rose-700' : sec > pace ? 'bg-amber-100 text-amber-800' : 'bg-slate-100 text-slate-600')} title={`Nhịp chuẩn ${pace} giây / câu`}>
+    <Clock className="h-3.5 w-3.5" /> {sec}s / {pace}s
+  </span>
+);
+
 /** Engine thi thử: focus mode, đếm ngược, auto-submit, bảng câu hỏi, cờ đánh dấu */
-export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onExit, onSaveAnswer, onToggleFlag, initialAnswers, initialFlagged, initialElapsedSec = 0, onTick }) => {
+export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onExit, onSaveAnswer, onToggleFlag, initialAnswers, initialFlagged, initialElapsedSec = 0, onTick, paceSec }) => {
   const sections = test.sections;
   const allQuestions: IQuestion[] = useMemo(() => sections.flatMap((s) => s.questions), [sections]);
   // durationMinutes <= 0: luyện tập không giới hạn thời gian — đồng hồ đếm lên, không tự nộp
@@ -52,6 +64,28 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
   const current = allQuestions[currentIndex];
   const currentSection = sections.find((s) => s.questions.some((q) => q.id === current?.id));
 
+  // Thời gian trên từng câu: cộng dồn khi rời câu; tab ẩn không tính
+  const timeRef = useRef<Record<string, number>>({});
+  const enterRef = useRef(Date.now());
+  const curIdRef = useRef<string | undefined>(current?.id);
+  const flushTime = () => {
+    const id = curIdRef.current;
+    if (id && document.visibilityState !== 'hidden') timeRef.current[id] = (timeRef.current[id] ?? 0) + (Date.now() - enterRef.current);
+    enterRef.current = Date.now();
+  };
+  useEffect(() => {
+    flushTime();
+    curIdRef.current = current?.id;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [current?.id]);
+  useEffect(() => {
+    const onVis = () => (document.visibilityState === 'hidden' ? flushTime() : (enterRef.current = Date.now()));
+    document.addEventListener('visibilitychange', onVis);
+    return () => document.removeEventListener('visibilitychange', onVis);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const msOn = (id: string) => (timeRef.current[id] ?? 0) + (id === curIdRef.current ? Date.now() - enterRef.current : 0);
+
   const finalize = useCallback(() => {
     if (submitted) return;
     setSubmitted(true);
@@ -65,7 +99,8 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
       correct += c;
       return { name: s.name, correct: c, total: s.questions.length };
     });
-    onSubmitExam({ answers, flagged: Array.from(flagged), timeSpentSec: timed ? totalSec - Math.max(0, remaining) : elapsed, correctCount: correct, total: allQuestions.length, bySection });
+    flushTime();
+    onSubmitExam({ answers, flagged: Array.from(flagged), timeSpentSec: timed ? totalSec - Math.max(0, remaining) : elapsed, correctCount: correct, total: allQuestions.length, bySection, timeMs: { ...timeRef.current } });
   }, [answers, flagged, remaining, elapsed, timed, totalSec, allQuestions.length, sections, onSubmitExam, submitted]);
 
   // Đồng hồ đếm ngược + tự động nộp
@@ -107,7 +142,7 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
 
   const selectFor = (q: IQuestion, key: string) => {
     setAnswers((a) => ({ ...a, [q.id]: key }));
-    onSaveAnswer?.(q.id, key);
+    onSaveAnswer?.(q.id, key, Math.round(msOn(q.id)));
   };
   const select = (key: string) => current && selectFor(current, key);
 
@@ -282,8 +317,9 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
     <div className="min-h-screen bg-paper flex flex-col">
       {/* Top bar */}
       <header className="bg-cream/90 backdrop-blur-xl border-b-2 border-slate-900 sticky top-0 z-40">
-        <div className="max-w-[1440px] mx-auto px-4 md:px-6 h-16 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-3 min-w-0">
+        <div className="max-w-[1440px] mx-auto px-3 sm:px-4 md:px-6 h-16 flex items-center justify-between gap-2 sm:gap-4">
+          {/* Điện thoại: ẩn logo để đồng hồ + Nộp bài không bị chèn */}
+          <div className="hidden sm:flex items-center gap-3 min-w-0">
             <Logo size="sm" to="#" />
             <div className="hidden md:block min-w-0">
               <h1 className="font-bold text-slate-900 text-sm truncate">{test.title}</h1>
@@ -293,33 +329,33 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
             </div>
           </div>
 
-          <div className="flex items-center gap-2 md:gap-3">
+          <div className="flex min-w-0 flex-1 items-center justify-end gap-1.5 sm:flex-none sm:gap-2 md:gap-3">
             {audio.state === 'blocked' ? (
-              <button type="button" onClick={() => startAudio.current()} className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 text-xs font-semibold text-slate-700 hover:border-slate-400">
+              <button type="button" onClick={() => startAudio.current()} className="inline-flex shrink-0 h-10 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-2.5 sm:px-3 text-xs font-semibold text-slate-700 hover:border-slate-400">
                 <Play className="h-4 w-4" /> <span className="max-sm:hidden">Bấm để bắt đầu nghe</span>
               </button>
             ) : audio.state === 'playing' || audio.state === 'waiting' ? (
-              <span className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 text-xs font-medium tabular-nums text-slate-600" role="status">
+              <span className="inline-flex shrink-0 h-10 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-2.5 sm:px-3 text-xs font-medium tabular-nums text-slate-600" role="status">
                 <Volume2 className={cn('h-4 w-4', audio.state === 'playing' && 'text-emerald-600')} />
                 <span className="max-sm:hidden">{audio.state === 'playing' ? 'Đang phát audio' : `Câu tiếp sau ${audio.left}s`}</span>
               </span>
             ) : null}
-            <div className={cn('flex items-center gap-2 px-3 md:px-4 h-10 rounded-xl font-mono font-black text-base md:text-lg transition-colors', danger ? 'bg-rose-100 text-rose-700 border-2 border-rose-500 animate-pulse' : 'bg-slate-900 text-amber-300 border-2 border-slate-900')}>
+            <div className={cn('flex shrink-0 items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 md:px-4 h-10 rounded-xl font-mono font-black text-[15px] sm:text-base md:text-lg transition-colors', danger ? 'bg-rose-100 text-rose-700 border-2 border-rose-500 animate-pulse' : 'bg-slate-900 text-amber-300 border-2 border-slate-900')}>
               <Clock className="w-4 h-4" />
               <span>{formatClock(timed ? Math.max(0, remaining) : elapsed)}</span>
             </div>
-            <button onClick={() => setPaletteOpen(true)} className="lg:hidden h-10 px-3 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-bold flex items-center gap-1.5">
+            <button onClick={() => setPaletteOpen(true)} className="lg:hidden shrink-0 h-10 px-2.5 sm:px-3 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-bold flex items-center gap-1.5">
               <Grid3X3 className="w-4 h-4" />
               {answered}/{allQuestions.length}
             </button>
             <button onClick={toggleFullscreen} className="hidden md:flex h-10 w-10 rounded-xl border border-slate-200 bg-white text-slate-500 hover:text-slate-800 items-center justify-center" title="Toàn màn hình">
               {fullscreen ? <Minimize2 className="w-4 h-4" /> : <Maximize2 className="w-4 h-4" />}
             </button>
-            <Button size="sm" variant="gradient" leftIcon={<Send className="w-4 h-4" />} onClick={() => setConfirmOpen(true)}>
-              Nộp bài
+            <Button size="sm" variant="gradient" leftIcon={<Send className="w-4 h-4" />} onClick={() => setConfirmOpen(true)} className="shrink-0">
+              <span className="max-[380px]:hidden">Nộp bài</span>
             </Button>
             {onExit && (
-              <button onClick={() => setExitOpen(true)} className="h-10 w-10 rounded-xl text-slate-400 hover:text-rose-600 hover:bg-rose-50 flex items-center justify-center" title="Thoát">
+              <button onClick={() => setExitOpen(true)} className="shrink-0 h-10 w-9 sm:w-10 rounded-xl text-slate-400 hover:text-rose-600 hover:bg-rose-50 flex items-center justify-center" title="Thoát">
                 <X className="w-5 h-5" />
               </button>
             )}
@@ -338,7 +374,8 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
               <Badge tone="violet" solid>
                 {currentSection.name}
               </Badge>
-              <span className="text-xs text-slate-500 font-semibold">
+              <span className="flex items-center gap-2 text-xs text-slate-500 font-semibold">
+                {paceSec && current ? <PaceChip sec={Math.floor(msOn(current.id) / 1000)} pace={paceSec} /> : null}
                 Câu {currentIndex + 1} / {allQuestions.length}
               </span>
             </div>
