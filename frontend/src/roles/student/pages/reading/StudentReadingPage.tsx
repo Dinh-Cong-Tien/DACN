@@ -56,6 +56,20 @@ const EstimateCard: React.FC<{ o: ReadingOverview }> = ({ o }) => {
         {e.next && <span className="text-amber-700">Mốc {e.next.target}</span>}
         <span>495</span>
       </div>
+      {o.goal && (
+        <p className="mt-3 text-sm text-slate-600">
+          Mục tiêu TOEIC <b className="text-slate-900">{o.goal.targetTotal}</b> → Reading cần khoảng <b className="text-slate-900">{o.goal.target}</b>
+          {o.goal.needCorrect ? (
+            <>
+              {' '}
+              · còn thiếu <b className="text-rose-700">{o.goal.needCorrect} câu đúng</b> / 100
+            </>
+          ) : (
+            <span className="text-emerald-700"> · bạn đang đạt mục tiêu Reading</span>
+          )}
+          {o.goal.targetDate && <span className="text-slate-400"> · thi ngày {new Date(o.goal.targetDate).toLocaleDateString('vi-VN')}</span>}
+        </p>
+      )}
       {e.next && (
         <p className="mt-3 rounded-xl bg-amber-500/10 px-3 py-2 text-sm text-slate-700">
           Đúng thêm <b className="text-slate-900">{e.next.needCorrect}</b> câu trên 100 câu Reading để lên <b className="text-slate-900">{e.next.target}</b>. Bạn đang mất nhiều điểm nhất ở{' '}
@@ -98,6 +112,7 @@ const PartsTable: React.FC<{ o: ReadingOverview }> = ({ o }) => (
 const TOOLS = [
   { to: '/app/reading/part-5', icon: ListChecks, title: 'Part 5 theo chủ điểm', desc: 'Chọn chủ điểm ngữ pháp / từ vựng, 10 câu kèm giải thích, xem độ chính xác từng chủ điểm.' },
   { to: '/app/reading/speed', icon: Zap, title: 'Speed Part 5', desc: '30 câu trong 10 phút (20 giây / câu) như đề thật, chấm khi nộp, so với kỷ lục.' },
+  { to: '/app/reading/mo-phong', icon: Timer, title: 'Mô phỏng Reading 75 phút', desc: 'Đề 100 câu (hoặc 50 câu) đúng cấu trúc, mốc nhịp từng Part, điểm quy đổi và phân tích sau khi nộp.' },
   { to: '/app/reading/luyen?kind=P6_TEXT&n=4', icon: Layers, title: 'Part 6 · Hoàn thành đoạn văn', desc: '4 đoạn văn, mỗi đoạn 4 chỗ trống: ngữ pháp, từ vựng, từ nối và chọn câu phù hợp.' },
   { to: '/app/reading/part-7', icon: Newspaper, title: 'Part 7 chuyên sâu', desc: 'Luyện theo 9 dạng câu hỏi, đoạn kép / đoạn ba, đọc lướt – tìm nhanh.' },
 ];
@@ -134,7 +149,7 @@ const SpeedCard: React.FC<{ o: ReadingOverview }> = ({ o }) => {
   );
 };
 
-const KIND_LABEL: Record<string, string> = { P5_TOPIC: 'Chủ điểm', P5_SPEED: 'Speed', P7_TYPE: 'Dạng câu', P7_MULTI: 'Đoạn kép', P7_SKIM: 'Đọc lướt', P6_TEXT: 'Part 6' };
+const KIND_LABEL: Record<string, string> = { P5_TOPIC: 'Chủ điểm', P5_SPEED: 'Speed', P7_TYPE: 'Dạng câu', P7_MULTI: 'Đoạn kép', P7_SKIM: 'Đọc lướt', P6_TEXT: 'Part 6', R_SIM: 'Mô phỏng' };
 const RecentCard: React.FC<{ rows: ReadingSessionRow[] }> = ({ rows }) => (
   <section className="rounded-2xl border border-slate-200 bg-white">
     <p className="border-b border-slate-200 px-5 py-3 font-semibold text-slate-900">Phiên gần đây</p>
@@ -245,6 +260,28 @@ export const StudentReadingPage: React.FC = () => {
               </ul>
             </section>
             <RecentCard rows={o.recent} />
+            <section className="rounded-2xl border border-slate-200 bg-white">
+              <div className="flex items-center justify-between border-b border-slate-200 px-5 py-3">
+                <p className="font-semibold text-slate-900">Từ lưu từ đoạn văn</p>
+                <Link to="/app/vocabulary" className="text-xs font-semibold text-indigo-700 hover:underline">
+                  Sổ từ
+                </Link>
+              </div>
+              {o.savedWords.length ? (
+                <ul className="divide-y divide-slate-200">
+                  {o.savedWords.slice(0, 6).map((w) => (
+                    <li key={w.wordId} className="px-5 py-2.5 text-sm">
+                      <p>
+                        <b className="text-slate-900">{w.word}</b> <span className="text-slate-600">— {w.meaning}</span>
+                      </p>
+                      {w.sentence && <p className="mt-0.5 line-clamp-2 text-xs italic text-slate-500">{w.sentence}</p>}
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="px-5 py-4 text-sm text-slate-500">Khi luyện Part 6 / 7, bôi đen một từ trong đoạn văn để xem nghĩa và lưu kèm câu ví dụ.</p>
+              )}
+            </section>
             <Link to="/app/mistakes" className={cn('flex items-center gap-3 rounded-2xl border border-slate-200 bg-white px-5 py-3 text-sm text-slate-700 hover:border-slate-400')}>
               <BookOpenText className="h-4 w-4 text-amber-600" /> Câu Reading làm sai được lưu ở Sổ tay lỗi sai
               <ChevronRight className="ml-auto h-4 w-4 text-slate-400" />

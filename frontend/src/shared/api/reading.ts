@@ -8,7 +8,7 @@ import { api } from './client';
 import type { AttemptPayload } from './learner';
 
 export type ReadingPart = 'PART_5' | 'PART_6' | 'PART_7';
-export type ReadingKind = 'P5_TOPIC' | 'P5_SPEED' | 'P7_TYPE' | 'P7_MULTI' | 'P7_SKIM' | 'P6_TEXT';
+export type ReadingKind = 'P5_TOPIC' | 'P5_SPEED' | 'P7_TYPE' | 'P7_MULTI' | 'P7_SKIM' | 'P6_TEXT' | 'R_SIM';
 export type P7Type = 'MAIN_IDEA' | 'DETAIL' | 'FACT' | 'INFERENCE' | 'NOT_TRUE' | 'VOCAB' | 'INSERT' | 'INTENT' | 'CROSS_REF';
 
 export interface ReadingPartStat {
@@ -83,6 +83,12 @@ export interface ReadingOverview {
   /** kho đoạn văn tiếng Anh: Part 6, Part 7 đoạn đơn / kép / ba */
   pool: { p6: PoolCount; single: PoolCount; double: PoolCount; triple: PoolCount };
   speed: { best: ReadingSessionRow | null; recent: ReadingSessionRow[] };
+  /** mục tiêu Reading suy từ mục tiêu TOEIC (≈ 1/2 tổng điểm); null = chưa đặt mục tiêu */
+  goal: { targetTotal: number; target: number; needCorrect: number | null; targetDate: string | null } | null;
+  /** từ đã lưu từ đoạn văn (kèm câu trong đoạn) */
+  savedWords: { wordId: string; word: string; meaning: string; sentence: string; savedAt: string }[];
+  /** các lượt mô phỏng Reading gần đây */
+  sims: ReadingSessionRow[];
   recent: ReadingSessionRow[];
   pace: Record<ReadingPart, number>;
 }
@@ -93,7 +99,23 @@ export type ReadingSessionInput =
   | { kind: 'P7_TYPE'; type: P7Type; count?: number }
   | { kind: 'P7_MULTI'; docs?: 2 | 3; sets?: number }
   | { kind: 'P7_SKIM'; passages?: number }
-  | { kind: 'P6_TEXT'; passages?: number };
+  | { kind: 'P6_TEXT'; passages?: number }
+  | { kind: 'R_SIM'; size: 'FULL' | 'HALF' };
+
+/** Phân tích lượt mô phỏng Reading (GET /learner/reading/sim/:id) */
+export interface ReadingSimResult {
+  attemptId: string;
+  total: number;
+  correct: number;
+  /** điểm Reading quy đổi 5–495 */
+  score: number;
+  timeSpentSec: number;
+  limitSec: number;
+  parts: { part: ReadingPart; total: number; correct: number; blank: number; timeSec: number; targetSec: number; finishedAtSec: number; milestoneSec: number }[];
+  types: { type: P7Type; name: string; total: number; correct: number }[];
+  submittedAt: string | null;
+}
+export const getReadingSim = (id: string) => api.get<ReadingSimResult>(`/learner/reading/sim/${id}`);
 
 const KEY = ['learner', 'reading', 'overview'] as const;
 

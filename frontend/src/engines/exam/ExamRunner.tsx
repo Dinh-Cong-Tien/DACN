@@ -33,6 +33,11 @@ interface ExamRunnerProps {
   onTick?: (elapsedSec: number) => void;
   /** Nhịp chuẩn (giây / câu): hiện đồng hồ từng câu, đổi màu khi chậm — luyện tốc độ Reading */
   paceSec?: number;
+  /**
+   * Mốc nhịp trong bài (mô phỏng Reading): tới `atSec` mà chưa qua câu `endIndex` (chỉ số câu cuối của phần) → cảnh báo;
+   * thanh trên hiện mốc của phần đang làm (đỏ khi đã trễ).
+   */
+  pacing?: { label: string; atSec: number; endIndex: number }[];
 }
 
 /** Đồng hồ từng câu so với nhịp chuẩn (ExamRunner render lại mỗi giây theo đồng hồ chung) */
@@ -43,7 +48,7 @@ const PaceChip: React.FC<{ sec: number; pace: number }> = ({ sec, pace }) => (
 );
 
 /** Engine thi thử: focus mode, đếm ngược, auto-submit, bảng câu hỏi, cờ đánh dấu */
-export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onExit, onSaveAnswer, onToggleFlag, initialAnswers, initialFlagged, initialElapsedSec = 0, onTick, paceSec }) => {
+export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onExit, onSaveAnswer, onToggleFlag, initialAnswers, initialFlagged, initialElapsedSec = 0, onTick, paceSec, pacing }) => {
   const sections = test.sections;
   const allQuestions: IQuestion[] = useMemo(() => sections.flatMap((s) => s.questions), [sections]);
   // durationMinutes <= 0: luyện tập không giới hạn thời gian — đồng hồ đếm lên, không tự nộp
@@ -119,6 +124,21 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
     onTick?.(timed ? totalSec - Math.max(0, remaining) : elapsed);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [remaining, elapsed]);
+
+  // Mốc nhịp: mỗi mốc cảnh báo 1 lần khi tới giờ mà chưa làm tới câu cuối của phần
+  const usedSec = timed ? totalSec - Math.max(0, remaining) : elapsed;
+  const warned = useRef<Set<number>>(new Set());
+  const furthest = useRef(0);
+  furthest.current = Math.max(furthest.current, currentIndex);
+  useEffect(() => {
+    if (!pacing || submitted) return;
+    pacing.forEach((m, i) => {
+      if (warned.current.has(i) || usedSec < m.atSec || furthest.current > m.endIndex) return;
+      warned.current.add(i);
+      toast.warning('Đang chậm so với nhịp', `Đã ${formatClock(m.atSec)} mà chưa xong ${m.label}. Chọn đáp án hợp lý nhất, đánh dấu rồi sang phần tiếp theo.`);
+    });
+  }, [usedSec, pacing, submitted]);
+  const pace = pacing?.find((m) => currentIndex <= m.endIndex);
 
   // Cảnh báo khi còn 5 phút
   useEffect(() => {
@@ -376,6 +396,11 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
               </Badge>
               <span className="flex items-center gap-2 text-xs text-slate-500 font-semibold">
                 {paceSec && current ? <PaceChip sec={Math.floor(msOn(current.id) / 1000)} pace={paceSec} /> : null}
+                {pace && (
+                  <span className={cn('inline-flex items-center gap-1 rounded-md px-2 py-0.5 tabular-nums', usedSec > pace.atSec ? 'bg-rose-100 text-rose-700' : 'bg-slate-100 text-slate-600')} title="Mốc nhịp của phần đang làm">
+                    Xong {pace.label} trước {formatClock(pace.atSec)}
+                  </span>
+                )}
                 Câu {currentIndex + 1} / {allQuestions.length}
               </span>
             </div>

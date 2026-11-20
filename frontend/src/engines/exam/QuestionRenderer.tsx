@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
+import { createPortal } from 'react-dom';
 import { IQuestion } from '@toeic-vstep/shared';
-import { CheckCircle2, XCircle, FileText, Flag, Lightbulb, Image as ImageIcon, Volume2 } from 'lucide-react';
+import { BookmarkPlus, CheckCircle2, XCircle, FileText, Flag, Lightbulb, Image as ImageIcon, Volume2 } from 'lucide-react';
 import { cn, getCorrectKey } from '@/shared/utils';
 import { AudioPlayer } from '@/shared/components/media/AudioPlayer';
 import { SpeakPlayer } from '@/shared/components/media/SpeakPlayer';
-import { Badge } from '@/shared/components/ui';
+import { Badge, Button } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { api, errorMessage } from '@/shared/api/client';
@@ -49,7 +50,118 @@ const PART_LABEL: Record<string, string> = {
 /** Đoạn văn Reading: văn bản ngăn bằng dòng '---' (đoạn kép / ba Part 7) → tab "Văn bản 1 / 2 / 3"; dòng **Nhãn** đầu văn bản
  *  làm tên tab; chỗ trống Part 6 "-- (1) --" hiện thành ô đánh số */
 const DOC_SPLIT = /\n\s*---\s*\n/;
-const PassageText: React.FC<{ content: string; full?: boolean }> = ({ content, full }) => {
+/**
+ * Tra từ trong đoạn văn Reading: bôi đen / nhấp đúp một từ → nghĩa (từ điển OrbiLingo) → lưu vào sổ từ kèm câu chứa từ.
+ * Từ chưa có trong từ điển: học viên nhập nghĩa để lưu.
+ */
+/** Các dạng gốc có thể của một từ (số nhiều, quá khứ, V-ing, so sánh) để tra từ điển: elevators → elevator */
+export const lemmasOf = (w: string) => {
+  const out = [w];
+  const add = (x: string) => x.length > 1 && !out.includes(x) && out.push(x);
+  if (w.endsWith('ies')) add(w.slice(0, -3) + 'y');
+  if (w.endsWith('es')) add(w.slice(0, -2));
+  if (w.endsWith('s') && !w.endsWith('ss')) add(w.slice(0, -1));
+  if (w.endsWith('ied')) add(w.slice(0, -3) + 'y');
+  if (w.endsWith('ed')) {
+    add(w.slice(0, -2));
+    add(w.slice(0, -1));
+    if (/(.)\1ed$/.test(w)) add(w.slice(0, -3));
+  }
+  if (w.endsWith('ing')) {
+    add(w.slice(0, -3));
+    add(w.slice(0, -3) + 'e');
+    if (/(.)\1ing$/.test(w)) add(w.slice(0, -4));
+  }
+  if (w.endsWith('er')) add(w.slice(0, -2));
+  if (w.endsWith('est')) add(w.slice(0, -3));
+  if (w.endsWith('ly')) add(w.slice(0, -2));
+  return out;
+};
+
+const WordLookup: React.FC<{ word: string; sentence: string; x: number; y: number; onClose: () => void }> = ({ word, sentence, x, y, onClose }) => {
+  const [entry, setEntry] = useState<{ word: string; ipa?: string; pos?: string; meaningVi?: string; meaningEn?: string } | null | undefined>(undefined);
+  const [meaning, setMeaning] = useState('');
+  const [saving, setSaving] = useState(false);
+  React.useEffect(() => {
+    let alive = true;
+    // thử lần lượt từ gốc → dạng gốc (elevators → elevator, scheduled → schedule)
+    (async () => {
+      for (const w of lemmasOf(word)) {
+        const hits = await api.get<{ word: string; ipa?: string; pos?: string; meaningVi?: string; meaningEn?: string }[]>('/catalog/dictionary', { q: w, limit: 5 }).catch(() => []);
+        const hit = hits.find((h) => h.word.toLowerCase() === w);
+        if (hit) return hit;
+      }
+      return null;
+    })().then((hit) => alive && setEntry(hit));
+    return () => {
+      alive = false;
+    };
+  }, [word]);
+  const save = () => {
+    setSaving(true);
+    api
+      .post('/learner/reading/words', { word: entry?.word ?? word, sentence, meaning: entry ? undefined : meaning.trim() || undefined })
+      .then(() => {
+        toast.success('Đã lưu vào sổ từ', `"${word}" sẽ xuất hiện trong lịch ôn, kèm câu trong đoạn văn.`);
+        onClose();
+      })
+      .catch((e) => toast.error('Chưa lưu được từ', errorMessage(e)))
+      .finally(() => setSaving(false));
+  };
+  return (
+    <div role="dialog" aria-label={`Nghĩa của ${word}`} className="fixed z-[120] w-72 rounded-2xl border border-slate-200 bg-white p-4 shadow-xl" style={{ left: Math.max(8, Math.min(x, window.innerWidth - 296)), top: Math.min(y + 10, window.innerHeight - 260) }}>
+      <div className="flex items-start justify-between gap-2">
+        <div>
+          <p className="text-lg font-bold leading-tight text-slate-900">{word}</p>
+          {entry && (entry.ipa || entry.pos) && (
+            <p className="mt-0.5 text-xs text-slate-500">
+              {entry.ipa} {entry.pos && <i>· {entry.pos}</i>}
+            </p>
+          )}
+        </div>
+        <button type="button" onClick={onClose} className="rounded-lg p-1 text-slate-400 hover:bg-slate-100" aria-label="Đóng">
+          <XCircle className="h-4 w-4" />
+        </button>
+      </div>
+      {entry === undefined ? (
+        <p className="mt-2 text-sm text-slate-500">Đang tra từ…</p>
+      ) : entry ? (
+        <>
+          <p className="mt-2 text-sm font-semibold text-slate-800">{entry.meaningVi}</p>
+          {entry.meaningEn && <p className="text-xs text-slate-500">{entry.meaningEn}</p>}
+        </>
+      ) : (
+        <input autoFocus value={meaning} onChange={(e) => setMeaning(e.target.value)} placeholder="Chưa có trong từ điển — nhập nghĩa để lưu" className="mt-2 h-9 w-full rounded-lg border border-slate-200 bg-white px-2.5 text-sm text-slate-900 outline-none focus:border-slate-400" />
+      )}
+      {sentence && <p className="mt-2 border-l-2 border-indigo-300 pl-2 text-xs italic text-slate-600">{sentence}</p>}
+      <Button size="xs" variant="soft" fullWidth className="mt-3" leftIcon={<BookmarkPlus className="h-3.5 w-3.5" />} loading={saving} disabled={entry === undefined || (!entry && !meaning.trim())} onClick={save}>
+        Lưu vào sổ từ vựng
+      </Button>
+    </div>
+  );
+};
+
+/** Câu chứa vị trí bôi đen trong một đoạn chữ */
+const sentenceAt = (text: string, offset: number) => {
+  const start = Math.max(text.lastIndexOf('.', offset - 1), text.lastIndexOf('?', offset - 1), text.lastIndexOf('!', offset - 1), text.lastIndexOf('\n', offset - 1)) + 1;
+  const ends = ['.', '?', '!', '\n'].map((c) => text.indexOf(c, offset)).filter((i) => i >= 0);
+  const end = ends.length ? Math.min(...ends) + 1 : text.length;
+  return text.slice(start, end).replace(/\s+/g, ' ').trim().slice(0, 300);
+};
+
+const PassageText: React.FC<{ content: string; full?: boolean; lookup?: boolean }> = ({ content, full, lookup }) => {
+  const [pop, setPop] = useState<{ word: string; sentence: string; x: number; y: number } | null>(null);
+  const onPick = () => {
+    if (!lookup) return;
+    const sel = window.getSelection();
+    const raw = sel?.toString().trim() ?? '';
+    const word = raw.toLowerCase().replace(/[^a-z'-]/g, '');
+    // chỉ tra 1 từ tiếng Anh (bôi đen nhiều từ thì bỏ qua)
+    if (!sel || !word || /\s/.test(raw) || word.length < 2 || word.length > 30) return;
+    const node = sel.anchorNode;
+    const rect = sel.getRangeAt(0).getBoundingClientRect();
+    setPop({ word, sentence: node?.textContent ? sentenceAt(node.textContent, sel.anchorOffset) : '', x: rect.left, y: rect.bottom });
+  };
   const docs = content.split(DOC_SPLIT).map((d) => {
     const m = /^\s*\*\*(.+?)\*\*\s*\n/.exec(d);
     return { label: m?.[1], body: m ? d.slice(m[0].length).trim() : d.trim() };
@@ -67,12 +179,20 @@ const PassageText: React.FC<{ content: string; full?: boolean }> = ({ content, f
         <React.Fragment key={i}>{part}</React.Fragment>
       );
     });
-  const body = (t: string) => <div className={cn('text-sm text-slate-700 leading-relaxed whitespace-pre-line font-medium', !full && 'max-h-72 overflow-y-auto pr-2')}>{render(t)}</div>;
+  const body = (t: string) => (
+    <div onMouseUp={onPick} onDoubleClick={onPick} className={cn('text-sm text-slate-700 leading-relaxed whitespace-pre-line font-medium', !full && 'max-h-72 overflow-y-auto pr-2', lookup && 'selection:bg-amber-200 selection:text-slate-900')}>
+      {render(t)}
+    </div>
+  );
+  // portal ra body: khung đoạn văn có cuộn + hiệu ứng (transform) làm ô nghĩa bị cắt
+  const popup = pop && createPortal(<WordLookup {...pop} onClose={() => setPop(null)} />, document.body);
   if (docs.length < 2)
     return (
       <>
         {cur.label && <p className="text-xs font-bold uppercase tracking-wide text-slate-500">{cur.label}</p>}
         {body(cur.body)}
+        {lookup && <p className="text-[11px] text-slate-400">Bôi đen hoặc nhấp đúp một từ để xem nghĩa và lưu vào sổ từ.</p>}
+        {popup}
       </>
     );
   return (
@@ -86,12 +206,15 @@ const PassageText: React.FC<{ content: string; full?: boolean }> = ({ content, f
         ))}
       </div>
       {body(cur.body)}
-      <p className="mt-2 text-[11px] text-slate-400">Đoạn {docs.length === 3 ? 'ba' : 'kép'}: có câu cần đối chiếu thông tin giữa các văn bản.</p>
+      <p className="mt-2 text-[11px] text-slate-400">
+        Đoạn {docs.length === 3 ? 'ba' : 'kép'}: có câu cần đối chiếu thông tin giữa các văn bản.{lookup && ' Bôi đen một từ để xem nghĩa và lưu vào sổ từ.'}
+      </p>
+      {popup}
     </div>
   );
 };
 
-export const PassageBlock: React.FC<{ passage: NonNullable<IQuestion['passage']>; examMode?: boolean; className?: string; full?: boolean; hideAudio?: boolean }> = ({ passage, examMode, className, full, hideAudio }) => (
+export const PassageBlock: React.FC<{ passage: NonNullable<IQuestion['passage']>; examMode?: boolean; className?: string; full?: boolean; hideAudio?: boolean; lookup?: boolean }> = ({ passage, examMode, className, full, hideAudio, lookup }) => (
   <div className={cn('rounded-2xl border border-slate-200 bg-slate-50/70 p-4 md:p-5 space-y-3 animate-fade-in', className)}>
     {passage.title && (
       <h4 className="font-bold text-slate-800 text-sm flex items-center gap-2">
@@ -115,7 +238,7 @@ export const PassageBlock: React.FC<{ passage: NonNullable<IQuestion['passage']>
         </span>
       </div>
     )}
-    {passage.content && <PassageText key={passage.id} content={passage.content} full={full} />}
+    {passage.content && <PassageText key={passage.id} content={passage.content} full={full} lookup={lookup} />}
   </div>
 );
 

@@ -32,10 +32,12 @@ interface PracticeEngineProps {
    */
   skim?: boolean;
   onSkimTimed?: (questionId: string, t: { readMs: number; findMs: number }) => void;
+  /** Cho bôi đen từ trong đoạn văn để tra nghĩa + lưu sổ từ (luyện Reading) */
+  wordLookup?: boolean;
 }
 
 /** Engine luyện tập: phản hồi tức thì, giải thích, ghi nhận lỗi sai, màn hình tổng kết */
-export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện tập', questions, onMistakeRecorded, onFinishPractice, exitTo = '/app/practice', finishActions, finishNote, allowFlagReport = true, allowRetry = true, onAnswerTimed, paceSec, skim = false, onSkimTimed }) => {
+export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện tập', questions, onMistakeRecorded, onFinishPractice, exitTo = '/app/practice', finishActions, finishNote, allowFlagReport = true, allowRetry = true, onAnswerTimed, paceSec, skim = false, onSkimTimed, wordLookup = false }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedKey, setSelectedKey] = useState<string | undefined>();
   const [isAnswered, setIsAnswered] = useState(false);
@@ -77,8 +79,9 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
   }, [paceSec, isAnswered, finished, currentIndex]);
   // Đọc lướt: đoạn văn đã mở (theo passage id) + thời điểm mở
   const [revealed, setRevealed] = useState<Record<string, number>>({});
-  const skimPassage = skim ? currentQ?.passage ?? null : null;
-  const skimHidden = !!skimPassage?.id && !revealed[skimPassage.id];
+  // Đọc lướt / tra từ: đoạn văn luôn hiện riêng phía trên câu hỏi (kể cả đoạn chỉ có 1 câu)
+  const skimPassage = skim || wordLookup ? currentQ?.passage ?? null : null;
+  const skimHidden = skim && !!skimPassage?.id && !revealed[skimPassage.id];
   const reveal = () => skimPassage?.id && setRevealed((r) => ({ ...r, [skimPassage.id!]: Date.now() }));
   const groupedPassage = useMemo(
     () => (currentQ?.passage && questions.filter((q) => q.passage?.id === currentQ.passage?.id).length > 1 ? currentQ.passage : null),
@@ -243,7 +246,7 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
         <ProgressBar value={((currentIndex + (isAnswered ? 1 : 0)) / total) * 100} size="sm" className="mt-3" />
       </Card>
 
-      {skim && skimPassage ? (
+      {skimPassage ? (
         skimHidden ? (
           // Đọc câu hỏi trước, xác định từ khoá rồi mới mở đoạn văn để dò
           <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-5 text-center">
@@ -254,10 +257,10 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
             </Button>
           </div>
         ) : (
-          <PassageBlock passage={skimPassage} />
+          <PassageBlock passage={skimPassage} lookup={wordLookup} />
         )
       ) : (
-        groupedPassage && <PassageBlock passage={groupedPassage} />
+        groupedPassage && <PassageBlock passage={groupedPassage} lookup={wordLookup} />
       )}
 
       {currentQ && (
@@ -269,7 +272,7 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
             onSelectAnswer={(k) => (skimHidden ? toast.info('Mở đoạn văn trước', 'Bấm "Mở đoạn văn" để dò thông tin rồi chọn đáp án.') : handleSelect(k))}
             showExplanation={isAnswered}
             isReadOnly={isAnswered}
-            hidePassage={skim ? !!skimPassage : !!groupedPassage}
+            hidePassage={skimPassage ? true : !!groupedPassage}
             allowFlagReport={allowFlagReport}
           />
         </div>

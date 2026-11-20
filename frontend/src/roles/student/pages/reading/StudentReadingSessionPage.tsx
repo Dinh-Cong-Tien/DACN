@@ -114,6 +114,7 @@ export const StudentReadingSessionPage: React.FC = () => {
           exitTo="/app/reading"
           paceSec={cfg.pace}
           skim={cfg.skim}
+          wordLookup={kind !== 'P5_TOPIC'}
           onSkimTimed={(id, t) => finds.current.set(id, t.findMs)}
           onAnswerTimed={(id, ms) => times.current.set(id, ms)}
           onMistakeRecorded={(qid, key) => wrong.current.set(qid, key)}

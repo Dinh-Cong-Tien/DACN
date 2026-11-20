@@ -12,7 +12,7 @@ import { Router } from 'express';
 import { z } from 'zod';
 import { Prisma, type AttemptMode, type ExamPart } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
-import { badRequest, handler, me, parse } from '../../core/http';
+import { badRequest, forbidden, handler, me, notFound, parse } from '../../core/http';
 import { partToFe, toeicScaled } from './learner.shared';
 import { attemptPayload } from './attempts';
 import { P7_TYPES, P7_TYPE_META, VI_ONLY_PREFIX, type P7Type } from './reading-types';
@@ -33,7 +33,7 @@ const VOCAB_TAGS: { slug: string; title: string }[] = [
   { slug: 'vocab-basic', title: 'Từ vựng cơ bản' },
 ];
 
-export const READING_KINDS = ['P5_TOPIC', 'P5_SPEED', 'P7_TYPE', 'P7_MULTI', 'P7_SKIM', 'P6_TEXT'] as const;
+export const READING_KINDS = ['P5_TOPIC', 'P5_SPEED', 'P7_TYPE', 'P7_MULTI', 'P7_SKIM', 'P6_TEXT', 'R_SIM'] as const;
 export type ReadingKind = (typeof READING_KINDS)[number];
 /** skim = chế độ đọc lướt (ẩn đoạn văn tới khi học viên đọc xong câu hỏi) */
 export type ReadingMeta = { kind: ReadingKind; tag?: string; label: string; skim?: boolean };
@@ -272,6 +272,22 @@ async function passagePool() {
   };
 }
 
+/** Từ lưu từ đoạn văn Reading (users.settings.readingWords — kèm câu chứa từ trong đoạn) */
+type SavedWord = { wordId: string; word: string; meaning: string; sentence: string; savedAt: string };
+const savedWordsOf = (settings: unknown): SavedWord[] => {
+  const v = (settings as { readingWords?: SavedWord[] } | null)?.readingWords;
+  return Array.isArray(v) ? v : [];
+};
+
+/** Mục tiêu Reading suy từ mục tiêu TOEIC tổng (≈ 1/2 điểm, làm tròn bội 5) và số câu cần đúng thêm */
+async function readingGoal(userId: string, raw: number | undefined) {
+  const g = await prisma.learningGoal.findFirst({ where: { userId, isActive: true, examType: 'TOEIC', targetScore: { not: null } }, orderBy: { createdAt: 'desc' }, select: { targetScore: true, targetDate: true } });
+  if (!g?.targetScore) return null;
+  const target = Math.min(495, Math.max(5, Math.round(g.targetScore / 2 / 5) * 5));
+  const need = raw === undefined ? null : Math.max(0, (await rawFor(target)) - raw);
+  return { targetTotal: g.targetScore, target, needCorrect: need, targetDate: g.targetDate?.toISOString().slice(0, 10) ?? null };
+}
+
 readingRouter.get(
   '/reading/overview',
   handler(async (req) => {
@@ -284,8 +300,13 @@ readingRouter.get(
       .filter((t) => t.answered >= 3 && (t.accuracy ?? 100) < 80)
       .sort((a, b) => (a.accuracy ?? 0) - (b.accuracy ?? 0) || b.answered - a.answered)
       .slice(0, 4);
+    const est = await estimate(parts);
+    const user = await prisma.user.findUnique({ where: { id: userId }, select: { settings: true } });
     return {
-      estimate: await estimate(parts),
+      estimate: est,
+      goal: await readingGoal(userId, est.score === null ? undefined : est.raw),
+      savedWords: savedWordsOf(user?.settings).slice(0, 12),
+      sims: history.filter((h) => h.kind === 'R_SIM').slice(0, 6),
       parts: parts.map((p) => ({ ...p, part: partToFe(p.part) })),
       topics,
       weakTopics,
@@ -313,6 +334,8 @@ const sessionBody = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('P7_SKIM'), passages: z.number().int().min(2).max(5).default(3) }),
   /** Part 6 hoàn thành đoạn văn (chỉ đoạn có văn bản tiếng Anh) */
   z.object({ kind: z.literal('P6_TEXT'), passages: z.number().int().min(2).max(6).default(4) }),
+  /** Mô phỏng Reading: FULL = 100 câu / 75 phút, HALF = 50 câu / 38 phút, đúng cấu trúc đề (P5 → P6 → P7 đơn → kép → ba) */
+  z.object({ kind: z.literal('R_SIM'), size: z.enum(['FULL', 'HALF']).default('FULL') }),
 ]);
 
 /**
@@ -355,6 +378,11 @@ async function groupByPassage(ids: string[]) {
  * Chỉ đoạn văn tiếng Anh; `docs` = 'single' (đoạn đơn) | 2 | 3 | 'multi' (2 hoặc 3 văn bản) | bỏ trống = mọi đoạn.
  */
 async function pickPassages(userId: string, where: Prisma.QuestionWhereInput, n: number, docs?: 'single' | 2 | 3 | 'multi') {
+  return (await pickPassageGroups(userId, where, n, docs)).flat();
+}
+
+/** Như pickPassages nhưng giữ ranh giới từng đoạn (mỗi phần tử = câu của 1 đoạn, đúng thứ tự) */
+async function pickPassageGroups(userId: string, where: Prisma.QuestionWhereInput, n: number, docs?: 'single' | 2 | 3 | 'multi'): Promise<string[][]> {
   const rows = await prisma.question.findMany({
     where: { ...where, status: 'PUBLISHED', deletedAt: null, passageId: { not: null }, NOT: { passage: { contentMd: { startsWith: VI_ONLY_PREFIX } } } },
     select: { id: true, passageId: true, orderInPassage: true, passage: { select: { contentMd: true } } },
@@ -385,7 +413,7 @@ async function pickPassages(userId: string, where: Prisma.QuestionWhereInput, n:
     return { g, rank: fresh ? 0 : wrong ? 1 : 2, last, r: Math.random() };
   });
   scored.sort((a, b) => a.rank - b.rank || (a.rank === 2 ? a.last - b.last : a.r - b.r));
-  return scored.slice(0, n).flatMap((x) => x.g.sort((a, b) => a.o - b.o).map((q) => q.id));
+  return scored.slice(0, n).map((x) => x.g.sort((a, b) => a.o - b.o).map((q) => q.id));
 }
 
 /** Tạo lượt làm bài cho phiên Reading (dùng chung bảng exam_attempts, chấm bằng POST /attempts/:id/submit) */
@@ -456,6 +484,32 @@ readingRouter.post(
       return createReadingAttempt({ userId, questionIds: ids, mode: 'PART_SESSION', timeLimitSec: null, meta: { kind: 'P6_TEXT', label: `Part 6 · ${body.passages} đoạn văn` }, userAgent: ua });
     }
 
+    if (body.kind === 'R_SIM') {
+      const full = body.size === 'FULL';
+      const n = full ? { p5: 30, p6: 4, p7: 54, triple: 3, double: 2 } : { p5: 15, p6: 2, p7: 27, triple: 1, double: 1 };
+      // Part 5: câu đề thật, thiếu thì lấy kho bài tập
+      const real = await prisma.question.findMany({ where: { ...P5_BASE, mockTestQuestionQuestions: { some: {} } }, select: { id: true } });
+      let p5 = await pickPrioritized(userId, real.map((q) => q.id), n.p5);
+      if (p5.length < n.p5) {
+        const more = await prisma.question.findMany({ where: { ...P5_BASE, id: { notIn: p5 }, skill: { in: ['GRAMMAR', 'VOCABULARY'] } }, select: { id: true }, take: 2000 });
+        p5 = [...p5, ...(await pickPrioritized(userId, more.map((q) => q.id), n.p5 - p5.length))];
+      }
+      const p6 = await pickPassages(userId, { part: 'TOEIC_P6' }, n.p6);
+      const triple = await pickPassages(userId, { part: 'TOEIC_P7' }, n.triple, 3);
+      const double = await pickPassages(userId, { part: 'TOEIC_P7' }, n.double, 2);
+      // Đoạn đơn: lấy trọn đoạn tới khi đủ số câu Part 7 (đoạn cuối có thể dư 1–2 câu)
+      const need = n.p7 - triple.length - double.length;
+      const singles: string[] = [];
+      for (const g of await pickPassageGroups(userId, { part: 'TOEIC_P7', OR: [{ level: null }, { level: { notIn: ['A1', 'A2'] } }] }, 40, 'single')) {
+        if (singles.length >= need) break;
+        if (g.length > 5) continue;
+        singles.push(...g);
+      }
+      const ids = [...p5, ...p6, ...singles, ...double, ...triple];
+      const minutes = full ? 75 : 38;
+      return createReadingAttempt({ userId, questionIds: ids, mode: 'DRILL', timeLimitSec: minutes * 60, meta: { kind: 'R_SIM', label: `Mô phỏng Reading · ${ids.length} câu / ${minutes} phút` }, userAgent: ua });
+    }
+
     // P5_SPEED — ưu tiên câu Part 5 trong đề thật (đúng định dạng đề), thiếu thì lấy thêm từ kho bài tập Part 5
     const real = await prisma.question.findMany({ where: { ...P5_BASE, mockTestQuestionQuestions: { some: {} } }, select: { id: true } });
     let ids = await pickPrioritized(userId, real.map((q) => q.id), body.count);
@@ -465,5 +519,83 @@ readingRouter.post(
     }
     // DRILL: ẩn đáp án tới khi nộp; giới hạn 20 giây / câu
     return createReadingAttempt({ userId, questionIds: ids, mode: 'DRILL', timeLimitSec: body.count * PACE_SEC.TOEIC_P5, meta: { kind: 'P5_SPEED', label: `Speed Part 5 · ${body.count} câu` }, userAgent: ua });
+  })
+);
+
+/**
+ * GET /learner/reading/sim/:id — phân tích lượt mô phỏng Reading đã nộp:
+ * điểm quy đổi, từng Part (đúng / tổng / thời gian so với chuẩn / phút xong Part so với mốc), dạng câu Part 7, câu bỏ trống.
+ */
+readingRouter.get(
+  '/reading/sim/:id',
+  handler(async (req) => {
+    const userId = me(req).id;
+    const at = await prisma.examAttempt.findUnique({ where: { id: String(req.params.id) }, include: { attemptAnswerAttempts: { include: { question: { select: { part: true, tagIds: true } } } } } });
+    if (!at || at.userId !== userId) throw notFound('Lượt làm bài');
+    if (readingMetaOf(at.clientInfo)?.kind !== 'R_SIM') throw badRequest('Không phải lượt mô phỏng Reading');
+    if (at.status === 'IN_PROGRESS') throw forbidden('Lượt mô phỏng chưa nộp');
+    const order = (at.questionOrder as { questionId: string }[]).map((o) => o.questionId);
+    const ans = new Map(at.attemptAnswerAttempts.map((a) => [a.questionId, a]));
+    const total = order.length;
+    const correct = at.attemptAnswerAttempts.filter((a) => a.isCorrect).length;
+    const limitSec = at.timeLimitSec ?? 75 * 60;
+    const scale = limitSec / (75 * 60);
+    // Mốc chuẩn (phút xong từng Part) theo tỉ lệ thời gian của đề: 10 / 18 / 73 phút trên 75
+    const MILESTONE: Record<RPart, number> = { TOEIC_P5: 10 * 60, TOEIC_P6: 18 * 60, TOEIC_P7: 73 * 60 };
+    let cum = 0;
+    const parts = READING_PARTS.map((part) => {
+      const ids = order.filter((id) => ans.get(id)?.question.part === part);
+      const rows = ids.map((id) => ans.get(id)!);
+      const timeSec = Math.round(rows.reduce((t, r) => t + (r.timeSpentMs ?? 0), 0) / 1000);
+      cum += timeSec;
+      return {
+        part: partToFe(part),
+        total: ids.length,
+        correct: rows.filter((r) => r.isCorrect).length,
+        blank: rows.filter((r) => r.isCorrect === null || !r.selected).length,
+        timeSec,
+        targetSec: ids.length * PACE_SEC[part],
+        finishedAtSec: cum,
+        milestoneSec: Math.round(MILESTONE[part] * scale),
+      };
+    }).filter((p) => p.total > 0);
+    // Dạng câu Part 7 trong lượt này
+    const typeTags = await prisma.skillTag.findMany({ where: { slug: { in: P7_TYPES.map((t) => P7_TYPE_META[t].slug) } }, select: { id: true, slug: true } });
+    const p7 = at.attemptAnswerAttempts.filter((a) => a.question.part === 'TOEIC_P7');
+    const types = P7_TYPES.map((t) => {
+      const tagId = typeTags.find((x) => x.slug === P7_TYPE_META[t].slug)?.id;
+      const rows = p7.filter((a) => tagId && a.question.tagIds.includes(tagId));
+      return { type: t, name: P7_TYPE_META[t].name, total: rows.length, correct: rows.filter((r) => r.isCorrect).length };
+    }).filter((x) => x.total > 0);
+    // Quy đổi: bài đủ 100 câu dùng bảng ETS trực tiếp; nửa đề quy theo tỉ lệ đúng
+    const score = await toeicScaled('READING', correct, total);
+    return { attemptId: at.id, total, correct, score, timeSpentSec: at.timeSpentSec ?? 0, limitSec, parts, types, submittedAt: at.submittedAt?.toISOString() ?? null };
+  })
+);
+
+/**
+ * POST /learner/reading/words { word, sentence, meaning? } — lưu từ gặp trong đoạn văn vào sổ từ (thẻ SRS):
+ * có trong từ điển → dùng mục từ điển; chưa có → cần nghĩa do học viên nhập (thêm vào kho tra cứu).
+ * Câu chứa từ trong đoạn được giữ ở users.settings.readingWords (tối đa 300 từ gần nhất).
+ */
+readingRouter.post(
+  '/reading/words',
+  handler(async (req) => {
+    const userId = me(req).id;
+    const body = parse(z.object({ word: z.string().trim().min(1).max(60), sentence: z.string().trim().max(600).default(''), meaning: z.string().trim().max(300).optional() }), req.body);
+    const head = body.word.toLowerCase().replace(/[^a-z'-]/g, '');
+    if (!head) throw badRequest('Từ không hợp lệ');
+    let word = await prisma.word.findFirst({ where: { headword: { equals: head, mode: 'insensitive' } }, orderBy: { topicId: 'asc' }, select: { id: true, headword: true, meaningVi: true } });
+    if (!word) {
+      if (!body.meaning) throw notFound(`Từ "${head}" chưa có trong từ điển — nhập nghĩa để lưu`);
+      word = await prisma.word.create({ data: { headword: head, pos: 'word', meaningVi: body.meaning, exampleEn: body.sentence || null, topicId: null }, select: { id: true, headword: true, meaningVi: true } });
+    }
+    await prisma.srsCard.upsert({ where: { userId_wordId: { userId, wordId: word.id } }, create: { userId, wordId: word.id }, update: {} });
+    const user = await prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true } });
+    const settings = (user.settings ?? {}) as Record<string, unknown>;
+    const entry: SavedWord = { wordId: word.id, word: word.headword, meaning: word.meaningVi, sentence: body.sentence, savedAt: new Date().toISOString() };
+    const list = [entry, ...savedWordsOf(settings).filter((w) => w.wordId !== word!.id)].slice(0, 300);
+    await prisma.user.update({ where: { id: userId }, data: { settings: { ...settings, readingWords: list } as Prisma.InputJsonValue } });
+    return entry;
   })
 );
