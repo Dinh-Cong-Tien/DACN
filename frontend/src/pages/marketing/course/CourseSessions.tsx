@@ -6,7 +6,7 @@
  */
 import React, { useEffect, useMemo, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { AlertCircle, BookOpen, CalendarClock, Check, CheckCircle2, ChevronRight, Flag, LayoutGrid, Lock, Milestone, Play, RotateCcw, Trophy } from 'lucide-react';
+import { AlertCircle, BookOpen, CalendarClock, CalendarDays, Check, CheckCircle2, ChevronRight, LayoutGrid, Lock, Milestone, Play, RotateCcw, Trophy } from 'lucide-react';
 import { Button, Skeleton } from '@/shared/components/ui';
 import type { StudyPlan, StudySession } from '@/shared/api/learner';
 import { cn } from '@/shared/utils';
@@ -249,17 +249,15 @@ const Rail: React.FC<{ on?: boolean; top?: boolean; bottom?: boolean; children?:
 );
 
 type StageGroup = { label: string; sessions: StudySession[] };
-/** Dòng phụ của cột mốc chặng: đã xong / ngày dự kiến xong (theo lịch) / số buổi */
+/** Dòng phụ của mốc tháng: đã xong / số buổi, số bài trong tháng */
 const stageNote = (g: StageGroup, tracked: boolean) => {
-  const last = g.sessions.at(-1)!;
-  if (!tracked) return `${g.sessions.length} buổi · ${g.sessions.reduce((t, x) => t + x.total, 0)} bài`;
-  if (g.sessions.every((x) => x.state === 'done')) return 'Đã hoàn thành';
-  return `Dự kiến xong ${dayLabel(last.date)}`;
+  if (tracked && g.sessions.every((x) => x.state === 'done')) return 'Đã hoàn thành';
+  return `${g.sessions.length} buổi · ${g.sessions.reduce((t, x) => t + x.total, 0)} bài`;
 };
 
 /**
  * Roadmap dạng timeline một phía: [ngày học] [đường + mốc] [thẻ buổi].
- * Mỗi chặng mở đầu bằng cột mốc có thanh tiến độ riêng; cuối đường là mốc Hoàn thành khoá học.
+ * Mỗi tháng mở đầu bằng cột mốc có thanh tiến độ riêng; cuối đường là mốc Hoàn thành khoá học.
  */
 const Roadmap: React.FC<{ groups: StageGroup[]; link: LessonLink; tracked: boolean; onChapter?: (sectionId: string) => void }> = ({ groups, link, tracked, onChapter }) => {
   const rowCls = 'grid grid-cols-[40px_1fr] gap-x-3 md:grid-cols-[92px_40px_1fr] md:gap-x-4';
@@ -273,12 +271,12 @@ const Roadmap: React.FC<{ groups: StageGroup[]; link: LessonLink; tracked: boole
         const prevDone = gi > 0 && tracked && groups[gi - 1].sessions.every((x) => x.state === 'done');
         return (
           <React.Fragment key={`${g.label}-${gi}`}>
-            {/* Cột mốc chặng */}
+            {/* Mốc tháng */}
             <li className={rowCls}>
               <div className="hidden md:block" />
               <Rail on={prevDone} top={gi > 0}>
                 <span className={cn('relative z-10 mt-4 flex h-10 w-10 items-center justify-center rounded-xl shadow-sm', stageDone ? 'bg-emerald-600 text-white' : 'bg-slate-900 text-white')}>
-                  <Flag className="h-4 w-4" />
+                  <CalendarDays className="h-4 w-4" />
                 </span>
               </Rail>
               <div className="py-3">
@@ -370,8 +368,9 @@ export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link:
   const groups = useMemo(() => {
     const out: StageGroup[] = [];
     for (const s of plan?.sessions ?? []) {
-      // Gom theo chặng của khoá (Chặng 1 · Phát âm…) — mỗi chặng là một cột mốc trên lộ trình
-      const label = s.partTitle ?? s.sectionTitle;
+      // Gom theo tháng học (Tháng 11 Năm 2026) — mỗi tháng là một cột mốc trên lộ trình
+      const [y, m] = s.date.split('-');
+      const label = `Tháng ${Number(m)} Năm ${y}`;
       if (out.at(-1)?.label !== label) out.push({ label, sessions: [] });
       out.at(-1)!.sessions.push(s);
     }
@@ -404,11 +403,10 @@ export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link:
       ) : (
         groups.map((g, gi) => (
           <section key={`${g.label}-${gi}`}>
-            <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1">
-              <Flag className="h-4 w-4 shrink-0 text-amber-600" />
-              <h3 className="text-[13px] font-bold text-slate-800">{g.label}</h3>
-              <span className="text-[11px] text-slate-500">{stageNote(g, tracked)}</span>
-              <span className="hidden h-px flex-1 bg-slate-900/10 sm:block" />
+            <div className="mb-3 flex items-center gap-4">
+              <span className="h-px flex-1 bg-slate-900/10" />
+              <h3 className="font-display text-base font-bold text-slate-600">{g.label}</h3>
+              <span className="h-px flex-1 bg-slate-900/10" />
             </div>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {g.sessions.map((s) => (
