@@ -144,6 +144,8 @@ export interface Course {
   track?: CourseTrack;
   /** Nhóm trong mục chính (vd "Listening · Part 1–4", "Lớp 10") */
   trackGroup?: string;
+  /** Lớp của học viên trong khoá: mã lớp (T202A2), STT, mã học viên (T202A2-01) — chỉ trả cho học viên trong lớp */
+  myClasses?: { id: string; code: string; memberNo: number; studentCode: string }[];
   /** Học tuần tự (xong bài trước mới mở bài sau); khoá ôn thi = false */
   isSequential?: boolean;
   level: string;

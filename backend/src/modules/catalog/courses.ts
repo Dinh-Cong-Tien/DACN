@@ -3,6 +3,7 @@ import { z } from 'zod';
 import type { CourseCategory, Lesson as DbLesson, LessonProgress, Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { auth, optionalAuth } from '../../core/auth';
+import { memberCode } from './class-track';
 import { forbidden, handler, me, notFound, parse } from '../../core/http';
 import { num } from '../../core/dto';
 import { recordActivity } from './activity';
@@ -119,6 +120,26 @@ function toCourse(c: CourseRow, i: number, states: Map<string, { completed: bool
   };
 }
 
+/**
+ * Lớp của học viên trong từng khoá: mã lớp (T202A2) + STT + mã học viên (T202A2-01).
+ * Chỉ trả cho chính học viên trong lớp — mã lớp cũng là mã mời nên không công khai cho người ngoài lớp.
+ */
+async function myClassesOf(userId: string | undefined, courseIds: string[]) {
+  const out = new Map<string, { id: string; code: string; memberNo: number; studentCode: string }[]>();
+  if (!userId || !courseIds.length) return out;
+  const rows = await prisma.classMember.findMany({
+    where: { studentId: userId, status: 'ACTIVE', class: { courseId: { in: courseIds }, deletedAt: null, isArchived: false } },
+    select: { memberNo: true, class: { select: { id: true, code: true, courseId: true } } },
+    orderBy: { class: { code: 'asc' } },
+  });
+  for (const r of rows) {
+    const list = out.get(r.class.courseId!) ?? [];
+    list.push({ id: r.class.id, code: r.class.code, memberNo: r.memberNo, studentCode: memberCode(r.class.code, r.memberNo) });
+    out.set(r.class.courseId!, list);
+  }
+  return out;
+}
+
 /** Slug cũ (trước khi chia khoá theo TOEIC / VSTEP / THPT) → slug mới, để link đã chia sẻ vẫn mở được */
 /** Đường dẫn khoá cũ → khoá hiện tại (khoá nhỏ theo phần thi đã gộp thành khoá trọn gói TOEIC / VSTEP) */
 const TOEIC_ALL = 'luyen-thi-toeic';
@@ -150,7 +171,8 @@ coursesRouter.get(
       orderBy: [{ trackOrder: 'asc' }, { createdAt: 'asc' }],
     });
     const progress = await progressMap(req.user?.id, rows.flatMap((c) => c.courseSectionCourses.flatMap((s) => s.lessonSections.map((l) => l.id))));
-    return rows.map((c, i) => toCourse(c, i, lessonStates(c, progress, !!req.user)));
+    const mine = await myClassesOf(req.user?.id, rows.map((c) => c.id));
+    return rows.map((c, i) => ({ ...toCourse(c, i, lessonStates(c, progress, !!req.user)), myClasses: mine.get(c.id) ?? [] }));
   })
 );
 
@@ -167,6 +189,7 @@ coursesRouter.get(
       ...toCourse(c, 0, lessonStates(c, progress, !!req.user), enrollment ? Math.round(Number(enrollment.progressPct)) : undefined),
       currentLessonId: enrollment?.currentLessonId ?? undefined,
       enrolled: !!enrollment,
+      myClasses: (await myClassesOf(req.user?.id, [c.id])).get(c.id) ?? [],
     };
   })
 );

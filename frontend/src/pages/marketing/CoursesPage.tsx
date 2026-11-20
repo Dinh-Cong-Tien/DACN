@@ -39,7 +39,14 @@ const TrackRow: React.FC<{ course: Course; no: number; isStudent: boolean }> = (
         </RevealPhoto>
       </Link>
       <div className="flex min-w-0 flex-col py-1">
-        <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-slate-500">{[c.track && TRACK_LABEL[c.track], `Khoá ${no}`].filter(Boolean).join(' · ')}</p>
+        <p className="flex flex-wrap items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.14em] text-slate-500">
+          {[c.track && TRACK_LABEL[c.track], `Khoá ${no}`].filter(Boolean).join(' · ')}
+          {c.myClasses?.map((k) => (
+            <span key={k.id} className="rounded-md border border-slate-900/15 px-1.5 py-px text-[11px] normal-case tracking-normal text-slate-600">
+              Lớp <b className="text-slate-900">{k.code}</b> · Mã học viên <b className="text-slate-900">{k.studentCode}</b>
+            </span>
+          ))}
+        </p>
         <h3 className="mt-1 font-display text-2xl font-bold text-slate-900 md:text-[1.7rem]">
           <Link to={courseHref(c)} className="hover:text-indigo-700">
             {c.title}
