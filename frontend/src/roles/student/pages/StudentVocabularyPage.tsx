@@ -1,4 +1,5 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import { BookOpen, CheckCircle2, RotateCcw, Flame, Volume2, Plus, Layers, ArrowRight } from 'lucide-react';
 import { api, errorMessage } from '@/shared/api/client';
 import { useMyWords, useReviewDue, useVocabTopics } from '@/shared/api/learner';
@@ -74,7 +75,14 @@ export const StudentVocabularyPage: React.FC = () => {
   useDocumentTitle('Từ vựng & Flashcard');
   const user = useAuthStore((s) => s.user);
   const qc = useQueryClient();
-  const { data: words = [] } = useMyWords();
+  const { data: words = [], isSuccess: wordsReady } = useMyWords();
+  // Đến từ thanh "Tra nghĩa nhanh" (#so-tu) → cuộn thẳng xuống Sổ từ của tôi sau khi danh sách đã tải
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (hash !== '#so-tu' || !wordsReady) return;
+    const t = window.setTimeout(() => document.getElementById('so-tu')?.scrollIntoView({ block: 'start' }), 50);
+    return () => window.clearTimeout(t);
+  }, [hash, wordsReady]);
   const { data: VOCAB_TOPICS = [] } = useVocabTopics();
   const { data: dueData } = useReviewDue();
   const [saving, setSaving] = useState(false);
@@ -197,7 +205,7 @@ export const StudentVocabularyPage: React.FC = () => {
         );
       })}
 
-      <section className="space-y-4">
+      <section id="so-tu" className="scroll-mt-24 space-y-4">
         <h2 className="font-display font-bold text-slate-900 text-lg">Sổ từ của tôi</h2>
         <Card hard padding="sm" tone="cream">
           <div className="flex flex-col md:flex-row md:items-center gap-3">

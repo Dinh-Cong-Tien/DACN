@@ -5,7 +5,8 @@
  */
 import React, { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { BookmarkPlus, Check, Languages, Trash2, X } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { BookmarkPlus, Check, ChevronRight, Languages, Trash2, X } from 'lucide-react';
 import { cn } from '@/shared/utils';
 import { Button } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
@@ -209,11 +210,20 @@ export const VocabHint: React.FC<{ count?: number; className?: string }> = ({ co
       <Languages className="h-4 w-4 text-indigo-600" /> Tra nghĩa nhanh
     </span>
     <span className="text-slate-500">Bôi đen một từ hoặc cụm từ tiếng Anh để xem nghĩa ngay · bấm Lưu (hoặc phím H) để đưa vào sổ từ</span>
-    {count !== undefined && count > 0 && (
-      <span className="ml-auto inline-flex items-center gap-1 text-slate-500">
-        <span className="vocab-swatch" /> {count} từ đã lưu được tô sáng
-      </span>
-    )}
+    <Link
+      to="/app/vocabulary#so-tu"
+      className="ml-auto inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 font-semibold text-indigo-700 transition hover:bg-slate-100 hover:underline"
+      title="Mở Sổ từ của tôi"
+    >
+      {count !== undefined && count > 0 ? (
+        <>
+          <span className="vocab-swatch" /> {count} từ đã lưu · Xem sổ từ
+        </>
+      ) : (
+        'Xem sổ từ'
+      )}
+      <ChevronRight className="h-3.5 w-3.5" />
+    </Link>
   </div>
 );
 
