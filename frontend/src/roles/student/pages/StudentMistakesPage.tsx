@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { AlertTriangle, CheckCircle2, ChevronDown, Target, RotateCcw, XCircle, Lightbulb, Flame } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
-import { Badge, Button, Card, Chip, EmptyState, PageHeader, StatCard, Tabs, MiniBars } from '@/shared/components/ui';
+import { Button, Card, EmptyState, PageHeader, StatCard, Tabs } from '@/shared/components/ui';
 import { Stagger } from '@/shared/components/motion';
 import { MISTAKE_CAUSE_LABEL } from '@/shared/constants/student';
 import { useMistakes, useUpdateMistake } from '@/shared/api/learner';
@@ -9,6 +9,14 @@ import { errorMessage } from '@/shared/api/client';
 import type { MistakeCause } from '@/shared/types';
 import { cn, formatDate, timeAgo } from '@/shared/utils';
 import { toast } from '@/shared/stores/uiStore';
+import '@/engines/exam/QuestionRenderer.css';
+
+/** Lời giải dạng "Bước 1: … Bước 2: … Mẹo: …" viết liền một đoạn → tách mỗi bước một dòng */
+const explanationSteps = (text: string) =>
+  text
+    .split(/\s*(?=Bước \d+\s*:|Mẹo\s*:|Lưu ý\s*:)/)
+    .map((t) => t.trim())
+    .filter(Boolean);
 
 export const StudentMistakesPage: React.FC = () => {
   useDocumentTitle('Sổ tay lỗi sai');
@@ -19,11 +27,17 @@ export const StudentMistakesPage: React.FC = () => {
   const [expanded, setExpanded] = useState<string | null>(null);
   const now = Date.now();
 
-  const list = useMemo(() => items.filter((m) => (tab === 'open' ? !m.isResolved : m.isResolved)).filter((m) => cause === 'ALL' || m.cause === cause), [items, tab, cause]);
+  const inTab = useMemo(() => items.filter((m) => (tab === 'open' ? !m.isResolved : m.isResolved)), [items, tab]);
+  const list = useMemo(() => inTab.filter((m) => cause === 'ALL' || m.cause === cause), [inTab, cause]);
   const dueToday = items.filter((m) => !m.isResolved && new Date(m.nextReviewAt).getTime() <= now).length;
-  const causeStats = (Object.keys(MISTAKE_CAUSE_LABEL) as MistakeCause[]).map((c) => ({ label: MISTAKE_CAUSE_LABEL[c].label, value: items.filter((m) => m.cause === c).length, tone: MISTAKE_CAUSE_LABEL[c].tone })).filter((s) => s.value > 0);
-
-  const topCauses = [...causeStats].sort((a, b) => b.value - a.value).slice(0, 2).map((c) => c.label);
+  const causes = Object.keys(MISTAKE_CAUSE_LABEL) as MistakeCause[];
+  // bộ lọc đếm theo tab đang xem; biểu đồ bên phải tính trên toàn bộ câu sai
+  const filterStats = causes.map((c) => ({ key: c, label: MISTAKE_CAUSE_LABEL[c].label, value: inTab.filter((m) => m.cause === c).length })).filter((s) => s.value > 0);
+  const causeStats = causes
+    .map((c) => ({ key: c, label: MISTAKE_CAUSE_LABEL[c].label, value: items.filter((m) => m.cause === c).length }))
+    .filter((s) => s.value > 0)
+    .sort((a, b) => b.value - a.value);
+  const topCauses = causeStats.slice(0, 2).map((c) => c.label);
 
   const resolve = (id: string) => {
     update.mutate(
@@ -39,11 +53,7 @@ export const StudentMistakesPage: React.FC = () => {
     <div>
       <PageHeader
         icon={<AlertTriangle />}
-        title={
-          <>
-            Sổ tay <span className="mark-coral mark">lỗi sai</span>
-          </>
-        }
+        title="Sổ tay lỗi sai"
         description="Mọi câu sai từ luyện tập và thi thử được tự động lưu kèm đáp án đúng, lời giải và phân loại nguyên nhân."
         actions={
           <Button to="/app/drills" leftIcon={<Target className="w-4 h-4" />} variant="gradient">
@@ -61,33 +71,43 @@ export const StudentMistakesPage: React.FC = () => {
 
       <div className="grid grid-cols-1 xl:grid-cols-[1fr_300px] gap-5">
         <div className="space-y-4">
-          <div className="flex flex-col gap-3 animate-fade-down">
+          <div className="flex flex-col gap-3">
             <Tabs
               variant="pill"
               value={tab}
-              onChange={setTab}
+              onChange={(k) => {
+                setTab(k);
+                setCause('ALL');
+              }}
               items={[
                 { key: 'open', label: 'Chưa giải quyết', count: items.filter((m) => !m.isResolved).length },
                 { key: 'done', label: 'Đã giải quyết', count: items.filter((m) => m.isResolved).length },
               ]}
             />
-            <div className="flex gap-1.5 flex-wrap">
-              <Chip active={cause === 'ALL'} onClick={() => setCause('ALL')}>
-                Tất cả
-              </Chip>
-              {causeStats.map((c) => {
-                const key = (Object.keys(MISTAKE_CAUSE_LABEL) as MistakeCause[]).find((k) => MISTAKE_CAUSE_LABEL[k].label === c.label)!;
-                return (
-                  <Chip key={key} active={cause === key} onClick={() => setCause(key)} tone={c.tone}>
+            {inTab.length > 0 && (
+              <div className="flex gap-1.5 flex-wrap" role="radiogroup" aria-label="Lọc theo nguyên nhân">
+                {[{ key: 'ALL' as const, label: 'Tất cả', value: inTab.length }, ...filterStats].map((c) => (
+                  <button
+                    key={c.key}
+                    type="button"
+                    role="radio"
+                    aria-checked={cause === c.key}
+                    onClick={() => setCause(c.key)}
+                    className={cn(
+                      'inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-sm font-medium transition',
+                      cause === c.key ? 'qr-info qr-tint qr-ink' : 'border-slate-200 text-slate-600 hover:border-slate-300 hover:text-slate-900'
+                    )}
+                  >
                     {c.label}
-                  </Chip>
-                );
-              })}
-            </div>
+                    <span className="text-xs tabular-nums opacity-70">{c.value}</span>
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
 
           {list.length === 0 ? (
-            <Card hard>
+            <Card>
               <EmptyState
                 icon={<CheckCircle2 />}
                 title={isLoading ? 'Đang tải…' : 'Không có lỗi sai nào'}
@@ -95,112 +115,178 @@ export const StudentMistakesPage: React.FC = () => {
               />
             </Card>
           ) : (
-            list.map((m, i) => {
-              const meta = MISTAKE_CAUSE_LABEL[m.cause];
-              const open = expanded === m.id;
-              const due = new Date(m.nextReviewAt).getTime() <= now;
-              return (
-                <Card key={m.id} hard padding="none" className={cn('overflow-hidden animate-fade-up transition-all', open && 'shadow-hard-lg')} style={{ animationDelay: `${i * 50}ms` }}>
-                  <div className="p-4 md:p-5">
-                    <div className="flex items-start gap-3">
-                      <span className={cn('w-11 h-11 rounded-xl border-2 border-slate-900 flex items-center justify-center shrink-0', m.isResolved ? 'bg-emerald-400 text-slate-900' : 'bg-violet-500 text-white')}>{m.isResolved ? <CheckCircle2 className="w-5 h-5" /> : <XCircle className="w-5 h-5" />}</span>
-                      <div className="flex-1 min-w-0">
-                        <div className="flex items-center gap-2 flex-wrap mb-1.5">
-                          <Badge tone={meta.tone} size="xs">
-                            {meta.label}
-                          </Badge>
-                          <Badge tone="slate" size="xs">
-                            {m.question.partOrSkill.replace('_', ' ')}
-                          </Badge>
-                          {m.count > 1 && (
-                            <Badge tone="orange" size="xs" icon={<Flame className="w-3 h-3" />}>
-                              Sai {m.count} lần
-                            </Badge>
-                          )}
-                          {due && !m.isResolved && (
-                            <Badge tone="amber" solid size="xs" dot>
-                              Cần ôn hôm nay
-                            </Badge>
-                          )}
-                        </div>
-                        <p className="text-sm font-bold text-slate-900 leading-snug">{m.question.stem}</p>
-                        <div className="flex flex-wrap items-center gap-2 mt-2 text-xs">
-                          <span className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-violet-100 text-violet-800 font-bold line-through">
-                            {m.userAnswer}. {m.question.options.find((o) => o.key === m.userAnswer)?.text}
+            <ul className="divide-y divide-slate-200 overflow-hidden rounded-xl border border-slate-200 bg-white">
+              {list.map((m) => {
+                const meta = MISTAKE_CAUSE_LABEL[m.cause];
+                const open = expanded === m.id;
+                const due = new Date(m.nextReviewAt).getTime() <= now;
+                const optText = (k: string) => m.question.options.find((o) => o.key === k)?.text;
+                const tags = m.question.tags.filter((t) => !/^[0-9a-f]{8}-[0-9a-f]{4}-/i.test(t));
+                return (
+                  <li key={m.id} className="px-4 py-4 md:px-5">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
+                      <span className="font-semibold text-slate-700">{m.question.partOrSkill.replace('_', ' ')}</span>
+                      <span aria-hidden>·</span>
+                      <span>{meta.label}</span>
+                      {m.count > 1 && (
+                        <>
+                          <span aria-hidden>·</span>
+                          <span className="qr-bad qr-ink font-semibold">Sai {m.count} lần</span>
+                        </>
+                      )}
+                      {m.isResolved ? (
+                        <span className="qr-ok qr-ink ml-auto inline-flex items-center gap-1 font-semibold">
+                          <CheckCircle2 className="h-3.5 w-3.5" /> Đã hiểu
+                        </span>
+                      ) : (
+                        due && (
+                          <span className="qr-warn qr-ink ml-auto inline-flex items-center gap-1 font-semibold">
+                            <RotateCcw className="h-3.5 w-3.5" /> Cần ôn hôm nay
                           </span>
-                          <span className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-emerald-100 text-emerald-800 font-extrabold">
-                            <CheckCircle2 className="w-3 h-3" /> {m.correctAnswer}. {m.question.options.find((o) => o.key === m.correctAnswer)?.text}
-                          </span>
-                        </div>
-                        <p className="text-[11px] text-slate-500 font-semibold mt-2">
-                          Nguồn: {m.source} · {formatDate(m.date)} · Ôn lại: {due ? 'hôm nay' : timeAgo(m.nextReviewAt).replace('trước', 'tới')}
-                        </p>
+                        )
+                      )}
+                    </div>
+
+                    <p className="mt-1.5 text-[15px] font-semibold leading-snug text-slate-900">{m.question.stem}</p>
+
+                    <dl className="mt-2.5 grid gap-1 text-sm">
+                      <div className="flex items-start gap-2">
+                        <XCircle className="qr-bad qr-ink mt-0.5 h-4 w-4 shrink-0" />
+                        <dt className="w-24 shrink-0 text-slate-500">Bạn chọn</dt>
+                        <dd className="min-w-0 text-slate-700">
+                          {m.userAnswer ? (
+                            <>
+                              <b className="font-semibold">{m.userAnswer}.</b> {optText(m.userAnswer)}
+                            </>
+                          ) : (
+                            'Bỏ trống'
+                          )}
+                        </dd>
                       </div>
-                      <button onClick={() => setExpanded(open ? null : m.id)} className={cn('w-9 h-9 rounded-xl border-2 flex items-center justify-center transition shrink-0', open ? 'border-slate-900 bg-amber-300' : 'border-slate-200 text-slate-500 hover:border-slate-900')}>
-                        <ChevronDown className={cn('w-5 h-5 transition-transform duration-300', open && 'rotate-180')} />
+                      <div className="flex items-start gap-2">
+                        <CheckCircle2 className="qr-ok qr-ink mt-0.5 h-4 w-4 shrink-0" />
+                        <dt className="w-24 shrink-0 text-slate-500">Đáp án đúng</dt>
+                        <dd className="min-w-0 font-medium text-slate-900">
+                          <b className="font-semibold">{m.correctAnswer}.</b> {optText(m.correctAnswer)}
+                        </dd>
+                      </div>
+                    </dl>
+
+                    <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+                      <p className="text-xs text-slate-500">
+                        {m.source} · {formatDate(m.date)}
+                        {!m.isResolved && <> · Ôn lại {due ? 'hôm nay' : timeAgo(m.nextReviewAt).replace('trước', 'tới')}</>}
+                      </p>
+                      <button
+                        type="button"
+                        onClick={() => setExpanded(open ? null : m.id)}
+                        aria-expanded={open}
+                        className="ml-auto inline-flex items-center gap-1 rounded-md px-2 py-1 text-sm font-medium text-indigo-700 transition hover:bg-slate-100"
+                      >
+                        {open ? 'Ẩn lời giải' : 'Xem lời giải'}
+                        <ChevronDown className={cn('h-4 w-4 transition-transform', open && 'rotate-180')} />
                       </button>
                     </div>
-                  </div>
-                  <div className={cn('grid transition-[grid-template-rows] duration-300 ease-spring', open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]')}>
-                    <div className="overflow-hidden">
-                      <div className="px-4 md:px-5 pb-5 space-y-3">
-                        <div className="p-4 rounded-2xl bg-amber-100 border-2 border-slate-900 text-sm text-slate-800 leading-relaxed">
-                          <p className="font-extrabold text-slate-900 flex items-center gap-2 mb-1">
-                            <Lightbulb className="w-4 h-4" /> Giải thích
+
+                    {open && (
+                      <div className="mt-3 space-y-3">
+                        <div className="qr-info qr-edge rounded-lg bg-slate-50 px-4 py-3 text-sm leading-relaxed text-slate-800">
+                          <p className="mb-1.5 flex items-center gap-1.5 font-semibold text-slate-900">
+                            <Lightbulb className="h-4 w-4 text-slate-500" /> Lời giải
                           </p>
-                          {m.question.explanation}
+                          {m.question.explanation ? (
+                            <div className="space-y-1">
+                              {explanationSteps(m.question.explanation).map((line, i) => {
+                                const head = line.match(/^(Bước \d+|Mẹo|Lưu ý)\s*:/);
+                                return (
+                                  <p key={i}>
+                                    {head ? (
+                                      <>
+                                        <b className="font-semibold text-slate-900">{head[0]}</b>
+                                        {line.slice(head[0].length)}
+                                      </>
+                                    ) : (
+                                      line
+                                    )}
+                                  </p>
+                                );
+                              })}
+                            </div>
+                          ) : (
+                            <p className="text-slate-500">Chưa có lời giải cho câu này.</p>
+                          )}
                         </div>
-                        <div className="flex flex-wrap gap-2">
-                          {m.question.tags.filter((t) => !/^[0-9a-f]{8}-[0-9a-f]{4}-/i.test(t)).map((t) => (
-                            <Badge key={t} tone="slate" size="xs">
-                              #{t}
-                            </Badge>
-                          ))}
-                        </div>
-                        {!m.isResolved && (
-                          <div className="flex gap-2 justify-end">
-                            <Button size="sm" variant="outline" to="/app/drills" leftIcon={<Target className="w-4 h-4" />}>
-                              Luyện câu tương tự
-                            </Button>
-                            <Button size="sm" variant="success" leftIcon={<CheckCircle2 className="w-4 h-4" />} onClick={() => resolve(m.id)}>
-                              Đánh dấu đã hiểu
-                            </Button>
+                        {(tags.length > 0 || !m.isResolved) && (
+                          <div className="flex flex-wrap items-center gap-2">
+                            {tags.length > 0 && <p className="text-xs text-slate-500">{tags.map((t) => `#${t}`).join('  ')}</p>}
+                            {!m.isResolved && (
+                              <div className="ml-auto flex flex-wrap gap-2">
+                                <Button size="sm" variant="ghost" to="/app/drills" leftIcon={<Target className="w-4 h-4" />}>
+                                  Luyện câu tương tự
+                                </Button>
+                                <Button size="sm" variant="outline" leftIcon={<CheckCircle2 className="w-4 h-4" />} onClick={() => resolve(m.id)} disabled={update.isPending}>
+                                  Đánh dấu đã hiểu
+                                </Button>
+                              </div>
+                            )}
                           </div>
                         )}
                       </div>
-                    </div>
-                  </div>
-                </Card>
-              );
-            })
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
           )}
         </div>
 
         <div className="space-y-4">
-          <Card hard className="animate-slide-in-right">
-            <p className="font-display font-bold text-slate-900 text-sm mb-1">Phân bố nguyên nhân</p>
-            <p className="text-[11px] text-slate-500 mb-4 font-semibold">Hiểu vì sao sai quan trọng hơn sai câu nào</p>
-            <MiniBars data={causeStats} height={100} />
+          <Card>
+            <p className="text-sm font-semibold text-slate-900">Phân bố nguyên nhân</p>
+            <p className="mt-0.5 text-xs text-slate-500">Tính trên {items.length} câu sai</p>
+            {causeStats.length === 0 ? (
+              <p className="mt-4 text-sm text-slate-500">Chưa có dữ liệu.</p>
+            ) : (
+              <ul className="mt-4 space-y-3">
+                {causeStats.map((c) => {
+                  const pct = Math.round((c.value / Math.max(1, items.length)) * 100);
+                  return (
+                    <li key={c.key}>
+                      <div className="flex items-baseline justify-between text-sm">
+                        <span className="text-slate-700">{c.label}</span>
+                        <span className="tabular-nums text-slate-500">
+                          {c.value} <span className="text-xs">· {pct}%</span>
+                        </span>
+                      </div>
+                      <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-slate-100">
+                        <div className="h-full rounded-full bg-slate-500" style={{ width: `${pct}%` }} />
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
           </Card>
-          <Card hard tone="yellow" className="animate-slide-in-right" style={{ animationDelay: '100ms' }}>
-            <p className="font-display font-extrabold text-slate-900 text-sm">Gợi ý từ hệ thống</p>
-            <p className="text-xs text-slate-800 mt-1 leading-relaxed">
+          <Card>
+            <p className="text-sm font-semibold text-slate-900">Nên ôn gì tiếp</p>
+            <p className="mt-1 text-sm leading-relaxed text-slate-600">
               {topCauses.length ? (
                 <>
-                  Bạn sai nhiều nhất ở nhóm {topCauses.map((c, i) => (
+                  Bạn sai nhiều nhất ở nhóm{' '}
+                  {topCauses.map((c, i) => (
                     <React.Fragment key={c}>
                       {i > 0 && ' và '}
-                      <b>{c}</b>
+                      <b className="font-semibold text-slate-900">{c}</b>
                     </React.Fragment>
                   ))}
-                  . Ôn lại các câu này theo lịch SM-2 và luyện thêm câu tương tự.
+                  . {dueToday > 0 ? `Hôm nay có ${dueToday} câu đến lịch ôn.` : 'Hôm nay chưa có câu nào đến lịch ôn.'}
                 </>
               ) : (
                 'Chưa đủ dữ liệu để gợi ý. Hãy luyện tập hoặc làm một đề thi thử.'
               )}
             </p>
-            <Button size="sm" variant="secondary" fullWidth className="mt-3" to="/app/review">
-              Ôn theo lịch SM-2
+            <Button size="sm" variant="outline" fullWidth className="mt-3" to="/app/review" leftIcon={<RotateCcw className="w-4 h-4" />}>
+              Ôn theo lịch
             </Button>
           </Card>
         </div>
