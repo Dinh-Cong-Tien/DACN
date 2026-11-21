@@ -1,6 +1,6 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import { useLocation } from 'react-router-dom';
-import { BookOpen, CheckCircle2, RotateCcw, Flame, Volume2, Plus, Layers, ArrowRight } from 'lucide-react';
+import React, { useMemo, useState } from 'react';
+import { BookOpen, BookMarked, CheckCircle2, RotateCcw, Flame, Volume2, Plus, Layers, ArrowRight } from 'lucide-react';
+import { useSavedWords } from '@/shared/api/vocabNotes';
 import { api, errorMessage } from '@/shared/api/client';
 import { useMyWords, useReviewDue, useVocabTopics } from '@/shared/api/learner';
 import { useQueryClient } from '@tanstack/react-query';
@@ -75,14 +75,8 @@ export const StudentVocabularyPage: React.FC = () => {
   useDocumentTitle('Từ vựng & Flashcard');
   const user = useAuthStore((s) => s.user);
   const qc = useQueryClient();
-  const { data: words = [], isSuccess: wordsReady } = useMyWords();
-  // Đến từ thanh "Tra nghĩa nhanh" (#so-tu) → cuộn thẳng xuống Sổ từ của tôi sau khi danh sách đã tải
-  const { hash } = useLocation();
-  useEffect(() => {
-    if (hash !== '#so-tu' || !wordsReady) return;
-    const t = window.setTimeout(() => document.getElementById('so-tu')?.scrollIntoView({ block: 'start' }), 50);
-    return () => window.clearTimeout(t);
-  }, [hash, wordsReady]);
+  const { data: words = [] } = useMyWords();
+  const { data: saved = [] } = useSavedWords();
   const { data: VOCAB_TOPICS = [] } = useVocabTopics();
   const { data: dueData } = useReviewDue();
   const [saving, setSaving] = useState(false);
@@ -136,6 +130,9 @@ export const StudentVocabularyPage: React.FC = () => {
         description="Học từ theo chủ đề, ôn tập bằng flashcard với thuật toán ngắt quãng SM-2."
         actions={
           <>
+            <Button variant="outline" leftIcon={<BookMarked className="w-4 h-4" />} to="/app/vocabulary/saved">
+              Từ cần nhớ{saved.length > 0 ? ` (${saved.length})` : ''}
+            </Button>
             <Button variant="outline" leftIcon={<Plus className="w-4 h-4" />} onClick={() => setAddOpen(true)}>
               Thêm từ
             </Button>
@@ -205,7 +202,7 @@ export const StudentVocabularyPage: React.FC = () => {
         );
       })}
 
-      <section id="so-tu" className="scroll-mt-24 space-y-4">
+      <section className="space-y-4">
         <h2 className="font-display font-bold text-slate-900 text-lg">Sổ từ của tôi</h2>
         <Card hard padding="sm" tone="cream">
           <div className="flex flex-col md:flex-row md:items-center gap-3">

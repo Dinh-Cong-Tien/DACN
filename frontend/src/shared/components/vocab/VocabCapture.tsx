@@ -211,16 +211,16 @@ export const VocabHint: React.FC<{ count?: number; className?: string }> = ({ co
     </span>
     <span className="text-slate-500">Bôi đen một từ hoặc cụm từ tiếng Anh để xem nghĩa ngay · bấm Lưu (hoặc phím H) để đưa vào sổ từ</span>
     <Link
-      to="/app/vocabulary#so-tu"
+      to="/app/vocabulary/saved"
       className="ml-auto inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 font-semibold text-indigo-700 transition hover:bg-slate-100 hover:underline"
-      title="Mở Sổ từ của tôi"
+      title="Mở danh sách Từ cần nhớ"
     >
       {count !== undefined && count > 0 ? (
         <>
-          <span className="vocab-swatch" /> {count} từ đã lưu · Xem sổ từ
+          <span className="vocab-swatch" /> {count} từ đã lưu · Xem
         </>
       ) : (
-        'Xem sổ từ'
+        'Từ cần nhớ'
       )}
       <ChevronRight className="h-3.5 w-3.5" />
     </Link>

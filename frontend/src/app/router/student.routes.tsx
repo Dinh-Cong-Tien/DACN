@@ -23,6 +23,7 @@ import { StudentProgressPage } from '@/roles/student/pages/StudentProgressPage';
 import { StudentAchievementsPage } from '@/roles/student/pages/StudentAchievementsPage';
 import { StudentLeaderboardPage } from '@/roles/student/pages/StudentLeaderboardPage';
 import { StudentBookmarksPage } from '@/roles/student/pages/StudentBookmarksPage';
+import { StudentSavedWordsPage } from '@/roles/student/pages/StudentSavedWordsPage';
 import { StudentProfilePage } from '@/roles/student/pages/StudentProfilePage';
 import { StudentSettingsPage } from '@/roles/student/pages/StudentSettingsPage';
 import { StudentClassesPage } from '@/roles/student/pages/StudentClassesPage';
@@ -73,6 +74,7 @@ export const studentRoutes: RouteObject[] = [
               { path: 'reading/mo-phong', element: <StudentReadingSimPage /> },
               { path: 'dictation', element: <StudentDictationPage /> },
               { path: 'vocabulary', element: <StudentVocabularyPage /> },
+              { path: 'vocabulary/saved', element: <StudentSavedWordsPage /> },
               { path: 'vocabulary/flashcards', element: <StudentFlashcardPage /> },
               { path: 'vocabulary/flashcards/:topicId', element: <StudentFlashcardPage /> },
               { path: 'grammar', element: <StudentGrammarPage /> },
