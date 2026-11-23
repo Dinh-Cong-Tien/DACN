@@ -6,7 +6,7 @@ import { SUPPORT_INFO } from '@/shared/constants/public';
 import type { ChatMessage } from '@/shared/types';
 import { agentOf, isOnline, useSupportChat } from './useSupportChat';
 import './ChatWidget.css';
-import { appLocale } from '@/shared/i18n';
+import { appLocale, useT } from '@/shared/i18n';
 
 const TEASER_KEY = 'orbi-support-teaser-seen';
 const time = (iso: string) => new Date(iso).toLocaleTimeString(appLocale(), { hour: '2-digit', minute: '2-digit' });
@@ -62,6 +62,7 @@ type Channel = { key: string; title: string; sub: string; icon: React.ReactNode;
  */
 export const ChatWidget: React.FC<{ raised?: 'md' | 'lg'; preferChat?: boolean }> = ({ raised, preferChat }) => {
   const offset = OFFSET[raised ?? 'none'];
+  const t = useT(); // ô nhập là textarea — bộ dịch DOM bỏ qua, nên dịch placeholder tại chỗ
   const [open, setOpen] = useState(false);
   const [menu, setMenu] = useState(false);
   const [teaser, setTeaser] = useState(false);
@@ -317,8 +318,8 @@ export const ChatWidget: React.FC<{ raised?: 'md' | 'lg'; preferChat?: boolean }
                   submit();
                 }
               }}
-              placeholder="Nhập tin nhắn…"
-              aria-label="Nội dung tin nhắn"
+              placeholder={t('Nhập tin nhắn…')}
+              aria-label={t('Nội dung tin nhắn')}
               className="max-h-24 min-h-[40px] flex-1 resize-none bg-transparent px-1.5 py-2 text-[14px] text-slate-900 placeholder:text-slate-400 focus:outline-none"
             />
             <button type="submit" disabled={!draft.trim()} aria-label="Gửi" className="mb-0.5 w-9 h-9 shrink-0 rounded-full flex items-center justify-center text-[#1D5FC0] transition-[color,transform] duration-150 hover:bg-[#1D5FC0]/10 enabled:active:scale-90 disabled:text-slate-300 disabled:hover:bg-transparent">

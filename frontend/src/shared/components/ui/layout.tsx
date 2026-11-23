@@ -130,7 +130,7 @@ export const PageHeader: React.FC<{
         <h1 className="page-title font-display text-xl md:text-2xl font-bold text-slate-900 tracking-tight text-balance">{title}</h1>
         {staff && description && <p className="mt-2 max-w-3xl text-[15px] leading-relaxed text-slate-500">{description}</p>}
       </div>
-      {actions && <div className="flex items-center gap-2 shrink-0 flex-wrap sm:justify-end">{actions}</div>}
+      {actions && <div className="flex max-w-full flex-wrap items-center gap-2 sm:justify-end">{actions}</div>}
     </div>
   );
 };

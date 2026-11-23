@@ -137,7 +137,7 @@ export const StudentSavedWordsPage: React.FC = () => {
                 onClick={() => remove(w)}
                 disabled={busy === w.wordId}
                 className={cn('mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-slate-400 transition hover:bg-slate-100 hover:text-rose-600', busy === w.wordId && 'opacity-50')}
-                aria-label={`Xoá ${w.word}`}
+                aria-label={`Xoá khỏi Từ cần nhớ: ${w.word}`}
                 title="Xoá khỏi Từ cần nhớ"
               >
                 <Trash2 className="h-4 w-4" />
