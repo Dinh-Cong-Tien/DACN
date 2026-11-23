@@ -19,10 +19,21 @@ export async function applyListeningScripts(): Promise<string> {
   const out: string[] = [];
   const expl = readJson<Record<string, string>>('listening-explanations.json') ?? {};
   let e = 0;
+  // Điền lời giải còn trống không phải sửa nội dung đề: trigger questions_versioning (câu thuộc đề PUBLISHED) sẽ tăng version,
+  // lưu bản cũ và đưa câu về PENDING_REVIEW → câu biến khỏi luyện theo Part. Trong cùng giao dịch: trả lại status / version
+  // và bỏ bản lưu do trigger vừa tạo.
   for (const [k, text] of Object.entries(expl)) {
-    e += await prisma.$executeRaw`
-      UPDATE questions SET explanation_md = ${text}, updated_at = now()
-      WHERE part IN ('TOEIC_P1', 'TOEIC_P2', 'TOEIC_P3', 'TOEIC_P4') AND md5(stem || options::text) = ${k} AND coalesce(explanation_md, '') = ''`;
+    e += await prisma.$transaction(async (tx) => {
+      const before = await tx.$queryRaw<{ id: string; status: string; version: number }[]>`
+        SELECT id, status::text AS status, version FROM questions
+        WHERE part IN ('TOEIC_P1', 'TOEIC_P2', 'TOEIC_P3', 'TOEIC_P4') AND md5(stem || options::text) = ${k} AND coalesce(explanation_md, '') = ''`;
+      for (const q of before) {
+        await tx.$executeRaw`UPDATE questions SET explanation_md = ${text}, updated_at = now() WHERE id = ${q.id}::uuid`;
+        await tx.$executeRaw`UPDATE questions SET status = ${q.status}::content_status, version = ${q.version} WHERE id = ${q.id}::uuid`;
+        await tx.$executeRaw`DELETE FROM question_versions WHERE question_id = ${q.id}::uuid AND version = ${q.version} AND created_at = now()`;
+      }
+      return before.length;
+    });
   }
   out.push(`Lời giải Part 1–4: điền ${e} câu (${Object.keys(expl).length} mẫu)`);
 
