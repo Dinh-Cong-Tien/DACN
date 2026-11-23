@@ -10,7 +10,12 @@ import { Img } from '@/shared/components/media/Img';
 import { CrudEditor, CrudField } from '@/engines';
 import { appLocale } from '@/shared/i18n';
 
-const columns: Column<BlogPost>[] = [
+/** Hàng trong bảng: thêm nội dung dạng văn bản (mỗi đoạn cách một dòng trống) + trạng thái để sửa trong form */
+type PostRow = BlogPost & { body: string; status: string };
+const toRow = (p: BlogPost): PostRow => ({ ...p, body: (p.content ?? []).join('\n\n'), status: (p as { status?: string }).status ?? 'PUBLISHED' });
+const STATUS_LABEL: Record<string, string> = { DRAFT: 'Nháp', PUBLISHED: 'Đã xuất bản', ARCHIVED: 'Lưu trữ', PENDING_REVIEW: 'Chờ duyệt', REJECTED: 'Bị từ chối' };
+
+const columns: Column<PostRow>[] = [
   {
     key: 'title',
     header: 'Bài viết',
@@ -35,7 +40,17 @@ const columns: Column<BlogPost>[] = [
       </span>
     ),
   },
-  { key: 'date', header: 'Ngày đăng', render: (p) => <span className="whitespace-nowrap text-[13px] tabular-nums text-slate-600">{formatDate(p.date)}</span> },
+  {
+    key: 'date',
+    header: 'Ngày đăng',
+    // bài chưa xuất bản: hiện trạng thái thay cho ngày đăng
+    render: (p) =>
+      p.status === 'PUBLISHED' ? (
+        <span className="whitespace-nowrap text-[13px] tabular-nums text-slate-600">{formatDate(p.date)}</span>
+      ) : (
+        <span className="whitespace-nowrap rounded-md border border-slate-300 px-1.5 py-0.5 text-[12px] font-semibold text-slate-600">{STATUS_LABEL[p.status] ?? p.status}</span>
+      ),
+  },
   { key: 'readMin', header: 'Đọc', align: 'center', render: (p) => <span className="text-[13px] tabular-nums text-slate-600">{p.readMin} phút</span> },
   {
     key: 'tags',
@@ -56,22 +71,54 @@ export const AdminBlogPage: React.FC = () => {
   useDocumentTitle('Quản lý tin tức');
   const { data, isLoading } = useAdminPosts();
   const refresh = useAdminInvalidate();
-  const posts = useMemo<BlogPost[]>(() => (data ?? []).filter((p) => p.kind !== 'EXAM_GUIDE'), [data]);
+  const posts = useMemo<PostRow[]>(
+    () =>
+      (data ?? [])
+        .filter((p) => p.kind !== 'EXAM_GUIDE')
+        .map((p) => ({ ...p, body: (p.content ?? []).join('\n\n'), status: (p as { status?: string }).status ?? 'PUBLISHED' })),
+    [data]
+  );
   const categories = useMemo(() => [...new Map(posts.filter((p) => p.category).map((p) => [p.category, { name: p.category, slug: p.categorySlug }])).values()], [posts]);
   const catOptions = categories.map((c) => ({ value: c.name, label: c.name }));
-  const fields: CrudField<BlogPost>[] = [
+  const fields: CrudField<PostRow>[] = [
     { key: 'title', label: 'Tiêu đề', type: 'text', required: true, colSpan: 2 },
     { key: 'excerpt', label: 'Tóm tắt', type: 'textarea' },
     { key: 'category', label: 'Chuyên mục', type: 'select', required: true, options: catOptions },
     { key: 'readMin', label: 'Thời gian đọc (phút)', type: 'number' },
+    {
+      key: 'status',
+      label: 'Trạng thái',
+      type: 'select',
+      required: true,
+      options: [
+        { value: 'DRAFT', label: 'Nháp — chưa hiện ở trang tin tức' },
+        { value: 'PUBLISHED', label: 'Xuất bản' },
+      ],
+    },
+    {
+      key: 'body',
+      label: 'Nội dung',
+      type: 'textarea',
+      colSpan: 2,
+      hint: 'Mỗi đoạn cách nhau một dòng trống. Dòng bắt đầu bằng "## " là tiêu đề mục, "- " là gạch đầu dòng.',
+    },
   ];
   const views = posts.reduce((a, p) => a + (p.views ?? 0), 0);
-  const payload = (v: Partial<BlogPost>) => ({
+  const payload = (v: Partial<PostRow>) => ({
     title: v.title,
     excerpt: v.excerpt ?? '',
     category: v.category,
     categorySlug: categories.find((c) => c.name === v.category)?.slug,
     readMin: v.readMin ? Number(v.readMin) : undefined,
+    status: v.status,
+    ...(v.body !== undefined
+      ? {
+          content: String(v.body)
+            .split(/\n\s*\n/)
+            .map((x) => x.trim())
+            .filter(Boolean),
+        }
+      : {}),
   });
 
   return (
@@ -88,13 +135,13 @@ export const AdminBlogPage: React.FC = () => {
       />
       <Figures
         items={[
-          { label: 'Bài viết', value: posts.length, icon: Newspaper, tone: 'indigo', note: `${posts.filter((p) => !('status' in p) || (p as { status?: string }).status === 'PUBLISHED').length} đã xuất bản` },
+          { label: 'Bài viết', value: posts.length, icon: Newspaper, tone: 'indigo', note: `${posts.filter((p) => p.status === 'PUBLISHED').length} đã xuất bản` },
           { label: 'Chuyên mục', value: categories.length, icon: FolderTree, tone: 'violet' },
           { label: 'Tác giả', value: new Set(posts.map((p) => p.author)).size, icon: PenLine, tone: 'emerald', note: 'người đóng góp' },
           { label: 'Lượt đọc', value: views.toLocaleString(appLocale()), icon: Eye, tone: 'amber', note: 'tổng từ khi đăng' },
         ]}
       />
-      <CrudEditor<BlogPost>
+      <CrudEditor<PostRow>
         rows={posts}
         loading={isLoading}
         columns={columns}
@@ -104,16 +151,16 @@ export const AdminBlogPage: React.FC = () => {
         idPrefix="b"
         searchKeys={['title', 'author']}
         filters={[{ key: 'category', label: 'Chuyên mục', options: catOptions }]}
-        defaultValues={{ category: categories[0]?.name, readMin: 5, excerpt: '' }}
+        defaultValues={{ category: categories[0]?.name, readMin: 5, excerpt: '', status: 'DRAFT', body: '' }}
         onCreate={async (v) => {
-          const p = await adminApi.createPost({ ...payload(v), status: 'PUBLISHED' });
+          const p = await adminApi.createPost({ ...payload(v), status: v.status ?? 'DRAFT' });
           void refresh();
-          return p;
+          return toRow(p);
         }}
         onUpdate={async (row, v) => {
           const p = await adminApi.updatePost(row.id, payload(v));
           void refresh();
-          return p;
+          return toRow(p);
         }}
         onDelete={async (row) => {
           await adminApi.deletePost(row.id);

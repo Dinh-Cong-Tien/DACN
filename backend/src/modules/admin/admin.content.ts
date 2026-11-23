@@ -716,18 +716,27 @@ const postData = (b: Partial<z.infer<typeof postBody>>) => {
     ...(content !== undefined ? { contentBlocks: content } : {}),
     ...(readMin !== undefined ? { readMinutes: readMin } : content ? { readMinutes: Math.max(1, Math.round(content.join(' ').split(/\s+/).length / 200)) } : {}),
     ...(rest.category && !rest.categorySlug ? { categorySlug: slugify(rest.category) } : {}),
-    ...(b.status === 'PUBLISHED' ? { publishedAt: new Date() } : {}),
   };
+};
+/** Không xuất bản bài trống nội dung (trang tin tức sẽ hiện bài rỗng) */
+const assertPublishable = (status: string | undefined, content: unknown) => {
+  if (status === 'PUBLISHED' && !(Array.isArray(content) && content.some((x) => String(x).trim()))) throw badRequest('Bài viết chưa có nội dung — nhập nội dung trước khi xuất bản');
 };
 contentRouter.post('/posts', handler(async (req) => {
   const b = parse(postBody, req.body);
-  const p = await prisma.post.create({ data: { ...postData(b), contentBlocks: b.content, readMinutes: postData(b).readMinutes ?? 1, slug: b.slug ? slugify(b.slug) : uniqueSlug(b.title), authorId: me(req).id } as Prisma.PostUncheckedCreateInput, include: postInclude });
+  assertPublishable(b.status, b.content);
+  const p = await prisma.post.create({ data: { ...postData(b), ...(b.status === 'PUBLISHED' ? { publishedAt: new Date() } : {}), contentBlocks: b.content, readMinutes: postData(b).readMinutes ?? 1, slug: b.slug ? slugify(b.slug) : uniqueSlug(b.title), authorId: me(req).id } as Prisma.PostUncheckedCreateInput, include: postInclude });
   await audit(req, 'POST_CREATE', 'post', p.id, { after: { title: p.title } });
   return postRow(p);
 }));
 contentRouter.patch('/posts/:id', handler(async (req) => {
   const b = parse(postBody.partial(), req.body);
-  const p = await prisma.post.update({ where: { id: idOf(req) }, data: { ...postData(b), slug: b.slug ? slugify(b.slug) : undefined }, include: postInclude });
+  const cur = await prisma.post.findFirst({ where: { id: idOf(req), deletedAt: null }, select: { status: true, publishedAt: true, contentBlocks: true } });
+  if (!cur) throw notFound('Bài viết');
+  assertPublishable(b.status ?? cur.status, b.content ?? cur.contentBlocks);
+  // ngày đăng chỉ đặt ở lần xuất bản đầu tiên — sửa bài đã đăng không đẩy bài lên đầu
+  const firstPublish = b.status === 'PUBLISHED' && (cur.status !== 'PUBLISHED' || !cur.publishedAt);
+  const p = await prisma.post.update({ where: { id: idOf(req) }, data: { ...postData(b), ...(firstPublish ? { publishedAt: new Date() } : {}), slug: b.slug ? slugify(b.slug) : undefined }, include: postInclude });
   return postRow(p);
 }));
 contentRouter.delete('/posts/:id', handler(async (req) => {

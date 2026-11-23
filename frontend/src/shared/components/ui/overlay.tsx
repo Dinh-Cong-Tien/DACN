@@ -156,21 +156,49 @@ export interface MenuItem {
 export const Dropdown: React.FC<{ trigger: React.ReactNode; items: MenuItem[]; align?: 'left' | 'right'; className?: string; header?: React.ReactNode }> = ({ trigger, items, align = 'right', className, header }) => {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
+  const menuRef = useRef<HTMLDivElement>(null);
+  // Menu vẽ ở document.body (portal, position fixed): đặt trong bảng thì mỗi dòng có hiệu ứng xuất hiện tạo stacking context
+  // riêng → z-index của menu không vượt được dòng phía sau (chip / chữ dòng dưới đè lên mục "Xoá")
+  const [pos, setPos] = useState<React.CSSProperties>({});
+  const place = () => {
+    const r = ref.current?.getBoundingClientRect();
+    if (!r) return;
+    const up = r.bottom + 280 > window.innerHeight && r.top > 280; // gần đáy màn hình → mở lên trên
+    setPos({
+      ...(up ? { bottom: window.innerHeight - r.top + 8 } : { top: r.bottom + 8 }),
+      ...(align === 'right' ? { right: Math.max(8, window.innerWidth - r.right) } : { left: Math.max(8, r.left) }),
+    });
+  };
   useEffect(() => {
     if (!open) return;
     const onDoc = (e: MouseEvent) => {
-      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false);
+      const t = e.target as Node;
+      if (!ref.current?.contains(t) && !menuRef.current?.contains(t)) setOpen(false);
     };
+    // cuộn trang / cuộn ngang bảng: menu đi theo nút
+    const follow = () => place();
     document.addEventListener('mousedown', onDoc);
-    return () => document.removeEventListener('mousedown', onDoc);
+    window.addEventListener('resize', follow);
+    window.addEventListener('scroll', follow, true);
+    return () => {
+      document.removeEventListener('mousedown', onDoc);
+      window.removeEventListener('resize', follow);
+      window.removeEventListener('scroll', follow, true);
+    };
   }, [open]);
   return (
     <div ref={ref} className={cn('relative inline-block', className)}>
-      <div onClick={() => setOpen((o) => !o)} className="cursor-pointer">
+      <div
+        onClick={() => {
+          if (!open) place();
+          setOpen((o) => !o);
+        }}
+        className="cursor-pointer"
+      >
         {trigger}
       </div>
-      {open && (
-        <div className={cn('absolute z-50 mt-2 min-w-[200px] bg-white rounded-2xl border border-slate-900/10 shadow-card p-1.5 animate-scale-in origin-top', align === 'right' ? 'right-0' : 'left-0')}>
+      {open && createPortal(
+        <div ref={menuRef} style={pos} className="fixed z-[70] min-w-[200px] bg-white rounded-2xl border border-slate-900/10 shadow-card p-1.5 animate-scale-in">
           {header && <div className="px-3 py-2 border-b border-slate-100 mb-1">{header}</div>}
           {items.map((it, i) =>
             it.divider ? (
@@ -193,7 +221,8 @@ export const Dropdown: React.FC<{ trigger: React.ReactNode; items: MenuItem[]; a
               </button>
             )
           )}
-        </div>
+        </div>,
+        document.body
       )}
     </div>
   );
