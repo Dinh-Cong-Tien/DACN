@@ -42,7 +42,7 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
                     {/* `công thức` → khối công thức */}
                     {r.detail.split(/`([^`]+)`/).map((part, k) =>
                       k % 2 ? (
-                        <code key={k} className="mx-0.5 rounded-md bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[13px] font-semibold text-slate-900">
+                        <code key={k} className="mx-0.5 rounded-md [overflow-wrap:anywhere] bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[13px] font-semibold text-slate-900">
                           {part}
                         </code>
                       ) : (
@@ -64,7 +64,7 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
                       <p className="inline-flex items-center gap-1.5 font-semibold text-rose-700">
                         <AlertTriangle className="w-4 h-4" /> Lỗi hay gặp
                       </p>
-                      <ul className="mt-1 list-disc space-y-0.5 pl-6 text-slate-700">
+                      <ul className="mt-1 list-disc space-y-0.5 pl-6 text-slate-700 [overflow-wrap:anywhere]">
                         {r.commonErrors.map((e) => (
                           <li key={e}>{e}</li>
                         ))}

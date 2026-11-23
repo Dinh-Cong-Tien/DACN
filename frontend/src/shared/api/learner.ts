@@ -472,8 +472,8 @@ export const useTest = (idOrSlug?: string) =>
 export const usePartsInfo = (examType: ExamType = 'TOEIC') =>
   useQuery({ queryKey: ['catalog', 'parts-info', examType], queryFn: () => api.get<TestPartInfo[]>('/catalog/tests/parts-info', { examType }), staleTime: Infinity });
 export const useGrammarTopics = () => useQuery({ queryKey: ['catalog', 'grammar'], queryFn: () => api.get<GrammarTopic[]>('/catalog/grammar') });
-export const usePracticeTasks = (kind: 'writing' | 'speaking', params: { examType?: ExamType; part?: string; limit?: number } = {}) =>
-  useQuery({ queryKey: ['catalog', 'practice', kind, params], queryFn: () => api.get<ApiQuestion[]>(`/catalog/practice/${kind}`, params) });
+export const usePracticeTasks = (kind: 'writing' | 'speaking', params: { examType?: ExamType; part?: string; limit?: number } = {}, enabled = true) =>
+  useQuery({ queryKey: ['catalog', 'practice', kind, params], queryFn: () => api.get<ApiQuestion[]>(`/catalog/practice/${kind}`, params), enabled });
 export const useDictationList = () => useQuery({ queryKey: ['catalog', 'dictation'], queryFn: () => api.get<DictationPassage[]>('/catalog/practice/dictation') });
 export const useDictationPassage = (id?: string) =>
   useQuery({ queryKey: ['catalog', 'dictation', id], queryFn: () => api.get<DictationPassage>(`/catalog/practice/dictation/${id}`), enabled: !!id });

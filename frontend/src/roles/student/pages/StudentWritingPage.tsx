@@ -5,11 +5,11 @@ import { WRITING_CRITERIA } from '@/shared/constants/student';
 import { errorMessage } from '@/shared/api/client';
 import { startAttempt, submitAttempt, usePracticeTasks, useSubmitAssignment, type ApiQuestion } from '@/shared/api/learner';
 
-type WritingTask = { id: string; task: string; minutes: number; minWords: number; prompt: string };
+type WritingTask = { id: string; task: string; minutes: number; minWords: number; prompt: string; examType?: string };
 const toTask = (q: ApiQuestion): WritingTask => {
   const c = (q.taskConfig ?? {}) as { title?: string; minutes?: number; minWords?: number; keywords?: string[] };
   const prompt = c.keywords?.length ? `${q.stem}\nTừ khoá bắt buộc: ${c.keywords.join(', ')}` : q.stem;
-  return { id: q.id, task: c.title ?? 'Đề Viết', minutes: c.minutes ?? 20, minWords: c.minWords ?? 120, prompt };
+  return { id: q.id, task: c.title ?? 'Đề Viết', minutes: c.minutes ?? 20, minWords: c.minWords ?? 120, prompt, examType: (q as { examType?: string }).examType };
 };
 const EMPTY_TASK: WritingTask = { id: '', task: 'Đề Viết', minutes: 20, minWords: 120, prompt: '' };
 import { cn, formatClock } from '@/shared/utils';
@@ -21,7 +21,6 @@ import { Badge, Button, Card, CardHeader, Modal, PageHeader, ProgressBar, Switch
 const CRITERIA = WRITING_CRITERIA;
 
 export const StudentWritingPage: React.FC = () => {
-  useDocumentTitle('Luyện Viết VSTEP');
   // Mở từ bài được giao: ?task=<id> chọn sẵn đề giáo viên giao
   const [params] = useSearchParams();
   const wanted = params.get('task');
@@ -36,6 +35,9 @@ export const StudentWritingPage: React.FC = () => {
   }, [vstep, allWriting, wanted]);
   const [taskId, setTaskId] = useState<string>(wanted ?? '');
   const task = VSTEP_WRITING_TASKS.find((t) => t.id === taskId) ?? VSTEP_WRITING_TASKS[0] ?? EMPTY_TASK;
+  // đề được giao có thể là đề TOEIC (Viết câu theo tranh…) → tiêu đề theo kỳ thi của đề đang mở
+  const exam = task.examType === 'TOEIC' ? 'TOEIC' : 'VSTEP';
+  useDocumentTitle(`Luyện Viết ${exam}`);
   const submitAssignment = useSubmitAssignment();
   const [sending, setSending] = useState(false);
   const [drafts, setDrafts] = useLocalStorage<Record<string, string>>('orbi-writing-draft', {});
@@ -100,7 +102,7 @@ export const StudentWritingPage: React.FC = () => {
       <PageHeader
         title={
           <>
-            Luyện <span className="mark-coral mark">Viết</span> VSTEP
+            Luyện <span className="mark-coral mark">Viết</span> {exam}
           </>
         }
         icon={<PenTool />}

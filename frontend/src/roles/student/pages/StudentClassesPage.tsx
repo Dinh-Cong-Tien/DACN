@@ -91,10 +91,12 @@ export const StudentClassesPage: React.FC = () => {
       }
     );
   };
-  // Bài trắc nghiệm được giao: gắn ?assignment= để lượt làm bài cập nhật bài nộp
+  // Bài có bài nộp (đề thi, chép chính tả, Viết, Nói): gắn ?assignment= để bài làm nộp vào đúng bài được giao
+  // (thiếu → bài Viết / Nói thành "Tự luyện", bài tập vẫn hiện chưa nộp)
+  const SUBMITS = new Set(['EXAM', 'DICTATION', 'WRITING', 'SPEAKING']);
   const hrefOf = (r: Row) => {
     const h = assignmentHref(r.target);
-    return r.target.kind === 'EXAM' || r.target.kind === 'DICTATION' ? `${h}${h.includes('?') ? '&' : '?'}assignment=${r.id}` : h;
+    return SUBMITS.has(r.target.kind) ? `${h}${h.includes('?') ? '&' : '?'}assignment=${r.id}` : h;
   };
 
   const join = () => {

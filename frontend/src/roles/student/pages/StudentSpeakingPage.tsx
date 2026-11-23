@@ -28,28 +28,32 @@ const PART_TONE: Array<'teal' | 'coral' | 'yellow'> = ['teal', 'coral', 'yellow'
 const BAR_COUNT = 28;
 
 export const StudentSpeakingPage: React.FC = () => {
-  useDocumentTitle('Luyện Nói VSTEP');
   // Mở từ bài được giao: ?part=<id> vào thẳng phần giáo viên giao
   const [params] = useSearchParams();
   const assignmentId = params.get('assignment');
+  const wanted = params.get('part');
   const qc = useQueryClient();
   const { data: tasks = [] } = usePracticeTasks('speaking', { examType: 'VSTEP' });
-  const VSTEP_SPEAKING_PARTS = useMemo(
-    () =>
-      tasks
-        .map((q) => {
-          const c = (q.taskConfig ?? {}) as { title?: string; minutes?: number };
-          return { id: q.id, part: c.title ?? 'Phần thi Nói', minutes: c.minutes ?? 3, prompt: q.stem };
-        })
-        .sort((a, b) => a.part.localeCompare(b.part)),
-    [tasks]
-  );
+  // Đề được giao không thuộc 3 phần VSTEP (vd. đề Nói TOEIC "Mô tả tranh") → tải thêm để tìm, như trang Viết
+  const needExtra = !!wanted && tasks.length > 0 && !tasks.some((q) => q.id === wanted);
+  const { data: allSpeaking = [] } = usePracticeTasks('speaking', { limit: 500 }, needExtra);
+  const VSTEP_SPEAKING_PARTS = useMemo(() => {
+    const toPart = (q: (typeof tasks)[number]) => {
+      const c = (q.taskConfig ?? {}) as { title?: string; minutes?: number };
+      return { id: q.id, part: c.title ?? 'Phần thi Nói', minutes: c.minutes ?? 3, prompt: q.stem, imageUrl: q.imageUrl, examType: (q as { examType?: string }).examType };
+    };
+    const list = tasks.map(toPart).sort((a, b) => a.part.localeCompare(b.part));
+    const extra = needExtra ? allSpeaking.find((q) => q.id === wanted) : undefined;
+    return extra ? [toPart(extra), ...list] : list;
+  }, [tasks, allSpeaking, needExtra, wanted]);
   const { data: HISTORY = [] } = useQuery({ queryKey: ['learner', 'speaking-history'], queryFn: () => api.get<HistoryRow[]>('/learner/speaking/history') });
   const submitAssignment = useSubmitAssignment();
   const [sending, setSending] = useState(false);
   const blobRef = useRef<Blob | null>(null);
   const [partId, setPartId] = useState<string | null>(params.get('part'));
   const part = VSTEP_SPEAKING_PARTS.find((p) => p.id === partId);
+  const exam = part?.examType === 'TOEIC' ? 'TOEIC' : 'VSTEP';
+  useDocumentTitle(`Luyện Nói ${exam}`);
   const partIdx = VSTEP_SPEAKING_PARTS.findIndex((p) => p.id === partId);
   const [phase, setPhase] = useState<Phase>('IDLE');
   const [prep, setPrep] = useState(60);
@@ -170,7 +174,7 @@ export const StudentSpeakingPage: React.FC = () => {
       <PageHeader
         title={
           <>
-            Luyện <span className="mark-coral mark">Nói</span> VSTEP
+            Luyện <span className="mark-coral mark">Nói</span> {exam}
           </>
         }
         icon={<Mic />}
@@ -216,6 +220,7 @@ export const StudentSpeakingPage: React.FC = () => {
                 </Button>
               </div>
               <p className="font-display text-lg font-semibold leading-relaxed">{part.prompt}</p>
+              {part.imageUrl && <img src={part.imageUrl} alt="Tranh của đề" className="mt-4 max-h-80 w-full rounded-xl border border-slate-200 bg-white object-contain" />}
             </Card>
 
             {micError && (

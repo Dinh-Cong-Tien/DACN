@@ -22,7 +22,8 @@ export const StudentMockTestsPage: React.FC = () => {
   React.useEffect(() => setFilter('ALL'), [tab]);
   const { data: testList = [], isLoading } = useTests();
   const { data: history } = useAttempts();
-  const attemptList = (history?.items ?? []).filter((a) => a.examType === tab);
+  // chỉ lượt làm đề (luyện theo Part / Reading không thuộc đề nào → không có trang kết quả đề)
+  const attemptList = (history?.items ?? []).filter((a) => a.examType === tab && a.testId);
   const best = attemptList.filter((a) => a.maxScore >= 900).reduce((m, a) => Math.max(m, a.score), 0);
 
   const tests = useMemo(
