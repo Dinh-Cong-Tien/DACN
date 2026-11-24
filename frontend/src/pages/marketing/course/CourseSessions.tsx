@@ -134,11 +134,11 @@ const SessionTile: React.FC<{ s: StudySession; link: LessonLink; tracked: boolea
 type BlockKind = 'new' | 'test' | 'review1' | 'review2';
 const BLOCK: Record<BlockKind, { label: string; cls: string }> = {
   new: { label: 'Bài học mới', cls: 'border-amber-500/30 bg-amber-500/[0.08]' },
-  test: { label: 'Kiểm tra', cls: 'border-indigo-500/30 bg-indigo-500/[0.07]' },
+  test: { label: 'Kiểm tra', cls: 'border-slate-500/35 bg-slate-500/[0.08]' },
   review1: { label: 'Ôn lần 1', cls: 'border-emerald-500/30 bg-emerald-500/[0.08]' },
   review2: { label: 'Ôn lần 2', cls: 'border-sky-500/30 bg-sky-500/[0.09]' },
 };
-const LEGEND_DOT: Record<BlockKind, string> = { new: 'bg-amber-400', test: 'bg-indigo-400', review1: 'bg-emerald-400', review2: 'bg-sky-400' };
+const LEGEND_DOT: Record<BlockKind, string> = { new: 'bg-amber-400', test: 'bg-slate-500', review1: 'bg-emerald-400', review2: 'bg-sky-400' };
 /** Ôn ngắt quãng: bài chính của buổi n được nhắc ôn ở buổi n + 2 (lần 1, ~4–5 ngày sau) và buổi n + 6 (lần 2, ~2 tuần sau với 3 buổi/tuần) */
 const REVIEW_GAP = { review1: 2, review2: 6 } as const;
 const isTest = (l: PlanLesson) => l.type === 'CHECKPOINT' || /^(bài )?kiểm tra\b/i.test(l.title);

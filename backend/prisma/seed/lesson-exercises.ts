@@ -9,12 +9,14 @@ import { Prisma } from '@prisma/client';
 import { prisma } from './lib';
 import { toKnowledge } from '../../src/modules/catalog/lesson-knowledge';
 import { buildExercises, buildSectionQuiz, poolOf, withAuthored, type LessonExercise } from '../../src/modules/catalog/lesson-exercises';
+import { NEW_COURSE_SLUGS } from './new-course-slugs';
 
 const QUIZ_SIZE = { QUIZ: 10, CHECKPOINT: 15 } as const;
 
 async function main() {
   const courses = await prisma.course.findMany({
-    where: { deletedAt: null },
+    // khoá bổ sung có bài tập soạn tay (new-courses.ts) → không sinh lại
+    where: { deletedAt: null, slug: { notIn: NEW_COURSE_SLUGS } },
     include: { courseSectionCourses: { orderBy: { orderIndex: 'asc' }, include: { lessonSections: { where: { deletedAt: null }, orderBy: { orderIndex: 'asc' } } } } },
   });
   const all = courses.flatMap((c) => c.courseSectionCourses.flatMap((s) => s.lessonSections));

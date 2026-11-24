@@ -47,8 +47,23 @@ export const courseShortName = (c: { title: string; track?: CourseTrack | null }
         .replace(/^Ôn thi tốt nghiệp THPT.*$/i, 'Ôn thi tốt nghiệp')
         .trim();
 
-/** Chữ đầu mã lớp theo khoá: TOEIC T, VSTEP V, Tiếng Anh 10 / 11 / 12 A / B / C, Ôn thi tốt nghiệp G */
-const CLASS_PREFIX: Record<string, string> = { 'luyen-thi-toeic': 'T', 'luyen-thi-vstep': 'V', 'tieng-anh-lop-10': 'A', 'tieng-anh-lop-11': 'B', 'tieng-anh-lop-12': 'C', 'on-thi-tot-nghiep-thpt': 'G' };
+/**
+ * Chữ đầu mã lớp theo khoá — mỗi khoá một chữ riêng để mã lớp không lẫn giữa các khoá:
+ * TOEIC toàn diện T, TOEIC 550+ P, TOEIC 750+ Q · VSTEP toàn diện V, VSTEP B1 S, VSTEP B2 U ·
+ * Tiếng Anh 10 / 11 / 12 A / B / C, Ôn thi tốt nghiệp G
+ */
+const CLASS_PREFIX: Record<string, string> = {
+  'luyen-thi-toeic': 'T',
+  'toeic-550-nghe-doc': 'P',
+  'toeic-750-nghe-doc': 'Q',
+  'luyen-thi-vstep': 'V',
+  'vstep-b1-4-ky-nang': 'S',
+  'vstep-b2-4-ky-nang': 'U',
+  'tieng-anh-lop-10': 'A',
+  'tieng-anh-lop-11': 'B',
+  'tieng-anh-lop-12': 'C',
+  'on-thi-tot-nghiep-thpt': 'G',
+};
 export const classPrefix = (c: { slug: string; track?: CourseTrack | null }) => CLASS_PREFIX[c.slug] ?? (c.track === 'VSTEP' ? 'V' : c.track === 'THPT' ? 'H' : 'T');
 
 /** Trình độ của lớp (CEFR) — phần cuối mã lớp */

@@ -11,6 +11,7 @@ import { GRAMMAR_PACKS } from './data/lesson-knowledge/grammar';
 import { articleTree } from './data/lesson-knowledge/articles';
 import { detectGrammar } from './data/lesson-knowledge/detect-grammar';
 import { TOPIC_PACKS } from './data/lesson-knowledge/topics';
+import { NEW_COURSE_SLUGS } from './new-course-slugs';
 
 const PACKS = [...GRAMMAR_PACKS, ...TOPIC_PACKS];
 
@@ -121,7 +122,8 @@ function merge(into: LessonKnowledge, k: LessonKnowledge) {
 async function main() {
   const force = process.argv.includes('--force');
   const lessons = await prisma.lesson.findMany({
-    where: { type: 'VIDEO', deletedAt: null, ...(force ? {} : { knowledge: { equals: Prisma.DbNull } }) },
+    // khoá bổ sung có kiến thức soạn tay (new-courses.ts) → không đụng
+    where: { type: 'VIDEO', deletedAt: null, section: { course: { slug: { notIn: NEW_COURSE_SLUGS } } }, ...(force ? {} : { knowledge: { equals: Prisma.DbNull } }) },
     select: { id: true, title: true, section: { select: { title: true } } },
   });
   let filled = 0;

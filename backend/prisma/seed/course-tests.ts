@@ -17,6 +17,7 @@ import { TESTS as T2 } from './data/course-tests/toeic-skills';
 import { TESTS as T3 } from './data/course-tests/vstep-listening-speaking';
 import { TESTS as T4 } from './data/course-tests/vstep-pron-writing-vocab';
 import { TESTS as T5 } from './data/course-tests/thpt-full';
+import { NEW_COURSE_SLUGS } from './new-course-slugs';
 
 const DRY = process.argv.includes('--dry');
 const AUTHORED = new Map<string, AuthoredTest>([...T1, ...T2, ...T3, ...T4, ...T5].map((t) => [t.lessonId, t]));
@@ -106,7 +107,8 @@ async function main() {
   const used = new Set<string>();
   const usedIn = new Map<string, string>();
   const mark = (e: LessonExercise, where: string) => (used.add(keyOf(e)), usedIn.set(keyOf(e), where));
-  for (const c of courses) for (const s of c.courseSectionCourses) for (const l of s.lessonSections) if (!isTest(l.type)) toExercises(l.exercises).forEach((e) => mark(e, l.title));
+  // khoá bổ sung (new-courses.ts): cả đề kiểm tra soạn riêng cũng tính là đã dùng
+  for (const c of courses) for (const s of c.courseSectionCourses) for (const l of s.lessonSections) if (!isTest(l.type) || NEW_COURSE_SLUGS.includes(c.slug)) toExercises(l.exercises).forEach((e) => mark(e, l.title));
 
   // 2) ngân hàng: câu nằm trong đề thi thử bị loại
   const inMock = new Set((await prisma.mockTestQuestion.findMany({ select: { questionId: true } })).map((x) => x.questionId));
@@ -143,6 +145,7 @@ async function main() {
   };
 
   for (const c of courses) {
+    if (NEW_COURSE_SLUGS.includes(c.slug)) continue; // đề soạn riêng, không sinh lại
     const toeic = c.examType === 'TOEIC' && c.track !== 'THPT';
     const vocabTag = toeic ? 'vocab-toeic' : 'vocab-basic';
     const fallback = toeic ? ['toeic-p5'] : ['grammar-high-school-grammar', 'grammar-total-english-grammar-pre-intermediate-level', 'grammar-total-english-grammar-basic-level'];
