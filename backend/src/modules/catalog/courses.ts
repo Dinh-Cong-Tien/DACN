@@ -3,7 +3,7 @@ import { z } from 'zod';
 import type { CourseCategory, Lesson as DbLesson, LessonProgress, Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { auth, optionalAuth } from '../../core/auth';
-import { memberCode } from './class-track';
+import { assertCourseAccess, memberCode, studentCourseIds } from './class-track';
 import { forbidden, handler, me, notFound, parse } from '../../core/http';
 import { num } from '../../core/dto';
 import { recordActivity } from './activity';
@@ -165,8 +165,10 @@ coursesRouter.get(
       z.object({ track: z.enum(['TOEIC', 'VSTEP', 'THPT']).optional(), category: z.enum(['FOUNDATION', 'GRAMMAR', 'VOCABULARY', 'SKILL', 'EXAM_PREP']).optional(), examType: z.enum(['TOEIC', 'VSTEP']).optional() }),
       req.query
     );
+    // học viên: chỉ khoá của lớp mình đang học
+    const allowed = await studentCourseIds(req.user);
     const rows = await prisma.course.findMany({
-      where: { ...PUBLISHED, track: q.track, category: q.category as CourseCategory | undefined, examType: q.examType },
+      where: { ...PUBLISHED, track: q.track, category: q.category as CourseCategory | undefined, examType: q.examType, ...(allowed ? { id: { in: [...allowed] } } : {}) },
       include: courseInclude,
       orderBy: [{ trackOrder: 'asc' }, { createdAt: 'asc' }],
     });
@@ -183,6 +185,7 @@ coursesRouter.get(
   handler(async (req) => {
     const c = await findCourse(String(req.params.idOrSlug));
     if (!c) throw notFound('Khoá học');
+    await assertCourseAccess(req.user, c.id);
     const progress = await progressMap(req.user?.id, c.courseSectionCourses.flatMap((s) => s.lessonSections.map((l) => l.id)));
     const enrollment = req.user ? await prisma.courseEnrollment.findUnique({ where: { userId_courseId: { userId: req.user.id, courseId: c.id } } }) : null;
     return {
@@ -202,6 +205,7 @@ coursesRouter.get(
     if (!isUuid(String(req.params.id))) throw notFound('Bài học');
     const lesson = await prisma.lesson.findFirst({ where: { id: String(req.params.id), ...PUBLISHED }, include: { section: true } });
     if (!lesson) throw notFound('Bài học');
+    await assertCourseAccess(req.user, lesson.section.courseId);
     const c = await prisma.course.findFirstOrThrow({ where: { id: lesson.section.courseId }, include: courseInclude });
     const flat = c.courseSectionCourses.flatMap((s) => s.lessonSections);
     const progress = await progressMap(req.user?.id, flat.map((l) => l.id));
@@ -239,6 +243,7 @@ coursesRouter.get(
   optionalAuth,
   handler(async (req) => {
     if (!isUuid(String(req.params.id))) throw notFound('Khoá học');
+    await assertCourseAccess(req.user, String(req.params.id));
     return buildPlan(req.user?.id ?? null, String(req.params.id));
   })
 );
@@ -253,6 +258,7 @@ coursesRouter.post(
     const lesson = await prisma.lesson.findFirst({ where: { id: String(req.params.id), ...PUBLISHED }, include: { section: true } });
     if (!lesson) throw notFound('Bài học');
     const courseId = lesson.section.courseId;
+    await assertCourseAccess(req.user, courseId);
 
     const c = await prisma.course.findFirstOrThrow({ where: { id: courseId }, include: courseInclude });
     const flat = c.courseSectionCourses.flatMap((s) => s.lessonSections);

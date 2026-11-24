@@ -28,6 +28,7 @@ import {
 import { evaluateAchievements } from './progress';
 import { completedAttempts } from '../catalog/counts';
 import { broadcast } from '../../lib/realtime';
+import { assertCourseAccess } from '../catalog/class-track';
 
 export const attemptsRouter = Router();
 
@@ -218,6 +219,13 @@ attemptsRouter.post(
     if (body.assignmentId) {
       const sub = await prisma.assignmentSubmission.findUnique({ where: { assignmentId_studentId: { assignmentId: body.assignmentId, studentId: user.id } } });
       if (!sub) throw forbidden('Bạn không được giao bài này');
+    }
+
+    // Bài kiểm tra trong bài học: học viên phải thuộc lớp của khoá
+    if (body.lessonId) {
+      const l = await prisma.lesson.findFirst({ where: { id: body.lessonId, deletedAt: null }, select: { section: { select: { courseId: true } } } });
+      if (!l) throw notFound('Bài học');
+      await assertCourseAccess(user, l.section.courseId);
     }
 
     // Lượt đang dở cùng đề → trả lại để làm tiếp (partial unique trong DB)

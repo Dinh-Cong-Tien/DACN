@@ -8,6 +8,7 @@ import { Breadcrumb, Badge, EmptyState, Button } from '@/shared/components/ui';
 import { LessonEngine } from '@/engines';
 import { toast } from '@/shared/stores/uiStore';
 import { errorMessage } from '@/shared/api/client';
+import { NotInClassNotice, isNotInClass } from '@/shared/components/course/NotInClassNotice';
 
 const TYPE_LABEL = { VIDEO: { label: 'Video bài giảng', Icon: Video }, READING: { label: 'Video bài giảng', Icon: Video }, QUIZ: { label: 'Kiểm tra chặng', Icon: HelpCircle } } as const;
 
@@ -34,7 +35,7 @@ export const StudentLessonPage: React.FC = () => {
     return (
       <div className="space-y-5">
         <Breadcrumb items={[{ label: 'Khoá học', to: '/courses' }, { label: 'Bài học' }]} />
-        {isLoading ? <p className="text-sm text-slate-500">Đang tải bài học…</p> : <EmptyState title="Không tìm thấy bài học" description={error ? errorMessage(error) : 'Khoá học chưa có bài học.'} action={<Button to="/courses">Xem khoá học</Button>} />}
+        {isLoading ? <p className="text-sm text-slate-500">Đang tải bài học…</p> : isNotInClass(error) ? <NotInClassNotice /> : <EmptyState title="Không tìm thấy bài học" description={error ? errorMessage(error) : 'Khoá học chưa có bài học.'} action={<Button to="/courses">Xem khoá học</Button>} />}
       </div>
     );
 

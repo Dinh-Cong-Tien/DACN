@@ -79,8 +79,8 @@ type ItemSeed = { phase: 1 | 2 | 3; title: string; itemType: PathItemType; refId
 async function generatePath(tx: Prisma.TransactionClient, userId: string, goalId: string, examType: ExamType) {
   const [course, vocab, tests] = await Promise.all([
     tx.course.findFirst({
-      // khoá trọn gói đúng kỳ thi (TOEIC / VSTEP) — 3 bài đầu của chặng nền tảng
-      where: { status: 'PUBLISHED', deletedAt: null, track: examType },
+      // khoá đúng kỳ thi (TOEIC / VSTEP) của lớp học viên đang học — 3 bài đầu; chưa vào lớp nào thì lộ trình không có bài học khoá
+      where: { status: 'PUBLISHED', deletedAt: null, track: examType, classes: { some: { deletedAt: null, isArchived: false, classMemberClasss: { some: { studentId: userId, status: 'ACTIVE' } } } } },
       orderBy: [{ trackOrder: 'asc' }, { createdAt: 'asc' }],
       include: { courseSectionCourses: { orderBy: { orderIndex: 'asc' }, include: { lessonSections: { where: { status: 'PUBLISHED', deletedAt: null }, orderBy: { orderIndex: 'asc' }, take: 3 } } } },
     }),
@@ -161,7 +161,11 @@ const SKILL_LABEL: Record<string, string> = { LISTENING: 'Listening', READING: '
 async function pathOf(userId: string) {
   const path = await prisma.learningPath.findFirst({ where: { userId, isActive: true }, include: { learningPathItemPaths: { orderBy: [{ phase: 'asc' }, { orderIndex: 'asc' }] } } });
   if (!path) return null;
-  const items = path.learningPathItemPaths;
+  // bài học của khoá ngoài lớp học viên đang học (lộ trình sinh trước khi đổi lớp) → ẩn
+  const mine = new Set(
+    (await prisma.classMember.findMany({ where: { studentId: userId, status: 'ACTIVE', class: { deletedAt: null, isArchived: false, courseId: { not: null } } }, select: { class: { select: { course: { select: { slug: true } } } } } })).map((m) => m.class.course!.slug)
+  );
+  const items = path.learningPathItemPaths.filter((i) => i.itemType !== 'LESSON' || mine.has((i.refConfig as { courseSlug?: string } | null)?.courseSlug ?? ''));
   const firstOpen = items.find((i) => i.status !== 'COMPLETED');
   const ms = (path.milestones as { phase: number; title: string; subtitle: string; description: string; weeksLabel: string }[]).map((m) => {
     const its = items.filter((i) => i.phase === m.phase);

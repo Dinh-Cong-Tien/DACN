@@ -14,6 +14,7 @@ import { errorMessage } from '@/shared/api/client';
 import { toast } from '@/shared/stores/uiStore';
 import { PlanProgress, SessionBoard, type BoardView, type LessonLink } from './course/CourseSessions';
 import { Books3DIcon, OwlMascotIcon, VideoBadgeIcon, BlueCirclePlayIcon } from '@/shared/components/media/EdmicroIcons';
+import { NotInClassNotice, isNotInClass } from '@/shared/components/course/NotInClassNotice';
 
 /** Nhãn đầu trang theo mục chính (TOEIC / VSTEP / THPT) và nhóm trong mục; `muc` = tham số tab ở trang Khoá học */
 const copyOf = (c: Course): { eyebrow: string; title: React.ReactNode; track: string; muc: string } => ({
@@ -42,12 +43,19 @@ const STEPS = ['Học bài: xem video bài giảng, ôn ý chính và kiến th�
  */
 export const LessonPathPage: React.FC = () => {
   const { slug } = useParams();
-  const { data: course, isLoading, isError } = useCourse(slug);
+  const { data: course, isLoading, isError, error } = useCourse(slug);
   if (isLoading)
     return (
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-6">
         <SkeletonCard lines={4} />
         <SkeletonCard lines={8} />
+      </div>
+    );
+  // học viên mở khoá không thuộc lớp mình → hướng dẫn nhập mã lớp
+  if (isNotInClass(error))
+    return (
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-14">
+        <NotInClassNotice />
       </div>
     );
   return course && !isError ? <PathView key={course.id} course={course} /> : <Navigate to="/courses" replace />;

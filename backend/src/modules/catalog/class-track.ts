@@ -1,7 +1,26 @@
 import { z } from 'zod';
-import type { Class, Course, CourseTrack, ExamType, Prisma } from '@prisma/client';
+import type { Class, Course, CourseTrack, ExamType, Prisma, UserRole } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
-import { badRequest } from '../../core/http';
+import { badRequest, HttpError } from '../../core/http';
+
+/**
+ * Khoá học viên được thấy / học: khoá của các lớp đang học (thành viên ACTIVE, lớp chưa xoá, chưa lưu trữ).
+ * null = không giới hạn — khách (trang giới thiệu), giáo viên, trưởng bộ môn, admin.
+ */
+export async function studentCourseIds(user?: { id: string; role: UserRole } | null): Promise<Set<string> | null> {
+  if (!user || user.role !== 'STUDENT') return null;
+  const rows = await prisma.classMember.findMany({
+    where: { studentId: user.id, status: 'ACTIVE', class: { deletedAt: null, isArchived: false, courseId: { not: null } } },
+    select: { class: { select: { courseId: true } } },
+  });
+  return new Set(rows.map((r) => r.class.courseId!));
+}
+/** Học viên mở khoá không thuộc lớp mình → 403 NOT_IN_CLASS (giao diện hiện hướng dẫn nhập mã lớp) */
+export const notInClass = () => new HttpError(403, 'NOT_IN_CLASS', 'Khoá học này chỉ dành cho học viên trong lớp. Hãy nhập mã lớp giáo viên cung cấp để tham gia.');
+export async function assertCourseAccess(user: { id: string; role: UserRole } | undefined | null, courseId: string) {
+  const allowed = await studentCourseIds(user);
+  if (allowed && !allowed.has(courseId)) throw notInClass();
+}
 
 /** Mục của lớp — trùng 3 mục khoá học của học viên: TOEIC / VSTEP / Tiếng Anh THPT */
 export const CLASS_TRACK = z.enum(['TOEIC', 'VSTEP', 'THPT']);

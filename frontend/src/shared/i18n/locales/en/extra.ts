@@ -532,4 +532,12 @@ export const EXTRA_EN: Record<string, string> = {
   'Dạng lưới': 'Grid view',
   'Xem chương: {v0}': 'View chapter: {v0}',
   'Cúp đạt được / số bài': 'Cups earned / lessons',
+  // ---------- khoá học theo lớp ----------
+  'Khoá học này dành cho học viên trong lớp': 'This course is for students in its class',
+  'Bạn chỉ học được khoá của lớp mình đang tham gia. Nhập mã lớp giáo viên cung cấp để vào lớp, khoá học của lớp sẽ hiện trong mục Khoá học.': 'You can only study the courses of classes you belong to. Enter the class code from your teacher to join; the class course will then appear under Courses.',
+  'Nhập mã lớp': 'Enter class code',
+  'Khoá học của tôi': 'My courses',
+  'Bạn chưa có khoá {v0} nào. Khoá học hiện theo lớp bạn đang học,': 'You have no {v0} course yet. Courses follow the classes you are in,',
+  'nhập mã lớp': 'enter a class code',
+  'để tham gia.': 'to join.',
 };

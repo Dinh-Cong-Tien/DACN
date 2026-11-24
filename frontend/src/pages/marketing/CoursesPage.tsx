@@ -216,7 +216,20 @@ export const CoursesPage: React.FC = () => {
               </div>
             </section>
           ))}
-          {!isLoading && !groups.length && <p className="text-slate-500">Chưa có khoá học trong mục này.</p>}
+          {!isLoading &&
+            !groups.length &&
+            (isStudent ? (
+              // học viên chỉ thấy khoá của lớp mình đang học
+              <p className="text-slate-600">
+                Bạn chưa có khoá {track.title} nào. Khoá học hiện theo lớp bạn đang học,{' '}
+                <Link to="/app/classes" className="font-semibold text-indigo-700 hover:underline">
+                  nhập mã lớp
+                </Link>{' '}
+                để tham gia.
+              </p>
+            ) : (
+              <p className="text-slate-500">Chưa có khoá học trong mục này.</p>
+            ))}
         </div>
       </Section>
     </div>
