@@ -521,7 +521,7 @@ export async function uploadAvatar(file: File): Promise<string> {
 }
 
 // ---------------- Khoá học theo buổi (trang /courses/:slug) ----------------
-export type StudyPlanGoal = { studyDays: number[]; minutesPerDay: number; targetDate: string | null; hasGoal: boolean };
+export type StudyPlanGoal = { studyDays: number[]; /** ngày có buổi của khoá (cách nhau ≥ 1 ngày nghỉ) */ sessionDays?: number[]; minutesPerDay: number; targetDate: string | null; hasGoal: boolean };
 export type StudySessionState = 'done' | 'missed' | 'today' | 'upcoming';
 export type StudySession = {
   no: number;

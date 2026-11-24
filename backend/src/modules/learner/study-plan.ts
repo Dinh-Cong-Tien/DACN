@@ -3,7 +3,7 @@
  *
  * - Bài học của khoá xếp theo thứ tự, gom thành "buổi": tổng thời lượng ≤ số phút/ngày trong mục tiêu,
  *   mỗi buổi ít nhất 1 bài, không gộp 2 chặng (section) vào 1 buổi.
- * - Buổi được đặt vào các ngày học trong tuần của mục tiêu (studyDays 1=T2..7=CN), bắt đầu từ ngày đăng ký khoá
+ * - Buổi được đặt vào các ngày học trong tuần của mục tiêu (studyDays 1=T2..7=CN), cách nhau ít nhất 1 ngày nghỉ (sessionDays), bắt đầu từ ngày đăng ký khoá
  *   (khách / chưa đăng ký: tính từ hôm nay, lịch mặc định T2–T6, 60 phút/ngày).
  * - "Xếp lại lịch": các buổi chưa xong (từ buổi chưa hoàn thành đầu tiên) dời sang bắt đầu từ hôm nay.
  *   Lưu ở users.settings.studyPlans[courseId] = [{ from: số buổi, start: 'YYYY-MM-DD' }] → không cần đổi schema.
@@ -40,7 +40,22 @@ function nthStudyDay(start: string, n: number, days: Set<number>) {
 async function loadGoal(userId: string | null) {
   const g = userId ? await prisma.learningGoal.findFirst({ where: { userId, isActive: true } }) : null;
   const studyDays = g?.studyDays?.length ? g.studyDays : [1, 2, 3, 4, 5];
-  return { studyDays, minutesPerDay: g?.minutesPerDay ?? 60, targetDate: g?.targetDate ? g.targetDate.toISOString().slice(0, 10) : null, hasGoal: !!g };
+  return { studyDays, sessionDays: spacedDays(studyDays), minutesPerDay: g?.minutesPerDay ?? 60, targetDate: g?.targetDate ? g.targetDate.toISOString().slice(0, 10) : null, hasGoal: !!g };
+}
+
+/**
+ * Ngày có buổi học của khoá: chọn từ ngày học trong mục tiêu sao cho giữa 2 buổi luôn có ít nhất 1 ngày nghỉ
+ * (kể cả nối sang tuần sau). VD T2–T6 → T2, T4, T6; cả tuần → T2, T4, T6; T7, CN → T7.
+ */
+function spacedDays(studyDays: number[]) {
+  const out: number[] = [];
+  for (const d of [...new Set(studyDays)].sort((a, b) => a - b)) {
+    const last = out.at(-1);
+    if (last !== undefined && d - last < 2) continue;
+    if (out.length && out[0] + 7 - d < 2) continue; // sát buổi đầu của tuần sau
+    out.push(d);
+  }
+  return out;
 }
 
 export async function buildPlan(userId: string | null, courseId: string) {
@@ -97,7 +112,7 @@ export async function buildPlan(userId: string | null, courseId: string) {
     if (cur.length) groups.push({ sectionId: s.id, sectionTitle: s.title, partNo: s.partNo, partTitle: s.partTitle, lessons: cur });
   }
 
-  const days = new Set(goal.studyDays);
+  const days = new Set(goal.sessionDays);
   const today = vnDateStr();
   const sessions = groups.map((g, i) => {
     const seg = [...segments].reverse().find((s) => s.from <= i)!;
