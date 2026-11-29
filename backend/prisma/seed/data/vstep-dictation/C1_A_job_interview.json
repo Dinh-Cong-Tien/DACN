@@ -1,0 +1,436 @@
+{
+  "id": "C1_A_job_interview",
+  "title": "C1 A Job Interview",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/C1_A_job_interview.mp3"
+  },
+  "duration": 248.15,
+  "total": 53,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.56,
+      "end": 3.18,
+      "en": "Hello, Maria. Thanks for coming in for the interview.",
+      "vi": "Chào Maria. Cảm ơn chị đã đến buổi phỏng vấn.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 3.28,
+      "end": 5.6,
+      "en": "It's my pleasure. Thanks for inviting me.",
+      "vi": "Rất hân hạnh. Cảm ơn anh đã mời tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 5.84,
+      "end": 10.8,
+      "en": "Well, as you know, the company has been expanding and we have an opening on our HR department.",
+      "vi": "Như chị biết, công ty đang mở rộng và phòng nhân sự của chúng tôi đang có một vị trí trống.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 11.2,
+      "end": 15.2,
+      "en": "We're creating a new role for someone to lead our training and development within the company.",
+      "vi": "Chúng tôi đang lập một vị trí mới, người sẽ phụ trách mảng đào tạo và phát triển trong công ty.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 15.44,
+      "end": 20.72,
+      "en": "Yes, I very much think that my skills and experience are a good fit for what you're looking for.",
+      "vi": "Vâng, tôi thực sự nghĩ kỹ năng và kinh nghiệm của tôi rất phù hợp với những gì anh đang tìm.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 20.88,
+      "end": 24.3,
+      "en": "That sounds great. So your CV looks strong,",
+      "vi": "Nghe hay đấy. CV của chị khá ấn tượng,",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 24.42,
+      "end": 30.47,
+      "en": "though it would be good if you could give us an overview, in your own words, of what you've been doing over the past four years or so.",
+      "vi": "nhưng sẽ tốt hơn nếu chị tự trình bày tổng quan về những gì chị đã làm trong khoảng bốn năm qua.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 30.57,
+      "end": 40.49,
+      "en": "Well, in my first job four years ago, I was working for a small HR services provider which offered HR services, including L&D to corporate clients.",
+      "vi": "Vâng, công việc đầu tiên của tôi, cách đây bốn năm, là ở một công ty nhỏ chuyên cung cấp dịch vụ nhân sự, bao gồm cả đào tạo và phát triển, cho khách hàng doanh nghiệp.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 40.81,
+      "end": 43.77,
+      "en": "OK, so it was only B2B.",
+      "vi": "Ra vậy, tức là chỉ làm B2B thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 44.01,
+      "end": 48.25,
+      "en": "Yes, we only offered services to other companies, not B2C.",
+      "vi": "Vâng, chúng tôi chỉ cung cấp dịch vụ cho doanh nghiệp, không làm B2C.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 48.57,
+      "end": 54.04,
+      "en": "Right. And it says here you then left that company about three years ago.",
+      "vi": "Vâng. Ở đây ghi là sau đó khoảng ba năm trước chị rời công ty đó.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 54.52,
+      "end": 55.96,
+      "en": "Yes, that's right.",
+      "vi": "Vâng, đúng vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 56.2,
+      "end": 60.6,
+      "en": "I was looking for a little more stability and also to be part of a larger organization.",
+      "vi": "Tôi muốn tìm một chỗ ổn định hơn một chút, và cũng muốn làm việc trong một tổ chức lớn hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 61.24,
+      "end": 66.36,
+      "en": "So I joined a company with around 100 staff and a small HR team.",
+      "vi": "Nên tôi chuyển sang một công ty khoảng 100 nhân viên, với một nhóm nhân sự nhỏ.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 67,
+      "end": 73.18,
+      "en": "As there are only a few of us, we each deal with a range of HR topics in addition to payroll.",
+      "vi": "Vì nhóm chỉ có vài người nên ngoài việc tính lương, mỗi người phải lo nhiều mảng nhân sự khác nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 73.28,
+      "end": 76.84,
+      "en": "One of the areas I was responsible for was learning and development.",
+      "vi": "Một trong những mảng tôi phụ trách là đào tạo và phát triển.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 77.56,
+      "end": 81,
+      "en": "I see. And so why do you want to change jobs now?",
+      "vi": "Tôi hiểu rồi. Vậy sao giờ chị lại muốn chuyển việc?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 82.57,
+      "end": 90.33,
+      "en": "Well, I very much like the L and D side of my role and I've always had particularly good feedback from my work in this area.",
+      "vi": "Vâng, tôi rất thích mảng đào tạo và phát triển trong công việc của mình, và luôn nhận được phản hồi đặc biệt tốt về mảng này.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 90.81,
+      "end": 92.97,
+      "en": "I believe I excel in that field.",
+      "vi": "Tôi tin mình làm rất tốt ở lĩnh vực đó.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 93.61,
+      "end": 99.93,
+      "en": "So I'm looking to specialize and as your company has around 2,000 people, right?",
+      "vi": "Nên tôi muốn đi sâu chuyên môn, và vì công ty anh có khoảng 2.000 người, đúng không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 100.09,
+      "end": 101.13,
+      "en": "Yes, that's right.",
+      "vi": "Vâng, đúng vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 101.45,
+      "end": 113.13,
+      "en": "Well, an organization of this size would give me the scope to specialize in L and D. I'm also a big follower of your brand and feel fully aligned with your image and values.",
+      "vi": "Một tổ chức quy mô như vậy sẽ cho tôi điều kiện để chuyên sâu về đào tạo và phát triển. Tôi cũng rất yêu thích thương hiệu của công ty và thấy mình hoàn toàn hợp với hình ảnh và giá trị của công ty.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 113.45,
+      "end": 118.49,
+      "en": "Well, that all sounds good. And I can see you have an L and D qualification.",
+      "vi": "Nghe đều rất tốt. Tôi thấy chị có chứng chỉ về đào tạo và phát triển.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 118.81,
+      "end": 121.21,
+      "en": "Yes, I got a diploma two years ago.",
+      "vi": "Vâng, tôi lấy bằng hai năm trước.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 121.45,
+      "end": 128.33,
+      "en": "I am also currently working on a further diploma in psychology with a specific focus on learning and performance management.",
+      "vi": "Hiện tôi cũng đang học thêm một văn bằng nữa về tâm lý học, tập trung vào quản lý học tập và hiệu suất.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 128.73,
+      "end": 134.25,
+      "en": "Very good. Well, it looks like you have the qualifications and experience we're looking for.",
+      "vi": "Rất tốt. Có vẻ chị có đủ bằng cấp và kinh nghiệm chúng tôi đang tìm.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 134.93,
+      "end": 139.25,
+      "en": "What do you think will be the main challenges of coming to a much larger company?",
+      "vi": "Chị nghĩ khó khăn lớn nhất khi chuyển sang một công ty lớn hơn nhiều sẽ là gì?",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 139.89,
+      "end": 150.21,
+      "en": "I can see that it might be perceived as a weakness to not have experience in an organization of this size, though I see that it could also be a benefit.",
+      "vi": "Tôi biết việc chưa có kinh nghiệm ở một tổ chức quy mô thế này có thể bị coi là điểm yếu, nhưng tôi thấy đó cũng có thể là lợi thế.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 150.529,
+      "end": 156.93,
+      "en": "I won't be bringing too many preconceived and possibly inflexible ideas with me to the world.",
+      "vi": "Tôi sẽ không mang theo quá nhiều định kiến hay những lối nghĩ có phần cứng nhắc.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 157.33,
+      "end": 159.17,
+      "en": "Yes, that would be a good thing.",
+      "vi": "Vâng, đó là điều tốt.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 159.97,
+      "end": 164.11,
+      "en": "Also, I. I'm used to taking a very personal approach to employee development.",
+      "vi": "Ngoài ra, tôi... tôi đã quen tiếp cận việc phát triển nhân viên theo hướng rất cá nhân hóa.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 164.75,
+      "end": 170.59,
+      "en": "I realized that such an approach with 2,000 staff members will have to happen in a different way.",
+      "vi": "Tôi nhận thấy với 2.000 nhân viên thì phải làm theo cách khác.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 170.67,
+      "end": 174.91,
+      "en": "But I bring many ideas with me that can be replicated on a larger scale.",
+      "vi": "Nhưng tôi có nhiều ý tưởng có thể nhân rộng ở quy mô lớn hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 175.31,
+      "end": 177.79,
+      "en": "I see what you mean. Right.",
+      "vi": "Tôi hiểu ý chị. Được rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 178.03,
+      "end": 180.43,
+      "en": "So do you have any questions for me?",
+      "vi": "Vậy chị có câu hỏi gì cho tôi không?",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 181.71,
+      "end": 185.23,
+      "en": "I think we've covered many of the areas I had wanted to address.",
+      "vi": "Tôi nghĩ chúng ta đã nói đến hầu hết những điều tôi định hỏi.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 186.11,
+      "end": 187.87,
+      "en": "I have two quick questions, though.",
+      "vi": "Nhưng tôi có hai câu hỏi nhanh.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 188.23,
+      "end": 188.63,
+      "en": "Go on.",
+      "vi": "Chị cứ hỏi.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 188.87,
+      "end": 191.59,
+      "en": "Who would I mostly work with on a daily basis?",
+      "vi": "Hằng ngày tôi sẽ làm việc chủ yếu với ai?",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 192.39,
+      "end": 199.59,
+      "en": "Well, there's the HR manager, who you would report to, and then the HR team, which currently has six people in it.",
+      "vi": "À, có trưởng phòng nhân sự, người chị sẽ báo cáo trực tiếp, rồi nhóm nhân sự, hiện có sáu người.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 200.15,
+      "end": 203.99,
+      "en": "There's usually an intern or two who you can get some support from also.",
+      "vi": "Thường cũng có một, hai bạn thực tập sinh có thể hỗ trợ chị.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 204.47,
+      "end": 205.83,
+      "en": "Ok, thanks.",
+      "vi": "Vâng, cảm ơn anh.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 205.91,
+      "end": 207.19,
+      "en": "That's all really clear.",
+      "vi": "Vậy là rất rõ ràng rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 207.59,
+      "end": 211.83,
+      "en": "And my other question is how performance in this role will be measured.",
+      "vi": "Câu hỏi còn lại của tôi là hiệu quả công việc ở vị trí này sẽ được đánh giá thế nào.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 212.07,
+      "end": 213.67,
+      "en": "What does success look like?",
+      "vi": "Thế nào thì được coi là thành công?",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 214.14,
+      "end": 215.34,
+      "en": "That's a good question.",
+      "vi": "Câu hỏi hay đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 215.9,
+      "end": 227.18,
+      "en": "As you know, we have a performance management system in place and from that we have identified some learning and development needs within the organization, but we haven't devised a strategy.",
+      "vi": "Như chị biết, chúng tôi đã có hệ thống quản lý hiệu suất, và từ đó đã xác định được một số nhu cầu đào tạo và phát triển trong công ty, nhưng chưa xây dựng chiến lược.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 227.34,
+      "end": 232.3,
+      "en": "Your role would be to devise and then successfully implement this strategy.",
+      "vi": "Nhiệm vụ của chị sẽ là xây dựng chiến lược đó và triển khai thành công.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 232.62,
+      "end": 234.7,
+      "en": "Thank you. That sounds interesting.",
+      "vi": "Cảm ơn anh. Nghe rất thú vị.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 235.02,
+      "end": 237.74,
+      "en": "Great. So thanks again for coming in today.",
+      "vi": "Tuyệt. Cảm ơn chị lần nữa vì hôm nay đã đến.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 238.06,
+      "end": 243.66,
+      "en": "We'll be discussing all candidates next week and then I'll get back to you by the end of next week to let you know the outcome.",
+      "vi": "Tuần sau chúng tôi sẽ xem xét tất cả ứng viên, và trước cuối tuần sau tôi sẽ liên hệ báo kết quả cho chị.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 243.99,
+      "end": 245.03,
+      "en": "Thank you for your time.",
+      "vi": "Cảm ơn anh đã dành thời gian.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 245.27,
+      "end": 248.71,
+      "en": "I'd welcome the opportunity to continue discussing this role with you.",
+      "vi": "Tôi rất mong có cơ hội được trao đổi thêm với anh về vị trí này.",
+      "canSkip": false
+    }
+  ]
+}

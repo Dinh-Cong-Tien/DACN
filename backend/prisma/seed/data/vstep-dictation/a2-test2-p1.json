@@ -1,0 +1,292 @@
+{
+  "id": "a2-test2-p1",
+  "title": "A2 Aunt Betty's Two Homes",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/a2-test2-p1.mp3"
+  },
+  "duration": 149.29,
+  "total": 35,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.4,
+      "end": 4.1,
+      "en": "1. Where does Aunt Betty live in the summer?",
+      "vi": "1. Mùa hè cô Betty sống ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 7.14,
+      "end": 9.06,
+      "en": "Does she live near your farm?",
+      "vi": "Cô ấy có sống gần trang trại nhà cậu không?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 10.1,
+      "end": 14.34,
+      "en": "In the winter. Yes, but in the summer she travels a lot.",
+      "vi": "Mùa đông thì có, nhưng mùa hè cô ấy đi đây đi đó nhiều lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 14.34,
+      "end": 18.1,
+      "en": "Where does she go? She goes up the river in her summer home.",
+      "vi": "Cô ấy đi đâu? Cô ấy đi ngược dòng sông trên ngôi nhà mùa hè của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 18.26,
+      "end": 21.86,
+      "en": "It's a boat. Oh, she lives on a boat?",
+      "vi": "Đó là một chiếc thuyền. Ồ, cô ấy sống trên thuyền à?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 22.18,
+      "end": 26.74,
+      "en": "Yes, she likes visiting old castles and places near the river.",
+      "vi": "Ừ, cô ấy thích đi thăm những lâu đài cổ và các địa điểm gần sông.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 29.98,
+      "end": 33.26,
+      "en": "2. Where is aunt Betty's winter home?",
+      "vi": "2. Ngôi nhà mùa đông của cô Betty ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 36.3,
+      "end": 38.4,
+      "en": "Does she live on the river in the winter?",
+      "vi": "Mùa đông cô ấy cũng sống trên sông à?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 38.46,
+      "end": 41.66,
+      "en": "No, she's got a little house in our village for the winter.",
+      "vi": "Không, cô ấy có một ngôi nhà nhỏ trong làng tớ để ở vào mùa đông.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 41.66,
+      "end": 43.4,
+      "en": "It's opposite the hotel.",
+      "vi": "Nó ở đối diện khách sạn.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 43.5,
+      "end": 47.05,
+      "en": "Oh, yes. Is it that little pink house?",
+      "vi": "À, đúng rồi. Có phải ngôi nhà nhỏ màu hồng kia không?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 47.1,
+      "end": 49.42,
+      "en": "Yes, that's right. That's her house.",
+      "vi": "Đúng rồi. Nhà cô ấy đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 53.03,
+      "end": 56.31,
+      "en": "3. Where does Aunt Betty work in the winter?",
+      "vi": "3. Mùa đông cô Betty làm việc ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 59.35,
+      "end": 61.27,
+      "en": "Does your Aunt Betty work?",
+      "vi": "Cô Betty của cậu có đi làm không?",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 61.35,
+      "end": 66.31,
+      "en": "Yes, she works hard in the winter when everyone comes here to ski.",
+      "vi": "Có, cô ấy làm việc vất vả vào mùa đông, khi mọi người đổ về đây trượt tuyết.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 66.55,
+      "end": 69.71,
+      "en": "Does she work in the hotel? Not now.",
+      "vi": "Cô ấy làm ở khách sạn à? Giờ thì không.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 69.77,
+      "end": 73.19,
+      "en": "She worked in the restaurant there about five years ago.",
+      "vi": "Khoảng năm năm trước cô ấy làm ở nhà hàng trong đó.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 73.19,
+      "end": 75.3,
+      "en": "But now she works at the theatre.",
+      "vi": "Nhưng giờ cô ấy làm ở nhà hát.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 75.4,
+      "end": 78.79,
+      "en": "In the shop there she sells books and postcards.",
+      "vi": "Cô ấy bán sách và bưu thiếp ở cửa hàng trong nhà hát.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 82.16,
+      "end": 86.16,
+      "en": "4. How often does Richard see Aunt Betty in the summer?",
+      "vi": "4. Vào mùa hè, Richard gặp cô Betty bao lâu một lần?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 89.04,
+      "end": 91.4,
+      "en": "Do you often see your Aunt Betty?",
+      "vi": "Cậu có hay gặp cô Betty không?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 91.5,
+      "end": 94.4,
+      "en": "In the winter, We see her once a week.",
+      "vi": "Mùa đông thì tuần nào bọn tớ cũng gặp cô ấy một lần.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 94.32,
+      "end": 98.08,
+      "en": "She comes up to our farm on Wednesdays for her milk.",
+      "vi": "Thứ Tư nào cô ấy cũng lên trang trại nhà tớ lấy sữa.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 98.08,
+      "end": 101.68,
+      "en": "And in the summer? Only about once a month.",
+      "vi": "Còn mùa hè thì sao? Chỉ khoảng một tháng một lần thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 101.84,
+      "end": 104.96,
+      "en": "Sometimes we stay with her for a weekend on the boat.",
+      "vi": "Thỉnh thoảng bọn tớ ở cùng cô ấy trên thuyền vào cuối tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 108.49,
+      "end": 113.37,
+      "en": "5. What do Richard and his sister do when they visit Aunt Betty?",
+      "vi": "5. Richard và em gái làm gì khi đến chơi nhà cô Betty?",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 116.41,
+      "end": 119.3,
+      "en": "My sister and I love staying with Aunt Betty.",
+      "vi": "Tớ và em gái rất thích ở cùng cô Betty.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 119.37,
+      "end": 121.53,
+      "en": "It's very different from home.",
+      "vi": "Ở đó khác hẳn ở nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 121.69,
+      "end": 127.53,
+      "en": "How is it different? Well, she hasn't got a TV, so we can't watch anything.",
+      "vi": "Khác thế nào? À, cô ấy không có TV, nên bọn tớ chẳng xem được gì.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 128.49,
+      "end": 130.01,
+      "en": "What do you do then?",
+      "vi": "Thế các cậu làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 131.06,
+      "end": 134.82,
+      "en": "Most of the time she just talks to us about her travels usually.",
+      "vi": "Phần lớn thời gian cô ấy kể cho bọn tớ nghe về những chuyến đi của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 135,
+      "end": 138.34,
+      "en": "Sometimes she goes outside and paints a picture.",
+      "vi": "Thỉnh thoảng cô ấy ra ngoài vẽ tranh.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 138.42,
+      "end": 141.54,
+      "en": "Then she comes in and starts telling us stories again.",
+      "vi": "Rồi cô ấy vào nhà và lại bắt đầu kể chuyện tiếp.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 141.78,
+      "end": 143.2,
+      "en": "Are they good stories?",
+      "vi": "Chuyện có hay không?",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 143.3,
+      "end": 149.69,
+      "en": "Yes, and sometimes the stories are very long, so we don't go to sleep until after midnight.",
+      "vi": "Hay lắm, mà có khi chuyện dài lắm, nên phải quá nửa đêm bọn tớ mới đi ngủ.",
+      "canSkip": false
+    }
+  ]
+}

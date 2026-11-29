@@ -1,5 +1,7 @@
 import React, { useMemo, useState } from 'react';
-import { BookOpen, BookMarked, CheckCircle2, RotateCcw, Flame, Volume2, Plus, Layers, ArrowRight } from 'lucide-react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { BookOpen, BookMarked, CheckCircle2, RotateCcw, Flame, Volume2, Plus, Layers, Headphones, Briefcase, GraduationCap, FileText, NotebookPen, ArrowLeft, FolderOpen } from 'lucide-react';
+import './vocab-tiles.css';
 import { useSavedWords } from '@/shared/api/vocabNotes';
 import { api, errorMessage } from '@/shared/api/client';
 import { useMyWords, useReviewDue, useVocabTopics } from '@/shared/api/learner';
@@ -9,9 +11,9 @@ import { cn, formatDate } from '@/shared/utils';
 import { useDocumentTitle } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { toast } from '@/shared/stores/uiStore';
-import { Badge, Button, Card, Chip, Input, Modal, PageHeader, ProgressBar, SearchInput, StatCard, EmptyState, Textarea } from '@/shared/components/ui';
-import { Img, PHOTOS, unsplash } from '@/shared/components/media/Img';
+import { Badge, Button, Card, Chip, Input, Modal, PageHeader, SearchInput, StatCard, EmptyState, Textarea } from '@/shared/components/ui';
 import { NamedIcon } from '@/shared/components/ui/named-icon';
+import { Img, unsplash } from '@/shared/components/media/Img';
 import { appLocale } from '@/shared/i18n';
 
 const STATUS_META: Record<VocabWord['status'], { label: string; tone: 'amber' | 'sky' | 'emerald' }> = {
@@ -20,45 +22,90 @@ const STATUS_META: Record<VocabWord['status'], { label: string; tone: 'amber' | 
   MASTERED: { label: 'Đã thuộc', tone: 'emerald' },
 };
 
-/** Ảnh bìa đúng ngữ cảnh cho từng bộ chủ đề TOEIC (theo slug) */
-const TOPIC_PHOTO: Record<string, string> = {
-  'toeic-topic-office': unsplash('1497366216548-37526070297c', 700),
-  'toeic-topic-hr': unsplash('1521737711867-e3b97375f902', 700),
-  'toeic-topic-meetings': unsplash('1552664730-d307ca884978', 700),
-  'toeic-topic-marketing': unsplash('1460925895917-afdab827c52f', 700),
-  'toeic-topic-finance': unsplash('1554224155-6726b3ff858f', 700),
-  'toeic-topic-shopping': unsplash('1441986300917-64674bd600d8', 700),
-  'toeic-topic-travel': unsplash('1436491865332-7a61a109cc05', 700),
-  'toeic-topic-dining': unsplash('1517248135467-4c7edcad34c4', 700),
-  'toeic-topic-manufacturing': unsplash('1586528116311-ad8dd3c8310d', 700),
-  'toeic-topic-property': unsplash('1503387762-592deb58ef4e', 700),
-  'toeic-topic-health': unsplash('1576091160399-112ba8d25d1d', 700),
-  'toeic-topic-tech': unsplash('1518770660439-4636190af475', 700),
-  'toeic-topic-general': unsplash('1497633762265-9d179a990aa6', 700),
-  'vstep-topic-education': unsplash('1541339907198-e08756dedf3f', 700),
-  'vstep-topic-environment': unsplash('1441974231531-c6227db76b6e', 700),
-  'vstep-topic-health': unsplash('1571019613454-1cb2f99b2d8b', 700),
-  'vstep-topic-technology': unsplash('1488590528505-98d2b5aba04b', 700),
-  'vstep-topic-work': unsplash('1497366811353-6870744d04b2', 700),
-  'vstep-topic-family': unsplash('1511895426328-dc8714191300', 700),
-  'vstep-topic-travel': unsplash('1488646953014-85cb44e25828', 700),
-  'vstep-topic-culture': unsplash('1528181304800-259b08848526', 700),
-  'vstep-topic-media': unsplash('1504711434969-e33886168f5c', 700),
-  'vstep-topic-economy': unsplash('1611974789855-9c2a0a7236a3', 700),
-  'vstep-topic-city': unsplash('1477959858617-67f85cf4f1df', 700),
-  'vstep-topic-leisure': unsplash('1461896836934-ffe607ba8211', 700),
-};
-
-/** Ảnh minh hoạ xoay vòng cho bộ từ không có ảnh riêng */
-const TOPIC_PHOTOS = [PHOTOS.office, PHOTOS.team, PHOTOS.laptop, PHOTOS.desk, PHOTOS.campus, PHOTOS.library, PHOTOS.books];
-
 /** Nhóm bộ từ trên trang: chủ đề TOEIC · từ đề thi theo Part · bộ khác (VSTEP, giáo viên tạo…) */
 const GROUPS: { key: string; title: string; hint: string; match: (slug: string) => boolean }[] = [
   { key: 'topic', title: 'Từ vựng TOEIC theo chủ đề', hint: 'Từ vựng cốt lõi chia theo ngữ cảnh hay gặp trong đề', match: (s) => s.startsWith('toeic-topic-') },
-  { key: 'vstep', title: 'Từ vựng VSTEP theo chủ đề', hint: 'Từ B1–C1 cho bài Viết và Nói VSTEP, chia theo đề tài hay gặp', match: (s) => s.startsWith('vstep-topic-') },
+  { key: 'vstep', title: 'Từ vựng VSTEP theo chủ đề', hint: 'Từ vựng theo đề tài hay gặp trong bài Viết và Nói VSTEP, có IPA, ví dụ và nghĩa tiếng Việt', match: (s) => s.startsWith('vstep-topic-') },
   { key: 'part', title: 'Từ vựng trong đề thi theo Part', hint: 'Từ xuất hiện trong các đề TOEIC, gom theo Part 1–7', match: (s) => s.startsWith('toeic-exam-vocab-part-') },
   { key: 'other', title: 'Bộ từ khác', hint: '', match: () => true },
 ];
+
+/** Màu pastel xoay vòng cho thẻ (kiểu VSTEP Owl) */
+const TILE_TONES = ['sky', 'lime', 'violet', 'teal', 'orange', 'amber', 'rose', 'indigo'] as const;
+type TileTone = (typeof TILE_TONES)[number];
+
+/** Ảnh bìa theo chủ đề: VSTEP dùng ảnh trong public/img/vocab-topics (lấy từ bộ dữ liệu VSTEP), TOEIC dùng ảnh Unsplash */
+const LOCAL_TOPIC_IMG: Record<string, string> = {
+  'travel-and-transport': 'travel-transport',
+};
+const LOCAL_TOPIC_FILES = new Set('accidents appearance art-and-culture city communication count-and-time countryside crime-and-law culture-and-religion daily-routine-and-time-management economy-and-money education energy-and-resources entertainment-and-media environment fashion-and-clothing festivals-and-traditions food-and-nutrition global-issues health holiday house job-and-study learning-foreign-languages modern-lifestyle-and-stress psychology-and-personality public-services shopping-and-consumerism size-and-shape sports-and-fitness technology tourism-and-over-tourism travel-transport weather work'.split(' '));
+const UNSPLASH_TOPIC_IMG: Record<string, string> = {
+  'toeic-topic-office': '1497366216548-37526070297c',
+  'toeic-topic-hr': '1521737711867-e3b97375f902',
+  'toeic-topic-meetings': '1552664730-d307ca884978',
+  'toeic-topic-marketing': '1460925895917-afdab827c52f',
+  'toeic-topic-finance': '1554224155-6726b3ff858f',
+  'toeic-topic-shopping': '1441986300917-64674bd600d8',
+  'toeic-topic-travel': '1436491865332-7a61a109cc05',
+  'toeic-topic-dining': '1517248135467-4c7edcad34c4',
+  'toeic-topic-manufacturing': '1586528116311-ad8dd3c8310d',
+  'toeic-topic-property': '1503387762-592deb58ef4e',
+  'toeic-topic-health': '1576091160399-112ba8d25d1d',
+  'toeic-topic-tech': '1518770660439-4636190af475',
+  'toeic-topic-general': '1497633762265-9d179a990aa6',
+  'vstep-topic-food-and-cooking': '1556910103-1c02745aae4d',
+  'vstep-topic-environment-and-natural-world': '1441974231531-c6227db76b6e',
+  'vstep-topic-health-and-well-being': '1571019613454-1cb2f99b2d8b',
+  'vstep-topic-shopping': '1472851294608-062f824d29cc',
+};
+/** Ảnh cho từ vựng đề thi theo Part 1–7 (ảnh, hỏi đáp, hội thoại, bài nói, câu, đoạn văn, đọc hiểu) */
+const PART_IMG = ['1515378791036-0648a3ef77b2', '1543269865-cbf427effbad', '1552664730-d307ca884978', '1484704849700-f032a568e944', '1434030216411-0b793f4b4173', '1456513080510-7bf3a84b82f8', '1513258496099-48168024aec0'];
+const FALLBACK_IMG = ['1529070538774-1843cb3265df', '1497633762265-9d179a990aa6', '1513258496099-48168024aec0'];
+
+const topicImage = (slug: string, i: number) => {
+  if (slug.startsWith('vstep-topic-')) {
+    const k = slug.slice('vstep-topic-'.length);
+    const f = LOCAL_TOPIC_IMG[k] ?? k;
+    if (LOCAL_TOPIC_FILES.has(f)) return `/img/vocab-topics/${f}.webp`;
+  }
+  if (UNSPLASH_TOPIC_IMG[slug]) return unsplash(UNSPLASH_TOPIC_IMG[slug], 600, 340);
+  const part = /part-(\d)/.exec(slug);
+  if (part) return unsplash(PART_IMG[(Number(part[1]) - 1) % PART_IMG.length], 600, 340);
+  return unsplash(FALLBACK_IMG[i % FALLBACK_IMG.length], 600, 340);
+};
+
+/** Thẻ luyện từ vựng: icon giữa, tên + mô tả ngắn; là Link khi có `to`, là nút khi có `onClick` */
+const VocabTile: React.FC<{ tone: TileTone; icon: React.ReactNode; title: string; text: string; to?: string; onClick?: () => void; badge?: string; progress?: number; delay?: number; image?: string }> = ({ tone, icon, title, text, to, onClick, badge, progress, delay = 0, image }) => {
+  const body = (
+    <>
+      {badge && <span className="vocab-tile__badge">{badge}</span>}
+      {image && <Img src={image} alt="" wrapperClass="vocab-tile__media" fallbackClass="vocab-tile__media--empty" />}
+      <span className="vocab-tile__icon">{icon}</span>
+      <span className="vocab-tile__title">{title}</span>
+      <span className="vocab-tile__text">{text}</span>
+      {progress !== undefined && (
+        <span className="vocab-tile__bar" aria-hidden>
+          <span style={{ width: `${Math.max(progress, progress > 0 ? 4 : 0)}%` }} />
+        </span>
+      )}
+    </>
+  );
+  const cls = `vocab-tile vocab-tile--${tone}${image ? ' vocab-tile--photo' : ''} animate-fade-up`;
+  const style = { animationDelay: `${Math.min(delay, 500)}ms` };
+  return to ? (
+    <Link to={to} className={cls} style={style}>
+      {body}
+    </Link>
+  ) : (
+    <button type="button" onClick={onClick} className={cls} style={style}>
+      {body}
+    </button>
+  );
+};
+
+/** Khu đang mở trên trang (lưu ở ?view= để nút Back của trình duyệt quay về lưới thẻ) */
+type VocabView = 'topic' | 'vstep' | 'part' | 'other' | 'so-tu';
+const VIEW_KEYS: VocabView[] = ['topic', 'vstep', 'part', 'other', 'so-tu'];
 
 const speak = (word: string) => {
   try {
@@ -84,6 +131,24 @@ export const StudentVocabularyPage: React.FC = () => {
   const [status, setStatus] = useState<string>('ALL');
   const [addOpen, setAddOpen] = useState(false);
   const [form, setForm] = useState({ word: '', meaning: '', example: '' });
+  const [topicQ, setTopicQ] = useState('');
+  const [params, setParams] = useSearchParams();
+  const rawView = params.get('view') as VocabView | null;
+  const view: VocabView | null = rawView && VIEW_KEYS.includes(rawView) ? rawView : null;
+  const openView = (v: VocabView | null) => {
+    setParams(v ? { view: v } : {});
+    setTopicQ('');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  // Chia bộ từ vào từng nhóm (mỗi bộ chỉ thuộc nhóm khớp đầu tiên)
+  const slugOf = (t: (typeof VOCAB_TOPICS)[number]) => (t as typeof t & { slug?: string }).slug ?? '';
+  const grouped = GROUPS.map((g, gi) => ({
+    ...g,
+    topics: VOCAB_TOPICS.filter((t) => g.match(slugOf(t)) && !GROUPS.slice(0, gi).some((x) => x.match(slugOf(t)))),
+  }));
+  const countOf = (key: string) => grouped.find((g) => g.key === key)?.topics.length ?? 0;
+  const activeGroup = grouped.find((g) => g.key === view);
 
   const now = Date.now();
   const due = dueData?.words ?? words.filter((w) => new Date(w.nextReviewAt).getTime() <= now);
@@ -129,20 +194,14 @@ export const StudentVocabularyPage: React.FC = () => {
         icon={<BookOpen />}
         description="Học từ theo chủ đề, ôn tập bằng flashcard với thuật toán ngắt quãng SM-2."
         actions={
-          <>
-            <Button variant="outline" leftIcon={<BookMarked className="w-4 h-4" />} to="/app/vocabulary/saved">
-              Từ cần nhớ{saved.length > 0 ? ` (${saved.length})` : ''}
-            </Button>
-            <Button variant="outline" leftIcon={<Plus className="w-4 h-4" />} onClick={() => setAddOpen(true)}>
-              Thêm từ
-            </Button>
-            <Button variant="gradient" leftIcon={<RotateCcw className="w-4 h-4" />} to="/app/vocabulary/flashcards" disabled={due.length === 0}>
-              Ôn {due.length} thẻ đến hạn
-            </Button>
-          </>
+          <Button variant="gradient" leftIcon={<RotateCcw className="w-4 h-4" />} to="/app/vocabulary/flashcards" disabled={due.length === 0}>
+            Ôn {due.length} thẻ đến hạn
+          </Button>
         }
       />
 
+      {!view && (
+      <>
       <div className="grid grid-cols-2 xl:grid-cols-4 gap-4">
         <StatCard label="Tổng số từ" value={words.length} icon={<BookOpen />} tone="indigo" />
         <StatCard label="Đã thuộc" value={mastered.length} icon={<CheckCircle2 />} tone="emerald" hint={`${Math.round((mastered.length / Math.max(1, words.length)) * 100)}% sổ từ`} />
@@ -150,12 +209,42 @@ export const StudentVocabularyPage: React.FC = () => {
         <StatCard label="Chuỗi ngày" value={user?.streak ?? 0} suffix="ngày" icon={<Flame />} tone="violet" />
       </div>
 
-      {GROUPS.map((g) => {
-        const slugOf = (t: (typeof VOCAB_TOPICS)[number]) => (t as typeof t & { slug?: string }).slug ?? '';
-        const topics = VOCAB_TOPICS.filter((t) => g.match(slugOf(t)) && !GROUPS.slice(0, GROUPS.indexOf(g)).some((x) => x.match(slugOf(t))));
-        if (!topics.length) return null;
+      {/* ===== Chọn cách luyện (lưới thẻ pastel kiểu VSTEP Owl) — bấm thẻ mới mở khu tương ứng ===== */}
+      <section className="space-y-4">
+        <div>
+          <h2 className="font-display font-bold text-slate-900 text-lg flex items-center gap-2">
+            <Layers className="w-5 h-5 text-indigo-600" /> Chọn cách luyện từ vựng
+          </h2>
+          <p className="mt-0.5 text-sm text-slate-500">Bấm vào một thẻ để bắt đầu.</p>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pr-1.5 pb-1.5">
+          <VocabTile tone="sky" icon={<RotateCcw />} title="Flashcard hôm nay" text={due.length ? `Ôn ${due.length} thẻ đến hạn theo lịch SM-2.` : 'Không có thẻ đến hạn. Chọn một bộ từ TOEIC để học.'} to={due.length ? '/app/vocabulary/flashcards' : undefined} onClick={due.length ? undefined : () => openView('topic')} badge={due.length ? String(due.length) : undefined} />
+          <VocabTile tone="lime" icon={<Briefcase />} title="Từ vựng TOEIC" text={`${countOf('topic')} bộ từ theo chủ đề hay gặp trong đề TOEIC.`} onClick={() => openView('topic')} delay={50} />
+          <VocabTile tone="violet" icon={<GraduationCap />} title="Từ vựng VSTEP" text={`${countOf('vstep')} chủ đề hay gặp trong bài Viết và Nói VSTEP.`} onClick={() => openView('vstep')} delay={100} />
+          <VocabTile tone="teal" icon={<FileText />} title="Từ trong đề thi" text="Từ xuất hiện trong đề TOEIC, gom theo Part 1–7." onClick={() => openView('part')} delay={150} />
+          <VocabTile tone="orange" icon={<BookMarked />} title="Từ cần nhớ" text={saved.length ? `${saved.length} từ bạn đã lưu khi làm bài.` : 'Từ bạn lưu khi làm bài và đọc bài.'} to="/app/vocabulary/saved" delay={200} />
+          <VocabTile tone="amber" icon={<NotebookPen />} title="Sổ từ của tôi" text={`${words.length} từ đang học: tra, lọc và nghe lại.`} onClick={() => openView('so-tu')} delay={250} />
+          <VocabTile tone="rose" icon={<Plus />} title="Thêm từ mới" text="Tự thêm từ, đưa vào lịch ôn ngay hôm nay." onClick={() => setAddOpen(true)} delay={300} />
+          <VocabTile tone="indigo" icon={<Headphones />} title="Nghe chép chính tả" text="Nghe từng câu và gõ lại để nhớ từ lâu hơn." to="/app/dictation" delay={350} />
+          {countOf('other') > 0 && <VocabTile tone="sky" icon={<FolderOpen />} title="Bộ từ khác" text={`${countOf('other')} bộ từ do giáo viên và hệ thống tạo thêm.`} onClick={() => openView('other')} delay={400} />}
+        </div>
+      </section>
+      </>
+      )}
+
+      {/* ===== Thanh quay lại khi đang mở một khu ===== */}
+      {view && (
+        <button type="button" onClick={() => openView(null)} className="inline-flex items-center gap-2 rounded-xl border-2 border-slate-900 bg-white px-4 py-2 text-sm font-bold text-slate-900 shadow-hard-sm transition hover:-translate-y-0.5">
+          <ArrowLeft className="h-4 w-4" /> Quay lại chọn cách luyện
+        </button>
+      )}
+
+      {activeGroup && (() => {
+        const g = activeGroup;
+        const q = topicQ.trim().toLowerCase();
+        const topics = q ? g.topics.filter((t) => t.name.toLowerCase().includes(q) || slugOf(t).includes(q)) : g.topics;
         return (
-          <section key={g.key} className="space-y-3">
+          <section key={g.key} className="space-y-4">
             <div className="flex flex-wrap items-end justify-between gap-2">
               <div>
                 <h2 className="font-display font-bold text-slate-900 text-lg flex items-center gap-2">
@@ -163,47 +252,46 @@ export const StudentVocabularyPage: React.FC = () => {
                 </h2>
                 {g.hint && <p className="mt-0.5 text-sm text-slate-500">{g.hint}</p>}
               </div>
-              <span className="text-xs font-bold text-slate-500">{topics.reduce((a, t) => a + t.total, 0).toLocaleString(appLocale())} từ · {topics.length} bộ</span>
+              <span className="text-xs font-bold text-slate-500">{g.topics.reduce((a, t) => a + t.total, 0).toLocaleString(appLocale())} từ · {g.topics.length} bộ</span>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
+            {g.topics.length > 12 && (
+              <div className="sm:w-80">
+                <SearchInput inputSize="sm" placeholder="Tìm chủ đề..." value={topicQ} onChange={(e) => setTopicQ(e.target.value)} />
+              </div>
+            )}
+            {/* Mỗi bộ từ là một thẻ pastel: icon chủ đề, tên, số từ đã học, thanh tiến độ */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pr-1.5 pb-1.5">
               {topics.map((t, i) => {
-            const pct = Math.round((t.learned / Math.max(1, t.total)) * 100);
-            return (
-              <Card key={t.id} hard hover padding="none" className="overflow-hidden animate-fade-up flex flex-col" style={{ animationDelay: `${i * 60}ms` }}>
-                <div className="relative h-32">
-                  <Img src={TOPIC_PHOTO[slugOf(t)] ?? TOPIC_PHOTOS[i % TOPIC_PHOTOS.length]} alt={t.name} wrapperClass="absolute inset-0" fallbackClass="bg-indigo-200" />
-                  <div className="absolute inset-0 bg-slate-900/25" />
-                  <span className="absolute top-3 left-3 sticker tilt-1 !py-1 !text-[10px]">
-                    <NamedIcon name={t.icon} className="mr-1 inline h-3 w-3 align-[-2px]" />
-                    {t.total} từ
-                  </span>
-                  {pct === 0 && <span className="absolute top-3 right-3 sticker tilt-2 !bg-violet-500 !text-white !py-1 !text-[10px]">Mới</span>}
-                  {pct > 0 && (
-                    <span className="absolute bottom-3 right-3 font-display text-3xl font-extrabold text-white drop-shadow-[2px_2px_0_#141A2B]">{pct}%</span>
-                  )}
-                </div>
-                <div className="p-4 border-t-2 border-slate-900 flex-1 flex flex-col gap-3">
-                  <div>
-                    <p className="font-display font-bold text-slate-900">{t.name}</p>
-                    <p className="text-[11px] text-slate-500 font-semibold">
-                      {t.learned}/{t.total} từ đã học
-                    </p>
-                  </div>
-                  <ProgressBar value={pct} size="sm" tone={t.learned === 0 ? 'slate' : 'indigo'} />
-                  <Button to={`/app/vocabulary/flashcards/${(t as typeof t & { slug?: string }).slug ?? t.id}`} size="sm" variant={t.learned === 0 ? 'outline' : 'primary'} fullWidth rightIcon={<ArrowRight className="w-4 h-4" />} className="mt-auto">
-                    {t.learned === 0 ? 'Bắt đầu học' : 'Ôn flashcard'}
-                  </Button>
-                </div>
-              </Card>
-            );
+                const pct = Math.round((t.learned / Math.max(1, t.total)) * 100);
+                return (
+                  <VocabTile
+                    key={t.id}
+                    tone={TILE_TONES[i % TILE_TONES.length]}
+                    icon={<NamedIcon name={t.icon} />}
+                    title={t.name}
+                    text={t.learned === 0 ? `${t.total} từ · Bắt đầu học` : `${t.learned}/${t.total} từ đã học · ${pct}%`}
+                    to={`/app/vocabulary/flashcards/${slugOf(t) || t.id}`}
+                    progress={pct}
+                    image={topicImage(slugOf(t), i)}
+                    delay={i * 40}
+                  />
+                );
               })}
             </div>
+            {topics.length === 0 && (
+              <Card hard>
+                <EmptyState title={q ? "Không tìm thấy chủ đề" : "Chưa có bộ từ nào"} description={q ? "Thử từ khoá khác." : "Nhóm này chưa có bộ từ. Hãy chọn cách luyện khác."} />
+              </Card>
+            )}
           </section>
         );
-      })}
+      })()}
 
+      {view === 'so-tu' && (
       <section className="space-y-4">
-        <h2 className="font-display font-bold text-slate-900 text-lg">Sổ từ của tôi</h2>
+        <h2 className="font-display font-bold text-slate-900 text-lg flex items-center gap-2">
+          <NotebookPen className="w-5 h-5 text-indigo-600" /> Sổ từ của tôi
+        </h2>
         <Card hard padding="sm" tone="cream">
           <div className="flex flex-col md:flex-row md:items-center gap-3">
             <div className="md:w-72">
@@ -258,6 +346,7 @@ export const StudentVocabularyPage: React.FC = () => {
           </div>
         )}
       </section>
+      )}
 
       <Modal
         open={addOpen}

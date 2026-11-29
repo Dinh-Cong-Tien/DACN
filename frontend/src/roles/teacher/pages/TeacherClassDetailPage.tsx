@@ -10,13 +10,14 @@ import type { ClassStudent } from '@/shared/types';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { BarChart } from '@/shared/components/charts/Charts';
 import { presentRate } from './TeacherSchedulePage';
-import { cn, formatDate, formatDateTime, sessionState, timeAgo, formatNumber } from '@/shared/utils';
+import { assignmentKindLabel, cn, formatDate, formatDateTime, sessionState, timeAgo, formatNumber } from '@/shared/utils';
 import { Avatar, ConfirmDialog, Input, Modal, Select, Textarea, OnlineRoom } from '@/shared/components/ui';
 import { Figures, IconTile, Meter, Panel, Status, TBtn, TTabs, inputCls, tbl, type StatusTone, CompletionMeter } from '../components/TeacherKit';
 import { TEmpty, TError, TLoading } from '../components/TeacherState';
 import { ClassLeaderboardPanel } from '../components/ClassLeaderboard';
 import { CLASS_LEVEL_OPTIONS, classTrack, classTrackLabel, courseOptions } from '@/shared/constants/staff';
 import { ClassCourseProgressPanel } from '../components/ClassCourseProgress';
+import { ClassLearningPanel } from '../components/ClassLearningPanel';
 import { CourseLessonList } from '../components/CourseLessonList';
 import { LessonVideoDialog } from '../components/LessonVideoDialog';
 import { LessonTestDialog } from '../components/LessonTestDialog';
@@ -345,6 +346,7 @@ export const TeacherClassDetailPage: React.FC = () => {
           { key: 'assignments', label: 'Bài tập', count: assignments.length },
           { key: 'materials', label: 'Tài liệu', count: materials.length },
           { key: 'progress', label: 'Tiến độ bài tập' },
+          { key: 'learning', label: 'Tiến độ học viên' },
           { key: 'ranking', label: 'Xếp hạng' },
         ]}
       />
@@ -551,7 +553,7 @@ export const TeacherClassDetailPage: React.FC = () => {
                       <td className={tbl.td}>
                         <p className="font-medium text-slate-900">{a.title}</p>
                         <p className="text-[12px] text-slate-500">
-                          {ASSIGNMENT_TYPE_LABEL[a.type]} · {describeTarget(a.target, lib)}
+                          {assignmentKindLabel(a.type, a.target, ASSIGNMENT_TYPE_LABEL)} · {describeTarget(a.target, lib)}
                         </p>
                       </td>
                       <td className={cn(tbl.td, 'whitespace-nowrap tabular-nums text-slate-700')}>{a.dueDate ? formatDate(a.dueDate) : '—'}</td>
@@ -640,6 +642,7 @@ export const TeacherClassDetailPage: React.FC = () => {
       )}
 
       {tab === 'ranking' && <ClassLeaderboardPanel classId={cls.id} />}
+      {tab === 'learning' && <ClassLearningPanel classId={cls.id} />}
 
       {tab === 'lessons' &&
         (libCourse ? (

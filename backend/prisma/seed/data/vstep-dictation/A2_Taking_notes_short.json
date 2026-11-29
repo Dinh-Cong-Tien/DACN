@@ -1,0 +1,212 @@
+{
+  "id": "A2_Taking_notes_short",
+  "title": "A2 Taking Notes",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_Taking_notes_short.mp3"
+  },
+  "duration": 95.81,
+  "total": 25,
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.48,
+      "end": 9.2,
+      "en": "What's the matter?",
+      "vi": "Có chuyện gì vậy?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 10.16,
+      "end": 14.8,
+      "en": "I've got a history exam on Friday and I'm worried I'll fail it.",
+      "vi": "Thứ Sáu này mình thi Lịch sử, mình sợ bị trượt quá.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 15.6,
+      "end": 17.76,
+      "en": "Why? You're brilliant at history.",
+      "vi": "Sao lại thế? Bạn giỏi Lịch sử lắm mà.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 19.2,
+      "end": 23.2,
+      "en": "It isn't difficult, but I have to remember a lot of information.",
+      "vi": "Không khó, nhưng mình phải nhớ nhiều thông tin quá.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 23.84,
+      "end": 25.44,
+      "en": "These are my notes from today.",
+      "vi": "Đây là ghi chép hôm nay của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 26.49,
+      "end": 33.37,
+      "en": "Can I see? Yeah. These aren't notes. This is a full text.",
+      "vi": "Cho mình xem với? Ừ. Đây đâu phải ghi chép. Đây là chép nguyên cả bài rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 34.33,
+      "end": 35.29,
+      "en": "What do you mean?",
+      "vi": "Ý bạn là sao?",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 36.17,
+      "end": 38.09,
+      "en": "You don't have to copy everything.",
+      "vi": "Bạn không cần chép hết mọi thứ đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 39.05,
+      "end": 40.57,
+      "en": "Notes are just a few words.",
+      "vi": "Ghi chép thì chỉ cần vài chữ thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 41.05,
+      "end": 43.13,
+      "en": "You have to write the important words.",
+      "vi": "Bạn phải ghi những từ quan trọng.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 43.93,
+      "end": 45.85,
+      "en": "You don't need to write the extra bits.",
+      "vi": "Mấy phần phụ thì không cần ghi.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 46.73,
+      "end": 50.81,
+      "en": "Look, King Henry VIII was married six times.",
+      "vi": "Nhìn này, vua Henry VIII kết hôn sáu lần.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 51.29,
+      "end": 53.3,
+      "en": "That's important information.",
+      "vi": "Đó là thông tin quan trọng.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 53.64,
+      "end": 56.16,
+      "en": "But you don't need to write all of those words.",
+      "vi": "Nhưng bạn không cần viết hết chừng ấy chữ.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 56.8,
+      "end": 58.88,
+      "en": "You can draw little pictures, too.",
+      "vi": "Bạn cũng có thể vẽ mấy hình nhỏ nhỏ.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 59.28,
+      "end": 61.28,
+      "en": "Pictures can help you to remember things.",
+      "vi": "Hình vẽ giúp bạn dễ nhớ hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 61.52,
+      "end": 63.6,
+      "en": "And then you don't need to write so many words.",
+      "vi": "Thế là bạn không cần viết nhiều chữ như vậy nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 64.32,
+      "end": 71.2,
+      "en": "Look. That's so good.",
+      "vi": "Nhìn này. Hay quá đi.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 72.16,
+      "end": 77.92,
+      "en": "The crown is for King and the H is for Henry. That's cool.",
+      "vi": "Cái vương miện là vua, còn chữ H là Henry. Hay ghê.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 78.56,
+      "end": 84.69,
+      "en": "Then the heart is love and the number six. Well, that's six.",
+      "vi": "Rồi trái tim là tình yêu, còn số sáu. À, là sáu.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 86.21,
+      "end": 88.93,
+      "en": "Yes. So look at these notes.",
+      "vi": "Đúng rồi. Giờ nhìn mấy dòng ghi chép này.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 89.97,
+      "end": 91.33,
+      "en": "Let's test your memory.",
+      "vi": "Thử xem bạn nhớ được không nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 92.29,
+      "end": 95.41,
+      "en": "King Henry VIII was married six times.",
+      "vi": "Vua Henry VIII đã kết hôn sáu lần.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 96.369,
+      "end": 99.97,
+      "en": "Exactly. Write notes like this, Claire.",
+      "vi": "Chính xác. Cứ ghi chép kiểu này nhé, Claire.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 100.29,
+      "end": 104.29,
+      "en": "Then you won't have six pages of notes, you'll only have two or three.",
+      "vi": "Như vậy bạn sẽ không phải có sáu trang ghi chép, mà chỉ hai, ba trang thôi.",
+      "canSkip": false
+    }
+  ]
+}

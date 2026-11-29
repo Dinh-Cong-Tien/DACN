@@ -1,0 +1,622 @@
+{
+  "id": "exam-01",
+  "title": "Đề thi Phenikaa 01",
+  "duration": 172,
+  "date": "2026-03-20",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Growth and Impact of InBook",
+            "text": "<p>InBook began as a small website for students at one university in a large city. The students used it to share photos, send short messages, and find out about events on campus, such as concerts, football matches, and study groups. Within a few years, the website became popular in other schools, and then in other countries. Today, millions of people use InBook every day, and many of them cannot imagine life without it. People of all ages, from schoolchildren to grandparents, now have an account.</p><p>One reason for InBook's success is that it helps people to <strong>connect</strong> with others. A young woman who works abroad can see photos of her family and talk with them in real time, even when she is thousands of kilometres away from home. Friends who live in different cities can share news without paying for expensive phone calls. Students also join online groups where they ask questions about homework and exchange useful notes. These groups are especially useful during exams, when everyone is worried and short of time.</p><p>InBook has also changed the way that many people do business around the world. Many small shops now sell clothes, food, and handmade gifts through the website, because it costs very little to open a page and show products to customers. The owners answer questions quickly and often become friends with their customers. Big companies use InBook too, but small sellers say that the free tools are the <strong>ones</strong> that help them most. In this way, a person with a small budget can find customers in a distant city or even a foreign country.</p><p>However, InBook also creates problems. The first problem is <strong>private</strong> information, because users often post their address, school, or holiday plans without thinking about who can see them. Criminals can use these details to find empty houses or trick people. The second problem is time, because many teenagers check the website dozens of times a day, and some say they feel tired, worried, or left out when they see their friends' perfect photos. Experts advise users to check their privacy settings, to accept only people they know, and to put the phone away at meal times and before sleep.</p><p>In conclusion, InBook has changed modern life in many positive and negative ways. It brings families together, helps small businesses grow, and gives young people a place to share ideas. At the same time, it asks users to be careful about what they share and how much time they spend. The best approach is to enjoy the website in a balanced way. People who use InBook wisely can gain friendships, knowledge, and opportunities, and they can avoid most of the dangers. As the website continues to grow, both companies and users will need to learn how to make it a safer and healthier place for everyone.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 giới thiệu sự khởi đầu và sự bùng nổ của InBook; các đoạn tiếp theo lần lượt trình bày lợi ích kết nối, hỗ trợ kinh doanh nhỏ, những vấn đề phát sinh (thông tin cá nhân, thời gian sử dụng) và kết luận về cách sử dụng cân bằng. Do đó, bài viết tập trung mô tả quá trình phát triển của InBook cũng như tác động của nó đến đời sống con người.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q6) & Quy chiếu (R1Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"connect\"</strong> ở đoạn 2 mô tả khả năng liên lạc, gắn kết mọi người dù ở xa, đồng nghĩa với liên kết (link).</li><li>Với <b>R1Q6</b>, từ <strong>\"private\"</strong> ở đoạn 4 đi kèm với thông tin cá nhân như địa chỉ, trường học, mang sắc thái thuộc về cá nhân, riêng tư (personal).</li><li>Với <b>R1Q5</b>, đại từ <strong>\"ones\"</strong> ở đoạn 3 xuất hiện trong câu nói về các công cụ miễn phí giúp ích nhất cho tiểu thương (\"the free tools are the ones that help them most\"), quy chiếu chính xác đến công cụ miễn phí (Free tools).</li></ul></li><li><b>Dạng câu hỏi Chi tiết & Ngoại lệ NOT (R1Q2, R1Q4, R1Q7, R1Q8, R1Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R1Q2</b>, quét đoạn 1 để tìm cách InBook bắt đầu: là một trang web dành cho sinh viên tại một trường đại học (As a website for students at one university).</li><li>Với <b>R1Q4</b>, quét đoạn 2 tìm cách bạn bè tiết kiệm tiền: chia sẻ tin tức mà không tốn tiền cước điện thoại đắt đỏ (share news without expensive phone calls).</li><li>Với <b>R1Q7</b>, quét đoạn 4 tìm vấn đề thứ hai: thiếu niên kiểm tra trang web quá thường xuyên (Teenagers check the website too often).</li><li>Với <b>R1Q8</b> (dạng NOT), đối chiếu các lời khuyên từ chuyên gia được nêu trong bài (kiểm tra cài đặt riêng tư, chỉ kết bạn với người quen, cất điện thoại khi ăn và trước khi ngủ) — việc xóa tài khoản mỗi tháng và làm lại từ đầu là thông tin hoàn toàn không có thực.</li><li>Với <b>R1Q9</b>, suy luận từ đoạn 5: InBook rất hữu ích nếu con người biết sử dụng một cách cẩn trọng và cân bằng (InBook is useful if people use it carefully).</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi từ vựng và quy chiếu (R1Q3, R1Q5, R1Q6) để tiết kiệm thời gian. Tiếp theo, sử dụng kỹ thuật đọc quét từng đoạn theo thứ tự câu hỏi để tìm dữ kiện chi tiết và ngoại lệ (R1Q2, R1Q4, R1Q7, R1Q8, R1Q9). Cuối cùng, tổng hợp toàn văn để trả lời câu hỏi ý chính và mục đích tác giả (R1Q1, R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the passage mainly about?</span>",
+              "options": [
+                "How to open a small shop in a large city",
+                "Why students should stop using the internet at school",
+                "How InBook grew and how it has affected people's daily lives",
+                "The history of mobile phones in many different countries"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how did InBook begin?</span>",
+              "options": [
+                "As a website for students at one university",
+                "A large company with offices in many different countries",
+                "Through a shop that sold cheap phones to university teachers",
+                "Mainly as a game played by children"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"connect\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "separate",
+                "forget",
+                "ignore",
+                "link"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, how can friends in different cities save money?</span>",
+              "options": [
+                "Cheaper books are sold in online groups",
+                "They can share news without expensive phone calls",
+                "Students can send photos instead of paying school fees",
+                "Travel is cheaper when friends go together"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"ones\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "Free tools",
+                "Small shops",
+                "Big companies",
+                "Customers"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"private\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "famous",
+                "cheap",
+                "personal",
+                "official"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is the second problem?</span>",
+              "options": [
+                "Criminals sell users' photos to big companies",
+                "Students copy each other's homework answers during exams",
+                "Shops charge customers a fee for opening a page",
+                "Teenagers check the website too often"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as advice from experts?</span>",
+              "options": [
+                "Check privacy settings on the website regularly",
+                "Delete the account every month and start again",
+                "Accept only people that you already know",
+                "Put the phone away at meal times and before sleep"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraph 5?</span>",
+              "options": [
+                "InBook is useful if people use it carefully",
+                "InBook should be stopped before it grows any larger",
+                "Only young people can benefit from InBook",
+                "Companies alone are responsible for keeping all users safe online"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>Why did the writer write this passage?</span>",
+              "options": [
+                "To advertise a new phone for university students",
+                "To teach readers how to build their own website",
+                "To describe the benefits and problems of a social website",
+                "To show that shops should stop selling online"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Rise and Fall of Ancient Civilizations",
+            "text": "<p>Between roughly 3500 and 1200 BCE, a series of <strong>sophisticated</strong> societies appeared along great rivers in Mesopotamia, Egypt, the Indus Valley, and northern China, drawing on the experience of earlier settlements. Farmers there produced food surpluses that allowed cities to develop, together with writing, monumental architecture, specialised crafts, and organised government. These achievements still impress historians, not least because they were accomplished without iron tools, machines, or modern science.</p><p>Several favourable conditions help to explain why these early civilisations rose so quickly. Fertile alluvial soil and predictable seasonal floods made agriculture productive, while rivers provided cheap transport for grain, stone, and people. Surplus food supported priests, administrators, and artisans who did not farm, and rulers used religion, taxation, and military force to organise labour for projects such as canals, temples, and city walls. In this way, cooperation at a larger scale than ever before became possible, although it also concentrated wealth and power in the hands of a small elite.</p><p>Yet every one of them eventually declined or disappeared, and historians still debate the reasons. In southern Mesopotamia, irrigation without adequate drainage gradually raised the salt content of the soil, and wheat yields reportedly fell sharply, weakening cities that depended on them. In the Indus Valley, shifting rivers and weaker monsoons may have undermined agriculture and trade, leading people to abandon the great cities for smaller rural settlements.</p><p>Around 1200 BCE, several Mediterranean powers collapsed within only a few decades. Palaces were burned, trade routes broke down, and writing disappeared from parts of Greece for centuries. Scholars have proposed drought, earthquakes, invasions by seafaring raiders, and internal rebellion, but <strong>most</strong> now believe that no single cause was sufficient. Instead, the interdependence of these societies, which exchanged tin, copper, and grain, allowed a shock in one region to spread rapidly to others, much as a financial crisis can spread between modern economies.</p><p>Later collapses followed broadly similar patterns, although the details differed greatly from place to place. The Classic Maya cities of the southern lowlands were abandoned between roughly 800 and 950 CE, after prolonged droughts apparently combined with warfare and overpopulation to <strong>precipitate</strong> political breakdown. Rome's western empire, by contrast, declined over centuries, as civil wars, financial strain, plague, and pressure from migrating peoples gradually eroded its ability to defend its borders and collect taxes.</p><p>What, then, can modern societies learn from the rise and fall of these ancient civilisations? Collapse was rarely sudden or total; it usually involved gradual simplification, as cities shrank, trade networks fragmented, and central authorities lost control, while ordinary people often survived by returning to smaller communities and local farming. Archaeologists therefore describe collapse less as an ending than as a transformation. Nevertheless, the warnings are real: societies that depleted their soil, concentrated power, or ignored environmental change proved more vulnerable than those that adapted. Resilience, the evidence suggests, depends less on size or wealth than on flexibility and shared responsibility.</p><p>The study of ancient civilisations thus offers a sobering but also hopeful message. Human societies are capable of remarkable cooperation, yet they remain dependent on the environments that sustain them, and the lessons of the past are valuable only if they are applied.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 giới thiệu sự xuất hiện của các nền văn minh tinh vi bên các dòng sông lớn; các đoạn tiếp theo lần lượt phân tích điều kiện thuận lợi giúp chúng phát triển, nguyên nhân suy vong tại Mesopotamia và thung lũng Indus, sự sụp đổ của các cường quốc Địa Trung Hải do tính phụ thuộc lẫn nhau, các mô hình sụp đổ sau này như văn minh Maya và Đế chế La Mã, cùng bài học cốt lõi về khả năng thích ứng và sự linh hoạt cho các xã hội hiện đại. Do đó, bài viết tập trung khảo sát quá trình hưng vong của các nền văn minh cổ đại và những bài học rút ra.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q2, R2Q7) & Quy chiếu (R2Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q2</b>, từ <strong>\"sophisticated\"</strong> ở đoạn 1 miêu tả các xã hội với kiến trúc hoành tráng, chữ viết và chính phủ tổ chức tốt, mang sắc thái phát triển, tinh vi (advanced).</li><li>Với <b>R2Q7</b>, từ <strong>\"precipitate\"</strong> ở đoạn 5 đi kèm với hạn hán kéo dài kết hợp chiến tranh và bùng nổ dân số dẫn đến sự sụp đổ chính trị, đồng nghĩa với châm ngòi, thúc đẩy nhanh, gây ra (trigger).</li><li>Với <b>R2Q5</b>, trạng từ chỉ định <strong>\"most\"</strong> ở đoạn 4 đứng trong cụm chủ ngữ \"most now believe that no single cause was sufficient\", quy chiếu chính xác đến những người nghiên cứu các giả thuyết vừa nhắc đến trước đó: Các học giả (Scholars).</li></ul></li><li><b>Dạng câu hỏi Chi tiết, Suy luận & Ngoại lệ NOT (R2Q3, R2Q4, R2Q6, R2Q8, R2Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R2Q3</b>, quét đoạn 2 tìm cách nhà cầm quyền tổ chức lao động: sử dụng tôn giáo, hệ thống thuế và lực lượng quân đội (By using religion, taxation, and military force).</li><li>Với <b>R2Q4</b>, quét đoạn 3 tìm nguyên nhân suy yếu của các thành phố miền nam Mesopotamia: đất nhiễm mặn khiến sản lượng lúa mì giảm mạnh (Salty soil caused wheat yields to fall sharply).</li><li>Với <b>R2Q6</b>, suy luận từ đoạn 4: sự liên kết thương mại chặt chẽ khiến các xã hội thời kỳ đồ đồng dễ bị tổn thương trước các cú sốc từ nơi xa (Trade links made them vulnerable to distant shocks).</li><li>Với <b>R2Q8</b>, quét đoạn 6 tìm cách các nhà khảo cổ miêu tả sự sụp đổ: như một sự chuyển đổi thay vì một kết thúc đơn thuần (As a transformation rather than a simple ending).</li><li>Với <b>R2Q9</b> (dạng NOT), đối chiếu các yếu tố suy vong của Tây La Mã được nhắc đến (nội chiến, áp lực tài chính, dịch bệnh, áp lực từ các tộc người di cư, khó khăn thu thuế và bảo vệ biên giới) — việc mùa màng bị phá hủy bởi phun trào núi lửa là thông tin hoàn toàn không có thực.</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi từ vựng và quy chiếu (R2Q2, R2Q5, R2Q7) để tiết kiệm thời gian. Tiếp theo, sử dụng kỹ thuật đọc quét từng đoạn theo thứ tự câu hỏi để tìm các dữ kiện chi tiết và suy luận (R2Q3, R2Q4, R2Q6, R2Q8, R2Q9). Cuối cùng, tổng hợp toàn văn để trả lời câu hỏi ý chính và mục đích tác giả (R2Q1, R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Natural disasters alone destroyed every ancient civilisation in the world",
+                "Rome fell because its rulers abandoned religion and taxation",
+                "Modern societies have little to learn from ancient collapses",
+                "Ancient civilisations rose through favourable conditions and fell through several interacting causes"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"sophisticated\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "primitive",
+                "advanced",
+                "isolated",
+                "wealthy"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, how did rulers organise labour for large projects?</span>",
+              "options": [
+                "By paying workers in grain from foreign trade",
+                "By allowing farmers to choose their own tasks",
+                "By using religion, taxation, and military force",
+                "By hiring skilled engineers from distant kingdoms"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why did southern Mesopotamian cities weaken?</span>",
+              "options": [
+                "Salty soil caused wheat yields to fall sharply",
+                "Shifting rivers forced people to leave for smaller rural settlements",
+                "Weaker monsoons cut trade between the cities",
+                "Invading armies burned every city's grain stores"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"most\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "Seafaring raiders",
+                "Mediterranean powers",
+                "Greek palaces",
+                "Scholars"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraph 4 about Bronze Age societies?</span>",
+              "options": [
+                "They were isolated from one another by wide seas",
+                "Trade links made them vulnerable to distant shocks",
+                "Only internal rebellion caused their sudden collapse",
+                "Their writing systems were restored within only a decade"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"precipitate\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "trigger",
+                "prevent",
+                "delay",
+                "conceal"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do archaeologists describe collapse?</span>",
+              "options": [
+                "As a sudden and total disappearance of people",
+                "As a sign that ordinary farmers had lost their skills",
+                "As a transformation rather than a simple ending",
+                "As proof that large cities cannot survive"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor in the decline of Rome's western empire?</span>",
+              "options": [
+                "Civil wars and growing financial strain",
+                "Destruction of its harvests by volcanic eruptions",
+                "Plague and pressure from migrating peoples",
+                "Increasing difficulty collecting taxes and defending its borders"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade young readers to study archaeology at university",
+                "To compare Roman roads with Egyptian canals in great detail",
+                "To prove that climate change caused every single collapse",
+                "To examine how ancient civilisations rose and fell, and what they teach"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Intense Competition in the AI Industry",
+            "text": "<p>Few technology races have unfolded as quickly as the contest to build the most capable artificial intelligence systems. Within a handful of years, a small group of companies has moved from publishing research papers to selling products used by hundreds of millions of people, and the financial stakes have grown accordingly. Investors, governments, and rival firms now treat leadership in this field as a strategic priority rather than a mere commercial opportunity.</p><p>A <strong>prohibitive</strong> barrier to entry is the sheer cost of computing power. Training a frontier model requires thousands of specialised chips running for months, and the bills for <strong>such</strong> an effort can reach hundreds of millions of dollars, which only the best-funded organisations can afford. Chip manufacturers therefore occupy a powerful position, since their products determine who can compete at all, and shortages have repeatedly delayed projects.</p><p>Companies have adopted sharply different strategies in response. Some keep their best models private and charge for access, arguing that this funds research and safety testing. Others publish the underlying model weights for anyone to download, a decision that wins goodwill among developers and weakens the pricing power of closed rivals while also raising concerns about misuse.</p><p>Competition extends beyond hardware and software to the scarce human talent that builds large models. <strong>[1]</strong> Experienced researchers are scarce, and leading firms have offered pay packages comparable to those of professional athletes in order to recruit them. <strong>[2]</strong> Smaller companies, unable to match these offers, often turn to alliances with cloud providers that supply funding and computing power in exchange for equity or exclusive access. <strong>[3]</strong> The resulting web of partnerships blurs the line between rivals and allies, since the same company may be an investor, a supplier, and a competitor at once. <strong>[4]</strong></p><p>Governments have joined the contest as well, although their aims differ considerably from one another. The United States has restricted exports of the most advanced chips to certain countries, while China has invested heavily in domestic alternatives and encouraged its own companies to release competitive models at low prices. European regulators, meanwhile, have concentrated on rules for safety and transparency, hoping that clear standards will attract trust even if they do not produce the largest firms.</p><p>For ordinary users, the rivalry has brought rapid improvement and falling prices. Analysts warn, however, that this pace cannot be sustained by every participant, because price cuts that attract customers also erode the revenue needed to pay for training. Several firms are operating at a loss in the hope that scale will eventually justify their <strong>relentless</strong> spending, and a few may be forced to merge or withdraw if investors lose patience.</p><p>It remains uncertain who will prevail, and the answer may depend more on money than on talent. What is clear is that the outcome will shape the economy for decades, because the firms that lead will influence which tools workers use, which standards regulators adopt, and which countries benefit most. Observers therefore urge policymakers to encourage genuine competition rather than allowing the market to settle into a handful of dominant players.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 giới thiệu tốc độ phát triển và quy mô tài chính khổng lồ của cuộc đua AI; các đoạn tiếp theo lần lượt thảo luận về rào cản chi phí tính toán, chiến lược khác biệt giữa các công ty (giữ kín hay mở nguồn), cuộc chiến tranh giành nhân tài và sự hình thành các liên minh, phản ứng chính sách từ các chính phủ (Mỹ, Trung Quốc, Châu Âu), những thách thức về doanh thu và chi phí của các hãng, cùng lời kết về tầm quan trọng của việc duy trì cạnh tranh lành mạnh. Do đó, toàn bài tập trung phân tích các áp lực chi phí, nhân tài và chính sách định hình cuộc đua AI với kết quả còn chưa ngã ngũ.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q2, R3Q8) & Quy chiếu (R3Q3):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q2</b>, từ <strong>\"prohibitive\"</strong> ở đoạn 2 đi kèm với chi phí điện toán khổng lồ ngăn cản các bên nhỏ tham gia, mang sắc thái quá mức, cấm cản, đắt đỏ (excessive).</li><li>Với <b>R3Q8</b>, từ <strong>\"relentless\"</strong> ở đoạn 6 mô tả khoản chi phí khổng lồ mà các hãng duy trì liên tục để chạy đua, đồng nghĩa với không ngừng nghỉ, kéo dài liên tục (unending).</li><li>Với <b>R3Q3</b>, từ chỉ định <strong>\"such\"</strong> ở đoạn 2 xuất hiện trong cụm \"the bills for such an effort can reach hundreds of millions\", quy chiếu ngược lại cho nỗ lực vừa được miêu tả ở vế trước: quá trình huấn luyện mô hình biên (Training a frontier model).</li></ul></li><li><b>Dạng câu hỏi Chi tiết, Chèn câu văn & Ngoại lệ NOT (R3Q4, R3Q5, R3Q6, R3Q7, R3Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R3Q4</b>, quét đoạn 3 tìm lý do một số hãng giữ kín mô hình: việc giữ bí mật giúp tài trợ cho nghiên cứu và thực hiện kiểm tra an toàn trước (Secrecy pays for research and allows safety checks beforehand).</li><li>With <b>R3Q5</b> (điền câu văn \"In effect, these smaller firms gain resources while giving up a measure of independence.\"): vị trí <b>[3]</b> là điểm tiếp nối hoàn hảo ngay sau khi đoạn văn vừa nhắc đến việc các công ty nhỏ liên kết với các nhà cung cấp điện toán đám mây để đổi lấy nguồn vốn và tài nguyên.</li><li>Với <b>R3Q6</b>, suy luận từ đoạn 5: các nhà quản lý Châu Âu hy vọng rằng các tiêu chuẩn minh bạch và lòng tin có thể bù đắp cho việc thiếu vắng quy mô khổng lồ (They hope trust can offset limited scale).</li><li>Với <b>R3Q7</b>, quét đoạn 5 tìm phản ứng của Trung Quốc trước lệnh cấm xuất khẩu chip: đầu tư mạnh vào chip nội địa và khuyến khích các công ty trong nước phát hành mô hình cạnh tranh giá rẻ (By investing in domestic chips and encouraging low-priced models).</li><li>Với <b>R3Q9</b> (dạng NOT), đối chiếu các khó khăn được nhắc đến trong bài (chi phí chip cao, cạnh tranh nhân tài nghiên cứu, sụt giảm giá làm giảm doanh thu) — việc cấm phát hành trọng số mô hình mở hoàn toàn không có thực.</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi từ vựng, quy chiếu và chèn câu văn (R3Q2, R3Q3, R3Q5, R3Q8) để tích lũy thời gian. Tiếp theo, sử dụng kỹ thuật đọc quét từng đoạn để tìm các dữ kiện chi tiết và suy luận (R3Q4, R3Q6, R3Q7, R3Q9). Cuối cùng, tổng hợp toàn văn để trả lời câu hỏi ý chính và mục đích tác giả (R3Q1, R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Open-source models have already made closed AI products unprofitable everywhere",
+                "Governments should ban advanced chips to protect smaller companies from rivals",
+                "A single company now controls every important part of the industry",
+                "AI competition is driven by costs, talent, and policy, with uncertain winners"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"prohibitive\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "excessive",
+                "negligible",
+                "reasonable",
+                "flexible"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"such\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "Specialised chips",
+                "Computing power",
+                "Training a frontier model",
+                "Chip shortages"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do some firms keep their best models private?</span>",
+              "options": [
+                "Rival firms would copy the code within a few weeks",
+                "Secrecy pays for research and allows safety checks beforehand",
+                "Law requires the weights to stay hidden from the public",
+                "Developers will pay a fee for every download"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'In effect, these smaller firms gain resources while giving up a measure of independence.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraph 5 about European regulators?</span>",
+              "options": [
+                "They hope trust can offset limited scale",
+                "They have largely given up on regulating the whole industry",
+                "European firms are expected to dominate the market soon",
+                "Their rules were copied directly from American export controls"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, how has China responded to chip export restrictions?</span>",
+              "options": [
+                "By banning foreign models from entering its domestic market entirely",
+                "Through new rules on safety and transparency",
+                "With export bans on American chip makers",
+                "By investing in domestic chips and encouraging low-priced models"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"relentless\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "cautious",
+                "unending",
+                "occasional",
+                "minor"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a difficulty for smaller AI companies?</span>",
+              "options": [
+                "The high cost of chips needed for training",
+                "Competition for experienced researchers who can build models",
+                "A legal ban on releasing open model weights",
+                "Falling prices that reduce the revenue available for research"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To explain the main pressures shaping competition among AI companies",
+                "To warn investors against buying shares in technology firms",
+                "To argue that open-source models should be banned",
+                "To compare the salaries of researchers in different countries"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Environmental Toll of the Digital Age: E-waste and Energy Consumption",
+            "text": "<p>Digital technology is often described as clean, a weightless realm of data that floats above the physical world. This impression is misleading. Behind every video call, search query, and cloud backup lies a vast material infrastructure of mines, factories, data centres, and landfills, whose environmental costs grow in step with our <strong>burgeoning</strong> appetite for devices. Two problems stand out: the mounting volume of discarded electronics and the electricity consumed by the servers that keep our digital lives running.</p><p>The scale of electronic waste is difficult to overstate. According to United Nations estimates, humanity generated roughly 62 million tonnes of e-waste in 2022, an increase of more than half in little over a decade. Yet less than a quarter of it was documented as collected and recycled in an environmentally sound way. The remainder was landfilled, incinerated, or processed informally, and projections suggest that annual volumes will keep climbing towards 2030.</p><p>The consequences are felt most acutely by communities that receive discarded devices. Circuit boards and batteries contain lead, mercury, and cadmium, and in parts of West Africa and South Asia workers burn cables or dissolve components in acid to recover copper and gold, often without protective equipment. Such practices contaminate soil and water, and children living nearby are among the most exposed. Meanwhile, the metals recovered in such conditions re-enter global supply chains, so the hidden costs travel with the products that consumers buy elsewhere.</p><p>Energy consumption poses a different but equally serious kind of challenge for the digital economy. <strong>[1]</strong> Data centres, which store and process the information behind streaming, social media, and artificial intelligence, already account for an estimated one to two per cent of global electricity demand, according to the International Energy Agency. <strong>[2]</strong> That demand is expected to rise sharply as generative AI services spread, because training and operating large models requires far more computing power than conventional search or storage. <strong>[3]</strong> Cooling adds a further burden, since servers generate intense heat and many facilities in water-stressed regions draw heavily on local supplies. <strong>[4]</strong></p><p>Much of the problem is built into the way devices are designed and sold. Manufacturers release new models every year, glue batteries into housings, and restrict access to spare parts, so that a repairable fault often makes replacement cheaper than repair. Producing a single smartphone generates most of its lifetime carbon emissions before the handset reaches a customer, which means that early replacement is far more damaging than the convenience of a newer model suggests.</p><p>Policy responses are beginning to emerge in several regions, although they remain uneven and poorly coordinated. The European Union has moved to introduce right-to-repair requirements and common charging standards, and several countries have adopted extended producer responsibility schemes that oblige manufacturers to finance the collection and recycling of their products. Yet <strong>stringent</strong> rules are rare outside wealthy economies, and enforcement is frequently weak, allowing discarded equipment to be exported illegally as supposedly second-hand goods.</p><p>Addressing both problems will require coordinated action from manufacturers, governments, and consumers alike, because no single group controls the whole life cycle of a device. Longer product lifespans, modular designs, and genuine take-back schemes could cut waste substantially, while investment in renewable power and more efficient chips could limit the sector's energy appetite. Yet <strong>all</strong> involve trade-offs, and none will succeed unless societies are honest about what digital convenience really costs.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 phá vỡ lầm tưởng về sự \"sạch sẽ, vô hình\" của công nghệ số và chỉ ra hai vấn đề cốt lõi: rác thải điện tử và mức tiêu thụ điện năng; các đoạn tiếp theo lần lượt phân tích quy mô rác thải điện tử, hậu quả ô nhiễm đối với cộng đồng nghèo, thách thức năng lượng từ các trung tâm dữ liệu và AI, nguyên nhân từ thiết kế sản phẩm (linh kiện hàn dán khó sửa), các phản ứng chính sách chưa đồng bộ và lời kết luận về trách nhiệm phối hợp của các bên. Do đó, bài viết tập trung chứng minh rằng công nghệ kỹ thuật số gây ra những tổn hại môi trường tiềm ẩn thông qua rác thải điện tử và nhu cầu năng lượng.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q2, R4Q7) & Quy chiếu (R4Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q2</b>, từ <strong>\"burgeoning\"</strong> ở đoạn 1 đi kèm với sự gia tăng nhu cầu thiết bị của con người, đồng nghĩa với phát triển nhanh chóng, bùng nổ (rapidly growing).</li><li>Với <b>R4Q7</b>, từ <strong>\"stringent\"</strong> ở đoạn 6 mô tả các quy định ngặt nghèo ít xuất hiện ngoài các nền kinh tế giàu có, đồng nghĩa với sự nghiêm ngặt, chặt chẽ (strict).</li><li>Với <b>R4Q9</b>, từ <strong>\"all\"</strong> ở đoạn 7 xuất hiện trong câu \"Yet all involve trade-offs...\", quy chiếu ngược lại cho tất cả các giải pháp, biện pháp khắc phục vừa được liệt kê ở câu trước (\"Longer product lifespans, modular designs, and genuine take-back schemes...\"), tức là các giải pháp đề xuất (The proposed remedies).</li></ul></li><li><b>Dạng câu hỏi Chi tiết, Chèn câu văn & Ngoại lệ NOT (R4Q3, R4Q4, R4Q5, R4Q6, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R4Q3</b>, quét đoạn 2 tìm thông tin về rác thải 2022: chưa đến một phần tư được xử lý đúng cách, nghĩa là hơn ba phần tư đã thoát khỏi quy trình tái chế tiêu chuẩn, an toàn môi trường (Over three quarters escaped documented, environmentally sound recycling).</li><li>Với <b>R4Q4</b>, suy luận từ đoạn 3 về việc tái chế rác thải điện tử thủ công: gánh nặng ô nhiễm và sức khỏe đổ dồn lên các cộng đồng nghèo ở Tây Phi và Nam Á (Its health and pollution burdens fall on poorer communities).</li><li>Với <b>R4Q5</b> (điền câu văn \"Although that figure seems modest...\"): vị trí <b>[2]</b> là điểm tiếp nối hoàn hảo ngay sau câu nêu tỷ lệ tiêu thụ điện năng toàn cầu của trung tâm dữ liệu (1-2%), làm rõ hơn con số vừa được nhắc đến.</li><li>Với <b>R4Q6</b>, quét đoạn 5 tìm lý do việc thay thế rẻ hơn sửa chữa: pin bị dán keo vào vỏ và việc hạn chế tiếp cận linh kiện thay thế (Glued batteries and restricted spare parts).</li><li>Với <b>R4Q8</b> (dạng NOT), đối chiếu các chính sách phản hồi được đề cập (tiêu chuẩn sạc chung ở Châu Âu, chương trình trách nhiệm nhà sản xuất, luật quyền được sửa chữa) — khoản thuế toàn cầu đối với điện thoại và laptop mới hoàn toàn không có thực.</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi từ vựng và quy chiếu (R4Q2, R4Q7, R4Q9) để tiết kiệm thời gian. Tiếp theo, sử dụng kỹ thuật đọc quét từng đoạn theo thứ tự câu hỏi để tìm dữ kiện chi tiết, chèn câu văn và câu hỏi ngoại lệ (R4Q3, R4Q4, R4Q5, R4Q6, R4Q8). Cuối cùng, tổng hợp toàn văn để trả lời câu hỏi ý chính và mục đích tác giả (R4Q1, R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Recycling programmes have solved the e-waste problem in wealthy countries",
+                "Artificial intelligence is the only cause of rising electricity demand",
+                "Digital technology causes hidden environmental harm through e-waste and energy demand",
+                "Consumers should stop buying electronic devices to protect the environment"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"burgeoning\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "shrinking",
+                "traditional",
+                "unusual",
+                "rapidly growing"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happened to most e-waste generated in 2022?</span>",
+              "options": [
+                "Over three quarters escaped documented, environmentally sound recycling",
+                "Most of it was reused by schools and charities worldwide",
+                "Less than a quarter of it was landfilled or burned",
+                "Manufacturers recycled it through take-back schemes abroad"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraph 3 about informal e-waste recycling?</span>",
+              "options": [
+                "It produces only harmless fumes and dust",
+                "It has been banned in every country that receives waste",
+                "Its health and pollution burdens fall on poorer communities",
+                "Workers are well protected by strict safety rules"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Although that figure seems modest, it is comparable to the annual consumption of a medium-sized industrialised economy.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, why is replacement often cheaper than repair?</span>",
+              "options": [
+                "Newer models always use cheaper and simpler components",
+                "Repair workers refuse to handle smartphones from foreign brands",
+                "Governments tax repair services more heavily than new devices",
+                "Glued batteries and restricted spare parts"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"stringent\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "strict",
+                "flexible",
+                "optional",
+                "vague"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a policy response to e-waste?</span>",
+              "options": [
+                "Common charging standards for electronic devices sold in Europe",
+                "A global tax on new smartphones and laptops",
+                "Producer schemes that oblige makers to finance collection and recycling",
+                "Right-to-repair rules across the whole European Union"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"all\"</strong> in paragraph 7 refers to _______.</span>",
+              "options": [
+                "Manufacturers",
+                "Data centres",
+                "Consumers",
+                "The proposed remedies"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To promote a particular brand of repairable smartphones and laptops",
+                "To explain how data centres are cooled in dry regions",
+                "To show that digital technology's environmental costs demand action from several groups",
+                "To argue that artificial intelligence should be banned immediately"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your English friend, Mark, who is preparing for a presentation in his class.</p> He is asking for your advice on how to make his presentation successful. Read part of his email below.",
+          "content": "<p class='mb-1'>I have to give a presentation to my class next month, but I am feeling a bit nervous and unsure about how to start.</p><ul><li>What topic do you think I should choose to talk about?</li><li>Where can I find reliable sources of information for my research?</li><li>Do you have any advice on how to make the presentation more engaging and attractive to the audience?</li></ul>",
+          "description": "Write an email responding to Mark. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li><strong>Dạng đề:</strong> Đây là thư thân mật (Informal Email) gửi cho một người bạn để đưa ra lời khuyên (Giving advice).</li><li><strong>Yêu cầu:</strong> Trả lời đầy đủ 3 câu hỏi: gợi ý chủ đề, nguồn tài liệu và cách làm bài thuyết trình thu hút hơn.</li><li><strong>Độ dài:</strong> Tối thiểu 120 từ.</li><li><strong>Tông thái:</strong> Thân thiện, khích lệ và mang tính hỗ trợ.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật như \"Dear Mark,\" hoặc \"Hi Mark,\".</li><li><strong>Opening:</strong> Phản hồi lại cảm xúc của bạn mình. Ví dụ: \"It's great to hear from you! Don't worry too much about the presentation; I'm happy to help you out.\"</li><li><strong>Body Paragraph 1 (Topic):</strong> Đề xuất một chủ đề cụ thể (ví dụ: môi trường, văn hóa hoặc công nghệ). Ví dụ: \"Regarding the topic, I think you should choose something you are passionate about, such as 'The impact of social media on teenagers'.\"</li><li><strong>Body Paragraph 2 (Sources):</strong> Gợi ý các nguồn tin cậy. Ví dụ: \"For your research, you should look for information in university libraries or reputable websites like Google Scholar and BBC News.\"</li><li><strong>Body Paragraph 3 (Tips for Engagement):</strong> Đưa ra lời khuyên về kỹ năng thuyết trình. Ví dụ: \"To make it more engaging, you could use vivid images or start with an interesting story to grab the audience's attention.\"</li><li><strong>Closing & Sign-off:</strong> Chúc may mắn và ký tên. Ví dụ: \"Good luck with your presentation! Best wishes, [Your Name].\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng các cấu trúc đưa ra lời khuyên linh hoạt (If I were you, Why don't you, I suggest that).</li><li>Sử dụng các từ nối để chuyển ý mượt mà giữa 3 câu hỏi.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Presentation:</strong> Bài thuyết trình</li><li><strong>Reliable sources:</strong> Nguồn tin cậy</li><li><strong>Engaging:</strong> Thu hút, hấp dẫn</li><li><strong>Audience:</strong> Khán giả</li><li><strong>Visual aids:</strong> Đồ dùng trực quan (hình ảnh, video)</li><li><strong>Academic journals:</strong> Tạp chí học thuật</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>In terms of:</strong> Xét về mặt</li><li><strong>Additionally:</strong> Thêm vào đó</li><li><strong>Regarding:</strong> Liên quan đến</li><li><strong>In conclusion:</strong> Tóm lại</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I'm glad to hear:</strong> Mình rất vui khi nghe tin</li><li><strong>Don't be nervous:</strong> Đừng lo lắng quá</li><li><strong>I'm sure you will do a great job:</strong> Mình chắc chắn bạn sẽ làm tốt</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Quên không trả lời một trong ba câu hỏi của đề bài.</li><li>Sử dụng từ vựng quá trang trọng (Formal) không phù hợp với ngữ cảnh bạn bè.</li><li>Viết quá ngắn (dưới 120 từ) dẫn đến bị trừ điểm Task Fulfillment.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Đếm số từ để đảm bảo đạt yêu cầu.</li><li>Kiểm tra lỗi chính tả các từ chuyên môn về thuyết trình.</li><li>Đảm bảo đã có dấu phẩy sau phần chào hỏi và phần ký tên.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy đặt mình vào vị trí người bạn để đưa ra những lời khuyên thực tế và hữu ích nhất.</li><li>Sắp xếp mỗi câu trả lời thành một đoạn nhỏ hoặc sử dụng từ nối rõ ràng để giám khảo dễ theo dõi.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "discussion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Despite the well-known health risks, smoking remains a common habit for many people around the world. Some people argue that the best way to reduce smoking is to ban it completely in all public places.</p><p class='mb-1'>Other people, however, believe that there are more effective ways to encourage people to quit smoking.</p><p class='mb-1'><strong>Discuss both views and give your own opinion.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss both views and give your own opinion about smoking. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li><strong>Dạng bài:</strong> Discussion Essay (Thảo luận hai quan điểm và đưa ra ý kiến cá nhân).</li><li><strong>Chủ đề:</strong> Các biện pháp giảm thiểu việc hút thuốc (Cấm ở nơi công cộng vs. Các biện pháp khác).</li><li><strong>Từ khóa:</strong> Smoking, ban, public places, effective ways, quit smoking.</li><li><strong>Yêu cầu:</strong> Phân tích tại sao một số người ủng hộ việc cấm, tại sao số khác muốn các biện pháp khác, và cuối cùng bạn đồng ý với hướng nào.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu vấn đề hút thuốc và nêu ra hai luồng ý kiến trái chiều. Câu cuối (Thesis statement) phải nêu rõ bạn sẽ thảo luận cả hai phía.</li><li><strong>Body 1 (Cấm ở nơi công cộng):</strong> Phân tích lợi ích của việc cấm: bảo vệ người hút thụ động (second-hand smokers), giảm sự tiện lợi của việc hút thuốc. Ví dụ: Lệnh cấm tại nhà hàng giúp không gian trong lành hơn.</li><li><strong>Body 2 (Các biện pháp khác):</strong> Phân tích các giải pháp khác như tăng thuế, giáo dục, hoặc tư vấn tâm lý. Ví dụ: Giá thuốc lá cao khiến thanh thiếu niên khó tiếp cận.</li><li><strong>Conclusion:</strong> Tóm tắt lại các ý chính và khẳng định quan điểm của bạn (thường là kết hợp cả hai hoặc ủng hộ một bên mạnh mẽ hơn).</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng câu bị động để tăng tính khách quan (e.g., \"Smoking should be prohibited\").</li><li>Sử dụng câu điều kiện loại 1 và loại 2 để nói về hệ quả của các chính sách.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Second-hand smoke:</strong> Hút thuốc thụ động</li><li><strong>Respiratory diseases:</strong> Các bệnh về đường hô hấp</li><li><strong>Public health awareness:</strong> Nhận thức sức khỏe cộng đồng</li><li><strong>Heavy taxation:</strong> Thuế nặng</li><li><strong>Tobacco industry:</strong> Ngành công nghiệp thuốc lá</li><li><strong>Cessation programs:</strong> Các chương trình cai thuốc</li><li><strong>Prohibit / Ban:</strong> Cấm</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>On the one hand / On the other hand:</strong> Một mặt / Mặt khác</li><li><strong>Furthermore:</strong> Hơn thế nữa</li><li><strong>In contrast:</strong> Ngược lại</li><li><strong>As a consequence:</strong> Hệ quả là</li><li><strong>From my perspective:</strong> Theo quan điểm của tôi</li><li><strong>To sum up:</strong> Tóm lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Ban smoking in public areas:</strong> Cấm hút thuốc ở nơi công cộng.</li><li><strong>Implement stricter regulations on tobacco:</strong> Thực hiện các quy định nghiêm ngặt hơn về thuốc lá.</li><li><strong>People who consume tobacco:</strong> Những người tiêu thụ thuốc lá.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>It is often argued that:</strong> Người ta thường cho rằng</li><li><strong>A more viable solution would be:</strong> Một giải pháp khả thi hơn sẽ là</li><li><strong>The primary reason for this is:</strong> Lý do chính cho việc này là</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ tập trung vào tác hại của thuốc lá mà quên thảo luận về các \"biện pháp\" (đề bài hỏi về cách giải quyết, không chỉ hỏi về tác hại).</li><li>Không đưa ra được ý kiến cá nhân rõ ràng.</li><li>Lặp từ \"smoking\" quá nhiều lần mà không dùng từ thay thế.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra sự thống nhất giữa mở bài và kết bài về quan điểm cá nhân.</li><li>Đảm bảo mỗi đoạn thân bài đều có câu chủ đề (Topic sentence) rõ ràng.</li><li>Soát lỗi chia động từ số ít/số nhiều.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy nhìn nhận vấn đề từ góc độ quản lý xã hội. Việc cấm chỉ là một phần, việc thay đổi nhận thức mới là cốt lõi. Sự cân bằng trong lập luận sẽ giúp bài viết đạt điểm cao ở tiêu chí Task Response.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "birthdays",
+            "shopping"
+          ],
+          "questions": [
+            "How do you usually celebrate your birthday?",
+            "What was the most memorable birthday gift you ever received?",
+            "Do you prefer having a big birthday party or a small gathering with family?",
+            "Do you enjoy going shopping in your free time?",
+            "What is your favorite place to shop, a traditional market or a modern mall?",
+            "In your opinion, what are the advantages of online shopping compared to traditional shopping?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này gồm 6 câu hỏi cá nhân quen thuộc và thời gian trả lời khoảng 3 phút.</li><li><strong>Topic A (Birthday Celebrations):</strong> Các câu hỏi 1–3 tập trung vào trải nghiệm sinh nhật, quà tặng và sở thích tổ chức tiệc. Giám khảo muốn đánh giá khả năng kể chuyện và diễn đạt cảm xúc cá nhân.</li><li><strong>Topic B (Shopping):</strong> Các câu hỏi 4–6 nói về thói quen mua sắm, địa điểm mua hàng và mua sắm trực tuyến. Bạn cần biết cách đưa ra quan điểm và so sánh.</li><li>Tiêu chí chấm điểm bao gồm độ trôi chảy, vốn từ vựng, ngữ pháp và phát âm.</li><li>Bạn nên dành khoảng 25–35 giây cho mỗi câu trả lời để đảm bảo cân bằng thời gian giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc ARE: Answer – Reason – Example để mở rộng ý tự nhiên.</li><li><strong>Ví dụ Topic A:</strong> I usually celebrate my birthday with my close friends because I enjoy spending meaningful time with people I love.</li><li><strong>Ví dụ Topic B:</strong> I enjoy shopping in modern malls since they are convenient and offer a wide variety of products.</li><li>Hãy luôn tự hỏi “Why?” hoặc “Can I give an example?” để kéo dài câu trả lời.</li><li>Để chuyển ý tự nhiên, bạn có thể nói: “Besides special occasions like birthdays, I also enjoy shopping in my free time.”</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định và tránh nói quá nhanh khi hồi hộp.</li><li>Topic A thường dùng quá khứ đơn để kể kỷ niệm và hiện tại đơn để nói thói quen.</li><li>Topic B thường dùng hiện tại đơn và cấu trúc so sánh khi nói về shopping online và shopping truyền thống.</li><li>Nếu quên từ vựng, hãy mô tả bằng tiếng Anh đơn giản thay vì dừng lại quá lâu.</li><li>Từ vựng Topic A: celebrate a special occasion (ăn mừng dịp đặc biệt), meaningful gift (món quà ý nghĩa), surprise party (tiệc bất ngờ), unforgettable memory (kỷ niệm khó quên).</li><li>Từ vựng Topic B: online platforms (nền tảng trực tuyến), affordable prices (giá cả phải chăng), shopping convenience (sự tiện lợi khi mua sắm), crowded places (nơi đông đúc).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Spend quality time with loved ones – dành thời gian ý nghĩa với người thân.</li><li>Receive a thoughtful present – nhận một món quà đầy ý nghĩa.</li><li>Create unforgettable memories – tạo nên những kỷ niệm khó quên.</li><li>Browse products online – xem sản phẩm trực tuyến.</li><li>Save time and effort – tiết kiệm thời gian và công sức.</li><li>Compare prices easily – dễ dàng so sánh giá cả.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước hết.</li><li>Besides that – bên cạnh đó.</li><li>For example – ví dụ.</li><li>However – tuy nhiên.</li><li>As a result – kết quả là.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>Personally, I prefer small birthday gatherings because they feel warmer and more meaningful – Cá nhân tôi thích tiệc nhỏ vì chúng ấm cúng và ý nghĩa hơn.</li><li>In my opinion, online shopping is more convenient for busy students nowadays – Theo tôi, mua sắm trực tuyến tiện lợi hơn cho sinh viên bận rộn hiện nay.</li><li>From my perspective, memorable gifts are not always expensive but meaningful – Theo góc nhìn của tôi, quà đáng nhớ không nhất thiết phải đắt tiền mà cần ý nghĩa.</li><li>I would say modern malls are more comfortable because everything is organized – Tôi cho rằng trung tâm thương mại hiện đại thoải mái hơn vì mọi thứ được sắp xếp khoa học.</li><li>As far as I am concerned, birthdays are a chance to connect with family and friends – Theo tôi, sinh nhật là cơ hội để gắn kết với gia đình và bạn bè.</li><li>To me, shopping can be a relaxing activity after studying or working – Với tôi, mua sắm là hoạt động thư giãn sau khi học tập hoặc làm việc.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trả lời “Yes” hoặc “No” mà không đưa ra lý do hoặc ví dụ.</li><li>Ở Topic A, nhiều bạn chỉ kể món quà mà không nói cảm xúc hay lý do món quà đáng nhớ.</li><li>Ở Topic B, nhiều bạn chỉ nói shopping online is convenient mà không phát triển thêm lợi ích cụ thể.</li><li>Dùng sai thì quá khứ khi kể về sinh nhật hoặc kỷ niệm cũ.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Bạn có thể dùng filler như: “That is an interesting question. Let me think for a moment.”</li><li>Nếu quên từ, hãy mô tả chức năng hoặc đặc điểm thay vì im lặng.</li><li>Ở Topic A, nếu bí ý hãy nói về gia đình, bạn bè hoặc món ăn trong tiệc sinh nhật.</li><li>Ở Topic B, nếu quên tên địa điểm mua sắm, hãy mô tả không gian hoặc trải nghiệm mua hàng.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy xem phần thi như một cuộc trò chuyện tự nhiên với giám khảo.</li><li>Khi chuyển từ chủ đề sinh nhật sang mua sắm, hãy thay đổi ví dụ và cảm xúc để bài nói đa dạng hơn.</li><li>Sự tự nhiên và rõ ràng quan trọng hơn việc dùng quá nhiều từ vựng khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>A group of students from Australia is visiting your school, and you need to choose a welcoming activity for them.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: An English talkshow about cultural exchange</li><li>Option 2: A sports competition between students from both countries</li><li>Option 3: A music show featuring traditional and modern performances</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đề bài yêu cầu bạn chọn hoạt động phù hợp nhất để chào đón học sinh từ Australia đến thăm trường.</li><li>Ba lựa chọn gồm: talkshow tiếng Anh, cuộc thi thể thao và chương trình âm nhạc.</li><li>Giám khảo muốn đánh giá khả năng phân tích ưu và nhược điểm của từng lựa chọn trước khi đưa ra quyết định.</li><li>Thời gian khoảng 4 phút, nên dành khoảng 1 phút chuẩn bị ý và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc State opinion – Give reason – Compare – Conclude để bài nói logic.</li><li>Option 1 giúp học sinh hai nước giao tiếp và hiểu văn hóa của nhau nhưng có thể hơi học thuật và thiếu sôi động.</li><li>Option 2 tạo không khí năng động và giúp học sinh gắn kết nhanh chóng nhưng có thể gây khó khăn cho những bạn không thích thể thao.</li><li>Option 3 thể hiện bản sắc văn hóa Việt Nam và tạo bầu không khí giải trí thân thiện.</li><li>Hãy liên hệ với thực tế trường học và trải nghiệm giao lưu quốc tế của học sinh.</li><li>Sử dụng từ nối đối lập như however, on the other hand, in contrast để chuyển ý tự nhiên.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì phân tích từng option riêng biệt.</li><li>Dùng hiện tại đơn để nói lợi ích chung và tương lai đơn để nói kết quả của hoạt động.</li><li>Nếu quên từ cultural exchange, bạn có thể paraphrase thành “students learning about each other's traditions and lifestyles”.</li><li>Cố gắng dùng từ học thuật như interactive, engaging, educational thay cho good hoặc interesting.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Cultural exchange – giao lưu văn hóa.</li><li>Build friendships – xây dựng tình bạn.</li><li>Create a welcoming atmosphere – tạo bầu không khí chào đón.</li><li>Encourage communication – khuyến khích giao tiếp.</li><li>Promote teamwork – thúc đẩy tinh thần đồng đội.</li><li>Showcase traditional culture – giới thiệu văn hóa truyền thống.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước hết.</li><li>Moreover – hơn nữa.</li><li>In contrast – trái lại.</li><li>As a result – kết quả là.</li><li>From my perspective – theo góc nhìn của tôi.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I strongly believe that a music show would create the most memorable experience for international students – Tôi tin rằng chương trình âm nhạc sẽ tạo trải nghiệm đáng nhớ nhất cho học sinh quốc tế.</li><li>In my opinion, sports competitions are effective because they help students interact naturally – Theo tôi, thi đấu thể thao hiệu quả vì giúp học sinh tương tác tự nhiên.</li><li>If I had to choose, I would prefer the English talkshow because it directly improves communication skills – Nếu phải chọn, tôi sẽ chọn talkshow tiếng Anh vì nó cải thiện kỹ năng giao tiếp trực tiếp.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói về lựa chọn yêu thích mà bỏ qua phân tích hai lựa chọn còn lại.</li><li>Lặp lại từ fun hoặc good quá nhiều thay vì dùng engaging, educational hoặc entertaining.</li><li>Kết luận không rõ ràng hoặc thay đổi ý kiến ở cuối bài.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ chuyên môn, hãy tập trung nói về lợi ích như giao tiếp, chi phí hoặc không khí hoạt động.</li><li>Bạn có thể dùng câu: “Let's look at this option from another perspective.” để kéo dài thời gian suy nghĩ.</li><li>Nếu bí ý ở một lựa chọn, hãy nhanh chóng chuyển sang option tiếp theo thay vì dừng quá lâu.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như người tổ chức sự kiện và cân nhắc trải nghiệm của học sinh quốc tế.</li><li>Dù chọn option nào, bạn cũng nên đề xuất thêm cách cải thiện để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The role of media in learning history",
+          "mindmap": {
+            "title": "Media and History",
+            "ideas": [
+              "Documentaries and films provide visual illustrations",
+              "Digital archives and websites offer easy access to facts",
+              "Social media platforms share historical stories and artifacts",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": "https://cdn.thanhnamnguyen.dev/vstep/speaking/phenikaa-01.webp"
+          },
+          "followUp": [
+            "Do you think films and movies are always accurate in presenting historical events?",
+            "Should schools use more social media to teach history to students?",
+            "How has technology changed the way we preserve historical records?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn nói về vai trò của truyền thông và công nghệ trong việc học lịch sử.</li><li>Ba nhánh chính của mindmap gồm phim tài liệu, kho lưu trữ kỹ thuật số và mạng xã hội.</li><li>Ý tưởng cá nhân có thể là: interactive museums and virtual reality make history more engaging.</li><li>Giám khảo đánh giá khả năng phát triển ý, sử dụng ví dụ và trả lời câu hỏi follow-up.</li><li>Thời gian khoảng 5 phút, nên dành khoảng 3 phút cho bài nói chính và phần còn lại cho follow-up questions.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc FEEL: Point – Explanation – Example – Link để phát triển từng nhánh của mindmap.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about how media has changed the way people learn history.</li><li><strong>Ví dụ 2:</strong> In addition, virtual reality museums can make historical events more vivid and interactive.</li><li>Khi nói về lịch sử, hãy kết hợp ví dụ thực tế như phim tài liệu nổi tiếng hoặc website giáo dục.</li><li>Đi theo từng nhánh trong mindmap để tránh lặp ý và giữ bài nói logic.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Sử dụng câu chuyển ý như “Another important aspect is...” để liên kết các ý.</li><li>Dùng hiện tại đơn để nói lợi ích chung và hiện tại hoàn thành để nói sự thay đổi do công nghệ mang lại.</li><li>Thay vì lặp từ media, bạn có thể dùng digital platforms, online resources hoặc communication tools.</li><li>Hãy cố gắng phát âm rõ các từ như documentary, historical và archive.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Historical documentaries – phim tài liệu lịch sử.</li><li>Digital archives – kho lưu trữ kỹ thuật số.</li><li>Reliable sources of information – nguồn thông tin đáng tin cậy.</li><li>Preserve historical records – bảo tồn tư liệu lịch sử.</li><li>Interactive learning experience – trải nghiệm học tập tương tác.</li><li>Raise public awareness – nâng cao nhận thức cộng đồng.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước hết.</li><li>In addition – ngoài ra.</li><li>For example – ví dụ.</li><li>As a consequence – kết quả là.</li><li>Finally – cuối cùng.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>Personally, I think digital media has made history more accessible to young people – Cá nhân tôi nghĩ truyền thông kỹ thuật số giúp lịch sử dễ tiếp cận hơn với giới trẻ.</li><li>From my perspective, documentaries are more engaging than traditional textbooks – Theo tôi, phim tài liệu hấp dẫn hơn sách giáo khoa truyền thống.</li><li>I strongly believe technology plays an essential role in preserving historical information – Tôi tin rằng công nghệ đóng vai trò thiết yếu trong việc lưu giữ thông tin lịch sử.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>Are movies always accurate? – Not always, because filmmakers sometimes change details to make stories more entertaining.</li><li>Should schools use social media? – Yes, because social media can make historical content more attractive and easier to share.</li><li>How has technology changed preservation? – Technology allows people to store historical documents digitally and protect them for future generations.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê các loại media mà không giải thích lợi ích cụ thể.</li><li>Quên phát triển ý tưởng cá nhân ở nhánh cuối cùng của mindmap.</li><li>Dành quá nhiều thời gian cho bài nói chính khiến phần follow-up bị ngắn.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu bí ý, hãy liên hệ với trải nghiệm học lịch sử ở trường hoặc phim bạn từng xem.</li><li>Bạn có thể dùng câu: “That is a complicated issue. If we look at it from an educational perspective...” để có thêm thời gian suy nghĩ.</li><li>Nếu quên từ chuyên môn, hãy dùng cách diễn đạt đơn giản thay thế.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn chủ đề từ góc độ giáo dục, công nghệ và xã hội để bài nói sâu sắc hơn.</li><li>Sự logic và liên kết giữa các ý là yếu tố rất quan trọng để đạt điểm cao.</li><li>Giữ thái độ tự tin và nói tự nhiên sẽ giúp bài nói thuyết phục hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

@@ -379,6 +379,9 @@ model User {
   gradingReviewers Grading[] @relation("Grading_reviewer")
   mistakeEntryUsers MistakeEntry[] @relation("MistakeEntry_user")
   srsCardUsers SrsCard[] @relation("SrsCard_user")
+  courseCardProgressUsers CourseCardProgress[] @relation("CourseCardProgress_user")
+  translationProgressUsers TranslationProgress[] @relation("TranslationProgress_user")
+  sessionQuizResultUsers SessionQuizResult[] @relation("SessionQuizResult_user")
   srsReviewLogUsers SrsReviewLog[] @relation("SrsReviewLog_user")
   speakingRecordingUsers SpeakingRecording[] @relation("SpeakingRecording_user")
   aiConversationUsers AiConversation[] @relation("AiConversation_user")
@@ -588,6 +591,8 @@ model MediaFile {
 model Course {
   id String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
   slug String @db.VarChar(140)
+  courseCardProgressCourses CourseCardProgress[] @relation("CourseCardProgress_course")
+  sessionQuizResultCourses SessionQuizResult[] @relation("SessionQuizResult_course")
   title String @db.VarChar(200)
   category CourseCategory
   examType ExamType? @map("exam_type")
@@ -1130,6 +1135,10 @@ model SrsCard {
   lapses Int @default(0) @db.SmallInt
   nextReviewAt DateTime @default(now()) @db.Timestamptz(6) @map("next_review_at")
   lastReviewedAt DateTime? @db.Timestamptz(6) @map("last_reviewed_at")
+  /// FSRS: độ ổn định (ngày) · độ khó 1–10 · trạng thái 0 mới / 1 đang học / 2 ôn / 3 học lại (NULL = thẻ cũ, khởi tạo từ SM-2)
+  fsrsStability Float? @map("fsrs_stability")
+  fsrsDifficulty Float? @map("fsrs_difficulty")
+  fsrsState Int @default(0) @db.SmallInt @map("fsrs_state")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
   srsReviewLogCards SrsReviewLog[] @relation("SrsReviewLog_card")
@@ -1743,4 +1752,95 @@ model SystemSetting {
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
 
   @@map("system_settings")
+}
+
+/// Tiến độ flashcard khoá học (FSRS) — mỗi (học viên, khoá, thẻ) một dòng; card_key ổn định theo nội dung thẻ
+model CourseCardProgress {
+  id String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId String @db.Uuid @map("user_id")
+  user User @relation("CourseCardProgress_user", fields: [userId], references: [id], onDelete: Cascade)
+  courseId String @db.Uuid @map("course_id")
+  course Course @relation("CourseCardProgress_course", fields: [courseId], references: [id], onDelete: Cascade)
+  cardKey String @db.VarChar(40) @map("card_key")
+  lessonId String? @db.Uuid @map("lesson_id")
+  word String? @db.VarChar(160)
+  stability Float @default(0)
+  difficulty Float @default(0)
+  state Int @default(0) @db.SmallInt
+  reps Int @default(0)
+  lapses Int @default(0)
+  /// tổng số lần chọn Quên / Không nhớ (từ khó → tự vào "Từ cần nhớ"; thống kê "cả lớp hay quên")
+  forgot Int @default(0)
+  intervalDays Int @default(0) @map("interval_days")
+  dueAt DateTime @default(now()) @db.Timestamptz(6) @map("due_at")
+  lastReviewAt DateTime? @db.Timestamptz(6) @map("last_review_at")
+  lastQuality Int? @db.SmallInt @map("last_quality")
+  createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
+  updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
+
+  @@unique([userId, courseId, cardKey])
+  @@index([courseId])
+  @@index([userId, dueAt])
+  @@map("course_card_progress")
+}
+
+/// Tiến độ luyện dịch Việt – Anh: điểm cao nhất từng câu
+model TranslationProgress {
+  id String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId String @db.Uuid @map("user_id")
+  user User @relation("TranslationProgress_user", fields: [userId], references: [id], onDelete: Cascade)
+  lessonId String @db.VarChar(120) @map("lesson_id")
+  sentenceId Int @map("sentence_id")
+  bestScore Int @default(0) @db.SmallInt @map("best_score")
+  attempts Int @default(0)
+  revealed Boolean @default(false)
+  createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
+  updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
+
+  @@unique([userId, lessonId, sentenceId])
+  @@index([lessonId])
+  @@map("translation_progress")
+}
+
+/// Kiểm tra nhanh cuối buổi của khoá học
+model SessionQuizResult {
+  id String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId String @db.Uuid @map("user_id")
+  user User @relation("SessionQuizResult_user", fields: [userId], references: [id], onDelete: Cascade)
+  courseId String @db.Uuid @map("course_id")
+  course Course @relation("SessionQuizResult_course", fields: [courseId], references: [id], onDelete: Cascade)
+  sessionNo Int @db.SmallInt @map("session_no")
+  bestPct Int @default(0) @db.SmallInt @map("best_pct")
+  lastPct Int @default(0) @db.SmallInt @map("last_pct")
+  attempts Int @default(0)
+  createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
+  updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
+
+  @@unique([userId, courseId, sessionNo])
+  @@map("session_quiz_results")
+}
+
+/// Mindmap chủ đề Nói / Viết VSTEP: cây ý song ngữ (root: { en, vi, children[] }), khung ý, ảnh, bộ từ vựng cùng chủ đề
+model Mindmap {
+  id String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  slug String @unique @db.VarChar(120)
+  titleEn String @db.VarChar(200) @map("title_en")
+  titleVi String @db.VarChar(200) @map("title_vi")
+  descriptionEn String @default("") @map("description_en")
+  descriptionVi String @default("") @map("description_vi")
+  /// pros-cons · problem-solution · place-thing · personal · habits
+  frame String @db.VarChar(40)
+  isHot Boolean @default(false) @map("is_hot")
+  imageUrl String? @map("image_url")
+  vocabTopic String? @db.VarChar(120) @map("vocab_topic")
+  nodeCount Int @default(0) @map("node_count")
+  root Json
+  orderIndex Int @default(0) @map("order_index")
+  status String @default("PUBLISHED") @db.VarChar(12)
+  createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
+  updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
+  deletedAt DateTime? @db.Timestamptz(6) @map("deleted_at")
+
+  @@index([status, orderIndex])
+  @@map("mindmaps")
 }

@@ -1,0 +1,1079 @@
+{
+  "id": "exam-38",
+  "title": "Đề thi 38",
+  "duration": 172,
+  "sections": [
+    {
+      "type": "listening",
+      "label": "Listening",
+      "timeLimit": 40,
+      "totalQuestions": 35,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> In this part, you will hear EIGHT short announcements or instructions. There is one question for each announcement or instruction. For each question, choose the right answer A, B, C or D. Then, on the answer sheet, find the number of the question and fill in the space that corresponds to the letter of the answer that you have chosen.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-04/part1-1.mp3"
+          },
+          "tapescript": "<p><b>1. What will the boy take back to the shop?</b></p><ul><li><b>Girl:</b> Did you get everything you wanted?</li><li><b>Boy:</b> I did. In fact I only needed to go into one shop. I'd seen a T-shirt in the window and I got the last one in the sale. And some shorts to match. I bought this jacket too but I'm not sure if I like it.</li><li><b>Girl:</b> Oh, it looks great. I'd keep it. But those shorts are a horrible colour. I should change them.</li><li><b>Boy:</b> You're right. They looked different in the shop.</li></ul><p><b>2. What time does Paula pick Julie up?</b></p><ul><li><b>Woman:</b> Hi Julie. This is Paula. I'm ringing to remind you that I'll pick you up tonight. The film doesn't start until eight fifteen, so we can go a bit later than I thought. I'll leave here at about twenty past seven so I'll be at your house at twenty to eight. We need to allow time to park the car and I want to get good seats. See you later then. Give me a ring if there's a problem.</li></ul><p><b>3. What will they get first?</b></p><ul><li><b>Girl:</b> The most important thing I need is new trainers. I know exactly which ones I want. They're in the shop by the library. Let's go straight there.</li><li><b>Woman:</b> Just a minute. That's the opposite end of town. I want to get a film for my camera in this shop while we're here.</li><li><b>Girl:</b> Don't forget we need some fruit.</li><li><b>Woman:</b> We'll get that last, after we've bought your trainers, because it'll be heavy.</li></ul><p><b>4. What time did the woman leave the keys?</b></p><ul><li><b>Woman:</b> Oh, I'm in a hurry and I can't find my keys. I always leave them on the hall table.</li><li><b>Man:</b> Let's see. You didn't leave them in the car, did you? That's what I did last week.</li><li><b>Woman:</b> I'll go and look.</li><li><b>Man:</b> There are some keys in the kitchen but I don't think they're yours. I'll get them.</li><li><b>Woman:</b> Those are mine. Thanks.</li></ul><p><b>5. What does the man decide to eat?</b></p><ul><li><b>Woman:</b> What will you have? How about fish and chips? It's really good here.</li><li><b>Man:</b> Actually I think I'll just have a drink.</li><li><b>Woman:</b> You must have more than that. It's hours since we had lunch. What about chicken then or a chicken sandwich?</li><li><b>Man:</b> If they have salad, I'll have some with a roll.</li></ul><p><b>6. What time is the woman’s new appointment?</b></p><ul><li><b>Woman 1:</b> Good morning. Dr Clarke's surgery.</li><li><b>Woman 2:</b> Hello. Could I change the appointment I have for tomorrow, please? It's in the morning and I can't come till the afternoon. The name's Joanna Saunders.</li><li><b>Woman 1:</b> Certainly. I'll have a look and see if Dr Clarke is free. ... So you can't come at a quarter past ten. Erm ... quarter to three is available or a quarter past four.</li><li><b>Woman 2:</b> I'll take the later one, thank you. Goodbye.</li></ul><p><b>7. What was cancelled?</b></p><ul><li><b>Woman:</b> We missed the first day of our holiday because of the bad weather.</li><li><b>Man:</b> Oh! Was your plane cancelled?</li><li><b>Woman:</b> That wasn't the problem. And the coach was waiting to take us to the port, but the sea was so rough we had to wait till the next day and take a helicopter to the island. It was much more expensive and I was looking forward to the ferry crossing.</li></ul><p><b>8. What did Jason enjoy doing on Saturday?</b></p><ul><li><b>Girl:</b> Hi, Jason. Did you have a good day yesterday? Did you have a football match?</li><li><b>Boy:</b> Yes, but we lost, so we all felt a bit miserable. The score was 5-0.</li><li><b>Girl:</b> I went shopping with Sally. We really enjoyed ourselves. But I know you don't like shopping.</li><li><b>Boy:</b> Well, actually I spent Saturday afternoon looking for a birthday present for my sister, and I had a great time in the bookshops and music shops. I got her a book and a CD. Then I went to the cinema to see <i>Road to the Stars</i>. I was really looking forward to it, but it wasn't as good as I expected.</li></ul>",
+          "questions": [
+            {
+              "id": "L1Q1",
+              "type": "mcq",
+              "question": "What will the boy take back to the shop?",
+              "options": [
+                "A T-shirt",
+                "Some shorts",
+                "A jacket",
+                "A coat"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q2",
+              "type": "mcq",
+              "question": "What time does Paula pick Julie up?",
+              "options": [
+                "8.15",
+                "7.20",
+                "7.40",
+                "8.20"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L1Q3",
+              "type": "mcq",
+              "question": "What will they get first?",
+              "options": [
+                "New trainers",
+                "A film",
+                "Some fruit",
+                "A camera"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q4",
+              "type": "mcq",
+              "question": "Where did the woman leave the keys?",
+              "options": [
+                "In the kitchen",
+                "On the hall table",
+                "In the car",
+                "On the chair"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L1Q5",
+              "type": "mcq",
+              "question": "What does the man decide to eat?",
+              "options": [
+                "Fish and chips",
+                "Chicken",
+                "Chicken sandwich",
+                "Salad and a roll"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L1Q6",
+              "type": "mcq",
+              "question": "What time is the woman’s new appointment?",
+              "options": [
+                "10.15",
+                "2.45",
+                "4.15",
+                "4.50"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L1Q7",
+              "type": "mcq",
+              "question": "What was cancelled?",
+              "options": [
+                "The ferry",
+                "The plane",
+                "The train",
+                "The coach"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L1Q8",
+              "type": "mcq",
+              "question": "What did Jason enjoy doing on Saturday?",
+              "options": [
+                "Played football",
+                "Bought a birthday present",
+                "Went to the cinema",
+                "Listened to music"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> You will hear three different conversations. In each conversation there are four questions. For each question, choose the correct answer A, B, C or D. You will hear the conversations only once.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-08/part1-2.mp3"
+          },
+          "tapescript": "<p><b>Conversation 1:</b></p><ul><li><b>Scott:</b> Dave. I’m going to the supermarket to pick up food and drink for Saturday’s picnic later. Any suggestions?</li><li><b>Dave:</b> Well, everyone has been talking about having a barbecue down by the river, so why don’t you pick up some hamburger and hot dogs?</li><li><b>Scott:</b> Okay, but how much hamburger meat are we going to need? And hot dogs too?</li><li><b>Dave:</b> Uh, I don’t know. How about three pounds of hamburger and a couple packages of hot dogs?</li><li><b>Scott:</b> Oh, that’s not going to be enough. Do you remember the last picnic we went on? Your roommate, Jim, ate about ten hamburgers by himself!</li><li><b>Dave:</b> You’re right. Let’s see. I’d better write this down. Uh, let’s see about nine pounds of hamburger meat and, uh . . . , seven packages of hot dogs.</li><li><b>Scott:</b> And you better pick up some chicken for those who don’t like hamburger or hot dogs.</li><li><b>Dave:</b> Okay. How about five or six bags of potato chips?</li><li><b>Scott:</b> Humm. Better make that eight or so.</li><li><b>Dave:</b> Alright. Oh, and we’re gonna need some hamburger and hot dog buns. How about five packages a piece? I think that sounds about right.</li><li><b>Scott:</b> Yeah, you better pick up some mustard, ketchup, and mayonnaise too.</li><li><b>Dave:</b> Okay. What else? Uh, we’re gonna need some soft drinks. How about ten of those big 2-liter bottles?</li><li><b>Scott:</b> Sounds fine, but be sure to buy a variety of drinks.</li><li><b>Dave:</b> Okay. And what about dessert?</li><li><b>Scott:</b> Well, maybe we could ask Kathy to make a few cherry pies like she did last time.</li><li><b>Dave:</b> Well, I wouldn’t mind that, but you know, she’s been very busy working two jobs, so I’d hate to ask her. [Oh, hum . . .] and uh . . . Hey, why don’t you whip up some of your oatmeal cookies? [Well . . .] Hey, you could even ask, uh . . . , what’s her name . . . yeah that new girl, Susan, the one that moved in across the street! [Well . . .] I bet she’d be willing to help you! [I don’t know . . .] She’s a real knockout!</li><li><b>Scott:</b> Nah, I don’t think I could ask her . . . [Ahh!] I don’t know her phone number, plus ...</li><li><b>Dave:</b> Hey, you don’t need to. She’s at the door!</li><li><b>Scott:</b> What do you mean?</li><li><b>Dave:</b> Well, I thought you two would hit it off, so I called her up saying I was you, and I invited her over to watch a movie.</li><li><b>Scott:</b> You did what???</li><li><b>Dave:</b> Wait, wait, wait . . . [uhhhhh . . .]</li></ul><p><b>Conversation 2:</b></p><ul><li><b>Son:</b> Dad. Can I go outside to play?</li><li><b>Dad:</b> Well, did you get your Saturday’s work done?</li><li><b>Son:</b> Ah, Dad. Do I have to?</li><li><b>Dad:</b> Well, you know the rules. No playing until the work is done.</li><li><b>Son:</b> So, what is my work?</li><li><b>Dad:</b> Well, first you have to clean the bathroom including the toilet. And don’t forget to scrub the bathtub.</li><li><b>Son:</b> No, I want to do the family room.</li><li><b>Dad:</b> Well, okay, but you have to vacuum the family room and the hall, and be sure to dust everything. Oh, and don’t forget to wipe the walls and clean the baseboards. [Okay.] And after that. [Oh, no.] Next, sweep and mop the kitchen floor and be sure to polish the table in the living room.</li><li><b>Son:</b> Okay. Okay.</li><li><b>Dad:</b> And make your bed and pick up all your toys and put them away. And . . .</li><li><b>Son:</b> More?</li><li><b>Dad:</b> Yeah. And then, how about going out for lunch and getting a big milk shake, but you probably don’t want to do that.</li><li><b>Son:</b> No, No. I want to.</li><li><b>Dad:</b> Okay. While you’re doing your work, I’ll be out in the yard raking leaves and pulling weeds.</li></ul><p><b>Conversation 3:</b></p><p>Okay, everyone. I want to review the first two days of our travel itinerary for the trip. Okay, yeah, please take out the paper that I handed out earlier. Okay. Uh. First of all, we have been very fortunate to have been able to purchase discount tickets to cover most of the transportation costs and scheduling (scheduled) activities. And I want to also thank the, uh, group of parents who, uh, worked very hard in order to, uh, raise funding, uh, through different businesses in the community. I really appreciate that.</p><p>Uh, let’s see. Okay, everyone should meet at the airport at 6:00 a.m. This will give you time to check in and get through security. Our plane departs at 9:00.</p><p>Uh, our plane arrives in New York at 3:00 p.m., and we will take a bus from the airport to the hotel. We’ve been able to get great rates on this hotel because we’re staying on a weekday instead of the weekend.</p><p>In the morning, for any of you who like to get exercise, we will be meeting in the lobby around 6:00 a.m. to go jogging around Central Park for about 45 minutes, and we’ll get back to the hotel about the time when the restaurant opens, so you’ll enough time to grab a quick breakfast before we leave the hotel at 8:00. We’ll be taking a ferry ride to Ellis Island and then to Liberty Island to visit the Statue of Liberty. I mean, this is something that you really can’t miss, and later, we will go to Times Square where you can have lunch on your own for about an hour from about 1 to 2.</p><p>Later in the afternoon, you have the choice of visiting the Empire State Building or the Metropolitan Museum of Art. Either one of these is . . . are great, and we have some great, uh, group discounts. Uh, we will meet back at the hotel at 6:00 p.m., and we’ll have dinner at a very nice Italian restaurant downtown, and then we’ll catch an exciting broadway musical around 8:30 p.m.</p><p>Uh, any questions?</p>",
+          "questions": [
+            {
+              "id": "L2Q9",
+              "type": "mcq",
+              "question": "What are Scott and Dave mainly discussing?",
+              "options": [
+                "How much food they should prepare for the picnic.",
+                "Who should be invited to the picnic.",
+                "Where they should hold the picnic on Saturday.",
+                "How they organized their previous picnic."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q10",
+              "type": "mcq",
+              "question": "Why do they increase the amount of hamburger meat they plan to buy?",
+              "options": [
+                "They expect more people to eat hamburgers than before.",
+                "Jim ate an unusually large number at their previous picnic.",
+                "They decide not to provide enough chicken for everyone.",
+                "Dave believes the original amount will not feed the group."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q11",
+              "type": "mcq",
+              "question": "What change do Scott and Dave make to their original plan for potato chips?",
+              "options": [
+                "They increase the amount to about eight bags.",
+                "They reduce the amount to about five bags.",
+                "They replace them with chicken and other food.",
+                "They decide to ask Susan to bring them instead."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q12",
+              "type": "mcq",
+              "question": "What is Dave really trying to do by suggesting that Scott ask Susan for help?",
+              "options": [
+                "Find someone who can replace Kathy at the picnic.",
+                "Get Susan to prepare dessert for the whole group.",
+                "Encourage Scott to meet the new neighbour socially.",
+                "Avoid having to buy dessert from the supermarket."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q13",
+              "type": "mcq",
+              "question": "What condition does the father set before allowing his son to play outside?",
+              "options": [
+                "The boy must help his father in the garden first.",
+                "The boy must clean only his bedroom first.",
+                "The boy must finish his lunch before going outside.",
+                "The boy must finish his household chores first."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L2Q14",
+              "type": "mcq",
+              "question": "Which task is specifically related to the boy's personal belongings?",
+              "options": [
+                "Dusting the furniture.",
+                "Cleaning the bathroom.",
+                "Putting his toys away.",
+                "Polishing the living-room table."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q15",
+              "type": "mcq",
+              "question": "What does the father's own activity suggest about the situation?",
+              "options": [
+                "He wants his son to finish quickly so they can leave together.",
+                "He expects his son to work while he does household chores too.",
+                "He is doing the same tasks that he has assigned to his son.",
+                "He plans to supervise his son's work in the house."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q16",
+              "type": "mcq",
+              "question": "How does the father try to make the chores more appealing?",
+              "options": [
+                "He promises to let his son play immediately afterward.",
+                "He offers to take his son out for lunch and a milkshake.",
+                "He allows his son to choose which chores to complete.",
+                "He promises to finish some of the chores himself."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q17",
+              "type": "mcq",
+              "question": "Why has the group been asked to arrive three hours before departure?",
+              "options": [
+                "They need extra time for check-in and security procedures.",
+                "They need to collect their tickets from the tour organizer.",
+                "They are expected to have breakfast together beforehand.",
+                "They have to travel a long distance to reach the airport."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q18",
+              "type": "mcq",
+              "question": "What advantage does the group get from staying at the hotel during the week?",
+              "options": [
+                "They can check in earlier than usual.",
+                "They can use the hotel's facilities for free.",
+                "They receive free transportation to the airport.",
+                "They receive better room rates."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L2Q19",
+              "type": "mcq",
+              "question": "What can be inferred about the afternoon activities?",
+              "options": [
+                "Everyone must visit the same attraction together.",
+                "The group will visit both attractions before dinner.",
+                "Participants can choose between two attractions.",
+                "The attractions are mainly intended for free-time shopping."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q20",
+              "type": "mcq",
+              "question": "Which sequence correctly describes the group's evening?",
+              "options": [
+                "Dinner, Broadway musical, then return to the hotel.",
+                "Broadway musical, dinner, then free time downtown.",
+                "Dinner, free time in Times Square, then the museum.",
+                "Empire State Building, dinner, then a Broadway musical."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> In this part, you will hear THREE talks, lectures or conversations. The talks, lectures, or conversations will not be repeated. There are five questions for each talk, lecture, or conversation. For each question, choose the right answer A, B, C or D.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-19/part1-3.mp3"
+          },
+          "tapescript": "<p><b>Talks/Lectures 1 (Q.21-25)</b></p><p>Hello, I’m Sarah Brown, and I’m here to tell you about my job as a weather forecaster. I’ve been a weather forecaster for a television company for seven years and two years ago I became the head of the weather department. Now, I divide my time equally between presenting weather forecasting on television and managing the weather department which has a staff of eleven. At thirty years old I’m the youngest ever head of weather and the first woman to do the job. Since our news and weather service goes out all round the world, we all take turns to work at night I prefer that to doing the show when I have to get up at four in the morning.</p><p>I normally work an eight hours day and at that time I do ten or twelve forecasts. Before doing a weather forecast, I study data on the computer. This is the information I use in my forecasts. There isn’t much time to learn what I have to say but fortunately I’ve never forgotten my words so I don’t get nervous. My husband and I try to have the same free days, but neither of us has a regular pattern of work. He’s a pilot on long distance flights, so although he works hard he has a lot more time at home than I do. We moved to our present house about a year ago, and he’s enjoying painting it. I took up flying as a hobby five years ago. I hope to get my pilot’s licence this year but because of the job, I haven’t been to the flying school for ages For exercise I swim and ski and I like running.</p><p>I’m really proud of myself for running in the London Marathon it’s a forty kilometre race and I never thought I could manage it! My husband plays tennis, and we sometimes play together, but he’s better than me so I never win. Because I’m on world news, people sometimes recognise me in really distant places. Once, in an Indian village, an old man took me to have my photo taken with all his family. I get some lovely letters one person wrote to say that my smile made her feel happy all day. People occasionally even write and ask me to marry them!</p><p><b>Talks/Lectures 2 (Q.26-30)</b></p><p>Thank you all for coming to my talk this evening. It’s nice to see so many people in the audience. For those of you who don’t know very much about PS Camping let me start by giving you some background information about the company. The company started twenty five years ago. It actually opened as a retail chain selling camping equipment, and then twenty years ago it bought a small number of campsites in the UK and began offering camping holidays.</p><p>The company grew rapidly and has been providing holidays in continental Europe for the last fifteen years. If you book a camping holiday with us you’ll have a choice of over 300 sites. In Italy we now have some 64 sites that we either own, or have exclusive use of. France is where we have the majority of sites, and we currently have a project to expand into Switzerland. We also have a number of sites in Northern Spain particularly in the mountainous region of Picos de Europa. We’ve upgraded all these Spanish sites, and improved them considerably from their original three stars rating. We believe our holidays offer superb facilities for the whole family.</p><p>Parents who want their children to be fully occupied for all or part of the day can take advantage of our children’s activities. These are organised by our well-qualified and enthusiastic staff. Each day kicks off with a sports match perhaps football, or volleyball, followed by an hour of drama for everyone. This may include singing or dancing, mime or other activities. In the afternoon, there’s a different art activity for each day of the week including a poster competition or model making. What’s more, our sites are truly child friendly and, with this in mind we operate a no noise rule in the evenings Children’s evening activities usually finish at 9.30 or occasionally 10, and from 10.30 holiday makers are expected to be quiet in the areas where there are tents. We want nothing to go wrong on a PS Camping holiday, but if it does, we also want all customers to be insured.</p><p>If you haven’t organised an annual insurance policy of your own you’ll need to take out the low cost cover we offer and we require that you arrange this when you make your holiday reservation. There are many advantages to choosing PS Camping, and to recommending it to others. As a regular customer you’ll be kept informed of special offers and your friends can benefit from ten percent off their holiday or book a luxury tent for the price of a standard one. In return, we’ll send you a thank you present, which you can choose from a list of high quality items.</p><p><b>Talks/Lectures 3 (Q.31-35)</b></p><p>Good morning. I’m very pleased to have been invited along to your club to talk about our Charity Sponsored Walking Holiday for Education Aid. I’ll start by giving you a brief overview of what it entails. First of all let me explain what we mean by ‘sponsored’ here. This is where people promise to donate money to the charity if you achieve your goal in this case to walk a certain number of miles. Basically we are organizing a ten days holiday, from the sixth to the sixteenth of November with eight days actual walking, trekking in the Semira Mountains. Let’s have a look at some of the details. We require you to raise sponsorship money of at least $3,200 paying $250 of it up front as a deposit and the rest in stages throughout the year. Out of this, about 35% will go on your expenses and that leaves 65% guaranteed to go to the charity. Which brings me to the most important part.</p><p>This trek is being specifically organized to help education in the Semira region. Last year we helped train teachers for the disabled, and this year we’re focusing on the pupils. Each of the walkers’ sponsorship money will go to help an individual special needs pupil in one of the mountain schools. In the second part of the talk I’ll be giving you a lot more details, but back to the basic information. Age limits is the second time we have run this kind of holiday and um, on the first we even had an eight-year old. But we found it was wise to establish limits this time. You have to be at least eighteen and the top limit is now seventy though you need to obtain a health certificate from your doctor if you are over sixty years old.</p><p>Now, the Semira Mountains are among the highest in the world but you mustn’t be too daunted we will mainly be trekking in the foothills only, although there will be spectacular views even in the foothills. However, you will need to be extremely fit if you aren’t now and you’re interested in coming with us. You have plenty of time to get into shape. You will be sleeping in tents so you must have quite a bit of equipment with you but you will be helped by local assistants. Your bedding and so forth will be carried by them.</p><p>We ask that you only walk with a small rucksack with needs for the day. I don’t think I’ve really said enough about the marvellous area you’ll be walking in. Let’s have a look at some of the sights you’ll be seeing. Apart from these spectacular snow covered peaks and valleys, there are marvellous historic villages, the area has been famous for centuries for making beautiful carpets although recently there has been a trend to move into weaving blankets and wood carving. The people are extremely friendly and welcoming. We deliberately keep the parties small in size to minimize disruption to people and landscape.</p>",
+          "questions": [
+            {
+              "id": "L3Q21",
+              "type": "mcq",
+              "question": "How long had Sarah worked as a weather forecaster before becoming head of the department?",
+              "options": [
+                "Eleven years",
+                "Two years",
+                "Five years",
+                "Seven years"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q22",
+              "type": "mcq",
+              "question": "Why does Sarah prefer working at night?",
+              "options": [
+                "She can work more easily around her husband's schedule",
+                "She can avoid the busiest period of the news service",
+                "She can avoid presenting the weather early in the morning",
+                "She can have more free time during the daytime"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q23",
+              "type": "mcq",
+              "question": "Why does Sarah say she does not get nervous when presenting forecasts?",
+              "options": [
+                "She has never forgotten what she has to say",
+                "She relies on detailed notes while speaking on television",
+                "She always has plenty of time to prepare her forecasts",
+                "She has become comfortable with making mistakes on air"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q24",
+              "type": "mcq",
+              "question": "What does Sarah say about her and her husband's working schedules?",
+              "options": [
+                "His long-distance flights mean that he spends little time working at home",
+                "They both work regular hours and usually have the same days off",
+                "Their different schedules make it difficult to arrange the same free days",
+                "His demanding job leaves him with less time at home than Sarah"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q25",
+              "type": "mcq",
+              "question": "What does Sarah suggest about running the London Marathon?",
+              "options": [
+                "She decided to enter the race because she wanted to improve her fitness",
+                "She was surprised that she was able to complete such a demanding race",
+                "She found the marathon easier than she had originally expected",
+                "She had spent several years preparing specifically for the marathon"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q26",
+              "type": "mcq",
+              "question": "How long after the company was founded did it begin offering camping holidays?",
+              "options": [
+                "Twenty-five years later",
+                "Five years later",
+                "Twenty years later",
+                "Fifteen years later"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q27",
+              "type": "mcq",
+              "question": "Where does the company currently have the largest number of campsites?",
+              "options": [
+                "Northern Spain",
+                "Switzerland",
+                "Italy",
+                "France"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q28",
+              "type": "mcq",
+              "question": "How are the children's afternoon activities organised?",
+              "options": [
+                "Children choose between several activities each morning",
+                "The same sports activity is repeated throughout the week",
+                "A different art activity is offered on each day",
+                "A different drama activity is offered every afternoon"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q29",
+              "type": "mcq",
+              "question": "What does the insurance arrangement imply for customers who already have their own annual policy?",
+              "options": [
+                "They must provide proof of their existing policy when booking",
+                "They can choose between two different PS Camping policies",
+                "They do not need to take out the company's insurance cover",
+                "They still have to buy additional cover from PS Camping"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q30",
+              "type": "mcq",
+              "question": "What does a regular customer receive for recommending PS Camping to a friend?",
+              "options": [
+                "A special offer on their next booking",
+                "A thank-you gift of their own choice",
+                "A luxury tent for their next holiday",
+                "A discount on their friend's holiday"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q31",
+              "type": "mcq",
+              "question": "How many days of the holiday will involve actual walking?",
+              "options": [
+                "Four days",
+                "Ten days",
+                "Six days",
+                "Eight days"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q32",
+              "type": "mcq",
+              "question": "What percentage of the sponsorship money is guaranteed to go to the charity?",
+              "options": [
+                "65%",
+                "25%",
+                "35%",
+                "50%"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q33",
+              "type": "mcq",
+              "question": "What additional requirement applies to participants over sixty?",
+              "options": [
+                "They must receive approval from the local organisers",
+                "They must provide a health certificate from their doctor",
+                "They must remain in the foothills throughout the holiday",
+                "They must have previous experience of mountain trekking"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q34",
+              "type": "mcq",
+              "question": "Why will walkers only need to carry a small rucksack?",
+              "options": [
+                "Walkers will only need equipment for the first part of each day",
+                "Local assistants will carry their bedding and other equipment",
+                "The organisers will transport their belongings between villages",
+                "Most of their equipment will already be provided in the tents"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q35",
+              "type": "mcq",
+              "question": "What change in local crafts does the speaker mention?",
+              "options": [
+                "Wood carving has become more important than carpet-making",
+                "Traditional carpet-making has recently become less popular",
+                "The region is becoming increasingly known for blanket weaving",
+                "Carpet-making has recently been replaced by wood carving"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Understanding Obesity",
+            "text": "<p>Obesity is a medical condition in which a person carries an amount of body fat that is likely to cause health problems. Doctors often measure it using a simple calculation called body mass index, or BMI, which compares a person's weight to their height. Someone with a BMI over a certain number is generally classified as obese. Over the past several decades, the number of people living with obesity has risen sharply in almost every part of the world, including many countries where being overweight was once considered rare.</p><p>Several factors contribute to this rise. Diets in many countries now include far more processed food, sugary drinks, and fast food than in the past, and these products are often cheaper and more <strong>convenient</strong> than fresh, home-cooked meals. At the same time, many jobs and daily routines require much less physical movement than they used to, since machines, cars, and computers have replaced many tasks that once involved walking or manual labor. Genetics also plays a role: some people are more likely than others to gain weight easily, even when they eat similar amounts of food. <strong>This tendency</strong> does not mean lifestyle changes are useless, however, since environment still strongly influences outcomes.</p><p>Obesity is linked to a wide range of health problems. People with obesity face a higher risk of developing heart disease, type 2 diabetes, and high blood pressure than people of average weight. Extra body weight also puts additional <strong>strain</strong> on joints, particularly the knees and hips, which can lead to pain and reduced mobility over time. Beyond physical health, obesity can affect mental wellbeing as well, since people living with the condition sometimes experience unfair treatment or negative comments from others, which can lead to stress, low self-esteem, or depression.</p><p>Reducing obesity rates usually requires changes at both the individual and the community level. On a personal level, eating more fruits, vegetables, and whole foods while cutting back on sugar and processed snacks can help maintain a healthier weight, along with regular physical activity such as walking, cycling, or sports. Governments in some countries have also introduced policies to support healthier choices, including taxes on sugary drinks, clearer nutrition labels on packaged food, and programs that encourage physical education in schools. Experts generally agree that no single solution works alone; lasting change usually requires a combination of these approaches.</p><p>Obesity remains a serious public health challenge, but it is not an unsolvable one. With better access to healthy food, more opportunities for physical activity, and continued public education, many health experts believe that current trends can eventually be slowed or reversed, even if progress is likely to take many years.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc các câu chủ đề ở mỗi đoạn: đoạn 1 giới thiệu béo phì là tình trạng y tế đang gia tăng toàn cầu; đoạn 2 phân tích các nguyên nhân (chế độ ăn, ít vận động, di truyền); đoạn 3 nêu hậu quả sức khỏe; đoạn 4 đưa ra các giải pháp ở cấp độ cá nhân và chính phủ; đoạn 5 tổng kết béo phì là thách thức có thể giải quyết. Do đó, phương án đúng phải bao quát trọn vẹn việc béo phì là vấn đề sức khỏe toàn cầu đang gia tăng với nhiều nguyên nhân và giải pháp kết hợp, tránh chọn các đáp án mang tính phiến diện hoặc tuyệt đối hóa một chiều.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2 - R1Q4):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện trong bài đọc:<ul><li>Với <b>R1Q2</b>, quét từ khóa \"measure\" hoặc \"BMI\" ở đoạn 1: bác sĩ thường đo lường béo phì bằng chỉ số khối cơ thể (body mass index - BMI), so sánh cân nặng với chiều cao.</li><li>Với <b>R1Q3</b>, quét các từ khóa \"knees\", \"hips\" hoặc \"joints\" ở đoạn 3 để tìm hậu quả với khớp: trọng lượng cơ thể dư thừa gây ra áp lực cho khớp gối và hông, dẫn đến đau đớn và giảm khả năng vận động theo thời gian (\"lead to pain and reduced mobility over time\").</li><li>Với <b>R1Q4</b>, định vị từ khóa \"Governments\" hoặc \"policies\" ở đoạn 4 để tìm chính sách của chính phủ được đề cập: chính phủ một số nước đã áp thuế đối với đồ uống có đường (\"taxes on sugary drinks\") hoặc dán nhãn dinh dưỡng rõ ràng.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q5):</b> Đối soát kỹ các nguyên nhân làm tăng tỷ lệ béo phì được liệt kê trong đoạn 2: thực phẩm chế biến sẵn và đồ uống có đường, lối sống ít vận động do máy móc/máy tính thay thế lao động chân tay, và yếu tố di truyền làm một số người dễ tăng cân. Tìm phương án chứa yếu tố hoàn toàn không được bài viết nhắc đến như một nguyên nhân làm tăng tỷ lệ béo phì (chẳng hạn như việc thiếu nhận thức cộng đồng về ăn uống lành mạnh).</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q6 - R1Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R1Q6</b>, từ <strong>\"convenient\"</strong> ở đoạn 2 mô tả thực phẩm chế biến sẵn rẻ hơn và tiện lợi/dễ sử dụng hơn so với bữa ăn tự nấu tại nhà. Từ này đồng nghĩa với tiện lợi, dễ dùng (handy).</li><li>Với <b>R1Q7</b>, từ <strong>\"strain\"</strong> ở đoạn 3 miêu tả áp lực/sức ép mà trọng lượng dư thừa đè lên các khớp gối và hông. Do đó từ này sát nghĩa nhất với áp lực, sức ép (pressure).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R1Q8):</b> Tập trung vào cụm từ <strong>\"This tendency\"</strong> ở đoạn 2. Áp dụng quy tắc đọc ngược lại câu liền trước: câu trước giải thích yếu tố di truyền khiến một số người có xu hướng dễ tăng cân hơn những người khác dù ăn cùng lượng thức ăn (\"more likely than others to gain weight easily\"). Cụm từ quy chiếu trực tiếp đến xu hướng dễ tăng cân này.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ đoạn 4 và đoạn 5 về việc không có một giải pháp đơn lẻ nào tự hoạt động hiệu quả mà cần sự kết hợp giữa thay đổi lối sống cá nhân và các chính sách hỗ trợ từ chính phủ. Từ đó suy luận được rằng tiến trình cải thiện lâu dài đòi hỏi sự hành động từ cả cá nhân lẫn chính phủ.</li><li><b>Dạng câu hỏi Thái độ tác giả (R1Q10):</b> Phân tích sắc thái ngôn từ ở đoạn cuối cùng. Tác giả nhận định béo phì là thách thức lớn và việc tiến bộ sẽ mất nhiều năm (thực tế), nhưng tin rằng xu hướng này hoàn toàn có thể bị chậm lại hoặc đảo ngược nhờ nỗ lực chung (hi vọng). Điều này thể hiện thái độ thực tế nhưng đầy hy vọng vào khả năng tiến bộ từng bước (Realistic but hopeful that gradual progress is possible).</li></ul><p><b>Lời khuyên:</b> Ưu tiên làm trước nhóm câu hỏi định vị vị trí nhanh như <b>Từ vựng</b> (R1Q6, R1Q7) và <b>Quy chiếu</b> (R1Q8). Dùng kỹ thuật đọc quét (Scanning) để xử lý tiếp các câu <b>Chi tiết</b> (R1Q2, R1Q3, R1Q4) và câu <b>Loại trừ</b> (R1Q5). Cuối cùng, kết nối bức tranh toàn cảnh bài đọc để đưa ra lựa chọn chính xác cho các câu đòi hỏi tổng hợp thông tin như <b>Suy luận</b> (R1Q9), <b>Thái độ tác giả</b> (R1Q10) và <b>Ý chính toàn bài</b> (R1Q1).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Obesity is caused only by eating too much sugary food.",
+                "Obesity is a growing global health problem with multiple causes and solutions.",
+                "Every country in the world now has extremely high obesity rates.",
+                "Genetics is the single biggest cause of rising obesity rates."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do doctors commonly use to measure obesity?</span>",
+              "options": [
+                "Blood pressure readings taken during a physical exam.",
+                "Body mass index, which compares weight to height.",
+                "The total number of calories eaten each day.",
+                "The number of obese people has risen for decades."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, what health problem can extra body weight cause in the knees and hips?</span>",
+              "options": [
+                "Permanent bone fractures requiring immediate surgery.",
+                "A higher risk of heart disease and diabetes.",
+                "Complete loss of movement within a few years.",
+                "Pain and reduced mobility over time."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is one government policy mentioned to encourage healthier choices?</span>",
+              "options": [
+                "Banning fast food restaurants completely nationwide.",
+                "Placing taxes on sugary soft drinks.",
+                "Free gym memberships for all citizens.",
+                "Clearer nutrition labels on packaged food."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a cause of rising obesity rates?</span>",
+              "options": [
+                "Less physical movement in daily routines and jobs.",
+                "A lack of public awareness about healthy eating.",
+                "More processed food and sugary drinks in diets.",
+                "Genetic differences in how easily people gain weight."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"convenient\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "scarce",
+                "customary",
+                "costly",
+                "handy"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"strain\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "weight",
+                "damage",
+                "stain",
+                "pressure"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"This tendency\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "lifestyle changes",
+                "environmental influence",
+                "similar food amounts",
+                "easier weight gain"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about solving the obesity problem?</span>",
+              "options": [
+                "Extra body weight can strain the knees and hips.",
+                "Rising obesity rates caused governments to invent nutrition labels first.",
+                "Government taxes alone will completely eliminate obesity within years.",
+                "Long-term progress will likely need both personal and government action."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward solving the obesity problem?</span>",
+              "options": [
+                "Realistic but hopeful that gradual progress is possible.",
+                "Certain that obesity will disappear very soon.",
+                "Convinced that genetics makes change impossible.",
+                "Focused only on criticizing fast food companies."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Job-Hopping Among Younger Workers Today",
+            "text": "<p>Although changing jobs frequently was once viewed as a mark of instability on a résumé, that perception has shifted considerably among younger workers today, many of whom treat moving between employers every few years as a normal, even strategic, part of building a career. Surveys conducted across multiple countries suggest that younger employees now change jobs substantially more often than workers did at the same career stage a generation ago.</p><p>One of the most consistently cited reasons for this shift is compensation. Numerous workforce studies have found that employees who switch employers typically receive larger salary increases than those who stay and wait for internal raises or promotions, a gap that has, if anything, widened in competitive labor markets. For many younger workers navigating rising living costs, this financial incentive alone can make switching jobs considerably more attractive than loyalty to a single employer.</p><p>That compensation alone cannot fully explain the trend, however, becomes clear once workplace culture and personal values enter the picture. Younger employees frequently report that they are willing to leave positions offering competitive pay but lacking flexibility, a sense of purpose, or opportunities for skill development. Where earlier generations sometimes tolerated dissatisfaction for the sake of stability, many younger workers appear less willing to remain in roles that no longer feel personally or professionally rewarding.</p><p>From an employer's perspective, however, frequent turnover carries real costs. Recruiting, hiring, and training replacement staff is expensive and time-consuming, and organizations with especially high turnover often struggle to maintain institutional knowledge and team <strong>cohesion</strong>. In response, many companies have introduced retention strategies such as flexible working arrangements, clearer paths for internal promotion, and more frequent salary reviews. <strong>These measures</strong>, however, appear to vary considerably in effectiveness depending on industry and company size.</p><p>The broader economic context has also played a role in enabling this pattern. In periods when the labor market favors job seekers, employees have more <strong>leverage</strong> to negotiate better terms elsewhere, and the perceived risk of leaving a stable position decreases accordingly. Remote and hybrid work arrangements, which expanded considerably in recent years, have further widened the pool of available opportunities for many workers, since geographic location no longer limits access to certain jobs as strictly as it once did.</p><p>Not all observers view this trend favorably, however. Some career researchers caution that excessive job-hopping, particularly early in a career, may limit opportunities to develop the deep, specialized expertise that comes only from sustained experience within a single organization. Others note that certain employers, despite public statements embracing flexibility, still view frequent job changes on a résumé with some suspicion during hiring decisions, suggesting the shift in perception may be less complete than survey data alone would suggest.</p><p>Job-hopping among younger workers, then, appears to reflect a genuine shift in how career success is defined, shaped by financial incentives, changing values, and a labor market that increasingly rewards mobility, even as questions remain about its long-term costs and whether employer attitudes have caught up as fully as the surveys imply.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc tổng thể nội dung các đoạn: đoạn 1 giới thiệu xu hướng nhảy việc ở người trẻ; đoạn 2-3 phân tích động cơ tài chính, môi trường làm việc và giá trị cá nhân; đoạn 4-5 đề cập góc nhìn từ phía nhà tuyển dụng và bối cảnh kinh tế; đoạn 6-7 tổng kết về rủi ro cùng các quan điểm đa chiều. Do đó, phương án đúng phải phản ánh xu hướng nhân viên trẻ nhảy việc vì nhiều lý do khác nhau nhưng đồng thời đi kèm với những đánh đổi thực tế, tránh các lựa chọn mang tính tuyệt đối hóa một chiều.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2 - R2Q4):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để định vị dữ kiện trực tiếp trong bài đọc:<ul><li>Với <b>R2Q2</b>, quét các từ khóa \"workforce studies\" hoặc \"switch employers\" ở đoạn 2: các nghiên cứu chỉ ra nhân viên chuyển công ty thường nhận được mức tăng lương cao hơn so với những người ở lại (\"typically receive larger salary increases than those who stay\").</li><li>Với <b>R2Q3</b>, quét từ khóa \"retention strategies\" ở đoạn 4 để tìm phản ứng của các công ty: họ đã áp dụng các biện pháp như làm việc linh hoạt, lộ trình thăng tiến nội bộ rõ ràng và xem xét lương thường xuyên hơn.</li><li>Với <b>R2Q4</b>, định vị cụm từ \"career researchers\" hoặc \"caution\" ở đoạn 6 để tìm mối lo ngại: việc nhảy việc quá thường xuyên có thể hạn chế khả năng phát triển chuyên môn sâu và chuyên biệt (\"may limit opportunities to develop the deep, specialized expertise\").</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q5):</b> Đối soát kỹ các lý do nhảy việc được đề cập trong bài đọc (lợi ích tài chính ở đoạn 2, mong muốn sự linh hoạt/mục đích công việc ở đoạn 3, thị trường lao động thuận lợi ở đoạn 5). Tìm chi tiết không hề được xuất hiện hay nhắc tới trong bài văn (chẳng hạn như việc nhận được lời khuyến khích từ cha mẹ để khám phá nhiều con đường sự nghiệp).</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q6 - R2Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R2Q6</b>, từ <strong>\"cohesion\"</strong> ở đoạn 4 xuất hiện khi nói về khó khăn của tổ chức trong việc duy trì tri thức doanh nghiệp và sự gắn kết/đoàn kết trong tập thể (\"team cohesion\"). Từ này đồng nghĩa với sự thống nhất, đoàn kết (unity).</li><li>Với <b>R2Q7</b>, từ <strong>\"leverage\"</strong> ở đoạn 5 mô tả thế chủ động/sức ảnh hưởng đàm phán của người lao động khi thị trường việc làm mở rộng. Ngữ cảnh này mang nghĩa sức ảnh hưởng, thế mạnh đàm phán (influence).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R2Q8):</b> Tập trung vào cụm từ <strong>\"These measures\"</strong> ở đoạn 4. Áp dụng quy tắc đọc ngược lại câu trước: câu trước liệt kê các chiến lược giữ chân nhân sự như chế độ làm việc linh hoạt, lộ trình thăng tiến và đánh giá lương. Cụm đại từ này quy chiếu thẳng tới các chiến lược/biện pháp giữ chân nhân sự mới đó.</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Kết hợp các thông tin ở đoạn 2 (tài chính/lương) và đoạn 3 (sự linh hoạt, ý nghĩa công việc, phát triển kỹ năng). Từ đó suy luận được rằng động lực thúc đẩy xu hướng nhảy việc ở giới trẻ đến từ sự kết hợp của cả yếu tố tài chính lẫn phi tài chính.</li><li><b>Dạng câu hỏi Mục đích của tác giả (R2Q10):</b> Phân tích thái độ trình bày xuyên suốt bài viết. Tác giả trình bày bức tranh toàn cảnh bằng cách phân tích lý do từ phía người lao động, khó khăn/chi phí của nhà tuyển dụng, bối cảnh kinh tế và lời cảnh báo từ chuyên gia. Mục đích chính là giải thích một xu hướng nơi làm việc dưới nhiều góc nhìn đa chiều khác nhau (To explain a workplace trend from multiple perspectives).</li></ul><p><b>Lời khuyên:</b> Ưu tiên giải quyết trước các câu hỏi định vị nhanh như <b>Từ vựng</b> (R2Q6, R2Q7) và <b>Quy chiếu</b> (R2Q8). Dùng kỹ thuật đọc quét (Scanning) để xử lý tiếp các câu <b>Chi tiết</b> (R2Q2, R2Q3, R2Q4) và <b>Loại trừ</b> (R2Q5). Cuối cùng, tổng hợp logic toàn bài để hoàn thành chính xác các câu đòi hỏi tư duy phân tích sâu như <b>Suy luận</b> (R2Q9), <b>Mục đích tác giả</b> (R2Q10) và <b>Ý chính toàn bài</b> (R2Q1).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Employers now fully welcome and reward frequent job changes without hesitation.",
+                "All younger employees quit their jobs within the first year.",
+                "Younger workers switch jobs mainly to escape unpleasant coworkers.",
+                "Younger workers increasingly change jobs for varied reasons, though the trend has real trade-offs."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what have workforce studies found about employees who switch employers?</span>",
+              "options": [
+                "Recruiting and training replacement staff is expensive and slow.",
+                "They are usually rehired by their previous employer eventually.",
+                "They typically receive smaller raises than long-term employees do.",
+                "They typically receive larger salary increases than those who stay."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, what retention strategies have some companies introduced in response to turnover?</span>",
+              "options": [
+                "Mandatory long-term contracts preventing employees from leaving.",
+                "Reduced salaries to discourage frequent job changes.",
+                "High turnover can hurt institutional knowledge and cohesion.",
+                "More flexible arrangements and clearer promotion paths."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what concern do some career researchers raise about excessive job-hopping?</span>",
+              "options": [
+                "It always leads to significantly lower lifetime earnings.",
+                "Some employers still view frequent changes with suspicion.",
+                "It prevents workers from ever finding a stable job.",
+                "It may limit development of deep, specialized expertise."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a reason younger workers change jobs more often?</span>",
+              "options": [
+                "Encouragement from parents to explore multiple career paths.",
+                "A desire for more flexibility and purpose at work.",
+                "Switching employers always guarantees a larger salary increase.",
+                "The complete disappearance of employer loyalty as a concept."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"cohesion\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "unity",
+                "productivity",
+                "adhesion",
+                "conflict"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"leverage\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "influence",
+                "control",
+                "leisure",
+                "salary"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"These measures\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "internal promotion paths",
+                "company size differences",
+                "the new retention strategies",
+                "institutional knowledge loss"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the primary drivers of job-hopping among younger workers, according to the passage?</span>",
+              "options": [
+                "Frequent turnover is costly and time-consuming for most employers.",
+                "Salary alone completely explains why younger workers change jobs often.",
+                "A desire for purpose caused companies to raise salaries first.",
+                "Both financial and non-financial factors likely drive the trend together."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in this passage?</span>",
+              "options": [
+                "To convince readers that job-hopping is always beneficial.",
+                "To explain a workplace trend from multiple perspectives.",
+                "To assert that traditional career loyalty is now obsolete.",
+                "To criticize employers for offering low starting salaries."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Social Media Across Generations: A Shifting Landscape of Use",
+            "text": "<p>Although social media platforms are often discussed as though they attract a single, <strong>homogeneous</strong> audience, usage patterns in fact differ substantially across age groups, shaped as much by when a generation first encountered the internet as by any inherent generational trait. Surveys consistently find that younger users, roughly those born after the mid-1990s, spend more time on social media daily than older generations, though the gap has narrowed somewhat as platforms have broadened their reach.</p><p>Platform choice varies considerably by age as well. Younger users tend to favor short-form video and image-based platforms, drawn to content that can be consumed quickly and often algorithmically tailored to individual interests. Older users, particularly those over fifty, are more likely to rely on platforms originally designed around text-based updates, using them primarily to stay in touch with family or follow local news, rather than to discover new content from strangers.</p><p>That younger users treat social media primarily as a source of entertainment and self-expression, while older users treat it primarily as a tool for maintaining existing relationships, reflects a broader difference in how each generation approaches the technology. Younger users are considerably more likely to report using social media to discover new music, follow influencers, or participate in trending challenges, whereas older users more often describe checking in on grandchildren or simply keeping up with acquaintances they would otherwise lose contact with.</p><p>Social media has also become an important, if contested, source of news across generations, though the pattern differs by age. Younger users increasingly report getting news primarily through social platforms rather than traditional outlets, often encountering headlines passively while scrolling for other content. Older users, while also consuming social media news, more frequently supplement it with traditional sources such as television or print, and surveys suggest they are somewhat more skeptical of information encountered exclusively online.</p><p>Attitudes toward privacy also <strong>diverge</strong>. Older users, several studies suggest, tend to be more cautious about sharing personal information publicly, having formed their habits before social platforms became as widespread as they are today. Younger users, having grown up with social media as a constant presence, often display more comfort sharing personal details online, though researchers caution that this apparent comfort does not necessarily mean younger users are less concerned about privacy in principle.</p><p>The relationship between social media use and mental wellbeing remains one of the most actively debated questions in this area, and findings vary considerably depending on how usage is measured and which age group is studied. Some studies link heavy use among younger users to increased anxiety and lower life satisfaction. Other researchers, however, argue that correlation studies cannot establish that social media use actually causes <strong>these outcomes</strong> rather than simply coinciding with them. Effects on older users have received comparatively less research attention.</p><p>Rather than a single technology producing a single effect, social media therefore functions differently depending on who is using it and why. Any policy or design response aimed at improving how the technology is used will likely need to account for this generational variation rather than treating all users as a uniform group.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc tổng thể nội dung các đoạn: đoạn 1 giới thiệu thói quen sử dụng mạng xã hội khác nhau đáng kể giữa các thế hệ; các đoạn 2-5 phân tích sự khác biệt về nền tảng ưa thích, mục đích sử dụng, thói quen đọc tin tức và thái độ bảo mật; đoạn 6-7 tổng kết ảnh hưởng tới sức khỏe tinh thần và tính đa dạng thế hệ. Do đó, phương án đúng phải khái quát được việc mô hình và ảnh hưởng của mạng xã hội thay đổi đáng kể theo từng thế hệ, tránh các đáp án mang tính tuyệt đối hóa một chiều.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2 - R3Q4):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để định vị thông tin trực tiếp trong bài đọc:<ul><li>Với <b>R3Q2</b>, quét các từ khóa \"Younger users\" hoặc \"platforms\" ở đoạn 2: người dùng trẻ có xu hướng ưu ái các nền tảng video ngắn và hình ảnh (\"favor short-form video and image-based platforms\").</li><li>Với <b>R3Q3</b>, quét từ khóa \"news habits\", \"older users\" ở đoạn 4 để so sánh với người dùng trẻ: người lớn tuổi thường bổ sung tin tức bằng các nguồn truyền thống như truyền hình hay báo in (\"more frequently supplement it with traditional sources\").</li><li>Với <b>R3Q4</b>, định vị cụm từ \"privacy\", \"researchers caution\" ở đoạn 5 để tìm lời cảnh báo: sự thoải mái chia sẻ không nhất thiết đồng nghĩa với việc người trẻ ít quan tâm đến quyền riêng tư hơn (\"does not necessarily mean younger users are less concerned about privacy\").</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q5):</b> Đối soát các tiêu chí phân biệt giữa các thế hệ được nêu trong bài (nền tảng ưa thích ở đoạn 2, mức độ tin tưởng tin tức trực tuyến ở đoạn 4, mối liên hệ với اضطراب/anxiety ở đoạn 6). Tìm phương án chứa yếu tố hoàn toàn không được nhắc đến trong văn bản (chẳng hạn như số tiền mỗi thế hệ chi tiêu cho các tính năng trả phí/premium).</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q6 - R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R3Q6</b>, từ <strong>\"homogeneous\"</strong> ở đoạn 1 xuất hiện trong ngữ cảnh tương phản với việc thói quen dùng mạng xã hội thực tế rất khác nhau (\"differ substantially\"). Do đó, từ này mang nghĩa đồng nhất, giống nhau (uniform).</li><li>Với <b>R3Q7</b>, từ <strong>\"diverge\"</strong> ở đoạn 5 miêu tả thái độ đối với quyền riêng tư giữa các thế hệ đi theo các hướng khác nhau. Ngữ cảnh này sát nghĩa nhất với sự phân khai, khác biệt (differ).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R3Q8):</b> Tập trung vào cụm từ <strong>\"these outcomes\"</strong> ở đoạn 6. Áp dụng quy tắc đọc ngược lại câu liền trước: câu trước nhắc đến việc một số nghiên cứu liên kết việc dùng mạng xã hội nhiều ở người trẻ với sự gia tăng lo âu và mức độ hài lòng cuộc sống thấp hơn (\"increased anxiety and lower life satisfaction\"). Cụm từ quy chiếu trực tiếp tới các hệ quả tâm lý này.</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin ở đoạn 6 về các kết quả nghiên cứu trái chiều và lưu ý của các nhà khoa học rằng nghiên cứu tương quan chưa thể chứng minh quan hệ nguyên nhân - kết quả trực tiếp. Từ đó suy luận được rằng mối quan hệ tổng thể giữa mạng xã hội và sức khỏe tinh thần vẫn chưa được xác định chắc chắn về mặt khoa học.</li><li><b>Dạng câu hỏi Mục đích của tác giả (R3Q10):</b> Phân tích thái độ và cấu trúc toàn bài viết. Tác giả không áp đặt quan điểm hay chỉ trích thế hệ nào, mà tập trung trình bày các dữ liệu khảo sát và nghiên cứu khoa học để miêu tả cách yếu tố thế hệ định hình việc sử dụng mạng xã hội (To describe how generational differences shape social media use).</li></ul><p><b>Lời khuyên:</b> Ưu tiên xử lý trước các câu hỏi định vị vị trí nhanh như <b>Từ vựng</b> (R3Q6, R3Q7) và <b>Quy chiếu</b> (R3Q8). Tiếp theo, sử dụng kỹ thuật đọc quét (Scanning) để hoàn thành các câu <b>Chi tiết</b> (R3Q2, R3Q3, R3Q4) và câu <b>Loại trừ</b> (R3Q5). Cuối cùng, dựa trên sự hiểu biết toàn diện về bài đọc, bạn sẽ dễ dàng chọn được đáp án chính xác cho các câu hỏi tổng hợp như <b>Suy luận</b> (R3Q9), <b>Mục đích tác giả</b> (R3Q10) và <b>Ý chính toàn bài</b> (R3Q1).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Social media usage patterns and effects vary considerably across generations.",
+                "Older users are now the primary drivers of social media trends.",
+                "Heavy social media use always causes anxiety in every age group.",
+                "Younger users only use social media for entertainment purposes."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what type of platforms do younger users tend to favor?</span>",
+              "options": [
+                "Text-based platforms designed for community groups.",
+                "Platforms tailored algorithmically to individual interests.",
+                "Platforms focused mainly on professional networking.",
+                "Short-form video and image-based platforms."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do older users' news habits differ from younger users' habits?</span>",
+              "options": [
+                "Younger users often encounter headlines while scrolling passively.",
+                "Older users more often supplement it with traditional sources.",
+                "Older users rely exclusively on social media for news.",
+                "Older users trust online information more than younger users do."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do researchers caution about younger users' comfort sharing personal information online?</span>",
+              "options": [
+                "Older users formed cautious habits before platforms were widespread.",
+                "It proves that younger users have no privacy concerns at all.",
+                "It does not necessarily mean they care less about privacy.",
+                "It means younger users deliberately reject all privacy protections."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a way generations differ in their social media use?</span>",
+              "options": [
+                "Which types of platforms each generation tends to prefer.",
+                "How much they always trust every piece of online news.",
+                "How much money each generation spends on premium features.",
+                "Whether social media has been proven to cause anxiety everywhere."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"homogeneous\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "uniform",
+                "homegrown",
+                "diverse",
+                "anonymous"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"diverge\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "improve",
+                "collide",
+                "differ",
+                "diverse"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"these outcomes\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "heavy social media use",
+                "correlation study findings",
+                "older users' research attention",
+                "anxiety and low satisfaction"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the overall relationship between social media use and wellbeing, according to the passage?</span>",
+              "options": [
+                "Low life satisfaction among young people caused heavier social media use.",
+                "Older users generally trust online information less than younger users.",
+                "The overall relationship likely varies and remains scientifically unsettled for now.",
+                "Heavy social media use has been proven to cause anxiety in youth."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in this passage?</span>",
+              "options": [
+                "To argue that older users should adopt younger users' habits.",
+                "To prove that social media definitely harms mental health.",
+                "To describe how generational differences shape social media use.",
+                "To insist that all generations use social media identically."
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Nanotechnology: Engineering at the Scale of Atoms",
+            "text": "<p>Not since the invention of the transistor has a single technological concept promised to reshape as many industries simultaneously as nanotechnology, the science of manipulating matter at scales roughly between one and one hundred nanometers — a range so small that a single strand of human hair is tens of thousands of nanometers wide by comparison. At this scale, materials frequently exhibit physical and chemical properties markedly different from their behavior in bulk form, a phenomenon that underlies much of nanotechnology's practical promise.</p><p>This shift in behavior arises largely because, as particles shrink, an increasingly large proportion of their atoms sit at or near the surface rather than buried within the bulk material, dramatically increasing reactivity relative to particle size. Below a certain threshold, quantum mechanical effects also begin to influence how particles interact with light and electricity, effects generally <strong>negligible</strong> at larger scales but sometimes dominant at the nanoscale. Researchers have exploited both phenomena to engineer materials with properties that would be difficult to achieve through conventional manufacturing.</p><p>In medicine, nanotechnology has generated particular excitement around targeted drug delivery, in which nanoscale particles are engineered to carry medication directly to diseased cells, such as tumors, while largely sparing healthy tissue. Several such treatments have received regulatory approval and are now used clinically, though the field has, by most accounts, advanced more slowly than early predictions suggested, partly because designing particles that reliably reach their intended target inside a complex biological system has proven considerably more difficult than initial results implied.</p><p>In electronics, nanotechnology has been central to the continued miniaturization of computer chips, allowing manufacturers to fit exponentially more transistors onto a single chip than earlier techniques permitted. <strong>This progress</strong>, however, appears to be approaching physical limits, since transistor components have shrunk to a scale at which quantum effects begin to interfere with reliable switching behavior, prompting researchers to explore alternative architectures that might sustain performance gains once conventional miniaturization reaches its ceiling.</p><p>Materials engineered at the nanoscale have also found their way into everyday products, from stain-resistant fabrics to sunscreens that use nanoscale particles to block ultraviolet light more effectively than earlier formulations. Carbon nanotubes and related nanomaterials, meanwhile, exhibit tensile strength many times greater than steel at a fraction of the weight, properties that have generated interest in applications ranging from aerospace to sports equipment, even though manufacturing these materials at commercial scale remains considerably more expensive than conventional alternatives.</p><p>That nanotechnology's benefits have not come without concern owes largely to uncertainty about how nanoscale particles behave once released into biological or environmental systems. Because their small size allows some nanoparticles to cross barriers, such as the blood-brain barrier, that would block larger particles, researchers have raised questions about potential health effects that remain incompletely understood. Regulatory frameworks in many countries have struggled to keep pace, in part because testing methods designed for conventional chemicals do not always <strong>translate</strong> straightforwardly to nanoscale materials.</p><p>Nanotechnology therefore occupies an uncertain middle ground between transformative promise and unresolved risk, having already delivered concrete advances in several industries while leaving significant scientific and regulatory questions unanswered. Whether the technology's next generation of applications arrives as quickly as early enthusiasts predicted will likely depend as much on resolving these open questions as on further scientific breakthroughs.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc tổng thể nội dung bài viết: đoạn 1 giới thiệu khái niệm và tiềm năng tái định hình các ngành công nghiệp của công nghệ nano; các đoạn 2-5 phân tích các ứng dụng thực tế trong y học, điện tử, vật liệu hàng ngày; đoạn 6 nêu mối ngại về rủi ro sức khỏe, môi trường và pháp lý; đoạn 7 tổng kết công nghệ nano nằm ở ranh giới giữa tiềm năng và rủi ro chưa giải quyết. Vì vậy, lựa chọn đúng phải phản ánh được bức tranh toàn cảnh: công nghệ nano mang lại những tiến bộ thực sự cho nhiều ngành nhưng cũng đối mặt với nhiều rủi ro chưa giải quyết, tránh các phương án quá hẹp hoặc cực đoan.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2 - R4Q4):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện trong bài đọc:<ul><li>Với <b>R4Q2</b>, quét từ khóa \"behave differently\" hoặc \"proportion of their atoms\" ở đoạn 2: vật liệu ở quy mô nano có tính chất khác biệt vì tỷ lệ lớn các nguyên tử nằm ở hoặc gần bề mặt (\"large proportion of their atoms sit at or near the surface\").</li><li>Với <b>R4Q3</b>, quét từ khóa \"targeted drug delivery\" hoặc \"advanced more slowly\" ở đoạn 3: việc vận chuyển thuốc nhắm mục tiêu tiến triển chậm hơn dự kiến do thiết kế hạt có thể tiếp cận chính xác mục tiêu trong hệ sinh học phức tạp khó khăn hơn dự đoán ban đầu (\"reaching their intended target... proven considerably more difficult\").</li><li>Với <b>R4Q4</b>, định vị cụm từ \"miniaturization\", \"physical limits\" ở đoạn 4 để tìm giới hạn vật lý: quá trình thu nhỏ chip gặp giới hạn do các hiệu ứng lượng tử bắt đầu can thiệp vào hành vi chuyển mạch đáng tin cậy (\"quantum effects begin to interfere with reliable switching behavior\").</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q5):</b> Đối soát kỹ các ứng dụng được liệt kê trong bài đọc: giao thuốc tới tế bào bệnh (đoạn 3), kem chống nắng ngăn tia cực tím (đoạn 5), và thu nhỏ chip điện tử (đoạn 4). Tìm phương án chứa ứng dụng hoàn toàn không được nhắc tới trong văn bản (chẳng hạn như việc lọc nước biển trên quy mô công nghiệp).</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q6 - R4Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R4Q6</b>, từ <strong>\"negligible\"</strong> ở đoạn 2 dùng để mô tả các hiệu ứng cơ học lượng tử có thể bỏ qua/không đáng kể ở quy mô lớn hơn nhưng lại vượt trội ở quy mô nano. Ngữ cảnh này mang nghĩa không đáng kể, nhỏ bé (insignificant).</li><li>Với <b>R4Q7</b>, từ <strong>\"translate\"</strong> ở đoạn 6 xuất hiện khi nói về việc các phương pháp thử nghiệm hóa chất thông thường không thể áp dụng trực tiếp/chuyển giao thẳng sang cho vật liệu nano. Do đó từ này đồng nghĩa với áp dụng, chuyển đổi ứng dụng (apply).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R4Q8):</b> Tập trung vào cụm từ <strong>\"This progress\"</strong> ở đoạn 4. Áp dụng quy tắc đọc ngược lại câu trước: câu trước đề cập đến việc tích hợp được nhiều bóng bán dẫn hơn trên một chip đơn lẻ nhờ thu nhỏ kích thước. Cụm từ quy chiếu trực tiếp đến sự gia tăng mật độ bóng bán dẫn/tiến trình thu nhỏ này.</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Kết hợp các thông tin ở đoạn 3 (y học tiến triển chậm hơn dự đoán), đoạn 4 (điện tử chạm giới hạn vật lý) và đoạn 7 (tiến bộ tổng thể). Từ đó suy luận được rằng tác động thực tế của công nghệ nano là có thực nhưng tốc độ diễn ra chậm hơn so với những dự đoán lạc quan ban đầu.</li><li><b>Dạng câu hỏi Mục đích của tác giả (R4Q10):</b> Phân tích thái độ trình bày xuyên suốt toàn bài đọc. Tác giả vừa nêu bật những tiềm năng đột phá ở các ngành công nghiệp, vừa phân tích những thách thức kỹ thuật và rủi ro an toàn/pháp lý chưa được làm rõ. Mục đích chính là mang đến một góc nhìn cân bằng, khách quan giữa tiềm năng và rủi ro của công nghệ nano (To present a balanced view of nanotechnology's promise and risks).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị vị trí nhanh như <b>Từ vựng</b> (R4Q6, R4Q7) và <b>Quy chiếu</b> (R4Q8). Tiếp theo, sử dụng kỹ thuật đọc quét (Scanning) để hoàn thành các câu <b>Chi tiết</b> (R4Q2, R4Q3, R4Q4) và <b>Loại trừ</b> (R4Q5). Cuối cùng, tổng hợp mạch logic của văn bản để dễ dàng đưa ra đáp án chính xác cho các câu đòi hỏi tư duy phân tích sâu như <b>Suy luận</b> (R4Q9), <b>Mục đích tác giả</b> (R4Q10) và <b>Ý chính toàn bài</b> (R4Q1).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Nanotechnology has completely replaced conventional manufacturing in every industry.",
+                "Nanotechnology offers real advances across industries but faces unresolved risks.",
+                "Regulatory concerns have already stopped most nanotechnology research entirely.",
+                "Nanotechnology is used mainly to make stronger sunscreen products."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do materials at the nanoscale often behave differently from their bulk form?</span>",
+              "options": [
+                "They can be engineered for greater strength and conductivity.",
+                "They contain fewer atoms than larger materials overall.",
+                "More of their atoms sit near the surface.",
+                "They are always heavier than their bulk equivalents."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, why has targeted drug delivery advanced more slowly than early predictions suggested?</span>",
+              "options": [
+                "Government funding for medical nanotechnology research was cut entirely.",
+                "Several such treatments have already received regulatory approval.",
+                "Reliably reaching the intended target proved more difficult than expected.",
+                "Patients refused to participate in nanotechnology drug trials."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what physical limitation is chip miniaturization beginning to approach?</span>",
+              "options": [
+                "Manufacturers fitting more transistors onto a single chip.",
+                "Rising consumer demand for larger, not smaller, devices.",
+                "Quantum effects interfering with reliable switching behavior.",
+                "A complete shortage of silicon raw materials worldwide."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as an application of nanotechnology?</span>",
+              "options": [
+                "Eliminating quantum effects entirely from chip design.",
+                "Making every sunscreen completely block all ultraviolet light.",
+                "Purifying ocean water on an industrial scale.",
+                "Delivering medication directly to targeted diseased cells."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"negligible\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "insignificant",
+                "measurable",
+                "neglected",
+                "dangerous"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"translate\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "apply",
+                "convert",
+                "transmit",
+                "interpret"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"This progress\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "increasing transistor density gains",
+                "physical limits reached",
+                "earlier manufacturing techniques",
+                "a single computer chip"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the overall pace of nanotechnology's real-world impact, according to the passage?</span>",
+              "options": [
+                "Regulatory uncertainty caused researchers to abandon nanoscale drug delivery.",
+                "Progress has been real but slower than early predictions suggested.",
+                "Medical applications have now completely fulfilled their early promise.",
+                "Carbon nanotubes exhibit far greater tensile strength than steel."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in this passage?</span>",
+              "options": [
+                "To present a balanced view of nanotechnology's promise and risks.",
+                "To assert confidently that nanotechnology risks are already fully understood.",
+                "To prove that quantum computing will soon replace all chips.",
+                "To argue that sunscreen manufacturers should stop using nanoparticles."
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "formal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You have received an email from an English teacher who is interested in a teaching position at your language center.</p> Write a formal email to respond to the teacher's questions.",
+          "content": "<p class='mb-1'>The teacher would like to know more information about the teaching position currently available at your center.</p><ul><li>Explain whether the students are mainly children or adults.</li><li>Give information about the number of lessons per week and outdoor activities.</li><li>Describe the qualifications required for the position.</li></ul>",
+          "description": "Write a formal email responding to the English teacher. You should write at least 120 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Formal Email</strong> vì bạn đang trả lời một giáo viên hỏi về vị trí công việc tại trung tâm ngoại ngữ.</li><li>Giọng văn cần lịch sự, chuyên nghiệp và trang trọng hơn so với email thân mật.</li><li>Đề bài yêu cầu trả lời đầy đủ các câu hỏi liên quan đến đối tượng học viên, số tiết dạy, hoạt động ngoài trời và bằng cấp yêu cầu.</li><li>Bạn cần viết tối thiểu 120 từ, nhưng nên viết khoảng 150–180 từ để bài viết đầy đủ và tự nhiên hơn.</li><li>Cần sử dụng cấu trúc rõ ràng và ngôn ngữ phù hợp với môi trường công việc.</li><li>Không nên dùng từ ngữ quá suồng sã như trong email gửi bạn bè.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Dùng lời chào trang trọng như: Dear Mr. Smith, hoặc Dear Sir/Madam,</li><li><strong>Opening:</strong> Cảm ơn người viết đã quan tâm đến vị trí công việc. Ví dụ: Thank you for your interest in the teaching position at our language center.</li><li><strong>Body paragraph 1:</strong> Trả lời về đối tượng học viên, ví dụ trẻ em, thanh thiếu niên hoặc người lớn.</li><li><strong>Body paragraph 2:</strong> Cung cấp thông tin về số tiết dạy mỗi tuần và các hoạt động ngoại khóa.</li><li><strong>Body paragraph 3:</strong> Nêu yêu cầu về trình độ chuyên môn và kinh nghiệm làm việc.</li><li><strong>Closing:</strong> Mời ứng viên liên hệ thêm nếu cần. Ví dụ: Please feel free to contact us if you need further information.</li><li><strong>Sign-off:</strong> Dùng các cách kết thúc trang trọng như: Yours sincerely, hoặc Best regards.</li><li>Mỗi đoạn nên tập trung vào một nội dung chính để email rõ ràng và chuyên nghiệp.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Nên sử dụng thì Hiện tại đơn để mô tả công việc và chính sách của trung tâm.</li><li>Dùng các cấu trúc lịch sự như would like to, are required to hoặc we are pleased to.</li><li>Tránh lặp lại từ teacher hoặc position bằng cách dùng applicant, candidate hoặc role.</li><li>Sử dụng câu bị động phù hợp trong văn phong học thuật và công việc.</li><li>Nên dùng từ nối để các thông tin liên kết mạch lạc hơn.</li><li>Ưu tiên câu văn rõ ràng, chuyên nghiệp và đúng ngữ pháp.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Language center:</strong> Trung tâm ngoại ngữ</li><li><strong>Teaching qualification:</strong> Bằng cấp giảng dạy</li><li><strong>Working experience:</strong> Kinh nghiệm làm việc</li><li><strong>Outdoor activities:</strong> Hoạt động ngoài trời</li><li><strong>Teaching schedule:</strong> Lịch giảng dạy</li><li><strong>Part-time position:</strong> Vị trí bán thời gian</li><li><strong>Class management:</strong> Quản lý lớp học</li><li><strong>Professional environment:</strong> Môi trường chuyên nghiệp</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly:</strong> Thứ nhất</li><li><strong>In addition:</strong> Thêm vào đó</li><li><strong>Moreover:</strong> Hơn nữa</li><li><strong>Furthermore:</strong> Hơn nữa</li><li><strong>Finally:</strong> Cuối cùng</li><li><strong>For example:</strong> Ví dụ</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>We are pleased to inform you that...</strong> Chúng tôi vui mừng thông báo rằng...</li><li><strong>Thank you for your interest in...</strong> Cảm ơn sự quan tâm của bạn đối với...</li><li><strong>We look forward to hearing from you.</strong> Chúng tôi mong sớm nhận được phản hồi từ bạn.</li><li><strong>Please do not hesitate to contact us.</strong> Xin đừng ngần ngại liên hệ với chúng tôi.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Dùng văn phong quá thân mật như khi viết cho bạn bè.</li><li>Không trả lời đầy đủ tất cả câu hỏi trong email gốc.</li><li>Thiếu lời chào hoặc lời kết trang trọng.</li><li>Lặp lại cùng một cấu trúc câu quá nhiều lần.</li><li>Sử dụng sai thì hoặc thiếu chủ ngữ trong câu.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra xem đã trả lời đủ các yêu cầu của người hỏi chưa.</li><li>Đảm bảo số lượng từ trên 120 từ.</li><li>Kiểm tra các lỗi chính tả và chia động từ.</li><li>Đảm bảo giọng văn trang trọng và chuyên nghiệp.</li><li>Kiểm tra xem email có mở đầu và kết thúc phù hợp chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tưởng tượng bạn là đại diện của một trung tâm ngoại ngữ chuyên nghiệp.</li><li>Sự rõ ràng và lịch sự quan trọng hơn việc sử dụng từ vựng quá khó.</li><li>Cần trả lời trực tiếp và đầy đủ từng câu hỏi để đạt điểm Task Fulfillment cao.</li><li>Một email có bố cục hợp lý và giọng văn chuyên nghiệp sẽ giúp bạn dễ đạt điểm B2 hơn.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Keeping a diary is considered a useful habit by many people.</p><p class='mb-1'>Some people believe that writing a diary regularly can improve mental health, memory and personal development.</p><p class='mb-1'><strong>Write an essay to an educated reader discussing the benefits of keeping a diary. Include reasons and examples to support your ideas.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages of keeping a diary. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Advantages Essay</strong>, yêu cầu phân tích những lợi ích của việc viết nhật ký.</li><li>Bạn cần tập trung vào các mặt tích cực như cải thiện cảm xúc, phát triển kỹ năng viết và ghi nhớ kỷ niệm.</li><li>Từ khóa quan trọng gồm: keeping a diary, benefits, mental health và personal development.</li><li>Bài viết cần ít nhất 250 từ, nhưng nên viết khoảng 280–320 từ để phát triển ý tốt hơn.</li><li>Cần đưa ra lý do rõ ràng và ví dụ cụ thể để chứng minh các lợi ích được đề cập.</li><li>Không nên kể chuyện cá nhân quá dài mà quên phân tích ý chính.</li><li>Giọng văn nên mang tính học thuật vừa phải và logic.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu thói quen viết nhật ký trong cuộc sống hiện đại. Ví dụ: Keeping a diary has become a popular habit among people of all ages.</li><li><strong>Thesis statement:</strong> Nêu rõ bài viết sẽ phân tích các lợi ích của việc viết nhật ký.</li><li><strong>Body paragraph 1:</strong> Trình bày lợi ích về tinh thần như giảm căng thẳng và kiểm soát cảm xúc.</li><li><strong>Body paragraph 2:</strong> Phân tích lợi ích về kỹ năng viết, tư duy và ghi nhớ.</li><li><strong>Body paragraph 3:</strong> Đề cập việc nhật ký giúp con người nhìn lại sự phát triển bản thân và mục tiêu tương lai.</li><li><strong>Conclusion:</strong> Tóm tắt các lợi ích và khẳng định đây là một thói quen hữu ích.</li><li>Mỗi đoạn thân bài nên theo cấu trúc: Topic sentence → Explanation → Example → Mini conclusion.</li><li>Ví dụ mở đoạn thân bài: One important benefit of keeping a diary is that it helps people reduce stress.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại đơn để trình bày các lợi ích phổ biến và sự thật chung.</li><li>Dùng ví dụ cụ thể để bài viết thuyết phục và thực tế hơn.</li><li>Tránh lặp lại từ diary bằng các từ thay thế như journal hoặc personal notebook.</li><li>Nên sử dụng từ nối để các ý liên kết logic hơn.</li><li>Cần có thesis statement rõ ràng ở cuối phần mở bài.</li><li>Ưu tiên các câu văn rõ nghĩa và đúng ngữ pháp thay vì cố dùng cấu trúc quá phức tạp.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Personal reflection:</strong> Sự tự nhìn nhận bản thân</li><li><strong>Emotional expression:</strong> Sự bộc lộ cảm xúc</li><li><strong>Stress relief:</strong> Giảm căng thẳng</li><li><strong>Self-discipline:</strong> Tính kỷ luật cá nhân</li><li><strong>Writing skills:</strong> Kỹ năng viết</li><li><strong>Personal growth:</strong> Sự phát triển bản thân</li><li><strong>Memorable experiences:</strong> Những trải nghiệm đáng nhớ</li><li><strong>Daily routine:</strong> Thói quen hằng ngày</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly:</strong> Thứ nhất</li><li><strong>In addition:</strong> Thêm vào đó</li><li><strong>Moreover:</strong> Hơn nữa</li><li><strong>For example:</strong> Ví dụ</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>Finally:</strong> Cuối cùng</li><li><strong>In conclusion:</strong> Kết luận lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Keeping a diary:</strong> writing a journal regularly — viết nhật ký thường xuyên</li><li><strong>Benefits:</strong> positive effects or advantages — những ảnh hưởng tích cực hoặc lợi ích</li><li><strong>Personal development:</strong> self-improvement or growth — sự hoàn thiện bản thân</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>I believe that writing a diary can help...</strong> Tôi tin rằng viết nhật ký có thể giúp...</li><li><strong>One major advantage is that...</strong> Một lợi ích lớn là...</li><li><strong>Compared with keeping feelings inside...</strong> So với việc giữ cảm xúc trong lòng...</li><li><strong>It is beneficial for people to...</strong> Điều này có lợi cho mọi người khi...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê lợi ích mà không giải thích hoặc đưa ví dụ.</li><li>Viết quá lan man về trải nghiệm cá nhân.</li><li>Lặp lại từ vựng đơn giản quá nhiều lần.</li><li>Thiếu câu chủ đề trong đoạn thân bài.</li><li>Dùng câu quá dài dẫn đến sai ngữ pháp.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem mỗi đoạn đã có ý chính rõ ràng chưa.</li><li>Đảm bảo bài viết có đủ mở bài, thân bài và kết luận.</li><li>Kiểm tra lỗi chính tả và chia động từ.</li><li>Đếm sơ bộ số lượng từ để chắc chắn trên 250 từ.</li><li>Đảm bảo các ví dụ phù hợp và liên quan đến chủ đề.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Không cần đưa ra quá nhiều ý; chỉ cần phát triển 2–3 lợi ích thật rõ ràng.</li><li>Hãy ưu tiên tính logic và mạch lạc hơn việc dùng từ quá phức tạp.</li><li>Nên kết hợp giải thích và ví dụ để bài viết thuyết phục hơn.</li><li>Một bài viết có bố cục rõ ràng và lập luận hợp lý sẽ dễ đạt điểm cao hơn trong kỳ thi.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "traveling",
+            "food"
+          ],
+          "questions": [
+            "Do you enjoy traveling to new places?",
+            "What kind of places do you usually like to visit when you travel?",
+            "How do you usually prepare before going on a trip?",
+            "What is your favorite type of food?",
+            "Do you prefer eating at home or eating out at restaurants?",
+            "Has your eating habit changed compared to when you were a child?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần 1 kéo dài 3 phút và gồm 6 câu hỏi chia làm 2 chủ đề nhỏ, mỗi chủ đề 3 câu.</li><li><strong>Topic A (Du lịch):</strong> câu 1-3 hỏi về sở thích du lịch, loại địa điểm yêu thích và cách chuẩn bị trước chuyến đi.</li><li><strong>Topic B (Ăn uống):</strong> câu 4-6 hỏi về món ăn yêu thích, thói quen ăn ở nhà hay ngoài quán và sự thay đổi thói quen ăn uống theo thời gian.</li><li>Tiêu chí chấm điểm gồm Độ trôi chảy, Từ vựng, Ngữ pháp và Phát âm.</li><li>Phân bổ khoảng 25-30 giây cho mỗi câu, cân bằng thời gian giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc Answer-Reason-Example (ARE) cho mỗi câu trả lời.</li><li><strong>Ví dụ Topic A:</strong> \"I love traveling to coastal areas because the fresh air and beautiful scenery help me relax after a stressful week.\"</li><li><strong>Ví dụ Topic B:</strong> \"My favorite food is Vietnamese pho because it reminds me of family meals during my childhood.\"</li><li>Luôn tự hỏi Why?/How? để mở rộng câu trả lời thay vì dừng lại quá sớm.</li><li>Dùng một câu chuyển tiếp ngắn khi đổi từ Topic A sang Topic B, ví dụ: \"Speaking of enjoyable experiences, let me also share my thoughts on food.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định, dùng filler words tự nhiên khi cần thời gian suy nghĩ thay vì im lặng.</li><li>Thì: dùng Hiện tại đơn cho thói quen (I usually travel during summer vacation), dùng Quá khứ đơn khi kể lại một chuyến đi cụ thể.</li><li>Áp dụng kỹ thuật diễn giải (paraphrase) khi quên từ, ví dụ thay 'trip' bằng 'journey' hoặc 'getaway'.</li><li>Từ vựng Topic A nên dùng: go sightseeing, off the beaten track, pack my luggage, explore new cultures.</li><li>Từ vựng Topic B nên dùng: home-cooked meals, dine out, street food, a balanced diet.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>go sightseeing (đi tham quan)</li><li>explore new cultures (khám phá nền văn hóa mới)</li><li>plan an itinerary (lên kế hoạch lịch trình)</li><li>dine out (ăn ngoài quán)</li><li>home-cooked meals (bữa ăn tự nấu tại nhà)</li><li>a balanced diet (chế độ ăn cân bằng)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all (trước hết) - dùng để mở đầu ý đầu tiên</li><li>In addition (thêm vào đó) - dùng để bổ sung ý</li><li>However (tuy nhiên) - dùng để nêu điểm trái ngược</li><li>Besides (bên cạnh đó) - dùng để thêm chi tiết</li><li>Overall (nhìn chung) - dùng khi tổng kết ý</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>Topic A:</strong> \"Personally, I think traveling broadens my perspective on life.\" (Cá nhân tôi nghĩ du lịch giúp mở rộng góc nhìn về cuộc sống)</li><li><strong>Topic A:</strong> \"In my view, planning ahead makes a trip much more enjoyable.\" (Theo tôi, việc lên kế hoạch trước giúp chuyến đi thú vị hơn nhiều)</li><li><strong>Topic B:</strong> \"I would say that home-cooked food is healthier than restaurant meals.\" (Tôi cho rằng đồ ăn tự nấu lành mạnh hơn đồ ăn nhà hàng)</li><li><strong>Topic B:</strong> \"From my point of view, my taste in food has become more diverse over time.\" (Theo quan điểm của tôi, khẩu vị của tôi đã trở nên đa dạng hơn theo thời gian)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời Yes/No rồi im lặng mà không giải thích thêm - đây là lỗi nghiêm trọng nhất.</li><li>Topic A: chỉ liệt kê tên địa điểm mà không nêu lý do vì sao thích nơi đó.</li><li>Topic B: nhầm lẫn giữa 'taste' (khẩu vị) và 'test' khi phát âm.</li><li>Sai thì động từ khi kể lại một chuyến đi cụ thể trong quá khứ.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng filler phrase: \"That is an interesting question, let me think for a second.\"</li><li>Mô tả vòng vo (circumlocution) nếu quên từ chính xác, ví dụ thay vì 'itinerary' có thể nói 'the plan for the trip'.</li><li><strong>Topic A fallback:</strong> nếu bí ý, chuyển sang kể về một chuyến đi đáng nhớ trong quá khứ.</li><li><strong>Topic B fallback:</strong> nếu bí ý, chuyển sang nói về món ăn đặc trưng của quê hương mình.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Coi đây như một cuộc trò chuyện tự nhiên với giám khảo, không phải một bài kiểm tra căng thẳng.</li><li>Reset tư duy rõ ràng khi chuyển từ chủ đề du lịch sang chủ đề ăn uống.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố gắng dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Many parents are worried that their children spend too much time playing video games.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Set strict daily time limits for playing video games</li><li>Option 2: Completely ban video games at home</li><li>Option 3: Encourage children to take part in alternative activities such as sports or reading</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống: nhiều phụ huynh lo lắng vì con cái dành quá nhiều thời gian chơi video game và cần tìm giải pháp phù hợp.</li><li>Ba lựa chọn cần phân tích: giới hạn thời gian chơi, cấm hoàn toàn, hoặc khuyến khích các hoạt động thay thế như thể thao và đọc sách.</li><li>Tiêu chí chấm điểm gồm Độ trôi chảy, Từ vựng, Ngữ pháp và khả năng lập luận logic.</li><li>Thời gian làm bài là 4 phút, khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E: Introduction (giới thiệu vấn đề) - Comparison/Body (so sánh 3 lựa chọn) - End (kết luận và chọn phương án tốt nhất).</li><li><strong>Option 1:</strong> giúp trẻ vẫn được giải trí nhưng có kiểm soát, tuy nhiên đòi hỏi sự giám sát chặt chẽ từ cha mẹ.</li><li><strong>Option 2:</strong> loại bỏ hoàn toàn tác hại nhưng có thể gây phản ứng tiêu cực và khiến trẻ tìm cách chơi lén.</li><li><strong>Option 3:</strong> giúp trẻ phát triển toàn diện hơn nhưng cần thời gian và sự kiên nhẫn để hình thành thói quen mới.</li><li>Tip: luôn gắn lập luận vào bối cảnh thực tế của gia đình có con nhỏ để bài nói thuyết phục hơn.</li><li>Tip: dùng từ nối tương phản như 'however', 'whereas' khi chuyển giữa ưu và nhược điểm của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết ba lựa chọn với nhau thay vì trình bày tách biệt, ví dụ so sánh Option 1 với Option 2 trước khi chuyển sang Option 3.</li><li>Thì: dùng câu điều kiện loại 1 khi dự đoán hệ quả, ví dụ \"If parents ban video games completely, children might feel resentful.\"</li><li>Kỹ thuật diễn giải cho chủ đề này, ví dụ thay 'video games' bằng 'digital entertainment' hoặc 'gaming activities'.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>screen time (thời gian sử dụng thiết bị điện tử)</li><li>gaming addiction (nghiện chơi game)</li><li>parental supervision (sự giám sát của cha mẹ)</li><li>alternative activities (các hoạt động thay thế)</li><li>develop self-discipline (rèn luyện tính tự giác)</li><li>negative impact on academic performance (ảnh hưởng tiêu cực đến kết quả học tập)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>On the one hand (một mặt) - mở đầu điểm đầu tiên khi so sánh</li><li>On the other hand (mặt khác) - dùng khi nêu điểm đối lập</li><li>In contrast (ngược lại) - nhấn mạnh sự khác biệt</li><li>Nevertheless (tuy nhiên) - dùng để bổ sung ý trái ngược</li><li>Taking everything into account (xét tổng thể) - dùng khi kết luận</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I would recommend Option 1 because it strikes a balance between entertainment and discipline.\"</li><li>\"Compared to a complete ban, setting time limits seems more practical and easier to maintain.\"</li><li>\"If I were a parent, I would combine time limits with encouraging outdoor activities for the best results.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen một lựa chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ 'good'/'bad' thay vì dùng tính từ học thuật hơn như 'effective', 'restrictive'.</li><li>Không đưa ra kết luận rõ ràng ở cuối bài, khiến bài nói thiếu tính thuyết phục.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng chuyên ngành, chuyển hướng sang yếu tố tâm lý hoặc sức khỏe của trẻ để tiếp tục lập luận.</li><li>Dùng câu chuyển hướng: \"Let's evaluate this option from a different perspective.\"</li><li>Giữ bình tĩnh, nếu bí ý ở một lựa chọn thì chuyển sang lựa chọn tiếp theo và quay lại sau nếu còn thời gian.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ từ góc độ của cả phụ huynh lẫn trẻ em để đưa ra giải pháp cân bằng và thực tế.</li><li>Đưa ra gợi ý cải thiện ngay cả cho lựa chọn đã chọn, ví dụ đề xuất cách cha mẹ có thể đồng hành cùng con khi áp dụng giới hạn thời gian, để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "If a club invited you to introduce your city, would you choose a famous event or a well-known place",
+          "mindmap": {
+            "title": "Introducing Your City",
+            "ideas": [
+              "Famous landmarks and attractions",
+              "Local events and festivals",
+              "Cultural and culinary experiences",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Why do you think events attract more visitors than famous places, or vice versa?",
+            "How can cities better promote their culture to visitors?",
+            "Do you think local festivals can help boost tourism in your city?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề và 3 nhánh mindmap được cho sẵn: famous landmarks, local events/festivals, cultural and culinary experiences, cộng thêm ý cá nhân (gợi ý nhánh thứ 4: personal recommendation based on visitor's interest).</li><li>Tiêu chí chấm điểm gồm Độ trôi chảy, Từ vựng, Ngữ pháp và tính mạch lạc trong lập luận.</li><li>Thời gian là 5 phút, nên dành khoảng 3-3.5 phút cho phần nói chính, phần còn lại cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc IDEA: Introduction - Detail - Example - Add/wrap up cho từng nhánh mindmap.</li><li><strong>Ví dụ 1 (mở bài):</strong> \"Today, I would like to talk about whether I would introduce my city through a famous event or a well-known place.\"</li><li><strong>Ví dụ 2 (ý cá nhân):</strong> \"In addition to the three factors mentioned, I would also consider the visitor's personal interests before deciding what to show them.\"</li><li>Tip: với chủ đề này nên đưa ra ví dụ thực tế từ thành phố bạn đang sống để bài nói thuyết phục hơn.</li><li>Tip: bám sát mindmap theo thứ tự để tránh lặp ý hoặc lạc đề.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng cụm từ chuyển tiếp mượt mà giữa các nhánh mindmap, ví dụ \"Another aspect worth mentioning is...\"</li><li>Thì: dùng Hiện tại đơn cho các sự thật chung (My city hosts a famous festival every year) và Hiện tại hoàn thành cho kinh nghiệm tích lũy (I have visited this place many times).</li><li>Paraphrase: có thể thay 'famous place' bằng 'well-known landmark' hoặc 'iconic destination' để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>iconic landmark (địa danh mang tính biểu tượng)</li><li>cultural heritage (di sản văn hóa)</li><li>local specialty (đặc sản địa phương)</li><li>immersive experience (trải nghiệm hòa mình vào văn hóa)</li><li>tourist attraction (điểm thu hút khách du lịch)</li><li>vibrant atmosphere (không khí sôi động)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>Firstly (trước hết) - mở đầu nhánh đầu tiên</li><li>Moreover (hơn nữa) - bổ sung ý</li><li>In addition to that (thêm vào đó) - dùng khi thêm ý cá nhân</li><li>As a result (kết quả là) - nêu hệ quả</li><li>To sum up (tóm lại) - dùng khi kết luận</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"Personally, I would choose a famous event because it gives visitors a chance to experience local culture in a lively way.\"</li><li>\"In my opinion, well-known landmarks offer a more lasting impression of a city's history and identity.\"</li><li>\"From my perspective, combining both an event and a landmark would give visitors the most complete experience.\"</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"Why do you think events attract more visitors than famous places, or vice versa?\"</strong> - Sự kiện thường mang tính thời điểm và tạo cảm giác trải nghiệm sống động, trong khi địa điểm nổi tiếng có giá trị lâu dài và mang tính biểu tượng.</li><li><strong>\"How can cities better promote their culture to visitors?\"</strong> - Thành phố có thể quảng bá qua mạng xã hội, tổ chức tour du lịch văn hóa, và đầu tư vào cơ sở hạ tầng du lịch.</li><li><strong>\"Do you think local festivals can help boost tourism in your city?\"</strong> - Có, các lễ hội địa phương giúp thu hút du khách, quảng bá văn hóa và tạo nguồn thu cho kinh tế địa phương.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê các địa điểm hoặc sự kiện mà không giải thích lý do lựa chọn cụ thể.</li><li>Quên chuẩn bị ý cá nhân cho nhánh thứ 4, khiến bài nói thiếu chiều sâu.</li><li>Nói quá lâu ở phần chính, không còn đủ thời gian trả lời tốt các câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Gắn vấn đề vào trải nghiệm cá nhân khi đi tham quan thành phố mình để dễ triển khai ý.</li><li>Dùng câu học thuật để câu giờ: \"That is a complex issue. If we evaluate it from a tourism perspective...\"</li><li>Nếu quên từ vựng chuyên môn, dùng từ đồng nghĩa đơn giản hơn hoặc mô tả ngắn gọn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ thực tế từ góc độ một người chủ nhà đang giới thiệu thành phố của mình cho khách.</li><li>Sự mạch lạc và logic trong cách triển khai ý quan trọng hơn việc dùng từ vựng phức tạp.</li><li>Luôn kết nối các nhánh mindmap với nhau để bài nói có tính thống nhất thay vì rời rạc.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

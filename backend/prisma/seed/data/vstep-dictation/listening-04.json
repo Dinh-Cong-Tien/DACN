@@ -1,0 +1,412 @@
+{
+  "id": "listening-04",
+  "title": "Listening 04",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-04/part1-1.mp3"
+  },
+  "duration": 293.86,
+  "total": 50,
+  "segments": [
+    {
+      "id": 1,
+      "start": 142.34,
+      "end": 146.34,
+      "en": "Question 1. Did you get everything you wanted?",
+      "vi": "Câu 1. Cậu mua được hết đồ cần mua chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 146.74,
+      "end": 150.18,
+      "en": "I did. In fact, I only needed to go into one shop.",
+      "vi": "Rồi. Thực ra mình chỉ cần vào một cửa hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 150.5,
+      "end": 156.32,
+      "en": "I'd seen a T shirt in the window and I got the last one in the sale and some shorts to match.",
+      "vi": "Mình thấy một chiếc áo phông bày trong tủ kính và mua được chiếc cuối cùng đang giảm giá, kèm một chiếc quần soóc hợp với nó.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 156.99,
+      "end": 160.61,
+      "en": "I bought this jacket too, but I'm not sure if I like it.",
+      "vi": "Mình cũng mua chiếc áo khoác này, nhưng không chắc là có thích không.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 160.67,
+      "end": 168.19,
+      "en": "Oh, it looks great. I'd keep it, but those shorts are a horrible colour. I should change them.",
+      "vi": "Ồ, đẹp mà. Là mình thì giữ lại, nhưng cái quần soóc màu xấu quá. Cậu nên đổi đi.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 168.67,
+      "end": 171.31,
+      "en": "You're right, they look different in the shop.",
+      "vi": "Cậu nói đúng, lúc ở cửa hàng trông nó khác.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 179.23,
+      "end": 183.95,
+      "en": "Question 2. What time will Paula pick Julie up?",
+      "vi": "Câu 2. Paula sẽ đón Julie lúc mấy giờ?",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 186.09,
+      "end": 190.41,
+      "en": "Hi Julie, this is Paula. I'm ringing to remind you that I'll pick you up tonight.",
+      "vi": "Chào Julie, Paula đây. Mình gọi để nhắc là tối nay mình sẽ qua đón cậu.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 191.61,
+      "end": 196.17,
+      "en": "The film doesn't start until 8:15, so we can go a bit later than I thought.",
+      "vi": "8 giờ 15 phim mới chiếu, nên mình đi muộn hơn một chút so với dự tính được.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 197.29,
+      "end": 203.21,
+      "en": "I'll leave here at about 20 past 7, so I'll be at your house at 20 to 8.",
+      "vi": "Mình sẽ rời đây khoảng 7 giờ 20, nên sẽ đến nhà cậu lúc 7 giờ 40.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 204.09,
+      "end": 208.09,
+      "en": "We need to allow time to park the car and I want to get good seats.",
+      "vi": "Phải chừa thời gian đỗ xe nữa, mà mình muốn ngồi chỗ đẹp.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 208.89,
+      "end": 211.93,
+      "en": "See you later then. Give me a ring if there's a problem.",
+      "vi": "Vậy lát gặp nhé. Có gì thì gọi cho mình.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 218.65,
+      "end": 220.17,
+      "en": "What will they get first.",
+      "vi": "Câu 3. Họ sẽ mua gì trước?",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 222.25,
+      "end": 225.05,
+      "en": "The most important thing I need is new trainers.",
+      "vi": "Thứ quan trọng nhất mình cần là đôi giày thể thao mới.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 226.009,
+      "end": 231.29,
+      "en": "I know exactly which ones I want. They're in the shop by the library. Let's go straight there.",
+      "vi": "Mình biết chính xác mình muốn đôi nào. Ở cửa hàng cạnh thư viện. Mình đi thẳng đến đó đi.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 231.37,
+      "end": 234.49,
+      "en": "Just a minute. That's the opposite end of town.",
+      "vi": "Khoan đã. Chỗ đó ở tận đầu kia thị trấn.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 234.97,
+      "end": 237.93,
+      "en": "I want to get a film for my camera in this shop while we're here.",
+      "vi": "Nhân tiện đang ở đây, mình muốn mua cuộn phim cho máy ảnh ở cửa hàng này.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 238.75,
+      "end": 240.11,
+      "en": "Don't forget we need some fruit.",
+      "vi": "Đừng quên là mình còn phải mua trái cây nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 240.35,
+      "end": 244.43,
+      "en": "We'll get that last after we've bought your trainers because it'll be heavy.",
+      "vi": "Mua cái đó sau cùng, sau khi mua giày cho cậu, vì nó nặng.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 249.95,
+      "end": 254.11,
+      "en": "Question 4. Where did the woman leave her keys?",
+      "vi": "Câu 4. Người phụ nữ đã để quên chìa khóa ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 256.11,
+      "end": 262.81,
+      "en": "Oh, I'm in a hurry and I can't find my keys. I always leave them on the hall table.",
+      "vi": "Ôi, em đang vội mà không tìm thấy chìa khóa. Em luôn để chúng trên bàn ở hành lang.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 262.91,
+      "end": 266.91,
+      "en": "Let's see. You didn't leave them in the car, did you? That's what I did last week.",
+      "vi": "Để xem nào. Em không để quên trong xe đấy chứ? Tuần trước em làm thế rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 267.34,
+      "end": 268.06,
+      "en": "I'll go and look.",
+      "vi": "Anh sẽ đi tìm.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 268.46,
+      "end": 272.98,
+      "en": "There are some keys in the kitchen, but I don't think they're yours. I'll get them.",
+      "vi": "Trong bếp có một chùm chìa khóa, nhưng chắc không phải của em. Để anh lấy.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 273.02,
+      "end": 275.7,
+      "en": "Those are mine. Thanks.",
+      "vi": "Đó là của em. Cảm ơn anh.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 280.14,
+      "end": 284.38,
+      "en": "Question 5. What does the man decide to eat?",
+      "vi": "Câu 5. Người đàn ông quyết định ăn gì?",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 286.38,
+      "end": 291.74,
+      "en": "What will you have? How about fish and chips? It's really good here.",
+      "vi": "Anh ăn gì? Cá với khoai tây chiên nhé? Ở đây món đó ngon lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 292.3,
+      "end": 295.65,
+      "en": "Actually, I think I'll just have a drink.",
+      "vi": "Thật ra chắc anh chỉ uống gì đó thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 295.85,
+      "end": 303.45,
+      "en": "You must have more than that. It's hours since we had lunch. What about chicken, then? Or chicken sandwich?",
+      "vi": "Anh phải ăn thêm gì chứ. Từ bữa trưa đến giờ mấy tiếng rồi. Thế gà thì sao? Hay bánh sandwich gà?",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 303.77,
+      "end": 307.21,
+      "en": "If they have salad, I'll have some with a roll.",
+      "vi": "Nếu có salad thì anh ăn một ít với bánh mì tròn.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 311.77,
+      "end": 317,
+      "en": "Question 6. What time is the woman's new appointment?",
+      "vi": "Câu 6. Cuộc hẹn mới của người phụ nữ vào lúc mấy giờ?",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 318.74,
+      "end": 321,
+      "en": "Good morning. Dr. Clarke's surgery.",
+      "vi": "Phòng khám bác sĩ Clarke xin nghe.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 321.22,
+      "end": 324.98,
+      "en": "Hello. Could I change the appointment I have for tomorrow, please?",
+      "vi": "Chào chị. Tôi muốn đổi lịch hẹn ngày mai được không?",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 325.3,
+      "end": 330.9,
+      "en": "It's in the morning and I can't come till the afternoon. The name's Joanna Saunders.",
+      "vi": "Lịch hẹn vào buổi sáng, mà tôi phải đến chiều mới đến được. Tôi tên là Joanna Saunders.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 331.38,
+      "end": 335.3,
+      "en": "Certainly. I'll have a look and see if Dr. Clarke is free.",
+      "vi": "Được ạ. Để tôi xem bác sĩ Clarke có rảnh không.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 336.42,
+      "end": 345.57,
+      "en": "So you can't come at a quarter past ten? Quarter to three is available or a quarter quarter past four.",
+      "vi": "Vậy chị không đến lúc mười giờ mười lăm được ạ? Còn trống ba giờ kém mười lăm, hoặc bốn giờ mười lăm.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 346.05,
+      "end": 349.17,
+      "en": "I'll take the later one. Thank you. Goodbye.",
+      "vi": "Cho tôi giờ muộn hơn. Cảm ơn chị. Chào chị.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 353.01,
+      "end": 356.21,
+      "en": "Question 7. What was cancelled?",
+      "vi": "Câu 7. Cái gì đã bị hủy?",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 358.21,
+      "end": 362.13,
+      "en": "We missed the first day of our holiday because of the bad weather.",
+      "vi": "Chúng tôi mất toi ngày đầu tiên của kỳ nghỉ vì thời tiết xấu.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 362.61,
+      "end": 365.89,
+      "en": "Oh, was your plane cancelled?",
+      "vi": "Ồ, chuyến bay của bạn bị hủy à?",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 366.21,
+      "end": 371.21,
+      "en": "That wasn't the problem. And the coach was waiting to take us to the port.",
+      "vi": "Không phải chuyện đó. Xe khách thì vẫn chờ để đưa chúng tôi ra cảng.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 371.33,
+      "end": 377.18,
+      "en": "But the sea was. The sea was so rough. We had to wait till the next day and take a helicopter to the island.",
+      "vi": "Nhưng chuyện là ở biển. Biển động dữ quá. Chúng tôi phải đợi sang hôm sau và đi trực thăng ra đảo.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 377.98,
+      "end": 384.62,
+      "en": "It was much more expensive and I was looking forward to the ferry crossing.",
+      "vi": "Tốn kém hơn nhiều, mà tôi lại đang rất mong được đi phà.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 390.38,
+      "end": 396,
+      "en": "Question 8. What did Jason enjoy doing on Saturday?",
+      "vi": "Câu 8. Jason thích làm gì vào thứ Bảy?",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 397.18,
+      "end": 402.67,
+      "en": "Hi, Jason. Did you have a good day yesterday? Did you have a football match?",
+      "vi": "Chào Jason. Hôm qua vui không? Cậu có trận bóng à?",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 402.71,
+      "end": 408.23,
+      "en": "Yes, but we lost, so we all felt a bit miserable. The score was 5 nil.",
+      "vi": "Có, nhưng thua, nên cả đội ai cũng buồn. Thua 5-0.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 409.11,
+      "end": 415.27,
+      "en": "I went shopping with Sally. We really enjoyed ourselves. But I know you don't like shopping.",
+      "vi": "Mình đi mua sắm với Sally. Vui lắm. Nhưng mình biết cậu không thích đi mua sắm.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 415.43,
+      "end": 424.31,
+      "en": "Well, actually, I spent Saturday afternoon looking for a birthday present for my sister, and I had a great time in the bookshops and music shops.",
+      "vi": "À, thật ra chiều thứ Bảy mình đi tìm quà sinh nhật cho em gái, và dạo quanh hiệu sách với cửa hàng băng đĩa vui cực.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 424.71,
+      "end": 431.26,
+      "en": "I got her a book and a CD. Then I went to the cinema to see Road to the Stars.",
+      "vi": "Mình mua cho em một cuốn sách và một đĩa CD. Rồi mình đi xem phim Road to the Stars.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 431.82,
+      "end": 436.2,
+      "en": "I was really looking forward to it, but it wasn't as good as I expected.",
+      "vi": "Mình đã rất mong chờ nó, nhưng phim không hay như mình mong đợi.",
+      "canSkip": false
+    }
+  ]
+}

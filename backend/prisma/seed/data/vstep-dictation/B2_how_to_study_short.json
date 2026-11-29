@@ -1,0 +1,444 @@
+{
+  "id": "B2_how_to_study_short",
+  "title": "B2 How To Study",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b2/B2_how_to_study_short.mp3"
+  },
+  "duration": 361.48,
+  "total": 54,
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.52,
+      "end": 9.12,
+      "en": "Good morning. Today I'm going to talk about how to study.",
+      "vi": "Chào các em. Hôm nay cô sẽ nói về cách học.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 10.24,
+      "end": 13.28,
+      "en": "Now, you probably think you know all about that, right?",
+      "vi": "Chắc các em nghĩ mình biết hết rồi, đúng không?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 13.92,
+      "end": 24.96,
+      "en": "Yes. You've been studying for years and I expect some of you are fantastic at studying, really organised and good at concentrating.",
+      "vi": "Vâng. Các em đã đi học bao nhiêu năm, và cô đoán có em học rất giỏi, rất ngăn nắp và biết cách tập trung.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 25.28,
+      "end": 31.14,
+      "en": "But there's always room for improvement and your exams aren't far away.",
+      "vi": "Nhưng lúc nào cũng có thể làm tốt hơn, mà kỳ thi cũng không còn xa nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 31.2,
+      "end": 38.5,
+      "en": "So these tips are for all of you. Right? So what's the best way to study?",
+      "vi": "Nên những mẹo này dành cho tất cả các em. Được chứ? Vậy cách học tốt nhất là gì?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 39,
+      "end": 45.62,
+      "en": "Well, first of all, it's a good idea to have some kind of plan or timetable.",
+      "vi": "Trước hết, nên có một kế hoạch hay thời gian biểu nào đó.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 46.26,
+      "end": 54.34,
+      "en": "This could be for the week or a longer revision timetable for an exam from one month to six months.",
+      "vi": "Có thể là cho một tuần, hoặc một lịch ôn thi dài hơn, từ một đến sáu tháng.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 55.8,
+      "end": 62.28,
+      "en": "Yes. If you're studying for an important exam, it's important to think long term.",
+      "vi": "Đúng vậy. Nếu các em ôn cho một kỳ thi quan trọng, thì phải tính đường dài.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 62.92,
+      "end": 67.24,
+      "en": "Draw up a timetable, but revise it often.",
+      "vi": "Lập thời gian biểu, nhưng nhớ điều chỉnh thường xuyên.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 68.12,
+      "end": 72.2,
+      "en": "If it's not going to plan, you may have to rethink it.",
+      "vi": "Nếu mọi việc không theo kế hoạch, có thể các em phải tính lại.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 73.16,
+      "end": 75.48,
+      "en": "Next, think about your environment.",
+      "vi": "Tiếp theo, hãy nghĩ đến góc học tập.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 76.6,
+      "end": 83.46,
+      "en": "Make sure the place where you are going to study is comfortable, with enough lights, air, etc.",
+      "vi": "Chỗ học phải thoải mái, đủ ánh sáng, thoáng khí, v.v.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 83.62,
+      "end": 85.3,
+      "en": "Not too hot, not too cold.",
+      "vi": "Không quá nóng, không quá lạnh.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 85.86,
+      "end": 91.46,
+      "en": "Make sure there are no distracting noises around, such as television.",
+      "vi": "Đảm bảo xung quanh không có tiếng ồn gây xao nhãng, như tivi chẳng hạn.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 92.1,
+      "end": 101.38,
+      "en": "If you think you concentrate better listening to music, experiment and see if it's really true.",
+      "vi": "Nếu các em nghĩ nghe nhạc giúp mình tập trung hơn, hãy thử xem có đúng thật không.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 102.1,
+      "end": 108.5,
+      "en": "Some people really do seem to work better with music in the background, especially classical music.",
+      "vi": "Có người đúng là làm việc tốt hơn khi có nhạc nền, nhất là nhạc cổ điển.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 109.52,
+      "end": 112.88,
+      "en": "But for many people, it spoils their concentration.",
+      "vi": "Nhưng với nhiều người, nhạc lại làm mất tập trung.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 114.32,
+      "end": 124.16,
+      "en": "However, if you have to work near a TV, you might have to use headphones to play music to drown out the sound of the TV.",
+      "vi": "Tuy nhiên, nếu phải học gần tivi, có lẽ các em nên đeo tai nghe bật nhạc để át tiếng tivi.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 125.199,
+      "end": 131.28,
+      "en": "In this case, find out what kind of music works best for you.",
+      "vi": "Khi đó, hãy tìm xem loại nhạc nào hợp với mình nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 132,
+      "end": 134,
+      "en": "Maybe something without words.",
+      "vi": "Có thể là nhạc không lời.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 135.29,
+      "end": 143.13,
+      "en": "By the way, you might think you work fine with a TV on. But again, experiment.",
+      "vi": "Nhân tiện, có thể các em nghĩ bật tivi vẫn học được. Nhưng hãy thử nghiệm lại xem.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 143.93,
+      "end": 149.45,
+      "en": "You might be surprised at how much better you work away from a TV.",
+      "vi": "Các em sẽ bất ngờ khi thấy tránh xa tivi thì học tốt hơn bao nhiêu.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 150.25,
+      "end": 157.05,
+      "en": "Oh, and the other thing is the Internet, text Messages, Twitter, Facebook, etc.",
+      "vi": "À, còn một thứ nữa là Internet, tin nhắn, Twitter, Facebook, v.v.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 157.21,
+      "end": 164.1,
+      "en": "Forget about all of that while you're studying. You can't be kidding. No, really.",
+      "vi": "Lúc học thì quên hết mấy thứ đó đi. Cô đùa chắc. Không, cô nói thật.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 164.21,
+      "end": 166.93,
+      "en": "You can ignore it for an hour or so.",
+      "vi": "Bỏ qua chúng một tiếng đồng hồ thì các em vẫn sống được mà.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 167.01,
+      "end": 171.97,
+      "en": "It won't be the end of the world if you don't reply to a message immediately.",
+      "vi": "Không trả lời tin nhắn ngay thì cũng chẳng phải tận thế.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 173.33,
+      "end": 180.93,
+      "en": "Right. Planning breaks. Plan your study periods in chunks with regular breaks.",
+      "vi": "Rồi. Lên lịch nghỉ giải lao. Hãy chia thời gian học thành từng khối, xen kẽ nghỉ ngơi đều đặn.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 181.57,
+      "end": 187.57,
+      "en": "Many people recommend half an hour of concentrated study, then a 10 minute break.",
+      "vi": "Nhiều người khuyên học tập trung nửa tiếng rồi nghỉ 10 phút.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 188,
+      "end": 190.58,
+      "en": "But you can adjust this to suit you.",
+      "vi": "Nhưng các em có thể điều chỉnh cho hợp với mình.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 191.14,
+      "end": 198.74,
+      "en": "If you study for too long at a stretch, your mind will work less effectively. So be careful.",
+      "vi": "Học liền một mạch quá lâu thì đầu óc sẽ kém minh mẫn. Nên hãy cẩn thận.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 199.86,
+      "end": 205.14,
+      "en": "In your short break, you can give yourself a treat, such as a cup of green tea.",
+      "vi": "Trong lúc nghỉ ngắn, các em có thể tự thưởng một chút, chẳng hạn một tách trà xanh.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 205.94,
+      "end": 210.5,
+      "en": "Disgusting. I wouldn't advise a chocolate bar as a treat.",
+      "vi": "Eo ơi. Cô thì không khuyên thưởng bằng thanh sô-cô-la đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 210.82,
+      "end": 214.02,
+      "en": "A sugar rush is not great for concentration.",
+      "vi": "Đường làm hưng phấn đột ngột, không tốt cho sự tập trung.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 216.05,
+      "end": 221.41,
+      "en": "Okay, so next, let's think about what you do when you're studying.",
+      "vi": "Được rồi, tiếp theo, hãy nghĩ xem các em làm gì khi học.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 222.13,
+      "end": 230.29,
+      "en": "Some people just read through their notes or textbooks and underline in pencil or highlight important bits.",
+      "vi": "Có người chỉ đọc lại vở ghi hoặc sách giáo khoa, gạch chân bằng bút chì hoặc tô dạ quang những chỗ quan trọng.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 231.25,
+      "end": 238.72,
+      "en": "If this works for you, Fine, but I'd suggest that it's better to write notes of some kind",
+      "vi": "Nếu cách đó hiệu quả với các em thì tốt, nhưng cô khuyên nên ghi chép lại theo một cách nào đó,",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 238.8,
+      "end": 244.32,
+      "en": "so your mind is processing the information more this way.",
+      "vi": "vì như vậy đầu óc sẽ xử lý thông tin nhiều hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 244.32,
+      "end": 250.2,
+      "en": "You are also producing material which will be useful for last minute revision.",
+      "vi": "Các em cũng tạo ra được tài liệu hữu ích để ôn vào phút chót.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 251.16,
+      "end": 257.4,
+      "en": "I don't recommend very last minute revision, by the way, but we'll come back to that later.",
+      "vi": "Nhân tiện, cô không khuyên ôn sát giờ thi đâu, nhưng lát nữa ta sẽ quay lại chuyện đó.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 258.84,
+      "end": 263.48,
+      "en": "Have a look at these examples of student notes.",
+      "vi": "Hãy xem mấy ví dụ ghi chép của học sinh này.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 266.45,
+      "end": 268.21,
+      "en": "Which do you think are best?",
+      "vi": "Các em thấy cách nào tốt nhất?",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 269.09,
+      "end": 273.41,
+      "en": "The first person has written important phrases at random.",
+      "vi": "Bạn đầu tiên ghi các cụm từ quan trọng một cách lộn xộn.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 275.01,
+      "end": 279.65,
+      "en": "The next has a table with clear headings and boxes with notes.",
+      "vi": "Bạn tiếp theo kẻ bảng với tiêu đề rõ ràng và các ô ghi chú.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 281.73,
+      "end": 288.29,
+      "en": "The next has summaries. And the last one has mind maps.",
+      "vi": "Bạn tiếp theo viết tóm tắt. Còn bạn cuối cùng vẽ sơ đồ tư duy.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 289.17,
+      "end": 301.62,
+      "en": "You've got the main topic in the circle, then lines coming off the circle, attached to subcategories, then more lines to further details.",
+      "vi": "Chủ đề chính nằm trong vòng tròn, rồi các nhánh tỏa ra nối với các ý phụ, rồi lại thêm nhánh nhỏ đến các chi tiết.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 303.7,
+      "end": 309.94,
+      "en": "Mind maps are great for showing the connections between different bits of information.",
+      "vi": "Sơ đồ tư duy rất hay để thể hiện mối liên hệ giữa các mẩu thông tin.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 311.14,
+      "end": 317.7,
+      "en": "They seem to work in the same way the brain works. So what do you think?",
+      "vi": "Có vẻ chúng hoạt động giống cách bộ não hoạt động. Vậy các em thấy sao?",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 320.9,
+      "end": 326.99,
+      "en": "To me, the first one wouldn't be very useful to come back to and use in the future.",
+      "vi": "Với cô, cách đầu tiên sẽ không mấy hữu ích khi sau này lấy ra ôn lại.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 327.87,
+      "end": 332.99,
+      "en": "But the others are all fine. It depends on your personal preference.",
+      "vi": "Còn những cách khác đều ổn. Tùy vào sở thích của mỗi người.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 334.03,
+      "end": 341.39,
+      "en": "Mine is for mind maps. I would suggest using colours though, and even little drawings.",
+      "vi": "Cô thì thích sơ đồ tư duy. Nhưng cô khuyên nên dùng thêm màu sắc, thậm chí vẽ hình minh họa nhỏ.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 341.95,
+      "end": 344.51,
+      "en": "They can make things much more memorable.",
+      "vi": "Như vậy sẽ dễ nhớ hơn nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 345.55,
+      "end": 353.36,
+      "en": "Obviously, when you are studying, the first thing to think about is whether you understand the information.",
+      "vi": "Tất nhiên, khi học, điều đầu tiên cần nghĩ đến là mình có hiểu bài không.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 354.5,
+      "end": 358.54,
+      "en": "And the second thing is how you are going to remember it.",
+      "vi": "Và điều thứ hai là làm sao để nhớ.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 359.62,
+      "end": 365,
+      "en": "Let's look at some more ways of making information more memorable.",
+      "vi": "Hãy xem thêm vài cách giúp thông tin dễ nhớ hơn.",
+      "canSkip": false
+    }
+  ]
+}

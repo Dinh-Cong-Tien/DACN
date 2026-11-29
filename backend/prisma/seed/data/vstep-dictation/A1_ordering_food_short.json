@@ -1,0 +1,164 @@
+{
+  "id": "A1_ordering_food_short",
+  "title": "A1 Ordering Food",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_ordering_food_short.mp3"
+  },
+  "duration": 60.41,
+  "total": 19,
+  "segments": [
+    {
+      "id": 1,
+      "start": 2.4,
+      "end": 3.7,
+      "en": "Next, please.",
+      "vi": "Mời người tiếp theo ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 4.64,
+      "end": 6.1,
+      "en": "What would you like?",
+      "vi": "Bạn dùng gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 6.16,
+      "end": 8.2,
+      "en": "Can I have a burger, please?",
+      "vi": "Cho tôi một cái burger nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 8.21,
+      "end": 12.28,
+      "en": "A cheeseburger or double cheeseburger?",
+      "vi": "Burger phô mai hay burger phô mai hai tầng ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 12.29,
+      "end": 14.18,
+      "en": "Double cheeseburger, please.",
+      "vi": "Burger phô mai hai tầng nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 15.6,
+      "end": 17.3,
+      "en": "Anything else?",
+      "vi": "Bạn có gọi thêm gì không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 17.68,
+      "end": 21.38,
+      "en": "Yeah, I'd like some banana cake.",
+      "vi": "Có, cho tôi thêm bánh chuối.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 21.52,
+      "end": 23.38,
+      "en": "Would you like a drink?",
+      "vi": "Bạn có uống gì không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 23.52,
+      "end": 24.5,
+      "en": "Yes.",
+      "vi": "Có.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 24.52,
+      "end": 26.66,
+      "en": "Can I have an apple juice, please?",
+      "vi": "Cho tôi một ly nước táo nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 26.96,
+      "end": 37.54,
+      "en": "Okay, so that's one double cheeseburger, one banana cake, and an apple juice.",
+      "vi": "Vâng, vậy là một burger phô mai hai tầng, một bánh chuối và một nước táo ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 38.16,
+      "end": 40.18,
+      "en": "What's your table number?",
+      "vi": "Bạn ngồi bàn số mấy ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 40.56,
+      "end": 41.94,
+      "en": "Table three.",
+      "vi": "Bàn số ba.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 41.76,
+      "end": 43.299,
+      "en": "How much is that?",
+      "vi": "Hết bao nhiêu vậy?",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 44.8,
+      "end": 50.02,
+      "en": "That's 8 pounds 37, please.",
+      "vi": "Của bạn hết 8 bảng 37 ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 51.44,
+      "end": 52.74,
+      "en": "Here you are.",
+      "vi": "Gửi bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 53.83,
+      "end": 54.89,
+      "en": "Thank you.",
+      "vi": "Cảm ơn bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 54.95,
+      "end": 60.81,
+      "en": "That's 10 pounds and 1 pound 63 change.",
+      "vi": "Bạn đưa 10 bảng, tiền thừa của bạn là 1 bảng 63 ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 61.43,
+      "end": 62.81,
+      "en": "Next, please.",
+      "vi": "Mời người tiếp theo ạ.",
+      "canSkip": false
+    }
+  ]
+}

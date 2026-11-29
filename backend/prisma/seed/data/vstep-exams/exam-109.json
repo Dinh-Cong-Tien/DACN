@@ -1,0 +1,622 @@
+{
+  "id": "exam-109",
+  "title": "Đề thi VLU 109",
+  "duration": 172,
+  "date": "2026-07-19",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Getting Back Into Shape After the Holidays",
+            "text": "<p>For many people, the weeks following a major holiday season bring a familiar realization: months of rich food, late nights, and irregular schedules have left them feeling less fit than they would like. Rather than turning to extreme diets or quick fixes, more and more people are choosing a slower, steadier approach that combines regular exercise with realistic daily habits. Gyms and fitness studios typically see a noticeable rise in new members during this period, though studies suggest that many of these new members stop attending within just a few months if their initial routine was too demanding to <b>sustain</b>.</p><p>Two of the most commonly recommended activities for <b>this</b> kind of gradual recovery are gym-based strength training and yoga, and trainers often suggest combining the two rather than choosing only one. Strength training helps build muscle, which in turn increases the number of calories the body burns even while resting, while yoga improves flexibility, balance, and can also reduce the stress that sometimes leads people to overeat in the first place. A beginner program usually starts with only two or three short sessions per week, since attempting daily intense workouts right away is one of the most common reasons people quit exercising altogether within the first month.</p><p>Diet also plays an important supporting role, though most fitness experts caution against making <b>drastic</b> changes all at once. Instead of cutting out entire food groups immediately, nutritionists generally recommend gradually reducing portion sizes and replacing some fried or sugary foods with simpler alternatives, allowing the body and mind time to adjust without triggering the kind of intense cravings that often lead to giving up. Drinking enough water throughout the day is also frequently mentioned, since mild dehydration can sometimes be mistaken for hunger, leading people to eat more than they actually need.</p><p>Consistency, according to most trainers, matters far more than intensity, especially in the early weeks of any new routine. Someone who exercises moderately three times a week for several months will typically see better long-term results than someone who exercises intensely every day for two weeks and then stops entirely from exhaustion or injury. For this reason, many gyms and yoga studios now offer beginner-friendly class schedules specifically timed for the weeks after major holidays, when demand for gentler, lower-pressure options is highest.</p><p>Ultimately, most fitness professionals agree that the goal should not simply be losing the weight gained over the holiday season, but building habits flexible enough to last well beyond it. Small, sustainable changes to both exercise and diet, repeated patiently over time, tend to produce results that last far longer than any short, intense program ever could.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 1 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R1Q1, R1Q5, R1Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực tiếp có sẵn trong bài đọc:<ul><li>Với <b>R1Q1</b>, quét từ khóa <i>\"stop attending\"</i> hoặc <i>\"gym members\"</i> ở đoạn 1 để tìm lý do: chế độ tập luyện ban đầu quá khắt khe, nặng nhọc để duy trì (initial routine was too demanding to sustain).</li><li>Với <b>R1Q5</b>, quét từ khóa <i>\"nutritionists\"</i> ở đoạn 3 để thấy lời khuyên về chế độ ăn: giảm khẩu phần từ từ và thay thế một số món ăn bằng lựa chọn đơn giản hơn (gradually reduce portions and replace some foods with simpler options).</li><li>Với <b>R1Q8</b>, quét cụm từ <i>\"matters more than intensity\"</i> ở đoạn 2 để thấy điểm cốt lõi theo nhận định của huấn luyện viên: sự duy trì đều đặn theo thời gian (staying consistent with a routine over time).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q2, R1Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q2</b>, từ <strong>\"sustain\"</strong> ở đoạn 1 được dùng trong ngữ cảnh duy trì lịch tập luyện vất vả. Từ này đồng nghĩa với tiếp tục, duy trì (keep up).</li><li>Với <b>R1Q7</b>, từ <strong>\"drastic\"</strong> ở đoạn 3 mô tả những thay đổi chế độ ăn đột ngột, quá đà. Sắc thái nghĩa của từ sát nhất với cực đoan, quyết liệt (extreme).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q6):</b> Đọc quét các tác dụng của yoga ở đoạn 2: cải thiện sự dẻo dai (improving flexibility), nâng cao thăng bằng (improving balance) và giảm căng thẳng (reducing stress). Chi tiết \"tăng khối lượng cơ bắp\" (building muscle mass) là lợi ích <i>không được đề cập</i> cho yoga.</li><li><b>Dạng câu hỏi Quy chiếu (R1Q4):</b> Tập trung vào đại từ <strong>\"this\"</strong> ở đoạn 2. Đọc câu ngay phía trước: câu trước vừa đề cập đến việc tập luyện cường độ cao hàng ngày (daily intense workouts). Đại từ \"this\" quy chiếu thẳng đến hoạt động này.</li><li><b>Dạng câu hỏi Ý chính (R1Q3) và Mục đích của tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và câu kết bài để thấy chủ đề xuyên suốt: việc kết hợp giữa tập luyện và ăn uống một cách từ tốn, đều đặn sẽ giúp hình thành thói quen lâu dài (A gradual, consistent combination of exercise and diet changes tends to build habits that last). Tác giả viết bài nhằm giải thích phương pháp tiếp cận thể hình từ từ sau kỳ nghỉ (To explain a gradual approach to post-holiday fitness).</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Đọc nội dung đoạn 1 và đoạn 2. Việc người mới bắt đầu chỉ nên tập ít buổi/tuần có thể suy ra từ thực tế: nếu bắt đầu ngay bằng các buổi tập dồn dập hàng ngày sẽ dễ dẫn đến kiệt sức và bỏ cuộc sớm (Starting with intense daily workouts often leads to early exhaustion).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi có vị trí định vị rõ ràng như <b>Từ vựng</b> (R1Q2, R1Q7) và <b>Quy chiếu</b> (R1Q4). Tiếp theo, dùng kỹ thuật đọc quét nhanh để hoàn thành các câu <b>Chi tiết</b> (R1Q1, R1Q5, R1Q8) và câu hỏi <b>Loại trừ</b> (R1Q6). Cuối cùng, tổng hợp tinh thần toàn bài để chọn đáp án chính xác cho các câu tư duy tổng hợp gồm <b>Suy luận</b> (R1Q9), <b>Ý chính</b> (R1Q3) và <b>Mục đích của tác giả</b> (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do many new gym members stop attending?</span>",
+              "options": [
+                "Gym membership fees rose sharply after New Year.",
+                "Their initial routine was too demanding to sustain.",
+                "Yoga studios offered better schedules than the gym.",
+                "Their trainer canceled sessions during the busy season."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"sustain\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "speed up",
+                "hold back",
+                "keep up",
+                "warm up"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Drinking sufficient water each day is the most critical factor in losing holiday weight quickly.",
+                "A gradual, consistent combination of exercise and diet changes tends to build habits that last.",
+                "Yoga is generally more effective than gym training for people recovering from holiday weight gain.",
+                "Most new gym members quit permanently after the first few weeks of their new routine."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "daily intense workouts",
+                "new member increase",
+                "gym and yoga",
+                "stress reduction methods"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do nutritionists generally recommend regarding diet changes?</span>",
+              "options": [
+                "Avoid drinking water until clear hunger signals appear.",
+                "Eliminate entire food groups immediately for the fastest results.",
+                "Gradually reduce portions and replace some foods with simpler options.",
+                "Repeat the exact pre-holiday diet without any changes."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a benefit of yoga?</span>",
+              "options": [
+                "improving balance",
+                "building muscle mass",
+                "reducing stress",
+                "improving flexibility"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"drastic\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "healthy",
+                "delayed",
+                "gradual",
+                "extreme"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do most trainers say matters more than intensity?</span>",
+              "options": [
+                "Eating fewer calories than recommended.",
+                "Following a strict daily class schedule.",
+                "Staying consistent with a routine over time.",
+                "Choosing a costly gym membership plan."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about why beginner programs start with fewer sessions per week?</span>",
+              "options": [
+                "Starting with intense daily workouts often leads to early exhaustion.",
+                "Gyms are usually overwhelmed with new members during major holidays.",
+                "Yoga instructors are rarely available for weekday afternoon classes.",
+                "Fewer sessions burn more calories than daily exercise routines."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in writing this passage?</span>",
+              "options": [
+                "To argue that dietary changes are unnecessary for health.",
+                "To promote a specific yoga studio's new class schedule.",
+                "To explain a gradual approach to post-holiday fitness.",
+                "To criticize gyms for encouraging unsustainable trends."
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Understanding Landslide and Flood Risk in Mountainous Regions",
+            "text": "<p>Communities located near steep, forested slopes face a combination of hazards that rarely occur in isolation, since heavy rainfall capable of triggering a landslide is very often the same rainfall responsible for downstream flooding. Researchers studying these events have increasingly moved away from treating landslides and floods as separate categories of natural disaster, arguing instead that the two are frequently linked through a single underlying cause: prolonged or unusually intense rainfall that <b>saturates</b> soil beyond its capacity to hold water, at which point gravity, rather than the rain itself, becomes the immediate trigger for slope failure.</p><p>Soil saturation does not happen instantly, which is part of why early warning systems increasingly track cumulative rainfall over several days rather than the intensity of any single storm. A relatively modest rainstorm falling on already-saturated ground can trigger a landslide that a storm of similar or even greater intensity would not cause on dry soil, meaning that rainfall totals from the preceding week are sometimes a better predictor of landslide risk than the rainfall total of the triggering storm itself. <b>This distinction</b>, while seemingly technical, has practical consequences for how warnings are issued and how much lead time residents actually receive.</p><p>Deforestation compounds this risk considerably, since tree roots play a significant structural role in binding soil particles together and slowing the rate at which water infiltrates the ground. Slopes that have been cleared for agriculture or development, research consistently shows, experience landslides at meaningfully higher rates than comparable slopes that retain their original vegetation cover, even when rainfall amounts are held constant across both types of terrain. This has led some regional governments to restrict construction on steep slopes altogether, though enforcement of such restrictions varies considerably and is sometimes undermined by short-term economic pressure to develop available land.</p><p>Once a landslide reaches a river or stream — which happens more often than many residents assume, given how frequently slope failures occur near waterways in mountainous terrain — it can temporarily block the channel, creating what geologists call a landslide dam. These natural dams are frequently unstable, and when they eventually fail, the water and debris held behind them are released suddenly, sometimes producing floods considerably more destructive than would have occurred from rainfall alone, since the resulting surge combines fast-moving water with large volumes of accumulated sediment and debris.</p><p>Community preparedness in landslide-prone regions has, in recent years, shifted correspondingly from a narrow focus on flood-specific measures — such as levees and drainage channels — toward more <b>integrated</b> approaches that account for both hazards simultaneously. Evacuation routes are now more frequently planned with slope stability in mind, not just flood elevation, since a route that avoids low-lying flood zones may nonetheless cross terrain vulnerable to a landslide triggered by the very same storm.</p><p>Some rural communities, lacking the resources for sophisticated monitoring equipment, have instead adopted simpler observational practices, training residents to recognize early warning signs such as new cracks in the ground, tilting trees, or sudden changes in the clarity of stream water — indicators that, while less precise than instrumented monitoring, have in several documented cases provided enough advance notice for successful evacuation before a slope failure occurred.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 2 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q6, R2Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực tiếp có sẵn trong bài đọc:<ul><li>Với <b>R2Q2</b>, quét từ khóa <i>\"track rainfall over several days\"</i> ở đoạn 2 để thấy lý do: độ ẩm/sự bão hòa của đất tích tụ dần dần, nên một trận mưa nhỏ trên nền đất ẩm vẫn đủ kích hoạt sạt lở (soil saturation builds gradually, so a modest storm on wet ground can trigger a landslide).</li><li>Với <b>R2Q6</b>, quét từ khóa <i>\"deforested slopes\"</i> ở đoạn 3 để định vị lý do: rễ cây giúp liên kết các hạt đất và làm chậm tốc độ nước ngấm vào đất — vai trò này bị mất đi khi rừng bị chặt phá (tree roots bind soil and slow infiltration, a role lost when cleared).</li><li>Với <b>R2Q9</b>, quét từ khóa <i>\"landslide dam\"</i> ở đoạn 4 để thấy hậu quả khi đập sạt lở bị vỡ: nước và bùn đá xả ra đột ngột, đôi khi gây ra lũ lụt nghiêm trọng phía hạ lưu (water and debris are released suddenly, sometimes causing severe flooding).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q4, R2Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q4</b>, từ <strong>\"saturates\"</strong> ở đoạn 1 được dùng để chỉ việc mưa làm đất ngấm đẫm, vượt quá khả năng giữ nước của đất. Từ này đồng nghĩa với làm đầy/làm ướt sũng hoàn toàn (fills completely).</li><li>Với <b>R2Q8</b>, từ <strong>\"integrated\"</strong> ở đoạn 5 mô tả các hệ thống cảnh báo tích hợp/kết hợp cả hai nguy cơ sạt lở và lũ lụt. Từ này đồng nghĩa với kết hợp (combined).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q5):</b> Đọc quét các biện pháp chuẩn bị phòng chống nguy cơ sạt lở ở đoạn 5: theo dõi lượng mưa tích lũy (tracking cumulative rainfall totals), tập huấn dấu hiệu cảnh báo cho dân cư (training residents on warning signs) và quy hoạch tuyến đường sơ tán dựa trên độ ổn định của sườn dốc (planning slope-aware evacuation routes). Chi tiết \"lắp đặt cảm biến đất vệ tinh trên toàn quốc\" là phương án <i>không được đề cập</i>.</li><li><b>Dạng câu hỏi Quy chiếu (R2Q3):</b> Tập trung vào cụm từ <strong>\"This distinction\"</strong> ở đoạn 2. Đọc ngược về câu phía trước: câu trước phân biệt sự khác nhau giữa tổng lượng mưa tích lũy từ các ngày trước (preceding rainfall) và lượng mưa của riêng trận bão trực tiếp gây ra (triggering-storm rainfall). Cụm \"This distinction\" quy chiếu thẳng đến sự phân biệt này.</li><li><b>Dạng câu hỏi Ý chính (R2Q1) và Thái độ tác giả (R2Q7):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu đoạn 1 và đoạn cuối bài: bài viết giải thích sự liên quan chặt chẽ giữa sạt lở và lũ lụt do có chung nguyên nhân là mưa lớn kéo dài, từ đó công tác chuẩn bị hiện nay phải bao quát cả hai mối nguy này (Landslides and floods often share a single cause of prolonged rainfall, so preparedness now covers both). Tác giả thể hiện thái độ khách quan, khoa học khi trình bày mối liên hệ này (objective, presenting the link as well-supported scientific understanding).</li><li><b>Dạng câu hỏi Suy luận (R2Q10):</b> Đọc đoạn 5 về việc quy hoạch tuyến đường sơ tán. Việc tính đến độ ổn định của sườn dốc khi lập tuyến đường sơ tán cho phép suy luận rằng: một tuyến đường tránh được vùng ngập lũ vẫn có thể băng qua khu vực nguy cơ bị sạt lở đất (a route avoiding flood zones may still cross terrain vulnerable to landslides).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành trước các câu hỏi định vị rõ ràng như <b>Từ vựng</b> (R2Q4, R2Q8) và <b>Quy chiếu</b> (R2Q3). Tiếp theo, sử dụng kỹ thuật đọc quét nhanh để hoàn thành các câu <b>Chi tiết</b> (R2Q2, R2Q6, R2Q9) và câu hỏi <b>Loại trừ</b> (R2Q5). Cuối cùng, dựa trên mạch liên kết logic toàn bài để chọn đáp án cho các câu đòi hỏi tư duy cao gồm <b>Suy luận</b> (R2Q10), <b>Ý chính</b> (R2Q1) và <b>Thái độ của tác giả</b> (R2Q7).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Landslides and floods often share a single cause of prolonged rainfall, so preparedness now covers both.",
+                "Modern warning systems now predict landslides with almost complete accuracy in every region.",
+                "Deforestation alone explains nearly every landslide and flood recorded in mountainous regions worldwide.",
+                "Landslide dams are the leading cause of most major floods across mountainous terrain today."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do early warning systems track rainfall over several days rather than a single storm's intensity?</span>",
+              "options": [
+                "Cumulative rainfall figures are simply easier for residents to understand than storm data.",
+                "Single storms rarely produce enough rainfall to affect soil conditions at all.",
+                "Soil saturation builds gradually, so a modest storm on wet ground can trigger a landslide.",
+                "Single-storm intensity cannot be measured accurately with any current monitoring technology."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"This distinction\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "rural versus urban evacuation planning",
+                "preceding rainfall versus triggering-storm rainfall",
+                "landslide dams versus river channels",
+                "vegetated versus deforested slopes"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"saturates\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "dries out",
+                "moistens lightly",
+                "fills completely",
+                "erodes slowly"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a way communities prepare for landslide risk?</span>",
+              "options": [
+                "planning slope-aware evacuation routes",
+                "installing satellite soil sensors nationwide",
+                "tracking cumulative rainfall totals",
+                "training residents on warning signs"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>Based on the passage, why do deforested slopes experience landslides at higher rates than vegetated slopes?</span>",
+              "options": [
+                "Tree roots bind soil and slow infiltration, a role lost when cleared.",
+                "Deforested slopes always receive more total rainfall than forested slopes.",
+                "Government restrictions apply only to slopes that remain forested.",
+                "Deforested slopes sit at higher elevations than forested slopes generally."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the relationship between landslides and floods?</span>",
+              "options": [
+                "dismissive of community-level preparedness efforts as ineffective",
+                "skeptical that any real link between the hazards exists",
+                "alarmist, stressing worst outcomes without discussing preparedness",
+                "objective, presenting the link as well-supported scientific understanding"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"integrated\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "combined",
+                "outdated",
+                "simplified",
+                "separated"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happens when a landslide dam eventually fails?</span>",
+              "options": [
+                "Surrounding vegetation regrows more quickly than on other slopes.",
+                "Water and debris are released suddenly, sometimes causing severe flooding.",
+                "Governments are required to rebuild the waterway immediately after.",
+                "The river channel becomes permanently blocked from further flow."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about why evacuation routes now account for slope stability?</span>",
+              "options": [
+                "Flood elevation data is generally unreliable in most mountainous regions.",
+                "Landslides only occur in areas that are also flood-prone.",
+                "Slope stability is easier to measure than flood risk in general.",
+                "A route avoiding flood zones may still cross terrain vulnerable to landslides."
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Persistence of the Ten-Percent Brain Myth",
+            "text": "<p>Few claims about human biology have proven as <b>durable</b>, or as thoroughly contradicted by evidence, as the assertion that people use only ten percent of their brains. Despite decades of neuroscientific research demonstrating otherwise, the notion continues to circulate in popular culture, occasionally resurfacing in films, self-help literature, and casual conversation as though <b>it</b> were an established scientific fact rather than a persistent misconception whose origins remain, even now, somewhat murky to historians of science.</p><p>Where exactly the myth originated is itself a matter of some dispute, though several plausible sources have been proposed over the years. Some historians trace it to a misreading of early twentieth-century neurological research, in which scientists — working with far more limited imaging technology than exists today — observed that only a fraction of neurons appeared active during any single simple task, a finding since shown to reflect the brain's efficient allocation of resources rather than any genuine underutilization of overall capacity. Others attribute the claim's popularization less to scientific misreading and more to self-help authors and motivational speakers, who found the notion of vast untapped mental potential rhetorically useful regardless of its accuracy.</p><p>Modern neuroimaging has since made the myth considerably harder to sustain, whatever its origin. Techniques such as functional MRI, which track blood flow and metabolic activity across the brain in near real time, reveal that virtually all regions show measurable activity over the course of a normal day, even if not every region is maximally active during any single given moment. Furthermore, patients who have suffered damage to even seemingly small areas of brain tissue frequently experience significant and often permanent impairment, a pattern that would be difficult to explain if ninety percent of the brain were, as the myth implies, functionally expendable.</p><p>Evolutionary considerations offer a further line of argument against the myth, one that some researchers find more persuasive than the neuroimaging evidence alone. The human brain, despite constituting only a small fraction of total body mass, consumes a disproportionately large share of the body's total energy budget — a metabolic cost that natural selection would be unlikely to have preserved across many generations had ninety percent of that costly tissue been providing no functional benefit whatsoever. This argument does not by itself prove that every neuron is essential at every moment, but it does suggest that large-scale, permanent underutilization would have carried an evolutionary cost difficult to justify.</p><p>Why the myth persists despite this accumulated evidence is a separate question from whether it is true, and one that some cognitive scientists find nearly as interesting as the original claim itself. Part of the explanation may lie in the appeal of the idea itself: the notion that untapped potential lies <b>dormant</b> within nearly everyone offers a more hopeful, motivating narrative than the comparatively mundane reality that most people already use the great majority of their brain, most of the time, simply not all of it at once for any single task. Whether correcting the myth actually diminishes its motivational appeal, or whether the two can coexist without contradiction, remains an open question that popular science communicators continue to grapple with.</p><p>What the myth ultimately illustrates, beyond its own specific inaccuracy, is a broader pattern in how scientific misconceptions take hold and endure: a claim need not be true, or even plausible under close scrutiny, to become deeply embedded in popular understanding, provided it offers a narrative more satisfying than the more complicated, less dramatic truth it displaces.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 3 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q5):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực tiếp có sẵn trong bài đọc:<ul><li>Với <b>R3Q1</b>, quét đoạn 2 để thấy nguồn gốc của lầm tưởng 10%: xuất phát từ việc hiểu sai các nghiên cứu thần kinh đầu thế kỷ 20 về mức độ kích hoạt của neuron (A misunderstanding of early research on neuron activation levels).</li><li>Với <b>R3Q5</b>, quét từ khóa <i>\"energy consumption\"</i> ở đoạn 4 để thấy góc nhìn sinh học tiến hóa: chọn lọc tự nhiên khó có thể duy trì một cơ quan tiêu tốn quá nhiều năng lượng mà không mang lại giá trị/lợi ích gì (Natural selection would unlikely preserve costly tissue providing no benefit).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q4, R3Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q4</b>, từ <strong>\"durable\"</strong> ở đoạn 1 được dùng để mô tả một quan niệm tồn tại dai dẳng qua nhiều thập kỷ dù đã bị bác bỏ. Từ này đồng nghĩa với lâu bền, kéo dài (long-lasting).</li><li>Với <b>R3Q9</b>, từ <strong>\"dormant\"</strong> ở đoạn 5 được dùng để chỉ phần não bộ ở trạng thái không hoạt động/nghỉ ngơi. Ngữ cảnh này sát nghĩa nhất với không hoạt động (inactive).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q6):</b> Đọc quét các bằng chứng chống lại lầm tưởng 10% được đề cập trong bài: tổn thương diện tích nhỏ gây suy giảm chức năng lớn (đoạn 3), fMRI cho thấy hầu hết các vùng đều hoạt động (đoạn 3), và mức tiêu thụ năng lượng cao của bộ não (đoạn 4). Chi tiết \"các cuộc khảo sát cho thấy hầu hết mọi người đã bác bỏ quan niệm này\" là phương án <i>không hề được đề cập</i>.</li><li><b>Dạng câu hỏi Quy chiếu (R3Q3):</b> Tập trung vào đại từ <strong>\"it\"</strong> ở câu cuối đoạn 1. Đọc ngược về câu trước: câu trước khẳng định về quan niệm sai lầm cho rằng con người chỉ dùng 10% bộ não. Đại từ \"it\" quy chiếu thẳng đến khẳng định phổ biến này (The widespread assertion that humans use ten percent of brain power).</li><li><b>Dạng câu hỏi Ý chính (R3Q2), Suy luận (R3Q7) và Kết luận / Thái độ (R3Q8, R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt) toàn bài:<ul><li>Với <b>R3Q2</b>, ý chính xuyên suốt là: dù bằng chứng khoa học đã hoàn toàn bác bỏ, lầm tưởng này vẫn tiếp tục phổ biến rộng rãi (Scientific evidence disproves the myth, but its popularity endures).</li><li>Với <b>R3Q7</b>, việc hình ảnh học thần kinh không xóa bỏ được lầm tưởng này cho thấy sức hút của nó đến từ mong muốn tin vào tiềm năng to lớn của bản thân (hopeful narrative) hơn là dựa vào bằng chứng.</li><li>Với <b>R3Q8</b>, đoạn cuối khẳng định lầm tưởng 10% cho thấy một niềm tin vẫn có thể sống tốt trong văn hóa đại chúng mà không cần phải đúng sự thật (a claim can endure in popular belief without needing to be true).</li><li>Với <b>R3Q10</b>, thái độ của tác giả là phân tích, khách quan (Analytical) khi vừa chỉ ra các bằng chứng phản bác, vừa giải thích lý do quan niệm này tồn tại dai dẳng.</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi có vị trí định vị rõ ràng như <b>Từ vựng</b> (R3Q4, R3Q9) và <b>Quy chiếu</b> (R3Q3). Tiếp theo, dùng kỹ thuật đọc quét nhanh để hoàn thành các câu <b>Chi tiết</b> (R3Q1, R3Q5) và câu hỏi <b>Loại trừ</b> (R3Q6). Cuối cùng, tổng hợp lập luận toàn bài để chốt chính xác các câu hỏi tư duy tổng hợp gồm <b>Suy luận</b> (R3Q7), <b>Ý chính</b> (R3Q2), <b>Kết luận</b> (R3Q8) và <b>Thái độ của tác giả</b> (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what led to the initial emergence of the ten-percent myth?</span>",
+              "options": [
+                "A misunderstanding of early research on neuron activation levels.",
+                "A deliberate attempt by self-help authors to deceive consumers.",
+                "An inaccurate translation of twentieth-century medical journals.",
+                "A flawed brain-imaging study that was later officially retracted."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Scientific evidence disproves the myth, but its popularity endures.",
+                "Modern neuroimaging was created specifically to counter brain myths.",
+                "Evolutionary biology fails to account for human brain energy use.",
+                "Motivational speakers invented the myth strictly for financial gain."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 1 refers to _______.</span>",
+              "options": [
+                "The ongoing debate among historians of cognitive science.",
+                "The widespread assertion that humans use ten percent of brain power.",
+                "The general field of modern neuroscientific research today.",
+                "The general fascination with biology found in popular culture."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"durable\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "short-lived",
+                "widely doubted",
+                "long-lasting",
+                "easily proven"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the brain's disproportionate energy consumption suggest about the myth?</span>",
+              "options": [
+                "The brain's energy use has no bearing on evolutionary reasoning at all.",
+                "Energy consumption data cannot be measured accurately in modern neuroscience.",
+                "Natural selection would unlikely preserve costly tissue providing no benefit.",
+                "The brain actually consumes very little of the body's total energy."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> presented as evidence against the ten-percent myth?</span>",
+              "options": [
+                "damage to small brain areas causing significant impairment",
+                "fMRI showing activity across virtually all brain regions",
+                "surveys showing most people already reject the myth",
+                "the brain's disproportionately high energy consumption"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about why neuroimaging evidence alone has not fully eliminated the myth?</span>",
+              "options": [
+                "Evolutionary arguments have completely replaced neuroimaging as the accepted proof.",
+                "The myth's appeal may rest more on its hopeful narrative than on evidence.",
+                "Most people have never been exposed to any neuroimaging findings at all.",
+                "Neuroimaging technology remains too imprecise for most researchers to trust."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the final paragraph, what does the ten-percent myth ultimately illustrate?</span>",
+              "options": [
+                "that a claim can endure in popular belief without needing to be true",
+                "that self-help literature is generally more accurate than academic research",
+                "that neuroscientists rarely agree on the origins of popular misconceptions",
+                "that brain-imaging technology has resolved every major neuroscience debate"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"dormant\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "damaged",
+                "expanding",
+                "inactive",
+                "exhausted"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the ten-percent brain myth?</span>",
+              "options": [
+                "Sympathetic, holding out hope that the claim may be validated.",
+                "Indignant, condemning those who continue to spread the misconception.",
+                "Analytical, examining its flaws alongside reasons for its persistence.",
+                "Dismissive, refusing to discuss the myth's impact on popular culture."
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Rebuilding After the Storm: An Island Community's Long Recovery",
+            "text": "<p>Not only did the typhoon that struck the island destroy the majority of its fishing fleet, but it also, in ways that took considerably longer to become apparent, damaged the underlying economic and social structures that had sustained the community for generations — a slower, less visible form of harm that some disaster researchers argue ultimately proves more consequential than the storm's immediate physical destruction, even though media coverage typically fades long before this second, quieter phase of damage fully plays out.</p><p>Initial recovery efforts, predictably enough, concentrated on the most visible needs: clearing debris, restoring electricity, and rebuilding damaged homes, tasks that international aid organizations are generally well equipped to address within the first several weeks following a disaster of this scale. What proved considerably harder to restore, however, was the informal economic network that had underpinned the island's fishing industry long before the storm — relationships between boat owners, processors, and buyers built up over years and, in some cases, decades, none of which could simply be rebuilt on the same timeline as a physical structure, however sophisticated the reconstruction effort.</p><p>Government disaster relief funding, while substantial in absolute terms, was allocated according to a formula that some economists have since argued failed to account adequately for <b>this</b> distinction between physical and relational capital, since funding formulas of this kind are typically designed around measurable losses — destroyed boats, damaged buildings — rather than the far less <b>quantifiable</b> erosion of trust and established working relationships that disasters of this scale routinely cause but that rarely appear in any standard damage assessment. Whether revised formulas incorporating this relational dimension would meaningfully improve outcomes remains a matter some policy researchers continue to debate, absent clear evidence from comparable cases elsewhere.</p><p>Migration patterns following the storm further complicated recovery, since a meaningful share of working-age residents, faced with an uncertain timeline for economic recovery, chose to relocate to the mainland in search of steadier employment rather than wait for the fishing industry to fully recover. This outmigration, while entirely rational from an individual household's perspective, arguably slowed the very recovery those departing residents might otherwise have contributed to, since a smaller working-age population left the aging fleet of remaining fishermen struggling to rebuild the informal networks that outmigration itself had further weakened — an unintended, self-reinforcing dynamic that few initial relief plans had anticipated.</p><p>Some outside observers, drawing on the island's difficult experience, have proposed that future disaster relief frameworks ought to incorporate explicit provisions for relational and economic capital rather than focusing narrowly on physical reconstruction, arguing that failing to do so risks repeating the same slow, quiet erosion documented here in future disasters elsewhere. Whether such reforms will materialize, and whether they would meaningfully alter recovery outcomes even if adopted, remains genuinely uncertain, and reasonable disaster-policy analysts continue to disagree on both points.</p><p>Years after the storm, the island's fishing industry has partially recovered, though most residents interviewed describe the community as functioning differently than it did before — smaller, somewhat less <b>cohesive</b>, and, according to several long-time fishermen, permanently altered in ways that no amount of reconstruction funding, however generously allocated, could have fully reversed.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 4 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R4Q1, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để xác định vị trí dữ kiện chính xác trong bài đọc:<ul><li>Với <b>R4Q1</b>, quét đoạn 1 để tìm loại thiệt hại hệ trọng hơn phá hủy tức thời: sự tổn hại chậm hơn đối với cấu trúc kinh tế và xã hội theo thời gian (the slower damage to economic and social structures over time).</li><li>Với <b>R4Q5</b>, quét từ khóa <i>\"government relief funding\"</i> ở đoạn 3 để thấy lý do quỹ cứu trợ chưa tính đến vốn quan hệ: do công thức tài trợ thường chỉ thiết kế dựa trên thiệt hại vật chất, có thể đo lường được (designed around measurable, physical losses).</li><li>Với <b>R4Q8</b>, quét đoạn 5 để tìm đề xuất cho khuôn khổ cứu trợ tương lai: tích hợp các điều khoản rõ ràng cho vốn quan hệ và kinh tế (incorporating explicit provisions for relational and economic capital).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q4, R4Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q4</b>, từ <strong>\"quantifiable\"</strong> ở đoạn 3 mô tả các tổn thất có thể cân đo đếm được như thuyền hay nhà cửa bị hỏng. Từ này đồng nghĩa với có thể đo lường được (capable of being measured).</li><li>Với <b>R4Q9</b>, từ <strong>\"cohesive\"</strong> ở đoạn 6 mô tả một cộng đồng gắn kết, đoàn kết chặt chẽ. Từ này đồng nghĩa với thống nhất, gắn kết (unified).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q6):</b> Đọc quét nỗ lực phục hồi ban đầu ở đoạn 2: dọn dẹp mảnh vỡ (clearing debris), khôi phục điện (restoring electricity), và dựng lại nhà cửa (rebuilding damaged residential homes). Chi tiết \"cải cách công thức tài trợ thiên tai quốc gia\" là phương án <i>không thuộc giai đoạn phục hồi ban đầu</i>.</li><li><b>Dạng câu hỏi Quy chiếu (R4Q3):</b> Tập trung vào đại từ <strong>\"this\"</strong> ở đoạn 3. Đọc ngược câu ngay phía trước để thấy từ này quy chiếu thẳng đến sự phân biệt giữa tổn thất vật chất và sự suy giảm vốn quan hệ (the distinction between physical losses and relational capital erosion).</li><li><b>Dạng câu hỏi Ý chính (R4Q2), Suy luận (R4Q7) và Thái độ tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt) toàn bài:<ul><li>Với <b>R4Q2</b>, chủ đề xuyên suốt bài viết là: thiệt hại kinh tế và mối quan hệ diễn ra chậm hơn của trận bão hóa ra lại khó khắc phục hơn nhiều so với thiệt hại vật chất ban đầu (The storm's slower relational and economic damage proved harder to repair than physical destruction).</li><li>Với <b>R4Q7</b>, từ đoạn 4 có thể suy luận: việc di cư ra ngoài và các mạng lưới liên kết bị suy yếu tác động qua lại lẫn nhau, làm chậm hơn nữa tiến trình phục hồi ngành ngư nghiệp.</li><li>Với <b>R4Q10</b>, tác giả thể hiện sự không chắc chắn (genuinely uncertain), trình bày cuộc thảo luận như một vấn đề chưa có hồi kết giữa các nhà phân tích chính sách.</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành trước các câu hỏi định vị rõ ràng như <b>Từ vựng</b> (R4Q4, R4Q9) và <b>Quy chiếu</b> (R4Q3). Tiếp theo, sử dụng kỹ thuật đọc quét nhanh để giải quyết nhóm câu hỏi <b>Chi tiết</b> (R4Q1, R4Q5, R4Q8) và câu hỏi <b>Loại trừ</b> (R4Q6). Cuối cùng, tổng hợp lập luận toàn bài để chốt đáp án chính xác cho các câu tư duy cao gồm <b>Suy luận</b> (R4Q7), <b>Ý chính</b> (R4Q2) và <b>Thái độ của tác giả</b> (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what form of harm does the author argue proved more consequential than the storm's immediate destruction?</span>",
+              "options": [
+                "the loss of the island's entire electrical grid infrastructure",
+                "the slower damage to economic and social structures over time",
+                "the temporary halt of international news coverage",
+                "the destruction of homes located along the coastline"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Outmigration is the only meaningful factor determining an island community's long-term recovery.",
+                "The storm's slower relational and economic damage proved harder to repair than physical destruction.",
+                "International aid organizations failed entirely to address the island's most urgent physical needs.",
+                "Government funding formulas are always the primary obstacle to effective disaster recovery."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "the total amount of government relief funding allocated",
+                "the number of boats destroyed during the typhoon",
+                "the timeline international organizations used for debris removal",
+                "the distinction between physical losses and relational capital erosion"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"quantifiable\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "deliberately hidden from view",
+                "impossible to measure",
+                "rapidly changing over time",
+                "capable of being measured"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, why did government relief funding fail to account for relational capital?</span>",
+              "options": [
+                "Funding formulas are typically designed around measurable, physical losses.",
+                "The government intentionally excluded fishermen from relief funding entirely.",
+                "Relational capital had already been fully restored before funding arrived.",
+                "International aid organizations refused to share relevant damage data."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as part of initial recovery efforts?</span>",
+              "options": [
+                "reforming national disaster funding formulas",
+                "restoring electricity to the island",
+                "rebuilding damaged residential homes",
+                "clearing debris from damaged areas"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the relationship between outmigration and the fishing industry's recovery?</span>",
+              "options": [
+                "Outmigration and weakened networks reinforced each other, slowing recovery further.",
+                "Residents who left the island always returned once the fishing industry recovered.",
+                "Outmigration had no measurable effect on the island's fishing industry at all.",
+                "The fishing industry recovered fastest specifically because young workers had left."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do some outside observers propose for future disaster relief frameworks?</span>",
+              "options": [
+                "relocating entire island populations before storms strike",
+                "focusing exclusively on physical reconstruction going forward",
+                "eliminating government funding formulas for fishing communities entirely",
+                "incorporating explicit provisions for relational and economic capital"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"cohesive\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "expanding",
+                "unified",
+                "divided",
+                "declining"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall stance toward whether future disaster relief reforms will be adopted?</span>",
+              "options": [
+                "dismissive, treating the entire reform debate as irrelevant to real outcomes",
+                "genuinely uncertain, presenting the debate as unresolved among policy analysts",
+                "strongly opposed to any changes in current relief funding formulas",
+                "firmly confident that reforms will be adopted across all disaster-prone regions"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your friend, Sarah, who is planning to visit your country for a month.</p> She has asked you for some advice before her trip. Read part of her email below.",
+          "content": "<p class='mb-1'>I'm so excited to be visiting your country for a whole month, but I have no idea what to bring or what to do while I'm there.</p><ul><li>Tell her what she should bring for her trip</li><li>Recommend the best places she should visit</li><li>Suggest some activities she could take part in</li></ul>",
+          "description": "Write an email responding to Sarah. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><p>Đây là dạng <strong>Informal Email</strong> (Thư thân mật) vì người viết cho bạn bè, nên văn phong cần gần gũi, tự nhiên. Đề bài yêu cầu bạn tư vấn ba nội dung chính: những thứ cần mang theo, những địa điểm tốt nhất nên ghé thăm, và những hoạt động nên tham gia. Bài viết cần đạt tối thiểu <strong>120 từ</strong> và phải trả lời đầy đủ cả ba nội dung được gợi ý.</p><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Sarah,</li><li><strong>Opening:</strong> Bày tỏ sự vui mừng và dẫn vào chủ đề. Ví dụ: I'm thrilled that you're coming to visit for a whole month, let me give you some tips to help you prepare.</li><li><strong>Body 1:</strong> Những thứ cần mang theo. Ví dụ: In terms of what to bring, you should pack light, comfortable clothes as well as a good pair of walking shoes.</li><li><strong>Body 2:</strong> Địa điểm tốt nhất nên đến. Ví dụ: As for places to visit, I highly recommend the old town, which is full of historic architecture and local charm.</li><li><strong>Body 3:</strong> Hoạt động nên tham gia. Ví dụ: You should also try some outdoor activities, such as cycling around the lake or joining a local cooking class.</li><li><strong>Closing & Sign-off:</strong> Kết thư và mong gặp lại. Ví dụ: I can't wait to see you soon. Best wishes, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng động từ khuyết thiếu (should, could) khi đưa ra lời khuyên và gợi ý. Nên đa dạng hoá từ vựng, tránh lặp lại từ \"visit\" hay \"bring\" quá nhiều lần. Mỗi đoạn nên tập trung vào một nội dung để bố cục rõ ràng.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Pack light:</strong> Đóng gói gọn nhẹ</li><li><strong>Historic architecture:</strong> Kiến trúc lịch sử</li><li><strong>Local cuisine:</strong> Ẩm thực địa phương</li><li><strong>Sightseeing:</strong> Tham quan ngắm cảnh</li><li><strong>Outdoor activities:</strong> Hoạt động ngoài trời</li><li><strong>Tourist attraction:</strong> Điểm thu hút du lịch</li><li><strong>Essential items:</strong> Vật dụng cần thiết</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>In terms of / As for:</strong> Về mặt / Còn về việc</li><li><strong>Also / In addition:</strong> Ngoài ra / Bên cạnh đó</li><li><strong>Besides:</strong> Bên cạnh đó</li><li><strong>Finally:</strong> Cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I'm so excited that you're finally visiting:</strong> Tôi rất vui khi cuối cùng bạn cũng đến thăm</li><li><strong>I'm sure you'll have an amazing time:</strong> Tôi chắc chắn bạn sẽ có khoảng thời gian tuyệt vời</li><li><strong>I can't wait to show you around:</strong> Tôi không thể chờ để dẫn bạn đi tham quan</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Sử dụng ngôn ngữ quá trang trọng như \"Dear Sir/Madam\" thay vì xưng hô thân mật với bạn bè.</li><li>Không trả lời đầy đủ cả ba nội dung được gợi ý trong đề bài.</li><li>Liệt kê thông tin rời rạc mà không có sự liên kết giữa các câu.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã đề cập đủ những thứ cần mang, địa điểm và hoạt động chưa.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 120 từ.</li><li>Xem lại cách xưng hô và văn phong có phù hợp với thư thân mật hay không.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy viết như thể bạn đang thực sự tư vấn cho một người bạn thân sắp đến thăm đất nước mình. Sự chân thành và thông tin cụ thể sẽ giúp bài viết trở nên sinh động và hữu ích hơn.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "opinion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>In recent years, an increasing number of countries have been investing heavily in alternative energy sources such as solar, wind, and hydroelectric power.</p><p class='mb-1'>While this shift towards alternative energy is often praised for its environmental benefits, some people argue that it also brings certain drawbacks that should not be overlooked.</p><p class='mb-1'><strong>Do you think the increasing use of alternative energy is a positive or negative development? Give reasons for your answer.</strong></p>",
+          "description": "Write an essay to an educated reader to give your opinion on whether the increasing use of alternative energy is a positive or negative development. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><p>Đây là dạng bài <strong>Opinion Essay</strong> (Bài luận nêu ý kiến), yêu cầu bạn khẳng định rõ quan điểm cá nhân về việc sử dụng năng lượng thay thế ngày càng tăng là một xu hướng tích cực hay tiêu cực, kèm theo lý do và dẫn chứng cụ thể. Bài viết yêu cầu tối thiểu <strong>250 từ</strong> và cần có lập trường rõ ràng, nhất quán xuyên suốt bài viết.</p><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu chủ đề và nêu rõ quan điểm cá nhân. Ví dụ: I strongly believe that the growing use of alternative energy represents a positive development for both the environment and the global economy.</li><li><strong>Body 1:</strong> Topic sentence nêu lý do thứ nhất, giải thích, cho ví dụ. Ví dụ: Firstly, alternative energy sources significantly reduce greenhouse gas emissions, helping to slow down the effects of climate change.</li><li><strong>Body 2:</strong> Topic sentence nêu lý do thứ hai, giải thích, cho ví dụ. Ví dụ: Secondly, investing in renewable energy creates numerous job opportunities in emerging industries such as solar panel manufacturing.</li><li><strong>Conclusion:</strong> Khẳng định lại quan điểm. Ví dụ: In conclusion, I firmly believe that the shift towards alternative energy is a positive development that benefits both the planet and society as a whole.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng thì Hiện tại đơn để diễn đạt sự thật và xu hướng chung. Mỗi đoạn thân bài nên phát triển ý bằng cách giải thích và đưa ví dụ cụ thể để tăng tính thuyết phục. Câu chủ đề ở phần mở bài cần nêu rõ lập trường của người viết ngay từ đầu.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Renewable energy:</strong> Năng lượng tái tạo</li><li><strong>Greenhouse gas emissions:</strong> Khí thải nhà kính</li><li><strong>Fossil fuels:</strong> Nhiên liệu hoá thạch</li><li><strong>Sustainable development:</strong> Phát triển bền vững</li><li><strong>Solar panel:</strong> Tấm pin năng lượng mặt trời</li><li><strong>Climate change:</strong> Biến đổi khí hậu</li><li><strong>Energy consumption:</strong> Tiêu thụ năng lượng</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly / Secondly:</strong> Thứ nhất / Thứ hai (Liệt kê ý)</li><li><strong>Moreover / Furthermore:</strong> Hơn nữa (Thêm ý)</li><li><strong>For example / For instance:</strong> Ví dụ như (Đưa ví dụ)</li><li><strong>As a result:</strong> Kết quả là (Nguyên nhân - kết quả)</li><li><strong>In my opinion:</strong> Theo quan điểm của tôi</li><li><strong>In conclusion / To sum up:</strong> Tóm lại (Kết luận)</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Clean energy sources:</strong> Thay cho \"alternative energy\".</li><li><strong>A beneficial trend / a step forward:</strong> Thay cho \"a positive development\".</li><li><strong>Transitioning to renewables:</strong> Thay cho \"increasing use of alternative energy\".</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>I firmly believe that...:</strong> Dùng để khẳng định quan điểm mạnh mẽ ngay từ đầu.</li><li><strong>It cannot be denied that...:</strong> Dùng để nhấn mạnh một sự thật hiển nhiên.</li><li><strong>Compared to traditional energy sources, ... proves to be more advantageous:</strong> Dùng khi so sánh năng lượng thay thế với năng lượng truyền thống.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không nêu rõ quan điểm cá nhân ngay từ phần mở bài.</li><li>Thiếu ví dụ cụ thể để minh hoạ cho các luận điểm, khiến bài viết chung chung.</li><li>Đưa ra lập luận mâu thuẫn với quan điểm đã nêu ở đầu bài.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem quan điểm có được duy trì nhất quán xuyên suốt bài viết không.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 250 từ.</li><li>Xem lại các từ nối đã được sử dụng hợp lý giữa các đoạn chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy nêu rõ lập trường cá nhân ngay từ đầu và duy trì nhất quán trong suốt bài viết. Sự rõ ràng trong lập luận cùng với ví dụ thực tế sẽ giúp bài viết thuyết phục hơn.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "movies",
+            "pets"
+          ],
+          "questions": [
+            "What kind of movies do you enjoy watching?",
+            "How often do you go to the cinema or watch movies at home?",
+            "Who do you usually watch movies with, and why?",
+            "Do you have any pets, or would you like to have one?",
+            "What do you think are the benefits of keeping pets?",
+            "Do you think keeping pets requires a lot of responsibility?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần 1 kéo dài 3 phút với 6 câu hỏi, kiểm tra khả năng giao tiếp xã hội tự nhiên của bạn.</li><li><strong>Topic A (Phim ảnh):</strong> Câu 1-3 hỏi về sở thích thể loại phim, tần suất xem phim và người cùng xem - kiểm tra khả năng miêu tả sở thích cá nhân.</li><li><strong>Topic B (Nuôi thú cưng):</strong> Câu 4-6 hỏi về việc nuôi thú cưng, lợi ích và trách nhiệm khi nuôi - kiểm tra khả năng đưa ra ý kiến và lý giải.</li><li>Tiêu chí chấm điểm gồm: Fluency, Vocabulary, Grammar, Pronunciation.</li><li>Nên phân bổ khoảng 25-35 giây mỗi câu, cân bằng thời gian giữa Topic A và Topic B.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>ARE</strong> (Answer - Reason - Example) để câu trả lời có chiều sâu.</li><li><strong>Ví dụ Topic A:</strong> \"I really enjoy watching action and comedy movies, because they help me relax after a long day of studying.\"</li><li><strong>Ví dụ Topic B:</strong> \"I have a dog at home, and I think keeping pets brings a lot of joy and companionship to a family.\"</li><li>Luôn tự hỏi Why?/How? sau khi trả lời để mở rộng ý.</li><li>Dùng câu chuyển ý mượt mà khi chuyển từ Topic A sang Topic B, ví dụ: \"Apart from watching movies, I also enjoy spending time with animals at home.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định, dùng từ đệm như \"well\", \"actually\" để tránh khoảng lặng dài.</li><li>Về thì: dùng Hiện tại đơn cho sở thích (I usually watch...), Hiện tại hoàn thành khi nói về kinh nghiệm nuôi thú cưng (I have had a cat for three years).</li><li>Nếu bí từ, hãy diễn giải, ví dụ thay \"plot twist\" bằng \"an unexpected change in the story\".</li><li>Từ vựng Topic A: \"a great way to unwind\" (cách tuyệt vời để thư giãn), \"box office hit\" (phim ăn khách), \"gripping storyline\" (cốt truyện lôi cuốn).</li><li>Từ vựng Topic B: \"a loyal companion\" (người bạn trung thành), \"to take care of\" (chăm sóc), \"a sense of responsibility\" (tinh thần trách nhiệm).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"to be a fan of\" - là người hâm mộ của</li><li>\"a form of entertainment\" - một hình thức giải trí</li><li>\"to lose track of time\" - quên mất thời gian</li><li>\"to bond with an animal\" - gắn kết với một con vật</li><li>\"emotional support\" - hỗ trợ tinh thần</li><li>\"a time-consuming commitment\" - một cam kết tốn thời gian</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"Firstly / Secondly\" - Thứ nhất / Thứ hai, dùng để liệt kê ý</li><li>\"In addition\" - Thêm vào đó, dùng để bổ sung ý</li><li>\"However\" - Tuy nhiên, dùng khi đối lập ý</li><li>\"As a result\" - Kết quả là, dùng nêu hệ quả</li><li>\"For example\" - Ví dụ như, dùng khi đưa ra minh chứng</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"Personally, I think...\" - ví dụ: \"Personally, I think movies are a great way to learn about different cultures.\" (Cá nhân tôi nghĩ...)</li><li>\"In my opinion...\" - ví dụ: \"In my opinion, pets can teach children responsibility.\" (Theo ý kiến của tôi...)</li><li>\"From my point of view...\" - ví dụ: \"From my point of view, keeping a pet requires careful consideration.\" (Theo quan điểm của tôi...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes/No\" rồi im lặng mà không giải thích thêm - lỗi nghiêm trọng nhất.</li><li>Với Topic A: chỉ nói tên thể loại phim mà không giải thích lý do yêu thích.</li><li>Với Topic B: trả lời chung chung \"I like pets\" mà không nêu lợi ích hay trách nhiệm cụ thể.</li><li>Chia sai thì khi kể về kinh nghiệm nuôi thú cưng.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu giờ: \"That's an interesting question, let me think for a second.\"</li><li>Nếu quên từ, hãy mô tả đặc điểm thay vì dừng lại giữa chừng.</li><li>Với Topic A, nếu quên tên thể loại phim, có thể mô tả: \"movies that make you laugh a lot\".</li><li>Với Topic B, nếu quên từ chuyên biệt, hãy mô tả đơn giản như \"an animal that lives with a family at home\".</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây là một cuộc trò chuyện thân mật với giám khảo.</li><li>Chuyển đổi tâm thế linh hoạt khi chuyển từ Topic A sang Topic B để tránh nói lẫn lộn hai chủ đề.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố dùng từ vựng phức tạp gây vấp váp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>You and your team need to choose a farewell gift for a colleague who is retiring.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A handmade gift</li><li>Option 2: A pair of tickets to a show or event</li><li>Option 3: A book</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống xoay quanh việc chọn quà chia tay cho một đồng nghiệp sắp nghỉ hưu, với 3 lựa chọn: quà tự làm, cặp vé xem sự kiện, hoặc một cuốn sách.</li><li>Tiêu chí chấm điểm gồm Fluency, Vocabulary, Grammar và khả năng lập luận logic.</li><li>Thời gian: 4 phút, khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E</strong> (Introduction - Comparison/Body - End): giới thiệu tình huống, so sánh 3 lựa chọn, kết luận lựa chọn tốt nhất.</li><li>Option 1 (handmade gift): \"A handmade gift shows genuine effort and sincerity, making it deeply personal, though it takes time and creativity to prepare.\"</li><li>Option 2 (pair of tickets): \"A pair of tickets to a show offers a fun, shared experience, but it may not suit everyone's interests or schedule.\"</li><li>Option 3 (a book): \"A book can be a thoughtful and lasting gift, especially if it matches the colleague's interests, though it might feel less personal than a handmade item.\"</li><li>Neo lập luận vào bối cảnh mối quan hệ đồng nghiệp thực tế, ví dụ nhắc đến sở thích cá nhân của người sắp nghỉ hưu.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách biệt, ví dụ: \"Unlike a book, which is a solitary gift, a pair of tickets allows for a shared, memorable experience.\"</li><li>Về thì: dùng modal verbs (would/could) để đưa ra dự đoán, ví dụ \"This gift would leave a lasting impression on our colleague.\"</li><li>Paraphrase từ \"meaningful\" bằng \"heartfelt\" hoặc \"thoughtful\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"a token of appreciation\" - món quà thể hiện sự trân trọng</li><li>\"a lasting impression\" - ấn tượng lâu dài</li><li>\"a personal touch\" - sự chăm chút cá nhân</li><li>\"a shared experience\" - trải nghiệm chung</li><li>\"to mark the occasion\" - đánh dấu dịp đặc biệt</li><li>\"a well-deserved retirement\" - kỳ nghỉ hưu xứng đáng</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"On the other hand\" - Mặt khác, dùng để đối lập ý</li><li>\"Compared to\" - So với, dùng để so sánh</li><li>\"Nevertheless\" - Tuy nhiên, dùng khi nêu điểm bất lợi</li><li>\"Taking everything into account\" - Xét tổng thể, dùng khi kết luận</li><li>\"Similarly\" - Tương tự, dùng khi hai lựa chọn có điểm chung</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I would go for...\" - ví dụ: \"I would go for the handmade gift because it reflects genuine care.\" (Tôi sẽ chọn...)</li><li>\"If I had to choose, I'd say...\" - ví dụ: \"If I had to choose, I'd say tickets to a show would create a wonderful memory.\" (Nếu phải chọn, tôi sẽ nói...)</li><li>\"What appeals to me most is...\" - ví dụ: \"What appeals to me most is the thoughtfulness behind a handmade gift.\" (Điều hấp dẫn tôi nhất là...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"good\"/\"nice\" liên tục thay vì dùng tính từ học thuật hơn như \"sentimental\", \"practical\", \"memorable\".</li><li>Không đưa ra kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng chuyên biệt, hãy chuyển hướng sang bàn về yếu tố chi phí hoặc sở thích cá nhân của người nhận.</li><li>Dùng câu giờ: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một lựa chọn, hãy chuyển sang phân tích lựa chọn tiếp theo rồi quay lại sau.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một đồng nghiệp thân thiết đang lên kế hoạch - lựa chọn nào thể hiện sự trân trọng chân thành nhất.</li><li>Dù chọn phương án nào, vẫn nên đưa ra một gợi ý cải thiện nhỏ để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "Effective ways to stay healthy in daily life",
+          "mindmap": {
+            "title": "Ways to Stay Healthy",
+            "ideas": [
+              "Regular exercise",
+              "Eating healthy food",
+              "Managing stress effectively",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What type of exercise do you think is most effective for staying healthy?",
+            "How does stress affect a person's overall health?",
+            "Do you think young people today pay enough attention to their health?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển ý về các cách để duy trì sức khỏe tốt trong cuộc sống hằng ngày, dựa trên 3 nhánh mindmap và 1 ý tưởng cá nhân (nhánh thứ 4 có thể là \"getting enough quality sleep every night\").</li><li>Tiêu chí chấm điểm gồm Fluency, Vocabulary, Grammar, khả năng phát triển ý mạch lạc.</li><li>Thời gian 5 phút: khoảng 3-3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>FEEL</strong> (Point - Explanation - Example - Link) để phát triển từng nhánh mindmap mạch lạc.</li><li><strong>Ví dụ 1 (mở bài):</strong> \"Today, I would like to talk about some effective ways to stay healthy in our daily lives.\"</li><li><strong>Ví dụ 2 (nhánh cá nhân):</strong> \"In addition, getting enough quality sleep every night plays a crucial role in maintaining both physical and mental health.\"</li><li>Khi nói về \"Regular exercise\", nên nêu ví dụ cụ thể như đi bộ 30 phút mỗi ngày hoặc tập gym ba lần một tuần.</li><li>Bám sát mindmap để tránh lặp ý hoặc lạc đề giữa các nhánh.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng cụm từ chuyển tiếp mượt mà giữa các nhánh mindmap, ví dụ \"Moving on to my next point...\"</li><li>Về thì: dùng Hiện tại đơn cho sự thật hiển nhiên (Exercise helps...) kết hợp Hiện tại hoàn thành cho thói quen đã hình thành (I have been exercising regularly for two years).</li><li>Paraphrase từ \"healthy\" bằng \"well-being\" hoặc \"fit and active\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"a balanced lifestyle\" - lối sống cân bằng</li><li>\"to boost the immune system\" - tăng cường hệ miễn dịch</li><li>\"nutrient-rich food\" - thực phẩm giàu dinh dưỡng</li><li>\"to cope with stress\" - đối phó với căng thẳng</li><li>\"physical and mental well-being\" - sức khỏe thể chất và tinh thần</li><li>\"to prevent illness\" - phòng ngừa bệnh tật</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"To begin with\" - Trước hết, dùng khi mở đầu nhánh ý đầu tiên</li><li>\"Furthermore\" - Hơn nữa, dùng để bổ sung ý</li><li>\"Not only... but also...\" - Không chỉ... mà còn..., dùng để nhấn mạnh hai lợi ích</li><li>\"On top of that\" - Bên cạnh đó, dùng khi thêm ý mới</li><li>\"In conclusion\" - Tóm lại, dùng khi kết luận bài nói</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I firmly believe that...\" - ví dụ: \"I firmly believe that a combination of exercise and a good diet is essential for good health.\" (Tôi tin chắc rằng...)</li><li>\"It seems to me that...\" - ví dụ: \"It seems to me that stress management is often overlooked compared to diet and exercise.\" (Đối với tôi có vẻ như...)</li><li>\"There is no doubt that...\" - ví dụ: \"There is no doubt that regular exercise improves both physical and mental health.\" (Không nghi ngờ gì rằng...)</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>\"What type of exercise do you think is most effective for staying healthy?\" - Trả lời: các bài tập cardio như chạy bộ hoặc bơi lội thường được xem là hiệu quả vì tác động tốt đến tim mạch.</li><li>\"How does stress affect a person's overall health?\" - Trả lời: căng thẳng kéo dài có thể gây mất ngủ, suy giảm hệ miễn dịch và ảnh hưởng đến sức khỏe tâm lý.</li><li>\"Do you think young people today pay enough attention to their health?\" - Trả lời: một số bạn trẻ đã quan tâm hơn đến sức khỏe, nhưng vẫn còn nhiều người bỏ qua do áp lực học tập và công việc.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê ý mà không giải thích hay đưa ví dụ cụ thể, khiến bài nói thiếu chiều sâu.</li><li>Quên nhánh ý cá nhân (nhánh thứ 4) - nên chuẩn bị trước một ý tưởng riêng.</li><li>Nói quá lâu ở phần mở đầu khiến không còn thời gian trả lời follow-up questions.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ đến thói quen sinh hoạt hằng ngày của bản thân để có thêm ví dụ.</li><li>Dùng câu giờ học thuật: \"That is a complex issue. If we evaluate it from a health perspective...\"</li><li>Nếu quên từ chuyên môn, hãy dùng từ đồng nghĩa đơn giản hoặc mô tả ngắn gọn thay vì dừng lại.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ thực tế từ góc độ sức khỏe cá nhân - vì sao cần kết hợp nhiều thói quen tốt thay vì chỉ dựa vào một biện pháp duy nhất.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố then chốt để đạt điểm cao, quan trọng hơn số lượng từ vựng khó.</li><li>Luôn giữ giọng nói tự tin và tích cực, vì đây là chủ đề mang tính xây dựng và hữu ích.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

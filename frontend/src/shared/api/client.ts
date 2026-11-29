@@ -60,6 +60,9 @@ const getBaseUrl = () => {
 
 export const API_BASE_URL = getBaseUrl();
 
+/** Đường dẫn tương đối `/api/...` → URL đầy đủ của backend (web cùng origin giữ nguyên; app di động / frontend khác tên miền thì gắn origin backend) */
+export const apiUrl = (path: string) => (path.startsWith('/api/') ? API_BASE_URL.replace(/\/api\/v1$/, '') + path : path);
+
 export const http = axios.create({ baseURL: API_BASE_URL, timeout: 30_000 });
 
 http.interceptors.request.use((cfg) => {

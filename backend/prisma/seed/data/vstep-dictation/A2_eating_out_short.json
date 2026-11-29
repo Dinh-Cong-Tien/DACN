@@ -1,0 +1,164 @@
+{
+  "id": "A2_eating_out_short",
+  "title": "A2 Eating Out",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_eating_out_short.mp3"
+  },
+  "duration": 54.25,
+  "total": 19,
+  "segments": [
+    {
+      "id": 1,
+      "start": 1,
+      "end": 2.44,
+      "en": "Hello.",
+      "vi": "Xin chào quý khách.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 3.08,
+      "end": 3.56,
+      "en": "Hi.",
+      "vi": "Chào anh.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 3.88,
+      "end": 5.48,
+      "en": "A table for two, please.",
+      "vi": "Cho chúng tôi một bàn hai người nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 5.88,
+      "end": 8.92,
+      "en": "Of course. Over here, please, is the menu.",
+      "vi": "Vâng ạ. Mời anh chị qua bên này, thực đơn đây ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 9.32,
+      "end": 9.96,
+      "en": "Thank you.",
+      "vi": "Cảm ơn anh.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 12.84,
+      "end": 14.2,
+      "en": "Are you ready to order?",
+      "vi": "Anh chị gọi món được chưa ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 14.92,
+      "end": 15.96,
+      "en": "Yes, we are.",
+      "vi": "Rồi anh.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 16.44,
+      "end": 18.52,
+      "en": "What would you like for your starter?",
+      "vi": "Anh chị dùng món khai vị gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 18.92,
+      "end": 21.4,
+      "en": "I'd like French onion soup, please.",
+      "vi": "Cho tôi súp hành kiểu Pháp nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 22.28,
+      "end": 25.4,
+      "en": "And I'll have a tomato salad, please.",
+      "vi": "Còn tôi lấy salad cà chua.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 27.01,
+      "end": 28.37,
+      "en": "And for your main course?",
+      "vi": "Còn món chính thì sao ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 29.57,
+      "end": 35.33,
+      "en": "I'm not sure. I don't know whether to have the steak or Thai chicken.",
+      "vi": "Tôi chưa chắc lắm. Không biết nên gọi bít tết hay gà kiểu Thái.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 35.97,
+      "end": 39.49,
+      "en": "Oh, I'd like the Thai chicken and rice, please.",
+      "vi": "À, cho tôi gà kiểu Thái với cơm nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 39.49,
+      "end": 40.4,
+      "en": "Oh, okay.",
+      "vi": "À, vậy à.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 40.7,
+      "end": 41.41,
+      "en": "Me too.",
+      "vi": "Thế tôi cũng gọi món đó.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 41.81,
+      "end": 44.69,
+      "en": "So that's two Thai chicken and rice.",
+      "vi": "Vậy là hai phần gà kiểu Thái với cơm.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 45.33,
+      "end": 46.61,
+      "en": "What would you like to drink?",
+      "vi": "Anh chị uống gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 47.09,
+      "end": 53.5,
+      "en": "I'll have a fresh orange juice, and I'd like some mineral water, please.",
+      "vi": "Cho tôi một ly nước cam tươi, còn tôi lấy nước khoáng nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 53.97,
+      "end": 55.25,
+      "en": "Okay. Thank you.",
+      "vi": "Vâng. Cảm ơn anh chị.",
+      "canSkip": false
+    }
+  ]
+}

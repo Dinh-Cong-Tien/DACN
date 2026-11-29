@@ -1,0 +1,228 @@
+{
+  "id": "a1-test2-p1",
+  "title": "A1 Lunch, Home And Presents",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/a1-test2-p1.mp3"
+  },
+  "duration": 130.64,
+  "total": 27,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.4,
+      "end": 3.58,
+      "en": "1. What did Jill have for lunch?",
+      "vi": "1. Jill đã ăn gì vào bữa trưa?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 6.98,
+      "end": 11.1,
+      "en": "Did you have a good lunch, Jill? Yes, it was ok.",
+      "vi": "Bữa trưa ngon không, Jill? Ừ, cũng được.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 11.86,
+      "end": 15.02,
+      "en": "What did you have? I had some soup.",
+      "vi": "Cậu ăn gì thế? Tớ ăn súp.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 15.3,
+      "end": 20.14,
+      "en": "Only soup? No, I had an apple after the soup.",
+      "vi": "Chỉ có súp thôi à? Không, ăn súp xong tớ ăn thêm một quả táo.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 20.18,
+      "end": 23.74,
+      "en": "Oh. I had some sandwiches and a cake.",
+      "vi": "Ồ. Tớ thì ăn mấy cái bánh sandwich và một cái bánh ngọt.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 27.31,
+      "end": 29.75,
+      "en": "2. Where does Bill live?",
+      "vi": "2. Bill sống ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 33.07,
+      "end": 34.55,
+      "en": "Where do you live, Bill?",
+      "vi": "Cậu sống ở đâu, Bill?",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 34.91,
+      "end": 38.71,
+      "en": "I live next to the playground and a shop.",
+      "vi": "Tớ sống cạnh sân chơi và một cửa hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 38.99,
+      "end": 42.23,
+      "en": "A toy shop? No, a bookshop.",
+      "vi": "Cửa hàng đồ chơi à? Không, hiệu sách.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 42.75,
+      "end": 45.35,
+      "en": "Do you like reading? Yes, I do.",
+      "vi": "Cậu có thích đọc sách không? Có, tớ thích.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 48.83,
+      "end": 53.19,
+      "en": "3. What did Jim's grandmother give him for his birthday?",
+      "vi": "3. Bà của Jim đã tặng cậu ấy gì vào ngày sinh nhật?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 56.82,
+      "end": 60.3,
+      "en": "Was it your birthday last week, Jim? Yes, it was.",
+      "vi": "Tuần trước là sinh nhật cậu à, Jim? Ừ, đúng rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 60.74,
+      "end": 63.58,
+      "en": "Did you get any presents? Yes, I did.",
+      "vi": "Cậu có được quà không? Có chứ.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 63.94,
+      "end": 68.94,
+      "en": "I got a new bike from my grandmother, some CDs and a sweater.",
+      "vi": "Tớ được bà tặng một chiếc xe đạp mới, rồi còn mấy đĩa CD và một chiếc áo len nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 69.46,
+      "end": 74.3,
+      "en": "Did your parents give you the CDs? No, they gave me the sweater.",
+      "vi": "Bố mẹ cậu tặng đĩa CD à? Không, bố mẹ tặng tớ áo len.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 74.74,
+      "end": 77.98,
+      "en": "And who gave you the CDs? My grandfather.",
+      "vi": "Thế ai tặng đĩa CD? Ông tớ.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 81.63,
+      "end": 84.07,
+      "en": "4. Where is Mary going?",
+      "vi": "4. Mary đang đi đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 87.47,
+      "end": 90.63,
+      "en": "Are you going to town, Mary? Yes, I am.",
+      "vi": "Cậu đi vào thị trấn à, Mary? Ừ, đúng rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 91.07,
+      "end": 95.51,
+      "en": "Are you going to the library? No, I'm going to the cinema.",
+      "vi": "Cậu đến thư viện à? Không, tớ đi xem phim.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 95.87,
+      "end": 99.99,
+      "en": "The ABC cinema? No, the park cinema.",
+      "vi": "Rạp ABC à? Không, rạp Park.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 100.27,
+      "end": 103.43,
+      "en": "Oh. Enjoy the film. Thanks.",
+      "vi": "Ồ. Xem phim vui nhé. Cảm ơn cậu.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 107.32,
+      "end": 110.32,
+      "en": "5. Which is Daisy's new pet?",
+      "vi": "5. Con vật cưng mới của Daisy là con gì?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 113.72,
+      "end": 116,
+      "en": "I got a new pet yesterday.",
+      "vi": "Hôm qua tớ có thêm một con vật cưng mới.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 116.68,
+      "end": 121.36,
+      "en": "Another dog? No, my dad didn't want another dog.",
+      "vi": "Lại một con chó nữa à? Không, bố tớ không muốn nuôi thêm chó.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 121.96,
+      "end": 123.2,
+      "en": "So what did you get?",
+      "vi": "Thế cậu nuôi con gì?",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 123.64,
+      "end": 127.68,
+      "en": "I wanted a rabbit, but the shop didn't have any.",
+      "vi": "Tớ muốn nuôi thỏ, nhưng cửa hàng lại hết thỏ.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 128.12,
+      "end": 131.04,
+      "en": "So what did you get? A parrot.",
+      "vi": "Vậy cuối cùng cậu nuôi con gì? Một con vẹt.",
+      "canSkip": false
+    }
+  ]
+}

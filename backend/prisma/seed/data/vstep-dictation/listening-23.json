@@ -1,0 +1,812 @@
+{
+  "id": "listening-23",
+  "title": "Listening 23",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-23/part1-2.mp3"
+  },
+  "duration": 480.61,
+  "total": 100,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.16,
+      "end": 5.04,
+      "en": "Conversation 1. I've been reading your personal statement, Paul.",
+      "vi": "Đoạn hội thoại 1. Tôi đã đọc bản tự thuật của em rồi, Paul.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 5.52,
+      "end": 8.96,
+      "en": "First, let's talk about your work experience in South America.",
+      "vi": "Trước hết, chúng ta hãy nói về kinh nghiệm làm việc của em ở Nam Mỹ.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 9.28,
+      "end": 12.56,
+      "en": "What took you there? Was it to gain more fluency in Spanish?",
+      "vi": "Điều gì đã đưa em đến đó? Có phải để nói tiếng Tây Ban Nha trôi chảy hơn không?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 12.96,
+      "end": 20.48,
+      "en": "Well, as I'm combining Spanish with Latin American studies, my main idea was to find out more about the way people lived there.",
+      "vi": "Dạ, vì em học kết hợp tiếng Tây Ban Nha với ngành Nghiên cứu Mỹ Latinh, nên ý định chính của em là tìm hiểu thêm về cách người dân ở đó sống.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 20.8,
+      "end": 23.36,
+      "en": "My spoken Spanish was already pretty good, in fact.",
+      "vi": "Thực ra tiếng Tây Ban Nha của em lúc đó đã khá tốt rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 23.76,
+      "end": 26,
+      "en": "So you weren't too worried about language barriers?",
+      "vi": "Vậy em không lo lắm về rào cản ngôn ngữ nhỉ?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 26.46,
+      "end": 31.18,
+      "en": "No. In fact, I ended up teaching English there, although that wasn't my original choice of work.",
+      "vi": "Dạ không. Thật ra rốt cuộc em lại đi dạy tiếng Anh ở đó, dù đó không phải công việc em định chọn ban đầu.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 31.34,
+      "end": 34.3,
+      "en": "I see. How did you find out about all this?",
+      "vi": "Tôi hiểu. Làm sao em biết đến những chương trình này?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 34.78,
+      "end": 38.78,
+      "en": "I found an agency that runs all kinds of voluntary projects in South America.",
+      "vi": "Em tìm được một tổ chức chuyên tổ chức đủ loại dự án tình nguyện ở Nam Mỹ.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 39.02,
+      "end": 40.06,
+      "en": "What kind of work?",
+      "vi": "Là loại công việc nào?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 40.62,
+      "end": 42.5,
+      "en": "Well, there were several possibilities.",
+      "vi": "Dạ, có nhiều lựa chọn.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 42.51,
+      "end": 44.78,
+      "en": "You mean construction engineering work?",
+      "vi": "Ý em là công việc xây dựng à?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 45.1,
+      "end": 48.14,
+      "en": "Yes. Getting involved in building projects was an option.",
+      "vi": "Vâng. Tham gia các dự án xây dựng cũng là một lựa chọn.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 48.54,
+      "end": 54.79,
+      "en": "Then there was tourism, taking tourists for walks around the volcanoes, which I actually chose to do.",
+      "vi": "Rồi còn du lịch, dẫn khách đi bộ quanh các ngọn núi lửa, và đó là công việc em chọn làm.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 54.79,
+      "end": 56.87,
+      "en": "And then there was work with local farmers.",
+      "vi": "Và còn có việc làm cùng nông dân địa phương nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 57.51,
+      "end": 60.63,
+      "en": "But you didn't continue with that project? Why not?",
+      "vi": "Nhưng em không tiếp tục dự án đó à? Tại sao không?",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 61.51,
+      "end": 63.99,
+      "en": "Because I never really knew whether I'd be needed or not.",
+      "vi": "Vì em chưa bao giờ biết chắc là họ có cần mình hay không.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 64.63,
+      "end": 68.23,
+      "en": "I'd thought it might be difficult physically, but I was certainly fit enough.",
+      "vi": "Em từng nghĩ nó có thể vất vả về thể lực, nhưng em chắc chắn đủ khỏe.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 68.79,
+      "end": 72.3,
+      "en": "No, I wanted to do something that had more of a proper structure to it.",
+      "vi": "Không, em muốn làm việc gì đó có cấu trúc bài bản hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 72.35,
+      "end": 74.87,
+      "en": "I suppose I get demotivated otherwise.",
+      "vi": "Em nghĩ nếu không thì em sẽ dễ nản.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 75.59,
+      "end": 77.9,
+      "en": "What do you think you learned from your experience?",
+      "vi": "Em nghĩ mình đã học được gì từ trải nghiệm đó?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 78.07,
+      "end": 81.03,
+      "en": "It must have been a great opportunity to examine community life.",
+      "vi": "Chắc hẳn đó là cơ hội tuyệt vời để tìm hiểu đời sống cộng đồng.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 81.51,
+      "end": 85.03,
+      "en": "Yes, but it was difficult at first to be accepted by the locals.",
+      "vi": "Dạ đúng, nhưng lúc đầu rất khó để được người dân địa phương chấp nhận.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 85.35,
+      "end": 89.5,
+      "en": "It was a very remote village and some of them were reluctant to speak to me,",
+      "vi": "Đó là một ngôi làng rất xa xôi và một số người ngại nói chuyện với em,",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 89.55,
+      "end": 93.6,
+      "en": "although they were always interested in my clothes and how much I had to pay for them.",
+      "vi": "dù họ luôn tò mò về quần áo của em và em phải trả bao nhiêu tiền cho chúng.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 93.61,
+      "end": 97.11,
+      "en": "Well, that's understandable. Yes, but things soon improved.",
+      "vi": "Cũng dễ hiểu thôi. Vâng, nhưng mọi chuyện nhanh chóng khá hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 97.43,
+      "end": 104.55,
+      "en": "What struck me was that when people became more comfortable with me and less suspicious, we really connected with each other in a meaningful way.",
+      "vi": "Điều khiến em ấn tượng là khi mọi người thấy thoải mái hơn với em và bớt nghi ngờ, chúng em thực sự gắn kết với nhau một cách ý nghĩa.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 104.79,
+      "end": 105.99,
+      "en": "You made good friends?",
+      "vi": "Em có kết bạn thân không?",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 106.31,
+      "end": 108.47,
+      "en": "Yes, with two of the families in particular.",
+      "vi": "Có ạ, đặc biệt là với hai gia đình.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 108.71,
+      "end": 112.63,
+      "en": "Good. What about management? Did you have a project manager?",
+      "vi": "Tốt. Còn về công tác quản lý thì sao? Em có người quản lý dự án không?",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 112.71,
+      "end": 115.83,
+      "en": "Yes, and he gave me lots of advice and guidance.",
+      "vi": "Có ạ, và anh ấy cho em rất nhiều lời khuyên và hướng dẫn.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 116.31,
+      "end": 118.07,
+      "en": "And was he good at managing, too?",
+      "vi": "Vậy anh ấy quản lý cũng giỏi chứ?",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 118.39,
+      "end": 120.07,
+      "en": "That wasn't his strong point.",
+      "vi": "Đó không phải điểm mạnh của anh ấy.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 121.35,
+      "end": 125.91,
+      "en": "I think he was often more interested in the academic side of things than filing reports.",
+      "vi": "Em nghĩ anh ấy thường quan tâm đến mặt học thuật hơn là việc lập báo cáo.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 126.55,
+      "end": 127.99,
+      "en": "He was a bit of a dreamer.",
+      "vi": "Anh ấy hơi mơ mộng một chút.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 129.11,
+      "end": 130.31,
+      "en": "And did you have a contract?",
+      "vi": "Thế em có hợp đồng không?",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 130.79,
+      "end": 136.39,
+      "en": "I had to stay for a minimum of three months. My parents were surprised when I asked to stay longer.",
+      "vi": "Em phải ở lại tối thiểu ba tháng. Bố mẹ em rất ngạc nhiên khi em xin ở lại lâu hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 136.39,
+      "end": 139.03,
+      "en": "Six months in the end. I was so happy there.",
+      "vi": "Cuối cùng là sáu tháng. Em đã rất hạnh phúc ở đó.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 139.43,
+      "end": 142.55,
+      "en": "And did anything on the administration side of things surprise you?",
+      "vi": "Vậy có điều gì về mặt hành chính khiến em ngạc nhiên không?",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 143.03,
+      "end": 144.79,
+      "en": "What was the food and lodging like?",
+      "vi": "Ăn ở thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 145.11,
+      "end": 150.63,
+      "en": "Simple, but there was plenty to eat and I only paid 7 dollars a day for that, which was amazing, really.",
+      "vi": "Đơn giản thôi, nhưng có rất nhiều đồ ăn và em chỉ phải trả 7 đô la một ngày, thật sự là tuyệt vời.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 151.11,
+      "end": 153.909,
+      "en": "And they gave me all the equipment I needed, even a laptop.",
+      "vi": "Và họ cung cấp cho em mọi thiết bị cần thiết, thậm chí cả máy tính xách tay.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 154.15,
+      "end": 155.59,
+      "en": "You didn't expect that then?",
+      "vi": "Vậy là em không ngờ tới à?",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 155.75,
+      "end": 158.71,
+      "en": "No. Well, I look forward to hearing more.",
+      "vi": "Dạ không. Vâng, tôi rất mong được nghe thêm.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 161.03,
+      "end": 161.83,
+      "en": "Conversation 2.",
+      "vi": "Đoạn hội thoại 2.",
+      "canSkip": true
+    },
+    {
+      "id": 46,
+      "start": 164.08,
+      "end": 170.4,
+      "en": "Hi Yun. As you know, I've asked you here today to discuss the future of our Self Access Centre.",
+      "vi": "Chào Yun. Như em biết, hôm nay tôi mời em đến đây để bàn về tương lai của Trung tâm Tự học của chúng ta.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 171.12,
+      "end": 177.36,
+      "en": "We have to decide what we want to do about this very important resource for our English language students.",
+      "vi": "Chúng ta phải quyết định sẽ làm gì với nguồn tài nguyên rất quan trọng này dành cho sinh viên tiếng Anh của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 178.48,
+      "end": 181.44,
+      "en": "So can you tell me what the students think about this?",
+      "vi": "Vậy em có thể cho tôi biết sinh viên nghĩ gì về việc này không?",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 181.76,
+      "end": 185.28,
+      "en": "Well, from the students point of view, we would like to keep it.",
+      "vi": "Dạ, xét từ góc nhìn của sinh viên thì chúng em muốn giữ lại ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 185.68,
+      "end": 188.85,
+      "en": "The majority of students say that they enjoy using it",
+      "vi": "Đa số sinh viên nói rằng các bạn thích dùng",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 188.9,
+      "end": 196.05,
+      "en": "because it provides a variation on the classroom routine and they see it as a pretty major component of their course.",
+      "vi": "vì nó tạo sự thay đổi so với thói quen trên lớp và các bạn coi nó là một phần khá quan trọng trong khóa học.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 196.61,
+      "end": 201.73,
+      "en": "But we would like to see some improvements to the equipment, particularly the computers.",
+      "vi": "Nhưng chúng em muốn thấy một số cải tiến về trang thiết bị, đặc biệt là máy tính.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 202.13,
+      "end": 205.73,
+      "en": "There aren't enough for one each at the moment and we always have to share.",
+      "vi": "Hiện giờ không đủ để mỗi người một máy, nên lúc nào chúng em cũng phải dùng chung.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 206.29,
+      "end": 211.59,
+      "en": "Well, yes, the teachers agree that it is a very valuable resource but one thing",
+      "vi": "Vâng, các giáo viên đồng ý rằng đây là nguồn tài nguyên rất giá trị, nhưng có một điều",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 211.6,
+      "end": 216.61,
+      "en": "we have noticed is that a lot of the students are using it to check their personal emails.",
+      "vi": "chúng tôi để ý là nhiều sinh viên dùng nó để kiểm tra email cá nhân.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 217.01,
+      "end": 224.27,
+      "en": "We don't want to stop you students using it, but we think the computers should be used as a learning resource, not for emails.",
+      "vi": "Chúng tôi không muốn ngăn các em sử dụng, nhưng chúng tôi cho rằng máy tính nên được dùng làm công cụ học tập chứ không phải để xem email.",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 225.07,
+      "end": 233.15,
+      "en": "Some of us also think that we could benefit a lot more by relocating the Self Access Centre to the main university library building.",
+      "vi": "Một số người trong chúng tôi cũng nghĩ rằng sẽ có lợi hơn nhiều nếu chuyển Trung tâm Tự học sang tòa nhà thư viện chính của trường đại học.",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "start": 233.55,
+      "end": 235.79,
+      "en": "How do you think the students would feel about that, Jun?",
+      "vi": "Jun, em nghĩ sinh viên sẽ cảm thấy thế nào về điều đó?",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "start": 236.27,
+      "end": 243.47,
+      "en": "Well, the library is big enough to incorporate the Self Access Centre, but it wouldn't be like a class activity anymore.",
+      "vi": "Dạ, thư viện đủ rộng để chứa Trung tâm Tự học, nhưng nó sẽ không còn giống một hoạt động trên lớp nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "start": 244.11,
+      "end": 248.59,
+      "en": "Our main worry would be not being able to go to a teacher for advice.",
+      "vi": "Điều chúng em lo nhất là không thể tìm giáo viên để xin lời khuyên.",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "start": 249.47,
+      "end": 255.47,
+      "en": "I'm sure there would be plenty of things to do, but we really need teachers to help us choose the best activities.",
+      "vi": "Em chắc là sẽ có nhiều việc để làm, nhưng chúng em thực sự cần giáo viên giúp chọn những hoạt động phù hợp nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "start": 255.95,
+      "end": 261.2,
+      "en": "Well, there would still be a teacher present and he or she would guide the activities of the students.",
+      "vi": "Vâng, vẫn sẽ có giáo viên có mặt và thầy hoặc cô sẽ hướng dẫn các hoạt động của sinh viên.",
+      "canSkip": false
+    },
+    {
+      "id": 63,
+      "start": 261.31,
+      "end": 263.23,
+      "en": "We wouldn't just leave them to get on with it.",
+      "vi": "Chúng tôi sẽ không để các em tự làm hết.",
+      "canSkip": false
+    },
+    {
+      "id": 64,
+      "start": 263.31,
+      "end": 267.47,
+      "en": "Yes, but I think the students would be much happier keeping the existing set up.",
+      "vi": "Vâng, nhưng em nghĩ sinh viên sẽ vui hơn nhiều nếu giữ nguyên cách sắp xếp hiện tại.",
+      "canSkip": false
+    },
+    {
+      "id": 65,
+      "start": 268.19,
+      "end": 274.75,
+      "en": "They really like going to the Self Access Centre with their teacher and staying together as a group to do activities.",
+      "vi": "Các bạn rất thích đến Trung tâm Tự học cùng giáo viên và ở lại với nhau theo nhóm để làm các hoạt động.",
+      "canSkip": false
+    },
+    {
+      "id": 66,
+      "start": 275.59,
+      "end": 280.23,
+      "en": "If we could just improve the resources and facilities, I think it would be fine.",
+      "vi": "Nếu chỉ cần cải thiện tài nguyên và cơ sở vật chất thì em nghĩ như vậy là ổn rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 67,
+      "start": 280.63,
+      "end": 282.39,
+      "en": "Is the cost going to be a problem?",
+      "vi": "Chi phí có phải là vấn đề không?",
+      "canSkip": false
+    },
+    {
+      "id": 68,
+      "start": 282.63,
+      "end": 287.47,
+      "en": "It's not so much the expense that I'm worried about and we've certainly got room to do it,",
+      "vi": "Tôi không lo lắm về chi phí và chắc chắn là chúng ta có đủ chỗ để làm,",
+      "canSkip": false
+    },
+    {
+      "id": 69,
+      "start": 287.5,
+      "end": 292.87,
+      "en": "but it's the problem of timetabling a teacher to be in there outside class hours.",
+      "vi": "mà vấn đề là xếp lịch cho một giáo viên có mặt ở đó ngoài giờ học.",
+      "canSkip": false
+    },
+    {
+      "id": 70,
+      "start": 293.51,
+      "end": 300.55,
+      "en": "If we're going to spend a lot of money on equipment and resources, we really need to make sure that everything is looked after properly.",
+      "vi": "Nếu chúng ta định chi nhiều tiền cho thiết bị và tài nguyên, chúng ta thực sự cần đảm bảo mọi thứ được trông nom cẩn thận.",
+      "canSkip": false
+    },
+    {
+      "id": 71,
+      "start": 301.5,
+      "end": 305.66,
+      "en": "Anyway, let's make some notes to see just what needs doing to improve the centre.",
+      "vi": "Dù sao thì, chúng ta hãy ghi chú lại để xem cần làm gì để cải thiện trung tâm.",
+      "canSkip": false
+    },
+    {
+      "id": 72,
+      "start": 307.9,
+      "end": 308.86,
+      "en": "Conversation 3.",
+      "vi": "Đoạn hội thoại 3.",
+      "canSkip": true
+    },
+    {
+      "id": 73,
+      "start": 310.62,
+      "end": 320.7,
+      "en": "For the second in our series about locally run businesses, we meet Simon Wynridge, co founder of the hugely successful Windridge Forest Railway Park.",
+      "vi": "Trong tập thứ hai của loạt chương trình về các doanh nghiệp do người địa phương điều hành, chúng ta gặp Simon Wynridge, đồng sáng lập Công viên Đường sắt Rừng Windridge vô cùng thành công.",
+      "canSkip": false
+    },
+    {
+      "id": 74,
+      "start": 320.94,
+      "end": 326.78,
+      "en": "Welcome Simon. Now perhaps you can begin by telling us a little bit about how it all started.",
+      "vi": "Xin chào Simon. Bây giờ có lẽ anh có thể bắt đầu bằng việc kể một chút về mọi chuyện đã bắt đầu như thế nào.",
+      "canSkip": false
+    },
+    {
+      "id": 75,
+      "start": 327.59,
+      "end": 338.15,
+      "en": "Well, during the 1970s, my wife Liz and I had just acquired 80 acres of sheep farming land and we decided to settle down and have children.",
+      "vi": "Vâng, vào những năm 1970, vợ tôi là Liz và tôi vừa mua được 80 mẫu đất chăn cừu và chúng tôi quyết định ổn định cuộc sống và có con.",
+      "canSkip": false
+    },
+    {
+      "id": 76,
+      "start": 338.79,
+      "end": 342.47,
+      "en": "Pretty soon we had a daughter Sarah and a son Duncan.",
+      "vi": "Chẳng bao lâu chúng tôi có con gái Sarah và con trai Duncan.",
+      "canSkip": false
+    },
+    {
+      "id": 77,
+      "start": 343.03,
+      "end": 345.03,
+      "en": "The place was wonderful for the kids.",
+      "vi": "Nơi này thật tuyệt vời cho bọn trẻ.",
+      "canSkip": false
+    },
+    {
+      "id": 78,
+      "start": 345.27,
+      "end": 352.47,
+      "en": "They particularly loved trains and gradually built up an enormous network of miniature railway track.",
+      "vi": "Chúng đặc biệt thích tàu hỏa và dần dần xây dựng nên một mạng lưới đường ray mô hình khổng lồ.",
+      "canSkip": false
+    },
+    {
+      "id": 79,
+      "start": 353.52,
+      "end": 358.6,
+      "en": "I began to develop larger scale models of locomotives, but we didn't think anything more of it",
+      "vi": "Tôi bắt đầu làm những mô hình đầu máy có quy mô lớn hơn, nhưng chúng tôi không nghĩ gì thêm",
+      "canSkip": false
+    },
+    {
+      "id": 80,
+      "start": 358.7,
+      "end": 364.88,
+      "en": "until I went on a trip to a theme park near Birmingham and decided we could do a much better job.",
+      "vi": "cho đến khi tôi đi thăm một công viên giải trí gần Birmingham và quyết định rằng chúng tôi có thể làm tốt hơn nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 81,
+      "start": 365.76,
+      "end": 373.2,
+      "en": "So we set up a small one ourselves based on the miniature railway and we opened to the public for just a month that year,",
+      "vi": "Thế là chúng tôi tự lập một công viên nhỏ dựa trên đường ray mô hình và mở cửa đón khách chỉ trong một tháng năm đó,",
+      "canSkip": false
+    },
+    {
+      "id": 82,
+      "start": 373.3,
+      "end": 381.84,
+      "en": "1984 in July, our driest month because our children said they didn't want our guests to have a miserable wet visit.",
+      "vi": "tháng Bảy năm 1984, tháng khô ráo nhất của chúng tôi, vì các con tôi nói chúng không muốn khách của mình phải có một chuyến thăm mưa gió khó chịu.",
+      "canSkip": false
+    },
+    {
+      "id": 83,
+      "start": 383.15,
+      "end": 387.39,
+      "en": "I dealt with park business and Liz carried on with the farm work.",
+      "vi": "Tôi lo công việc của công viên còn Liz tiếp tục làm việc ở trang trại.",
+      "canSkip": false
+    },
+    {
+      "id": 84,
+      "start": 388.67,
+      "end": 392.19,
+      "en": "It soon became clear that we were onto a winner.",
+      "vi": "Chẳng mấy chốc đã rõ là chúng tôi đang đi đúng hướng.",
+      "canSkip": false
+    },
+    {
+      "id": 85,
+      "start": 392.35,
+      "end": 398.65,
+      "en": "We began to extend the railway track and lay it among more interesting landscape by planting trees,",
+      "vi": "Chúng tôi bắt đầu kéo dài đường ray và đặt nó giữa những khung cảnh thú vị hơn bằng cách trồng cây,",
+      "canSkip": false
+    },
+    {
+      "id": 86,
+      "start": 398.7,
+      "end": 404.59,
+      "en": "which in turn attracted more wildlife and by making cuttings through the rock.",
+      "vi": "mà điều đó lại thu hút thêm động vật hoang dã, và bằng cách đào những rãnh xuyên qua đá.",
+      "canSkip": false
+    },
+    {
+      "id": 87,
+      "start": 406.19,
+      "end": 409.74,
+      "en": "Nowadays we're open all year round and we're pleased to say that",
+      "vi": "Ngày nay chúng tôi mở cửa quanh năm và rất vui khi nói rằng",
+      "canSkip": false
+    },
+    {
+      "id": 88,
+      "start": 409.75,
+      "end": 416.48,
+      "en": "Wim Ridge is is one of the most popular visitor attractions in the area with 50,000 visitors a year.",
+      "vi": "Windridge là một trong những điểm tham quan nổi tiếng nhất trong vùng với 50.000 lượt khách mỗi năm.",
+      "canSkip": false
+    },
+    {
+      "id": 89,
+      "start": 417.04,
+      "end": 420.48,
+      "en": "A million and a half people have been through our doors since we opened.",
+      "vi": "Một triệu rưỡi người đã đến thăm kể từ khi chúng tôi mở cửa.",
+      "canSkip": false
+    },
+    {
+      "id": 90,
+      "start": 422.8,
+      "end": 429.84,
+      "en": "All these visitors mean we have had to expand our operation and it's now a truly family concern.",
+      "vi": "Với ngần ấy khách, chúng tôi phải mở rộng hoạt động và giờ đây nó thực sự là một cơ nghiệp gia đình.",
+      "canSkip": false
+    },
+    {
+      "id": 91,
+      "start": 430.64,
+      "end": 438.18,
+      "en": "I'm near to retirement age, so I only concern myself with looking after the mechanical side of things, keeping the trains going.",
+      "vi": "Tôi sắp đến tuổi nghỉ hưu nên chỉ lo phần cơ khí, giữ cho các đoàn tàu chạy tốt.",
+      "canSkip": false
+    },
+    {
+      "id": 92,
+      "start": 438.98,
+      "end": 446.74,
+      "en": "Liz now devotes all her energies to recruiting and supporting the large squadron of workers which keep the place running smoothly.",
+      "vi": "Liz giờ dồn toàn bộ tâm sức vào việc tuyển dụng và hỗ trợ đội ngũ nhân viên đông đảo giúp mọi thứ vận hành suôn sẻ.",
+      "canSkip": false
+    },
+    {
+      "id": 93,
+      "start": 447.46,
+      "end": 450.8,
+      "en": "We're really pleased that after some years away teaching,",
+      "vi": "Chúng tôi rất vui vì sau vài năm đi dạy xa nhà,",
+      "canSkip": false
+    },
+    {
+      "id": 94,
+      "start": 450.9,
+      "end": 456.38,
+      "en": "Sarah has now returned to the park and makes sure the visitors are kept fed and watered.",
+      "vi": "Sarah nay đã trở về công viên và lo việc ăn uống cho du khách.",
+      "canSkip": false
+    },
+    {
+      "id": 95,
+      "start": 456.38,
+      "end": 458.5,
+      "en": "Which keeps her pretty busy as you can imagine.",
+      "vi": "Việc đó khiến con bé khá bận rộn, như anh cũng có thể hình dung.",
+      "canSkip": false
+    },
+    {
+      "id": 96,
+      "start": 459.46,
+      "end": 466.53,
+      "en": "Our son Duncan has been a stalwart of the park for the last 10 years, taking over from me in the area of construction.",
+      "vi": "Con trai Duncan của chúng tôi là trụ cột của công viên suốt 10 năm qua, tiếp quản phần việc xây dựng từ tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 97,
+      "start": 467.17,
+      "end": 470.05,
+      "en": "And I'll say a little bit more about that in a moment.",
+      "vi": "Và tôi sẽ nói thêm một chút về việc đó ngay sau đây.",
+      "canSkip": false
+    },
+    {
+      "id": 98,
+      "start": 470.37,
+      "end": 474.93,
+      "en": "And his new wife Judith has also joined the team in charge of retail.",
+      "vi": "Còn vợ mới cưới của nó, Judith, cũng đã gia nhập đội ngũ, phụ trách mảng bán lẻ.",
+      "canSkip": false
+    },
+    {
+      "id": 99,
+      "start": 475.65,
+      "end": 478.45,
+      "en": "That's becoming a tremendous growth area for us.",
+      "vi": "Đó đang trở thành một mảng tăng trưởng rất mạnh của chúng tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 100,
+      "start": 478.77,
+      "end": 480.77,
+      "en": "A lot of people want to buy souvenirs.",
+      "vi": "Nhiều người muốn mua quà lưu niệm.",
+      "canSkip": false
+    }
+  ]
+}

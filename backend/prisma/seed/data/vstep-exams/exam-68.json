@@ -1,0 +1,622 @@
+{
+  "id": "exam-68",
+  "title": "Đề thi VLU 68",
+  "duration": 172,
+  "date": "2026-06-27",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Tran Nguyen: A Painter Who Brings Dreams to Life",
+            "text": "<p>Tran Nguyen is a painter and illustrator whose pictures look like scenes from a dream. Women, animals, stars and floating planets appear in soft, quiet landscapes, and viewers often feel that they are looking at a secret world rather than a real place. According to interviews, she was born in Can Tho, Vietnam, moved to the United States as a child and now lives in Georgia. This text looks at how her art began, how she works and why her paintings feel so dreamlike.</p><p>As a child, she became interested in art through anime, American cartoons and video games. One report says that her parents gave her a paint kit when she was five, and she began to sketch with it. She studied illustration at the Savannah College of Art and Design, graduated in 2009, and then worked as a graphic designer while taking freelance illustration jobs at night. Later she worked as a background artist on the animated series Archer. She has been a full-time freelance illustrator since 2013.</p><p>Her main materials are acrylic paint and coloured pencils on watercolour paper. She mixes the paint with water to make light washes, and she says she is more of a drawer than a painter because pencils give her <strong>precise</strong> control. She also works at night, starting to paint around ten o'clock and continuing until dawn, often while listening to audiobooks. Before she starts, she spends long hours thinking about her ideas, and these quiet sessions help her to find poetic titles and small surprising details. Together, these habits give her paintings a calm and careful look.</p><p>One of her award-winning paintings is Star Collectors, which is 48 inches wide and 48 inches tall. She worked on it for about two years, together with other jobs, and she says that the hardest part was staying <strong>motivated</strong> in the middle, when progress seemed slow. She also used bigger brushes for this large picture and often stepped back to check the whole composition. Her favourite stage is the last few days, when she improves the small details after the so-called ugly phase. In 2021 the painting won first prize in the RAYMAR Traditional Art Award at the Beautiful Bizarre Art Prize, although she says she did not enter hoping to win.</p><p>Her clients include Netflix and the World Wildlife Fund, and she has painted covers for books such as Spin the Dawn. Her first mural, painted in 2017, is about twenty feet wide and stands in a village in China, and she has also painted murals in Hawaii and California. She admires the animated films of Hayao Miyazaki, <strong>who</strong> is one of the artists she names as an inspiration, together with Gustav Klimt and Kay Nielsen. For many viewers, that mix of real and imagined is what brings her dreams to life.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu vnày, bạn nên áp dụng các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn mở đầu và đoạn kết để nắm bắt mạch nội dung chính: bài viết giới thiệu về họa sĩ minh họa Tran Nguyen, phong cách tranh mang màu sắc giấc mơ, cách cô làm việc (vẽ ban đêm, sử dụng bút màu và acrylic, kiên nhẫn với các chi tiết) cùng quá trình phát triển sự nghiệp của cô. Do đó, phương án đúng phải bao quát được bản chất tranh vẽ mang phong cách giấc mơ qua sự tỉ mỉ, làm việc kiên nhẫn ban đêm (cho R1Q1) và giới thiệu chân dung nghệ sĩ (cho R1Q10), tránh các nhận định sai lệch.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R1Q2</b>, tìm từ khóa \"as a child\" và \"become interested in art\" ở đoạn 2 để xác định cô bắt đầu qua việc xem anime, hoạt hình Mỹ và trò chơi điện tử (by watching anime and playing computer games).</li><li>Với <b>R1Q4</b>, quét từ khóa \"Star Collectors\" ở đoạn 4 để xác định thời gian hoàn thành tác phẩm này là khoảng hai năm kết hợp cùng các công việc khác (about two years while doing other jobs).</li><li>Với <b>R1Q7</b>, quét từ khóa \"when does Tran Nguyen usually paint\" hoặc đoạn 3 để thấy cô bắt đầu vẽ từ khoảng mười giờ đêm cho đến tận bình minh (from late evening until the sun rises).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R1Q3</b>, từ <strong>\"precise\"</strong> ở đoạn 3 mô tả lý do cô dùng bút chì màu vì nó mang lại sự kiểm soát chi tiết, chính xác và cẩn thận (exact and careful).</li><li>Với <b>R1Q5</b>, từ <strong>\"motivated\"</strong> ở đoạn 4 nói về giai đoạn khó khăn ở giữa bức tranh khi tiến độ chậm, đòi hỏi sự cố gắng duy trì động lực để tiếp tục (eager to continue).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Tập trung vào đại từ quan hệ <strong>\"who\"</strong> ở đoạn 5 trong câu nhắc đến đạo diễn phim hoạt hình mà cô ngưỡng mộ. Lần ngược lại danh từ chỉ người vừa được liệt kê ngay trước đó trong danh sách nguồn cảm hứng (Hayao Miyazaki).</li><li><b>Dạng câu hỏi Phủ định / Không được nhắc đến (R1Q8):</b> Đối soát kỹ từng phương án với nội dung đoạn 5. Kiểm tra các thông tin về bìa sách Spin the Dawn, các bức tranh tường ở Hawaii và California, cùng công việc cho Netflix và WWF để loại trừ các ý có thật, từ đó chọn ý về triển lãm cá nhân tại viện bảo tàng ở Barcelona (không hề được nhắc đến trong bài).</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp dữ liệu từ đoạn 3 và 4 về thói quen suy ngẫm kỹ ý tưởng, dành nhiều tháng/năm cho một tác phẩm, vượt qua giai đoạn \"ugly phase\" và làm việc tỉ mỉ để suy ra cô là người kiên nhẫn, ưu tiên sự chỉn chu, chậm rãi thay vì kết quả nhanh chóng.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R1Q2, R1Q4, R1Q7) và từ vựng (R1Q3, R1Q5) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi quy chiếu (R1Q6) và loại trừ (R1Q8). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R1Q9), ý chính (R1Q1) và mục đích tác giả (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Famous companies hire painters mainly because they finish pictures very quickly",
+                "Digital tools have replaced paint and pencils in modern book illustration",
+                "Tran Nguyen creates dreamlike paintings through patient night work and careful detail",
+                "Winning art prizes requires painting very quickly and ignoring small details"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how did Tran Nguyen first become interested in art?</span>",
+              "options": [
+                "By visiting famous museums with her school friends",
+                "By watching anime and playing computer games",
+                "By copying old paintings in a village church",
+                "By reading poems written by famous European painters"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"precise\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "extremely noisy",
+                "rather careless",
+                "highly colourful",
+                "exact and careful"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, how long did she work on Star Collectors?</span>",
+              "options": [
+                "About two years while doing other jobs",
+                "About six months while she travelled to Hawaii",
+                "A few weeks before the prize deadline",
+                "Exactly ten years without any other work"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"motivated\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "deeply worried",
+                "totally bored",
+                "eager to continue",
+                "badly prepared"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"who\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Gustav Klimt",
+                "Kay Nielsen",
+                "Tran Nguyen",
+                "Hayao Miyazaki"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, when does Tran Nguyen usually paint?</span>",
+              "options": [
+                "From late evening until the sun rises",
+                "From early morning until she leaves for work",
+                "Only at weekends when the galleries are closed",
+                "Whenever a client sends her a new request"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Book covers painted for the novel Spin the Dawn",
+                "A solo exhibition in a museum in Barcelona",
+                "Murals that she painted in Hawaii and California too",
+                "Work done for Netflix and the World Wildlife Fund"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3 and 4?</span>",
+              "options": [
+                "She never accepts commercial jobs because they interrupt her paintings",
+                "She paints at night because her studio lacks proper lighting",
+                "She is patient and prefers slow careful work to quick results",
+                "Large paintings are always finished much faster than small drawings"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To advertise a new art course for young students in Georgia",
+                "To argue that digital art is better than acrylic paint and pencils",
+                "To warn young painters about the dangers of working late at night",
+                "To introduce an artist and show how she works and creates"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Tracing the Origins and Spread of Coffee",
+            "text": "<p>Few drinks carry as many origin stories as coffee. Wild coffee plants originated in Ethiopia, but the beverage itself, which was harvested, roasted and brewed, has its roots in Yemen. The best-known legend, featuring a goatherd called Kaldi, is probably <strong>apocryphal</strong>, since it first appears in a treatise of 1671 that describes an unnamed herder, and the name Kaldi seems to be a twentieth-century invention. Another tradition credits a thirteenth-century Moroccan Sufi mystic, Sheikh Abu al-Hasan ash-Shadhili, and his disciple Omar. This passage traces how a drink with such uncertain beginnings travelled across continents.</p><p>Firm evidence appears only in the fifteenth century. No confirmed record of coffee drinking exists before then, but by the late fifteenth century the drink was well established among Sufi communities in Yemen. The plant was known in Mecca by 1414, and Sheikh Jamal-al-Din al-Dhabhani, mufti of Aden, is said to have adopted the drink around 1454. Al-Jaziri's 1587 work traced its spread from Yemen to Mecca, Cairo, Damascus, Baghdad and Constantinople. Yemen then dominated the trade until the end of the seventeenth century, and the port of Mocha was the world's only gateway for coffee.</p><p>As the drink spread, it met resistance. Coffeehouses appeared in Cairo, Aleppo and Istanbul, and the chronicler Ibrahim Peçevi dated one Istanbul coffeehouse to 1554. In 1511, a theological court in Mecca forbade coffee, but Sultan Suleiman I overturned the ban in 1524 after a fatwa from the Grand Mufti Ebussuud. Cairo instituted a similar ban in 1532, when coffeehouses and bean warehouses were sacked, and further restrictions followed under Selim II in 1567 and Murad III in 1583.</p><p>Europeans learned of coffee gradually. The German physician Leonhard Rauwolf was the first European to mention it, in Aleppo in 1573, and Prospero Alpini imported coffee into Venice from Egypt around 1580. The first European coffeehouse outside the Ottoman Empire and Malta opened in Venice in 1645, and an English one followed in Oxford in 1650. Ambassador Soleiman Agha popularised coffee in Paris in 1669 and 1670. By 1675, England had more than 3,000 coffeehouses, so the institution had <strong>proliferated</strong> far beyond Venice.</p><p>The Dutch moved coffee beyond Arabia. Pieter van den Broecke obtained bushes from Mocha in 1616, cultivation began in Ceylon in 1658, and by 1719 Java was supplying coffee to Europe. In 1720, Gabriel de Clieu brought seedlings to Martinique, <strong>whose</strong> coffee trees numbered 18,680 fifty years later. In Brazil, the first plantation was established in 1727, after Francisco de Melo Palheta smuggled seeds from French Guiana, and by 1852 Brazil had become the world's largest producer.</p><p>Vietnam's place in this story is more recent. Arabica was first imported in 1857, but nearly all of the country's coffee today is Robusta, and large-scale production began only after trade with the United States was normalised in 1995. Vietnam overtook Colombia in 1999 and reportedly held about 15 per cent of the world market by 2011. The history of coffee therefore shows a recurring pattern, in which religion, trade, empire and politics have each shaped where the drink was grown and sold.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu vnày, bạn nên áp dụng các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận của đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết tái hiện hành trình lan tỏa của cà phê từ nguồn gốc ở Yemen và Ethiopia vươn ra toàn cầu qua các tuyến đường thương mại, các lệnh cấm đoán tôn giáo và tham vọng đế quốc. Do đó, phương án đúng phải bao quát được hành trình lan rộng toàn cầu và các yếu tố lịch sử định hình nó, tránh chọn các nhận định quá hẹp hay sai lệch.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R2Q2</b>, tìm từ khóa \"Kaldi legend\" ở đoạn 1 để thấy huyền thoại này xuất hiện muộn và chỉ mô tả một người chăn cừu vô danh (It first appears late and describes an unnamed herder).</li><li>Với <b>R2Q4</b>, quét từ khóa \"port of Mocha\" ở đoạn 2 để xác định đây là cửa ngõ duy nhất trên thế giới cung cấp cà phê cho toàn cầu trong thời kỳ thống trị thương mại của Yemen (The single gateway for all coffee reaching the world).</li><li>Với <b>R2Q7</b>, quét từ khóa \"Sultan Suleiman I\" ở đoạn 3 để xác định hành động lật ngược sắc lệnh cấm uống cà phê vào năm 1524 (He overturned the prohibition against coffee drinking).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R2Q3</b>, từ <strong>\"apocryphal\"</strong> ở đoạn 1 miêu tả câu chuyện truyền thuyết về người chăn cừu Kaldi xuất hiện muộn và không có thật, mang nghĩa có độ xác thực đáng ngờ (of doubtful authenticity).</li><li>Với <b>R2Q5</b>, từ <strong>\"proliferated\"</strong> ở đoạn 4 đi kèm với con số hơn 3.000 quán cà phê ở Anh vào năm 1675, chỉ sự nhân lên và phát triển với tốc độ rất nhanh (multiplied very quickly).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung vào đại từ sở hữu <strong>\"whose\"</strong> ở đoạn 5 trong câu nói về số lượng cây cà phê tăng lên. Lần ngược lại danh từ chỉ địa danh đứng ngay trước đó (Martinique), cho thấy từ này quy chiếu về Martinique.</li><li><b>Dạng câu hỏi Phủ định / Không được nhắc đến (R2Q8):</b> Đối soát kỹ từng phương án với nội dung đoạn 5. Kiểm tra các thông tin về cây giống của Pieter van den Broecke từ Mocha, hạt cà phê bị buôn lậu sang đồn điền Brazil, và Java cung cấp cà phê cho châu Âu để loại trừ các ý có thật, từ đó chọn ý về đợt sương giá hủy hoại mùa màng ở Brazil (không hề được nhắc đến).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp dữ liệu từ đoạn 3, 4 và 5 về các lệnh cấm khắt khe từ tòa án tôn giáo nhưng cà phê vẫn tiếp tục bùng nổ, lan rộng qua thương mại và canh tác, qua đó suy ra các nỗ lực hạn chế cà phê cuối cùng đã thất bại trước sự bành trướng của thương mại.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R2Q2, R2Q4, R2Q7) và từ vựng (R2Q3, R2Q5) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi quy chiếu (R2Q6) và loại trừ (R2Q8). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R2Q9), ý chính (R2Q1) và mục đích tác giả (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Brazil invented coffee before Ethiopia and Yemen ever discovered the drink",
+                "The legend of Kaldi has been confirmed by modern archaeological evidence",
+                "The spread of coffee from Yemen followed trade routes and imperial ambitions",
+                "Governments always welcomed coffeehouses as cheap and calm meeting places everywhere"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why is the Kaldi legend probably apocryphal?</span>",
+              "options": [
+                "It first appears late and describes an unnamed herder",
+                "It was written by Sufi mystics in the thirteenth century",
+                "It comes from a Yemeni manuscript that names every goat",
+                "It contradicts the fact that coffee grew wild in Ethiopia"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"apocryphal\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "universally accepted",
+                "recently discovered",
+                "carefully recorded",
+                "of doubtful authenticity"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what was the port of Mocha?</span>",
+              "options": [
+                "The capital where the mufti of Aden received visitors",
+                "The single gateway for all coffee reaching the world",
+                "A village where the first coffeehouse of Europe opened",
+                "A Moroccan port where a Sufi mystic first tasted coffee"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"proliferated\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "decreased sharply",
+                "disappeared quietly",
+                "multiplied very quickly",
+                "remained unchanged"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whose\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Martinique",
+                "the seedlings",
+                "French Guiana",
+                "Mocha harbour"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Sultan Suleiman I do in 1524?</span>",
+              "options": [
+                "He ordered coffeehouses closed across the Ottoman empire",
+                "He overturned the prohibition against coffee drinking",
+                "He sacked the coffee warehouses of old Cairo",
+                "He wrote a treatise describing an unnamed herder"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Bushes obtained from Mocha by Pieter van den Broecke",
+                "Seeds smuggled from French Guiana to a Brazilian plantation",
+                "Java supplying coffee to Europe by the early 1700s",
+                "A frost that destroyed the Brazilian coffee harvest"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3, 4, and 5?</span>",
+              "options": [
+                "Attempts to restrict coffee failed to stop its expansion through commerce and cultivation",
+                "Coffeehouses were banned everywhere in Europe soon after they first appeared there",
+                "Only Dutch merchants carried coffee plants outside Arabia before the eighteenth century",
+                "Religious bans on coffee proved effective because Cairo sacked every single coffeehouse"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To prove that Vietnam grows better coffee than Brazil or Colombia now",
+                "To promote coffee as a healthier choice than tea or soda",
+                "To trace how coffee spread from its origins around the world",
+                "To describe the best methods for roasting and brewing coffee at home"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Reassessing the Origins of the Industrial Revolution",
+            "text": "<p>Industrialisation began in Great Britain around 1760 and had spread to continental Europe and the United States by about 1840, transforming both how goods were made and where people lived. Historians nevertheless disagree about when the process began and ended, and Clapham and Crafts argue that the changes were so gradual that the word revolution is a misnomer. This passage reassesses why Britain moved first and how far any single cause can be trusted.</p><p>One explanation begins in the countryside. The British Agricultural Revolution reportedly raised productivity, produced food surpluses and freed labour for industry, whereas per-capita food supply in much of Europe stayed flat until the late eighteenth century. Innovations such as Tull's seed drill of 1701 and Meikle's threshing machine of 1784 are often cited, although their effects were <strong>incremental</strong> rather than sudden. If farming mattered, the contribution lay in releasing workers and food rather than in creating factory machinery.</p><p>Energy offered a second benefit. Coal replaced wood and charcoal in iron smelting, since mining coal required far less labour than producing charcoal and coal was more abundant. Newcomen engines, in use before 1712, pumped water from mines and allowed deeper extraction. Watt's engine, perfected by 1778, reportedly used only about a fifth to a quarter of the coal per horsepower-hour that Newcomen's design consumed, so fuel economy improved just as mines were growing deeper.</p><p>A third argument concerns labour costs and foreign competition. <strong>[1]</strong> By 1770, British wages were reportedly about six times Indian wages, while British productivity was only about three times higher, which gave Indian cloth a substantial cost advantage. <strong>[2]</strong> That threat helps to explain the Calico Acts of 1700 and 1721, which protected domestic wool and linen industries from Indian imports. <strong>[3]</strong> The inventions of the period, including the flying shuttle of 1733, the spinning jenny of 1764, the water frame of 1769 and the mule of 1779, each saved labour in spinning or weaving. <strong>[4]</strong> Some economists therefore argue that labour-saving machinery rewarded British owners sooner than rivals elsewhere.</p><p>Cotton itself was hard for Europe to source until <strong>it</strong> was grown on colonial plantations, and raw cotton imports into Britain reportedly rose from 2.5 million pounds in 1750 to 22 million by 1787. Political stability, a business-friendly legal system and access to financial capital are also listed among the favourable conditions, together with an extensive network of ports, rivers, canals and roads. Entrepreneurs turned these conditions into profit, and Arkwright financed inventions, patented them and built the cotton mill.</p><p>Population change provides a further clue. England and Wales held at about six million people between 1700 and 1740, but a <strong>burgeoning</strong> workforce followed, and England alone grew from 8.3 million in 1801 to 17 million in 1850. Most early textile workers were women and children, often working twelve to fourteen hours a day. Meanwhile, Mendels, Pomeranz and others argue that proto-industrialisation in parts of Europe, the Islamic world, Mughal India and China created conditions that led to the Great Divergence.</p><p>Some economists, including Robert Lucas, see sustained growth in ordinary living standards as the defining effect, whereas one study estimates that British wages rose only about 15 per cent between the 1780s and 1850s. The origins of industrialisation therefore look less like a single event than like a chain of interacting conditions.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu vnày, bạn nên áp dụng các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận của đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết đánh giá lại các lý do tại sao Anh dẫn đầu quá trình công nghiệp hóa và chỉ ra rằng đây là kết quả của một chuỗi các điều kiện tương tác lẫn nhau chứ không phải do một nguyên nhân đơn lẻ nào. Do đó, phương án đúng phải phản ánh đúng sự tương tác của nhiều điều kiện (cho R3Q1) và việc đánh giá các cách giải thích cạnh tranh (cho R3Q10), tránh các nhận định cực đoan hay quy chụp một chiều.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R3Q2</b>, tìm từ khóa \"Clapham and Crafts\" ở đoạn 1 để thấy họ cho rằng các thay đổi diễn ra quá từ từ nên từ \"cách mạng\" là không chính xác (They believe the changes were gradual).</li><li>Với <b>R3Q5</b>, quét từ khóa \"coal replace charcoal\" ở đoạn 3 để xác định lý do than đá cần ít lao động để khai thác hơn và dồi dào hơn (Coal needed less labour to mine and was more abundant).</li><li>Với <b>R3Q8</b>, đối soát thông tin ở đoạn 5 để loại trừ các ý có thật (như lượng bông nhập khẩu tăng mạnh, Arkwright tài trợ và cấp bằng sáng chế, hệ thống pháp luật thân thiện với kinh doanh), từ đó chọn ý về lệnh cấm xuất khẩu máy móc của chính phủ (không hề được nhắc đến).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R3Q3</b>, từ <strong>\"incremental\"</strong> ở đoạn 2 mô tả tác động của các phát minh nông nghiệp như máy gieo hạt hay máy đập lúa diễn ra theo từng bước nhỏ chứ không bộc phát đột ngột (happening in small steps).</li><li>Với <b>R3Q7</b>, từ <strong>\"burgeoning\"</strong> ở đoạn 6 đi kèm với sự bùng nổ dân số từ 8.3 triệu lên 17 triệu người, mang nghĩa tăng trưởng với tốc độ rất nhanh (growing at great speed).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào vị trí trống (R3Q4):</b> Đọc câu cần chèn về lợi thế chi phí biến vải calico nhập khẩu thành mối đe dọa nghiêm trọng cho các nhà sản xuất Anh. Vị trí <b>[2]</b> ngay sau câu nói về lợi thế chi phí của vải Ấn Độ và ngay trước câu giải thích về Đạo luật Calico Acts là điểm khớp nối logic hoàn hảo nhất.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Tập trung vào đại từ <strong>\"it\"</strong> ở câu nói về việc nguồn nguyên liệu bông được canh tác trên các đồn điền thuộc địa ở đoạn 5. Lần ngược lại danh từ chủ ngữ chính được nhắc đến ngay trước đó và là đối tượng tạo ra nguồn bông nguyên liệu (cotton).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp dữ liệu từ đoạn 3, 4 và 5 về chi phí lao động cao, nhiên liệu giá rẻ và nguồn bông nhập khẩu đã tạo động lực kinh tế khiến máy móc trở nên có lợi nhuận tại Anh (Costly labour with cheap fuel and imported cotton made machines profitable in Britain).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R3Q2, R3Q5, R3Q8), từ vựng (R3Q3, R3Q7) và vị trí câu (R3Q4) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi quy chiếu (R3Q6). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R3Q9), ý chính (R3Q1) và mục đích tác giả (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Agricultural reform alone caused the Industrial Revolution and every later economic boom",
+                "Indian weavers lost their skills and British mills won every market easily",
+                "Historians agree the revolution was sudden and began exactly in 1760",
+                "Britain industrialised first through several interacting conditions rather than any one decisive cause"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do Clapham and Crafts consider the word revolution a misnomer?</span>",
+              "options": [
+                "They believe the changes were gradual",
+                "Factories appeared first in continental Europe not Britain",
+                "Most early records were destroyed in later wars",
+                "Steam power arrived in Britain only after 1840"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"incremental\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "completely unexpected",
+                "widely welcomed",
+                "happening in small steps",
+                "easily measured"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such an advantage turned imported calico into a serious threat for British manufacturers.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, why did coal replace charcoal in iron smelting?</span>",
+              "options": [
+                "Charcoal furnaces were banned by Parliament after a series of explosions",
+                "Wood was cheaper but burned too slowly for large furnaces",
+                "Newcomen engines made charcoal too heavy for canal transport",
+                "Coal needed less labour to mine and was more abundant"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "cotton",
+                "Europe",
+                "Britain",
+                "plantations"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"burgeoning\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "slowly shrinking",
+                "growing at great speed",
+                "carefully trained",
+                "largely unpaid"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Raw cotton imports rising sharply between 1750 and 1787",
+                "Arkwright financing and patenting inventions before building a mill",
+                "A government ban on exporting British machinery",
+                "A business-friendly legal system and political stability at home"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3, 4, and 5 about British mechanisation?</span>",
+              "options": [
+                "Costly labour with cheap fuel and imported cotton made machines profitable in Britain",
+                "Indian weavers made inferior cloth so British mills required no machines",
+                "Calico Acts alone gave British makers the machines needed to beat India",
+                "Cheap coal made deeper mines pointless so engines were never widely adopted"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade readers that coal mining caused every major change in Europe",
+                "To describe daily working conditions of children in early cotton mills",
+                "To compare British wages with modern salaries in Asian countries",
+                "To evaluate competing explanations for why Britain industrialised before other countries"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Beyond the Classroom: The Contested Rise of Homeschooling",
+            "text": "<p>Homeschooling, the education of school-aged children outside a traditional school, usually by a parent or tutor, has moved from the margins of educational policy towards its centre. Its growth has outpaced the evidence available to judge it, and supporters and critics alike often argue from principle rather than data. This passage examines the practice, its regulation and the research on its outcomes.</p><p>Home education and apprenticeship were the main forms of schooling until the 1830s, when classroom teaching became the norm in developed countries. The modern revival began in the 1960s and 1970s, led by reformers dissatisfied with industrialised education, and the <strong>fledgling</strong> movement then counted fewer than 20,000 families in the United States. By the end of the 1980s, nearly 500,000 children were being taught at home. By 2023–2024, about 6 per cent of American students, roughly 3 million, were reportedly homeschooled, double the share before COVID-19.</p><p>Regulation varies enormously. Homeschooling is legal in all 50 American states, yet oversight is minimal in most, and eleven states keep no record of homeschooled students at all. Germany, by contrast, requires physical school attendance and may fine parents or pursue legal action, while France has allowed home education only for specific reasons since September 2022. South Africa now requires parents to register, submit to assessments and allow inspections.</p><p>Some parents act from necessity, since the family lives in a remote area, travels abroad or includes a young athlete or musician with a demanding schedule. Others choose it voluntarily, citing dissatisfaction with schools and a wish to be more involved in learning. Religion was once central, cited by nearly two in three homeschooling parents in 2012 but by just over one in three in 2023. Newer families, by contrast, are less likely to cite religion and more likely to cite the school environment.</p><p>The research on academic outcomes is harder to read than either camp admits. <strong>[1]</strong> A 2022 review reached no firm conclusions, but it found no systematic evidence of poor educational or social outcomes and described claims of superiority as insufficiently supported. <strong>[2]</strong> Much American research was supported by the Home School Legal Defense Association, and a review of one affiliated researcher's studies found that the sample was nearly all White, Christian and from two-parent, more-educated households. <strong>[3]</strong> That weakness is clear from a 2016 federal survey, which found over 40 per cent of homeschoolers were not White and over one in five lived in poverty. <strong>[4]</strong> An Alaska study found the largest gains among low-income students and students with disabilities, but state financial incentives may limit how far those results apply elsewhere.</p><p>Critics fear that fewer peer interactions may weaken social skills and limit contact with diverse people and viewpoints. In 2002, the political scientist Rob Reich warned that homeschooling could insulate students from exposure to diverse ideas and people. Studies suggest that homeschoolers have as many social connections as schooled peers, across a wider age range, and some report more isolation although <strong>they</strong> also describe greater independence. A 2018 Connecticut study found that 38 per cent of children withdrawn for homeschooling lived in families with earlier abuse or neglect reports. Advocates reply that abuse rates are similar among schooled children, and the data are too limited to settle the question.</p><p>Most studies rely on convenience sampling and parental testimony, so the empirical case on either side remains <strong>tenuous</strong>. The policy question therefore turns less on whether homeschooling works than on how far a state may monitor families to protect children without penalising families who teach responsibly.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu vnày, bạn nên áp dụng các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận của đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết xem xét sự phát triển bùng nổ của việc giáo dục tại nhà, các quy định quản lý khác nhau giữa các quốc gia và thực tế rằng bằng chứng học thuật còn hạn chế, các quy định chưa đồng đều khiến tranh luận vẫn còn bỏ ngỏ. Do đó, phương án đúng phải phản ánh sự tăng trưởng đi kèm bằng chứng yếu và quy định không đều (cho R4Q1) và việc kiểm tra sự phát triển cùng các tranh cãi về bằng chứng (cho R4Q10), tránh các nhận định cực đoan như cấm đoán hay học sinh luôn vượt trội mọi môn.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R4Q2</b>, tìm từ khóa \"1830s\" ở đoạn 2 để xác định thời điểm việc giảng dạy trên lớp (classroom teaching) trở thành chuẩn mực, thay thế hình thức giáo dục tại nhà và học nghề (Classroom teaching replaced home education and apprenticeship).</li><li>Với <b>R4Q5</b>, quét từ khóa \"religion\" ở đoạn 4 để thấy tỷ lệ phụ huynh viện dẫn lý do tôn giáo đã giảm sút đáng kể từ mức gần 2/3 năm 2012 xuống chỉ còn hơn 1/3 vào năm 2023 (Far fewer parents now cite religion than a decade ago).</li><li>Với <b>R4Q8</b>, đối soát thông tin ở đoạn 5 để loại trừ các ý có thật (như đánh giá năm 2022 không tìm thấy bằng chứng hệ thống về tác hại, dữ liệu khảo sát liên bang về học sinh sống trong nghèo đói, ưu đãi tài chính ở Alaska), từ đó chọn ý về nghiên cứu học sinh tốt nghiệp trường tư tháp ở Texas (không hề được nhắc đến).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R4Q3</b>, từ <strong>\"fledgling\"</strong> ở đoạn 2 mô tả phong trào giáo dục tại nhà trong những năm 1960-1970 với số lượng gia đình còn ít ỏi, mang nghĩa mới hình thành và đang phát triển (newly formed and growing).</li><li>Với <b>R4Q7</b>, từ <strong>\"tenuous\"</strong> ở đoạn 7 đi kèm với việc phần lớn các nghiên cứu dựa trên mẫu thuận tiện và lời kể của phụ huynh, chỉ ra tính chất yếu ớt và thiếu căn cứ vững chắc (weak and poorly supported).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào vị trí trống (R4Q4):</b> Đọc câu cần chèn nói về việc mẫu nghiên cứu thiên vị chỉ phản ánh những gia đình tận tụy và có điều kiện nhất. Vị trí <b>[3]</b> ngay trước câu mở đầu bằng \"That weakness is clear from a 2016 federal survey...\" là điểm khớp nối logic hoàn hảo nhất để giải thích cho từ \"weakness\" được nhắc đến ở câu sau.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Tập trung vào đại từ nhân xưng số nhiều <strong>\"they\"</strong> ở đoạn 6 trong câu nói về những học sinh học tại nhà báo cáo mức độ cô lập lớn hơn nhưng đồng thời cũng thể hiện sự độc lập cao hơn. Lần ngược lại danh từ chỉ nhóm học sinh được nhắc đến ngay trước đó (some homeschoolers).</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp dữ liệu từ đoạn 2, 4 và 5 về các nghiên cứu cũ thường tập trung vào các gia đình da trắng, có đạo và học thức cao, trong khi các nhóm gia đình mới hiện nay đa dạng hơn rất nhiều, qua đó suy ra một số nghiên cứu về gia đình tôn giáo có thể không phản ánh đúng làn sóng người mới tham gia gần đây.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R4Q2, R4Q5, R4Q8), từ vựng (R4Q3, R4Q7) và vị trí câu (R4Q4) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi quy chiếu (R4Q6). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R4Q9), ý chính (R4Q1) và mục đích tác giả (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Research proves homeschooled children outperform schooled pupils in every subject worldwide",
+                "Homeschooling is growing while weak evidence and uneven rules keep the debate open",
+                "Governments banned homeschooling in most countries after safeguarding scandals during the pandemic",
+                "Religion remains the main reason that families teach children at home"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what changed around the 1830s?</span>",
+              "options": [
+                "Apprenticeship ended after reformers founded the first homeschooling association",
+                "Governments banned private tutors in most developed countries",
+                "Families gained a legal right to teach children",
+                "Classroom teaching replaced home education and apprenticeship"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"fledgling\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "newly formed and growing",
+                "long forgotten",
+                "heavily taxed",
+                "strictly regulated"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a sample reveals a weakness in the evidence, since it may describe only the most committed and advantaged families.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, how has the role of religion in homeschooling changed?</span>",
+              "options": [
+                "Religion became the dominant reason among newer families after the pandemic",
+                "Far fewer parents now cite religion than a decade ago",
+                "The share of religious parents stayed almost the same throughout",
+                "Religious reasons are now cited mainly by Texan families"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"they\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "schooled peers",
+                "the critics",
+                "social connections",
+                "some homeschoolers"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"tenuous\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "firmly established",
+                "widely celebrated",
+                "weak and poorly supported",
+                "newly discovered"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "A Texas study of private school graduates",
+                "A 2022 review finding no systematic evidence of harm",
+                "Federal survey data on homeschoolers living in poverty",
+                "Financial incentives that may limit the Alaska findings"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 2, 4, and 5 about homeschooling research?</span>",
+              "options": [
+                "Homeschooling will certainly be restricted in every state once research is complete",
+                "Some research on religious families may not describe the recent surge of newcomers",
+                "Religious motives vanished after 2020 proving that earlier studies were all invalid",
+                "Rising numbers prove homeschooled students now outperform public school peers everywhere"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade governments to ban homeschooling because abuse is far more common overall",
+                "To advise parents on choosing a curriculum for children learning at home",
+                "To prove that religious families produce better results than secular ones",
+                "To examine the growth of homeschooling and the debate over its evidence"
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your English-speaking friend asking about your experience during your gap year abroad.</p> Your friend is planning to take a gap year and wants to know what they should prepare before starting this experience.",
+          "content": "<p class='mb-1'>Write an informal email to your friend to share your experience and give some advice about taking a gap year in another country.</p><ul><li>Tell your friend what skills they should prepare before going to another country for a gap year.</li><li>Explain how to save time and make the most of a gap year.</li><li>Give advice about what they should prepare for their studies after the gap year.</li></ul>",
+          "description": "Write an email responding to your friend. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (thư thân mật) vì người nhận là bạn bè. Bạn nên sử dụng cách viết tự nhiên, giống như đang chia sẻ kinh nghiệm cá nhân.</li><li>Đề yêu cầu trả lời 3 nội dung chính: kỹ năng cần chuẩn bị trước gap year, cách sử dụng thời gian hiệu quả trong gap year và sự chuẩn bị cho việc học sau đó.</li><li>Bài viết cần tối thiểu <strong>120 từ</strong>. Cần trả lời đủ các câu hỏi và mở rộng ý bằng ví dụ hoặc trải nghiệm cá nhân.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Bắt đầu bằng lời chào thân mật. Ví dụ: Dear Mike,</li><li><strong>Opening:</strong> Cảm ơn thư và dẫn vào chủ đề. Ví dụ: It was great to hear from you. I am happy to share my gap year experience with you.</li><li><strong>Body:</strong> Đoạn đầu nói về kỹ năng cần có khi ra nước ngoài, đoạn tiếp theo nói về quản lý thời gian và chuẩn bị quay lại học tập.</li><li><strong>Closing:</strong> Động viên bạn và thể hiện sự mong chờ. Ví dụ: I hope my advice will help you have a successful gap year.</li><li><strong>Sign-off:</strong> Dùng cách kết thúc thân mật như Best wishes hoặc See you soon.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng hiện tại đơn để đưa ra lời khuyên chung, sử dụng quá khứ đơn khi kể về trải nghiệm gap year của bản thân.</li><li>Nên dùng cấu trúc đưa lời khuyên như You should, It is important to, I suggest that để bài viết tự nhiên.</li><li>Phát triển ý bằng cách giải thích tại sao một kỹ năng hoặc sự chuẩn bị lại quan trọng.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Gap year:</strong> Năm nghỉ trước khi học tiếp</li><li><strong>Foreign country:</strong> Quốc gia nước ngoài</li><li><strong>Communication skills:</strong> Kỹ năng giao tiếp</li><li><strong>Time management:</strong> Quản lý thời gian</li><li><strong>Adapt to a new culture:</strong> Thích nghi với văn hóa mới</li><li><strong>Academic preparation:</strong> Chuẩn bị học tập</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>For example:</strong> Ví dụ</li><li><strong>In addition:</strong> Ngoài ra</li><li><strong>Moreover:</strong> Hơn nữa</li><li><strong>Finally:</strong> Cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I really enjoyed:</strong> Tôi thực sự thích</li><li><strong>It was a valuable experience:</strong> Đó là một trải nghiệm quý giá</li><li><strong>I was excited about:</strong> Tôi rất hào hứng về</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Viết thư như bài luận và mất tính thân mật.</li><li>Chỉ kể về chuyến đi mà quên trả lời các câu hỏi của bạn.</li><li>Đưa lời khuyên quá chung chung mà không có giải thích.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã trả lời đủ ba ý trong đề bài chưa.</li><li>Đảm bảo có phần mở đầu và kết thúc email.</li><li>Kiểm tra lỗi thì, giới từ và số lượng từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy coi đây là cơ hội chia sẻ kinh nghiệm thực tế với bạn bè. Ưu tiên sự rõ ràng, tự nhiên và đầy đủ ý hơn việc sử dụng cấu trúc quá phức tạp.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "problem_solution",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Air pollution has become one of the most serious environmental problems in many cities around the world.</p><p class='mb-1'>This problem is caused by various factors and has negative impacts on human health, society and the environment.</p><p class='mb-1'><strong>Discuss the causes of air pollution and suggest possible solutions.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the problems caused by air pollution and suggest possible solutions. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Problem–Solution Essay</strong>. Bạn cần phân tích nguyên nhân hoặc vấn đề do ô nhiễm không khí gây ra và đưa ra các giải pháp phù hợp.</li><li>Từ khóa quan trọng là <strong>air pollution</strong>, <strong>causes</strong> và <strong>solutions</strong>. Không nên chỉ mô tả tình trạng ô nhiễm mà cần giải thích nguyên nhân và cách khắc phục.</li><li>Bài viết cần tối thiểu <strong>250 từ</strong>, cần có bố cục rõ ràng và phát triển ý bằng lý do, ví dụ.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu vấn đề ô nhiễm không khí. Ví dụ: Air pollution has become a major environmental concern in modern society.</li><li><strong>Body 1:</strong> Phân tích nguyên nhân như khí thải phương tiện, hoạt động công nghiệp và đốt nhiên liệu hóa thạch. Ví dụ: One of the main causes of air pollution is the increasing number of vehicles.</li><li><strong>Body 2:</strong> Đưa ra giải pháp như sử dụng phương tiện công cộng, kiểm soát khí thải và nâng cao nhận thức. Ví dụ: Governments should introduce stricter regulations to reduce emissions.</li><li><strong>Body 3 (nếu cần):</strong> Có thể mở rộng về vai trò của cá nhân và cộng đồng.</li><li><strong>Conclusion:</strong> Tóm tắt nguyên nhân và giải pháp. Ví dụ: In conclusion, air pollution can be reduced through both government actions and individual responsibility.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng hiện tại đơn để phân tích các vấn đề môi trường phổ biến.</li><li>Phát triển đoạn văn theo cấu trúc Problem/Cause → Explanation → Example → Solution.</li><li>Sử dụng câu bị động khi nói về các hành động hoặc chính sách môi trường để tăng tính học thuật.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Air pollution:</strong> Ô nhiễm không khí</li><li><strong>Vehicle emissions:</strong> Khí thải phương tiện</li><li><strong>Industrial activities:</strong> Hoạt động công nghiệp</li><li><strong>Environmental damage:</strong> Thiệt hại môi trường</li><li><strong>Renewable energy:</strong> Năng lượng tái tạo</li><li><strong>Public transportation:</strong> Phương tiện giao thông công cộng</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>One major reason is:</strong> Một nguyên nhân chính là</li><li><strong>Due to:</strong> Bởi vì</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>For instance:</strong> Ví dụ</li><li><strong>To solve this problem:</strong> Để giải quyết vấn đề này</li><li><strong>In conclusion:</strong> Tóm lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Environmental issue:</strong> Vấn đề môi trường, thay cho pollution problem.</li><li><strong>Harmful substances:</strong> Các chất có hại, thay cho pollutants.</li><li><strong>Reduce air quality:</strong> Làm giảm chất lượng không khí, thay cho make the air worse.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>It is necessary to:</strong> Cần thiết phải, dùng để đưa ra giải pháp.</li><li><strong>Governments should take action by:</strong> Chính phủ nên hành động bằng cách, dùng cho giải pháp vĩ mô.</li><li><strong>Individuals can contribute by:</strong> Cá nhân có thể đóng góp bằng cách, dùng cho giải pháp cá nhân.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ viết về tác hại của ô nhiễm mà không đưa giải pháp.</li><li>Đưa ra giải pháp không liên quan đến nguyên nhân.</li><li>Sử dụng từ vựng môi trường sai ngữ cảnh.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra đã có cả phần nguyên nhân và giải pháp chưa.</li><li>Đảm bảo mỗi đoạn thân bài có câu chủ đề rõ ràng.</li><li>Kiểm tra lỗi ngữ pháp, chính tả và số lượng từ tối thiểu 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy xây dựng bài viết theo mối quan hệ nguyên nhân và cách giải quyết. Một bài essay có logic rõ ràng, ví dụ cụ thể và bố cục cân bằng sẽ giúp đạt điểm cao hơn.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "sports",
+            "food"
+          ],
+          "questions": [
+            "Do you like playing any sports? Why or why not?",
+            "Do you usually eat out or eat at home?",
+            "How often do you buy food from outside?",
+            "What kind of food do you usually buy?",
+            "What are the advantages of cooking at home?",
+            "Do you think people should have a healthy eating habit? Why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 là phần tương tác cá nhân trong khoảng <strong>3 phút</strong> với 6 câu hỏi thuộc 2 chủ đề quen thuộc.</li><li><strong>Topic A (Sports):</strong> Câu hỏi 1 tập trung vào sở thích thể thao, thói quen vận động và lý do bạn yêu thích hoặc không yêu thích một môn thể thao nào đó.</li><li><strong>Topic B (Eating Habits):</strong> Các câu hỏi 2–6 tập trung vào thói quen ăn uống, việc ăn ngoài, mua đồ ăn và quan điểm về lối sống lành mạnh.</li><li>Tiêu chí chấm điểm gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>. Bạn cần mở rộng câu trả lời bằng lý do, ví dụ và trải nghiệm cá nhân.</li><li>Nên dành khoảng <strong>25–35 giây cho mỗi câu hỏi</strong> để đảm bảo trả lời đủ cả hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong>: trả lời trực tiếp → giải thích nguyên nhân → đưa ví dụ.</li><li><strong>Ví dụ Topic A:</strong> I enjoy playing badminton because it helps me stay healthy and reduce stress. For example, I often play badminton with my friends at weekends.</li><li><strong>Ví dụ Topic B:</strong> I prefer eating at home because it is cheaper and healthier. For instance, my family usually prepares meals together.</li><li>Luôn tự hỏi thêm <strong>Why?</strong> hoặc <strong>How?</strong> để phát triển câu trả lời.</li><li>Khi chuyển chủ đề, có thể dùng câu nối: Besides sports, I would like to talk about my eating habits.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định và dùng từ đệm như actually, well, I think khi cần thời gian suy nghĩ.</li><li>Dùng hiện tại đơn để nói về thói quen: I usually eat... / I often play...</li><li>Dùng because, so, which helps me để giải thích nguyên nhân và kết quả.</li><li><strong>Vocabulary Topic A:</strong> physical activity (hoạt động thể chất), stay fit (giữ dáng), improve health (cải thiện sức khỏe).</li><li><strong>Vocabulary Topic B:</strong> eating habit (thói quen ăn uống), homemade food (đồ ăn tự nấu), fast food (đồ ăn nhanh).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Do physical exercise:</strong> tập thể dục.</li><li><strong>Stay in good shape:</strong> giữ cơ thể khỏe mạnh.</li><li><strong>Relieve stress:</strong> giảm căng thẳng.</li><li><strong>Eat out:</strong> ăn ngoài.</li><li><strong>Cook homemade meals:</strong> nấu các bữa ăn tại nhà.</li><li><strong>Have a balanced diet:</strong> có chế độ ăn cân bằng.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên, dùng để bắt đầu ý.</li><li><strong>Because:</strong> bởi vì, dùng để giải thích lý do.</li><li><strong>For example:</strong> ví dụ như, dùng để mở rộng ý.</li><li><strong>However:</strong> tuy nhiên, dùng khi đưa ra sự khác biệt.</li><li><strong>In my opinion:</strong> theo quan điểm của tôi, dùng để nêu ý kiến.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I personally enjoy...</strong> Ví dụ: I personally enjoy playing football because it is exciting.</li><li><strong>I believe that...</strong> Ví dụ: I believe eating at home is better for health.</li><li><strong>From my point of view...</strong> Ví dụ: From my point of view, people should choose healthy food.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời quá ngắn như Yes, I do hoặc No, I don't mà không giải thích.</li><li>Với Topic A, tránh chỉ nói tên môn thể thao mà không nói lợi ích.</li><li>Với Topic B, tránh chỉ nói thích ăn ngoài mà không giải thích ưu điểm hoặc hạn chế.</li><li>Dùng sai thì khi nói về thói quen thường xuyên.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: That is an interesting question, let me think for a second.</li><li>Nếu quên từ vựng, hãy mô tả ý bằng từ đơn giản hơn.</li><li>Với Topic A, có thể chuyển sang nói về sức khỏe, bạn bè hoặc thời gian rảnh.</li><li>Với Topic B, có thể chuyển sang nói về giá cả, sự tiện lợi hoặc lợi ích sức khỏe.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Coi Part 1 như một cuộc trò chuyện đời thường với giám khảo.</li><li>Luôn thêm lý do và ví dụ để câu trả lời tự nhiên hơn.</li><li>Ưu tiên sự trôi chảy và rõ ràng thay vì cố dùng từ vựng quá khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>You are planning a trip to Hanoi and want to choose some traditional foods to try.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Beef noodle soup</li><li>Option 2: Fried rice</li><li>Option 3: Spring rolls</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>. Bạn cần lựa chọn món ăn phù hợp khi đi du lịch Hà Nội và giải thích lý do.</li><li>Cần phân tích 3 lựa chọn dựa trên hương vị, sự đặc trưng, trải nghiệm du lịch và mức độ phù hợp với du khách.</li><li>Tiêu chí chấm điểm gồm khả năng so sánh, lập luận, từ vựng và cách đưa ra quyết định cuối cùng.</li><li>Thời gian khoảng <strong>4 phút</strong>, nên trình bày theo cấu trúc rõ ràng thay vì chỉ mô tả món ăn.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E (Introduction - Comparison/Body - End)</strong>: giới thiệu tình huống → phân tích từng món → kết luận lựa chọn.</li><li>Với Option 1: Beef noodle soup là món nổi tiếng, đặc trưng và phù hợp để trải nghiệm ẩm thực địa phương.</li><li>Với Option 2: Fried rice dễ ăn, tiện lợi nhưng có thể không đặc biệt bằng món truyền thống khác.</li><li>Với Option 3: Spring rolls nhẹ nhàng, tốt cho sức khỏe nhưng có thể không phải món chính.</li><li>Nên liên hệ với mục tiêu của chuyến đi là khám phá văn hóa và ẩm thực địa phương.</li><li>Dùng từ nối so sánh để thể hiện khả năng đánh giá các lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Không chỉ nói món nào ngon mà cần giải thích tại sao món đó phù hợp hơn.</li><li>Dùng hiện tại đơn để mô tả món ăn: This dish is famous because...</li><li>Dùng cấu trúc so sánh: Compared with other options, this food is more suitable because...</li><li>Nếu quên tên hoặc mô tả món ăn, hãy giải thích bằng nguyên liệu hoặc trải nghiệm khi ăn.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Traditional food:</strong> món ăn truyền thống.</li><li><strong>Local cuisine:</strong> ẩm thực địa phương.</li><li><strong>Famous specialty:</strong> đặc sản nổi tiếng.</li><li><strong>Unique flavor:</strong> hương vị đặc biệt.</li><li><strong>Food experience:</strong> trải nghiệm ẩm thực.</li><li><strong>Explore local culture:</strong> khám phá văn hóa địa phương.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên.</li><li><strong>On the other hand:</strong> mặt khác.</li><li><strong>Moreover:</strong> hơn nữa.</li><li><strong>Compared with:</strong> so với.</li><li><strong>Therefore:</strong> vì vậy.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I would choose...</strong> Ví dụ: I would choose beef noodle soup because it represents Hanoi's food culture.</li><li><strong>The main reason is that...</strong> Ví dụ: The main reason is that this dish is very popular among visitors.</li><li><strong>I think this option is the best because...</strong> Ví dụ: I think this option is the best because it provides a memorable experience.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen món mình chọn mà không phân tích hai món còn lại.</li><li>Lặp lại các từ như delicious hoặc good quá nhiều.</li><li>Không đưa ra kết luận rõ ràng ở cuối bài.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Có thể phân tích theo các yếu tố quen thuộc như giá cả, hương vị, sự tiện lợi và trải nghiệm.</li><li>Dùng câu chuyển ý: Let's evaluate this option from a different perspective.</li><li>Nếu bí một món ăn, hãy chuyển sang món khác để giữ sự trôi chảy.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một du khách đang chọn trải nghiệm tốt nhất.</li><li>Một lựa chọn tốt cần có lý do hợp lý và phù hợp với mục đích chuyến đi.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The benefits of group travelling for students",
+          "mindmap": {
+            "title": "Group Travelling Benefits",
+            "ideas": [
+              "Reasons why students choose group travelling",
+              "Benefits of group travelling: safety and saving money",
+              "How group travelling improves relationships and experiences",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What are the disadvantages of travelling in a group?",
+            "Why do many students prefer travelling with friends?",
+            "How can students organize an effective group trip?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Topic Development</strong>. Bạn cần phát triển chủ đề về lợi ích của việc đi du lịch theo nhóm, đặc biệt trong môi trường sinh viên.</li><li>Sơ đồ tư duy gồm các ý về lý do đi nhóm, lợi ích như an toàn, tiết kiệm và trải nghiệm chung.</li><li>Bạn cần thêm một ý tưởng cá nhân để hoàn thiện bài nói.</li><li>Thời gian khoảng <strong>5 phút</strong>, nên dành 3–3.5 phút cho phần trình bày chính và phần còn lại cho follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>FEEL (Point - Explanation - Example - Link)</strong>: nêu ý → giải thích → ví dụ → liên kết.</li><li><strong>Ví dụ 1:</strong> Group travelling is popular among students because it allows them to share experiences and reduce travel costs.</li><li><strong>Ví dụ 2:</strong> For my own idea, I think travelling with others can improve teamwork skills because people need to plan and cooperate together.</li><li>Phát triển từng ý trong mindmap thay vì chỉ liệt kê lợi ích.</li><li>Khi nói về bất lợi, có thể đề cập đến sự khác biệt về sở thích hoặc khó khăn trong việc sắp xếp lịch trình.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng câu chuyển ý để di chuyển giữa các lợi ích và hạn chế.</li><li>Dùng hiện tại đơn cho các lợi ích chung và hiện tại hoàn thành khi nói về trải nghiệm du lịch.</li><li>Có thể thay thế group travelling bằng travelling with friends hoặc travelling together.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Travel expenses:</strong> chi phí du lịch.</li><li><strong>Ensure safety:</strong> đảm bảo an toàn.</li><li><strong>Share experiences:</strong> chia sẻ trải nghiệm.</li><li><strong>Create unforgettable memories:</strong> tạo kỷ niệm đáng nhớ.</li><li><strong>Improve teamwork skills:</strong> cải thiện kỹ năng làm việc nhóm.</li><li><strong>Plan a trip:</strong> lên kế hoạch chuyến đi.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên.</li><li><strong>In addition:</strong> thêm vào đó.</li><li><strong>For example:</strong> ví dụ như.</li><li><strong>However:</strong> tuy nhiên.</li><li><strong>In conclusion:</strong> kết luận lại.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I strongly believe that...</strong> Ví dụ: I strongly believe that group travelling is beneficial for students.</li><li><strong>From my perspective...</strong> Ví dụ: From my perspective, travelling with friends creates meaningful memories.</li><li><strong>I would say that...</strong> Ví dụ: I would say that safety is the biggest advantage of group trips.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>What are the disadvantages of travelling in a group?</strong> → The disadvantages include different preferences, schedule problems and less personal freedom.</li><li><strong>Why do students prefer travelling with friends?</strong> → Students prefer it because they can share costs, feel safer and have more fun.</li><li><strong>How can students organize an effective trip?</strong> → They should make a clear plan, divide responsibilities and discuss everyone's opinions.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê lợi ích mà không giải thích hoặc đưa ví dụ.</li><li>Quên đề cập ý tưởng cá nhân.</li><li>Dành quá nhiều thời gian cho lợi ích và bỏ qua câu hỏi bất lợi.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Liên hệ với các chuyến đi thực tế cùng bạn bè hoặc gia đình.</li><li>Dùng câu trì hoãn: That is a complex issue. If we evaluate it from a societal viewpoint...</li><li>Nếu quên từ khó, hãy dùng từ đơn giản hơn để mô tả.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Nhìn chủ đề từ góc độ thực tế: lợi ích đi cùng những khó khăn cần giải quyết.</li><li>Sự logic và cách phát triển ý quan trọng hơn việc dùng quá nhiều từ khó.</li><li>Luôn đưa ví dụ cụ thể để bài nói tự nhiên và thuyết phục hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

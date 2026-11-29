@@ -1,0 +1,212 @@
+{
+  "id": "A1_inviting_someone_to_the_cinema_short",
+  "title": "A1 Inviting Someone To The Cinema",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_inviting_someone_to_the_cinema_short.mp3"
+  },
+  "duration": 76.63,
+  "total": 25,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.33,
+      "end": 1.85,
+      "en": "Hi Ishmael. How are you?",
+      "vi": "Chào Ishmael. Bạn khỏe không?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 2.41,
+      "end": 6.17,
+      "en": "Hi Jack. I'm ok, but I've got loads of homework.",
+      "vi": "Chào Jack. Mình ổn, nhưng bài tập nhiều quá.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 6.81,
+      "end": 11.61,
+      "en": "Me too. But would you like to come with us to the cinema tonight?",
+      "vi": "Mình cũng thế. Mà tối nay bạn có muốn đi xem phim với tụi mình không?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 12.09,
+      "end": 12.97,
+      "en": "Who's us?",
+      "vi": "Tụi mình là những ai?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 13.45,
+      "end": 16.73,
+      "en": "Me, Jamie, Nicola and Selina.",
+      "vi": "Mình, Jamie, Nicola và Selina.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 17.53,
+      "end": 20.09,
+      "en": "Okay. And what's the film?",
+      "vi": "Được đấy. Thế xem phim gì?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 20.57,
+      "end": 23.13,
+      "en": "We don't know. We can't decide.",
+      "vi": "Chưa biết nữa. Tụi mình chưa chọn được.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 23.93,
+      "end": 27.37,
+      "en": "There's that new horror film, Light and Dark.",
+      "vi": "Có phim kinh dị mới ra, Light and Dark.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 28.01,
+      "end": 31.13,
+      "en": "No, no, no. I don't like horror films.",
+      "vi": "Không, không, không. Mình không thích phim kinh dị.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 31.53,
+      "end": 35.75,
+      "en": "Ok, well there's a comedy about a school.",
+      "vi": "Ừ, vậy có một phim hài về trường học.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 36.07,
+      "end": 38.77,
+      "en": "Oh, no more school, please.",
+      "vi": "Thôi, đừng nhắc đến trường học nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 39.35,
+      "end": 40.79,
+      "en": "What about a rom com?",
+      "vi": "Thế phim rom-com thì sao?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 41.27,
+      "end": 42.15,
+      "en": "Rom com?",
+      "vi": "Rom-com á?",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 42.71,
+      "end": 46.51,
+      "en": "You know, romantic comedy, Boy meets girl.",
+      "vi": "Thì phim hài lãng mạn ấy, kiểu trai gặp gái.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 46.51,
+      "end": 48.29,
+      "en": "Oh what? Really?",
+      "vi": "Hả? Thật á?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 49.75,
+      "end": 52.87,
+      "en": "No, I hate romantic films.",
+      "vi": "Không, mình ghét phim lãng mạn.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 53.03,
+      "end": 54.37,
+      "en": "I like action.",
+      "vi": "Mình thích phim hành động.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 54.87,
+      "end": 59.27,
+      "en": "Well, there's a new science fiction film. Alien Attacks.",
+      "vi": "Vậy có một phim khoa học viễn tưởng mới, Alien Attacks.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 59.52,
+      "end": 63.22,
+      "en": "Okay, I like science fiction. Let's see that.",
+      "vi": "Được, mình thích phim viễn tưởng. Xem phim đó đi.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 63.36,
+      "end": 66.56,
+      "en": "Okay, I'll ask the others if they like sci fi.",
+      "vi": "Ừ, để mình hỏi mọi người xem có thích phim viễn tưởng không.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 66.8,
+      "end": 68.24,
+      "en": "What time is the film?",
+      "vi": "Phim chiếu lúc mấy giờ?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 68.88,
+      "end": 70.32,
+      "en": "At 8 o'clock.",
+      "vi": "8 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 70.8,
+      "end": 74.4,
+      "en": "Let's meet at 7:30 outside the cinema.",
+      "vi": "Mình gặp nhau trước rạp lúc 7 rưỡi nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 74.48,
+      "end": 76.28,
+      "en": "Okay, See you later.",
+      "vi": "Ừ, lát gặp nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 76.48,
+      "end": 76.96,
+      "en": "Bye.",
+      "vi": "Tạm biệt.",
+      "canSkip": false
+    }
+  ]
+}

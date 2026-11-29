@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRight, Inbox, TrendingDown, TrendingUp } from 'lucide-react';
+import { ChevronRight, Home, Inbox, TrendingDown, TrendingUp } from 'lucide-react';
 import { cn } from '@/shared/utils';
 import { CountUp } from '@/shared/components/motion';
 import type { Tone } from './primitives';
@@ -111,6 +111,15 @@ export const Breadcrumb: React.FC<{ items: Crumb[]; className?: string }> = ({ i
   </nav>
 );
 
+/** Lấy chữ thuần từ tiêu đề dạng ReactNode (để làm nhãn breadcrumb) */
+const nodeText = (n: React.ReactNode): string => {
+  if (n == null || typeof n === 'boolean') return '';
+  if (typeof n === 'string' || typeof n === 'number') return String(n);
+  if (Array.isArray(n)) return n.map(nodeText).join('');
+  if (React.isValidElement<{ children?: React.ReactNode }>(n)) return nodeText(n.props.children);
+  return '';
+};
+
 export const PageHeader: React.FC<{
   title: React.ReactNode;
   description?: React.ReactNode;
@@ -119,9 +128,49 @@ export const PageHeader: React.FC<{
   eyebrow?: string;
   className?: string;
   icon?: React.ReactNode;
-}> = ({ title, description, actions, crumbs, className }) => {
-  // Header trang tối giản: breadcrumb + tiêu đề + hành động; khu vực quản lý hiện thêm mô tả (icon/eyebrow bỏ qua có chủ ý)
+}> = ({ title, description, actions, crumbs, eyebrow, icon, className }) => {
   const staff = React.useContext(StaffUiContext);
+  // Khu học viên: bố cục rõ ràng kiểu "VSTEP Owl" — breadcrumb từ Trang chủ → banner (icon + tiêu đề + mô tả + nút)
+  if (!staff) {
+    const rest = (crumbs ?? []).filter((c, i) => !(i === 0 && c.to === '/'));
+    const items: Crumb[] = rest.length ? rest : [{ label: nodeText(title).replace(/\s+/g, ' ').trim() }];
+    return (
+      <header className={cn('mb-6 md:mb-8 animate-fade-down', className)}>
+        <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-[13px] text-slate-500 flex-wrap mb-4">
+          <Link to="/" className="inline-flex items-center gap-1 font-semibold text-indigo-700 hover:underline underline-offset-2">
+            <Home className="w-3.5 h-3.5" /> Trang chủ
+          </Link>
+          {items.map((c, i) => (
+            <React.Fragment key={`${c.label}-${i}`}>
+              <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
+              {c.to && i < items.length - 1 ? (
+                <Link to={c.to} className="font-semibold text-indigo-700 hover:underline underline-offset-2">
+                  {c.label}
+                </Link>
+              ) : (
+                <span className="font-bold text-slate-900">{c.label}</span>
+              )}
+            </React.Fragment>
+          ))}
+        </nav>
+        <div className="learn-hero relative isolate overflow-hidden rounded-3xl border border-slate-900/10 bg-white px-5 py-6 md:px-8 md:py-7">
+          <div aria-hidden className="pointer-events-none absolute -z-10 -right-16 -top-24 h-64 w-64 rounded-full bg-violet-400/15 blur-3xl" />
+          <div aria-hidden className="pointer-events-none absolute -z-10 right-1/3 -bottom-28 h-56 w-56 rounded-full bg-amber-300/15 blur-3xl" />
+          <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+            <div className="flex min-w-0 items-start gap-4">
+              {icon && <span className="hidden sm:flex w-12 h-12 shrink-0 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-700 [&>svg]:w-6 [&>svg]:h-6">{icon}</span>}
+              <div className="min-w-0">
+                {eyebrow && <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-indigo-700 mb-1.5">{eyebrow}</p>}
+                <h1 className="page-title font-display text-2xl md:text-[2rem] leading-tight font-extrabold text-slate-900 tracking-tight text-balance">{title}</h1>
+                {description && <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-slate-600">{description}</p>}
+              </div>
+            </div>
+            {actions && <div className="flex max-w-full flex-wrap items-center gap-2 lg:justify-end lg:shrink-0">{actions}</div>}
+          </div>
+        </div>
+      </header>
+    );
+  }
   return (
     // Tiêu đề không cắt "…": hẹp quá thì nút hành động xuống dòng dưới (điện thoại)
     <div className={cn('flex justify-between gap-4 mb-6 md:mb-8 animate-fade-down', staff ? 'flex-col sm:flex-row sm:items-end' : 'flex-wrap items-center gap-y-3', className)}>

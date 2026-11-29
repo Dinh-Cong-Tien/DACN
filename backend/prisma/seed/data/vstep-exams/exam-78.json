@@ -1,0 +1,622 @@
+{
+  "id": "exam-78",
+  "title": "Đề thi VLU 78",
+  "duration": 172,
+  "date": "2026-07-03",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Cuc Phuong: Vietnam's First National Park",
+            "text": "<p>Cuc Phuong National Park sits in a limestone valley about ninety kilometers southwest of Hanoi, and it holds a special place in Vietnamese history: it was the country's very first national park, officially established in 1962. At the time, few countries in the region had set aside land purely for conservation, so the decision was considered unusual, even bold, for a nation still recovering from decades of war. The park's founders hoped <strong>it</strong> would become a model that other regions might eventually follow, and in later decades, several more national parks were indeed created across the country.</p><p>The park covers a large stretch of tropical forest, much of it left largely undisturbed for thousands of years. Some of the trees inside the park are genuinely ancient, with a few giant specimens believed to be over a thousand years old. Visitors who walk the main forest trail can see one such tree up close, its enormous trunk requiring several people standing with arms outstretched just to circle it completely. Guides often stop at this tree to explain how the surrounding limestone soil, unusual for tropical forest, may have helped such old trees survive for so long.</p><p>Beyond its old trees, Cuc Phuong is known for the animals that live within its boundaries, particularly a wide variety of primates found nowhere else in such concentration. The park is home to an endangered primate rescue center, where staff care for monkeys and langurs that have been rescued from illegal wildlife trafficking. Many of these animals arrive injured or too young to survive alone, and caretakers work for months, sometimes years, before an animal is healthy enough to be considered for release back into protected forest.</p><p>Running the park is not simple, and staff face constant pressure between two competing goals. On one hand, tourism brings in money that helps pay for conservation work and supports nearby villages that depend on visitor spending. On the other hand, too many visitors walking the same trails can damage plant life and disturb the very wildlife the park exists to protect. Park managers have responded by limiting group sizes on certain trails and building raised wooden walkways in the most <strong>fragile</strong> sections of forest.</p><p>Today, Cuc Phuong remains a popular destination for both Vietnamese families and foreign tourists, drawn by its accessible location and its reputation as a <strong>pioneer</strong> in conservation. School groups regularly visit the rescue center as part of environmental education programs, and many former visitors say the trip left them thinking differently about the country's forests. For a park now well over sixty years old, that kind of lasting impression may be its greatest achievement, one that no visitor number or funding total can fully capture.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích bài viết (R1Q4, R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và câu kết của các đoạn để nắm dòng chảy nội dung: đoạn 1 giới thiệu lịch sử thành lập Vườn quốc gia Cúc Phương năm 1962; đoạn 2 mô tả hệ sinh thái rừng già cổ thụ; đoạn 3 nói về trung tâm cứu hộ linh trưởng; đoạn 4 phân tích sự cân bằng giữa bảo tồn và du lịch; đoạn 5 tổng kết vị thế tiên phong và giá trị giáo dục. Phương án đúng phải bao quát cả hai khía cạnh lịch sử/hoạt động bảo tồn thiên nhiên và việc điều tiết các hoạt động du lịch, tránh chọn các câu chỉ tập trung vào một chi tiết hẹp như trung tâm cứu hộ hay doanh thu.</li><li><b>Dạng câu hỏi Chi tiết trực tiếp (R1Q1, R1Q6, R1Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R1Q1</b>, quét mốc thời gian ở đoạn 1: công viên được thành lập chính thức vào năm 1962 (officially established in 1962).</li><li>Với <b>R1Q6</b>, quét các từ khóa <i>\"monkeys\", \"langurs\", \"caretakers\"</i> ở đoạn 3: nhân viên phải chăm sóc các loài động vật này trong nhiều tháng hoặc nhiều năm trước khi đủ sức khỏe để thả về tự nhiên (caretakers work for months, sometimes years).</li><li>Với <b>R1Q9</b>, quét cụm <i>\"limestone soil\"</i> ở đoạn 2: các hướng dẫn viên giải thích rằng đất đá vôi là đặc điểm bất thường/hiếm gặp đối với rừng nhiệt đới (unusual for tropical forest), góp phần giúp cây cổ thụ tồn tại lâu dài.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q3):</b> Đối soát kỹ các biện pháp quản lý rủi ro du lịch ở đoạn 4 và 5: giới hạn số lượng khách trên tuyến đường (đoạn 4), xây đường đi bằng gỗ elevated/raised (đoạn 4), và tổ chức chương trình giáo dục môi trường cho học sinh (đoạn 5). Biện pháp tăng giá vé vào cửa đối với khách du lịch nước ngoài (charging higher entrance fees for foreign tourists) hoàn toàn không được nhắc tới.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q2, R1Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q2</b>, từ <strong>\"pioneer\"</strong> ở đoạn 5 mô tả vị thế đi đầu của Vườn quốc gia Cúc Phương trong công tác bảo tồn ở Việt Nam, đồng nghĩa với người tiên phong/nhà lãnh đạo sớm (an early leader).</li><li>Với <b>R1Q7</b>, từ <strong>\"fragile\"</strong> ở đoạn 4 mô tả các khu vực rừng dễ bị tổn hại do lượng lớn du khách giẫm đạp, tương đương nghĩa với dễ bị hư hại (easily damaged).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R1Q5):</b> Tập trung vào đại từ <strong>\"it\"</strong> ở câu thứ ba đoạn 1 (<i>\"The park's founders hoped it would become a model...\"</i>). Đọc ngược lại câu trước để tìm danh từ số ít làm chủ thể: từ này quy chiếu thẳng đến Vườn quốc gia (the national park).</li><li><b>Dạng câu hỏi Suy luận (R1Q8):</b> Phân tích lập luận ở đoạn 4: tác giả chỉ ra <i>\"too many visitors walking the same trails can damage plant life and disturb the very wildlife...\"</i> (quá nhiều du khách có thể làm hư hại thực vật và ảnh hưởng động vật hoang dã). Từ đó suy luận rằng ban quản lý xem việc truy cập du lịch không kiểm soát là một mối đe dọa tiềm tàng đối với hệ sinh thái rừng (a potential threat to the forest and wildlife).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị nhanh như <b>Từ vựng</b> (R1Q2, R1Q7) và <b>Quy chiếu</b> (R1Q5). Tiếp theo, tận dụng kỹ năng đọc quét để giải quyết các câu <b>Chi tiết</b> (R1Q1, R1Q6, R1Q9) và câu <b>Loại trừ</b> (R1Q3). Cuối cùng, tổng hợp góc nhìn toàn cục từ các đoạn để tự tin chọn đáp án cho các câu đòi hỏi tư duy phân tích như <b>Suy luận</b> (R1Q8), <b>Ý chính</b> (R1Q4) và <b>Mục đích bài viết</b> (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, when was Cuc Phuong officially established as a national park?</span>",
+              "options": [
+                "in 1975, after the war had fully ended",
+                "in 1962, making it Vietnam's first national park",
+                "sometime after it became a popular tourist site",
+                "in the early 1990s, decades after the war"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"pioneer\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "a minor follower",
+                "a farmer",
+                "a pier",
+                "an early leader"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as something the park does to manage the tension between tourism and conservation?</span>",
+              "options": [
+                "charging higher entrance fees for foreign tourists",
+                "limiting the number of visitors on certain forest trails",
+                "building raised wooden walkways in some fragile areas",
+                "running regular school environmental education programs"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Cuc Phuong's rescue center cares for injured primates",
+                "Cuc Phuong exists mainly to generate tourism revenue",
+                "Cuc Phuong balances tourism with protecting ancient forest and wildlife",
+                "every national park in Vietnam faces identical challenges"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 1 refers to _______.</span>",
+              "options": [
+                "the limestone valley",
+                "the national park",
+                "the region",
+                "decades of war"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happens to rescued monkeys and langurs before they can be released?</span>",
+              "options": [
+                "they are released back into the wild immediately after arriving",
+                "they are quickly moved to nearby raised wooden walkways",
+                "they are usually sent to zoos in Hanoi",
+                "caretakers must care for them for months"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"fragile\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "easily damaged",
+                "completely indestructible",
+                "wooden",
+                "fertile"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>It can be inferred from the passage that park managers view unrestricted tourist access as _______.</span>",
+              "options": [
+                "something that should be banned entirely from the park",
+                "the main reason ancient trees grew so large",
+                "a potential threat to the forest and wildlife",
+                "a source of funding for conservation work"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, why might the surrounding limestone soil have helped some trees survive for so long?</span>",
+              "options": [
+                "it contains chemicals that kill harmful insects",
+                "guides suggest it is unusual for tropical forest",
+                "it supports a wide variety of primates",
+                "it was specially treated by park founders"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is most likely the author's main purpose in writing this passage?</span>",
+              "options": [
+                "to explain how the primate rescue center operates",
+                "to criticize tourists for damaging the park's trails",
+                "to promote Cuc Phuong as a school field trip destination",
+                "to describe Cuc Phuong's history and conservation efforts"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Yoga's Recognition as UNESCO Intangible Cultural Heritage",
+            "text": "<p>That a practice thousands of years old should require formal international recognition might strike some observers as faintly absurd, yet in 2016 UNESCO inscribed yoga on its Representative List of the Intangible Cultural Heritage of Humanity, a designation that says less about yoga's <strong>antiquity</strong> than about the specific, and somewhat fragile, kind of survival the designation is meant to protect.</p><p>Intangible cultural heritage, as UNESCO defines the category, covers practices, knowledge, and skills that communities transmit from generation to generation, a definition deliberately broad enough to include everything from traditional craftsmanship to oral storytelling alongside embodied practices like yoga. What unites these otherwise disparate categories is not the content of what is preserved but the mechanism of preservation itself: transmission through living practitioners rather than through museums, archives, or written texts alone.</p><p>India's nomination file, submitted the year before inscription, framed the risk facing yoga not as extinction in any straightforward sense, since the practice was, if anything, spreading faster than ever worldwide, but as a subtler kind of erosion: a gradual <strong>detachment</strong> of yoga's physical postures from the broader philosophical and ethical framework in which those postures were originally embedded. Commercial yoga studios, the file suggested, increasingly market a version of the practice reduced almost entirely to physical exercise, a shift some practitioners view as a loss of substance even as global participation numbers climb.</p><p>Not every scholar of South Asian religious traditions accepted this framing without reservation. Some noted that yoga's philosophical content had itself evolved considerably across its long history, absorbing influences from multiple religious and philosophical traditions well before any modern commercialization began, which made it difficult to identify a single, stable, pre-commercial version of the practice against which contemporary studio yoga could be meaningfully measured as a departure.</p><p>UNESCO inscription, whatever its symbolic value, carries no direct legal enforcement mechanism; it neither restricts how yoga is taught nor requires studios to incorporate any particular philosophical content into their classes. What inscription does provide, according to officials involved in the nomination process, is a kind of institutional visibility that can support documentation efforts, educational initiatives, and funding applications specifically aimed at practices communities themselves judge to be at risk of losing their broader cultural context.</p><p><strong>This gap</strong> between symbolic recognition and practical enforcement runs through UNESCO's intangible heritage program more broadly, not only through the yoga inscription specifically. Critics of the program have long argued that inscription functions largely as reputational signaling, valuable to nominating countries chiefly for the international prestige it confers, while doing comparatively little to address the underlying pressures, commercial, political, or demographic, that actually endanger a given practice's continuity.</p><p>Whether yoga's inscription will meaningfully slow the specific kind of detachment India's nomination file described remains, several years on, difficult to assess with any confidence, not least because the practice continues evolving in directions no single institutional designation could realistically hope to control. What the inscription has unambiguously achieved is formal acknowledgment, inscribed in an international record, that a philosophical tradition and a fitness trend sharing a name are not, in the eyes of practitioners who nominated it, quite the same thing.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích bài viết (R2Q4, R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc các câu chủ đề để nắm bức tranh tổng thể: đoạn 1-2 giới thiệu việc UNESCO ghi danh yoga vào danh sách di sản văn hóa phi vật thể; đoạn 3-4 nêu lo ngại của Ấn Độ về việc yoga mất đi nền tảng triết học và phản biện của các nhà khoa học; đoạn 5-6 phân tích ranh giới giữa công nhận biểu tượng và tính thực thi pháp lý; đoạn 7 kết luận về giá trị thực sự của sự công nhận này. Do đó, phương án đúng phải phản ánh việc việc ghi danh UNESCO làm nổi bật nỗi lo mất đi ý nghĩa sâu sắc của yoga và giải thích ý nghĩa cùng hạn chế của danh hiệu này, tránh chọn các câu quá hẹp hoặc sai sự thật.</li><li><b>Dạng câu hỏi Chi tiết trực tiếp (R2Q1, R2Q6, R2Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R2Q1</b>, quét mốc thời gian ở đoạn 1: UNESCO đã ghi danh yoga vào Danh sách đại diện năm 2016 (in 2016, on the Representative List).</li><li>Với <b>R2Q6</b>, quét cụm từ <i>\"nomination file\"</i> hoặc <i>\"risk\"</i> ở đoạn 3: rủi ro lớn nhất được chỉ ra là sự chia tách/mất dần nền tảng triết học và đạo đức (a gradual detachment from its philosophical and ethical framework).</li><li>Với <b>R2Q9</b>, định vị cụm từ <i>\"institutional visibility\"</i> ở đoạn 5: sự hiện diện thể chế hỗ trợ các nỗ lực tư liệu hóa, giáo dục và xin quỹ bảo tồn (documentation, educational initiatives, and funding applications).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q3):</b> Rà soát kỹ các ví dụ về di sản văn hóa phi vật thể ở đoạn 2: thủ công truyền thống (craftsmanship), kể chuyện truyền miệng (storytelling), và thực hành thể chất/triết học như yoga. Phương án về các tòa nhà cổ được bảo tồn như di tích lịch sử (ancient buildings protected as historic monuments) là di sản hữu thể (tangible) nên hoàn toàn không thuộc định nghĩa này.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q2, R2Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q2</b>, từ <strong>\"antiquity\"</strong> ở đoạn 1 dùng để mô tả lịch sử hàng nghìn năm tuổi của yoga, đồng nghĩa với tuổi đời lớn/sự cổ xưa (great age).</li><li>Với <b>R2Q8</b>, từ <strong>\"detachment\"</strong> ở đoạn 3 mô tả việc tách rời các động tác thể chất khỏi khung triết học ban đầu, tương đương nghĩa với sự chia tách (separation).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R2Q5):</b> Định vị cụm từ in đậm <strong>\"This gap\"</strong> ở đầu đoạn 6 (<i>\"This gap between symbolic recognition and practical enforcement...\"</i>). Đọc nối với đoạn 5 để xác định khoảng cách được nhắc tới: đó chính là khoảng cách giữa sự công nhận mang tính biểu tượng và khả năng thực thi thực tế (symbolic recognition without enforcement).</li><li><b>Dạng câu hỏi Suy luận (R2Q7):</b> Phân tích lập luận của các học giả ở đoạn 4: họ chỉ ra triết học yoga đã liên tục tiến hóa qua lịch sử, do đó rất khó để xác định một phiên bản nguyên bản, cố định trước thời kỳ thương mại hóa (difficult to identify a single, stable, pre-commercial version). Từ đó suy luận họ nghi ngờ sự tồn tại của một phiên bản yoga duy nhất không thay đổi trong lịch sử.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bằng cách giải quyết nhanh các câu hỏi <b>Từ vựng</b> (R2Q2, R2Q8) và <b>Quy chiếu</b> (R2Q5). Tiếp theo, ứng dụng kỹ thuật đọc quét từ khóa để hoàn thành chính xác các câu <b>Chi tiết</b> (R2Q1, R2Q6, R2Q9) và câu <b>Loại trừ</b> (R2Q3). Sau cùng, dựa trên sự hiểu biết toàn diện về lập luận của tác giả, bạn sẽ dễ dàng suy luận cho câu <b>Suy luận</b> (R2Q7) cũng như chốt đáp án cho câu <b>Ý chính</b> (R2Q4) và <b>Mục đích bài viết</b> (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, when did UNESCO inscribe yoga on its Intangible Cultural Heritage list?</span>",
+              "options": [
+                "in 2010, shortly after the nomination process began",
+                "in 2016, on the Representative List",
+                "in the year India submitted its nomination file",
+                "in 2020, following years of scholarly debate"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"antiquity\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "extreme popularity",
+                "philosophy",
+                "antique furniture",
+                "great age"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as an example of intangible cultural heritage under UNESCO's definition?</span>",
+              "options": [
+                "ancient buildings protected as historic monuments",
+                "practices involving traditional craftsmanship and skilled work",
+                "traditions of storytelling passed down through generations",
+                "yoga, a physical and philosophical practice"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "commercial yoga studios focus mainly on physical exercise",
+                "UNESCO inscription legally requires studios to teach yoga philosophy",
+                "yoga's UNESCO status highlights concerns about losing its deeper meaning",
+                "every UNESCO-listed tradition faces the exact same commercialization problem"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The words <strong>\"This gap\"</strong> in paragraph 6 refer to _______.</span>",
+              "options": [
+                "commercial yoga studios",
+                "symbolic recognition without enforcement",
+                "India's nomination file",
+                "documentation and funding efforts"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did India's nomination file identify as the main risk facing yoga?</span>",
+              "options": [
+                "yoga becoming extinct as global interest declines",
+                "a lack of institutional visibility and funding",
+                "competition from newer forms of physical exercise",
+                "a gradual loss of its philosophical and ethical framework"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>Based on the passage, what can be inferred about scholars who questioned India's nomination framing?</span>",
+              "options": [
+                "they doubted any single, unchanged version of yoga existed",
+                "they believed commercial yoga studios should be completely banned",
+                "yoga's philosophical evolution was caused by UNESCO's inscription",
+                "UNESCO inscription carries no direct legal enforcement mechanism"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"detachment\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "total destruction",
+                "popularity",
+                "separation",
+                "attachment"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what can institutional visibility from UNESCO inscription support?</span>",
+              "options": [
+                "legal penalties for studios that ignore yoga philosophy",
+                "documentation, education, and funding efforts for at-risk practices",
+                "a reduction of yoga to physical exercise alone",
+                "mandatory certification for all yoga instructors worldwide"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is most likely the author's main purpose in writing this passage?</span>",
+              "options": [
+                "to describe how commercial yoga studios operate today",
+                "to argue that UNESCO's heritage program is entirely useless",
+                "to prove that yoga's philosophy has never changed",
+                "to explain the meaning and limits of yoga's UNESCO status"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Transformation of Vietnamese Cuisine in Australia",
+            "text": "<p>When large numbers of Vietnamese refugees began arriving in Australia after 1975, the food they cooked in makeshift kitchens bore little resemblance to what would later be marketed, decades on, as a defining feature of Australian multiculturalism. Necessity, not ambition, shaped those early meals: ingredients had to be substituted, techniques simplified, and dishes stretched to feed extended households on modest budgets, long before anyone imagined pho would eventually appear on menus in suburbs with barely a Vietnamese resident in sight.</p><p>That <strong>improvisational</strong> period left a lasting mark on the cuisine that followed, though not in the way most origin stories about immigrant food suggest. Rather than a straightforward preservation of tradition against a hostile new environment, what emerged was a genuinely hybrid cooking practice, one in which substitutions born of scarcity gradually became preferences in their own right, persisting even after the original ingredients became easy to find in Australian supermarkets.</p><p>Bánh mì offers perhaps the clearest illustration of this dynamic. The baguette itself, a legacy of French colonial rule, had already made the dish a hybrid before it ever reached Australian shores; what changed after migration was the filling, which absorbed Australian meats, cheeses, and preserved goods that were cheap and available, producing regional variations that longtime Vietnamese Australians now defend with the same fierce loyalty once reserved for versions made in Saigon.</p><p>Restaurant owners interviewed for several academic studies of the community describe a persistent tension between two audiences with sharply different expectations. Vietnamese Australian diners, particularly older generations, often expect dishes to taste essentially as remembered from before migration, treating any substantial deviation as a kind of culinary betrayal. Non-Vietnamese diners, by contrast, frequently arrive with expectations shaped by whatever simplified, standardized version of Vietnamese food has become most visible in food media, an expectation restaurant owners must navigate carefully to avoid alienating either group.</p><p>Second-generation Vietnamese Australians occupy an unusually complicated position within this tension, fluent in both culinary languages but fully at home in neither. Many describe cooking parental recipes with a degree of measured looseness their parents would never permit, adjusting spice levels, swapping ingredients, or plating dishes in ways clearly influenced by broader Australian dining culture, while nonetheless insisting, often quite firmly, that what results still counts as authentically Vietnamese.</p><p><strong>That insistence</strong> raises a definitional question academic food writers have not managed to resolve to general satisfaction: whether authenticity in immigrant cuisine should be measured against a fixed, <strong>static</strong> reference point, frozen at the moment of departure from the country of origin, or should instead be understood as whatever the community itself currently recognizes and accepts as authentic, updated continuously as the community itself changes. Neither framing commands anything close to universal agreement.</p><p>What the case of Vietnamese Australian food suggests, more than any resolution to that debate, is that authenticity functions less as a fixed property inherent in any given dish than as an ongoing negotiation among cooks, diners, and successive generations, one that a static, single snapshot of any cuisine will always fail to capture.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích bài viết (R3Q4, R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc các câu chủ đề để theo dõi mạch lập luận: đoạn 1-2 mô tả giai đoạn đầu của người nhập cư Việt Nam tại Úc và sự ra đời của phong cách ẩm thực lai (hybrid); đoạn 3 minh họa qua món bánh mì; đoạn 4-5 phân tích sự khác biệt về kỳ vọng giữa các nhóm thực khách và góc nhìn của thế hệ thứ hai; đoạn 6-7 tổng kết về khái niệm \"tính nguyên bản\" (authenticity) không cố định mà liên tục biến đổi. Phương án đúng phải bao quát trọn vẹn sự phát triển/tiến hóa liên tục về tính nguyên bản của ẩm thực Việt-Úc qua các thế hệ, tránh chọn các đáp án chỉ tập trung vào một chi tiết hẹp như món bánh mì hay góc nhìn quy chụp cực đoan.</li><li><b>Dạng câu hỏi Chi tiết trực tiếp (R3Q1, R3Q6, R3Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R3Q1</b>, quét cụm từ <i>\"earliest meals\"</i> ở đoạn 1: những bữa ăn đầu tiên được định hình bởi sự bắt buộc/hoàn cảnh thiếu hụt chứ không phải tham vọng (necessity, not ambition, given limited ingredients and budgets).</li><li>Với <b>R3Q6</b>, định vị cụm từ <i>\"tension\"</i> hoặc <i>\"restaurant owners\"</i> ở đoạn 4: chủ nhà hàng phải cân bằng giữa kỳ vọng giữ đúng vị truyền thống của thực khách Việt lớn tuổi và sự đơn giản hóa của thực khách phi bản địa (expectations of older Vietnamese diners versus non-Vietnamese diners).</li><li>Với <b>R3Q9</b>, quét cụm từ <i>\"Second-generation\"</i> ở đoạn 5: thế hệ thứ hai khẳng định rằng các món ăn đã qua điều chỉnh của họ vẫn được tính là chuẩn vị Việt Nam (still counts as authentically Vietnamese).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q3):</b> Đối soát kỹ các sự thay đổi của món ăn được liệt kê trong bài: phần nhân bánh mì sử dụng thịt và phô mai Úc (đoạn 3), các biến thể vùng miền được bảo vệ nhiệt thành (đoạn 3), và việc điều chỉnh độ gia vị của thế hệ thứ hai (đoạn 5). Chi tiết về kích cỡ khẩu phần ăn tại các nhà hàng (the size of serving portions at restaurants) hoàn toàn không xuất hiện trong bài đọc.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q2, R3Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q2</b>, từ <strong>\"improvisational\"</strong> ở đoạn 2 mô tả giai đoạn linh hoạt ứng biến, thay thế nguyên liệu trong hoàn cảnh thiếu hụt, đồng nghĩa với sự thích ứng ngẫu hứng/tự phát (spontaneously adapted).</li><li>Với <b>R3Q8</b>, từ <strong>\"static\"</strong> ở đoạn 6 đi kèm cụm <i>\"fixed, static reference point\"</i> mô tả mốc tham chiếu cố định, không thay đổi theo thời gian, tương đương nghĩa với tĩnh/không thay đổi (unchanging).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R3Q5):</b> Tập trung vào cụm từ in đậm <strong>\"That insistence\"</strong> ở đầu đoạn 6 (<i>\"That insistence raises a definitional question...\"</i>). Đọc ngược lại câu cuối đoạn 5 để tìm sự khẳng định vừa được nhắc tới: đó chính là việc thế hệ thứ hai kiên quyết khẳng định tính nguyên bản của các món ăn do họ thích nghi (insisting on authenticity).</li><li><b>Dạng câu hỏi Suy luận (R3Q7):</b> Phân tích lập luận ở đoạn 2: <i>\"substitutions born of scarcity gradually became preferences in their own right, persisting even after the original ingredients became easy to find\"</i> (những nguyên liệu thay thế do thiếu hụt dần trở thành sở thích riêng, tiếp tục tồn tại ngay cả khi nguyên liệu gốc đã dễ tìm). Từ đó suy luận được rằng các nguyên liệu thay thế đã thực sự được ưa chuộng chứ không còn chỉ là giải pháp gượng ép (the substitutes had come to be genuinely preferred, not just tolerated).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết nhanh các câu hỏi định vị rõ ràng như <b>Từ vựng</b> (R3Q2, R3Q8) và <b>Quy chiếu</b> (R3Q5). Tiếp theo, ứng dụng kỹ thuật đọc quét nhanh để hoàn thành các câu hỏi <b>Chi tiết</b> (R3Q1, R3Q6, R3Q9) và câu <b>Loại trừ</b> (R3Q3). Cuối cùng, tổng hợp logic toàn bài để dễ dàng chọn đáp án cho câu <b>Suy luận</b> (R3Q7) cũng như chốt đáp án chính xác cho câu <b>Ý chính</b> (R3Q4) và <b>Mục đích bài viết</b> (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what shaped the earliest Vietnamese refugee meals cooked in Australia?</span>",
+              "options": [
+                "a deliberate effort to preserve traditional recipes exactly",
+                "necessity, not ambition, given limited ingredients and budgets",
+                "the legacy of French colonial rule",
+                "recipes brought directly from restaurants in Saigon"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"improvisational\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "perfectly planned",
+                "expensive",
+                "improved",
+                "spontaneously adapted"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a change that occurred to Vietnamese dishes after migration to Australia?</span>",
+              "options": [
+                "the size of serving portions at restaurants",
+                "the filling, using Australian meats and cheeses",
+                "regional variations defended with fierce loyalty",
+                "spice levels adjusted by second-generation cooks"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "bánh mì fillings changed after migration to Australia",
+                "authentic Vietnamese food must match dishes made in Saigon exactly",
+                "Vietnamese Australian food authenticity keeps evolving across generations",
+                "every immigrant cuisine in Australia follows this identical pattern"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>The words <strong>\"That insistence\"</strong> in paragraph 6 refer to _______.</span>",
+              "options": [
+                "measured looseness",
+                "insisting on authenticity",
+                "parental recipes",
+                "Australian dining culture"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what tension do restaurant owners describe navigating?</span>",
+              "options": [
+                "pressure from government food safety regulations",
+                "second-generation cooks adjusting their parents' recipes",
+                "competition between rival Vietnamese restaurant chains",
+                "expectations of older Vietnamese diners versus non-Vietnamese diners"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>Based on the passage, what can be inferred about why some substituted ingredients remained in use even after original ingredients became available?</span>",
+              "options": [
+                "the substitutes had come to be genuinely preferred, not just tolerated",
+                "original ingredients remained too expensive to purchase regularly",
+                "genuine preference for substitutes caused the original scarcity",
+                "the baguette was a legacy of French colonial rule"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"static\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "slightly flexible",
+                "modern",
+                "unchanging",
+                "erratic"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do second-generation Vietnamese Australians insist about their adapted cooking?</span>",
+              "options": [
+                "that it is completely different from Vietnamese food",
+                "that it still counts as authentically Vietnamese",
+                "that older diners always approve of the changes",
+                "that their parents fully agree with every change"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is most likely the author's main purpose in writing this passage?</span>",
+              "options": [
+                "to describe how bánh mì fillings changed over time",
+                "to criticize older Vietnamese diners for resisting all change",
+                "to argue that second-generation cooks are more authentic",
+                "to explore how Vietnamese Australian food authenticity has evolved"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Reality Television and the Manufacture of the Unscripted",
+            "text": "<p>That reality television depicts real, unscripted events is, among scholars who study the genre, less a settled premise than a starting point for genuinely productive disagreement, since the label unscripted has always concealed a considerable amount of deliberate structuring that most viewers, absorbed in the footage itself, rarely pause to consider.</p><p>Casting, the first and arguably most consequential stage of this structuring, already predetermines much of what later appears spontaneous. Producers select participants not for representativeness but for a specific combination of traits, personality conflict, emotional <strong>volatility</strong>, camera comfort, calculated to generate compelling footage; a cast assembled this deliberately is, in an important sense, pre-scripted in outcome even before a single scene is filmed, since the raw material available to editors has already been shaped by casting decisions made months in advance.</p><p>Editing performs a comparably significant, if less visible, second layer of construction. Raw footage for a single reality episode routinely runs into hundreds of hours, footage that editors compress into something resembling narrative shape: rising tension, a climactic confrontation, some manner of resolution, imposed onto events that, as they actually unfolded on set, likely followed no such tidy arc at all. A remark filmed for one purpose can be recontextualized through editing to serve an entirely different narrative function, a technique industry insiders sometimes call, with a candor rarely extended to audiences, frankenbiting.</p><p><strong>None of this</strong> makes reality television categorically dishonest in the straightforward sense the term usually implies, several media scholars are careful to note, since almost every documentary form, however rigorously factual its aims, involves comparable selection and shaping choices at the editing stage. What distinguishes reality television, on this more careful view, is less the presence of construction itself than the genre's marketing, which continues to promise an unmediated access to authentic behavior that the production process itself was never actually designed to deliver.</p><p>Participants themselves occupy a genuinely uncomfortable position within this structure, caught between two competing pressures that pull in opposite directions. Producers need footage dramatic enough to sustain audience interest, which creates a persistent incentive toward participant behavior that reads as heightened or exaggerated on screen. Simultaneously, participants who later feel misrepresented by the eventual edit have little effective recourse: they typically sign releases granting producers broad editorial discretion well before filming ever begins, discretion that is difficult to meaningfully revoke once footage has already been captured.</p><p>This <strong>asymmetry</strong> of power between producer and participant has drawn growing scholarly and regulatory attention in recent years, particularly following several high-profile cases in which participants described psychological harm they attributed directly to the editing process rather than to events that had actually occurred on set. <strong>[1]</strong> Some production companies have since introduced mental health support protocols in response to this scrutiny, though critics note that such protocols address participant wellbeing considerably more directly than they address the underlying editorial practices that can make raw footage feel misleading once broadcast. <strong>[2]</strong> Whether this distinction between wellbeing support and narrative accountability meaningfully protects participants going forward remains, for now, unresolved. <strong>[3]</strong></p><p><strong>[4]</strong> What emerges from this body of research is not, ultimately, a case for abandoning the genre, several of its authors are careful to add, but a case for a more informed mode of watching, one in which viewers hold consistently in mind that unscripted, as reality television actually uses the term, has always meant something considerably narrower than viewers are typically encouraged to assume.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích bài viết (R4Q1, R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và các câu chủ đề đoạn để nắm mạch lập luận: đoạn 1 giới thiệu việc truyền hình thực tế ẩn chứa nhiều sự dàn dựng; đoạn 2-3 phân tích hai lớp dàn dựng là tuyển chọn (casting) và biên tập (editing); đoạn 4-5 bàn về việc quảng bá truyền thông và vị thế bất lợi của người tham gia; đoạn 6-7 tổng kết những tranh cãi về mặt đạo đức/tâm lý và đưa ra lời khuyên cho người xem. Do đó, phương án đúng phải truyền tải trọn vẹn việc truyền hình thực tế luôn chứa đựng sự dàn dựng cố ý (deliberate construction) đằng sau nhãn \"không kịch bản\" nhằm giải thích quy trình ẩn này, tránh chọn các đáp án quá hẹp (như chỉ nói về kỹ thuật frankenbiting) hay cực đoan.</li><li><b>Dạng câu hỏi Chi tiết trực tiếp (R4Q2, R4Q6):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R4Q2</b>, quét từ khóa <i>\"casting\"</i> hoặc <i>\"select participants\"</i> ở đoạn 2: nhà sản xuất ưu tiên kết hợp các đặc điểm về mâu thuẫn tính cách, sự bất ổn cảm xúc và sự tự nhiên trước ống kính (personality conflict, emotional volatility, camera comfort).</li><li>Với <b>R4Q6</b>, quét cụm <i>\"recourse\"</i> hoặc <i>\"misrepresented\"</i> ở đoạn 5: người tham gia gần như không có quyền đòi lại quyền lợi vì họ đã ký giấy ủy quyền biên tập rộng rãi từ trước khi quay (signed releases granting broad editorial discretion).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q4):</b> Đối soát kỹ các giai đoạn dàn dựng được nhắc tới trong bài: tuyển chọn thí sinh theo nét tính cách cụ thể (đoạn 2), biên tập tư liệu thành cốt truyện mạch lạc (đoạn 3), và yêu cầu ký giấy ủy quyền biên tập (đoạn 5). Chi tiết về việc trả tiền cho người tham gia dựa trên chỉ số người xem (paying participants based on audience ratings) hoàn toàn không được nhắc đến trong bài đọc.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <strong>\"volatility\"</strong> ở đoạn 2 (đi kèm <i>\"personality conflict, emotional volatility\"</i>) mô tả trạng thái cảm xúc dễ thay đổi, thất thường, đồng nghĩa với sự biến đổi không lường trước được (unpredictable changeability).</li><li>Với <b>R4Q9</b>, từ <strong>\"asymmetry\"</strong> ở đoạn 6 (<i>\"This asymmetry of power between producer and participant...\"</i>) mô tả sự chênh lệch/không cân bằng về quyền lực giữa nhà sản xuất và người tham gia, tương đương nghĩa với sự mất cân bằng (imbalance).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R4Q7):</b> Định vị cụm từ in đậm <strong>\"None of this\"</strong> ở đầu đoạn 4. Đọc nối với đoạn 2 và 3 ngay trước đó để xác định chuỗi hành động được quy chiếu: cụm này chỉ toàn bộ quá trình chọn lọc và biên tập dàn dựng tư liệu quay vừa được miêu tả (the editing construction described).</li><li><b>Dạng câu hỏi Chèn câu vào đoạn văn (R4Q5):</b> Phân tích mối liên hệ logic của câu cần chèn: <i>\"This gap between addressing harm after the fact and preventing misleading edits before broadcast is precisely what critics find most troubling.\"</i> Câu này mở đầu bằng cụm <i>\"This gap\"</i> (khoảng cách này) nhằm giải thích rõ hơn cho sự phân biệt được đề cập ngay trước đó ở đoạn 6 (<i>\"...distinction between wellbeing support and narrative accountability...\"</i>). Do đó, đặt câu này vào vị trí <b>[3]</b> sẽ tạo nên sự chuyển tiếp logic và chặt chẽ nhất.</li><li><b>Dạng câu hỏi Suy luận (R4Q8):</b> Phân tích sự kết nối giữa đoạn 2 (quy trình tuyển chọn) và đoạn 3 (quy trình biên tập). Bài viết chỉ ra rằng việc tuyển chọn kỹ lưỡng từ trước đã định hình sẵn nguồn tư liệu thô, khiến các biên tập viên khi làm việc đã nhận được nguồn tư liệu được nắn chỉnh sẵn từ khâu cast (editors work with pre-shaped raw casting material).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành trước các câu hỏi định vị từ ngữ nhanh như <b>Từ vựng</b> (R4Q3, R4Q9) và <b>Quy chiếu</b> (R4Q7). Tiếp theo, ứng dụng kỹ thuật đọc quét để xử lý chính xác các câu hỏi <b>Chi tiết</b> (R4Q2, R4Q6) và <b>Loại trừ</b> (R4Q4). Sau khi đã liên kết logic đoạn văn để làm câu <b>Chèn câu</b> (R4Q5) và <b>Suy luận</b> (R4Q8), bạn sẽ dễ dàng chốt đáp án chuẩn xác nhất cho câu <b>Ý chính</b> (R4Q1) và <b>Mục đích bài viết</b> (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "reality TV involves deliberate construction despite its unscripted label",
+                "editors use a technique called frankenbiting to change footage meaning",
+                "reality television footage is almost entirely spontaneous and unplanned",
+                "every documentary genre is exactly as constructed as reality TV"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do producers prioritize when casting reality show participants?</span>",
+              "options": [
+                "professional acting experience and media training",
+                "footage that resembles a tidy narrative arc",
+                "personality conflict, emotional volatility, and camera comfort",
+                "a representative sample of the general population"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"volatility\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "mild calmness",
+                "popularity",
+                "volume",
+                "unpredictable changeability"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a stage of construction in reality television production?</span>",
+              "options": [
+                "casting participants for specific personality traits",
+                "editing footage into a narrative arc",
+                "paying participants based on audience ratings",
+                "having participants sign broad editorial releases"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'This gap between addressing harm after the fact and preventing misleading edits before broadcast is precisely what critics find most troubling.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what recourse do participants typically have if they feel misrepresented by the final edit?</span>",
+              "options": [
+                "they can sue producers for financial compensation",
+                "they can request mental health support protocols",
+                "they can demand the footage be re-edited immediately",
+                "very little, since they signed broad releases beforehand"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The words <strong>\"None of this\"</strong> in paragraph 4 refer to _______.</span>",
+              "options": [
+                "the editing construction described",
+                "documentary forms generally",
+                "audience marketing promises",
+                "frankenbiting techniques"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>Based on the passage, what can be inferred about the relationship between casting decisions and later editing choices?</span>",
+              "options": [
+                "editors typically choose participants directly without any producer oversight at all",
+                "editing decisions ultimately and directly determine which participants get cast",
+                "editors already work with pre-shaped raw casting material",
+                "raw footage for a single episode runs quite long"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"asymmetry\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "slight difference",
+                "imbalance",
+                "agreement",
+                "symmetry"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is most likely the author's main purpose in writing this passage?</span>",
+              "options": [
+                "to describe how frankenbiting is used in editing",
+                "to argue that reality television should be banned entirely",
+                "to prove that all documentaries are equally dishonest",
+                "to explain the hidden construction behind unscripted reality television"
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "formal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You have received an email from a company asking you to provide additional information about your application for the position of assistant.</p> Read part of the employer's email below.",
+          "content": "<p class='mb-1'>Thank you for your application for the Assistant position. Before we proceed further, we would like to ask you to clarify a few details.</p><ul><li>What relevant work experience do you have?</li><li>What salary do you expect?</li><li>When can you start working?</li></ul>",
+          "description": "Write a formal email to respond to the employer. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Formal Email</strong> (Thư trang trọng) gửi cho nhà tuyển dụng, yêu cầu cung cấp thông tin bổ sung cho hồ sơ ứng tuyển.</li><li>Đề bài có <strong>3 yêu cầu chính</strong> cần trả lời rõ ràng: (1) kinh nghiệm làm việc liên quan, (2) mức lương mong muốn, (3) thời gian có thể bắt đầu làm việc.</li><li>Bài viết cần đạt tối thiểu <strong>120 từ</strong>, sử dụng văn phong trang trọng, chuyên nghiệp vì đây là giao tiếp với nhà tuyển dụng.</li><li>Tuyệt đối không dùng ngôn ngữ suồng sã hay viết tắt, vì đây là email công việc chính thức.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi trang trọng. Ví dụ: Dear Sir/Madam,</li><li><strong>Opening:</strong> Cảm ơn và nêu mục đích thư. Ví dụ: Thank you for considering my application. I am writing to provide the additional information you requested.</li><li><strong>Body 1 (kinh nghiệm):</strong> Trình bày kinh nghiệm làm việc liên quan. Ví dụ: I have two years of experience working as an administrative assistant at a local trading company.</li><li><strong>Body 2 (lương mong muốn):</strong> Đưa ra mức lương mong muốn một cách khéo léo. Ví dụ: Regarding salary, I would expect a monthly income of around 10 million VND, though this is negotiable.</li><li><strong>Body 3 (thời gian bắt đầu):</strong> Nêu rõ thời điểm có thể bắt đầu. Ví dụ: I would be able to start working from the beginning of next month.</li><li><strong>Closing & Sign-off:</strong> Kết thúc lịch sự. Ví dụ: I look forward to hearing from you soon. Yours faithfully, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì <strong>hiện tại hoàn thành</strong> khi nói về kinh nghiệm tích lũy, thì <strong>tương lai</strong> khi nói về thời gian bắt đầu làm việc.</li><li>Tránh lặp từ \"work\" hoặc \"experience\" nhiều lần, hãy đa dạng hóa cách diễn đạt.</li><li>Sử dụng các cấu trúc lịch sự, gián tiếp để thể hiện sự chuyên nghiệp, ví dụ \"I would expect...\" thay vì \"I want...\".</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Relevant experience:</strong> Kinh nghiệm liên quan</li><li><strong>Administrative tasks:</strong> Công việc hành chính</li><li><strong>Expected salary:</strong> Mức lương mong muốn</li><li><strong>Negotiable:</strong> Có thể thương lượng</li><li><strong>Starting date:</strong> Ngày bắt đầu làm việc</li><li><strong>Notice period:</strong> Thời gian báo trước</li><li><strong>Job responsibilities:</strong> Trách nhiệm công việc</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Regarding / With regard to:</strong> Về vấn đề</li><li><strong>In addition / Furthermore:</strong> Thêm vào đó</li><li><strong>As for:</strong> Còn về</li><li><strong>Should you require further information:</strong> Nếu quý công ty cần thêm thông tin</li><li><strong>I look forward to:</strong> Tôi mong chờ</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I am pleased to provide...:</strong> Tôi rất vui được cung cấp...</li><li><strong>I would be grateful if...:</strong> Tôi sẽ rất biết ơn nếu...</li><li><strong>I am confident that...:</strong> Tôi tin tưởng rằng...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Dùng văn phong quá thân mật như \"Hi there\" trong thư trang trọng.</li><li>Đưa ra mức lương một cách quá cứng nhắc, thiếu sự khéo léo.</li><li>Quên trả lời đầy đủ cả 3 yêu cầu của nhà tuyển dụng.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã trả lời đủ 3 yêu cầu: kinh nghiệm, lương, ngày bắt đầu.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 120 từ.</li><li>Kiểm tra văn phong đã đủ trang trọng, không dùng từ viết tắt hay khẩu ngữ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy đặt mình vào vị trí một ứng viên chuyên nghiệp đang muốn gây ấn tượng tốt với nhà tuyển dụng. Sự rõ ràng, lịch sự và đầy đủ thông tin là yếu tố quyết định.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "mixed",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Nowadays, many parents choose to deal with school-related issues by sharing one-sided stories on social media rather than communicating directly with teachers or school administrators.</p><p class='mb-1'>Experts argue that teachers are facing more pressure than ever before, and this trend may negatively affect relationships between teachers, parents and the wider school community.</p><p class='mb-1'><strong>Discuss the possible effects of this trend on teachers and suggest some solutions to improve communication between teachers and parents.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the possible effects of parents sharing one-sided stories about school issues on social media instead of communicating directly with teachers, and suggest some solutions to improve communication between teachers and parents. Include reasons and any relevant examples from your own knowledge and experience to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Effect–Solution Essay</strong> (một biến thể của Problem–Solution), yêu cầu bàn về tác động và đề xuất giải pháp.</li><li>Bạn cần phân tích <strong>hậu quả</strong> của việc phụ huynh chia sẻ câu chuyện một chiều lên mạng xã hội thay vì trao đổi trực tiếp với giáo viên, sau đó đề xuất <strong>giải pháp cải thiện giao tiếp</strong>.</li><li>Yêu cầu tối thiểu là <strong>250 từ</strong>, cần cân bằng giữa phần phân tích tác động và phần giải pháp, không nên thiên lệch hoàn toàn về một phía.</li><li>Cẩn thận không nhầm đề bài này thành dạng Opinion đơn thuần — trọng tâm là \"ảnh hưởng\" và \"cách khắc phục\", không phải đồng ý hay không đồng ý.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu hiện tượng và dẫn vào vấn đề. Ví dụ: In the age of social media, some parents now air school-related complaints online rather than approaching teachers directly.</li><li><strong>Body 1 (Tác động):</strong> Topic sentence nêu tác động chính, giải thích, ví dụ. Ví dụ: This trend can seriously damage the reputation and morale of teachers, even when the story is incomplete or exaggerated.</li><li><strong>Body 2 (Tác động khác):</strong> Nêu thêm một tác động, ví dụ về niềm tin cộng đồng. Ví dụ: Furthermore, it erodes trust between families and schools, making future cooperation more difficult.</li><li><strong>Body 3 (Giải pháp):</strong> Đề xuất giải pháp cụ thể để cải thiện giao tiếp. Ví dụ: Schools could establish regular parent-teacher meetings and transparent communication channels to address concerns before they escalate online.</li><li><strong>Conclusion:</strong> Tóm tắt và khẳng định lại quan điểm. Ví dụ: In conclusion, open and direct communication is essential to prevent misunderstandings and protect the wellbeing of both teachers and students.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì <strong>hiện tại đơn</strong> để mô tả xu hướng chung, thì <strong>hiện tại hoàn thành</strong> khi nói về sự gia tăng của hiện tượng này.</li><li>Phát triển ý theo cấu trúc: câu chủ đề - giải thích - ví dụ - mini kết luận cho mỗi đoạn thân bài.</li><li>Cần có <strong>thesis statement</strong> rõ ràng ở mở bài nêu cả hai phần: tác động và giải pháp sẽ được bàn tới.</li><li>Tránh lặp từ \"social media\" và \"parents\" liên tục, hãy thay bằng các cách diễn đạt khác.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>One-sided story:</strong> Câu chuyện một chiều</li><li><strong>Public backlash:</strong> Sự phản ứng dữ dội từ công chúng</li><li><strong>Professional reputation:</strong> Uy tín nghề nghiệp</li><li><strong>Mutual trust:</strong> Sự tin tưởng lẫn nhau</li><li><strong>Miscommunication:</strong> Hiểu lầm trong giao tiếp</li><li><strong>Mental burnout:</strong> Kiệt sức tinh thần</li><li><strong>Transparent dialogue:</strong> Đối thoại minh bạch</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Adding - Furthermore/Moreover:</strong> Hơn nữa</li><li><strong>Contrast - Nevertheless/On the other hand:</strong> Tuy nhiên/Mặt khác</li><li><strong>Cause-effect - As a result/Consequently:</strong> Kết quả là</li><li><strong>Example - For example/Such as:</strong> Ví dụ như</li><li><strong>Conclusion - In conclusion/Overall:</strong> Tóm lại/Nhìn chung</li><li><strong>Solution - To address this issue:</strong> Để giải quyết vấn đề này</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Airing grievances online:</strong> Thay cho \"sharing one-sided stories on social media\".</li><li><strong>Escalating pressure on educators:</strong> Thay cho \"teachers facing more pressure\".</li><li><strong>The school community:</strong> Cách diễn đạt khác cho \"teachers, parents and the wider school community\".</li></ul><p><strong>Cách diễn đạt ý kiến / giải pháp:</strong></p><ul><li><strong>A more effective approach would be to...:</strong> Một cách tiếp cận hiệu quả hơn sẽ là...</li><li><strong>Schools should take the initiative to...:</strong> Nhà trường nên chủ động...</li><li><strong>This issue could be mitigated by...:</strong> Vấn đề này có thể được giảm thiểu bằng cách...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ tập trung mô tả tác động mà quên đề xuất giải pháp cụ thể.</li><li>Đưa ra giải pháp chung chung, không liên quan trực tiếp đến tác động đã nêu.</li><li>Thiếu ví dụ thực tế, chỉ dừng lại ở nhận định chủ quan.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã có ít nhất một giải pháp tương ứng với mỗi tác động đã nêu chưa.</li><li>Đảm bảo có Thesis Statement rõ ràng ở mở bài, đề cập cả tác động và giải pháp.</li><li>Đếm số từ để chắc chắn đạt tối thiểu 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tư duy theo hướng cân bằng: một nửa bài viết phân tích hậu quả, một nửa đề xuất cách khắc phục, đảm bảo tính logic và thực tế xuyên suốt bài luận.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "school subjects",
+            "banks"
+          ],
+          "questions": [
+            "What is your favourite school subject?",
+            "Do you prefer studying alone or studying with friends? Why?",
+            "Do you prefer online classes or traditional face-to-face classes? Why?",
+            "Do you often go to the bank?",
+            "Are banking services in your hometown good?",
+            "Is e-banking popular in your hometown? Why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này có <strong>2 chủ đề nhỏ</strong>: <strong>Topic A (School Subjects)</strong> và <strong>Topic B (Banking)</strong>.</li><li><strong>Topic A (School Subjects):</strong> Ba câu hỏi đầu kiểm tra khả năng diễn đạt sở thích học tập, so sánh phương pháp học và hình thức học.</li><li><strong>Topic B (Banking):</strong> Ba câu hỏi sau kiểm tra khả năng nói về thói quen sử dụng dịch vụ ngân hàng và đánh giá chất lượng dịch vụ tại địa phương.</li><li>Tiêu chí đánh giá gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>.</li><li>Thời gian Part 1 là <strong>3 phút</strong>, nên dành khoảng 25–35 giây cho mỗi câu hỏi, cân bằng đều giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong> để trả lời đầy đủ và có chiều sâu.</li><li><strong>Ví dụ Topic A:</strong> \"My favourite subject is English because it allows me to explore different cultures. For example, I enjoy watching English movies to improve my listening skills.\"</li><li><strong>Ví dụ Topic B:</strong> \"I usually go to the bank once a month to withdraw cash or transfer money for tuition fees.\"</li><li>Luôn tự hỏi Why?/How? để mở rộng câu trả lời, tránh nói quá ngắn.</li><li>Khi chuyển từ Topic A sang Topic B, dùng câu chuyển ý tự nhiên như \"Besides my studies, I'd also like to share my experience with banking services.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng <strong>hiện tại đơn</strong> khi nói về thói quen và sở thích chung, dùng <strong>so sánh hơn</strong> khi đối chiếu học online và học trực tiếp.</li><li>Nếu bí từ, hãy diễn đạt bằng từ đơn giản hơn thay vì im lặng.</li><li>Từ vựng cho Topic A: interactive lesson, face-to-face interaction, flexible schedule, in-depth understanding.</li><li>Từ vựng cho Topic B: withdraw/deposit money, financial transaction, convenient service, digital banking.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>be keen on a subject</strong> (yêu thích một môn học)</li><li><strong>exchange ideas with classmates</strong> (trao đổi ý tưởng với bạn học)</li><li><strong>learn at my own pace</strong> (học theo tốc độ riêng của mình)</li><li><strong>carry out transactions</strong> (thực hiện các giao dịch)</li><li><strong>save time and effort</strong> (tiết kiệm thời gian và công sức)</li><li><strong>a wide range of services</strong> (nhiều loại dịch vụ đa dạng)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly</strong> - trước hết, dùng để mở đầu ý.</li><li><strong>Besides</strong> - bên cạnh đó, dùng để bổ sung ý.</li><li><strong>For example</strong> - ví dụ như, dùng khi minh họa.</li><li><strong>However</strong> - tuy nhiên, dùng khi đối chiếu ý kiến.</li><li><strong>As a result</strong> - kết quả là, dùng để nêu hệ quả.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>Personally, I think...</strong> Ví dụ: \"Personally, I think studying with friends helps me understand difficult topics faster.\"</li><li><strong>In my opinion...</strong> Ví dụ: \"In my opinion, e-banking has made financial transactions much more convenient.\"</li><li><strong>I would say that...</strong> Ví dụ: \"I would say that traditional classes allow for better interaction with teachers.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes\"/\"No\" rồi im lặng mà không giải thích thêm - lỗi nghiêm trọng nhất.</li><li>Ở Topic A, chỉ nêu tên môn học mà không giải thích lý do yêu thích.</li><li>Ở Topic B, nhầm lẫn giữa \"ngân hàng truyền thống\" và \"ngân hàng điện tử\", khiến câu trả lời lạc đề.</li><li>Dùng sai thì khi so sánh các hình thức học tập.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: \"That's an interesting question, let me think for a second.\"</li><li>Nếu quên từ, hãy mô tả khái niệm bằng từ đơn giản hơn.</li><li>Với Topic A, nếu quên từ chuyên môn, có thể mô tả nội dung môn học bằng câu đơn giản.</li><li>Với Topic B, nếu bí ý, hãy kể một trải nghiệm cụ thể khi sử dụng dịch vụ ngân hàng.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Coi đây như một cuộc trò chuyện thân mật với giám khảo, không phải bài kiểm tra căng thẳng.</li><li>Khi chuyển từ Topic A sang Topic B, hãy \"reset\" tâm lý để bắt đầu câu chuyện mới.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>You need to look after your sister's child while she is at work.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Take the child to a game centre</li><li>Option 2: Let the child stay indoors</li><li>Option 3: Organise educational activities for the child</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>. Bạn cần chọn cách chăm sóc con của chị/em gái trong khi họ đi làm, trong ba lựa chọn: khu vui chơi game, ở nhà, hoặc tổ chức hoạt động giáo dục.</li><li>Ba lựa chọn khác biệt về mức độ giải trí, an toàn và giá trị giáo dục cho trẻ.</li><li>Thời gian là <strong>4 phút</strong>; cần phân tích cả ba phương án trước khi đưa ra kết luận.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Introduction – Comparison – Conclusion</strong> để trình bày mạch lạc.</li><li><strong>Option 1 (khu vui chơi game):</strong> \"Taking the child to a game centre would be fun and exciting, but it might not provide much educational value and could be quite costly.\"</li><li><strong>Option 2 (ở nhà):</strong> \"Letting the child stay indoors is safe and convenient, but it could become boring and limit the child's opportunities to learn new things.\"</li><li><strong>Option 3 (hoạt động giáo dục):</strong> \"Organising educational activities would help the child develop new skills while still being safe and engaging.\"</li><li>Nên neo lập luận vào bối cảnh thực tế của việc chăm sóc trẻ nhỏ để câu trả lời chân thực hơn.</li><li>Dùng từ nối tương phản như \"however\", \"whereas\" để chuyển giữa ưu và nhược điểm của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách rời, ví dụ: \"Unlike staying indoors, educational activities can keep the child both entertained and engaged in learning.\"</li><li>Dùng modal verbs (would, could) khi giả định về kết quả của từng lựa chọn.</li><li>Paraphrase \"fun\" bằng \"enjoyable\", \"entertaining\"; paraphrase \"educational\" bằng \"developmentally beneficial\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>keep the child entertained</strong> (giữ cho trẻ vui vẻ, có hứng thú)</li><li><strong>developmental benefits</strong> (lợi ích phát triển)</li><li><strong>safety concerns</strong> (mối lo ngại về an toàn)</li><li><strong>stimulate a child's creativity</strong> (kích thích sự sáng tạo của trẻ)</li><li><strong>screen time</strong> (thời gian sử dụng thiết bị điện tử)</li><li><strong>hands-on learning</strong> (học tập thông qua trải nghiệm thực tế)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Compared with</strong> - so với, dùng khi so sánh hai lựa chọn.</li><li><strong>Whereas</strong> - trong khi đó, dùng để đối lập.</li><li><strong>Nevertheless</strong> - tuy nhiên, dùng để chuyển ý ngược lại.</li><li><strong>Taking everything into account</strong> - xét tất cả các yếu tố, dùng trước kết luận.</li><li><strong>In terms of</strong> - xét về mặt, dùng khi so sánh theo tiêu chí cụ thể.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>If I had to choose, I would go with...</strong> Ví dụ: \"If I had to choose, I would go with organising educational activities because they combine fun and learning.\"</li><li><strong>I'm more inclined towards...</strong> Ví dụ: \"I'm more inclined towards structured activities rather than letting the child stay idle indoors.\"</li><li><strong>All things considered...</strong> Ví dụ: \"All things considered, educational activities seem to be the most balanced option for the child's development.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"good\"/\"bad\" quá nhiều thay vì dùng tính từ học thuật hơn.</li><li>Không có kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng liên quan đến một lựa chọn, chuyển hướng sang nói về yếu tố an toàn hoặc chi phí.</li><li>Dùng câu chờ ý: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một lựa chọn, hãy bình tĩnh chuyển sang phân tích lựa chọn tiếp theo.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Đặt mình vào vị trí người chăm sóc trẻ - lựa chọn nào vừa an toàn vừa có ích cho sự phát triển của trẻ?</li><li>Dù chọn phương án nào, hãy đưa thêm một gợi ý cải thiện, ví dụ kết hợp thêm hoạt động ngoài trời nhẹ nhàng để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The advantages of hiring housemaids",
+          "mindmap": {
+            "title": "Hiring Housemaids",
+            "ideas": [
+              "Keep the house cleaner and tidier",
+              "Have more opportunities to socialise",
+              "Have more time to relax",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What factors would you consider when hiring a housemaid?",
+            "Nowadays, do both men and women work as housemaids? Why or why not?",
+            "If you were unemployed, would you choose to work as a housemaid? Why or why not?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển bài nói về lợi ích của việc thuê người giúp việc, dựa trên ba nhánh chính và một nhánh ý kiến cá nhân.</li><li>Ba nhánh chính gồm: nhà cửa gọn gàng hơn, có nhiều cơ hội giao lưu xã hội hơn, và có nhiều thời gian nghỉ ngơi hơn.</li><li>Thời gian là <strong>5 phút</strong>: khoảng 3–3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>IDEA (Introduction – Detail – Example – Add/wrap up)</strong> để trình bày từng nhánh của sơ đồ tư duy.</li><li><strong>Ví dụ mở bài:</strong> \"Today, I'd like to talk about the advantages of hiring housemaids for modern families.\"</li><li><strong>Ví dụ cho nhánh ý kiến cá nhân:</strong> \"In my opinion, hiring a housemaid also reduces stress for working parents, since they don't have to worry about household chores after a long day at work.\"</li><li>Nên đưa ví dụ thực tế từ các gia đình bận rộn ở thành phố, nơi cả bố và mẹ đều đi làm toàn thời gian.</li><li>Bám sát sơ đồ tư duy để tránh lặp ý hoặc lạc đề sang chủ đề khác.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm từ chuyển ý mượt mà khi chuyển từ nhánh này sang nhánh khác của sơ đồ tư duy.</li><li>Về thì: dùng <strong>hiện tại đơn</strong> cho các sự thật chung, dùng <strong>hiện tại hoàn thành</strong> khi nói về xu hướng đã diễn ra trong xã hội.</li><li>Paraphrase \"hiring a housemaid\" bằng \"employing domestic help\" hoặc \"having household assistance\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>maintain a tidy household</strong> (giữ nhà cửa gọn gàng)</li><li><strong>ease the burden of housework</strong> (giảm bớt gánh nặng việc nhà)</li><li><strong>have more leisure time</strong> (có nhiều thời gian rảnh rỗi hơn)</li><li><strong>strengthen social connections</strong> (củng cố các mối quan hệ xã hội)</li><li><strong>work-life balance</strong> (sự cân bằng giữa công việc và cuộc sống)</li><li><strong>reliable domestic worker</strong> (người giúp việc đáng tin cậy)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>To begin with</strong> - trước hết, dùng để mở đầu nhánh đầu tiên.</li><li><strong>Moving on to</strong> - chuyển sang, dùng khi chuyển nhánh ý.</li><li><strong>Furthermore</strong> - hơn nữa, dùng để bổ sung ý.</li><li><strong>In addition to that</strong> - thêm vào đó, dùng để mở rộng ý.</li><li><strong>To sum up</strong> - tóm lại, dùng khi kết luận.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I firmly believe that...</strong> Ví dụ: \"I firmly believe that hiring a housemaid can significantly improve a family's quality of life.\"</li><li><strong>It seems to me that...</strong> Ví dụ: \"It seems to me that having help at home allows parents to focus more on their careers and relationships.\"</li><li><strong>What strikes me most is...</strong> Ví dụ: \"What strikes me most is how much free time it can create for busy working parents.\"</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"What factors would you consider when hiring a housemaid?\"</strong> - Sự trung thực, kinh nghiệm làm việc, khả năng chăm sóc nhà cửa hoặc trẻ em, và mức lương phù hợp.</li><li><strong>\"Nowadays, do both men and women work as housemaids? Why or why not?\"</strong> - Có, mặc dù nữ giới vẫn chiếm đa số, nhưng ngày càng nhiều nam giới tham gia công việc này, đặc biệt trong các công việc đòi hỏi sức khỏe như dọn dẹp nặng hoặc chăm sóc người già.</li><li><strong>\"If you were unemployed, would you choose to work as a housemaid? Why or why not?\"</strong> - Có thể, vì đây là công việc lương thiện và có nhu cầu cao, giúp trang trải cuộc sống trong lúc tìm công việc phù hợp hơn.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê lợi ích mà không giải thích cụ thể - luôn cần đưa ví dụ minh họa.</li><li>Quên nhánh ý kiến cá nhân - nên chuẩn bị trước nhánh thứ tư này.</li><li>Nói quá dài ở phần mở đầu khiến không còn thời gian trả lời câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Neo vào trải nghiệm gia đình hoặc cuộc sống hàng ngày khi bí ý.</li><li>Câu chờ ý học thuật: \"That is a complex issue. If we evaluate it from a societal viewpoint...\"</li><li>Dùng từ đồng nghĩa hoặc mô tả đơn giản nếu quên từ vựng chuyên môn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ thực tế, từ góc nhìn của một người quản lý gia đình hiện đại.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố quyết định điểm số.</li><li>Luôn giữ giọng điệu tự nhiên, tránh đọc thuộc lòng như một bài văn mẫu.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

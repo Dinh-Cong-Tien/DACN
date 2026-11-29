@@ -1,0 +1,252 @@
+{
+  "id": "c1-test-03-part-2",
+  "title": "C1 All About Butterflies",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/c1-test-03-part-2.mp3"
+  },
+  "duration": 188.54,
+  "total": 30,
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.82,
+      "end": 9.22,
+      "en": "In this talk, I'll be giving some key information about butterflies.",
+      "vi": "Trong bài nói chuyện này, tôi sẽ chia sẻ một số thông tin quan trọng về loài bướm.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 9.94,
+      "end": 16.5,
+      "en": "I can only give you a brief overview here because there are known to be more than 20,000 different species.",
+      "vi": "Ở đây tôi chỉ có thể giới thiệu sơ lược thôi, vì người ta đã biết đến hơn 20.000 loài bướm khác nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 16.98,
+      "end": 21.3,
+      "en": "And here in North America, we're lucky to have around 700 of them.",
+      "vi": "Và ở Bắc Mỹ này, chúng ta may mắn có khoảng 700 loài.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 22.34,
+      "end": 26.5,
+      "en": "First, I'd like to draw your attention to butterflies as pollinators.",
+      "vi": "Trước hết, tôi muốn các bạn chú ý đến vai trò thụ phấn của loài bướm.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 27.36,
+      "end": 35.3,
+      "en": "They're responsible for pollinating many flowers, and even though they may not be as efficient as bees, they're better pollinators than beetles.",
+      "vi": "Chúng đảm nhận việc thụ phấn cho nhiều loài hoa, và dù có thể không hiệu quả bằng ong, chúng vẫn thụ phấn tốt hơn bọ cánh cứng.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 35.35,
+      "end": 45.12,
+      "en": "For example, as butterflies are feeding on the nectar in a flower, the pollen sticks to their bodies and it's then transferred to other flowers.",
+      "vi": "Ví dụ, khi bướm hút mật trong một bông hoa, phấn hoa dính vào cơ thể chúng rồi được mang sang những bông hoa khác.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 46.08,
+      "end": 49.36,
+      "en": "Butterflies are attracted to plants for several reasons.",
+      "vi": "Bướm bị thu hút bởi cây cối vì nhiều lý do.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 50.24,
+      "end": 53.52,
+      "en": "As I mentioned, they're after the sweet nectar.",
+      "vi": "Như tôi đã nói, chúng tìm đến mật hoa ngọt ngào.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 53.76,
+      "end": 61.42,
+      "en": "But I've studied the effect of a plant's powerful perfume in attracting them, rather than a plant's color or nectar content.",
+      "vi": "Nhưng tôi đã nghiên cứu tác động của mùi hương nồng nàn của cây trong việc thu hút bướm, chứ không phải màu sắc hay lượng mật hoa.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 62.22,
+      "end": 65.82,
+      "en": "Red and yellow flowers are known to attract butterflies.",
+      "vi": "Người ta biết rằng hoa màu đỏ và vàng thu hút bướm.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 66.86,
+      "end": 69.58,
+      "en": "In areas where butterflies are plentiful.",
+      "vi": "Ở những nơi có nhiều bướm,",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 69.58,
+      "end": 75.9,
+      "en": "It's a sign that nature is in balance, because butterflies are an essential component of the food chain.",
+      "vi": "đó là dấu hiệu thiên nhiên đang cân bằng, vì bướm là một mắt xích thiết yếu trong chuỗi thức ăn.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 76.38,
+      "end": 82.94,
+      "en": "They are eaten by some animals, such as bats and birds, and butterflies, in turn, eat other insects.",
+      "vi": "Chúng là thức ăn của một số loài như dơi và chim, và ngược lại, bướm cũng ăn các loài côn trùng khác.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 84.14,
+      "end": 89.55,
+      "en": "Farmers, too, can gain from some species of butterfly, such as the harvester butterfly,",
+      "vi": "Nông dân cũng có thể hưởng lợi từ một số loài bướm, như bướm harvester,",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 89.6,
+      "end": 95.48,
+      "en": "which acts as a kind of pest control, by eating caterpillars, which damage the farmer's harvest.",
+      "vi": "loài đóng vai trò như một kiểu thiên địch, bằng cách ăn sâu bướm, vốn phá hoại mùa màng của nông dân.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 96.28,
+      "end": 101.16,
+      "en": "The detection of these caterpillars takes only seconds for these clever butterflies.",
+      "vi": "Những chú bướm thông minh này chỉ mất vài giây để phát hiện ra sâu bướm.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 102.28,
+      "end": 111.72,
+      "en": "Another very important point is that scientists are aware that they can learn a lot from the movements of butterflies, in particular about climate change.",
+      "vi": "Một điểm rất quan trọng khác là các nhà khoa học nhận thức được rằng họ có thể học hỏi rất nhiều từ sự di chuyển của loài bướm, đặc biệt là về biến đổi khí hậu.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 112.76,
+      "end": 118.6,
+      "en": "Butterflies are more sensitive than many other animals, so act as a good early warning system.",
+      "vi": "Bướm nhạy cảm hơn nhiều loài động vật khác, nên chúng đóng vai trò như một hệ thống cảnh báo sớm hiệu quả.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 119.56,
+      "end": 124.52,
+      "en": "In North America, we've been keeping a careful watch on the checkerspot butterfly.",
+      "vi": "Ở Bắc Mỹ, chúng tôi đã theo dõi sát sao loài bướm checkerspot.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 125,
+      "end": 132.44,
+      "en": "It's very noticeable that it's now living at higher altitudes than a couple of decades ago because of global warming.",
+      "vi": "Có thể thấy rất rõ là hiện nay chúng sống ở độ cao lớn hơn so với vài chục năm trước do hiện tượng nóng lên toàn cầu.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 133.08,
+      "end": 137.8,
+      "en": "Other species, too, show signs of migrating away from areas at lower levels.",
+      "vi": "Các loài khác cũng có dấu hiệu di cư khỏi những vùng thấp.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 139.32,
+      "end": 145.16,
+      "en": "Moving on to a different aspect, butterflies can also give an economic boost to an area.",
+      "vi": "Chuyển sang một khía cạnh khác, bướm cũng có thể thúc đẩy kinh tế của một khu vực.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 145.9,
+      "end": 150.1,
+      "en": "For example, in Mexico, which is home to the monarch butterfly,",
+      "vi": "Ví dụ, ở Mexico, quê hương của loài bướm vua,",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 150.2,
+      "end": 157.1,
+      "en": "tourists come from around the world in the hope of catching a glimpse of it and, of course, getting the perfect photo.",
+      "vi": "du khách từ khắp nơi trên thế giới đến với hy vọng được chiêm ngưỡng chúng và tất nhiên là chụp được bức ảnh hoàn hảo.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 157.5,
+      "end": 163.58,
+      "en": "Hotel owners and restaurateurs do a roaring trade at certain times of the year because of them.",
+      "vi": "Nhờ có chúng mà chủ khách sạn và nhà hàng làm ăn phát đạt vào những thời điểm nhất định trong năm.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 164.7,
+      "end": 170.78,
+      "en": "And my final point in this podcast is about how important butterflies can be to human health.",
+      "vi": "Và điểm cuối cùng trong podcast này là về tầm quan trọng của loài bướm đối với sức khỏe con người.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 171.92,
+      "end": 173.2,
+      "en": "Let me give you an example.",
+      "vi": "Tôi xin đưa ra một ví dụ.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 173.6,
+      "end": 180.72,
+      "en": "The European meadow brown butterfly produces an antibiotic, which scientists have been able to extract.",
+      "vi": "Loài bướm nâu đồng cỏ châu Âu tiết ra một chất kháng sinh mà các nhà khoa học đã chiết xuất được.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 181.68,
+      "end": 188.8,
+      "en": "It could mean a decrease in the need for artificial forms of treatment against bacteria, if a natural treatment were available.",
+      "vi": "Nếu có một phương pháp điều trị tự nhiên, điều đó có thể giúp giảm nhu cầu sử dụng các phương pháp điều trị nhân tạo chống vi khuẩn.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 189.36,
+      "end": 193.36,
+      "en": "I think you'll agree that these small creatures are truly remarkable.",
+      "vi": "Tôi nghĩ các bạn sẽ đồng ý rằng những sinh vật nhỏ bé này thực sự đáng kinh ngạc.",
+      "canSkip": false
+    }
+  ]
+}

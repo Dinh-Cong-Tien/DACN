@@ -1,0 +1,696 @@
+{
+ "topic": "Fashion & Clothing",
+ "slug": "fashion-and-clothing",
+ "isHot": false,
+ "image": "/img/words/fashion-and-clothing.webp",
+ "words": [
+  {
+   "vocabulary": "Designer",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈzaɪ.nər/",
+   "viWord": "nhà thiết kế",
+   "sentenceSample": "He wants to become a famous fashion designer in the future.",
+   "viSentenceSample": "Anh ấy muốn trở thành một nhà thiết kế thời trang nổi tiếng trong tương lai."
+  },
+  {
+   "vocabulary": "Mix and match",
+   "typeOfWord": "v",
+   "transcribed": "/mɪks ənd mætʃ/",
+   "viWord": "phối đồ",
+   "sentenceSample": "She likes to mix and match different styles to create a unique look.",
+   "viSentenceSample": "Cô ấy thích phối đồ nhiều phong cách khác nhau để tạo ra vẻ ngoài độc đáo."
+  },
+  {
+   "vocabulary": "Tailor",
+   "typeOfWord": "n",
+   "transcribed": "/ˈteɪ.lər/",
+   "viWord": "thợ may",
+   "sentenceSample": "I took my suit to the tailor to have it shortened.",
+   "viSentenceSample": "Tôi đã mang bộ vest của mình đến thợ may để cắt ngắn nó."
+  },
+  {
+   "vocabulary": "Fashionable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfæʃ.ən.ə.bəl/",
+   "viWord": "hợp thời trang",
+   "sentenceSample": "She always looks fashionable even in simple clothes.",
+   "viSentenceSample": "Cô ấy luôn trông hợp thời trang ngay cả khi mặc quần áo đơn giản."
+  },
+  {
+   "vocabulary": "Size",
+   "typeOfWord": "n",
+   "transcribed": "/saɪz/",
+   "viWord": "kích cỡ",
+   "sentenceSample": "Do you have these shoes in a smaller size?",
+   "viSentenceSample": "Bạn có đôi giày này ở kích cỡ nhỏ hơn không?"
+  },
+  {
+   "vocabulary": "Sophisticated",
+   "typeOfWord": "adj",
+   "transcribed": "/səˈfɪs.tɪ.keɪ.tɪd/",
+   "viWord": "tinh tế",
+   "sentenceSample": "She has a very sophisticated taste in fashion.",
+   "viSentenceSample": "Cô ấy có gu thời trang rất tinh tế."
+  },
+  {
+   "vocabulary": "Striped",
+   "typeOfWord": "adj",
+   "transcribed": "/straɪpt/",
+   "viWord": "có kẻ sọc",
+   "sentenceSample": "He is wearing a blue and white striped shirt.",
+   "viSentenceSample": "Anh ấy đang mặc một chiếc áo sơ mi có kẻ sọc trắng xanh."
+  },
+  {
+   "vocabulary": "Wardrobe",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɔː.drəʊb/",
+   "viWord": "tủ quần áo",
+   "sentenceSample": "I need to organize my wardrobe because it is full of old clothes.",
+   "viSentenceSample": "Tôi cần sắp xếp lại tủ quần áo của mình vì nó đầy quần áo cũ."
+  },
+  {
+   "vocabulary": "Flashy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈflæʃ.i/",
+   "viWord": "hào nhoáng",
+   "sentenceSample": "He avoids wearing flashy jewelry that attracts too much attention.",
+   "viSentenceSample": "Anh ấy tránh đeo đồ trang sức hào nhoáng thu hút quá nhiều sự chú ý."
+  },
+  {
+   "vocabulary": "Unisex",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈjuː.nɪ.seks/",
+   "viWord": "phù hợp cho cả hai giới",
+   "sentenceSample": "This brand creates unisex clothing that anyone can wear.",
+   "viSentenceSample": "Thương hiệu này tạo ra quần áo phù hợp cho cả hai giới mà ai cũng có thể mặc."
+  },
+  {
+   "vocabulary": "Material",
+   "typeOfWord": "n",
+   "transcribed": "/məˈtɪə.ri.əl/",
+   "viWord": "chất liệu",
+   "sentenceSample": "Silk is a very soft and expensive material.",
+   "viSentenceSample": "Lụa là một loại chất liệu rất mềm và đắt tiền."
+  },
+  {
+   "vocabulary": "Texture",
+   "typeOfWord": "n",
+   "transcribed": "/ˈteks.tʃər/",
+   "viWord": "kết cấu bề mặt",
+   "sentenceSample": "I really like the soft texture of this wool sweater.",
+   "viSentenceSample": "Tôi thực sự thích kết cấu bề mặt mềm mại của chiếc áo len này."
+  },
+  {
+   "vocabulary": "Fashion-conscious",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfæʃ.ənˌkɒn.ʃəs/",
+   "viWord": "quan tâm đến thời trang",
+   "sentenceSample": "Being fashion-conscious, he always follows the latest trends.",
+   "viSentenceSample": "Là một người quan tâm đến thời trang, anh ấy luôn theo dõi những xu hướng mới nhất."
+  },
+  {
+   "vocabulary": "Raincoat",
+   "typeOfWord": "n",
+   "transcribed": "/ˈreɪŋ.kəʊt/",
+   "viWord": "áo mưa",
+   "sentenceSample": "Don't forget to take your raincoat because it's going to rain.",
+   "viSentenceSample": "Đừng quên mang theo áo mưa vì trời sắp mưa đấy."
+  },
+  {
+   "vocabulary": "Button",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbʌt.ən/",
+   "viWord": "nút áo",
+   "sentenceSample": "A button on my shirt has fallen off.",
+   "viSentenceSample": "Một cái nút áo trên áo sơ mi của tôi đã bị rơi ra."
+  },
+  {
+   "vocabulary": "Dress up",
+   "typeOfWord": "v",
+   "transcribed": "/dres ʌp/",
+   "viWord": "diện đồ",
+   "sentenceSample": "We need to dress up for the formal dinner tonight.",
+   "viSentenceSample": "Chúng ta cần diện đồ cho bữa tối trang trọng tối nay."
+  },
+  {
+   "vocabulary": "Leather",
+   "typeOfWord": "n",
+   "transcribed": "/ˈleð.ər/",
+   "viWord": "da thuộc",
+   "sentenceSample": "He bought a high-quality leather jacket for the trip.",
+   "viSentenceSample": "Anh ấy đã mua một chiếc áo khoác da thuộc chất lượng cao cho chuyến đi."
+  },
+  {
+   "vocabulary": "Trendy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtren.di/",
+   "viWord": "thời thượng",
+   "sentenceSample": "Young people love buying trendy clothes every season.",
+   "viSentenceSample": "Người trẻ thích mua quần áo thời thượng vào mỗi mùa."
+  },
+  {
+   "vocabulary": "Plain",
+   "typeOfWord": "adj",
+   "transcribed": "/pleɪn/",
+   "viWord": "trơn",
+   "sentenceSample": "I like simple, plain clothes without any patterns.",
+   "viSentenceSample": "Tôi thích quần áo đơn giản, trơn không có bất kỳ họa tiết nào."
+  },
+  {
+   "vocabulary": "Tailor-made",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌteɪ.ləˈmeɪd/",
+   "viWord": "may đo riêng",
+   "sentenceSample": "A tailor-made suit fits much better than one from a store.",
+   "viSentenceSample": "Một bộ vest may đo riêng vừa vặn hơn nhiều so với mua ở cửa hàng."
+  },
+  {
+   "vocabulary": "Wristwatch",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrɪst.wɒtʃ/",
+   "viWord": "đồng hồ đeo tay",
+   "sentenceSample": "He received a classic wristwatch as a graduation gift.",
+   "viSentenceSample": "Anh ấy nhận được một chiếc đồng hồ đeo tay cổ điển làm quà tốt nghiệp."
+  },
+  {
+   "vocabulary": "Discount",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɪs.kaʊnt/",
+   "viWord": "giảm giá",
+   "sentenceSample": "The shop is offering a 50% discount on all winter clothes.",
+   "viSentenceSample": "Cửa hàng đang giảm giá 50% cho tất cả quần áo mùa đông."
+  },
+  {
+   "vocabulary": "Jewellery",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdʒuː.əl.ri/",
+   "viWord": "nữ trang",
+   "sentenceSample": "She inherited some beautiful gold jewellery from her grandmother.",
+   "viSentenceSample": "Cô ấy đã thừa kế một số nữ trang vàng đẹp đẽ từ bà của mình."
+  },
+  {
+   "vocabulary": "Cardigan",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɑː.dɪ.ɡən/",
+   "viWord": "áo khoác len cài nút",
+   "sentenceSample": "It was chilly, so she put on a wool cardigan.",
+   "viSentenceSample": "Trời hơi se lạnh nên cô ấy đã mặc một chiếc áo khoác len cài nút."
+  },
+  {
+   "vocabulary": "Style",
+   "typeOfWord": "n",
+   "transcribed": "/staɪl/",
+   "viWord": "phong cách",
+   "sentenceSample": "Everyone has their own unique style of dressing.",
+   "viSentenceSample": "Mọi người đều có phong cách ăn mặc độc đáo của riêng mình."
+  },
+  {
+   "vocabulary": "Belt",
+   "typeOfWord": "n",
+   "transcribed": "/belt/",
+   "viWord": "thắt lưng",
+   "sentenceSample": "He wore a black leather belt to match his shoes.",
+   "viSentenceSample": "Anh ấy đeo một chiếc thắt lưng da màu đen để hợp với đôi giày của mình."
+  },
+  {
+   "vocabulary": "Clutch",
+   "typeOfWord": "n",
+   "transcribed": "/klʌtʃ/",
+   "viWord": "ví cầm tay",
+   "sentenceSample": "She carried a small gold clutch to the evening gala.",
+   "viSentenceSample": "Cô ấy mang một chiếc ví cầm tay nhỏ màu vàng đến buổi dạ tiệc tối."
+  },
+  {
+   "vocabulary": "Classic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈklæs.ɪk/",
+   "viWord": "kinh điển",
+   "sentenceSample": "A white shirt and black trousers is a classic combination.",
+   "viSentenceSample": "Áo sơ mi trắng và quần tây đen là một sự kết hợp kinh điển."
+  },
+  {
+   "vocabulary": "Brand",
+   "typeOfWord": "n",
+   "transcribed": "/brænd/",
+   "viWord": "thương hiệu",
+   "sentenceSample": "Nike is a very famous brand of sports shoes.",
+   "viSentenceSample": "Nike là một thương hiệu giày thể thao rất nổi tiếng."
+  },
+  {
+   "vocabulary": "Silk",
+   "typeOfWord": "n",
+   "transcribed": "/sɪlk/",
+   "viWord": "vải lụa",
+   "sentenceSample": "Silk is a luxurious fabric used for making high-end scarves.",
+   "viSentenceSample": "Lụa là một loại vải sang trọng được sử dụng để làm những chiếc khăn quàng cổ cao cấp."
+  },
+  {
+   "vocabulary": "Oversized",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌəʊ.vəˈsaɪzd/",
+   "viWord": "quá khổ",
+   "sentenceSample": "Oversized hoodies are very popular among teenagers today.",
+   "viSentenceSample": "Áo nỉ có mũ quá khổ rất phổ biến trong giới thanh thiếu niên ngày nay."
+  },
+  {
+   "vocabulary": "Checked",
+   "typeOfWord": "adj",
+   "transcribed": "/tʃekt/",
+   "viWord": "kẻ ô vuông",
+   "sentenceSample": "He chose a checked shirt for the picnic.",
+   "viSentenceSample": "Anh ấy đã chọn một chiếc áo sơ mi kẻ ô vuông cho buổi dã ngoại."
+  },
+  {
+   "vocabulary": "Collar",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒl.ər/",
+   "viWord": "cổ áo",
+   "sentenceSample": "He straightened the collar of his shirt before the meeting.",
+   "viSentenceSample": "Anh ấy chỉnh lại cổ áo sơ mi trước cuộc họp."
+  },
+  {
+   "vocabulary": "Suit",
+   "typeOfWord": "v",
+   "transcribed": "/suːt/",
+   "viWord": "hợp với",
+   "sentenceSample": "That blue color really suits you.",
+   "viSentenceSample": "Màu xanh đó thực sự hợp với bạn."
+  },
+  {
+   "vocabulary": "Tight",
+   "typeOfWord": "adj",
+   "transcribed": "/taɪt/",
+   "viWord": "chật",
+   "sentenceSample": "These jeans are very tight and uncomfortable to wear.",
+   "viSentenceSample": "Chiếc quần jean này rất chật và không thoải mái khi mặc."
+  },
+  {
+   "vocabulary": "Jewelry",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdʒuː.əl.ri/",
+   "viWord": "trang sức",
+   "sentenceSample": "She loves wearing silver jewelry like necklaces and rings.",
+   "viSentenceSample": "Cô ấy thích đeo trang sức bạc như dây chuyền và nhẫn."
+  },
+  {
+   "vocabulary": "Elegant",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈel.ɪ.ɡənt/",
+   "viWord": "thanh lịch",
+   "sentenceSample": "She looked very elegant in her long black dress.",
+   "viSentenceSample": "Cô ấy trông rất thanh lịch trong chiếc váy đen dài."
+  },
+  {
+   "vocabulary": "Outfit",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaʊt.fɪt/",
+   "viWord": "bộ trang phục",
+   "sentenceSample": "She wore a stylish outfit to the job interview.",
+   "viSentenceSample": "Cô ấy đã mặc một bộ trang phục sành điệu đến buổi phỏng vấn xin việc."
+  },
+  {
+   "vocabulary": "Durable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdʒʊə.rə.bəl/",
+   "viWord": "bền",
+   "sentenceSample": "Leather boots are expensive but they are very durable.",
+   "viSentenceSample": "Giày bốt da đắt tiền nhưng chúng rất bền."
+  },
+  {
+   "vocabulary": "Accessories",
+   "typeOfWord": "n",
+   "transcribed": "/əkˈses.ər.iz/",
+   "viWord": "các phụ kiện",
+   "sentenceSample": "Shoes, bags, and belts are all important accessories.",
+   "viSentenceSample": "Giày, túi xách và thắt lưng đều là các phụ kiện quan trọng."
+  },
+  {
+   "vocabulary": "Lace",
+   "typeOfWord": "n",
+   "transcribed": "/leɪs/",
+   "viWord": "ren",
+   "sentenceSample": "Her wedding dress was decorated with beautiful white lace.",
+   "viSentenceSample": "Váy cưới của cô ấy được trang trí bằng ren trắng tuyệt đẹp."
+  },
+  {
+   "vocabulary": "Sneakers",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsniː.kərz/",
+   "viWord": "giày thể thao",
+   "sentenceSample": "Sneakers are perfect for long walks in the park.",
+   "viSentenceSample": "Giày thể thao rất hoàn hảo cho những chuyến đi bộ dài trong công viên."
+  },
+  {
+   "vocabulary": "Mannequin",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmæn.ɪ.kwɪn/",
+   "viWord": "ma nơ canh",
+   "sentenceSample": "The latest collection is displayed on the mannequins in the window.",
+   "viSentenceSample": "Bộ sưu tập mới nhất được trưng bày trên các ma nơ canh ở cửa sổ."
+  },
+  {
+   "vocabulary": "Accessory",
+   "typeOfWord": "n",
+   "transcribed": "/əkˈses.ər.i/",
+   "viWord": "phụ kiện",
+   "sentenceSample": "A watch is a useful accessory for any professional man.",
+   "viSentenceSample": "Đồng hồ là một phụ kiện hữu ích cho bất kỳ người đàn ông chuyên nghiệp nào."
+  },
+  {
+   "vocabulary": "Loose",
+   "typeOfWord": "adj",
+   "transcribed": "/luːs/",
+   "viWord": "rộng",
+   "sentenceSample": "This T-shirt is too loose for me; I need a tighter one.",
+   "viSentenceSample": "Chiếc áo thun này quá rộng đối với tôi; tôi cần một cái chật hơn."
+  },
+  {
+   "vocabulary": "Apparel",
+   "typeOfWord": "n",
+   "transcribed": "/əˈpær.əl/",
+   "viWord": "y phục",
+   "sentenceSample": "The store sells a wide range of athletic apparel for runners.",
+   "viSentenceSample": "Cửa hàng bán nhiều loại y phục thể thao cho người chạy bộ."
+  },
+  {
+   "vocabulary": "Denim",
+   "typeOfWord": "n",
+   "transcribed": "/ˈden.ɪm/",
+   "viWord": "vải bò",
+   "sentenceSample": "Denim jackets are timeless and can be worn with almost anything.",
+   "viSentenceSample": "Áo khoác vải bò là món đồ không bao giờ lỗi mốt và có thể mặc với hầu hết mọi thứ."
+  },
+  {
+   "vocabulary": "Pattern",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpæt.ən/",
+   "viWord": "họa tiết",
+   "sentenceSample": "I prefer plain shirts rather than those with a floral pattern.",
+   "viSentenceSample": "Tôi thích áo sơ mi trơn hơn là những chiếc có họa tiết hoa."
+  },
+  {
+   "vocabulary": "Uniform",
+   "typeOfWord": "n",
+   "transcribed": "/ˈjuː.nɪ.fɔːm/",
+   "viWord": "đồng phục",
+   "sentenceSample": "Students in my school have to wear uniform every day.",
+   "viSentenceSample": "Học sinh ở trường tôi phải mặc đồng phục mỗi ngày."
+  },
+  {
+   "vocabulary": "Smart",
+   "typeOfWord": "adj",
+   "transcribed": "/smɑːt/",
+   "viWord": "lịch sự",
+   "sentenceSample": "You need to look smart for your job interview.",
+   "viSentenceSample": "Bạn cần trông lịch sự cho buổi phỏng vấn xin việc của mình."
+  },
+  {
+   "vocabulary": "Wool",
+   "typeOfWord": "n",
+   "transcribed": "/wʊl/",
+   "viWord": "len",
+   "sentenceSample": "This sweater is made from sheep's wool.",
+   "viSentenceSample": "Chiếc áo len này được làm từ len cừu."
+  },
+  {
+   "vocabulary": "Try on",
+   "typeOfWord": "phrase",
+   "transcribed": "/traɪ ɒn/",
+   "viWord": "thử đồ",
+   "sentenceSample": "I would like to try on this dress before buying it.",
+   "viSentenceSample": "Tôi muốn thử chiếc váy này trước khi mua nó."
+  },
+  {
+   "vocabulary": "Boutique",
+   "typeOfWord": "n",
+   "transcribed": "/buːˈtiːk/",
+   "viWord": "cửa hàng thời trang nhỏ",
+   "sentenceSample": "She bought this unique dress at a small boutique downtown.",
+   "viSentenceSample": "Cô ấy đã mua chiếc váy độc đáo này tại một cửa hàng thời trang nhỏ ở trung tâm thành phố."
+  },
+  {
+   "vocabulary": "Outfit of the day",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈaʊt.fɪt əv ðə deɪ/",
+   "viWord": "trang phục trong ngày",
+   "sentenceSample": "She posted a picture of her outfit of the day on Instagram.",
+   "viSentenceSample": "Cô ấy đã đăng một bức ảnh về trang phục trong ngày của mình lên Instagram."
+  },
+  {
+   "vocabulary": "Fitting room",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈfɪt.ɪŋ ruːm/",
+   "viWord": "phòng thử đồ",
+   "sentenceSample": "Excuse me, where is the fitting room?",
+   "viSentenceSample": "Xin lỗi, phòng thử đồ ở đâu vậy?"
+  },
+  {
+   "vocabulary": "V-neck",
+   "typeOfWord": "n",
+   "transcribed": "/ˈviː.nek/",
+   "viWord": "cổ chữ V",
+   "sentenceSample": "She prefers wearing a V-neck T-shirt to a round-neck one.",
+   "viSentenceSample": "Cô ấy thích mặc áo thun cổ chữ V hơn là áo cổ tròn."
+  },
+  {
+   "vocabulary": "Sweatshirt",
+   "typeOfWord": "n",
+   "transcribed": "/ˈswet.ʃɜːt/",
+   "viWord": "áo nỉ",
+   "sentenceSample": "I love wearing a comfortable sweatshirt when I stay at home.",
+   "viSentenceSample": "Tôi thích mặc một chiếc áo nỉ thoải mái khi ở nhà."
+  },
+  {
+   "vocabulary": "Logo",
+   "typeOfWord": "n",
+   "transcribed": "/ˈləʊ.ɡəʊ/",
+   "viWord": "biểu trưng",
+   "sentenceSample": "The famous brand's logo is printed on the chest of the shirt.",
+   "viSentenceSample": "Biểu trưng của thương hiệu nổi tiếng được in trên ngực áo."
+  },
+  {
+   "vocabulary": "Match",
+   "typeOfWord": "v",
+   "transcribed": "/mætʃ/",
+   "viWord": "phù hợp",
+   "sentenceSample": "Your shoes and bag should match each other.",
+   "viSentenceSample": "Giày và túi xách của bạn nên phù hợp với nhau."
+  },
+  {
+   "vocabulary": "Catwalk",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkæt.wɔːk/",
+   "viWord": "sàn diễn",
+   "sentenceSample": "The models walked down the catwalk in the latest summer designs.",
+   "viSentenceSample": "Các người mẫu bước đi trên sàn diễn trong những thiết kế mùa hè mới nhất."
+  },
+  {
+   "vocabulary": "Ready-to-wear",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌred.i.təˈweər/",
+   "viWord": "may sẵn",
+   "sentenceSample": "Most people buy ready-to-wear clothes because they are convenient.",
+   "viSentenceSample": "Hầu hết mọi người mua quần áo may sẵn vì chúng tiện lợi."
+  },
+  {
+   "vocabulary": "Suitcase",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsuːt.keɪs/",
+   "viWord": "vali",
+   "sentenceSample": "I packed all my clothes into a large suitcase.",
+   "viSentenceSample": "Tôi đã đóng gói tất cả quần áo vào một chiếc vali lớn."
+  },
+  {
+   "vocabulary": "Pocket",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɒk.ɪt/",
+   "viWord": "túi quần áo",
+   "sentenceSample": "He put his keys in the front pocket of his jeans.",
+   "viSentenceSample": "Anh ấy để chìa khóa vào túi trước của quần jeans."
+  },
+  {
+   "vocabulary": "Wardrobe staple",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈwɔː.drəʊb ˈsteɪ.pəl/",
+   "viWord": "món đồ cơ bản",
+   "sentenceSample": "A white T-shirt is a wardrobe staple that never goes out of style.",
+   "viSentenceSample": "Một chiếc áo thun trắng là món đồ cơ bản không bao giờ lỗi mốt."
+  },
+  {
+   "vocabulary": "Scarf",
+   "typeOfWord": "n",
+   "transcribed": "/skɑːf/",
+   "viWord": "khăn quàng cổ",
+   "sentenceSample": "You should wrap a warm scarf around your neck in winter.",
+   "viSentenceSample": "Bạn nên quấn một chiếc khăn quàng cổ ấm quanh cổ vào mùa đông."
+  },
+  {
+   "vocabulary": "Sleeve",
+   "typeOfWord": "n",
+   "transcribed": "/sliːv/",
+   "viWord": "tay áo",
+   "sentenceSample": "In the summer, I usually wear shirts with short sleeves.",
+   "viSentenceSample": "Vào mùa hè, tôi thường mặc áo sơ mi tay ngắn."
+  },
+  {
+   "vocabulary": "Polka-dot",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpɒl.kə.dɒt/",
+   "viWord": "chấm bi",
+   "sentenceSample": "I bought a lovely polka-dot dress for the summer party.",
+   "viSentenceSample": "Tôi đã mua một chiếc váy chấm bi đáng yêu cho bữa tiệc mùa hè."
+  },
+  {
+   "vocabulary": "Fabric",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfæb.rɪk/",
+   "viWord": "vải",
+   "sentenceSample": "This dress is made from a very lightweight fabric.",
+   "viSentenceSample": "Chiếc váy này được làm từ một loại vải rất nhẹ."
+  },
+  {
+   "vocabulary": "Appearance",
+   "typeOfWord": "n",
+   "transcribed": "/əˈpɪə.rəns/",
+   "viWord": "ngoại hình",
+   "sentenceSample": "In the fashion industry, appearance is very important.",
+   "viSentenceSample": "Trong ngành thời trang, ngoại hình là rất quan trọng."
+  },
+  {
+   "vocabulary": "Zip",
+   "typeOfWord": "n",
+   "transcribed": "/zɪp/",
+   "viWord": "khóa kéo",
+   "sentenceSample": "The zip on my jacket is broken, so I can't close it.",
+   "viSentenceSample": "Khóa kéo trên áo khoác của tôi bị hỏng, nên tôi không thể đóng nó lại."
+  },
+  {
+   "vocabulary": "Vintage",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvɪn.tɪdʒ/",
+   "viWord": "cổ điển",
+   "sentenceSample": "She loves collecting vintage clothing from the 1950s.",
+   "viSentenceSample": "Cô ấy thích sưu tầm quần áo cổ điển từ những năm 1950."
+  },
+  {
+   "vocabulary": "Patterned",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpæt.ənd/",
+   "viWord": "có hoa văn",
+   "sentenceSample": "She wore a patterned scarf that matched her plain coat.",
+   "viSentenceSample": "Cô ấy thắt một chiếc khăn có hoa văn hợp với chiếc áo khoác trơn của mình."
+  },
+  {
+   "vocabulary": "Casual",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkæʒ.u.əl/",
+   "viWord": "thông thường",
+   "sentenceSample": "I usually wear casual clothes like jeans and T-shirts on weekends.",
+   "viSentenceSample": "Tôi thường mặc quần áo thông thường như quần jeans và áo thun vào cuối tuần."
+  },
+  {
+   "vocabulary": "Vibrant",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvaɪ.brənt/",
+   "viWord": "rực rỡ",
+   "sentenceSample": "She likes to wear vibrant colors like orange and yellow.",
+   "viSentenceSample": "Cô ấy thích mặc những màu sắc rực rỡ như cam và vàng."
+  },
+  {
+   "vocabulary": "Synthetic",
+   "typeOfWord": "adj",
+   "transcribed": "/sɪnˈθet.ɪk/",
+   "viWord": "sợi tổng hợp",
+   "sentenceSample": "Synthetic fabrics are often cheaper but less breathable than cotton.",
+   "viSentenceSample": "Vải sợi tổng hợp thường rẻ hơn nhưng ít thoáng khí hơn vải bông."
+  },
+  {
+   "vocabulary": "Fashion show",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈfæʃ.ən ʃəʊ/",
+   "viWord": "buổi trình diễn thời trang",
+   "sentenceSample": "The annual fashion show will take place next month.",
+   "viSentenceSample": "Buổi trình diễn thời trang hàng năm sẽ diễn ra vào tháng tới."
+  },
+  {
+   "vocabulary": "Velvet",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvel.vɪt/",
+   "viWord": "vải nhung",
+   "sentenceSample": "The sofa was covered in soft red velvet.",
+   "viSentenceSample": "Chiếc ghế sofa được bọc bằng vải nhung đỏ mềm mại."
+  },
+  {
+   "vocabulary": "Brand new",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌbrænd ˈnjuː/",
+   "viWord": "mới toanh",
+   "sentenceSample": "He bought a brand new pair of shoes for the party.",
+   "viSentenceSample": "Anh ấy đã mua một đôi giày mới toanh cho bữa tiệc."
+  },
+  {
+   "vocabulary": "Cotton",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒt.ən/",
+   "viWord": "vải bông",
+   "sentenceSample": "This shirt is made of 100% cotton, so it's very cool.",
+   "viSentenceSample": "Chiếc áo này làm từ 100% vải bông, nên nó rất mát."
+  },
+  {
+   "vocabulary": "Hand-me-downs",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhænd.mi.daʊnz/",
+   "viWord": "quần áo cũ mặc lại",
+   "sentenceSample": "As the youngest child, I often wore hand-me-downs from my older brother.",
+   "viSentenceSample": "Là con út, tôi thường xuyên mặc lại quần áo cũ từ anh trai mình."
+  },
+  {
+   "vocabulary": "Casual clothes",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkæʒ.u.əl kləʊðz/",
+   "viWord": "quần áo thường ngày",
+   "sentenceSample": "You can wear casual clothes to the office on Fridays.",
+   "viSentenceSample": "Bạn có thể mặc quần áo thường ngày đến văn phòng vào các ngày thứ Sáu."
+  },
+  {
+   "vocabulary": "Formal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfɔː.məl/",
+   "viWord": "trang trọng",
+   "sentenceSample": "You should wear formal dress for the wedding ceremony.",
+   "viSentenceSample": "Bạn nên mặc lễ phục trang trọng cho buổi lễ kết hôn."
+  },
+  {
+   "vocabulary": "Coordinate",
+   "typeOfWord": "v",
+   "transcribed": "/kəʊˈɔː.dɪ.neɪt/",
+   "viWord": "phối hợp",
+   "sentenceSample": "She knows how to coordinate her accessories with her outfit.",
+   "viSentenceSample": "Cô ấy biết cách phối hợp phụ kiện với trang phục của mình."
+  },
+  {
+   "vocabulary": "High heels",
+   "typeOfWord": "n",
+   "transcribed": "/ˌhaɪ ˈhiːlz/",
+   "viWord": "giày cao gót",
+   "sentenceSample": "It is difficult to walk quickly when you are wearing high heels.",
+   "viSentenceSample": "Thật khó để đi bộ nhanh khi bạn đang đi giày cao gót."
+  },
+  {
+   "vocabulary": "Handbag",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhænd.bæɡ/",
+   "viWord": "túi xách",
+   "sentenceSample": "She kept her phone and wallet in her handbag.",
+   "viSentenceSample": "Cô ấy để điện thoại và ví trong túi xách của mình."
+  },
+  {
+   "vocabulary": "Old-fashioned",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌəʊldˈfæʃ.ənd/",
+   "viWord": "lỗi thời",
+   "sentenceSample": "That style of hat is very old-fashioned now.",
+   "viSentenceSample": "Kiểu mũ đó bây giờ đã rất lỗi thời rồi."
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+  "id": "C1_A_project_management_meeting",
+  "title": "C1 A Project Management Meeting",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/C1_A_project_management_meeting.mp3"
+  },
+  "duration": 183.28,
+  "total": 50,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 2.16,
+      "en": "Thanks everyone for coming to this project meeting.",
+      "vi": "Cảm ơn mọi người đã đến buổi họp dự án.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 2.56,
+      "end": 8.96,
+      "en": "I know we're all working cross functionally on this project, but so far the key stakeholders are really pleased with how it's going.",
+      "vi": "Tôi biết chúng ta đang phối hợp liên phòng ban trong dự án này, nhưng đến giờ các bên liên quan chủ chốt đều rất hài lòng với tiến độ.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 9.52,
+      "end": 14.48,
+      "en": "This project will really benefit our overall value proposition and the company as a whole.",
+      "vi": "Dự án này sẽ thực sự nâng cao giá trị cốt lõi chúng ta mang lại cho khách hàng và có lợi cho toàn công ty.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 14.72,
+      "end": 17.2,
+      "en": "Thanks, John. It's an important project.",
+      "vi": "Cảm ơn John. Đây là một dự án quan trọng.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 17.6,
+      "end": 19.84,
+      "en": "It's good to be collaborating on this together.",
+      "vi": "Được cùng nhau hợp tác thế này thật tốt.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 20.48,
+      "end": 26.3,
+      "en": "Yes, it's important, but we're all so busy with our regular jobs, it'll be difficult to fit things in.",
+      "vi": "Vâng, quan trọng thật, nhưng ai cũng bận ngập đầu với việc thường ngày, khó mà thu xếp thêm được.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 26.48,
+      "end": 29.12,
+      "en": "It's okay, Matteo. We'll work it out.",
+      "vi": "Không sao đâu, Matteo. Chúng ta sẽ tìm cách.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 29.53,
+      "end": 33.37,
+      "en": "I know that you all have a lot on at the moment, combining this project with your regular jobs.",
+      "vi": "Tôi biết dạo này mọi người rất nhiều việc, vừa làm dự án vừa lo việc thường ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 33.93,
+      "end": 36.33,
+      "en": "So what do we need to do and by when?",
+      "vi": "Vậy chúng ta cần làm những gì và hạn chót là khi nào?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 36.65,
+      "end": 38.33,
+      "en": "Good questions, Barbara.",
+      "vi": "Hỏi hay lắm, Barbara.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 38.49,
+      "end": 47.61,
+      "en": "We have a number of key deliverables to discuss, so it's essential we're all in agreement about roles and responsibilities and also the timelines we're working to.",
+      "vi": "Chúng ta có một số hạng mục cần bàn giao quan trọng cần bàn, nên điều cốt yếu là mọi người thống nhất về vai trò, trách nhiệm và cả các mốc thời gian.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 47.93,
+      "end": 50.49,
+      "en": "Great. Yes, it's good to get this clear.",
+      "vi": "Tuyệt. Vâng, làm rõ chuyện này thì tốt quá.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 50.89,
+      "end": 55.53,
+      "en": "So the first thing we need to do is design the customer survey questionnaire.",
+      "vi": "Việc đầu tiên là thiết kế bảng hỏi khảo sát khách hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 56.16,
+      "end": 59.52,
+      "en": "In my experience, this is best done through an online survey tool.",
+      "vi": "Theo kinh nghiệm của tôi, làm qua công cụ khảo sát trực tuyến là tốt nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 59.68,
+      "end": 61.52,
+      "en": "That sounds like a great idea.",
+      "vi": "Ý đó hay đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 61.68,
+      "end": 63.52,
+      "en": "I'm glad you have experience with this.",
+      "vi": "Mừng là anh có kinh nghiệm về việc này.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 63.6,
+      "end": 66.32,
+      "en": "Yeah, we've done something similar on previous projects.",
+      "vi": "Vâng, chúng tôi từng làm tương tự ở các dự án trước.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 66.64,
+      "end": 68.08,
+      "en": "So will you do that, John?",
+      "vi": "Vậy anh sẽ làm phần đó chứ, John?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 68.4,
+      "end": 77.6,
+      "en": "I'd love to, but I'm already tied up managing this project and my line manager, Kate, has agreed that I should focus on the timelines, reporting and financial management.",
+      "vi": "Tôi cũng muốn lắm, nhưng tôi đang kín việc quản lý dự án, và sếp trực tiếp của tôi là Kate đã đồng ý để tôi tập trung vào tiến độ, báo cáo và quản lý tài chính.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 78.72,
+      "end": 81.28,
+      "en": "I'd like Akiko to lead on the questionnaire.",
+      "vi": "Tôi muốn nhờ Akiko phụ trách bảng hỏi.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 81.73,
+      "end": 84.69,
+      "en": "You learned about this on your marketing and PR course, didn't you?",
+      "vi": "Chị đã học về mảng này trong khóa marketing và PR rồi phải không?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 84.77,
+      "end": 86.45,
+      "en": "Yeah. Happy to take it on.",
+      "vi": "Vâng. Tôi sẵn lòng nhận việc này.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 86.53,
+      "end": 91.17,
+      "en": "Thanks, Akiko. Next thing is, we need the new designs finalized.",
+      "vi": "Cảm ơn Akiko. Việc tiếp theo là chúng ta cần chốt các thiết kế mới.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 91.57,
+      "end": 94.37,
+      "en": "Matteo, you said you could do this in a couple of weeks, right?",
+      "vi": "Matteo, anh bảo là anh làm xong trong vài tuần đúng không?",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 94.85,
+      "end": 98.53,
+      "en": "Yeah, I know, but that was last month and then nothing happened.",
+      "vi": "Vâng, tôi biết, nhưng đó là từ tháng trước, rồi sau đó chẳng có gì tiến triển.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 98.69,
+      "end": 103.49,
+      "en": "I'm overloaded at the moment and my line manager won't be happy if I don't hit my targets.",
+      "vi": "Giờ tôi đang quá tải, và nếu không đạt chỉ tiêu thì sếp trực tiếp của tôi sẽ không vui đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 103.73,
+      "end": 106.37,
+      "en": "Sorry, but this project has to take lower priority.",
+      "vi": "Xin lỗi, nhưng dự án này đành phải xếp sau.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 107.48,
+      "end": 110.44,
+      "en": "I see. I can understand the challenge you're facing.",
+      "vi": "Tôi hiểu. Tôi hiểu khó khăn của anh.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 110.52,
+      "end": 112.12,
+      "en": "I've been in that situation before.",
+      "vi": "Tôi cũng từng rơi vào tình cảnh đó.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 113.08,
+      "end": 117,
+      "en": "So what can we do to help you hit those targets and free up some time?",
+      "vi": "Vậy chúng ta có thể làm gì để giúp anh đạt chỉ tiêu và có thêm chút thời gian?",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 117.32,
+      "end": 118.36,
+      "en": "That's a good question.",
+      "vi": "Câu hỏi hay đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 118.84,
+      "end": 125.8,
+      "en": "If I could get a slight reduction in my targets, I could use the extra time that we'd create to finish the designs for this project.",
+      "vi": "Nếu chỉ tiêu của tôi được giảm bớt một chút, tôi có thể dùng thời gian đó để hoàn thành thiết kế cho dự án này.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 126.04,
+      "end": 131.08,
+      "en": "Okay. We might not be able to get your targets reduced, but I'll see what we can do.",
+      "vi": "Được rồi. Có thể không giảm chỉ tiêu cho anh được, nhưng tôi sẽ xem có cách gì không.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 131.56,
+      "end": 133.88,
+      "en": "How about if I support Mateo there?",
+      "vi": "Hay là tôi hỗ trợ Matteo?",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 134.12,
+      "end": 137.48,
+      "en": "I know his job well and I have some capacity at the moment.",
+      "vi": "Tôi nắm rõ công việc của anh ấy, mà dạo này tôi cũng đang có chút thời gian.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 137.8,
+      "end": 142.98,
+      "en": "I can help him meet his targets so he can free up some time to finish the designs for this project.",
+      "vi": "Tôi có thể giúp anh ấy đạt chỉ tiêu, để anh ấy có thời gian hoàn thành thiết kế cho dự án.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 143.14,
+      "end": 144.18,
+      "en": "Could you, Barbara.",
+      "vi": "Chị làm được thật không, Barbara?",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 145.06,
+      "end": 150.9,
+      "en": "I'm not sure if it's fair to ask Barbara to be supporting Mateo in his regular job so he can work on this project.",
+      "vi": "Tôi không chắc nhờ Barbara gánh việc thường ngày giúp Matteo để anh ấy làm dự án thì có công bằng không.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 151.46,
+      "end": 152.34,
+      "en": "It's up to you.",
+      "vi": "Tùy anh thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 152.42,
+      "end": 158.42,
+      "en": "But I'm happy to support Matteo with his regular work just for a couple of weeks so he can create the designs.",
+      "vi": "Nhưng tôi sẵn lòng hỗ trợ Matteo việc thường ngày trong vài tuần để anh ấy làm thiết kế.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 158.66,
+      "end": 160.74,
+      "en": "He's the only one with the expertise.",
+      "vi": "Chỉ có anh ấy là có chuyên môn này.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 161.46,
+      "end": 162.82,
+      "en": "Yeah, you're right.",
+      "vi": "Vâng, chị nói đúng.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 163.38,
+      "end": 166.1,
+      "en": "Okay, thanks a lot, Barbara. I appreciate it.",
+      "vi": "Được rồi, cảm ơn chị nhiều lắm, Barbara. Tôi rất cảm kích.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 166.64,
+      "end": 168.08,
+      "en": "Mateo, would that work for you?",
+      "vi": "Matteo, như vậy anh thấy ổn không?",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 168.48,
+      "end": 169.76,
+      "en": "Yes, that would work.",
+      "vi": "Vâng, như vậy là ổn.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 169.92,
+      "end": 172.8,
+      "en": "Thanks. Okay, you've made it easy for me to say yes.",
+      "vi": "Cảm ơn. Được rồi, mọi người làm thế này thì tôi khó mà từ chối.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 173.04,
+      "end": 175.6,
+      "en": "Okay, then that's settled. Thanks both.",
+      "vi": "Vậy là chốt nhé. Cảm ơn cả hai người.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 175.84,
+      "end": 177.76,
+      "en": "I really appreciate your help in this.",
+      "vi": "Tôi rất cảm kích sự giúp đỡ của mọi người.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 178.48,
+      "end": 181.04,
+      "en": "So, can you get them done by the end of the month?",
+      "vi": "Vậy anh có thể hoàn thành thiết kế trước cuối tháng không?",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 181.6,
+      "end": 183.28,
+      "en": "Yes, that should be no problem.",
+      "vi": "Được, chắc chắn không có vấn đề gì.",
+      "canSkip": false
+    }
+  ]
+}

@@ -293,6 +293,9 @@ testsRouter.get(
       title: p.title ?? 'Bài nghe',
       level: p.level ?? undefined,
       examType: p.examType ?? undefined,
+      // phần thi VSTEP (VSTEP_L1..L3) với bài cắt từ đề; null = bài theo cấp độ
+      part: p.part ?? undefined,
+      description: p.contentMd ?? undefined,
       audioUrl: p.audioUrl ?? undefined,
       sentences: Array.isArray(p.segments) ? p.segments.length : 0,
       isFree: p.isFree,

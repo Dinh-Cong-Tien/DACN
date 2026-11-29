@@ -1,0 +1,584 @@
+{
+ "topic": "Education",
+ "slug": "education",
+ "isHot": true,
+ "image": "/img/words/education.webp",
+ "words": [
+  {
+   "vocabulary": "Philosopher",
+   "typeOfWord": "n",
+   "transcribed": "/fəˈlɒsəfər/",
+   "viWord": "Nhà triết học",
+   "sentenceSample": "Aristotle was a famous philosopher.",
+   "viSentenceSample": "Aristotle là một nhà triết học nổi tiếng."
+  },
+  {
+   "vocabulary": "Methodology",
+   "typeOfWord": "n",
+   "transcribed": "/ˌmeθəˈdɒlədʒi/",
+   "viWord": "Phương pháp học",
+   "sentenceSample": "The teaching methodology is effective.",
+   "viSentenceSample": "Phương pháp giảng dạy này hiệu quả."
+  },
+  {
+   "vocabulary": "Curriculum",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈrɪkjələm/",
+   "viWord": "Chương trình học",
+   "sentenceSample": "Math is part of the curriculum.",
+   "viSentenceSample": "Toán là một phần của chương trình học."
+  },
+  {
+   "vocabulary": "Accumulate",
+   "typeOfWord": "v",
+   "transcribed": "/əˈkjuːmjəleɪt/",
+   "viWord": "Tích lũy",
+   "sentenceSample": "Students accumulate knowledge over time.",
+   "viSentenceSample": "Học sinh tích lũy kiến thức theo thời gian."
+  },
+  {
+   "vocabulary": "Scholarship",
+   "typeOfWord": "n",
+   "transcribed": "/ˈskɒlərʃɪp/",
+   "viWord": "Học bổng",
+   "sentenceSample": "She won a scholarship to study abroad.",
+   "viSentenceSample": "Cô ấy giành được học bổng đi du học."
+  },
+  {
+   "vocabulary": "Assign",
+   "typeOfWord": "v",
+   "transcribed": "/əˈsaɪn/",
+   "viWord": "Phân công",
+   "sentenceSample": "Teachers assign homework every week.",
+   "viSentenceSample": "Giáo viên giao bài tập mỗi tuần."
+  },
+  {
+   "vocabulary": "Prestigious",
+   "typeOfWord": "adj",
+   "transcribed": "/preˈstɪdʒəs/",
+   "viWord": "Uy tín",
+   "sentenceSample": "She studies at a prestigious university.",
+   "viSentenceSample": "Cô ấy học tại một trường đại học danh tiếng."
+  },
+  {
+   "vocabulary": "Incorrect",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪnkəˈrekt/",
+   "viWord": "Sai",
+   "sentenceSample": "Your answer is incorrect.",
+   "viSentenceSample": "Câu trả lời của bạn không đúng."
+  },
+  {
+   "vocabulary": "Oral",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɔːrəl/",
+   "viWord": "Bằng lời nói/Nói miệng",
+   "sentenceSample": "Students must pass an oral exam.",
+   "viSentenceSample": "Học sinh phải vượt qua kỳ thi nói."
+  },
+  {
+   "vocabulary": "Peer",
+   "typeOfWord": "n",
+   "transcribed": "/pɪər/",
+   "viWord": "Người ngang hàng",
+   "sentenceSample": "She is respected by her peers.",
+   "viSentenceSample": "Cô ấy được các đồng nghiệp tôn trọng."
+  },
+  {
+   "vocabulary": "Potentially",
+   "typeOfWord": "adv",
+   "transcribed": "/pəˈtenʃəli/",
+   "viWord": "Tiềm năng",
+   "sentenceSample": "This is potentially dangerous.",
+   "viSentenceSample": "Điều này có khả năng nguy hiểm."
+  },
+  {
+   "vocabulary": "Intellectual",
+   "typeOfWord": "adj, n",
+   "transcribed": "/ˌɪntəˈlektʃuəl/",
+   "viWord": "Thuộc trí tuệ/Người tri thức",
+   "sentenceSample": "She enjoys intellectual discussions.",
+   "viSentenceSample": "Cô ấy thích các cuộc thảo luận trí tuệ."
+  },
+  {
+   "vocabulary": "Literary",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈlɪtərəri/",
+   "viWord": "Thuộc văn học",
+   "sentenceSample": "She won a literary award.",
+   "viSentenceSample": "Cô ấy giành được giải thưởng văn học."
+  },
+  {
+   "vocabulary": "Educator",
+   "typeOfWord": "n",
+   "transcribed": "/ˈedʒukeɪtər/",
+   "viWord": "Nhà giáo dục",
+   "sentenceSample": "He is a respected educator.",
+   "viSentenceSample": "Ông ấy là một nhà giáo dục được kính trọng."
+  },
+  {
+   "vocabulary": "Examination",
+   "typeOfWord": "n",
+   "transcribed": "/ɪɡˌzæmɪˈneɪʃən/",
+   "viWord": "Kỳ thi",
+   "sentenceSample": "The final examination is next week.",
+   "viSentenceSample": "Kỳ thi cuối kỳ vào tuần tới."
+  },
+  {
+   "vocabulary": "Analogy",
+   "typeOfWord": "n",
+   "transcribed": "/əˈnælədʒi/",
+   "viWord": "Sự so sánh tương tự",
+   "sentenceSample": "The teacher used an analogy to explain.",
+   "viSentenceSample": "Giáo viên dùng phép so sánh để giải thích."
+  },
+  {
+   "vocabulary": "Attain",
+   "typeOfWord": "v",
+   "transcribed": "/əˈteɪn/",
+   "viWord": "Đạt được",
+   "sentenceSample": "She attained excellent results.",
+   "viSentenceSample": "Cô ấy đạt kết quả xuất sắc."
+  },
+  {
+   "vocabulary": "Benchmark",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbentʃmɑːrk/",
+   "viWord": "Chuẩn đánh giá",
+   "sentenceSample": "The test is a benchmark for progress.",
+   "viSentenceSample": "Bài kiểm tra là tiêu chuẩn đánh giá tiến bộ."
+  },
+  {
+   "vocabulary": "Interactive",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪntərˈæktɪv/",
+   "viWord": "Mang tính tương tác",
+   "sentenceSample": "The software is very interactive.",
+   "viSentenceSample": "Phần mềm này rất mang tính tương tác."
+  },
+  {
+   "vocabulary": "Interaction",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntərˈækʃən/",
+   "viWord": "Sự tương tác",
+   "sentenceSample": "Social interaction is important for development.",
+   "viSentenceSample": "Sự tương tác xã hội rất quan trọng cho sự phát triển."
+  },
+  {
+   "vocabulary": "Index",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪndeks/",
+   "viWord": "Mục lục",
+   "sentenceSample": "Check the index at the back of the book.",
+   "viSentenceSample": "Hãy kiểm tra mục lục ở cuối sách."
+  },
+  {
+   "vocabulary": "Admission",
+   "typeOfWord": "n",
+   "transcribed": "/ədˈmɪʃən/",
+   "viWord": "Sự nhận vào/Nhập học",
+   "sentenceSample": "She gained admission to the university.",
+   "viSentenceSample": "Cô ấy được nhận vào đại học."
+  },
+  {
+   "vocabulary": "Ironically",
+   "typeOfWord": "adv",
+   "transcribed": "/aɪˈrɒnɪkli/",
+   "viWord": "Một cách mỉa mai",
+   "sentenceSample": "Ironically, she moved to the city she disliked.",
+   "viSentenceSample": "Một cách mỉa mai, cô ấy chuyển đến thành phố cô ấy không thích."
+  },
+  {
+   "vocabulary": "Privilege",
+   "typeOfWord": "n",
+   "transcribed": "/ˈprɪvəlɪdʒ/",
+   "viWord": "Đặc quyền",
+   "sentenceSample": "Education should not be a privilege.",
+   "viSentenceSample": "Giáo dục không nên là một đặc quyền."
+  },
+  {
+   "vocabulary": "Dedicate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdedɪkeɪt/",
+   "viWord": "Cống hiến",
+   "sentenceSample": "She dedicated her life to education.",
+   "viSentenceSample": "Cô ấy cống hiến cuộc đời cho giáo dục."
+  },
+  {
+   "vocabulary": "Postpone",
+   "typeOfWord": "v",
+   "transcribed": "/pəʊstˈpəʊn/",
+   "viWord": "Hoãn",
+   "sentenceSample": "The meeting was postponed.",
+   "viSentenceSample": "Cuộc họp đã bị hoãn."
+  },
+  {
+   "vocabulary": "Accomplishment",
+   "typeOfWord": "n",
+   "transcribed": "/əˈkɑːmplɪʃmənt/",
+   "viWord": "Thành tựu",
+   "sentenceSample": "Graduating from university was a great accomplishment.",
+   "viSentenceSample": "Tốt nghiệp đại học là một thành tựu lớn."
+  },
+  {
+   "vocabulary": "Premise",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpremɪs/",
+   "viWord": "Tiền đề/Giả thuyết",
+   "sentenceSample": "The theory is based on this premise.",
+   "viSentenceSample": "Lý thuyết này dựa trên tiền đề này."
+  },
+  {
+   "vocabulary": "Semester",
+   "typeOfWord": "n",
+   "transcribed": "/sɪˈmestər/",
+   "viWord": "Học kỳ",
+   "sentenceSample": "The semester ends in December.",
+   "viSentenceSample": "Học kỳ kết thúc vào tháng 12."
+  },
+  {
+   "vocabulary": "Opt",
+   "typeOfWord": "v",
+   "transcribed": "/ɒpt/",
+   "viWord": "Chọn",
+   "sentenceSample": "Many students opt for business courses.",
+   "viSentenceSample": "Nhiều sinh viên chọn các khóa học kinh doanh."
+  },
+  {
+   "vocabulary": "Certificate",
+   "typeOfWord": "n",
+   "transcribed": "/sərˈtɪfɪkət/",
+   "viWord": "Chứng chỉ",
+   "sentenceSample": "He received a certificate after the course.",
+   "viSentenceSample": "Anh ấy nhận chứng chỉ sau khóa học."
+  },
+  {
+   "vocabulary": "Abstract",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈæbstrækt/",
+   "viWord": "Trừu tượng",
+   "sentenceSample": "Math can be abstract for young learners.",
+   "viSentenceSample": "Toán học có thể trừu tượng với người học nhỏ tuổi."
+  },
+  {
+   "vocabulary": "Dean",
+   "typeOfWord": "n",
+   "transcribed": "/diːn/",
+   "viWord": "Trưởng khoa",
+   "sentenceSample": "The dean welcomed new students.",
+   "viSentenceSample": "Trưởng khoa chào đón sinh viên mới."
+  },
+  {
+   "vocabulary": "Discipline",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɪsəplɪn/",
+   "viWord": "Kỷ luật/Ngành học",
+   "sentenceSample": "Students must follow school discipline.",
+   "viSentenceSample": "Học sinh phải tuân theo kỷ luật trường học."
+  },
+  {
+   "vocabulary": "Mathematical",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌmæθəˈmætɪkəl/",
+   "viWord": "Thuộc toán học",
+   "sentenceSample": "She has strong mathematical skills.",
+   "viSentenceSample": "Cô ấy có kỹ năng toán học tốt."
+  },
+  {
+   "vocabulary": "Array",
+   "typeOfWord": "n",
+   "transcribed": "/əˈreɪ/",
+   "viWord": "Dãy/Loạt",
+   "sentenceSample": "The course offers a wide array of subjects.",
+   "viSentenceSample": "Khóa học cung cấp nhiều môn học đa dạng."
+  },
+  {
+   "vocabulary": "Practitioner",
+   "typeOfWord": "n",
+   "transcribed": "/prækˈtɪʃənər/",
+   "viWord": "Người hành nghề",
+   "sentenceSample": "He is a medical practitioner.",
+   "viSentenceSample": "Anh ấy là người hành nghề y."
+  },
+  {
+   "vocabulary": "Lecture",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlektʃər/",
+   "viWord": "Bài giảng",
+   "sentenceSample": "The lecture starts at 9 a.m.",
+   "viSentenceSample": "Bài giảng bắt đầu lúc 9 giờ sáng."
+  },
+  {
+   "vocabulary": "Notebook",
+   "typeOfWord": "n",
+   "transcribed": "/ˈnəʊtbʊk/",
+   "viWord": "Sổ tay",
+   "sentenceSample": "I carry a notebook so that I can jot down any ideas.",
+   "viSentenceSample": "Tôi mang theo sổ tay để có thể ghi lại bất kỳ ý tưởng nào."
+  },
+  {
+   "vocabulary": "Literacy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɪtərəsi/",
+   "viWord": "Trình độ biết chữ",
+   "sentenceSample": "Literacy rates are improving.",
+   "viSentenceSample": "Tỷ lệ biết chữ đang cải thiện."
+  },
+  {
+   "vocabulary": "Accumulation",
+   "typeOfWord": "n",
+   "transcribed": "/əˌkjuːmjəˈleɪʃən/",
+   "viWord": "Sự tích lũy",
+   "sentenceSample": "The accumulation of experience helps teachers.",
+   "viSentenceSample": "Sự tích lũy kinh nghiệm giúp giáo viên."
+  },
+  {
+   "vocabulary": "Progressive",
+   "typeOfWord": "adj",
+   "transcribed": "/prəˈɡresɪv/",
+   "viWord": "Tiến bộ/Tăng tiến",
+   "sentenceSample": "The country is adopting progressive policies.",
+   "viSentenceSample": "Quốc gia này đang áp dụng các chính sách tiến bộ."
+  },
+  {
+   "vocabulary": "Guidance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡaɪdəns/",
+   "viWord": "Sự hướng dẫn",
+   "sentenceSample": "She asked for guidance from her teacher.",
+   "viSentenceSample": "Cô ấy xin sự hướng dẫn từ giáo viên."
+  },
+  {
+   "vocabulary": "Foster",
+   "typeOfWord": "v",
+   "transcribed": "/ˈfɒstər/",
+   "viWord": "Khuyến khích/Nhận nuôi",
+   "sentenceSample": "Teachers should foster creativity in students.",
+   "viSentenceSample": "Giáo viên nên khuyến khích sự sáng tạo ở học sinh."
+  },
+  {
+   "vocabulary": "Allocation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌæləˈkeɪʃən/",
+   "viWord": "Sự phân bổ",
+   "sentenceSample": "The allocation of resources is important.",
+   "viSentenceSample": "Sự phân bổ tài nguyên rất quan trọng."
+  },
+  {
+   "vocabulary": "Intermediate",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪntərˈmiːdiət/",
+   "viWord": "Trung cấp",
+   "sentenceSample": "He is taking an intermediate English course.",
+   "viSentenceSample": "Anh ấy đang học khóa tiếng Anh trung cấp."
+  },
+  {
+   "vocabulary": "Absorb",
+   "typeOfWord": "v",
+   "transcribed": "/əbˈzɔːrb/",
+   "viWord": "Hấp thu",
+   "sentenceSample": "Students need time to absorb new knowledge.",
+   "viSentenceSample": "Học sinh cần thời gian để hấp thu kiến thức mới."
+  },
+  {
+   "vocabulary": "Neglect",
+   "typeOfWord": "v, n",
+   "transcribed": "/nɪˈɡlekt/",
+   "viWord": "Sao lãng/Lơ là",
+   "sentenceSample": "He neglected his responsibilities.",
+   "viSentenceSample": "Anh ấy đã sao lãng trách nhiệm của mình."
+  },
+  {
+   "vocabulary": "Qualification",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkwɒlɪfɪˈkeɪʃən/",
+   "viWord": "Trình độ chuyên môn",
+   "sentenceSample": "You need the right qualification for this job.",
+   "viSentenceSample": "Bạn cần trình độ phù hợp cho công việc này."
+  },
+  {
+   "vocabulary": "Attendance",
+   "typeOfWord": "n",
+   "transcribed": "/əˈtendəns/",
+   "viWord": "Sự tham gia/Có mặt",
+   "sentenceSample": "Attendance is required for this course.",
+   "viSentenceSample": "Việc tham gia là bắt buộc cho khóa học này."
+  },
+  {
+   "vocabulary": "Pad",
+   "typeOfWord": "n",
+   "transcribed": "/pæd/",
+   "viWord": "Tập giấy",
+   "sentenceSample": "She kept a pad and pencil by the phone.",
+   "viSentenceSample": "Cô ấy luôn để một tập giấy và bút chì cạnh điện thoại."
+  },
+  {
+   "vocabulary": "Adaptation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌædæpˈteɪʃən/",
+   "viWord": "Sự thích nghi",
+   "sentenceSample": "Adaptation to a new school takes time.",
+   "viSentenceSample": "Sự thích nghi với trường mới cần thời gian."
+  },
+  {
+   "vocabulary": "Guideline",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡaɪdlaɪn/",
+   "viWord": "Nguyên tắc chỉ đạo",
+   "sentenceSample": "Please follow the safety guidelines.",
+   "viSentenceSample": "Vui lòng tuân theo các nguyên tắc an toàn."
+  },
+  {
+   "vocabulary": "Enroll",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈrəʊl/",
+   "viWord": "Ghi danh",
+   "sentenceSample": "She enrolled in an English course.",
+   "viSentenceSample": "Cô ấy ghi danh khóa học tiếng Anh."
+  },
+  {
+   "vocabulary": "Academy",
+   "typeOfWord": "n",
+   "transcribed": "/əˈkædəmi/",
+   "viWord": "Học viện",
+   "sentenceSample": "She studies at a music academy.",
+   "viSentenceSample": "Cô ấy học tại một học viện âm nhạc."
+  },
+  {
+   "vocabulary": "Accent",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæksent/",
+   "viWord": "Giọng",
+   "sentenceSample": "He speaks English with a strong accent.",
+   "viSentenceSample": "Anh ấy nói tiếng Anh với giọng nặng."
+  },
+  {
+   "vocabulary": "Faculty",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfækəlti/",
+   "viWord": "Khoa/Đội ngũ giảng viên",
+   "sentenceSample": "She works in the IT faculty.",
+   "viSentenceSample": "Cô ấy làm việc trong khoa IT."
+  },
+  {
+   "vocabulary": "Interact",
+   "typeOfWord": "v",
+   "transcribed": "/ˌɪntərˈækt/",
+   "viWord": "Tương tác",
+   "sentenceSample": "Students interact during group activities.",
+   "viSentenceSample": "Học sinh tương tác trong các hoạt động nhóm."
+  },
+  {
+   "vocabulary": "Allocate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈæləkeɪt/",
+   "viWord": "Phân bổ",
+   "sentenceSample": "The school allocates funds for research.",
+   "viSentenceSample": "Trường phân bổ ngân sách cho nghiên cứu."
+  },
+  {
+   "vocabulary": "Compulsory",
+   "typeOfWord": "adj",
+   "transcribed": "/kəmˈpʌlsəri/",
+   "viWord": "Bắt buộc",
+   "sentenceSample": "English is compulsory at this level.",
+   "viSentenceSample": "Tiếng Anh là môn bắt buộc ở cấp này."
+  },
+  {
+   "vocabulary": "Irony",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaɪrəni/",
+   "viWord": "Sự mỉa mai",
+   "sentenceSample": "There was irony in her statement.",
+   "viSentenceSample": "Có sự mỉa mai trong phát biểu của cô ấy."
+  },
+  {
+   "vocabulary": "Acquisition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌækwɪˈzɪʃən/",
+   "viWord": "Sự tiếp thu/Đạt được",
+   "sentenceSample": "Language acquisition starts early in life.",
+   "viSentenceSample": "Sự tiếp thu ngôn ngữ bắt đầu sớm trong đời."
+  },
+  {
+   "vocabulary": "Degree",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈɡriː/",
+   "viWord": "Bằng cấp",
+   "sentenceSample": "He earned a degree in engineering.",
+   "viSentenceSample": "Anh ấy lấy bằng kỹ sư."
+  },
+  {
+   "vocabulary": "Philosophical",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌfɪləˈsɒfɪkəl/",
+   "viWord": "Thuộc triết học",
+   "sentenceSample": "He enjoys philosophical discussions.",
+   "viSentenceSample": "Anh ấy thích các cuộc thảo luận triết học."
+  },
+  {
+   "vocabulary": "Tuition",
+   "typeOfWord": "n",
+   "transcribed": "/tuˈɪʃən/",
+   "viWord": "Học phí",
+   "sentenceSample": "Tuition fees are increasing.",
+   "viSentenceSample": "Học phí đang tăng."
+  },
+  {
+   "vocabulary": "Accomplish",
+   "typeOfWord": "v",
+   "transcribed": "/əˈkɑːmplɪʃ/",
+   "viWord": "Hoàn thành",
+   "sentenceSample": "She accomplished all her homework.",
+   "viSentenceSample": "Cô ấy hoàn thành tất cả bài tập."
+  },
+  {
+   "vocabulary": "Doctorate",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɒktərət/",
+   "viWord": "Bằng tiến sĩ",
+   "sentenceSample": "She completed her doctorate in biology.",
+   "viSentenceSample": "Cô ấy hoàn thành bằng tiến sĩ sinh học."
+  },
+  {
+   "vocabulary": "Participation",
+   "typeOfWord": "n",
+   "transcribed": "/pɑːˌtɪsɪˈpeɪʃən/",
+   "viWord": "Sự tham gia",
+   "sentenceSample": "Student participation is important.",
+   "viSentenceSample": "Sự tham gia của học sinh rất quan trọng."
+  },
+  {
+   "vocabulary": "Nursery",
+   "typeOfWord": "n",
+   "transcribed": "/ˈnɜːsəri/",
+   "viWord": "Nhà trẻ",
+   "sentenceSample": "This nursery provides excellent childcare.",
+   "viSentenceSample": "Nhà trẻ này cung cấp dịch vụ chăm sóc trẻ rất tốt."
+  },
+  {
+   "vocabulary": "Graduate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈɡrædʒueɪt/",
+   "viWord": "Tốt nghiệp",
+   "sentenceSample": "She will graduate next year.",
+   "viSentenceSample": "Cô ấy sẽ tốt nghiệp năm sau."
+  },
+  {
+   "vocabulary": "Ironic",
+   "typeOfWord": "adj",
+   "transcribed": "/aɪˈrɒnɪk/",
+   "viWord": "Mỉa mai",
+   "sentenceSample": "It was ironic that he forgot his own birthday.",
+   "viSentenceSample": "Thật mỉa mai khi anh ấy quên chính sinh nhật mình."
+  },
+  {
+   "vocabulary": "Novelist",
+   "typeOfWord": "n",
+   "transcribed": "/ˈnɒvəlɪst/",
+   "viWord": "Người viết tiểu thuyết",
+   "sentenceSample": "She is one of the top American novelists.",
+   "viSentenceSample": "Cô ấy là một trong những nhà văn tiểu thuyết hàng đầu của Mỹ."
+  }
+ ]
+}

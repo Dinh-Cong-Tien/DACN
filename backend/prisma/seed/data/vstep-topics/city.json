@@ -1,0 +1,712 @@
+{
+ "topic": "City",
+ "slug": "city",
+ "isHot": true,
+ "image": "/img/words/city.webp",
+ "words": [
+  {
+   "vocabulary": "Gentrification",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdʒɛntrɪfɪˈkeɪʃən/",
+   "viWord": "Quý tộc hóa khu dân cư",
+   "sentenceSample": "Gentrification in the old quarter has displaced many long-term residents.",
+   "viSentenceSample": "Quá trình quý tộc hóa khu dân cư ở phố cổ đã buộc nhiều cư dân lâu năm phải rời đi."
+  },
+  {
+   "vocabulary": "Municipality",
+   "typeOfWord": "n",
+   "transcribed": "/mjuːˌnɪsɪˈpælɪti/",
+   "viWord": "Chính quyền địa phương",
+   "sentenceSample": "The municipality issued new regulations to control noise pollution in residential zones.",
+   "viSentenceSample": "Chính quyền địa phương đã ban hành các quy định mới để kiểm soát ô nhiễm tiếng ồn tại các khu dân cư."
+  },
+  {
+   "vocabulary": "Pedestrianize",
+   "typeOfWord": "v",
+   "transcribed": "/pɪˈdɛstriənaɪz/",
+   "viWord": "Biến thành phố đi bộ",
+   "sentenceSample": "The city plans to pedestrianize the main shopping street to reduce traffic congestion.",
+   "viSentenceSample": "Thành phố có kế hoạch biến thành phố đi bộ tuyến phố mua sắm chính để giảm ùn tắc giao thông."
+  },
+  {
+   "vocabulary": "Urban sprawl",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɜːrbən sprɔːl/",
+   "viWord": "Sự bành trướng đô thị",
+   "sentenceSample": "Urban sprawl has led to the destruction of vast areas of natural habitat surrounding the city.",
+   "viSentenceSample": "Sự bành trướng đô thị đã dẫn đến sự phá hủy các khu vực sinh thái tự nhiên rộng lớn xung quanh thành phố."
+  },
+  {
+   "vocabulary": "Skyline",
+   "typeOfWord": "n",
+   "transcribed": "/ˈskaɪlaɪn/",
+   "viWord": "Đường chân trời đô thị",
+   "sentenceSample": "The city's skyline has been dramatically transformed by the construction of several skyscrapers.",
+   "viSentenceSample": "Đường chân trời đô thị của thành phố đã thay đổi đáng kể nhờ việc xây dựng nhiều tòa nhà chọc trời."
+  },
+  {
+   "vocabulary": "Demographic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌdɛməˈɡræfɪk/",
+   "viWord": "Thuộc nhân khẩu học",
+   "sentenceSample": "A significant demographic shift has occurred as younger generations move to urban centres.",
+   "viSentenceSample": "Một sự thay đổi nhân khẩu học đáng kể đã xảy ra khi các thế hệ trẻ chuyển đến các trung tâm đô thị."
+  },
+  {
+   "vocabulary": "Regeneration",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˌdʒɛnəˈreɪʃən/",
+   "viWord": "Tái tạo đô thị",
+   "sentenceSample": "The waterfront regeneration project transformed a derelict port into a vibrant cultural district.",
+   "viSentenceSample": "Dự án tái tạo đô thị khu vực bến cảng đã biến một cảng bị bỏ hoang thành một khu văn hóa sôi động."
+  },
+  {
+   "vocabulary": "Derelict",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdɛrəlɪkt/",
+   "viWord": "Bị bỏ hoang",
+   "sentenceSample": "Several derelict warehouses in the dock area are being converted into luxury apartments.",
+   "viSentenceSample": "Một số nhà kho bị bỏ hoang trong khu vực bến tàu đang được chuyển đổi thành các căn hộ cao cấp."
+  },
+  {
+   "vocabulary": "Sustainable",
+   "typeOfWord": "adj",
+   "transcribed": "/səˈsteɪnəbəl/",
+   "viWord": "Bền vững",
+   "sentenceSample": "The city adopted a sustainable urban mobility plan to cut carbon emissions by 2030.",
+   "viSentenceSample": "Thành phố đã thông qua kế hoạch giao thông đô thị bền vững nhằm cắt giảm lượng khí thải carbon vào năm 2030."
+  },
+  {
+   "vocabulary": "Civic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsɪvɪk/",
+   "viWord": "Thuộc về đô thị/công dân",
+   "sentenceSample": "Civic engagement among residents has increased following the introduction of participatory budgeting.",
+   "viSentenceSample": "Sự tham gia của người dân vào các hoạt động thuộc về đô thị đã tăng lên sau khi áp dụng ngân sách có sự tham gia."
+  },
+  {
+   "vocabulary": "Density",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɛnsɪti/",
+   "viWord": "Mật độ dân số",
+   "sentenceSample": "High population density in megacities intensifies the demand for affordable housing.",
+   "viSentenceSample": "Mật độ dân số cao ở các siêu đô thị làm tăng cường nhu cầu về nhà ở giá rẻ."
+  },
+  {
+   "vocabulary": "Retrofit",
+   "typeOfWord": "v",
+   "transcribed": "/ˈrɛtrəʊfɪt/",
+   "viWord": "Cải tạo lại công trình cũ",
+   "sentenceSample": "The government plans to retrofit older public buildings with energy-efficient insulation systems.",
+   "viSentenceSample": "Chính phủ có kế hoạch cải tạo lại công trình cũ các tòa nhà công cộng cũ với hệ thống cách nhiệt tiết kiệm năng lượng."
+  },
+  {
+   "vocabulary": "Dilapidated",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪˈlæpɪdeɪtɪd/",
+   "viWord": "Xuống cấp nghiêm trọng",
+   "sentenceSample": "Residents living in dilapidated housing blocks demanded immediate action from the council.",
+   "viSentenceSample": "Cư dân sống trong các khu nhà ở xuống cấp nghiêm trọng đã yêu cầu hội đồng thành phố hành động ngay lập tức."
+  },
+  {
+   "vocabulary": "Gentrified",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdʒɛntrɪfaɪd/",
+   "viWord": "Đã được nâng cấp sang trọng hóa",
+   "sentenceSample": "The once working-class neighbourhood has become a fully gentrified area with boutique shops.",
+   "viSentenceSample": "Khu phố từng là khu lao động nghèo nay đã trở thành một khu vực đã được nâng cấp sang trọng hóa với các cửa hàng boutique."
+  },
+  {
+   "vocabulary": "Transit-oriented",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtrænsɪt ˈɔːriəntɪd/",
+   "viWord": "Định hướng theo giao thông công cộng",
+   "sentenceSample": "Transit-oriented development encourages high-density housing near train and metro stations.",
+   "viSentenceSample": "Phát triển định hướng theo giao thông công cộng khuyến khích xây dựng nhà ở mật độ cao gần các ga tàu và metro."
+  },
+  {
+   "vocabulary": "Enclave",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɛŋkleɪv/",
+   "viWord": "Khu vực biệt lập",
+   "sentenceSample": "The gated community formed an exclusive enclave within the broader urban landscape.",
+   "viSentenceSample": "Khu dân cư có cổng bảo vệ đã hình thành một khu vực biệt lập độc quyền trong bức tranh đô thị rộng lớn hơn."
+  },
+  {
+   "vocabulary": "Hinterland",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhɪntəlænd/",
+   "viWord": "Vùng phụ cận đô thị",
+   "sentenceSample": "The city's economic prosperity has had a positive ripple effect on its rural hinterland.",
+   "viSentenceSample": "Sự thịnh vượng kinh tế của thành phố đã có tác động lan tỏa tích cực đến vùng phụ cận đô thị nông thôn của nó."
+  },
+  {
+   "vocabulary": "Brownfield",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbraʊnfiːld/",
+   "viWord": "Đất công nghiệp bỏ hoang",
+   "sentenceSample": "Developing brownfield sites is often preferred over expanding into green belt land.",
+   "viSentenceSample": "Phát triển trên đất công nghiệp bỏ hoang thường được ưu tiên hơn so với mở rộng vào vùng đất xanh."
+  },
+  {
+   "vocabulary": "Deprivation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdɛprɪˈveɪʃən/",
+   "viWord": "Tình trạng thiếu thốn cùng cực",
+   "sentenceSample": "Urban deprivation remains concentrated in certain postcodes despite years of regeneration funding.",
+   "viSentenceSample": "Tình trạng thiếu thốn cùng cực ở đô thị vẫn tập trung ở một số mã bưu chính nhất định dù đã có nhiều năm đầu tư tái phát triển."
+  },
+  {
+   "vocabulary": "Gentrify",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdʒɛntrɪfaɪ/",
+   "viWord": "Nâng cấp và sang trọng hóa khu phố",
+   "sentenceSample": "Rising property prices have begun to gentrify areas that were once considered unsafe.",
+   "viSentenceSample": "Giá bất động sản tăng cao đã bắt đầu nâng cấp và sang trọng hóa khu phố từng được coi là không an toàn."
+  },
+  {
+   "vocabulary": "Thoroughfare",
+   "typeOfWord": "n",
+   "transcribed": "/ˈθʌrəfeər/",
+   "viWord": "Đường giao thông chính",
+   "sentenceSample": "The main thoroughfare was closed to vehicles during the annual city marathon.",
+   "viSentenceSample": "Đường giao thông chính đã bị đóng cửa với phương tiện trong cuộc thi marathon thành phố hàng năm."
+  },
+  {
+   "vocabulary": "Tenement",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtɛnɪmənt/",
+   "viWord": "Khu nhà ở chung cư cũ",
+   "sentenceSample": "The Victorian-era tenements in the industrial district have been listed as heritage buildings.",
+   "viSentenceSample": "Các khu nhà ở chung cư cũ thời đại Victoria trong khu công nghiệp đã được xếp hạng là công trình di sản."
+  },
+  {
+   "vocabulary": "Conurbation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒnɜːˈbeɪʃən/",
+   "viWord": "Vùng đô thị liên kết",
+   "sentenceSample": "The West Midlands conurbation is home to over four million people across several merged cities.",
+   "viSentenceSample": "Vùng đô thị liên kết West Midlands là nơi sinh sống của hơn bốn triệu người trên nhiều thành phố sáp nhập."
+  },
+  {
+   "vocabulary": "Displacement",
+   "typeOfWord": "n",
+   "transcribed": "/dɪsˈpleɪsmənt/",
+   "viWord": "Sự di dời cưỡng bức",
+   "sentenceSample": "Activists condemned the displacement of low-income families caused by luxury redevelopment schemes.",
+   "viSentenceSample": "Các nhà hoạt động lên án sự di dời cưỡng bức các gia đình thu nhập thấp do các dự án tái phát triển cao cấp gây ra."
+  },
+  {
+   "vocabulary": "Affordable housing",
+   "typeOfWord": "phrase",
+   "transcribed": "/əˈfɔːrdəbəl ˈhaʊzɪŋ/",
+   "viWord": "Nhà ở giá rẻ",
+   "sentenceSample": "The shortage of affordable housing has become the most pressing political issue in the capital.",
+   "viSentenceSample": "Tình trạng thiếu hụt nhà ở giá rẻ đã trở thành vấn đề chính trị cấp bách nhất ở thủ đô."
+  },
+  {
+   "vocabulary": "Sprawling",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsprɔːlɪŋ/",
+   "viWord": "Trải rộng vô tổ chức",
+   "sentenceSample": "The sprawling suburbs make it almost impossible to navigate without a private vehicle.",
+   "viSentenceSample": "Các vùng ngoại ô trải rộng vô tổ chức khiến việc di chuyển mà không có xe cá nhân gần như là bất khả thi."
+  },
+  {
+   "vocabulary": "Revitalize",
+   "typeOfWord": "v",
+   "transcribed": "/riːˈvaɪtəlaɪz/",
+   "viWord": "Hồi sinh và phát triển trở lại",
+   "sentenceSample": "Authorities are investing heavily to revitalize the neglected historic district.",
+   "viSentenceSample": "Chính quyền đang đầu tư mạnh mẽ để hồi sinh và phát triển trở lại khu lịch sử bị lãng quên."
+  },
+  {
+   "vocabulary": "Precinct",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpriːsɪŋkt/",
+   "viWord": "Khu vực hành chính",
+   "sentenceSample": "The pedestrian precinct in the city centre has become a popular destination for shoppers.",
+   "viSentenceSample": "Khu vực hành chính dành cho người đi bộ ở trung tâm thành phố đã trở thành điểm đến phổ biến của những người mua sắm."
+  },
+  {
+   "vocabulary": "Amenity",
+   "typeOfWord": "n",
+   "transcribed": "/əˈmiːnɪti/",
+   "viWord": "Tiện ích công cộng",
+   "sentenceSample": "Access to green spaces and community amenities is essential for urban residents' wellbeing.",
+   "viSentenceSample": "Quyền tiếp cận không gian xanh và tiện ích công cộng cộng đồng là điều cần thiết cho sức khỏe của cư dân đô thị."
+  },
+  {
+   "vocabulary": "Incumbent",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪnˈkʌmbənt/",
+   "viWord": "Đang đương nhiệm",
+   "sentenceSample": "The incumbent mayor faced criticism for the city's failure to address homelessness effectively.",
+   "viSentenceSample": "Thị trưởng đang đương nhiệm phải đối mặt với chỉ trích vì thành phố không giải quyết hiệu quả vấn đề người vô gia cư."
+  },
+  {
+   "vocabulary": "Segregation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsɛɡrɪˈɡeɪʃən/",
+   "viWord": "Sự phân tách xã hội",
+   "sentenceSample": "Residential segregation along socioeconomic lines continues to widen inequality in urban areas.",
+   "viSentenceSample": "Sự phân tách xã hội theo ranh giới kinh tế xã hội tiếp tục mở rộng bất bình đẳng ở các khu vực đô thị."
+  },
+  {
+   "vocabulary": "Socioeconomic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌsoʊsioʊˌiːkəˈnɒmɪk/",
+   "viWord": "Thuộc kinh tế xã hội",
+   "sentenceSample": "Planners must account for socioeconomic disparities when designing urban renewal projects.",
+   "viSentenceSample": "Các nhà quy hoạch phải tính đến sự chênh lệch thuộc kinh tế xã hội khi thiết kế các dự án đổi mới đô thị."
+  },
+  {
+   "vocabulary": "Placemaking",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpleɪsmeɪkɪŋ/",
+   "viWord": "Kiến tạo không gian sống",
+   "sentenceSample": "Effective placemaking transforms underused public spaces into thriving community hubs.",
+   "viSentenceSample": "Việc kiến tạo không gian sống hiệu quả biến những không gian công cộng ít được sử dụng thành các trung tâm cộng đồng sôi động."
+  },
+  {
+   "vocabulary": "Redevelopment",
+   "typeOfWord": "n",
+   "transcribed": "/ˌriːdɪˈvɛləpmənt/",
+   "viWord": "Tái phát triển đô thị",
+   "sentenceSample": "The large-scale redevelopment of the former docklands has attracted major international investment.",
+   "viSentenceSample": "Quá trình tái phát triển đô thị quy mô lớn của khu vực cảng cũ đã thu hút đầu tư quốc tế đáng kể."
+  },
+  {
+   "vocabulary": "Marginalized",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmɑːrdʒɪnəlaɪzd/",
+   "viWord": "Bị gạt ra ngoài lề xã hội",
+   "sentenceSample": "City planners should prioritize the needs of marginalized communities in public consultations.",
+   "viSentenceSample": "Các nhà quy hoạch thành phố nên ưu tiên nhu cầu của các cộng đồng bị gạt ra ngoài lề xã hội trong các buổi tham vấn công cộng."
+  },
+  {
+   "vocabulary": "Decentralize",
+   "typeOfWord": "v",
+   "transcribed": "/diːˈsɛntrəlaɪz/",
+   "viWord": "Phân cấp quản lý",
+   "sentenceSample": "The government aims to decentralize power by granting cities more autonomy over local spending.",
+   "viSentenceSample": "Chính phủ nhằm mục tiêu phân cấp quản lý bằng cách trao cho các thành phố nhiều quyền tự chủ hơn về chi tiêu địa phương."
+  },
+  {
+   "vocabulary": "Footprint",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfʊtprɪnt/",
+   "viWord": "Dấu chân carbon",
+   "sentenceSample": "Reducing the carbon footprint of urban transport systems is a key climate challenge.",
+   "viSentenceSample": "Giảm dấu chân carbon của hệ thống giao thông đô thị là một thách thức khí hậu quan trọng."
+  },
+  {
+   "vocabulary": "Smart city",
+   "typeOfWord": "phrase",
+   "transcribed": "/smɑːrt ˈsɪti/",
+   "viWord": "Thành phố thông minh",
+   "sentenceSample": "The smart city initiative uses real-time data to optimize traffic flow and energy consumption.",
+   "viSentenceSample": "Sáng kiến thành phố thông minh sử dụng dữ liệu thời gian thực để tối ưu hóa luồng giao thông và tiêu thụ năng lượng."
+  },
+  {
+   "vocabulary": "Governance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡʌvərnəns/",
+   "viWord": "Quản trị đô thị",
+   "sentenceSample": "Transparent and accountable governance is crucial for building residents' trust in local institutions.",
+   "viSentenceSample": "Quản trị đô thị minh bạch và có trách nhiệm là điều then chốt để xây dựng niềm tin của cư dân vào các cơ quan địa phương."
+  },
+  {
+   "vocabulary": "Affluent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈæfluənt/",
+   "viWord": "Giàu có và thịnh vượng",
+   "sentenceSample": "The affluent districts in the north of the city stand in stark contrast to the deprived southern neighbourhoods.",
+   "viSentenceSample": "Các khu vực giàu có và thịnh vượng ở phía bắc thành phố tương phản rõ rệt với các khu phố nghèo ở phía nam."
+  },
+  {
+   "vocabulary": "Blight",
+   "typeOfWord": "n",
+   "transcribed": "/blaɪt/",
+   "viWord": "Sự suy thoái đô thị",
+   "sentenceSample": "Urban blight spread rapidly after the main factory closed and unemployment soared.",
+   "viSentenceSample": "Sự suy thoái đô thị lan rộng nhanh chóng sau khi nhà máy chính đóng cửa và tỷ lệ thất nghiệp tăng vọt."
+  },
+  {
+   "vocabulary": "Cadastral",
+   "typeOfWord": "adj",
+   "transcribed": "/kəˈdæstrəl/",
+   "viWord": "Thuộc địa chính",
+   "sentenceSample": "The cadastral map clearly delineates property boundaries within the urban planning zone.",
+   "viSentenceSample": "Bản đồ thuộc địa chính phân định rõ ràng ranh giới bất động sản trong vùng quy hoạch đô thị."
+  },
+  {
+   "vocabulary": "Decongest",
+   "typeOfWord": "v",
+   "transcribed": "/ˌdiːkənˈdʒɛst/",
+   "viWord": "Giảm tải ùn tắc",
+   "sentenceSample": "Several alternative routes were opened to decongest the busy city centre during peak hours.",
+   "viSentenceSample": "Một số tuyến đường thay thế đã được mở ra để giảm tải ùn tắc cho trung tâm thành phố nhộn nhịp vào giờ cao điểm."
+  },
+  {
+   "vocabulary": "Eminent domain",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɛmɪnənt dəˈmeɪn/",
+   "viWord": "Quyền trưng thu đất đai",
+   "sentenceSample": "The government invoked eminent domain to acquire the land needed for the new highway corridor.",
+   "viSentenceSample": "Chính phủ đã viện dẫn quyền trưng thu đất đai để tiếp quản đất cần thiết cho hành lang đường cao tốc mới."
+  },
+  {
+   "vocabulary": "Façade",
+   "typeOfWord": "n",
+   "transcribed": "/fəˈsɑːd/",
+   "viWord": "Mặt tiền công trình",
+   "sentenceSample": "The historic façade of the colonial building was meticulously restored to its original appearance.",
+   "viSentenceSample": "Mặt tiền công trình lịch sử của tòa nhà thời thuộc địa đã được phục hồi tỉ mỉ về diện mạo ban đầu."
+  },
+  {
+   "vocabulary": "Footfall",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfʊtfɔːl/",
+   "viWord": "Lượng người qua lại",
+   "sentenceSample": "Retailers on the high street have reported a sharp decline in footfall since the new shopping centre opened.",
+   "viSentenceSample": "Các nhà bán lẻ trên phố chính đã báo cáo sự sụt giảm mạnh về lượng người qua lại kể từ khi trung tâm mua sắm mới khai trương."
+  },
+  {
+   "vocabulary": "Green belt",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɡriːn bɛlt/",
+   "viWord": "Vành đai xanh",
+   "sentenceSample": "Strict planning rules protect the green belt from being swallowed up by suburban development.",
+   "viSentenceSample": "Các quy tắc quy hoạch nghiêm ngặt bảo vệ vành đai xanh khỏi bị nuốt chửng bởi sự phát triển ngoại ô."
+  },
+  {
+   "vocabulary": "Heterogeneous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌhɛtərəˈdʒiːniəs/",
+   "viWord": "Đa dạng và không đồng nhất",
+   "sentenceSample": "Modern cities tend to be socially and culturally heterogeneous, bringing both benefits and tensions.",
+   "viSentenceSample": "Các thành phố hiện đại thường mang tính đa dạng và không đồng nhất về mặt xã hội và văn hóa, mang lại cả lợi ích lẫn căng thẳng."
+  },
+  {
+   "vocabulary": "Informal settlement",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪnˈfɔːrməl ˈsɛtlmənt/",
+   "viWord": "Khu định cư tự phát",
+   "sentenceSample": "Millions of urban dwellers worldwide live in informal settlements without basic services.",
+   "viSentenceSample": "Hàng triệu cư dân đô thị trên toàn thế giới sống trong các khu định cư tự phát mà không có các dịch vụ cơ bản."
+  },
+  {
+   "vocabulary": "Jurisdiction",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdʒʊərɪsˈdɪkʃən/",
+   "viWord": "Thẩm quyền pháp lý",
+   "sentenceSample": "Environmental violations in the harbour area fall under the jurisdiction of the port authority.",
+   "viSentenceSample": "Các vi phạm môi trường trong khu vực cảng thuộc thẩm quyền pháp lý của cơ quan quản lý cảng."
+  },
+  {
+   "vocabulary": "Land use",
+   "typeOfWord": "phrase",
+   "transcribed": "/lænd juːs/",
+   "viWord": "Sử dụng đất đai",
+   "sentenceSample": "Conflicts over land use arise frequently when agricultural and residential interests overlap.",
+   "viSentenceSample": "Các xung đột về sử dụng đất đai thường xảy ra khi các lợi ích nông nghiệp và dân cư chồng chéo nhau."
+  },
+  {
+   "vocabulary": "Mixed-use",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmɪkst juːs/",
+   "viWord": "Đa công năng",
+   "sentenceSample": "The new mixed-use development combines retail units, offices, and residential apartments in one block.",
+   "viSentenceSample": "Khu phát triển đa công năng mới kết hợp các đơn vị bán lẻ, văn phòng và căn hộ dân cư trong một tòa nhà."
+  },
+  {
+   "vocabulary": "Neighbourhood watch",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈneɪbəhʊd wɒtʃ/",
+   "viWord": "Hội bảo vệ khu phố",
+   "sentenceSample": "The neighbourhood watch scheme helped reduce burglaries by twenty percent in the first year.",
+   "viSentenceSample": "Chương trình hội bảo vệ khu phố đã giúp giảm 20% số vụ trộm trong năm đầu tiên."
+  },
+  {
+   "vocabulary": "Ordinance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɔːrdɪnəns/",
+   "viWord": "Sắc lệnh địa phương",
+   "sentenceSample": "A new ordinance banning single-use plastics was passed by the city council last month.",
+   "viSentenceSample": "Một sắc lệnh địa phương mới cấm đồ nhựa dùng một lần đã được hội đồng thành phố thông qua tháng trước."
+  },
+  {
+   "vocabulary": "Peri-urban",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌpɛriˈɜːrbən/",
+   "viWord": "Thuộc vùng ven đô",
+   "sentenceSample": "Peri-urban areas often experience the worst effects of urban sprawl, losing farmland at an alarming rate.",
+   "viSentenceSample": "Các khu vực thuộc vùng ven đô thường chịu những tác động tồi tệ nhất của sự bành trướng đô thị, mất đất canh tác với tốc độ đáng lo ngại."
+  },
+  {
+   "vocabulary": "Public realm",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈpʌblɪk rɛlm/",
+   "viWord": "Không gian công cộng đô thị",
+   "sentenceSample": "Investment in the public realm, such as parks and plazas, directly improves residents' quality of life.",
+   "viSentenceSample": "Đầu tư vào không gian công cộng đô thị như công viên và quảng trường trực tiếp cải thiện chất lượng cuộc sống của cư dân."
+  },
+  {
+   "vocabulary": "Rezoning",
+   "typeOfWord": "n",
+   "transcribed": "/ˌriːˈzoʊnɪŋ/",
+   "viWord": "Điều chỉnh quy hoạch phân vùng",
+   "sentenceSample": "The rezoning of industrial land for residential use sparked fierce debate among local stakeholders.",
+   "viSentenceSample": "Việc điều chỉnh quy hoạch phân vùng đất công nghiệp sang mục đích dân cư đã gây ra cuộc tranh luận gay gắt giữa các bên liên quan địa phương."
+  },
+  {
+   "vocabulary": "Socially inclusive",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈsoʊʃəli ɪnˈkluːsɪv/",
+   "viWord": "Hòa nhập xã hội",
+   "sentenceSample": "Urban planners strive to create socially inclusive spaces that welcome people of all backgrounds.",
+   "viSentenceSample": "Các nhà quy hoạch đô thị nỗ lực tạo ra các không gian hòa nhập xã hội chào đón mọi người từ mọi tầng lớp."
+  },
+  {
+   "vocabulary": "Tenancy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtɛnənsi/",
+   "viWord": "Quyền thuê nhà",
+   "sentenceSample": "New legislation was introduced to strengthen tenancy rights and prevent unfair evictions.",
+   "viSentenceSample": "Luật mới đã được ban hành để củng cố quyền thuê nhà và ngăn chặn việc đuổi nhà không công bằng."
+  },
+  {
+   "vocabulary": "Urban heat island",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɜːrbən hiːt ˈaɪlənd/",
+   "viWord": "Đảo nhiệt đô thị",
+   "sentenceSample": "The urban heat island effect makes city temperatures several degrees higher than the surrounding countryside.",
+   "viSentenceSample": "Hiệu ứng đảo nhiệt đô thị khiến nhiệt độ trong thành phố cao hơn vùng nông thôn xung quanh vài độ."
+  },
+  {
+   "vocabulary": "Variance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈveəriəns/",
+   "viWord": "Ngoại lệ quy hoạch",
+   "sentenceSample": "The developer applied for a variance to build a taller structure than the local height limit allowed.",
+   "viSentenceSample": "Nhà phát triển đã xin ngoại lệ quy hoạch để xây dựng công trình cao hơn giới hạn chiều cao địa phương cho phép."
+  },
+  {
+   "vocabulary": "Wayfinding",
+   "typeOfWord": "n",
+   "transcribed": "/ˈweɪfaɪndɪŋ/",
+   "viWord": "Hệ thống chỉ dẫn đường",
+   "sentenceSample": "Effective wayfinding signage is essential for helping tourists navigate unfamiliar city districts.",
+   "viSentenceSample": "Hệ thống biển chỉ dẫn đường hiệu quả là điều cần thiết để giúp khách du lịch di chuyển qua các khu phố lạ của thành phố."
+  },
+  {
+   "vocabulary": "Xenophobia",
+   "typeOfWord": "n",
+   "transcribed": "/ˌzɛnəˈfoʊbiə/",
+   "viWord": "Tâm lý bài ngoại",
+   "sentenceSample": "Rapid demographic change in the city has unfortunately fuelled incidents of xenophobia in certain neighbourhoods.",
+   "viSentenceSample": "Sự thay đổi nhân khẩu học nhanh chóng trong thành phố đã không may kích động các sự cố mang tâm lý bài ngoại ở một số khu phố."
+  },
+  {
+   "vocabulary": "Yardstick",
+   "typeOfWord": "n",
+   "transcribed": "/ˈjɑːrdstɪk/",
+   "viWord": "Tiêu chuẩn đánh giá",
+   "sentenceSample": "Liveability indices serve as a useful yardstick for comparing the quality of life across different cities.",
+   "viSentenceSample": "Các chỉ số khả năng sinh sống được dùng làm tiêu chuẩn đánh giá hữu ích để so sánh chất lượng cuộc sống ở các thành phố khác nhau."
+  },
+  {
+   "vocabulary": "Zero-carbon",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈzɪərəʊ ˈkɑːrbən/",
+   "viWord": "Không phát thải carbon",
+   "sentenceSample": "The city has committed to becoming zero-carbon in all public buildings by 2035.",
+   "viSentenceSample": "Thành phố đã cam kết đạt trạng thái không phát thải carbon ở tất cả các tòa nhà công cộng vào năm 2035."
+  },
+  {
+   "vocabulary": "Agglomeration",
+   "typeOfWord": "n",
+   "transcribed": "/əˌɡlɒməˈreɪʃən/",
+   "viWord": "Sự tập trung đô thị",
+   "sentenceSample": "Economic agglomeration in capital cities often results in severe regional inequalities.",
+   "viSentenceSample": "Sự tập trung đô thị về kinh tế ở các thủ đô thường dẫn đến bất bình đẳng vùng nghiêm trọng."
+  },
+  {
+   "vocabulary": "Bylaw",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbaɪlɔː/",
+   "viWord": "Quy định nội bộ địa phương",
+   "sentenceSample": "A new bylaw was enforced prohibiting overnight camping in the city's public parks.",
+   "viSentenceSample": "Một quy định nội bộ địa phương mới đã được thi hành cấm cắm trại qua đêm trong các công viên công cộng của thành phố."
+  },
+  {
+   "vocabulary": "Capillary street",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkæpɪləri striːt/",
+   "viWord": "Đường phố mao dẫn nhỏ",
+   "sentenceSample": "The network of capillary streets allows pedestrians to move freely through the historic quarter.",
+   "viSentenceSample": "Mạng lưới đường phố mao dẫn nhỏ cho phép người đi bộ di chuyển tự do qua khu phố lịch sử."
+  },
+  {
+   "vocabulary": "Dispersal",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈspɜːrsəl/",
+   "viWord": "Sự phân tán dân cư",
+   "sentenceSample": "Government-led dispersal policies aim to redistribute population away from overcrowded cities.",
+   "viSentenceSample": "Các chính sách phân tán dân cư do chính phủ dẫn dắt nhằm mục tiêu phân phối lại dân số khỏi các thành phố đông đúc."
+  },
+  {
+   "vocabulary": "Easement",
+   "typeOfWord": "n",
+   "transcribed": "/ˈiːzmənt/",
+   "viWord": "Quyền sử dụng đất người khác",
+   "sentenceSample": "The utility company holds an easement allowing it to access pipelines beneath private property.",
+   "viSentenceSample": "Công ty tiện ích nắm giữ quyền sử dụng đất người khác cho phép tiếp cận các đường ống bên dưới tài sản tư nhân."
+  },
+  {
+   "vocabulary": "Fiscal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfɪskəl/",
+   "viWord": "Thuộc tài chính công",
+   "sentenceSample": "The city faces a severe fiscal deficit after years of underfunding essential public services.",
+   "viSentenceSample": "Thành phố đang đối mặt với thâm hụt thuộc tài chính công nghiêm trọng sau nhiều năm thiếu hụt kinh phí cho các dịch vụ công thiết yếu."
+  },
+  {
+   "vocabulary": "Gated community",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɡeɪtɪd kəˈmjuːnɪti/",
+   "viWord": "Khu dân cư có tường rào bảo vệ",
+   "sentenceSample": "The proliferation of gated communities is widely seen as a symptom of rising urban inequality.",
+   "viSentenceSample": "Sự phổ biến của các khu dân cư có tường rào bảo vệ được coi rộng rãi là triệu chứng của tình trạng bất bình đẳng đô thị gia tăng."
+  },
+  {
+   "vocabulary": "Homelessness",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhoʊmləsnəs/",
+   "viWord": "Tình trạng vô gia cư",
+   "sentenceSample": "Tackling homelessness requires a coordinated strategy involving housing, mental health, and employment services.",
+   "viSentenceSample": "Giải quyết tình trạng vô gia cư đòi hỏi một chiến lược phối hợp liên quan đến nhà ở, sức khỏe tâm thần và dịch vụ việc làm."
+  },
+  {
+   "vocabulary": "Impervious surface",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪmˈpɜːrviəs ˈsɜːrfɪs/",
+   "viWord": "Bề mặt không thấm nước",
+   "sentenceSample": "Excessive impervious surfaces in urban areas worsen flooding by preventing rainwater from draining naturally.",
+   "viSentenceSample": "Quá nhiều bề mặt không thấm nước ở các khu đô thị làm trầm trọng thêm tình trạng ngập lụt bằng cách ngăn nước mưa thoát tự nhiên."
+  },
+  {
+   "vocabulary": "Liveability",
+   "typeOfWord": "n",
+   "transcribed": "/ˌlɪvəˈbɪlɪti/",
+   "viWord": "Chất lượng sống đô thị",
+   "sentenceSample": "Cities with excellent public transport, green spaces, and low crime score highly on liveability indices.",
+   "viSentenceSample": "Các thành phố có hệ thống giao thông công cộng xuất sắc, không gian xanh và tỷ lệ tội phạm thấp đạt điểm cao trong chỉ số chất lượng sống đô thị."
+  },
+  {
+   "vocabulary": "Masterplan",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɑːstərplæn/",
+   "viWord": "Quy hoạch tổng thể",
+   "sentenceSample": "The city unveiled an ambitious masterplan for sustainable development stretching to 2050.",
+   "viSentenceSample": "Thành phố đã công bố một quy hoạch tổng thể đầy tham vọng cho sự phát triển bền vững kéo dài đến năm 2050."
+  },
+  {
+   "vocabulary": "Noise pollution",
+   "typeOfWord": "phrase",
+   "transcribed": "/nɔɪz pəˈluːʃən/",
+   "viWord": "Ô nhiễm tiếng ồn",
+   "sentenceSample": "Noise pollution from constant construction work has severely disrupted the lives of nearby residents.",
+   "viSentenceSample": "Ô nhiễm tiếng ồn từ công trình xây dựng liên tục đã làm gián đoạn nghiêm trọng cuộc sống của cư dân lân cận."
+  },
+  {
+   "vocabulary": "Participatory planning",
+   "typeOfWord": "phrase",
+   "transcribed": "/pɑːrˈtɪsɪpətɔːri ˈplænɪŋ/",
+   "viWord": "Quy hoạch có sự tham gia cộng đồng",
+   "sentenceSample": "Participatory planning gives residents a meaningful voice in decisions that affect their neighbourhoods.",
+   "viSentenceSample": "Quy hoạch có sự tham gia cộng đồng trao cho cư dân tiếng nói có ý nghĩa trong các quyết định ảnh hưởng đến khu phố của họ."
+  },
+  {
+   "vocabulary": "Polycentric",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌpɒliˈsɛntrɪk/",
+   "viWord": "Đa trung tâm",
+   "sentenceSample": "A polycentric urban model distributes economic activity across multiple business districts rather than one core.",
+   "viSentenceSample": "Mô hình đô thị đa trung tâm phân phối hoạt động kinh tế trên nhiều khu thương mại thay vì một trung tâm duy nhất."
+  },
+  {
+   "vocabulary": "Rateable value",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈreɪtəbəl ˈvæljuː/",
+   "viWord": "Giá trị tính thuế bất động sản",
+   "sentenceSample": "The rateable value of commercial properties in the city centre was revised upward following reassessment.",
+   "viSentenceSample": "Giá trị tính thuế bất động sản của các tài sản thương mại ở trung tâm thành phố đã được điều chỉnh tăng lên sau khi đánh giá lại."
+  },
+  {
+   "vocabulary": "Setback",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɛtbæk/",
+   "viWord": "Khoảng lùi công trình",
+   "sentenceSample": "Building codes require a minimum setback of five metres between any new structure and the road boundary.",
+   "viSentenceSample": "Quy chuẩn xây dựng yêu cầu khoảng lùi công trình tối thiểu năm mét giữa bất kỳ công trình mới nào và ranh giới đường."
+  },
+  {
+   "vocabulary": "Streetscape",
+   "typeOfWord": "n",
+   "transcribed": "/ˈstriːtskeɪp/",
+   "viWord": "Cảnh quan đường phố",
+   "sentenceSample": "The council invested in improving the streetscape by planting trees and installing better street lighting.",
+   "viSentenceSample": "Hội đồng đã đầu tư cải thiện cảnh quan đường phố bằng cách trồng cây và lắp đặt hệ thống chiếu sáng đường phố tốt hơn."
+  },
+  {
+   "vocabulary": "Transient population",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈtrænziənt ˌpɒpjʊˈleɪʃən/",
+   "viWord": "Dân số lưu động",
+   "sentenceSample": "Cities with large universities tend to have a significant transient population that fluctuates each academic year.",
+   "viSentenceSample": "Các thành phố có nhiều trường đại học lớn thường có một lượng dân số lưu động đáng kể, dao động theo từng năm học."
+  },
+  {
+   "vocabulary": "Upscale",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈʌpskeɪl/",
+   "viWord": "Cao cấp và sang trọng",
+   "sentenceSample": "The formerly rundown waterfront has been transformed into an upscale dining and entertainment quarter.",
+   "viSentenceSample": "Khu vực bến cảng từng xuống cấp đã được chuyển đổi thành một khu ẩm thực và giải trí cao cấp và sang trọng."
+  },
+  {
+   "vocabulary": "Vernacular architecture",
+   "typeOfWord": "phrase",
+   "transcribed": "/vəˈnækjʊlər ˈɑːrkɪtɛktʃər/",
+   "viWord": "Kiến trúc bản địa truyền thống",
+   "sentenceSample": "Preserving vernacular architecture is essential for maintaining the unique cultural identity of historic cities.",
+   "viSentenceSample": "Bảo tồn kiến trúc bản địa truyền thống là điều cần thiết để duy trì bản sắc văn hóa độc đáo của các thành phố lịch sử."
+  },
+  {
+   "vocabulary": "Walkability",
+   "typeOfWord": "n",
+   "transcribed": "/ˌwɔːkəˈbɪlɪti/",
+   "viWord": "Khả năng đi bộ thuận tiện",
+   "sentenceSample": "High walkability scores attract younger residents who prefer to live without relying on a car.",
+   "viSentenceSample": "Điểm số khả năng đi bộ thuận tiện cao thu hút cư dân trẻ hơn, những người thích sống mà không phụ thuộc vào xe hơi."
+  },
+  {
+   "vocabulary": "Exurb",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɛkzɜːrb/",
+   "viWord": "Vùng ngoại ô xa trung tâm",
+   "sentenceSample": "Remote working trends have boosted property prices in exurbs as professionals seek more space.",
+   "viSentenceSample": "Xu hướng làm việc từ xa đã đẩy giá bất động sản tăng cao ở vùng ngoại ô xa trung tâm khi các chuyên gia tìm kiếm không gian rộng hơn."
+  },
+  {
+   "vocabulary": "Zoning variance",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈzoʊnɪŋ ˈveəriəns/",
+   "viWord": "Miễn trừ quy hoạch phân vùng",
+   "sentenceSample": "The property owner was granted a zoning variance to operate a small café within a residential block.",
+   "viSentenceSample": "Chủ bất động sản đã được cấp miễn trừ quy hoạch phân vùng để vận hành một quán cà phê nhỏ trong khu dân cư."
+  }
+ ]
+}

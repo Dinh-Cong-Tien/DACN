@@ -167,6 +167,12 @@ export const toVocabWord = (w: Word, topicName: string, card?: SrsCard | null) =
   easeFactor: num(card?.easeFactor) ?? 2.5,
   intervalDays: card?.intervalDays ?? 0,
   repetitions: card?.repetitions ?? 0,
+  // FSRS (gợi ý khoảng ôn dưới nút chấm) — thẻ cũ chưa có thì giao diện chuyển từ SM-2
+  stability: card?.fsrsStability ?? undefined,
+  difficulty: card?.fsrsDifficulty ?? undefined,
+  fsrsState: card?.fsrsState ?? undefined,
+  lastReviewAt: card?.lastReviewedAt?.toISOString(),
+  lapses: card?.lapses ?? 0,
   cardId: card?.id,
 });
 

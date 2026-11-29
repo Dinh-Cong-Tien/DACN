@@ -1,0 +1,622 @@
+{
+  "id": "exam-18",
+  "title": "Đề thi VLU 18",
+  "duration": 172,
+  "date": "2026-05-06",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The History of the Printing Press",
+            "text": "<p>Before the printing press, every book in the world had to be copied by hand. In medieval Europe, this work was usually done by monks, who spent many hours each day writing carefully in quiet rooms. Copying a single book was a slow and <strong>laborious</strong> task that could take months or even years, so books were rare and very expensive, and only churches, universities, and rich families could afford them. Because of the cost, most ordinary people never owned a book and learned mainly by listening to others speak.</p><p>Printing began in Asia many centuries before the technology finally reached Europe. In China, craftsmen carved words and pictures into wooden blocks, covered them with ink, and pressed paper onto them to make copies. One of the oldest dated printed books, a Buddhist text known as the Diamond Sutra, was produced in China in the ninth century. Later, around the eleventh century, a Chinese inventor named Bi Sheng is said to have made movable type from clay, which allowed single characters to be arranged and reused.</p><p>The most famous name in the history of printing is Johannes Gutenberg, a German craftsman who worked in the city of Mainz in the middle of the fifteenth century. Gutenberg combined several existing ideas, including a screw press similar to those used for making wine, oil-based ink, and metal letters that could be arranged into words and used again. The Gutenberg Bible, finished around 1455, is often considered the first major book printed in Europe with this method, and copies are now among the most valuable books in the world. Because the letters were made of metal, <strong>they</strong> lasted much longer than wood and produced clear, even pages.</p><p>The effects of the new technology were enormous and changed European society quickly. Printers set up workshops in cities across Europe, and by the year 1500 millions of books had been produced. As books became cheaper, knowledge became more <strong>accessible</strong> to ordinary people, and many more of them learned to read. Scientists could share discoveries quickly, while writers such as Martin Luther used printed pamphlets to spread new religious ideas to large audiences, and authorities soon realised that controlling printing meant controlling information.</p><p>Today most reading happens on screens, but the printing press still shapes the modern world. Newspapers, textbooks, and novels all follow the pattern that Gutenberg and other early printers established. Digital technology has changed how we read, yet it is based on the same idea of copying information quickly and sharing it widely. Libraries around the world still store millions of printed volumes as a record of human knowledge. In conclusion, the printing press was one of the most important inventions in history, because it helped ideas to travel further and faster than ever before.</p>"
+          },
+          "suggestion": "<p><b>Để làm tốt phần thi này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích tác giả (R1Q1, R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc kỹ câu mở đầu và kết luận của bài để thấy văn bản giới thiệu lịch sử phát triển của kỹ thuật in ấn (từ việc chép tay thời trung cổ, các bước tiến ở Châu Á đến máy in của Gutenberg) và khẳng định vai trò mang tính bước ngoặt của nó đối với nhân loại. Do đó, phương án đúng phải khái quát được việc máy in đã làm thay đổi cách thức lan truyền tri thức (R1Q1) cũng như mục đích miêu tả sự phát triển và tầm quan trọng của in ấn (R1Q10).</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R1Q2</b>, quét đoạn 2 để tìm cách thợ in Trung Quốc làm bản in: khắc chữ và tranh lên khối gỗ, bôi mực và ép giấy lên trên (pressed paper onto inked wooden blocks).</li><li>Với <b>R1Q4</b>, quét đoạn 3 để định vị chất liệu chữ in của Gutenberg: ông sử dụng các chữ cái bằng kim loại có thể sắp xếp lại và tái sử dụng (metal letters that could be arranged and reused).</li><li>Với <b>R1Q7</b>, quét đoạn 4 để tìm công cụ Martin Luther dùng để truyền bá tư tưởng: ông sử dụng các ấn phẩm/tờ rơi in ấn (printed pamphlets) để tiếp cận đông đảo công chúng.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R1Q3</b>, từ <strong>\"laborious\"</strong> ở đoạn 1 gắn liền với việc chép tay từng cuốn sách mất nhiều tháng trời, mang ý nghĩa vất vả, nhọc nhằn, tốn nhiều công sức (hard and tiring).</li><li>Với <b>R1Q5</b>, từ <strong>\"accessible\"</strong> ở đoạn 4 đi kèm với việc sách trở nên rẻ hơn giúp người bình dân tiếp cận tri thức dễ dàng hơn, mang nghĩa dễ tiếp cận, dễ vươn tới (easy to reach).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Với đại từ <strong>\"they\"</strong> ở đoạn 3, hãy đọc ngược lại danh từ chỉ sự vật đứng ngay trước đó trong câu: các chữ cái bằng kim loại (Metal letters) có độ bền cao hơn gỗ và tạo ra các trang sách rõ nét.</li><li><b>Dạng câu hỏi Phủ định / Loại trừ NOT (R1Q8):</b> Đối chiếu danh sách các tác động của việc in ấn được nêu ở đoạn 4: thợ in mở xưởng khắp châu Âu, sách rẻ hơn giúp tri thức đến với nhiều người, và nhiều người bình dân học đọc hơn. Phương án cho rằng \"chính phủ ngừng dùng giấy cho mọi hồ sơ chính thức\" hoàn toàn không xuất hiện trong bài.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ đoạn cuối về việc máy in vẫn định hình thế giới hiện đại ngày nay (từ báo chí, sách giáo khoa cho đến công nghệ số), từ đó suy luận rằng đây là một bước ngoặt quan trọng vẫn tiếp tục ảnh hưởng đến đời sống hiện đại.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi tra cứu thông tin nhanh như <b>Từ vựng</b> (R1Q3, R1Q5), <b>Quy chiếu</b> (R1Q6) và các câu <b>Chi tiết</b> (R1Q2, R1Q4, R1Q7), sau đó dựa vào cấu trúc toàn bài để hoàn thành các câu hỏi suy luận, ý chính và mục đích tác giả.</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Monks invented the press to copy their religious prayers",
+                "The printing press changed how knowledge spread across the world",
+                "Gutenberg was the earliest person to write printed books",
+                "Digital screens have completely replaced every printed book today"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how did printers in China make copies?</span>",
+              "options": [
+                "They copied every page by hand with brushes",
+                "They poured melted metal into carved stone moulds",
+                "They stamped words onto cloth using heated iron",
+                "They pressed paper onto inked wooden blocks"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"laborious\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "hard and tiring",
+                "quick and cheap",
+                "full of danger",
+                "easy to enjoy"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Gutenberg use to make his letters?</span>",
+              "options": [
+                "He carved every page from one large block of wood",
+                "He painted every single letter by hand with brushes",
+                "He used metal letters that could be arranged and reused",
+                "He borrowed finished letters from monks at nearby abbeys"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"accessible\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "costly to make",
+                "unsafe to keep",
+                "likely to fade",
+                "easy to reach"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"they\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "Wooden blocks",
+                "Metal letters",
+                "Printed pages",
+                "Existing ideas"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Martin Luther use to spread new ideas?</span>",
+              "options": [
+                "He used secret letters carried by monks to villages",
+                "He used handwritten books copied slowly by trained monks",
+                "He used printed pamphlets to reach large audiences",
+                "He used newspapers delivered daily to every German home"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as an effect of printing?</span>",
+              "options": [
+                "Governments stopped using paper for all official records",
+                "Printers opened new workshops in many cities across Europe",
+                "Books became cheaper, so knowledge reached many more people",
+                "Many more ordinary people slowly learned how to read"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the writer's view of the printing press?</span>",
+              "options": [
+                "It was less important than the invention of paper",
+                "It was a turning point that still influences modern life",
+                "It caused more problems than it solved for Europe",
+                "It was only useful for religious books and sermons"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To explain how to build a simple working printing press",
+                "To argue that screens are better than printed books",
+                "To describe how printing developed and why it mattered",
+                "To tell the full life story of Johannes Gutenberg"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Science of Photosynthesis",
+            "text": "<p>Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy stored in sugars. It is <strong>indispensable</strong> to life on Earth, supplying both food and oxygen. The overall reaction is often summarised as carbon dioxide and water, in the presence of light, yielding glucose and oxygen, although the real process involves dozens of coordinated steps. Scientists estimate that photosynthetic organisms capture only a small fraction of the sunlight that reaches Earth, yet this fraction is enough to power the biosphere.</p><p>In plants, photosynthesis takes place inside chloroplasts, organelles packed with the green pigment chlorophyll. Chlorophyll absorbs light most strongly in the red and blue parts of the spectrum while reflecting much of the green, and this is why leaves appear green to the human eye. The absorbed energy excites electrons within the pigment, and this energy is then passed through a chain of molecules embedded in membranes known as thylakoids.</p><p>The first stage, known as the light-dependent reactions, converts light energy into two short-lived chemical carriers, ATP and NADPH, that power the next stage of the process. During this stage water molecules are split, releasing oxygen as a by-product, <strong>which</strong> diffuses out of the leaf through tiny pores called stomata. The oxygen in Earth's atmosphere is largely a legacy of this reaction.</p><p>The second stage, the Calvin cycle, takes place in the stroma, the fluid surrounding the thylakoids. Here an enzyme called Rubisco attaches carbon dioxide to a five-carbon sugar, and the resulting compounds are gradually rearranged, using energy from ATP and NADPH, to build glucose. Although Rubisco is the most abundant enzyme on Earth, it is surprisingly <strong>inefficient</strong>, since it sometimes binds oxygen instead of carbon dioxide and wastes energy.</p><p>The rate of photosynthesis depends on several environmental factors that vary constantly. Light intensity, carbon dioxide concentration, and temperature each influence how quickly sugars are produced, and the factor in shortest supply sets the limit. Most plants perform best under ideal conditions, typically moderate temperatures with plenty of water, because extreme heat can damage enzymes and cause stomata to close, restricting the entry of carbon dioxide. Water availability matters as well, since a plant that loses too much moisture will close its stomata and slow carbon fixation.</p><p>Plants in hot or dry climates have evolved variations that reduce water loss. C4 plants such as maize and sugarcane first capture carbon dioxide in a form that concentrates it around Rubisco, thereby limiting costly reactions with oxygen. CAM plants, including many cacti and succulents, open their stomata only at night, storing carbon dioxide until daylight returns. These adaptations show how evolution has refined the basic process to suit very different environments.</p><p>Understanding photosynthesis is not merely an academic exercise, because it informs efforts to improve crop yields and to develop sustainable energy technologies. Scientists are investigating whether engineered versions of Rubisco or more efficient light-harvesting systems could increase harvests, while researchers working on artificial photosynthesis aim to mimic the process to produce fuels directly from sunlight. Whether or not these ambitions succeed, the process remains a model of natural efficiency.</p>"
+          },
+          "suggestion": "<p><b>Để làm tốt phần thi này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích tác giả (R2Q1, R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc kỹ câu mở đầu và kết luận của bài để nắm bắt chủ đề trung tâm: quang hợp là quá trình chuyển đổi năng lượng ánh sáng thành năng lượng hóa học, đóng vai trò nền tảng cho sự sống trên Trái Đất, đồng thời bài viết cũng giải thích cơ chế, các yếu tố ảnh hưởng và sự tiến hóa thích nghi của thực vật. Do đó, phương án đúng phải bao quát được tầm quan trọng và cơ chế của quang hợp (R2Q1) cũng như mục đích giải thích cách thức hoạt động và ý nghĩa của nó (R2Q10).</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R2Q2</b>, quét thông tin ở đoạn 2 để tìm lý do lá có màu xanh: sắc tố diệp lục phản chiếu phần lớn các bước sóng màu xanh (Chlorophyll reflects much of the green wavelengths).</li><li>Với <b>R2Q4</b>, quét đoạn 3 để định vị điều gì xảy ra khi phân tử nước bị tách: oxy được sản xuất như một sản phẩm phụ (Oxygen is produced as a waste by-product).</li><li>Với <b>R2Q7</b>, quét đoạn 6 để tìm cách thực vật CAM giảm thiểu mất nước: chúng mở khí khổng hoàn toàn vào ban đêm (open their stomata exclusively at night).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R2Q3</b>, từ <strong>\"indispensable\"</strong> ở đoạn 1 gắn liền với vai trò duy trì sự sống trên Trái Đất, mang nghĩa không thể thiếu, thiết yếu, do đó đồng nghĩa với essential (essential).</li><li>Với <b>R2Q5</b>, từ <strong>\"inefficient\"</strong> ở đoạn 4 mô tả hiệu suất làm việc kém hiệu quả của enzyme Rubisco khi nhầm lẫn giữa carbon dioxide và oxy, mang nghĩa lãng phí, kém hiệu quả (wasteful).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Với đại từ <strong>\"which\"</strong> ở đoạn 3, hãy đọc ngược lại danh từ chỉ sự vật xuất hiện ngay trước nó trong mệnh đề quan hệ: lượng oxy được giải phóng ra ngoài (Released oxygen) từ quá trình tách nước.</li><li><b>Dạng câu hỏi Phủ định / Loại trừ NOT (R2Q8):</b> Đối chiếu danh sách các yếu tố ảnh hưởng đến quang hợp được nêu ở đoạn 5: cường độ ánh sáng, nồng độ carbon dioxide, và nhiệt độ môi trường. Phương án đề cập đến \"lượng nitơ có trong đất\" hoàn toàn không xuất hiện trong bài.</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp thông tin từ các đoạn 4, 5 và 6 về việc thực vật phải đối mặt với các hạn chế của quang hợp (như hiệu suất của Rubisco hay mất nước) và đã tiến hóa các cơ chế thích nghi khác nhau (như C4 hay CAM), từ đó suy luận rằng thực vật đã tiến hóa những cách thức khác nhau để vượt qua các hạn chế của quang hợp.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi tra cứu thông tin nhanh như <b>Từ vựng</b> (R2Q3, R2Q5), <b>Quy chiếu</b> (R2Q6) và các câu <b>Chi tiết</b> (R2Q2, R2Q4, R2Q7), sau đó dựa vào cấu trúc toàn bài để hoàn thành các câu hỏi suy luận, ý chính và mục đích tác giả.</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Photosynthesis converts light to chemical energy and underpins life on Earth",
+                "Plants make food by absorbing minerals directly from the soil",
+                "Oxygen is produced mainly by animals during the night hours",
+                "Artificial fuels have already replaced nearly all natural energy sources"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do leaves appear green?</span>",
+              "options": [
+                "Chlorophyll absorbs green light more than other colours",
+                "Leaves store green pigment taken from the soil",
+                "Chlorophyll reflects much of the green wavelengths",
+                "Stomata release green vapour into the open air"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"indispensable\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "optional",
+                "harmful",
+                "unusual",
+                "essential"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happens when water molecules are split?</span>",
+              "options": [
+                "Carbon dioxide is released into the surrounding soil",
+                "Oxygen is produced as a waste by-product",
+                "Glucose is produced directly inside the stomata",
+                "Chlorophyll is destroyed by the intense light"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"inefficient\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "wasteful",
+                "reliable",
+                "ancient",
+                "colourless"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"which\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "Water molecules",
+                "Light energy",
+                "Released oxygen",
+                "Chemical carriers"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do CAM plants reduce water loss?</span>",
+              "options": [
+                "They grow deep roots that reach underground water",
+                "They open their stomata exclusively at night",
+                "They take carbon dioxide in through roots instead",
+                "They keep their stomata closed throughout the day"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor affecting photosynthesis?</span>",
+              "options": [
+                "The intensity of light reaching the plant's leaves",
+                "The concentration of carbon dioxide in the air",
+                "The temperature surrounding the plant during the day",
+                "The amount of nitrogen found in the soil"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4, 5, and 6 about plants?</span>",
+              "options": [
+                "Every plant species uses precisely identical methods in every climate",
+                "Rubisco works perfectly efficiently, so no improvement is ever possible",
+                "Plants have evolved different ways to work around photosynthesis limitations",
+                "Hot weather always increases the rate of photosynthesis in plants"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To explain how photosynthesis works and why it matters",
+                "To persuade farmers to replace all their crops with maize",
+                "To compare plant cells with the cells of many animals",
+                "To describe a single laboratory experiment carried out last year"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Legacy of the Industrial Revolution",
+            "text": "<p>Few episodes in history have reshaped human life as thoroughly as the Industrial Revolution, which began in Britain in the late eighteenth century and gradually spread across Europe and North America. Mechanised production, steam power, and new transport networks transformed how goods were made and where people lived. Britain's abundant coal, growing capital markets, and overseas trade networks are often cited as advantages that helped it lead. Historians still debate its precise causes, yet most agree that its consequences remain visible in modern economies, cities, and environments.</p><p>At the heart of the transformation lay a series of inventions that multiplied output. The steam engine, refined by James Watt in the late eighteenth century, allowed factories to operate far from rivers, while mechanised looms produced cloth much faster than any hand weaver could manage. Iron and coal industries expanded to supply machines and fuel, and railways soon linked distant markets, which reduced the cost of moving raw materials across entire countries. Together these developments raised manufacturing to <strong>unprecedented</strong> levels.</p><p><strong>[1]</strong> The social consequences of the new factory system were equally striking. <strong>[2]</strong> Towns such as Manchester and Birmingham expanded rapidly as families left the countryside in search of regular wages. <strong>[3]</strong> Housing in particular rarely kept pace with demand, and many workers lived in overcrowded and poorly ventilated dwellings. <strong>[4]</strong> Public health reforms, including sewers, clean water supplies, and regular refuse collection, eventually followed, but only after repeated epidemics had exposed the scale of the problem to alarmed officials.</p><p>The new industrial order also altered the relationship between employers and workers. Factory owners accumulated considerable capital, and <strong>their</strong> growing influence encouraged merchants and bankers to fund further expansion, while wage labourers faced long shifts, strict discipline, and little security if they became ill. Children worked in mills and mines for meagre pay, and public concern about such conditions eventually produced laws limiting working hours and setting minimum ages.</p><p>Industrial growth also carried heavy environmental costs. Coal smoke blackened the air of manufacturing towns, and rivers received untreated waste from factories and households alike. Such pollution proved <strong>detrimental</strong> to public health, shortening lives in the most crowded districts, and the growing dependence on fossil fuels set a pattern of energy use that scientists link to rising carbon dioxide.</p><p>Despite these costs, the Industrial Revolution also produced lasting benefits. Over the following century, average incomes tended to rise in industrialised countries, life expectancy improved as sanitation and medicine advanced, and governments expanded schooling to meet the demand for skilled workers. Rising productivity also gave many families the means to buy goods that were once luxuries, creating the first mass consumer markets. New forms of communication, from the telegraph to cheap newspapers, also helped ideas and information circulate more widely.</p><p>The legacy of the Industrial Revolution is therefore deeply ambivalent for modern societies. It created the material foundations of modern prosperity, yet it also introduced pressures on workers and ecosystems that societies are still struggling to manage effectively. That history remains relevant today, as countries pursue new energy technologies and automation, because earlier transitions show that economic progress seldom benefits everyone at the same time or in the same way.</p>"
+          },
+          "suggestion": "<p><b>Để làm tốt phần thi này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích tác giả (R3Q1, R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc kỹ câu mở đầu và kết luận của bài để thấy văn bản đánh giá toàn diện về cuộc Cách mạng Công nghiệp: mang lại những thành tựu vĩ đại (sản xuất hàng loạt, giao thương, tri thức) đi kèm với những cái giá đắt đỏ về xã hội và môi trường. Do đó, phương án đúng phải phản ánh được cả hai mặt lợi ích và hệ lụy (R3Q1) cũng như mục đích đánh giá cả thành tựu lẫn chi phí của công nghiệp hóa (R3Q10).</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R3Q2</b>, quét thông tin ở đoạn 2 để tìm tác động của sự mở rộng đường sắt: giúp việc vận chuyển nguyên liệu trở nên rẻ hơn trên quy mô toàn quốc (moving raw materials became cheaper across entire countries).</li><li>Với <b>R3Q5</b>, quét đoạn 4 để tìm kết quả của sự quan tâm công chúng đối với điều kiện làm việc: dẫn đến các bộ luật giới hạn giờ làm và quy định độ tuổi tối thiểu (laws that limited working hours and set minimum ages).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R3Q3</b>, từ <strong>\"unprecedented\"</strong> ở đoạn 2 đi kèm với sự phát triển thần tốc chưa từng có của giao thông và thương mại, mang nghĩa vô song, chưa từng có (unparalleled).</li><li>Với <b>R3Q7</b>, từ <strong>\"detrimental\"</strong> ở đoạn 5 mô tả tác động tiêu cực của khói bụi nhà máy đối với sức khỏe cư dân đô thị, mang nghĩa có hại, bất lợi (harmful).</li></ul></li><li><b>Dạng câu hỏi Điền câu / Cohesion (R3Q4):</b> Phân tích mạch văn ở đoạn 3. Vị trí <b>[2]</b> nằm ngay sau câu nói về sự bùng nổ dân số đô thị khi người dân đổ xô đến các thành phố công nghiệp tìm việc. Câu chèn vào (nhắc đến việc sự tăng trưởng quá nhanh này khiến chính quyền địa phương chật vật cung cấp cả các dịch vụ cơ bản) tạo sự liên kết logic hoàn hảo nhất để giải thích hậu quả của quá trình đô thị hóa nóng.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Với đại từ <strong>\"their\"</strong> ở đoạn 4, hãy đọc ngược lại danh từ chỉ người sở hữu đứng trước đó trong câu: các chủ nhà máy (Factory owners) phải đối mặt với áp lực công chúng khi họ phản đối các quy định lao động trẻ em.</li><li><b>Dạng câu hỏi Phủ định / Loại trừ NOT (R3Q8):</b> Đối chiếu danh sách các lợi ích lâu dài của công nghiệp hóa được nêu ở đoạn 6: tiếp cận hàng hóa giá rẻ, mở rộng giáo dục và sự lan truyền nhanh chóng của tin tức. Phương án khẳng định \"chấm dứt hoàn toàn bất bình đẳng giữa các quốc gia giàu và nghèo\" là sai lệch vì khoảng cách giàu nghèo vẫn tiếp tục tồn tại.</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 4, 5 và 6 về việc công nghiệp hóa mang lại nhiều tiến bộ nhưng đồng thời kèm theo bất bình đẳng xã hội, bóc lột lao động và ô nhiễm môi trường, từ đó suy luận rằng những thành quả của nó luôn gắn liền với các chi phí nghiêm trọng và bất cân xứng (Its gains came together with serious and unequal costs).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi tra cứu thông tin nhanh như <b>Từ vựng</b> (R3Q3, R3Q7), <b>Quy chiếu</b> (R3Q6) và các câu <b>Chi tiết</b> (R3Q2, R3Q4, R3Q5), sau đó dựa vào cấu trúc toàn bài để hoàn thành các câu hỏi suy luận, ý chính và mục đích tác giả.</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "The Industrial Revolution brought lasting benefits alongside serious social and environmental costs",
+                "Factories were invented in Britain mainly to reduce environmental pollution",
+                "Steam engines remained rare because coal supplies ran out in Britain",
+                "Governments opposed every attempt to regulate working hours in mills"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what was one effect of the expansion of railways?</span>",
+              "options": [
+                "Factories could finally be built far away from rivers",
+                "Hand weavers earned higher wages as demand for cloth grew",
+                "Coal and iron mines closed because railways needed less fuel",
+                "Moving raw materials became cheaper across entire countries"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"unprecedented\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "modest",
+                "unparalleled",
+                "disputed",
+                "temporary"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Yet this growth was so rapid that local authorities in these towns could barely provide even basic services.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did public concern about working conditions eventually lead to?</span>",
+              "options": [
+                "Laws that limited working hours and set minimum ages",
+                "A ban on factory ownership by merchants and wealthy bankers",
+                "Higher wages that let families withdraw children from mills",
+                "Free primary schooling for every child under ten"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"their\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "Wage labourers",
+                "Local officials",
+                "Rival merchants",
+                "Factory owners"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"detrimental\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "pleasant",
+                "harmful",
+                "irrelevant",
+                "unnoticed"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a lasting benefit of industrialisation?</span>",
+              "options": [
+                "A lasting end to inequality between wealthy and poor nations",
+                "Mass access to goods that were once considered luxuries",
+                "Wider schooling that met the demand for skilled workers",
+                "Faster spread of news through newspapers and the telegraph"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4, 5, and 6 about industrialisation?</span>",
+              "options": [
+                "Its harms disappeared quickly once governments introduced the first factory laws",
+                "Wage labourers benefited far more from it than factory owners",
+                "Pollution troubled only scientists, while ordinary citizens largely ignored it",
+                "Its gains came together with serious and unequal costs"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To urge governments to ban fossil fuels immediately",
+                "To narrate the personal life of the inventor Watt",
+                "To evaluate both the achievements and the costs of industrialisation",
+                "To compare British factories with those found in Asia"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Quantum Entanglement and the Future of Physics",
+            "text": "<p>Few ideas in modern physics are as counterintuitive as quantum entanglement, in which two particles share a single quantum description, so that measuring one constrains what can be found when measuring the other. Popular accounts often describe this as instantaneous communication, but that interpretation is misleading. Understanding why requires a careful look at what entanglement does and does not allow.</p><p>The puzzle took shape in a celebrated 1935 paper by Albert Einstein, Boris Podolsky, and Nathan Rosen, who argued that quantum mechanics must be incomplete if it predicted such correlations. Their argument rested on the assumption that physical properties exist before measurement and that distant events cannot influence one another instantaneously. Einstein is often quoted as dismissing the effect as spooky action at a distance. For decades the argument seemed largely <strong>esoteric</strong>, since no experiment could distinguish between the competing interpretations, and many physicists regarded it as a matter for philosophers rather than laboratories.</p><p><strong>[1]</strong> In 1964, John Bell showed that any theory based on local hidden variables must obey a mathematical constraint. <strong>[2]</strong> Quantum mechanics, by contrast, predicts correlations that can exceed this cap, which turned a philosophical dispute into an empirical question. <strong>[3]</strong> Beginning in the early 1970s, and with increasing precision through the 1980s, experiments led by researchers such as John Clauser and Alain Aspect found that the cap was exceeded, in agreement with quantum predictions. <strong>[4]</strong> Later experiments, including tests by Anton Zeilinger's group, closed remaining loopholes, and the 2022 Nobel Prize in Physics recognised all three scientists for this work.</p><p>Entanglement does not, however, permit faster-than-light signalling. Because individual outcomes are random, neither experimenter can steer <strong>them</strong> in order to transmit a message. Correlations between the two sets of measurements become evident only when the experimenters later compare their records through conventional channels, which cannot carry information faster than light. Teleportation, a related protocol, transfers a quantum state rather than matter, and it too depends on a classical message sent by ordinary means.</p><p>Despite these limits, entanglement has become a practical resource. In quantum key distribution, entangled photons can help generate encryption keys, and any attempt at eavesdropping disturbs the correlations in a detectable way. Researchers have reportedly distributed entangled photons between ground stations separated by more than a thousand kilometres using a satellite, and entangled states also underpin proposals for quantum computers. A quantum internet linking such devices remains a <strong>nascent</strong> idea, though several laboratories are building prototype networks. Such applications show that entanglement can be engineered and controlled, not merely observed.</p><p>Entanglement may also reshape how physicists think about gravity and the structure of space. Some theorists speculate that spacetime could arise from patterns of entanglement, an idea inspired by studies of black holes, although it remains highly speculative and lacks direct experimental support. Experiments probing these ideas are extraordinarily difficult, because the relevant energy scales lie far beyond current instruments. Reconciling quantum theory with general relativity remains a central unsolved problem, and entanglement offers one of the few mathematical bridges between them.</p><p>Taken together, these developments suggest that entanglement is a structural feature of nature rather than a mere curiosity. Its study has already earned Nobel recognition and inspired new technologies, yet fundamental questions remain about what the correlations imply for reality, causality, and the unification of physical theories. Whether future discoveries will vindicate Einstein's discomfort or deepen the mystery is impossible to predict, but progress so far shows that questions once dismissed as philosophical can become experimental science.</p>"
+          },
+          "suggestion": "<p><b>Để làm tốt phần thi này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích tác giả (R4Q1, R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc kỹ câu mở đầu và kết luận của bài để thấy văn bản kể lại hành trình vươn lên của hiện tượng vướng víu lượng tử (entanglement) từ một tranh cãi triết học/lý thuyết thành khoa học thực nghiệm, đồng thời khám phá ý nghĩa công nghệ của nó. Do đó, phương án đúng phải khái quát được tiến trình lịch sử từ tranh cãi đến thực nghiệm (R4Q1) và mục đích giải thích cách thức kiểm chứng cũng như tầm quan trọng công nghệ của nó (R4Q10).</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R4Q2</b>, quét đoạn 2 để tìm lập luận của Einstein, Podolsky và Rosen: cơ học lượng tử phải là không hoàn chỉnh nếu nó dự đoán các mối tương quan như vậy (quantum mechanics must be incomplete if it predicts such correlations).</li><li>Với <b>R4Q5</b>, quét đoạn 3 để định vị kết quả thực nghiệm thập niên 70-80: các mối tương quan đo được vượt quá giới hạn đặt ra cho các lý thuyết biến ẩn (Measured correlations exceeded the limit set for hidden-variable theories).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R4Q3</b>, từ <strong>\"esoteric\"</strong> ở đoạn 2 mô tả những tranh luận lý thuyết cao siêu, khó hiểu đối với đại đa số người ngoài, mang nghĩa khó hiểu, bí hiểm, ít người biết (obscure).</li><li>Với <b>R4Q7</b>, từ <strong>\"nascent\"</strong> ở đoạn 5 đi kèm với sự phát triển của công nghệ lượng tử và mạng lưới trong giai đoạn đầu, mang nghĩa mới chớm nở, đang hình thành (emerging).</li></ul></li><li><b>Dạng câu hỏi Điền câu / Cohesion (R4Q4):</b> Phân tích mạch văn ở đoạn 3. Vị trí <b>[2]</b> nằm ngay sau câu giới thiệu định lý Bell và toán học giới hạn của các biến ẩn địa phương. Câu chèn vào (nói về việc giới hạn này chặn mức độ đồng thuận tối đa của các phép đo từ xa nếu mỗi hạt mang sẵn hướng dẫn cố định) tạo sự liên kết logic hoàn hảo nhất để giải thích cho định lý đó.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Với đại từ <strong>\"them\"</strong> ở đoạn 4, hãy đọc ngược lại danh từ chỉ đối tượng xuất hiện ngay trước đó trong câu: các kết quả riêng lẻ hoặc kết quả ngẫu nhiên (Individual outcomes) không thể dùng để truyền thông tin nhanh hơn ánh sáng nếu thiếu kênh truyền thống.</li><li><b>Dạng câu hỏi Phủ định / Loại trừ NOT (R4Q8):</b> Đối chiếu danh sách các ứng dụng của hiện tượng vướng víu được nêu ở đoạn 5: phát hiện nghe lén, xây dựng mạng lưới nguyên mẫu liên kết các phòng thí nghiệm, và đề xuất máy tính lượng tử. Phương án khẳng định \"gửi tin nhắn tức thời giữa các trạm mặt đất ở khoảng cách xa\" là sai vì vi phạm giới hạn tốc độ ánh sáng (đã được đề cập là không thể truyền thông tin nhanh hơn ánh sáng nếu thiếu kênh thông thường).</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 2, 3 và 7 về việc những câu hỏi thoạt đầu mang tính triết học (như tranh luận của Einstein) cuối cùng đã trở thành kiểm chứng được khi lý thuyết xác định các hệ quả đo lường cụ thể, từ đó suy luận rằng các câu hỏi mang tính triết học có thể trở thành vấn đề kiểm chứng được khi lý thuyết vạch ra được hệ quả đo lường rõ ràng.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị thông tin nhanh như <b>Từ vựng</b> (R4Q3, R4Q7), <b>Quy chiếu</b> (R4Q6) và các câu <b>Chi tiết</b> (R4Q2, R4Q4, R4Q5), sau đó dựa vào cấu trúc toàn bài để hoàn thành các câu hỏi suy luận, ý chính và mục đích tác giả.</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Einstein proved that entangled particles communicate instantly across any distance without exceptions",
+                "Quantum computers have already replaced every classical machine used in cryptography today",
+                "Recent experiments have confirmed that spacetime is built entirely from entangled particles",
+                "Entanglement evolved from philosophical dispute into experimental science with unresolved implications"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Einstein, Podolsky, and Rosen argue?</span>",
+              "options": [
+                "Quantum mechanics must be incomplete if it predicts such correlations",
+                "Particles influence one another through a hidden physical force",
+                "Randomness is entirely absent from every quantum measurement outcome",
+                "No experiment could ever test the predicted correlations"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"esoteric\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "fashionable",
+                "violent",
+                "obscure",
+                "convincing"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'This constraint caps how strongly distant measurements can agree if each particle carries pre-set instructions.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the experiments of the 1970s and 1980s find?</span>",
+              "options": [
+                "Hidden variables explained every correlation without quantum theory at all",
+                "Detectors failed so often that no conclusion was possible",
+                "Correlations vanished once the particles were far apart",
+                "Measured correlations exceeded the limit set for hidden-variable theories"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "Individual outcomes",
+                "Entangled particles",
+                "Conventional channels",
+                "Local experimenters"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"nascent\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "obsolete",
+                "controversial",
+                "emerging",
+                "expensive"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a use of entanglement?</span>",
+              "options": [
+                "Detecting any attempt at eavesdropping on encrypted communications",
+                "Sending messages instantly between distant ground stations",
+                "Building prototype networks that link several laboratories together",
+                "Supporting proposals for quantum computers that exploit entangled states"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 2, 3, and 7 about the dispute over entanglement?</span>",
+              "options": [
+                "Questions that seem philosophical can become testable when theory identifies measurable consequences",
+                "Einstein's objections were shown to be correct by later experiments",
+                "Physicists lost interest in the problem once Bell published his work",
+                "Philosophy has no further role to play in modern physics research"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To prove that faster-than-light communication is technically possible using entangled photons",
+                "To defend Einstein's criticisms against the experiments of Clauser and Aspect",
+                "To describe the construction of a satellite for photon experiments",
+                "To explain how entanglement was tested and why it matters for technology"
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your English friend, Mark.</p> He is doing a project about digital habits. Read part of his email below.",
+          "content": "<p class='mb-1'>I'm writing a report on how people use technology nowadays.</p><ul><li>What social media platforms do you usually use?</li><li>How often do you use them in a day?</li><li>In your opinion, how does social media affect our lives?</li></ul>",
+          "description": "Write an email responding to Mark. You should write at least 120 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là thư thân mật (Informal Email) trả lời các câu hỏi về thói quen sử dụng mạng xã hội.</li><li>Cần trả lời 3 ý: Loại mạng xã hội, tần suất sử dụng và ảnh hưởng của nó.</li><li>Yêu cầu tối thiểu 120 từ.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Hi Mark, / Dear Mark,</li><li><strong>Opening:</strong> Cảm ơn vì lời mời tham gia dự án. Ví dụ: It's great to hear about your project! I'm happy to share my digital habits with you.</li><li><strong>Body 1:</strong> Nêu các mạng xã hội thường dùng (Facebook, TikTok, Instagram...) và lý do.</li><li><strong>Body 2:</strong> Tần suất sử dụng (mấy tiếng một ngày, lúc nào).</li><li><strong>Body 3:</strong> Ảnh hưởng (tích cực: kết nối; tiêu cực: xao nhãng).</li><li><strong>Closing:</strong> Chúc dự án thành công. Ví dụ: I hope this helps with your report. Best of luck!</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng trạng từ chỉ tần suất (frequently, occasionally).</li><li>Cấu trúc nêu ý kiến (In my view, from my perspective).</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Social media platforms:</strong> Các nền tảng mạng xã hội</li><li><strong>Keep in touch with:</strong> Giữ liên lạc với</li><li><strong>Scroll through:</strong> Lướt (tin tức)</li><li><strong>Addicted to:</strong> Nghiện cái gì đó</li><li><strong>Digital age:</strong> Kỷ nguyên số</li><li><strong>Stay updated:</strong> Cập nhật thông tin</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Actually:</strong> Thực ra là</li><li><strong>Furthermore:</strong> Thêm vào đó</li><li><strong>On the other hand:</strong> Mặt khác</li><li><strong>To be honest:</strong> Thành thật mà nói</li><li><strong>Overall:</strong> Nhìn chung</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I find it quite useful:</strong> Mình thấy nó khá hữu ích</li><li><strong>I'm a bit concerned about:</strong> Mình hơi lo lắng về</li><li><strong>It makes me feel:</strong> Nó làm mình thấy</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Dùng ngôn ngữ quá cứng nhắc (formal).</li><li>Chỉ liệt kê mạng xã hội mà không nói về ảnh hưởng.</li><li>Sai thì hiện tại đơn khi nói về thói quen.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra xem đã trả lời đủ 3 câu hỏi của Mark chưa.</li><li>Kiểm tra lỗi chính tả các nền tảng công nghệ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy viết thật lòng về thói quen của bạn để có nhiều ý tưởng nhất. Đừng cố dùng từ quá cao siêu nếu không chắc chắn.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "discussion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Cultural exchange plays a vital role in building understanding between nations in our globalized world.</p><p class='mb-1'>There are various methods for people to share their culture with others, such as through storytelling, music, food, art, and dance.</p><p class='mb-1'><strong>Discuss the effective ways of cultural sharing and give your own opinion.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the effective ways of cultural sharing and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng Discussion Essay (Thảo luận các phương pháp và đưa ra ý kiến).</li><li>Yêu cầu phân tích các cách chia sẻ văn hóa như kể chuyện, âm nhạc, ẩm thực, nghệ thuật và nhảy múa.</li><li>Yêu cầu tối thiểu 250 từ.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Dẫn dắt về tầm quan trọng của việc giao lưu văn hóa và liệt kê các phương thức chính.</li><li><strong>Body 1:</strong> Chia sẻ qua ẩm thực và nghệ thuật (dễ tiếp cận, mang tính trực quan).</li><li><strong>Body 2:</strong> Chia sẻ qua âm nhạc, nhảy múa và kể chuyện (mang tính tinh thần và chiều sâu cảm xúc).</li><li><strong>Body 3:</strong> Ý kiến cá nhân về cách nào hiệu quả nhất (ví dụ: ẩm thực là con đường ngắn nhất).</li><li><strong>Conclusion:</strong> Tổng kết lại ý nghĩa của việc đa dạng hóa các phương thức chia sẻ văn hóa.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng mệnh đề quan hệ để giải thích các hoạt động văn hóa.</li><li>Dùng các cụm từ chỉ mục đích (in order to, so as to).</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Cultural diversity:</strong> Sự đa dạng văn hóa</li><li><strong>Cuisine:</strong> Ẩm thực</li><li><strong>Traditional folk dance:</strong> Điệu nhảy dân gian truyền thống</li><li><strong>Oral tradition:</strong> Truyền thống truyền miệng (kể chuyện)</li><li><strong>Bridge the gap:</strong> Rút ngắn khoảng cách</li><li><strong>Cross-cultural understanding:</strong> Sự thấu hiểu xuyên văn hóa</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>For instance / Such as:</strong> Ví dụ như</li><li><strong>Particularly / In particular:</strong> Đặc biệt là</li><li><strong>Consequently:</strong> Hệ quả là</li><li><strong>Moreover / In addition:</strong> Hơn nữa</li><li><strong>In conclusion / To sum up:</strong> Tóm lại</li><li><strong>Specifically:</strong> Một cách cụ thể</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Methods of cultural exchange:</strong> Các phương thức trao đổi văn hóa.</li><li><strong>Promote national identity:</strong> Quảng bá bản sắc dân tộc.</li><li><strong>Universal language:</strong> Ngôn ngữ chung (thường dùng cho âm nhạc/nghệ thuật).</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>In my opinion, food is the most accessible way because...:</strong> Theo tôi, ẩm thực là cách dễ tiếp cận nhất vì...</li><li><strong>While storytelling requires language skills, music transcends boundaries:</strong> Trong khi kể chuyện cần kỹ năng ngôn ngữ, âm nhạc vượt qua mọi ranh giới.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê quá nhiều phương thức nhưng không phân tích sâu từng cái.</li><li>Không có ví dụ thực tế (ví dụ: phở của Việt Nam hay K-pop của Hàn Quốc).</li><li>Viết quá ngắn cho một bài essay 250 từ.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã nhắc đến đủ storytelling, music, food, art, dance chưa (hoặc ít nhất là các nhóm chính).</li><li>Kiểm tra lỗi chính tả và sự hòa hợp chủ ngữ - động từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy nhóm các yếu tố có đặc điểm chung lại với nhau để đoạn văn mạch lạc hơn (ví dụ: Food và Art là nhóm nhìn thấy/nếm thấy; Music và Dance là nhóm biểu diễn).</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "colors",
+            "music"
+          ],
+          "questions": [
+            "What is your favorite color to decorate your house with?",
+            "Do you think the color of your clothes can affect your mood?",
+            "Do you usually spend a lot of time choosing clothes to wear?",
+            "What kind of music do you like listening to the most?",
+            "Is music important to you in your daily life? Why?",
+            "Do you prefer listening to music alone or with other people?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 kéo dài khoảng <strong>3 phút</strong> với tổng cộng <strong>6 câu hỏi</strong>. Bạn cần trả lời tự nhiên, rõ ràng và duy trì hội thoại liên tục.</li><li><strong>Topic A (Colors):</strong> Các câu hỏi 1–3 xoay quanh màu sắc yêu thích, ảnh hưởng của màu sắc đến tâm trạng và thói quen chọn quần áo. Chủ đề này kiểm tra khả năng mô tả sở thích và cảm xúc cá nhân.</li><li><strong>Topic B (Music):</strong> Các câu hỏi 4–6 liên quan đến gu âm nhạc và vai trò của âm nhạc trong cuộc sống. Chủ đề này kiểm tra khả năng diễn đạt sở thích và quan điểm cá nhân.</li><li>Tiêu chí chấm điểm gồm: <strong>Fluency</strong>, <strong>Vocabulary</strong>, <strong>Grammar</strong> và <strong>Pronunciation</strong>.</li><li>Nên dành khoảng <strong>25–35 giây</strong> cho mỗi câu hỏi và chia thời gian đều cho hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>ARE</strong>: Answer → Reason → Example để mở rộng câu trả lời.</li><li><strong>Ví dụ Topic A:</strong> “My favorite color for decorating my house is white because it makes the room look brighter and more comfortable. For example, most of the walls in my room are painted white.”</li><li><strong>Ví dụ Topic B:</strong> “I enjoy listening to pop music because it helps me relax after studying. For instance, I usually listen to music before going to bed.”</li><li>Luôn tự hỏi “Why?”, “How?” hoặc “Can you give an example?” để tránh câu trả lời quá ngắn.</li><li>Khi chuyển ý, bạn có thể dùng câu như: “Besides colors, music also has a strong effect on my emotions.” để nối ý tự nhiên.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định và dùng filler tự nhiên như “Well”, “Actually”, “To be honest”.</li><li>Với Topic A, nên dùng hiện tại đơn để nói về sở thích và thói quen. Với Topic B, có thể dùng hiện tại đơn kết hợp hiện tại hoàn thành để nói trải nghiệm nghe nhạc.</li><li>Nếu quên từ vựng, hãy giải thích bằng cách dùng từ đơn giản hoặc mô tả chức năng.</li><li><strong>Vocabulary for Topic A:</strong> interior decoration (trang trí nội thất), match my personality (phù hợp tính cách), fashion sense (gu thời trang), bright colors (màu sắc tươi sáng).</li><li><strong>Vocabulary for Topic B:</strong> relaxing melody (giai điệu thư giãn), listen through headphones (nghe bằng tai nghe), reduce stress (giảm căng thẳng), favorite genre (thể loại yêu thích).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>create a comfortable atmosphere</strong> – tạo không gian thoải mái</li><li><strong>wear clothes that match my mood</strong> – mặc quần áo phù hợp tâm trạng</li><li><strong>have a good sense of fashion</strong> – có gu thời trang tốt</li><li><strong>listen to music to unwind</strong> – nghe nhạc để thư giãn</li><li><strong>be a huge fan of pop music</strong> – rất yêu thích nhạc pop</li><li><strong>music plays an important role in my life</strong> – âm nhạc đóng vai trò quan trọng trong cuộc sống của tôi</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly</strong> – đầu tiên</li><li><strong>Besides that</strong> – bên cạnh đó</li><li><strong>For example</strong> – ví dụ như</li><li><strong>As a result</strong> – kết quả là</li><li><strong>In my opinion</strong> – theo quan điểm của tôi</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I personally think colors can affect people’s emotions.</strong> – Cá nhân tôi nghĩ màu sắc có thể ảnh hưởng đến cảm xúc con người.</li><li><strong>From my perspective, choosing clothes carefully can improve confidence.</strong> – Theo góc nhìn của tôi, chọn quần áo cẩn thận có thể tăng sự tự tin.</li><li><strong>To be honest, I do not spend too much time choosing clothes.</strong> – Thành thật mà nói, tôi không dành quá nhiều thời gian chọn quần áo.</li><li><strong>I believe music is essential because it helps people relax.</strong> – Tôi tin âm nhạc rất quan trọng vì nó giúp mọi người thư giãn.</li><li><strong>In my view, listening to music alone is more comfortable.</strong> – Theo tôi, nghe nhạc một mình thoải mái hơn.</li><li><strong>Personally, I enjoy sharing music with friends sometimes.</strong> – Cá nhân tôi đôi khi thích chia sẻ âm nhạc với bạn bè.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trả lời “Yes” hoặc “No” mà không giải thích lý do.</li><li>Ở Topic A, nhiều bạn chỉ nói tên màu mà không mô tả cảm giác hoặc lý do yêu thích.</li><li>Ở Topic B, nhiều bạn chỉ nêu tên thể loại nhạc mà không nói vai trò của âm nhạc trong cuộc sống.</li><li>Dùng sai thì hoặc phát âm sai các từ như “music”, “comfortable”, “fashion”.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu filler như: “That is an interesting question. Let me think for a second.”</li><li>Nếu quên từ vựng, hãy mô tả bằng màu sắc, cảm xúc hoặc chức năng.</li><li>Với Topic A, nếu quên tên màu cụ thể, bạn có thể nói “light colors” hoặc “dark colors”.</li><li>Với Topic B, nếu quên tên thể loại nhạc, hãy mô tả như “music that helps people dance” hoặc “slow and relaxing songs”.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy xem Part 1 như một cuộc trò chuyện thân mật với giám khảo.</li><li>Khi chuyển từ Topic A sang Topic B, hãy thay đổi tư duy từ thời trang và màu sắc sang giải trí và cảm xúc.</li><li>Độ tự nhiên và sự mạch lạc quan trọng hơn việc dùng quá nhiều từ vựng khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your teacher is going to retire, and your class wants to buy a farewell gift.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A luxury handbag</li><li>Option 2: A pair of shoes</li><li>Option 3: A pair of glasses</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống yêu cầu bạn chọn món quà chia tay phù hợp nhất cho giáo viên sắp nghỉ hưu.</li><li>Ba lựa chọn gồm túi xách cao cấp, giày và kính mắt. Bạn cần phân tích ưu và nhược điểm của từng món quà.</li><li>Giám khảo đánh giá khả năng so sánh, lập luận và bảo vệ lựa chọn của bạn.</li><li>Thời gian khoảng <strong>4 phút</strong>, nên dành khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Nên dùng cấu trúc <strong>I-C-E</strong>: Introduction → Comparison/Body → End.</li><li><strong>Option 1:</strong> A luxury handbag looks elegant and meaningful, but it may be expensive.</li><li><strong>Option 2:</strong> Shoes are practical, but choosing the right size and style can be difficult.</li><li><strong>Option 3:</strong> Glasses are useful and thoughtful, especially for older people, but personal preferences may vary.</li><li>Hãy liên hệ với tính cách của giáo viên hoặc nhu cầu thực tế để lập luận thuyết phục hơn.</li><li>Sử dụng các từ nối đối lập như “however”, “on the other hand”, “compared to” để chuyển ý mượt mà.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì phân tích riêng lẻ.</li><li>Dùng hiện tại đơn để mô tả đặc điểm món quà và tương lai đơn khi nói về cảm xúc hoặc lợi ích lâu dài.</li><li>Nếu quên từ “farewell gift”, có thể dùng “retirement present” hoặc “a gift for the teacher”.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>show appreciation and respect</strong> – thể hiện sự biết ơn và tôn trọng</li><li><strong>a meaningful retirement gift</strong> – món quà nghỉ hưu ý nghĩa</li><li><strong>practical and useful</strong> – thiết thực và hữu ích</li><li><strong>fit the teacher’s personality</strong> – phù hợp tính cách giáo viên</li><li><strong>leave a good impression</strong> – để lại ấn tượng tốt</li><li><strong>express gratitude to the teacher</strong> – bày tỏ lòng biết ơn với giáo viên</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly</strong> – đầu tiên</li><li><strong>In contrast</strong> – ngược lại</li><li><strong>Moreover</strong> – hơn nữa</li><li><strong>As a result</strong> – kết quả là</li><li><strong>Compared to</strong> – so với</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I strongly believe a handbag is the most elegant gift.</strong> – Tôi tin mạnh mẽ rằng túi xách là món quà thanh lịch nhất.</li><li><strong>Compared to shoes, glasses may be more practical for an older teacher.</strong> – So với giày, kính mắt có thể thực tế hơn đối với giáo viên lớn tuổi.</li><li><strong>In my opinion, the best gift should be both useful and meaningful.</strong> – Theo tôi, món quà tốt nhất nên vừa hữu ích vừa ý nghĩa.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói về món quà mình thích mà không phân tích các lựa chọn khác.</li><li>Lặp đi lặp lại các từ như “good”, “beautiful” thay vì dùng từ đa dạng hơn.</li><li>Kết luận không rõ ràng hoặc không đưa ra quyết định cuối cùng.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng, hãy nói về giá trị sử dụng, cảm xúc hoặc tính tiện lợi của món quà.</li><li>Dùng câu như: “Let's look at this option from another perspective.” để kéo dài thời gian suy nghĩ.</li><li>Nếu bí ý ở một lựa chọn, hãy nhanh chóng chuyển sang lựa chọn tiếp theo.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một thành viên trong lớp muốn chọn món quà phù hợp nhất cho giáo viên.</li><li>Ngay cả với lựa chọn bạn yêu thích, hãy nêu một hạn chế nhỏ để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The benefits of staying in a university dormitory",
+          "mindmap": {
+            "title": "Staying in Dormitory",
+            "ideas": [
+              "Making new friends",
+              "Learning independent living skills",
+              "Being close to classmates and campus activities",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": "https://cdn.thanhnamnguyen.dev/vstep/speaking/vlu-18.webp"
+          },
+          "followUp": [
+            "Does staying in a dormitory help with your university studies?",
+            "What are the difficulties students face when living in a dormitory?",
+            "What advice would you give to students who are going to stay in a dormitory for the first time?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn nói về lợi ích của việc sống trong ký túc xá đại học.</li><li>Ba nhánh mindmap chính gồm kết bạn mới, học kỹ năng sống và ở gần bạn bè cũng như trường học.</li><li>Bạn nên tự bổ sung nhánh ý tưởng thứ tư như tiết kiệm thời gian di chuyển hoặc tăng tính tự lập.</li><li>Giám khảo đánh giá khả năng phát triển ý, sử dụng từ vựng học thuật và trả lời câu hỏi follow-up.</li><li>Thời gian khoảng <strong>5 phút</strong>, nên dành khoảng 3–3.5 phút cho bài nói chính và phần còn lại cho follow-up questions.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Nên dùng cấu trúc <strong>IDEA</strong>: Introduction → Detail → Example → Add/Conclusion.</li><li><strong>Ví dụ 1:</strong> “Today, I would like to talk about the benefits of staying in a university dormitory.”</li><li><strong>Ví dụ 2:</strong> “Another important advantage is that students can become more independent when living away from home.”</li><li>Hãy phát triển từng nhánh bằng giải thích và ví dụ thực tế thay vì chỉ đọc lại mindmap.</li><li>Đi theo thứ tự mindmap để tránh lặp ý hoặc nói lan man.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Sử dụng cụm chuyển ý như “Another benefit is...”, “In addition to that...” để bài nói trôi chảy hơn.</li><li>Dùng hiện tại đơn để nói sự thật chung và hiện tại hoàn thành để nói trải nghiệm tích lũy.</li><li>Có thể paraphrase “dormitory” bằng “student accommodation”, “campus housing” hoặc “student residence”.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>make friends from different backgrounds</strong> – kết bạn với nhiều người từ các hoàn cảnh khác nhau</li><li><strong>develop independent living skills</strong> – phát triển kỹ năng sống tự lập</li><li><strong>save commuting time</strong> – tiết kiệm thời gian đi lại</li><li><strong>participate in campus activities</strong> – tham gia hoạt động trong trường</li><li><strong>share responsibilities with roommates</strong> – chia sẻ trách nhiệm với bạn cùng phòng</li><li><strong>adapt to university life more easily</strong> – thích nghi với cuộc sống đại học dễ dàng hơn</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly</strong> – đầu tiên</li><li><strong>Besides that</strong> – bên cạnh đó</li><li><strong>For instance</strong> – ví dụ như</li><li><strong>As a consequence</strong> – kết quả là</li><li><strong>Finally</strong> – cuối cùng</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>In my opinion, living in a dormitory helps students become more independent.</strong> – Theo tôi, sống trong ký túc xá giúp sinh viên tự lập hơn.</li><li><strong>I believe dormitory life can improve communication skills.</strong> – Tôi tin rằng cuộc sống ký túc xá có thể cải thiện kỹ năng giao tiếp.</li><li><strong>From my perspective, staying in a dormitory is a memorable university experience.</strong> – Theo góc nhìn của tôi, sống trong ký túc xá là trải nghiệm đáng nhớ thời đại học.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>Does staying in a dormitory help with your university studies?</strong> – Yes, because students can study together and access campus facilities more easily.</li><li><strong>What are the difficulties students face when living in a dormitory?</strong> – Students may have problems with noise, lack of privacy and sharing space with roommates.</li><li><strong>What advice would you give to students who are going to stay in a dormitory for the first time?</strong> – They should learn to manage time, respect roommates and keep their living area clean.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê lợi ích mà không giải thích hoặc cho ví dụ cụ thể.</li><li>Quên phát triển nhánh ý tưởng cá nhân thứ tư.</li><li>Dành quá nhiều thời gian cho bài nói chính và không còn thời gian trả lời follow-up questions.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ với trải nghiệm thực tế của sinh viên hoặc bạn bè sống trong ký túc xá.</li><li>Dùng câu học thuật như: “That is a complex issue. If we look at it from a student’s perspective...” để kéo dài thời gian suy nghĩ.</li><li>Nếu quên từ chuyên môn, hãy dùng mô tả đơn giản như “living together with other students”.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn chủ đề từ góc độ học tập, kỹ năng sống và trải nghiệm xã hội.</li><li>Tính logic và sự liên kết giữa các ý là yếu tố rất quan trọng để đạt điểm cao.</li><li>Giữ phong cách nói tự nhiên và thể hiện quan điểm cá nhân rõ ràng.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

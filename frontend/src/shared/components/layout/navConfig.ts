@@ -1,4 +1,4 @@
-import { Home, BookOpenCheck, Compass, Layers, FileText, AlertTriangle, RotateCcw, BookOpen, GraduationCap, PlayCircle, Headphones, Target, TrendingUp, Bookmark, Trophy, Award, PenTool, Mic, Calculator, FolderOpen, Newspaper, Tag, Briefcase, Wrench, Database, BookMarked, CalendarClock, NotebookPen, PenLine, PencilLine, School } from 'lucide-react';
+import { Home, BookOpenCheck, Compass, Layers, FileText, AlertTriangle, RotateCcw, BookOpen, GraduationCap, PlayCircle, Headphones, Target, TrendingUp, Bookmark, Trophy, Award, PenTool, Mic, Calculator, FolderOpen, Newspaper, Tag, Briefcase, Wrench, Database, CalendarClock, NotebookPen, PenLine, PencilLine, School, Network } from 'lucide-react';
 import type React from 'react';
 import type { NavGroup } from './AppShell';
 
@@ -89,12 +89,10 @@ export const PUBLIC_NAV: PublicNavItem[] = [
     icon: Briefcase,
     children: [
       { to: '/toeic', label: 'Giới thiệu kỳ thi TOEIC', icon: Briefcase, desc: 'Cấu trúc 7 Part, thang điểm 10–990' },
-      { to: '/mock-tests?exam=TOEIC', appTo: '/app/mock-tests?exam=TOEIC', label: 'Đề thi thử TOEIC', icon: FileText, desc: 'Làm full đề hoặc chọn Part, tự đặt thời gian' },
-      { to: '/app/dictation', label: 'Nghe chép chính tả', icon: Headphones, desc: 'Luyện nghe Part 2–4 từng câu' },
-      { to: '/app/vocabulary', label: 'Từ vựng TOEIC', icon: BookOpen, desc: 'Flashcard theo chủ đề, ôn ngắt quãng' },
       { to: '/app/reading', label: 'Luyện Reading', icon: BookOpenCheck, desc: 'Điểm ước tính, Part 5 theo chủ điểm, Speed Part 5' },
-      { to: '/app/grammar', label: 'Ngữ pháp Part 5–6', icon: BookMarked, desc: 'Chủ điểm hay ra kèm bài tập' },
-      { to: '/app/drills', label: 'Luyện điểm yếu', icon: Target, desc: 'Câu hỏi theo dạng bạn hay sai' },
+      { to: '/app/vocabulary?view=topic', label: 'Từ vựng TOEIC', icon: BookOpen, desc: 'Flashcard theo chủ đề, ôn ngắt quãng' },
+      { to: '/app/toeic-extras', label: 'Luyện bổ trợ', icon: Network, desc: 'Nghe chép chính tả · Ngữ pháp Part 5–6 · Luyện điểm yếu' },
+      { to: '/mock-tests?exam=TOEIC', appTo: '/app/mock-tests?exam=TOEIC', label: 'Đề thi thử TOEIC', icon: FileText, desc: 'Làm full đề hoặc chọn Part, tự đặt thời gian' },
     ],
   },
   {
@@ -104,9 +102,10 @@ export const PUBLIC_NAV: PublicNavItem[] = [
     children: [
       { to: '/vstep', label: 'Giới thiệu kỳ thi VSTEP', icon: GraduationCap, desc: 'Bậc 3–5, cấu trúc 4 kỹ năng' },
       { to: '/practice', appTo: '/app/practice?exam=VSTEP', label: 'Luyện Nghe & Đọc', icon: PencilLine, desc: 'Theo dạng bài của đề VSTEP' },
-      { to: '/app/writing', label: 'Luyện Viết', icon: PenLine, desc: 'Giáo viên chấm theo 4 tiêu chí' },
-      { to: '/app/speaking', label: 'Luyện Nói', icon: Mic, desc: 'Ghi âm bài nói, giáo viên nhận xét' },
-      { to: '/mock-tests?exam=VSTEP', appTo: '/app/mock-tests?exam=VSTEP', label: 'Đề thi thử VSTEP', icon: FileText, desc: 'Đủ 4 kỹ năng như đề thật' },
+      { to: '/app/writing-speaking', label: 'Luyện Viết & Nói', icon: PenLine, desc: 'Thư, bài luận · 3 phần thi Nói — giáo viên chấm' },
+      { to: '/app/vocabulary?view=vstep', label: 'Từ vựng VSTEP', icon: BookOpen, desc: '39 chủ đề: flashcard, trắc nghiệm, gõ từ, nghe – viết' },
+      { to: '/app/vstep-extras', label: 'Luyện bổ trợ', icon: Network, desc: 'Nghe chép chính tả · Luyện dịch · Mindmap chủ đề' },
+      { to: '/mock-tests?exam=VSTEP', appTo: '/app/mock-tests?exam=VSTEP', label: 'Đề thi thử VSTEP', icon: FileText, desc: '98 đề, lọc theo trường và kỹ năng' },
     ],
   },
   {

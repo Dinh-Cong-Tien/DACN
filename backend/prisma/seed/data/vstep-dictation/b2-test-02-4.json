@@ -1,0 +1,332 @@
+{
+  "id": "b2-test-02-4",
+  "title": "B2 A City Nature Reserve",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b2/b2-test-02-4.mp3"
+  },
+  "duration": 228.13,
+  "total": 40,
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.88,
+      "end": 15.12,
+      "en": "Good afternoon. Thank you for coming to this public meeting which has been called to discuss the idea of creating a nature reserve in the city that is an area where wildlife is protected.",
+      "vi": "Xin chào quý vị. Cảm ơn mọi người đã đến dự buổi họp công khai hôm nay, được tổ chức để thảo luận ý tưởng thành lập một khu bảo tồn thiên nhiên trong thành phố, tức là một khu vực nơi động vật hoang dã được bảo vệ.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 15.44,
+      "end": 21.12,
+      "en": "And to begin with, local teenager Trisha Simkins is going to tell us some of the background to the idea.",
+      "vi": "Để mở đầu, bạn Trisha Simkins, một thiếu niên địa phương, sẽ chia sẻ với chúng ta về bối cảnh của ý tưởng này.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 21.12,
+      "end": 23.12,
+      "en": "Tricia? Yes, hello.",
+      "vi": "Trisha? Vâng, xin chào.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 23.92,
+      "end": 30.59,
+      "en": "I'd like to start by saying that like many city teenagers. I don't have much contact with the countryside.",
+      "vi": "Tôi muốn bắt đầu bằng việc nói rằng, cũng như nhiều thanh thiếu niên thành phố, tôi không mấy khi được tiếp xúc với nông thôn.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 30.91,
+      "end": 37.47,
+      "en": "I live off a busy, polluted shopping street full of people and cars in the middle of a crowded city.",
+      "vi": "Tôi sống cạnh một con phố mua sắm đông đúc, ô nhiễm, đầy người và xe cộ, ngay giữa một thành phố chật chội.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 37.63,
+      "end": 40.03,
+      "en": "And I'd never given any thought to wildlife.",
+      "vi": "Và tôi chưa bao giờ nghĩ đến động vật hoang dã.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 40.51,
+      "end": 46.1,
+      "en": "Even though every house down my street has got a bit of a garden and we have trees along the road",
+      "vi": "Dù nhà nào trên phố tôi cũng có một mảnh vườn nhỏ, hai bên đường có cây xanh",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 46.2,
+      "end": 52.11,
+      "en": "and a piece of waste ground at one end, it seemed nothing out of the ordinary and I took it all for granted.",
+      "vi": "và ở một đầu phố có một bãi đất trống, tôi thấy chẳng có gì đặc biệt và coi tất cả là điều hiển nhiên.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 52.91,
+      "end": 60.03,
+      "en": "My attitude started to change when we had to do a survey of the wildlife in the city as part of a school project.",
+      "vi": "Suy nghĩ của tôi bắt đầu thay đổi khi chúng tôi phải khảo sát động vật hoang dã trong thành phố trong một dự án ở trường.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 61.21,
+      "end": 67.6,
+      "en": "We chose 10 families from the street and we asked them just to write down all the animals, birds,",
+      "vi": "Chúng tôi chọn 10 gia đình trên phố và nhờ họ ghi lại tất cả các loài thú, chim,",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 67.7,
+      "end": 73.85,
+      "en": "insects and so on that they could remember seeing in their garden or down the street during the last couple of years.",
+      "vi": "côn trùng, vân vân, mà họ nhớ là đã thấy trong vườn hoặc trên phố trong vài năm qua.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 74.65,
+      "end": 79.94,
+      "en": "All sorts of surprising things soon started coming out of that survey. Like that.",
+      "vi": "Chẳng mấy chốc, cuộc khảo sát đã cho ra đủ thứ bất ngờ. Chẳng hạn như,",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 79.95,
+      "end": 89.9,
+      "en": "We have 20 different sorts of butterfly, 50 different types of birds and all sorts of animals, even some quite large ones like foxes and deer.",
+      "vi": "chúng tôi có 20 loài bướm, 50 loài chim và đủ loại động vật, thậm chí có cả những loài khá lớn như cáo và hươu.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 90.38,
+      "end": 96.38,
+      "en": "At first we wondered what it meant, like, was it a world record or something? We'd no way of knowing.",
+      "vi": "Lúc đầu chúng tôi tự hỏi như vậy nghĩa là sao, kiểu như có phải kỷ lục thế giới hay gì không? Chúng tôi không có cách nào biết được.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 96.94,
+      "end": 103.34,
+      "en": "So what we did, we got in touch with a nature reserve out in the country and asked them what you could see there.",
+      "vi": "Vì vậy, chúng tôi liên hệ với một khu bảo tồn thiên nhiên ở vùng quê và hỏi xem ở đó có thể thấy những gì.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 103.82,
+      "end": 109.18,
+      "en": "And that's when we realized that we've as much, if not more, wildlife than they do.",
+      "vi": "Và đó là lúc chúng tôi nhận ra mình có nhiều động vật hoang dã chẳng kém, nếu không muốn nói là nhiều hơn họ.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 109.74,
+      "end": 113.66,
+      "en": "And that's what really got us interested in the idea of a nature reserve here.",
+      "vi": "Chính điều đó khiến chúng tôi thực sự quan tâm đến ý tưởng lập một khu bảo tồn thiên nhiên ở đây.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 115.26,
+      "end": 119.58,
+      "en": "Because what worries us now is that we may be losing our local wildlife.",
+      "vi": "Bởi vì điều khiến chúng tôi lo lắng bây giờ là có thể chúng ta đang mất dần động vật hoang dã ở địa phương.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 119.98,
+      "end": 124.46,
+      "en": "One specially worrying thing has been all the cutting down of trees in the streets.",
+      "vi": "Một điều đặc biệt đáng lo là việc chặt cây trên các con phố.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 124.94,
+      "end": 128.8,
+      "en": "We've got really big old trees here in this part of the city,",
+      "vi": "Ở khu vực này của thành phố, chúng ta có những cây cổ thụ rất lớn,",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 128.9,
+      "end": 134.14,
+      "en": "and of course if one gets damaged in a storm or gets a disease, it has to be removed.",
+      "vi": "và tất nhiên nếu cây bị bão làm hư hại hoặc bị bệnh thì phải chặt bỏ.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 134.46,
+      "end": 138.78,
+      "en": "But this year alone, over 100 of these trees have been chopped down.",
+      "vi": "Nhưng chỉ riêng năm nay, hơn 100 cây như vậy đã bị đốn hạ.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 139.67,
+      "end": 144.39,
+      "en": "Now, the reason given for this is that the trees have really extensive root systems,",
+      "vi": "Lý do được đưa ra là những cây này có bộ rễ rất rộng,",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 144.5,
+      "end": 149.19,
+      "en": "which makes it difficult for people laying gas pipes, electricity cables and things.",
+      "vi": "gây khó khăn cho việc lắp đặt đường ống ga, cáp điện và những thứ tương tự.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 149.51,
+      "end": 155.749,
+      "en": "But we think these problems are not as serious as they are made out to be, and there's no need for all this destruction.",
+      "vi": "Nhưng chúng tôi cho rằng những vấn đề này không nghiêm trọng như người ta nói, và không cần thiết phải phá hủy nhiều đến thế.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 156.79,
+      "end": 162.43,
+      "en": "What's more, although the local council has agreed to plant new trees in place of the old ones",
+      "vi": "Hơn nữa, dù hội đồng thành phố đã đồng ý trồng cây mới thay cho cây cũ,",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 162.5,
+      "end": 167.13,
+      "en": "what they're planting are these little ornamental trees that look nice",
+      "vi": "nhưng thứ họ trồng lại là những cây cảnh nhỏ trông thì đẹp",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 167.2,
+      "end": 170.42,
+      "en": "But the birds and animals just don't use them in the same way.",
+      "vi": "mà chim chóc và động vật lại không sử dụng chúng theo cách như trước.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 170.58,
+      "end": 174.74,
+      "en": "And they're not even saving money, because more suitable trees cost just the same.",
+      "vi": "Và họ thậm chí còn chẳng tiết kiệm được tiền, vì những loại cây phù hợp hơn cũng có giá y như vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 175.78,
+      "end": 179.94,
+      "en": "Another example of what can happen is the wasteland at the end of our street.",
+      "vi": "Một ví dụ khác về những gì có thể xảy ra là bãi đất trống ở cuối phố nhà tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 180.26,
+      "end": 185.55,
+      "en": "It belongs to the city council, and as children we all used to play there, and we thought it was really great",
+      "vi": "Nó thuộc về hội đồng thành phố, và hồi nhỏ bọn tôi đều hay ra đó chơi, bọn tôi thấy nơi đó tuyệt lắm",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 185.6,
+      "end": 191.86,
+      "en": "because it was so covered in bushes and wild flowers that you could get lost if you went off the little muddy tracks.",
+      "vi": "vì bụi rậm và hoa dại mọc um tùm đến mức có thể bị lạc nếu đi ra khỏi những lối mòn lầy lội.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 192.74,
+      "end": 198.87,
+      "en": "Then a few years ago, no doubt thinking they were doing the right thing, they the council decided to tidy it up,",
+      "vi": "Rồi vài năm trước, chắc hẳn nghĩ rằng mình đang làm điều đúng đắn, hội đồng quyết định dọn dẹp nơi đó,",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 198.95,
+      "end": 203.57,
+      "en": "and now it's just an area of grass where people go to exercise their dogs.",
+      "vi": "và giờ nó chỉ còn là một bãi cỏ nơi mọi người dắt chó đi dạo.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 203.81,
+      "end": 207.89,
+      "en": "There are a few little trees, but basically there's not a lot there anymore.",
+      "vi": "Có vài cây nhỏ, nhưng về cơ bản thì chẳng còn lại gì nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 208.45,
+      "end": 214.85,
+      "en": "So what I'd like to propose this afternoon is that we use this space to create a nature reserve.",
+      "vi": "Vì vậy, chiều nay tôi muốn đề xuất chúng ta sử dụng khoảng đất này để lập một khu bảo tồn thiên nhiên.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 215.09,
+      "end": 221.39,
+      "en": "We think it should be allowed to go back to its natural condition, thus providing a refuge for the local wildlife",
+      "vi": "Chúng tôi cho rằng nên để nơi đó trở lại trạng thái tự nhiên, qua đó tạo nơi trú ẩn cho động vật hoang dã địa phương,",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 221.45,
+      "end": 224.69,
+      "en": "which may be suffering from the loss of trees in the area.",
+      "vi": "vốn có thể đang chịu ảnh hưởng vì cây cối trong khu vực bị mất đi.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 224.85,
+      "end": 230.31,
+      "en": "This would, of course, also be a leisure amenity for people who want to get away from the stresses of city living,",
+      "vi": "Tất nhiên, đây cũng sẽ là một tiện ích giải trí cho những ai muốn thoát khỏi áp lực của cuộc sống thành phố,",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 230.4,
+      "end": 233.01,
+      "en": "which is hardly something we would want to deny them.",
+      "vi": "điều mà chúng ta khó lòng muốn tước đi của họ.",
+      "canSkip": false
+    }
+  ]
+}

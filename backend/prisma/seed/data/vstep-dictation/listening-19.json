@@ -1,0 +1,708 @@
+{
+  "id": "listening-19",
+  "title": "Listening 19",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-19/part1-3.mp3"
+  },
+  "duration": 531.34,
+  "total": 87,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.26,
+      "end": 7.22,
+      "en": "Conversation 1. Hello, I'm Sarah Brown and I'm here to tell you about my job as a weather forecaster.",
+      "vi": "Đoạn hội thoại 1. Xin chào, tôi là Sarah Brown, hôm nay tôi đến đây để kể với các bạn về công việc dẫn chương trình dự báo thời tiết.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 8.26,
+      "end": 12.42,
+      "en": "I've been a weather forecaster for a television company for seven years.",
+      "vi": "Tôi đã làm dự báo thời tiết cho một đài truyền hình được bảy năm.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 13.14,
+      "end": 16.58,
+      "en": "And two years ago I became the head of the weather department.",
+      "vi": "Và hai năm trước tôi lên làm trưởng ban thời tiết.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 18.02,
+      "end": 26.97,
+      "en": "Now I divide my time equally between presenting weather forecasting on television and managing the weather department with which has a staff of 11.",
+      "vi": "Giờ tôi chia đều thời gian giữa việc lên sóng dự báo thời tiết và quản lý ban thời tiết, gồm 11 nhân viên.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 28.41,
+      "end": 34.41,
+      "en": "At 30 years old, I'm the youngest ever head of weather and the first woman to do the job.",
+      "vi": "Ở tuổi 30, tôi là trưởng ban thời tiết trẻ nhất từ trước đến nay, và là người phụ nữ đầu tiên giữ vị trí này.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 35.85,
+      "end": 41.85,
+      "en": "Since our news and weather service goes out all round the world, we all take turns to work at night.",
+      "vi": "Vì bản tin thời sự và thời tiết của chúng tôi phát sóng khắp thế giới, nên ai cũng phải thay phiên trực đêm.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 43.21,
+      "end": 47.13,
+      "en": "I prefer that to doing the show when I have to get up at four in the morning.",
+      "vi": "Tôi thích trực đêm hơn là làm ca sáng, phải dậy từ bốn giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 48.17,
+      "end": 54.89,
+      "en": "I normally work an eight hour day and in that time I do 10 or 12 forecasts.",
+      "vi": "Bình thường mỗi ngày tôi làm tám tiếng, và trong thời gian đó tôi lên 10 đến 12 bản tin dự báo.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 56.37,
+      "end": 60.37,
+      "en": "Before doing a weather forecast, I study data on the computer.",
+      "vi": "Trước mỗi bản tin, tôi xem xét dữ liệu trên máy tính.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 61.09,
+      "end": 64.05,
+      "en": "This is the information I use in my forecasts.",
+      "vi": "Đó là thông tin tôi dùng để dự báo.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 64.77,
+      "end": 72.21,
+      "en": "There isn't much time to learn what I have to say, but fortunately I've never forgotten my words, so I don't get nervous.",
+      "vi": "Không có nhiều thời gian để thuộc lời, nhưng may là tôi chưa quên lời bao giờ, nên tôi không bị run.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 73.49,
+      "end": 80.45,
+      "en": "My husband and I try to have the same free days, but neither of us has a regular pattern of work.",
+      "vi": "Hai vợ chồng tôi cố sắp xếp ngày nghỉ trùng nhau, nhưng cả hai đều không có lịch làm việc cố định.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 81.99,
+      "end": 89.19,
+      "en": "He's a pilot on long distance flights, so although he works hard, he has a lot more time at home than I do.",
+      "vi": "Anh ấy là phi công bay đường dài, nên dù làm việc vất vả, anh ấy vẫn được ở nhà nhiều hơn tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 90.55,
+      "end": 95.19,
+      "en": "We moved to our present house about a year ago and he's enjoying painting it.",
+      "vi": "Chúng tôi chuyển về nhà mới khoảng một năm trước, và anh ấy đang rất hào hứng sơn sửa nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 96.07,
+      "end": 98.71,
+      "en": "I took up flying as a hobby five years ago.",
+      "vi": "Năm năm trước tôi bắt đầu học lái máy bay cho vui.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 99.43,
+      "end": 106.23,
+      "en": "I hope to get my pilot's licence this year, but because of the job, I haven't been to the flying school for ages.",
+      "vi": "Tôi mong năm nay sẽ lấy được bằng phi công, nhưng vì công việc nên lâu lắm rồi tôi chưa đến trường bay.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 107.25,
+      "end": 111.57,
+      "en": "For exercise, I swim and ski and I like running.",
+      "vi": "Để rèn luyện sức khỏe, tôi bơi, trượt tuyết, và tôi cũng thích chạy bộ.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 112.05,
+      "end": 115.57,
+      "en": "I'm really proud of myself for running in the London marathon.",
+      "vi": "Tôi thực sự tự hào vì đã chạy giải marathon London.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 116.05,
+      "end": 119.89,
+      "en": "It's a 40 kilometre race and I never thought I could manage it.",
+      "vi": "Đó là cuộc đua dài 40 cây số, và tôi chưa bao giờ nghĩ mình có thể chạy hết.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 121.09,
+      "end": 126.93,
+      "en": "My husband plays tennis and we sometimes play together, but he's better than me, so I never win.",
+      "vi": "Chồng tôi chơi tennis, thỉnh thoảng hai vợ chồng chơi với nhau, nhưng anh ấy giỏi hơn nên tôi chẳng bao giờ thắng.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 128.05,
+      "end": 133.17,
+      "en": "Because I'm on World News, people sometimes recognise me in really distant places.",
+      "vi": "Vì tôi lên sóng chương trình World News, nên đôi khi ở những nơi rất xa xôi người ta vẫn nhận ra tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 134.19,
+      "end": 139.95,
+      "en": "Once in an Indian village, an old man took me to have my photo taken with all his family.",
+      "vi": "Có lần ở một ngôi làng bên Ấn Độ, một ông cụ kéo tôi đi chụp ảnh cùng cả gia đình ông.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 140.91,
+      "end": 142.75,
+      "en": "I get some lovely letters.",
+      "vi": "Tôi nhận được nhiều lá thư rất dễ thương.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 143.23,
+      "end": 147.23,
+      "en": "One person wrote to say that my smile made her feel happy all day.",
+      "vi": "Có người viết thư bảo nụ cười của tôi làm cô ấy vui cả ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 148.19,
+      "end": 151.31,
+      "en": "People occasionally even write and ask me to marry them.",
+      "vi": "Thậm chí thỉnh thoảng còn có người viết thư cầu hôn tôi nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 154.46,
+      "end": 159.55,
+      "en": "Conversation 2. Thank you all for coming to my talk this evening.",
+      "vi": "Đoạn hội thoại 2. Cảm ơn tất cả các bạn đã đến nghe tôi nói chuyện tối nay.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 159.71,
+      "end": 162.19,
+      "en": "It's nice to see so many people in the audience.",
+      "vi": "Thật vui khi thấy khán phòng đông người như vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 163.29,
+      "end": 166.81,
+      "en": "For those of you who don't know very much about PS Camping,",
+      "vi": "Với những bạn chưa biết nhiều về PS Camping,",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 166.9,
+      "end": 170.81,
+      "en": "let me start by giving you some background information about the company.",
+      "vi": "tôi xin bắt đầu bằng đôi nét về công ty.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 172.09,
+      "end": 174.57,
+      "en": "The company started 25 years ago.",
+      "vi": "Công ty được thành lập cách đây 25 năm.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 175.05,
+      "end": 178.889,
+      "en": "It actually opened as a retail chain selling camping equipment.",
+      "vi": "Ban đầu thực ra là một chuỗi cửa hàng bán đồ cắm trại.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 179.13,
+      "end": 186.57,
+      "en": "And then 20 years ago, it bought a small number of campsites in the UK and began offering camping holidays.",
+      "vi": "Rồi 20 năm trước, công ty mua lại một vài khu cắm trại ở Anh và bắt đầu kinh doanh các tour nghỉ dưỡng cắm trại.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 186.97,
+      "end": 193.78,
+      "en": "The company grew rapidly and has been providing holidays in continental Europe for the last 15 years.",
+      "vi": "Công ty phát triển rất nhanh, và 15 năm nay đã tổ chức các kỳ nghỉ ở lục địa châu Âu.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 195.3,
+      "end": 200.66,
+      "en": "If you book a camping holiday with us, you'll have a choice of over 300 sites.",
+      "vi": "Nếu đặt kỳ nghỉ cắm trại với chúng tôi, bạn sẽ có hơn 300 khu để lựa chọn.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 201.06,
+      "end": 208.1,
+      "en": "In Italy, we now have some 64 sites that we either own or have exclusive use of.",
+      "vi": "Ở Ý, hiện chúng tôi có khoảng 64 khu, hoặc thuộc sở hữu của chúng tôi, hoặc chỉ chúng tôi được độc quyền sử dụng.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 209.06,
+      "end": 216.02,
+      "en": "France is where we have the majority of sites and we currently have a project to expand into Switzerland.",
+      "vi": "Pháp là nơi chúng tôi có nhiều khu nhất, và hiện chúng tôi đang có dự án mở rộng sang Thụy Sĩ.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 216.98,
+      "end": 224.01,
+      "en": "We also have a number of sites in northern Spain, particularly in the mountainous region of Picos de Europa.",
+      "vi": "Chúng tôi cũng có một số khu ở miền bắc Tây Ban Nha, nhất là ở vùng núi Picos de Europa.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 225.12,
+      "end": 231.36,
+      "en": "We've upgraded all these Spanish sites and improved them considerably from their original three star rating.",
+      "vi": "Chúng tôi đã nâng cấp toàn bộ các khu ở Tây Ban Nha, tốt hơn hẳn so với hạng ba sao ban đầu.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 232.16,
+      "end": 236.56,
+      "en": "We believe our holidays offer superb facilities for the whole family.",
+      "vi": "Chúng tôi tin rằng kỳ nghỉ của chúng tôi có cơ sở vật chất tuyệt vời cho cả gia đình.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 237.44,
+      "end": 245.68,
+      "en": "Parents who want their children to be fully occupied for all or part of the day can take advantage of our children's activities.",
+      "vi": "Bố mẹ nào muốn con mình có việc để làm suốt cả ngày hay một phần trong ngày thì có thể cho bé tham gia các hoạt động dành cho trẻ em.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 246.56,
+      "end": 250.8,
+      "en": "These are organised by our well qualified and enthusiastic staff.",
+      "vi": "Các hoạt động này do đội ngũ nhân viên giỏi chuyên môn và nhiệt tình của chúng tôi tổ chức.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 251.92,
+      "end": 259.28,
+      "en": "Each day kicks off with a sports match, perhaps football or volleyball, followed by an hour of drama for everyone.",
+      "vi": "Mỗi ngày bắt đầu bằng một trận đấu thể thao, có thể là bóng đá hoặc bóng chuyền, sau đó là một tiếng diễn kịch cho tất cả mọi người.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 259.92,
+      "end": 267.2,
+      "en": "This may include singing or dancing, mime or other activities in the afternoon.",
+      "vi": "Buổi chiều có thể có hát, nhảy, kịch câm hoặc các hoạt động khác.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 267.28,
+      "end": 273.6,
+      "en": "There's a different art activity for each day of the week, including a poster competition or model making.",
+      "vi": "Mỗi ngày trong tuần có một hoạt động nghệ thuật khác nhau, như thi vẽ áp phích hay làm mô hình.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 275.2,
+      "end": 283.51,
+      "en": "What's more, our sites are truly child friendly and with this in mind, we operate a no noise rule in the evenings.",
+      "vi": "Hơn nữa, các khu cắm trại của chúng tôi thực sự thân thiện với trẻ nhỏ, nên chúng tôi áp dụng quy định giữ yên lặng vào buổi tối.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 285.19,
+      "end": 296.95,
+      "en": "Children's evening activities usually finish at 9:30 or occasionally 10 and from 10:30 holidaymakers are expected to be quiet in the areas where there are tents.",
+      "vi": "Các hoạt động buổi tối của trẻ thường kết thúc lúc 9 giờ 30, đôi khi là 10 giờ, và từ 10 giờ 30 khách nghỉ cần giữ yên lặng ở khu vực dựng lều.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 298.71,
+      "end": 306.63,
+      "en": "We want nothing to go wrong on a PS Camping holiday, but if it does, we also want all our customers to be insured.",
+      "vi": "Chúng tôi không muốn có bất trắc gì trong kỳ nghỉ PS Camping, nhưng lỡ có thì chúng tôi cũng muốn mọi khách hàng đều được bảo hiểm.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 307.59,
+      "end": 311.17,
+      "en": "If you haven't organised an annual insurance policy of your own,",
+      "vi": "Nếu bạn chưa tự mua bảo hiểm năm,",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 311.2,
+      "end": 318.47,
+      "en": "you'll need to take out the low cost cover we offer and we require that you arrange this when you make your holiday reservation.",
+      "vi": "bạn sẽ cần mua gói bảo hiểm giá rẻ của chúng tôi, và việc này phải làm ngay khi đặt kỳ nghỉ.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 319.43,
+      "end": 324.63,
+      "en": "There are many advantages to choosing PS Camping and to recommending it to others.",
+      "vi": "Chọn PS Camping và giới thiệu cho người khác có rất nhiều cái lợi.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 325.43,
+      "end": 329,
+      "en": "As a regular customer, you'll be kept informed of special offers",
+      "vi": "Là khách hàng thân thiết, bạn sẽ luôn được báo về các ưu đãi đặc biệt,",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 329.1,
+      "end": 336.8,
+      "en": "and your friends can benefit from 10% off their holiday or book a luxury tent for the price of a standard one.",
+      "vi": "còn bạn bè bạn sẽ được giảm 10% giá kỳ nghỉ, hoặc được đặt lều cao cấp với giá lều thường.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 337.52,
+      "end": 343.6,
+      "en": "In return, we'll send you a thank you present which you can choose from a list of high quality items.",
+      "vi": "Đổi lại, chúng tôi sẽ gửi tặng bạn một món quà cảm ơn, bạn được tự chọn trong danh sách các sản phẩm chất lượng cao.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 345.68,
+      "end": 346.72,
+      "en": "Conversation 3.",
+      "vi": "Đoạn hội thoại 3.",
+      "canSkip": true
+    },
+    {
+      "id": 55,
+      "start": 349.279,
+      "end": 357.04,
+      "en": "Good morning. I'm very pleased to have been invited along to your club to talk about our charity Sponsored Walking Holiday for Education Aid.",
+      "vi": "Chào buổi sáng. Tôi rất vui được mời đến câu lạc bộ của các bạn để nói về chương trình từ thiện Kỳ nghỉ đi bộ gây quỹ cho Quỹ Hỗ trợ Giáo dục.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 357.76,
+      "end": 361.04,
+      "en": "I'll start by giving you a brief overview of what it entails.",
+      "vi": "Tôi xin bắt đầu bằng việc giới thiệu sơ qua chương trình gồm những gì.",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 362.03,
+      "end": 365.07,
+      "en": "First of all, let me explain what we mean by sponsored here.",
+      "vi": "Trước hết, tôi xin giải thích \"gây quỹ\" ở đây nghĩa là gì.",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "start": 365.63,
+      "end": 370.11,
+      "en": "This is where people promise to donate money to the charity if you achieve your goal.",
+      "vi": "Tức là mọi người hứa sẽ quyên góp tiền cho quỹ từ thiện nếu bạn hoàn thành mục tiêu đề ra.",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "start": 370.35,
+      "end": 372.83,
+      "en": "In this case, to walk a certain number of miles.",
+      "vi": "Ở đây là đi bộ được một số dặm nhất định.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "start": 374.19,
+      "end": 379.43,
+      "en": "Basically, we are organizing a 10 day holiday from the 6th to the 16th of November,",
+      "vi": "Nói đơn giản, chúng tôi tổ chức một kỳ nghỉ 10 ngày, từ ngày 6 đến ngày 16 tháng Mười một,",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "start": 379.5,
+      "end": 383.8,
+      "en": "with 8 days actual walking trekking in the Semira Mountains.",
+      "vi": "trong đó có 8 ngày đi bộ đường dài thực sự ở dãy núi Semira.",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "start": 384.67,
+      "end": 386.67,
+      "en": "Let's have a look at some of the details.",
+      "vi": "Giờ ta cùng xem chi tiết nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 63,
+      "start": 387.55,
+      "end": 399.31,
+      "en": "We require you to raise sponsorship money of at least $3,200, paying $250 of it upfront as a deposit and the rest in stages throughout the year.",
+      "vi": "Bạn cần quyên góp được ít nhất 3.200 đô la, nộp trước 250 đô la tiền đặt cọc, phần còn lại đóng dần trong năm.",
+      "canSkip": false
+    },
+    {
+      "id": 64,
+      "start": 400.03,
+      "end": 408.27,
+      "en": "Out of this, about 35% will go on your expenses and that leaves 65% guaranteed to go to the charity.",
+      "vi": "Trong số đó, khoảng 35% dùng cho chi phí của bạn, còn 65% chắc chắn sẽ được chuyển cho quỹ từ thiện.",
+      "canSkip": false
+    },
+    {
+      "id": 65,
+      "start": 409.23,
+      "end": 411.47,
+      "en": "Which brings me to the most important part.",
+      "vi": "Và đó là phần quan trọng nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 66,
+      "start": 412.03,
+      "end": 416.67,
+      "en": "This trek is being specifically organized to help education in the Samira region.",
+      "vi": "Chuyến đi bộ này được tổ chức riêng để hỗ trợ giáo dục ở vùng Semira.",
+      "canSkip": false
+    },
+    {
+      "id": 67,
+      "start": 417.74,
+      "end": 423.18,
+      "en": "Last year we helped train teachers for the disabled and this year we're focusing on the pupils.",
+      "vi": "Năm ngoái chúng tôi giúp đào tạo giáo viên dạy người khuyết tật, còn năm nay chúng tôi tập trung vào học sinh.",
+      "canSkip": false
+    },
+    {
+      "id": 68,
+      "start": 424.14,
+      "end": 430.86,
+      "en": "Each of the walkers sponsorship money will go to help an individual special needs pupil in one of the mountain schools.",
+      "vi": "Số tiền mỗi người đi bộ quyên góp được sẽ dùng để giúp một học sinh có nhu cầu đặc biệt ở một trường vùng núi.",
+      "canSkip": false
+    },
+    {
+      "id": 69,
+      "start": 431.5,
+      "end": 437.18,
+      "en": "In the second part of the talk I'll be giving you a lot more details, but back to the basic information.",
+      "vi": "Ở phần hai bài nói, tôi sẽ nói kỹ hơn nhiều, còn giờ ta quay lại những thông tin cơ bản.",
+      "canSkip": false
+    },
+    {
+      "id": 70,
+      "start": 438.62,
+      "end": 446.7,
+      "en": "Age limits this is the second time we've run this kind of holiday and on the first we even had an 80 year old.",
+      "vi": "Về giới hạn tuổi, đây là lần thứ hai chúng tôi tổ chức kiểu kỳ nghỉ này, và lần đầu còn có cả một cụ 80 tuổi tham gia.",
+      "canSkip": false
+    },
+    {
+      "id": 71,
+      "start": 447.48,
+      "end": 450.2,
+      "en": "But we found it was wise to establish limits.",
+      "vi": "Nhưng chúng tôi thấy nên đặt ra giới hạn thì hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 72,
+      "start": 450.2,
+      "end": 455.84,
+      "en": "This time you have to be at least 18 and the top limit is now 70,",
+      "vi": "Lần này bạn phải từ 18 tuổi trở lên, và tối đa là 70 tuổi,",
+      "canSkip": false
+    },
+    {
+      "id": 73,
+      "start": 455.9,
+      "end": 460.84,
+      "en": "though you need to obtain a health certificate from your doctor if you are over 60 years old.",
+      "vi": "nhưng nếu trên 60 tuổi thì bạn cần có giấy khám sức khỏe của bác sĩ.",
+      "canSkip": false
+    },
+    {
+      "id": 74,
+      "start": 462.12,
+      "end": 467.2,
+      "en": "Now, the Semira Mountains are among the highest in the world, but you mustn't be too daunted.",
+      "vi": "Dãy núi Semira thuộc hàng cao nhất thế giới, nhưng các bạn đừng quá lo.",
+      "canSkip": false
+    },
+    {
+      "id": 75,
+      "start": 467.32,
+      "end": 473.4,
+      "en": "We will mainly be trekking in the foothills only, although there will be spectacular views even in the foothills.",
+      "vi": "Chúng ta chủ yếu chỉ đi bộ ở vùng chân núi, mà ngay ở chân núi cảnh vẫn rất hùng vĩ.",
+      "canSkip": false
+    },
+    {
+      "id": 76,
+      "start": 474.54,
+      "end": 477.1,
+      "en": "However, you will need to be extremely fit.",
+      "vi": "Tuy vậy, bạn cần có thể lực cực tốt.",
+      "canSkip": false
+    },
+    {
+      "id": 77,
+      "start": 477.18,
+      "end": 482.38,
+      "en": "If you aren't now and you're interested in coming with us, you have plenty of time to get into shape.",
+      "vi": "Nếu bây giờ bạn chưa đủ khỏe mà vẫn muốn đi cùng chúng tôi, thì vẫn còn nhiều thời gian để rèn luyện.",
+      "canSkip": false
+    },
+    {
+      "id": 78,
+      "start": 483.66,
+      "end": 490.7,
+      "en": "You will be sleeping in tents, so you must have quite a bit of equipment with you, but you will be helped by local assistants.",
+      "vi": "Các bạn sẽ ngủ lều, nên phải mang theo khá nhiều đồ, nhưng sẽ có người địa phương hỗ trợ.",
+      "canSkip": false
+    },
+    {
+      "id": 79,
+      "start": 491.1,
+      "end": 493.66,
+      "en": "Your bedding and so forth will be carried by them.",
+      "vi": "Họ sẽ mang giúp chăn đệm và mấy thứ tương tự.",
+      "canSkip": false
+    },
+    {
+      "id": 80,
+      "start": 494.3,
+      "end": 498.3,
+      "en": "We ask that you only walk with a small rucksack with needs for the day.",
+      "vi": "Chúng tôi chỉ yêu cầu bạn đeo một chiếc ba lô nhỏ đựng đồ cần dùng trong ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 81,
+      "start": 499.91,
+      "end": 503.59,
+      "en": "I don't think I've really said enough about the marvellous area you'll be walking in.",
+      "vi": "Tôi thấy mình vẫn chưa nói đủ về vùng đất tuyệt đẹp mà các bạn sẽ đi qua.",
+      "canSkip": false
+    },
+    {
+      "id": 82,
+      "start": 504.23,
+      "end": 506.55,
+      "en": "Let's have a look at some of the sights you'll be seeing.",
+      "vi": "Hãy cùng xem một vài cảnh đẹp các bạn sẽ được ngắm.",
+      "canSkip": false
+    },
+    {
+      "id": 83,
+      "start": 507.59,
+      "end": 513.19,
+      "en": "Apart from these spectacular snow covered peaks and valleys, there are marvellous historic villages.",
+      "vi": "Ngoài những đỉnh núi, thung lũng phủ tuyết hùng vĩ này, còn có những ngôi làng cổ tuyệt đẹp.",
+      "canSkip": false
+    },
+    {
+      "id": 84,
+      "start": 513.59,
+      "end": 517.1,
+      "en": "The area has been famous for centuries for making beautiful carpets,",
+      "vi": "Vùng này nổi tiếng hàng thế kỷ nay với nghề dệt thảm đẹp,",
+      "canSkip": false
+    },
+    {
+      "id": 85,
+      "start": 517.2,
+      "end": 522.31,
+      "en": "although recently there has been a trend to move into weaving blankets and wood carving.",
+      "vi": "dù gần đây người ta có xu hướng chuyển sang dệt chăn và chạm khắc gỗ.",
+      "canSkip": false
+    },
+    {
+      "id": 86,
+      "start": 522.87,
+      "end": 525.27,
+      "en": "The people are extremely friendly and welcoming.",
+      "vi": "Người dân ở đây cực kỳ thân thiện và mến khách.",
+      "canSkip": false
+    },
+    {
+      "id": 87,
+      "start": 526,
+      "end": 531.6,
+      "en": "We deliberately keep the party small in size to minimize disruption to people and landscape.",
+      "vi": "Chúng tôi cố tình giữ đoàn ít người để hạn chế làm xáo trộn cuộc sống người dân và cảnh quan.",
+      "canSkip": false
+    }
+  ]
+}

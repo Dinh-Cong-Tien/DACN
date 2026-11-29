@@ -1,0 +1,468 @@
+{
+  "id": "B2_How_to_improve_your_memory_short",
+  "title": "B2 How To Improve Your Memory",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b2/B2_How_to_improve_your_memory_short.mp3"
+  },
+  "duration": 288.67,
+  "total": 57,
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.18,
+      "end": 11.98,
+      "en": "I'd like to welcome Charles Long to the studio today. Welcome, Charles.",
+      "vi": "Hôm nay xin chào mừng Charles Long đến với trường quay. Chào anh, Charles.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 12.22,
+      "end": 17.26,
+      "en": "Now, Charles has just published an article in New Science Journal about memorization.",
+      "vi": "Charles vừa đăng một bài trên tạp chí New Science Journal về việc ghi nhớ.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 17.9,
+      "end": 21.18,
+      "en": "It's all about how to make our memory function better.",
+      "vi": "Bài viết nói về cách giúp trí nhớ hoạt động tốt hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 21.98,
+      "end": 27.5,
+      "en": "Charles, exam time is on its way and there'll be lots of teenagers tuning in today.",
+      "vi": "Charles, mùa thi đang đến gần, và hôm nay sẽ có rất nhiều bạn trẻ theo dõi chương trình.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 28.31,
+      "end": 32.23,
+      "en": "Can you give us some advice about improving our ability to memorise?",
+      "vi": "Anh có thể cho mọi người vài lời khuyên để cải thiện khả năng ghi nhớ không?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 32.63,
+      "end": 39.03,
+      "en": "Hello. Yes, of course. I'd like to start by talking about the process of memorization.",
+      "vi": "Xin chào. Vâng, tất nhiên. Tôi muốn bắt đầu bằng việc nói về quá trình ghi nhớ.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 39.83,
+      "end": 45.03,
+      "en": "It's vital that we understand the process if we want to make adjustments to the way we function.",
+      "vi": "Muốn thay đổi cách bộ não hoạt động thì trước hết phải hiểu quá trình này.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 45.51,
+      "end": 47.51,
+      "en": "We all use memory in the same way.",
+      "vi": "Ai trong chúng ta cũng sử dụng trí nhớ theo cùng một cách.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 47.91,
+      "end": 51.23,
+      "en": "It doesn't matter whether you're a student revising for your finals",
+      "vi": "Dù bạn là học sinh đang ôn thi cuối kỳ,",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 51.3,
+      "end": 57.03,
+      "en": "or an adult standing in the aisle of a supermarket trying to recall a particular item from a grocery list.",
+      "vi": "hay người lớn đứng giữa siêu thị cố nhớ xem trong danh sách cần mua món gì.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 57.91,
+      "end": 61.1,
+      "en": "Yes, I'm afraid that's me. I always forget to take my list.",
+      "vi": "Vâng, tôi e đó chính là tôi. Tôi lúc nào cũng quên mang danh sách.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 61.21,
+      "end": 68.1,
+      "en": "You and thousands of other people too, Mary. We learn to use our memory when we are still at nursery school.",
+      "vi": "Chị và hàng nghìn người khác nữa, Mary ạ. Chúng ta học cách dùng trí nhớ từ khi còn học mẫu giáo.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 68.2,
+      "end": 72.85,
+      "en": "Young children are naturally very good at working out how to remember things.",
+      "vi": "Trẻ nhỏ vốn rất giỏi tự tìm ra cách để nhớ mọi thứ.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 73.25,
+      "end": 79.49,
+      "en": "The tips I'm going to share today are based on the things we used to do to help us remember when we were children.",
+      "vi": "Những mẹo tôi chia sẻ hôm nay dựa trên những gì chúng ta từng làm để ghi nhớ khi còn bé.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 80.21,
+      "end": 83.81,
+      "en": "The process of memorization occurs in two distinct forms.",
+      "vi": "Quá trình ghi nhớ diễn ra dưới hai dạng riêng biệt.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 84.13,
+      "end": 85.25,
+      "en": "Do you know what they are?",
+      "vi": "Chị có biết đó là gì không?",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 86.31,
+      "end": 92.79,
+      "en": "Are they long term memory and short term memory? That's right.",
+      "vi": "Có phải là trí nhớ dài hạn và trí nhớ ngắn hạn không? Đúng vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 93.59,
+      "end": 96.23,
+      "en": "But these aren't completely separate concepts.",
+      "vi": "Nhưng đây không phải là hai khái niệm hoàn toàn tách rời.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 96.55,
+      "end": 101.9,
+      "en": "We use a combination of both types of memory when we want to formulate our thoughts and recall information,",
+      "vi": "Ta kết hợp cả hai loại trí nhớ khi sắp xếp suy nghĩ và nhớ lại thông tin,",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 102,
+      "end": 106.39,
+      "en": "whether we're trying to remember something from a decade ago or just an hour earlier.",
+      "vi": "dù là nhớ chuyện từ mười năm trước hay chỉ mới một tiếng trước.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 107.67,
+      "end": 111.51,
+      "en": "So what tips have you got for improving the quality of our memory?",
+      "vi": "Vậy anh có mẹo gì để cải thiện trí nhớ không?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 111.8,
+      "end": 116.2,
+      "en": "Right, let's start with association. Association?",
+      "vi": "Được, hãy bắt đầu với liên tưởng. Liên tưởng ư?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 116.3,
+      "end": 121.7,
+      "en": "Yes, we can use word association to remember an idea or a concept.",
+      "vi": "Vâng, ta có thể dùng liên tưởng từ ngữ để nhớ một ý hay một khái niệm.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 121.94,
+      "end": 126.5,
+      "en": "This means choosing a word or phrase you associate with what you are trying to remember.",
+      "vi": "Tức là chọn một từ hoặc cụm từ mà bạn liên tưởng tới điều mình đang cần nhớ.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 127.06,
+      "end": 132.3,
+      "en": "The word needs to be something familiar that you come into contact with on a daily basis.",
+      "vi": "Từ đó phải là thứ quen thuộc mà bạn gặp hằng ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 132.4,
+      "end": 137.7,
+      "en": "So, for example, you can use the name of your pet dog to remember a scientific equation.",
+      "vi": "Ví dụ, bạn có thể dùng tên chú chó cưng để nhớ một phương trình khoa học.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 138.26,
+      "end": 146.5,
+      "en": "Try it. Read the equation a few times and then say your dog's name again and again later in your science exam.",
+      "vi": "Thử xem. Đọc phương trình vài lần, kèm tên chú chó, rồi sau này vào phòng thi môn khoa học, hãy nhẩm đi nhẩm lại tên chú chó.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 146.6,
+      "end": 150.78,
+      "en": "Just recall the name and the whole equation should come back to you.",
+      "vi": "Chỉ cần nhớ ra cái tên là cả phương trình sẽ hiện ra.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 151.34,
+      "end": 154.7,
+      "en": "It sounds too good to be true. What else, Charles?",
+      "vi": "Nghe hay đến mức khó tin. Còn gì nữa không, Charles?",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 155.34,
+      "end": 157.98,
+      "en": "Visualization is another trick we can use.",
+      "vi": "Hình dung là một mẹo khác ta có thể dùng.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 158,
+      "end": 163.8,
+      "en": "So you have to visualise an image that is connected to the thing you need to remember.",
+      "vi": "Bạn hãy hình dung một hình ảnh gắn với thứ mình cần nhớ.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 164.06,
+      "end": 168.5,
+      "en": "For example, if you want to remember the date that the Berlin Wall came down,",
+      "vi": "Ví dụ, nếu muốn nhớ ngày Bức tường Berlin sụp đổ,",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 168.6,
+      "end": 173.7,
+      "en": "you might visualise a picture of wall with the date written on it in graffiti.",
+      "vi": "bạn có thể hình dung một bức tường có ngày tháng được vẽ graffiti lên đó.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 173.96,
+      "end": 177.48,
+      "en": "The image of the wall becomes an important part of what you will remember.",
+      "vi": "Hình ảnh bức tường trở thành một phần quan trọng của điều bạn nhớ.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 177.8,
+      "end": 185.48,
+      "en": "You can use several images in a row to remember things like information in a text or a list of ingredients for a recipe.",
+      "vi": "Bạn có thể dùng một chuỗi hình ảnh để nhớ những thứ như thông tin trong một bài đọc hay danh sách nguyên liệu của một món ăn.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 185.8,
+      "end": 191.5,
+      "en": "Yes, that makes sense. Singing can help with memorisation too. Singing? Yeah.",
+      "vi": "Vâng, hợp lý đấy. Hát cũng giúp ghi nhớ. Hát á? Vâng.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 191.6,
+      "end": 195.2,
+      "en": "So instead of reading a text aloud, you sing it.",
+      "vi": "Tức là thay vì đọc to một đoạn văn, bạn hát nó lên.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 195.4,
+      "end": 200.52,
+      "en": "Singing is one of the most effective and earliest memory tricks that are used for learning new concepts.",
+      "vi": "Hát là một trong những mẹo ghi nhớ hiệu quả nhất và lâu đời nhất được dùng để học những khái niệm mới.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 200.8,
+      "end": 205.54,
+      "en": "I used to sing lists, historical facts and dates. It works.",
+      "vi": "Tôi từng hát các danh sách, sự kiện và mốc lịch sử. Hiệu quả lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 206.42,
+      "end": 209.34,
+      "en": "And did you have to sing aloud in your history exams?",
+      "vi": "Thế anh có phải hát to trong giờ thi lịch sử không?",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 209.4,
+      "end": 215.4,
+      "en": "Not aloud, but I did used to sing in my head and I always got good marks for history.",
+      "vi": "Không hát to, nhưng tôi từng hát thầm trong đầu, và lúc nào môn lịch sử cũng được điểm cao.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 215.7,
+      "end": 219.38,
+      "en": "Well, have you got any more tips for us, Charles?",
+      "vi": "Anh còn mẹo nào nữa cho chúng tôi không, Charles?",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 219.94,
+      "end": 222.26,
+      "en": "Yes, I've saved the best one till last.",
+      "vi": "Có, tôi để dành mẹo hay nhất đến cuối.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 222.66,
+      "end": 226.02,
+      "en": "It's particularly relevant for any students who have tuned in.",
+      "vi": "Nó đặc biệt hữu ích cho các bạn học sinh đang nghe đài.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 226.74,
+      "end": 231.35,
+      "en": "Teach it. Teach it. Teach what?",
+      "vi": "Hãy dạy lại. Dạy lại. Dạy cái gì cơ?",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 231.5,
+      "end": 234.31,
+      "en": "Teach whatever it is that you want to remember.",
+      "vi": "Dạy lại chính những gì bạn muốn nhớ.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 234.4,
+      "end": 239.35,
+      "en": "So if you're studying for an English exam, teach the concepts to someone else.",
+      "vi": "Nếu bạn đang ôn thi tiếng Anh, hãy giảng lại các kiến thức đó cho người khác.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 239.4,
+      "end": 245.8,
+      "en": "It can be a real person, a friend in a study group is ideal. Or it can be a pretend person.",
+      "vi": "Có thể là người thật, lý tưởng nhất là một bạn trong nhóm học. Hoặc có thể là người tưởng tượng.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 246.19,
+      "end": 249.1,
+      "en": "You can just imagine someone is listening to you as you teach.",
+      "vi": "Bạn chỉ cần tưởng tượng có người đang nghe mình giảng.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 249.2,
+      "end": 255.15,
+      "en": "Better still, record yourself teaching and then play back the video to revise the material further.",
+      "vi": "Tốt hơn nữa, hãy quay video lúc mình giảng rồi xem lại để ôn kỹ hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 255.5,
+      "end": 258.75,
+      "en": "That sounds like a great tip or trick.",
+      "vi": "Nghe là một mẹo rất hay.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 258.8,
+      "end": 263.63,
+      "en": "Yes, it really works because in order to teach something, you need to understand it.",
+      "vi": "Vâng, nó thực sự hiệu quả, vì muốn dạy được cho người khác thì bạn phải hiểu.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 263.79,
+      "end": 269.15,
+      "en": "Teaching reinforces the understanding. And although these sound like tricks, they aren't really.",
+      "vi": "Việc giảng lại giúp bạn hiểu sâu hơn. Và dù nghe như mẹo vặt, thật ra không phải vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 269.39,
+      "end": 274.43,
+      "en": "No, no. They are just simple ways that we can train our brains to be more effective.",
+      "vi": "Không, không. Đó chỉ là những cách đơn giản để rèn bộ não hoạt động hiệu quả hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 274.87,
+      "end": 282.6,
+      "en": "By getting into the habit of using word association, visualization, singing, and teaching, our brains develop and work better for us.",
+      "vi": "Khi tập thành thói quen dùng liên tưởng từ ngữ, hình dung, hát và dạy lại, bộ não sẽ phát triển và làm việc tốt hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 282.7,
+      "end": 289,
+      "en": "And of course, that has a knock on effect on our memory and our abilities to recall all kinds of data.",
+      "vi": "Và tất nhiên, điều đó cũng kéo theo trí nhớ và khả năng nhớ lại mọi loại thông tin tốt lên.",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 289.21,
+      "end": 295.85,
+      "en": "Well, thank you very much, Charles. Now I think we've got time for a couple of questions from our listeners.",
+      "vi": "Cảm ơn anh rất nhiều, Charles. Giờ tôi nghĩ chúng ta còn thời gian cho vài câu hỏi của thính giả.",
+      "canSkip": false
+    }
+  ]
+}

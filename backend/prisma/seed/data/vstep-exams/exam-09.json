@@ -1,0 +1,622 @@
+{
+  "id": "exam-09",
+  "title": "Đề thi HUST 09",
+  "duration": 172,
+  "date": "2026-05-20",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Why Birds Often Collide with Buildings",
+            "text": "<p>Every year, a very large number of birds die after flying into windows. In the United States alone, some scientists estimate that hundreds of millions of birds are killed by buildings annually, and the problem exists in cities all over the world. Most of these birds are small songbirds, and many of them are on long journeys between their summer and winter homes. Windows cause far more deaths than many people expect. In this article, we explain why birds hit buildings and what people can do to help.</p><p>The main problem is glass, which birds cannot recognise as a solid object. Windows reflect trees, sky, and clouds, so a bird may try to fly into the picture it sees. Glass that is <strong>transparent</strong> is also dangerous, because a bird can see plants or sky through a window on the other side of a room and flies straight toward them. Even a small house window can be deadly if it reflects a garden or a tree. Birds did not evolve with glass, so they have no natural way to learn that it is a danger.</p><p>Artificial light at night is another serious danger for birds. Many small birds migrate at night, and scientists believe that the stars and the Earth's magnetic field help to guide the journey. Tall buildings with <strong>dazzling</strong> lights can confuse birds that are flying over a city, and <strong>they</strong> may circle around the lights until they are exhausted. Bad weather makes the problem worse, because low clouds push the birds closer to the ground and the lights seem even brighter. Some cities now ask owners to switch off lights during migration seasons.</p><p>Fortunately, there are several simple solutions that can save many birds each year. Designers can use glass with patterns, lines, or dots, because birds avoid surfaces where they can see a clear pattern and understand that something solid is there. Research suggests that marks placed only a few centimetres apart work much better than a few large stickers. Some new buildings also use screens, nets, or glass that reflects less light. These changes are usually cheap when they are planned from the start. Cities such as Toronto and Chicago have introduced programmes to reduce lighting at night during migration.</p><p>Ordinary people can also help to protect birds in their own homes and workplaces. At home, you can put stickers or thin lines on large windows, close the curtains at night, and keep bird feeders either very close to the glass or more than ten metres away. If you find a bird that has hit a window, do not give it food or water; place it in a small box in a quiet, dark place and call a local wildlife centre. Schools and offices can also change their lights. Small actions like these can save many lives.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi đọc hiểu về chủ đề chim bay va vào cửa kính, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và phần kết luận để nắm mạch thông tin: đoạn 1 giới thiệu tình trạng chim chết do va vào cửa kính; các đoạn thân bài giải thích nguyên nhân do kính phản chiếu, kính trong suốt và ánh sáng nhân tạo ban đêm; các đoạn tiếp theo nêu giải pháp cho nhà thiết kế và người dân, cùng với cách xử lý khi gặp chim bị thương. Do đó, phương án đúng phải bao quát trọn vẹn việc chim va vào tòa nhà do kính và ánh sáng, nhưng các thay đổi đơn giản có thể giúp ích.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7, R1Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện:<ul><li>Với <b>R1Q2</b>, quét từ khóa \"reflect trees\" ở đoạn 2 để xác định chim bay vào cửa kính vì chúng nghĩ hình phản chiếu là thật (They think the reflection is real).</li><li>Với <b>R1Q4</b>, quét từ khóa \"guide migrating birds at night\" ở đoạn 3 để tìm thông tin các ngôi sao và từ trường Trái Đất giúp định hướng hành trình (The stars and the Earth's magnetic field).</li><li>Với <b>R1Q7</b>, quét từ khóa \"designers use\" ở đoạn 4 để xác định nhà thiết kế có thể sử dụng kính có hoa văn, đường kẻ hoặc chấm bi (Glass with patterns, lines, or dots).</li><li>Với <b>R1Q8</b>, quét từ khóa \"NOT suggested\" ở đoạn 5 đối soát các gợi ý thực tế (đóng rèm cửa lớn, dán sticker, gọi trung tâm động vật hoang dã) với phương án hoàn toàn sai lệch là cho chim bị thương ăn và uống nước.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"transparent\"</strong> ở đoạn 2 đi kèm với việc chim nhìn xuyên qua cửa sổ sang phòng bên kia, đồng nghĩa với dễ nhìn xuyên qua (easy to see through).</li><li>Với <b>R1Q5</b>, từ <strong>\"dazzling\"</strong> ở đoạn 3 mô tả ánh sáng rực rỡ từ các tòa nhà cao tầng làm chim bối rối, mang nghĩa cực kỳ sáng chói (extremely bright).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Tập trung vào đại từ nhân xưng <strong>\"they\"</strong> ở đoạn 3. Áp dụng quy tắc đọc ngược lại: câu trước và câu này nhắc đến những chú chim di cư bay qua thành phố bị ánh sáng làm lóa mắt và chúng có thể lượn quanh ánh sáng cho đến khi kiệt sức. Do đó, \"they\" quy chiếu thẳng đến loài chim (Birds).</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ các đoạn 4 và 5 về các giải pháp mà nhà thiết kế và người dân bình thường có thể thực hiện để ngăn chặn các vụ va chạm. Từ đó suy luận hợp lý rằng nhiều vụ va chạm có thể được ngăn chặn bởi các nhà thiết kế và những người bình thường.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi tra cứu thông tin trực tiếp (Chi tiết, Từ vựng, Quy chiếu) bằng cách quét từ khóa nhanh. Sau đó, kết hợp toàn bộ bức tranh nội dung bài đọc để hoàn thành chính xác các câu hỏi suy luận, ý chính và mục đích tác giả.</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Most birds die because they become too old for long journeys",
+                "Cats cause more bird deaths than windows in every large city",
+                "Only tall skyscrapers are dangerous, and small houses are completely safe",
+                "Birds hit buildings because of glass and light, but simple changes help"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do birds fly into windows that reflect trees?</span>",
+              "options": [
+                "They want to eat the insects inside",
+                "Their eyes cannot see colours near glass",
+                "They think the reflection is real",
+                "Builders paint windows to look like sky"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"transparent\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "easy to see through",
+                "hard to keep clean",
+                "very expensive to make",
+                "quite difficult to break"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what may help to guide migrating birds at night?</span>",
+              "options": [
+                "The sound of cars and trains below",
+                "The stars and the Earth's magnetic field",
+                "Bright street lamps along every main road",
+                "The warm air rising from large cities today"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"dazzling\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "quite old-fashioned",
+                "completely silent",
+                "slightly colourful",
+                "extremely bright"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"they\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "Birds",
+                "Cities",
+                "Clouds",
+                "Lights"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what can designers use to make glass safer?</span>",
+              "options": [
+                "Windows that are much larger than before",
+                "Thick curtains made of heavy coloured cloth",
+                "Glass with patterns, lines, or dots",
+                "Mirrors fixed on every single outside wall"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> suggested?</span>",
+              "options": [
+                "Closing the curtains on large windows at night",
+                "Giving the injured bird food and water",
+                "Putting stickers or thin lines on large windows",
+                "Calling a local wildlife centre for some help"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4 and 5 about bird collisions?</span>",
+              "options": [
+                "Many collisions could be prevented by designers and by ordinary people",
+                "Birds eventually learn to avoid glass whenever windows stay spotless",
+                "Only trained scientists can do anything worthwhile for injured birds",
+                "Cities must permanently switch off every single light everywhere nearby"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To persuade readers to build much larger windows in every school building",
+                "To describe the migration routes of all bird species in Asia",
+                "To compare the flying speed of different birds in many large cities",
+                "To explain why birds hit buildings and how people can help"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Global Success of Li Ziqi on YouTube",
+            "text": "<p>Few people could have predicted that a woman cooking and weaving in a remote Sichuan village would become one of the most recognisable faces on the internet. Yet Li Ziqi, whose YouTube channel has attracted tens of millions of subscribers, has done exactly that, and her videos have been watched in countries where few viewers speak Chinese. This essay considers how a creator with little dialogue achieved such global success. It also asks what her story reveals about the habits of online audiences.</p><p>Li Ziqi was born in 1990 in Pingwu County, Sichuan, and began posting videos on a Chinese platform called Meipai in 2015. A clip about making peach wine reportedly attracted the attention of a video-platform executive in 2016, who promoted it on the front page, and her audience grew rapidly over the following months. She uploaded her first YouTube video, in which she made a dress from grape skins, in 2017.</p><p>The most distinctive feature of her channel is its unhurried and deliberately quiet atmosphere. Each video follows a task from beginning to end, whether it is harvesting rice, making soy sauce, or constructing a bamboo sofa. The footage is filmed in a <strong>serene</strong> style, with natural light, birdsong, and the sounds of chopping and sizzling taking the place of commentary. There is almost no spoken narration, and videos typically last between five and twenty minutes, which gives them a rhythm closer to meditation than to a conventional cooking programme.</p><p>Several factors explain why such quiet films travel so well. Because they depend on images and sound rather than language, they require little translation, and viewers in many different countries, including many who do not speak Chinese, have left admiring comments. Their themes, such as seasonal food, handmade objects, and family meals, are also universal. In February 2021, Guinness World Records recognised the channel for having the most subscribers for a Chinese-language channel on YouTube.</p><p>Her popularity soon acquired a commercial dimension that was not without controversy. In 2018 she launched a food brand on the online marketplace Tmall, and in 2020 she founded a factory in Liuzhou to produce luosifen, a river-snail rice noodle dish. Critics, however, have raised questions. Some argue that the films present an <strong>idealised</strong> view of rural life, omitting the hardship that many villagers experience, while others debate whether her success amounts to soft power.</p><p>In July 2021, the channel fell silent, leaving millions of followers waiting for news. Reports linked the pause to a legal dispute with her business partners, and Li Ziqi later sued one of them, reportedly because <strong>she</strong> did not want her work over-commercialised. After more than three years without new videos, she returned in November 2024, and her comeback attracted widespread attention.</p><p>Whatever one's view of her business choices, Li Ziqi's success demonstrates that online audiences are not always drawn to noise, speed, and spectacle. A patient, visually rich film about making a simple meal can cross borders more easily than a heavily scripted production, because it appeals to shared human interests in food, craft, and home. Her story also shows how fragile a creator's independence can be when commercial interests grow.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi đọc hiểu về hiện tượng truyền thông của Lý Tử Thất, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và phần kết luận để nắm mạch thông tin: đoạn 1 giới thiệu về các video điền viên tĩnh lặng thu hút khán giả toàn cầu của Lý Tử Thất và những tranh cãi khi thành công; các đoạn thân bài mô tả nội dung video đầu tay, không gian thanh bình, phương thức truyền tải không cần ngôn ngữ, những tranh luận về hình ảnh lý tưởng hóa và sự thương mại hóa, cũng như vụ tranh chấp pháp lý và sự trở lại của cô. Do đó, phương án đúng phải bao quát trọn vẹn hành trình thành công toàn cầu của một nhà sáng tạo nội dung điền viên yên bình.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7, R2Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện:<ul><li>Với <b>R2Q2</b>, quét từ khóa \"first YouTube video\" ở đoạn 2 để xác định chủ đề video đầu tiên của cô là may một chiếc váy từ vỏ nho tươi (Sewing a dress from fresh grape skins).</li><li>Với <b>R2Q4</b>, quét từ khóa \"little translation\" ở đoạn 4 để tìm lý do video không cần nhiều bản dịch vì dựa vào hình ảnh và âm thanh thay vì ngôn ngữ (They rely on images and sound, not language).</li><li>Với <b>R2Q7</b>, quét từ khóa \"pause\" ở đoạn 6 để xác định nguyên nhân tạm dừng video được các báo cáo liên kết với tranh chấp pháp lý với các đối tác kinh doanh (A legal dispute with her business partners).</li><li>With <b>R2Q8</b>, quét từ khóa \"NOT mentioned\" ở đoạn 5 đốiorsk các thông tin thực tế (thương hiệu thực phẩm trên Tmall, nhà máy mì ốc cay luosifen ở Liễu Châu, tranh luận về sức mạnh mềm) với phương án hoàn toàn không xuất hiện là kế hoạch mở nhà hàng trên khắp châu Âu.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <strong>\"serene\"</strong> ở đoạn 3 miêu tả không khí tĩnh lặng, yên ả của vùng nông thôn trong các thước phim, đồng nghĩa với bình yên, tĩnh lặng (calm and peaceful).</li><li>Với <b>R2Q5</b>, từ <strong>\"idealised\"</strong> ở đoạn 5 dùng để chỉ góc nhìn lý tưởng hóa, hoàn hảo hóa cuộc sống nông thôn vốn không thực tế, mang nghĩa hoàn hảo một cách phi thực tế (unrealistically perfect).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung vào đại từ nhân xưng <strong>\"she\"</strong> ở đoạn 6. Áp dụng quy tắc đọc ngược lại: câu trước và câu này nhắc đến việc Lý Tử Thất giải quyết các vấn đề pháp lý trước khi cô ấy có thể quay trở lại sản xuất video. Do đó, \"she\" quy chiếu thẳng đến Lý Tử Thất (Li Ziqi).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 về sự phát triển thương mại, xung đột lợi ích kinh doanh và việc duy trì tính độc lập sáng tạo của Lý Tử Thất. Từ đó suy luận hợp lý rằng thành công thương mại đôi khi có thể mâu thuẫn với mong muốn bảo vệ tính độc lập sáng tạo của người sáng tạo.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi tra cứu thông tin trực tiếp (Chi tiết, Từ vựng, Quy chiếu) bằng cách quét từ khóa nhanh. Sau đó, kết hợp toàn bộ bức tranh nội dung bài đọc để hoàn thành chính xác các câu hỏi suy luận, ý chính và mục đích tác giả.</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Chinese cooking programmes are generally more popular abroad than at home",
+                "Li Ziqi's quiet rural films became globally popular, though success brought controversy",
+                "Li Ziqi became famous only because she used expensive filming equipment",
+                "Online audiences strongly prefer fast, noisy videos with constant spoken commentary"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what was the subject of her first YouTube video?</span>",
+              "options": [
+                "Building a wooden bed from old bamboo poles",
+                "Cooking a large meal for forty village guests",
+                "Fermenting soy sauce in clay jars for months",
+                "Sewing a dress from fresh grape skins"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"serene\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "calm and peaceful",
+                "noisy and chaotic",
+                "bright and colourful",
+                "fast and exciting"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do the videos require little translation?</span>",
+              "options": [
+                "Viewers watch them only with the sound off",
+                "Most foreign viewers already study Chinese at school",
+                "They rely on images and sound, not language",
+                "Each video begins with a long written summary page"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"idealised\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "excessively technical",
+                "needlessly expensive",
+                "gradually forgotten",
+                "unrealistically perfect"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"she\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "Li Ziqi",
+                "A critic",
+                "A banker",
+                "A buyer"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did reports link the pause to?</span>",
+              "options": [
+                "A serious illness that affected her whole family",
+                "A legal dispute with her business partners",
+                "A government ban on all foreign video platforms",
+                "A decision to study at a university abroad"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "A food brand first launched on Tmall",
+                "A luosifen factory first built in Liuzhou",
+                "Plans to open restaurants across Europe",
+                "Debate over whether success is soft power"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about Li Ziqi's career?</span>",
+              "options": [
+                "Commercial success can conflict with a creator's wish to protect creative independence",
+                "Her popularity ended completely because viewers lost interest in rural life",
+                "Every successful creator who builds a large brand eventually loses control",
+                "The Chinese government eventually forced her to stop making any videos"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To advertise the food products sold by Li Ziqi's online shop",
+                "To argue that Chinese social media platforms should be banned entirely",
+                "To teach readers the traditional methods of making peach wine at home",
+                "To explain how a quiet rural creator won a global audience"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Expanding Role of Technology in Modern Education",
+            "text": "<p>Over the past two decades, digital technology has moved from the margins of the classroom to its centre. Interactive whiteboards, tablets, learning platforms, and, more recently, artificial intelligence now shape how lessons are planned, delivered, and assessed. This essay examines the benefits that these tools promise, the problems they create, and the conditions under which they are most likely to improve learning.</p><p>Few teachers today could manage without some form of technology, and for many it has become <strong>indispensable</strong>. Online platforms allow materials to be shared instantly, homework to be marked automatically, and parents to follow their children's progress without attending meetings. Digital libraries and recorded lectures also give pupils access to material that no single school could afford to stock. During school closures, video lessons also kept millions of pupils in contact with their teachers, even though the quality of that contact varied considerably between households and regions.</p><p>Adaptive software can adjust the difficulty of exercises according to each learner's performance. <strong>[1]</strong> A pupil who answers correctly is moved on to harder material almost immediately. <strong>[2]</strong> One who struggles is given simpler explanations and extra practice before the programme allows further progress, a process that can continue until the underlying misunderstanding has been resolved. <strong>[3]</strong> Teachers are therefore free to concentrate on discussion, creative projects, and pupils who need personal encouragement. <strong>[4]</strong> Evidence for the resulting learning gains is encouraging, although it varies with how the tools are used.</p><p>However, the benefits are not shared equally across all schools and communities. Pupils from poorer households may lack a reliable device or a stable internet connection, which places them at a clear disadvantage when lessons and homework move online. Rural schools in particular often struggle with both problems. A teacher in an under-resourced school may find that <strong>her</strong> training has not kept pace with the software she is expected to use, and the equipment is then used only for routine tasks.</p><p>Distraction is a second and equally serious concern. Studies suggest that pupils with phones within reach tend to concentrate less well. Notifications can interrupt even the most carefully planned lesson, and some teachers report that classes spend more time managing devices than discussing ideas. Privacy raises further difficulties, because educational platforms collect large quantities of data about pupils' behaviour and attainment, and parents are rarely told clearly how that information is stored or shared with commercial companies.</p><p>Generative artificial intelligence has intensified these debates in a remarkably short period of time. A student can now obtain a fluent essay in seconds, which tempts some to submit work they have not written and others to rely on summaries giving only a <strong>superficial</strong> grasp of a subject. Some schools have responded with bans, whereas others are redesigning assessments around oral discussion and supervised writing.</p><p>Technology is therefore neither a cure nor a threat in itself. Its value depends on teacher training, equal access, clear rules on data and artificial intelligence, and a willingness to judge each tool by what pupils actually learn rather than by how modern it looks. Schools that treat devices as a means to better teaching, not as an end, will probably benefit most.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi đọc hiểu về chủ đề công nghệ giáo dục (EdTech), bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc mở bài và kết bài để nắm mạch thông tin: đoạn 1 giới thiệu vai trò của công nghệ số trong giáo dục; các đoạn thân bài phân tích lợi ích (duy trì liên lạc khi đóng cửa trường, công cụ AI hỗ trợ), các thách thức (quyền riêng tư, thiếu thiết bị, sự xao nhãng) và nhu cầu quản lý cẩn trọng; đoạn cuối đúc kết rằng công nghệ có giá trị nhưng phụ thuộc vào cách trường học kiểm soát rủi ro. Do đó, phương án đúng phải bao quát trọn vẹn việc công nghệ cải thiện việc dạy học nhưng cần quản lý cẩn thận các vấn đề tiếp cận, sự xao nhãng và lạm dụng.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện:<ul><li>Với <b>R3Q2</b>, quét từ khóa \"school closures\" ở đoạn 2 để xác định các bài học qua video giúp duy trì liên lạc giữa học sinh và giáo viên (Contact between pupils and teachers was maintained).</li><li>Với <b>R3Q5</b>, quét từ khóa \"privacy\" ở đoạn 5 để tìm mối quan ngại về quyền riêng tư là phụ huynh hiếm khi được thông báo về cách xử lý dữ liệu học sinh (Parents are rarely told how pupil data is handled).</li><li>Với <b>R3Q8</b>, quét từ khóa \"NOT mentioned\" ở đoạn 4 đối soát các chi tiết thực tế (thiếu thiết bị/kết nối, đào tạo giáo viên chậm hơn phần mềm, thiết bị dùng cho việc thường ngày) với phương án hoàn toàn không xuất hiện là phát miễn phí máy tính xách tay cho mọi học sinh trên toàn quốc.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <strong>\"indispensable\"</strong> ở đoạn 2 mô tả tầm quan trọng của các công cụ kỹ thuật số trong thời kỳ đại dịch, đồng nghĩa với thiết yếu (essential).</li><li>Với <b>R3Q7</b>, từ <strong>\"superficial\"</strong> ở đoạn 6 miêu tả cách học sinh sử dụng công nghệ chỉ lướt qua bề mặt mà không suy nghĩ sâu sắc, mang nghĩa nông cạn, bề ngoài (shallow).</li></ul></li><li><b>Dạng câu hỏi Chèn câu (Sentence Insertion - R3Q4):</b> Đọc kỹ câu cần chèn đề cập đến việc \"cả hai phản hồi đều diễn ra trong vài giây, điều mà không giáo viên đơn lẻ nào có thể đạt được với ba mươi học sinh cùng lúc\". Cần tìm vị trí ngay sau khi tác giả bàn về tính năng phản hồi tức thì của trợ lý AI dành cho học sinh (tức vị trí <b>[3]</b> trong đoạn văn nói về AI).</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Tập trung vào đại từ nhân xưng <strong>\"her\"</strong> ở đoạn 4. Áp dụng quy tắc đọc ngược lại: câu này nhắc đến một nữ giáo viên (teacher) đang cố gắng thích ứng với phần mềm mới. Do đó, \"her\" quy chiếu thẳng đến giáo viên (The teacher).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 về những rủi ro của công nghệ giáo dục (quyền riêng tư, sự xao nhãng, hiệu quả nông cạn) cùng với nhận định rằng giá trị của công nghệ phụ thuộc vào cách trường học quản lý rủi ro. Từ đó suy luận hợp lý rằng giá trị của công nghệ phụ thuộc vào cách nhà trường quản lý các rủi ro và cách sử dụng của nó.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi tra cứu thông tin trực tiếp (Chi tiết, Từ vựng, Quy chiếu) bằng cách quét từ khóa nhanh. Sau đó, kết hợp toàn bộ bức tranh nội dung bài đọc để hoàn thành chính xác các câu hỏi chèn câu, suy luận và ý chính tổng quan.</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Digital tools have already replaced teachers in most schools worldwide",
+                "Technology can improve teaching, but access, distraction, and misuse require careful management",
+                "Artificial intelligence has now solved nearly every problem facing modern classrooms",
+                "Schools should ban phones because pupils learn nothing from online platforms"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did video lessons achieve during school closures?</span>",
+              "options": [
+                "Contact between pupils and teachers was maintained",
+                "All households obtained exactly the same quality of support",
+                "Homework and examinations were permanently abolished across many regions",
+                "Parents replaced teachers as the main source of instruction"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"indispensable\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "expensive",
+                "unfamiliar",
+                "temporary",
+                "essential"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Both responses occur within seconds, something no single teacher could achieve with thirty pupils at once.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what concern is raised about privacy?</span>",
+              "options": [
+                "Parents are rarely told how pupil data is handled",
+                "Teachers sometimes sell pupils' test results to universities each year",
+                "Pupils refuse to share their passwords with any teacher",
+                "Devices overheat when too much information is stored"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"her\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "The pupil",
+                "A parent",
+                "The inspector",
+                "The teacher"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"superficial\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "accurate",
+                "shallow",
+                "lengthy",
+                "practical"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Pupils lacking a reliable device or stable connection",
+                "Teacher training that falls behind the available software",
+                "Free laptops supplied to every pupil nationwide",
+                "Equipment used mainly for routine classroom tasks only"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about educational technology?</span>",
+              "options": [
+                "Banning every device would immediately improve both concentration and privacy",
+                "Artificial intelligence will eventually make human teachers entirely unnecessary in schools",
+                "Pupils using technology always learn faster than classmates without it",
+                "Its value depends on how carefully schools manage its risks and uses"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To assess the benefits and risks of educational technology",
+                "To persuade governments to abolish all homework in secondary schools",
+                "To advertise new software products for primary school teachers",
+                "To describe the history of the printed textbook"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Remarkable Bite Forces of Powerful Animals",
+            "text": "<p>Few spectacles in nature are as dramatic as an animal closing its jaws around prey, and the question of which creature bites hardest has fascinated naturalists for generations. The answer, however, depends on what is being measured, how the measurement is made, and whether size is taken into account. This article compares several celebrated biters and explains why the popular rankings should be treated with caution.</p><p>Bite force is usually expressed in newtons, or sometimes in pounds per square inch, and it is measured by persuading an animal to bite a sensor. With captive animals this can be done using a bar fitted with a force meter, whereas with wild or dangerous species researchers often rely on indirect estimates derived from skull shape and muscle size. Each method carries its own uncertainties. The <strong>prodigious</strong> figures that appear in headlines should therefore be read as approximations rather than as exact records.</p><p>Measurements from captive saltwater crocodiles in Australia produced a figure of roughly sixteen thousand newtons, which is far greater than anything recorded for other living animals. <strong>[1]</strong> The effort involved explains why comparable studies of other large reptiles remain rare. <strong>[2]</strong> Great white sharks are often credited with similar power, although their figures come from computer models rather than live measurements and remain debated. <strong>[3]</strong> Crocodilians nonetheless use this strength mainly to hold struggling prey, because their conical teeth are suited to gripping rather than slicing. <strong>[4]</strong> Their jaw-opening muscles are comparatively weak, so a determined adult can reportedly keep a crocodile's mouth shut with little more than tape.</p><p>Among mammals, spotted hyenas, jaguars, and hippopotamuses are often cited as exceptional biters. A hyena can crush the thick bones of its kills, which gives it access to marrow that rival scavengers cannot reach, whereas a jaguar is reported to pierce turtle shells and the skulls of caimans. Humans, by comparison, bite weakly, with typical figures of a few hundred newtons, although our teeth and diet make strong jaws largely unnecessary. Such differences reflect diet as much as body size.</p><p>Absolute force favours large animals, so scientists often compare bite force relative to body size. A zoologist who adopts this approach will reach conclusions that differ from those of colleagues who rank species by raw force, and <strong>his</strong> list of champions may look surprising. By such measures, the Tasmanian devil, a marsupial weighing less than ten kilograms, is often described as having one of the strongest bites of any living mammal for its size.</p><p>Comparisons across species are further complicated by differences in the methods that researchers use. A measurement taken at the tip of the jaws differs from one taken at the back teeth, and an animal that is calm, hungry, or frightened may bite with a different intensity each time. Captive animals, moreover, may not behave as their wild counterparts would. Rankings that treat every figure as directly comparable therefore rest on <strong>tenuous</strong> foundations, and several widely quoted numbers have been revised as techniques improved.</p><p>The record for the most powerful bite therefore depends on the question asked. Saltwater crocodiles probably lead in absolute force among animals that have been measured directly, while smaller species may deserve recognition for their strength relative to body size. Future studies using standard methods may change the rankings again. What the figures ultimately show is not a single champion but the diversity of solutions that evolution has produced for the simple problem of getting food into the mouth.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi đọc hiểu về chủ đề lực cắn của động vật (bite force), bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và phần kết luận để nắm mạch thông tin: đoạn 1 giới thiệu những tuyên bố phóng đại về lực cắn; các đoạn thân bài thảo luận về phương pháp đo lường (thanh cảm biến, hình dáng hộp sọ), lực cắn của cá sấu, linh cẩu, quỷ Tasmania, và các thách thức khi xếp hạng; đoạn cuối đúc kết rằng các tuyên bố về lực cắn phụ thuộc rất nhiều vào cách xác định định nghĩa và phương pháp so sánh. Do đó, phương án đúng phải bao quát trọn vẹn việc so sánh lực cắn đòi hỏi phải chú ý đến phương pháp và kích thước cơ thể.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện:<ul><li>Với <b>R4Q2</b>, quét từ khóa \"wild or dangerous species\" ở đoạn 2 để xác định cách các nhà nghiên cứu ước tính lực cắn từ hình dạng hộp sọ và kích thước cơ bắp (From skull shape and muscle size).</li><li>Với <b>R4Q5</b>, quét từ khóa \"hyena's bite\" ở đoạn 4 để tìm lợi ích giúp linh cẩu tiếp cận tủy xương mà các loài ăn xác thối khác không thể với tới (Access to marrow that rival scavengers cannot reach).</li><li>Với <b>R4Q8</b>, quét từ khóa \"NOT stated\" ở đoạn 3 đối soát các thông tin thực tế về loài cá sấu (dùng lực để giữ con mồi, răng hình nón để kẹp, lực cắn nuôi nhốt khoảng 16.000 Newton) với phương án hoàn toàn sai lệch là hàm của chúng mở mạnh hơn khi đóng (Their jaws open more powerfully than they close).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <strong>\"prodigious\"</strong> ở đoạn 2 mô tả lực cắn khổng lồ của một số loài động vật, đồng nghĩa với to lớn, khổng lồ (immense).</li><li>Với <b>R4Q7</b>, từ <strong>\"tenuous\"</strong> ở đoạn 6 miêu tả những tuyên bố hoặc bằng chứng mỏng manh, thiếu vững chắc, mang nghĩa yếu và ít được hỗ trợ (weak and poorly supported).</li></ul></li><li><b>Dạng câu hỏi Chèn câu (Sentence Insertion - R4Q4):</b> Đọc kỹ câu cần chèn đề cập đến việc \"một con số như vậy, xấp xỉ trọng lượng của một chiếc xe hơi nhỏ, chỉ thu được với rất nhiều khó khăn\". Cần tìm vị trí ngay sau khi tác giả đề cập đến con số lực cắn kỷ lục tính bằng Newton (tức vị trí <b>[1]</b> ngay sau khi nêu con số lực cắn của cá sấu trong phòng thí nghiệm).</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Tập trung vào đại từ sở hữu <strong>\"his\"</strong> ở đoạn 5. Áp dụng quy tắc đọc ngược lại: câu này nhắc đến các thí nghiệm đo lường lực cắn của một nhà động vật học (zoologist) cụ thể đối với loài quỷ Tasmania. Do đó, \"his\" quy chiếu thẳng đến nhà động vật học (The zoologist).</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 về các bảng xếp hạng lực cắn và lý do tại sao chúng có thể thay đổi tùy thuộc vào tỷ trọng cơ thể hoặc phương pháp đo. Từ đó suy luận hợp lý rằng các tuyên bố về loài cắn mạnh nhất phụ thuộc rất nhiều vào cách định nghĩa các tiêu chí so sánh.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi tra cứu thông tin trực tiếp (Chi tiết, Từ vựng, Quy chiếu) bằng cách quét từ khóa nhanh. Sau đó, kết hợp toàn bộ bức tranh nội dung bài đọc để hoàn thành chính xác các câu hỏi chèn câu, suy luận và ý chính tổng quan.</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Crocodiles bite so hard that no other animal deserves any comparison",
+                "Humans have the weakest bite of all mammals living today",
+                "Fair comparison of bite forces requires attention to methods and body size",
+                "Sharks and hyenas bite harder than every reptile ever measured"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do researchers often estimate bite force in wild or dangerous species?</span>",
+              "options": [
+                "Trained animals bite sensor bars on command",
+                "By counting the teeth found in fossil jaws",
+                "Sound recordings made as the jaws close",
+                "From skull shape and muscle size"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"prodigious\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "modest",
+                "immense",
+                "ordinary",
+                "uncertain"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a figure, which approximates the weight of a small car, was obtained only with great difficulty.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what advantage does a hyena's bite give it?</span>",
+              "options": [
+                "The ability to pierce thick turtle shells with ease",
+                "Freedom from competition with every other large predator",
+                "Faster running speed across open grassland plains",
+                "Access to marrow that rival scavengers cannot reach"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"his\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "A colleague",
+                "The devil",
+                "The zoologist",
+                "A hyena"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"tenuous\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "weak and poorly supported",
+                "heavy and widely accepted",
+                "ancient and rarely changed",
+                "narrow and carefully tested"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> stated about crocodilians?</span>",
+              "options": [
+                "They use their strength mainly to hold struggling prey",
+                "Their jaws open more powerfully than they close",
+                "Their conical teeth are better suited to gripping than slicing",
+                "Captive animals produced a figure of roughly sixteen thousand newtons"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about bite-force rankings?</span>",
+              "options": [
+                "Larger animals can always be assumed to have stronger bites",
+                "Tasmanian devils are stronger than crocodiles in every possible respect",
+                "Claims about the strongest biter depend heavily on how comparisons are defined",
+                "Scientists have given up trying to measure bite forces accurately"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To convince readers that crocodiles should be protected from hunters everywhere",
+                "To describe how zoos train animals to bite measuring equipment",
+                "To recommend a standard method for ranking dental health",
+                "To explain why rankings of bite force need careful interpretation"
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email invitation from your friend, Lisa.</p> She invited you to attend her wedding party next month.",
+          "content": "<p class='mb-1'>Lisa is preparing for her wedding ceremony and hopes that all her close friends can join this special event.</p><ul><li>Accept the invitation to the wedding party.</li><li>Express your feelings about the wedding.</li><li>Ask for more information about the event and preparation.</li></ul>",
+          "description": "Write an email responding to Lisa. You should write at least 120 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng Informal Email vì bạn đang viết thư cho một người bạn thân quen.</li><li>Giọng văn cần vui vẻ, tích cực và mang tính thân mật.</li><li>Đề bài yêu cầu bạn thực hiện đủ 3 nhiệm vụ: chấp nhận lời mời, thể hiện cảm xúc về đám cưới và hỏi thêm thông tin liên quan.</li><li>Bạn cần viết tối thiểu 120 từ nhưng nên viết khoảng 140–170 từ để phát triển ý tốt hơn.</li><li>Không nên viết quá ngắn hoặc chỉ trả lời từng ý riêng lẻ.</li><li>Hãy thể hiện sự hào hứng và chân thành để phù hợp với bối cảnh đám cưới.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li>Greeting: Dùng lời chào thân mật như “Dear Lisa,” hoặc “Hi Lisa,”.</li><li>Opening: Cảm ơn bạn đã mời và chúc mừng đám cưới. Ví dụ: “Thank you so much for inviting me to your wedding party. Congratulations!”</li><li>Body đoạn 1: Chấp nhận lời mời và nói bạn rất mong chờ buổi tiệc.</li><li>Body đoạn 2: Thể hiện cảm xúc về đám cưới hoặc tình bạn của hai người.</li><li>Body đoạn 3: Hỏi thêm về thời gian, địa điểm hoặc trang phục cần chuẩn bị.</li><li>Closing: Kết thúc thân thiện như “I can’t wait to celebrate this special day with you.”</li><li>Sign-off: Dùng “Best wishes,”, “Love,” hoặc “Take care,”.</li><li>Mỗi đoạn nên dài khoảng 2–3 câu để bài viết rõ ràng và cân đối.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng hiện tại đơn để diễn tả cảm xúc và hiện tại tiếp diễn hoặc tương lai đơn khi nói về kế hoạch.</li><li>Kết hợp câu đơn và câu phức để tăng điểm Grammar.</li><li>Sử dụng các cụm từ mang cảm xúc tích cực để bài viết tự nhiên hơn.</li><li>Tránh lặp từ “wedding” bằng cách thay thế bằng “ceremony”, “special day”, “celebration”.</li><li>Đưa thêm lời chúc sẽ giúp bài viết chân thật hơn.</li><li>Không cần dùng ngôn ngữ quá học thuật vì đây là thư thân mật.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Wedding ceremony: lễ cưới</li><li>Reception party: tiệc cưới</li><li>Bride and groom: cô dâu và chú rể</li><li>Celebrate together: cùng nhau ăn mừng</li><li>Invitation: lời mời</li><li>Special occasion: dịp đặc biệt</li><li>Congratulations: chúc mừng</li><li>Formal outfit: trang phục trang trọng</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>First of all: trước hết</li><li>Besides: bên cạnh đó</li><li>Moreover: hơn nữa</li><li>As a result: kết quả là</li><li>For example: ví dụ</li><li>Finally: cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li>I am so happy for you: tôi rất vui cho bạn</li><li>I am excited to attend your wedding: tôi rất hào hứng tham dự đám cưới của bạn</li><li>This is such wonderful news: đây thật sự là tin tuyệt vời</li><li>I wish you a happy married life: tôi chúc bạn có cuộc sống hôn nhân hạnh phúc</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Quên chấp nhận lời mời một cách rõ ràng.</li><li>Dùng văn phong quá trang trọng như viết email công việc.</li><li>Không hỏi thêm thông tin như đề yêu cầu.</li><li>Lặp lại nhiều lần từ “happy” hoặc “wedding”.</li><li>Thiếu lời chào hoặc lời kết thư.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra xem đã trả lời đầy đủ 3 gạch đầu dòng chưa.</li><li>Đếm nhanh số lượng từ để chắc chắn trên 120 từ.</li><li>Kiểm tra lỗi chính tả và chia thì.</li><li>Đảm bảo có lời chào đầu thư và kết thúc thư.</li><li>Xem lại xem các ý đã liên kết logic và tự nhiên chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tưởng tượng bạn đang thật sự viết cho một người bạn thân.</li><li>Ưu tiên sự chân thành và tự nhiên hơn là dùng từ quá phức tạp.</li><li>Mỗi ý nên được giải thích ngắn gọn để bài viết không bị quá sơ sài.</li><li>Giữ giọng văn tích cực và thân thiện trong suốt bài.</li><li>Một bài viết rõ ràng, đầy đủ ý và mạch lạc sẽ dễ đạt điểm cao hơn.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "opinion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Nowadays, many people share details about their personal lives on social media platforms such as Facebook, Instagram, and TikTok.</p><p class='mb-1'>Some people believe that this trend helps individuals connect with others and express themselves more freely, while others think it may cause privacy and mental health problems.</p><p class='mb-1'><strong>Do you agree or disagree that sharing personal lives on social media platforms is a positive development?</strong></p>",
+          "description": "Write an essay to an educated reader to give your opinion on whether sharing personal lives on social media platforms is a positive development. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng Opinion Essay vì đề yêu cầu bạn nêu quan điểm đồng ý hoặc không đồng ý.</li><li>Bạn cần thể hiện rõ quan điểm ngay từ mở bài và giữ lập trường nhất quán trong toàn bài.</li><li>Từ khóa quan trọng gồm “sharing personal lives”, “social media platforms” và “positive development”.</li><li>Nếu bạn đồng ý, cần giải thích vì sao việc chia sẻ cuộc sống trên mạng xã hội mang lại lợi ích.</li><li>Bạn vẫn có thể đề cập một vài bất lợi nhỏ nhưng trọng tâm phải hỗ trợ quan điểm chính.</li><li>Bài viết cần ít nhất 250 từ và nên viết khoảng 280–320 từ.</li><li>Tránh viết cân bằng hai phía như Discussion Essay vì sẽ làm mất rõ quan điểm.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li>Introduction: Giới thiệu xu hướng sử dụng mạng xã hội và nêu quan điểm đồng ý hoặc không đồng ý. Ví dụ: “I believe that sharing personal experiences on social media can bring many benefits if people use these platforms responsibly.”</li><li>Body 1: Trình bày lợi ích về kết nối xã hội và giao tiếp.</li><li>Body 2: Trình bày lợi ích về thể hiện bản thân, học hỏi hoặc cơ hội nghề nghiệp.</li><li>Body 3 nếu cần: Thừa nhận một số rủi ro nhưng giải thích rằng chúng có thể được kiểm soát.</li><li>Conclusion: Khẳng định lại quan điểm và tóm tắt các lý do chính.</li><li>Mỗi đoạn thân bài nên có topic sentence rõ ràng.</li><li>Cấu trúc đoạn hiệu quả gồm: Topic sentence → Explanation → Example → Result.</li><li>Ví dụ mở đoạn thân bài: “One major advantage of sharing personal experiences online is that it helps people stay connected.”</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng hiện tại đơn để nói về xu hướng xã hội và quan điểm cá nhân.</li><li>Kết hợp câu phức với although, because, while để tăng độ đa dạng ngữ pháp.</li><li>Đưa ví dụ thực tế liên quan đến Facebook, Instagram hoặc TikTok để tăng tính thuyết phục.</li><li>Tránh lặp lại quá nhiều cụm “social media”.</li><li>Sử dụng cohesive devices để các ý liên kết tự nhiên.</li><li>Mở bài nên có thesis statement rõ ràng thể hiện quan điểm.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Social media platform: nền tảng mạng xã hội</li><li>Online community: cộng đồng trực tuyến</li><li>Self-expression: sự thể hiện bản thân</li><li>Privacy: quyền riêng tư</li><li>Communication skill: kỹ năng giao tiếp</li><li>Digital connection: kết nối kỹ thuật số</li><li>Personal experience: trải nghiệm cá nhân</li><li>Mental health: sức khỏe tinh thần</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>Firstly: đầu tiên</li><li>In addition: ngoài ra</li><li>Moreover: hơn nữa</li><li>However: tuy nhiên</li><li>For instance: ví dụ</li><li>As a result: kết quả là</li><li>In conclusion: kết luận lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li>Posting daily activities online: đăng hoạt động hằng ngày lên mạng</li><li>Sharing personal experiences on the Internet: chia sẻ trải nghiệm cá nhân trên Internet</li><li>Using networking platforms: sử dụng các nền tảng kết nối xã hội</li><li>Publishing personal content online: đăng tải nội dung cá nhân trực tuyến</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li>I strongly believe that…: tôi hoàn toàn tin rằng…</li><li>One clear benefit is that…: một lợi ích rõ ràng là…</li><li>Although there are some risks, the advantages are greater: mặc dù có một số rủi ro nhưng lợi ích lớn hơn</li><li>People should use social media responsibly: mọi người nên sử dụng mạng xã hội có trách nhiệm</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không nêu rõ quan điểm ở mở bài.</li><li>Viết cân bằng hai phía thay vì bảo vệ quan điểm chính.</li><li>Thiếu ví dụ cụ thể cho các luận điểm.</li><li>Lặp lại nhiều lần từ “good” hoặc “social media”.</li><li>Viết đoạn quá dài mà không có cấu trúc rõ ràng.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem quan điểm đã rõ ràng và nhất quán chưa.</li><li>Đảm bảo mỗi đoạn thân bài có topic sentence.</li><li>Đếm số lượng từ để chắc chắn trên 250 từ.</li><li>Kiểm tra lỗi chia thì và chính tả.</li><li>Xem lại xem các ý đã liên kết logic chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Không cần dùng ý tưởng quá phức tạp; điều quan trọng là phát triển ý rõ ràng.</li><li>Hãy giải thích “tại sao” bạn đồng ý hoặc không đồng ý.</li><li>Nên đưa ví dụ gần gũi với cuộc sống hiện đại để tăng tính thuyết phục.</li><li>Ưu tiên sự logic và mạch lạc hơn việc dùng từ quá học thuật.</li><li>Một bài viết rõ ràng, đúng yêu cầu và có lập luận nhất quán sẽ dễ đạt điểm B2.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "telling lies",
+            "a healthy life"
+          ],
+          "questions": [
+            "Do you think telling lies is always wrong? Why or why not?",
+            "Have you ever told a lie to avoid hurting someone's feelings?",
+            "Why do some people tell lies in daily life?",
+            "What do you usually do to stay healthy?",
+            "Do you think young people today have healthy lifestyles?",
+            "How can schools encourage students to live more healthily?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 gồm 6 câu hỏi ngắn trong khoảng 3 phút nhằm đánh giá khả năng giao tiếp tự nhiên và phản xạ tiếng Anh.</li><li><strong>Topic A (Telling Lies):</strong> Các câu hỏi liên quan đến sự trung thực, lời nói dối trong cuộc sống và quan điểm cá nhân về đạo đức.</li><li><strong>Topic B (Healthy Life):</strong> Các câu hỏi tập trung vào lối sống lành mạnh, thói quen sức khỏe và trách nhiệm của cá nhân.</li><li>Giám khảo đánh giá độ trôi chảy, phát âm, vốn từ và khả năng phát triển ý.</li><li>Bạn nên dành khoảng 25–35 giây cho mỗi câu và cân bằng thời gian giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc ARE: Answer → Reason → Example để câu trả lời đầy đủ hơn.</li><li><strong>Ví dụ Topic A:</strong> I think telling lies is sometimes acceptable because people may want to protect others' feelings.</li><li><strong>Ví dụ Topic B:</strong> I try to stay healthy by exercising regularly and eating more vegetables.</li><li>Luôn tự hỏi Why? hoặc Can you give an example? để mở rộng câu trả lời.</li><li>Để chuyển chủ đề tự nhiên, bạn có thể dùng câu: Besides personal behavior, health is also an important issue in modern life.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng fillers như actually, to be honest hoặc well để tránh khoảng lặng dài.</li><li>Với chủ đề lời nói dối, nên dùng hiện tại đơn và quá khứ đơn khi kể trải nghiệm cá nhân.</li><li>Với chủ đề sức khỏe, hãy sử dụng hiện tại đơn và modal verbs như should hoặc need to.</li><li>Nếu quên từ vựng, hãy diễn tả ý bằng từ đơn giản thay vì dừng lại quá lâu.</li><li>Từ vựng Topic A: tell the truth (nói sự thật), hurt someone's feelings (làm tổn thương cảm xúc ai đó), white lie (lời nói dối vô hại), honesty (sự trung thực).</li><li>Từ vựng Topic B: balanced diet (chế độ ăn cân bằng), physical exercise (tập thể dục), healthy habits (thói quen lành mạnh), mental well-being (sức khỏe tinh thần).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>be honest with others – trung thực với người khác.</li><li>avoid unnecessary conflict – tránh xung đột không cần thiết.</li><li>tell a harmless lie – nói dối vô hại.</li><li>maintain a healthy lifestyle – duy trì lối sống lành mạnh.</li><li>do exercise regularly – tập thể dục thường xuyên.</li><li>improve physical and mental health – cải thiện sức khỏe thể chất và tinh thần.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>Firstly – đầu tiên.</li><li>In addition – ngoài ra.</li><li>For example – ví dụ.</li><li>However – tuy nhiên.</li><li>As a result – kết quả là.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>Personally, I think honesty is very important in relationships – Cá nhân tôi nghĩ sự trung thực rất quan trọng trong các mối quan hệ.</li><li>From my perspective, some lies can be acceptable in special situations – Theo tôi, một số lời nói dối có thể chấp nhận được.</li><li>I believe people should always try to tell the truth whenever possible – Tôi tin rằng mọi người nên cố gắng nói thật khi có thể.</li><li>In my opinion, healthy habits should start from a young age – Theo tôi, thói quen lành mạnh nên bắt đầu từ khi còn trẻ.</li><li>I think modern lifestyles are becoming less healthy because people are too busy – Tôi nghĩ lối sống hiện đại ngày càng kém lành mạnh vì mọi người quá bận rộn.</li><li>As far as I am concerned, regular exercise is one of the best ways to reduce stress – Theo tôi, tập thể dục thường xuyên là cách tốt nhất để giảm căng thẳng.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trả lời Yes hoặc No mà không giải thích thêm.</li><li>Nói quá cực đoan rằng mọi lời nói dối đều xấu mà không đưa ví dụ thực tế.</li><li>Chỉ nhắc đến ăn uống mà quên yếu tố tinh thần khi nói về healthy life.</li><li>Dùng sai thì khi kể trải nghiệm cá nhân.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Sử dụng câu câu giờ như: That is an interesting question. Let me think for a second.</li><li>Nếu quên từ honesty, bạn có thể nói telling the truth.</li><li>Với chủ đề lời nói dối, hãy nói về tình huống trong gia đình hoặc bạn bè vì đây là ví dụ dễ phát triển.</li><li>Với chủ đề sức khỏe, hãy quay về các ý an toàn như ngủ đủ giấc, ăn uống và tập thể dục.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy xem bài nói như một cuộc trò chuyện đời thường với giám khảo.</li><li>Khi chuyển từ chủ đề đạo đức sang sức khỏe, hãy thay đổi giọng điệu tự nhiên và tích cực.</li><li>Sự rõ ràng và trôi chảy quan trọng hơn việc sử dụng từ quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>You are eating at a restaurant, but the food you receive does not meet your expectations.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Politely ask the staff to replace the dish</li><li>Option 2: Accept the meal and continue eating without complaining</li><li>Option 3: Leave a negative review on social media after the meal</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống yêu cầu bạn xử lý vấn đề khi món ăn tại nhà hàng không đạt yêu cầu.</li><li>Option 1 liên quan đến việc giao tiếp trực tiếp với nhân viên nhà hàng.</li><li>Option 2 thể hiện thái độ chấp nhận và tránh xung đột.</li><li>Option 3 nói về việc chia sẻ trải nghiệm tiêu cực lên mạng xã hội.</li><li>Giám khảo đánh giá khả năng so sánh, đưa lập luận logic và ra quyết định phù hợp.</li><li>Thời gian làm bài khoảng 4 phút, bạn nên dành khoảng 1 phút chuẩn bị ý tưởng.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E: Introduction → Comparison → Ending để bài nói logic hơn.</li><li>Mở đầu bằng việc giải thích tầm quan trọng của dịch vụ khách hàng trong nhà hàng.</li><li>Option 1: Politely asking for a replacement is respectful and gives the restaurant a chance to solve the problem.</li><li>Option 2: Avoiding complaints may reduce conflict, but customers may still feel dissatisfied.</li><li>Option 3: Leaving a negative review can warn other customers, however it may damage the restaurant's reputation unfairly.</li><li>Hãy liên hệ với trải nghiệm thực tế của khách hàng để bài nói tự nhiên hơn.</li><li>Dùng từ nối đối lập như however hoặc on the other hand để chuyển ý mượt mà.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Hãy liên kết các lựa chọn với nhau thay vì nói tách biệt từng option.</li><li>Dùng hiện tại đơn để nói về cách cư xử thông thường trong xã hội.</li><li>Sử dụng cấu trúc so sánh như more polite than hoặc more effective than.</li><li>Nếu quên từ dissatisfied, bạn có thể nói not happy with the service.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>customer service – dịch vụ khách hàng.</li><li>deal with complaints – xử lý khiếu nại.</li><li>ask for a replacement – yêu cầu đổi món.</li><li>maintain a good attitude – giữ thái độ lịch sự.</li><li>share customer experiences – chia sẻ trải nghiệm khách hàng.</li><li>protect the restaurant's reputation – bảo vệ danh tiếng nhà hàng.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước tiên.</li><li>Moreover – hơn nữa.</li><li>For instance – ví dụ.</li><li>On the contrary – ngược lại.</li><li>Therefore – vì vậy.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I strongly believe that politely talking to the staff is the best solution because problems can be solved quickly – Tôi tin mạnh mẽ rằng nói chuyện lịch sự với nhân viên là giải pháp tốt nhất.</li><li>Compared to posting negative comments online, direct communication is more respectful – So với đăng bài tiêu cực, giao tiếp trực tiếp lịch sự hơn.</li><li>If I were in that situation, I would ask the restaurant to replace the dish – Nếu ở trong tình huống đó, tôi sẽ yêu cầu đổi món.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói về option mình chọn mà không đánh giá các option khác.</li><li>Lặp từ bad hoặc good quá nhiều.</li><li>Không đưa ra kết luận cuối cùng rõ ràng.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ chuyên ngành dịch vụ, hãy nói về sự lịch sự và tôn trọng.</li><li>Sử dụng câu câu giờ như: Let's look at this situation from another perspective.</li><li>Nếu bí ở một lựa chọn, hãy chuyển sang option tiếp theo để giữ sự trôi chảy.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một khách hàng văn minh và cân nhắc lợi ích cho cả hai bên.</li><li>Ngay cả option bạn chọn cũng nên có một nhược điểm nhỏ để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "Sharing videos on the internet",
+          "mindmap": {
+            "title": "Online Video Sharing",
+            "ideas": [
+              "Benefits of sharing videos online",
+              "Risks and negative impacts of online videos",
+              "How videos influence young people",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Why do many people enjoy sharing videos online?",
+            "What dangers can social media videos bring to young people?",
+            "Should there be stricter rules for online content?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề tập trung vào việc chia sẻ video trên internet và ảnh hưởng của nó đến xã hội.</li><li>Ba nhánh chính gồm lợi ích, rủi ro và ảnh hưởng của video trực tuyến đến giới trẻ.</li><li>Nhánh ý cá nhân thứ tư có thể phát triển theo hướng quyền riêng tư hoặc cơ hội kiếm tiền từ video.</li><li>Giám khảo đánh giá khả năng phát triển ý, tính logic và cách trả lời follow-up.</li><li>Thời gian khoảng 5 phút, bạn nên dành 3–3.5 phút cho bài nói chính và phần còn lại cho câu hỏi phụ.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Bạn có thể sử dụng cấu trúc IDEA: Introduction → Detail → Example → Add/Conclusion.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about the growing trend of sharing videos on the internet.</li><li><strong>Ví dụ 2:</strong> Another important issue is online privacy because some people share too much personal information.</li><li>Hãy đưa ví dụ thực tế như TikTok, YouTube hoặc Facebook để bài nói sinh động hơn.</li><li>Bám sát từng nhánh của mindmap để tránh lặp ý hoặc nói lan man.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Sử dụng các cụm chuyển ý như moving on to hoặc another issue worth mentioning.</li><li>Dùng hiện tại đơn để nói về xu hướng xã hội và hiện tại hoàn thành khi nói về sự phát triển của internet.</li><li>Có thể paraphrase online videos bằng digital content hoặc internet clips.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>social media platforms – nền tảng mạng xã hội.</li><li>viral videos – video lan truyền mạnh.</li><li>spread useful information – lan truyền thông tin hữu ích.</li><li>negative online influence – ảnh hưởng tiêu cực trên mạng.</li><li>protect personal privacy – bảo vệ quyền riêng tư cá nhân.</li><li>create entertaining content – tạo nội dung giải trí.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước hết.</li><li>In addition – ngoài ra.</li><li>For example – ví dụ.</li><li>On the other hand – mặt khác.</li><li>In conclusion – kết luận lại.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>In my opinion, sharing videos online can be both educational and entertaining – Theo tôi, chia sẻ video có thể vừa giáo dục vừa giải trí.</li><li>I believe social media videos strongly influence young people's behavior – Tôi tin rằng video mạng xã hội ảnh hưởng mạnh đến hành vi giới trẻ.</li><li>From my perspective, people should think carefully before posting videos online – Theo tôi, mọi người nên suy nghĩ cẩn thận trước khi đăng video.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>Why do many people enjoy sharing videos online?</strong> – Because it helps them express themselves and connect with others.</li><li><strong>What dangers can social media videos bring to young people?</strong> – Some videos may encourage unhealthy behavior or spread false information.</li><li><strong>Should there be stricter rules for online content?</strong> – Yes, because stricter regulations can help protect children and reduce harmful content.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê lợi ích mà không phân tích mặt tiêu cực.</li><li>Quên phát triển nhánh ý cá nhân thứ tư.</li><li>Dành quá nhiều thời gian cho bài nói chính và thiếu thời gian trả lời follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu bí ý, hãy liên hệ đến trải nghiệm cá nhân với YouTube hoặc TikTok.</li><li>Sử dụng câu câu giờ như: That is a complex issue. If we look at it from a social perspective...</li><li>Nếu quên từ vựng công nghệ, hãy mô tả chức năng của nó bằng tiếng Anh đơn giản.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn vấn đề từ góc độ người dùng internet và xã hội.</li><li>Sự mạch lạc và liên kết ý là yếu tố quan trọng để đạt điểm cao.</li><li>Ưu tiên sự tự nhiên, rõ ràng và ví dụ thực tế thay vì dùng quá nhiều từ khó.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

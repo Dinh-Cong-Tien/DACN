@@ -268,6 +268,20 @@ export interface VocabWord {
   easeFactor: number;
   intervalDays: number;
   repetitions: number;
+  /** FSRS: độ ổn định (ngày), độ khó 1–10, trạng thái 0–3, lần ôn gần nhất — không có = thẻ cũ, chuyển từ SM-2 */
+  stability?: number;
+  difficulty?: number;
+  fsrsState?: number;
+  lastReviewAt?: string | null;
+  lapses?: number;
+  /** Thẻ không phải từ đơn (mẫu câu, ngữ pháp, phát âm — flashcard buổi học): nhãn loại thẻ hiện ở mặt trước */
+  kindLabel?: string;
+  /** Câu / từ đọc to ở mặt sau; null = không có nút đọc. Mặc định đọc `word` */
+  speakText?: string | null;
+  /** false = mặt trước là tiếng Việt (nhớ chủ động) → ẩn nút đọc US/UK ở mặt trước */
+  frontSpeak?: boolean;
+  /** Gợi ý dưới mặt trước (vd "Nhớ lại công thức rồi lật thẻ") */
+  frontHint?: string;
 }
 
 export interface VocabTopic {
@@ -448,7 +462,11 @@ export type AssignmentTarget =
   | { kind: 'VOCAB'; topicId: string }
   | { kind: 'WRITING'; taskId: string }
   | { kind: 'SPEAKING'; partId: string }
-  | { kind: 'DICTATION'; passageId: string };
+  | { kind: 'DICTATION'; passageId: string }
+  /** Luyện dịch Việt – Anh — tự chấm khi đạt ≥ 80% câu */
+  | { kind: 'TRANSLATION'; lessonId: string }
+  /** Flashcard một buổi của khoá học — tự chấm khi nhớ ≥ 80% từ */
+  | { kind: 'FLASHCARD'; courseId: string; sessionNo: number };
 
 /** Tình trạng một bài được giao, nhìn từ phía học viên */
 export interface MyAssignmentState {

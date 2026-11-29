@@ -1,0 +1,268 @@
+{
+  "id": "A1_getting_an_ID_card_short",
+  "title": "A1 Getting An Id Card",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_getting_an_ID_card_short.mp3"
+  },
+  "duration": 131.71,
+  "total": 32,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.16,
+      "end": 2.4,
+      "en": "International student id card?",
+      "vi": "Làm thẻ học sinh quốc tế phải không?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 3.04,
+      "end": 4.64,
+      "en": "Yes, that's right.",
+      "vi": "Vâng, đúng rồi ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 5.28,
+      "end": 6.56,
+      "en": "Have you got the form?",
+      "vi": "Em có mang tờ khai không?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 7.52,
+      "end": 9.12,
+      "en": "Yes, here it is.",
+      "vi": "Có ạ, đây ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 11.44,
+      "end": 13.92,
+      "en": "Ok, let's see.",
+      "vi": "Được rồi, để xem nào.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 14.88,
+      "end": 19.84,
+      "en": "Name? Achmed. Surname? Saeed.",
+      "vi": "Tên? Achmed. Họ? Saeed.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 21.36,
+      "end": 25.2,
+      "en": "14. Address? Oh.",
+      "vi": "14. Địa chỉ? Ồ.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 26.08,
+      "end": 26.98,
+      "en": "What's your address?",
+      "vi": "Địa chỉ của em là gì?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 28.08,
+      "end": 30.08,
+      "en": "14 Spring avenue.",
+      "vi": "Số 14 đường Spring Avenue.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 30.96,
+      "end": 34.64,
+      "en": "14 Spring avenue,.",
+      "vi": "Số 14 đường Spring Avenue,",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 35.44,
+      "end": 36.08,
+      "en": "Leicester.",
+      "vi": "Leicester.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 36.96,
+      "end": 38.56,
+      "en": "Can you spell that please?",
+      "vi": "Em đánh vần giúp được không?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 39.84,
+      "end": 49.84,
+      "en": "L e i c e s t e r.",
+      "vi": "L-e-i-c-e-s-t-e-r ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 52.71,
+      "end": 54.23,
+      "en": "What's your postcode?",
+      "vi": "Mã bưu chính của em là gì?",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 55.35,
+      "end": 62.31,
+      "en": "Le142Gz.",
+      "vi": "LE14 2GZ.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 63.83,
+      "end": 69.75,
+      "en": "Le142Gz.",
+      "vi": "LE14 2GZ.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 70.71,
+      "end": 73.99,
+      "en": "No, 2gz.",
+      "vi": "Không ạ, 2GZ.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 75.19,
+      "end": 78.86,
+      "en": "Okay, 2gz.",
+      "vi": "À, 2GZ.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 80.22,
+      "end": 82.22,
+      "en": "And what's your nationality?",
+      "vi": "Em mang quốc tịch gì?",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 83.26,
+      "end": 85.02,
+      "en": "I'm british.",
+      "vi": "Em là người Anh.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 86.22,
+      "end": 87.26,
+      "en": "What's your school?",
+      "vi": "Em học trường nào?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 88.38,
+      "end": 90.14,
+      "en": "Newtown secondary school.",
+      "vi": "Trường trung học Newtown ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 91.1,
+      "end": 98.78,
+      "en": "Newtown.",
+      "vi": "Newtown.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 101.42,
+      "end": 103.58,
+      "en": "And what's your date of birth?",
+      "vi": "Ngày sinh của em là ngày nào?",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 104.99,
+      "end": 108.27,
+      "en": "2 June 1998.",
+      "vi": "Ngày 2 tháng 6 năm 1998 ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 109.31,
+      "end": 114.03,
+      "en": "The 2nd of the 6th, 1998.",
+      "vi": "Ngày 2 tháng 6 năm 1998.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 116.97,
+      "end": 117.97,
+      "en": "Have you got a photo?",
+      "vi": "Em có ảnh không?",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 118.75,
+      "end": 119.23,
+      "en": "Yes.",
+      "vi": "Có ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 120.11,
+      "end": 120.91,
+      "en": "Here you are.",
+      "vi": "Đây ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 122.67,
+      "end": 123.95,
+      "en": "Ah, thank you.",
+      "vi": "À, cảm ơn em.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 124.59,
+      "end": 129.63,
+      "en": "One moment please. And here's your card.",
+      "vi": "Em đợi một chút nhé. Thẻ của em đây.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 130.35,
+      "end": 131.87,
+      "en": "Thanks. Bye.",
+      "vi": "Em cảm ơn ạ. Em chào cô.",
+      "canSkip": false
+    }
+  ]
+}

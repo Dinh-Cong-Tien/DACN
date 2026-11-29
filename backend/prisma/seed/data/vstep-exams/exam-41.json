@@ -1,0 +1,1079 @@
+{
+  "id": "exam-41",
+  "title": "Đề thi 41",
+  "duration": 172,
+  "sections": [
+    {
+      "type": "listening",
+      "label": "Listening",
+      "timeLimit": 40,
+      "totalQuestions": 35,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> In this part, you will hear EIGHT short announcements or instructions. There is one question for each announcement or instruction. For each question, choose the right answer A, B, C or D. Then, on the answer sheet, find the number of the question and fill in the space that corresponds to the letter of the answer that you have chosen.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-24/part1-1.mp3"
+          },
+          "tapescript": "<p><b>Question 1.</b></p><ul><li>Good morning, this is Maria Gray calling from Dilbert Furniture. This message is for Rebecca Rhodes. I need to speak with her about the number of desks she requested, and want to confirm her order before we ship her purchases.</li></ul><p><b>Question 2.</b></p><ul><li>Our technician has discovered some problems with our computer system and will be doing upgrades. This means there will be no internet access tomorrow. If you need access to the Internet, you can use the wireless computers in the conference room.</li></ul><p><b>Question 3.</b></p><ul><li>Good evening, ladies and gentlemen. The Royal Gallery will be closing in just 10 minutes, so we ask that you make your way to the nearest exit. For those of you taking the audio tour, please return the audio equipment to the front desk in our lobby. Thank you for visiting us today, and we hope you enjoyed your visit to the gallery.</li></ul><p><b>Question 4.</b></p><ul><li>You’re listening to Gym Fitness. I’m your host, Sylvia Brasher. After this long winter, many of us want to lose some weight. We’ll be speaking with Julio Barbosa, a physical fitness expert. He is going to provide us with some suggestions for losing weight and how to maintain your ideal weight by starting a simple exercise routine. He will also tell us about his plans to open a new fitness center in Grassoville. Thanks for joining us today, Julio.</li></ul><p><b>Question 5.</b></p><ul><li>You’re listening to the morning traffic report. Traffic is moving steadily this morning with only minor problems on Washington Avenue due to some roadwork. Those headed north may want to take Stewart Road instead. Stay tuned for the financial report coming up right after the commercial break.</li></ul><p><b>Question 6.</b></p><ul><li>My name is David Ford, and I’m one of the programmers at Jade Software. Today I’m going to show you how our new accounting program works and go over some of its interesting features. The program was designed to make accounting a lot easier by organizing figures automatically. Now I will show you a short video about the development of this software.</li></ul><p><b>Question 7.</b></p><ul><li>Welcome to the Niagara Falls tour. We will take a boat tour of Horseshoe Falls on the Canadian side. You will have incredible views of this one great natural wonder. During the tour, please be sure to put on your raincoat to avoid getting wet. At the end of our tour, we will visit the Niagara Falls museum, where you can read about the history of the falls and see some local Indian artifacts. Now follow me.</li></ul><p><b>Question 8.</b></p><ul><li>This is Julie calling from the Stylista Hair Salon. I’m trying to reach Mr. Andrews concerning the interview we scheduled for this afternoon. I’m not feeling well today, so I’m afraid I’ll have to cancel our meeting. However, we are very interested in your application for our hairstylist position. I hope to be back in the office tomorrow, so please call my secretary and let her know if you are available to meet with me tomorrow.</li></ul>",
+          "questions": [
+            {
+              "id": "L1Q1",
+              "type": "mcq",
+              "question": "What should Rebecca do?",
+              "options": [
+                "Confirm an order",
+                "Request some furniture",
+                "Ship some furniture",
+                "Cancel the order"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L1Q2",
+              "type": "mcq",
+              "question": "What can employees do if they need to use the internet?",
+              "options": [
+                "Phone the technical personnel",
+                "Use the computers in the conference room",
+                "Go to the wireless coffee shop in the building",
+                "Use the computers at home"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q3",
+              "type": "mcq",
+              "question": "What is the purpose of the announcement?",
+              "options": [
+                "To provide information about a tour",
+                "To introduce a new exhibit",
+                "To offer a new audio service",
+                "To announce the closing of the facility"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L1Q4",
+              "type": "mcq",
+              "question": "What is mentioned about Julio Barbosa?",
+              "options": [
+                "He wrote a book on weight loss.",
+                "He works in a hospital.",
+                "He is starting a new business.",
+                "He operates a restaurant."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L1Q5",
+              "type": "mcq",
+              "question": "What will the listeners probably hear next?",
+              "options": [
+                "A business news report",
+                "A weather report",
+                "A traffic report",
+                "A commercial"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L1Q6",
+              "type": "mcq",
+              "question": "What is the purpose of the talk?",
+              "options": [
+                "To request account statements",
+                "To introduce new software",
+                "To announce a schedule change",
+                "To explain some office policies"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q7",
+              "type": "mcq",
+              "question": "What is the audience told to do?",
+              "options": [
+                "Read a brochure",
+                "Board the bus",
+                "Wear raincoats",
+                "Stay seated"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L1Q8",
+              "type": "mcq",
+              "question": "What is the main purpose of the call?",
+              "options": [
+                "To reschedule an interview",
+                "To arrange a class",
+                "To postpone an exhibition",
+                "To request an application"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> You will hear three different conversations. In each conversation there are four questions. For each question, choose the correct answer A, B, C or D. You will hear the conversations only once.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-09/part1-2.mp3"
+          },
+          "tapescript": "<p><b>Conversation 1:</b></p><ul><li><b>Matthew:</b> ... Bye, Mum, see you later.</li><li><b>Mother:</b> How are you getting to college? It’s already five to nine. You’ve missed the bus. Are you going to walk?</li><li><b>Matthew:</b> No, I’m borrowing your car, remember?</li><li><b>Mother:</b> Oh, Matthew. I need it today. If you want to borrow the car you need to ask me several days before. Sorry, you’re going to have to walk. It just isn’t convenient today.</li><li><b>Matthew:</b> But I did ask you. We talked about it last week. Don’t you remember? I’ve promised to help Alan move all his books and things after my lecture today. He’s moving to a new flat and his car’s broken down. I’ve got to help him move his things. He can’t stay in the old flat after today. I promised him.</li><li><b>Mother:</b> All right, all right. Of course, you must keep your promise. I remember now, you did tell me. But I thought you said next Wednesday. You said the 9th and that’s next week when I’m in Birmingham for a meeting so I shan’t need the car.</li><li><b>Matthew:</b> I didn’t ask for it next Wednesday! I’ve got an exam next Wednesday! I can’t help Alan when I’m doing an exam, can’t I?</li><li><b>Mother:</b> No, I suppose not. Well, I expect you’re right. I didn’t write it down so it’s my fault. Next time we must both write it down. And make sure we write down the same date.</li><li><b>Matthew:</b> OK, so can I have it today? I need to go or I’ll miss my lecture.</li><li><b>Mother:</b> Well, what am I supposed to do? I need to be at work in half an hour.</li><li><b>Matthew:</b> I’ll give you a lift there on my way to college. How about that?</li><li><b>Mother:</b> I suppose I haven’t got much choice. Come on, then.</li></ul><p><b>Conversation 2:</b></p><ul><li><b>Presenter:</b> OK, now we come to our regular spot on extreme sports, and this week our fearless reporter Tom Walker has been trying out something called indoor skydiving. And he’s with me now. Tom, what’s this all about?</li><li><b>Reporter:</b> Well, it’s the same as skydiving- jumping from an aeroplane and freefalling through the air without opening your parachute for some time – except that you do it in an indoor wind tunnel. And there’s no plane, and no parachute, and, so I was told, no danger! So it gives you a taste of doing an extreme sport, but it isn’t quite so extreme.</li><li><b>Presenter:</b> Right, now where did you do it?</li><li><b>Reporter:</b> I did it in a vertical wind tunnel at an adventure sports center called Runaway.</li><li><b>Presenter:</b> What exactly is a vertical wind tunnel?</li><li><b>Reporter:</b> Well, it’s a tunnel that gets filled with air. The air is provided by four enormous industrial fans of a kind that usually provide air for underground systems. These fans produce a column of air that rushes through the tunnel from below at more than 160 kilometers per hour. When you’re in the tunnel, you float on this air. The machine has been described as being like an enormous hairdryer. It allows you to fly as if you had fallen from a plane, but you are only two meters off the ground.</li><li><b>Presenter:</b> And it’s completely safe is it?</li><li><b>Reporter:</b> Yes. There are bars across the top of the tunnel to stop you flying off up and out of the tunnel. The tunnel is four meters wide and has glass walls. The only small problem you might have is that you keep bashing into these walls. But you’re not really going to hurt yourself a lot by doing this – the only injuries you are likely to get are sore elbows and knees. In fact, it’s so safe that the center is open to anyone over the age of four. In America, where the idea was invented by the military in 1994, pensioners in their eighties regularly have a go.</li></ul><p><b>Conversation 3:</b></p><ul><li><b>PAM:</b> Hi Jun. As you know, I’ve asked you here today to discuss the future of our Self-Access Center. 0We have to decide what we want to do about this very important resource for our English language students. So, can you tell me what the students think about this?</li><li><b>JUN:</b> Well, from the students’ point of view, we would like to keep it. The majority of students say that they enjoy using it because it provides a variation on the classroom routine and they see it as a pretty major component of their course, but we would like to see some improvements to the equipment, particularly the computers; there aren’t enough for one each at the moment and we always have to share.</li><li><b>PAM:</b> Well, yes, the teachers agree that it is a very valuable recourse but one thing we have noticed is that a lot of student are using it to check their personal emails. We don’t want to stop you students using it, but we think the computers should be used as a learning resource, not for emails. Some of us also think that we could benefit a lot more by relocating the Self-Access Center to the main University library building. How do you think the students would feel about that, Jun?</li><li><b>JUN:</b> Well, the library is big enough to incorporate the Self-Access Center, but it wouldn’t be like a class activity anymore. Our main worry would be not being able to go to a teacher for advice. I’m sure there would be plenty of things to do but we really need teachers to help us choose the best activities.</li><li><b>PAM:</b> Well, there would still be a teacher present and he or she would guide the activities of the students, we wouldn’t just leave them to get on with it.</li><li><b>JUN:</b> Yes, but I think the students would be much happier keeping the existing set-up; they really like going to the Self-Access Center with their teacher and staying together as a group to do activities. If we could just improve the resources and facilities, I think it would be fine.</li></ul>",
+          "questions": [
+            {
+              "id": "L2Q9",
+              "type": "mcq",
+              "question": "Why does Matthew's mother initially refuse to lend him the car?",
+              "options": [
+                "She thinks Matthew has already missed his bus.",
+                "She needs the car for her own plans that day.",
+                "She believes he asked for the car too late.",
+                "She thinks he needs it for an exam."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q10",
+              "type": "mcq",
+              "question": "Why is Matthew particularly keen to get the car?",
+              "options": [
+                "He needs to help a friend move house.",
+                "He has to repair his friend's broken car.",
+                "He wants to collect his books from college.",
+                "He needs to prepare for an exam."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q11",
+              "type": "mcq",
+              "question": "Why does Matthew's mother remember the wrong date?",
+              "options": [
+                "She had forgotten about Matthew's exam.",
+                "She confused the date with her work meeting.",
+                "She thought Matthew meant the following Wednesday.",
+                "She thought Alan was moving the following week."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q12",
+              "type": "mcq",
+              "question": "What caused the misunderstanding between Matthew and his mother?",
+              "options": [
+                "Matthew failed to explain his plans clearly.",
+                "His mother did not want him to borrow the car.",
+                "Matthew changed the date of his friend's move.",
+                "They never wrote down the agreed date."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L2Q13",
+              "type": "mcq",
+              "question": "Where does the reporter experience indoor skydiving?",
+              "options": [
+                "Inside a plane during a controlled freefall.",
+                "Inside a tunnel with powerful upward airflow.",
+                "At a military training facility in America.",
+                "At an outdoor center for extreme sports."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q14",
+              "type": "mcq",
+              "question": "What is the name of the center where Tom tries the activity?",
+              "options": [
+                "Runaway",
+                "Skydiving Center",
+                "Extreme Sports",
+                "Vertical Tunnel"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q15",
+              "type": "mcq",
+              "question": "What happens to a person inside the wind tunnel?",
+              "options": [
+                "They remain floating above the ground.",
+                "They are lifted towards the top of the tunnel.",
+                "They are held safely by bars above them.",
+                "They move rapidly around the glass walls."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q16",
+              "type": "mcq",
+              "question": "What does the reporter suggest about the dangers of indoor skydiving?",
+              "options": [
+                "The glass walls can cause serious injuries.",
+                "Young children are not allowed to try it.",
+                "People may accidentally fly out of the tunnel.",
+                "Most injuries are likely to be relatively minor."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L2Q17",
+              "type": "mcq",
+              "question": "What are Pam and Jun mainly discussing?",
+              "options": [
+                "How students should use the university library.",
+                "Why students are not using the center enough.",
+                "What should happen to the center in the future.",
+                "How teachers can improve their classroom activities."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q18",
+              "type": "mcq",
+              "question": "What improvement do students particularly want?",
+              "options": [
+                "More teachers to supervise activities.",
+                "More computers for individual use.",
+                "A larger selection of English courses.",
+                "More space inside the university library."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q19",
+              "type": "mcq",
+              "question": "What concerns the teachers about students' use of the computers?",
+              "options": [
+                "They spend time checking personal emails.",
+                "They often damage the computer equipment.",
+                "They refuse to share computers with others.",
+                "They use computers without asking teachers."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q20",
+              "type": "mcq",
+              "question": "Why are students reluctant to move the center to the library?",
+              "options": [
+                "They would have fewer computers available.",
+                "They would no longer be allowed to study together.",
+                "They would have to pay to use the facilities.",
+                "They may lose the chance to work with teachers."
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> In this part, you will hear THREE talks or lectures. There are five questions for each talk or lecture. For each question, choose the correct answer A, B, C or D. You will hear the talks or lectures only ONCE.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-01/part1-3.mp3"
+          },
+          "tapescript": "<p><b>Talk 1</b></p><p>I wanna talk about learning languages. I’ve lived in many different countries, both in Western Europe, Middle East, and now here in Hong Kong. And during all of that time, I’ve learned five or six different languages, to one degree or another. I love learning languages, not only are they important when you move to a country, I just find them fascinating.</p><p>Before I came to Hong Kong, I lived in Barcelona Spain for ten years. And when I first arrived, the most important thing was being able to communicate with people locally. I don’t attend classes. I don’t think I’m particularly good in classes. I prefer to learn by just talking to people, finding out what I need to say by looking at dictionaries and listening carefully.</p><p>Other things that helped me when I first moved to Spain, were watching the typical kinds of programs we see everyday on channels around the world. For example the weather. This is great, because they always say the same things. So you can really quickly hear the same words repeated again and again. And the pictures helped of course.</p><p>Other types of program that helped me learn Spanish quickly were things like game shows, where the same thing happens. They have a catchphrase or a slogan that they repeat endlessly when contestants win or when they are called to compete.</p><p>As well as that, I used to pick up the Spanish newspapers. First of all, I just accepted that there was no way I was going to understand anything but one or two words. But gradually, I found that I learned lots of new things about this. I was interested because I wanted to know what was happening in the country I lived in. But, I also knew that I could learn a lot of language this way.</p><p>So I’d take a dictionary with me sometimes, or I’d notice a word and I’d ask other people what it meant. Anyway, by far the best practice I ever had was just talking to people in the street, or in shops where I’d rehearse in my head what I wanted to say beforehand, before I went in. Usually, I’d make a right mess of it first of all, but, after you get over the embarrassment, it’s quite funny really. And people are very sympathetic and supporting in most cases.</p><p>It took me a long time to develop a good level of Spanish. I lived there for ten years, and I think I’m very fluent now. But I think for the first two years I was there, it was quite a struggle to hold a decent conversation. There were always lots of words or expressions that I didn’t pick up. In particular with the colloquial expressions, idioms, that kind of thing, that people use in everyday talk, but you don’t necessarily see written down. I didn’t find those very easy to learn at all. But it was a lot of fun. And people as I said are really supporting when they know that you are genuinely interested in learning their language.</p><p><b>Talk 2</b></p><p>Hello Ladies and Gentleman. It gives me great pleasure to introduce our keynote speaker for today's plenary address, Dr. Howard Miller. Dr. Miller, Professor of Sociology at Washington University, has written numerous articles and books on the issues facing older Americans in our graying society for the past 15 years. Dr. Miller.</p><p><b>Dr. Miller:</b> Thank you for that introduction. Today, I'd like to preface my remarks from a story from my own life which I feel highlights our common concerns that bring us here together.</p><p>Several years ago when my grandparents were well into their eighties, they were faced with the reality of no longer being able to adequately care for themselves. My grandfather spoke of his greatest fear, that of leaving the only home they had known for the past 60 years. Fighting back the tears, he spoke proudly of the fact that he had built their home from the ground up, and that he had pounded every nail and laid every brick in the process. The prospect of having to sell their home and give up their independence, and move into a retirement home was an extremely traumatic experience for them. It was, in my grandfather's own words, like having a limb severed off. He was quite emphatic exclaiming that he felt he wasn't important anymore.</p><p>For them and some older Americans, their so-called \"golden years\" are at times not so pleasant, for this period can mean the decline of not only one's health but the loss of identity and self-worth. In many societies, this self-identity is closely related with our social status, occupation, material possessions, or independence.</p><p>Furthermore, we often live in societies that value that which is \"new\" or in vogue, and our own usage of lexicon in the English language often does not bode well for older Americans. I mean how would your family react if you came home tonight elated exclaiming, \"Hey, come to the living room and see the OLD black and white TV I brought!\" Unfortunately, the word \"old\" conjures up images of the need to replace or discard.</p><p>Now, many of the lectures given at this conference have focused on the issues of pension reform, medical care, and the development of public facilities for senior citizens. And while these are vital issues that must be addressed, I'd like to focus my comments on an underlying issue that will affect the overall success of the other programs mentioned. This has to do with realigning our perspectives on what it means to be a part of this group, and finding meaningful roles the elderly can play and should play in our societies.</p><p>First of all, I'd like to talk about ...</p><p><b>Talk 3</b></p><p>I’m going to talk about British festivals. I’m sure you’ve heard about the Notting Hill Carnival in London and the Edinburgh Festival, but today we’re going to look at a lot more that you might not know about. Actually, a lot of these are not exactly festivals, but strange races or competitions. Some of them are ancient and some are modern.</p><p>So, let’s start in January in the north of Scotland with the Burning of the Clavie. This is a whisky barrel which is set alight then carried through the streets as a bonfire. It’s an ancient tradition which always takes place on 11th of January, the first day of the year, according to an older form of the calendar. The bonfire brings good luck for the coming year and people used to keep bits of burnt wood as protection against evil spirits.</p><p>At the end of January, even further north, in the Shetland Islands, there’s another fire festival, the Up Helly Aa. This seems like an ancient festival, but has actually only been going for about 130 years – well, it is fairly old, I suppose. People carry fire-lit torches and a Viking boat through the streets, then set fire to the boat. There’s lots of dancing; it’s good fun.</p><p>Now to the north of England. On Shrove Tuesday in February, otherwise known as Pancake Day, a special Pancake Bell is rung in Scarborough. Everyone goes down to the road next to the beach where they skip – yep, they jump over long ropes, up to fifteen people to one rope.</p><p>And they have pancake races. This is quite common in the UK – running with a frying pan and tossing a pancake at the same time. Another kind of race takes place in spring – cheese rolling. In Gloucestershire, in the south-west of England, round cheeses in round boxes are sent rolling down a hill and people run after them and try and catch them. The hill is very steep, so people often fall over – if you take part in this you need to be very fit and wear your oldest jeans. Nowadays this strange custom attracts visitors from all over the world, but the people from the local village are usually the ones who catch the cheese.</p><p>From people-racing, to animals, very tiny animals. World Championship Snail Racing takes place in a village in Norfolk. The snails have to race from an inner circle to an outer circle and the winner gets a lot of lettuce. There’s a party and barbecue for the snail owners and observers. This custom began in the 1960s after a local man saw something similar in France. In the UK we don’t eat snails, by the way.</p>",
+          "questions": [
+            {
+              "id": "L3Q21",
+              "type": "mcq",
+              "question": "What can be inferred about the speaker’s language-learning background?",
+              "options": [
+                "He mainly learned languages through formal classes and academic study.",
+                "He learned languages while living in several different parts of the world.",
+                "He became interested in languages only after moving to Hong Kong.",
+                "He mainly studied languages by reading books about local cultures."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q22",
+              "type": "mcq",
+              "question": "How did television programs help the speaker learn Spanish?",
+              "options": [
+                "They presented familiar phrases together with helpful visual information.",
+                "They introduced difficult conversations that required careful listening skills.",
+                "They encouraged him to memorize expressions used by television presenters.",
+                "They provided realistic examples of professional communication in Spanish."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q23",
+              "type": "mcq",
+              "question": "Which strategy best describes the speaker’s approach to reading local newspapers?",
+              "options": [
+                "He expected to understand most of the content from the very beginning.",
+                "He memorized unfamiliar words before attempting to understand each article.",
+                "He accepted limited understanding while using dictionaries and asking others.",
+                "He concentrated mainly on international news instead of local developments."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q24",
+              "type": "mcq",
+              "question": "What was the speaker’s experience regarding real-life interactions in public spaces?",
+              "options": [
+                "He felt embarrassed because local people frequently criticized his mistakes.",
+                "He avoided making mistakes because he carefully rehearsed everything beforehand.",
+                "He overcame initial awkwardness and found people generally supportive afterward.",
+                "He found shopkeepers unwilling to help when he practiced speaking Spanish."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q25",
+              "type": "mcq",
+              "question": "Why did the speaker find colloquial expressions particularly difficult to learn?",
+              "options": [
+                "They were mainly used in formal situations rather than daily conversations.",
+                "They were frequently replaced by simpler expressions when foreigners were present.",
+                "They were difficult to understand because local people rarely explained their meanings.",
+                "They were common in everyday speech but not always found in written language."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q26",
+              "type": "mcq",
+              "question": "What is the primary focus of Dr. Howard Miller’s professional work?",
+              "options": [
+                "Providing medical care and treatment for elderly people.",
+                "Studying social issues connected with aging and older Americans.",
+                "Designing affordable housing and facilities for retired people.",
+                "Evaluating financial policies concerning pensions for senior citizens."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q27",
+              "type": "mcq",
+              "question": "What made the prospect of moving into a retirement home so traumatic for Dr. Miller’s grandfather?",
+              "options": [
+                "The financial strain of selling a property that he had built himself.",
+                "The fear of moving somewhere with limited access to medical facilities.",
+                "The emotional loss of independence and the identity he had built around it.",
+                "The physical difficulty of continuing to maintain his longtime family home."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q28",
+              "type": "mcq",
+              "question": "According to Dr. Miller, how can everyday language affect older people?",
+              "options": [
+                "It can associate being old with becoming outdated and needing replacement.",
+                "It can encourage younger people to appreciate traditional objects and customs.",
+                "It can make older people feel valued because of their historical experience.",
+                "It can emphasize the importance of preserving traditional products and technology."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q29",
+              "type": "mcq",
+              "question": "What main argument does Dr. Miller present regarding contemporary senior policy debates?",
+              "options": [
+                "Public spending should focus more heavily on infrastructure than social programs.",
+                "Policy reforms alone can address the major challenges faced by older people.",
+                "Changing social perspectives and restoring meaningful roles are essential to success.",
+                "Medical services should be privatized to improve their efficiency for older people."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q30",
+              "type": "mcq",
+              "question": "Which theme is Dr. Miller most likely to address immediately following this excerpt?",
+              "options": [
+                "Practical ways for elderly people to contribute actively to their communities.",
+                "Statistical evidence concerning future financial problems in pension systems.",
+                "Detailed guidelines for improving the design of public housing for seniors.",
+                "Comparisons of healthcare spending among different developed countries."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q31",
+              "type": "mcq",
+              "question": "What distinguishes the Burning of the Clavie from Up Helly Aa?",
+              "options": [
+                "The Clavie burns a whisky barrel, while Up Helly Aa burns a Viking boat.",
+                "The Clavie follows an older calendar, while Up Helly Aa began much more recently.",
+                "The Clavie takes place in northern England, while Up Helly Aa occurs in Scotland.",
+                "The Clavie features a competitive race, while Up Helly Aa involves traditional dancing."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q32",
+              "type": "mcq",
+              "question": "Why did people keep pieces of burnt wood from the Burning of the Clavie?",
+              "options": [
+                "They kept them as evidence of taking part in the traditional celebration.",
+                "They kept them as fuel for lighting the following year’s bonfire.",
+                "They kept them as souvenirs to sell to visitors from other countries.",
+                "They kept them as protection against evil spirits and bad fortune."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q33",
+              "type": "mcq",
+              "question": "What physical challenge do participants face in the Gloucestershire Cheese Rolling event?",
+              "options": [
+                "Running down a steep hill while trying to catch a rolling cheese.",
+                "Carrying a heavy cheese box while running quickly down the steep hill.",
+                "Keeping their balance while following a cheese along a narrow hillside path.",
+                "Climbing the steep hill before the rolling cheese reaches the bottom."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q34",
+              "type": "mcq",
+              "question": "Who usually succeeds in catching the cheese?",
+              "options": [
+                "Experienced competitors from nearby towns and villages.",
+                "Visitors who travel from different countries to watch the event.",
+                "People from the local village who take part in the competition.",
+                "Professional athletes who regularly train on steep hillsides."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q35",
+              "type": "mcq",
+              "question": "How did World Championship Snail Racing begin in the UK?",
+              "options": [
+                "A local resident introduced the event after seeing a similar competition in France.",
+                "A local community developed the event from an ancient traditional celebration.",
+                "Environmental groups created the event to promote awareness of wildlife conservation.",
+                "Local organizers adapted the event from a traditional competition involving other animals."
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "A Spoon: How a Small Food Blog Became a Trusted Voice",
+            "text": "<p>When a home cook in a small kitchen first began posting recipes online, few people expected the site to grow into anything beyond a personal hobby. There was no advertising budget, no professional photography equipment, and no clear plan for building an audience. What the blog did have, from its earliest posts, was a consistent habit of testing each recipe multiple times before publishing it, a practice that would later become the site's defining feature.</p><p>In the beginning, most posts were short and simple, often just a recipe with a few personal notes about family meals. Readers who found the site tended to return not because of clever writing, but because the recipes reliably worked. A cake that was supposed to rise did rise; a sauce that was supposed to thicken did thicken. This <b>dependability</b>, while unglamorous, built a small but loyal readership over the first two years.</p><p>As more readers left comments describing problems they had encountered, the blog began responding directly to those comments and updating recipes based on what readers reported. If several people mentioned that a dish turned out too salty, the recipe was adjusted and republished with a note explaining the change. <b>This willingness</b> to revise publicly, rather than defend the original version, set the blog apart from many competitors who rarely updated older content.</p><p>Growth <b>accelerated</b> once search engines began ranking the site highly for common cooking questions. New visitors arriving from a single search often stayed to browse other recipes, and many eventually subscribed to receive new posts by email. The blog's writer resisted pressure to post constantly, choosing instead to publish fewer recipes but to test each one more carefully, even as competitors published daily and grew their numbers faster in the short term.</p><p>Today, the blog is frequently cited by other food writers and occasionally by professional chefs discussing home cooking techniques. Its slow, careful growth stands in contrast to many food sites that expanded quickly through frequent posting and paid promotion. The site's story suggests that, at least in cooking content, consistent reliability can matter more than speed or volume in building lasting trust with an audience.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R1Q1, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để định vị dữ kiện trực tiếp có sẵn trong bài đọc.<ul><li>Với <b>R1Q1</b>, quét cụm từ \"defining feature\" ở đoạn 1: bài đọc chỉ rõ thói quen thử nghiệm mỗi công thức nhiều lần trước khi xuất bản (\"testing each recipe multiple times before publishing it\") đã trở thành đặc trưng nổi bật nhất.</li><li>Với <b>R1Q4</b>, quét từ khóa \"comments\" hoặc \"problems\" ở đoạn 3: khi độc giả phản hồi về sự cố, công thức sẽ được điều chỉnh và đăng lại kèm ghi chú giải thích lý do thay đổi (\"adjusted and republished with a note explaining the change\").</li><li>Với <b>R1Q7</b>, quét từ khóa \"competitors\" hoặc \"short term\" ở đoạn 4: mặc dù đối thủ phát triển nhanh hơn nhờ đăng bài hàng ngày, tác giả blog vẫn chọn đăng ít bài hơn nhưng thử nghiệm từng công thức cẩn thận hơn (\"publish fewer recipes but to test each one more carefully\").</li></ul></li><li><b>Dạng câu hỏi Ý chính (R1Q2):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề và đoạn kết: bài viết kể về hành trình một trang blog ẩm thực phát triển nhờ vào sự tin cậy, thử nghiệm kỹ lưỡng từng công thức thay vì chạy theo số lượng hay quảng cáo. Phương án đúng phải khái quát được việc xây dựng lượng độc giả trung thành thông qua nội dung đáng tin cậy, được thử nghiệm kỹ càng.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"dependability\"</strong> ở đoạn 2 mô tả việc các công thức luôn hoạt động chính xác (bánh nở đúng độ, sốt sánh đúng chuẩn). Ngữ cảnh này thể hiện sự đáng tin cậy, ổn định (đồng nghĩa với reliability).</li><li>Với <b>R1Q9</b>, từ <strong>\"accelerated\"</strong> ở đoạn 4 mô tả sự tăng trưởng của trang web khi được các công cụ tìm kiếm xếp hạng cao (\"Growth accelerated once search engines...\"). Do đó, từ này mang nghĩa tăng tốc, đẩy nhanh (đồng nghĩa với sped up).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q5):</b> Đối soát các nguyên nhân giúp blog phát triển được đề cập trong bài: công thức hoạt động hiệu quả (đoạn 2), thứ hạng cao trên công cụ tìm kiếm (đoạn 4), và sự sẵn sàng công khai sửa đổi bài viết theo góp ý độc giả (đoạn 3). Chi tiết \"chiến dịch quảng cáo trả phí ở năm thứ hai\" không được đề cập (đoạn 1 còn khẳng định blog không có ngân sách quảng cáo).</li><li><b>Dạng câu hỏi Quy chiếu (R1Q6):</b> Định vị cụm từ <strong>\"this willingness\"</strong> ở cuối đoạn 3 (\"This willingness to revise publicly...\"). Đọc câu liền trước để xác định hành động: blog chủ động điều chỉnh và đăng lại công thức công khai dựa trên phản hồi của người đọc. Vì vậy, \"this willingness\" quy chiếu trực tiếp đến thực hành công khai sửa đổi công thức.</li><li><b>Dạng câu hỏi Suy luận (R1Q8):</b> Phân tích lập luận ở đoạn cuối (đoạn 5): blog hiện được các đầu bếp chuyên nghiệp trích dẫn nhờ sự tăng trưởng cẩn trọng và uy tín tích lũy qua thời gian. Điều này cho thấy danh tiếng về các công thức đáng tin cậy đã giúp blog gây dựng được uy tín vững chắc trong giới chuyên môn.</li><li><b>Dạng câu hỏi Thái độ tác giả (R1Q10):</b> Đánh giá sắc thái ngôn từ ở câu kết toàn bài: tác giả nhận định sự tin cậy ổn định quan trọng hơn tốc độ hay số lượng bài đăng trong việc xây dựng niềm tin lâu dài. Qua đó, tác giả thể hiện thái độ đồng tình, tán thành (Approving) đối với chiến lược phát triển chậm mà chắc của blog.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết nhanh các câu hỏi định vị trực tiếp như <b>Từ vựng</b> (R1Q3, R1Q9) và <b>Quy chiếu</b> (R1Q6). Tiếp theo, tận dụng kỹ năng đọc quét nhanh để làm các câu <b>Chi tiết</b> (R1Q1, R1Q4, R1Q7) và <b>Loại trừ</b> (R1Q5). Cuối cùng, tổng hợp mạch logic toàn bài để chọn đáp án chính xác cho các câu đòi hỏi mức độ tư duy cao hơn như <b>Suy luận</b> (R1Q8), <b>Ý chính</b> (R1Q2) và <b>Thái độ tác giả</b> (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what was the blog's defining feature from its earliest posts?</span>",
+              "options": [
+                "Professional photography equipment used for every recipe.",
+                "Repeatedly testing every recipe prior to publication.",
+                "A large advertising budget spent on early promotion.",
+                "Daily posting of new recipes from the very first month."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Why professional photography is essential for a food blog's success.",
+                "Building a loyal readership through reliable, well-tested content.",
+                "Why search engine rankings are the most important factor for any blog.",
+                "How competing food blogs eventually forced the site to post more frequently."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"dependability\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "reliability",
+                "popularity",
+                "creativity",
+                "simplicity"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the blog do when readers reported a recipe problem?</span>",
+              "options": [
+                "It removed the recipe from the site permanently.",
+                "It ignored the comments to avoid changing published content.",
+                "It adjusted and republished the recipe with a note explaining the change.",
+                "It asked readers to submit their own corrected version instead."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a reason the blog grew its readership?</span>",
+              "options": [
+                "Recipes that reliably worked when readers tried them.",
+                "High rankings in search engine results for cooking questions.",
+                "A willingness to publicly revise recipes based on reader feedback.",
+                "A paid advertising campaign launched during its second year."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"this willingness\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "the habit of testing recipes twice",
+                "the practice of revising recipes publicly",
+                "the decision to post daily",
+                "the choice to hire a professional photographer"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what choice did the blog's writer make despite competitors growing faster in the short term?</span>",
+              "options": [
+                "To publish fewer recipes but test each one more carefully.",
+                "To stop accepting new subscribers once traffic became too high.",
+                "To hire additional writers to increase the posting schedule.",
+                "To remove older recipes to make room for newer content."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred about why the blog is now cited by professional chefs?</span>",
+              "options": [
+                "Professional chefs are contractually required to mention popular food blogs.",
+                "The blog paid chefs to mention it in their own publications.",
+                "Its reputation for careful, reliable recipes likely earned it credibility over time.",
+                "Chefs primarily cite it because of its frequent daily posting schedule."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"accelerated\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "sped up",
+                "slowed down",
+                "stopped",
+                "reversed"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the blog's slow, careful approach to growth?</span>",
+              "options": [
+                "Critical, arguing the slow pace unnecessarily limited its potential audience.",
+                "Indifferent, treating the growth strategy as unrelated to its later success.",
+                "Approving, presenting the careful approach as the reason for its lasting trust.",
+                "Doubtful, suggesting the approach only worked due to lucky timing."
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Leonardo da Vinci and the Myth of the Solitary Genius",
+            "text": "<p>Leonardo da Vinci is frequently held up as the archetype of the solitary genius, a singular mind working in isolation to produce achievements no collaborator could have meaningfully contributed to. This image, appealing as it is, sits uneasily against the historical record of how Renaissance workshops actually functioned, and against Leonardo's own documented working habits, which relied far more on collaborative and institutional structures than the popular myth allows.</p><p>Leonardo trained, like most artists of his era, within a workshop system, apprenticed as a young man to the sculptor and painter Andrea del Verrocchio in Florence. Workshop training of this kind was not a preliminary stage that a true genius quickly outgrew; it was the primary mechanism through which technical knowledge — pigment preparation, anatomical study, perspective technique — was <b>transmitted</b> across generations of artists. Several details in Leonardo's early paintings, in fact, are now attributed by some scholars to other hands working alongside him in Verrocchio's studio, a claim that remains debated but is no longer dismissed outright.</p><p>Later in his career, Leonardo maintained his own workshop, in which assistants and students carried out substantial portions of commissioned work under his direction. <b>This arrangement</b> was standard practice at the time, not a departure from it, and it means that a meaningful share of what circulates today as \"Leonardo's output\" reflects collective workshop labor organized, but not always executed in every stroke, by Leonardo himself.</p><p>Leonardo's scientific and engineering notebooks complicate the solitary-genius image differently. While the notebooks were indeed compiled largely through his own individual observation and experimentation, his ideas developed in continuous conversation with contemporaries — mathematicians, anatomists, and military engineers whose own work he studied, annotated, and occasionally borrowed from without always crediting the source, a common practice among Renaissance scholars rather than a personal failing unique to him.</p><p>None of this is meant to diminish Leonardo's individual talent, which by any reasonable measure was extraordinary. The point, rather, is that extraordinary talent operated within, and was substantially enabled by, an institutional and social infrastructure — patrons who funded his work, workshops that trained him and later extended his output, and a broader intellectual community that supplied him with ideas as much as he supplied it with his own.</p><p>Reassessing Leonardo in this light does not produce a smaller figure but a more accurately <b>situated</b> one. The myth of solitary genius, applied to Leonardo or to any comparably celebrated historical figure, tends to obscure exactly the kind of collaborative infrastructure that made sustained achievement at that scale possible in the first place — an infrastructure worth understanding on its own terms, rather than erasing in favor of a more dramatic individual story.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu đoạn 1 (nêu lý thuyết về thiên tài độc lập nhưng phủ nhận nó dựa trên thực tế xưởng vẽ thời Phục hưng) và đoạn kết (việc đánh giá lại giúp nhìn nhận bức tranh hợp tác rõ ràng hơn). Phương án đúng phải khái quát được việc thành tựu của Leonardo phụ thuộc vào các cấu trúc hợp tác mà huyền thoại \"thiên tài cô độc\" đã che khuất.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa). Quét cụm từ \"workshop training\" ở đoạn 2 để tìm mục đích chính: bài viết khẳng định đây là cơ chế chính để truyền tải kiến thức kỹ thuật qua các thế hệ nghệ sĩ (\"primary mechanism through which technical knowledge... was transmitted across generations of artists\").</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <strong>\"transmitted\"</strong> ở đoạn 2 mô tả sự truyền tải kiến thức qua các thế hệ. Do đó, từ này đồng nghĩa với chuyển giao, truyền lại (passed on).</li><li>Với <b>R2Q9</b>, từ <strong>\"situated\"</strong> ở đoạn 6 đi kèm cụm \"a more accurately situated one\" để mô tả việc đặt hình tượng Leonardo vào đúng bối cảnh lịch sử và hạ tầng xã hội xung quanh. Từ này mang nghĩa đặt trong bối cảnh (contextualized).</li></ul></li><li><b>Dạng câu hỏi Mối liên hệ / Phân tích (R2Q4):</b> Kết hợp thông tin từ đoạn 2 (thời kỳ làm học trò, công sức của các trợ lý khác góp phần tạo nên tác phẩm ban đầu) và đoạn 3 (thời kỳ làm chủ xưởng, trợ lý thực hiện phần lớn công việc được giao). Mẫu hình chung kết nối hai giai đoạn là công sức lao động tập thể đã góp phần tạo nên các tác phẩm mà sau này chủ yếu được quy cho riêng Leonardo.</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q5):</b> Tìm đoạn 5 nơi tác giả liệt kê hạ tầng hỗ trợ thành tựu của Leonardo: nhà tài trợ (\"patrons\"), xưởng đào tạo (\"workshops\"), và cộng đồng trí thức (\"intellectual community\"). Chi tiết \"bằng cấp học thuật chính thức từ đại học\" không được đề cập trong bài.</li><li><b>Dạng câu hỏi Quy chiếu (R2Q6):</b> Định vị cụm từ <strong>\"this arrangement\"</strong> ở giữa đoạn 3 (\"This arrangement was standard practice...\"). Đọc câu liền trước để xác định nội dung được quy chiếu: việc các trợ lý và học trò thực hiện phần lớn công việc được giao dưới sự chỉ đạo của Leonardo.</li><li><b>Dạng câu hỏi Suy luận (R2Q7):</b> Phân tích lập luận ở đoạn 4 về việc Leonardo mượn ý tưởng của đồng nghiệp mà không ghi nguồn: tác giả nhấn mạnh đây là \"a common practice among Renaissance scholars rather than a personal failing unique to him\". Điều này phản ánh thực hành học thuật phổ biến thời đó chứ không phải khuyết điểm cá nhân.</li><li><b>Dạng câu hỏi Mục đích của tác giả (R2Q8):</b> Định vị câu văn ở đoạn 5: tác giả khẳng định tài năng của Leonardo là vô cùng phi thường nhằm làm rõ rằng việc phân tích bối cảnh hợp tác không đồng nghĩa với việc phủ nhận hay hạ thấp năng lực cá nhân kiệt xuất của ông.</li><li><b>Dạng câu hỏi Thái độ tác giả (R2Q10):</b> Đánh giá sắc thái ở đoạn cuối cùng (đoạn 6): tác giả nhận định huyền thoại \"thiên tài cô độc\" đã làm che khuất (obscure) các cấu trúc hợp tác quan trọng. Từ đó thể hiện thái độ phê phán, chỉ trích (Critical) đối với quan niệm sai lệch này.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành nhanh nhóm câu hỏi định vị trực tiếp như <b>Từ vựng</b> (R2Q3, R2Q9) và <b>Quy chiếu</b> (R2Q6). Tiếp theo, sử dụng kỹ năng đọc quét nhanh để giải quyết các câu <b>Chi tiết</b> (R2Q2) và <b>Loại trừ</b> (R2Q5). Cuối cùng, tổng hợp mạch logic giữa các đoạn để chọn đáp án chính xác cho các câu hỏi tư duy cao như <b>Mối liên hệ</b> (R2Q4), <b>Suy luận</b> (R2Q7), <b>Mục đích tác giả</b> (R2Q8), <b>Ý chính</b> (R2Q1) và <b>Thái độ tác giả</b> (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the passage mainly about?</span>",
+              "options": [
+                "How Leonardo da Vinci's scientific notebooks were compiled and later published.",
+                "How Leonardo's achievements relied on collaborative structures the solitary-genius myth obscures.",
+                "Why Andrea del Verrocchio deserves more credit than Leonardo for early paintings.",
+                "Why patrons in the Renaissance period rarely funded ambitious artistic projects."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what was the workshop training system primarily used for?</span>",
+              "options": [
+                "It served mainly as an early screening process to identify future patrons.",
+                "It existed only to house apprentices until they found independent work.",
+                "It transmitted technical knowledge across generations of artists.",
+                "It was primarily a legal requirement imposed by local governments."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"transmitted\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "passed on",
+                "concealed",
+                "invented",
+                "discarded"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>What pattern connects Leonardo's early training and his later career as a workshop leader?</span>",
+              "options": [
+                "Both periods show Leonardo working in complete isolation from other artists.",
+                "Both periods occurred after Leonardo had already achieved widespread fame.",
+                "Both periods show collaborative labor shaping work later attributed mainly to Leonardo alone.",
+                "Both periods involved Leonardo rejecting standard workshop practices of his era."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as part of the infrastructure that enabled Leonardo's achievements?</span>",
+              "options": [
+                "Patrons who funded his work.",
+                "Workshops that trained him and extended his output.",
+                "A broader intellectual community that supplied him with ideas.",
+                "Formal academic degrees awarded by a university."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this arrangement\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "Leonardo's apprenticeship under Verrocchio",
+                "assistants carrying out commissioned work under Leonardo's direction",
+                "Leonardo's habit of annotating other scholars' notebooks",
+                "the patronage system that funded Renaissance artists"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about Leonardo's practice of borrowing ideas from contemporaries without always crediting them?</span>",
+              "options": [
+                "It was widely regarded at the time as a serious ethical violation unique to Leonardo.",
+                "It reflected a common scholarly practice of the period rather than a personal flaw.",
+                "It was discovered only recently and significantly damaged his historical reputation.",
+                "It occurred only in his scientific notebooks and never in his artistic work."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>What is the author's purpose in stating that Leonardo's talent was \"by any reasonable measure extraordinary\" in paragraph 5?</span>",
+              "options": [
+                "To contradict the passage's earlier argument about collaborative infrastructure.",
+                "To clarify that reassessing Leonardo's context does not deny his individual ability.",
+                "To argue that Leonardo's talent has been significantly overstated by historians.",
+                "To suggest that talent alone, without institutional support, explains his success."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"situated\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "contextualized",
+                "diminished",
+                "exaggerated",
+                "isolated"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the solitary-genius narrative applied to historical figures like Leonardo?</span>",
+              "options": [
+                "Fully supportive, viewing it as an accurate reflection of how genius operates.",
+                "Critical, as it hides the essential collaborative structures behind achievement.",
+                "Indifferent, treating the narrative as harmless regardless of its accuracy.",
+                "Uncertain, offering no clear evaluation of the narrative's accuracy."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Genetically Modified Crops: Beyond the Safety Debate",
+            "text": "<p>Public debate over genetically modified crops has, for more than two decades, centered almost exclusively on a single question: are they safe to eat? Repeated systematic reviews have returned a consistent answer — currently approved GM crops present no greater health risk than their conventional counterparts — yet the debate persists largely unchanged, as though scientific consensus on safety were the only variable capable of settling controversy. What this narrow framing obscures, however, is that safety was never the primary source of resistance for many of the debate's most engaged critics.</p><p>Intellectual property arrangements sit at the center of concerns rarely covered with the same intensity as safety. Because genetically modified seed traits are patented, farmers who purchase them typically sign licensing agreements prohibiting seed-saving, a practice that had been standard agricultural behavior for millennia before patented seed became widespread. Violating these agreements, even inadvertently through cross-pollination from a neighboring field, has in documented cases exposed farmers to legal liability, regardless of whether the farmer intentionally acquired the patented trait.</p><p>Compounding this concern is significant <strong>consolidation</strong> within the seed industry itself. A small number of agrochemical companies now control a disproportionate share of the global commercial seed market, a concentration that predates genetic modification but has arguably accelerated alongside it, since patent protection creates barriers to entry that favor firms with substantial legal and research infrastructure over smaller competitors.</p><p>Agronomically, the picture is more mixed than either side of the safety debate typically acknowledges. Certain GM traits — pest resistance built directly into a plant's genome, for instance — have measurably reduced pesticide application in some regions. Widespread adoption of herbicide-tolerant varieties, however, has in several documented cases accelerated the evolution of herbicide-resistant weeds, a trade-off that complicates any simple narrative of GM crops as an unqualified agronomic improvement.</p><p>Regulatory treatment of GM crops also varies considerably across jurisdictions, and this variation carries consequences well beyond any single country's borders. <strong>[1]</strong> A shipment approved in one market may be rejected in another, disrupting trade relationships that took years to establish. <strong>[2]</strong> These disruptions fall <strong>disproportionately</strong> on smaller agricultural exporters, who typically lack the resources to navigate divergent regulatory requirements as easily as larger, vertically integrated producers can. <strong>[3]</strong> Some trade analysts argue this regulatory fragmentation, more than any consumer safety concern, now functions as the primary barrier to expanded GM crop adoption globally. <strong>[4]</strong></p><p>For smallholder farmers in lower-income countries, the calculus is further complicated by dependency concerns. Adopting patented seed often means committing to annual purchases from a single supplier, replacing a traditionally self-sufficient practice with a recurring financial obligation — a shift that may improve yields in good years while introducing new vulnerability in years when purchasing power is constrained.</p><p>None of this is meant to reopen the safety question, which the available scientific evidence addresses with reasonable clarity. It is meant instead to suggest that a debate fixated on safety, however scientifically productive that particular consensus has been, has left considerably less examined the economic, legal, and agronomic questions that arguably shape the lived experience of GM crop adoption more directly than safety ever did.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R3Q1):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa). Quét các từ khóa \"licensing agreements\", \"prohibiting\" ở đoạn 2: bài đọc nêu rõ các thỏa thuận cấp phép cấm nông dân lưu trữ hạt giống để gieo trồng lại (\"prohibiting seed-saving, a practice that had been standard agricultural behavior\").</li><li><b>Dạng câu hỏi Ý chính (R3Q2):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn 1 (cuộc tranh luận chỉ tập trung vào an toàn thực phẩm) và đoạn cuối (việc quá chú ý vào an toàn làm mờ đi các vấn đề kinh tế, pháp lý quan trọng hơn). Phương án khẳng định cuộc tranh luận quá chú trọng an toàn đã làm mờ các câu hỏi kinh tế và pháp lý quan trọng hơn là đáp án khái quát đúng nhất.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <strong>\"consolidation\"</strong> ở đoạn 3 mô tả việc một số ít tập đoàn kiểm soát phần lớn thị trường hạt giống thương mại. Sự sáp nhập, tập trung này đồng nghĩa với sự tập trung (concentration).</li><li>Với <b>R3Q9</b>, từ <strong>\"disproportionately\"</strong> ở đoạn 5 dùng để chỉ mức độ tác động không cân bằng / không đều lên các nhà xuất khẩu nhỏ. Do đó, từ này đồng nghĩa với không đồng đều (unevenly).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q4):</b> Tìm đoạn 5 nơi nói về tác động của sự khác biệt trong quy định pháp lý giữa các quốc gia: gây gián đoạn quan hệ thương mại, tạo gánh nặng lớn cho nhà xuất khẩu nhỏ, và được xem là rào cản lớn cho việc áp dụng GM. Chi tiết \"làm tăng giá tiêu dùng cho các sản phẩm từ cây trồng biến đổi gen\" không được đề cập.</li><li><b>Dạng câu hỏi Quy chiếu (R3Q5):</b> Định vị từ <strong>\"it\"</strong> ở giữa đoạn 3 (\"predates genetic modification but has arguably accelerated alongside it\"). Đọc vế trước để xác định đại từ được quy chiếu: hiện tượng tập trung thị trường đã xuất hiện trước công nghệ biến đổi gen (\"genetic modification\"). Vì vậy, \"it\" quy chiếu đến công nghệ biến đổi gen.</li><li><b>Dạng câu hỏi Mối liên hệ / Phân tích (R3Q6):</b> Kết hợp thông tin giữa cỏ dại kháng thuốc trừ cỏ (ngắn hạn giúp giảm trừ sâu, dài hạn cỏ dại tiến hóa kháng thuốc) và sự phụ thuộc hạt giống (ngắn hạn tăng năng suất, dài hạn mất quyền tự chủ hạt giống). Điểm chung là cả hai sự đánh đổi đều cho thấy lợi ích ngắn hạn đi kèm với rủi ro/lỗ hổng dài hạn.</li><li><b>Dạng câu hỏi Chèn câu vào văn bản (R3Q7):</b> Xem xét nội dung câu chèn: \"Even minor differences in approved trait lists can trigger these rejections\" (Ngay cả sự khác biệt nhỏ... cũng có thể kích hoạt các sự từ chối này). Đặt câu này vào vị trí <b>[1]</b> ngay sau câu đề cập đến việc hàng hóa bị từ chối/trả lại tại cảng xuất nhập khẩu do lệch chuẩn cấp phép giữa các quốc gia.</li><li><b>Dạng câu hỏi Suy luận (R3Q8):</b> Phân tích lập luận ở đoạn 5: một số nhà phân tích nhận định rằng sự phân mảnh về quy chế pháp lý giữa các nước (regulatory fragmentation) hiện mới là rào cản lớn hơn so với mối lo ngại về an toàn của người tiêu dùng trong việc mở rộng cây trồng biến đổi gen.</li><li><b>Dạng câu hỏi Mục đích của tác giả (R3Q10):</b> Phân tích đoạn kết bài (đoạn 6). Tác giả tổng kết nhằm nhấn mạnh lại rằng bên cạnh yếu tố an toàn, các khía cạnh kinh tế, pháp lý và nông học vốn ít được chú ý mới là những yếu tố quyết định cục diện thực tế của cây trồng biến đổi gen.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm nhanh các câu hỏi định vị trực tiếp như <b>Từ vựng</b> (R3Q3, R3Q9) và <b>Quy chiếu</b> (R3Q5). Tiếp theo, dùng kỹ năng đọc quét để làm câu <b>Chi tiết</b> (R3Q1) và <b>Loại trừ</b> (R3Q4). Cuối cùng, tổng hợp mạch lập luận logic của toàn bài để hoàn thành nhóm câu hỏi tư duy cao gồm <b>Chèn câu</b> (R3Q7), <b>Mối liên hệ / Suy luận</b> (R3Q6, R3Q8), <b>Ý chính</b> (R3Q2) và <b>Mục đích tác giả</b> (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does a licensing agreement typically prohibit farmers from doing?</span>",
+              "options": [
+                "Selling their farmland to competing agribusiness companies.",
+                "Saving seed from patented GM crops for replanting.",
+                "Applying pesticides recommended by the seed company.",
+                "Planting more than one GM variety per season."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "How patent lawsuits have destroyed small farms across multiple continents.",
+                "How herbicide-resistant weeds have become the central concern of the GM crop debate.",
+                "How a safety-focused GM crop debate obscures more consequential economic and legal questions.",
+                "How GM crops have uniformly harmed farmers in every country worldwide."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"consolidation\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "concentration",
+                "division",
+                "regulation",
+                "expansion"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a consequence of regulatory variation across jurisdictions?</span>",
+              "options": [
+                "It has disrupted trade relationships built over several years.",
+                "It has increased consumer prices for GM-derived food products.",
+                "It has placed a disproportionate burden on smaller exporters.",
+                "It functions, some analysts argue, as a major barrier to adoption."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "seed patenting",
+                "the seed industry",
+                "genetic modification",
+                "pesticide application"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>What trade-off is common to both herbicide-resistant weed evolution and smallholder seed dependency?</span>",
+              "options": [
+                "Both trade-offs were resolved entirely once GM crops were approved.",
+                "Both trade-offs occurred only in countries with weak regulatory systems.",
+                "Both trade-offs were predicted accurately before any GM crop was planted.",
+                "Both trade-offs show a short-term benefit accompanied by a longer-term vulnerability."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Even minor differences in approved trait lists can trigger these rejections.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the relationship between regulatory fragmentation and consumer safety concerns in limiting GM crop adoption?</span>",
+              "options": [
+                "Regulatory fragmentation has entirely replaced safety concerns as a scientific research topic.",
+                "Safety concerns arose specifically because of earlier trade disruptions between countries.",
+                "Some analysts believe regulatory fragmentation, not safety, is now the larger barrier to adoption.",
+                "A shipment approved in one market may be rejected in another."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"disproportionately\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "unevenly",
+                "equally",
+                "rarely",
+                "legally"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's purpose in the final paragraph?</span>",
+              "options": [
+                "To argue that GM crops are unsafe despite the existing scientific consensus.",
+                "To dismiss economic and legal concerns as ultimately unimportant.",
+                "To highlight neglected economic, legal, and agronomic aspects.",
+                "To announce new safety research findings not previously available."
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Vitamin D Argument Against Sunscreen: Why Dermatologists Remain Unconvinced",
+            "text": "<p>Among the many pieces of health advice circulating online, few generate as much friction between popular intuition and professional consensus as the claim that regular sunscreen use causes vitamin D deficiency. The underlying mechanism is not fabricated — ultraviolet B radiation genuinely triggers vitamin D synthesis in skin, and sunscreen genuinely absorbs or reflects a portion of that radiation — yet dermatologists overwhelmingly reject the conclusion drawn from these two accurate premises, a disagreement that says less about the biology involved than about how that biology plays out under real-world conditions.</p><p>In laboratory conditions, sunscreen with a sufficiently high sun protection factor, applied at the thickness used in testing, can reduce UVB-driven vitamin D synthesis substantially. This laboratory finding is frequently cited as though <strong>it</strong> settled the practical question, but the testing protocol behind SPF ratings assumes an application thickness — roughly two milligrams per square centimeter of skin — that survey data suggests few users actually achieve outside a laboratory setting.</p><p>Observational studies examining real-world sunscreen users complicate the picture further. Several such studies have found no significant difference in vitamin D levels between regular sunscreen users and non-users, a result that would be difficult to explain if sunscreen reliably blocked vitamin D synthesis at the levels people typically apply it. Some researchers caution against over-reading these studies, however, since sunscreen users and non-users may <strong>obscure</strong> a real underlying effect through other differing behaviors — total time spent outdoors, dietary vitamin D intake, or supplement use — rather than disproving one.</p><p>Dermatologists' rejection of the deficiency claim rests only partly on this observational evidence. Even granting that sunscreen use might modestly reduce vitamin D synthesis under some real-world conditions, the field's position is that unprotected sun exposure carries a clearer and better-established harm — cumulative skin cancer risk — than the comparatively uncertain and, where it exists, generally correctable harm of mildly suppressed vitamin D synthesis. Supplementation and dietary intake, unlike skin cancer, can address a vitamin D shortfall directly and without any accompanying carcinogenic exposure.</p><p>This position, however, does not claim the underlying mechanism is entirely without consequence for every population. Individuals who already receive minimal sun exposure — due to indoor occupations, limited mobility, or living at high latitudes with weak seasonal UVB — may face a genuinely elevated risk of insufficient vitamin D synthesis if near-total, year-round sunscreen use were layered on top of already limited exposure, though robust evidence isolating sunscreen specifically as the decisive variable in these populations remains thin. Similarly, individuals with more heavily pigmented skin require substantially longer UVB exposure to synthesize equivalent vitamin D, which some researchers argue deserves more targeted study than it has so far received, independent of the broader sunscreen debate.</p><p>What emerges from this evidence, then, is neither a confirmation nor a dismissal of the popular claim but something more conditional: the mechanism linking sunscreen to reduced vitamin D synthesis is real in principle, becomes measurable mainly under application conditions most users do not replicate, and may carry genuine clinical weight only for specific subgroups whose baseline sun exposure or skin pigmentation already elevates their deficiency risk independent of sunscreen use at all.</p><p>Public health messaging built around this nuance is, unsurprisingly, harder to communicate than either a flat denial or a flat confirmation would be. <strong>[1]</strong> Dermatologists have largely opted for a specific, <strong>layered</strong> recommendation rather than a single blanket statement. <strong>[2]</strong> Sun protection is advised consistently across the general population, dietary or supplemental vitamin D is recommended as the default correction where levels run low, and closer individual monitoring is suggested specifically for the subgroups whose risk profile plausibly differs from the general case. <strong>[3]</strong> Whether this layered message survives simplification into shareable health content online is, so far, an open question the evidence itself cannot answer. <strong>[4]</strong></p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt). Ngay từ đoạn 1 bài đã chỉ ra sự khác biệt giữa thực tế và giả thuyết, sau đó phân tích các yếu tố thực nghiệm, nghiên cứu quan sát và đánh đổi sức khỏe. Ý bao quát đúng nhất là mối liên hệ giữa kem chống nắng và sự thiếu hụt vitamin D là có cơ sở nhưng thường bị thổi phồng/nói quá (overstated).</li><li><b>Dạng câu hỏi Chi tiết (R4Q2):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa). Quét thông tin ở đoạn 2 về thử nghiệm phòng thí nghiệm: kết quả thí nghiệm giả định lượng kem chống nắng được bôi rất dày (2 mg/cm²), trong khi dữ liệu thực tế cho thấy người dùng ngoài đời thực hiếm khi bôi đủ độ dày này (\"few users actually achieve outside a laboratory setting\").</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <strong>\"obscure\"</strong> ở đoạn 3 xuất hiện trong vế \"may obscure a real underlying effect\" (có thể che khuất / làm mờ ảnh hưởng thực sự), đồng nghĩa với làm mờ / che đậy (mask).</li><li>Với <b>R4Q9</b>, từ <strong>\"layered\"</strong> ở đoạn 7 miêu tả các lời khuyên y tế có nhiều tầng/nhiều khía cạnh phức tạp (\"layered answer\"), đồng nghĩa với gồm nhiều phần / phức hợp (multi-part).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q4):</b> Đọc lướt đoạn 3 để liệt kê các yếu tố khác biệt giữa người dùng và không dùng kem chống nắng: thời gian ở ngoài trời (time spent outdoors), chế độ ăn uống (dietary intake), và việc dùng viên uống bổ sung (supplement use). Chi tiết về sự biến đổi di truyền (genetic variation) không được đề cập trong bài.</li><li><b>Dạng câu hỏi Quy chiếu (R4Q5):</b> Định vị từ <strong>\"it\"</strong> ở giữa đoạn 2 (\"This laboratory finding is frequently cited as though it settled...\"). Đọc vế trước để xác định đại từ được quy chiếu: đó là phát hiện trong phòng thí nghiệm (\"this laboratory finding\").</li><li><b>Dạng câu hỏi Tìm thông tin cụ thể (R4Q6):</b> Định vị thông tin về nhóm người ít tiếp xúc ánh nắng và dùng kem chống nắng quanh năm. Bài đọc nêu rõ nhóm này có thể đối mặt với rủi ro gia tăng thực sự, tuy nhiên bằng chứng mang tính quyết định vẫn còn rất mỏng/chưa đầy đủ.</li><li><b>Dạng câu hỏi Chèn câu vào văn bản (R4Q7):</b> Xem xét câu chèn chứa từ nối <strong>\"however\"</strong> và cụm <strong>\"vague generalities\"</strong>. Vị trí <b>[1]</b> là phù hợp nhất để chuyển tiếp từ việc thừa nhận sự phức tạp trong thực tế sang việc khẳng định các khuyến nghị y tế vẫn rất rõ ràng và không bị biến thành những lời khuyên chung chung mơ hồ.</li><li><b>Dạng câu hỏi Suy luận (R4Q8):</b> Phân tích lập luận ở đoạn 4: các bác sĩ da liễu ưu tiên ngăn ngừa ung thư da (một nguy cơ rõ ràng, tác hại lớn) hơn là lo ngại rủi ro thiếu vitamin D (nguy cơ nhỏ hơn và hoàn toàn có thể bù đắp qua đường ăn uống/bổ sung).</li><li><b>Dạng câu hỏi Thái độ tác giả (R4Q10):</b> Phân tích toàn bài: tác giả thừa nhận cơ chế sinh học là có thật ở phòng thí nghiệm nhưng chỉ ra các hạn chế ngoài đời thực. Thái độ tổng thể là cân bằng (Balanced) - nhìn nhận quan điểm này có phần đúng về lý thuyết nhưng bị cường điệu hóa trong thực tế.</li></ul><p><b>Lời khuyên:</b> Tận dụng thời gian làm nhanh các câu hỏi định vị trực tiếp như <b>Từ vựng</b> (R4Q3, R4Q9) và <b>Quy chiếu</b> (R4Q5). Kế tiếp, dùng kỹ năng đọc quét để làm câu <b>Chi tiết</b> (R4Q2) và <b>Loại trừ</b> (R4Q4). Cuối cùng, tổng hợp mạch lập luận của bài để hoàn thành nhóm câu hỏi đòi hỏi tư duy tổng hợp như <b>Chèn câu</b> (R4Q7), <b>Suy luận</b> (R4Q6, R4Q8), <b>Ý chính</b> (R4Q1) và <b>Thái độ tác giả</b> (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Laboratory SPF testing protocols measure UVB blocking inaccurately.",
+                "Sunscreen's link to vitamin D deficiency is real but often overstated.",
+                "Dermatologists reject the deficiency claim solely due to skin cancer risk.",
+                "Sunscreen has zero effect on vitamin D synthesis in any population."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>Why might laboratory findings on sunscreen and vitamin D synthesis not directly predict real-world outcomes?</span>",
+              "options": [
+                "Real users rarely apply sunscreen as thickly as laboratory testing assumes.",
+                "Laboratory testing underestimates how much sunscreen blocks UVB radiation.",
+                "Real-world users apply sunscreen more thickly than laboratory protocols require.",
+                "Vitamin D levels were measured incorrectly in all laboratory studies."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"obscure\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "reveal",
+                "mask",
+                "measure",
+                "create"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor that could differ between sunscreen users and non-users in observational studies?</span>",
+              "options": [
+                "Total time spent outdoors by each participant.",
+                "Dietary vitamin D intake among participants.",
+                "Genetic variation in vitamin D receptor sensitivity.",
+                "Use of vitamin D supplements among participants."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "the SPF rating",
+                "the testing protocol",
+                "the practical question",
+                "this laboratory finding"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the passage say about individuals with minimal baseline sun exposure who also use sunscreen year-round?</span>",
+              "options": [
+                "They face a certain, well-documented risk directly caused by sunscreen alone.",
+                "They may face a genuinely elevated risk, though decisive evidence remains thin.",
+                "They face no elevated risk regardless of their exposure levels.",
+                "Robust evidence has already isolated sunscreen as the primary cause in this group."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'This does not mean the recommendation collapses into vague generalities, however.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred about why dermatologists continue recommending sunscreen broadly despite acknowledging a real synthesis-reducing mechanism?</span>",
+              "options": [
+                "Sunscreen has been proven to have absolutely no effect on vitamin D synthesis in anyone.",
+                "Vitamin D deficiency was found to directly cause higher skin cancer rates.",
+                "High-SPF sunscreen can substantially reduce UVB-driven synthesis under laboratory conditions.",
+                "Preventing skin cancer outweighs the manageable risk of vitamin D deficiency."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"layered\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "multi-part",
+                "single",
+                "outdated",
+                "simplified"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall stance toward the popular claim that sunscreen causes vitamin D deficiency?</span>",
+              "options": [
+                "Dismissive, treating the claim as entirely baseless with no real mechanism.",
+                "Fully supportive of the claim exactly as it circulates online.",
+                "Indifferent, offering no evaluation of the claim's merit at all.",
+                "Balanced, considering the claim partially valid but exaggerated in practice."
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You have received an email from your friend Lim who wants to learn a musical instrument.</p> Read part of the email below.",
+          "content": "<p class='mb-1'>Hi,</p><p class='mb-1'>I’m thinking about learning a musical instrument, but I can’t decide which one to choose.</p><ul><li>Give your opinion about whether Lim should learn the guitar or the piano.</li><li>Suggest the best way to study music: at a school, by himself, or with friends.</li><li>Give some advice on how to improve musical skills quickly.</li></ul>",
+          "description": "Write an email responding to Lim and answer all the questions. You should write at least 120 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (email thân mật) gửi cho bạn bè nên giọng văn cần gần gũi, tự nhiên và thân thiện.</li><li>Đề bài yêu cầu trả lời đầy đủ 3 nội dung chính: chọn nhạc cụ phù hợp, cách học hiệu quả và lời khuyên để tiến bộ nhanh.</li><li>Bạn nên đưa ra ý kiến cá nhân rõ ràng thay vì trả lời chung chung.</li><li>Bài viết cần đạt tối thiểu 120 từ, nhưng nên viết khoảng 140–180 từ để phát triển ý tốt hơn.</li><li>Cần trả lời trực tiếp từng câu hỏi của Lim để tránh thiếu ý.</li><li>Nên sử dụng ví dụ thực tế hoặc trải nghiệm cá nhân để email tự nhiên và thuyết phục hơn.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Mở đầu bằng lời chào thân mật như “Dear Lim,” hoặc “Hi Lim,”.</li><li><strong>Opening:</strong> Thể hiện sự vui mừng khi bạn muốn học nhạc cụ. Ví dụ: “I’m happy to hear that you want to learn a musical instrument.”</li><li><strong>Body Paragraph 1:</strong> Đưa ra lời khuyên nên học guitar hay piano và giải thích lý do. Ví dụ: “I think the guitar is easier for beginners because it is more portable and simple to practice.”</li><li><strong>Body Paragraph 2:</strong> Gợi ý cách học phù hợp. Ví dụ: “Taking lessons at a music school may help you learn faster.”</li><li><strong>Body Paragraph 3:</strong> Đưa ra mẹo cải thiện kỹ năng nhanh như luyện tập mỗi ngày hoặc xem video hướng dẫn.</li><li><strong>Closing:</strong> Động viên bạn bè. Ví dụ: “I’m sure you will become a good musician if you practice regularly.”</li><li><strong>Sign-off:</strong> Kết thúc bằng “Best wishes,” hoặc “Take care,”.</li><li>Mỗi đoạn nên có 2–3 câu để bài viết rõ ràng và dễ đọc.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Nên sử dụng thì hiện tại đơn để đưa lời khuyên và mô tả thói quen học tập.</li><li>Sử dụng cấu trúc khuyên nhủ như “You should”, “It would be better to”, “Why don’t you”.</li><li>Tránh lặp lại từ “learn”; có thể thay bằng “practice”, “study”, “improve”.</li><li>Nên dùng các từ nối để liên kết ý tưởng mạch lạc.</li><li>Sử dụng ví dụ cụ thể để làm cho lời khuyên thuyết phục hơn.</li><li>Ưu tiên câu văn đơn giản nhưng chính xác thay vì dùng cấu trúc quá phức tạp.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Musical instrument:</strong> Nhạc cụ</li><li><strong>Practice regularly:</strong> Luyện tập thường xuyên</li><li><strong>Music lessons:</strong> Các buổi học nhạc</li><li><strong>Beginner:</strong> Người mới bắt đầu</li><li><strong>Improve quickly:</strong> Tiến bộ nhanh</li><li><strong>Portable instrument:</strong> Nhạc cụ dễ mang theo</li><li><strong>Online tutorials:</strong> Video hướng dẫn trực tuyến</li><li><strong>Playing techniques:</strong> Kỹ thuật chơi nhạc</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>Besides:</strong> Bên cạnh đó</li><li><strong>Moreover:</strong> Hơn nữa</li><li><strong>For example:</strong> Ví dụ</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>Finally:</strong> Cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I’m excited for you:</strong> Mình rất vui cho bạn</li><li><strong>Don’t worry too much:</strong> Đừng lo lắng quá nhiều</li><li><strong>I’m sure you can do it:</strong> Mình chắc rằng bạn có thể làm được</li><li><strong>That sounds like a great idea:</strong> Điều đó nghe thật tuyệt</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không trả lời đầy đủ cả 3 yêu cầu của đề bài.</li><li>Dùng văn phong quá trang trọng như viết thư công việc.</li><li>Lặp lại quá nhiều cấu trúc “You should”.</li><li>Viết quá ngắn và không giải thích lý do cho lời khuyên.</li><li>Sai chia động từ hoặc thiếu chủ ngữ.</li><li>Không có phần kết thư hoặc lời động viên cuối email.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra xem đã đủ tối thiểu 120 từ chưa.</li><li>Đảm bảo đã trả lời đầy đủ tất cả câu hỏi của Lim.</li><li>Kiểm tra lỗi chính tả và dấu câu.</li><li>Kiểm tra xem email có mở đầu và kết thúc hợp lý không.</li><li>Rà soát các từ nối để đảm bảo bài viết mạch lạc.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tưởng tượng bạn thực sự đang tư vấn cho một người bạn thân.</li><li>Tập trung vào sự rõ ràng và đầy đủ ý hơn là cố dùng từ quá khó.</li><li>Mỗi lời khuyên nên đi kèm một lý do hoặc ví dụ ngắn.</li><li>Giữ giọng văn tích cực, thân thiện và khích lệ.</li><li>Bài viết tốt là bài trả lời đúng yêu cầu và có bố cục logic.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "problem_solution",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Unhealthy eating habits among children are becoming increasingly common in many countries.</p><p class='mb-1'>This problem can negatively affect children’s physical health, mental development and future lifestyle.</p><p class='mb-1'><strong>Discuss the reasons for this problem and suggest possible solutions. Include reasons and examples to support your ideas.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the problems caused by unhealthy eating habits among children and suggest possible solutions. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Problem–Solution Essay</strong>, yêu cầu phân tích nguyên nhân của vấn đề và đề xuất giải pháp phù hợp.</li><li>Đề bài tập trung vào thói quen ăn uống không lành mạnh ở trẻ em và hậu quả của nó.</li><li>Bạn cần trình bày cả nguyên nhân lẫn giải pháp; nếu chỉ viết một phần sẽ bị mất điểm Task Fulfilment.</li><li>Bài viết cần tối thiểu 250 từ; nên viết khoảng 280–330 từ để phát triển ý đầy đủ.</li><li>Từ khóa quan trọng gồm: “unhealthy eating habits”, “children”, “fast food”, “solutions”, “health problems”.</li><li>Nên sử dụng ví dụ thực tế liên quan đến gia đình, trường học hoặc quảng cáo thực phẩm.</li><li>Cần giữ lập luận logic và có mối liên hệ rõ ràng giữa nguyên nhân và giải pháp.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu vấn đề và nêu định hướng bài viết. Ví dụ: “Nowadays, more children are developing unhealthy eating habits, which has become a serious concern.”</li><li><strong>Body Paragraph 1:</strong> Phân tích các nguyên nhân như thức ăn nhanh, cha mẹ bận rộn và ảnh hưởng của quảng cáo.</li><li><strong>Body Paragraph 2:</strong> Đề xuất giải pháp từ gia đình và nhà trường như giáo dục dinh dưỡng hoặc kiểm soát thực phẩm.</li><li><strong>Body Paragraph Structure:</strong> Topic sentence → Explanation → Example → Mini conclusion.</li><li><strong>Example sentence:</strong> “Many parents buy fast food because they do not have enough time to cook healthy meals.”</li><li><strong>Example sentence:</strong> “Schools can encourage healthy eating by providing nutritious lunches.”</li><li><strong>Conclusion:</strong> Tóm tắt nguyên nhân và giải pháp, đồng thời nhấn mạnh tầm quan trọng của hành động sớm.</li><li>Nên chia bài thành 4–5 đoạn để bài viết rõ ràng và dễ theo dõi.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì hiện tại đơn để mô tả vấn đề và giải pháp chung.</li><li>Dùng câu nguyên nhân – kết quả để giải thích tác động của thói quen ăn uống xấu.</li><li>Tránh lặp lại quá nhiều từ “children”; có thể thay bằng “young people”, “kids”, “students”.</li><li>Sử dụng ví dụ thực tế để tăng tính thuyết phục.</li><li>Nên có Topic sentence rõ ràng ở đầu mỗi đoạn thân bài.</li><li>Sử dụng các từ nối học thuật để tăng tính mạch lạc.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Fast food:</strong> Đồ ăn nhanh</li><li><strong>Balanced diet:</strong> Chế độ ăn cân bằng</li><li><strong>Nutritional education:</strong> Giáo dục dinh dưỡng</li><li><strong>Childhood obesity:</strong> Béo phì ở trẻ em</li><li><strong>Processed food:</strong> Thực phẩm chế biến sẵn</li><li><strong>Healthy lifestyle:</strong> Lối sống lành mạnh</li><li><strong>Eating habits:</strong> Thói quen ăn uống</li><li><strong>Physical health:</strong> Sức khỏe thể chất</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly:</strong> Thứ nhất</li><li><strong>In addition:</strong> Ngoài ra</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>For instance:</strong> Ví dụ</li><li><strong>Therefore:</strong> Vì vậy</li><li><strong>Consequently:</strong> Do đó</li><li><strong>In conclusion:</strong> Kết luận là</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Unhealthy diets among youngsters:</strong> Cách diễn đạt khác của “unhealthy eating habits among children”</li><li><strong>Nutritious meals:</strong> Diễn đạt khác của “healthy food”</li><li><strong>Health-related problems:</strong> Các vấn đề liên quan đến sức khỏe</li><li><strong>Poor dietary choices:</strong> Lựa chọn thực phẩm không tốt</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>One major cause is that:</strong> Một nguyên nhân chính là</li><li><strong>A possible solution would be:</strong> Một giải pháp khả thi là</li><li><strong>This can lead to:</strong> Điều này có thể dẫn đến</li><li><strong>Parents should encourage:</strong> Cha mẹ nên khuyến khích</li><li><strong>It is important to:</strong> Điều quan trọng là</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ viết nguyên nhân mà không đưa ra giải pháp.</li><li>Giải pháp quá chung chung và thiếu tính thực tế.</li><li>Lặp lại từ vựng đơn giản quá nhiều lần.</li><li>Không có ví dụ minh họa cho luận điểm.</li><li>Viết đoạn quá dài nhưng thiếu Topic sentence.</li><li>Kết luận quá ngắn hoặc không tóm tắt được ý chính.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem bài đã đủ tối thiểu 250 từ chưa.</li><li>Đảm bảo đã trình bày cả nguyên nhân và giải pháp.</li><li>Kiểm tra lỗi chia động từ và chính tả.</li><li>Đảm bảo mỗi đoạn có ý chính rõ ràng.</li><li>Rà soát các từ nối để bài viết logic hơn.</li><li>Kiểm tra xem kết luận đã tóm tắt đầy đủ chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Ưu tiên lập luận logic và rõ ràng thay vì dùng từ quá khó.</li><li>Mỗi giải pháp nên liên kết trực tiếp với nguyên nhân đã nêu.</li><li>Hãy phát triển ý bằng ví dụ ngắn thay vì liệt kê quá nhiều ý nhỏ.</li><li>Giữ văn phong học thuật nhưng dễ hiểu.</li><li>Một bài viết B2 tốt là bài có bố cục rõ ràng, luận điểm hợp lý và ít lỗi ngữ pháp.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "online courses",
+            "public transportation"
+          ],
+          "questions": [
+            "Have you ever taken an online course before?",
+            "What do you like most about learning online?",
+            "What difficulties do you face when studying online?",
+            "How often do you use public transportation?",
+            "What are the advantages of using public transportation?",
+            "Do you think more people should use public transportation instead of private vehicles?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần 1 kéo dài 3 phút với 6 câu hỏi, kiểm tra khả năng giao tiếp xã hội tự nhiên của bạn.</li><li><strong>Topic A (Học trực tuyến - Online course):</strong> Câu 1-3 hỏi về trải nghiệm học online, điều thích nhất và khó khăn gặp phải - kiểm tra khả năng kể lại trải nghiệm và phân tích.</li><li><strong>Topic B (Giao thông công cộng):</strong> Câu 4-6 hỏi về tần suất sử dụng, lợi ích và quan điểm về việc khuyến khích sử dụng phương tiện công cộng - kiểm tra khả năng đưa ra ý kiến cá nhân.</li><li>Tiêu chí chấm điểm gồm: Fluency, Vocabulary, Grammar, Pronunciation.</li><li>Nên phân bổ khoảng 25-35 giây mỗi câu, cân bằng thời gian giữa Topic A và Topic B.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>ARE</strong> (Answer - Reason - Example) để câu trả lời có chiều sâu.</li><li><strong>Ví dụ Topic A:</strong> \"Yes, I have taken several online courses, mainly about English speaking skills, because I wanted to improve my fluency at my own pace.\"</li><li><strong>Ví dụ Topic B:</strong> \"I use public transportation quite often, especially the bus, because it's cheaper and more convenient than driving.\"</li><li>Luôn tự hỏi Why?/How? sau khi trả lời để mở rộng ý.</li><li>Dùng câu chuyển ý mượt mà khi chuyển từ Topic A sang Topic B, ví dụ: \"Besides studying online, getting around the city is also something I do regularly.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định, dùng từ đệm như \"well\", \"actually\" để tránh khoảng lặng dài.</li><li>Về thì: dùng Hiện tại hoàn thành khi nói về kinh nghiệm (I have taken...), Hiện tại đơn khi nói về thói quen (I usually take the bus...).</li><li>Nếu bí từ, hãy diễn giải, ví dụ thay \"self-paced learning\" bằng \"studying at your own speed\".</li><li>Từ vựng Topic A: \"flexible schedule\" (lịch học linh hoạt), \"to lose motivation\" (mất động lực), \"technical issues\" (trục trặc kỹ thuật).</li><li>Từ vựng Topic B: \"to reduce traffic congestion\" (giảm ùn tắc giao thông), \"eco-friendly\" (thân thiện với môi trường), \"affordable\" (giá cả phải chăng).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"to study at my own pace\" - học theo tốc độ của riêng mình</li><li>\"a lack of face-to-face interaction\" - thiếu sự tương tác trực tiếp</li><li>\"to stay disciplined\" - giữ kỷ luật</li><li>\"to ease traffic jams\" - giảm bớt kẹt xe</li><li>\"a cost-effective option\" - lựa chọn tiết kiệm chi phí</li><li>\"to reduce carbon emissions\" - giảm khí thải carbon</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"Firstly / Secondly\" - Thứ nhất / Thứ hai, dùng để liệt kê ý</li><li>\"In addition\" - Thêm vào đó, dùng để bổ sung ý</li><li>\"However\" - Tuy nhiên, dùng khi đối lập ý</li><li>\"As a result\" - Kết quả là, dùng nêu hệ quả</li><li>\"For example\" - Ví dụ như, dùng khi đưa ra minh chứng</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"Personally, I think...\" - ví dụ: \"Personally, I think online learning suits busy people best.\" (Cá nhân tôi nghĩ...)</li><li>\"In my opinion...\" - ví dụ: \"In my opinion, public transportation should be improved to attract more users.\" (Theo ý kiến của tôi...)</li><li>\"From my point of view...\" - ví dụ: \"From my point of view, using the bus helps reduce pollution.\" (Theo quan điểm của tôi...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes/No\" rồi im lặng mà không giải thích thêm - lỗi nghiêm trọng nhất.</li><li>Với Topic A: chỉ nói \"I like it\" mà không nêu lý do cụ thể.</li><li>Với Topic B: trả lời chung chung \"I sometimes use it\" mà không nêu tần suất hay lợi ích cụ thể.</li><li>Chia sai thì khi kể về kinh nghiệm học tập.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu giờ: \"That's an interesting question, let me think for a second.\"</li><li>Nếu quên từ, hãy mô tả đặc điểm thay vì dừng lại giữa chừng.</li><li>Với Topic A, nếu quên từ, có thể mô tả: \"a way of learning through the internet\".</li><li>Với Topic B, nếu quên từ chuyên biệt, hãy mô tả đơn giản như \"a vehicle that many people can ride together\".</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây là một cuộc trò chuyện thân mật với giám khảo.</li><li>Chuyển đổi tâm thế linh hoạt khi chuyển từ Topic A sang Topic B để tránh nói lẫn lộn hai chủ đề.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố dùng từ vựng phức tạp gây vấp váp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>You and a friend are planning a farewell gift for a colleague who is leaving the company.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A framed photo of the two of you together</li><li>Option 2: A handmade gift</li><li>Option 3: A dinner party at a restaurant</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống xoay quanh việc chuẩn bị quà chia tay cho một đồng nghiệp sắp rời công ty, với 3 lựa chọn: ảnh kỷ niệm đóng khung, quà tự làm, hoặc tổ chức tiệc tại nhà hàng.</li><li>Tiêu chí chấm điểm gồm Fluency, Vocabulary, Grammar và khả năng lập luận logic.</li><li>Thời gian: 4 phút, khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E</strong> (Introduction - Comparison/Body - End): giới thiệu tình huống, so sánh 3 lựa chọn, kết luận lựa chọn tốt nhất.</li><li>Option 1 (framed photo): \"A framed photo is a sentimental keepsake that captures shared memories, though it may feel a bit ordinary for a farewell gift.\"</li><li>Option 2 (handmade gift): \"A handmade gift shows genuine effort and personal thought, making it more meaningful, but it requires time and creative skill to prepare.\"</li><li>Option 3 (dinner party): \"A dinner party allows everyone to celebrate together and say a proper goodbye, though it can be costly and harder to organize on short notice.\"</li><li>Neo lập luận vào bối cảnh tình bạn đồng nghiệp thực tế, ví dụ nhắc đến mối quan hệ lâu năm hoặc ngân sách nhóm.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách biệt, ví dụ: \"Unlike a framed photo, which is a static memento, a dinner party creates new memories before the farewell.\"</li><li>Về thì: dùng modal verbs (would/could) để đưa ra dự đoán, ví dụ \"This gift would show how much we appreciate our colleague's contribution.\"</li><li>Paraphrase từ \"meaningful\" bằng \"heartfelt\" hoặc \"touching\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"a sentimental value\" - giá trị tình cảm</li><li>\"to show appreciation\" - thể hiện sự trân trọng</li><li>\"a personal touch\" - sự chăm chút cá nhân</li><li>\"a heartfelt gesture\" - cử chỉ chân thành</li><li>\"to bid farewell\" - nói lời tạm biệt</li><li>\"a memorable send-off\" - buổi tiễn đưa đáng nhớ</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"On the other hand\" - Mặt khác, dùng để đối lập ý</li><li>\"Compared to\" - So với, dùng để so sánh</li><li>\"Nevertheless\" - Tuy nhiên, dùng khi nêu điểm bất lợi</li><li>\"Taking everything into account\" - Xét tổng thể, dùng khi kết luận</li><li>\"Similarly\" - Tương tự, dùng khi hai lựa chọn có điểm chung</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I would go for...\" - ví dụ: \"I would go for the handmade gift because it feels more personal.\" (Tôi sẽ chọn...)</li><li>\"If I had to choose, I'd say...\" - ví dụ: \"If I had to choose, I'd say the dinner party is the most memorable option.\" (Nếu phải chọn, tôi sẽ nói...)</li><li>\"What appeals to me most is...\" - ví dụ: \"What appeals to me most is the effort put into a handmade gift.\" (Điều hấp dẫn tôi nhất là...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"good\"/\"nice\" liên tục thay vì dùng tính từ học thuật hơn như \"sentimental\", \"practical\", \"costly\".</li><li>Không đưa ra kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng chuyên biệt, hãy chuyển hướng sang bàn về yếu tố chi phí hoặc thời gian chuẩn bị.</li><li>Dùng câu giờ: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một lựa chọn, hãy chuyển sang phân tích lựa chọn tiếp theo rồi quay lại sau.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một người bạn thân thiết đang lên kế hoạch - lựa chọn nào thể hiện tình cảm chân thành nhất.</li><li>Dù chọn phương án nào, vẫn nên đưa ra một gợi ý cải thiện nhỏ để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "Effective solutions to reduce obesity in modern society",
+          "mindmap": {
+            "title": "Solutions to Reduce Obesity",
+            "ideas": [
+              "Eating less fast food",
+              "Exercising regularly",
+              "Cooking meals at home",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What types of fast food are popular in your country?",
+            "Why do many people choose to eat fast food?",
+            "Apart from obesity, what other health problems can fast food cause?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển ý về các giải pháp giảm tình trạng béo phì, dựa trên 3 nhánh mindmap và 1 ý tưởng cá nhân (nhánh thứ 4 có thể là \"raising public awareness through education and media campaigns\").</li><li>Tiêu chí chấm điểm gồm Fluency, Vocabulary, Grammar, khả năng phát triển ý mạch lạc.</li><li>Thời gian 5 phút: khoảng 3-3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>FEEL</strong> (Point - Explanation - Example - Link) để phát triển từng nhánh mindmap mạch lạc.</li><li><strong>Ví dụ 1 (mở bài):</strong> \"Today, I would like to talk about some effective solutions to reduce obesity, which has become a serious health issue in modern society.\"</li><li><strong>Ví dụ 2 (nhánh cá nhân):</strong> \"In addition, raising public awareness through school education and media campaigns can help people understand the long-term risks of poor eating habits.\"</li><li>Khi nói về \"Eating less fast food\", nên nêu ví dụ cụ thể như hạn chế đồ ăn nhanh chứa nhiều dầu mỡ và đường.</li><li>Bám sát mindmap để tránh lặp ý hoặc lạc đề giữa các nhánh.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng cụm từ chuyển tiếp mượt mà giữa các nhánh mindmap, ví dụ \"Moving on to my next point...\"</li><li>Về thì: dùng Hiện tại đơn cho sự thật hiển nhiên (Regular exercise helps...) kết hợp Hiện tại hoàn thành cho xu hướng gần đây (Obesity rates have increased significantly...).</li><li>Paraphrase từ \"obesity\" bằng \"excessive weight gain\" hoặc \"being overweight\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"a balanced diet\" - chế độ ăn cân bằng</li><li>\"to burn calories\" - đốt cháy calo</li><li>\"processed food\" - thực phẩm chế biến sẵn</li><li>\"a sedentary lifestyle\" - lối sống ít vận động</li><li>\"to maintain a healthy weight\" - duy trì cân nặng khỏe mạnh</li><li>\"high in fat and sugar\" - chứa nhiều chất béo và đường</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"To begin with\" - Trước hết, dùng khi mở đầu nhánh ý đầu tiên</li><li>\"Furthermore\" - Hơn nữa, dùng để bổ sung ý</li><li>\"Not only... but also...\" - Không chỉ... mà còn..., dùng để nhấn mạnh hai giải pháp</li><li>\"On top of that\" - Bên cạnh đó, dùng khi thêm ý mới</li><li>\"In conclusion\" - Tóm lại, dùng khi kết luận bài nói</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I firmly believe that...\" - ví dụ: \"I firmly believe that cooking at home is one of the healthiest choices people can make.\" (Tôi tin chắc rằng...)</li><li>\"It seems to me that...\" - ví dụ: \"It seems to me that fast food consumption is closely linked to busy lifestyles.\" (Đối với tôi có vẻ như...)</li><li>\"There is no doubt that...\" - ví dụ: \"There is no doubt that regular exercise plays a key role in weight management.\" (Không nghi ngờ gì rằng...)</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>\"What types of fast food are popular in your country?\" - Trả lời: các loại phổ biến như gà rán, khoai tây chiên, bánh mì kẹp thịt, và trà sữa cũng thường được xem là một dạng đồ ăn nhanh.</li><li>\"Why do many people choose to eat fast food?\" - Trả lời: vì sự tiện lợi, giá cả phải chăng và tiết kiệm thời gian, đặc biệt với người có lịch trình bận rộn.</li><li>\"Apart from obesity, what other health problems can fast food cause?\" - Trả lời: có thể gây ra các bệnh như tiểu đường, tim mạch, huyết áp cao do hàm lượng đường và chất béo bão hòa cao.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê ý mà không giải thích hay đưa ví dụ cụ thể, khiến bài nói thiếu chiều sâu.</li><li>Quên nhánh ý cá nhân (nhánh thứ 4) - nên chuẩn bị trước một ý tưởng riêng.</li><li>Nói quá lâu ở phần mở đầu khiến không còn thời gian trả lời follow-up questions.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ đến thói quen ăn uống hằng ngày của bản thân hoặc gia đình để có thêm ví dụ.</li><li>Dùng câu giờ học thuật: \"That is a complex issue. If we evaluate it from a health perspective...\"</li><li>Nếu quên từ chuyên môn, hãy dùng từ đồng nghĩa đơn giản hoặc mô tả ngắn gọn thay vì dừng lại.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ thực tế từ góc độ sức khỏe cộng đồng - vì sao cần kết hợp nhiều giải pháp thay vì chỉ dựa vào một biện pháp duy nhất.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố then chốt để đạt điểm cao, quan trọng hơn số lượng từ vựng khó.</li><li>Luôn giữ giọng nói tự tin và có trách nhiệm, vì đây là chủ đề liên quan đến sức khỏe cộng đồng.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

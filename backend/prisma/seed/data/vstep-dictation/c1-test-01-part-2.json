@@ -1,0 +1,252 @@
+{
+  "id": "c1-test-01-part-2",
+  "title": "C1 Organic Citrus Farming",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/c1-test-01-part-2.mp3"
+  },
+  "duration": 178.47,
+  "total": 30,
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.66,
+      "end": 9.86,
+      "en": "Hi. I'd like to tell you a bit about myself and my work as a citrus fruit farmer.",
+      "vi": "Xin chào. Tôi muốn kể đôi chút về bản thân và công việc trồng cây có múi của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 10.42,
+      "end": 16.34,
+      "en": "My name's Ben Tyrrell, and my family's been growing oranges, lemons, and grapefruit for several generations.",
+      "vi": "Tôi tên là Ben Tyrrell, và gia đình tôi đã trồng cam, chanh và bưởi qua nhiều thế hệ.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 17.14,
+      "end": 21.62,
+      "en": "As an organic grower, I don't use synthetic pesticides on our farm.",
+      "vi": "Là người trồng trọt hữu cơ, tôi không dùng thuốc trừ sâu tổng hợp trong trang trại.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 22.26,
+      "end": 31.34,
+      "en": "So to ensure all the trees are healthy, observation becomes that much more important, even more important than, for example, the protection of young trees.",
+      "vi": "Vì vậy, để đảm bảo mọi cây đều khỏe mạnh, việc quan sát trở nên quan trọng hơn bao giờ hết, thậm chí còn quan trọng hơn cả việc bảo vệ cây non chẳng hạn.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 32.3,
+      "end": 37.66,
+      "en": "If a tree needs fertilizer, there'll be discoloration of the leaves rather than the bark.",
+      "vi": "Nếu cây cần phân bón, lá cây sẽ bị đổi màu chứ không phải vỏ cây.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 38.22,
+      "end": 43.5,
+      "en": "When a tree's off color, it might be because it's running low on potassium or nitrogen.",
+      "vi": "Khi cây có màu sắc bất thường, có thể là do cây đang thiếu kali hoặc nitơ.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 44.62,
+      "end": 50.3,
+      "en": "Deciding when to start putting some organic fertilizer on the trees has to be carefully calculated.",
+      "vi": "Thời điểm bắt đầu bón phân hữu cơ cho cây phải được tính toán kỹ lưỡng.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 50.78,
+      "end": 56.7,
+      "en": "It'll depend partly on the deadlines for delivering the fruit to the packing house, but mainly on the weather.",
+      "vi": "Điều đó phụ thuộc một phần vào hạn giao trái cây cho xưởng đóng gói, nhưng chủ yếu là vào thời tiết.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 57.52,
+      "end": 61.2,
+      "en": "Do it at the wrong time, and its efficiency is greatly reduced.",
+      "vi": "Bón sai thời điểm thì hiệu quả sẽ giảm đi rất nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 62,
+      "end": 67.76,
+      "en": "In springtime. My day will also include checking the fungus situation on the fruit on the trees.",
+      "vi": "Vào mùa xuân, công việc hằng ngày của tôi còn bao gồm kiểm tra tình trạng nấm trên trái cây.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 69.6,
+      "end": 74.4,
+      "en": "At this time of year, we're mainly concerned with the fungi alternaria and melanose.",
+      "vi": "Vào thời điểm này trong năm, chúng tôi chủ yếu lo ngại hai loại nấm alternaria và melanose.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 75.76,
+      "end": 84.48,
+      "en": "While harmless, if the fruit has either of these fungi, it'll have blemishes, and that'd put our fruit into a lower grade at the packing house.",
+      "vi": "Dù vô hại, nhưng nếu trái nhiễm một trong hai loại nấm này thì vỏ sẽ bị đốm, và trái cây của chúng tôi sẽ bị xếp hạng thấp hơn ở xưởng đóng gói.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 85.16,
+      "end": 90.84,
+      "en": "So if we find any fungi, I use bacteria to attack and control the fungi.",
+      "vi": "Vì vậy nếu phát hiện nấm, tôi dùng vi khuẩn để tấn công và kiểm soát chúng.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 90.92,
+      "end": 98.84,
+      "en": "As an organic solution to the problem, some growers use a type of soap made from organic fats, but not me.",
+      "vi": "Một giải pháp hữu cơ khác mà một số nhà vườn sử dụng là một loại xà phòng làm từ chất béo hữu cơ, nhưng tôi thì không.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 100.12,
+      "end": 103.32,
+      "en": "During the summer, weeds start growing up around the trees.",
+      "vi": "Vào mùa hè, cỏ dại bắt đầu mọc quanh gốc cây.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 103.88,
+      "end": 111.48,
+      "en": "We're completely against using any sort of chemicals as a weed killer, and I guess our neighbors might think our farm looks a bit messy.",
+      "vi": "Chúng tôi hoàn toàn phản đối việc dùng bất kỳ loại hóa chất diệt cỏ nào, và tôi đoán hàng xóm có thể nghĩ trang trại của chúng tôi trông hơi bừa bộn.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 112.04,
+      "end": 113.88,
+      "en": "But I don't get hung up about weeds.",
+      "vi": "Nhưng tôi không quá bận tâm về cỏ dại.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 114.52,
+      "end": 119.56,
+      "en": "The only time we do something about them is when they start appearing right next to the irrigation setup.",
+      "vi": "Chúng tôi chỉ xử lý khi cỏ bắt đầu mọc ngay sát hệ thống tưới tiêu.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 120.04,
+      "end": 124.2,
+      "en": "Then we might use small grass mowers that we keep in a shed to control the weeds.",
+      "vi": "Khi đó chúng tôi có thể dùng mấy chiếc máy cắt cỏ nhỏ cất trong nhà kho để kiểm soát cỏ dại.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 125.4,
+      "end": 130.28,
+      "en": "In late fall harvest time, I begin to check if the fruit's ready to pick.",
+      "vi": "Vào cuối thu, mùa thu hoạch, tôi bắt đầu kiểm tra xem trái đã đến lúc hái chưa.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 131,
+      "end": 134.68,
+      "en": "In the US. There are state regulations for when to pick fruit.",
+      "vi": "Ở Mỹ, có quy định của bang về thời điểm thu hoạch trái cây.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 135.24,
+      "end": 139.16,
+      "en": "We have to check that the fruit contains certain levels of sugar and juice.",
+      "vi": "Chúng tôi phải kiểm tra xem trái có đạt một mức đường và lượng nước nhất định hay không.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 140.29,
+      "end": 146.05,
+      "en": "After meeting these requirements, finally, we'll look at size, because there are regulations for that as well.",
+      "vi": "Sau khi đáp ứng những yêu cầu này, cuối cùng chúng tôi xem đến kích cỡ, vì cũng có quy định về điều đó.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 146.85,
+      "end": 150.21,
+      "en": "So when we're sure the fruit is ready, we call in the pickers.",
+      "vi": "Khi đã chắc chắn trái cây sẵn sàng, chúng tôi gọi người hái đến.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 151.09,
+      "end": 152.69,
+      "en": "All the fruits pick by hand.",
+      "vi": "Tất cả trái cây đều được hái bằng tay.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 153.25,
+      "end": 156.45,
+      "en": "Our workers use scissors so that we don't damage the fruit.",
+      "vi": "Công nhân của chúng tôi dùng kéo để không làm hỏng trái.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 156.85,
+      "end": 159.97,
+      "en": "We don't use ladders or metal baskets for the same reason.",
+      "vi": "Cũng vì lý do đó mà chúng tôi không dùng thang hay giỏ kim loại.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 161.33,
+      "end": 166.21,
+      "en": "I love growing organically and knowing that the fruit we produce is as healthy as it can be.",
+      "vi": "Tôi rất yêu công việc trồng trọt hữu cơ và biết rằng trái cây chúng tôi làm ra lành mạnh nhất có thể.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 166.97,
+      "end": 173.77,
+      "en": "We do tours of the farm for school kids because I'm keen that future generations can touch the Earth, if you know what I mean.",
+      "vi": "Chúng tôi tổ chức các chuyến tham quan trang trại cho học sinh vì tôi muốn thế hệ tương lai được chạm vào đất mẹ, nếu bạn hiểu ý tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 174.41,
+      "end": 183.13,
+      "en": "They can make what we call intelligent food choices based on the knowledge of how a food was grown, how it was processed and how it was stored.",
+      "vi": "Các em có thể đưa ra cái mà chúng tôi gọi là lựa chọn thực phẩm thông minh, dựa trên hiểu biết về cách một loại thực phẩm được trồng, chế biến và bảo quản.",
+      "canSkip": false
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "A1_Study_tips_short",
+  "title": "A1 Study Tips",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_Study_tips_short.mp3"
+  },
+  "duration": 83.05,
+  "total": 23,
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.18,
+      "end": 6.94,
+      "en": "You always get good marks at school. You're lucky.",
+      "vi": "Bạn lúc nào cũng được điểm cao. Sướng thật đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 7.98,
+      "end": 11.82,
+      "en": "I study, but I don't always get good marks.",
+      "vi": "Mình cũng học, nhưng không phải lúc nào cũng được điểm cao.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 12.46,
+      "end": 15.5,
+      "en": "I'm not lucky. I know how to study.",
+      "vi": "Mình đâu có may mắn. Mình biết cách học thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 16.3,
+      "end": 20.14,
+      "en": "I always do three things. Do you want to know them?",
+      "vi": "Mình lúc nào cũng làm ba việc. Bạn muốn biết không?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 20.94,
+      "end": 22.06,
+      "en": "Yeah, please.",
+      "vi": "Muốn chứ, nói đi.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 22.78,
+      "end": 27.26,
+      "en": "Ok. Number one. Always study in a quiet place.",
+      "vi": "Rồi. Thứ nhất. Luôn học ở chỗ yên tĩnh.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 29.08,
+      "end": 32.68,
+      "en": "I usually study in my bedroom. It's very quiet.",
+      "vi": "Mình hay học trong phòng ngủ. Ở đó yên tĩnh lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 34.2,
+      "end": 37.16,
+      "en": "Number two. Have a clear desk.",
+      "vi": "Thứ hai. Giữ bàn học gọn gàng.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 37.96,
+      "end": 43.32,
+      "en": "Right, a clear desk. My desk isn't clear",
+      "vi": "À, bàn học gọn gàng. Bàn của mình thì chẳng gọn gì cả.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 44.04,
+      "end": 47.08,
+      "en": "There are lots of papers and books and pens on it.",
+      "vi": "Trên đó toàn giấy tờ, sách với bút.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 47.72,
+      "end": 49.24,
+      "en": "Well, that isn't very good.",
+      "vi": "Ừm, thế thì không ổn lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 50.44,
+      "end": 51.96,
+      "en": "What's tip number three?",
+      "vi": "Thế mẹo thứ ba là gì?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 52.84,
+      "end": 54.28,
+      "en": "Have lots of breaks.",
+      "vi": "Nghỉ giải lao thường xuyên.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 55.07,
+      "end": 57.23,
+      "en": "I always study for 30 minutes.",
+      "vi": "Mình lúc nào cũng học 30 phút.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 58.03,
+      "end": 60.27,
+      "en": "Then I have a break for five minutes.",
+      "vi": "Rồi nghỉ năm phút.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 61.07,
+      "end": 64.27,
+      "en": "I move my arms and legs and drink some water.",
+      "vi": "Mình vận động tay chân một chút và uống ít nước.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 65.31,
+      "end": 67.63,
+      "en": "Then I study again for 30 minutes.",
+      "vi": "Rồi lại học tiếp 30 phút.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 68.83,
+      "end": 70.11,
+      "en": "I never have a break.",
+      "vi": "Mình chẳng bao giờ nghỉ cả.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 71.23,
+      "end": 74.03,
+      "en": "I sometimes study for two or three hours.",
+      "vi": "Có khi mình học liền hai, ba tiếng.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 74.91,
+      "end": 76.43,
+      "en": "That isn't a good idea.",
+      "vi": "Thế thì không hay đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 76.91,
+      "end": 79.47,
+      "en": "It's important to get up and move your body.",
+      "vi": "Đứng dậy vận động cơ thể quan trọng lắm đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 80.67,
+      "end": 82.19,
+      "en": "Ok, thanks.",
+      "vi": "Ừ, cảm ơn bạn nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 83.71,
+      "end": 86.23,
+      "en": "Next time. I think I can get good marks.",
+      "vi": "Lần sau chắc mình cũng được điểm cao.",
+      "canSkip": false
+    }
+  ]
+}

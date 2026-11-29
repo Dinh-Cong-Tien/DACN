@@ -1,0 +1,132 @@
+{
+  "id": "A2_shopping_for_clothes_short",
+  "title": "A2 Shopping For Clothes",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_shopping_for_clothes_short.mp3"
+  },
+  "duration": 60.51,
+  "total": 15,
+  "segments": [
+    {
+      "id": 1,
+      "start": 2.62,
+      "end": 3.42,
+      "en": "Can I help you?",
+      "vi": "Bạn cần tìm gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 3.98,
+      "end": 7.5,
+      "en": "Yes. Have you got this T shirt in other colours?",
+      "vi": "Vâng. Áo phông này còn màu khác không?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 7.82,
+      "end": 12.54,
+      "en": "We've got it in white, black, red and purple.",
+      "vi": "Bên mình có màu trắng, đen, đỏ và tím.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 13.34,
+      "end": 14.62,
+      "en": "What size do you want?",
+      "vi": "Bạn mặc size nào ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 15.02,
+      "end": 23.66,
+      "en": "Medium. Okay, in medium we've got black and red and purple.",
+      "vi": "Size M. Vâng, size M thì có màu đen, đỏ và tím.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 24.3,
+      "end": 26.38,
+      "en": "No, just black and red.",
+      "vi": "À không, chỉ còn đen và đỏ thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 28,
+      "end": 31.12,
+      "en": "Okay, red. Can I try it on?",
+      "vi": "Vậy lấy màu đỏ. Tôi mặc thử được không?",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 31.2,
+      "end": 34.16,
+      "en": "Yes, of course. The changing rooms are over there.",
+      "vi": "Được chứ ạ. Phòng thử đồ ở đằng kia.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 38.64,
+      "end": 39.68,
+      "en": "Is it okay?",
+      "vi": "Có vừa không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 40.48,
+      "end": 42.08,
+      "en": "Yes, I'll take it.",
+      "vi": "Vừa, tôi lấy cái này.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 42.96,
+      "end": 44.72,
+      "en": "That's 10 pounds 95.",
+      "vi": "Của bạn hết 10 bảng 95 ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 45.36,
+      "end": 48.08,
+      "en": "Would you like to pay by a credit card or with cash?",
+      "vi": "Bạn trả bằng thẻ tín dụng hay tiền mặt ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 48.48,
+      "end": 51.2,
+      "en": "Cash, please. Here's 20.",
+      "vi": "Tiền mặt nhé. Đây, 20 bảng.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 52.49,
+      "end": 61.37,
+      "en": "Okay, thanks. That's 9 pounds 5p change and here's your receipt.",
+      "vi": "Vâng, cảm ơn bạn. Tiền thừa của bạn là 9 bảng 5 xu, còn đây là hóa đơn ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 61.93,
+      "end": 63.13,
+      "en": "Thanks, Bye.",
+      "vi": "Cảm ơn nhé, chào bạn.",
+      "canSkip": false
+    }
+  ]
+}

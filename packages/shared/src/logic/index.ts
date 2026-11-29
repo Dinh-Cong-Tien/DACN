@@ -169,6 +169,11 @@ export function classifyMistake(params: {
     return 'VOCABULARY_DEFICIT';
   }
 
+  // Trả lời quá nhanh (< 5 giây) mà sai → bất cẩn / chọn bừa; phải xét trước khi quy về kỹ năng Nghe / Đọc
+  if (timeSpentSec && timeSpentSec < 5) {
+    return 'CARELESS_MISTAKE';
+  }
+
   if (skillType === 'LISTENING') {
     return 'LISTENING_MISHEARD';
   }
@@ -177,11 +182,8 @@ export function classifyMistake(params: {
     return 'READING_MISINTERPRETATION';
   }
 
-  if (timeSpentSec && timeSpentSec < 5) {
-    return 'CARELESS_MISTAKE'; // Chọn bừa hoặc ấn nhầm quá nhanh
-  }
-
   return 'UNCLASSIFIED';
 }
 
 export * from './article-graphrag';
+export * from './fsrs';

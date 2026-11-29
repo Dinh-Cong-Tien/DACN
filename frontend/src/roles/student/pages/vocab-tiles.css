@@ -1,0 +1,151 @@
+/*
+ * Thẻ luyện từ vựng kiểu "VSTEP Owl": nền pastel chấm bi, viền đậm, bóng lệch,
+ * icon vuông ở giữa, tên + mô tả ngắn căn giữa. Màu nền đặt qua --tile-bg / --tile-icon.
+ */
+.vocab-tile {
+  --tile-bg: #e0f2fe;
+  --tile-icon: #0ea5e9;
+  --tile-ink: #141a2b;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  height: 100%;
+  padding: 1.25rem 1rem 1.15rem;
+  text-align: center;
+  border: 2px solid var(--tile-ink);
+  border-radius: 1.1rem;
+  background-color: var(--tile-bg);
+  background-image: radial-gradient(rgba(20, 26, 43, 0.09) 1px, transparent 1px);
+  background-size: 14px 14px;
+  box-shadow: 6px 6px 0 var(--tile-ink);
+  color: var(--tile-ink);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.vocab-tile:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 var(--tile-ink);
+}
+.vocab-tile:active {
+  transform: translate(3px, 3px);
+  box-shadow: 2px 2px 0 var(--tile-ink);
+}
+.vocab-tile:focus-visible {
+  outline: 3px solid var(--tile-icon);
+  outline-offset: 3px;
+}
+.vocab-tile__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-bottom: 0.35rem;
+  border: 2px solid var(--tile-ink);
+  border-radius: 0.8rem;
+  background: var(--tile-icon);
+  color: #fff;
+  box-shadow: 3px 3px 0 var(--tile-ink);
+}
+.vocab-tile__icon > svg {
+  width: 1.3rem;
+  height: 1.3rem;
+}
+.vocab-tile__title {
+  font-family: var(--font-display, inherit);
+  font-weight: 800;
+  font-size: 1.1rem;
+  line-height: 1.25;
+}
+.vocab-tile__text {
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #475569;
+}
+.vocab-tile__badge {
+  position: absolute;
+  top: -0.6rem;
+  right: 0.75rem;
+  padding: 0.15rem 0.55rem;
+  border: 2px solid var(--tile-ink);
+  border-radius: 0.5rem;
+  background: #fb7185;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  transform: rotate(4deg);
+}
+
+/* Bảng màu pastel cho từng thẻ */
+.vocab-tile--sky { --tile-bg: #e0f2fe; --tile-icon: #0ea5e9; }
+.vocab-tile--lime { --tile-bg: #ecfccb; --tile-icon: #65a30d; }
+.vocab-tile--violet { --tile-bg: #ede9fe; --tile-icon: #8b5cf6; }
+.vocab-tile--teal { --tile-bg: #ccfbf1; --tile-icon: #0d9488; }
+.vocab-tile--orange { --tile-bg: #ffedd5; --tile-icon: #f97316; }
+.vocab-tile--amber { --tile-bg: #fef3c7; --tile-icon: #eab308; }
+.vocab-tile--rose { --tile-bg: #ffe4e6; --tile-icon: #f43f5e; }
+.vocab-tile--indigo { --tile-bg: #e0e7ff; --tile-icon: #6366f1; }
+
+/* Chế độ tối: giữ màu nhận diện nhưng nền tối, viền sáng mờ */
+.dark .vocab-tile {
+  --tile-ink: rgba(255, 255, 255, 0.22);
+  background-color: color-mix(in srgb, var(--tile-icon) 14%, #121826);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.55);
+  color: #f1f5f9;
+}
+.dark .vocab-tile:hover { box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.55); }
+.dark .vocab-tile__text { color: #94a3b8; }
+.dark .vocab-tile__icon { box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.55); }
+
+/* Thanh tiến độ nhỏ trong thẻ bộ từ */
+.vocab-tile__bar {
+  width: 100%;
+  height: 6px;
+  margin-top: 0.5rem;
+  border-radius: 999px;
+  background: rgba(20, 26, 43, 0.1);
+  overflow: hidden;
+}
+.vocab-tile__bar > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--tile-icon);
+}
+.dark .vocab-tile__bar { background: rgba(255, 255, 255, 0.1); }
+
+/* Thẻ bộ từ có ảnh bìa: ảnh tràn mép trên, icon nằm đè lên mép ảnh */
+.vocab-tile--photo {
+  justify-content: flex-start;
+  padding-top: 0;
+  overflow: hidden;
+}
+.vocab-tile__media {
+  width: calc(100% + 2rem);
+  margin: 0 -1rem;
+  aspect-ratio: 16 / 9;
+  border-bottom: 2px solid var(--tile-ink);
+  flex-shrink: 0;
+}
+.vocab-tile__media img {
+  transition: transform 0.4s ease, opacity 0.5s ease;
+}
+.vocab-tile:hover .vocab-tile__media img {
+  transform: scale(1.06);
+}
+.vocab-tile__media--empty {
+  background: color-mix(in srgb, var(--tile-icon) 25%, transparent);
+}
+.vocab-tile--photo .vocab-tile__icon {
+  position: relative;
+  z-index: 1;
+  margin-top: -1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vocab-tile:hover .vocab-tile__media img { transform: none; }
+  .vocab-tile, .vocab-tile:hover, .vocab-tile:active { transition: none; transform: none; }
+}

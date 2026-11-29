@@ -7,6 +7,7 @@ import { useDocumentTitle, useGate, useParamState } from '@/shared/hooks';
 import { cn } from '@/shared/utils';
 import { Accent, PageHeader, Section, SectionHead, CtaStrip } from './shared/PageKit';
 import { TestList } from './shared/TestList';
+import { ShowMore, VstepTestFilterBar, useVstepTestFilter } from '@/shared/components/exam/VstepTestFilter';
 
 type Exam = 'TOEIC' | 'VSTEP';
 type Kind = 'ALL' | 'FULL' | 'MINI' | 'FREE';
@@ -39,6 +40,8 @@ export const MockTestsPage: React.FC = () => {
     [exam, kind, testList]
   );
   const mine = testList.filter((t) => t.examType === exam);
+  // VSTEP: gần 100 đề → lọc theo kỹ năng, theo trường, tìm kiếm, xem thêm
+  const vf = useVstepTestFilter(useMemo(() => testList.filter((t) => t.examType === 'VSTEP'), [testList]));
   // đổi kỳ thi qua menu → bỏ bộ lọc loại đề cũ
   React.useEffect(() => setKind('ALL'), [exam]);
 
@@ -57,6 +60,19 @@ export const MockTestsPage: React.FC = () => {
       />
 
       <Section innerClassName="pt-8 md:pt-10">
+        {exam === 'VSTEP' ? (
+          <>
+            <VstepTestFilterBar f={vf} total={mine.length} />
+            <p className="mt-4 mb-3 text-[13px] text-slate-500">Hiển thị {vf.shown.length}/{vf.filtered.length} đề · đề đủ 4 kỹ năng trước, đề mới trước</p>
+            {vf.filtered.length === 0 ? (
+              <div className="rounded-xl border border-dashed border-slate-300 px-6 py-14 text-center text-sm text-slate-500">Không có đề phù hợp bộ lọc.</div>
+            ) : (
+              <TestList tests={vf.shown} />
+            )}
+            <ShowMore more={vf.more} onClick={vf.showMore} />
+          </>
+        ) : (
+        <>
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[13px] text-slate-500">
             Hiển thị {list.length} đề {exam} · sắp theo năm phát hành
@@ -89,6 +105,8 @@ export const MockTestsPage: React.FC = () => {
           <div className="rounded-xl border border-dashed border-slate-300 px-6 py-14 text-center text-sm text-slate-500">Chưa có đề thuộc loại này.</div>
         ) : (
           <TestList tests={[...list].sort((a, b) => b.year - a.year)} />
+        )}
+        </>
         )}
       </Section>
 

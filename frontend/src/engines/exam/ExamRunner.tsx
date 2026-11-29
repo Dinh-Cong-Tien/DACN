@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { IMockTest, IQuestion } from '@toeic-vstep/shared';
 import { Clock, Flag, Send, AlertTriangle, Maximize2, Minimize2, Grid3X3, X, ArrowLeft, ArrowRight, Volume2, Play } from 'lucide-react';
 import { QuestionRenderer, PassageBlock } from './QuestionRenderer';
+import { EssayTask, SpeakingTask, isTaskQuestion } from './ExamTaskInput';
 import { cn, formatClock } from '@/shared/utils';
 import { Button, Modal, Logo, Badge } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
@@ -21,7 +22,10 @@ interface ExamRunnerProps {
   test: IMockTest;
   onSubmitExam: (result: ExamResultPayload) => void;
   onExit?: () => void;
-  /** timeMs = thời gian đã ở trên câu tính tới lúc chọn (ms) */
+  /**
+   * timeMs = thời gian đã ở trên câu tính tới lúc chọn (ms).
+   * key = phương án đã chọn; với bài Viết là nội dung bài, bài Nói là url file ghi âm ('' = xoá bài làm)
+   */
   onSaveAnswer?: (questionId: string, key: string, timeMs?: number) => void;
   /** Đánh dấu/bỏ đánh dấu câu (để tự lưu cùng đáp án) */
   onToggleFlag?: (questionId: string, flagged: boolean, key?: string) => void;
@@ -98,11 +102,13 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
     const bySection = sections.map((s) => {
       let c = 0;
       s.questions.forEach((q) => {
+        // bài Viết / Nói giáo viên chấm sau, không tính vào số câu đúng
+        if (isTaskQuestion(q) || !q.correctAnswer) return;
         const key = typeof q.correctAnswer === 'string' ? q.correctAnswer : Array.isArray(q.correctAnswer) ? q.correctAnswer[0] : q.correctAnswer.key;
         if (answers[q.id] === key) c++;
       });
       correct += c;
-      return { name: s.name, correct: c, total: s.questions.length };
+      return { name: s.name, correct: c, total: s.questions.filter((q) => !isTaskQuestion(q)).length };
     });
     flushTime();
     onSubmitExam({ answers, flagged: Array.from(flagged), timeSpentSec: timed ? totalSec - Math.max(0, remaining) : elapsed, correctCount: correct, total: allQuestions.length, bySection, timeMs: { ...timeRef.current } });
@@ -168,6 +174,16 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
     onSaveAnswer?.(q.id, key, Math.round(msOn(q.id)));
   };
   const select = (key: string) => current && selectFor(current, key);
+  /** Bài Viết / Nói: lưu nội dung (rỗng = chưa làm) */
+  const writeFor = (q: IQuestion, value: string) => {
+    setAnswers((a) => {
+      const next = { ...a };
+      if (value.trim()) next[q.id] = value;
+      else delete next[q.id];
+      return next;
+    });
+    onSaveAnswer?.(q.id, value, Math.round(msOn(q.id)));
+  };
 
   const toggleFlag = () => {
     if (!current) return;
@@ -200,7 +216,7 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
   const danger = timed && remaining < 300;
 
   // Câu có đề kèm theo (ảnh/audio/đoạn văn) → chia đôi; các câu dùng chung đề hiện cùng nhau bên phải
-  const passage = current?.passage ?? null;
+  const passage = isTaskQuestion(current) ? null : (current?.passage ?? null);
   const group = useMemo(() => (passage?.id ? allQuestions.filter((q) => q.passage?.id === passage.id || q.passageId === passage.id) : current ? [current] : []), [passage, allQuestions, current]);
 
   // Chuyển câu trong nhóm → cuộn tới câu đó ở cột phải
@@ -409,7 +425,15 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
             </div>
           )}
 
-          {current && passage ? (
+          {current && isTaskQuestion(current) ? (
+            <div key={current.id} className="animate-fade-in">
+              {current.type === 'ESSAY' ? (
+                <EssayTask q={current} index={currentIndex} value={answers[current.id] ?? ''} onChange={(v) => writeFor(current, v)} />
+              ) : (
+                <SpeakingTask q={current} index={currentIndex} value={answers[current.id]} onChange={(v) => writeFor(current, v)} />
+              )}
+            </div>
+          ) : current && passage ? (
             // Bố cục chia đôi: trái = ảnh/audio/đoạn văn (cuộn riêng), phải = các câu hỏi dùng chung đề đó
             <div key={passage.id} className="grid grid-cols-1 gap-4 lg:grid-cols-2 animate-fade-in">
               <div className="min-w-0 lg:sticky lg:top-24 lg:max-h-[calc(100vh-13rem)] lg:self-start lg:overflow-y-auto lg:pr-1">

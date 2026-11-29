@@ -1,0 +1,728 @@
+{
+ "topic": "Modern Lifestyle & Stress",
+ "slug": "modern-lifestyle-and-stress",
+ "isHot": false,
+ "image": "/img/words/modern-lifestyle-and-stress.webp",
+ "words": [
+  {
+   "vocabulary": "Manageable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmænɪdʒəbl/",
+   "viWord": "có thể kiểm soát/quản lý",
+   "sentenceSample": "Break down big tasks into smaller, more manageable steps.",
+   "viSentenceSample": "Chia nhỏ các nhiệm vụ lớn thành các bước nhỏ hơn, dễ quản lý hơn."
+  },
+  {
+   "vocabulary": "Unwind",
+   "typeOfWord": "v",
+   "transcribed": "/ˌʌnˈwaɪnd/",
+   "viWord": "thư giãn",
+   "sentenceSample": "Reading a book is a good way to unwind after a long day at work.",
+   "viSentenceSample": "Đọc sách là một cách tốt để thư giãn sau một ngày dài làm việc."
+  },
+  {
+   "vocabulary": "Traumatic",
+   "typeOfWord": "adj",
+   "transcribed": "/trɔːˈmætɪk/",
+   "viWord": "gây chấn thương tâm lý",
+   "sentenceSample": "The accident was a traumatic experience for everyone involved.",
+   "viSentenceSample": "Vụ tai nạn là một trải nghiệm gây chấn thương tâm lý cho tất cả những người liên quan."
+  },
+  {
+   "vocabulary": "Overwork",
+   "typeOfWord": "v",
+   "transcribed": "/ˌoʊvərˈwɜːrk/",
+   "viWord": "làm việc quá sức",
+   "sentenceSample": "It is easy to overwork yourself when you are trying to impress your boss.",
+   "viSentenceSample": "Thật dễ dàng để làm việc quá sức khi bạn đang cố gắng gây ấn tượng với sếp."
+  },
+  {
+   "vocabulary": "Perfectionism",
+   "typeOfWord": "n",
+   "transcribed": "/pərˈfekʃənɪzəm/",
+   "viWord": "chủ nghĩa hoàn hảo",
+   "sentenceSample": "Perfectionism can be a source of stress if you never feel good enough.",
+   "viSentenceSample": "Chủ nghĩa hoàn hảo có thể là nguồn cơn của căng thẳng nếu bạn không bao giờ cảm thấy mình đủ tốt."
+  },
+  {
+   "vocabulary": "Overload",
+   "typeOfWord": "n",
+   "transcribed": "/ˈoʊvərloʊd/",
+   "viWord": "sự quá tải",
+   "sentenceSample": "Information overload can make it difficult to focus on one task.",
+   "viSentenceSample": "Sự quá tải thông tin có thể khiến việc tập trung vào một nhiệm vụ trở nên khó khăn."
+  },
+  {
+   "vocabulary": "Strive",
+   "typeOfWord": "v",
+   "transcribed": "/straɪv/",
+   "viWord": "phấn đấu/nỗ lực",
+   "sentenceSample": "We should always strive for a balance between work and leisure.",
+   "viSentenceSample": "Chúng ta nên luôn phấn đấu cho sự cân bằng giữa công việc và giải trí."
+  },
+  {
+   "vocabulary": "Mundane",
+   "typeOfWord": "adj",
+   "transcribed": "/mʌnˈdeɪn/",
+   "viWord": "nhàm chán/vô vị",
+   "sentenceSample": "Many people find daily chores mundane and unexciting.",
+   "viSentenceSample": "Nhiều người thấy những công việc vặt hàng ngày thật nhàm chán và không thú vị."
+  },
+  {
+   "vocabulary": "Detrimental",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌdetrɪˈmentl/",
+   "viWord": "có hại/bất lợi",
+   "sentenceSample": "Smoking and lack of sleep have a detrimental effect on your health.",
+   "viSentenceSample": "Hút thuốc và thiếu ngủ có tác động có hại đến sức khỏe của bạn."
+  },
+  {
+   "vocabulary": "Anxiety",
+   "typeOfWord": "n",
+   "transcribed": "/æŋˈzaɪəti/",
+   "viWord": "sự lo âu",
+   "sentenceSample": "Constant use of social media can increase levels of anxiety among teenagers.",
+   "viSentenceSample": "Việc sử dụng mạng xã hội liên tục có thể làm tăng mức độ lo âu ở thanh thiếu niên."
+  },
+  {
+   "vocabulary": "Gratification",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɡrætɪfɪˈkeɪʃn/",
+   "viWord": "sự hài lòng/thỏa mãn",
+   "sentenceSample": "Living for instant gratification often leads to long-term unhappiness.",
+   "viSentenceSample": "Sống vì sự thỏa mãn tức thời thường dẫn đến sự không hạnh phúc về lâu dài."
+  },
+  {
+   "vocabulary": "Overwhelmed",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌoʊvərˈwelmd/",
+   "viWord": "bị choáng ngợp",
+   "sentenceSample": "I felt overwhelmed by the amount of work I had to finish before the weekend.",
+   "viSentenceSample": "Tôi cảm thấy bị choáng ngợp bởi lượng công việc phải hoàn thành trước cuối tuần."
+  },
+  {
+   "vocabulary": "Disorganized",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪsˈɔːrɡənaɪzd/",
+   "viWord": "thiếu ngăn nắp/vô tổ chức",
+   "sentenceSample": "An office worker who is disorganized often feels more stressed than necessary.",
+   "viSentenceSample": "Một nhân viên văn phòng vô tổ chức thường cảm thấy căng thẳng hơn mức cần thiết."
+  },
+  {
+   "vocabulary": "Procrastination",
+   "typeOfWord": "n",
+   "transcribed": "/proʊˌkræstɪˈneɪʃn/",
+   "viWord": "sự trì hoãn",
+   "sentenceSample": "Procrastination often leads to more stress as deadlines approach.",
+   "viSentenceSample": "Sự trì hoãn thường dẫn đến nhiều căng thẳng hơn khi hạn chót đến gần."
+  },
+  {
+   "vocabulary": "Workload",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɜːrkloʊd/",
+   "viWord": "khối lượng công việc",
+   "sentenceSample": "The heavy workload is the main reason for his stress.",
+   "viSentenceSample": "Khối lượng công việc nặng nề là nguyên nhân chính gây ra sự căng thẳng của anh ấy."
+  },
+  {
+   "vocabulary": "Vent",
+   "typeOfWord": "v",
+   "transcribed": "/vent/",
+   "viWord": "trút bỏ/xả",
+   "sentenceSample": "Sometimes you just need to vent your frustrations to a friend.",
+   "viSentenceSample": "Đôi khi bạn chỉ cần trút bỏ những nỗi thất vọng của mình với một người bạn."
+  },
+  {
+   "vocabulary": "Self-care",
+   "typeOfWord": "n",
+   "transcribed": "/self ker/",
+   "viWord": "tự chăm sóc bản thân",
+   "sentenceSample": "Practicing self-care is vital for anyone living a busy lifestyle.",
+   "viSentenceSample": "Thực hành tự chăm sóc bản thân là điều quan trọng đối với bất kỳ ai có lối sống bận rộn."
+  },
+  {
+   "vocabulary": "Phobia",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfoʊbiə/",
+   "viWord": "nỗi ám ảnh/sợ hãi",
+   "sentenceSample": "He has a phobia of public speaking, which makes his job difficult.",
+   "viSentenceSample": "Anh ấy có một nỗi sợ hãi khi nói trước công chúng, điều này khiến công việc của anh ấy gặp khó khăn."
+  },
+  {
+   "vocabulary": "Symptomatic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌsɪmptəˈmætɪk/",
+   "viWord": "thuộc về triệu chứng",
+   "sentenceSample": "Frequent headaches are often symptomatic of high stress levels.",
+   "viSentenceSample": "Đau đầu thường xuyên thường là triệu chứng của mức độ căng thẳng cao."
+  },
+  {
+   "vocabulary": "Pressure",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpreʃər/",
+   "viWord": "áp lực",
+   "sentenceSample": "Social media often puts pressure on young people to look perfect.",
+   "viSentenceSample": "Mạng xã hội thường gây áp lực lên giới trẻ để họ phải trông thật hoàn hảo."
+  },
+  {
+   "vocabulary": "Cope with",
+   "typeOfWord": "v",
+   "transcribed": "/koʊp wɪð/",
+   "viWord": "đối phó/đương đầu với",
+   "sentenceSample": "Exercise is a great way to cope with daily stress.",
+   "viSentenceSample": "Tập thể dục là một cách tuyệt vời để đối phó với căng thẳng hàng ngày."
+  },
+  {
+   "vocabulary": "Incorporate",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈkɔːrpəreɪt/",
+   "viWord": "kết hợp",
+   "sentenceSample": "You should try to incorporate more fruits and vegetables into your diet.",
+   "viSentenceSample": "Bạn nên cố gắng kết hợp nhiều trái cây và rau quả hơn vào chế độ ăn uống của mình."
+  },
+  {
+   "vocabulary": "Insomnia",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈsɑːmniə/",
+   "viWord": "chứng mất ngủ",
+   "sentenceSample": "Stress and anxiety are major causes of insomnia in adults.",
+   "viSentenceSample": "Căng thẳng và lo âu là những nguyên nhân chính gây ra chứng mất ngủ ở người lớn."
+  },
+  {
+   "vocabulary": "Overburdened",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌoʊvərˈbɜːrdnd/",
+   "viWord": "bị quá tải",
+   "sentenceSample": "Health care workers are often overburdened with too many patients.",
+   "viSentenceSample": "Nhân viên y tế thường bị quá tải với quá nhiều bệnh nhân."
+  },
+  {
+   "vocabulary": "Core values",
+   "typeOfWord": "phrase",
+   "transcribed": "/kɔːr ˈvæljuːz/",
+   "viWord": "các giá trị cốt lõi",
+   "sentenceSample": "Living according to your core values can help reduce internal conflict.",
+   "viSentenceSample": "Sống theo các giá trị cốt lõi của bạn có thể giúp giảm bớt xung đột nội tâm."
+  },
+  {
+   "vocabulary": "Irritable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɪrɪtəbl/",
+   "viWord": "dễ cáu kỉnh",
+   "sentenceSample": "Lack of sleep often makes people more irritable the next day.",
+   "viSentenceSample": "Thiếu ngủ thường khiến con người trở nên dễ cáu kỉnh hơn vào ngày hôm sau."
+  },
+  {
+   "vocabulary": "Digital detox",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdɪdʒɪtl ˈdiːtɑːks/",
+   "viWord": "thanh lọc kỹ thuật số",
+   "sentenceSample": "A digital detox can help you reconnect with the real world and reduce anxiety.",
+   "viSentenceSample": "Thanh lọc kỹ thuật số có thể giúp bạn kết nối lại với thế giới thực và giảm lo âu."
+  },
+  {
+   "vocabulary": "Unplug",
+   "typeOfWord": "v",
+   "transcribed": "/ˌʌnˈplʌɡ/",
+   "viWord": "ngắt kết nối",
+   "sentenceSample": "It is healthy to unplug from the internet for a few hours every evening.",
+   "viSentenceSample": "Rất tốt cho sức khỏe nếu bạn ngắt kết nối internet trong vài giờ mỗi tối."
+  },
+  {
+   "vocabulary": "Juggling",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdʒʌɡlɪŋ/",
+   "viWord": "cố gắng cân bằng nhiều việc",
+   "sentenceSample": "Many parents find themselves juggling career and childcare responsibilities.",
+   "viSentenceSample": "Nhiều bậc cha mẹ thấy mình phải cố gắng cân bằng giữa sự nghiệp và trách nhiệm chăm sóc con cái."
+  },
+  {
+   "vocabulary": "Low-spirited",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌloʊ ˈspɪrɪtɪd/",
+   "viWord": "chán nản/ủ rũ",
+   "sentenceSample": "He has been feeling low-spirited since he lost his job.",
+   "viSentenceSample": "Anh ấy đã cảm thấy chán nản kể từ khi mất việc."
+  },
+  {
+   "vocabulary": "Well-being",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwel biːɪŋ/",
+   "viWord": "tình trạng khỏe mạnh",
+   "sentenceSample": "Physical activity significantly improves your overall well-being.",
+   "viSentenceSample": "Hoạt động thể chất cải thiện đáng kể tình trạng khỏe mạnh tổng thể của bạn."
+  },
+  {
+   "vocabulary": "Rejuvenate",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈdʒuːvəneɪt/",
+   "viWord": "làm trẻ lại/hồi phục",
+   "sentenceSample": "A short nap in the afternoon can help rejuvenate your energy.",
+   "viSentenceSample": "Một giấc ngủ ngắn vào buổi chiều có thể giúp hồi phục năng lượng của bạn."
+  },
+  {
+   "vocabulary": "Undergo",
+   "typeOfWord": "v",
+   "transcribed": "/ˌʌndərˈɡoʊ/",
+   "viWord": "trải qua",
+   "sentenceSample": "The company is undergoing a major restructuring which causes stress for employees.",
+   "viSentenceSample": "Công ty đang trải qua một cuộc tái cấu trúc lớn khiến nhân viên bị căng thẳng."
+  },
+  {
+   "vocabulary": "Degrade",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈɡreɪd/",
+   "viWord": "làm suy giảm",
+   "sentenceSample": "Lack of quality time with family can slowly degrade relationships.",
+   "viSentenceSample": "Thiếu thời gian chất lượng bên gia đình có thể làm suy giảm dần các mối quan hệ."
+  },
+  {
+   "vocabulary": "Pace of life",
+   "typeOfWord": "phrase",
+   "transcribed": "/peɪs əv laɪf/",
+   "viWord": "nhịp sống",
+   "sentenceSample": "The pace of life in the countryside is much slower than in the city.",
+   "viSentenceSample": "Nhịp sống ở nông thôn chậm hơn nhiều so với ở thành phố."
+  },
+  {
+   "vocabulary": "Lethargic",
+   "typeOfWord": "adj",
+   "transcribed": "/ləˈθɑːrdʒɪk/",
+   "viWord": "uể oải/thờ thẫn",
+   "sentenceSample": "I felt lethargic all day because I didn't get enough sleep last night.",
+   "viSentenceSample": "Tôi cảm thấy uể oải cả ngày vì đêm qua không ngủ đủ giấc."
+  },
+  {
+   "vocabulary": "Therapy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈθerəpi/",
+   "viWord": "liệu pháp điều trị",
+   "sentenceSample": "Many people find that therapy helps them deal with past trauma.",
+   "viSentenceSample": "Nhiều người thấy rằng trị liệu giúp họ đối mặt với những tổn thương trong quá khứ."
+  },
+  {
+   "vocabulary": "Psychological",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌsaɪkəˈlɑːdʒɪkl/",
+   "viWord": "thuộc về tâm lý",
+   "sentenceSample": "Stress can cause both physical and psychological problems.",
+   "viSentenceSample": "Căng thẳng có thể gây ra cả các vấn đề về thể chất và tâm lý."
+  },
+  {
+   "vocabulary": "Productivity",
+   "typeOfWord": "n",
+   "transcribed": "/ˌproʊdʌkˈtɪvəti/",
+   "viWord": "năng suất",
+   "sentenceSample": "High levels of stress can significantly decrease your productivity at work.",
+   "viSentenceSample": "Mức độ căng thẳng cao có thể làm giảm đáng kể năng suất làm việc của bạn."
+  },
+  {
+   "vocabulary": "Frustration",
+   "typeOfWord": "n",
+   "transcribed": "/frʌˈstreɪʃn/",
+   "viWord": "sự nản lòng/thất vọng",
+   "sentenceSample": "He couldn't hide his frustration when the project was delayed again.",
+   "viSentenceSample": "Anh ấy không thể giấu được sự thất vọng khi dự án lại bị trì hoãn."
+  },
+  {
+   "vocabulary": "Soothe",
+   "typeOfWord": "v",
+   "transcribed": "/suːð/",
+   "viWord": "làm dịu",
+   "sentenceSample": "Soft music can help soothe a worried mind.",
+   "viSentenceSample": "Nhạc nhẹ có thể giúp làm dịu một tâm trí đang lo lắng."
+  },
+  {
+   "vocabulary": "Relentless",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈlentləs/",
+   "viWord": "không ngừng nghỉ/gay gắt",
+   "sentenceSample": "The relentless pressure to succeed can lead to mental health issues.",
+   "viSentenceSample": "Áp lực thành công không ngừng nghỉ có thể dẫn đến các vấn đề về sức khỏe tâm thần."
+  },
+  {
+   "vocabulary": "Alleviate",
+   "typeOfWord": "v",
+   "transcribed": "/əˈliːvieɪt/",
+   "viWord": "làm giảm bớt/xoa dịu",
+   "sentenceSample": "The government is trying to alleviate the problem of traffic congestion in the city.",
+   "viSentenceSample": "Chính phủ đang cố gắng làm giảm bớt vấn đề tắc nghẽn giao thông trong thành phố."
+  },
+  {
+   "vocabulary": "Work-life balance",
+   "typeOfWord": "n",
+   "transcribed": "/wɜːrk laɪf ˈbæləns/",
+   "viWord": "cân bằng công việc và cuộc sống",
+   "sentenceSample": "Maintaining a good work-life balance is essential for mental health.",
+   "viSentenceSample": "Duy trì sự cân bằng tốt giữa công việc và cuộc sống là điều cần thiết cho sức khỏe tâm thần."
+  },
+  {
+   "vocabulary": "Worrying",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈwɜːriiŋ/",
+   "viWord": "đáng lo ngại",
+   "sentenceSample": "There has been a worrying increase in stress-related illnesses recently.",
+   "viSentenceSample": "Gần đây đã có một sự gia tăng đáng lo ngại về các bệnh liên quan đến căng thẳng."
+  },
+  {
+   "vocabulary": "Physical tension",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈfɪzɪkl ˈtenʃn/",
+   "viWord": "sự căng thẳng cơ bắp",
+   "sentenceSample": "Yoga can help release physical tension and improve flexibility.",
+   "viSentenceSample": "Yoga có thể giúp giải tỏa sự căng thẳng cơ bắp và cải thiện sự linh hoạt."
+  },
+  {
+   "vocabulary": "Socialize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsoʊʃəlaɪz/",
+   "viWord": "giao lưu/kết bạn",
+   "sentenceSample": "It's important to socialize with colleagues to build a supportive work environment.",
+   "viSentenceSample": "Việc giao lưu với đồng nghiệp là điều quan trọng để xây dựng một môi trường làm việc hỗ trợ lẫn nhau."
+  },
+  {
+   "vocabulary": "Inner peace",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɪnər ˈpiːs/",
+   "viWord": "sự bình an nội tâm",
+   "sentenceSample": "Meditation is a powerful tool to help you find inner peace.",
+   "viSentenceSample": "Thiền là một công cụ mạnh mẽ giúp bạn tìm thấy sự bình an nội tâm."
+  },
+  {
+   "vocabulary": "Tension",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtenʃn/",
+   "viWord": "sự căng thẳng",
+   "sentenceSample": "There was a lot of tension in the room during the meeting.",
+   "viSentenceSample": "Đã có rất nhiều sự căng thẳng trong phòng suốt cuộc họp."
+  },
+  {
+   "vocabulary": "Consumerism",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈsuːmərɪzəm/",
+   "viWord": "chủ nghĩa tiêu dùng",
+   "sentenceSample": "Modern lifestyle is often driven by consumerism, leading to financial stress.",
+   "viSentenceSample": "Lối sống hiện đại thường bị chi phối bởi chủ nghĩa tiêu dùng, dẫn đến căng thẳng tài chính."
+  },
+  {
+   "vocabulary": "Overstimulate",
+   "typeOfWord": "v",
+   "transcribed": "/ˌoʊvərˈstɪmjuleɪt/",
+   "viWord": "kích thích quá mức",
+   "sentenceSample": "Too much screen time can overstimulate children's brains.",
+   "viSentenceSample": "Sử dụng màn hình quá nhiều có thể kích thích quá mức não bộ của trẻ em."
+  },
+  {
+   "vocabulary": "Prioritize",
+   "typeOfWord": "v",
+   "transcribed": "/praɪˈɔːrətaɪz/",
+   "viWord": "ưu tiên",
+   "sentenceSample": "You should prioritize your health over your career goals.",
+   "viSentenceSample": "Bạn nên ưu tiên sức khỏe của mình hơn là các mục tiêu sự nghiệp."
+  },
+  {
+   "vocabulary": "Exacerbate",
+   "typeOfWord": "v",
+   "transcribed": "/ɪɡˈzæsərbeɪt/",
+   "viWord": "làm cho tệ hơn",
+   "sentenceSample": "The lack of sunlight in winter can exacerbate feelings of depression.",
+   "viSentenceSample": "Việc thiếu ánh sáng mặt trời vào mùa đông có thể làm cho cảm giác trầm cảm tệ hơn."
+  },
+  {
+   "vocabulary": "Isolation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌaɪsəˈleɪʃn/",
+   "viWord": "tình trạng bị cô lập",
+   "sentenceSample": "Social isolation can be a major risk factor for mental health problems.",
+   "viSentenceSample": "Tình trạng bị cô lập xã hội có thể là một yếu tố rủi ro chính đối với các vấn đề sức khỏe tâm thần."
+  },
+  {
+   "vocabulary": "Chronic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkrɑːnɪk/",
+   "viWord": "mãn tính/kéo dài",
+   "sentenceSample": "Chronic stress can have serious long-term effects on your heart health.",
+   "viSentenceSample": "Căng thẳng mãn tính có thể gây ra những ảnh hưởng nghiêm trọng lâu dài đối với sức khỏe tim mạch của bạn."
+  },
+  {
+   "vocabulary": "Incessant",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪnˈsesnt/",
+   "viWord": "liên miên/không dứt",
+   "sentenceSample": "The incessant noise from the construction site made it impossible to sleep.",
+   "viSentenceSample": "Tiếng ồn liên miên từ công trường xây dựng khiến việc ngủ là không thể."
+  },
+  {
+   "vocabulary": "Mindfulness",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmaɪndflnəs/",
+   "viWord": "sự chánh niệm/tỉnh thức",
+   "sentenceSample": "Mindfulness helps people stay focused on the present moment and reduce stress.",
+   "viSentenceSample": "Chánh niệm giúp mọi người tập trung vào khoảnh khắc hiện tại và giảm bớt căng thẳng."
+  },
+  {
+   "vocabulary": "Resilience",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈzɪliəns/",
+   "viWord": "khả năng phục hồi/kiên cường",
+   "sentenceSample": "Building emotional resilience is key to managing the ups and downs of life.",
+   "viSentenceSample": "Xây dựng khả năng phục hồi cảm xúc là chìa khóa để quản lý những thăng trầm của cuộc sống."
+  },
+  {
+   "vocabulary": "Ease",
+   "typeOfWord": "v",
+   "transcribed": "/iːz/",
+   "viWord": "làm dịu đi/giảm bớt",
+   "sentenceSample": "Talking to a counselor can help ease your mind during difficult times.",
+   "viSentenceSample": "Nói chuyện với một cố vấn có thể giúp làm dịu đi tâm trí của bạn trong những thời điểm khó khăn."
+  },
+  {
+   "vocabulary": "Vulnerable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvʌlnərəbl/",
+   "viWord": "dễ bị tổn thương",
+   "sentenceSample": "When we are stressed, we become more vulnerable to illnesses.",
+   "viSentenceSample": "Khi chúng ta bị căng thẳng, chúng ta trở nên dễ bị tổn thương hơn trước các loại bệnh tật."
+  },
+  {
+   "vocabulary": "Aggravate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈæɡrəveɪt/",
+   "viWord": "làm trầm trọng thêm",
+   "sentenceSample": "Trying to work while you are sick will only aggravate your condition.",
+   "viSentenceSample": "Cố gắng làm việc khi đang ốm sẽ chỉ làm trầm trọng thêm tình trạng của bạn."
+  },
+  {
+   "vocabulary": "Withdraw",
+   "typeOfWord": "v",
+   "transcribed": "/wɪðˈdrɔː/",
+   "viWord": "rút lui/thu mình lại",
+   "sentenceSample": "Depressed people often withdraw from social activities.",
+   "viSentenceSample": "Những người trầm cảm thường thu mình lại khỏi các hoạt động xã hội."
+  },
+  {
+   "vocabulary": "Urbanization",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɜːrbənəˈzeɪʃn/",
+   "viWord": "sự đô thị hóa",
+   "sentenceSample": "Rapid urbanization has changed people's lifestyles and increased stress levels.",
+   "viSentenceSample": "Sự đô thị hóa nhanh chóng đã làm thay đổi lối sống của người dân và làm tăng mức độ căng thẳng."
+  },
+  {
+   "vocabulary": "Self-esteem",
+   "typeOfWord": "n",
+   "transcribed": "/ˌself ɪˈstiːm/",
+   "viWord": "lòng tự trọng/tự tôn",
+   "sentenceSample": "High stress levels can sometimes lower a person's self-esteem.",
+   "viSentenceSample": "Mức độ căng thẳng cao đôi khi có thể làm giảm lòng tự tôn của một người."
+  },
+  {
+   "vocabulary": "Yield",
+   "typeOfWord": "v",
+   "transcribed": "/jiːld/",
+   "viWord": "đầu hàng/chịu khuất phục",
+   "sentenceSample": "Do not yield to the pressure of trying to be perfect all the time.",
+   "viSentenceSample": "Đừng chịu khuất phục trước áp lực của việc cố gắng hoàn hảo mọi lúc."
+  },
+  {
+   "vocabulary": "Burn the candle at both ends",
+   "typeOfWord": "phrase",
+   "transcribed": "/bɜːrn ðə ˈkændl æt boʊθ endz/",
+   "viWord": "làm việc quá sức/không nghỉ ngơi",
+   "sentenceSample": "If you keep burning the candle at both ends, you will get sick soon.",
+   "viSentenceSample": "Nếu bạn cứ tiếp tục làm việc quá sức mà không nghỉ ngơi, bạn sẽ sớm bị ốm thôi."
+  },
+  {
+   "vocabulary": "Vitality",
+   "typeOfWord": "n",
+   "transcribed": "/vaɪˈtæləti/",
+   "viWord": "sức sống/sinh khí",
+   "sentenceSample": "Regular exercise can restore your vitality and improve your mood.",
+   "viSentenceSample": "Tập thể dục thường xuyên có thể khôi phục sức sống và cải thiện tâm trạng của bạn."
+  },
+  {
+   "vocabulary": "Deteriorate",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈtɪriəreɪt/",
+   "viWord": "trở nên tồi tệ hơn",
+   "sentenceSample": "Her mental health began to deteriorate under the strain of constant travel.",
+   "viSentenceSample": "Sức khỏe tâm thần của cô ấy bắt đầu trở nên tồi tệ hơn dưới áp lực của việc di chuyển liên tục."
+  },
+  {
+   "vocabulary": "Recuperate",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈkuːpəreɪt/",
+   "viWord": "hồi phục sức khỏe",
+   "sentenceSample": "It takes time to recuperate after a major surgery.",
+   "viSentenceSample": "Phải mất một thời gian để hồi phục sức khỏe sau một cuộc phẫu thuật lớn."
+  },
+  {
+   "vocabulary": "Compensate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈkɑːmpenseɪt/",
+   "viWord": "bù đắp",
+   "sentenceSample": "Some people overeat to compensate for the stress they feel at work.",
+   "viSentenceSample": "Một số người ăn quá nhiều để bù đắp cho sự căng thẳng mà họ cảm thấy ở nơi làm việc."
+  },
+  {
+   "vocabulary": "Fast-paced",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌfæst ˈpeɪst/",
+   "viWord": "nhịp độ nhanh",
+   "sentenceSample": "Living in a fast-paced city can be exciting but also very tiring.",
+   "viSentenceSample": "Sống ở một thành phố có nhịp độ nhanh có thể thú vị nhưng cũng rất mệt mỏi."
+  },
+  {
+   "vocabulary": "Suppress",
+   "typeOfWord": "v",
+   "transcribed": "/səˈpres/",
+   "viWord": "kìm nén",
+   "sentenceSample": "It is not healthy to suppress your emotions for a long time.",
+   "viSentenceSample": "Kìm nén cảm xúc trong một thời gian dài là không tốt cho sức khỏe."
+  },
+  {
+   "vocabulary": "Recover",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈkʌvər/",
+   "viWord": "hồi phục",
+   "sentenceSample": "It took him several weeks to recover from the exhaustion.",
+   "viSentenceSample": "Anh ấy đã mất vài tuần để hồi phục sau khi bị kiệt sức."
+  },
+  {
+   "vocabulary": "Imbalance",
+   "typeOfWord": "n",
+   "transcribed": "/ɪmˈbæləns/",
+   "viWord": "sự mất cân bằng",
+   "sentenceSample": "A chemical imbalance in the brain can sometimes cause mood disorders.",
+   "viSentenceSample": "Sự mất cân bằng hóa học trong não đôi khi có thể gây ra rối loạn tâm trạng."
+  },
+  {
+   "vocabulary": "Breakdown",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbreɪkdaʊn/",
+   "viWord": "sự suy sụp",
+   "sentenceSample": "He suffered a nervous breakdown due to the extreme pressure of his job.",
+   "viSentenceSample": "Anh ấy đã bị suy sụp thần kinh do áp lực cực độ từ công việc."
+  },
+  {
+   "vocabulary": "Exhaustion",
+   "typeOfWord": "n",
+   "transcribed": "/ɪɡˈzɔːstʃən/",
+   "viWord": "sự kiệt sức",
+   "sentenceSample": "The marathon runners were suffering from extreme exhaustion after the race.",
+   "viSentenceSample": "Các vận động viên chạy marathon đã phải chịu đựng sự kiệt sức cùng cực sau cuộc đua."
+  },
+  {
+   "vocabulary": "Hectic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈhektɪk/",
+   "viWord": "bận rộn/hối hả",
+   "sentenceSample": "I've had a very hectic week and I just want to relax this weekend.",
+   "viSentenceSample": "Tôi đã có một tuần rất bận rộn và tôi chỉ muốn thư giãn vào cuối tuần này."
+  },
+  {
+   "vocabulary": "Fatigue",
+   "typeOfWord": "n",
+   "transcribed": "/fəˈtiːɡ/",
+   "viWord": "sự mệt mỏi",
+   "sentenceSample": "Chronic fatigue is a common symptom of long-term stress.",
+   "viSentenceSample": "Mệt mỏi mãn tính là một triệu chứng phổ biến của tình trạng căng thẳng kéo dài."
+  },
+  {
+   "vocabulary": "Isolate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈaɪsəleɪt/",
+   "viWord": "cô lập",
+   "sentenceSample": "Stressed individuals sometimes isolate themselves from friends and family.",
+   "viSentenceSample": "Những người bị căng thẳng đôi khi tự cô lập mình khỏi bạn bè và gia đình."
+  },
+  {
+   "vocabulary": "Time management",
+   "typeOfWord": "n",
+   "transcribed": "/taɪm ˈmænɪdʒmənt/",
+   "viWord": "quản lý thời gian",
+   "sentenceSample": "Good time management skills can help reduce workplace stress.",
+   "viSentenceSample": "Kỹ năng quản lý thời gian tốt có thể giúp giảm căng thẳng tại nơi làm việc."
+  },
+  {
+   "vocabulary": "Take a toll on",
+   "typeOfWord": "phrase",
+   "transcribed": "/teɪk ə toʊl ɑːn/",
+   "viWord": "gây thiệt hại/ảnh hưởng xấu",
+   "sentenceSample": "Constant stress will eventually take a toll on your immune system.",
+   "viSentenceSample": "Căng thẳng liên tục cuối cùng sẽ gây ảnh hưởng xấu đến hệ thống miễn dịch của bạn."
+  },
+  {
+   "vocabulary": "Simplify",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsɪmplɪfaɪ/",
+   "viWord": "đơn giản hóa",
+   "sentenceSample": "Try to simplify your schedule to avoid feeling overwhelmed.",
+   "viSentenceSample": "Hãy thử đơn giản hóa lịch trình của bạn để tránh cảm thấy bị choáng ngợp."
+  },
+  {
+   "vocabulary": "Burnout",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbɜːrnaʊt/",
+   "viWord": "kiệt sức do công việc",
+   "sentenceSample": "Many young professionals experience burnout due to long working hours and high pressure.",
+   "viSentenceSample": "Nhiều chuyên gia trẻ trải qua tình trạng kiệt sức do giờ làm việc kéo dài và áp lực cao."
+  },
+  {
+   "vocabulary": "Sedentary",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsedntri/",
+   "viWord": "thụ động/ít vận động",
+   "sentenceSample": "A sedentary lifestyle can lead to various health problems like obesity and heart disease.",
+   "viSentenceSample": "Lối sống ít vận động có thể dẫn đến nhiều vấn đề sức khỏe như béo phì và bệnh tim."
+  },
+  {
+   "vocabulary": "Symptoms",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɪmptəmz/",
+   "viWord": "triệu chứng",
+   "sentenceSample": "Headaches and muscle tension are common symptoms of stress.",
+   "viSentenceSample": "Đau đầu và căng cơ là những triệu chứng phổ biến của căng thẳng."
+  },
+  {
+   "vocabulary": "Deadline",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdedlaɪn/",
+   "viWord": "hạn chót",
+   "sentenceSample": "The stress of meeting a tight deadline can affect your performance.",
+   "viSentenceSample": "Áp lực phải hoàn thành đúng hạn chót sát sao có thể ảnh hưởng đến hiệu suất của bạn."
+  },
+  {
+   "vocabulary": "Unbearable",
+   "typeOfWord": "adj",
+   "transcribed": "/ʌnˈberəbl/",
+   "viWord": "không thể chịu nổi",
+   "sentenceSample": "The heat in the office became unbearable after the air conditioner broke.",
+   "viSentenceSample": "Cái nóng trong văn phòng trở nên không thể chịu nổi sau khi máy điều hòa bị hỏng."
+  },
+  {
+   "vocabulary": "Strenuous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstrenjuəs/",
+   "viWord": "vất vả/căng thẳng",
+   "sentenceSample": "Avoid strenuous exercise immediately before going to bed.",
+   "viSentenceSample": "Tránh tập thể dục vất vả ngay trước khi đi ngủ."
+  },
+  {
+   "vocabulary": "Apathetic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌæpəˈθetɪk/",
+   "viWord": "thờ ơ/hững hờ",
+   "sentenceSample": "Long-term stress can leave people feeling apathetic toward their hobbies.",
+   "viSentenceSample": "Căng thẳng kéo dài có thể khiến mọi người cảm thấy thờ ơ với những sở thích của mình."
+  },
+  {
+   "vocabulary": "Apprehensive",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌæprɪˈhensɪv/",
+   "viWord": "lo sợ/e ngại",
+   "sentenceSample": "Many employees feel apprehensive about the upcoming changes in the company.",
+   "viSentenceSample": "Nhiều nhân viên cảm thấy lo sợ về những thay đổi sắp tới trong công ty."
+  }
+ ]
+}

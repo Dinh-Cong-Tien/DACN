@@ -1,0 +1,622 @@
+{
+  "id": "exam-66",
+  "title": "Đề thi VLU 66",
+  "duration": 172,
+  "date": "2026-06-28",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "A Model with a Free Spirit",
+            "text": "<p>Many people imagine that a model's life is full of glamour, expensive clothes and famous names. Linh, a twenty-three-year-old model from a small coastal town, says that the reality is different, and that the most important thing for her is freedom. Her story began when a photographer noticed her at a local festival, but she soon learned that being noticed was only the beginning. This text is an imagined profile, but it is based on real facts about the modelling industry and shows why some young people choose this uncertain career.</p><p>Modelling became a profession in 1853, when the designer Charles Frederick Worth asked his wife to wear his designs for customers. Today there are many kinds of work, including fashion shows, magazine photographs, fitness advertising and even parts modelling, in which only the hands or feet appear in the picture. Some models are tall and slim for runway work, while others, such as plus-size and fit models, are chosen because their bodies match the sizes that clothing companies need. Linh prefers jobs that are <strong>flexible</strong>, because she can choose her own travel dates and also accept short projects from different companies. She says that this variety keeps her curious and stops her from getting bored.</p><p>The job is not always easy. Most models work part-time, and one source says that only about 3,200 models in the United States work full-time, while the median income there in 2021 was about 34,000 dollars a year. For this reason, many models may need a second job to pay their bills. Because work can disappear suddenly, Linh saves part of every payment and keeps her costs low. Days can also be <strong>exhausting</strong>, with early flights, long waits between photographs and repeated changes of clothes and make-up.</p><p>Linh does not wait for an agency, because she likes to plan her own projects. She works with a young photographer <strong>who</strong> shares her love of travel, and together they plan short trips to nearby islands and mountain villages, where they create their own pictures for magazines and websites. She also uses social media to show her style, although she warns that online followers can bring pressure as well as opportunities. Her advice to beginners is to read every contract carefully and to say no to anything that feels unsafe.</p><p>Linh believes that models must also look after their health. Very thin body ideals have been criticised, and Vogue reportedly banned models under sixteen in 2012. In 2013, New York passed a law that requires at least twelve hours between shifts for young models and an adult chaperone for those under sixteen. Linh hopes that the industry will keep changing. For her, being a model means using her image to earn a living without losing her own voice, her curiosity or her freedom.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật giải chi tiết sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 giới thiệu nhân vật Linh và định hướng câu chuyện cho thấy nghề người mẫu có cả sự tự do lẫn những góc khuất thực tế; các đoạn 2-4 phân tích các loại công việc, thu nhập bấp bênh, lịch trình mệt mỏi và sự chủ động tự do của Linh; đoạn 5 kết luận về việc cô mong muốn giữ lấy sự tự do và tiếng nói cá nhân. Do đó, ý chính và mục đích bao quát nhất là thể hiện góc nhìn thực tế của một người mẫu trẻ về sự tự do và khó khăn trong nghề, tránh chọn các đáp án cực đoan hoặc hẹp hòi.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R1Q2</b>, định vị đoạn 2 để xác định mốc thời gian nghề người mẫu trở thành một nghề: năm 1853, khi nhà thiết kế Charles Frederick Worth yêu cầu vợ mình mặc các thiết kế của ông cho khách hàng (In 1853, when a designer's wife wore his clothes).</li><li>With <b>R1Q4</b>, quét từ khóa \"full-time\" ở đoạn 3 để tìm số lượng người mẫu làm việc toàn thời gian tại Mỹ: khoảng 3.200 người theo một nguồn tin (about 3,200, according to one source).</li><li>Với <b>R1Q7</b>, quét đoạn 4 để xác định hoạt động của Linh với người bạn nhiếp ảnh gia: họ lên kế hoạch cho các chuyến đi ngắn và tự tạo ra những bức ảnh của riêng mình (they plan short trips and create their own pictures).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <b>\"flexible\"</b> ở đoạn 2 mô tả công việc mà Linh thích vì cô có thể tự chọn ngày đi lại và nhận các dự án ngắn hạn, đồng nghĩa với dễ thay đổi, linh hoạt (\"easy to change\").</li><li>Với <b>R1Q5</b>, từ <b>\"exhausting\"</b> ở đoạn 3 đi liền với những chuyến bay sớm, thời gian chờ đợi kéo dài và việc thay đổi trang phục, trang điểm liên tục khiến cơ thể mệt mỏi, đồng nghĩa với \"making you tired\".</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Đọc ngược câu chứa đại từ <b>\"who\"</b> ở đoạn 4. Câu trước và trong câu nhắc đến một nhiếp ảnh gia trẻ tuổi chia sẻ niềm yêu thích du lịch (\"She works with a young photographer *who* shares her love...\"), từ đó quy chiếu thẳng đến nhiếp ảnh gia trẻ tuổi (a young photographer).</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q8):</b> Đối chiếu các chi tiết được liệt kê ở đoạn 5 gồm: luật ở New York yêu cầu 12 giờ nghỉ ngơi giữa các ca làm, người giám hộ đi kèm cho người dưới 16 tuổi, quyết định của tạp chí cấm người mẫu dưới 16 tuổi. Chi tiết về \"yêu cầu mọi người mẫu phải có bằng đại học\" hoàn toàn không được đề cập trong bài.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ các đoạn 2 và 3: thu nhập trung bình thấp, phần lớn làm bán thời gian và công việc có thể biến mất bất chợt khiến thu nhập bấp bênh, do đó công việc linh hoạt rất phù hợp với Linh, từ đó suy luận rằng công việc linh hoạt có thể phù hợp với Linh vì thu nhập bấp bênh và thường là bán thời gian.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị nhanh (từ vựng, quy chiếu, chi tiết đoạn) trước để tích lũy đáp án chắc chắn, sau đó tập trung phân tích kỹ ngữ cảnh cho các câu hỏi tổng hợp ý nghĩa và suy luận để đạt kết quả hoàn hảo.</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Professional models earn extremely high salaries and never need other work",
+                "Linh's career shows both the freedom and the difficulties of modern modelling",
+                "Fashion agencies should stop using social media for finding new faces",
+                "Young people should never travel abroad because photographers pay very poorly"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, when did modelling become a profession?</span>",
+              "options": [
+                "In 1946, when the first agency opened in New York",
+                "In 1966, when a teenage model earned very large fees",
+                "In the 1990s, when many models first became globally famous",
+                "In 1853, when a designer's wife wore his clothes"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"flexible\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "very expensive",
+                "quite dangerous",
+                "easy to change",
+                "rather boring"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, how many models in the United States work full-time?</span>",
+              "options": [
+                "About 3,200, according to one source",
+                "Over 32,000, mostly in New York City",
+                "Nearly 340,000, as government figures show",
+                "Nearly half of all working models"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"exhausting\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "quite relaxing",
+                "making you tired",
+                "very exciting",
+                "deeply boring"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"who\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "fashion stylist",
+                "magazine editor",
+                "tour organiser",
+                "a young photographer"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does Linh do with her photographer friend?</span>",
+              "options": [
+                "They plan short trips and create their own pictures",
+                "They sell clothes from a small shop in the village",
+                "They teach local children how to use cameras on islands",
+                "They wait for an agency to send them new projects"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "A New York law requiring twelve hours of rest between shifts",
+                "An adult chaperone for young models under the age of sixteen",
+                "A requirement that every model must hold a university degree",
+                "A magazine decision not to use models under sixteen years old"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 2 and 3?</span>",
+              "options": [
+                "Parts modelling is the most common and best paid kind of employment",
+                "Models in the United States usually earn much more than doctors do",
+                "Linh dislikes travelling and only accepts jobs very close to her home",
+                "Flexible work may suit Linh because modelling income is uncertain and often part-time"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To persuade readers to apply for jobs with fashion agencies in New York",
+                "To present a young model's perspective on the realities of her profession",
+                "To compare the prices of clothes in different shops around the world",
+                "To explain how social media has fully replaced agencies in the modelling business"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Understanding Left-Handedness",
+            "text": "<p>Roughly nine in ten people are right-handed, which means that about one in ten is left-handed. Handedness is usually defined by the writing hand, although many people are mixed-handed, and true ambidexterity, in which both hands work equally well, affects only about one per cent. This passage examines what research suggests about why handedness arises and what it does and does not imply.</p><p>Handedness is not distributed equally between the sexes, although the difference is <strong>modest</strong>. A 1975 study of 7,688 American schoolchildren found that 9.6 per cent were left-handed, including 10.5 per cent of boys and 8.7 per cent of girls. A later meta-analysis of 144 studies, covering nearly 1.8 million participants, reported that men were about 23 per cent more likely than women to be left-handed. Figures of this kind vary slightly between studies, countries and age groups.</p><p>The causes of handedness are <strong>multifaceted</strong>. Twin studies suggest that genes explain only about a quarter of the variation, and researchers estimate that at least forty genetic loci contribute, so no single gene decides the matter. If both parents are left-handed, the chance that a child is also left-handed is about 26 per cent. Prenatal influences have also been proposed, including exposure to certain drugs and, more weakly, ultrasound scanning, but the evidence remains limited.</p><p>Because language is usually controlled by the left hemisphere, some researchers have linked handedness to brain lateralisation. The picture is less simple than that, however, since most left-handers also rely mainly on the left hemisphere for language, and only about 30 per cent do not. Handedness and language dominance are therefore related but not identical. Preferences emerge early, with one source reporting that 39 per cent of infants favour one hand between six and fourteen months and 97 per cent of toddlers do so by the age of two.</p><p>Left-handedness has long carried a stigma. In English and many other languages, the word for right also means correct. Left-handed children were often forced to write with their right hands, a practice reported in Soviet schools, in parts of Uganda and even in the childhood of King George VI. Many everyday tools, from scissors to corkscrews, are designed for right-handers, but left-handers have to use <strong>these</strong> every day.</p><p>Left-handers are overrepresented in some sports, with about half of fencers and roughly forty per cent of seeded tennis players being left-handed, probably because opponents rarely practise against them. Claims about intelligence and income are less consistent. A 2018 meta-analysis found that right-handers scored only about 1.5 IQ points higher, a negligible difference. Studies of earnings have reached opposite conclusions, with one suggesting a premium for college-educated left-handers and another a lifetime penalty. Health associations, such as a higher risk of Parkinson's disease among left-handed women, are reported but remain tentative.</p><p>Taken together, the evidence suggests that left-handedness is a natural and ordinary variation shaped by many genes and by environment, not a defect or a gift. International Left-Handers Day, held every 13 August since 1992, now celebrates a difference that was once stigmatised. The most useful lesson is that people should be judged on what they do, not on which hand they use to do it.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật giải chi tiết sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 định nghĩa về sự thuận tay và hướng dẫn cách nhìn nhận bài viết; các đoạn 2-6 phân tích tỷ lệ giới tính, nguyên nhân đa diện (genes, môi trường), sự thống trị ngôn ngữ của bán cầu não, định kiến lịch sử và các nghiên cứu về thể thao, IQ, thu nhập; đoạn 7 kết luận rằng thuận tay trái là một biến thể tự nhiên thông thường với nguyên nhân phức tạp chứ không phải khuyết tật hay năng khiếu thiên bẩm. Do đó, ý chính và mục đích bao quát nhất là tổng hợp những gì nghiên cứu tiết lộ về nguyên nhân và ảnh hưởng của việc thuận tay trái, tránh chọn các đáp án cực đoan hoặc hẹp hòi.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R2Q2</b>, định vị đoạn 2 để xác định báo cáo từ meta-analysis của 144 nghiên cứu: nam giới có khả năng thuận tay trái cao hơn khoảng 23% so với nữ giới (Men were about 23 per cent more likely to be left-handed).</li><li>Với <b>R2Q4</b>, quét từ khóa \"twin studies\" ở đoạn 3 để xác định kết quả: gen chỉ giải thích khoảng một phần tư sự biến thiên (Genes explain only about a quarter of the variation).</li><li>Với <b>R2Q7</b>, quét đoạn 4 để xác định phần não mà người thuận tay trái dựa vào cho ngôn ngữ: chủ yếu là bán cầu trái, giống như hầu hết những người thuận tay phải (Mainly the left hemisphere, as most right-handers do).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <b>\"modest\"</b> ở đoạn 2 mô tả sự chênh lệch tỷ lệ thuận tay trái giữa nam và nữ tuy có nhưng không lớn, rất khiêm tốn, đồng nghĩa với \"not very large\".</li><li>With <b>R2Q5</b>, từ <b>\"multifaceted\"</b> ở đoạn 3 đi liền với việc nguyên nhân gây ra sự thuận tay có nhiều mặt, phức tạp và do nhiều yếu tố chi phối, đồng nghĩa với \"having many aspects\".</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Đọc ngược câu chứa đại từ <b>\"these\"</b> ở đoạn 5. Câu trước nhắc đến các dụng cụ hàng ngày như kéo và đồ khui nút chai được thiết kế cho người thuận tay phải, và những người thuận tay trái phải sử dụng \"chúng\" mỗi ngày (\"Many everyday tools... left-handers have to use these every day\"), từ đó quy chiếu thẳng đến các dụng cụ hàng ngày (everyday tools).</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q8):</b> Đối chiếu các chi tiết được liệt kê ở đoạn 6 gồm: người thuận tay trái chiếm khoảng một nửa số vận động viên đấu kiếm, các kết quả trái chiều từ các nghiên cứu về thu nhập trọn đời, sự chênh lệch IQ trung bình không đáng kể có lợi cho người thuận tay phải. Chi tiết về \"mối liên hệ rõ ràng giữa việc thuận tay trái và thiên tài nghệ thuật\" hoàn toàn không được đề cập trong bài.</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp thông tin từ các đoạn 3, 4 và 6: tính thuận tay phản ánh nhiều ảnh hưởng nhỏ (gene, môi trường) và các tuyên bố mạnh mẽ về năng khiếu hay trí thông minh là không nhất quán hoặc không đáng tin cậy, từ đó suy luận rằng tính thuận tay phản ánh nhiều ảnh hưởng nhỏ, vì vậy những tuyên bố mạnh mẽ về tài năng là không đáng tin cậy.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị nhanh (từ vựng, quy chiếu, chi tiết đoạn) trước để tích lũy điểm số, sau đó tập trung phân tích kỹ ngữ cảnh cho câu hỏi tổng hợp ý nghĩa và suy luận để đạt kết quả hoàn hảo.</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Left-handers are cleverer and healthier than others because their brains work differently",
+                "Handedness is determined by one gene that parents always pass to children",
+                "Schools have now successfully removed every disadvantage faced by all left-handed children",
+                "Left-handedness is a natural variation with complex causes, not a defect or gift"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the meta-analysis of 144 studies report?</span>",
+              "options": [
+                "Girls outnumbered boys among left-handers by about 12 per cent in total",
+                "Men were about 23 per cent more likely to be left-handed",
+                "Left-handedness fell by 9 per cent after the 1975 study in schools",
+                "Boys and girls were equally likely to be left-handed in every country"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"modest\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "not very large",
+                "quite enormous",
+                "highly unusual",
+                "rather hidden"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do twin studies suggest?</span>",
+              "options": [
+                "Genes explain nearly all the variation between identical twins",
+                "Identical twins always share the same hand preference as parents",
+                "Genes explain only about a quarter of the variation",
+                "Environment has no effect once a child starts school"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"multifaceted\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "perfectly obvious",
+                "strictly limited",
+                "easily measured",
+                "having many aspects"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"these\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "right-handers",
+                "everyday tools",
+                "Soviet schools",
+                "left-handers"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do most left-handers rely on for language?</span>",
+              "options": [
+                "Mainly the right hemisphere, unlike almost every other person",
+                "Both hemispheres equally, with no dominant side at all",
+                "Mainly the left hemisphere, as most right-handers do",
+                "The cerebellum, which also controls balance and body posture"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "A clear link between left-handedness and artistic genius",
+                "Left-handers making up about half of all fencing participants",
+                "Opposite findings from various studies of left-handers' lifetime pay",
+                "A negligible average IQ difference in favour of right-handers"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3, 4, and 6?</span>",
+              "options": [
+                "Left-handers are certain to excel at sport because opponents are rarely prepared",
+                "Handedness probably reflects many small influences, so strong claims about talents are unreliable",
+                "Parents who are left-handed will inevitably have children who are left-handed too",
+                "Language dominance in the brain fully determines which hand a person prefers"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade parents to train left-handed children to use their right hands",
+                "To prove that left-handers are more creative than right-handers in many fields",
+                "To describe how companies design new tools for left-handed customers worldwide",
+                "To summarise what research reveals about causes and effects of left-handedness"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Urban Rail Networks Across Southeast Asia",
+            "text": "<p>Cities across Southeast Asia have spent the past four decades building rail systems, and the region now offers a revealing case study in how <strong>burgeoning</strong> metropolises respond to congestion. Some networks opened in the 1980s, while others carried their first passengers only in the past few years. This passage examines how the systems differ, what limits their growth and why riders have not always followed the tracks.</p><p>Manila's Light Rail Transit opened in 1984, and Singapore's Mass Rapid Transit followed in 1987, making both among the oldest urban rail networks in the whole region. <strong>[1]</strong> Kuala Lumpur and Bangkok joined them in the 1990s, with service starting in 1996 and 1999 respectively. <strong>[2]</strong> Singapore, in particular, is often described as following a state-led planning model in which one authority coordinates routes, stations and surrounding housing. <strong>[3]</strong> That reliability helped the system reach about 146 stations and roughly 247 kilometres of track, and it carried about 1,240 million journeys in 2024, although figures vary by method. <strong>[4]</strong> Bangkok, by contrast, ended up with separate systems run by different operators, and the lack of ticket integration is a frequent complaint among riders.</p><p>Latecomers have followed a different path. Jakarta opened its MRT in 2019, Hanoi began operating its first metro in 2021, and Ho Chi Minh City opened a line of about 19.7 kilometres with 14 stations in 2024. These lines are short beside Singapore's network, and several cities are reportedly planning extensions.</p><p>Ridership shows how uneven the picture is. Singapore's network reportedly carried about 1,240 million journeys in 2024, Kuala Lumpur's about 330 million in 2025 and Bangkok's BTS about 267 million in 2024. The two Vietnamese systems recorded roughly 20 million journeys each, far fewer than <strong>those</strong> of the older networks, partly because the lines are young and short. These comparisons need care, since operators count transfers in different ways and some figures were affected by COVID-19.</p><p>Building a metro is only half of the task, because a line is useful only if people can reach its stations. In many cities, pavements are narrow or crowded, so motorbikes may seem quicker for short trips. Planners therefore try to link rail with feeder buses, walkways and park-and-ride sites, so that passengers can complete the first and last kilometre without a car.</p><p>Money is the other constraint, and it shapes almost every decision about routes and timing. Metro construction is expensive, and the cost of tunnelling beneath crowded streets can rise sharply when contracts, land purchases or utilities are disputed. As a result, progress in several countries has been <strong>incremental</strong>, with a few kilometres added every few years rather than whole networks opened at once.</p><p>Taken together, the region's rail networks show that success depends on planning, integration and patience as much as on tunnels and trains. The older networks have already shown what steady public investment can achieve, while the newer ones may need a decade or more to influence daily travel habits. For commuters, the real test is whether a journey by rail becomes easier than the alternatives.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật giải chi tiết sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 giới thiệu việc các đô thị Đông Nam Á xây dựng đường sắt để giảm ùn tắc và đặt vấn đề về sự khác biệt, giới hạn cũng như lượng hành khách; các đoạn 2-6 phân tích quá trình phát triển của mạng lưới cũ và mới, lượng hành khách, kết nối giao thông và những ràng buộc về tài chính; đoạn 7 kết luận rằng sự thành công của mạng lưới phụ thuộc vào quy hoạch, tính tích hợp và sự kiên nhẫn. Do đó, bài viết tập trung kiểm tra các mạng đường sắt đô thị khác nhau rộng rãi và tác động của chúng phụ thuộc vào tính tích hợp, tránh chọn các đáp án mang tính cực đoan hoặc hẹp hòi.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R3Q2</b>, định vị đoạn 3 để xác định điểm chung của các tuyến metro mới: chúng ngắn so với mạng lưới của Singapore và các tuyến mở rộng đang được lên kế hoạch (They are short beside Singapore and extensions are reportedly planned).</li><li>Với <b>R3Q5</b>, quét từ khóa \"ridership figures\" ở đoạn 4 để tìm lý do cần thận trọng khi so sánh: các nhà điều hành tính toán các chuyến chuyển tuyến theo các cách khác nhau và đại dịch COVID-19 đã làm xáo trộn một số số liệu (Operators count transfers in different ways and the pandemic disturbed some figures).</li><li>Với <b>R3Q8</b>, đối chiếu các chi tiết được liệt kê ở đoạn 5 gồm: xe buýt gom hành khách ra vào ga, các điểm đỗ xe kết hợp phương tiện công cộng (park-and-ride), vỉa hè hẹp hoặc đông đúc cản trở việc đi bộ. Chi tiết về \"vé miễn phí cho những người đi lại bỏ xe máy\" hoàn toàn không được đề cập trong bài.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <b>\"burgeoning\"</b> ở đoạn 1 mô tả các đô thị đang phát triển, bùng nổ rất nhanh, đồng nghĩa với \"growing very quickly\".</li><li>Với <b>R3Q7</b>, từ <b>\"incremental\"</b> ở đoạn 6 đi liền với việc tiến độ xây dựng diễn ra từ từ, thêm vài km sau mỗi vài năm chứ không khai trương cả mạng lưới cùng lúc, đồng nghĩa với \"happening in small steps\".</li></ul></li><li><b>Dạng câu hỏi Điền câu (Sentence Insertion - R3Q4):</b> Đọc ngữ cảnh tại các vị trí ngoặc vuông ở đoạn 2. Vị trí <b>[3]</b> nằm ngay sau câu nói về mô hình lập kế hoạch do nhà nước dẫn dắt của Singapore, nơi một cơ quan điều phối các tuyến đường, nhà ga và nhà ở xung quanh. Câu cần điền (\"Mô hình như vậy thường được ghi nhận với ít tranh chấp hơn về đất đai và độ tin cậy của mạng lưới\") liên kết hoàn hảo ở vị trí này để làm rõ hệ quả của mô hình quản lý trước khi dẫn đến câu nói về độ dài tuyến ở vị trí [4].</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Đọc ngược câu chứa đại từ <b>\"those\"</b> ở đoạn 4. Cụm từ so sánh ghi nhận số lượng chuyến đi của các hệ thống Việt Nam (khoảng 20 triệu chuyến mỗi chuyến) ít hơn đáng kể so với số lượng chuyến đi (\"those\") của các mạng lưới cũ hơn, từ đó quy chiếu thẳng đến danh từ \"passenger journeys\" (các chuyến đi của hành khách).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 3, 4 và 5: các hệ thống metro mới có lượng hành khách khiêm tốn một phần do các tuyến ngắn, kết nối tiếp cận (coverage and access) như vỉa hè hẹp hay thiếu kết nối đồng bộ, từ đó suy luận rằng lượng hành khách khiêm tốn có thể xuất phát từ khả năng tiếp cận và độ phủ sóng cũng như nhu cầu.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị nhanh (từ vựng, quy chiếu, chi tiết đoạn) trước để tích lũy điểm số, sau đó tập trung phân tích kỹ ngữ cảnh cho câu hỏi điền câu và các câu hỏi tổng hợp ý nghĩa để đạt kết quả hoàn hảo.</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Motorbikes have disappeared from regional cities because metro lines replaced all buses",
+                "Older networks in Manila and Singapore have closed since newer systems opened",
+                "Governments have stopped funding rail because tunnelling now costs less than roads",
+                "Rail networks in Southeast Asia differ widely and their impact depends on integration"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do the newer metro lines have in common?</span>",
+              "options": [
+                "They are short beside Singapore and extensions are reportedly planned",
+                "They carry more riders than the older networks in Singapore and Bangkok",
+                "They opened in the 1980s under the control of a single authority",
+                "They have been completed in tunnels across all the largest regional cities"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"burgeoning\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "slowly shrinking",
+                "growing very quickly",
+                "newly founded",
+                "rarely visited"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a model is often credited with fewer disputes over land and with the network's reliability.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, why should ridership figures be compared with care?</span>",
+              "options": [
+                "Singapore and Bangkok publish their data in different currencies and for different years",
+                "Vietnamese systems publish no passenger numbers until their lines are fully complete",
+                "Older networks have inflated totals because they count every station twice",
+                "Operators count transfers in different ways and the pandemic disturbed some figures"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"those\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "transfer counts",
+                "passenger journeys",
+                "the older networks",
+                "Vietnamese systems"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"incremental\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "happening in small steps",
+                "wholly unexpected",
+                "extremely costly",
+                "completely finished"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Feeder buses meant to carry riders to and from stations",
+                "Park-and-ride sites where passengers can leave a car before boarding",
+                "Free tickets for commuters who abandon their motorbikes",
+                "Narrow or crowded pavements that discourage walking to stations"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3, 4, and 5 about the newer metro systems?</span>",
+              "options": [
+                "Modest ridership may owe as much to coverage and access as to demand",
+                "Vietnamese passengers dislike trains and will keep choosing motorbikes whatever planners build",
+                "Older networks reached high ridership only because their fares undercut bus prices",
+                "Newer systems will overtake Singapore within a decade once lines are extended"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade governments that Singapore's system should be copied by every Asian capital",
+                "To examine how Southeast Asian cities built urban rail and what limits it",
+                "To warn tourists about safety problems on crowded metro lines in Asia",
+                "To compare ticket prices between Bangkok and Manila for foreign travellers"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Evolutionary Trajectory of Monetary Systems",
+            "text": "<p>Money is so <strong>ubiquitous</strong> that its history is easily mistaken for a straight line from shells to smartphones. In reality, the evolution of monetary systems has been uneven, contested and repeatedly reversed, with each new form of money resolving one problem while creating another. This passage traces that trajectory, from early debates about origins to the digital currencies of the present.</p><p>Adam Smith's account, in which people first bartered goods and later invented money to escape the difficulty of finding a partner with matching needs, has long been influential. <strong>[1]</strong> Carl Menger developed the argument by suggesting that the time spent searching for barter partners pushed societies towards common media of exchange. <strong>[2]</strong> Anthropologists are far more sceptical, and Caroline Humphrey found no example of a pure barter economy. <strong>[3]</strong> David Graeber, drawing on Mitchell Innes's 1913 essay, offers a different interpretation, arguing that money began as a unit of account in which a casual promise became a quantified debt. <strong>[4]</strong> That reversal matters because it shifts attention from coins and commodities to trust, record-keeping and the social obligations that money represents.</p><p>Whatever its origins, money soon took physical form. Mesopotamian shekels, first recorded around 2150 BC, were nominally equal to a fixed weight of barley, while cowrie shells served as currency in parts of ancient China, Africa and India. Coinage came later, with Lydian electrum coins of about the seventh century BC regarded as ancestors of modern coins, and bronze knives and spades circulating in China from around 1000 BC. These objects shared one feature, namely that their value rested on a material that people already wanted.</p><p>The next major innovation was paper money, which appeared first in China. During the Tang dynasty, merchants' deposit receipts acted as a precursor of banknotes, and the Song dynasty later issued the first generally circulating notes, called jiaozi, in the eleventh century. By the early twelfth century, the notes issued in a single year reportedly reached 26 million strings of cash, and news of the idea travelled to Europe through travellers' accounts, including that of Marco Polo.</p><p>In Europe, banknotes appeared much later than in China and proved fragile at first. Stockholms Banco, <strong>whose</strong> notes of 1661 are generally regarded as the first in Europe, stopped operating in 1664 after running out of coins to redeem them. The Bank of Scotland began printing notes in 1696, and the Bank of England gained sole rights to issue notes in England after 1694. Stability came when national banks guaranteed to convert silver money into gold at a fixed rate, although the Bank of England nearly failed in the 1730s.</p><p>The link between money and gold, however, did not survive the twentieth century. In 1971, Richard Nixon ended the direct convertibility of the United States dollar into gold, an act that effectively destroyed the Bretton Woods system, and national currencies became free-floating. Fiat money, which has only nominal value, therefore depends on trust in the state, and exchange rates have tended to be more <strong>volatile</strong> since then. Meanwhile, by 1990 all money moved between the American central bank and commercial banks electronically, and by the 2000s most money existed as digital entries in bank databases.</p><p>The most recent chapter began in 2008, when Satoshi Nakamoto proposed Bitcoin, a decentralised peer-to-peer currency built on a blockchain ledger that solved the double-spending problem without a trusted third party. Whether these currencies will rival state money remains uncertain, since price swings and regulation both limit their use as everyday means of payment. The history of money is a history of changing answers to the question of whom to trust.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật giải chi tiết sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 mở bài giới thiệu tiền tệ không phải đường thẳng đơn thuần mà phát triển qua các giai đoạn đầy biến động, cạnh tranh và thay đổi cơ sở niềm tin; các đoạn 2-7 điểm lại quá trình từ barter (hàng đổi hàng), vật phẩm, tiền giấy, bản vị vàng cho đến tiền mã hóa. Do đó, ý chính và mục đích bao quát nhất là theo dõi sự thay đổi hình thái của tiền tệ và những gì người dùng đặt niềm tin vào, tránh chọn các đáp án cực đoan hoặc hẹp hòi.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R4Q2</b>, định vị đoạn 2 để xác định kết luận của Caroline Humphrey: không có nền kinh tế trao đổi hàng hóa thuần túy nào từng được ghi nhận (No pure barter economy has ever been recorded).</li><li>Với <b>R4Q5</b>, quét đoạn 3 để xác định thông tin về đồng shekel Lưỡng Hà: chúng có giá trị danh nghĩa tương đương với trọng lượng cố định của lúa mạch (They were nominally equal to a fixed weight of barley).</li><li>Với <b>R4Q8</b>, đối chiếu các chi tiết được liệt kê ở đoạn 4 gồm: biên nhận tiền gửi của thương nhân thời nhà Đường, tiền giấy giao tử (jiaozi) thời nhà Tống, tài khoản của du khách mang tin tức về tiền giấy sang châu Âu. Chi tiết về \"lệnh cấm hoàng gia đối với tiền giấy tư nhân ở Venice\" hoàn toàn không được đề cập.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <b>\"ubiquitous\"</b> ở đoạn 1 mô tả tiền tệ hiện diện khắp mọi nơi trong đời sống hiện đại, đồng nghĩa với \"present almost everywhere\".</li><li>Với <b>R4Q7</b>, từ <b>\"volatile\"</b> ở đoạn 6 đi liền với việc tỷ giá hối đoái có xu hướng biến động mạnh, dễ thay đổi bất ngờ kể từ khi tiền pháp định (fiat money) không còn neo vào vàng, đồng nghĩa với \"liable to sudden change\".</li></ul></li><li><b>Dạng câu hỏi Điền câu (Sentence Insertion - R4Q4):</b> Đọc ngữ cảnh tại các vị trí ngoặc vuông ở đoạn 2. Vị trí <b>[4]</b> nằm ngay sau câu nói về David Graeber dựa trên tiểu luận của Mitchell Innes năm 1913 đưa ra cách giải thích khác rằng tiền bắt đầu như một đơn vị tài khoản biểu thị khoản nợ định lượng. Câu cần điền (\"Cách giải thích như vậy coi tín dụng, chứ không phải trao đổi, là nguồn gốc của tiền, và nó đảo ngược câu chuyện cũ\") liên kết hoàn hảo ở vị trí này để khái quát hóa ý nghĩa của cách giải thích mới trước khi khép lại đoạn văn bằng câu tóm tắt về sự thay đổi niềm tin.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Đọc ngược câu chứa đại từ <b>\"whose\"</b> ở đoạn 5. Cụm từ nhắc đến Stockholms Banco, \"có các ghi chú năm 1661 được coi là đầu tiên ở châu Âu\" (\"Stockholms Banco, whose notes of 1661...\"), từ đó quy chiếu thẳng đến tên ngân hàng này.</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 4, 5 và 6: qua từng bước chuyển từ kim loại có giá trị sang tiền giấy (được đảm bảo bằng quốc gia) rồi sang tiền pháp định và điện tử, giá trị của tiền ngày càng phụ thuộc vào lòng tin đối với đơn vị phát hành thay vì bản thân vật chất, từ đó suy luận rằng mỗi bước dịch chuyển rời khỏi kim loại khiến tiền phụ thuộc nhiều hơn vào niềm tin vào nhà phát hành.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị nhanh (từ vựng, quy chiếu, chi tiết đoạn) trước để tích lũy điểm số, sau đó tập trung phân tích kỹ ngữ cảnh cho câu hỏi điền câu và các câu hỏi tổng hợp ý nghĩa để đạt kết quả hoàn hảo.</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Barter was the origin of money and later forms merely improved it",
+                "Paper and electronic money have made every earlier form of currency obsolete",
+                "Money has evolved through contested stages that each shifted the basis of trust",
+                "The end of gold convertibility in 1971 destroyed every bank issuing banknotes"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Caroline Humphrey conclude?</span>",
+              "options": [
+                "No pure barter economy has ever been recorded",
+                "Barter societies vanished once coins were introduced to them",
+                "Barter was widespread but rarely used for large debts",
+                "Credit emerged only after barter had proved too slow"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"ubiquitous\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "rarely seen",
+                "present almost everywhere",
+                "newly invented",
+                "highly valued"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such an interpretation treats credit, not exchange, as the origin of money, and it reverses the older story.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is said about Mesopotamian shekels?</span>",
+              "options": [
+                "They were stamped with royal portraits and swapped for cowrie shells",
+                "They were issued by merchants as receipts for grain deposits",
+                "They were nominally equal to a fixed weight of barley",
+                "They replaced bronze knives and spades in northern China"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whose\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Stockholms Banco",
+                "Bank of Scotland",
+                "Bank of England",
+                "Marco Polo"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"volatile\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "perfectly stable",
+                "slowly improving",
+                "carefully hidden",
+                "liable to sudden change"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Merchants' deposit receipts that preceded banknotes in the Tang period",
+                "A royal ban on private banknotes in Venice",
+                "Jiaozi issued under the Song dynasty in the eleventh century",
+                "Travellers' accounts that carried news of banknotes to Europe"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 4, 5, and 6 about money?</span>",
+              "options": [
+                "Each shift away from metal made money depend more on trust in issuers",
+                "Convertibility into gold always prevented banks from failing during the eighteenth century",
+                "Only governments, never private merchants, have issued paper money in any society",
+                "Fiat money caused the failure of Stockholms Banco in the seventeenth century"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To predict that Bitcoin will replace government currencies within the next few decades",
+                "To criticise governments for abandoning the gold standard during the twentieth century",
+                "To trace how money changed form and what its users have trusted",
+                "To argue that Adam Smith's account of barter was entirely correct"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "formal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You have recently visited a bookstore and received a request from the bookstore manager asking for your feedback about the services.</p> Write a formal email to the bookstore manager to share your opinions and suggestions.",
+          "content": "<p class='mb-1'>In your email, provide feedback about your experience at the bookstore and suggest ways to improve the quality of services.</p><ul><li>Describe the service you like most at the bookstore.</li><li>Explain the types of books you usually read.</li><li>Give some suggestions or other comments to improve the bookstore's services.</li></ul>",
+          "description": "Write an email responding to the bookstore manager. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Formal Email</strong> (email trang trọng) vì người nhận là quản lí nhà sách. Bạn cần sử dụng ngôn ngữ lịch sự, chuyên nghiệp và tránh các cách diễn đạt quá thân mật.</li><li>Đề yêu cầu trả lời 3 nội dung chính: dịch vụ yêu thích tại nhà sách, thể loại sách thường đọc và đề xuất cải thiện chất lượng dịch vụ.</li><li>Bài viết cần tối thiểu <strong>120 từ</strong>. Cần đảm bảo phản hồi đầy đủ các ý thay vì chỉ mô tả trải nghiệm cá nhân.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Sử dụng cách chào trang trọng. Ví dụ: Dear Bookstore Manager,</li><li><strong>Opening:</strong> Giới thiệu mục đích viết thư. Ví dụ: I am writing to share my feedback about your bookstore services.</li><li><strong>Body:</strong> Nên chia thành 2 đoạn: đoạn đầu nói về dịch vụ yêu thích và sở thích đọc sách, đoạn sau đưa ra đề xuất cải thiện.</li><li><strong>Closing:</strong> Kết thúc bằng lời cảm ơn và mong nhận được sự cải thiện trong tương lai. Ví dụ: I appreciate your efforts and hope my suggestions will be useful.</li><li><strong>Sign-off:</strong> Dùng cách kết thúc lịch sự như Yours sincerely hoặc Best regards.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì hiện tại đơn để mô tả dịch vụ hiện tại và thói quen đọc sách.</li><li>Sử dụng cấu trúc lịch sự như I would like to suggest hoặc I believe that để đưa ra ý kiến.</li><li>Tránh chỉ liệt kê ý tưởng; hãy giải thích lý do tại sao bạn thích một dịch vụ hoặc tại sao đề xuất đó hữu ích.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Customer service:</strong> Dịch vụ khách hàng</li><li><strong>Book selection:</strong> Sự lựa chọn sách</li><li><strong>Reading habits:</strong> Thói quen đọc sách</li><li><strong>Self-help books:</strong> Sách phát triển bản thân</li><li><strong>Fiction novels:</strong> Tiểu thuyết hư cấu</li><li><strong>Service quality:</strong> Chất lượng dịch vụ</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly:</strong> Thứ nhất</li><li><strong>In addition:</strong> Ngoài ra</li><li><strong>Moreover:</strong> Hơn nữa</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>Therefore:</strong> Vì vậy</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I am impressed by:</strong> Tôi ấn tượng bởi</li><li><strong>I really appreciate:</strong> Tôi rất đánh giá cao</li><li><strong>I am satisfied with:</strong> Tôi hài lòng với</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Viết email quá thân mật với các cụm như Hi hoặc Thanks a lot trong thư gửi quản lí.</li><li>Không đưa ra đề xuất cụ thể mà chỉ nói chung chung như improve services.</li><li>Quên sử dụng ngôn ngữ lịch sự khi đưa ra góp ý.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã có mở đầu và kết thúc phù hợp với email trang trọng chưa.</li><li>Đảm bảo đã trả lời đủ ba yêu cầu trong đề bài.</li><li>Kiểm tra lỗi chia động từ, từ vựng và số lượng từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy viết như một khách hàng đang gửi phản hồi chuyên nghiệp. Mục tiêu không phải dùng từ quá khó mà là thể hiện ý kiến rõ ràng, lịch sự và có tính xây dựng.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "cause_effect",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Nowadays, stress has become a common problem among young people in many societies.</p><p class='mb-1'>There are various reasons why young people experience stress, and this issue can affect their studies, work and daily lives.</p><p class='mb-1'><strong>Discuss the causes of stress among young people and its effects.</strong></p>",
+          "description": "Write an essay to an educated reader to analyze the causes of stress among young people and its effects. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Cause–Effect Essay</strong>. Bạn cần phân tích nguyên nhân gây ra căng thẳng ở giới trẻ và những ảnh hưởng của vấn đề này.</li><li>Từ khóa quan trọng là <strong>stress</strong>, <strong>young people</strong>, <strong>causes</strong> và <strong>effects</strong>. Không nên chỉ tập trung vào giải pháp vì đề không yêu cầu.</li><li>Bài viết cần tối thiểu <strong>250 từ</strong>, cần có luận điểm rõ ràng, giải thích nguyên nhân và đưa ra ví dụ phù hợp.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu vấn đề stress ở giới trẻ và nêu hướng triển khai bài. Ví dụ: Stress has become a significant concern among young people today.</li><li><strong>Body 1:</strong> Phân tích các nguyên nhân. Có thể đề cập áp lực học tập, công việc, tài chính hoặc ảnh hưởng từ mạng xã hội. Ví dụ: One major cause of stress is the pressure to achieve academic success.</li><li><strong>Body 2:</strong> Phân tích ảnh hưởng của stress đến sức khỏe, học tập và các mối quan hệ. Ví dụ: Excessive stress can negatively affect both mental and physical health.</li><li><strong>Body 3 (nếu cần):</strong> Có thể mở rộng bằng cách giải thích mối liên hệ giữa nguyên nhân và hậu quả.</li><li><strong>Conclusion:</strong> Tóm tắt nguyên nhân và tác động chính. Ví dụ: In conclusion, stress among young people is caused by various factors and can lead to serious consequences.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng hiện tại đơn để nói về vấn đề phổ biến trong xã hội.</li><li>Phát triển ý theo cấu trúc Cause → Explanation → Example → Effect để đoạn văn có chiều sâu.</li><li>Cần có câu chủ đề rõ ràng cho từng đoạn và tránh lặp lại từ stress quá nhiều lần.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Academic pressure:</strong> Áp lực học tập</li><li><strong>Workload:</strong> Khối lượng công việc</li><li><strong>Financial problems:</strong> Vấn đề tài chính</li><li><strong>Mental health:</strong> Sức khỏe tinh thần</li><li><strong>Emotional pressure:</strong> Áp lực cảm xúc</li><li><strong>Social expectations:</strong> Kỳ vọng xã hội</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>One of the main reasons is:</strong> Một trong những nguyên nhân chính là</li><li><strong>Furthermore:</strong> Hơn nữa</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>For instance:</strong> Ví dụ</li><li><strong>Consequently:</strong> Do đó</li><li><strong>In conclusion:</strong> Tóm lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Young generation:</strong> Thế hệ trẻ, thay cho young people.</li><li><strong>Psychological pressure:</strong> Áp lực tâm lý, thay cho stress.</li><li><strong>Negative consequences:</strong> Hậu quả tiêu cực, thay cho bad effects.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>It is widely recognized that:</strong> Được công nhận rộng rãi rằng, dùng để mở bài.</li><li><strong>This problem can be attributed to:</strong> Vấn đề này có thể bắt nguồn từ, dùng để nói nguyên nhân.</li><li><strong>This leads to:</strong> Điều này dẫn đến, dùng để trình bày hậu quả.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Viết cả bài về nguyên nhân nhưng không phân tích tác động.</li><li>Đưa ra quá nhiều nguyên nhân nhưng không giải thích cụ thể.</li><li>Sử dụng ví dụ không liên quan hoặc quá cá nhân mà thiếu tính khái quát.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra đã đề cập cả causes và effects chưa.</li><li>Đảm bảo mỗi đoạn thân bài có câu chủ đề rõ ràng.</li><li>Kiểm tra lỗi ngữ pháp, chính tả và số lượng từ tối thiểu 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tập trung xây dựng mối liên hệ logic giữa nguyên nhân và hậu quả. Một bài viết có ý tưởng rõ ràng, ví dụ phù hợp và bố cục chặt chẽ sẽ hiệu quả hơn việc sử dụng quá nhiều từ vựng khó.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "dancing",
+            "taking care of yourself"
+          ],
+          "questions": [
+            "Do you like dancing? Why or why not?",
+            "How often do you dance?",
+            "What are the benefits of dancing for people's health?",
+            "What do you usually do to take care of yourself?",
+            "How important is self-care in your daily life?",
+            "What activities can people do to improve their physical and mental health?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 là phần tương tác cá nhân trong khoảng <strong>3 phút</strong> với 6 câu hỏi thuộc 2 chủ đề quen thuộc.</li><li><strong>Topic A (Dancing):</strong> Các câu hỏi 1–3 tập trung vào sở thích, thói quen và lợi ích của việc nhảy múa. Bạn cần thể hiện khả năng nói về hoạt động giải trí và sức khỏe.</li><li><strong>Topic B (Self-care):</strong> Các câu hỏi 4–6 nói về việc chăm sóc bản thân, lối sống lành mạnh và cách duy trì sức khỏe thể chất, tinh thần.</li><li>Tiêu chí chấm điểm gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>. Bạn cần phát triển câu trả lời bằng lý do và ví dụ thay vì chỉ trả lời một câu ngắn.</li><li>Nên dành khoảng <strong>25–35 giây cho mỗi câu hỏi</strong> để cân bằng thời gian giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong>: trả lời trực tiếp → giải thích → đưa ví dụ.</li><li><strong>Ví dụ Topic A:</strong> I enjoy dancing because it helps me relax and stay healthy. For example, I often dance to my favorite songs after a long day.</li><li><strong>Ví dụ Topic B:</strong> I usually take care of myself by exercising and getting enough sleep because these habits improve my health.</li><li>Luôn tự hỏi thêm <strong>Why?</strong> hoặc <strong>How?</strong> để mở rộng câu trả lời.</li><li>Khi chuyển chủ đề, có thể dùng câu nối như: Besides my hobbies, I would like to talk about how I take care of myself.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói tự nhiên, có thể dùng các từ đệm như actually, well, I think để tránh im lặng.</li><li>Dùng hiện tại đơn khi nói về thói quen: I usually dance... / I often take care of...</li><li>Dùng cấu trúc because, so, which helps me để giải thích nguyên nhân và kết quả.</li><li><strong>Vocabulary Topic A:</strong> dance performance (màn trình diễn), dancing skills (kỹ năng nhảy), relieve stress (giảm căng thẳng).</li><li><strong>Vocabulary Topic B:</strong> self-care routine (thói quen chăm sóc bản thân), mental health (sức khỏe tinh thần), healthy lifestyle (lối sống lành mạnh).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Enjoy dancing:</strong> yêu thích việc nhảy múa.</li><li><strong>Express myself through dance:</strong> thể hiện bản thân qua việc nhảy.</li><li><strong>Boost my mood:</strong> cải thiện tâm trạng.</li><li><strong>Take care of myself:</strong> chăm sóc bản thân.</li><li><strong>Maintain a healthy lifestyle:</strong> duy trì lối sống lành mạnh.</li><li><strong>Improve my well-being:</strong> cải thiện sức khỏe tổng thể.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên, dùng để mở đầu ý.</li><li><strong>Because:</strong> bởi vì, dùng để giải thích lý do.</li><li><strong>For example:</strong> ví dụ như, dùng để mở rộng câu trả lời.</li><li><strong>Moreover:</strong> hơn nữa, dùng để thêm ý.</li><li><strong>In my opinion:</strong> theo quan điểm của tôi, dùng để nêu ý kiến.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I personally think...</strong> (Tôi cá nhân nghĩ rằng...) Ví dụ: I personally think dancing is a great way to relax.</li><li><strong>I believe that...</strong> (Tôi tin rằng...) Ví dụ: I believe self-care is necessary for everyone.</li><li><strong>From my point of view...</strong> (Theo quan điểm của tôi...) Ví dụ: From my point of view, taking care of mental health is very important.</li><li><strong>In my opinion...</strong> (Theo ý kiến của tôi...) Ví dụ: In my opinion, dancing brings many positive effects.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời Yes/No rồi dừng lại, không có lý do hoặc ví dụ.</li><li>Với Topic A, tránh chỉ nói rằng bạn thích hoặc không thích nhảy mà không giải thích lợi ích.</li><li>Với Topic B, tránh chỉ liệt kê hoạt động chăm sóc bản thân mà không nói tác động của chúng.</li><li>Dùng sai thì khi nói về thói quen hàng ngày.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: That is an interesting question, let me think for a second.</li><li>Nếu quên từ vựng, hãy mô tả bằng cách khác thay vì dừng lại.</li><li>Với Topic A, có thể chuyển sang nói về âm nhạc, cảm xúc hoặc lợi ích sức khỏe.</li><li>Với Topic B, có thể chuyển sang nói về ngủ đủ, ăn uống hoặc tập thể dục.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Xem bài thi như một cuộc trò chuyện tự nhiên với giám khảo.</li><li>Khi chuyển từ sở thích sang chăm sóc bản thân, hãy giữ sự tự tin và bắt đầu phát triển ý mới.</li><li>Sự rõ ràng và tự nhiên quan trọng hơn việc sử dụng quá nhiều từ vựng khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your old friend, who you met when you were 8 years old, is visiting your hometown again. You want to show your friend some interesting places.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Take your friend to the zoo</li><li>Option 2: Visit a park near your house</li><li>Option 3: Go to a local entertainment center</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>. Bạn cần lựa chọn địa điểm phù hợp để đưa người bạn cũ đi tham quan.</li><li>Cần phân tích 3 lựa chọn dựa trên sự phù hợp, trải nghiệm và sự tiện lợi.</li><li>Tiêu chí chấm điểm gồm khả năng so sánh, lập luận, từ vựng và cách trình bày ý tưởng.</li><li>Thời gian làm bài khoảng <strong>4 phút</strong>, nên dành thời gian chuẩn bị ý và trình bày có cấu trúc.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E (Introduction - Comparison/Body - End)</strong>: giới thiệu tình huống → phân tích từng lựa chọn → đưa ra quyết định.</li><li>Với Option 1: Có thể nói sở thú phù hợp vì có nhiều hoạt động thú vị nhưng có thể đông người.</li><li>Với Option 2: Công viên gần nhà tiện lợi, thư giãn và có thể trò chuyện nhiều hơn với bạn.</li><li>Với Option 3: Khu vui chơi có nhiều hoạt động giải trí nhưng có thể không mang lại trải nghiệm đặc biệt.</li><li>Liên hệ với tình huống thực tế: vì lâu ngày gặp lại bạn, yếu tố quan trọng là có thời gian trò chuyện và tạo kỷ niệm.</li><li>Dùng từ nối đối lập để chuyển giữa ưu điểm và hạn chế của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Không chỉ mô tả địa điểm mà cần giải thích vì sao nó phù hợp với người bạn.</li><li>Dùng hiện tại đơn để nói về đặc điểm địa điểm và tương lai gần khi nói kế hoạch.</li><li>Dùng cấu trúc so sánh: Compared with other options, this place is more suitable because...</li><li>Nếu quên từ, hãy mô tả địa điểm bằng những từ đơn giản hơn.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Spend quality time:</strong> dành thời gian chất lượng.</li><li><strong>Create memorable moments:</strong> tạo những khoảnh khắc đáng nhớ.</li><li><strong>A relaxing atmosphere:</strong> không khí thư giãn.</li><li><strong>Outdoor activities:</strong> hoạt động ngoài trời.</li><li><strong>A convenient location:</strong> vị trí thuận tiện.</li><li><strong>Catch up with an old friend:</strong> trò chuyện, cập nhật tình hình với bạn cũ.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên.</li><li><strong>However:</strong> tuy nhiên.</li><li><strong>Besides:</strong> bên cạnh đó.</li><li><strong>Compared to:</strong> so với.</li><li><strong>Therefore:</strong> vì vậy.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I would choose...</strong> Ví dụ: I would choose the zoo because my friend can have a memorable experience.</li><li><strong>The main reason is that...</strong> Ví dụ: The main reason is that the park is peaceful and convenient.</li><li><strong>I think this option is more suitable because...</strong> Ví dụ: I think this option is more suitable because we can spend more time talking.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói ưu điểm của lựa chọn mình thích mà không so sánh với lựa chọn khác.</li><li>Lặp lại các từ như interesting, good, nice quá nhiều.</li><li>Không đưa ra kết luận rõ ràng ở cuối bài.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Có thể chuyển sang phân tích các yếu tố quen thuộc như chi phí, thời gian, sự thoải mái.</li><li>Dùng câu trì hoãn: Let's evaluate this option from a different perspective.</li><li>Nếu bí một phương án, hãy chuyển sang phương án tiếp theo thay vì dừng lại.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như người đang lên kế hoạch cho một chuyến đi thực tế.</li><li>Đưa ra lý do hợp lý và có thể thêm đề xuất cải thiện để thể hiện khả năng lập luận.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The benefits of keeping pets",
+          "mindmap": {
+            "title": "Keeping Pets",
+            "ideas": [
+              "Reasons why people keep pets",
+              "Benefits of having pets for mental and physical health",
+              "Responsibilities of pet owners",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Why do many people choose to keep pets nowadays?",
+            "What are the challenges of taking care of pets?",
+            "Do you think keeping pets is suitable for everyone? Why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Topic Development</strong>. Bạn cần phát triển chủ đề về việc nuôi thú cưng dựa trên các nhánh ý trong mindmap.</li><li>Bài nói cần có 3 ý chính và một ý tưởng cá nhân để thể hiện khả năng mở rộng chủ đề.</li><li>Tiêu chí chấm gồm sự mạch lạc, khả năng phát triển ý, từ vựng, ngữ pháp và phát âm.</li><li>Thời gian khoảng <strong>5 phút</strong>, nên dành 3–3.5 phút cho bài nói chính và thời gian còn lại cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>FEEL (Point - Explanation - Example - Link)</strong>: nêu ý → giải thích → đưa ví dụ → liên kết với chủ đề.</li><li><strong>Ví dụ 1:</strong> Keeping pets has become popular because animals can bring happiness and emotional support to people.</li><li><strong>Ví dụ 2:</strong> For my own idea, I think pets can also help children learn responsibility by taking care of another living creature.</li><li>Phát triển từng nhánh trong mindmap thay vì chỉ liệt kê tên các lợi ích.</li><li>Đi theo thứ tự ý tưởng để tránh lặp lại và chuyển sang nội dung không liên quan.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm chuyển ý như another important point is that để chuyển giữa các ý.</li><li>Dùng hiện tại đơn cho sự thật chung và hiện tại hoàn thành khi nói về xu hướng nuôi thú cưng.</li><li>Có thể thay thế keeping pets bằng raising animals hoặc having a pet.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Emotional support:</strong> sự hỗ trợ về tinh thần.</li><li><strong>Reduce stress:</strong> giảm căng thẳng.</li><li><strong>Take responsibility:</strong> chịu trách nhiệm.</li><li><strong>Build a strong bond:</strong> xây dựng sự gắn kết.</li><li><strong>Daily routine:</strong> thói quen hàng ngày.</li><li><strong>Pet care:</strong> việc chăm sóc thú cưng.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên.</li><li><strong>In addition:</strong> thêm vào đó.</li><li><strong>For example:</strong> ví dụ như.</li><li><strong>As a result:</strong> kết quả là.</li><li><strong>In conclusion:</strong> kết luận lại.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I strongly believe that...</strong> Ví dụ: I strongly believe that pets can improve people's emotional health.</li><li><strong>From my perspective...</strong> Ví dụ: From my perspective, owning a pet requires commitment.</li><li><strong>I would say that...</strong> Ví dụ: I would say that pets bring many positive changes to families.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>Why do many people keep pets?</strong> → Many people keep pets because they want companionship and emotional support.</li><li><strong>What are the challenges of taking care of pets?</strong> → Pet owners need time, money and patience to provide proper care.</li><li><strong>Is keeping pets suitable for everyone?</strong> → I do not think so because some people may not have enough time or suitable living conditions.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê lợi ích mà không giải thích hoặc đưa ví dụ.</li><li>Quên phát triển ý tưởng cá nhân ở nhánh cuối.</li><li>Dành quá nhiều thời gian cho phần đầu và không còn thời gian trả lời follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Liên hệ với trải nghiệm cá nhân như việc chăm sóc chó, mèo hoặc động vật quen thuộc.</li><li>Dùng câu trì hoãn: That is a complex issue. If we evaluate it from a societal viewpoint...</li><li>Nếu quên từ chuyên môn, hãy mô tả bằng từ đơn giản hơn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Nhìn chủ đề từ góc độ thực tế: lợi ích và trách nhiệm của người nuôi.</li><li>Sự logic trong cách phát triển ý quan trọng hơn việc dùng nhiều từ khó.</li><li>Luôn thêm ví dụ cá nhân để bài nói tự nhiên và thuyết phục hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

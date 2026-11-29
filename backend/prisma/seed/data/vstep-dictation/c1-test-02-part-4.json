@@ -1,0 +1,316 @@
+{
+  "id": "c1-test-02-part-4",
+  "title": "C1 The Changing Workplace",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/c1-test-02-part-4.mp3"
+  },
+  "duration": 237.11,
+  "total": 38,
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.4,
+      "end": 12.94,
+      "en": "Speaker 1. I've just got the results of a questionnaire which I sent out to my company's offices in eight countries.",
+      "vi": "Người nói 1. Tôi vừa nhận được kết quả bảng câu hỏi mà tôi đã gửi đến các văn phòng của công ty ở tám quốc gia.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 13.66,
+      "end": 19.92,
+      "en": "Some questions touched on customer care and how green we are, but the main thrust of the questions was to find out",
+      "vi": "Một số câu hỏi đề cập đến chăm sóc khách hàng và mức độ thân thiện với môi trường của công ty, nhưng trọng tâm chính là để tìm hiểu",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 20,
+      "end": 27.42,
+      "en": "how many face to face meetings we have compared to video conferencing and how people think this will change over the next five years.",
+      "vi": "chúng tôi có bao nhiêu cuộc họp trực tiếp so với họp trực tuyến, và mọi người nghĩ điều này sẽ thay đổi thế nào trong năm năm tới.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 28.1,
+      "end": 32.34,
+      "en": "And while some fears were expressed about automation and any resulting unemployment,",
+      "vi": "Và dù có một số lo ngại về tự động hóa và tình trạng thất nghiệp mà nó có thể gây ra,",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 32.5,
+      "end": 37.14,
+      "en": "it was clear that people were very keen to keep themselves up to date with the latest technology.",
+      "vi": "rõ ràng mọi người rất muốn cập nhật những công nghệ mới nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 37.78,
+      "end": 40.68,
+      "en": "I have no doubt that with the fast pace of change that we're seeing,",
+      "vi": "Tôi không nghi ngờ gì rằng với tốc độ thay đổi chóng mặt như hiện nay,",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 40.78,
+      "end": 45.38,
+      "en": "the need for continued education is going to feature more prominently in the workplace.",
+      "vi": "nhu cầu học tập liên tục sẽ ngày càng nổi bật hơn ở nơi làm việc.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 48.98,
+      "end": 56.1,
+      "en": "Speaker 2. As I'm still only in my twenties and in my first job ever,",
+      "vi": "Người nói 2. Vì tôi mới ngoài hai mươi và đây là công việc đầu tiên trong đời,",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 56.2,
+      "end": 62.08,
+      "en": "I'm aware that by working in a range of different companies is I'll build up useful business experience.",
+      "vi": "tôi hiểu rằng làm việc ở nhiều công ty khác nhau sẽ giúp tôi tích lũy kinh nghiệm kinh doanh hữu ích.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 62.96,
+      "end": 69.04,
+      "en": "Like so many other people of my generation, I can't see myself working for large companies for long.",
+      "vi": "Giống như rất nhiều người cùng thế hệ, tôi không thấy mình sẽ gắn bó lâu dài với các công ty lớn.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 69.52,
+      "end": 74.8,
+      "en": "The trend is definitely for people to set up their own small business and work from home.",
+      "vi": "Xu hướng chắc chắn là mọi người tự mở doanh nghiệp nhỏ và làm việc tại nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 75.44,
+      "end": 77.12,
+      "en": "Having no boss sounds good.",
+      "vi": "Không có sếp nghe cũng hay.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 77.92,
+      "end": 85.12,
+      "en": "For my master's degree, I looked into how happy people who worked without a boss were and they had more motivation,",
+      "vi": "Trong luận văn thạc sĩ, tôi đã tìm hiểu mức độ hạnh phúc của những người làm việc không có sếp, và họ có nhiều động lực hơn,",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 85.2,
+      "end": 93.12,
+      "en": "felt more sense of achievement, and were more proud of what they did compared with office workers, even if they weren't living in luxury.",
+      "vi": "cảm thấy thành tựu hơn và tự hào hơn về công việc của mình so với nhân viên văn phòng, dù họ không sống sung túc.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 96.8,
+      "end": 104.8,
+      "en": "Speaker 3. I've just been reading about the latest financial scandal to hit a large enterprise.",
+      "vi": "Người nói 3. Tôi vừa đọc về vụ bê bối tài chính mới nhất xảy ra tại một doanh nghiệp lớn.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 105.28,
+      "end": 110.96,
+      "en": "It's not the first, and in my view it won't be the last. And this is only the tip of the iceberg.",
+      "vi": "Đây không phải vụ đầu tiên, và theo tôi cũng sẽ không phải vụ cuối cùng. Mà đây mới chỉ là phần nổi của tảng băng chìm.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 111.6,
+      "end": 116.88,
+      "en": "Any confidence people ever had in big business is going to evaporate over the next few years.",
+      "vi": "Chút niềm tin nào mà người ta từng dành cho các tập đoàn lớn sẽ tan biến trong vài năm tới.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 117.66,
+      "end": 119.78,
+      "en": "The value of the company has plummeted.",
+      "vi": "Giá trị của công ty đã lao dốc.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 119.78,
+      "end": 126.3,
+      "en": "Unsurprisingly, I've been carrying out interviews with shoppers for a paper I'm writing for a business journal.",
+      "vi": "Chẳng có gì ngạc nhiên, tôi đang thực hiện các cuộc phỏng vấn người mua sắm cho bài viết tôi đang làm cho một tạp chí kinh doanh.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 126.7,
+      "end": 128.06,
+      "en": "And people are smart.",
+      "vi": "Và mọi người rất tinh ý.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 128.22,
+      "end": 133.579,
+      "en": "They see through propaganda that companies send out saying how they're helping save the planet.",
+      "vi": "Họ nhìn thấu những lời tuyên truyền mà các công ty đưa ra về việc họ đang góp phần cứu hành tinh.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 134.22,
+      "end": 138.94,
+      "en": "Companies have to realize they only have a business if people buy their stuff.",
+      "vi": "Các công ty phải nhận ra rằng họ chỉ tồn tại được nếu mọi người mua sản phẩm của họ.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 143.11,
+      "end": 153.03,
+      "en": "Speaker 4. I've been in business for over 40 years and will be retiring soon. I've seen many changes.",
+      "vi": "Người nói 4. Tôi đã làm kinh doanh hơn 40 năm và sắp nghỉ hưu. Tôi đã chứng kiến nhiều thay đổi.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 153.75,
+      "end": 157.51,
+      "en": "For one thing, the way management treat people has improved.",
+      "vi": "Thứ nhất, cách ban lãnh đạo đối xử với nhân viên đã tốt hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 158.07,
+      "end": 162.71,
+      "en": "Workers get much more of a say now, but some things remain the same.",
+      "vi": "Giờ người lao động có nhiều tiếng nói hơn hẳn, nhưng có những điều vẫn không thay đổi.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 163.19,
+      "end": 168.79,
+      "en": "The attraction of an urban environment for workers I'm sure will be powerful for many years to come.",
+      "vi": "Tôi chắc chắn sức hút của môi trường đô thị đối với người lao động sẽ còn mạnh mẽ trong nhiều năm tới.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 169.9,
+      "end": 172.22,
+      "en": "This sort of centralization makes sense.",
+      "vi": "Kiểu tập trung hóa này là hợp lý.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 172.86,
+      "end": 177.5,
+      "en": "At present. I'm involved in a study examining the carbon footprint of trade.",
+      "vi": "Hiện tại, tôi đang tham gia một nghiên cứu về lượng khí thải carbon của hoạt động thương mại.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 178.46,
+      "end": 183.02,
+      "en": "It's imperative that companies take responsibility and also consumers.",
+      "vi": "Các công ty bắt buộc phải có trách nhiệm, và người tiêu dùng cũng vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 183.66,
+      "end": 189.74,
+      "en": "I mean, how many people really think about food, air, miles or where their latest gadget was made.",
+      "vi": "Ý tôi là có bao nhiêu người thực sự nghĩ đến quãng đường vận chuyển thực phẩm, hay món đồ công nghệ mới nhất của mình được sản xuất ở đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 190.7,
+      "end": 193.9,
+      "en": "We'll be publishing our findings in the next couple of months.",
+      "vi": "Chúng tôi sẽ công bố kết quả nghiên cứu trong vài tháng tới.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 197.83,
+      "end": 208,
+      "en": "Speaker 5. I give lectures at a business school and have been looking into how, as more people live on their own and families get smaller,",
+      "vi": "Người nói 5. Tôi giảng dạy tại một trường kinh doanh và đang tìm hiểu xem khi ngày càng nhiều người sống một mình và gia đình ngày càng nhỏ đi,",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 208.1,
+      "end": 212.39,
+      "en": "the workplace takes on more importance as a place to make friends.",
+      "vi": "nơi làm việc trở nên quan trọng hơn như một nơi để kết bạn ra sao.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 212.87,
+      "end": 219.75,
+      "en": "We can't underestimate the value of belonging to an organization from the employee's personal point of view.",
+      "vi": "Chúng ta không thể xem nhẹ giá trị của việc thuộc về một tổ chức, xét từ góc độ cá nhân của người lao động.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 220.47,
+      "end": 223.59,
+      "en": "Loneliness among the elderly in particular, can be a problem.",
+      "vi": "Sự cô đơn, đặc biệt ở người cao tuổi, có thể là một vấn đề.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 224.15,
+      "end": 230.1,
+      "en": "But if I were to make an educated guess, I'd say we'll all be in work well into our 70s,",
+      "vi": "Nhưng nếu được đưa ra một phỏng đoán có cơ sở, tôi sẽ nói tất cả chúng ta sẽ còn đi làm đến tận ngoài 70,",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 230.2,
+      "end": 236.55,
+      "en": "rather than 50s or 60s, as is the current norm, and that may go some way to solving the problem.",
+      "vi": "thay vì 50 hay 60 như hiện nay, và điều đó có thể phần nào giải quyết vấn đề.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 237.03,
+      "end": 241.51,
+      "en": "Of course, those who have chosen to work at home may miss out on this benefit.",
+      "vi": "Tất nhiên, những người chọn làm việc tại nhà có thể sẽ bỏ lỡ lợi ích này.",
+      "canSkip": false
+    }
+  ]
+}

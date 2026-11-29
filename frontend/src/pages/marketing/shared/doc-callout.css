@@ -1,0 +1,41 @@
+/* Hộp ghi chú trong trang tài liệu: nền rất nhạt, vạch màu mảnh bên trái, chữ trung tính (dễ đọc cả sáng lẫn tối) */
+.doc-callout {
+  --accent: #0284c7;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 0.75rem 0.75rem 0;
+  padding: 0.9rem 1.1rem;
+  background: rgba(15, 23, 42, 0.025);
+  color: #334155;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.doc-callout__title {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.35rem;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.doc-callout strong {
+  color: #0f172a;
+}
+.doc-callout li::marker {
+  color: #94a3b8;
+}
+.doc-callout--info { --accent: #0284c7; }
+.doc-callout--tip { --accent: #059669; }
+.doc-callout--warn { --accent: #d97706; }
+
+.dark .doc-callout {
+  background: rgba(255, 255, 255, 0.035);
+  color: #cbd5e1;
+}
+.dark .doc-callout strong { color: #f1f5f9; }
+.dark .doc-callout li::marker { color: #64748b; }
+.dark .doc-callout--info { --accent: #38bdf8; }
+.dark .doc-callout--tip { --accent: #34d399; }
+.dark .doc-callout--warn { --accent: #fbbf24; }

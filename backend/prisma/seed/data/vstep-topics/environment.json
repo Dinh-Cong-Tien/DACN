@@ -1,0 +1,280 @@
+{
+ "topic": "Environment",
+ "slug": "environment",
+ "isHot": true,
+ "image": "/img/words/environment.webp",
+ "words": [
+  {
+   "vocabulary": "Plant",
+   "typeOfWord": "v",
+   "transcribed": "/plɑːnt/",
+   "viWord": "Trồng cây",
+   "sentenceSample": "Students planted trees around the school to make it greener.",
+   "viSentenceSample": "Học sinh đã trồng cây xung quanh trường để làm cho trường xanh hơn."
+  },
+  {
+   "vocabulary": "Clean energy",
+   "typeOfWord": "phrase",
+   "transcribed": "/kliːn ˈenədʒi/",
+   "viWord": "Năng lượng sạch",
+   "sentenceSample": "Many countries are investing in clean energy to reduce pollution.",
+   "viSentenceSample": "Nhiều quốc gia đang đầu tư vào năng lượng sạch để giảm ô nhiễm."
+  },
+  {
+   "vocabulary": "River",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrɪvə/",
+   "viWord": "Sông",
+   "sentenceSample": "The river near our town is polluted by factory waste.",
+   "viSentenceSample": "Con sông gần thị trấn của chúng tôi bị ô nhiễm bởi chất thải từ nhà máy."
+  },
+  {
+   "vocabulary": "Temperature",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtemprɪtʃə/",
+   "viWord": "Nhiệt độ",
+   "sentenceSample": "Global temperatures have been rising due to climate change.",
+   "viSentenceSample": "Nhiệt độ toàn cầu đã tăng lên do biến đổi khí hậu."
+  },
+  {
+   "vocabulary": "Natural disaster",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈnætʃərəl dɪˈzɑːstə/",
+   "viWord": "Thảm họa thiên nhiên",
+   "sentenceSample": "Climate change is making natural disasters more frequent and severe.",
+   "viSentenceSample": "Biến đổi khí hậu đang làm cho các thảm họa thiên nhiên xảy ra thường xuyên và nghiêm trọng hơn."
+  },
+  {
+   "vocabulary": "Reduce",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈdjuːs/",
+   "viWord": "Giảm thiểu",
+   "sentenceSample": "We should reduce the use of plastic bags in daily life.",
+   "viSentenceSample": "Chúng ta nên giảm thiểu việc sử dụng túi nhựa trong cuộc sống hàng ngày."
+  },
+  {
+   "vocabulary": "Polar ice",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈpəʊlər aɪs/",
+   "viWord": "Băng vùng cực",
+   "sentenceSample": "Polar ice is melting faster than ever because of rising temperatures.",
+   "viSentenceSample": "Băng vùng cực đang tan chảy nhanh hơn bao giờ hết do nhiệt độ tăng cao."
+  },
+  {
+   "vocabulary": "Compost",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒmpɒst/",
+   "viWord": "Phân hữu cơ",
+   "sentenceSample": "Using compost in the garden helps plants grow without chemicals.",
+   "viSentenceSample": "Sử dụng phân hữu cơ trong vườn giúp cây trồng phát triển mà không cần hóa chất."
+  },
+  {
+   "vocabulary": "Overpopulation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌəʊvəˌpɒpjʊˈleɪʃən/",
+   "viWord": "Quá tải dân số",
+   "sentenceSample": "Overpopulation puts more pressure on the environment and natural resources.",
+   "viSentenceSample": "Quá tải dân số tạo ra nhiều áp lực hơn lên môi trường và tài nguyên thiên nhiên."
+  },
+  {
+   "vocabulary": "Water scarcity",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈwɔːtə ˈskeəsɪti/",
+   "viWord": "Khan hiếm nước",
+   "sentenceSample": "Water scarcity is a growing problem in many parts of the world.",
+   "viSentenceSample": "Khan hiếm nước là một vấn đề ngày càng nghiêm trọng ở nhiều nơi trên thế giới."
+  },
+  {
+   "vocabulary": "Go green",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɡəʊ ɡriːn/",
+   "viWord": "Sống thân thiện với môi trường",
+   "sentenceSample": "More and more families are choosing to go green to help the planet.",
+   "viSentenceSample": "Ngày càng nhiều gia đình lựa chọn sống thân thiện với môi trường để giúp ích cho hành tinh."
+  },
+  {
+   "vocabulary": "Solar panel",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈsəʊlə ˈpænəl/",
+   "viWord": "Tấm pin năng lượng mặt trời",
+   "sentenceSample": "Many houses now use solar panels to generate electricity.",
+   "viSentenceSample": "Nhiều ngôi nhà hiện nay sử dụng tấm pin năng lượng mặt trời để tạo ra điện."
+  },
+  {
+   "vocabulary": "Wind turbine",
+   "typeOfWord": "phrase",
+   "transcribed": "/wɪnd ˈtɜːbaɪn/",
+   "viWord": "Tuabin gió",
+   "sentenceSample": "Wind turbines are built in open areas to capture wind energy.",
+   "viSentenceSample": "Tuabin gió được xây dựng ở những khu vực thoáng đãng để thu năng lượng gió."
+  },
+  {
+   "vocabulary": "Plastic bag",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈplæstɪk bæɡ/",
+   "viWord": "Túi nhựa",
+   "sentenceSample": "Using a reusable bag instead of a plastic bag is better for the environment.",
+   "viSentenceSample": "Sử dụng túi tái sử dụng thay vì túi nhựa tốt hơn cho môi trường."
+  },
+  {
+   "vocabulary": "Sea level",
+   "typeOfWord": "phrase",
+   "transcribed": "/siː ˈlevəl/",
+   "viWord": "Mực nước biển",
+   "sentenceSample": "Rising sea levels threaten coastal cities around the world.",
+   "viSentenceSample": "Mực nước biển dâng cao đe dọa các thành phố ven biển trên toàn thế giới."
+  },
+  {
+   "vocabulary": "Overfishing",
+   "typeOfWord": "n",
+   "transcribed": "/ˌəʊvəˈfɪʃɪŋ/",
+   "viWord": "Đánh bắt cá quá mức",
+   "sentenceSample": "Overfishing has caused a sharp decline in fish populations worldwide.",
+   "viSentenceSample": "Đánh bắt cá quá mức đã gây ra sự suy giảm mạnh số lượng cá trên toàn thế giới."
+  },
+  {
+   "vocabulary": "Rainwater",
+   "typeOfWord": "n",
+   "transcribed": "/ˈreɪnˌwɔːtə/",
+   "viWord": "Nước mưa",
+   "sentenceSample": "Some households collect rainwater for watering their gardens.",
+   "viSentenceSample": "Một số hộ gia đình thu gom nước mưa để tưới vườn."
+  },
+  {
+   "vocabulary": "Glacier",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡlæsiə/",
+   "viWord": "Sông băng",
+   "sentenceSample": "Many glaciers around the world are shrinking due to global warming.",
+   "viSentenceSample": "Nhiều sông băng trên thế giới đang thu nhỏ do sự nóng lên toàn cầu."
+  },
+  {
+   "vocabulary": "Geothermal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌdʒiːəʊˈθɜːməl/",
+   "viWord": "Địa nhiệt",
+   "sentenceSample": "Geothermal energy uses heat from inside the Earth to produce power.",
+   "viSentenceSample": "Năng lượng địa nhiệt sử dụng nhiệt từ bên trong Trái Đất để tạo ra điện."
+  },
+  {
+   "vocabulary": "Emissions trading",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪˈmɪʃənz ˈtreɪdɪŋ/",
+   "viWord": "Giao dịch phát thải",
+   "sentenceSample": "Emissions trading allows companies to buy and sell pollution permits.",
+   "viSentenceSample": "Giao dịch phát thải cho phép các công ty mua và bán giấy phép phát thải."
+  },
+  {
+   "vocabulary": "Groundwater",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡraʊndˌwɔːtə/",
+   "viWord": "Nước ngầm",
+   "sentenceSample": "Overuse of pesticides can pollute groundwater and make it unsafe to drink.",
+   "viSentenceSample": "Lạm dụng thuốc trừ sâu có thể gây ô nhiễm nước ngầm và khiến nó không an toàn để uống."
+  },
+  {
+   "vocabulary": "Urbanization",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɜːbənaɪˈzeɪʃən/",
+   "viWord": "Đô thị hóa",
+   "sentenceSample": "Rapid urbanization often leads to more pollution and less green space.",
+   "viSentenceSample": "Đô thị hóa nhanh chóng thường dẫn đến nhiều ô nhiễm hơn và ít không gian xanh hơn."
+  },
+  {
+   "vocabulary": "Decontaminate",
+   "typeOfWord": "v",
+   "transcribed": "/ˌdiːkənˈtæmɪneɪt/",
+   "viWord": "Khử ô nhiễm",
+   "sentenceSample": "Workers were brought in to decontaminate the river after the oil spill.",
+   "viSentenceSample": "Công nhân được huy động để khử ô nhiễm con sông sau sự cố tràn dầu."
+  },
+  {
+   "vocabulary": "Pollution control",
+   "typeOfWord": "phrase",
+   "transcribed": "/pəˈluːʃən kənˈtrəʊl/",
+   "viWord": "Kiểm soát ô nhiễm",
+   "sentenceSample": "Pollution control measures have helped improve air quality in some cities.",
+   "viSentenceSample": "Các biện pháp kiểm soát ô nhiễm đã giúp cải thiện chất lượng không khí ở một số thành phố."
+  },
+  {
+   "vocabulary": "Landslide",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlændˌslaɪd/",
+   "viWord": "Lở đất",
+   "sentenceSample": "Heavy rainfall caused a landslide that blocked the mountain road.",
+   "viSentenceSample": "Mưa lớn đã gây ra lở đất chặn đường núi."
+  },
+  {
+   "vocabulary": "Waterway",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɔːtəweɪ/",
+   "viWord": "Đường thủy",
+   "sentenceSample": "Plastic waste is blocking waterways and harming aquatic life.",
+   "viSentenceSample": "Rác nhựa đang chặn các đường thủy và gây hại cho sinh vật dưới nước."
+  },
+  {
+   "vocabulary": "Deforestation rate",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌdiːˌfɒrɪˈsteɪʃən reɪt/",
+   "viWord": "Tốc độ phá rừng",
+   "sentenceSample": "The deforestation rate in the Amazon has increased in recent years.",
+   "viSentenceSample": "Tốc độ phá rừng ở Amazon đã tăng lên trong những năm gần đây."
+  },
+  {
+   "vocabulary": "Vegetation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌvedʒɪˈteɪʃən/",
+   "viWord": "Thảm thực vật",
+   "sentenceSample": "Loss of vegetation leads to soil erosion and flooding.",
+   "viSentenceSample": "Mất thảm thực vật dẫn đến xói mòn đất và lũ lụt."
+  },
+  {
+   "vocabulary": "Clean water",
+   "typeOfWord": "phrase",
+   "transcribed": "/kliːn ˈwɔːtə/",
+   "viWord": "Nước sạch",
+   "sentenceSample": "Millions of people around the world still lack access to clean water.",
+   "viSentenceSample": "Hàng triệu người trên thế giới vẫn chưa có nước sạch để sử dụng."
+  },
+  {
+   "vocabulary": "Timber",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtɪmbə/",
+   "viWord": "Gỗ xẻ",
+   "sentenceSample": "Illegal timber trade is one of the main reasons for deforestation.",
+   "viSentenceSample": "Buôn bán gỗ xẻ bất hợp pháp là một trong những nguyên nhân chính gây ra nạn phá rừng."
+  },
+  {
+   "vocabulary": "Coral reef",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkɒrəl riːf/",
+   "viWord": "Rạn san hô",
+   "sentenceSample": "Coral reefs are dying because of rising ocean temperatures and pollution.",
+   "viSentenceSample": "Các rạn san hô đang chết dần do nhiệt độ đại dương tăng cao và ô nhiễm."
+  },
+  {
+   "vocabulary": "Environmental impact",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪnˌvaɪrənˈmentəl ˈɪmpækt/",
+   "viWord": "Tác động môi trường",
+   "sentenceSample": "Every construction project should assess its environmental impact before starting.",
+   "viSentenceSample": "Mỗi dự án xây dựng nên đánh giá tác động môi trường trước khi khởi công."
+  },
+  {
+   "vocabulary": "Aquatic",
+   "typeOfWord": "adj",
+   "transcribed": "/əˈkwætɪk/",
+   "viWord": "Thuộc về nước",
+   "sentenceSample": "Water pollution threatens aquatic animals and plants.",
+   "viSentenceSample": "Ô nhiễm nước đe dọa các loài động thực vật thuộc về nước."
+  },
+  {
+   "vocabulary": "Green space",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɡriːn speɪs/",
+   "viWord": "Không gian xanh",
+   "sentenceSample": "Cities need more green spaces to improve air quality and residents' well-being.",
+   "viSentenceSample": "Các thành phố cần nhiều không gian xanh hơn để cải thiện chất lượng không khí và sức khỏe của cư dân."
+  }
+ ]
+}

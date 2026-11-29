@@ -1,0 +1,204 @@
+{
+  "id": "A1_interview_with_a_swimmer_short",
+  "title": "A1 Interview With A Swimmer",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_interview_with_a_swimmer_short.mp3"
+  },
+  "duration": 85.12,
+  "total": 24,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.36,
+      "end": 1.08,
+      "en": "Hello, Dan.",
+      "vi": "Chào Dan.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 1.48,
+      "end": 1.96,
+      "en": "Hi.",
+      "vi": "Chào bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 2.92,
+      "end": 7.32,
+      "en": "Can you tell me about a typical day in your life for the school magazine?",
+      "vi": "Bạn kể cho tạp chí của trường nghe về một ngày bình thường của bạn được không?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 7.8,
+      "end": 8.68,
+      "en": "Yeah, sure.",
+      "vi": "Ừ, được chứ.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 9.96,
+      "end": 12.2,
+      "en": "So what time do you get up?",
+      "vi": "Vậy bạn dậy lúc mấy giờ?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 12.68,
+      "end": 14.68,
+      "en": "Oh, I get up very early.",
+      "vi": "Ồ, mình dậy sớm lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 15.24,
+      "end": 19.08,
+      "en": "I get up every day at 5 o'clock and go to the pool.",
+      "vi": "Ngày nào mình cũng dậy lúc 5 giờ rồi ra hồ bơi.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 19.56,
+      "end": 22.68,
+      "en": "Then I swim from 6 o'clock to 8 o'clock.",
+      "vi": "Sau đó mình bơi từ 6 giờ đến 8 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 23.16,
+      "end": 25.16,
+      "en": "You get up at 5 o'clock?",
+      "vi": "Bạn dậy lúc 5 giờ á?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 25.64,
+      "end": 26.92,
+      "en": "Wow, that's early.",
+      "vi": "Trời, sớm thật đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 27.67,
+      "end": 33.35,
+      "en": "Yeah. Then at 8 o' clock I have a shower, I get dressed and have breakfast.",
+      "vi": "Ừ. Rồi 8 giờ mình đi tắm, thay đồ và ăn sáng.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 33.83,
+      "end": 35.27,
+      "en": "I have a big breakfast.",
+      "vi": "Mình ăn sáng no lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 35.75,
+      "end": 40.23,
+      "en": "Cereals, toast, bacon and eggs and orange juice.",
+      "vi": "Ngũ cốc, bánh mì nướng, thịt xông khói, trứng và nước cam.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 41.19,
+      "end": 43.23,
+      "en": "What do you do after breakfast?",
+      "vi": "Ăn sáng xong bạn làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 43.43,
+      "end": 46.95,
+      "en": "At 11 o'clock, I go to university.",
+      "vi": "11 giờ mình lên trường.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 47.59,
+      "end": 53.51,
+      "en": "I'm studying sports science and I have classes from 11 o' clock to 4 o'clock.",
+      "vi": "Mình học ngành khoa học thể thao, và có tiết từ 11 giờ đến 4 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 54.6,
+      "end": 55.88,
+      "en": "When do you have lunch?",
+      "vi": "Bạn ăn trưa lúc nào?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 56.84,
+      "end": 60.46,
+      "en": "I have lunch at about 2 o'clock at the university.",
+      "vi": "Mình ăn trưa ở trường lúc khoảng 2 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 61.4,
+      "end": 63.64,
+      "en": "What do you do after classes?",
+      "vi": "Tan học xong bạn làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 64.52,
+      "end": 69.72,
+      "en": "Sometimes I go to the gym and sometimes I meet my friends at a cafe.",
+      "vi": "Có hôm mình đi tập gym, có hôm thì đi cà phê với bạn bè.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 70.76,
+      "end": 72.68,
+      "en": "What time do you have dinner?",
+      "vi": "Bạn ăn tối lúc mấy giờ?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 73.48,
+      "end": 75.72,
+      "en": "I have dinner at 7 o'clock.",
+      "vi": "Mình ăn tối lúc 7 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 76.2,
+      "end": 82.36,
+      "en": "Then I watch TV or go online and I usually go to bed at 10 o'clock.",
+      "vi": "Sau đó mình xem tivi hoặc lên mạng, và thường đi ngủ lúc 10 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 83,
+      "end": 85.48,
+      "en": "Thanks, Dan. That's a busy day.",
+      "vi": "Cảm ơn Dan nhé. Đúng là một ngày bận rộn.",
+      "canSkip": false
+    }
+  ]
+}

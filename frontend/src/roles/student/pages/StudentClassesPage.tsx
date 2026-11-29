@@ -9,7 +9,7 @@ import { api, errorMessage } from '@/shared/api/client';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { useAppealAssignment, useJoinClass, useMyAssignments, useMyClasses, type ClassDetailDto } from '@/shared/api/learner';
 import type { Assignment, Material, MyAssignmentState } from '@/shared/types';
-import { assignmentHref, cn, formatDate, formatDateTime } from '@/shared/utils';
+import { assignmentHref, assignmentKindLabel, cn, formatDate, formatDateTime } from '@/shared/utils';
 import { Button, Modal, PageHeader, Textarea, OnlineRoom } from '@/shared/components/ui';
 import { fileHref } from '@/shared/api/teacher';
 
@@ -234,7 +234,7 @@ export const StudentClassesPage: React.FC = () => {
                 <li key={r.id} className="grid gap-3 py-4 md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:gap-6">
                   <div className="min-w-0">
                     <p className="text-[12px] text-slate-500">
-                      {r.className} · {ASSIGNMENT_TYPE_LABEL[r.type]}
+                      {r.className} · {assignmentKindLabel(r.type, r.target, ASSIGNMENT_TYPE_LABEL)}
                     </p>
                     <h3 className="mt-0.5 font-semibold text-slate-900">{r.title}</h3>
                     <p className="mt-0.5 text-[13px] text-slate-600">{describeTarget(r.target)}</p>

@@ -1,0 +1,164 @@
+{
+  "id": "A2_Transport_announcements",
+  "title": "A2 Transport Announcements",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_Transport_announcements.mp3"
+  },
+  "duration": 115.4,
+  "total": 19,
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.68,
+      "end": 11.44,
+      "en": "The next train to arrive at platform 2 is the 1220 to Bristol Temple Meads.",
+      "vi": "Chuyến tàu tiếp theo vào sân ga số 2 là chuyến 12 giờ 20 đi Bristol Temple Meads.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 11.6,
+      "end": 15.2,
+      "en": "Calling it Reading, Oxford and Bristol Parkway.",
+      "vi": "Tàu sẽ dừng ở các ga Reading, Oxford và Bristol Parkway.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 15.6,
+      "end": 20.88,
+      "en": "Platform two for the 1220 to Bristol, first class, is in the rear carriage.",
+      "vi": "Sân ga số 2, chuyến 12 giờ 20 đi Bristol, khoang hạng nhất nằm ở toa cuối.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 28.41,
+      "end": 34.09,
+      "en": "This is a platform announcement for passengers for the 1220 service to Bristol Temple Meads.",
+      "vi": "Thông báo tại sân ga dành cho hành khách đi chuyến 12 giờ 20 đến Bristol Temple Meads.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 34.41,
+      "end": 38.09,
+      "en": "This train is delayed by approximately eight minutes.",
+      "vi": "Chuyến tàu này bị trễ khoảng tám phút.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 38.57,
+      "end": 41.21,
+      "en": "The train will now depart from Platform 9.",
+      "vi": "Tàu sẽ chuyển sang khởi hành tại sân ga số 9.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 41.85,
+      "end": 47.29,
+      "en": "Passengers for the 12:20 train to Bristol, please make your way to Platform 9.",
+      "vi": "Hành khách đi chuyến 12 giờ 20 đến Bristol, xin vui lòng di chuyển đến sân ga số 9.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 55.86,
+      "end": 62.58,
+      "en": "Passengers for flight EB3802 Paris, please make your way to gate 13 for boarding.",
+      "vi": "Hành khách đi chuyến bay EB3802 đến Paris, xin vui lòng di chuyển đến cửa số 13 để lên máy bay.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 62.82,
+      "end": 66.98,
+      "en": "Gate 13 for flight EB3800 to Paris.",
+      "vi": "Cửa số 13, chuyến bay EB3800 đi Paris.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 67.54,
+      "end": 70.34,
+      "en": "Please have your passports and boarding passes ready.",
+      "vi": "Xin vui lòng chuẩn bị sẵn hộ chiếu và thẻ lên máy bay.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 70.42,
+      "end": 72.18,
+      "en": "Your flight is ready to board.",
+      "vi": "Chuyến bay của quý khách đã bắt đầu cho hành khách lên máy bay.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 80.43,
+      "end": 84.35,
+      "en": "This is a London Underground service to Liverpool Street.",
+      "vi": "Đây là chuyến tàu điện ngầm London đi Liverpool Street.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 85.07,
+      "end": 88.19,
+      "en": "The next station is Liverpool Street.",
+      "vi": "Ga tiếp theo là Liverpool Street.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 88.91,
+      "end": 92.47,
+      "en": "Upon arrival, the first set of doors will not open.",
+      "vi": "Khi tàu vào ga, cửa ở toa đầu sẽ không mở.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 92.83,
+      "end": 98.11,
+      "en": "Customers in the first carriage, please move towards the rear doors to leave the train.",
+      "vi": "Hành khách ở toa đầu, xin vui lòng di chuyển ra các cửa phía sau để xuống tàu.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 98.75,
+      "end": 101.79,
+      "en": "The next station is Liverpool Street.",
+      "vi": "Ga tiếp theo là Liverpool Street.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 102.6,
+      "end": 113.28,
+      "en": "Change here for Central Line, Circle Line, Hammersmith and City Line and Metropolitan Line and mainline suburban rail services.",
+      "vi": "Quý khách có thể đổi tàu tại đây sang các tuyến Central, Circle, Hammersmith & City, Metropolitan và các tuyến tàu ngoại ô.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 114.12,
+      "end": 117.24,
+      "en": "Please mind the gap between the train and the platform.",
+      "vi": "Xin chú ý khoảng trống giữa tàu và sân ga.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 117.88,
+      "end": 121.08,
+      "en": "This train terminates at Redbridge.",
+      "vi": "Tàu này dừng ở ga cuối Redbridge.",
+      "canSkip": false
+    }
+  ]
+}

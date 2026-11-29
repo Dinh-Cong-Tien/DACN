@@ -1,0 +1,622 @@
+{
+  "id": "exam-67",
+  "title": "Đề thi VLU 67",
+  "duration": 172,
+  "date": "2026-06-28",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Silent Language of Body Movement",
+            "text": "<p>We usually think of communication as speaking and listening, but words are only part of the message. Our faces, hands and bodies also send signals all day, often without our noticing, and these signals can strengthen, replace or even contradict what we say. Scientists call this nonverbal communication, and its scientific study is often said to have begun with Charles Darwin's book on emotions in 1872. This text looks at what body movement can tell us and where its meaning can change.</p><p>The face is the most obvious channel. Happiness, sadness, anger, fear, surprise and disgust are widely recognised in many cultures, so a smile or a frown is usually easy to understand. Other signals are more <strong>subtle</strong>, because a small movement of the eyebrows, a change in posture or a quick glance can show interest, doubt or boredom before a person says anything. Some researchers also study very short facial movements, called microexpressions, that people cannot easily control. Because these signals are quick and often unplanned, listeners tend to rely on nonverbal signals when the words and the expression do not match.</p><p>Distance also carries meaning. The anthropologist Edward Hall described four zones for people in the United States, which range from intimate space, up to about 46 centimetres, to public space, beyond about 3.7 metres. Preferences also change between cultures, and people in Japan and China usually prefer more space than Americans do. Gestures differ too. In Northern Europe, people nod for yes, but in Greece an upward nod can mean no, and the OK sign means permission in the United States but money in Japan. Eye contact is another example, because it suggests honesty in many Western cultures but can seem rude in some Asian and Middle Eastern ones.</p><p>Many people believe that most communication is nonverbal. A well-known idea linked to Albert Mehrabian says that only 7 per cent of a message comes from words, 38 per cent from tone of voice and 55 per cent from facial expressions. Experts now call this claim <strong>misleading</strong>, because it applies only when people talk about feelings and their words and expressions disagree. When someone gives directions or explains a lesson, words carry most of the meaning.</p><p>Some people also believe that liars can be spotted by their body language, for example by looking away or blinking more often. Studies suggest that these signs are unreliable, and one study found that liars made more eye contact than people telling the truth, so body language is best read together with words and context. Anyone who studies body language learns to watch the signals carefully, but not to trust <strong>them</strong> alone. In daily life, the safest habit is to ask questions instead of judging a person by one gesture.</p>"
+          },
+          "suggestion": "<p><b>Để làm tốt bài đọc hiểu này, bạn nên lưu ý các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và các đoạn văn để nắm mạch nội dung chính: đoạn 1 giới thiệu khái niệm giao tiếp phi ngôn ngữ; đoạn 2 phân tích kênh khuôn mặt và biểu cảm; đoạn 3 bàn về khoảng cách không gian và sự khác biệt văn hóa của cử chỉ; đoạn 4 và 5 bàn về định kiến giao tiếp (tỷ lệ Mehrabian và dấu hiệu nói dối). Do đó, phương án đúng cho ý chính và mục đích phải bao quát được bản chất của chuyển động cơ thể, cử chỉ và sự thay đổi ý nghĩa của chúng theo ngữ cảnh, tránh chọn các nhận định quá hẹp hoặc sai lệch.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R1Q2</b>, tìm từ khóa \"quick glance\" ở đoạn 2 để thấy nó biểu thị sự quan tâm, nghi ngờ hoặc chán nản trước khi người đó nói.</li><li>Với <b>R1Q4</b>, định vị thuật ngữ \"Edward Hall\" và \"public space\" ở đoạn 3 để xác định khoảng cách không gian công cộng bắt đầu từ khoảng 3.7 mét trở lên.</li><li>Với <b>R1Q7</b>, tìm kiếm từ khóa \"Greece\" và \"nod\" tại đoạn 3 để nhận diện ý nghĩa của cái gật đầu hướng lên trong văn hóa Hy Lạp có thể mang nghĩa từ chối/không đồng ý.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R1Q3</b>, từ <strong>\"subtle\"</strong> ở đoạn 2 được minh họa qua các cử động nhỏ của lông mày hay tư thế, mang nghĩa tinh tế, khó nhận thấy rõ (hard to notice).</li><li>Với <b>R1Q5</b>, từ <strong>\"misleading\"</strong> ở đoạn 4 được giải thích khi nói về con số tỷ lệ của Mehrabian vốn bị hiểu sai hoặc áp dụng sai ngữ cảnh, đồng nghĩa với dễ gây nhầm lẫn, hiểu lầm (likely to confuse).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Tập trung vào đại từ <strong>\"them\"</strong> ở câu cuối đoạn 5. Lần ngược lại các danh từ số nhiều đứng trước trong câu và đoạn văn để tìm đối tượng mà người viết khuyên không nên tin hoàn toàn (các tín hiệu/dấu hiệu phi ngôn ngữ).</li><li><b>Dạng câu hỏi Phủ định / Không được nhắc đến (R1Q8):</b> Đối soát kỹ từng phương án với nội dung đoạn 4. Kiểm tra các luận điểm về tỷ lệ 55-38-7, điều kiện áp dụng khi lời nói và nét mặt mâu thuẫn, cũng như câu ví dụ khi đưa đường đi để tìm ra ý không xuất hiện trong bài hoặc trái ngược thông tin văn bản.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp dữ liệu từ đoạn 3 và đoạn 4 về sự khác biệt văn hóa trong cử chỉ, khoảng cách cùng với việc tín hiệu phi ngôn ngữ phải đi kèm ngữ cảnh để rút ra nguyên tắc đánh giá một hành vi giao tiếp.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu với các câu hỏi từ vựng và chi tiết định vị nhanh trong đoạn văn để lấy điểm chắc chắn. Sau đó, dùng phương pháp loại trừ cho các câu hỏi phủ định, và cuối cùng giải quyết nhóm câu hỏi tổng hợp, suy luận, ý chính toàn bài bằng cách xâu chuỗi thông tin từ các đoạn.</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Body language carries real meaning but cultures and situations can change it",
+                "Words are always far more important than faces in every conversation",
+                "Everyone in the world uses the same gestures to show agreement",
+                "Liars can always be recognised by looking carefully at their eyes"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what can a quick glance show?</span>",
+              "options": [
+                "Anger or fear that a person wants to hide",
+                "The exact age and job of the person speaking",
+                "Boredom or doubt before a person says anything",
+                "Whether a listener has understood what was just said"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"subtle\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "extremely loud",
+                "hard to notice",
+                "highly unusual",
+                "clearly visible"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, where does Hall's public space begin?</span>",
+              "options": [
+                "Within roughly 46 centimetres of a friend",
+                "Anywhere past the edge of the room",
+                "Only when people stand over 12 metres apart",
+                "Beyond about 3.7 metres from the person"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"misleading\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "likely to confuse",
+                "perfectly accurate",
+                "widely accepted",
+                "highly popular"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "the studies",
+                "body language",
+                "the signals",
+                "some liars"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what can an upward nod mean in Greece?</span>",
+              "options": [
+                "It means thanks in most parts of Europe",
+                "It is a sign used mainly when greeting",
+                "It shows that the listener wants more space",
+                "It can show disagreement instead of agreement"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "A rule giving facial expressions more than half of the meaning",
+                "A study proving that tone of voice carries no meaning",
+                "Words having most of the meaning when someone gives clear directions",
+                "Experts saying the claim fits only when words and faces disagree"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3 and 4?</span>",
+              "options": [
+                "Travellers can safely ignore body language because words carry the meaning",
+                "Greek nods differ from Japanese ones because people there stand closer",
+                "A single gesture should be judged with culture and context in mind",
+                "Mehrabian's claim proves that one gesture can decide whether someone lies"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To explain what body movement can communicate and why its meaning varies",
+                "To persuade readers to study acting before they start a new career",
+                "To prove that scientists can always detect lies by watching faces and hands",
+                "To compare the cost of language courses taught in several different Asian cities"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Designing Tuition Structures Across Age Groups",
+            "text": "<p>Private tuition, the extra teaching that students receive outside their regular school, is <strong>pervasive</strong> in many parts of the world. Researchers often call it shadow education, a term used by Stevenson and Baker in 1992 for educational activities that run alongside formal schooling. In South Korea, nearly 90 per cent of elementary students reportedly receive it, usually in cram schools called hagwon, and about 85 per cent of senior secondary students in Hong Kong do the same. Because needs differ so much between a seven-year-old, a sixteen-year-old and a working adult, a single tuition format cannot serve every learner well. This passage considers how tuition structures might be adapted to each age group.</p><p>For young children, the evidence favours short, frequent and highly structured sessions. In one study of first-graders at risk of reading disabilities, tutors without teaching certificates gave 30-minute sessions four days a week for a school year, with effect sizes of 0.42 to 1.24. These results suggest that well-planned routines may matter more than a tutor's formal qualifications, although one study cannot settle the question. Young learners also tire quickly, so one-to-one sessions or very small groups seem more suitable than large classes.</p><p>Teenagers present a different challenge, because their tuition is usually driven by examinations. Secondary students commonly turn to shadow education before major tests, and the pressure to improve grades can encourage long hours of extra study. However, an Asian Development Bank study in 2012 noted that private tutoring is not always effective, since some students become too tired to benefit from their regular lessons.</p><p>Adult learners usually have fewer hours to spare and clearer goals, such as a language certificate or a career qualification. For them, traditional evening classes can be <strong>cumbersome</strong>, since travel and fixed timetables compete with work and family duties. Online tutoring, delivered through apps with chat, whiteboards and video conferencing, can offer scheduled or on-demand sessions. Even so, designers should avoid overloading the screen, because Sweller and Chandler warned in 1994 that learners struggle when they must split their attention between several sources of information.</p><p>Cost shapes every design decision. In South Korea, shadow education reportedly cost 17.3 billion dollars in 2010, and household spending equalled about 80 per cent of government spending on public primary and secondary education. Paid tutoring can widen socioeconomic gaps, because wealthier families can buy more hours and more experienced tutors. The Chinese government has taken a far-reaching step: in July 2021, <strong>its</strong> Double Reduction Policy reclassified tutoring institutions as non-profit organisations.</p><p>The best-known argument for individual attention comes from Bloom's 1984 research, which suggested that well-trained one-to-one tutoring could raise performance by two standard deviations. Because such tutoring is costly, designers must decide where it adds the most value. A tiered structure could reserve one-to-one sessions for young children and learners with specific difficulties, use small exam-focused groups for teenagers, and offer short flexible online blocks for adults. No structure is universally best, however, and any design should be tested against outcomes rather than assumed to work.</p>"
+          },
+          "suggestion": "<p><b>Để làm tốt bài đọc hiểu này, bạn nên lưu ý các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận ở đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết xoay quanh cấu trúc và cách điều chỉnh các hình thức học thêm phù hợp cho từng lứa tuổi (trẻ nhỏ, thiếu niên, người lớn) dựa trên bằng chứng thực tế và yếu tố chi phí. Do đó, phương án đúng phải bao quát được ý tưởng tùy chỉnh hình thức học theo lứa tuổi đi kèm cân nhắc về chi phí và bằng chứng, tránh chọn các nhận định quá hẹp hoặc cực đoan (như cấm đoán hay chỉ đề cập một nhóm tuổi).</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên các đoạn văn:<ul><li>Với <b>R2Q2</b>, tìm từ khóa \"shadow education\" ở đoạn 1 để nhận diện định nghĩa các hoạt động giáo dục bổ trợ song song với hệ thống trường học chính quy (extra learning that runs alongside formal schooling).</li><li>With <b>R2Q4</b>, quét từ khóa \"first-grade study\" hoặc \"tutors\" ở đoạn 2 để tìm thông tin gia sư không cần có chứng chỉ giảng dạy chính thức (did not hold formal teaching certificates) nhưng vẫn đạt hiệu quả cao nhờ quy trình chuẩn.</li><li>Với <b>R2Q7</b>, quét từ khóa \"teenagers\" hoặc \"fail to help\" ở đoạn 3 để xác định nguyên nhân học sinh lớn tuổi/thiếu niên có thể quá mệt mỏi từ việc học thêm kéo dài dẫn đến không thu lại lợi ích ở lớp chính quy.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R2Q3</b>, từ <strong>\"pervasive\"</strong> ở đoạn 1 được miêu tả qua tỷ lệ học sinh tham gia học thêm lên đến 90% ở Hàn Quốc và 85% ở Hong Kong, thể hiện sự phổ biến rộng khắp ở nhiều nơi (present in many places).</li><li>Với <b>R2Q5</b>, từ <strong>\"cumbersome\"</strong> ở đoạn 4 đi kèm với việc lịch trình cố định và việc di chuyển cạnh tranh với công việc, gia đình của người lớn, chỉ ra đặc điểm bất tiện, rườm rà và khó quản lý/sắp xếp (difficult to manage).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung vào từ chỉ định <strong>\"its\"</strong> ở câu chứa chính sách Double Reduction Policy tại đoạn 5. Lần ngược lại chủ thể quốc gia vừa được nhắc đến ở câu trước đó (The Chinese government), cho thấy từ này quy chiếu về chính phủ Trung Quốc.</li><li><b>Dạng câu hỏi Phủ định / Không được nhắc đến (R2Q8):</b> Đối soát kỹ từng phương án với nội dung đoạn 4. Kiểm tra lịch trình cồng kềnh, ứng dụng học trực tuyến hỗ trợ chat/bảng trắng, và lý thuyết quá tải thông tin của Sweller và Chandler để loại trừ các ý có thật, từ đó chọn ý về trợ cấp chính phủ (không hề xuất hiện trong bài).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp dữ liệu từ đoạn 2, 3 và 5 về việc các độ tuổi khác nhau cần cấu trúc dạy khác nhau, cùng với vấn đề chi phí học thêm đắt đỏ làm gia tăng khoảng cách bất bình đẳng thu nhập giữa các hộ gia đình, qua đó rút ra kết luận khái quát nhất về sự đa dạng hình thức theo lứa tuổi và tác động chi phí.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R2Q2, R2Q4, R2Q7) và từ vựng (R2Q3, R2Q5) để tích lũy dữ kiện và điểm số nhanh chóng. Sau đó, xử lý câu hỏi quy chiếu (R2Q6) và loại trừ (R2Q8). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R2Q9), ý chính (R2Q1) và mục đích tác giả (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Online lessons have replaced every other kind of private tuition in Asia",
+                "Tuition should be adapted to each age group while weighing cost and evidence",
+                "Teenagers need no extra tuition because schools already prepare them for examinations",
+                "One-to-one tutoring always produces large gains whatever the age of the learner"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is shadow education?</span>",
+              "options": [
+                "Extra learning that runs alongside formal schooling",
+                "A school subject taught mainly in Hong Kong",
+                "Tutoring that is paid for by the government",
+                "Classes offered only to children who fail examinations"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"pervasive\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "almost never used",
+                "banned by schools",
+                "far too expensive",
+                "present in many places"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what was true of the tutors in the first-grade study?</span>",
+              "options": [
+                "They taught whole classes of fifty pupils",
+                "They had all studied education for years",
+                "They did not hold formal teaching certificates",
+                "They were paid by schools to give homework"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"cumbersome\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "highly profitable",
+                "very affordable",
+                "quite exciting",
+                "difficult to manage"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"its\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "the Korean government",
+                "the Chinese government",
+                "the tutoring industry",
+                "the Hong Kong government"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, why might private tutoring fail to help some teenagers?</span>",
+              "options": [
+                "Some become too exhausted to benefit from regular lessons",
+                "Their tutors do not know the content of school exams",
+                "Schools often ban them from taking classes outside normal hours",
+                "The sessions are held online and attract too few students"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Fixed timetables that compete with work and family duties",
+                "Apps that offer chat, whiteboards and live video conferencing",
+                "Government grants that pay for adult evening courses",
+                "Learners who struggle when attention is split between sources"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 2, 3, and 5?</span>",
+              "options": [
+                "Teenagers always benefit from long hours of tutoring before all major examinations",
+                "Online tutoring is unsuitable for every learner because screens always damage attention",
+                "Cost differences alone explain why young children read better than older learners",
+                "One format rarely suits every age group and unequal fees may widen gaps"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To discuss how private tuition could be organised for different age groups",
+                "To argue that national governments should ban every form of private tutoring",
+                "To report how much money Korean families spent on cram schools each year",
+                "To advertise online tutoring services to adult learners who work very long hours"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "English as a Global Lingua Franca",
+            "text": "<p>Native speakers of English are now outnumbered by people who use it as an additional language, and a growing share of conversations in English probably involve no native speaker at all. This situation has given rise to the idea of English as a lingua franca, usually abbreviated to ELF, which describes English used as a global means of communication between people from different linguistic backgrounds. This passage examines how ELF arose, how it is defined and why it remains controversial.</p><p>Before the 1940s, French and German were roughly as important as English in scholarly communication, and no single language dominated the international exchange of ideas. After the 1940s, English became the established academic lingua franca, and by the end of the twentieth century it had become dominant in most international communication, partly because of American cultural influence. That shift followed from politics, economics and the reach of institutions that published, taught and entertained in English.</p><p>ELF is defined by what it does rather than by whose language it is. Instead of measuring speakers against native-speaker norms, researchers take a <strong>pragmatic</strong> view in which intelligibility and communicative efficiency matter more than grammatical correctness in real conversation. Proponents therefore describe speakers as users, not learners, and reject the idea that ELF is a deficient version of English. Corpus studies have identified recurring features, such as invariant question tags, that do not necessarily prevent understanding.</p><p>ELF is most thoroughly documented in business and higher education, largely in European settings, but it also matters in medicine. In healthcare, a study of nurses' simulated patient handovers found that unintelligibility could pose a threat to patient safety, whereas a Japanese study reported that student doctors used empathic accommodation strategies. These cases show that intelligibility is not an abstract ideal but a practical requirement.</p><p>Not everyone welcomes this development, and several scholars have raised a serious objection. <strong>[1]</strong> That view was developed by Robert Phillipson, who argued in his 1992 book Linguistic Imperialism that talk of a neutral global language offers only a terminological veneer for continued English-speaking domination. <strong>[2]</strong> Juliane House asked in 2003 whether English threatens multilingualism, and Marlén Muñiz García argued in 2023 that it endangers linguistic diversity. <strong>[3]</strong> Colin Sowden contended in 2011 that ELF should not replace Standard English as a teaching model and that it carries colonial baggage. <strong>[4]</strong> Alessia Cogo replied that ELF is not a single monolithic variety, and Martin Dewey defended its variability and dynamic nature.</p><p>Defenders point out that speakers of ELF are rarely passive recipients of someone else's norms. They often switch into other languages they know, adjust their speech to a partner's needs and tolerate variation that a strict teacher would correct. Seen this way, skilled speakers are better judged on how well they cooperate, and measuring <strong>them</strong> only against native-speaker norms ignores much of what makes an exchange work.</p><p>The future of ELF is <strong>contingent</strong> on decisions that no single country controls. Universities that require English-medium instruction, employers that set language tests and governments that design school curricula all influence whether variation is accepted as normal or corrected as an error. Whether ELF remains a neutral instrument or becomes a new form of exclusion will depend on how fairly access to English is distributed.</p>"
+          },
+          "suggestion": "<p><b>Để làm tốt bài đọc hiểu này, bạn nên lưu ý các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận của đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết trình bày về sự hình thành của ELF, định nghĩa thực tiễn, các ứng dụng chuyên ngành cũng như những tranh cãi xoay quanh vấn đề quyền lực và sự thống trị ngôn ngữ. Do đó, phương án đúng phải bao quát được bản chất tiếng Anh như một công cụ chia sẻ nhưng có ích lợi đi kèm tranh cãi, tránh chọn các nhận định cực đoan hoặc sai lệch.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R3Q2</b>, tìm từ khóa \"before the 1940s\" ở đoạn 2 để xác định thời điểm tiếng Pháp và tiếng Đức có tầm quan trọng tương đương tiếng Anh trong giao tiếp học thuật.</li><li>Với <b>R3Q5</b>, quét từ khóa \"proponents\" hoặc định nghĩa tại đoạn 3 để nhận diện quan điểm đề cao tính thông hiểu (intelligibility) và hiệu quả giao tiếp hơn là sự hoàn hảo về ngữ pháp.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R3Q3</b>, từ <strong>\"pragmatic\"</strong> ở đoạn 3 mô tả cách các nhà nghiên cứu nhìn nhận cách dùng từ dựa trên hiệu quả thực tế thay vì chuẩn mực người bản xứ, đồng nghĩa với tập trung vào kết quả thực tiễn (focused on practical results).</li><li>Với <b>R3Q7</b>, từ <strong>\"contingent\"</strong> ở đoạn 7 đi kèm với việc tương lai của ELF phụ thuộc vào quyết định từ các trường đại học, nhà tuyển dụng và chính phủ, mang nghĩa phụ thuộc vào hoàn cảnh (dependent on circumstances).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào vị trí trống (R3Q4):</b> Đọc câu văn cần chèn về sự phản đối tính trung lập của ngôn ngữ và sự phản ánh quyền lực. Vị trí <b>[1]</b> ngay trước câu giới thiệu quan điểm của Robert Phillipson về \"Linguistic Imperialism\" là điểm khớp nối lý tưởng nhất để mở đầu cho chuỗi các ý kiến phản đối.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Tập trung vào đại từ <strong>\"them\"</strong> ở đoạn 6 trong cấu trúc đánh giá các \"skilled speakers\". Lần ngược lại đối tượng đang được bàn luận ở mệnh đề trước là những người nói giỏi, khéo léo co giãn ngôn ngữ.</li><li><b>Dạng câu hỏi Phủ định / Không được nhắc đến (R3Q8):</b> Đối soát kỹ từng phương án với nội dung đoạn 5. Kiểm tra các ý kiến của Robert Phillipson, Juliane House, Marlén Muñiz García, Colin Sowden, Alessia Cogo và Martin Dewey để loại trừ các ý có thật, từ đó chọn ý về đề xuất cấm tiếng Anh khỏi các hội nghị quốc tế (không hề được nhắc đến).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp dữ liệu từ đoạn 2, 3 và 5 về việc vị thế của tiếng Anh bắt nguồn từ lịch sử chính trị và kinh tế thay vì thuần túy quy tắc ngôn ngữ học, khiến cho các câu hỏi về sự công bằng vẫn còn là vấn đề mở.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R3Q2, R3Q5), từ vựng (R3Q3, R3Q7) và vị trí câu (R3Q4) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi quy chiếu (R3Q6) và loại trừ (R3Q8). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R3Q9), ý chính (R3Q1) và mục đích tác giả (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Native speakers now control the rules that every other user must follow",
+                "Standard English has been replaced by Esperanto in schools across European countries",
+                "English now works as a shared tool whose spread is useful but contested",
+                "Corpus studies prove that mistakes in English always prevent understanding between speakers"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what was true of scholarly communication before the 1940s?</span>",
+              "options": [
+                "English had already replaced Latin in every university of Europe",
+                "Chinese scholars published most journals that European researchers regularly cited",
+                "American universities set rules requiring every scientist to publish in English",
+                "French and German were roughly as important as English"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"pragmatic\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "purely theoretical",
+                "focused on practical results",
+                "mostly emotional",
+                "strictly legal"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such an objection holds that the spread of a language is never neutral, since it reflects power as well as convenience.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do proponents of ELF emphasise?</span>",
+              "options": [
+                "Speakers should imitate British pronunciation until learners sound like natives",
+                "Learners must memorise every grammar rule before they speak",
+                "Intelligibility and communicative efficiency matter more than grammatical correctness",
+                "ELF is simply a broken form of English"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "native speakers",
+                "other languages",
+                "strict teachers",
+                "skilled speakers"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"contingent\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "dependent on circumstances",
+                "perfectly certain",
+                "already finished",
+                "widely ignored"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Phillipson's view that a neutral language hides continued domination",
+                "A proposal to ban English from international conferences",
+                "House's question whether English threatens multilingualism in some societies",
+                "Dewey's defence of ELF's variability and its dynamic nature"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 2, 3, and 5 about ELF?</span>",
+              "options": [
+                "ELF will certainly replace every national language within the next fifty years",
+                "Linguistic research caused English to dominate science after the Second World War",
+                "Critics agree that ELF is harmless because speakers learn native norms eventually",
+                "Its status stems from history rather than linguistics so fairness questions remain open"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To urge governments to abolish all national languages in favour of English alone",
+                "To teach readers the correct grammar rules needed for business English emails",
+                "To explain how English became a shared language and why scholars disagree",
+                "To compare British and American pronunciation in science and in medicine"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Rethinking the Urban Bus as Infrastructure",
+            "text": "<p>The bus is the most <strong>prosaic</strong> form of urban transport, and for decades planners have treated it as a stopgap to be replaced by rail once a city can afford better. This view overlooks how many people buses carry and how much depends on the space they receive. This passage examines bus rapid transit, usually abbreviated to BRT, and argues that a bus system designed as infrastructure, with its own lanes and stations, can approach rail in capacity at a lower cost.</p><p>Segregated busways appeared in several places during the twentieth century, among them Runcorn in England, which opened one in 1971. <strong>[1]</strong> In 1974, Curitiba in Brazil introduced its Rede Integrada de Transporte, usually described as the first fully integrated network of its kind. <strong>[2]</strong> That demonstration influenced Bogotá, where TransMilenio opened in 2000 and combined Curitiba's elements with later advances to set records for capacity and speed. <strong>[3]</strong> Jakarta followed in January 2004 with Transjakarta, the first system of this kind in Southeast Asia and now reportedly the largest, at about 265 kilometres of corridors. <strong>[4]</strong> By March 2018, about 166 cities on six continents had BRT, carrying roughly 32 million passengers daily.</p><p>What distinguishes BRT from an ordinary bus service is not the vehicle but the infrastructure around it. Median-aligned bus lanes keep buses clear of curbside conflicts, fares are paid before boarding so that every door can be used, level platforms allow step-free entry, and signal priority shortens waits at intersections. Together, the features cut the delays that make conventional buses slow and unpredictable, and they allow high-capacity articulated vehicles to run at frequencies resembling those of a rail line.</p><p>Capacity is the usual objection to buses, but the evidence is more nuanced than the objection suggests. The busiest real systems typically carry 15,000 to 25,000 passengers per hour in each direction, although Rio de Janeiro has reportedly reached about 65,000. One comparison of 84 systems found that the best BRT corridor, at 37,700, exceeded the best heavy-rail line, at 36,000. Costs are lower still: a 2000 United States government study put the average capital cost of a busway at 13.5 million dollars a mile, against 34.8 million for light rail.</p><p>The record is not uniformly positive. The term BRT creep describes degraded services that carry the label without the design, and overcrowding has troubled several systems, with Santiago reportedly averaging about six passengers per square metre and Bogotá about eight. Jakarta, <strong>whose</strong> network is the largest, has faced overcrowding, low frequencies, harassment and a bus fire, and its governor apologised publicly in 2015. Delhi abandoned its BRT after it proved unpopular, which shows that political support matters as much as engineering.</p><p>Context also matters. Critics note that BRT needs dense, mixed-use land patterns to succeed, and the evidence from several African schemes is <strong>equivocal</strong>. There is also a potential conflict of interest, since the advocacy group that developed the BRT Standard receives part of its funding from bus manufacturers such as Volvo. The Standard scores corridors against defined criteria and gives its highest ranking, gold, to the best performers.</p><p>The urban bus should therefore be judged less as a vehicle than as infrastructure: lanes, stations, signals, payment systems and governance together determine whether it delivers rail-like performance. Where cities provide those elements and sustain public support, BRT can offer high capacity at a fraction of the cost of rail; where they do not, the label alone achieves little. The useful question is not whether buses can match trains but what a city will build around them.</p>"
+          },
+          "suggestion": "<p><b>Để làm tốt bài đọc hiểu này, bạn nên lưu ý các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận của đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết xem xét hệ thống BRT, chỉ ra rằng xe buýt được thiết kế như cơ sở hạ tầng (có làn đường và trạm riêng) hoàn toàn có thể cạnh tranh với đường sắt về sức chứa nhưng kết quả thực tế phụ thuộc nhiều vào bối cảnh, thiết kế và hỗ trợ chính trị. Do đó, phương án đúng phải phản ánh đúng sự so sánh giữa BRT và đường sắt phụ thuộc vào hạ tầng và bối cảnh, tránh các nhận định cực đoan như BRT thất bại hoàn toàn hay thành công ở mọi nơi.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R4Q2</b>, tìm từ khóa \"Transjakarta\" ở đoạn 2 để xác định đây là hệ thống đầu tiên loại này tại khu vực Đông Nam Á (the first such system in Southeast Asia).</li><li>Với <b>R4Q5</b>, quét từ khóa \"comparison of 84 systems\" ở đoạn 4 để thấy hành lang BRT tốt nhất có lượng hành khách vượt qua cả tuyến đường sắt nặng tốt nhất (The best BRT corridor carried more than the best heavy-rail line).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R4Q3</b>, từ <strong>\"prosaic\"</strong> ở đoạn 1 miêu tả hình thức xe buýt thông thường vốn bị các nhà quy hoạch xem là giải pháp tạm thời, mang sắc thái bình thường, nhàm chán, không thú vị (ordinary and unexciting).</li><li>Với <b>R4Q7</b>, từ <strong>\"equivocal\"</strong> ở đoạn 6 miêu tả bằng chứng từ các dự án tại châu Phi khi bối cảnh đô thị chưa đồng bộ, mang nghĩa mơ hồ, có thể hiểu theo nhiều hướng khác nhau (open to different readings).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào vị trí trống (R4Q4):</b> Đọc câu cần chèn nói về mạng lưới điều phối xe buýt thay vì các tuyến rời rạc. Vị trí <b>[2]</b> ngay sau câu giới thiệu về mạng lưới tích hợp Rede Integrada de Transporte tại Curitiba năm 1974 là điểm khớp nối logic hoàn hảo nhất để giải thích ý nghĩa của mạng lưới này.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Tập trung vào đại từ quan hệ <strong>\"whose\"</strong> ở đầu câu văn nhắc đến mạng lưới lớn nhất tại đoạn 5. Lần ngược lại danh từ chỉ thành phố vừa được nhắc đến ở câu trước đó làm chủ ngữ (Jakarta), cho thấy từ này quy chiếu về Jakarta.</li><li><b>Dạng câu hỏi Phủ định / Không được nhắc đến (R4Q8):</b> Đối soát kỹ từng phương án với nội dung đoạn 5. Kiểm tra các thông tin về lời xin lỗi của thống đốc Jakarta, dịch vụ xuống cấp mang nhãn mác BRT (BRT creep), và mật độ hành khách ở Bogotá để loại trừ các ý có thật, từ đó chọn ý về vụ va chạm gây tử vong ở Santiago (không hề được nhắc đến).</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp dữ liệu từ đoạn 3, 5 và 6 về tầm quan trọng của cơ sở hạ tầng, sự hỗ trợ chính trị và bối cảnh đô thị, qua đó suy ra hiệu suất của BRT phụ thuộc vào thiết kế và sự ủng hộ chính trị hơn là bản thân chiếc xe buýt.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R4Q2, R4Q5), từ vựng (R4Q3, R4Q7) và vị trí câu (R4Q4) để tích lũy điểm số nhanh chóng. Sau đó, xử lý câu hỏi quy chiếu (R4Q6) và loại trừ (R4Q8). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R4Q9), ý chính (R4Q1) và mục đích tác giả (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Bus rapid transit has failed everywhere because passengers prefer trains over buses",
+                "Curitiba's busway proved that dedicated lanes alone guarantee success in every city",
+                "Light rail costs less than busways and carries more passengers almost everywhere",
+                "Buses designed as infrastructure can rival rail but their results depend on context"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what was notable about Transjakarta?</span>",
+              "options": [
+                "It was the first such system in Southeast Asia",
+                "It carried more than thirty million daily riders when it opened",
+                "It opened in 1974 as the first integrated network in Brazil",
+                "It replaced the older Curitiba busway after complaints about crowding"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"prosaic\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "highly dangerous",
+                "newly invented",
+                "ordinary and unexciting",
+                "fully automated"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a network offered a demonstration that buses could be planned as a coordinated system rather than a scatter of isolated routes.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the comparison of 84 systems find?</span>",
+              "options": [
+                "Light rail exceeded every BRT corridor in passengers moved each hour overall",
+                "Every heavy-rail line surpassed 50,000 passengers per hour in each direction",
+                "Most BRT systems carried more than the busiest metro lines",
+                "The best BRT corridor carried more than the best heavy-rail line"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whose\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Jakarta",
+                "Santiago",
+                "Bogotá",
+                "Delhi"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"equivocal\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "clearly positive",
+                "open to different readings",
+                "widely celebrated",
+                "fully proven"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Jakarta's governor apologising publicly for the system's many problems",
+                "Degraded services that carry the BRT label without the design",
+                "A fatal collision on a busy Santiago corridor",
+                "Bogotá reportedly averaging about eight passengers per square metre"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3, 5, and 6 about BRT?</span>",
+              "options": [
+                "Performance depends on design and political support more than on the bus itself",
+                "Any city that paints a bus lane will immediately gain rail-like capacity",
+                "Advocacy groups funded by bus manufacturers always publish evidence biased against rail",
+                "Overcrowding in Jakarta caused Delhi to abandon its corridor after public complaints"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade city governments to abandon rail projects and buy more buses",
+                "To describe how bus manufacturers have funded research into rail safety",
+                "To record the daily ridership of every Asian bus system",
+                "To examine whether well-designed buses can approach the performance of rail"
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your friend asking about your free-time activities and hobbies.</p> Your friend wants to start a new hobby but does not know what activity to choose or how to begin.",
+          "content": "<p class='mb-1'>Write an informal email to your friend to share your experience with hobbies and give some advice about starting a new hobby.</p><ul><li>Tell your friend what you usually do in your free time.</li><li>Explain how you started your favorite hobby.</li><li>Give some tips for beginners who want to try a new hobby.</li></ul>",
+          "description": "Write an email responding to your friend. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (thư thân mật) vì người nhận là bạn bè. Bạn nên sử dụng giọng văn gần gũi, tự nhiên và có thể chia sẻ trải nghiệm cá nhân.</li><li>Đề yêu cầu trả lời 3 ý chính: hoạt động trong thời gian rảnh, cách bắt đầu một sở thích và lời khuyên cho người mới.</li><li>Bài viết cần tối thiểu <strong>120 từ</strong>. Cần trả lời đầy đủ các câu hỏi và phát triển ý bằng ví dụ cụ thể.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Mở đầu bằng lời chào thân mật. Ví dụ: Dear Anna,</li><li><strong>Opening:</strong> Cảm ơn thư của bạn và dẫn vào chủ đề. Ví dụ: It was great to hear from you. I am happy to share my hobbies with you.</li><li><strong>Body:</strong> Đoạn 1 nói về hoạt động lúc rảnh, đoạn 2 nói cách bắt đầu hobby và lời khuyên cho người mới.</li><li><strong>Closing:</strong> Kết thúc bằng lời động viên hoặc hỏi thêm về sở thích của bạn. Ví dụ: I hope you will find a hobby that you enjoy.</li><li><strong>Sign-off:</strong> Có thể dùng Best wishes hoặc See you soon.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng hiện tại đơn để nói về thói quen và sở thích, sử dụng quá khứ đơn khi kể về thời điểm bắt đầu một hobby.</li><li>Nên giải thích lý do tại sao bạn thích một hoạt động thay vì chỉ liệt kê tên hoạt động.</li><li>Sử dụng các cụm từ mô tả cảm xúc để bài viết tự nhiên hơn.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Free time activities:</strong> Hoạt động thời gian rảnh</li><li><strong>Personal interest:</strong> Sở thích cá nhân</li><li><strong>Develop a hobby:</strong> Phát triển một sở thích</li><li><strong>Learn a new skill:</strong> Học một kỹ năng mới</li><li><strong>Practice regularly:</strong> Luyện tập thường xuyên</li><li><strong>Relaxing activity:</strong> Hoạt động thư giãn</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>For example:</strong> Ví dụ</li><li><strong>Besides:</strong> Bên cạnh đó</li><li><strong>Moreover:</strong> Hơn nữa</li><li><strong>Finally:</strong> Cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I really enjoy:</strong> Tôi thực sự thích</li><li><strong>I am interested in:</strong> Tôi quan tâm đến</li><li><strong>It makes me feel relaxed:</strong> Nó khiến tôi cảm thấy thư giãn</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Viết bài giống essay thay vì email giao tiếp với bạn bè.</li><li>Không kể rõ cách bắt đầu hobby mà chỉ nói tên sở thích.</li><li>Sử dụng sai thì khi kể về quá trình bắt đầu một hoạt động.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã có lời chào và lời kết thư chưa.</li><li>Đảm bảo đã trả lời đủ ba câu hỏi của đề.</li><li>Kiểm tra lỗi ngữ pháp, chính tả và số lượng từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy coi đây là một cuộc trò chuyện với người bạn. Viết những điều gần gũi, dễ hiểu và tập trung vào việc chia sẻ kinh nghiệm thực tế.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "cause_effect",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Job satisfaction is considered an important factor that affects employees' motivation and performance in the workplace.</p><p class='mb-1'>There are many factors that can influence how satisfied people feel with their jobs, including salary, working environment, career opportunities and relationships with colleagues.</p><p class='mb-1'><strong>Discuss the factors that affect people's job satisfaction.</strong></p>",
+          "description": "Write an essay to an educated reader to analyze the factors that affect people's job satisfaction. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Cause–Effect Essay</strong>. Bạn cần phân tích các yếu tố ảnh hưởng đến sự hài lòng trong công việc.</li><li>Từ khóa quan trọng là <strong>job satisfaction</strong> và <strong>factors that affect</strong>. Cần tập trung vào nguyên nhân hoặc yếu tố tác động, không chuyển sang viết giải pháp nếu đề không yêu cầu.</li><li>Bài viết cần tối thiểu <strong>250 từ</strong>, cần có luận điểm rõ ràng và phát triển từng yếu tố bằng giải thích, ví dụ.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu tầm quan trọng của sự hài lòng trong công việc. Ví dụ: Job satisfaction plays an important role in employees' productivity and well-being.</li><li><strong>Body 1:</strong> Phân tích yếu tố về thu nhập và môi trường làm việc. Ví dụ: One major factor affecting job satisfaction is a suitable salary.</li><li><strong>Body 2:</strong> Phân tích cơ hội phát triển nghề nghiệp, sự công nhận hoặc mối quan hệ nơi làm việc. Ví dụ: Career growth opportunities can encourage employees to stay motivated.</li><li><strong>Body 3 (nếu cần):</strong> Có thể mở rộng thêm yếu tố cân bằng cuộc sống và công việc.</li><li><strong>Conclusion:</strong> Tóm tắt các yếu tố quan trọng. Ví dụ: In conclusion, job satisfaction depends on both financial and non-financial factors.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng hiện tại đơn để phân tích các yếu tố chung trong môi trường làm việc.</li><li>Phát triển ý theo cấu trúc Factor → Explanation → Example → Result để tăng điểm Task Fulfillment.</li><li>Sử dụng câu chủ đề rõ ràng và tránh lặp lại các từ như job, good, important.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Job satisfaction:</strong> Sự hài lòng trong công việc</li><li><strong>Working environment:</strong> Môi trường làm việc</li><li><strong>Career advancement:</strong> Sự thăng tiến nghề nghiệp</li><li><strong>Employee motivation:</strong> Động lực của nhân viên</li><li><strong>Work-life balance:</strong> Cân bằng công việc và cuộc sống</li><li><strong>Financial benefits:</strong> Phúc lợi tài chính</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>One important factor is:</strong> Một yếu tố quan trọng là</li><li><strong>In addition:</strong> Ngoài ra</li><li><strong>Furthermore:</strong> Hơn nữa</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>For instance:</strong> Ví dụ</li><li><strong>In conclusion:</strong> Tóm lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Employee happiness:</strong> Sự hài lòng của nhân viên, thay cho job satisfaction.</li><li><strong>Professional growth:</strong> Sự phát triển nghề nghiệp, thay cho career opportunities.</li><li><strong>Workplace conditions:</strong> Điều kiện nơi làm việc, thay cho working environment.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>It is widely believed that:</strong> Nhiều người cho rằng, dùng để mở đầu vấn đề.</li><li><strong>This factor has a significant impact on:</strong> Yếu tố này có ảnh hưởng lớn đến, dùng để phân tích tác động.</li><li><strong>Compared with:</strong> So với, dùng để so sánh các yếu tố.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê quá nhiều yếu tố nhưng không giải thích chi tiết.</li><li>Chỉ tập trung vào lương mà bỏ qua các yếu tố tinh thần.</li><li>Không đưa ví dụ khiến bài viết thiếu sự thuyết phục.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra mỗi đoạn thân bài có một ý chính rõ ràng chưa.</li><li>Đảm bảo các yếu tố ảnh hưởng đến job satisfaction được giải thích đầy đủ.</li><li>Kiểm tra lỗi ngữ pháp, chính tả và số lượng từ tối thiểu 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tập trung vào việc phân tích mối quan hệ giữa các yếu tố và sự hài lòng trong công việc. Một bài viết có bố cục rõ ràng và ví dụ hợp lý sẽ giúp đạt điểm cao hơn.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "parties",
+            "your future career"
+          ],
+          "questions": [
+            "Do you often attend parties? Why or why not?",
+            "What kind of parties do you enjoy the most?",
+            "What do people usually do at parties?",
+            "What kind of career do you want to have in the future?",
+            "What factors are important when choosing a career?",
+            "What skills do people need to be successful in their careers?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 là phần tương tác cá nhân trong khoảng <strong>3 phút</strong> với 6 câu hỏi thuộc 2 chủ đề quen thuộc.</li><li><strong>Topic A (Parties):</strong> Các câu hỏi 1–3 tập trung vào hoạt động xã hội, sở thích tham gia sự kiện và cách mọi người tận hưởng thời gian cùng nhau.</li><li><strong>Topic B (Career):</strong> Các câu hỏi 4–6 nói về định hướng nghề nghiệp, tiêu chí lựa chọn công việc và kỹ năng cần thiết trong tương lai.</li><li>Tiêu chí chấm điểm gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>. Bạn cần mở rộng câu trả lời bằng lý do và ví dụ cá nhân.</li><li>Nên dành khoảng <strong>25–35 giây cho mỗi câu hỏi</strong> để cân bằng giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong>: trả lời → giải thích → đưa ví dụ.</li><li><strong>Ví dụ Topic A:</strong> I enjoy attending birthday parties because they help me relax and spend time with my friends. For example, I usually join small parties with my classmates.</li><li><strong>Ví dụ Topic B:</strong> I want to have a career in marketing because I like communicating with people and being creative.</li><li>Luôn tự hỏi thêm <strong>Why?</strong> hoặc <strong>How?</strong> để kéo dài câu trả lời.</li><li>Khi chuyển từ Parties sang Career, có thể dùng câu nối: Besides social activities, I would like to talk about my future career.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định, sử dụng từ đệm như actually, well, I think để tránh khoảng lặng.</li><li>Dùng hiện tại đơn cho thói quen: I often attend... / I usually choose...</li><li>Dùng tương lai hoặc cấu trúc dự định khi nói về nghề nghiệp: I would like to become... / I plan to...</li><li><strong>Vocabulary Topic A:</strong> social event (sự kiện xã hội), have fun (vui chơi), get together (tụ họp).</li><li><strong>Vocabulary Topic B:</strong> career path (con đường nghề nghiệp), job satisfaction (sự hài lòng công việc), professional skills (kỹ năng chuyên môn).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Attend a party:</strong> tham gia một bữa tiệc.</li><li><strong>Have a good time:</strong> có khoảng thời gian vui vẻ.</li><li><strong>Spend quality time:</strong> dành thời gian chất lượng.</li><li><strong>Career opportunity:</strong> cơ hội nghề nghiệp.</li><li><strong>Achieve career goals:</strong> đạt mục tiêu nghề nghiệp.</li><li><strong>Develop professional skills:</strong> phát triển kỹ năng nghề nghiệp.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên, dùng để bắt đầu ý.</li><li><strong>Because:</strong> bởi vì, dùng để giải thích lý do.</li><li><strong>For example:</strong> ví dụ như, dùng để mở rộng câu trả lời.</li><li><strong>However:</strong> tuy nhiên, dùng khi so sánh ý tưởng.</li><li><strong>In my opinion:</strong> theo quan điểm của tôi, dùng để nêu ý kiến.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I personally think...</strong> Ví dụ: I personally think parties are a good way to relax.</li><li><strong>I believe that...</strong> Ví dụ: I believe choosing the right career is important for the future.</li><li><strong>From my point of view...</strong> Ví dụ: From my point of view, skills are important for career development.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời Yes/No rồi dừng lại, không giải thích thêm.</li><li>Với Topic A, tránh chỉ mô tả bữa tiệc mà không nói cảm xúc hoặc lý do thích.</li><li>Với Topic B, tránh chỉ nói tên nghề nghiệp mà không giải thích sự phù hợp.</li><li>Dùng sai thì khi nói về kế hoạch tương lai.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: That is an interesting question, let me think for a second.</li><li>Nếu quên từ, hãy mô tả bằng cách dùng từ đơn giản hơn.</li><li>Với Topic A, có thể chuyển sang nói về bạn bè, hoạt động hoặc cảm xúc.</li><li>Với Topic B, có thể chuyển sang nói về sở thích, kỹ năng và mục tiêu cá nhân.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Xem Part 1 như một cuộc trò chuyện tự nhiên với giám khảo.</li><li>Giữ sự tự tin khi chuyển giữa chủ đề đời sống và nghề nghiệp.</li><li>Ưu tiên sự rõ ràng, tự nhiên hơn việc sử dụng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your friend wants to improve his/her English speaking skill and asks for your advice.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Enroll in an English course</li><li>Option 2: Join a school club</li><li>Option 3: Practice speaking with his/her peers</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>. Bạn cần đưa ra lời khuyên cho người bạn muốn cải thiện kỹ năng nói tiếng Anh.</li><li>Cần phân tích 3 lựa chọn dựa trên tính hiệu quả, chi phí, môi trường luyện tập và khả năng áp dụng thực tế.</li><li>Tiêu chí chấm điểm gồm khả năng so sánh, lập luận, sử dụng từ vựng phù hợp và cách kết luận.</li><li>Thời gian khoảng <strong>4 phút</strong>, nên dành thời gian chuẩn bị ý và trình bày theo cấu trúc rõ ràng.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E (Introduction - Comparison/Body - End)</strong>: giới thiệu vấn đề → phân tích từng lựa chọn → kết luận.</li><li>Với Option 1: Khóa học tiếng Anh cung cấp giáo viên và lộ trình rõ ràng nhưng có thể tốn chi phí.</li><li>Với Option 2: Câu lạc bộ giúp giao tiếp với nhiều người và tạo môi trường thực hành tự nhiên.</li><li>Với Option 3: Luyện tập với bạn bè dễ thực hiện nhưng có thể thiếu sự sửa lỗi chuyên môn.</li><li>Liên hệ với cuộc sống thực tế: người học cần môi trường sử dụng tiếng Anh thường xuyên.</li><li>Sử dụng từ nối đối lập để chuyển giữa ưu điểm và hạn chế của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Không nên chỉ nói một lựa chọn tốt mà cần so sánh cả ba phương án.</li><li>Dùng hiện tại đơn để nói về lợi ích chung: Joining a club helps people communicate better.</li><li>Dùng cấu trúc so sánh: Compared with other options, this method is more effective because...</li><li>Nếu quên từ vựng, hãy giải thích ý bằng cách diễn đạt đơn giản hơn.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Improve speaking skills:</strong> cải thiện kỹ năng nói.</li><li><strong>Build confidence:</strong> xây dựng sự tự tin.</li><li><strong>Fluent communication:</strong> giao tiếp trôi chảy.</li><li><strong>Language environment:</strong> môi trường ngôn ngữ.</li><li><strong>Receive feedback:</strong> nhận phản hồi.</li><li><strong>Practice regularly:</strong> luyện tập thường xuyên.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>On the one hand:</strong> một mặt.</li><li><strong>On the other hand:</strong> mặt khác.</li><li><strong>Moreover:</strong> hơn nữa.</li><li><strong>Compared to:</strong> so với.</li><li><strong>Therefore:</strong> vì vậy.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I would choose...</strong> Ví dụ: I would choose joining a club because it provides a natural speaking environment.</li><li><strong>The main reason is that...</strong> Ví dụ: The main reason is that practice helps people become more confident.</li><li><strong>I think this option is more suitable because...</strong> Ví dụ: I think this option is more suitable because it is practical and affordable.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen phương án mình chọn mà không phân tích phương án còn lại.</li><li>Lặp lại các từ như good, useful quá nhiều.</li><li>Không đưa ra lựa chọn cuối cùng ở phần kết luận.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu thiếu ý, hãy phân tích theo các yếu tố quen thuộc như thời gian, chi phí và hiệu quả.</li><li>Dùng câu chuyển ý: Let's evaluate this option from a different perspective.</li><li>Nếu bí một lựa chọn, hãy chuyển sang phương án tiếp theo để giữ sự trôi chảy.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như đang đưa ra lời khuyên thực tế cho một người bạn.</li><li>Đưa ra lựa chọn có lý do rõ ràng và có thể thêm cách cải thiện để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The benefits of owning a pet",
+          "mindmap": {
+            "title": "Benefits of Owning Pets",
+            "ideas": [
+              "Reasons why people own pets",
+              "Benefits of pets for emotional and physical health",
+              "Responsibilities of pet owners",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Why do many people want to own pets nowadays?",
+            "What should people consider before getting a pet?",
+            "Do you think pets can improve people's quality of life? Why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Topic Development</strong>. Bạn cần phát triển chủ đề về lợi ích của việc nuôi thú cưng dựa trên các nhánh ý trong mindmap.</li><li>Bạn cần trình bày 3 ý chính và thêm một ý tưởng cá nhân để bài nói đầy đủ hơn.</li><li>Tiêu chí chấm gồm sự mạch lạc, khả năng phát triển ý, từ vựng, ngữ pháp và phát âm.</li><li>Thời gian khoảng <strong>5 phút</strong>, nên dành 3–3.5 phút cho phần trình bày chính và phần còn lại cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>IDEA (Introduction - Detail - Example - Add/wrap up)</strong>: giới thiệu → giải thích → ví dụ → mở rộng.</li><li><strong>Ví dụ 1:</strong> Owning a pet can bring many benefits because animals can provide companionship and emotional support.</li><li><strong>Ví dụ 2:</strong> For my own idea, I think pets can help people develop responsibility and patience.</li><li>Luôn giải thích lợi ích thay vì chỉ liệt kê các ý trong sơ đồ.</li><li>Theo dõi mindmap để tránh lặp ý và chuyển chủ đề không liên quan.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng cụm chuyển ý để kết nối các nhánh ý tưởng.</li><li>Dùng hiện tại đơn cho sự thật chung và hiện tại hoàn thành khi nói về xu hướng nuôi thú cưng.</li><li>Có thể thay thế owning a pet bằng having a companion animal hoặc keeping pets.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Emotional support:</strong> sự hỗ trợ tinh thần.</li><li><strong>Reduce stress:</strong> giảm căng thẳng.</li><li><strong>Build a bond:</strong> xây dựng sự gắn kết.</li><li><strong>Take care of:</strong> chăm sóc.</li><li><strong>Sense of responsibility:</strong> ý thức trách nhiệm.</li><li><strong>Improve quality of life:</strong> cải thiện chất lượng cuộc sống.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên.</li><li><strong>In addition:</strong> thêm vào đó.</li><li><strong>For example:</strong> ví dụ như.</li><li><strong>As a result:</strong> kết quả là.</li><li><strong>In conclusion:</strong> kết luận lại.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I strongly believe that...</strong> Ví dụ: I strongly believe that pets can make people happier.</li><li><strong>From my perspective...</strong> Ví dụ: From my perspective, owning a pet requires commitment.</li><li><strong>I would say that...</strong> Ví dụ: I would say that pets have a positive impact on families.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>Why do people want to own pets?</strong> → People want pets because they provide companionship and help reduce loneliness.</li><li><strong>What should people consider before getting a pet?</strong> → They should consider time, money and whether they can take good care of the animal.</li><li><strong>Can pets improve quality of life?</strong> → Yes, because pets can reduce stress and bring happiness to their owners.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê lợi ích mà không giải thích hoặc đưa ví dụ.</li><li>Quên phát triển ý tưởng cá nhân ở nhánh cuối.</li><li>Dành quá nhiều thời gian cho phần chính và không đủ thời gian trả lời follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Liên hệ với trải nghiệm cá nhân hoặc những con vật quen thuộc.</li><li>Dùng câu trì hoãn: That is a complex issue. If we evaluate it from a societal viewpoint...</li><li>Nếu quên từ khó, hãy dùng từ đơn giản hơn để mô tả.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Nhìn chủ đề từ góc độ thực tế: lợi ích đi cùng trách nhiệm.</li><li>Sự logic và mạch lạc trong phát triển ý quan trọng hơn việc dùng quá nhiều từ khó.</li><li>Luôn thêm ví dụ cá nhân để bài nói tự nhiên và thuyết phục hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

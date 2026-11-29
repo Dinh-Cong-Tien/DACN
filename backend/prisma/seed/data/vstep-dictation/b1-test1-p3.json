@@ -1,0 +1,172 @@
+{
+  "id": "b1-test1-p3",
+  "title": "B1 Weekend Nature Course",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b1/b1-test1-p3.mp3"
+  },
+  "duration": 100.52,
+  "total": 20,
+  "segments": [
+    {
+      "id": 1,
+      "start": 2.58,
+      "end": 5.3,
+      "en": "Hello, everyone. Let me introduce myself.",
+      "vi": "Chào mọi người. Cho phép tôi tự giới thiệu.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 5.78,
+      "end": 10.66,
+      "en": "My name's Ben and I'd like to tell you about a course you can do on Saturday mornings.",
+      "vi": "Tôi tên là Ben và tôi muốn giới thiệu với các bạn một khóa học vào các buổi sáng thứ Bảy.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 11.78,
+      "end": 19.06,
+      "en": "I'm from an organisation called Nature, and we run courses for young people like you to do during the weekends.",
+      "vi": "Tôi đến từ một tổ chức tên là Nature, chúng tôi tổ chức các khóa học cuối tuần cho các bạn trẻ như các bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 19.94,
+      "end": 24.9,
+      "en": "Now, we know that at school you learn a lot about things like science and maths,",
+      "vi": "Chúng tôi biết ở trường các bạn học rất nhiều về những môn như khoa học và toán,",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 25,
+      "end": 30.9,
+      "en": "but this course is really about giving your youth group the chance to come and find out about wildlife.",
+      "vi": "nhưng khóa học này thực sự là để nhóm thanh thiếu niên của các bạn có cơ hội đến tìm hiểu về thế giới hoang dã.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 31.63,
+      "end": 34.03,
+      "en": "It's an area that tends to get forgotten.",
+      "vi": "Đây là lĩnh vực thường hay bị lãng quên.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 34.91,
+      "end": 39.15,
+      "en": "We usually take groups like yours to a wild place that's near their home.",
+      "vi": "Chúng tôi thường đưa các nhóm như các bạn đến một vùng thiên nhiên hoang sơ gần nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 40.11,
+      "end": 45.79,
+      "en": "Sometimes we go to a beach or a lake, but we've planned for your group to go to a forest.",
+      "vi": "Có khi chúng tôi đi biển hoặc ra hồ, nhưng với nhóm các bạn thì chúng tôi đã lên kế hoạch đi vào rừng.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 46.27,
+      "end": 49.75,
+      "en": "That's the closest place for you and the easiest to get to.",
+      "vi": "Đó là nơi gần các bạn nhất và cũng dễ đi nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 50.27,
+      "end": 53.55,
+      "en": "Now, we'd like you to come and do some activities with us.",
+      "vi": "Giờ chúng tôi muốn mời các bạn tham gia một số hoạt động cùng chúng tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 54.11,
+      "end": 59.96,
+      "en": "You spend six hours each week with us, and the course lasts for 12 weeks, depending on the weather.",
+      "vi": "Mỗi tuần các bạn sẽ dành sáu tiếng với chúng tôi, và khóa học kéo dài 12 tuần, tùy vào thời tiết.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 60.76,
+      "end": 65,
+      "en": "That might sound like a long time, but we think you'll be sorry when it's over.",
+      "vi": "Nghe thì có vẻ lâu, nhưng chúng tôi nghĩ các bạn sẽ tiếc khi khóa học kết thúc đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 66.04,
+      "end": 72.68,
+      "en": "Taking part in our activities means you get to do all sorts of things that you wouldn't normally be allowed to do at home.",
+      "vi": "Tham gia các hoạt động của chúng tôi, các bạn sẽ được làm đủ thứ mà bình thường ở nhà không được phép làm.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 73.4,
+      "end": 78.36,
+      "en": "That includes how to safely climb trees, cut wood and build a fire.",
+      "vi": "Trong đó có cách trèo cây an toàn, chặt củi và nhóm lửa.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 79.48,
+      "end": 84.44,
+      "en": "While you're with us, we'll also show you how to make things out of different materials.",
+      "vi": "Trong thời gian ở đây, chúng tôi cũng sẽ hướng dẫn các bạn làm đồ vật từ nhiều loại vật liệu khác nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 85.1,
+      "end": 90.14,
+      "en": "On the last course, everyone designed backpacks, which they were very pleased with.",
+      "vi": "Ở khóa trước, mọi người đã tự thiết kế ba lô và ai cũng rất hài lòng.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 90.86,
+      "end": 94.38,
+      "en": "This time, we thought we'd get you to design and make a birdhouse.",
+      "vi": "Lần này, chúng tôi nghĩ sẽ cho các bạn thiết kế và làm một chiếc chuồng chim.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 94.86,
+      "end": 98.06,
+      "en": "When it's finished, you can take it home and show your family.",
+      "vi": "Làm xong, các bạn có thể mang về nhà khoe với gia đình.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 98.7,
+      "end": 100.54,
+      "en": "We think you'll enjoy doing this.",
+      "vi": "Chúng tôi nghĩ các bạn sẽ thích hoạt động này.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 101.5,
+      "end": 103.1,
+      "en": "Now, any questions?",
+      "vi": "Nào, có ai có câu hỏi gì không?",
+      "canSkip": false
+    }
+  ]
+}

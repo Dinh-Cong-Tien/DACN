@@ -1,0 +1,300 @@
+{
+  "id": "A1_Booking_a_table",
+  "title": "A1 Booking A Table",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_Booking_a_table.mp3"
+  },
+  "duration": 96.19,
+  "total": 36,
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.84,
+      "end": 5.12,
+      "en": "Hello Geno's.",
+      "vi": "Nhà hàng Geno's xin nghe.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 5.6,
+      "end": 9.68,
+      "en": "Hi, Can I book a table for tomorrow night please?",
+      "vi": "Chào anh, cho tôi đặt một bàn tối mai nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 10.16,
+      "end": 11.68,
+      "en": "How many people is it for?",
+      "vi": "Chị đặt cho mấy người ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 12.24,
+      "end": 12.64,
+      "en": "4.",
+      "vi": "Bốn người.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 13.36,
+      "end": 14.8,
+      "en": "And what time would you like?",
+      "vi": "Chị muốn đặt lúc mấy giờ ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 15.28,
+      "end": 18.32,
+      "en": "About 8, 8:30 maybe.",
+      "vi": "Khoảng 8 giờ, hay 8 rưỡi gì đó.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 18.88,
+      "end": 23.92,
+      "en": "Let's see, we're pretty busy tomorrow, so I can do half past seven or nine.",
+      "vi": "Để tôi xem nào, mai bên tôi khá đông khách, nên chỉ còn chỗ lúc bảy rưỡi hoặc chín giờ thôi ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 24.48,
+      "end": 26.97,
+      "en": "Oh, okay then.",
+      "vi": "À, vậy cũng được.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 27.37,
+      "end": 28.65,
+      "en": "Half seven please.",
+      "vi": "Cho tôi bảy rưỡi nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 29.21,
+      "end": 30.25,
+      "en": "What name is it?",
+      "vi": "Chị đặt tên gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 30.73,
+      "end": 31.53,
+      "en": "Jamie.",
+      "vi": "Jamie.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 32.73,
+      "end": 36.49,
+      "en": "J A M I E.",
+      "vi": "J-A-M-I-E.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 37.05,
+      "end": 41.13,
+      "en": "Okay, so that's a table for four at half past seven tomorrow evening.",
+      "vi": "Vâng, vậy là một bàn bốn người lúc bảy rưỡi tối mai ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 41.449,
+      "end": 41.85,
+      "en": "Great.",
+      "vi": "Tuyệt quá.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 42.33,
+      "end": 42.81,
+      "en": "Thanks.",
+      "vi": "Cảm ơn anh.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 43.45,
+      "end": 43.93,
+      "en": "Bye.",
+      "vi": "Chào anh.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 44.09,
+      "end": 44.57,
+      "en": "Bye.",
+      "vi": "Chào chị.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 50.09,
+      "end": 51.29,
+      "en": "Hello Genos.",
+      "vi": "Nhà hàng Geno's xin nghe.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 52.06,
+      "end": 60.38,
+      "en": "Hi, I called earlier to book a table for four and I was wondering if I can make it for six instead.",
+      "vi": "Chào anh, lúc nãy tôi có gọi đặt bàn bốn người, giờ tôi muốn đổi thành sáu được không?",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 61.5,
+      "end": 62.54,
+      "en": "What name was it?",
+      "vi": "Chị đặt tên gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 62.86,
+      "end": 64.14,
+      "en": "It's Jamie.",
+      "vi": "Jamie ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 66.46,
+      "end": 68.62,
+      "en": "Table for four at half past seven.",
+      "vi": "Bàn bốn người lúc bảy rưỡi.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 69.1,
+      "end": 71.18,
+      "en": "So you want to change it to six o'clock?",
+      "vi": "Vậy chị muốn đổi sang sáu giờ ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 71.5,
+      "end": 72.7,
+      "en": "No, sorry.",
+      "vi": "Không, xin lỗi anh.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 72.86,
+      "end": 75.32,
+      "en": "Can I make it for six people?",
+      "vi": "Ý tôi là đổi thành sáu người được không?",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 75.34,
+      "end": 77.02,
+      "en": "Oh, I see. Sorry.",
+      "vi": "À, tôi hiểu rồi. Xin lỗi chị.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 77.71,
+      "end": 78.67,
+      "en": "That shouldn't be a problem.",
+      "vi": "Vậy thì không vấn đề gì ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 78.83,
+      "end": 83.31,
+      "en": "I can move you to a bigger table, but it will be nearer the kitchen, Is that ok?",
+      "vi": "Tôi có thể chuyển chị sang bàn lớn hơn, nhưng bàn đó gần bếp hơn, chị thấy được không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 83.71,
+      "end": 84.43,
+      "en": "No problem.",
+      "vi": "Không sao đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 84.99,
+      "end": 87.63,
+      "en": "Is it possible to change the time as well?",
+      "vi": "Tôi đổi giờ luôn được không anh?",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 88.11,
+      "end": 90.03,
+      "en": "Make it a little bit later?",
+      "vi": "Muộn hơn một chút ấy?",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 90.75,
+      "end": 93.39,
+      "en": "Ah yeah, we can.",
+      "vi": "À vâng, được ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 93.629,
+      "end": 94.99,
+      "en": "Is 8 OK for you?",
+      "vi": "Tám giờ được không chị?",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 95.31,
+      "end": 96.75,
+      "en": "Perfect, thanks.",
+      "vi": "Tuyệt quá, cảm ơn anh.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 97.39,
+      "end": 99.15,
+      "en": "Lovely. See you tomorrow then.",
+      "vi": "Dạ vâng. Vậy hẹn gặp chị tối mai nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 99.55,
+      "end": 100.03,
+      "en": "Thanks.",
+      "vi": "Cảm ơn anh.",
+      "canSkip": false
+    }
+  ]
+}

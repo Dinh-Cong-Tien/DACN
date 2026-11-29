@@ -16,7 +16,7 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
   const next = GRAMMAR_TOPICS[idx + 1];
   return (
     <div className="space-y-6">
-      <Breadcrumb items={[{ label: 'Ngữ pháp', to: '/app/grammar' }, { label: topic.category }, { label: topic.title }]} />
+      <Breadcrumb items={[{ label: 'Luyện bổ trợ', to: '/app/toeic-extras' }, { label: 'Ngữ pháp', to: '/app/grammar' }, { label: topic.category }, { label: topic.title }]} />
       <div className="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-6">
         <div className="space-y-5">
           <Card hard tone="ink" className="animate-fade-up relative overflow-hidden">
@@ -130,38 +130,81 @@ export const StudentGrammarPage: React.FC = () => {
   const [search, setSearch] = useState('');
   const [level, setLevel] = useState('Tất cả');
 
+  const [cat, setCat] = useState('Tất cả');
+  // Nhóm chủ điểm (tab trên thanh lọc) kèm số lượng
+  const CATS = useMemo(() => {
+    const m = new Map<string, number>();
+    GRAMMAR_TOPICS.forEach((t) => m.set(t.category, (m.get(t.category) ?? 0) + 1));
+    return [...m.entries()];
+  }, [GRAMMAR_TOPICS]);
+
   const grouped = useMemo(() => {
     const s = search.trim().toLowerCase();
-    const list = GRAMMAR_TOPICS.filter((t) => (level === 'Tất cả' || t.level === level) && (!s || t.title.toLowerCase().includes(s) || t.summary.toLowerCase().includes(s)));
+    const list = GRAMMAR_TOPICS.filter((t) => (cat === 'Tất cả' || t.category === cat) && (level === 'Tất cả' || t.level === level) && (!s || t.title.toLowerCase().includes(s) || t.summary.toLowerCase().includes(s)));
     return list.reduce<Record<string, GrammarTopic[]>>((acc, t) => {
       (acc[t.category] ??= []).push(t);
       return acc;
     }, {});
-  }, [search, level, GRAMMAR_TOPICS]);
+  }, [search, level, cat, GRAMMAR_TOPICS]);
 
   if (topic) return <TopicDetail topic={topic} GRAMMAR_TOPICS={GRAMMAR_TOPICS} />;
   if (slug && isLoading) return <p className="text-sm text-slate-500">Đang tải chủ điểm…</p>;
 
   const done = GRAMMAR_TOPICS.filter((t) => t.progress === 100).length;
+  const started = GRAMMAR_TOPICS.filter((t) => t.progress > 0 && t.progress < 100).length;
   const cats = Object.keys(grouped);
+  const shown = cats.reduce((n, c) => n + grouped[c].length, 0);
+  const firstTodo = GRAMMAR_TOPICS.find((t) => t.progress < 100);
 
   return (
     <div className="space-y-6">
       <PageHeader
+        crumbs={[{ label: 'Luyện bổ trợ', to: '/app/toeic-extras' }, { label: 'Luyện ngữ pháp' }]}
         title={
           <>
             Chủ điểm <span className="mark-teal mark">ngữ pháp</span>
           </>
         }
         icon={<GraduationCap />}
-        description={isLoading ? 'Đang tải chủ điểm…' : `Đã hoàn thành ${done}/${GRAMMAR_TOPICS.length} chủ điểm cốt lõi cho TOEIC & VSTEP.`}
+        description="Ngữ pháp cốt lõi cho TOEIC & VSTEP. Đọc tóm tắt, xem lỗi thường gặp rồi luyện câu có giải thích."
+        actions={
+          <>
+            {/* Nền trong suốt nhẹ, dùng được cả sáng lẫn tối (bg-white/70 cũ thành mảng xám sáng chói ở nền tối) */}
+            <div className="flex divide-x divide-slate-500/20 rounded-2xl border border-slate-500/20 bg-slate-500/10 px-1 py-2 mr-1">
+              {[
+                { v: `${done}/${GRAMMAR_TOPICS.length}`, l: 'Hoàn thành' },
+                { v: started, l: 'Đang học' },
+              ].map((x) => (
+                <div key={x.l} className="px-4">
+                  <p className="font-display text-xl font-extrabold text-slate-900 leading-none tabular-nums">{x.v}</p>
+                  <p className="text-[11px] text-slate-500 mt-1">{x.l}</p>
+                </div>
+              ))}
+            </div>
+            {firstTodo && (
+              <Button to={`/app/grammar/${firstTodo.slug}`} variant="gradient" rightIcon={<ChevronRight className="w-4 h-4" />}>
+                Học tiếp
+              </Button>
+            )}
+          </>
+        }
       />
-      <Card hard padding="sm" tone="cream" className="animate-fade-down">
-        <div className="flex flex-col md:flex-row md:items-center gap-3">
-          <div className="md:w-72">
-            <SearchInput inputSize="sm" placeholder="Tìm chủ điểm..." value={search} onChange={(e) => setSearch(e.target.value)} />
+
+      {/* Thanh lọc một khối: tab nhóm chủ điểm → tìm kiếm + trình độ */}
+      <Card padding="sm" className="animate-fade-down space-y-3">
+        <div className="flex gap-2 overflow-x-auto pb-1 -mx-1 px-1">
+          {[['Tất cả', GRAMMAR_TOPICS.length] as const, ...CATS].map(([c, n]) => (
+            <Chip key={c} active={cat === c} onClick={() => setCat(c)} className="shrink-0">
+              {c} <span className="opacity-60 ml-1">({n})</span>
+            </Chip>
+          ))}
+        </div>
+        <div className="flex flex-col md:flex-row md:items-center gap-3 border-t border-slate-900/5 pt-3">
+          <div className="md:w-80">
+            <SearchInput inputSize="sm" placeholder="Tìm chủ điểm, ví dụ: hiện tại đơn" value={search} onChange={(e) => setSearch(e.target.value)} />
           </div>
-          <div className="flex gap-2 flex-wrap">
+          <div className="flex gap-2 flex-wrap items-center">
+            <span className="text-xs font-semibold text-slate-500 mr-1">Trình độ:</span>
             {LEVELS.map((l) => (
               <Chip key={l} active={level === l} onClick={() => setLevel(l)}>
                 {l}
@@ -170,30 +213,31 @@ export const StudentGrammarPage: React.FC = () => {
           </div>
         </div>
       </Card>
+
+      <p className="text-sm text-slate-500">
+        <b className="text-slate-900">{isLoading ? '…' : shown}</b> chủ điểm
+      </p>
+
       {cats.length === 0 ? (
         <Card hard>
           <EmptyState icon={<GraduationCap />} title="Không có chủ điểm phù hợp" description="Thử từ khoá khác hoặc bỏ lọc trình độ." />
         </Card>
       ) : (
-        cats.map((cat, ci) => (
-          <section key={cat} className="grid grid-cols-1 lg:grid-cols-[220px_1fr] gap-4">
-            <div className="relative rounded-2xl overflow-hidden border-2 border-slate-900 shadow-hard h-[160px] lg:sticky lg:top-24 lg:self-start animate-fade-up" style={{ animationDelay: `${ci * 100}ms` }}>
-              <Img src={CAT_PHOTO[cat] ?? PHOTOS.books} alt={cat} wrapperClass="absolute inset-0" fallbackClass="bg-indigo-200" />
-              <div className="absolute inset-0 bg-slate-900/40" />
-              <div className="absolute inset-0 p-4 flex flex-col justify-end">
-                <h2 className="font-display text-xl font-extrabold text-white leading-tight">{cat}</h2>
-                <p className="text-xs text-amber-300 font-bold">{grouped[cat].length} chủ điểm</p>
-              </div>
+        cats.map((c, ci) => (
+          <section key={c} className="space-y-3">
+            <div className="flex items-center gap-3 border-b border-slate-900/10 pb-2">
+              <span className="w-9 h-9 rounded-xl overflow-hidden shrink-0">
+                <Img src={CAT_PHOTO[c] ?? PHOTOS.books} alt="" wrapperClass="h-full" fallbackClass="bg-indigo-200" />
+              </span>
+              <h2 className="font-display text-lg font-extrabold text-slate-900">{c}</h2>
+              <span className="text-xs font-semibold text-slate-500">{grouped[c].length} chủ điểm</span>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {grouped[cat].map((t, i) => (
-                <Link key={t.id} to={`/app/grammar/${t.slug}`} className="block animate-fade-up" style={{ animationDelay: `${ci * 100 + i * 60}ms` }}>
-                  <Card hard hover className="h-full">
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+              {grouped[c].map((t, i) => (
+                <Link key={t.id} to={`/app/grammar/${t.slug}`} className="block animate-fade-up" style={{ animationDelay: `${Math.min(ci * 60 + i * 40, 400)}ms` }}>
+                  <Card hard hover className="h-full flex flex-col">
                     <div className="flex items-start justify-between gap-3">
-                      <div className="min-w-0">
-                        <h3 className="font-display font-bold text-slate-900">{t.title}</h3>
-                        <p className="text-xs text-slate-600 mt-1 line-clamp-2 leading-relaxed">{t.summary}</p>
-                      </div>
+                      <h3 className="font-display font-bold text-slate-900 min-w-0">{t.title}</h3>
                       {t.progress === 100 ? (
                         <span className="w-7 h-7 rounded-full bg-emerald-400 border-2 border-slate-900 flex items-center justify-center shrink-0">
                           <CheckCircle2 className="w-4 h-4" />
@@ -204,6 +248,7 @@ export const StudentGrammarPage: React.FC = () => {
                         </Badge>
                       )}
                     </div>
+                    <p className="text-xs text-slate-600 mt-1 line-clamp-2 leading-relaxed flex-1">{t.summary}</p>
                     <div className="flex items-center gap-3 mt-4">
                       <ProgressBar value={t.progress} size="sm" tone={t.progress === 100 ? 'emerald' : t.progress > 0 ? 'indigo' : 'slate'} className="flex-1" />
                       <span className="text-[11px] font-bold text-slate-600 whitespace-nowrap text-right">{t.questionsCount ? `${t.questionsCount} câu` : 'Chưa có câu luyện'}</span>

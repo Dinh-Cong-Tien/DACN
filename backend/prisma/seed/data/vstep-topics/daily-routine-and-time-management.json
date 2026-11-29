@@ -1,0 +1,720 @@
+{
+ "topic": "Daily Routine & Time Management",
+ "slug": "daily-routine-and-time-management",
+ "isHot": false,
+ "image": "/img/words/daily-routine-and-time-management.webp",
+ "words": [
+  {
+   "vocabulary": "Efficient",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈfɪʃnt/",
+   "viWord": "hiệu quả",
+   "sentenceSample": "We need a more efficient way to manage our time.",
+   "viSentenceSample": "Chúng ta cần một cách hiệu quả hơn để quản lý thời gian."
+  },
+  {
+   "vocabulary": "Slot",
+   "typeOfWord": "n",
+   "transcribed": "/slɒt/",
+   "viWord": "khoảng thời gian",
+   "sentenceSample": "I have a free slot in my schedule at 3 PM.",
+   "viSentenceSample": "Tôi có một khoảng thời gian trống trong lịch trình lúc 3 giờ chiều."
+  },
+  {
+   "vocabulary": "Log",
+   "typeOfWord": "v",
+   "transcribed": "/lɒɡ/",
+   "viWord": "ghi chép lại",
+   "sentenceSample": "You should log your daily activities to see where your time goes.",
+   "viSentenceSample": "Bạn nên ghi chép lại các hoạt động hằng ngày để xem thời gian của mình trôi đi đâu."
+  },
+  {
+   "vocabulary": "Concentration",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒnsnˈtreɪʃn/",
+   "viWord": "sự tập trung",
+   "sentenceSample": "Loud noise can break your concentration during study hours.",
+   "viSentenceSample": "Tiếng ồn lớn có thể làm hỏng sự tập trung của bạn trong giờ học."
+  },
+  {
+   "vocabulary": "Eliminate",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈlɪmɪneɪt/",
+   "viWord": "loại bỏ",
+   "sentenceSample": "You should try to eliminate unnecessary tasks from your schedule.",
+   "viSentenceSample": "Bạn nên cố gắng loại bỏ các nhiệm vụ không cần thiết khỏi lịch trình của mình."
+  },
+  {
+   "vocabulary": "Sequence",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsiːkwəns/",
+   "viWord": "thứ tự",
+   "sentenceSample": "The sequence of tasks is important for the project's success.",
+   "viSentenceSample": "Thứ tự các nhiệm vụ rất quan trọng đối với sự thành công của dự án."
+  },
+  {
+   "vocabulary": "Peak",
+   "typeOfWord": "n",
+   "transcribed": "/piːk/",
+   "viWord": "cao điểm",
+   "sentenceSample": "I do my most important work during my peak energy hours.",
+   "viSentenceSample": "Tôi làm những công việc quan trọng nhất vào những giờ năng lượng cao điểm của mình."
+  },
+  {
+   "vocabulary": "Avoid",
+   "typeOfWord": "v",
+   "transcribed": "/əˈvɔɪd/",
+   "viWord": "tránh",
+   "sentenceSample": "You should avoid staying up late every night.",
+   "viSentenceSample": "Bạn nên tránh thức khuya mỗi đêm."
+  },
+  {
+   "vocabulary": "Incorporate",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈkɔːpəreɪt/",
+   "viWord": "kết hợp",
+   "sentenceSample": "You should incorporate physical activity into your daily life.",
+   "viSentenceSample": "Bạn nên kết hợp hoạt động thể chất vào cuộc sống hằng ngày của mình."
+  },
+  {
+   "vocabulary": "Overwhelmed",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌəʊvəˈwelmd/",
+   "viWord": "bị choáng ngợp",
+   "sentenceSample": "I felt overwhelmed by the amount of work I had to do.",
+   "viSentenceSample": "Tôi cảm thấy bị choáng ngợp bởi lượng công việc mà tôi phải làm."
+  },
+  {
+   "vocabulary": "Slot in",
+   "typeOfWord": "v",
+   "transcribed": "/slɒt ɪn/",
+   "viWord": "xếp vào",
+   "sentenceSample": "I'll try to slot in a meeting with you on Friday afternoon.",
+   "viSentenceSample": "Tôi sẽ cố gắng xếp vào một cuộc họp với bạn vào chiều thứ Sáu."
+  },
+  {
+   "vocabulary": "Productive habit",
+   "typeOfWord": "phrase",
+   "transcribed": "/prəˈdʌktɪv ˈhæbɪt/",
+   "viWord": "thói quen hiệu quả",
+   "sentenceSample": "Waking up early is a productive habit that many successful people share.",
+   "viSentenceSample": "Dậy sớm là một thói quen hiệu quả mà nhiều người thành công chia sẻ."
+  },
+  {
+   "vocabulary": "Productivity",
+   "typeOfWord": "n",
+   "transcribed": "/ˌprɒdʌkˈtɪvəti/",
+   "viWord": "năng suất lao động",
+   "sentenceSample": "Taking short breaks can actually increase your productivity.",
+   "viSentenceSample": "Nghỉ giải lao ngắn thực tế có thể làm tăng năng suất lao động của bạn."
+  },
+  {
+   "vocabulary": "Routine task",
+   "typeOfWord": "phrase",
+   "transcribed": "/ruːˈtiːn tɑːsk/",
+   "viWord": "công việc hằng ngày",
+   "sentenceSample": "Checking emails is a routine task that I do every morning.",
+   "viSentenceSample": "Kiểm tra email là một công việc hằng ngày mà tôi làm mỗi sáng."
+  },
+  {
+   "vocabulary": "Workload",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɜːkləʊd/",
+   "viWord": "khối lượng công việc",
+   "sentenceSample": "She is struggling with a heavy workload.",
+   "viSentenceSample": "Cô ấy đang gặp khó khăn với khối lượng công việc nặng nề."
+  },
+  {
+   "vocabulary": "Workplace",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɜːkpleɪs/",
+   "viWord": "nơi làm việc",
+   "sentenceSample": "Time management is a very important skill in the workplace.",
+   "viSentenceSample": "Quản lý thời gian là một kỹ năng rất quan trọng tại nơi làm việc."
+  },
+  {
+   "vocabulary": "Alarm clock",
+   "typeOfWord": "n",
+   "transcribed": "/əˈlɑːm klɒk/",
+   "viWord": "đồng hồ báo thức",
+   "sentenceSample": "My alarm clock goes off at 6:00 AM every morning.",
+   "viSentenceSample": "Đồng hồ báo thức của tôi reo vào lúc 6 giờ sáng mỗi ngày."
+  },
+  {
+   "vocabulary": "Balance",
+   "typeOfWord": "v",
+   "transcribed": "/ˈbæləns/",
+   "viWord": "cân bằng",
+   "sentenceSample": "It's hard to balance work and family life.",
+   "viSentenceSample": "Thật khó để cân bằng giữa công việc và cuộc sống gia đình."
+  },
+  {
+   "vocabulary": "Urgent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɜːdʒənt/",
+   "viWord": "khẩn cấp",
+   "sentenceSample": "I have an urgent message for the manager.",
+   "viSentenceSample": "Tôi có một tin nhắn khẩn cấp cho người quản lý."
+  },
+  {
+   "vocabulary": "Effective",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈfektɪv/",
+   "viWord": "có hiệu quả",
+   "sentenceSample": "Creating a list is an effective way to remember what to buy.",
+   "viSentenceSample": "Tạo một danh sách là một cách có hiệu quả để nhớ những gì cần mua."
+  },
+  {
+   "vocabulary": "Urgency",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɜːdʒənsi/",
+   "viWord": "sự khẩn cấp",
+   "sentenceSample": "There is a sense of urgency to finish the report before the weekend.",
+   "viSentenceSample": "Có một cảm giác khẩn cấp phải hoàn thành bản báo cáo trước cuối tuần."
+  },
+  {
+   "vocabulary": "Strict",
+   "typeOfWord": "adj",
+   "transcribed": "/strɪkt/",
+   "viWord": "nghiêm ngặt",
+   "sentenceSample": "My father is very strict about my bedtime.",
+   "viSentenceSample": "Bố tôi rất nghiêm ngặt về giờ đi ngủ của tôi."
+  },
+  {
+   "vocabulary": "Leisure time",
+   "typeOfWord": "n",
+   "transcribed": "/ˈleʒə(r) taɪm/",
+   "viWord": "thời gian rảnh rỗi",
+   "sentenceSample": "I like to go swimming in my leisure time.",
+   "viSentenceSample": "Tôi thích đi bơi vào thời gian rảnh rỗi của mình."
+  },
+  {
+   "vocabulary": "Distraction",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈstrækʃn/",
+   "viWord": "sự xao nhãng",
+   "sentenceSample": "I need a quiet place to study without any distraction.",
+   "viSentenceSample": "Tôi cần một nơi yên tĩnh để học mà không có bất kỳ sự xao nhãng nào."
+  },
+  {
+   "vocabulary": "Work-life balance",
+   "typeOfWord": "n",
+   "transcribed": "/wɜːk laɪf ˈbæləns/",
+   "viWord": "cân bằng công việc và cuộc sống",
+   "sentenceSample": "Maintaining a good work-life balance is essential for health.",
+   "viSentenceSample": "Duy trì sự cân bằng công việc và cuộc sống tốt là điều cần thiết cho sức khỏe."
+  },
+  {
+   "vocabulary": "Adjust",
+   "typeOfWord": "v",
+   "transcribed": "/əˈdʒʌst/",
+   "viWord": "điều chỉnh",
+   "sentenceSample": "You may need to adjust your schedule if something unexpected happens.",
+   "viSentenceSample": "Bạn có thể cần điều chỉnh lịch trình của mình nếu có điều gì đó bất ngờ xảy ra."
+  },
+  {
+   "vocabulary": "Establish",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈstæblɪʃ/",
+   "viWord": "thiết lập",
+   "sentenceSample": "It is helpful to establish a fixed time for morning exercise.",
+   "viSentenceSample": "Việc thiết lập một thời gian cố định cho việc tập thể dục buổi sáng là rất hữu ích."
+  },
+  {
+   "vocabulary": "Estimate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈestɪmeɪt/",
+   "viWord": "ước tính",
+   "sentenceSample": "Try to estimate how long each task will take.",
+   "viSentenceSample": "Hãy cố gắng ước tính mỗi nhiệm vụ sẽ mất bao lâu."
+  },
+  {
+   "vocabulary": "Inflexible",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪnˈfleksəbl/",
+   "viWord": "cứng nhắc",
+   "sentenceSample": "His routine is quite inflexible and he hates changes.",
+   "viSentenceSample": "Thói quen của anh ấy khá cứng nhắc và anh ấy ghét những sự thay đổi."
+  },
+  {
+   "vocabulary": "Time limit",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtaɪm lɪmɪt/",
+   "viWord": "giới hạn thời gian",
+   "sentenceSample": "There is a 30-minute time limit for the test.",
+   "viSentenceSample": "Có một giới hạn thời gian là 30 phút cho bài kiểm tra."
+  },
+  {
+   "vocabulary": "Organize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈɔːɡənaɪz/",
+   "viWord": "sắp xếp",
+   "sentenceSample": "She needs to organize her desk to work more efficiently.",
+   "viSentenceSample": "Cô ấy cần sắp xếp bàn làm việc để làm việc hiệu quả hơn."
+  },
+  {
+   "vocabulary": "Allocate resources",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈæləkeɪt rɪˈsɔːsɪz/",
+   "viWord": "phân bổ nguồn lực",
+   "sentenceSample": "The company needs to allocate resources wisely to save money.",
+   "viSentenceSample": "Công ty cần phân bổ nguồn lực một cách khôn ngoan để tiết kiệm tiền."
+  },
+  {
+   "vocabulary": "Schedule",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʃedjuːl/",
+   "viWord": "lịch trình",
+   "sentenceSample": "I have a very busy schedule this week.",
+   "viSentenceSample": "Tôi có một lịch trình rất bận rộn trong tuần này."
+  },
+  {
+   "vocabulary": "Time-consuming",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtaɪm kənsuːmɪŋ/",
+   "viWord": "tốn thời gian",
+   "sentenceSample": "Writing reports can be very time-consuming.",
+   "viSentenceSample": "Viết báo cáo có thể rất tốn thời gian."
+  },
+  {
+   "vocabulary": "Fulfill",
+   "typeOfWord": "v",
+   "transcribed": "/fʊlˈfɪl/",
+   "viWord": "hoàn thành",
+   "sentenceSample": "He managed to fulfill all his responsibilities by the end of the day.",
+   "viSentenceSample": "Anh ấy đã xoay xở để hoàn thành tất cả trách nhiệm của mình vào cuối ngày."
+  },
+  {
+   "vocabulary": "Nap",
+   "typeOfWord": "n",
+   "transcribed": "/næp/",
+   "viWord": "giấc ngủ ngắn",
+   "sentenceSample": "I usually take a short nap after lunch.",
+   "viSentenceSample": "Tôi thường có một giấc ngủ ngắn sau bữa trưa."
+  },
+  {
+   "vocabulary": "Burnout",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbɜːnaʊt/",
+   "viWord": "sự kiệt sức",
+   "sentenceSample": "Working too many hours without a break can lead to burnout.",
+   "viSentenceSample": "Làm việc quá nhiều giờ mà không nghỉ ngơi có thể dẫn đến sự kiệt sức."
+  },
+  {
+   "vocabulary": "Keep track of",
+   "typeOfWord": "phrase",
+   "transcribed": "/kiːp træk əv/",
+   "viWord": "theo dõi",
+   "sentenceSample": "It is difficult to keep track of all the changes in the schedule.",
+   "viSentenceSample": "Thật khó để theo dõi tất cả những thay đổi trong lịch trình."
+  },
+  {
+   "vocabulary": "Productive day",
+   "typeOfWord": "phrase",
+   "transcribed": "/prəˈdʌktɪv deɪ/",
+   "viWord": "ngày làm việc hiệu quả",
+   "sentenceSample": "I hope to have a very productive day tomorrow.",
+   "viSentenceSample": "Tôi hy vọng sẽ có một ngày làm việc hiệu quả vào ngày mai."
+  },
+  {
+   "vocabulary": "Take a nap",
+   "typeOfWord": "phrase",
+   "transcribed": "/teɪk ə næp/",
+   "viWord": "ngủ trưa",
+   "sentenceSample": "I feel much more energetic after I take a nap.",
+   "viSentenceSample": "Tôi cảm thấy tràn đầy năng lượng hơn sau khi ngủ trưa."
+  },
+  {
+   "vocabulary": "Stressful",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstresfl/",
+   "viWord": "căng thẳng",
+   "sentenceSample": "Moving to a new house can be very stressful.",
+   "viSentenceSample": "Chuyển đến một ngôi nhà mới có thể rất căng thẳng."
+  },
+  {
+   "vocabulary": "Priority",
+   "typeOfWord": "n",
+   "transcribed": "/praɪˈɒrəti/",
+   "viWord": "sự ưu tiên",
+   "sentenceSample": "Safety is our first priority.",
+   "viSentenceSample": "An toàn là sự ưu tiên hàng đầu của chúng tôi."
+  },
+  {
+   "vocabulary": "Track",
+   "typeOfWord": "v",
+   "transcribed": "/træk/",
+   "viWord": "theo dõi",
+   "sentenceSample": "I use an app to track how much time I spend on social media.",
+   "viSentenceSample": "Tôi sử dụng một ứng dụng để theo dõi tôi dành bao nhiêu thời gian cho mạng xã hội."
+  },
+  {
+   "vocabulary": "Procrastinate",
+   "typeOfWord": "v",
+   "transcribed": "/prəˈkræstɪneɪt/",
+   "viWord": "trì hoãn",
+   "sentenceSample": "Stop procrastinating and do your homework now.",
+   "viSentenceSample": "Đừng trì hoãn nữa và hãy làm bài tập về nhà ngay đi."
+  },
+  {
+   "vocabulary": "Regularly",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈreɡjələli/",
+   "viWord": "thường xuyên",
+   "sentenceSample": "She regularly updates her to-do list throughout the day.",
+   "viSentenceSample": "Cô ấy thường xuyên cập nhật danh sách việc cần làm của mình trong suốt cả ngày."
+  },
+  {
+   "vocabulary": "Punctual",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpʌŋktʃuəl/",
+   "viWord": "đúng giờ",
+   "sentenceSample": "It is important to be punctual for a job interview.",
+   "viSentenceSample": "Việc đúng giờ cho một buổi phỏng vấn xin việc là rất quan trọng."
+  },
+  {
+   "vocabulary": "Consistently",
+   "typeOfWord": "adv",
+   "transcribed": "/kənˈsɪstəntli/",
+   "viWord": "một cách kiên trì",
+   "sentenceSample": "You need to practice consistently to improve your English.",
+   "viSentenceSample": "Bạn cần luyện tập một cách kiên trì để cải thiện tiếng Anh của mình."
+  },
+  {
+   "vocabulary": "Peak performance",
+   "typeOfWord": "phrase",
+   "transcribed": "/piːk pəˈfɔːməns/",
+   "viWord": "hiệu suất tối đa",
+   "sentenceSample": "Getting enough sleep is necessary for peak performance.",
+   "viSentenceSample": "Ngủ đủ giấc là cần thiết để đạt được hiệu suất tối đa."
+  },
+  {
+   "vocabulary": "Delegate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdelɪɡeɪt/",
+   "viWord": "giao phó",
+   "sentenceSample": "A good manager knows how to delegate tasks to others.",
+   "viSentenceSample": "Một người quản lý giỏi biết cách giao phó nhiệm vụ cho người khác."
+  },
+  {
+   "vocabulary": "Simultaneously",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌsɪməlˈteɪniəsli/",
+   "viWord": "đồng thời",
+   "sentenceSample": "It's hard to listen to a podcast and write an essay simultaneously.",
+   "viSentenceSample": "Thật khó để vừa nghe podcast vừa viết tiểu luận cùng một lúc."
+  },
+  {
+   "vocabulary": "Take a break",
+   "typeOfWord": "phrase",
+   "transcribed": "/teɪk ə breɪk/",
+   "viWord": "nghỉ giải lao",
+   "sentenceSample": "Let's take a break for ten minutes.",
+   "viSentenceSample": "Hãy nghỉ giải lao trong mười phút."
+  },
+  {
+   "vocabulary": "Minimize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈmɪnɪmaɪz/",
+   "viWord": "giảm thiểu",
+   "sentenceSample": "You should minimize distractions by turning off your phone notifications.",
+   "viSentenceSample": "Bạn nên giảm thiểu sự xao nhãng bằng cách tắt thông báo điện thoại."
+  },
+  {
+   "vocabulary": "Allocate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈæləkeɪt/",
+   "viWord": "phân bổ",
+   "sentenceSample": "You should allocate more time for self-study.",
+   "viSentenceSample": "Bạn nên phân bổ nhiều thời gian hơn cho việc tự học."
+  },
+  {
+   "vocabulary": "Flexible",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfleksəbl/",
+   "viWord": "linh hoạt",
+   "sentenceSample": "I have a flexible working schedule.",
+   "viSentenceSample": "Tôi có một lịch trình làm việc linh hoạt."
+  },
+  {
+   "vocabulary": "Unproductive",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʌnprəˈdʌktɪv/",
+   "viWord": "không hiệu quả",
+   "sentenceSample": "Meetings without a clear agenda are often unproductive.",
+   "viSentenceSample": "Các cuộc họp mà không có chương trình nghị sự rõ ràng thường không hiệu quả."
+  },
+  {
+   "vocabulary": "Commute",
+   "typeOfWord": "v",
+   "transcribed": "/kəˈmjuːt/",
+   "viWord": "đi lại",
+   "sentenceSample": "He commutes to work by train every day.",
+   "viSentenceSample": "Anh ấy đi làm bằng tàu hỏa mỗi ngày."
+  },
+  {
+   "vocabulary": "Multitask",
+   "typeOfWord": "v",
+   "transcribed": "/ˌmʌltiˈtɑːsk/",
+   "viWord": "làm nhiều việc cùng lúc",
+   "sentenceSample": "It is often difficult to multitask effectively without losing focus.",
+   "viSentenceSample": "Thường rất khó để làm nhiều việc cùng lúc một cách hiệu quả mà không bị mất tập trung."
+  },
+  {
+   "vocabulary": "Allocate time",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈæləkeɪt taɪm/",
+   "viWord": "dành thời gian",
+   "sentenceSample": "It is wise to allocate time for unexpected events.",
+   "viSentenceSample": "Thật khôn ngoan khi dành thời gian cho những sự kiện bất ngờ."
+  },
+  {
+   "vocabulary": "Tackle",
+   "typeOfWord": "v",
+   "transcribed": "/ˈtækl/",
+   "viWord": "giải quyết",
+   "sentenceSample": "I always tackle the most difficult tasks first in the morning.",
+   "viSentenceSample": "Tôi luôn giải quyết những nhiệm vụ khó khăn nhất đầu tiên vào buổi sáng."
+  },
+  {
+   "vocabulary": "Efficiency",
+   "typeOfWord": "n",
+   "transcribed": "/ɪˈfɪʃnsi/",
+   "viWord": "hiệu suất",
+   "sentenceSample": "The new system was designed to improve efficiency in the office.",
+   "viSentenceSample": "Hệ thống mới được thiết kế để cải thiện hiệu suất trong văn phòng."
+  },
+  {
+   "vocabulary": "Concentrate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈkɒnsntreɪt/",
+   "viWord": "tập trung",
+   "sentenceSample": "I find it hard to concentrate when the music is too loud.",
+   "viSentenceSample": "Tôi thấy khó tập trung khi nhạc quá lớn."
+  },
+  {
+   "vocabulary": "Set a goal",
+   "typeOfWord": "phrase",
+   "transcribed": "/set ə ɡəʊl/",
+   "viWord": "đặt mục tiêu",
+   "sentenceSample": "It's helpful to set a goal for each day.",
+   "viSentenceSample": "Việc đặt mục tiêu cho mỗi ngày là rất hữu ích."
+  },
+  {
+   "vocabulary": "Efficiently",
+   "typeOfWord": "adv",
+   "transcribed": "/ɪˈfɪʃntli/",
+   "viWord": "một cách hiệu quả",
+   "sentenceSample": "She handles her tasks efficiently every day.",
+   "viSentenceSample": "Cô ấy xử lý các nhiệm vụ của mình một cách hiệu quả mỗi ngày."
+  },
+  {
+   "vocabulary": "Habit",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhæbɪt/",
+   "viWord": "thói quen",
+   "sentenceSample": "Reading books before bed is a good habit.",
+   "viSentenceSample": "Đọc sách trước khi ngủ là một thói quen tốt."
+  },
+  {
+   "vocabulary": "Sticking to",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈstɪkɪŋ tuː/",
+   "viWord": "tuân thủ theo",
+   "sentenceSample": "Sticking to a schedule helps you stay organized.",
+   "viSentenceSample": "Tuân thủ theo một lịch trình giúp bạn luôn ngăn nắp."
+  },
+  {
+   "vocabulary": "Overtime",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈəʊvətaɪm/",
+   "viWord": "làm thêm giờ",
+   "sentenceSample": "He had to work overtime to finish the project on time.",
+   "viSentenceSample": "Anh ấy đã phải làm thêm giờ để hoàn thành dự án đúng hạn."
+  },
+  {
+   "vocabulary": "Time frame",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtaɪm freɪm/",
+   "viWord": "khung thời gian",
+   "sentenceSample": "We need to complete the project within a specific time frame.",
+   "viSentenceSample": "Chúng ta cần hoàn thành dự án trong một khung thời gian cụ thể."
+  },
+  {
+   "vocabulary": "Commit",
+   "typeOfWord": "v",
+   "transcribed": "/kəˈmɪt/",
+   "viWord": "cam kết",
+   "sentenceSample": "You need to commit at least thirty minutes a day to learning English.",
+   "viSentenceSample": "Bạn cần cam kết dành ít nhất ba mươi phút mỗi ngày để học tiếng Anh."
+  },
+  {
+   "vocabulary": "On time",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɒn taɪm/",
+   "viWord": "đúng giờ",
+   "sentenceSample": "The train arrived exactly on time.",
+   "viSentenceSample": "Chuyến tàu đã đến chính xác đúng giờ."
+  },
+  {
+   "vocabulary": "Proactive",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌprəʊˈæktɪv/",
+   "viWord": "chủ động",
+   "sentenceSample": "Being proactive can help you avoid many time-related problems.",
+   "viSentenceSample": "Chủ động có thể giúp bạn tránh được nhiều vấn đề liên quan đến thời gian."
+  },
+  {
+   "vocabulary": "Reminder",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈmaɪndə(r)/",
+   "viWord": "lời nhắc nhở",
+   "sentenceSample": "I set a reminder on my phone for the meeting at 2 PM.",
+   "viSentenceSample": "Tôi đặt một lời nhắc nhở trên điện thoại cho cuộc họp lúc 2 giờ chiều."
+  },
+  {
+   "vocabulary": "Postpone",
+   "typeOfWord": "v",
+   "transcribed": "/pəˈspəʊn/",
+   "viWord": "hoãn lại",
+   "sentenceSample": "They had to postpone the meeting until next week.",
+   "viSentenceSample": "Họ đã phải hoãn lại cuộc họp cho đến tuần sau."
+  },
+  {
+   "vocabulary": "Deadline-driven",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdedlaɪn drɪvn/",
+   "viWord": "bị thúc ép bởi hạn chót",
+   "sentenceSample": "Some people are very deadline-driven and work best under pressure.",
+   "viSentenceSample": "Một số người rất bị thúc ép bởi hạn chót và làm việc tốt nhất dưới áp lực."
+  },
+  {
+   "vocabulary": "To-do list",
+   "typeOfWord": "n",
+   "transcribed": "/tə ˈduː lɪst/",
+   "viWord": "danh sách việc cần làm",
+   "sentenceSample": "I write a to-do list every morning.",
+   "viSentenceSample": "Tôi viết một danh sách việc cần làm mỗi sáng."
+  },
+  {
+   "vocabulary": "Manage",
+   "typeOfWord": "v",
+   "transcribed": "/ˈmænɪdʒ/",
+   "viWord": "quản lý",
+   "sentenceSample": "He finds it hard to manage his workload.",
+   "viSentenceSample": "Anh ấy thấy khó khăn trong việc quản lý khối lượng công việc của mình."
+  },
+  {
+   "vocabulary": "In advance",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪn ədˈvɑːns/",
+   "viWord": "trước",
+   "sentenceSample": "Please let me know in advance if you cannot come.",
+   "viSentenceSample": "Vui lòng cho tôi biết trước nếu bạn không thể đến."
+  },
+  {
+   "vocabulary": "Deadline",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdedlaɪn/",
+   "viWord": "hạn chót",
+   "sentenceSample": "We are working hard to meet the deadline.",
+   "viSentenceSample": "Chúng tôi đang làm việc chăm chỉ để kịp hạn chót."
+  },
+  {
+   "vocabulary": "Routine",
+   "typeOfWord": "n",
+   "transcribed": "/ruːˈtiːn/",
+   "viWord": "thói quen hằng ngày",
+   "sentenceSample": "Exercise is an important part of my daily routine.",
+   "viSentenceSample": "Tập thể dục là một phần quan trọng trong thói quen hằng ngày của tôi."
+  },
+  {
+   "vocabulary": "Prior",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpraɪə(r)/",
+   "viWord": "trước",
+   "sentenceSample": "I had no prior experience in managing large teams.",
+   "viSentenceSample": "Tôi không có kinh nghiệm trước đó trong việc quản lý các nhóm lớn."
+  },
+  {
+   "vocabulary": "Productive",
+   "typeOfWord": "adj",
+   "transcribed": "/prəˈdʌktɪv/",
+   "viWord": "năng suất",
+   "sentenceSample": "I am most productive in the early morning.",
+   "viSentenceSample": "Tôi làm việc năng suất nhất vào sáng sớm."
+  },
+  {
+   "vocabulary": "Household chore",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhaʊshəʊld tʃɔː(r)/",
+   "viWord": "việc nhà",
+   "sentenceSample": "Washing the dishes is my least favorite household chore.",
+   "viSentenceSample": "Rửa bát là việc nhà mà tôi ít thích nhất."
+  },
+  {
+   "vocabulary": "Disorganized",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪsˈɔːɡənaɪzd/",
+   "viWord": "vô tổ chức",
+   "sentenceSample": "She was so disorganized that she missed the flight.",
+   "viSentenceSample": "Cô ấy vô tổ chức đến mức cô ấy đã lỡ chuyến bay."
+  },
+  {
+   "vocabulary": "Pace",
+   "typeOfWord": "n",
+   "transcribed": "/peɪs/",
+   "viWord": "nhịp độ",
+   "sentenceSample": "He works at a very fast pace.",
+   "viSentenceSample": "Anh ấy làm việc với một nhịp độ rất nhanh."
+  },
+  {
+   "vocabulary": "Tight",
+   "typeOfWord": "adj",
+   "transcribed": "/taɪt/",
+   "viWord": "dày đặc",
+   "sentenceSample": "I have a very tight schedule today, so I can't meet you.",
+   "viSentenceSample": "Hôm nay tôi có một lịch trình rất dày đặc, nên tôi không thể gặp bạn."
+  },
+  {
+   "vocabulary": "Daily basis",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈdeɪli ˈbeɪsɪs/",
+   "viWord": "hằng ngày",
+   "sentenceSample": "You should practice your speaking skills on a daily basis.",
+   "viSentenceSample": "Bạn nên luyện tập kỹ năng nói của mình hằng ngày."
+  },
+  {
+   "vocabulary": "Strenuous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstrenjuəs/",
+   "viWord": "vất vả",
+   "sentenceSample": "Avoid strenuous exercise immediately after eating.",
+   "viSentenceSample": "Tránh tập thể dục vất vả ngay sau khi ăn."
+  },
+  {
+   "vocabulary": "Commitment",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈmɪtmənt/",
+   "viWord": "sự cam kết",
+   "sentenceSample": "Meeting the deadline requires a strong commitment from everyone.",
+   "viSentenceSample": "Việc kịp hạn chót đòi hỏi một sự cam kết mạnh mẽ từ mọi người."
+  },
+  {
+   "vocabulary": "Waste time",
+   "typeOfWord": "phrase",
+   "transcribed": "/weɪst taɪm/",
+   "viWord": "lãng phí thời gian",
+   "sentenceSample": "Don't waste time scrolling through social media.",
+   "viSentenceSample": "Đừng lãng phí thời gian lướt mạng xã hội."
+  },
+  {
+   "vocabulary": "Prioritize",
+   "typeOfWord": "v",
+   "transcribed": "/praɪˈɒrətaɪz/",
+   "viWord": "ưu tiên",
+   "sentenceSample": "You need to prioritize your tasks to finish on time.",
+   "viSentenceSample": "Bạn cần ưu tiên các nhiệm vụ của mình để hoàn thành đúng hạn."
+  }
+ ]
+}

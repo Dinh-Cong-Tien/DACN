@@ -1,0 +1,440 @@
+{
+ "topic": "Environment & Natural World",
+ "slug": "environment-and-natural-world",
+ "isHot": true,
+ "image": "/img/words/environment.webp",
+ "words": [
+  {
+   "vocabulary": "Carbon",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɑːrbən/",
+   "viWord": "Cacbon",
+   "sentenceSample": "Carbon emissions are increasing.",
+   "viSentenceSample": "Lượng phát thải cacbon đang tăng lên."
+  },
+  {
+   "vocabulary": "Disastrous",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪˈzɑːstrəs/",
+   "viWord": "Thảm họa",
+   "sentenceSample": "Pollution can have disastrous effects on ecosystems.",
+   "viSentenceSample": "Ô nhiễm có thể gây hậu quả thảm họa cho hệ sinh thái."
+  },
+  {
+   "vocabulary": "Minute",
+   "typeOfWord": "adj",
+   "transcribed": "/maɪˈnjuːt/",
+   "viWord": "Rất nhỏ",
+   "sentenceSample": "The water contains minute particles.",
+   "viSentenceSample": "Nước chứa các hạt cực nhỏ."
+  },
+  {
+   "vocabulary": "Cling",
+   "typeOfWord": "v",
+   "transcribed": "/klɪŋ/",
+   "viWord": "Bám chặt",
+   "sentenceSample": "Leaves cling to the branches.",
+   "viSentenceSample": "Lá bám chặt vào cành cây."
+  },
+  {
+   "vocabulary": "Dam",
+   "typeOfWord": "n",
+   "transcribed": "/dæm/",
+   "viWord": "Đập",
+   "sentenceSample": "The dam burst and the valley was flooded.",
+   "viSentenceSample": "Con đập bị vỡ và thung lũng bị ngập."
+  },
+  {
+   "vocabulary": "Nest",
+   "typeOfWord": "n",
+   "transcribed": "/nest/",
+   "viWord": "Tổ",
+   "sentenceSample": "The bird built a nest in the tree.",
+   "viSentenceSample": "Con chim làm tổ trên cây."
+  },
+  {
+   "vocabulary": "Drought",
+   "typeOfWord": "n",
+   "transcribed": "/draʊt/",
+   "viWord": "Hạn hán",
+   "sentenceSample": "Farmers suffered after two years of severe drought.",
+   "viSentenceSample": "Nông dân chịu thiệt hại sau hai năm hạn hán nghiêm trọng."
+  },
+  {
+   "vocabulary": "Advocate",
+   "typeOfWord": "n/v",
+   "transcribed": "/ˈædvəkət/",
+   "viWord": "Người ủng hộ/Ủng hộ",
+   "sentenceSample": "He is an advocate of renewable energy.",
+   "viSentenceSample": "Anh ấy là người ủng hộ năng lượng tái tạo."
+  },
+  {
+   "vocabulary": "Horn",
+   "typeOfWord": "n",
+   "transcribed": "/hɔːn/",
+   "viWord": "Sừng",
+   "sentenceSample": "The bull lowered its horns before attacking.",
+   "viSentenceSample": "Con bò đực hạ sừng xuống trước khi tấn công."
+  },
+  {
+   "vocabulary": "Awareness",
+   "typeOfWord": "n",
+   "transcribed": "/əˈweənəs/",
+   "viWord": "Nhận thức",
+   "sentenceSample": "We need to raise awareness about pollution.",
+   "viSentenceSample": "Chúng ta cần nâng cao nhận thức về ô nhiễm."
+  },
+  {
+   "vocabulary": "Conserve",
+   "typeOfWord": "v",
+   "transcribed": "/kənˈsɜːrv/",
+   "viWord": "Bảo tồn",
+   "sentenceSample": "We must conserve natural resources.",
+   "viSentenceSample": "Chúng ta phải bảo tồn tài nguyên thiên nhiên."
+  },
+  {
+   "vocabulary": "Echo",
+   "typeOfWord": "n/v",
+   "transcribed": "/ˈekoʊ/",
+   "viWord": "Tiếng vang",
+   "sentenceSample": "The call echoed off the cave walls.",
+   "viSentenceSample": "Tiếng gọi vang dội từ vách hang."
+  },
+  {
+   "vocabulary": "Harmony",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhɑːməni/",
+   "viWord": "Sự hài hòa",
+   "sentenceSample": "We must live in harmony with nature.",
+   "viSentenceSample": "Chúng ta phải sống hài hòa với thiên nhiên."
+  },
+  {
+   "vocabulary": "Activist",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæktɪvɪst/",
+   "viWord": "Nhà hoạt động",
+   "sentenceSample": "Environmental activists are marching for climate action.",
+   "viSentenceSample": "Các nhà hoạt động môi trường đang tuần hành vì hành động chống biến đổi khí hậu."
+  },
+  {
+   "vocabulary": "Designate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdezɪɡneɪt/",
+   "viWord": "Chỉ định",
+   "sentenceSample": "This area is a designated nature reserve.",
+   "viSentenceSample": "Khu vực này được chỉ định là khu bảo tồn thiên nhiên."
+  },
+  {
+   "vocabulary": "Destructive",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪˈstrʌktɪv/",
+   "viWord": "Mang tính phá hoại",
+   "sentenceSample": "Coal mining is environmentally destructive.",
+   "viSentenceSample": "Khai thác than gây hại môi trường."
+  },
+  {
+   "vocabulary": "Banner",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbænər/",
+   "viWord": "Biểu ngữ",
+   "sentenceSample": "Protesters carried a banner during the march.",
+   "viSentenceSample": "Người biểu tình mang biểu ngữ trong cuộc tuần hành."
+  },
+  {
+   "vocabulary": "Ash",
+   "typeOfWord": "n",
+   "transcribed": "/æʃ/",
+   "viWord": "Tro",
+   "sentenceSample": "Ash from the volcano covered the town.",
+   "viSentenceSample": "Tro từ núi lửa phủ kín thị trấn."
+  },
+  {
+   "vocabulary": "Ancestor",
+   "typeOfWord": "n",
+   "transcribed": "/ˈænsestər/",
+   "viWord": "Tổ tiên",
+   "sentenceSample": "This reptile was an ancestor of modern species.",
+   "viSentenceSample": "Loài bò sát này là tổ tiên của các loài hiện đại."
+  },
+  {
+   "vocabulary": "Minimize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈmɪnɪmaɪz/",
+   "viWord": "Giảm thiểu",
+   "sentenceSample": "We must minimize environmental damage.",
+   "viSentenceSample": "Chúng ta phải giảm thiểu thiệt hại môi trường."
+  },
+  {
+   "vocabulary": "Marine",
+   "typeOfWord": "adj",
+   "transcribed": "/məˈriːn/",
+   "viWord": "Thuộc biển",
+   "sentenceSample": "Marine animals are affected by pollution.",
+   "viSentenceSample": "Động vật biển bị ảnh hưởng bởi ô nhiễm."
+  },
+  {
+   "vocabulary": "Hidden",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈhɪdn/",
+   "viWord": "Ẩn/Khuất",
+   "sentenceSample": "Hidden dangers exist in deep oceans.",
+   "viSentenceSample": "Những nguy hiểm ẩn giấu tồn tại ở đại dương sâu."
+  },
+  {
+   "vocabulary": "Log",
+   "typeOfWord": "n/v",
+   "transcribed": "/lɒɡ/",
+   "viWord": "Khúc gỗ/ghi chép",
+   "sentenceSample": "The pilot logged 200 flight hours.",
+   "viSentenceSample": "Phi công đã ghi lại 200 giờ bay."
+  },
+  {
+   "vocabulary": "Litter",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɪtə(r)/",
+   "viWord": "Rác vụn",
+   "sentenceSample": "There are fines for dropping litter.",
+   "viSentenceSample": "Có tiền phạt cho việc xả rác bừa bãi."
+  },
+  {
+   "vocabulary": "Pond",
+   "typeOfWord": "n",
+   "transcribed": "/pɒnd/",
+   "viWord": "Ao",
+   "sentenceSample": "There are fish in the pond.",
+   "viSentenceSample": "Có cá trong ao."
+  },
+  {
+   "vocabulary": "Beast",
+   "typeOfWord": "n",
+   "transcribed": "/biːst/",
+   "viWord": "Thú vật",
+   "sentenceSample": "Wild beasts live in this forest.",
+   "viSentenceSample": "Thú hoang sống trong khu rừng này."
+  },
+  {
+   "vocabulary": "Greenhouse",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡriːnhaʊs/",
+   "viWord": "Nhà kính",
+   "sentenceSample": "She grows vegetables in a greenhouse.",
+   "viSentenceSample": "Cô ấy trồng rau trong nhà kính."
+  },
+  {
+   "vocabulary": "Forecast",
+   "typeOfWord": "n/v",
+   "transcribed": "/ˈfɔːrkæst/",
+   "viWord": "Dự báo",
+   "sentenceSample": "The forecast said there would be showers.",
+   "viSentenceSample": "Dự báo nói rằng sẽ có mưa rào."
+  },
+  {
+   "vocabulary": "Destruction",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈstrʌkʃən/",
+   "viWord": "Sự phá hủy",
+   "sentenceSample": "The destruction of the rainforests drives climate change.",
+   "viSentenceSample": "Sự phá hủy rừng mưa thúc đẩy biến đổi khí hậu."
+  },
+  {
+   "vocabulary": "Driving",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdraɪvɪŋ/",
+   "viWord": "Chủ đạo/Mạnh mẽ",
+   "sentenceSample": "Human activities are the main driving force of climate change.",
+   "viSentenceSample": "Hoạt động của con người là động lực chính của biến đổi khí hậu."
+  },
+  {
+   "vocabulary": "Discard",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈskɑːrd/",
+   "viWord": "Vứt bỏ",
+   "sentenceSample": "The grass was littered with discarded plastic bags.",
+   "viSentenceSample": "Cỏ bị rải đầy túi nhựa bị vứt bỏ."
+  },
+  {
+   "vocabulary": "Ecological",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌiːkəˈlɒdʒɪkl/",
+   "viWord": "Thuộc sinh thái",
+   "sentenceSample": "We must protect the ecological balance.",
+   "viSentenceSample": "Chúng ta phải bảo vệ sự cân bằng sinh thái."
+  },
+  {
+   "vocabulary": "Loom",
+   "typeOfWord": "v",
+   "transcribed": "/luːm/",
+   "viWord": "Hiện ra lờ mờ",
+   "sentenceSample": "Dark clouds loomed in the distance.",
+   "viSentenceSample": "Mây đen hiện ra lờ mờ ở phía xa."
+  },
+  {
+   "vocabulary": "Conservation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒnsəˈveɪʃən/",
+   "viWord": "Sự bảo tồn",
+   "sentenceSample": "Wildlife conservation is very important.",
+   "viSentenceSample": "Bảo tồn động vật hoang dã rất quan trọng."
+  },
+  {
+   "vocabulary": "Erupt",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈrʌpt/",
+   "viWord": "Phun trào",
+   "sentenceSample": "The volcano could erupt at any time.",
+   "viSentenceSample": "Núi lửa có thể phun trào bất cứ lúc nào."
+  },
+  {
+   "vocabulary": "Horizon",
+   "typeOfWord": "n",
+   "transcribed": "/həˈraɪzn/",
+   "viWord": "Chân trời",
+   "sentenceSample": "The sun disappeared below the horizon.",
+   "viSentenceSample": "Mặt trời biến mất dưới chân trời."
+  },
+  {
+   "vocabulary": "Emission",
+   "typeOfWord": "n",
+   "transcribed": "/ɪˈmɪʃən/",
+   "viWord": "Sự phát thải",
+   "sentenceSample": "We must reduce carbon emissions.",
+   "viSentenceSample": "Chúng ta phải giảm phát thải cacbon."
+  },
+  {
+   "vocabulary": "Dispose",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈspəʊz/",
+   "viWord": "Vứt bỏ",
+   "sentenceSample": "Plastic waste must be disposed of properly.",
+   "viSentenceSample": "Rác nhựa phải được xử lý đúng cách."
+  },
+  {
+   "vocabulary": "Abundance",
+   "typeOfWord": "n",
+   "transcribed": "/əˈbʌndəns/",
+   "viWord": "Sự phong phú",
+   "sentenceSample": "The rainforest has an abundance of wildlife.",
+   "viSentenceSample": "Rừng mưa có sự phong phú về động vật hoang dã."
+  },
+  {
+   "vocabulary": "Precede",
+   "typeOfWord": "v",
+   "transcribed": "/prɪˈsiːd/",
+   "viWord": "Đi trước",
+   "sentenceSample": "Rain often precedes storms.",
+   "viSentenceSample": "Mưa thường đến trước bão."
+  },
+  {
+   "vocabulary": "Disposal",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈspəʊzəl/",
+   "viWord": "Sự vứt bỏ",
+   "sentenceSample": "Waste must be taken to an approved disposal facility.",
+   "viSentenceSample": "Rác phải được đưa đến cơ sở xử lý được phê duyệt."
+  },
+  {
+   "vocabulary": "Breed",
+   "typeOfWord": "v/n",
+   "transcribed": "/briːd/",
+   "viWord": "Sinh sản/Giống",
+   "sentenceSample": "Many animals breed in spring.",
+   "viSentenceSample": "Nhiều loài động vật sinh sản vào mùa xuân."
+  },
+  {
+   "vocabulary": "Bug",
+   "typeOfWord": "n",
+   "transcribed": "/bʌɡ/",
+   "viWord": "Sâu bọ/Lỗi máy tính",
+   "sentenceSample": "There is a bug in the software.",
+   "viSentenceSample": "Có lỗi trong phần mềm."
+  },
+  {
+   "vocabulary": "Dump",
+   "typeOfWord": "v",
+   "transcribed": "/dʌmp/",
+   "viWord": "Đổ/Vứt bỏ",
+   "sentenceSample": "Toxic waste is being dumped at sea.",
+   "viSentenceSample": "Chất thải độc hại đang bị đổ xuống biển."
+  },
+  {
+   "vocabulary": "Habitat",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhæbɪtæt/",
+   "viWord": "Môi trường sống",
+   "sentenceSample": "The panda's natural habitat is the bamboo forest.",
+   "viSentenceSample": "Môi trường sống tự nhiên của gấu trúc là rừng tre."
+  },
+  {
+   "vocabulary": "Acid",
+   "typeOfWord": "n/adj",
+   "transcribed": "/ˈæsɪd/",
+   "viWord": "Axit/Có vị chua",
+   "sentenceSample": "Air pollution has resulted in acid rain.",
+   "viSentenceSample": "Ô nhiễm không khí đã dẫn đến mưa axit."
+  },
+  {
+   "vocabulary": "Monster",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɒnstə(r)/",
+   "viWord": "Quái vật",
+   "sentenceSample": "The story was about a sea monster.",
+   "viSentenceSample": "Câu chuyện nói về một con quái vật biển."
+  },
+  {
+   "vocabulary": "Bare",
+   "typeOfWord": "adj",
+   "transcribed": "/ber/",
+   "viWord": "Trần/Trọc",
+   "sentenceSample": "The land was bare after the fire.",
+   "viSentenceSample": "Mảnh đất trơ trụi sau vụ cháy."
+  },
+  {
+   "vocabulary": "Precedent",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpresɪdənt/",
+   "viWord": "Tiền lệ",
+   "sentenceSample": "This decision could set a dangerous precedent.",
+   "viSentenceSample": "Quyết định này có thể tạo ra tiền lệ nguy hiểm."
+  },
+  {
+   "vocabulary": "Diminish",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈmɪnɪʃ/",
+   "viWord": "Giảm bớt",
+   "sentenceSample": "The world's resources are rapidly diminishing.",
+   "viSentenceSample": "Tài nguyên thế giới đang giảm nhanh."
+  },
+  {
+   "vocabulary": "Exotic",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪɡˈzɒtɪk/",
+   "viWord": "Kỳ lạ",
+   "sentenceSample": "The park is full of exotic plants and animals.",
+   "viSentenceSample": "Công viên đầy các loài thực vật và động vật kỳ lạ."
+  },
+  {
+   "vocabulary": "Large-scale",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌlɑːdʒ ˈskeɪl/",
+   "viWord": "Quy mô lớn",
+   "sentenceSample": "They prepared for large-scale disasters.",
+   "viSentenceSample": "Họ chuẩn bị cho các thảm họa quy mô lớn."
+  },
+  {
+   "vocabulary": "Compound",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒmpaʊnd/",
+   "viWord": "Hợp chất",
+   "sentenceSample": "This plant compound is used in medicine.",
+   "viSentenceSample": "Hợp chất từ thực vật này được dùng trong y học."
+  },
+  {
+   "vocabulary": "Acre",
+   "typeOfWord": "n",
+   "transcribed": "/ˈeɪkər/",
+   "viWord": "Mẫu Anh",
+   "sentenceSample": "There are 3000 acres of parkland in this region.",
+   "viSentenceSample": "Có 3000 mẫu đất công viên trong khu vực này."
+  }
+ ]
+}

@@ -1,0 +1,642 @@
+{
+  "id": "exam-43",
+  "title": "Đề thi VLU 43",
+  "duration": 172,
+  "date": "2026-05-23",
+  "sections": [
+    {
+      "type": "listening",
+      "label": "Listening",
+      "timeLimit": 40,
+      "totalQuestions": 35,
+      "tasks": [
+        {
+          "id": "part1",
+          "descriptions": "<b>Mô tả:</b> có sách cô gái vừa đọc xong, nhạc cụ, 2 câu mục đích của cuộc hội thoại"
+        },
+        {
+          "id": "part2",
+          "descriptions": "<b>Mô tả:</b> có một cái là phỏng vấn blogger, có nhắc đến Sơn Tùng MTP"
+        },
+        {
+          "id": "part3",
+          "descriptions": "<b>Mô tả:</b> woman's sport, lễ hội helium"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Strawberry Bots: The Future of Fruit Harvesting",
+            "text": "<p>Strawberries are one of the most popular fruits in the world, but picking them is hard work. The berries are soft and easy to damage, so people usually pick them by hand, bending over for many hours each day. Many people also want fresh fruit all year, so farms must pick large amounts quickly. In many countries, farms now struggle to find enough workers during the harvest season, so engineers have built robots that can pick strawberries and may change the way we get our fruit.</p><p>Many strawberry robots look like small vehicles that drive slowly along the rows of plants. The robots have cameras that look at each berry, and a computer program decides whether the fruit is <strong>ripe</strong> by checking its colour. Some robots use two cameras to measure how far away each berry is. The program is trained with thousands of photographs that people have labelled, so it can tell the difference between a berry, a leaf, and a stalk even in bright sunlight. The robot does the work on its own computer, so a weak internet signal does not stop the picking.</p><p>When the robot finds a ripe berry, a thin arm moves towards it. At the end of the arm, two small fingers hold the fruit gently, and a tiny blade cuts the stalk. That is important because pulling a strawberry can damage the berry and the plant. After picking, the robot checks the fruit for problems such as marks or the wrong shape, and then puts it carefully into a box so that the berries stay fresh. One company says that its robot checks each berry for sixteen kinds of problem.</p><p>Farm owners say that robots could help farms that have a serious <strong>shortage</strong> of workers. In the United Kingdom, a report said that thousands of tonnes of berries were wasted in 2021 because there were not enough pickers. Robots do not get tired, so some of them can work at night for up to sixteen hours, and <strong>this</strong> helps farms to finish the harvest faster. However, robots are still slower than good human pickers, and a person can pick between fifteen and thirty kilograms of fruit in an hour.</p><p>At the moment, most robots are expensive, and farmers must be sure that the machines will save money. Experts think that in a few years a robot may cost about the same as human pickers, but they do not expect the machines to replace every worker. People will still be needed to repair the robots, to manage the farms, and to do jobs that machines cannot do well. Robots could also work on other crops, such as tomatoes and grapes, in the same way. In the end, the future of fruit picking will probably be a team of people and robots working together.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả cao trong phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và kết luận của bài để nắm bắt toàn cảnh: bài viết giới thiệu khó khăn khi hái dâu thủ công, giải pháp robot với công nghệ nhận diện màu sắc, cách hái cơ học, đồng thời phân tích những lợi ích (giải quyết thiếu nhân công, làm việc ban đêm) cũng như giới hạn của robot (giá đắt, chưa thể thay thế hoàn toàn con người). Do đó, ý chính và mục đích viết đều tập trung vào việc mô tả công nghệ robot hái dâu và vai trò thực tế của chúng trong nông nghiệp hiện đại, không chọn các đáp án suy diễn quá đà hoặc sai lệch nội dung.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7, R1Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để định vị thông tin trực diện:<ul><li>Với <b>R1Q2</b>, quét đoạn 2 tìm từ \"cameras\" và \"colour\" để nhận diện cách chương trình máy tính quyết định độ chín của quả (kiểm tra màu sắc).</li><li>Với <b>R1Q4</b>, quét đoạn 3 để tìm cơ chế cắt quả của cánh tay robot: bộ phận kẹp nhẹ hai ngón tay và dùng một lưỡi dao nhỏ cắt phần cuống (a tiny blade cuts through the stalk).</li><li>With <b>R1Q7</b>, quét đoạn 4 tìm từ khóa chỉ năng suất con người (\"fifteen and thirty kilograms\") để xác định khối lượng dâu một người thợ có thể hái trong một giờ.</li><li>Với <b>R1Q8</b> (câu hỏi Loại trừ NOT), đối soát từng ý trong đoạn 3: cánh tay di chuyển đến quả (có), hai ngón tay giữ nhẹ (có), kiểm tra 16 loại lỗi/vết xước (có), chi tiết xịt nước lên quả hoàn toàn không được nhắc đến.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"ripe\"</strong> ở đoạn 2 gắn liền với việc kiểm tra màu sắc để xác định quả đã sẵn sàng để thu hoạch và ăn được (ready to eat).</li><li>Với <b>R1Q5</b>, từ <strong>\"shortage\"</strong> ở đoạn 4 được đặt trong bối cảnh các trang trại ở nhiều nước chật vật không tìm đủ lao động trong mùa thu hoạch, đồng nghĩa với tình trạng thiếu hụt nhân công (too little).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Tập trung vào đại từ <strong>\"this\"</strong> ở đoạn 4. Áp dụng quy tắc đọc ngược câu liền kề: câu trước nêu việc robot không mệt mỏi và có thể làm việc ban đêm tới 16 giờ, điều này giúp các trang trại hoàn thành vụ thu hoạch nhanh hơn. Do đó, \"this\" quy chiếu đến việc robot làm việc xuyên đêm.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ đoạn 4 và đoạn 5. Mặc dù robot giúp giải quyết bài toán thiếu nhân công và làm việc không mệt mỏi, văn bản cũng chỉ ra robot vẫn chậm hơn người, chi phí đắt đỏ và kết luận rằng tương lai sẽ là sự kết hợp giữa con người và robot. Từ đó suy luận hợp lý rằng robot hỗ trợ đắc lực cho trang trại nhưng không thể thay thế hoàn toàn con người.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị từ khóa cụ thể như <b>Chi tiết</b> (R1Q2, R1Q4, R1Q7), <b>Từ vựng</b> (R1Q3, R1Q5) và <b>Quy chiếu</b> (R1Q6) trước để tích lũy dữ kiện. Sau đó, kết hợp toàn bộ bức tranh nội dung để xử lý các câu hỏi tổng hợp bao gồm <b>Ý chính</b> (R1Q1), <b>Loại trừ</b> (R1Q8), <b>Suy luận</b> (R1Q9) và <b>Mục đích tác giả</b> (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Robots that pick strawberries may help farms but cannot replace everyone",
+                "Strawberries have become too expensive for most families to buy",
+                "Farm workers in every country have refused to harvest fruit",
+                "Scientists have invented a machine that can grow berries overnight"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how does the program decide that a berry is ripe?</span>",
+              "options": [
+                "By measuring how warm each plant feels today",
+                "By asking a farmer to taste a sample",
+                "By listening for a special sound from plants",
+                "By examining the colour of every berry"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"ripe\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "very small",
+                "ready to eat",
+                "still green",
+                "too sweet"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, how does the robot cut the strawberry?</span>",
+              "options": [
+                "Strong magnets pull the fruit off the plant",
+                "Hot air blows the berry from above",
+                "A tiny blade cuts through the stalk",
+                "A wide net catches every falling berry"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"shortage\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "too many",
+                "fair prices",
+                "heavy rain",
+                "too little"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "Robots working at night",
+                "Farms finishing early",
+                "Pickers earning more",
+                "Batteries charging slowly"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, how much can a person pick in an hour?</span>",
+              "options": [
+                "Nearly two hundred kilograms of fruit every minute",
+                "Only three small baskets before they feel tired",
+                "Between fifteen and thirty kilograms of fruit",
+                "Roughly the same amount as the newest robot"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "A thin arm moves towards the ripe berry",
+                "The robot sprays water on every berry",
+                "Two small fingers hold the fruit very gently",
+                "The robot checks the fruit for small marks"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4 and 5 about strawberry robots?</span>",
+              "options": [
+                "Strawberries will soon become free for every family everywhere",
+                "Farmers no longer need any workers or any machines",
+                "Robots are cheaper and faster than every human picker",
+                "They may help farms, but people will still be needed"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To persuade readers to buy a strawberry robot for their gardens",
+                "To report that many farm workers lost their jobs last year",
+                "To describe how strawberry robots work and why they matter",
+                "To compare strawberries with many other fruits in different countries"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Why We Can't Focus Anymore",
+            "text": "<p>Few complaints are as common today as the feeling that our attention is slipping away. People start reading an article and drift to their phones after a paragraph, and they begin a task at work only to be pulled away by <strong>incessant</strong> notifications. Many finish their evenings wondering where the time went. The sense that concentration has become harder is widely shared, and researchers have begun to measure precisely what has changed.</p><p>The most cited evidence comes from the psychologist Gloria Mark, who has tracked how people use screens for two decades. In a study conducted in 2003, she found that people spent an average of about two and a half minutes on any single screen before switching to something else. In studies carried out between 2016 and 2020, that average had fallen to roughly 47 seconds. These figures come from observation studies, so they are averages and vary widely between individuals. Her work also suggests that recovering from an interruption can take a surprisingly long time, sometimes approaching half an hour.</p><p>Technology is an obvious suspect, and the design of modern devices certainly deserves some of the blame. Smartphones, introduced in 2007, put email, news, and social networks in every pocket, and many apps are designed to encourage <strong>compulsive</strong> checking through notifications, endless feeds, and rewards that arrive unpredictably. Because the rewards are unpredictable, each glance at the screen carries the small possibility of something new.</p><p>Yet technology alone does not fully explain the pattern that researchers have observed. Mark has reported that people interrupt themselves roughly half the time, often to check email, look something up, or visit social media, <strong>which</strong> suggests that the habit is as much internal as external. Curiosity, boredom, and the desire for social contact all play a part, and the structure of the internet makes it easy to wander since it links ideas by association.</p><p>The consequences of constant switching extend well beyond simple irritation or lost time. Frequent switching leaves people feeling more stressed and less able to think deeply, because each return to a task requires effort to reload what was being done. Over a day, those small costs accumulate into fatigue, errors, and a nagging sense of having been busy without achieving much.</p><p>Fortunately, attention is a skill that can be trained and protected with modest effort. Mark recommends setting clear goals and keeping them visible, scheduling demanding work for the part of the day when concentration is naturally strongest, and taking breaks before exhaustion sets in. Others suggest monotasking, turning off non-essential notifications, and creating quiet periods at work when no messages are sent. Short walks in nature and regular meditation have also been linked with lower stress and better focus.</p><p>None of this means that individuals alone can realistically solve the problem. Platforms that profit from engagement have little incentive to protect concentration, so many commentators argue that regulation and better design are needed alongside personal discipline. Still, the research offers a measured conclusion: our attention has not been permanently damaged, but it is being competed for as never before, and keeping hold of it increasingly requires deliberate choices.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả cao trong phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và phần kết luận để nắm bắt tổng quát: bài viết thảo luận về tình trạng suy giảm khả năng tập trung do công nghệ và thói quen cá nhân (thông báo liên tục, tự phân tâm), đồng thời đưa ra các giải pháp cải thiện. Do đó, đáp án đúng phải bao quát cả hai vế (nguyên nhân suy giảm sự chú ý và cách bảo vệ sự tập trung), không chọn các phương án cực đoan như từ bỏ hoàn toàn công nghệ hay đổ lỗi cho một yếu tố đơn lẻ.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7, R2Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện:<ul><li>Với <b>R2Q2</b>, quét đoạn 2 tìm nghiên cứu của Gloria Mark để thấy thời gian tập trung trên một màn hình giảm từ khoảng 150 giây xuống còn 47 giây.</li><li>Với <b>R2Q4</b>, quét đoạn 2 tìm từ khóa \"recovery\" hoặc \"interruption\" để xác định thời gian phục hồi sau khi bị ngắt quãng (gần 30 phút).</li><li>Với <b>R2Q7</b>, quét đoạn 6 tìm khuyến nghị của Mark (thiết lập mục tiêu rõ ràng và giữ chúng luôn hiển thị).</li><li>Với <b>R2Q8</b> (câu hỏi Loại trừ NOT), đối soát các giải pháp ở đoạn 6: lập kế hoạch cho giờ tập trung cao độ (có), tạo khoảng thời gian yên tĩnh (có), ra thiên nhiên giảm stress (có), trong khi việc xóa mọi tài khoản mạng xã hội trong nhiều năm hoàn toàn không được đề cập.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <strong>\"incessant\"</strong> ở đoạn 1 mô tả tiếng chuông thông báo và email vang lên không ngừng nghỉ trong môi trường làm việc hiện đại, đồng nghĩa với sự liên tục và không dứt (continuous and unending).</li><li>Với <b>R2Q5</b>, từ <strong>\"compulsive\"</strong> ở đoạn 3 mô tả thói quen kiểm tra điện thoại/màn hình mang tính tự phát, khó cưỡng lại (hard to resist).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung vào đại từ quan hệ <strong>\"which\"</strong> ở đầu câu trong đoạn 4. Đọc ngược lại câu trước để tìm hành động/sự việc làm chủ ngữ: câu trước nhắc đến việc chúng ta tự ngắt quãng bản thân ngay cả khi không có thông báo. Do đó, \"which\" quy chiếu thẳng đến hành động tự gây gián đoạn thường xuyên này.</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp thông tin từ các đoạn 3, 4 và 5 về nguyên nhân gây mất tập trung. Bài viết chỉ ra rằng sự phân tâm không chỉ đến từ thiết kế cá cám dỗ của thiết bị hay thông báo bên ngoài mà còn xuất phát từ chính thói quen tự chuyển hướng của người dùng, đi kèm với những cái giá đắt về năng suất và sự mệt mỏi. Từ đó suy luận rằng sự phân tâm là kết quả kết hợp từ cả thiết kế thiết bị lẫn thói quen cá nhân.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi có từ khóa rõ ràng như <b>Chi tiết</b> (R2Q2, R2Q4, R2Q7) và <b>Từ vựng</b> (R2Q3, R2Q5) để thu thập dữ kiện nền tảng. Tiếp theo, xử lý các câu <b>Quy chiếu</b> (R2Q6) và <b>Loại trừ</b> (R2Q8). Cuối cùng, dựa trên bức tranh toàn cảnh của bài để hoàn thành các câu hỏi đòi hỏi tư duy bao quát như <b>Ý chính</b> (R2Q1), <b>Suy luận</b> (R2Q9) và <b>Mục đích tác giả</b> (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Scientists agree that smartphones permanently damaged every adult brain since 2007",
+                "Workers should ignore email entirely because most messages are not useful",
+                "Attention is declining through habits and design, though people can protect it",
+                "Boredom is the only genuine cause of distraction in today's offices"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Mark's research find about average focus on a single screen?</span>",
+              "options": [
+                "It rose steadily from one minute to ten minutes",
+                "It dropped from roughly 150 seconds to 47",
+                "It stayed about the same across all twenty years",
+                "It was too small to measure with any equipment"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"incessant\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "occasional and brief",
+                "gentle and welcome",
+                "faint and far away",
+                "continuous and unending"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, how long can recovery from an interruption take?</span>",
+              "options": [
+                "Sometimes close to thirty whole minutes",
+                "Usually less than a second or two",
+                "Roughly three entire working days later",
+                "About ten seconds after each message"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"compulsive\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "calm and planned",
+                "slow and careful",
+                "hard to resist",
+                "rare and accidental"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"which\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "Researchers studying screen use",
+                "Interrupting ourselves frequently",
+                "Looking something up online",
+                "Studies of screen habits"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does Mark recommend?</span>",
+              "options": [
+                "Checking email constantly so that you remain alert",
+                "Working straight through the night without any breaks",
+                "Keeping every single notification switched on all day",
+                "Setting clear goals and keeping them visible"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Planning hard tasks for your most focused hours",
+                "Creating quiet periods when no messages are sent",
+                "Deleting every social account for several years",
+                "Spending time in nature to reduce stress levels"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 3, 4, and 5 about distraction?</span>",
+              "options": [
+                "It results from both device design and personal habits, with real costs",
+                "It is caused entirely by the notifications that nobody can control",
+                "It affects only children, since adults developed strong concentration long ago",
+                "It disappears entirely once people stop using screens for a day"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade readers to delete every app from their phones immediately",
+                "To explore why people struggle to concentrate and what helps",
+                "To report how many hours people spend watching television each week",
+                "To criticise teachers for failing to keep their students focused"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The 15th-Century Court Life in Italy and France",
+            "text": "<p>By the fifteenth century, the courts of Italy and France had become stages for displaying power. Rulers surrounded themselves with artists, scholars, musicians, and soldiers, partly for pleasure and partly because a crowded, <strong>opulent</strong> household proclaimed authority to rivals and subjects alike. Yet the two regions developed noticeably different styles of court life, and comparing them reveals how geography and politics shaped etiquette.</p><p>Daily routine in an Italian court was shaped by ceremony as much as by government. <strong>[1]</strong> This emphasis on ritual reached its peak at banquets, where guests might enjoy elaborate sugar sculptures, music between courses, and costumed performers arriving on moving platforms. <strong>[2]</strong> Visiting ambassadors, accordingly, studied the guest lists and decorations as closely as the menus. <strong>[3]</strong> Their reports to home governments could influence alliances, marriages, and trade agreements for years afterwards. <strong>[4]</strong> Such influence helped explain why even small courts spent sums that appear disproportionate to their revenues.</p><p>Italian courts usually stood in compact city-states, so rulers lived close to merchants and craftsmen. Urbino under Federico da Montefeltro, Mantua under the Gonzaga family, and Ferrara under the Este family became famous for patronising painters, architects, and humanist scholars who studied classical texts. Education formed part of this world, and young nobles were expected to combine skill in arms with Latin, music, and conversation.</p><p>French royal courts, by contrast, were often itinerant, moving between castles in the Loire Valley, Paris, and the surrounding countryside with hundreds of servants and officials following behind. Because the household travelled, ceremonies often took place in temporary halls, which made portable tapestries and furnishings especially valuable. The Dukes of Burgundy, meanwhile, set standards of ceremony that many French nobles admired. French courtiers competed for royal favour through military service, family connections, and loyalty, since proximity to the king often determined access to pensions and offices.</p><p>Charles VIII's expedition to Italy in 1494 exposed French nobles and soldiers, many of <strong>whom</strong> had never seen such cities, to Italian palaces, gardens, and classical art. Several are said to have returned with artists, craftsmen, and ideas that gradually altered French architecture and ornament. Historians generally caution, however, that French taste had also been changing before the invasion, so the Italian contribution should not be treated as a sudden revolution.</p><p>Women also shaped court culture, though their influence depended on rank and marriage. Isabella d'Este, who married into the Gonzaga family in 1490, collected antiques and paintings and corresponded with leading artists, while Anne of Brittany is often credited with enlarging the queen's household of noblewomen. Their patronage usually operated through persuasion and example rather than formal office, but it could still affect which artists and writers succeeded.</p><p>Court life in fifteenth-century Italy and France was therefore less frivolous than its glittering surface suggests. Even the most <strong>ostentatious</strong> festival, dress, or building could serve as a calculated message to allies, rivals, and subjects, and it shaped reputations in an age without newspapers. Understanding that logic helps modern readers see why rulers with limited funds still invested so heavily in spectacle, patronage, and ceremony.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả cao trong phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu đoạn 1 và đoạn kết luận để nắm bắt toàn cảnh: bài viết chỉ ra các triều đình Ý và Pháp không chỉ giải trí xa hoa mà xem sự trưng bày quyền lực, nghệ thuật và nghi lễ là công cụ chính trị chiến lược. Do đó, đáp án đúng phải phản ánh đúng bản chất chính trị của sự trưng bày và bảo trợ, tránh các suy diễn sai lệch hay cực đoan.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R3Q2</b>, quét đoạn 2 để thấy các buổi tiệc tùng xa hoa giúp các nhà cai trị thể hiện sự giàu có mà các đối thủ khó lòng sánh kịp.</li><li>Với <b>R3Q5</b>, quét đoạn 3 để xác định yêu cầu đối với các nhà quý tộc trẻ: kết hợp kỹ năng quân sự cùng với tiếng Latinh, âm nhạc và nghệ thuật đối thoại lịch sự.</li><li>Với <b>R3Q8</b> (câu hỏi Loại trừ NOT), đối soát các thông tin ở đoạn 4: việc triều đình di chuyển giữa các lâu đài (có), sự ngưỡng mộ nghi lễ Burgundy (có), sự thân cận với nhà vua ảnh hưởng đến trợ cấp (có), trong khi việc triều thần bầu cử nhà vua bằng phiếu phổ thông hoàn toàn không xuất hiện.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <strong>\"opulent\"</strong> ở đoạn 1 mô tả hộ gia đình hoàng gia đông đúc, giàu có và quyền lực, mang nghĩa lộng lẫy và đắt đỏ (splendid and costly).</li><li>Với <b>R3Q7</b>, từ <strong>\"ostentatious\"</strong> ở đoạn 7 dùng để chỉ các lễ hội, trang phục hay công trình mang tính trưng bày rầm rộ, phô trương và hào nhoáng (showy and extravagant).</li></ul></li><li><b>Dạng câu hỏi Chèn câu (Sentence Insertion - R3Q4):</b> Phân tích vị trí các ô trống <b>[1]</b>, <b>[2]</b>, <b>[3]</b>, <b>[4]</b> trong đoạn 2. Câu cần chèn: <i>'Such lavish display was never mere entertainment, since it advertised wealth that rival rulers could not easily match.'</i> Cụm từ liên kết <b>\"Such lavish display\"</b> quy chiếu trực tiếp đến các buổi tiệc tùng xa hoa và nghi lễ được miêu tả ngay trước ô <b>[2]</b> (nói về yến tiệc, điêu khắc đường, nghệ sĩ biểu diễn), đồng thời giải thích tại sao các đại sứ lại phải chú ý quan sát kỹ lưỡng để báo cáo về triều đình nhà. Do đó, vị trí phù hợp nhất là <b>[2]</b>.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Tập trung vào đại từ <strong>\"whom\"</strong> trong cấu trúc <i>\"many of whom\"</i> ở đoạn 5. Đọc ngược lại danh từ chỉ người đứng trước nó trong mệnh đề: câu nhắc đến các nhà quý tộc và binh lính Pháp tham gia cuộc viễn chinh của Charles VIII năm 1494. Do đó, \"whom\" quy chiếu thẳng đến nhóm quý tộc và binh lính Pháp.</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 4, 5 và 6 về văn hóa cung đình Pháp. Bài viết chỉ ra rằng văn hóa này chịu ảnh hưởng từ các truyền thống bản địa (như di sản Burgundy) kết hợp với những tiếp xúc từ chuyến viễn chinh Ý, chứ không phải là sự sao chép đột ngột hoàn toàn. Từ đó suy luận đúng là văn hóa cung đình Pháp phát triển qua cả truyền thống địa phương lẫn sự giao thoa với Ý.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị từ khóa và ngữ nghĩa như <b>Chi tiết</b> (R3Q2, R3Q5, R3Q8), <b>Từ vựng</b> (R3Q3, R3Q7), <b>Quy chiếu</b> (R3Q6) và <b>Chèn câu</b> (R3Q4) để củng cố dữ kiện. Sau đó, kết hợp toàn bộ bối cảnh thông tin để hoàn thành các câu hỏi mang tính tổng hợp cao gồm <b>Ý chính</b> (R3Q1), <b>Suy luận</b> (R3Q9) và <b>Mục đích tác giả</b> (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "French kings copied every Italian custom after 1494 and abandoned older traditions",
+                "Court life was private entertainment with little connection to politics or power",
+                "Courts in Italy and France used lavish display and patronage as political tools",
+                "Women controlled the daily government of every court in fifteenth-century Europe"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did elaborate banquets help rulers to do?</span>",
+              "options": [
+                "Show wealth that rival rulers could hardly equal",
+                "Raise taxes from nearby merchants before the next war",
+                "Train young nobles in Latin and classical philosophy daily",
+                "Persuade foreign ambassadors to leave the city before winter began"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"opulent\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "plain and cheap",
+                "noisy and unsafe",
+                "quiet and private",
+                "splendid and costly"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such lavish display was never mere entertainment, since it advertised wealth that rival rulers could not easily match.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what were young nobles expected to learn?</span>",
+              "options": [
+                "Military skills alongside Latin, music, and polite conversation",
+                "How to farm land and speak Greek fluently",
+                "Trading rules so that they could manage workshop accounts",
+                "Silence in front of every foreign ambassador"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whom\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Italian palace builders",
+                "Dukes of Burgundy",
+                "French nobles and soldiers",
+                "Merchants from Florence"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"ostentatious\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "modest and plain",
+                "showy and extravagant",
+                "ancient and fragile",
+                "secret and silent"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "The court often moved between several castles and cities",
+                "Burgundian ceremony was admired by many French nobles",
+                "Closeness to the king affected access to pensions",
+                "Courtiers elected the king by public vote"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4, 5, and 6 about French court culture?</span>",
+              "options": [
+                "It developed through local traditions and Italian contact, not through sudden imitation alone",
+                "It stayed completely isolated from Italian art until the sixteenth century",
+                "It excluded women entirely because queens had no household or influence",
+                "It depended solely on Burgundian rulers who controlled every French castle"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To argue that French kings were weaker than Italian dukes",
+                "To advise modern historians how to study fifteenth-century paintings and sculpture",
+                "To explain how Italian and French courts used display politically",
+                "To list the foods that were served at banquets"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "A Beginner's Guide to Reading Music",
+            "text": "<p>To an untrained eye, printed music can look like a puzzle in a foreign alphabet. Rows of dots, lines, and curious symbols appear <strong>daunting</strong>, and many beginners assume that reading music requires a special talent. In fact, the system is a logical code with a small number of rules, and many people can learn its essentials in a few weeks of regular practice.</p><p>The foundation of written music is the staff, a set of five lines and four spaces. Each line or space represents a different pitch, named after the first seven letters of the alphabet, and notes placed higher on the staff sound higher. A symbol at the beginning, called a clef, fixes which letter belongs to which line. The treble clef is normally used for higher sounds, such as a pianist's right hand, whereas the bass clef is used for lower ones.</p><p>Pitch tells you which note to play, but rhythm tells you when and how long. Note shapes indicate duration: a whole note lasts four beats in common time, a half note lasts two, and a quarter note lasts one. Each shorter value halves the previous one, so eighth notes, which are joined by a bar across their stems, move twice as fast as quarter notes. The numbers at the start of a piece, known as the time signature, show how many beats fill each bar and which note value counts as one beat.</p><p>Silence is notated as carefully as sound. Rests have their own symbols and tell the player to stay silent for a set number of beats. Composers also add instructions about volume and speed, and many of these terms are Italian, largely because Italian musicians and publishers were highly influential when the conventions developed. For example, piano means soft, forte means loud, allegro suggests a lively pace, and adagio calls for a slow, relaxed one.</p><p>Beyond the basic staff, a small group of symbols changes the pitch of notes. <strong>[1]</strong> These symbols are called accidentals: a sharp raises a note by one semitone, a flat lowers it by the same amount, and a natural cancels either. <strong>[2]</strong> Their effect normally lasts until the end of the bar, after which the original pitch returns. <strong>[3]</strong> Repeating them in every bar would, however, clutter the page whenever a piece stays in one key for a long time. <strong>[4]</strong> Since the signature appears at the start, readers learn to check it before playing the first note.</p><p>Much of this system can be traced to Guido of Arezzo, an Italian monk <strong>whose</strong> teaching methods are often credited with popularising an early version of the staff in the eleventh century. His system of naming notes with syllables, later adapted into do-re-mi, helped singers learn new melodies. Printing, which spread through Europe in the fifteenth century, gradually made standardised notation affordable, so players in different countries could read the same pages.</p><p>Learning to read music is easier when practice is regular and gradual. Beginners are usually advised to start with simple melodies, naming each note aloud and clapping the rhythm before touching an instrument. Scales are another useful tool, since playing them repeatedly builds familiarity with patterns that appear in countless pieces. Progress rarely feels fast, yet becoming <strong>proficient</strong> at sight-reading, the skill of playing an unfamiliar piece almost immediately, is mostly a matter of consistent and patient exposure. With patience, the page of dots and lines gradually becomes a language that many people can read almost as naturally as ordinary text.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả cao trong phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc mở đầu và kết luận của bài để nắm bắt tinh thần chung: bài viết nhấn mạnh rằng hệ thống ký hiệu âm nhạc thoạt nhìn có vẻ phức tạp nhưng thực chất là một hệ thống logic được phát triển qua nhiều thế kỷ, giúp người học có thể từng bước tiếp cận và thành thạo. Do đó, đáp án đúng phải khẳng định tính logic và khả năng học hỏi từng bước của ký hiệu âm nhạc, tránh các định kiến cực đoan.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R4Q2</b>, quét đoạn 2 tìm từ \"clef\" để xác định chức năng gán tên các nốt nhạc lên dòng kẻ (assigns letter names to the lines).</li><li>Với <b>R4Q5</b>, quét đoạn 3 tìm từ khóa \"time signature\" để nhận diện chỉ số nhịp quy định số phách trong mỗi ô nhịp (the number of beats in each bar).</li><li>Với <b>R4Q8</b> (câu hỏi Loại trừ NOT), đối soát thông tin ở đoạn 4: dấu lặng (có), thuật ngữ ý nghĩa âm lượng tiếng Ý (có), thuật ngữ tốc độ nhanh chậm (có), trong khi quy tắc lên dây đàn violin hoàn toàn không được đề cập.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <strong>\"daunting\"</strong> ở đoạn 1 mô tả cảm giác ban đầu khi đối mặt với một bản nhạc chi chít ký hiệu, mang sắc thái làm chùn bước, đáng sợ hoặc gây lo lắng, đồng nghĩa với sự đe dọa, khó khăn (intimidating).</li><li>With <b>R4Q7</b>, từ <strong>\"proficient\"</strong> ở đoạn 7 chỉ những người chơi đàn luyện tập đều đặn và trở nên thành thạo, giỏi giang (highly skilled).</li></ul></li><li><b>Dạng câu hỏi Chèn câu (Sentence Insertion - R4Q4):</b> Phân tích vị trí các ô trống <b>[1]</b>, <b>[2]</b>, <b>[3]</b>, <b>[4]</b> trong bài. Câu cần chèn: <i>'A key signature solves this problem by placing the necessary sharps or flats once at the start of each line.'</i> Cụm từ <b>\"solves this problem\"</b> ngụ ý rằng câu trước đó phải nêu ra một vấn đề bất tiện (ví dụ như việc phải viết lặp lại các dấu thăng/giáng ở mỗi nốt). Vị trí <b>[4]</b> nằm ngay sau khi bài viết thảo luận về cách hệ thống hóa các dấu hóa đầu dòng để giải quyết sự rườm rà này. Do đó, điểm <b>[4]</b> là vị trí chính xác.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Tập trung vào đại từ sở hữu <strong>\"whose\"</strong> ở đoạn 6. Đọc ngược lại danh từ chỉ người đứng trước nó: đoạn văn nhắc đến nhà lý thuyết âm nhạc <b>Guido of Arezzo</b> (người phát minh ra hệ thống xướng âm và dòng kẻ sớm). Do đó, \"whose\" quy chiếu về Guido of Arezzo.</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 về quá trình học đọc nhạc. Các quy ước này đã tiến hóa qua nhiều thế kỷ và với sự thực hành đều đặn, người học hoàn toàn có thể nắm bắt chúng một cách dễ dàng (regular practice makes them quite manageable). Từ đó suy luận ra rằng hệ thống ký hiệu trải qua quá trình phát triển lâu dài và có thể quản lý, học tập được thông qua thực hành.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị thông tin trực diện như <b>Chi tiết</b> (R4Q2, R4Q5, R4Q8), <b>Từ vựng</b> (R4Q3, R4Q7), <b>Chèn câu</b> (R4Q4) và <b>Quy chiếu</b> (R4Q6). Sau đó, tổng hợp lại cấu trúc logic của bài để làm các câu hỏi đòi hỏi tư duy khái quát như <b>Ý chính</b> (R4Q1), <b>Suy luận</b> (R4Q9) và <b>Mục đích tác giả</b> (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Music notation is a logical system that beginners can learn step by step",
+                "Only trained pianists can understand the symbols printed on musical scores",
+                "Italian monks invented every musical symbol that modern composers still use",
+                "Rhythm matters far less than pitch when learning to read music"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does a clef do?</span>",
+              "options": [
+                "It tells the player how loudly to perform",
+                "It shows how many beats fill each bar",
+                "It assigns letter names to the lines",
+                "It marks silent moments between the written notes"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"daunting\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "amusing",
+                "intimidating",
+                "inspiring",
+                "irrelevant"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'A key signature solves this problem by placing the necessary sharps or flats once at the start of each line.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the time signature show?</span>",
+              "options": [
+                "The volume at which each phrase is played",
+                "The pitch of the first written note",
+                "The number of beats in each bar",
+                "Which clef the player should use"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whose\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "Guido of Arezzo",
+                "A choir of singers",
+                "The staff itself",
+                "Italian publishers"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"proficient\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "reluctant",
+                "easily distracted",
+                "strictly formal",
+                "highly skilled"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Rests showing how long a player should stay silent",
+                "Rules for tuning a violin before playing",
+                "Italian terms describing the volume of the sound",
+                "Words indicating whether a passage should be fast"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about learning to read music?</span>",
+              "options": [
+                "The notation was invented recently, so nobody can read old printed scores",
+                "Sight-reading is impossible without a formal teacher sitting in the room",
+                "The conventions evolved over many centuries, and regular practice makes them quite manageable",
+                "Accidentals and key signatures make written music harder than spoken language"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To introduce the basic elements of reading music for beginners",
+                "To argue that professional musicians should abandon written notation entirely",
+                "To compare Italian and French approaches to teaching young choir singers",
+                "To review recent changes in modern piano manufacturing methods"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your English friend, Alex.</p> He is planning to visit Scotland this summer and wants to know your opinion and advice about the trip.",
+          "content": "<p class='mb-1'>I am thinking about going to Scotland this summer holiday because I heard that it is a beautiful country with amazing landscapes and interesting culture.</p><ul><li>Tell Alex what you know about Scotland and the places he should visit.</li><li>Suggest some activities he can do during the summer.</li><li>Give him some advice about preparing for the trip.</li></ul>",
+          "description": "Write an email responding to Alex. You should write at least 120 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (email thân mật gửi bạn bè). Giọng văn cần tự nhiên, gần gũi và thân thiện.</li><li>Đề bài yêu cầu trả lời đủ 3 nội dung: giới thiệu Scotland, gợi ý hoạt động mùa hè và đưa lời khuyên chuẩn bị chuyến đi.</li><li>Bạn nên viết khoảng 140–170 từ để có đủ ý và phát triển nội dung hợp lý.</li><li>Không cần sử dụng ngôn ngữ quá học thuật hoặc quá trang trọng như thư công việc.</li><li>Cần chú ý dùng thì hiện tại đơn để nói thông tin chung và tương lai hoặc should để đưa lời khuyên.</li><li>Hãy trả lời trực tiếp từng bullet point để tránh bị thiếu ý.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Alex,</li><li><strong>Opening:</strong> Cảm ơn thư và dẫn vào chủ đề. Ví dụ: I was happy to hear that you are planning to visit Scotland this summer.</li><li><strong>Body paragraph 1:</strong> Giới thiệu các địa điểm nổi tiếng. Ví dụ: You should definitely visit Edinburgh and the Highlands because they are very beautiful.</li><li><strong>Body paragraph 2:</strong> Gợi ý hoạt động mùa hè. Ví dụ: You can go hiking, visit castles or join local festivals.</li><li><strong>Body paragraph 3:</strong> Đưa lời khuyên chuẩn bị chuyến đi. Ví dụ: You should bring warm clothes because the weather can change quickly.</li><li><strong>Closing:</strong> Kết thúc tự nhiên. Ví dụ: I hope you will have an unforgettable trip to Scotland.</li><li><strong>Sign-off:</strong> Có thể dùng: Best wishes, Take care, hoặc See you soon.</li><li>Mỗi đoạn nên có 2–3 câu để bài viết rõ ràng và logic.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng cấu trúc lời khuyên như “should”, “had better”, hoặc “don’t forget to”.</li><li>Dùng thì Hiện tại đơn để nói sự thật chung về Scotland.</li><li>Tránh lặp lại quá nhiều từ như “beautiful” hoặc “trip”.</li><li>Sử dụng thêm ví dụ cụ thể để bài viết sinh động hơn.</li><li>Kết hợp các từ nối để bài email mạch lạc hơn.</li><li>Ưu tiên viết câu rõ ràng, đúng ngữ pháp hơn là cố dùng cấu trúc quá khó.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Historic castle:</strong> Lâu đài cổ kính</li><li><strong>Mountain landscape:</strong> Phong cảnh núi non</li><li><strong>Local festival:</strong> Lễ hội địa phương</li><li><strong>Traditional culture:</strong> Văn hóa truyền thống</li><li><strong>Outdoor activities:</strong> Hoạt động ngoài trời</li><li><strong>Tourist attraction:</strong> Điểm thu hút du khách</li><li><strong>Changeable weather:</strong> Thời tiết thay đổi thất thường</li><li><strong>Summer vacation:</strong> Kỳ nghỉ mùa hè</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>Besides:</strong> Bên cạnh đó</li><li><strong>Moreover:</strong> Hơn nữa</li><li><strong>For example:</strong> Ví dụ</li><li><strong>Finally:</strong> Cuối cùng</li><li><strong>As a result:</strong> Kết quả là</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I am sure you will enjoy it.</strong> Mình chắc rằng bạn sẽ thích chuyến đi đó.</li><li><strong>The scenery is absolutely amazing.</strong> Phong cảnh thật sự tuyệt đẹp.</li><li><strong>You will have a great time there.</strong> Bạn sẽ có khoảng thời gian tuyệt vời ở đó.</li><li><strong>I was really impressed by the culture.</strong> Mình thực sự ấn tượng với văn hóa ở đó.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không trả lời đầy đủ cả 3 yêu cầu của đề bài.</li><li>Dùng ngôn ngữ quá trang trọng như viết thư xin việc.</li><li>Viết một đoạn quá dài mà không chia ý rõ ràng.</li><li>Dùng sai thì động từ khi kể hoặc đưa lời khuyên.</li><li>Lặp từ đơn giản quá nhiều lần.</li><li>Thiếu phần mở đầu hoặc kết thúc email.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra số lượng từ đã trên 120 chưa.</li><li>Đảm bảo đã trả lời đầy đủ mọi bullet point.</li><li>Kiểm tra lỗi chính tả tên riêng và địa danh.</li><li>Xem lại cách chia thì và cấu trúc should.</li><li>Đảm bảo bài có bố cục rõ ràng và dễ đọc.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy viết như đang thực sự trò chuyện với bạn bè để giọng văn tự nhiên hơn.</li><li>Tập trung vào việc truyền đạt thông tin rõ ràng thay vì cố dùng từ quá khó.</li><li>Một bài viết logic, đủ ý và ít lỗi sẽ dễ đạt điểm cao hơn.</li><li>Nên thêm cảm xúc hoặc nhận xét cá nhân để bài viết sinh động hơn.</li><li>Luôn bám sát yêu cầu đề bài để tránh viết lan man.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "discussion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Nowadays, many parents work from home instead of going to offices every day. This trend has become more common due to technological developments and changes in working styles.</p><p class='mb-1'>Some people believe that working from home helps parents spend more time with their children and improves family relationships, while others think it can create stress and negatively affect communication between family members.</p><p class='mb-1'><strong>Discuss the effects of working from home on the relationship between parents and children and give your own opinion.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss both views and give your own opinion about the effects of working from home on the relationship between parents and children. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Discussion Essay</strong>, yêu cầu thảo luận cả tác động tích cực và tiêu cực của việc làm việc tại nhà đối với tình cảm giữa bố mẹ và con cái.</li><li>Từ khóa quan trọng gồm: “working from home”, “relationship between parents and children”, “effects”.</li><li>Bạn cần trình bày cả hai mặt của vấn đề trước khi đưa ra ý kiến cá nhân.</li><li>Bài viết nên có quan điểm rõ ràng ở phần mở bài hoặc kết bài.</li><li>Yêu cầu tối thiểu là 250 từ, nhưng nên viết khoảng 280–330 từ để phát triển ý tốt hơn.</li><li>Không nên chỉ tập trung vào lợi ích hoặc chỉ nói về tác hại.</li><li>Cần đưa ví dụ thực tế liên quan đến cuộc sống gia đình và công việc hiện đại.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu xu hướng làm việc tại nhà và nêu vấn đề. Ví dụ: In recent years, working from home has become increasingly common in many countries.</li><li><strong>Body paragraph 1:</strong> Phân tích tác động tích cực. Ví dụ: On the one hand, parents who work from home can spend more time taking care of their children.</li><li><strong>Body paragraph 2:</strong> Phân tích tác động tiêu cực. Ví dụ: On the other hand, working from home may create stress because parents have to balance work and family responsibilities.</li><li><strong>Body paragraph 3:</strong> Đưa ý kiến cá nhân hoặc giải pháp cân bằng. Ví dụ: I believe that working from home can be beneficial if parents manage their time effectively.</li><li><strong>Conclusion:</strong> Tóm tắt ý chính và khẳng định quan điểm. Ví dụ: In conclusion, working from home has both advantages and disadvantages for family relationships.</li><li>Mỗi đoạn thân bài cần có topic sentence rõ ràng và ví dụ minh họa cụ thể.</li><li>Nên dùng cấu trúc giải thích nguyên nhân và kết quả để bài viết logic hơn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại đơn để trình bày quan điểm và sự thật chung.</li><li>Kết hợp ví dụ thực tế như cha mẹ giúp con học bài hoặc bị áp lực công việc tại nhà.</li><li>Dùng từ đồng nghĩa để tránh lặp lại “working from home” và “family”.</li><li>Đảm bảo mỗi đoạn có sự liên kết bằng từ nối phù hợp.</li><li>Nêu rõ quan điểm cá nhân thay vì viết mơ hồ.</li><li>Tránh viết câu quá dài dễ dẫn đến lỗi ngữ pháp.</li><li>Nên sử dụng các cụm từ học thuật ở mức B1–B2.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Work-life balance:</strong> Cân bằng công việc và cuộc sống</li><li><strong>Family bonding:</strong> Sự gắn kết gia đình</li><li><strong>Flexible schedule:</strong> Lịch trình linh hoạt</li><li><strong>Emotional support:</strong> Sự hỗ trợ tinh thần</li><li><strong>Household responsibilities:</strong> Trách nhiệm trong gia đình</li><li><strong>Communication gap:</strong> Khoảng cách giao tiếp</li><li><strong>Stress management:</strong> Quản lý căng thẳng</li><li><strong>Quality time:</strong> Thời gian chất lượng bên gia đình</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>On the one hand:</strong> Một mặt</li><li><strong>On the other hand:</strong> Mặt khác</li><li><strong>Furthermore:</strong> Hơn nữa</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>For example:</strong> Ví dụ</li><li><strong>In conclusion:</strong> Kết luận lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Working from home → remote working:</strong> Cách diễn đạt học thuật hơn cho “làm việc tại nhà”.</li><li><strong>Parents and children → family members:</strong> Cách thay thế giúp tránh lặp từ.</li><li><strong>Improve relationships → strengthen family bonds:</strong> Diễn đạt nâng cao hơn cho “cải thiện mối quan hệ”.</li><li><strong>Spend more time together → share more quality time:</strong> Cách diễn đạt tự nhiên và học thuật hơn.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>I believe that...</strong> Tôi tin rằng...</li><li><strong>One major benefit is that...</strong> Một lợi ích lớn là...</li><li><strong>A possible solution is to...</strong> Một giải pháp khả thi là...</li><li><strong>This may lead to...</strong> Điều này có thể dẫn đến...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói về lợi ích mà quên phân tích mặt tiêu cực.</li><li>Không đưa quan điểm cá nhân rõ ràng.</li><li>Lặp lại từ “family” hoặc “work” quá nhiều lần.</li><li>Viết đoạn quá dài nhưng thiếu ví dụ cụ thể.</li><li>Dùng sai cấu trúc “On the one hand / On the other hand”.</li><li>Thiếu câu kết luận tổng hợp ý chính.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã viết đủ trên 250 từ chưa.</li><li>Đảm bảo đã thảo luận cả hai mặt của vấn đề.</li><li>Kiểm tra lỗi chia thì và số ít/số nhiều.</li><li>Xem lại các từ nối để bài viết mạch lạc hơn.</li><li>Đảm bảo mỗi đoạn đều có ý chính rõ ràng.</li><li>Kiểm tra xem kết luận đã thể hiện quan điểm cá nhân chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tập trung vào việc phát triển ý rõ ràng và logic thay vì cố viết quá phức tạp.</li><li>Một bài viết có ví dụ thực tế và lập luận hợp lý sẽ dễ đạt điểm cao hơn.</li><li>Luôn bám sát yêu cầu “discuss the effects” để tránh lạc đề.</li><li>Đừng quên thể hiện quan điểm cá nhân một cách rõ ràng và nhất quán.</li><li>Sự mạch lạc và tổ chức ý tưởng tốt là yếu tố rất quan trọng trong bài Writing.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "your last trip",
+            "new habits"
+          ],
+          "questions": [
+            "Where did you go on your most recent trip?",
+            "What did you enjoy most about that trip?",
+            "Do you prefer traveling alone or with other people? Why?",
+            "Have you developed any new habits recently?",
+            "Why do you think this new habit is important for you?",
+            "Do you think it is difficult for people to maintain good habits? Why or why not?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 gồm 6 câu hỏi ngắn trong khoảng 3 phút và yêu cầu bạn phản xạ nhanh, trả lời tự nhiên.</li><li><strong>Topic A (A Trip):</strong> Các câu hỏi 1–3 xoay quanh chuyến đi gần đây, trải nghiệm du lịch và sở thích đi du lịch.</li><li><strong>Topic B (A New Habit):</strong> Các câu hỏi 4–6 tập trung vào thói quen mới, lợi ích của thói quen và khả năng duy trì thói quen tốt.</li><li>Giám khảo đánh giá sự trôi chảy, phát âm, ngữ pháp và khả năng mở rộng ý tưởng.</li><li>Bạn nên chia thời gian đều cho cả hai chủ đề, khoảng 25–35 giây cho mỗi câu hỏi.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc ARE: Answer → Reason → Example để trả lời tự nhiên và đủ ý.</li><li><strong>Ví dụ Topic A:</strong> Last month, I went to Da Lat with my friends because we wanted to relax after our exams and enjoy the cool weather.</li><li><strong>Ví dụ Topic B:</strong> Recently, I have started waking up early to exercise because I want to improve my health and feel more energetic.</li><li>Luôn tự hỏi Why? hoặc How? để kéo dài câu trả lời thay vì trả lời quá ngắn.</li><li>Để chuyển ý tự nhiên, bạn có thể dùng câu như: Another reason is that...</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định và sử dụng filler tự nhiên như actually, well hoặc to be honest.</li><li>Với Topic A, nên dùng quá khứ đơn để kể về chuyến đi gần đây.</li><li>Với Topic B, chủ yếu dùng hiện tại đơn hoặc hiện tại hoàn thành để nói về thói quen mới.</li><li>Nếu quên từ vựng, hãy mô tả ý bằng từ đơn giản hơn thay vì dừng lại quá lâu.</li><li>Vocabulary for Topic A: breathtaking scenery (phong cảnh đẹp ngoạn mục), local cuisine (ẩm thực địa phương), memorable experience (trải nghiệm đáng nhớ), recharge my batteries (nạp lại năng lượng).</li><li>Vocabulary for Topic B: healthy lifestyle (lối sống lành mạnh), daily routine (thói quen hằng ngày), self-discipline (tính kỷ luật), build a habit (hình thành thói quen).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>I had an unforgettable trip with my family. – Tôi có một chuyến đi khó quên với gia đình.</li><li>The scenery there was absolutely beautiful. – Phong cảnh ở đó thực sự rất đẹp.</li><li>Traveling helps me reduce stress after studying. – Du lịch giúp tôi giảm căng thẳng sau khi học.</li><li>I have recently developed a healthier lifestyle. – Gần đây tôi xây dựng lối sống lành mạnh hơn.</li><li>This habit helps me become more productive. – Thói quen này giúp tôi làm việc hiệu quả hơn.</li><li>It takes time and effort to maintain a good habit. – Cần thời gian và nỗ lực để duy trì thói quen tốt.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước hết.</li><li>Besides that – bên cạnh đó.</li><li>For example – ví dụ.</li><li>However – tuy nhiên.</li><li>As a result – kết quả là.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>Personally, I really enjoy traveling because it allows me to explore new places. – Cá nhân tôi rất thích du lịch vì được khám phá nơi mới.</li><li>From my perspective, traveling with friends is more exciting than traveling alone. – Theo quan điểm của tôi, đi với bạn bè thú vị hơn đi một mình.</li><li>To be honest, I think short trips are a great way to relax. – Thành thật mà nói, tôi nghĩ những chuyến đi ngắn rất tốt để thư giãn.</li><li>Personally, I believe good habits can improve both physical and mental health. – Cá nhân tôi tin rằng thói quen tốt cải thiện sức khỏe thể chất lẫn tinh thần.</li><li>In my opinion, consistency is the key to maintaining a new habit. – Theo tôi, sự kiên trì là chìa khóa để duy trì thói quen mới.</li><li>I think people often give up habits because they are too busy. – Tôi nghĩ nhiều người từ bỏ thói quen vì quá bận.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trả lời Yes hoặc No rồi dừng lại là lỗi nghiêm trọng nhất.</li><li>Kể về chuyến đi nhưng không đưa ví dụ cụ thể hoặc cảm xúc cá nhân.</li><li>Dùng sai thì khi nói về thói quen mới.</li><li>Phát âm sai các từ như habit, travel hoặc routine.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng filler như: That is an interesting question, let me think for a second.</li><li>Nếu quên tên địa điểm du lịch, hãy mô tả cảnh vật hoặc hoạt động ở đó.</li><li>Với Topic A, nếu bí ý hãy nói về đồ ăn, thời tiết hoặc con người ở nơi bạn đến.</li><li>Với Topic B, nếu không có thói quen mới thật sự, bạn có thể nói về thói quen mà bạn muốn phát triển trong tương lai.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy xem phần thi như một cuộc trò chuyện thân thiện với giám khảo.</li><li>Khi chuyển từ chủ đề du lịch sang thói quen mới, hãy thay đổi ví dụ và cách diễn đạt để bài nói đa dạng hơn.</li><li>Sự tự nhiên và rõ ràng quan trọng hơn việc dùng từ quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your friend wants to start reading more books during the summer holiday.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A detective novel</li><li>Option 2: A romantic novel</li><li>Option 3: A science book</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đề bài yêu cầu bạn chọn loại sách phù hợp nhất cho bạn của mình trong kỳ nghỉ hè.</li><li>Ba lựa chọn gồm tiểu thuyết trinh thám, tiểu thuyết tình yêu và sách khoa học.</li><li>Bạn cần phân tích ưu và nhược điểm của từng lựa chọn trước khi đưa ra quyết định cuối cùng.</li><li>Giám khảo đánh giá khả năng lập luận logic, từ vựng và độ trôi chảy.</li><li>Thời gian khoảng 4 phút, nên dành 1 phút chuẩn bị và khoảng 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc State opinion → Give reason → Compare → Conclude để trình bày rõ ràng.</li><li>Option 1 có thể hấp dẫn vì tạo cảm giác hồi hộp và kích thích tư duy.</li><li>Option 2 phù hợp với người thích cảm xúc và giải trí nhẹ nhàng.</li><li>Option 3 giúp mở rộng kiến thức và học hỏi điều mới.</li><li>Hãy liên hệ với tính cách hoặc sở thích của người bạn để lập luận tự nhiên hơn.</li><li>Dùng từ nối đối lập như however hoặc on the other hand để so sánh các lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn thay vì chỉ nói riêng từng loại sách.</li><li>Dùng hiện tại đơn để nói về đặc điểm chung của từng loại sách.</li><li>Nếu quên từ vựng chuyên môn, hãy mô tả nội dung hoặc cảm giác khi đọc loại sách đó.</li><li>Sử dụng các tính từ như educational, entertaining, suspenseful để bài nói đa dạng hơn.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>broaden knowledge – mở rộng kiến thức.</li><li>full of suspense – đầy kịch tính.</li><li>emotionally engaging – hấp dẫn về cảm xúc.</li><li>develop critical thinking – phát triển tư duy phản biện.</li><li>an enjoyable reading experience – trải nghiệm đọc thú vị.</li><li>learn something practical – học điều gì đó hữu ích.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>Firstly – đầu tiên.</li><li>In addition – thêm vào đó.</li><li>On the contrary – ngược lại.</li><li>As a result – kết quả là.</li><li>In conclusion – kết luận lại.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>Personally, I would choose a detective novel because it keeps readers curious and excited. – Cá nhân tôi sẽ chọn tiểu thuyết trinh thám vì nó tạo sự tò mò và hấp dẫn.</li><li>In my opinion, science books are more educational and useful in the long term. – Theo tôi, sách khoa học mang tính giáo dục và hữu ích lâu dài hơn.</li><li>I believe romantic novels are suitable for people who want to relax and enjoy emotional stories. – Tôi tin tiểu thuyết tình cảm phù hợp với người muốn thư giãn.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình thích mà không so sánh với hai lựa chọn còn lại.</li><li>Lặp lại các từ đơn giản như good hoặc interesting quá nhiều.</li><li>Không đưa ra quyết định cuối cùng rõ ràng ở phần kết luận.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ chuyên ngành, hãy nói về lợi ích hoặc cảm xúc mà loại sách đó mang lại.</li><li>Dùng câu như: Let's look at this option from another perspective.</li><li>Nếu bí ở một lựa chọn, hãy chuyển sang lựa chọn khác để duy trì độ trôi chảy.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy nghĩ như một người thật sự đang tư vấn sách cho bạn của mình.</li><li>Ngay cả khi đã chọn một loại sách, bạn vẫn nên đề cập ngắn gọn ưu điểm của các lựa chọn còn lại để bài nói cân bằng hơn.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The importance of making good decisions",
+          "mindmap": {
+            "title": "Making Good Decisions",
+            "ideas": [
+              "Factors that influence decision-making",
+              "Effects of good and bad decisions",
+              "Ways to improve decision-making skills",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Why do some people make poor decisions?",
+            "Do young people today have too many choices in life?",
+            "How can schools help students make better decisions?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn nói về tầm quan trọng của việc đưa ra quyết định đúng đắn trong cuộc sống.</li><li>Ba nhánh mindmap gồm yếu tố ảnh hưởng tới quyết định, tác động của quyết định tốt hoặc xấu và cách cải thiện kỹ năng ra quyết định.</li><li>Nhánh ý cá nhân có thể nói về kinh nghiệm cá nhân hoặc vai trò của gia đình và bạn bè trong việc hỗ trợ quyết định.</li><li>Giám khảo đánh giá độ logic, khả năng phát triển ý và trả lời follow-up.</li><li>Thời gian khoảng 5 phút, nên dành khoảng 3–3.5 phút cho bài nói chính.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc FEEL: Point → Explanation → Example → Link để phát triển từng nhánh ý.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about why making good decisions is extremely important in our daily lives.</li><li><strong>Ví dụ 2:</strong> From my own experience, asking for advice from family members can help people avoid making wrong decisions.</li><li>Hãy đưa ví dụ gần gũi như chọn ngành học, quản lý thời gian hoặc sử dụng tiền bạc.</li><li>Đi theo mindmap để tránh lặp ý và giữ bài nói mạch lạc.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm chuyển ý như moving on to another point hoặc another important factor is.</li><li>Dùng hiện tại đơn để nói về sự thật chung và hiện tại hoàn thành để nói về trải nghiệm tích lũy.</li><li>Có thể paraphrase decision-making bằng phrases như making choices hoặc solving problems.</li><li>Giữ giọng điệu tự tin và giải thích rõ nguyên nhân – kết quả.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>make informed decisions – đưa ra quyết định có hiểu biết.</li><li>face the consequences – đối mặt với hậu quả.</li><li>critical thinking skills – kỹ năng tư duy phản biện.</li><li>long-term impact – ảnh hưởng lâu dài.</li><li>weigh the pros and cons – cân nhắc ưu và nhược điểm.</li><li>seek advice from others – tìm lời khuyên từ người khác.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước hết.</li><li>Furthermore – hơn nữa.</li><li>For instance – ví dụ.</li><li>As a consequence – kết quả là.</li><li>Finally – cuối cùng.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>In my opinion, good decisions can have a positive impact on a person's future. – Theo tôi, quyết định đúng có thể ảnh hưởng tích cực tới tương lai.</li><li>I personally believe people should think carefully before making important choices. – Cá nhân tôi tin mọi người nên suy nghĩ kỹ trước khi đưa ra quyết định quan trọng.</li><li>From my perspective, experience plays a major role in decision-making. – Theo góc nhìn của tôi, kinh nghiệm đóng vai trò lớn trong việc ra quyết định.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>Why do some people make poor decisions?</strong> – Because they may act emotionally or make choices without enough information.</li><li><strong>Do young people today have too many choices in life?</strong> – Yes, modern society offers many opportunities, which can sometimes make young people confused.</li><li><strong>How can schools help students make better decisions?</strong> – Schools can teach critical thinking and problem-solving skills through practical activities.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê ý mà không giải thích hoặc đưa ví dụ cụ thể.</li><li>Quên phát triển nhánh ý cá nhân thứ tư.</li><li>Dành quá nhiều thời gian cho bài nói chính và không còn thời gian cho follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu bí ý, hãy liên hệ tới quyết định hằng ngày như chọn ngành học hoặc quản lý thời gian.</li><li>Dùng câu kéo thời gian như: That is a complex issue. If we evaluate it from a social perspective...</li><li>Nếu quên từ chuyên môn, hãy mô tả ý bằng từ đơn giản hơn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ từ góc nhìn thực tế của sinh viên và người trưởng thành.</li><li>Sự logic và liên kết giữa các ý quan trọng hơn việc dùng từ quá khó.</li><li>Luôn cố gắng giải thích hậu quả hoặc lợi ích của quyết định để bài nói sâu sắc hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

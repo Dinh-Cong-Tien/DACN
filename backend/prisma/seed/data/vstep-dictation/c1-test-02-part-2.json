@@ -1,0 +1,252 @@
+{
+  "id": "c1-test-02-part-2",
+  "title": "C1 The Tombs Of Beni Hassan",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/c1-test-02-part-2.mp3"
+  },
+  "duration": 196.45,
+  "total": 30,
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.94,
+      "end": 8.9,
+      "en": "I'm going to tell you about an archaeological site called Beni Hassan.",
+      "vi": "Tôi sẽ kể cho các bạn nghe về một di chỉ khảo cổ có tên là Beni Hassan.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 9.58,
+      "end": 19.54,
+      "en": "It's located on the east bank of the Nile in central Egypt and it dates back to the 11th and 12th dynasties of Egypt's Middle Kingdom.",
+      "vi": "Nơi này nằm ở bờ đông sông Nile, miền trung Ai Cập, có niên đại từ triều đại thứ 11 và 12 thời Trung Vương quốc Ai Cập.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 19.66,
+      "end": 22.98,
+      "en": "That's 2050 to 1650 BCE.",
+      "vi": "Tức là khoảng năm 2050 đến 1650 trước Công nguyên.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 24.3,
+      "end": 30.4,
+      "en": "The site and its decorated tombs not only tell us about the artists who worked on the tombs,",
+      "vi": "Khu di chỉ cùng những ngôi mộ được trang trí ở đây không chỉ cho chúng ta biết về các nghệ nhân đã làm việc trong lăng mộ,",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 30.5,
+      "end": 33.92,
+      "en": "but also reflect the lives of the people buried there.",
+      "vi": "mà còn phản ánh cuộc sống của những người được chôn cất tại đó.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 34.6,
+      "end": 38.16,
+      "en": "The tombs that interest me most are those of government officials.",
+      "vi": "Những ngôi mộ khiến tôi quan tâm nhất là mộ của các quan chức.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 38.84,
+      "end": 42.24,
+      "en": "Their servants wouldn't have had such elaborate tombs.",
+      "vi": "Người hầu của họ hẳn không có những ngôi mộ cầu kỳ như vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 43.16,
+      "end": 48.44,
+      "en": "In the paintings on the walls, there's a wonderful variety of fauna and flora",
+      "vi": "Trong các bức tranh trên tường có cả một thế giới động thực vật vô cùng phong phú,",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 48.5,
+      "end": 53.44,
+      "en": "and you can even see some plants and animals that you don't often find in Egyptian art.",
+      "vi": "thậm chí bạn còn thấy một số loài cây và con vật hiếm khi xuất hiện trong nghệ thuật Ai Cập.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 54.28,
+      "end": 62.4,
+      "en": "Many of the tombs at Benihassen include full panel representations of animals and show a keen observation of their behaviour,",
+      "vi": "Nhiều ngôi mộ ở Beni Hassan có những tấm tranh khắc họa trọn vẹn các loài vật, cho thấy khả năng quan sát tinh tường hành vi của chúng,",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 62.5,
+      "end": 68.54,
+      "en": "usually while they are out in the W, typically in habitats such as marshes or deserts.",
+      "vi": "thường là khi chúng đang ở ngoài tự nhiên, điển hình là ở những môi trường sống như đầm lầy hay sa mạc.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 69.46,
+      "end": 76.06,
+      "en": "The paint that was used to decorate tombs has been analyzed and found to be made from ground minerals.",
+      "vi": "Người ta đã phân tích loại sơn dùng để trang trí lăng mộ và phát hiện nó được làm từ khoáng chất nghiền nhỏ.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 76.5,
+      "end": 84.78,
+      "en": "It was sometimes applied straight onto the walls of the tombs and at other times onto a sort of base made of plaster.",
+      "vi": "Có khi sơn được quét thẳng lên tường mộ, có khi lại được quét lên một lớp nền làm bằng thạch cao.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 85.7,
+      "end": 94.14,
+      "en": "Although I've said that the scenes painted were very varied, you do find the same or very similar scenes repeated in several tombs.",
+      "vi": "Dù tôi đã nói các cảnh được vẽ rất đa dạng, bạn vẫn sẽ thấy những cảnh giống hệt hoặc rất giống nhau lặp lại ở nhiều ngôi mộ.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 94.75,
+      "end": 100.47,
+      "en": "This could well suggest that certain images were considered an essential part of any memorial.",
+      "vi": "Điều này rất có thể cho thấy một số hình ảnh nhất định được xem là phần không thể thiếu của bất kỳ công trình tưởng niệm nào.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 101.87,
+      "end": 109.43,
+      "en": "Some other paintings depict important annual events, such as the grain harvest and its shipment to other parts of the kingdom.",
+      "vi": "Một số bức tranh khác miêu tả những sự kiện quan trọng hằng năm, như mùa gặt lúa và việc vận chuyển lúa đến các vùng khác của vương quốc.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 110.35,
+      "end": 116.87,
+      "en": "I know the ancient Egyptians also grew vegetables, but I couldn't see any in the photos of the paintings I saw.",
+      "vi": "Tôi biết người Ai Cập cổ đại cũng trồng rau, nhưng tôi không thấy loại rau nào trong những bức ảnh chụp tranh mà tôi được xem.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 117.95,
+      "end": 120.47,
+      "en": "Other paintings show people wrestling.",
+      "vi": "Những bức tranh khác vẽ cảnh người đấu vật.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 121.13,
+      "end": 125.65,
+      "en": "These are quite detailed, showing all kinds of different grips and holds.",
+      "vi": "Các bức này khá chi tiết, thể hiện đủ kiểu thế nắm và thế khóa khác nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 126.33,
+      "end": 131.01,
+      "en": "At first it was thought these scenes were there to demonstrate the strength of sportsmen.",
+      "vi": "Lúc đầu người ta cho rằng những cảnh này nhằm thể hiện sức mạnh của các vận động viên.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 131.13,
+      "end": 135.97,
+      "en": "But now it's believed that they are intended to illustrate soldiers during their training.",
+      "vi": "Nhưng giờ người ta tin rằng chúng nhằm minh họa binh lính trong lúc luyện tập.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 136.57,
+      "end": 144.13,
+      "en": "And as it was important to show admiration of the power of the kingdom in those times, I tend to agree with this latest interpretation.",
+      "vi": "Và vì thời đó việc thể hiện sự ngưỡng mộ đối với sức mạnh của vương quốc là rất quan trọng, tôi có xu hướng đồng tình với cách lý giải mới nhất này.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 145.85,
+      "end": 153.79,
+      "en": "Interestingly, I discovered that birds in flight were which appear in many of the paintings are symbols of invasion.",
+      "vi": "Điều thú vị là tôi phát hiện ra hình ảnh chim đang bay, vốn xuất hiện trong rất nhiều bức tranh, là biểu tượng của sự xâm lược.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 154.23,
+      "end": 159.63,
+      "en": "So when there's a bird being caught by a hunter, it represents victory over an enemy.",
+      "vi": "Vì vậy khi có cảnh một con chim bị thợ săn bắt, nó tượng trưng cho chiến thắng trước kẻ thù.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 160.47,
+      "end": 165.47,
+      "en": "Hunters are also shown using animals as a sort of tool to catch other animals.",
+      "vi": "Thợ săn cũng được vẽ đang dùng động vật như một loại công cụ để bắt các con vật khác.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 165.589,
+      "end": 168.43,
+      "en": "For instance crocodiles catching birds.",
+      "vi": "Chẳng hạn như cá sấu bắt chim.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 169.11,
+      "end": 177.55,
+      "en": "Cats also appear in many paintings because local people worshipped a cat goddess called paket, meaning the scratcher.",
+      "vi": "Mèo cũng xuất hiện trong nhiều bức tranh vì người dân địa phương thờ một nữ thần mèo tên là Pakhet, nghĩa là \"kẻ cào xé\".",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 179.03,
+      "end": 185.31,
+      "en": "As in many other tombs in Egypt, there are images of creatures that are half one animal and half another.",
+      "vi": "Cũng như ở nhiều lăng mộ khác ở Ai Cập, có những hình ảnh sinh vật nửa là con vật này, nửa là con vật khác.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 186.07,
+      "end": 192.83,
+      "en": "In one of the tombs at Beni Hassan, there's one creature with the head of a falcon and the body of a dog.",
+      "vi": "Trong một ngôi mộ ở Beni Hassan có một sinh vật mang đầu chim ưng và thân chó.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 193.43,
+      "end": 201.39,
+      "en": "These mixed creatures express the complexity of how the afterlife was conceived and formed part of religious worship.",
+      "vi": "Những sinh vật lai này thể hiện sự phức tạp trong quan niệm về thế giới bên kia và là một phần của tín ngưỡng tôn giáo.",
+      "canSkip": false
+    }
+  ]
+}

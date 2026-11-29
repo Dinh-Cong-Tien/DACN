@@ -1,0 +1,268 @@
+{
+  "id": "b2-test-02-2",
+  "title": "B2 Evening Radio Programmes",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b2/b2-test-02-2.mp3"
+  },
+  "duration": 189.2,
+  "total": 32,
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.64,
+      "end": 7.16,
+      "en": "And now a look at some of this evening's programmes on radio Pearl.",
+      "vi": "Và bây giờ, mời quý vị điểm qua một số chương trình tối nay trên đài Pearl.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 7.4,
+      "end": 13.25,
+      "en": "At 7:30 we have art Review, a programme which has fast become a favourite among our listeners",
+      "vi": "Lúc 7 giờ 30, chúng tôi có Art Review, chương trình đã nhanh chóng trở thành món ăn tinh thần quen thuộc của thính giả",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 13.3,
+      "end": 20.68,
+      "en": " with its mix of in depth reports on artistic events and revealing interviews with the artists who regularly come into the studio.",
+      "vi": "nhờ sự kết hợp giữa các phóng sự chuyên sâu về sự kiện nghệ thuật và những cuộc phỏng vấn đầy thú vị với các nghệ sĩ thường xuyên đến trường quay.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 21.32,
+      "end": 24.2,
+      "en": "Today we'll be going to London to The National Museum",
+      "vi": "Hôm nay chúng ta sẽ đến Bảo tàng Quốc gia ở London,",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 24.3,
+      "end": 32.04,
+      "en": "which holds approximately five events a year and this particular one is always popular because it features work by student artists.",
+      "vi": "nơi tổ chức khoảng năm sự kiện mỗi năm, và sự kiện lần này luôn được yêu thích vì trưng bày tác phẩm của các nghệ sĩ là sinh viên.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 32.93,
+      "end": 38.45,
+      "en": "This year is no exception, as everything is the work of final year art students from a local college.",
+      "vi": "Năm nay cũng không ngoại lệ, vì tất cả đều là tác phẩm của sinh viên năm cuối ngành mỹ thuật từ một trường cao đẳng địa phương.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 38.85,
+      "end": 42.05,
+      "en": "You'll be surprised at the variety of things you can see.",
+      "vi": "Quý vị sẽ bất ngờ trước sự đa dạng của những gì được trưng bày.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 42.53,
+      "end": 49.81,
+      "en": "Exhibits range from curtains to glasswork, and I understand there are a total of nearly 2,000 works on display.",
+      "vi": "Hiện vật đủ loại, từ rèm cửa đến đồ thủy tinh, và theo tôi được biết có tổng cộng gần 2.000 tác phẩm được trưng bày.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 50.21,
+      "end": 58.05,
+      "en": "There is an excellent use of raw materials and of course, many exhibits demonstrate how industrial technology can be employed in art.",
+      "vi": "Các chất liệu thô được sử dụng rất xuất sắc, và tất nhiên, nhiều tác phẩm cho thấy công nghệ công nghiệp có thể được ứng dụng trong nghệ thuật như thế nào.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 58.79,
+      "end": 65.11,
+      "en": "If you want to buy any of the exhibits, it will cost you anything from 25 pounds up to 2,000 pounds.",
+      "vi": "Nếu muốn mua tác phẩm nào, quý vị sẽ phải chi từ 25 bảng đến 2.000 bảng.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 65.51,
+      "end": 72.31,
+      "en": "So for more information on what can be seen, where and for how much, tune in to Radio Pearl tonight at 7:30.",
+      "vi": "Vậy để biết thêm thông tin về những gì được trưng bày, ở đâu và giá bao nhiêu, hãy đón nghe đài Pearl lúc 7 giờ 30 tối nay.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 73.35,
+      "end": 81.03,
+      "en": "Then at 8, there's another in our series of classic plays and tonight it's the Vanishing lady, starring Margaret Loudon.",
+      "vi": "Tiếp đó, lúc 8 giờ là một vở kịch nữa trong loạt kịch kinh điển của chúng tôi, tối nay là vở The Vanishing Lady với sự tham gia của Margaret Loudon.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 81.83,
+      "end": 89.77,
+      "en": "Briefly, two young people become caught up in a thrilling adventure when they're walking through a carriage on a train and suddenly hear a noise.",
+      "vi": "Tóm tắt nội dung: hai người trẻ bị cuốn vào một cuộc phiêu lưu ly kỳ khi đang đi qua một toa tàu thì bất chợt nghe thấy một tiếng động.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 89.81,
+      "end": 92.37,
+      "en": "That sound sounds to them like a gun being fired.",
+      "vi": "Với họ, âm thanh đó nghe như tiếng súng nổ.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 92.45,
+      "end": 98.21,
+      "en": "They rush into the next carriage, which is completely empty with its doors swinging backwards and forwards.",
+      "vi": "Họ lao sang toa bên cạnh, toa tàu hoàn toàn trống trơn, cửa cứ đung đưa qua lại.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 98.53,
+      "end": 105.01,
+      "en": "Then, in the restaurant car, they ask the first person they meet, who happens to be a waiter, if he also heard the sound.",
+      "vi": "Sau đó, ở toa nhà hàng, họ hỏi người đầu tiên họ gặp, tình cờ là một người phục vụ, xem anh ta có nghe thấy tiếng động đó không.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 105.49,
+      "end": 109.73,
+      "en": "No, he says, and goes on to tell them that an old lady is in the carriage.",
+      "vi": "Anh ta bảo không, rồi nói với họ rằng có một bà cụ đang ở trong toa đó.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 109.73,
+      "end": 111.73,
+      "en": "He just saw her going back in there.",
+      "vi": "Anh ta vừa thấy bà cụ quay lại đó.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 112.21,
+      "end": 114.69,
+      "en": "But when they return, of course she's gone.",
+      "vi": "Nhưng khi họ quay lại thì tất nhiên bà cụ đã biến mất.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 115.09,
+      "end": 119.01,
+      "en": "Some say the lady never existed, but others are sure they saw her.",
+      "vi": "Có người nói bà cụ chưa từng tồn tại, nhưng có người lại chắc chắn đã nhìn thấy bà.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 119.48,
+      "end": 125.16,
+      "en": "Who's telling the truth? Or is everyone on the train lying? Find out at 8 o'clock tonight.",
+      "vi": "Ai đang nói thật? Hay tất cả mọi người trên tàu đều nói dối? Hãy cùng tìm câu trả lời lúc 8 giờ tối nay.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 125.16,
+      "end": 130.92,
+      "en": "It's a brilliant play by Porton, and also his last before he moved on to writing for films.",
+      "vi": "Đây là một vở kịch xuất sắc của Porton, cũng là vở cuối cùng của ông trước khi chuyển sang viết kịch bản phim.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 132.12,
+      "end": 143.32,
+      "en": "Finally, for those of you who like sailing, business scenes at 9:30pm brings you the unsinkable boat and a chance to meet its maker, Canadian businessman Peter Field.",
+      "vi": "Cuối cùng, dành cho những ai yêu thích chèo thuyền, chương trình Business Scenes lúc 9 giờ 30 tối sẽ giới thiệu chiếc thuyền không thể chìm và cơ hội gặp gỡ người chế tạo ra nó, doanh nhân người Canada Peter Field.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 144.12,
+      "end": 150.92,
+      "en": "In 1995, Peter was a manager in a computer company, but he left that job to go on a world cruise.",
+      "vi": "Năm 1995, Peter là quản lý tại một công ty máy tính, nhưng ông đã nghỉ việc để đi du thuyền vòng quanh thế giới.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 151.62,
+      "end": 156.42,
+      "en": "He had wanted a stress free life, but ended up back in the rat race building boats.",
+      "vi": "Ông từng mong muốn một cuộc sống không áp lực, nhưng rốt cuộc lại quay về vòng xoáy cạnh tranh với nghề đóng thuyền.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 156.9,
+      "end": 163,
+      "en": "His new company has many products, including luxury boats costing from 1 to 2 million dollars,",
+      "vi": "Công ty mới của ông có nhiều sản phẩm, trong đó có những chiếc thuyền hạng sang giá từ 1 đến 2 triệu đô la,",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 163.1,
+      "end": 168.5,
+      "en": "which Peter claims will suffer no serious damage even if they hit an iceberg at full speed.",
+      "vi": "mà Peter khẳng định sẽ không bị hư hại nghiêm trọng ngay cả khi đâm vào tảng băng trôi ở tốc độ tối đa.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 168.82,
+      "end": 172.66,
+      "en": "It's all in the type of metal you use, as he explains tonight.",
+      "vi": "Tất cả nằm ở loại kim loại được sử dụng, như ông sẽ giải thích trong tối nay.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 173.14,
+      "end": 176.18,
+      "en": "And we also hear about Peter's unusual collection.",
+      "vi": "Chúng ta cũng sẽ được nghe về bộ sưu tập khác thường của Peter.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 176.34,
+      "end": 182.9,
+      "en": "You would think that a man in his line of work would collect model boats and ships rather than the old maps which are his real pass.",
+      "vi": "Bạn hẳn sẽ nghĩ một người làm nghề như ông sẽ sưu tầm mô hình thuyền và tàu, chứ không phải những tấm bản đồ cổ, niềm đam mê thực sự của ông.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 183.52,
+      "end": 189.84,
+      "en": "If you tune in this evening, you'll find out how he started his collection and how he hunts for items to add to it.",
+      "vi": "Nếu đón nghe tối nay, quý vị sẽ biết ông bắt đầu bộ sưu tập như thế nào và cách ông săn tìm thêm hiện vật.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 190.32,
+      "end": 192.84,
+      "en": "Well, back to this afternoon's programs.",
+      "vi": "Còn bây giờ, mời quý vị quay lại với các chương trình chiều nay.",
+      "canSkip": false
+    }
+  ]
+}

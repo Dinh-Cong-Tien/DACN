@@ -17,7 +17,13 @@ import { startReadingSession, useInvalidateReading, useReadingOverview, type P7T
 import { VocabCapture } from '@/shared/components/vocab/VocabCapture';
 import { getCorrectKey } from '@/shared/utils';
 
-type Cfg = { input: ReadingSessionInput | null; title: string; pace: number; back: { label: string; to: string }; skim?: boolean };
+type Cfg = {
+  input: ReadingSessionInput | null;
+  title: string;
+  pace: number;
+  back: { label: string; to: string };
+  skim?: boolean;
+};
 
 export const StudentReadingSessionPage: React.FC = () => {
   const [params] = useSearchParams();
@@ -33,20 +39,52 @@ export const StudentReadingSessionPage: React.FC = () => {
       case 'P7_TYPE': {
         const type = (params.get('type') ?? 'DETAIL') as P7Type;
         const t = o?.p7Types.find((x) => x.type === type);
-        return { input: { kind, type, count: n ?? 10 }, title: `Part 7 · ${t?.name ?? 'Theo dạng câu hỏi'}`, pace: 60, back: p7 };
+        return {
+          input: { kind, type, count: n ?? 10 },
+          title: `Part 7 · ${t?.name ?? 'Theo dạng câu hỏi'}`,
+          pace: 60,
+          back: p7,
+        };
       }
       case 'P7_MULTI': {
         const docs = params.get('docs') === '3' ? 3 : params.get('docs') === '2' ? 2 : undefined;
-        return { input: { kind, docs, sets: n ?? 2 }, title: docs === 3 ? 'Part 7 · Đoạn ba' : docs === 2 ? 'Part 7 · Đoạn kép' : 'Part 7 · Đoạn kép / ba', pace: 60, back: p7 };
+        return {
+          input: { kind, docs, sets: n ?? 2 },
+          title: docs === 3 ? 'Part 7 · Đoạn ba' : docs === 2 ? 'Part 7 · Đoạn kép' : 'Part 7 · Đoạn kép / ba',
+          pace: 60,
+          back: p7,
+        };
       }
       case 'P7_SKIM':
-        return { input: { kind, passages: n ?? 3 }, title: 'Đọc lướt – tìm nhanh', pace: 60, back: p7, skim: true };
+        return {
+          input: { kind, passages: n ?? 3 },
+          title: 'Đọc lướt – tìm nhanh',
+          pace: 60,
+          back: p7,
+          skim: true,
+        };
       case 'P6_TEXT':
-        return { input: { kind, passages: n ?? 4 }, title: 'Part 6 · Hoàn thành đoạn văn', pace: 30, back: { label: 'Reading TOEIC', to: '/app/reading' } };
+        return {
+          input: { kind, passages: n ?? 4 },
+          title: 'Part 6 · Hoàn thành đoạn văn',
+          pace: 30,
+          back: { label: 'Reading TOEIC', to: '/app/reading' },
+        };
       default: {
         const tag = params.get('tag') ?? '';
         const topic = o?.topics.find((t) => t.tagId === tag);
-        return { input: tag ? { kind: 'P5_TOPIC', tag, count: Math.min(30, Math.max(5, n ?? 10)) } : null, title: topic ? `Part 5 · ${topic.title}` : 'Part 5 theo chủ điểm', pace: 20, back: { label: 'Part 5 theo chủ điểm', to: '/app/reading/part-5' } };
+        return {
+          input: tag
+            ? {
+                kind: 'P5_TOPIC',
+                tag,
+                count: Math.min(30, Math.max(5, n ?? 10)),
+              }
+            : null,
+          title: topic ? `Part 5 · ${topic.title}` : 'Part 5 theo chủ điểm',
+          pace: 20,
+          back: { label: 'Part 5 theo chủ điểm', to: '/app/reading/part-5' },
+        };
       }
     }
   }, [kind, n, params, o]);
@@ -91,7 +129,11 @@ export const StudentReadingSessionPage: React.FC = () => {
     if (!session || submitted.current) return;
     submitted.current = true;
     // PracticeEngine bắt buộc trả lời mới sang câu: câu không sai = chọn đúng
-    const answers = questions.map((q) => ({ questionId: q.id, selectedKey: wrong.current.get(q.id) ?? getCorrectKey(q), timeSpentMs: times.current.get(q.id) }));
+    const answers = questions.map((q) => ({
+      questionId: q.id,
+      selectedKey: wrong.current.get(q.id) ?? getCorrectKey(q),
+      timeSpentMs: times.current.get(q.id),
+    }));
     submitAttempt(session.attempt.id, answers)
       .then((r) => {
         invalidate();
@@ -108,54 +150,55 @@ export const StudentReadingSessionPage: React.FC = () => {
       ) : !session ? (
         <p className="text-sm text-slate-500">Đang chọn câu hỏi…</p>
       ) : (
-        <VocabCapture barClassName="mx-auto max-w-3xl">
-        <PracticeEngine
-          key={session.attempt.id}
-          title={cfg.title}
-          questions={questions}
-          exitTo="/app/reading"
-          paceSec={cfg.pace}
-          skim={cfg.skim}
-          onSkimTimed={(id, t) => finds.current.set(id, t.findMs)}
-          onAnswerTimed={(id, ms) => times.current.set(id, ms)}
-          onMistakeRecorded={(qid, key) => wrong.current.set(qid, key)}
-          onFinishPractice={finish}
-          finishNote={({ correct, total }) => {
-            const a = avg(times.current);
-            const f = cfg.skim ? avg(finds.current) : null;
-            return (
+        <VocabCapture barClassName={kind === 'P5_TOPIC' ? 'mx-auto max-w-3xl' : 'mx-auto max-w-6xl'}>
+          <PracticeEngine
+            key={session.attempt.id}
+            title={cfg.title}
+            questions={questions}
+            exitTo="/app/reading"
+            paceSec={cfg.pace}
+            skim={cfg.skim}
+            onSkimTimed={(id, t) => finds.current.set(id, t.findMs)}
+            onAnswerTimed={(id, ms) => times.current.set(id, ms)}
+            onMistakeRecorded={(qid, key) => wrong.current.set(qid, key)}
+            onFinishPractice={finish}
+            splitPassage={kind !== 'P5_TOPIC'}
+            finishNote={({ correct, total }) => {
+              const a = avg(times.current);
+              const f = cfg.skim ? avg(finds.current) : null;
+              return (
+                <>
+                  Đúng <b className="text-slate-800">{correct}</b>/{total} câu
+                  {a !== null && (
+                    <>
+                      {' '}
+                      · trung bình <b className={a <= cfg.pace ? 'text-emerald-700' : 'text-amber-700'}>{a} giây / câu</b> (chuẩn {cfg.pace} giây)
+                    </>
+                  )}
+                  {f !== null && (
+                    <>
+                      {' '}
+                      · tìm đáp án sau khi mở đoạn văn: <b className="text-slate-800">{f} giây</b>
+                    </>
+                  )}
+                  . Câu sai đã lưu vào Sổ tay lỗi sai.
+                </>
+              );
+            }}
+            finishActions={() => (
               <>
-                Đúng <b className="text-slate-800">{correct}</b>/{total} câu
-                {a !== null && (
-                  <>
-                    {' '}
-                    · trung bình <b className={a <= cfg.pace ? 'text-emerald-700' : 'text-amber-700'}>{a} giây / câu</b> (chuẩn {cfg.pace} giây)
-                  </>
-                )}
-                {f !== null && (
-                  <>
-                    {' '}
-                    · tìm đáp án sau khi mở đoạn văn: <b className="text-slate-800">{f} giây</b>
-                  </>
-                )}
-                . Câu sai đã lưu vào Sổ tay lỗi sai.
+                <Button variant="outline" leftIcon={<RotateCcw className="h-4 w-4" />} onClick={() => setRound((x) => x + 1)}>
+                  Luyện tiếp
+                </Button>
+                <Button variant="soft" leftIcon={<ListChecks className="h-4 w-4" />} to={cfg.back.to}>
+                  {cfg.back.label}
+                </Button>
+                <Button rightIcon={<ArrowRight className="h-4 w-4" />} to="/app/reading">
+                  Về Luyện Reading
+                </Button>
               </>
-            );
-          }}
-          finishActions={() => (
-            <>
-              <Button variant="outline" leftIcon={<RotateCcw className="h-4 w-4" />} onClick={() => setRound((x) => x + 1)}>
-                Luyện tiếp
-              </Button>
-              <Button variant="soft" leftIcon={<ListChecks className="h-4 w-4" />} to={cfg.back.to}>
-                {cfg.back.label}
-              </Button>
-              <Button rightIcon={<ArrowRight className="h-4 w-4" />} to="/app/reading">
-                Về Luyện Reading
-              </Button>
-            </>
-          )}
-        />
+            )}
+          />
         </VocabCapture>
       )}
     </div>

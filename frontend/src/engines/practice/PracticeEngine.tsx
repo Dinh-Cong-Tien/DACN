@@ -34,10 +34,31 @@ interface PracticeEngineProps {
   onSkimTimed?: (questionId: string, t: { readMs: number; findMs: number }) => void;
   /** Cho bôi đen từ trong đoạn văn để tra nghĩa + lưu sổ từ (luyện Reading) */
   wordLookup?: boolean;
+  /** Màn hình rộng: đoạn văn cố định cột trái, câu hỏi cột phải (không phải cuộn qua lại) — luyện Part 6 / 7 */
+  splitPassage?: boolean;
+  /** Phím tắt: A–D hoặc 1–4 chọn đáp án · Enter / → câu tiếp (mặc định bật) */
+  keyboard?: boolean;
 }
 
 /** Engine luyện tập: phản hồi tức thì, giải thích, ghi nhận lỗi sai, màn hình tổng kết */
-export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện tập', questions, onMistakeRecorded, onFinishPractice, exitTo = '/app/practice', finishActions, finishNote, allowFlagReport = true, allowRetry = true, onAnswerTimed, paceSec, skim = false, onSkimTimed, wordLookup = false }) => {
+export const PracticeEngine: React.FC<PracticeEngineProps> = ({
+  title = 'Luyện tập',
+  questions,
+  onMistakeRecorded,
+  onFinishPractice,
+  exitTo = '/app/practice',
+  finishActions,
+  finishNote,
+  allowFlagReport = true,
+  allowRetry = true,
+  onAnswerTimed,
+  paceSec,
+  skim = false,
+  onSkimTimed,
+  wordLookup = false,
+  splitPassage = false,
+  keyboard = true,
+}) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedKey, setSelectedKey] = useState<string | undefined>();
   const [isAnswered, setIsAnswered] = useState(false);
@@ -80,13 +101,19 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
   // Đọc lướt: đoạn văn đã mở (theo passage id) + thời điểm mở
   const [revealed, setRevealed] = useState<Record<string, number>>({});
   // Đọc lướt / tra từ: đoạn văn luôn hiện riêng phía trên câu hỏi (kể cả đoạn chỉ có 1 câu)
-  const skimPassage = skim || wordLookup ? currentQ?.passage ?? null : null;
+  const skimPassage = skim || wordLookup ? (currentQ?.passage ?? null) : null;
   const skimHidden = skim && !!skimPassage?.id && !revealed[skimPassage.id];
   const reveal = () => skimPassage?.id && setRevealed((r) => ({ ...r, [skimPassage.id!]: Date.now() }));
-  const groupedPassage = useMemo(
-    () => (currentQ?.passage && questions.filter((q) => q.passage?.id === currentQ.passage?.id).length > 1 ? currentQ.passage : null),
-    [currentQ, questions]
-  );
+  const groupedPassage = useMemo(() => (currentQ?.passage && questions.filter((q) => q.passage?.id === currentQ.passage?.id).length > 1 ? currentQ.passage : null), [currentQ, questions]);
+
+  // Phím tắt: gọi qua ref để luôn dùng state mới nhất (handler khai báo sau early return)
+  const keyHandler = useRef<((e: KeyboardEvent) => void) | null>(null);
+  useEffect(() => {
+    if (!keyboard) return;
+    const onKey = (e: KeyboardEvent) => keyHandler.current?.(e);
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [keyboard]);
 
   if (!total) {
     return (
@@ -112,7 +139,10 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
     if (skim && currentQ.passage?.id) {
       const at = revealed[currentQ.passage.id] ?? Date.now();
       const from = Math.max(at, shownAt.current);
-      onSkimTimed?.(currentQ.id, { readMs: Math.max(0, at - shownAt.current), findMs: Math.max(0, Date.now() - from) });
+      onSkimTimed?.(currentQ.id, {
+        readMs: Math.max(0, at - shownAt.current),
+        findMs: Math.max(0, Date.now() - from),
+      });
     }
     const ok = key === getCorrectKey(currentQ);
     if (ok) {
@@ -138,6 +168,25 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
     else {
       setFinished(true);
       onFinishPractice?.({ correct: correctIds.length, total, mistakes });
+    }
+  };
+
+  keyHandler.current = (e) => {
+    const el = e.target as HTMLElement | null;
+    if (finished || !currentQ || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (el && (el.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName))) return;
+    if (isAnswered && (e.key === 'Enter' || e.key === 'ArrowRight')) {
+      e.preventDefault();
+      handleNext();
+      return;
+    }
+    const k = e.key.toUpperCase();
+    const pos = '1234'.indexOf(k);
+    const opt = currentQ.options.find((o) => o.key.toUpperCase() === k) ?? (pos >= 0 ? currentQ.options[pos] : undefined);
+    if (opt && !isAnswered) {
+      e.preventDefault();
+      if (skimHidden) toast.info('Mở đoạn văn trước', 'Bấm "Mở đoạn văn" để dò thông tin rồi chọn đáp án.');
+      else handleSelect(opt.key);
     }
   };
 
@@ -174,7 +223,8 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
                 finishNote({ correct: correctIds.length, total, pct })
               ) : (
                 <>
-                  Bạn trả lời đúng <b className="text-slate-800">{correctIds.length}</b>/{total} câu{onMistakeRecorded ? ` · ${mistakes.length} câu đã lưu vào Sổ tay lỗi sai` : ''}.
+                  Bạn trả lời đúng <b className="text-slate-800">{correctIds.length}</b>/{total} câu
+                  {onMistakeRecorded ? ` · ${mistakes.length} câu đã lưu vào Sổ tay lỗi sai` : ''}.
                 </>
               )}
             </p>
@@ -197,29 +247,54 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
             </div>
           </div>
           {finishActions ? (
-            <div className="flex flex-col sm:flex-row gap-2 justify-center pt-2">{finishActions({ correct: correctIds.length, total, pct, restart })}</div>
+            <div className="flex flex-col sm:flex-row gap-2 justify-center pt-2">
+              {finishActions({
+                correct: correctIds.length,
+                total,
+                pct,
+                restart,
+              })}
+            </div>
           ) : (
-          <div className="flex flex-col sm:flex-row gap-2 justify-center pt-2">
-            <Button variant="outline" leftIcon={<RotateCcw className="w-4 h-4" />} onClick={restart}>
-              Làm lại
-            </Button>
-            {mistakes.length > 0 && (
-              <Button variant="soft" leftIcon={<BookmarkPlus className="w-4 h-4" />} to="/app/mistakes">
-                Xem sổ tay lỗi sai
+            <div className="flex flex-col sm:flex-row gap-2 justify-center pt-2">
+              <Button variant="outline" leftIcon={<RotateCcw className="w-4 h-4" />} onClick={restart}>
+                Làm lại
               </Button>
-            )}
-            <Button leftIcon={<Home className="w-4 h-4" />} to={exitTo}>
-              Về trang luyện tập
-            </Button>
-          </div>
+              {mistakes.length > 0 && (
+                <Button variant="soft" leftIcon={<BookmarkPlus className="w-4 h-4" />} to="/app/mistakes">
+                  Xem sổ tay lỗi sai
+                </Button>
+              )}
+              <Button leftIcon={<Home className="w-4 h-4" />} to={exitTo}>
+                Về trang luyện tập
+              </Button>
+            </div>
           )}
         </Card>
       </div>
     );
   }
 
+  const passageNode = skimPassage ? (
+    skimHidden ? (
+      // Đọc câu hỏi trước, xác định từ khoá rồi mới mở đoạn văn để dò
+      <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-5 text-center">
+        <p className="text-sm font-semibold text-slate-900">Đọc câu hỏi và gạch từ khoá cần tìm</p>
+        <p className="mt-1 text-xs text-slate-500">Đoạn văn đang ẩn. Mở ra khi bạn đã biết mình cần dò thông tin gì — đồng hồ tìm đáp án bắt đầu từ lúc mở.</p>
+        <Button size="sm" className="mt-3" onClick={reveal}>
+          Mở đoạn văn
+        </Button>
+      </div>
+    ) : (
+      <PassageBlock passage={skimPassage} lookup={wordLookup} />
+    )
+  ) : groupedPassage ? (
+    <PassageBlock passage={groupedPassage} lookup={wordLookup} />
+  ) : null;
+  const split = splitPassage && !!passageNode;
+
   return (
-    <div className="max-w-3xl mx-auto space-y-4">
+    <div className={cn('mx-auto space-y-4', splitPassage ? 'max-w-6xl' : 'max-w-3xl')}>
       <Card padding="sm" className="animate-fade-down">
         <div className="flex items-center justify-between gap-3 flex-wrap">
           <div className="flex items-center gap-2">
@@ -246,60 +321,54 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({ title = 'Luyện
         <ProgressBar value={((currentIndex + (isAnswered ? 1 : 0)) / total) * 100} size="sm" className="mt-3" />
       </Card>
 
-      {skimPassage ? (
-        skimHidden ? (
-          // Đọc câu hỏi trước, xác định từ khoá rồi mới mở đoạn văn để dò
-          <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-5 text-center">
-            <p className="text-sm font-semibold text-slate-900">Đọc câu hỏi bên dưới và gạch từ khoá cần tìm</p>
-            <p className="mt-1 text-xs text-slate-500">Đoạn văn đang ẩn. Mở ra khi bạn đã biết mình cần dò thông tin gì — đồng hồ tìm đáp án bắt đầu từ lúc mở.</p>
-            <Button size="sm" className="mt-3" onClick={reveal}>
-              Mở đoạn văn
-            </Button>
-          </div>
-        ) : (
-          <PassageBlock passage={skimPassage} lookup={wordLookup} />
-        )
-      ) : (
-        groupedPassage && <PassageBlock passage={groupedPassage} lookup={wordLookup} />
-      )}
+      <div className={cn(split ? 'grid items-start gap-5 lg:grid-cols-2' : 'space-y-4')}>
+        {passageNode && <div className={cn(split && 'lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto lg:pr-1')}>{passageNode}</div>}
 
-      {currentQ && (
-        <div key={currentQ.id} className="animate-slide-in-right">
-          <QuestionRenderer
-            question={currentQ}
-            index={currentIndex}
-            selectedAnswer={selectedKey}
-            onSelectAnswer={(k) => (skimHidden ? toast.info('Mở đoạn văn trước', 'Bấm "Mở đoạn văn" để dò thông tin rồi chọn đáp án.') : handleSelect(k))}
-            showExplanation={isAnswered}
-            isReadOnly={isAnswered}
-            hidePassage={skimPassage ? true : !!groupedPassage}
-            allowFlagReport={allowFlagReport}
-          />
-        </div>
-      )}
-
-      {isAnswered && (
-        <div className="flex items-center justify-between bg-white p-3 md:p-4 rounded-2xl border-2 border-slate-900 shadow-hard animate-fade-up sticky bottom-4">
-          {allowRetry ? (
-            <Button
-              variant="ghost"
-              size="sm"
-              leftIcon={<RotateCcw className="w-4 h-4" />}
-              onClick={() => {
-                setIsAnswered(false);
-                setSelectedKey(undefined);
-              }}
-            >
-              Làm lại câu này
-            </Button>
-          ) : (
-            <span className={cn('text-sm font-bold', selectedKey === getCorrectKey(currentQ) ? 'text-emerald-700' : 'text-rose-700')}>{selectedKey === getCorrectKey(currentQ) ? 'Chính xác!' : 'Chưa đúng — xem giải thích bên trên'}</span>
+        <div className="min-w-0 space-y-4">
+          {currentQ && (
+            <div key={currentQ.id} className="animate-slide-in-right">
+              <QuestionRenderer
+                question={currentQ}
+                index={currentIndex}
+                selectedAnswer={selectedKey}
+                onSelectAnswer={(k) => (skimHidden ? toast.info('Mở đoạn văn trước', 'Bấm "Mở đoạn văn" để dò thông tin rồi chọn đáp án.') : handleSelect(k))}
+                showExplanation={isAnswered}
+                isReadOnly={isAnswered}
+                hidePassage={skimPassage ? true : !!groupedPassage}
+                allowFlagReport={allowFlagReport}
+              />
+            </div>
           )}
-          <Button size="md" variant={currentIndex + 1 < total ? 'primary' : 'success'} onClick={handleNext} rightIcon={<ArrowRight className="w-4 h-4" />} className={cn('animate-pop')}>
-            {currentIndex + 1 < total ? 'Câu tiếp theo' : 'Xem kết quả'}
-          </Button>
+
+          {isAnswered && (
+            <div className="flex items-center justify-between bg-white p-3 md:p-4 rounded-2xl border-2 border-slate-900 shadow-hard animate-fade-up sticky bottom-4">
+              {allowRetry ? (
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  leftIcon={<RotateCcw className="w-4 h-4" />}
+                  onClick={() => {
+                    setIsAnswered(false);
+                    setSelectedKey(undefined);
+                  }}
+                >
+                  Làm lại câu này
+                </Button>
+              ) : (
+                <span className={cn('text-sm font-bold', selectedKey === getCorrectKey(currentQ) ? 'text-emerald-700' : 'text-rose-700')}>{selectedKey === getCorrectKey(currentQ) ? 'Chính xác!' : 'Chưa đúng — xem giải thích bên trên'}</span>
+              )}
+              <Button size="md" variant={currentIndex + 1 < total ? 'primary' : 'success'} onClick={handleNext} rightIcon={<ArrowRight className="w-4 h-4" />} className={cn('animate-pop')}>
+                {currentIndex + 1 < total ? 'Câu tiếp theo' : 'Xem kết quả'}
+              </Button>
+            </div>
+          )}
+          {keyboard && (
+            <p className="hidden text-center text-[11px] text-slate-400 md:block">
+              Phím tắt: <b className="font-semibold text-slate-500">A–D</b> hoặc <b className="font-semibold text-slate-500">1–4</b> chọn đáp án · <b className="font-semibold text-slate-500">Enter</b> câu tiếp theo
+            </p>
+          )}
         </div>
-      )}
+      </div>
     </div>
   );
 };

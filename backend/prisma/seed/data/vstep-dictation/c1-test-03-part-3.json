@@ -1,0 +1,412 @@
+{
+  "id": "c1-test-03-part-3",
+  "title": "C1 University Or Gap Year",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/c1-test-03-part-3.mp3"
+  },
+  "duration": 249.67,
+  "total": 50,
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.62,
+      "end": 8.98,
+      "en": "Today in our series on the choices young people have to make,",
+      "vi": "Hôm nay, trong loạt chương trình về những lựa chọn mà người trẻ phải đưa ra,",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 9,
+      "end": 16.98,
+      "en": "I'm talking to high school students Tamsin and Farid about whether they think it's a good idea to go to university straight after high school.",
+      "vi": "tôi trò chuyện với hai học sinh trung học Tamsin và Farid về việc liệu vào đại học ngay sau khi tốt nghiệp phổ thông có phải là ý hay không.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 17.86,
+      "end": 21.46,
+      "en": "Farid, there are a lot of options open to school leavers.",
+      "vi": "Farid, có rất nhiều lựa chọn dành cho học sinh vừa tốt nghiệp.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 21.94,
+      "end": 24.98,
+      "en": "Have you been getting all sorts of ideas from friends and family?",
+      "vi": "Em có nhận được đủ loại ý kiến từ bạn bè và gia đình không?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 25.54,
+      "end": 30.12,
+      "en": "Absolutely. My parents are very keen for me to go straight to university,",
+      "vi": "Có chứ ạ. Bố mẹ em rất muốn em vào đại học ngay,",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 30.2,
+      "end": 35.44,
+      "en": "but actually a big international company I'd contact has just been in contact with me.",
+      "vi": "nhưng thật ra một công ty quốc tế lớn mà em từng liên hệ vừa liên lạc lại với em.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 35.76,
+      "end": 40.96,
+      "en": "They offer work for school leavers and they train you in company. It's an option.",
+      "vi": "Họ tuyển học sinh mới tốt nghiệp và đào tạo ngay tại công ty. Đó cũng là một lựa chọn.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 41.44,
+      "end": 47.24,
+      "en": "My sister did a gap year before going to university and visited about 10 countries,",
+      "vi": "Chị gái em đã nghỉ một năm trước khi vào đại học và đi khoảng 10 nước,",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 47.3,
+      "end": 51.4,
+      "en": "but afterwards said she felt she wished she'd done something more useful with her time,",
+      "vi": "nhưng sau đó chị ấy nói ước gì mình đã dùng thời gian đó vào việc gì có ích hơn,",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 51.5,
+      "end": 56.24,
+      "en": "like just going to one country and working as a volunteer for a charity.",
+      "vi": "chẳng hạn như chỉ đến một nước và làm tình nguyện viên cho một tổ chức từ thiện.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 56.72,
+      "end": 58.48,
+      "en": "She thinks I should work for myself.",
+      "vi": "Chị ấy nghĩ em nên tự làm chủ.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 58.88,
+      "end": 62.16,
+      "en": "I'm good at game design and she thinks I should do that for a living.",
+      "vi": "Em giỏi thiết kế trò chơi và chị ấy nghĩ em nên lấy đó làm nghề kiếm sống.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 62.79,
+      "end": 63.83,
+      "en": "A lot to think about.",
+      "vi": "Nhiều điều phải suy nghĩ quá.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 64.79,
+      "end": 68.43,
+      "en": "Tamsin, what's your view on school leave as going straight to university?",
+      "vi": "Tamsin, em nghĩ sao về việc học sinh vừa tốt nghiệp vào thẳng đại học?",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 69.03,
+      "end": 74.2,
+      "en": "Well, I think people have to consider every aspect of it carefully",
+      "vi": "Dạ, em nghĩ mọi người cần cân nhắc kỹ mọi khía cạnh,",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 74.3,
+      "end": 78.39,
+      "en": "because I'm concerned that some people go to university for the wrong reasons.",
+      "vi": "vì em lo là có những người vào đại học vì những lý do không đúng đắn.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 78.87,
+      "end": 83.03,
+      "en": "I don't mean that they go just because their parents and teachers say they should,",
+      "vi": "Ý em không phải là họ đi học chỉ vì bố mẹ và thầy cô bảo vậy,",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 83.1,
+      "end": 89.03,
+      "en": "more that some courses have become really cool, like social sciences, and they just want to jump on the bandwagon.",
+      "vi": "mà là có một số ngành bỗng trở nên rất \"hot\", như khoa học xã hội, và họ chỉ muốn chạy theo trào lưu.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 89.6,
+      "end": 98.6,
+      "en": "However, it is true that students can sometimes make good contacts by socialising at university, which may lead to finding a job more easily later.",
+      "vi": "Tuy nhiên, đúng là đôi khi sinh viên có thể tạo dựng được những mối quan hệ tốt nhờ giao lưu ở trường đại học, giúp sau này tìm việc dễ dàng hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 99.24,
+      "end": 104.6,
+      "en": "Interesting point. Do you think some people are put off going to university by the expense?",
+      "vi": "Ý kiến thú vị đấy. Các em có nghĩ chi phí khiến một số người ngại vào đại học không?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 105,
+      "end": 110.2,
+      "en": "Well, quite a few students work while they're studying and in that way they help support themselves financially.",
+      "vi": "Dạ, khá nhiều sinh viên vừa học vừa làm và nhờ vậy họ tự trang trải được phần nào về tài chính.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 110.44,
+      "end": 113.64,
+      "en": "And if they're well organised, it shouldn't mean they neglect their studies.",
+      "vi": "Và nếu biết sắp xếp tốt thì cũng không đến mức bỏ bê việc học.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 114.44,
+      "end": 121.56,
+      "en": "And actually, I've heard that lots of employers like the fact that students have some familiarity with what it's really like to have a job.",
+      "vi": "Thật ra em nghe nói nhiều nhà tuyển dụng thích việc sinh viên đã phần nào quen với công việc thực tế.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 122.26,
+      "end": 128.74,
+      "en": "And from the student's perspective, it can give you a good idea about what you do and don't like about a job.",
+      "vi": "Còn về phía sinh viên, nó giúp mình hình dung rõ mình thích và không thích điều gì ở một công việc.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 129.14,
+      "end": 133.1,
+      "en": "But I wonder if there's a danger when you work and study at the same time,",
+      "vi": "Nhưng em băn khoăn liệu có rủi ro không khi vừa đi làm vừa đi học,",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 133.2,
+      "end": 137.9,
+      "en": "that you just get exhausted and end up ill and not able to do either well.",
+      "vi": "là mình sẽ kiệt sức rồi đổ bệnh, cuối cùng chẳng làm tốt được việc nào.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 138.78,
+      "end": 143.92,
+      "en": "I think that's rare. Anyway, I'm pretty sure I'm going to go straight to university.",
+      "vi": "Em nghĩ trường hợp đó hiếm thôi. Dù sao thì em khá chắc mình sẽ vào thẳng đại học.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 144.5,
+      "end": 147.06,
+      "en": "Yes, I think that's the right choice for you.",
+      "vi": "Ừ, tớ nghĩ đó là lựa chọn đúng cho cậu.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 147.3,
+      "end": 150.82,
+      "en": "After all, you've always got top grades in maths and sciences.",
+      "vi": "Dù gì thì cậu lúc nào cũng đạt điểm cao nhất môn toán và các môn khoa học mà.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 151.46,
+      "end": 153.7,
+      "en": "I think it'll teach me to think outside the box.",
+      "vi": "Em nghĩ đại học sẽ dạy em cách tư duy sáng tạo, vượt ra khỏi khuôn khổ.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 154.1,
+      "end": 158.26,
+      "en": "Even reading details about the modules offered at some universities makes me think",
+      "vi": "Chỉ cần đọc chi tiết về các học phần mà một số trường đưa ra cũng khiến em nghĩ",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 158.3,
+      "end": 164.66,
+      "en": "I'll learn to look at things from a much wider perspective and I'm really focused on becoming an engineer.",
+      "vi": "mình sẽ học được cách nhìn nhận mọi việc từ góc độ rộng hơn nhiều, và em thực sự quyết tâm trở thành kỹ sư.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 164.98,
+      "end": 166.42,
+      "en": "So what am I waiting for?",
+      "vi": "Vậy thì em còn chần chừ gì nữa?",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 166.82,
+      "end": 173.22,
+      "en": "My dad's an engineer and I've talked to some of his colleagues and they can give me work experience during the holidays.",
+      "vi": "Bố em là kỹ sư, em đã nói chuyện với vài đồng nghiệp của bố và họ có thể cho em đi thực tập trong các kỳ nghỉ.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 173.78,
+      "end": 177.14,
+      "en": "I wish I was as sure as you are about what I want to do.",
+      "vi": "Ước gì tớ cũng chắc chắn được như cậu về việc mình muốn làm.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 177.79,
+      "end": 182.19,
+      "en": "You know, I went to a university open day a couple of weeks ago. It was great.",
+      "vi": "Các bạn biết không, vài tuần trước em có đi dự ngày hội tư vấn tuyển sinh của một trường đại học. Tuyệt lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 182.67,
+      "end": 190.59,
+      "en": "I got to meet some students already studying Spanish, which is what I might be interested in doing, and they showed me around the languages faculty.",
+      "vi": "Em được gặp mấy anh chị đang học tiếng Tây Ban Nha, ngành mà em có thể sẽ theo học, và họ dẫn em đi tham quan khoa ngoại ngữ.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 190.91,
+      "end": 197.31,
+      "en": "What I hadn't expected was that a large number of the lecturers were available so that you could ask them about the courses.",
+      "vi": "Điều em không ngờ là có rất nhiều giảng viên ở đó để mình có thể hỏi về các khóa học.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 197.55,
+      "end": 198.91,
+      "en": "That was really useful.",
+      "vi": "Điều đó thực sự rất hữu ích.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 199.87,
+      "end": 206.43,
+      "en": "There were also tours of the science labs which are supposed to be really cutting edge, but that wasn't what interested me.",
+      "vi": "Còn có cả các chuyến tham quan phòng thí nghiệm khoa học, nghe nói rất hiện đại, nhưng em không quan tâm lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 206.75,
+      "end": 211.79,
+      "en": "Right. So, Tamsin, have you written your university letter of application yet?",
+      "vi": "Được rồi. Vậy Tamsin, em đã viết thư xin nhập học đại học chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 212.35,
+      "end": 215.15,
+      "en": "It's very important to get that just right, isn't it?",
+      "vi": "Viết thư đó thật chuẩn là rất quan trọng, đúng không?",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 215.39,
+      "end": 219.63,
+      "en": "Yes, I have and I asked Farid to take a look at it to see what he thinks.",
+      "vi": "Dạ rồi, và em đã nhờ Farid đọc qua xem cậu ấy nghĩ thế nào.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 220.11,
+      "end": 224.43,
+      "en": "It's really impressive. It covers pretty much everything that it should.",
+      "vi": "Thư rất ấn tượng ạ. Nó gần như đề cập đến mọi thứ cần có.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 224.83,
+      "end": 231.07,
+      "en": "The way it's written shows she's a really good communicator and her love of engineering really comes across well.",
+      "vi": "Cách viết cho thấy bạn ấy giao tiếp rất tốt và tình yêu của bạn ấy với ngành kỹ thuật được thể hiện rất rõ.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 231.64,
+      "end": 237.8,
+      "en": "If she built up the part where she talks about what a dedicated student she is and how open to feedback she is,",
+      "vi": "Nếu bạn ấy viết kỹ hơn phần nói về việc mình là một học sinh tận tụy và sẵn sàng tiếp thu góp ý thế nào,",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 237.9,
+      "end": 244.52,
+      "en": "then I think it's ready to send Tamsin so lucky in that she knows exactly where she wants to be in 10 years time.",
+      "vi": "thì em nghĩ thư đã sẵn sàng để gửi. Tamsin thật may mắn vì biết chính xác mình muốn ở đâu trong 10 năm tới.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 244.84,
+      "end": 246.76,
+      "en": "I'm still not sure what to do.",
+      "vi": "Còn em thì vẫn chưa biết phải làm gì.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 247.4,
+      "end": 249.72,
+      "en": "Well, I'm afraid we have to leave it there for today.",
+      "vi": "Rất tiếc, chương trình hôm nay của chúng ta phải dừng lại ở đây.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 250.36,
+      "end": 255.29,
+      "en": "Thank you both for taking part in today's discussion and good luck with your futures.",
+      "vi": "Cảm ơn cả hai em đã tham gia buổi thảo luận hôm nay và chúc các em một tương lai tốt đẹp.",
+      "canSkip": false
+    }
+  ]
+}

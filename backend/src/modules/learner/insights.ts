@@ -1,0 +1,97 @@
+/**
+ * Điểm dự đoán + gợi ý tuần này cho trang Tiến độ & Phân tích.
+ *
+ * Điểm dự đoán (từng kỹ năng) = trộn 2 nguồn trong 30 ngày gần nhất:
+ *   - tỉ lệ đúng khi luyện (mọi lượt làm: luyện Part, đề, drill) → quy đổi như một đề thật (TOEIC: bảng quy đổi ETS; VSTEP: thang 10)
+ *   - điểm đề full gần nhất (nếu có, trong 30 ngày): nặng ký hơn (60%) vì sát điều kiện thi
+ * Độ tin cậy theo số câu đã làm: < 40 câu = thấp, < 150 = vừa, còn lại = cao. Khoảng dao động ± thu hẹp khi tin cậy cao.
+ * Viết / Nói VSTEP: lấy điểm giáo viên chấm gần nhất trong đề full (không có thì để trống).
+ *
+ * Gợi ý tuần này (tối đa 4, theo mức ưu tiên): Part yếu nhất · câu sai / thẻ đến hạn · đề thi thử định kỳ · thời gian học so với mục tiêu.
+ */
+import { prisma } from '../../lib/prisma';
+import { addDays, isListeningPart, partToFe, toeicScaled, vnDate, vstepCefr } from './learner.shared';
+
+type PartRow = { part: string; correct: bigint; total: bigint };
+const conf = (n: number) => (n < 40 ? 'LOW' : n < 150 ? 'MEDIUM' : 'HIGH') as 'LOW' | 'MEDIUM' | 'HIGH';
+const PART_NAME: Record<string, string> = { PART_1: 'Part 1 · Mô tả tranh', PART_2: 'Part 2 · Hỏi đáp', PART_3: 'Part 3 · Hội thoại', PART_4: 'Part 4 · Bài nói', PART_5: 'Part 5 · Câu chưa hoàn chỉnh', PART_6: 'Part 6 · Hoàn thành đoạn', PART_7: 'Part 7 · Đọc hiểu', VSTEP_LISTENING: 'VSTEP Nghe', VSTEP_READING: 'VSTEP Đọc' };
+const PRACTICE_URL = (fe: string) => (fe.startsWith('PART_') ? (['PART_5', 'PART_6', 'PART_7'].includes(fe) ? '/app/reading' : `/app/practice/session/${fe}`) : '/app/practice?exam=VSTEP');
+
+export async function buildInsights(userId: string, opts: { cardsDue: number; mistakesOpen: number; weekMinutes: number; dailyGoal: number; target?: { examType?: string; score?: string } | null }) {
+  const since = addDays(vnDate(), -30);
+  const [rows, fulls] = await Promise.all([
+    prisma.$queryRaw<PartRow[]>`
+      SELECT q.part::text AS part, count(*) FILTER (WHERE a.is_correct) AS correct, count(*) AS total
+      FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id JOIN questions q ON q.id = a.question_id
+      WHERE e.user_id = ${userId}::uuid AND a.is_correct IS NOT NULL AND e.started_at >= ${since} GROUP BY q.part`,
+    prisma.examAttempt.findMany({
+      where: { userId, mode: 'FULL', status: 'COMPLETED' },
+      include: { test: { select: { examType: true } } },
+      orderBy: { submittedAt: 'desc' },
+      take: 20,
+    }),
+  ]);
+  const sum = (f: (p: string) => boolean) => rows.filter((r) => f(r.part)).reduce((a, r) => ({ c: a.c + Number(r.correct), t: a.t + Number(r.total) }), { c: 0, t: 0 });
+  const recentFull = (exam: 'TOEIC' | 'VSTEP') => fulls.find((f) => f.test?.examType === exam && f.submittedAt && f.submittedAt >= since);
+  const lastGraded = fulls.find((f) => f.test?.examType === 'VSTEP' && (f.scoreWriting !== null || f.scoreSpeaking !== null));
+  const blend = (practice: number | null, full: number | null, round: (x: number) => number) => (practice === null ? full : full === null ? practice : round(practice * 0.4 + full * 0.6));
+
+  // ---- TOEIC
+  const tL = sum((p) => p.startsWith('TOEIC_') && isListeningPart(p as never));
+  const tR = sum((p) => p.startsWith('TOEIC_') && !isListeningPart(p as never));
+  const tf = recentFull('TOEIC');
+  const r5 = (x: number) => Math.round(x / 5) * 5;
+  const toeicL = blend(tL.t >= 10 ? await toeicScaled('LISTENING', tL.c, tL.t) : null, tf?.scoreListening != null ? Number(tf.scoreListening) : null, r5);
+  const toeicR = blend(tR.t >= 10 ? await toeicScaled('READING', tR.c, tR.t) : null, tf?.scoreReading != null ? Number(tf.scoreReading) : null, r5);
+  const tN = tL.t + tR.t + (tf ? 200 : 0);
+  const toeic =
+    toeicL !== null || toeicR !== null
+      ? {
+          listening: toeicL,
+          reading: toeicR,
+          total: toeicL !== null && toeicR !== null ? toeicL + toeicR : null,
+          confidence: conf(tN),
+          range: conf(tN) === 'HIGH' ? 35 : conf(tN) === 'MEDIUM' ? 60 : 100,
+          basis: { questions: tL.t + tR.t, fullTest: !!tf },
+        }
+      : null;
+
+  // ---- VSTEP
+  const vL = sum((p) => p.startsWith('VSTEP_L'));
+  const vR = sum((p) => p.startsWith('VSTEP_R'));
+  const vf = recentFull('VSTEP');
+  const r05 = (x: number) => Math.round(x * 2) / 2;
+  const vstepL = blend(vL.t >= 10 ? r05((vL.c / vL.t) * 10) : null, vf?.scoreListening != null ? Number(vf.scoreListening) : null, r05);
+  const vstepR = blend(vR.t >= 10 ? r05((vR.c / vR.t) * 10) : null, vf?.scoreReading != null ? Number(vf.scoreReading) : null, r05);
+  const vW = lastGraded?.scoreWriting != null ? Number(lastGraded.scoreWriting) : null;
+  const vS = lastGraded?.scoreSpeaking != null ? Number(lastGraded.scoreSpeaking) : null;
+  const vParts = [vstepL, vstepR, vW, vS].filter((x): x is number => x !== null);
+  const vAvg = vParts.length ? r05(vParts.reduce((a, b) => a + b, 0) / vParts.length) : null;
+  const vN = vL.t + vR.t + (vf ? 70 : 0);
+  const vstep =
+    vstepL !== null || vstepR !== null
+      ? { listening: vstepL, reading: vstepR, writing: vW, speaking: vS, total: vAvg, cefr: vAvg !== null ? vstepCefr(vAvg) : null, complete: vParts.length === 4, confidence: conf(vN), range: conf(vN) === 'HIGH' ? 0.5 : conf(vN) === 'MEDIUM' ? 1 : 1.5, basis: { questions: vL.t + vR.t, fullTest: !!vf } }
+      : null;
+
+  // ---- Gợi ý tuần này
+  const tips: { kind: 'WEAK' | 'REVIEW' | 'TEST' | 'TIME' | 'START'; title: string; detail: string; to: string }[] = [];
+  const parts = rows
+    .map((r) => ({ fe: partToFe(r.part as never), c: Number(r.correct), t: Number(r.total) }))
+    .reduce((m, r) => m.set(r.fe, { c: (m.get(r.fe)?.c ?? 0) + r.c, t: (m.get(r.fe)?.t ?? 0) + r.t }), new Map<string, { c: number; t: number }>());
+  const weak = [...parts.entries()].filter(([fe, v]) => v.t >= 8 && PART_NAME[fe]).sort((a, b) => a[1].c / a[1].t - b[1].c / b[1].t)[0];
+  if (weak && weak[1].c / weak[1].t < 0.8)
+    tips.push({ kind: 'WEAK', title: `Tập trung ${PART_NAME[weak[0]]}`, detail: `Tỉ lệ đúng 30 ngày qua ${Math.round((weak[1].c / weak[1].t) * 100)}% (${weak[1].c}/${weak[1].t} câu) — thấp nhất trong các phần bạn đã luyện. Mỗi ngày 1 lượt 10–15 câu.`, to: PRACTICE_URL(weak[0]) });
+  if (opts.mistakesOpen >= 5 || opts.cardsDue >= 10)
+    tips.push({ kind: 'REVIEW', title: 'Dọn lịch ôn trước khi học mới', detail: `${opts.cardsDue} mục đến hạn ôn · ${opts.mistakesOpen} câu sai chưa làm lại. Ôn đúng hạn giữ được kiến thức với ít thời gian nhất.`, to: '/app/review' });
+  const lastFull = fulls[0]?.submittedAt;
+  const daysSinceFull = lastFull ? Math.floor((Date.now() - lastFull.getTime()) / 86400_000) : null;
+  const exam = opts.target?.examType === 'VSTEP' ? 'VSTEP' : 'TOEIC';
+  if (daysSinceFull === null || daysSinceFull >= 14)
+    tips.push({ kind: 'TEST', title: 'Làm 1 đề thi thử full', detail: daysSinceFull === null ? 'Bạn chưa làm đề full nào — một đề sẽ cho điểm dự đoán chính xác hơn nhiều.' : `Đã ${daysSinceFull} ngày từ đề full gần nhất. Nên làm 1 đề mỗi 1–2 tuần để đo tiến bộ.`, to: `/app/mock-tests?exam=${exam}` });
+  const weekGoal = opts.dailyGoal * 7;
+  if (opts.weekMinutes < weekGoal)
+    tips.push({ kind: 'TIME', title: `Học thêm ${weekGoal - opts.weekMinutes} phút để đạt mục tiêu tuần`, detail: `7 ngày qua: ${opts.weekMinutes}/${weekGoal} phút (mục tiêu ${opts.dailyGoal} phút/ngày). Chia nhỏ 2 buổi 10–15 phút mỗi ngày dễ duy trì hơn.`, to: '/app/learning-path' });
+  if (!rows.length) tips.unshift({ kind: 'START', title: 'Bắt đầu với một bài luyện ngắn', detail: 'Chưa có dữ liệu 30 ngày gần đây. Làm 1 lượt luyện Part 10 câu để hệ thống đánh giá trình độ.', to: '/app/practice' });
+
+  return { toeic, vstep, tips: tips.slice(0, 4), target: opts.target?.examType ? { examType: opts.target.examType, score: opts.target.score ?? null } : null };
+}

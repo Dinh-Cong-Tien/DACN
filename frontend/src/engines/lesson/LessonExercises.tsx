@@ -73,7 +73,17 @@ export const LessonExercises: React.FC<{
   onPassed: (scorePct: number) => void;
   onNext?: () => void;
   onBackToVideo?: () => void;
-}> = ({ title, kind, exercises, passPct, done, onPassed, onNext, onBackToVideo }) => {
+  /** bài có flashcard: đạt bài tập → bước tiếp là Flashcard ("N thẻ") */
+  onFlashcard?: () => void;
+  flashcardCount?: number;
+  /** gọi sau mỗi lượt làm (đạt hay chưa) — vd. kiểm tra nhanh buổi lưu điểm cao nhất */
+  onFinish?: (scorePct: number) => void;
+  /** đổi nhãn đầu thẻ / mục tiêu / nút tiếp (kiểm tra nhanh buổi) */
+  eyebrow?: string;
+  goal?: string;
+  nextLabel?: string;
+  passNote?: string;
+}> = ({ title, kind, exercises, passPct, done, onPassed, onNext, onBackToVideo, onFlashcard, flashcardCount, onFinish, eyebrow, goal, nextLabel, passNote }) => {
   const t = useT();
   const questions = useMemo(() => exercises.map((e) => toQuestion(e, t)), [exercises, t]);
   const [started, setStarted] = useState(false);
@@ -89,10 +99,10 @@ export const LessonExercises: React.FC<{
             <ClipboardCheck className="h-7 w-7" />
           </span>
           <div className="min-w-0 flex-1">
-            <p className="text-xs font-bold uppercase tracking-wide text-indigo-600">{kind === 'quiz' ? 'Bài kiểm tra chặng' : 'Bài tập sau bài học'}</p>
+            <p className="text-xs font-bold uppercase tracking-wide text-indigo-600">{eyebrow ?? (kind === 'quiz' ? 'Bài kiểm tra chặng' : 'Bài tập sau bài học')}</p>
             <h3 className="mt-0.5 font-display text-xl font-extrabold text-slate-900">{title}</h3>
             <p className="mt-1 text-sm text-slate-600">
-              {questions.length} câu trắc nghiệm · {types.join(', ')} · đúng từ {need}/{questions.length} câu ({passPct}%) để {done ? 'giữ kết quả hoàn thành' : 'hoàn thành bài và mở bài tiếp theo'}.
+              {questions.length} câu trắc nghiệm · {types.join(', ')} · đúng từ {need}/{questions.length} câu ({passPct}%) để {goal ?? (done ? 'giữ kết quả hoàn thành' : 'hoàn thành bài và mở bài tiếp theo')}.
             </p>
           </div>
         </div>
@@ -118,16 +128,17 @@ export const LessonExercises: React.FC<{
       allowRetry={false}
       onFinishPractice={({ correct, total }) => {
         const pct = Math.round((correct / total) * 100);
+        onFinish?.(pct);
         if (pct >= passPct) onPassed(pct);
       }}
       finishNote={({ correct, total, pct }) =>
         pct >= passPct ? (
           <>
-            Đúng <b className="text-slate-800">{correct}</b>/{total} câu — {done ? 'bạn đã hoàn thành bài học này.' : 'đạt yêu cầu, bài học đã hoàn thành.'}
+            Đúng <b className="text-slate-800">{correct}</b>/{total} câu — {passNote ?? (done ? 'bạn đã hoàn thành bài học này.' : 'đạt yêu cầu, bài học đã hoàn thành.')}
           </>
         ) : (
           <>
-            Đúng <b className="text-slate-800">{correct}</b>/{total} câu. Cần đúng từ {need} câu ({passPct}%) để hoàn thành bài — xem lại giải thích rồi làm lại nhé.
+            Đúng <b className="text-slate-800">{correct}</b>/{total} câu. Cần đúng từ {need} câu ({passPct}%) để {goal ?? 'hoàn thành bài'} — xem lại giải thích rồi làm lại nhé.
           </>
         )
       }
@@ -141,9 +152,14 @@ export const LessonExercises: React.FC<{
               Xem lại video
             </Button>
           )}
+          {pct >= passPct && onFlashcard && (
+            <Button rightIcon={<ArrowRight className="h-4 w-4" />} onClick={onFlashcard}>
+              Học flashcard · {flashcardCount} từ
+            </Button>
+          )}
           {pct >= passPct && onNext && (
-            <Button rightIcon={<ArrowRight className="h-4 w-4" />} onClick={onNext}>
-              Học bài tiếp theo
+            <Button variant={onFlashcard ? 'outline' : 'primary'} rightIcon={<ArrowRight className="h-4 w-4" />} onClick={onNext}>
+              {nextLabel ?? 'Học bài tiếp theo'}
             </Button>
           )}
           {pct >= passPct && !onNext && (

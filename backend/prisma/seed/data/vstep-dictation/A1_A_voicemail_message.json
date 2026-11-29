@@ -1,0 +1,116 @@
+{
+  "id": "A1_A_voicemail_message",
+  "title": "A1 A Voicemail Message",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_A_voicemail_message.mp3"
+  },
+  "duration": 67.59,
+  "total": 13,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 2.08,
+      "en": "Hi, this is John.",
+      "vi": "Xin chào, tôi là John.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 2.56,
+      "end": 3.6,
+      "en": "Thanks for calling.",
+      "vi": "Cảm ơn bạn đã gọi.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 4.24,
+      "end": 9.04,
+      "en": "I'm not here at the moment, so please leave a message and I'll call you back.",
+      "vi": "Hiện tôi không nghe máy được, bạn vui lòng để lại lời nhắn, tôi sẽ gọi lại sau.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 11.92,
+      "end": 15.6,
+      "en": "Hi John, this is Marina Silva calling from Old Time Toys.",
+      "vi": "Chào John, tôi là Marina Silva, gọi từ công ty Old Time Toys.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 16.079,
+      "end": 18.48,
+      "en": "Your colleague Alex gave me your phone number.",
+      "vi": "Alex, đồng nghiệp của anh, đã cho tôi số điện thoại của anh.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 18.8,
+      "end": 20.24,
+      "en": "She said you can help me.",
+      "vi": "Cô ấy bảo anh có thể giúp tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 20.64,
+      "end": 23.4,
+      "en": "I need some information on your new products.",
+      "vi": "Tôi cần một số thông tin về các sản phẩm mới của anh.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 24.08,
+      "end": 26.32,
+      "en": "Could you please call me when you are back in the office?",
+      "vi": "Khi nào về văn phòng, anh gọi lại cho tôi được không?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 27.02,
+      "end": 35.9,
+      "en": "My phone number is 0208-655-7621.",
+      "vi": "Số điện thoại của tôi là 0208-655-7621.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 36.78,
+      "end": 41.34,
+      "en": "Also, can you please email me your new brochure and information about your prices?",
+      "vi": "Ngoài ra, anh có thể gửi email cho tôi cuốn catalogue mới và bảng giá được không?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 41.74,
+      "end": 46.7,
+      "en": "My email address is Marina that's M A.",
+      "vi": "Email của tôi là Marina, đánh vần là M-A.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 47.34,
+      "end": 65.83,
+      "en": "R I N A Silva S I L V A at O L D T I m e toys.com Thanks a lot.",
+      "vi": "R-I-N-A, Silva là S-I-L-V-A, a còng, O-L-D-T-I-M-E toys chấm com. Cảm ơn anh nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 66.07,
+      "end": 67.83,
+      "en": "I look forward to hearing from you.",
+      "vi": "Mong sớm nhận được hồi âm của anh.",
+      "canSkip": false
+    }
+  ]
+}

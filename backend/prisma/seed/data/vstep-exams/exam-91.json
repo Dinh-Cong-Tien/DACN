@@ -1,0 +1,622 @@
+{
+  "id": "exam-91",
+  "title": "Đề thi VLU 91",
+  "duration": 172,
+  "date": "2026-07-12",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Asia's Famous Streets: Between Commerce and Memory",
+            "text": "<p>Walk down certain streets in Bangkok, Hanoi, or Kolkata, and you can feel two different time periods pressing against each other at once. Neon signs for mobile phone shops hang above buildings that have stood for over a century. Motorbikes weave past vendors selling the same snacks their grandparents once sold on the same corner. These streets are rarely quiet, and they are rarely simple; each one carries decades of trade, migration, and daily life layered on top of one another.</p><p>Many of these streets began as trading routes centuries ago, long before any modern city grew up around them. Merchants specializing in a single good — silk, spices, metalwork, paper — often clustered together on one street, since buyers found it easier to compare goods sold close by. Over time, some streets became known almost entirely for one craft, and that reputation, once earned, could last for generations even as the surrounding city changed dramatically around <b>it</b>.</p><p>Tourism has reshaped many of these streets in the past few decades, sometimes gently and sometimes <strong>abruptly</strong>. Shops that once served local residents now cater mainly to visitors, selling souvenirs instead of daily necessities. Rents have risen sharply in some of the most photographed locations, pushing out small family businesses that could no longer afford the space their grandparents once rented cheaply. A few streets have become so associated with tourism that locals rarely shop there anymore, visiting mainly to eat at a favorite old stall.</p><p>In response, some city governments and local communities have taken steps to protect what remains of a street's original character. A handful of streets now hold official heritage status, which limits how much a building's outer appearance can be altered, even if the shop inside changes completely. Community groups in a few cities have also pushed successfully for rules requiring new businesses to keep certain design elements, such as traditional shop signs or window shapes, even when the goods being sold have nothing to do with the street's original trade.</p><p>None of these efforts fully resolves the underlying tension between commerce and memory. A street can keep its old signs and still lose its old rhythm, its old customers, and its old smells. Yet a street frozen entirely in the past would likely lose the very thing that made it lively in the first place — the <strong>constant</strong>, practical business of buying and selling. What survives, in most cases, is neither fully preserved nor fully changed, but something adapted, imperfectly, from both.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R1Q1, R1Q4):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm thông tin trực tiếp trong bài đọc.<ul><li>Với <b>R1Q1</b>, quét cụm từ \"clustered together\" ở đoạn 2: bài viết chỉ ra thương nhân tập trung bán cùng mặt hàng vì người mua thấy dễ so sánh sản phẩm hơn (\"buyers found it easier to compare goods sold close by\").</li><li>Với <b>R1Q4</b>, quét các từ khóa \"rents\", \"photographed locations\" ở đoạn 3: giá thuê nhà tăng mạnh đã đẩy các doanh nghiệp gia đình nhỏ ra ngoài (\"Rents have risen sharply... pushing out small family businesses\").</li></ul></li><li><b>Dạng câu hỏi Ý chính (R1Q2):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt). Theo dõi mạch lập luận toàn bài từ sự hình thành lịch sử, tác động của du lịch cho đến nỗ lực bảo tồn. Nội dung xuyên suốt xoay quanh sự giằng co liên tục giữa thay đổi thương mại và ký ức lịch sử trên các con phố cổ châu Á.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"abruptly\"</strong> ở đoạn 3 dùng để miêu tả sự thay đổi diễn ra bất ngờ, đột ngột đối lập với \"gently\" (êm đềm). Do đó, từ này đồng nghĩa với đột ngột (suddenly).</li><li>Với <b>R1Q9</b>, từ <strong>\"constant\"</strong> ở đoạn 5 mô tả sự thích nghi và thay đổi diễn ra liên tục, không ngừng nghỉ. Do đó, từ này đồng nghĩa với liên tục (continuous).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q5):</b> Tìm đoạn 4 nơi liệt kê các biện pháp bảo vệ con phố: cấp trạng thái di sản hạn chế sửa đổi ngoại thất, yêu cầu giữ biển hiệu truyền thống, và giữ hình dáng cửa sổ đặc trưng. Yêu cầu \"bắt buộc các cửa hàng mới chỉ được bán hàng hóa địa phương truyền thống\" không được đề cập trong bài.</li><li><b>Dạng câu hỏi Quy chiếu (R1Q6):</b> Định vị từ <strong>\"it\"</strong> ở cuối đoạn 2 (\"...even as the surrounding city changed dramatically around it\"). Đọc vế trước để xác định đại từ quy chiếu: đó là con phố cổ (\"some streets / that reputation... changed around it\" -> quy chiếu tới \"the street\").</li><li><b>Dạng câu hỏi Suy luận (R1Q7, R1Q8):</b> Phân tích lập luận tư duy ở đoạn 3 và 5.<ul><li>Với <b>R1Q7</b>, bài viết gợi ý rằng nếu một con phố bị đóng đóng băng hoàn toàn trong quá khứ, nó sẽ mất đi hoạt động thương mại thực tế - yếu tố vốn tạo nên sự sống động ban đầu của nó.</li><li>Với <b>R1Q8</b>, việc người dân địa phương hiếm khi mua sắm nhu yếu phẩm ở đây nữa mà chỉ ghé thăm các quán ăn cũ cho thấy họ ghé thăm chủ yếu vì lý do hoài niệm (nostalgic reasons) hơn là mua sắm hàng ngày.</li></ul></li><li><b>Dạng câu hỏi Thái độ của tác giả (R1Q10):</b> Đánh giá sắc thái ở đoạn cuối: tác giả vừa thừa nhận những mất mát thực tế về không gian văn hóa vừa nhìn nhận nhu cầu thích nghi mang tính thực tiễn của cuộc sống hiện đại. Sắc thái này thể hiện góc nhìn cân bằng, khách quan (Balanced).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm nhanh nhóm câu hỏi định vị trực tiếp như <b>Từ vựng</b> (R1Q3, R1Q9) và <b>Quy chiếu</b> (R1Q6). Tiếp theo, áp dụng kỹ năng đọc quét nhanh để hoàn thành các câu <b>Chi tiết</b> (R1Q1, R1Q4) và <b>Loại trừ</b> (R1Q5). Cuối cùng, tổng hợp logic toàn bài để chọn đáp án cho nhóm câu hỏi tư duy sâu như <b>Suy luận</b> (R1Q7, R1Q8), <b>Ý chính</b> (R1Q2) và <b>Thái độ tác giả</b> (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, why did merchants selling a single good often cluster on the same street?</span>",
+              "options": [
+                "because city officials required merchants to organize by trade",
+                "because guild leaders assigned each merchant a fixed location",
+                "because buyers found it easier to compare goods sold close together",
+                "because rent was cheaper on streets with fewer separate businesses"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>What is the passage mainly about?</span>",
+              "options": [
+                "The ongoing tension between commercial change and memory on Asia's old streets.",
+                "The specific heritage rules some cities have adopted for old streets.",
+                "How tourism has permanently destroyed the character of Asia's old streets.",
+                "How every old trading street in Asia eventually disappears entirely."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"abruptly\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "slowly",
+                "quietly",
+                "annually",
+                "suddenly"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happened to rents in some of the most photographed locations?</span>",
+              "options": [
+                "They fell sharply, attracting new small family businesses.",
+                "They rose sharply, pushing out small family businesses.",
+                "They stayed the same, protecting long-term family businesses.",
+                "They rose gradually, allowing family businesses time to adapt."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a way communities have protected a street's character?</span>",
+              "options": [
+                "They required new shops to sell only traditional local goods.",
+                "They granted official heritage status limiting exterior building changes.",
+                "They required businesses to keep traditional shop signs in place.",
+                "They required businesses to preserve certain traditional window shapes."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "the surrounding city",
+                "the modern city",
+                "the street",
+                "that reputation"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the passage suggest would happen if a street were frozen entirely in the past?</span>",
+              "options": [
+                "It would likely gain new tourism revenue from historical preservation.",
+                "It would likely lose the practical trading activity that made it lively.",
+                "It would likely regain the exact customers it had a century ago.",
+                "It would likely qualify automatically for official heritage status citywide."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred about streets that have become closely associated with tourism?</span>",
+              "options": [
+                "Local residents have completely stopped visiting these streets for any reason.",
+                "Rising rents occurred mainly because local residents had already stopped shopping there.",
+                "Rents have risen sharply in some of the most heavily photographed locations.",
+                "Local residents may now visit mainly for nostalgic reasons rather than daily shopping."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"constant\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "continuous",
+                "occasional",
+                "profitable",
+                "historic"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the changes happening on these historic streets?</span>",
+              "options": [
+                "Strongly critical, blaming tourism entirely for destroying these streets forever.",
+                "Purely nostalgic, wishing every street could return to its original state.",
+                "Balanced, acknowledging both real loss and the practical need for adaptation.",
+                "Entirely optimistic, expressing no concern about what these streets have lost."
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Uneven Maturing of Southeast Asia's Online Retail",
+            "text": "<p>Southeast Asia's online retail sector is often described in single, sweeping terms — as one of the world's fastest-growing e-commerce regions, a story of smartphones and rising incomes converging into a single consumer boom. That description, while not inaccurate at the regional level, flattens enormous variation beneath it, since the region comprises economies at markedly different stages of digital and physical infrastructure development, and a platform succeeding in one country's dense urban core may face an entirely different set of constraints two borders away.</p><p>Delivery infrastructure illustrates this unevenness clearly. In metropolitan Jakarta, Bangkok, or Manila, same-day delivery has become a realistic expectation for many consumers, supported by dense road networks and a large pool of motorbike couriers. Beyond these urban centers, however, delivery times can stretch to several days or longer, not because demand is absent but because the underlying road and warehousing infrastructure required for fast fulfillment was never built with rural or secondary-city delivery in mind.</p><p>Payment behavior diverges just as sharply. In several markets, cash-on-delivery remains the dominant payment method even for platforms actively promoting digital wallets, reflecting persistent gaps in banking access and, in some cases, lingering distrust of prepaying for goods not yet received. Elsewhere, digital payment adoption has advanced rapidly, driven less by consumer preference alone than by aggressive subsidization from payment providers eager to capture transaction data and establish early market dominance.</p><p>Regulatory frameworks add a further layer of <strong>fragmentation</strong>. Cross-border e-commerce rules, customs procedures, and tax treatment of digital transactions differ substantially from one country to the next, and harmonization efforts, while periodically announced, have progressed slowly relative to the pace of commercial activity they are meant to govern. A seller operating profitably across three countries may find that identical products require three separate compliance strategies, a burden that falls disproportionately on smaller merchants lacking dedicated legal resources.</p><p>Beneath this infrastructural and regulatory unevenness sits a period of aggressive platform competition, much of it financed by investor capital rather than operating revenue. Deep discounts and free-shipping promotions, sustained well beyond what unit economics alone would justify, have shaped consumer expectations in ways that may prove difficult to reverse once subsidies eventually taper — a pattern some analysts argue is now entering a correction phase, as investor patience for unprofitable growth narrows across the broader technology sector.</p><p>This competitive intensity has downstream labor consequences rarely covered with the same attention as consumer-facing growth statistics. Delivery work has absorbed a substantial share of newly informal employment across the region, offering flexible entry but comparatively little of the stability or benefit structure associated with formal employment. Whether this arrangement represents a <strong>durable</strong> feature of the sector's labor model or a transitional phase preceding stronger regulation remains, at this stage, genuinely unresolved.</p><p>None of this unevenness necessarily contradicts the broader growth narrative; regional transaction volumes have, by most measures, continued to expand. What the unevenness does complicate is any assumption that the region is moving along a single, converging trajectory toward a uniform digital retail market. A more accurate account treats Southeast Asian e-commerce not as one maturing market but as several distinct markets maturing along different timelines, shaped by infrastructure, regulation, and capital availability that vary as much within the region as they do between <b>it</b> and the rest of the world.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R2Q1):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa). Quét cụm từ \"delivery times\", \"rural\" ở đoạn 2 để tìm nguyên nhân: bài đọc khẳng định thời gian giao hàng kéo dài không phải do thiếu cầu, mà do hạ tầng đường xá và kho bãi không được xây dựng cho việc giao hàng ở vùng nông thôn hay thành phố phụ (\"underlying road and warehousing infrastructure... was never built with rural or secondary-city delivery in mind\").</li><li><b>Dạng câu hỏi Ý chính (R2Q2):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt). Ngay đoạn 1, tác giả đã nêu rõ việc coi Đông Nam Á là một thị trường thương mại điện tử đồng nhất sẽ làm che khuất sự khác biệt lớn bên dưới (\"flattens enormous variation beneath it\"). Các đoạn sau phân tích sự bất đồng đều về hạ tầng, thanh toán, pháp lý. Do đó, ý chính là sự bất đồng đều đáng kể đằng sau câu chuyện tăng trưởng tổng thể.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <strong>\"fragmentation\"</strong> ở đoạn 4 dùng để chỉ sự phân mảnh, chia nhỏ trong khung pháp lý giữa các quốc gia. Do đó, từ này đồng nghĩa với sự chia rẽ/phân chia (division).</li><li>Với <b>R2Q9</b>, từ <strong>\"durable\"</strong> ở đoạn 6 miêu tả lợi thế cạnh tranh lâu dài, bền vững (\"durable competitive advantage\"). Từ này đồng nghĩa với lâu dài/bền vững (lasting).</li></ul></li><li><b>Dạng câu hỏi Mối liên hệ / Phân tích (R2Q4, R2Q7):</b> Tóm tắt mạch logic kết nối các yếu tố trong bài.<ul><li>Với <b>R2Q4</b>, cả hạ tầng giao hàng và hành vi thanh toán đều là các ví dụ minh họa cho sự đa dạng, không đồng nhất giữa các quốc gia trong khu vực.</li><li>Với <b>R2Q7</b>, áp lực cạnh tranh khốc liệt giữa các nền tảng để giữ giá rẻ đòi hỏi phải dựa vào nguồn lao động giao hàng linh hoạt nhưng thiếu ổn định (informal labor) để cắt giảm chi phí.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q5):</b> Kiểm tra các yếu tố gây ra sự bất đồng đều được liệt kê: sự khác biệt về phương thức thanh toán (đoạn 3), sự phân mảnh pháp lý (đoạn 4), và khoảng cách hạ tầng giao hàng (đoạn 2). Chi tiết \"sự khác biệt về ngôn ngữ trong nội dung tiếp thị\" không được đề cập trong bài.</li><li><b>Dạng câu hỏi Quy chiếu (R2Q6):</b> Định vị đại từ <strong>\"it\"</strong> ở đoạn 7. Đọc vế trước để tìm danh từ số ít được quy chiếu: đại từ này thay thế cho khu vực Đông Nam Á (\"the region\").</li><li><b>Dạng câu hỏi Suy luận (R2Q8):</b> Phân tích lập luận ở đoạn 6 về các chương trình trợ giá/miễn phí vận chuyển: khi nguồn vốn đầu tư giảm, kỳ vọng của người tiêu dùng đã được định hình bởi trợ giá sẽ rất khó để duy trì.</li><li><b>Dạng câu hỏi Thái độ tác giả (R2Q10):</b> Đánh giá quan điểm xuyên suốt bài viết: tác giả thể hiện sự hoài nghi (Skeptical) đối với nhận định coi Đông Nam Á là một thị trường đơn nhất, đồng thời chỉ ra đây là tập hợp của nhiều thị trường riêng biệt phát triển với tốc độ khác nhau.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm nhanh các câu hỏi định vị trực tiếp như <b>Từ vựng</b> (R2Q3, R2Q9) và <b>Quy chiếu</b> (R2Q6). Kế tiếp, sử dụng kỹ năng đọc quét để xử lý các câu <b>Chi tiết</b> (R2Q1) và <b>Loại trừ</b> (R2Q5). Cuối cùng, kết nối mạch logic của toàn bài để hoàn thành nhóm câu hỏi tư duy cao gồm <b>Mối liên hệ / Suy luận</b> (R2Q4, R2Q7, R2Q8), <b>Ý chính</b> (R2Q2) và <b>Thái độ tác giả</b> (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, why can delivery times stretch to several days outside major urban centers?</span>",
+              "options": [
+                "because road and warehousing infrastructure was never built for rural delivery",
+                "because demand outside major cities is too low to justify investment",
+                "because platforms deliberately restrict service outside major urban centers",
+                "because motorbike couriers refuse to travel beyond city limits"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>What is the passage mainly about?</span>",
+              "options": [
+                "The specific reasons cash-on-delivery remains common in some Southeast Asian markets.",
+                "Why every Southeast Asian country now shares an identical digital retail market.",
+                "The significant unevenness underlying Southeast Asia's overall e-commerce growth narrative.",
+                "How investor-funded price wars became the defining story of the region's retail sector."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"fragmentation\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "unity",
+                "efficiency",
+                "profitability",
+                "division"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>What do delivery infrastructure and payment behavior have in common as challenges for Southeast Asian e-commerce?</span>",
+              "options": [
+                "Both were resolved once digital wallets became available regionally.",
+                "Both reveal significant variation rather than a single, uniform regional pattern.",
+                "Both are primarily caused by government regulation restricting market entry.",
+                "Both improved mainly because of subsidies from international investors."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a source of unevenness in Southeast Asia's online retail sector?</span>",
+              "options": [
+                "Differences in the language used in marketing content across markets.",
+                "Divergence in payment methods used across different markets.",
+                "Fragmentation in regulatory frameworks governing cross-border commerce.",
+                "Gaps in delivery infrastructure between urban and rural areas."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 7 refers to _______.</span>",
+              "options": [
+                "the rest of the world",
+                "the region",
+                "infrastructure and regulation",
+                "capital availability"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>What connects aggressive platform competition and the growth of informal delivery labor?</span>",
+              "options": [
+                "Informal delivery labor caused platforms to abandon investor-funded discounting entirely.",
+                "Government regulation directly created both platform competition and informal labor growth.",
+                "Competitive pressure to sustain low prices relied partly on flexible, unstable labor.",
+                "Aggressive competition eliminated the need for any delivery labor at all."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the future of deep discounts and free-shipping promotions in the region?</span>",
+              "options": [
+                "These promotions will disappear completely and permanently within the next year.",
+                "Investor patience narrowed mainly because consumer expectations became too difficult to reverse.",
+                "Some analysts argue the sector is now entering a correction phase.",
+                "Consumer expectations shaped by subsidies may be difficult to sustain once funding decreases."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"durable\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "lasting",
+                "temporary",
+                "profitable",
+                "informal"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the narrative that Southeast Asia is one uniformly maturing e-commerce market?</span>",
+              "options": [
+                "Fully supportive, agreeing the region functions as one converging market.",
+                "Skeptical, treating the region as several distinct markets maturing at different rates.",
+                "Dismissive, denying that any meaningful growth has occurred in the region.",
+                "Neutral, offering no assessment of whether the growth narrative is accurate."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Rethinking the Bystander: What Drives Ordinary People to Intervene",
+            "text": "<p>For decades, the dominant explanation for why witnesses to an emergency often fail to help has centered on a single, memorable idea: the presence of other people inhibits individual action, an effect popularized after press coverage of a 1964 murder in New York suggested, controversially, that dozens of witnesses had watched without intervening. The story that emerged from that case, however, was later shown to be considerably less clear-cut than initial reporting implied, and the psychological theory it inspired has, over the following decades, undergone significant revision.</p><p>The original theoretical account, developed through a series of laboratory experiments in the late 1960s, proposed two related mechanisms. Diffusion of responsibility suggested that each bystander feels less personally obligated to act as the number of witnesses increases, since responsibility is implicitly divided among everyone present. Pluralistic ignorance, a related but distinct mechanism, proposed that bystanders look to each other's outward calm for cues about whether a situation is truly an emergency, and a crowd of individually uncertain people can collectively appear falsely <strong>composed</strong>, delaying everyone's response at once.</p><p>Recent research, drawing on an unlikely data source — security camera footage of real, naturally occurring public conflicts — has complicated this picture considerably. Analyses of hundreds of recorded incidents across several countries found that some form of intervention occurred in the substantial majority of cases, far more often than laboratory-based bystander studies would predict. This finding does not overturn the original theory outright, but it does suggest that inhibition, where it occurs, may be more conditional and situation-dependent than the classic account implies.</p><p>Several factors appear to shape whether a given bystander intervenes. Familiarity among witnesses reduces inhibition considerably; strangers surrounded by other strangers hesitate more than individuals embedded within a group of people they already know, since the diffusion of responsibility that troubled Latané and Darley's original subjects seems to weaken substantially once social bonds, even loose ones, connect the people present. Perceived severity matters as well — witnesses appear far more willing to intervene once a conflict crosses a threshold read as physically dangerous, even when doing so involves genuine personal risk.</p><p>Physical and psychological proximity to the victim further <strong>modulate</strong> the likelihood of action, though not always in the direction intuition might suggest. Closer physical proximity increases the pressure to act, but <b>it</b> does not guarantee intervention if the bystander interprets the situation as a private matter rather than a genuine emergency — a distinction that camera footage analysis suggests bystanders make quickly, sometimes within seconds, based on cues as subtle as tone of voice or body posture between the parties involved.</p><p>None of this evidence resolves the underlying theoretical debate entirely, and researchers caution against treating footage-based intervention rates as a simple refutation of decades of laboratory findings; the two research traditions examine somewhat different phenomena under different conditions, and reconciling them fully remains an active area of inquiry. What does seem increasingly clear, however, is that the bystander effect, as popularly understood, describes a real but narrower phenomenon than the original framing suggested — one shaped as much by group familiarity, perceived severity, and situational interpretation as by the mere number of people present.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm thông tin trực tiếp trong bài.<ul><li>Với <b>R3Q1</b>, quét từ khóa \"Pluralistic ignorance\" ở đoạn 2: cơ chế này cho thấy những người đứng xem nhìn vào sự điềm tĩnh bên ngoài của người khác để tìm kiếm dấu hiệu (\"bystanders look to each other's outward calm for cues\").</li><li>Với <b>R3Q8</b>, quét từ khóa \"familiarity\" ở đoạn 4: bài viết khẳng định sự quen biết giữa các nhân chứng giúp giảm đáng kể sự e dè/ức chế (\"Familiarity among witnesses reduces inhibition considerably\"), làm tăng khả năng can thiệp.</li></ul></li><li><b>Dạng câu hỏi Ý chính (R3Q2):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt). Theo dõi mạch lập luận từ đoạn 1 (lý thuyết cổ điển về hiệu ứng người đứng xem), các đoạn giữa (nghiên cứu mới qua camera giám sát chỉ ra tính phức tạp và các yếu tố ảnh hưởng) cho đến đoạn kết. Ý chính bao quát toàn bài là nghiên cứu hiện đại đã điều chỉnh và bổ sung cho lý thuyết cổ thuyết về hiệu ứng này như thế nào.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <strong>\"modulate\"</strong> ở đoạn 5 đi kèm với các yếu tố điều chỉnh/ảnh hưởng đến khả năng hành động, đồng nghĩa với ảnh hưởng, tác động (influence).</li><li>Với <b>R3Q9</b>, từ <strong>\"composed\"</strong> ở đoạn 2 mô tả trạng thái tỏ ra điềm tĩnh, bình tĩnh bên ngoài của nhóm người (\"appear falsely composed\"), đồng nghĩa với bình tĩnh (calm).</li></ul></li><li><b>Dạng câu hỏi Mối liên hệ / Phân tích (R3Q4):</b> Kết hợp thông tin từ đoạn 2 và đoạn 3: nghiên cứu qua camera thực tế không bác bỏ hoàn toàn lý thuyết phòng thí nghiệm ban đầu (\"does not overturn the original theory outright\"), mà làm cho bức tranh trở nên phức tạp hơn (complicates) và phụ thuộc vào tình huống hơn.</li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q5):</b> Tìm đoạn 4 và 5 nơi liệt kê các yếu tố ảnh hưởng đến sự can thiệp: độ quen biết giữa các nhân chứng, khoảng cách vật lý/tâm lý đối với nạn nhân, và mức độ nghiêm trọng/nguy hiểm của vụ việc. Chi tiết \"việc người đứng xem từng được đào tạo về sơ cứu\" không được đề cập trong bài.</li><li><b>Dạng câu hỏi Quy chiếu (R3Q6):</b> Định vị từ <strong>\"it\"</strong> ở đoạn 5. Đọc vế trước để xác định danh từ được quy chiếu: từ này thay thế cho khoảng cách vật lý gần hơn (\"closer physical proximity\").</li><li><b>Dạng câu hỏi Suy luận (R3Q7):</b> Phân tích lập luận ở các đoạn giữa: sự khác biệt giữa kết quả nghiên cứu trong phòng thí nghiệm và qua camera ghi hình thực tế gợi ý rằng hai hướng nghiên cứu này có thể đang xem xét các khía cạnh khác nhau của một hiện tượng tâm lý xã hội thực sự phức tạp.</li><li><b>Dạng câu hỏi Thái độ tác giả (R3Q10):</b> Đánh giá quan điểm xuyên suốt bài đọc: tác giả nhận định lý thuyết cổ điển không hoàn toàn sai nhưng phạm vi ứng dụng thực tế hẹp hơn và phụ thuộc nhiều vào hoàn cảnh hơn so với những gì truyền thông/công chúng thường hiểu. Thái độ này mang tính chừng mực, đánh giá khách quan (Measured).</li></ul><p><b>Lời khuyên:</b> Tận dụng thời gian làm nhanh các câu hỏi định vị trực tiếp như <b>Từ vựng</b> (R3Q3, R3Q9) và <b>Quy chiếu</b> (R3Q6). Tiếp theo, dùng kỹ năng đọc quét để xử lý các câu <b>Chi tiết</b> (R3Q1, R3Q8) và <b>Loại trừ</b> (R3Q5). Cuối cùng, tổng hợp mạch lập luận của bài để hoàn thành chính xác nhóm câu hỏi tư duy cao gồm <b>Mối liên hệ / Suy luận</b> (R3Q4, R3Q7), <b>Ý chính</b> (R3Q2) và <b>Thái độ tác giả</b> (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the mechanism of pluralistic ignorance propose?</span>",
+              "options": [
+                "bystanders divide the perceived responsibility equally among everyone present",
+                "bystanders look to others' outward calm for emergency cues",
+                "bystanders assume someone with authority will intervene first",
+                "bystanders wait for a clear signal directly from the victim"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>What is the passage mainly about?</span>",
+              "options": [
+                "The specific camera-footage methods used in recent bystander research.",
+                "How camera footage completely disproved the original bystander effect theory.",
+                "Why bystanders in every country respond identically to public emergencies.",
+                "How research has revised the classic bystander-effect account."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"modulate\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "influence",
+                "prevent",
+                "guarantee",
+                "measure"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>How does recent camera-footage research relate to the original laboratory-based theory?</span>",
+              "options": [
+                "It completely overturns the original theory, proving diffusion never occurs.",
+                "It was conducted using the same laboratory methods as the original studies.",
+                "It complicates but does not fully overturn the original account of inhibition.",
+                "It confirms every prediction the original laboratory-based theory originally made."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor shaping whether a bystander intervenes?</span>",
+              "options": [
+                "The degree of familiarity among the witnesses present.",
+                "The bystander's own prior training in administering first aid.",
+                "How physically or psychologically close the bystander is to the victim.",
+                "Whether the conflict is perceived as sufficiently severe or dangerous."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "the bystander effect",
+                "psychological proximity",
+                "the victim's behavior",
+                "closer physical proximity"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the relationship between the classic bystander-effect theory and the newer camera-footage findings?</span>",
+              "options": [
+                "The two research traditions may examine different aspects of a genuinely complex phenomenon.",
+                "The two research traditions have already been fully reconciled by current researchers.",
+                "Camera footage was developed specifically because researchers requested better laboratory evidence.",
+                "Some form of intervention occurred in the majority of recorded incidents."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, how does familiarity among witnesses affect the likelihood of intervention?</span>",
+              "options": [
+                "It increases inhibition considerably, making bystanders less likely to act.",
+                "It has no measurable effect on whether bystanders intervene at all.",
+                "It reduces inhibition considerably, making bystanders more likely to act.",
+                "It matters only when the conflict is perceived as physically dangerous."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"composed\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "confused",
+                "calm",
+                "responsible",
+                "informed"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the classic bystander-effect narrative as popularly understood?</span>",
+              "options": [
+                "Fully dismissive, arguing the bystander effect has never been observed in any study.",
+                "Fully accepting, arguing the classic narrative requires no further qualification at all.",
+                "Uncertain, offering no assessment of whether the narrative holds any validity.",
+                "Measured, treating it as real but narrower than the popular narrative suggests."
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Beyond Charisma: Self-Examination as a Leadership Discipline",
+            "text": "<p>Leadership development programs have long gravitated toward charisma as though it were the discipline's foundational variable — the trait from which persuasive vision, follower loyalty, and organizational momentum are all presumed, more or less directly, to flow. Not only does this emphasis persist despite decades of mixed empirical support, but it has arguably deepened, as media coverage of prominent executives continues to attribute organizational outcomes overwhelmingly to individual personality rather than to the less visible, more distributed mechanisms that organizational research increasingly implicates instead.</p><p>That charisma correlates with certain short-term outcomes — heightened follower enthusiasm, more favorable performance ratings in the months immediately following a leadership transition — is not seriously disputed. What is disputed, increasingly, is whether these short-term correlations translate into anything resembling durable organizational health, since several longitudinal studies tracking leadership cohorts over a decade or more have found charisma's predictive power for outcomes such as employee retention and long-term financial performance to be considerably weaker than its predictive power for immediate follower impressions.</p><p>A quieter body of leadership research has, over roughly the same period, converged on a different candidate variable: self-examination, understood not as generic introspection but as a structured, recurring practice of soliciting disconfirming feedback and revising one's own operating assumptions accordingly. While charisma tends to be treated in the literature as comparatively fixed — a trait one either possesses in meaningful degree or does not — self-examination is characterized, across nearly every study reviewed here, as <strong>trainable</strong>, and its trainability may be precisely what accounts for its stronger association with sustained rather than merely initial organizational performance.</p><p>The mechanism proposed to explain this association is not, as intuition might suggest, that self-examining leaders simply make fewer errors. Rather, the proposed mechanism concerns error correction speed: leaders who habitually solicit and act on disconfirming feedback appear to identify and reverse flawed strategic assumptions considerably faster than leaders who do not, a difference that compounds meaningfully across years even when the two groups' initial error rates are statistically indistinguishable. Whether this compounding effect fully accounts for the long-term performance gap observed, or merely contributes to it alongside other, less-studied variables, remains a question the current evidence cannot resolve with confidence.</p><p>Institutional obstacles to cultivating this discipline are, however, considerable, and arguably more <strong>entrenched</strong> than obstacles to cultivating charisma. Organizational hierarchies routinely <b>insulate</b> senior leaders from precisely the kind of disconfirming feedback self-examination requires, not through any deliberate conspiracy but through an accumulation of smaller incentive distortions — subordinates calibrating candor to perceived risk, boards rewarding confident narrative over qualified uncertainty, media coverage rewarding decisiveness over visible reconsideration — each individually minor, collectively substantial.</p><p>Some organizations have attempted structural interventions intended to counteract this insulation: mandatory 360-degree review processes, external advisory boards explicitly tasked with challenging leadership assumptions, rotating internal dissent roles modeled loosely on the historical devil's advocate. Evidence on these interventions' effectiveness is, at present, decidedly mixed; several studies suggest their impact depends less on the intervention's formal design than on whether senior leadership visibly treats disconfirming feedback as valuable rather than merely tolerated, a distinction subordinates appear to detect quickly and to calibrate their own candor against accordingly.</p><p>None of this amounts to a wholesale dismissal of charisma's relevance to leadership, and the argument advanced here should not be mistaken for one. Charisma retains clear value in specific circumstances — crisis communication, rapid mobilization of a workforce around an urgent priority — where <b>its</b> short-term advantages are neither disputed nor, on the evidence available, easily substituted for. The more defensible position is narrower: that charisma and self-examination address different organizational needs operating on different time horizons, and that leadership development programs weighted overwhelmingly toward the former may be optimizing for exactly the outcomes least correlated with an organization's long-term health.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R4Q1, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để định vị nhanh thông tin trong đoạn.<ul><li>Với <b>R4Q1</b>, quét cụm từ \"longitudinal studies\" ở đoạn 2: các nghiên cứu dọc chỉ ra sức mạnh dự báo của sức hút cá nhân (charisma) đối với các kết quả lâu dài như sự gắn bó của nhân viên bị yếu hơn đáng kể so với khả năng tạo ấn tượng ban đầu (\"predictive power... to be considerably weaker than its predictive power for immediate follower impressions\").</li><li>Với <b>R4Q8</b>, quét cụm từ \"retains clear value\" ở các đoạn cuối: bài viết khẳng định charisma vẫn giữ giá trị rõ ràng trong các tình huống truyền thông khủng hoảng và huy động lực lượng lao động nhanh chóng (\"crisis communication and rapid workforce mobilization\").</li></ul></li><li><b>Dạng câu hỏi Ý chính (R4Q2):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề đoạn 1 (nhấn mạnh sự thiên lệch vào charisma) và kết nối với các đoạn về năng lực tự kiểm điểm (self-examination). Ý bao quát toàn bài là phân tích lý do tại sao tự kiểm điểm có thể là một kỷ luật lãnh đạo bền vững hơn nhưng lại khó thể chế hóa hơn so với charisma.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <strong>\"insulate\"</strong> ở đoạn 5 được dùng với nghĩa che chắn, bảo vệ các nhà lãnh đạo khỏi phản hồi bất lợi. Do đó, từ này đồng nghĩa với che chắn / bảo vệ (shield).</li><li>Với <b>R4Q9</b>, từ <strong>\"entrenched\"</strong> ở đoạn 5 mô tả các cấu trúc/thói quen đã được thiết lập vững chắc, cắm rễ sâu trong tổ chức. Do đó, từ này đồng nghĩa với được thiết lập / ăn sâu (established).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q5):</b> Đối soát đoạn 5 nơi liệt kê các yếu tố cách ly lãnh đạo khỏi thông tin phản biện: cấp dưới điều chỉnh sự thẳng thắn do rủi ro nghề nghiệp, hội đồng quản trị thưởng cho các câu chuyện tự tin, và truyền thông đề cao tính quyết đoán. Chi tiết \"chính sách chính thức cấm phản hồi chỉ trích từ cấp dưới\" không được đề cập.</li><li><b>Dạng câu hỏi Quy chiếu (R4Q6):</b> Định vị từ <strong>\"its\"</strong> ở đoạn 7. Đọc vế câu liền trước để xác định danh từ số ít được quy chiếu: đại từ này thay thế cho khái niệm charisma.</li><li><b>Dạng câu hỏi Mối liên hệ / Phân tích (R4Q4):</b> Kết hợp thông tin đoạn 3 và 4: tính có thể đào tạo (trainability) của tự kiểm điểm giúp nhà lãnh đạo chủ động tìm kiếm thông tin phản biện, từ đó điều chỉnh và sửa chữa các giả định sai lầm nhanh hơn hẳn một đặc tính cố định.</li><li><b>Dạng câu hỏi Suy luận (R4Q7):</b> Phân tích lập luận ở đoạn 6 về các công cụ như đánh giá 360 độ: bài viết gợi ý rằng hiệu quả của các can thiệp cấu trúc này phụ thuộc nhiều vào sự cam kết thực sự (genuine buy-in) hơn là chỉ thiết kế hình thức bên ngoài.</li><li><b>Dạng câu hỏi Thái độ tác giả (R4Q10):</b> Đánh giá sắc thái chung của tác giả: tác giả thể hiện góc nhìn chừng mực, khách quan (Measured) khi cho rằng năng lực tự kiểm điểm xứng đáng nhận được nhiều sự chú ý hơn nhưng không hoàn toàn bác bỏ giá trị riêng của charisma.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành nhanh nhóm câu hỏi định vị trực tiếp như <b>Từ vựng</b> (R4Q3, R4Q9) và <b>Quy chiếu</b> (R4Q6). Tiếp theo, sử dụng kỹ năng đọc quét nhanh để giải quyết các câu <b>Chi tiết</b> (R4Q1, R4Q8) và <b>Loại trừ</b> (R4Q5). Cuối cùng, tổng hợp mạch logic toàn bài để chọn đáp án cho nhóm câu hỏi tư duy sâu như <b>Mối liên hệ</b> (R4Q4), <b>Suy luận</b> (R4Q7), <b>Ý chính</b> (R4Q2) và <b>Thái độ tác giả</b> (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do longitudinal studies suggest about charisma's predictive power?</span>",
+              "options": [
+                "It predicts long-term financial performance more strongly than immediate follower impressions.",
+                "It predicts almost nothing measurable about either short-term or long-term outcomes.",
+                "It predicts immediate follower impressions more strongly than durable outcomes like retention.",
+                "It predicts long-term outcomes moderately well, though less consistently than short-term ones."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>What is the passage mainly about?</span>",
+              "options": [
+                "Why self-examination may be a more durable, harder-to-institutionalize leadership discipline than charisma.",
+                "The specific mechanism by which self-examination speeds error correction in leaders.",
+                "How charisma has been proven to outperform self-examination on every leadership outcome.",
+                "Why all organizational leadership programs should abandon charisma entirely and immediately."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"insulate\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "expose",
+                "reward",
+                "train",
+                "shield"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Why might self-examination's trainability help explain its stronger association with long-term organizational performance?</span>",
+              "options": [
+                "Because trainability guarantees leaders will make no strategic errors at all.",
+                "Because it lets leaders correct flawed assumptions faster than a fixed trait would.",
+                "Because trainability was shown to eliminate the need for disconfirming feedback entirely.",
+                "Because trainable leaders start with a lower initial error rate than others."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor insulating senior leaders from disconfirming feedback?</span>",
+              "options": [
+                "Subordinates calibrating their candor to perceived professional risk.",
+                "Boards rewarding confident narrative over qualified uncertainty.",
+                "A formal policy explicitly banning critical feedback from subordinates.",
+                "Media coverage rewarding decisiveness over visible reconsideration."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"its\"</strong> in paragraph 7 refers to _______.</span>",
+              "options": [
+                "charisma",
+                "crisis communication",
+                "self-examination",
+                "leadership development"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the effectiveness of structural interventions like 360-degree reviews?</span>",
+              "options": [
+                "These interventions have been proven consistently effective across every organization studied.",
+                "Subordinates' candor levels caused organizations to adopt these interventions in the first place.",
+                "Evidence on these interventions' effectiveness is, at present, decidedly mixed.",
+                "Their effectiveness may depend more on genuine buy-in than formal design."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, in which circumstance does the passage say charisma retains clear value?</span>",
+              "options": [
+                "in circumstances involving routine daily management of established teams",
+                "in circumstances involving crisis communication and rapid workforce mobilization",
+                "in circumstances involving long-term strategic planning across multiple fiscal years",
+                "in circumstances involving formal succession planning for senior leadership roles"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"entrenched\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "temporary",
+                "visible",
+                "established",
+                "measurable"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall stance toward the relative value of charisma and self-examination in leadership?</span>",
+              "options": [
+                "Measured, arguing self-examination deserves more attention without fully dismissing charisma's value.",
+                "Fully dismissive of charisma, arguing it has no legitimate role in leadership at all.",
+                "Fully dismissive of self-examination, treating it as an impractical academic ideal.",
+                "Uncertain, offering no clear position on the relative value of either quality."
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your friend Kate, who is organizing a school trip for her class and needs your advice.</p> Read part of her email below.",
+          "content": "<p class='mb-1'>I'm organizing a class trip for my students next month, but there are a few things I still can't decide on. I'd really appreciate your advice.</p><ul><li>Should we take the students to a museum or a park?</li><li>Should the students bring packed lunches, or should we order food from a restaurant?</li><li>Should we ask the students to record a video of the trip, or have them write a short review afterwards?</li></ul>",
+          "description": "Write an email responding to Kate. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (Thư thân mật) đưa ra lời khuyên cho bạn thân đang phân vân một số vấn đề khi tổ chức chuyến đi cho học sinh.</li><li>Đề bài có <strong>3 yêu cầu chính</strong> cần trả lời đầy đủ: (1) chọn bảo tàng hay công viên, (2) chọn đem cơm theo hay đặt nhà hàng, (3) chọn quay video hay viết bài review ngắn.</li><li>Bài viết cần đạt tối thiểu <strong>120 từ</strong>, giọng văn thân mật, gần gũi vì đây là thư gửi bạn bè.</li><li>Cần đưa ra lựa chọn rõ ràng cho từng vấn đề kèm theo lý do thuyết phục, tránh trả lời chung chung.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Kate,</li><li><strong>Opening:</strong> Cảm ơn thư và thể hiện sự sẵn lòng giúp đỡ. Ví dụ: It was lovely to hear from you, and I'd be happy to share my thoughts on your trip.</li><li><strong>Body 1 (Địa điểm):</strong> Đưa ra lựa chọn và lý do. Ví dụ: In my opinion, visiting a museum would be more beneficial, as it allows the students to learn something new while still having fun.</li><li><strong>Body 2 (Ăn uống):</strong> Đưa ra lựa chọn và lý do. Ví dụ: As for food, I'd suggest asking the students to bring packed lunches, since this teaches them responsibility and saves money.</li><li><strong>Body 3 (Hoạt động ghi lại):</strong> Đưa ra lựa chọn và lý do. Ví dụ: Regarding the activity, having them write a short review afterwards might be more useful, as it encourages reflection rather than just filming.</li><li><strong>Closing & Sign-off:</strong> Kết thúc và chúc may mắn. Ví dụ: I hope this helps, and I'm sure the trip will be a great success! Best wishes, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì <strong>hiện tại đơn</strong> khi đưa ra quan điểm và lời khuyên chung.</li><li>Dùng các cấu trúc gợi ý như \"I'd suggest...\", \"Why don't you...\", \"It might be better to...\" để lời khuyên tự nhiên hơn.</li><li>Tránh lặp lại từ \"trip\" hoặc \"students\" quá nhiều, hãy thay bằng các cách diễn đạt khác.</li><li>Mỗi lựa chọn nên đi kèm ít nhất một lý do cụ thể để bài viết thuyết phục hơn.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Organize a trip:</strong> Tổ chức một chuyến đi</li><li><strong>Packed lunch:</strong> Cơm mang theo, hộp cơm trưa</li><li><strong>Hands-on experience:</strong> Trải nghiệm thực tế</li><li><strong>Educational value:</strong> Giá trị giáo dục</li><li><strong>Budget-friendly:</strong> Tiết kiệm chi phí</li><li><strong>Reflect on something:</strong> Suy ngẫm về điều gì đó</li><li><strong>Capture memories:</strong> Lưu giữ kỷ niệm</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>In my opinion:</strong> Theo tôi</li><li><strong>As for...:</strong> Còn về...</li><li><strong>Regarding...:</strong> Về vấn đề...</li><li><strong>Also / In addition:</strong> Ngoài ra</li><li><strong>That way:</strong> Bằng cách đó</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I'd be happy to share my thoughts:</strong> Tôi rất vui được chia sẻ suy nghĩ của mình</li><li><strong>I'm sure it will be a great success:</strong> Tôi tin chắc nó sẽ rất thành công</li><li><strong>I hope this helps:</strong> Tôi hy vọng điều này sẽ hữu ích</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nêu lựa chọn mà không giải thích lý do, khiến lời khuyên thiếu thuyết phục.</li><li>Bỏ sót một trong ba vấn đề mà Kate hỏi.</li><li>Sử dụng giọng văn quá trang trọng, không phù hợp với thư gửi bạn thân.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã đưa ra lựa chọn rõ ràng cho cả 3 vấn đề chưa.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 120 từ.</li><li>Kiểm tra giọng văn đã đủ thân mật, tự nhiên như đang trò chuyện với bạn bè.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tưởng tượng bạn đang thật sự đưa ra lời khuyên cho một người bạn thân đang cần giúp đỡ. Sự rõ ràng trong từng lựa chọn và lý do đi kèm sẽ giúp bài viết tự nhiên và thuyết phục hơn.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "problem_solution",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>In the digital age, fewer and fewer people spend their free time reading books, choosing instead to spend hours on smartphones and social media.</p><p class='mb-1'>This decline in reading habits, particularly among young people, is believed by many educators to have serious consequences for society as a whole.</p><p class='mb-1'><strong>Discuss the effects of this problem and suggest some solutions.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the problems caused by the decline in reading habits and suggest possible solutions. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Problem–Solution Essay</strong>, yêu cầu trình bày các ảnh hưởng tiêu cực của việc suy giảm thói quen đọc sách và đề xuất giải pháp khắc phục.</li><li>Từ khóa quan trọng cần bám sát: \"effects\" (ảnh hưởng) và \"solutions\" (giải pháp) — bài viết bắt buộc phải có cả hai phần này.</li><li>Yêu cầu tối thiểu là <strong>250 từ</strong>, cần đảm bảo Task Fulfilment bằng cách trình bày đủ ảnh hưởng và giải pháp tương ứng.</li><li>Tránh nhầm sang dạng bài Nguyên nhân–Kết quả (Cause–Effect) hoặc chỉ nêu ảnh hưởng mà quên phần giải pháp.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu vấn đề suy giảm thói quen đọc sách trong thời đại số. Ví dụ: With the rise of digital entertainment, an increasing number of people, especially the younger generation, are reading far less than they used to.</li><li><strong>Body 1 (Ảnh hưởng):</strong> Topic sentence, giải thích, ví dụ. Ví dụ: One of the most significant effects of this trend is a decline in critical thinking and concentration skills, as reading requires sustained focus that scrolling through social media does not.</li><li><strong>Body 2 (Ảnh hưởng khác):</strong> Topic sentence, giải thích, ví dụ. Ví dụ: In addition, this problem may also lead to a narrower vocabulary and weaker writing skills among young people, since books expose readers to richer language than short online posts.</li><li><strong>Body 3 (Giải pháp):</strong> Topic sentence, giải thích, ví dụ. Ví dụ: To address this issue, schools could organize regular reading sessions and book clubs to make reading a more enjoyable and social activity for students.</li><li><strong>Conclusion:</strong> Tóm tắt ảnh hưởng và giải pháp, khẳng định tầm quan trọng của việc đọc sách. Ví dụ: In conclusion, although the decline in reading habits poses real risks to cognitive and language development, coordinated efforts from schools and families can help reverse this trend.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì <strong>hiện tại đơn</strong> để nói về thực trạng chung và thì <strong>hiện tại tiếp diễn</strong> khi mô tả xu hướng đang diễn ra.</li><li>Mỗi đoạn thân bài nên phát triển theo cấu trúc: câu chủ đề - giải thích - ví dụ - mini kết luận.</li><li>Cần có <strong>thesis statement</strong> rõ ràng ở mở bài nêu rằng bài sẽ thảo luận cả ảnh hưởng và giải pháp.</li><li>Tránh lặp từ \"reading\" hoặc \"books\" liên tục, hãy thay bằng các cách diễn đạt khác.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Reading habit:</strong> Thói quen đọc sách</li><li><strong>Critical thinking:</strong> Tư duy phản biện</li><li><strong>Attention span:</strong> Khả năng tập trung</li><li><strong>Digital distraction:</strong> Sự xao nhãng bởi thiết bị số</li><li><strong>Vocabulary range:</strong> Vốn từ vựng</li><li><strong>Cognitive development:</strong> Sự phát triển nhận thức</li><li><strong>Foster a habit:</strong> Nuôi dưỡng một thói quen</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Adding - In addition/Moreover:</strong> Thêm vào đó</li><li><strong>Contrast - However/Nevertheless:</strong> Tuy nhiên</li><li><strong>Cause-effect - As a result/Consequently:</strong> Kết quả là, do đó</li><li><strong>Example - For instance/Such as:</strong> Ví dụ như</li><li><strong>Solution - To address this issue/One way to tackle this:</strong> Để giải quyết vấn đề này</li><li><strong>Conclusion - In conclusion/Overall:</strong> Tóm lại, nhìn chung</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>The decline in reading habits:</strong> Thay cho \"people reading less\".</li><li><strong>Digital entertainment:</strong> Cách diễn đạt khác cho \"smartphones and social media\".</li><li><strong>Cognitive and language development:</strong> Thay cho \"thinking and vocabulary skills\".</li></ul><p><strong>Cách diễn đạt giải pháp:</strong></p><ul><li><strong>To address this issue, ...:</strong> Để giải quyết vấn đề này, ...</li><li><strong>One effective solution would be to...:</strong> Một giải pháp hiệu quả sẽ là...</li><li><strong>This problem could be tackled by...:</strong> Vấn đề này có thể được giải quyết bằng cách...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê ảnh hưởng mà không đưa ra giải pháp tương ứng, hoặc ngược lại.</li><li>Nhầm lẫn giữa nguyên nhân và ảnh hưởng của vấn đề.</li><li>Thiếu ví dụ cụ thể khiến lập luận thiếu sức thuyết phục.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã trình bày đủ cả ảnh hưởng và giải pháp chưa.</li><li>Đảm bảo có Thesis Statement rõ ràng ở mở bài.</li><li>Đếm số từ để chắc chắn đạt tối thiểu 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tư duy theo trình tự logic: trước tiên nêu rõ ảnh hưởng của việc suy giảm thói quen đọc sách, sau đó đề xuất giải pháp cụ thể và khả thi để khắc phục từng ảnh hưởng đã nêu.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "dancing",
+            "taking care of yourself"
+          ],
+          "questions": [
+            "Have you ever learned how to dance?",
+            "Do you prefer dancing in a group or by yourself? Why?",
+            "What do you do to improve your dancing skills?",
+            "Do you often take care of yourself?",
+            "What do you usually do to take care of yourself?",
+            "Do you think having a proper self-care routine is important nowadays? Why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này có <strong>2 chủ đề nhỏ</strong>: <strong>Topic A (Dancing)</strong> và <strong>Topic B (Self-care)</strong>.</li><li><strong>Topic A (Dancing):</strong> Ba câu hỏi đầu kiểm tra khả năng chia sẻ kinh nghiệm học nhảy, sở thích nhảy nhóm hay solo, và cách rèn luyện kỹ năng nhảy.</li><li><strong>Topic B (Self-care):</strong> Ba câu hỏi sau kiểm tra khả năng nói về thói quen chăm sóc bản thân và quan điểm về tầm quan trọng của việc này trong cuộc sống hiện đại.</li><li>Tiêu chí đánh giá gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>.</li><li>Thời gian Part 1 là <strong>3 phút</strong>, nên dành khoảng 25–35 giây cho mỗi câu hỏi, cân bằng đều giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong> để trả lời đầy đủ và có chiều sâu.</li><li><strong>Ví dụ Topic A:</strong> \"Yes, I took some basic dance classes a few years ago, and I really enjoyed learning how to move to the rhythm of the music.\"</li><li><strong>Ví dụ Topic B:</strong> \"Yes, I try to take care of myself every day by exercising and eating healthily, since it helps me stay energetic.\"</li><li>Luôn tự hỏi Why?/How? để mở rộng câu trả lời, tránh nói quá ngắn.</li><li>Khi chuyển từ Topic A sang Topic B, dùng câu chuyển ý tự nhiên như \"Besides dancing, I'd also like to talk a bit about how I take care of myself in daily life.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng <strong>hiện tại đơn</strong> khi nói về thói quen chung, dùng <strong>quá khứ đơn</strong> khi kể về trải nghiệm học nhảy trước đây.</li><li>Nếu bí từ, hãy diễn đạt bằng từ đơn giản hơn thay vì im lặng.</li><li>Từ vựng cho Topic A: keep in rhythm with the music, build up stamina, master the basic steps, boost my confidence.</li><li>Từ vựng cho Topic B: recharge both physically and mentally, maintain a healthy lifestyle, unwind after a long day, prioritize my well-being.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>keep in rhythm with the music</strong> (giữ nhịp theo nhạc)</li><li><strong>build up stamina</strong> (tăng cường sức bền)</li><li><strong>master the basic steps</strong> (thành thạo các bước cơ bản)</li><li><strong>maintain a healthy lifestyle</strong> (duy trì lối sống lành mạnh)</li><li><strong>recharge both physically and mentally</strong> (nạp lại năng lượng cả về thể chất lẫn tinh thần)</li><li><strong>prioritize my well-being</strong> (ưu tiên sức khỏe tinh thần của bản thân)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly</strong> - trước hết, dùng để mở đầu ý.</li><li><strong>Besides</strong> - bên cạnh đó, dùng để bổ sung ý.</li><li><strong>For instance</strong> - ví dụ như, dùng khi minh họa.</li><li><strong>Although</strong> - mặc dù, dùng khi đối chiếu ý kiến.</li><li><strong>As a result</strong> - kết quả là, dùng để nêu hệ quả.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>Personally, I feel that...</strong> Ví dụ: \"Personally, I feel that dancing in a group is more fun because you can learn from others.\"</li><li><strong>In my opinion...</strong> Ví dụ: \"In my opinion, self-care should be a daily habit, not just something you do occasionally.\"</li><li><strong>I would say that...</strong> Ví dụ: \"I would say that taking care of yourself becomes more important as life gets busier.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes\"/\"No\" rồi im lặng mà không giải thích thêm - lỗi nghiêm trọng nhất.</li><li>Ở Topic A, chỉ nói \"I like dancing\" mà không giải thích thích nhảy nhóm hay solo và vì sao.</li><li>Ở Topic B, nhầm lẫn \"chăm sóc bản thân\" với chỉ mỗi việc làm đẹp bề ngoài, bỏ qua khía cạnh tinh thần.</li><li>Dùng sai thì khi kể về kinh nghiệm học nhảy trong quá khứ.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: \"That's an interesting question, let me think for a second.\"</li><li>Nếu quên từ, hãy mô tả khái niệm bằng từ đơn giản hơn.</li><li>Với Topic A, nếu bí ý, hãy kể một buổi tập nhảy cụ thể hoặc một điệu nhảy bạn thích.</li><li>Với Topic B, nếu bí ý, hãy liên hệ đến một hoạt động chăm sóc bản thân cụ thể như ngủ đủ giấc hoặc tập thể dục.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Coi đây như một cuộc trò chuyện thân mật với giám khảo, không phải bài kiểm tra căng thẳng.</li><li>Khi chuyển từ Topic A sang Topic B, hãy \"reset\" tâm lý để bắt đầu câu chuyện mới.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your friend is planning a fun day out with their children and needs to choose a place to visit.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Visit the zoo</li><li>Option 2: Visit the aquarium</li><li>Option 3: Visit the park</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>. Bạn cần chọn địa điểm phù hợp nhất để bạn của mình đưa các con đi chơi, trong ba lựa chọn: sở thú, thủy cung, và công viên.</li><li>Ba lựa chọn khác biệt về mức độ giáo dục, chi phí, và mức độ phù hợp với trẻ nhỏ.</li><li>Thời gian là <strong>4 phút</strong>; cần phân tích cả ba phương án trước khi đưa ra kết luận.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Introduction – Comparison – Conclusion</strong> để trình bày mạch lạc.</li><li><strong>Option 1 (sở thú):</strong> \"Visiting the zoo would allow the children to see a wide variety of animals up close, which is both exciting and educational.\"</li><li><strong>Option 2 (thủy cung):</strong> \"The aquarium offers a calmer, more relaxing environment where children can learn about marine life, though it might feel less interactive for younger kids.\"</li><li><strong>Option 3 (công viên):</strong> \"The park is a low-cost, flexible option that lets children run around and play freely, but it lacks the educational value of the other two options.\"</li><li>Nên neo lập luận vào độ tuổi của các con và mục tiêu chính của chuyến đi (giải trí hay học hỏi).</li><li>Dùng từ nối tương phản như \"however\", \"whereas\" để chuyển giữa ưu và nhược điểm của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách rời, ví dụ: \"Unlike the park, the zoo provides a more structured and educational experience for children.\"</li><li>Dùng modal verbs (would, could, should) khi giả định và đề xuất giải pháp.</li><li>Paraphrase \"fun\" bằng \"enjoyable\"; paraphrase \"see animals\" bằng \"observe wildlife up close\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>an educational experience</strong> (một trải nghiệm mang tính giáo dục)</li><li><strong>observe wildlife up close</strong> (quan sát động vật hoang dã ở cự ly gần)</li><li><strong>a budget-friendly option</strong> (một lựa chọn tiết kiệm chi phí)</li><li><strong>suitable for young children</strong> (phù hợp với trẻ nhỏ)</li><li><strong>a memorable family outing</strong> (một chuyến đi chơi gia đình đáng nhớ)</li><li><strong>hands-on learning</strong> (học tập trải nghiệm thực tế)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Compared with</strong> - so với, dùng khi so sánh hai lựa chọn.</li><li><strong>Whereas</strong> - trong khi đó, dùng để đối lập.</li><li><strong>On the other hand</strong> - mặt khác, dùng để chuyển ý ngược lại.</li><li><strong>Taking everything into account</strong> - xét tất cả các yếu tố, dùng trước kết luận.</li><li><strong>In terms of</strong> - xét về mặt, dùng khi so sánh theo tiêu chí cụ thể.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>If I had to choose, I would go with...</strong> Ví dụ: \"If I had to choose, I would go with the zoo because it offers the most engaging experience for children.\"</li><li><strong>I'm more inclined towards...</strong> Ví dụ: \"I'm more inclined towards the park since it's more relaxed and budget-friendly.\"</li><li><strong>All things considered...</strong> Ví dụ: \"All things considered, the zoo seems to strike the best balance between fun and learning.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"good\"/\"fun\" quá nhiều thay vì dùng tính từ đa dạng hơn.</li><li>Không có kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng liên quan đến một lựa chọn, chuyển hướng sang nói về yếu tố chi phí hoặc độ phù hợp với trẻ em.</li><li>Dùng câu chờ ý: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một lựa chọn, hãy bình tĩnh chuyển sang phân tích lựa chọn tiếp theo.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Đặt mình vào vị trí người bạn đang lên kế hoạch - lựa chọn nào vừa vui vừa phù hợp với các con?</li><li>Dù chọn phương án nào, hãy đưa thêm một gợi ý bổ sung, ví dụ kết hợp công viên vào buổi chiều sau khi thăm sở thú, để thể hiện tư duy linh hoạt.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The benefits of keeping pets",
+          "mindmap": {
+            "title": "Benefits of Keeping Pets",
+            "ideas": [
+              "Improving physical health through daily activities with pets",
+              "Providing emotional support and reducing stress",
+              "Strengthening bonds within the family",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What kinds of pets are most commonly kept in your area?",
+            "Do you think it is suitable for children to keep pets?",
+            "Why do many people dislike keeping pets?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển bài nói về lợi ích của việc nuôi thú cưng, dựa trên ba nhánh chính và một nhánh ý kiến cá nhân.</li><li>Ba nhánh chính gồm: cải thiện sức khỏe thể chất thông qua các hoạt động hằng ngày với thú cưng, hỗ trợ cảm xúc và giảm căng thẳng, và tăng cường sự gắn bó trong gia đình.</li><li><strong>Gợi ý cho nhánh thứ 4 (ý kiến cá nhân):</strong> có thể phát triển theo hướng nuôi thú cưng giúp trẻ em học được tinh thần trách nhiệm và sự đồng cảm.</li><li>Thời gian là <strong>5 phút</strong>: khoảng 3–3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>FEEL (Point – Explanation – Example – Link)</strong> để trình bày từng nhánh của sơ đồ tư duy.</li><li><strong>Ví dụ mở bài:</strong> \"Today, I'd like to talk about the benefits of keeping pets in our daily lives.\"</li><li><strong>Ví dụ cho nhánh ý kiến cá nhân:</strong> \"In my opinion, keeping a pet also teaches children a sense of responsibility, as they learn to care for another living being.\"</li><li>Nên đưa ví dụ thực tế như việc dắt chó đi dạo mỗi ngày giúp tăng vận động, hoặc thú cưng giúp giảm cảm giác cô đơn.</li><li>Bám sát sơ đồ tư duy để tránh lặp ý hoặc lạc đề sang chủ đề khác.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm từ chuyển ý mượt mà khi chuyển từ nhánh này sang nhánh khác của sơ đồ tư duy.</li><li>Về thì: dùng <strong>hiện tại đơn</strong> cho sự thật chung, dùng <strong>hiện tại hoàn thành</strong> khi nói về xu hướng nuôi thú cưng đã tăng lên trong xã hội.</li><li>Paraphrase \"pets\" bằng \"companion animals\" hoặc \"animal companions\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>a sense of companionship</strong> (cảm giác được đồng hành)</li><li><strong>reduce feelings of loneliness</strong> (giảm cảm giác cô đơn)</li><li><strong>promote physical activity</strong> (thúc đẩy vận động thể chất)</li><li><strong>emotional bond</strong> (sự gắn kết cảm xúc)</li><li><strong>a sense of responsibility</strong> (tinh thần trách nhiệm)</li><li><strong>unconditional affection</strong> (tình cảm vô điều kiện)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>To begin with</strong> - trước hết, dùng để mở đầu nhánh đầu tiên.</li><li><strong>Moving on to</strong> - chuyển sang, dùng khi chuyển nhánh ý.</li><li><strong>Furthermore</strong> - hơn nữa, dùng để bổ sung ý.</li><li><strong>In addition to that</strong> - thêm vào đó, dùng để mở rộng ý.</li><li><strong>To sum up</strong> - tóm lại, dùng khi kết luận.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I firmly believe that...</strong> Ví dụ: \"I firmly believe that pets can significantly improve a person's mental well-being.\"</li><li><strong>It seems to me that...</strong> Ví dụ: \"It seems to me that more urban families are choosing to keep pets for emotional support.\"</li><li><strong>What strikes me most is...</strong> Ví dụ: \"What strikes me most is how much comfort a simple pet can bring during stressful times.\"</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"What kinds of pets are most commonly kept in your area?\"</strong> - Ở khu vực của tôi, chó và mèo là hai loại thú cưng phổ biến nhất vì chúng dễ chăm sóc và phù hợp với không gian sống của các gia đình.</li><li><strong>\"Do you think it is suitable for children to keep pets?\"</strong> - Có, vì nuôi thú cưng giúp trẻ học cách chăm sóc, kiên nhẫn và có trách nhiệm, miễn là có sự giám sát của người lớn.</li><li><strong>\"Why do many people dislike keeping pets?\"</strong> - Một số người ngại vì lo sợ dị ứng, tốn thời gian chăm sóc, hoặc không muốn chịu thêm chi phí như thức ăn và khám bệnh cho thú cưng.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê lợi ích mà không giải thích cụ thể - luôn cần đưa ví dụ minh họa.</li><li>Quên nhánh ý kiến cá nhân - nên chuẩn bị trước nhánh thứ tư này.</li><li>Nói quá dài ở phần mở đầu khiến không còn thời gian trả lời câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Neo vào ví dụ thực tế từ cuộc sống hằng ngày, như một người bạn hoặc người thân từng nuôi thú cưng, khi bí ý.</li><li>Câu chờ ý học thuật: \"That is an interesting point. If we look at it from a psychological perspective...\"</li><li>Dùng từ đồng nghĩa hoặc mô tả đơn giản nếu quên từ vựng chuyên môn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ từ góc độ cả người nuôi thú cưng lẫn người không thích nuôi thú cưng để có góc nhìn cân bằng.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố quyết định điểm số.</li><li>Luôn giữ giọng điệu tự nhiên, tránh đọc thuộc lòng như một bài văn mẫu.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

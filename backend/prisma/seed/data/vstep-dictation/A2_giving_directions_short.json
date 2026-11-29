@@ -1,0 +1,108 @@
+{
+  "id": "A2_giving_directions_short",
+  "title": "A2 Giving Directions",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_giving_directions_short.mp3"
+  },
+  "duration": 68.52,
+  "total": 12,
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.06,
+      "end": 7.38,
+      "en": "Go straight on, then take the first left onto Greene Street.",
+      "vi": "Đi thẳng, rồi rẽ trái ở ngã rẽ đầu tiên vào phố Greene.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 7.7,
+      "end": 12.02,
+      "en": "Walk past the library and it's the building next to the library on the left.",
+      "vi": "Đi qua thư viện, tòa nhà nằm ngay cạnh thư viện, bên tay trái.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 19.06,
+      "end": 22.98,
+      "en": "Go straight on, Go past the traffic lights.",
+      "vi": "Đi thẳng, qua đèn giao thông.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 23.38,
+      "end": 25.3,
+      "en": "You'll see a shop on the right.",
+      "vi": "Bạn sẽ thấy một cửa hàng bên tay phải.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 25.88,
+      "end": 30.52,
+      "en": "Go past that and it's on the right next to the shop.",
+      "vi": "Đi qua cửa hàng đó, chỗ cần đến nằm bên phải, ngay cạnh cửa hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 37.96,
+      "end": 45.4,
+      "en": "Go straight on. Go past the traffic lights and go straight on until you get to the round about.",
+      "vi": "Đi thẳng. Qua đèn giao thông rồi cứ đi thẳng đến khi gặp vòng xuyến.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 46.04,
+      "end": 47.96,
+      "en": "At the round about, turn left.",
+      "vi": "Đến vòng xuyến thì rẽ trái.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 48.68,
+      "end": 50.12,
+      "en": "Go past the theatre.",
+      "vi": "Đi qua nhà hát.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 50.6,
+      "end": 54.56,
+      "en": "It's the building next to the theatre, opposite the hospital.",
+      "vi": "Đó là tòa nhà cạnh nhà hát, đối diện bệnh viện.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 61,
+      "end": 66.3,
+      "en": "Go straight on, go past the traffic lights and take the second right onto Kings Road.",
+      "vi": "Đi thẳng, qua đèn giao thông rồi rẽ phải ở ngã rẽ thứ hai vào đường Kings.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 66.78,
+      "end": 68.06,
+      "en": "Go past the bookshop.",
+      "vi": "Đi qua hiệu sách.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 68.22,
+      "end": 71.579,
+      "en": "It's the building next to the bookshop, opposite the cafe.",
+      "vi": "Đó là tòa nhà cạnh hiệu sách, đối diện quán cà phê.",
+      "canSkip": false
+    }
+  ]
+}

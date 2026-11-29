@@ -1,0 +1,622 @@
+{
+  "id": "exam-117",
+  "title": "Đề thi VLU 117",
+  "duration": 172,
+  "date": "2026-07-31",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "School Lunches Around the World",
+            "text": "<p>School lunch programs look very different depending on where in the world a student happens to attend school. In some countries, lunch is treated almost like a subject in itself, with clear rules about nutrition and presentation. In others, students bring food from home or buy whatever is available nearby, with far less official oversight. These differences reflect not only budgets but also cultural attitudes toward food, health, and childhood. Even within a single country, lunch quality can vary sharply between wealthier and poorer school districts.</p><p>In France, school lunch is often a sit-down, multi-course meal, sometimes including a small starter, a main dish, cheese, and fruit, all eaten at a proper table rather than rushed through in a few minutes. In Japan, the lunch program, known as kyushoku, is centrally planned to meet strict nutritional standards, and students themselves often help serve the food and clean up afterward as part of their daily routine. In the United States, lunch is typically served cafeteria-style, and the quality can vary <strong>enormously</strong> from one school district to another depending on local funding. Many other countries fall somewhere between these approaches, mixing central planning with local flexibility.</p><p>Well-designed lunch programs offer benefits that go beyond simply filling hungry stomachs. Students who eat a balanced meal in the middle of the day tend to concentrate better during afternoon classes and show fewer behavior problems linked to hunger or blood sugar swings. Subsidized or free lunch programs for children from low-income families also help reduce a source of daily inequality that might otherwise follow some students throughout their entire school career. Teachers in several countries have reported noticeably calmer classrooms after lunch policies were improved. Some schools also invite parents or nutritionists to help design healthier menus.</p><p>Despite these benefits, running a good lunch program is genuinely difficult. Tight budgets often force schools to choose between cheaper, less nutritious ingredients and pricier options that meet stricter health guidelines. Food waste is another persistent problem, since students frequently throw away vegetables or other healthy items they simply do not want to eat, even when cafeteria staff have prepared <strong>them</strong> carefully. This waste <strong>undermines</strong> the nutritional goals the meal was originally designed to meet. Balancing nutrition, cost, and student taste preferences remains an ongoing challenge for administrators everywhere.</p><p>Around the world, schools continue to experiment with new approaches to lunch, from farm-to-table programs that source ingredients locally to efforts aimed at reducing plastic packaging and food waste. Some schools now involve students directly in planning menus, hoping that a sense of ownership will make healthy options more appealing. What began as a simple matter of feeding hungry children has gradually become tied to broader conversations about health, sustainability, and equal opportunity in education.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R1Q1, R1Q5, R1Q10):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R1Q1</b>, quét tên chương trình \"kyushoku\" ở đoạn 2 để tìm vai trò của học sinh trong giờ ăn (học sinh tự phục vụ thức ăn và dọn dẹp sau bữa ăn).</li><li>Với <b>R1Q5</b>, tìm từ khóa \"France\" ở đoạn 2 để xác định đặc điểm bữa ăn trưa (bữa ăn nhiều món ngồi tại bàn cẩn thận thay vì ăn vội vàng).</li><li>Với <b>R1Q10</b>, quét từ khóa \"Food waste\" ở đoạn 4 để tìm thực trạng rác thải thức ăn (học sinh thường vứt bỏ rau củ hoặc món ăn lành mạnh mà các em không thích).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q2, R1Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q2</b>, từ <strong>\"enormously\"</strong> ở đoạn 2 mô tả sự chênh lệch chất lượng bữa ăn giữa các khu vực học chánh. Ngữ cảnh này thể hiện mức độ chênh lệch rất lớn (greatly).</li><li>Với <b>R1Q8</b>, từ <strong>\"undermines\"</strong> ở đoạn 4 mô tả tác động tiêu cực của việc lãng phí thức ăn đối với các mục tiêu dinh dưỡng ban đầu. Từ này đồng nghĩa với làm suy giảm, làm yếu đi (weakens).</li></ul></li><li><b>Dạng câu hỏi Ý chính & Mục đích của tác giả (R1Q3, R1Q9):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt câu chủ đề các đoạn).<ul><li>Với <b>R1Q3</b>, tổng hợp thông tin từ việc so sánh mô hình bữa ăn trưa ở các quốc gia khác nhau, những lợi ích mang lại cùng các rào cản thách thức. Ý chính phải phản ánh sự đa dạng toàn cầu cùng cả hai mặt lợi ích và thách thức.</li><li>Với <b>R1Q9</b>, nhận diện mục đích tổng quát của bài viết: mô tả sự khác biệt giữa các chương trình ăn trưa và giải thích các thách thức thực tế đang gặp phải.</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R1Q4):</b> Đọc ngược lại câu chứa đại từ <strong>\"them\"</strong> ở đoạn 4 để tìm danh từ số nhiều đứng trước làm đối tượng được nhân viên bếp chuẩn bị cẩn thận nhưng vẫn bị vứt bỏ (vegetables or other healthy items).</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q6):</b> Đối soát các hướng tiếp cận mới được liệt kê ở đoạn cuối (chương trình từ trang nông trại đến bàn ăn, giảm đóng gói nhựa, cho học sinh tham gia lên thực đơn). Chi tiết không được đề cập (như việc hủy bỏ hoàn toàn bữa trưa để tiết kiệm chi phí) chính là đáp án cần chọn.</li><li><b>Dạng câu hỏi Suy luận (R1Q7):</b> Tìm thông tin ở đoạn 3 về các chương trình bữa trưa trợ giá/miễn phí cho học sinh nghèo. Logic bài đọc chỉ ra rằng các chương trình này giúp giảm bớt sự bất bình đẳng mà các em có thể phải đối mặt.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi quy chiếu (R1Q4) và từ vựng (R1Q2, R1Q8) để làm chủ thời gian. Kế tiếp, áp dụng kỹ thuật đọc quét định vị từ khóa để xử lý các câu hỏi chi tiết (R1Q1, R1Q5, R1Q10) và loại trừ (R1Q6). Cuối cùng, tổng hợp logic toàn bài để trả lời chuẩn xác câu suy luận (R1Q7), ý chính (R1Q3) và mục đích bài viết (R1Q9).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is true about Japan's kyushoku program?</span>",
+              "options": [
+                "Students help cook the food but never clean up.",
+                "Teachers help serve the food and clean up afterward.",
+                "Students in France help serve the food and clean up.",
+                "Students help serve the food and clean up afterward."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"enormously\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "slightly",
+                "locally",
+                "anonymously",
+                "greatly"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Food waste is the only serious problem facing school lunches.",
+                "School lunch programs offer no real benefit to student learning.",
+                "School lunch programs vary worldwide and involve real benefits and challenges.",
+                "All countries now provide the exact same type of school lunch."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "the meal",
+                "healthy food items",
+                "cafeteria staff",
+                "nutritious ingredients"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is true about school lunch in France?</span>",
+              "options": [
+                "It is often a single dish eaten at a table.",
+                "It is often a sit-down meal eaten outside the school.",
+                "It is often a sit-down, multi-course meal eaten at a table.",
+                "It is often eaten quickly while standing at a counter."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a new approach schools are trying?</span>",
+              "options": [
+                "Sourcing ingredients locally through farm-to-table programs.",
+                "Reducing plastic packaging used for school lunches.",
+                "Involving students directly in planning school menus.",
+                "Eliminating school lunch programs entirely to save money."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about subsidized lunch programs for low-income students?</span>",
+              "options": [
+                "They were first introduced in France before other countries.",
+                "They are available in every country regardless of funding.",
+                "They may help reduce inequality students would otherwise face.",
+                "They completely eliminate all inequality between students in school."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"undermines\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "destroys",
+                "funds",
+                "underlines",
+                "weakens"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To convince readers that Japan's lunch program is superior to all others.",
+                "To provide a detailed recipe guide for healthy school lunch meals.",
+                "To criticize schools in the United States for their cafeteria system.",
+                "To describe how school lunch programs differ and the challenges they face."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is true about food waste at school?</span>",
+              "options": [
+                "Teachers often throw away vegetables or other items students dislike.",
+                "Students often throw away vegetables or other healthy items they dislike.",
+                "Students often throw away meat dishes but eat all their vegetables.",
+                "Students rarely throw away food, since portions are always small."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Jamu and UNESCO's Intangible Cultural Heritage",
+            "text": "<p>When people think of UNESCO recognition, physical landmarks such as ancient temples or historic city centers often come to mind first. Since 2003, however, UNESCO has also maintained a separate list dedicated to intangible cultural heritage, a category covering living practices, oral traditions, performing arts, and traditional knowledge rather than buildings or monuments. The distinction matters because intangible heritage survives only through people who continue to practice <strong>it</strong>, not through stone or preservation alone.</p><p>In late 2023, UNESCO added jamu, an Indonesian tradition of herbal wellness practices, to this intangible heritage list. Jamu refers to a wide range of traditional drinks and remedies made from ingredients such as turmeric, ginger, tamarind, and various local roots and leaves, prepared according to knowledge passed down through generations. For centuries, jamu has been part of daily life across much of Indonesia, used both to maintain general wellness and to treat specific minor ailments.</p><p>The practice of making and selling jamu has historically been closely associated with women. A well-known group of traveling sellers, called jamu gendong, once carried baskets of bottled jamu on their backs and sold it door to door in villages and city neighborhoods. Beyond the physical preparation of the drinks, jamu is tied to a broader philosophy of balance between body, mind, and daily life, reflecting ideas about wellness that predate modern medicine in the region.</p><p>UNESCO recognition carries several potential benefits for a tradition like jamu. International visibility can boost tourism interest and encourage younger Indonesians to take renewed pride in a practice sometimes seen as old-fashioned compared with modern pharmaceuticals. Government agencies and cultural organizations often use such recognition to justify funding for documentation projects, training programs, and efforts to support the practitioners who keep the tradition alive day to day.</p><p>The recognition also carries risks that specialists in cultural heritage frequently point out. Increased commercial interest can push producers toward mass-produced, standardized versions of jamu that prioritize shelf life and marketability over the more varied, personalized recipes traditionally passed down within families and local communities. Some heritage experts worry that international attention, if not managed carefully, can end up <strong>flattening</strong> the very diversity that made a tradition worth recognizing in the first place.</p><p>This tension is not unique to jamu. Many other traditions on UNESCO's intangible heritage list, from traditional music forms to specific culinary practices in various countries, face similar pressures once they gain international attention. Because intangible heritage depends entirely on active practitioners rather than a fixed physical structure, it remains inherently more <strong>fragile</strong> than a monument, which will still stand whether or not anyone visits it.</p><p>For jamu specifically, sustaining the tradition will likely depend less on the UNESCO designation itself and more on whether younger generations continue learning the practice directly from elders. Encountering jamu only as a bottled product on a store shelf is not the same as learning the tradition firsthand. International recognition can open doors and draw attention, but keeping a living tradition genuinely alive still depends on the everyday choices of the communities that practice it.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R2Q1, R2Q5, R2Q10):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R2Q1</b>, quét từ khóa \"UNESCO\" và mốc thời gian liên quan đến việc bổ sung jamu vào danh sách di sản văn hóa phi vật thể.</li><li>Với <b>R2Q5</b>, tìm cụm từ \"jamu gendong\" để xác định phương thức người bán hàng rong vận chuyển và tiếp cận người mua (bằng giỏ/gánh và bán tận nhà).</li><li>Với <b>R2Q10</b>, quét các từ khóa liên quan đến sự tồn tại lâu dài của jamu (\"survival\", \"long-term\") ở đoạn cuối để tìm yếu tố quyết định cốt lõi (sự truyền nghề trực tiếp giữa thế hệ trẻ và người đi trước).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q2, R2Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q2</b>, từ <strong>\"flattening\"</strong> ở đoạn 5 mô tả nguy cơ của việc thương mại hóa làm đơn giản hóa, giảm bớt hoặc làm mất đi tính đa dạng tinh tế của các công thức truyền thống.</li><li>Với <b>R2Q8</b>, từ <strong>\"fragile\"</strong> ở đoạn 6 mô tả bản chất dễ tổn thương, mỏng mảnh của di sản phi vật thể nếu không được bảo tồn cẩn thận. Ngữ cảnh này chỉ sự mỏng mảnh/dễ bị ảnh hưởng (vulnerable).</li></ul></li><li><b>Dạng câu hỏi Ý chính & Mục đích của tác giả (R2Q3, R2Q9):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt câu chủ đề các đoạn).<ul><li>Với <b>R2Q3</b>, tổng hợp ý của toàn bài từ việc UNESCO công nhận jamu, lợi ích thúc đẩy văn hóa cho đến những thách thức và nguy cơ thương mại hóa. Phương án chọn phải bao quát cả hai mặt lợi ích lẫn rủi ro này.</li><li>Với <b>R2Q9</b>, nhận diện mục đích chính của tác giả: phân tích và giải thích ý nghĩa, cơ hội cũng như thách thức mà danh hiệu UNESCO mang lại cho văn hóa jamu.</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R2Q4):</b> Đọc ngược lại câu chứa đại từ <strong>\"it\"</strong> ở đoạn 1 để xác định danh từ số ít làm chủ ngữ logic (chỉ khái niệm di sản văn hóa phi vật thể - intangible heritage).</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q6):</b> Rà soát danh sách lợi ích của việc UNESCO công nhận được liệt kê trong bài (tăng trưởng du lịch, niềm tự hào giới trẻ, hỗ trợ quỹ bảo tồn). Lựa chọn lợi ích không hề xuất hiện trong bài (như việc đảm bảo mức lương cao hơn cho người bán).</li><li><b>Dạng câu hỏi Suy luận (R2Q7):</b> Tập trung vào phần phân tích nguy cơ thương mại hóa và sản xuất hàng loạt. Logic của bài chỉ ra rằng việc công nghiệp hóa có thể làm suy giảm sự phong phú, đa dạng vốn có trong các công thức gia truyền.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu làm các câu hỏi quy chiếu (R2Q4) và từ vựng (R2Q2, R2Q8) trước để lấy điểm nhanh. Tiếp theo, áp dụng kỹ năng đọc quét để xử lý các câu hỏi chi tiết (R2Q1, R2Q5, R2Q10) và loại trừ (R2Q6). Sau khi đã hiểu cấu trúc và thông tin chi tiết của bài đọc, bạn sẽ dễ dàng suy luận (R2Q7) và chọn đáp án chuẩn xác cho các câu hỏi tổng hợp ý chính (R2Q3) cũng như mục đích bài viết (R2Q9).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, when did UNESCO add jamu to its intangible heritage list?</span>",
+              "options": [
+                "UNESCO removed jamu from the list in late 2023.",
+                "Indonesia added jamu to its own national list in 2023.",
+                "UNESCO added jamu to the list in late 2023.",
+                "UNESCO added jamu to the list back in 2003."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"flattening\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "reducing",
+                "funding",
+                "destroying",
+                "flattering"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "UNESCO recognition guarantees a tradition will never change or disappear.",
+                "Physical monuments face the exact same risks as jamu does.",
+                "Jamu is a newly invented drink with no historical roots.",
+                "UNESCO's recognition of jamu brings benefits but also risks to the tradition."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 1 refers to _______.</span>",
+              "options": [
+                "the list",
+                "intangible heritage",
+                "physical landmarks",
+                "ancient temples"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is true about jamu gendong sellers?</span>",
+              "options": [
+                "They were shop owners who sold jamu from a fixed spot.",
+                "They were male sellers who carried jamu in baskets.",
+                "They carried jamu in baskets and sold it door to door.",
+                "They carried jamu in trucks and sold it door to door."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a potential benefit of UNESCO recognition?</span>",
+              "options": [
+                "Encouraging younger Indonesians to take pride in the practice.",
+                "Helping justify funding for documentation and training programs.",
+                "Boosting tourism interest in Indonesian traditions overall.",
+                "Guaranteeing higher wages for traditional jamu sellers nationwide."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the risks of commercializing jamu?</span>",
+              "options": [
+                "A decline in traditional recipes caused more commercial interest.",
+                "Mass production will certainly destroy jamu within a decade.",
+                "Jamu gendong sellers historically carried baskets on their backs.",
+                "Mass production may reduce the variety found in family recipes."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"fragile\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "worthless",
+                "expensive",
+                "vulnerable",
+                "frugal"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To explain what UNESCO recognition means for jamu.",
+                "To argue that jamu should replace modern pharmaceuticals entirely.",
+                "To provide step-by-step instructions for making jamu at home.",
+                "To criticize UNESCO for recognizing too many traditions each year."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, what will most affect jamu's long-term survival?</span>",
+              "options": [
+                "Whether the UNESCO designation itself is renewed every few years.",
+                "Whether older generations stop practicing jamu in favor of the young.",
+                "Whether younger generations learn the practice directly from elders.",
+                "Whether jamu is sold in more stores as a bottled product."
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Beyond the Horned Helmet: Who the Vikings Really Were",
+            "text": "<p>Popular culture has long portrayed the Vikings as little more than savage raiders, sweeping down from Scandinavia in horned helmets to pillage coastal villages before vanishing back across the sea. This image, while dramatic, badly oversimplifies a culture that was also deeply engaged in trade, exploration, craftsmanship, and even early forms of self-governance. The raiding certainly happened, but it was only one part of a much larger and more complicated picture.</p><p>The horned helmet, in particular, appears to be a nineteenth-century invention rather than a historical fact. No archaeological excavation has ever recovered a Viking-era helmet fitted with horns, and most surviving helmets from the period are notably plain, practical pieces of metalwork. Historians generally trace the horned image to costume designers working on operas and later illustrations, whose visually striking choice simply stuck in the popular imagination far more firmly than the archaeological record ever did.</p><p>Trade, not just raiding, connected Viking communities to a surprisingly wide world. Norse traders traveled extensively along Russian rivers, exchanging furs, amber, and slaves for silver coins that originated as far away as Baghdad, evidence of indirect but real commercial links stretching deep into the Islamic world. Viking merchants also maintained trading contacts with Constantinople, sometimes serving as elite guards for the Byzantine emperor, a role that placed former raiders in surprisingly formal, institutional positions.</p><p>Viking exploration pushed even further than their trade routes, reaching across the North Atlantic centuries before other Europeans attempted similar voyages. Norse settlers established colonies in Iceland and later Greenland, and archaeological evidence at a site called L'Anse aux Meadows, in present-day Newfoundland, confirms that Vikings reached North America roughly five hundred years before Columbus's better-known voyage, though historians still debate how long the Vikings maintained <strong>it</strong> as a permanent foothold. These settlements depended heavily on skilled shipbuilding, since the longship's shallow draft and flexible hull made such long ocean crossings genuinely <strong>feasible</strong>.</p><p>Viking society also included forms of collective decision-making that complicate the stereotype of pure lawlessness. Local and regional assemblies, known as things, brought free men together to settle disputes, pass judgments, and make certain communal decisions, functioning as an early and admittedly limited form of representative governance. Iceland's assembly, the Althing, is often cited as one of the oldest continuously operating parliamentary institutions in the world, tracing its origins back to the late ninth century.</p><p>The Viking Age eventually wound down for several overlapping reasons rather than any single cause. The gradual spread of Christianity across Scandinavia reshaped political and religious structures that had previously favored raiding expeditions. Around the same period, a cooling climate made the Greenland settlements increasingly difficult to sustain, contributing to their eventual abandonment centuries later. Growing political consolidation into more centralized kingdoms further reduced the loose, opportunistic conditions that had once made large-scale raiding relatively easy to organize.</p><p>Taken together, the archaeological and historical record paints a picture considerably more <strong>layered</strong> than the horned-helmet stereotype suggests. Vikings were raiders, certainly, but they were also traders, explorers, craftsmen, and, in their own limited way, early practitioners of assembly-based governance. Reducing them to a single violent caricature flattens a culture whose actual reach and complexity continue to surprise historians studying the period today.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q5, R3Q10):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R3Q1</b>, quét từ khóa \"horned helmet\" ở đoạn 2 để xác định nguồn gốc hình ảnh nón có sừng (nguồn gốc do các nhà thiết kế trang phục sáng tạo ra thay vì dựa trên bằng chứng khảo cổ thực tế).</li><li>Với <b>R3Q5</b>, tìm các cụm từ \"Norse traders\", \"silver coins\", \"Baghdad\" ở đoạn 3 để định vị loại hàng hóa được trao đổi (lông thú và hổ phách - furs and amber).</li><li>Với <b>R3Q10</b>, quét địa danh \"Constantinople\" ở đoạn 3 để xác định vai trò của các thương nhân Viking (làm cận vệ tinh nhuệ cho hoàng đế Byzantine).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q2, R3Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q2</b>, từ <strong>\"feasible\"</strong> ở đoạn 4 đi kèm ngữ cảnh thiết kế tàu longship giúp các chuyến vượt đại dương dài ngày có thể thực hiện được. Ngữ cảnh này mang nghĩa có thể thực hiện (possible).</li><li>Với <b>R3Q8</b>, từ <strong>\"layered\"</strong> ở đoạn 7 mô tả cái nhìn về xã hội Viking vốn có nhiều khía cạnh phức tạp, đa chiều chứ không đơn điệu. Từ này sát nghĩa nhất với sự phức tạp (complex).</li></ul></li><li><b>Dạng câu hỏi Ý chính & Mục đích của tác giả (R3Q3, R3Q9):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt câu chủ đề các đoạn).<ul><li>Với <b>R3Q3</b>, tổng hợp thông tin toàn bài: bên cạnh việc cướp phá (raiders), người Viking còn là nhà thương thuyết, nhà khai phá và quản trị. Ý chính phải phản ánh bức tranh toàn diện và đa dạng này.</li><li>Với <b>R3Q9</b>, nhận diện mục đích của tác giả: phá bỏ các định kiến/rập khuôn lịch sử đơn điệu để đưa ra một cái nhìn chính xác, tinh tế và đầy đủ hơn (nuanced picture) về xã hội Viking.</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R3Q4):</b> Đọc ngược lại câu trước từ <strong>\"it\"</strong> ở đoạn 4 để tìm thực thể số ít được nhắc đến làm đối tượng địa lý cho các chuyến hành trình dài ngày (North America).</li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q6):</b> Rà soát các nguyên nhân làm thoái trào Thời đại Viking được nhắc đến ở đoạn 6 (sự lan rộng của Công giáo, khí hậu lạnh đi, sự tập trung quyền lực chính trị). Chi tiết không được đề cập (như một thất bại quân sự lớn trước một vương quốc châu Âu đối thủ) chính là đáp án cần chọn.</li><li><b>Dạng câu hỏi Suy luận (R3Q7):</b> Tìm chi tiết về cơ quan \"Althing\" ở Iceland ở đoạn 5. Việc tồn tại một hệ thống nghị viện/hội đồng lập pháp chứng minh rằng xã hội Viking có tổ chức quản trị bài bản và phức tạp hơn rất nhiều so với những định kiến thô sơ về họ.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bằng cách xử lý các câu hỏi quy chiếu (R3Q4) và từ vựng (R3Q2, R3Q8) để ghi điểm nhanh chóng. Tiếp theo, áp dụng đọc quét định vị từ khóa cho các câu hỏi chi tiết (R3Q1, R3Q5, R3Q10) và loại trừ (R3Q6). Cuối cùng, dựa trên bức tranh tổng thể của bài đọc, hãy hoàn tất các câu hỏi tư duy cao như suy luận (R3Q7), ý chính (R3Q3) và mục đích bài viết (R3Q9).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, where does the horned helmet image likely come from?</span>",
+              "options": [
+                "Modern Scandinavian historians researching Viking artifacts.",
+                "Actual blacksmiths working during the Viking era.",
+                "Costume designers, rather than archaeological evidence.",
+                "Several confirmed archaeological excavations of helmets."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"feasible\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "feeble",
+                "profitable",
+                "guaranteed",
+                "possible"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Vikings invented democracy and passed it directly to modern Iceland.",
+                "Vikings never actually reached North America before European contact.",
+                "Vikings were purely violent raiders with no other real achievements.",
+                "Vikings were more than raiders, also being traders, explorers, and early governors."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "Columbus's voyage",
+                "North America",
+                "Greenland",
+                "L'Anse aux Meadows"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Norse traders exchange for silver coins from Baghdad?</span>",
+              "options": [
+                "They exchanged silver coins for furs and amber instead.",
+                "They exchanged furs and amber for silver coins from Rome.",
+                "They exchanged furs and amber for the silver coins.",
+                "They exchanged weapons and tools for the silver coins."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a reason the Viking Age declined?</span>",
+              "options": [
+                "The gradual spread of Christianity across Scandinavia.",
+                "A cooling climate that affected the Greenland settlements.",
+                "A major military defeat by a rival European kingdom.",
+                "Growing political consolidation into centralized kingdoms."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the Althing in Iceland?</span>",
+              "options": [
+                "It proves Vikings invented the first fully democratic nation.",
+                "The Althing dates back to the late ninth century.",
+                "It suggests Vikings had more organized governance than stereotypes imply.",
+                "Christianity's spread caused the Althing to be established."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"layered\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "simple",
+                "wealthy",
+                "leathered",
+                "complex"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To provide a detailed timeline of every Viking military campaign.",
+                "To present a more accurate, nuanced picture of Viking society.",
+                "To celebrate the horned helmet as an authentic Viking symbol.",
+                "To argue that Viking raiding never actually happened at all."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, what role did some Viking merchants play in Constantinople?</span>",
+              "options": [
+                "They served as elite guards for the Byzantine emperor.",
+                "They served as elite guards for the Roman emperor.",
+                "They refused to ever serve the Byzantine emperor directly.",
+                "Byzantine merchants served as guards for Viking chieftains instead."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Opening Doors: The United States and Trade with Asia",
+            "text": "<p>By the middle of the nineteenth century, American merchants and policymakers had grown increasingly frustrated by how little access they had to markets across East Asia. Japan, in particular, had maintained a policy of near-total isolation for more than two centuries, permitting only strictly limited trade through a single port and largely barring contact with Western nations. American ambitions in the Pacific, driven by a mix of commercial hope and expanding whaling and steamship interests, collided directly with this policy of deliberate <strong>seclusion</strong>.</p><p>In 1853, Commodore Matthew Perry sailed a squadron of American warships, popularly remembered as the black ships, into Japanese waters and delivered a formal request that Japan open itself to trade and diplomatic relations. Perry returned the following year with an even larger force, and under this pressure, Japanese officials signed the Treaty of Kanagawa in 1854, formally ending Japan's long period of relative isolation. The treaty itself granted only limited trading rights, but it opened a door that had been firmly shut for generations.</p><p>American motivations behind this pressure were not purely commercial. Steamships crossing the Pacific needed reliable coaling stations, and American whaling crews, who frequently found themselves shipwrecked along the Japanese coast, needed guaranteed protection and assistance rather than the harsh treatment some had previously received. Broader commercial ambition mattered too, however, since American traders hoped that access to Japan might eventually open a path toward the much larger and more lucrative markets of China.</p><p>The treaties that followed Perry's expedition, along with similar agreements the Western powers extracted from China during roughly the same period, followed a strikingly similar and one-sided pattern. Provisions for extraterritoriality allowed foreign citizens accused of crimes to be tried under their own country's laws rather than local ones. Fixed low tariffs, meanwhile, limited how much these nations could tax foreign imports on their own soil. Most-favored-nation clauses further ensured that any concession granted to one Western power automatically extended to all the others as well.</p><p>For Japan specifically, the consequences of this forced opening proved genuinely transformative, though hardly in ways foreign negotiators had anticipated or intended. Domestic political upheaval, partly triggered by resentment over the unequal treaties, contributed to the collapse of the shogunate and the restoration of imperial rule in 1868. The new Meiji government pursued rapid, deliberate modernization along largely Western lines, driven substantially by a determination to renegotiate the unequal treaties from a position of far greater strength.</p><p>China's experience during this same period followed a related but distinct trajectory. Western powers, including the United States, secured a growing network of treaty ports along the Chinese coast. By the century's end, American policymakers had begun formally advocating what became known as the Open Door Policy. This approach was meant to preserve broad, roughly equal commercial access for all foreign powers, rather than allowing any single nation exclusive control over Chinese markets.</p><p>Historians continue to debate how best to characterize this entire era of American engagement with Asia. Some frame <strong>it</strong> primarily as a straightforward, if occasionally <strong>coercive</strong>, expansion of global commerce that ultimately benefited all parties involved. Others emphasize the coercive gunboat diplomacy at its foundation, arguing that celebratory language about opening markets obscures how much of this economic access was extracted under direct or implied military threat. Such critics maintain that little of it was freely negotiated in good faith.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R4Q1, R4Q5, R4Q10):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R4Q1</b>, quét tên riêng \"Perry\" và mốc thời gian \"1854\" ở đoạn 2 để tìm kết quả sự trở lại của ông (mang theo lực lượng đông hơn và Nhật Bản đã ký hiệp ước).</li><li>Với <b>R4Q5</b>, quét từ khóa \"extraterritoriality\" (quyền ngoại tài phán) ở đoạn 4 để tìm định nghĩa chính xác (cho phép công dân nước ngoài được xét xử theo luật pháp của nước họ).</li><li>Với <b>R4Q10</b>, quét cụm từ \"Open Door Policy\" ở đoạn 6 để xác định mục tiêu cốt lõi (duy trì cơ hội thương mại bình đẳng cho tất cả các cường quốc ngoại giao).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q2, R4Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q2</b>, từ <strong>\"seclusion\"</strong> ở đoạn 1 mô tả chính sách bế quan tỏa cảng của Nhật Bản trước khi mở cửa giao thương. Ngữ cảnh này mang nghĩa sự cô lập, tách biệt (isolation).</li><li>Với <b>R4Q8</b>, từ <strong>\"coercive\"</strong> ở đoạn 7 đi kèm với \"gunboat diplomacy\" (ngoại giao pháo thủ) dùng lực lượng quân sự để ép buộc. Từ này sát nghĩa nhất với tính chất dùng sức mạnh/cưỡng chế (forceful).</li></ul></li><li><b>Dạng câu hỏi Ý chính & Mục đích của tác giả (R4Q3, R4Q9):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt câu chủ đề các đoạn).<ul><li>Với <b>R4Q3</b>, tổng hợp nội dung xuyên suốt bài đọc về sức ép của Mỹ đối với Nhật Bản và Trung Quốc trong việc mở cửa thương mại qua các hiệp ước bất bình đẳng. Ý chính phải phản ánh bức tranh toàn cảnh về sức ép thương mại này.</li><li>Với <b>R4Q9</b>, nhận diện mục đích của tác giả: phân tích lý do và bối cảnh lịch sử khiến Mỹ gây áp lực buộc các nước Đông Á mở cửa giao thương.</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R4Q4):</b> Đọc ngược lại câu trước từ <strong>\"it\"</strong> ở đoạn 7 để xác định danh từ/cụm danh từ làm chủ ngữ logic (chỉ sự can thiệp/dấn thân của Mỹ vào châu Á - American engagement with Asia).</li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q6):</b> Đối soát các đặc điểm của hiệp ước bất bình đẳng được đề cập ở đoạn 4 (quyền ngoại tài phán, thuế quan cố định ở mức thấp, điều khoản tối huệ quốc). Chi tiết không được đề cập (như việc căn cứ quân sự vĩnh viễn được trao cho nước ngoài trên lãnh thổ nội địa) chính là phương án cần chọn.</li><li><b>Dạng câu hỏi Suy luận (R4Q7):</b> Định vị thông tin về chính quyền Meiji (Minh Trị) sau năm 1868 ở đoạn 5. Logic trong bài chỉ ra rằng Nhật Bản đẩy mạnh hiện đại hóa một phần để tăng thế lực và uy tín nhằm đàm phán lại các hiệp ước bất bình đẳng.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi quy chiếu (R4Q4) và từ vựng (R4Q2, R4Q8) trước để tích lũy điểm số nhanh chóng. Kế tiếp, sử dụng kỹ thuật đọc quét định vị từ khóa cho nhóm câu hỏi chi tiết (R4Q1, R4Q5, R4Q10) và loại trừ (R4Q6). Cuối cùng, tổng hợp mạch logic của toàn bài đọc để xử lý chính xác câu hỏi suy luận (R4Q7), ý chính (R4Q3) và mục đích bài viết (R4Q9).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happened when Perry returned to Japan?</span>",
+              "options": [
+                "He returned with a smaller force, and Japan signed the treaty in 1854.",
+                "He returned with a larger force, but Japan refused to sign any treaty.",
+                "He returned with a larger force, and China signed the treaty in 1854.",
+                "He returned with a larger force, and Japan signed the treaty in 1854."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"seclusion\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "expansion",
+                "isolation",
+                "protection",
+                "seduction"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "The US and Japan negotiated trade agreements as complete equals.",
+                "The US pressured Japan and China into trade agreements historians still debate.",
+                "Japan eagerly sought American trade long before Perry's expedition.",
+                "China's Open Door Policy had no connection to events in Japan."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 7 refers to _______.</span>",
+              "options": [
+                "global commerce",
+                "American engagement with Asia",
+                "all parties involved",
+                "coercive gunboat diplomacy"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did extraterritoriality allow?</span>",
+              "options": [
+                "Foreign citizens to avoid any trial for crimes committed.",
+                "Foreign citizens to be tried under their own laws.",
+                "Foreign citizens to be tried only under local Japanese laws.",
+                "Local citizens to be tried under a foreign country's laws."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a feature of the unequal treaties?</span>",
+              "options": [
+                "Extraterritoriality protections granted to foreign citizens accused of crimes.",
+                "Permanent military bases granted to foreign powers on local soil.",
+                "Fixed low tariffs limiting taxes on foreign imports overall.",
+                "Most-favored-nation clauses extending concessions to all Western powers."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about Japan's Meiji government after 1868?</span>",
+              "options": [
+                "It pursued modernization partly to gain leverage in renegotiating treaties.",
+                "The shogunate collapsed and imperial rule was restored in 1868.",
+                "Successful treaty renegotiation caused Japan's modernization efforts to begin.",
+                "It pursued modernization solely to copy Western culture for its own sake."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"coercive\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "corrosive",
+                "gentle",
+                "forceful",
+                "profitable"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To argue that Commodore Perry acted purely out of ambition.",
+                "To celebrate the economic benefits Japan gained from Western contact.",
+                "To explain why the US pressured Asia to open trade.",
+                "To provide a full biography of Commodore Matthew Perry's career."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the Open Door Policy aim to do?</span>",
+              "options": [
+                "Give the United States exclusive control over Chinese markets.",
+                "Preserve roughly equal commercial access for all foreign powers.",
+                "Preserve equal access only for European powers, not the US.",
+                "Close Chinese ports entirely to all foreign powers."
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You have just come back from a trip to Phan Thiet.</p> Write an email to your friend, Lan, telling her about your trip.",
+          "content": "<p class='mb-1'>Include the following points in your email:</p><ul><li>Say where you went, when, and who you went with.</li><li>Describe the activities you did during the trip.</li><li>Say how you felt about the trip and what impressed you most.</li><li>Recommend whether Lan should visit Phan Thiet too, and explain why.</li></ul>",
+          "description": "You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><p>Đây là dạng <strong>Informal Email</strong> (thư gửi bạn thân) kể về một chuyến đi đã trải qua. Đề bài yêu cầu trả lời đủ <strong>4 ý chính</strong>: (1) đi đâu, khi nào, đi cùng ai, (2) đã làm những hoạt động gì trong chuyến đi, (3) cảm nhận về chuyến đi và điều gì ấn tượng nhất, (4) có nên giới thiệu bạn mình đi Phan Thiết không và vì sao. Bài viết cần tối thiểu <strong>120 từ</strong>, giọng văn thân mật, kể chuyện tự nhiên như đang tâm sự với bạn bè.</p><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Lan,</li><li><strong>Opening:</strong> Dẫn dắt vào chủ đề chuyến đi. Ví dụ: I've just got back from an amazing trip and I can't wait to tell you all about it!</li><li><strong>Body 1 (đi đâu, khi nào, với ai):</strong> Ví dụ: Last weekend, my family and I went to Phan Thiet for three days.</li><li><strong>Body 2 (hoạt động):</strong> Ví dụ: We spent most of our time relaxing on the beach, trying fresh seafood, and visiting the famous sand dunes.</li><li><strong>Body 3 (cảm nhận và gợi ý):</strong> Ví dụ: I was really impressed by the clear blue sea, and I think you would love it too, especially the sunrise at the dunes.</li><li><strong>Closing:</strong> Ví dụ: I hope you get the chance to visit sometime soon. Let me know if you'd like some tips!</li><li><strong>Sign-off:</strong> Best wishes, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Dùng thì quá khứ đơn để kể lại các sự kiện đã xảy ra trong chuyến đi (went, visited, tried), và tính từ miêu tả cảm xúc để bài viết sinh động hơn. Tránh lặp lại từ \"go/went\" hoặc \"nice\" quá nhiều lần, nên thay bằng các từ đồng nghĩa.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>sand dunes:</strong> đồi cát</li><li><strong>fresh seafood:</strong> hải sản tươi</li><li><strong>breathtaking scenery:</strong> phong cảnh ngoạn mục</li><li><strong>relax/unwind:</strong> thư giãn</li><li><strong>coastal town:</strong> thị trấn ven biển</li><li><strong>sunrise/sunset:</strong> bình minh/hoàng hôn</li><li><strong>worth visiting:</strong> đáng để ghé thăm</li><li><strong>local cuisine:</strong> ẩm thực địa phương</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>After that:</strong> Sau đó</li><li><strong>Besides:</strong> Bên cạnh đó</li><li><strong>Especially:</strong> Đặc biệt là</li><li><strong>On the last day:</strong> Vào ngày cuối cùng</li><li><strong>Overall:</strong> Nhìn chung</li></ul><p><strong>Cách diễn đạt cảm xúc:</strong></p><ul><li><strong>I was truly amazed by...:</strong> Tôi thực sự bị choáng ngợp bởi...</li><li><strong>It was one of the best trips I've ever had:</strong> Đó là một trong những chuyến đi tuyệt vời nhất của tôi</li><li><strong>You would definitely fall in love with...:</strong> Bạn chắc chắn sẽ yêu thích...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Quên chia thì quá khứ khi kể lại các sự kiện đã xảy ra.</li><li>Không đưa ra lời khuyên hoặc gợi ý cho bạn mình ở phần cuối thư.</li><li>Liệt kê hoạt động một cách khô khan mà không kèm cảm nhận.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Đếm lại số từ, đảm bảo đạt tối thiểu 120 từ.</li><li>Kiểm tra đã trả lời đủ cả 4 ý trong đề chưa.</li><li>Rà soát lỗi chia thì quá khứ và chính tả.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy kể chuyến đi như đang thực sự chia sẻ trải nghiệm thú vị với bạn thân. Ưu tiên sự chân thật, sinh động và đầy đủ thông tin hơn là cố gắng dùng từ ngữ quá cầu kỳ.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "problem_solution",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>In recent years, children have been spending an increasing amount of time using electronic devices such as smartphones, tablets and computers.</p><p class='mb-1'>This growing trend has raised serious concerns among parents and educators about its impact on children's health, behaviour and academic performance.</p><p class='mb-1'><strong>Discuss the causes of this problem and suggest possible solutions to reduce it.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the problems caused by children's excessive use of electronic devices and suggest possible solutions. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><p>Đây là dạng bài <strong>Problem–Solution Essay</strong>. Bạn cần phân tích <strong>nguyên nhân</strong> khiến trẻ em ngày càng sử dụng thiết bị điện tử nhiều hơn, sau đó đề xuất <strong>giải pháp</strong> khả thi để giảm bớt tình trạng này. Lưu ý tránh lạc đề sang phân tích lợi ích của thiết bị điện tử; trọng tâm là vấn đề và cách giải quyết. Bài viết cần tối thiểu <strong>250 từ</strong>.</p><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu vấn đề và nêu luận điểm chính. Ví dụ: While technology offers many benefits, the excessive use of electronic devices among children has become a growing concern for parents and educators alike.</li><li><strong>Body 1 (nguyên nhân):</strong> Ví dụ: One major cause is the lack of parental supervision, as many parents allow their children to use devices unsupervised to keep them occupied.</li><li><strong>Body 2 (nguyên nhân khác):</strong> Ví dụ: Another contributing factor is the addictive design of games and social media apps, which are specifically created to capture children's attention for long periods.</li><li><strong>Body 3 (giải pháp):</strong> Ví dụ: To tackle this issue, parents should set clear time limits on device usage, while schools could organise more outdoor and physical activities to encourage healthier habits.</li><li><strong>Conclusion:</strong> Tóm tắt nguyên nhân và giải pháp, khẳng định lại quan điểm. Ví dụ: In conclusion, addressing children's overuse of electronic devices requires joint efforts from parents, schools and technology companies.</li></ul><p><strong>Mỗi đoạn thân bài nên theo cấu trúc:</strong> Topic sentence → Giải thích → Ví dụ minh họa → Kết mini-đoạn, giúp bài viết chặt chẽ và thuyết phục.</p><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng câu điều kiện hoặc modal verbs (should, could) khi đề xuất giải pháp, và cấu trúc nguyên nhân – kết quả (due to, as a result, this leads to) để liên kết các ý mạch lạc. Cần có thesis statement rõ ràng ngay ở phần mở bài.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>screen time:</strong> thời gian dùng thiết bị màn hình</li><li><strong>parental supervision:</strong> sự giám sát của cha mẹ</li><li><strong>addictive:</strong> gây nghiện</li><li><strong>sedentary lifestyle:</strong> lối sống ít vận động</li><li><strong>academic performance:</strong> kết quả học tập</li><li><strong>social skills:</strong> kỹ năng xã hội</li><li><strong>outdoor activities:</strong> hoạt động ngoài trời</li><li><strong>digital detox:</strong> cai nghiện thiết bị số</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>In addition / Moreover (Thêm ý):</strong> Hơn nữa</li><li><strong>However / On the other hand (Đối lập):</strong> Tuy nhiên</li><li><strong>As a result / Consequently (Nguyên nhân-kết quả):</strong> Do đó</li><li><strong>For example / Such as (Ví dụ):</strong> Ví dụ như</li><li><strong>In conclusion / Overall (Kết luận):</strong> Tóm lại</li><li><strong>Particularly / Especially (Nhấn mạnh):</strong> Đặc biệt là</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>electronic devices:</strong> có thể thay bằng \"digital gadgets\" hoặc \"smart devices\"</li><li><strong>children's excessive use:</strong> có thể thay bằng \"overreliance among young users\"</li><li><strong>reduce:</strong> có thể thay bằng \"minimise\" hoặc \"curb\"</li></ul><p><strong>Cách diễn đạt giải pháp:</strong></p><ul><li><strong>One practical solution would be to...:</strong> Một giải pháp thiết thực sẽ là...</li><li><strong>Parents/Schools should encourage...:</strong> Cha mẹ/Nhà trường nên khuyến khích...</li><li><strong>It is essential that...:</strong> Điều cần thiết là...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nêu nguyên nhân mà không đưa ra giải pháp tương ứng, hoặc ngược lại.</li><li>Thiếu ví dụ cụ thể để minh họa cho từng luận điểm.</li><li>Đoạn văn không có topic sentence rõ ràng, khiến bài viết thiếu mạch lạc.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã đạt tối thiểu 250 từ chưa.</li><li>Đảm bảo bài viết có cả phần nguyên nhân và phần giải pháp rõ ràng.</li><li>Xem lại phần kết luận đã tóm tắt đầy đủ ý chính chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy cân bằng dung lượng giữa nguyên nhân và giải pháp, tránh chỉ tập trung vào một phía. Sự logic và rõ ràng trong lập luận chính là yếu tố then chốt để đạt điểm cao ở dạng bài này.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "your family responsibilities",
+            "making money"
+          ],
+          "questions": [
+            "What do you think are your main responsibilities towards your family?",
+            "How do you usually help your family members in daily life?",
+            "Do you think responsibilities towards family change as people grow older? Why?",
+            "Why do you think making money is important?",
+            "What are some ways young people today try to earn money?",
+            "Do you think money can bring happiness? Why or why not?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần 1 kéo dài <strong>3 phút</strong> với <strong>6 câu hỏi</strong> chia thành 2 chủ đề nhỏ, giúp giám khảo đánh giá khả năng giao tiếp tự nhiên ngay từ đầu bài thi.</li><li><strong>Topic A (Trách nhiệm với gia đình):</strong> Câu 1-3 hỏi về trách nhiệm chính của bạn với gia đình, cách bạn giúp đỡ người thân và việc trách nhiệm có thay đổi theo tuổi tác hay không, kiểm tra khả năng bày tỏ quan điểm về giá trị gia đình.</li><li><strong>Topic B (Kiếm tiền):</strong> Câu 4-6 hỏi về tầm quan trọng của việc kiếm tiền, cách người trẻ kiếm tiền và mối liên hệ giữa tiền bạc và hạnh phúc, kiểm tra vốn từ về tài chính và tư duy phản biện.</li><li>Tiêu chí chấm điểm gồm <strong>Fluency</strong>, <strong>Vocabulary</strong>, <strong>Grammar</strong> và <strong>Pronunciation</strong>.</li><li>Nên phân bổ khoảng <strong>25-35 giây</strong> cho mỗi câu, tránh trả lời quá dài ở Topic A khiến Topic B bị thiếu thời gian.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Áp dụng cấu trúc <strong>Answer - Reason - Example (ARE)</strong> để câu trả lời có chiều sâu thay vì chỉ nói một câu ngắn gọn.</li><li><strong>Ví dụ Topic A:</strong> \"I think one of my main responsibilities is to support my parents emotionally and financially as they get older, because they have sacrificed a lot for me.\"</li><li><strong>Ví dụ Topic B:</strong> \"I believe making money is important because it allows me to be independent and take care of the people I love.\"</li><li>Luôn tự hỏi <strong>Why?/How?</strong> sau khi trả lời để mở rộng ý, tránh câu trả lời cụt lủn.</li><li>Khi chuyển từ Topic A sang Topic B, dùng câu chuyển tiếp mượt mà, ví dụ: \"Speaking of taking care of my family, that's actually one of the main reasons why earning money matters so much to me.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ nhịp nói ổn định, dùng từ đệm như \"well\", \"actually\", \"to be honest\" để tránh im lặng kéo dài khi suy nghĩ.</li><li>Dùng <strong>thì hiện tại đơn</strong> để nói về trách nhiệm và quan điểm chung (I believe..., I usually...) và <strong>động từ khuyết thiếu should/have to</strong> khi nói về nghĩa vụ (I should take care of my parents).</li><li>Nếu quên từ, hãy diễn giải thay vì im lặng, ví dụ thay vì \"provide for\" có thể nói \"give money and support to\".</li><li>Từ vựng cho Topic A: <strong>take care of</strong> (chăm sóc), <strong>be there for someone</strong> (ở bên cạnh ai đó), <strong>filial piety</strong> (lòng hiếu thảo).</li><li>Từ vựng cho Topic B: <strong>earn a living</strong> (kiếm sống), <strong>financial independence</strong> (độc lập tài chính), <strong>make ends meet</strong> (đủ trang trải cuộc sống).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>lend a helping hand</strong> - giúp đỡ (Topic A)</li><li><strong>a sense of duty</strong> - ý thức trách nhiệm (Topic A)</li><li><strong>repay my parents' love</strong> - đền đáp tình yêu thương của cha mẹ (Topic A)</li><li><strong>a part-time job</strong> - công việc bán thời gian (Topic B)</li><li><strong>save up for the future</strong> - tiết kiệm cho tương lai (Topic B)</li><li><strong>a stable income</strong> - thu nhập ổn định (Topic B)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>To begin with</strong> - trước tiên</li><li><strong>Besides that</strong> - bên cạnh đó</li><li><strong>Moreover</strong> - hơn nữa</li><li><strong>As for...</strong> - còn về...</li><li><strong>In short</strong> - tóm lại</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>To me, ...matters a lot</strong> ví dụ: \"To me, supporting my family matters a lot, especially as my parents grow older.\" (Đối với tôi, ...rất quan trọng)</li><li><strong>I truly believe that...</strong> ví dụ: \"I truly believe that earning money gives you more freedom in life.\" (Tôi thực sự tin rằng...)</li><li><strong>What matters most to me is...</strong> ví dụ: \"What matters most to me is being able to provide for my family.\" (Điều quan trọng nhất với tôi là...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes\" hoặc \"No\" rồi im lặng - lỗi nghiêm trọng nhất khiến giám khảo không đánh giá được khả năng ngôn ngữ.</li><li>Ở Topic A, nhiều bạn chỉ nói chung chung \"I love my family\" mà không nêu được trách nhiệm cụ thể.</li><li>Ở Topic B, nhiều bạn chỉ nói \"money is important\" mà không giải thích lý do hoặc cách kiếm tiền cụ thể.</li><li>Dùng sai thì, ví dụ dùng thì quá khứ khi nói về quan điểm hiện tại.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: \"That's a thoughtful question, let me think about it for a moment.\"</li><li>Nếu quên từ vựng cụ thể, hãy mô tả bằng từ đơn giản hơn thay vì dừng lại.</li><li>Với Topic A, nếu bí ý, hãy kể về một kỷ niệm cụ thể với gia đình để minh họa.</li><li>Với Topic B, nếu bí ý, hãy nói về dự định công việc trong tương lai gần.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây như một cuộc trò chuyện chân thành về giá trị cá nhân, không phải một bài kiểm tra căng thẳng.</li><li>Khi chuyển từ Topic A sang Topic B, hãy \"reset\" tâm lý để tránh nhầm lẫn nội dung giữa hai chủ đề.</li><li>Sự chân thành và trôi chảy quan trọng hơn việc cố dùng từ vựng phức tạp mà không chắc chắn.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>You have just graduated and received three different job offers.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A job with a high salary</li><li>Option 2: A job with a good working environment</li><li>Option 3: A job that you are truly passionate about</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống đưa ra là lựa chọn công việc sau khi tốt nghiệp, với 3 lựa chọn: lương cao, môi trường làm việc tốt, và công việc mình yêu thích.</li><li>Tiêu chí chấm điểm gồm khả năng phân tích, so sánh và đưa ra quyết định có lý lẽ thuyết phục.</li><li>Thời gian làm bài là <strong>4 phút</strong>, trong đó khoảng 1 phút chuẩn bị và 3 phút nói.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E (Introduction - Comparison/Body - End)</strong>: giới thiệu tình huống, so sánh 3 lựa chọn, sau đó kết luận và chọn phương án tốt nhất.</li><li><strong>Option 1 (Lương cao):</strong> Giúp ổn định tài chính và hỗ trợ gia đình sớm, tuy nhiên công việc lương cao thường đi kèm áp lực lớn và ít thời gian cho bản thân.</li><li><strong>Option 2 (Môi trường tốt):</strong> Giúp duy trì sức khỏe tinh thần, có đồng nghiệp thân thiện và cơ hội học hỏi, nhưng có thể mức lương không cao bằng các lựa chọn khác.</li><li><strong>Option 3 (Công việc yêu thích):</strong> Mang lại động lực và sự hài lòng lâu dài trong công việc, tuy nhiên có thể thu nhập ban đầu chưa cao và cần thời gian để phát triển.</li><li>Nên gắn lập luận với ngữ cảnh thực tế, ví dụ giai đoạn mới ra trường cần ưu tiên điều gì trước.</li><li>Dùng từ nối tương phản để chuyển giữa ưu và nhược điểm của từng lựa chọn, ví dụ \"however\", \"on the other hand\".</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách rời, ví dụ so sánh trực tiếp Option 1 và Option 3 trước khi nói tới Option 2.</li><li>Dùng thì hiện tại đơn để miêu tả đặc điểm chung của từng lựa chọn (A high salary usually means...) và thì tương lai để nói về dự định (I will probably prioritize...).</li><li>Sử dụng từ đồng nghĩa để tránh lặp lại \"good\" hoặc \"important\", ví dụ \"fulfilling\", \"rewarding\", \"essential\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>a competitive salary</strong> - mức lương cạnh tranh</li><li><strong>a supportive workplace</strong> - môi trường làm việc hỗ trợ</li><li><strong>job satisfaction</strong> - sự hài lòng trong công việc</li><li><strong>burn out</strong> - kiệt sức vì công việc</li><li><strong>career growth</strong> - sự phát triển sự nghiệp</li><li><strong>pursue your passion</strong> - theo đuổi đam mê</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Compared to...</strong> - so với...</li><li><strong>On the other hand</strong> - mặt khác</li><li><strong>Nevertheless</strong> - tuy nhiên</li><li><strong>Taking everything into account</strong> - xét tất cả các yếu tố</li><li><strong>All things considered</strong> - nhìn chung, xét mọi mặt</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>If I had to choose, I would go with...</strong> ví dụ: \"If I had to choose, I would go with the job I'm passionate about because it keeps me motivated long-term.\" (Nếu phải chọn, tôi sẽ chọn...)</li><li><strong>I'm inclined to think that...</strong> ví dụ: \"I'm inclined to think that a good working environment matters more than salary at the start of a career.\" (Tôi nghiêng về suy nghĩ rằng...)</li><li><strong>All things considered, I believe...</strong> ví dụ: \"All things considered, I believe passion is the key to long-term success.\" (Xét mọi mặt, tôi tin rằng...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của các lựa chọn còn lại.</li><li>Lặp lại từ \"good\" hoặc \"important\" nhiều lần thay vì dùng tính từ học thuật hơn.</li><li>Không đưa ra kết luận rõ ràng ở cuối bài, khiến giám khảo không biết bạn thực sự chọn phương án nào.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng chuyên biệt về công việc, hãy chuyển hướng sang yếu tố thời gian hoặc cảm xúc, ví dụ \"it also makes me feel happier every day\".</li><li>Dùng câu đệm: \"Let's evaluate this option from a different perspective\" để có thêm thời gian suy nghĩ.</li><li>Nếu bí ý ở một lựa chọn, hãy bình tĩnh chuyển sang lựa chọn tiếp theo thay vì dừng lại quá lâu.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như người ra quyết định thực sự - đâu là lựa chọn phù hợp và bền vững nhất cho giai đoạn hiện tại của cuộc đời bạn.</li><li>Đưa ra một vài gợi ý cải thiện ngay cả với lựa chọn được chọn để thể hiện tư duy phản biện, ví dụ có thể thương lượng thêm về lương dù chọn công việc yêu thích.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The benefits of failure in personal growth",
+          "mindmap": {
+            "title": "Benefits of Failure",
+            "ideas": [
+              "Learning valuable lessons from mistakes",
+              "Building resilience and character",
+              "Motivation for future success",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Do you think schools should teach students how to handle failure?",
+            "How can people stay motivated after experiencing failure?",
+            "Is failure always a bad thing? Why or why not?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển bài nói về lợi ích của thất bại, dựa trên 3 nhánh ý chính: bài học rút ra từ sai lầm, xây dựng sự kiên cường và tính cách, động lực cho thành công trong tương lai, cùng nhánh ý tự do thứ 4.</li><li>Tiêu chí chấm điểm gồm khả năng phát triển ý, tính mạch lạc và vốn từ vựng học thuật liên quan đến tâm lý và phát triển bản thân.</li><li>Thời gian là <strong>5 phút</strong>, bao gồm khoảng 3-3.5 phút cho bài nói chính và phần còn lại cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>FEEL (Point - Explanation - Example - Link)</strong> cho mỗi nhánh ý để đảm bảo có dẫn chứng cụ thể thay vì chỉ liệt kê ý chung chung.</li><li><strong>Câu mở đầu gợi ý:</strong> \"Today, I would like to talk about the benefits of failure and why it plays an important role in personal growth.\"</li><li><strong>Câu cho nhánh ý cá nhân:</strong> \"Besides these benefits, I also think failure helps people develop humility and empathy towards others.\"</li><li>Nên đưa ra ví dụ thực tế để tăng tính thuyết phục, ví dụ nhắc đến những người thành công từng thất bại nhiều lần trước khi đạt được mục tiêu.</li><li>Bám sát sơ đồ tư duy để tránh lặp ý hoặc lan man sang chủ đề khác.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm từ chuyển tiếp mượt mà giữa các nhánh ý để bài nói liền mạch.</li><li>Kết hợp <strong>thì hiện tại đơn</strong> để nêu sự thật chung (Failure teaches us valuable lessons) và <strong>hiện tại hoàn thành</strong> để nói về trải nghiệm tích lũy (I have learned a lot from my past mistakes).</li><li>Paraphrase cụm từ chính \"failure\" bằng các cách diễn đạt khác như \"setbacks\" hoặc \"unsuccessful attempts\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>learn from one's mistakes</strong> - học hỏi từ sai lầm của bản thân</li><li><strong>bounce back</strong> - vực dậy sau thất bại</li><li><strong>build resilience</strong> - xây dựng sự kiên cường</li><li><strong>a stepping stone to success</strong> - bước đệm dẫn đến thành công</li><li><strong>step out of one's comfort zone</strong> - bước ra khỏi vùng an toàn</li><li><strong>a valuable life lesson</strong> - bài học quý giá trong cuộc sống</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>First and foremost</strong> - trước hết</li><li><strong>Another benefit is...</strong> - một lợi ích khác là...</li><li><strong>Not only... but also...</strong> - không chỉ... mà còn...</li><li><strong>As a result</strong> - kết quả là</li><li><strong>To sum up</strong> - tóm lại</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>From my perspective, ...</strong> ví dụ: \"From my perspective, failure is often more valuable than early success.\" (Theo quan điểm của tôi, ...)</li><li><strong>It seems to me that...</strong> ví dụ: \"It seems to me that people who never fail rarely learn how to overcome real challenges.\" (Dường như đối với tôi rằng...)</li><li><strong>I would argue that...</strong> ví dụ: \"I would argue that failure is an essential part of the learning process.\" (Tôi cho rằng...)</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"Do you think schools should teach students how to handle failure?\"</strong> - Yes, schools should help students see failure as a normal part of learning rather than something to fear.</li><li><strong>\"How can people stay motivated after experiencing failure?\"</strong> - They can focus on what they learned, set new realistic goals, and seek support from friends or mentors.</li><li><strong>\"Is failure always a bad thing? Why or why not?\"</strong> - Not necessarily, because failure often provides insights and motivation that success alone cannot offer.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê nhánh ý mà không giải thích hoặc đưa ví dụ cụ thể.</li><li>Quên nhánh ý cá nhân (nhánh thứ 4) - nên chuẩn bị trước để tránh bị động.</li><li>Dành quá nhiều thời gian cho bài nói chính, không còn thời gian trả lời câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ đến trải nghiệm thất bại thực tế của bản thân trong học tập hoặc công việc để có thêm ví dụ.</li><li>Dùng câu học thuật để câu giờ: \"That is a complex issue. If we evaluate it from a psychological perspective...\"</li><li>Nếu quên từ vựng chuyên môn, hãy dùng từ đồng nghĩa đơn giản hơn hoặc mô tả khái niệm bằng câu dễ hiểu.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy tư duy thực tế, nhìn nhận thất bại như một phần tất yếu của quá trình trưởng thành.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố then chốt để đạt điểm cao.</li><li>Đừng ngại đưa ra góc nhìn cá nhân, vì điều đó giúp bài nói trở nên chân thực và thuyết phục hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

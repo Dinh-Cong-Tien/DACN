@@ -1,0 +1,622 @@
+{
+  "id": "exam-57",
+  "title": "Đề thi VLU 57",
+  "duration": 172,
+  "date": "2026-06-21",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Simple Habits for Keeping Your Brain Healthy",
+            "text": "<p>Many people worry about their memory as they get older, but the brain is not a machine that simply wears out, and it can keep changing and adapting throughout life. Experts often describe this ability to adapt as plasticity, and they believe that it continues, to some degree, well into old age. Scientists say that daily choices can help the brain stay active and strong for many years. This passage describes four simple habits that need no expensive equipment.</p><p>The first habit is regular physical activity. Walking, cycling, and swimming raise your heart rate and send more blood to the brain, and several studies link an active lifestyle with a lower risk of dementia. Exercise may also improve mood and reduce stress, both of which are good for thinking and memory. However, the evidence is mixed, so doctors usually describe exercise as helpful rather than a guaranteed shield. Even a brisk 30-minute walk on most days is a <strong>realistic</strong> goal for many adults.</p><p>The second habit is to keep learning. Reading, playing games, learning a language, and doing a challenging job can all build what researchers call cognitive reserve, which means the brain can work well even when it is damaged. People with more years of education are reportedly less likely to show serious symptoms of dementia. Even simple tasks, such as learning ten new words a week or trying a new route to work, ask the brain to form fresh connections. Being social also seems to help, because talking to friends, volunteering, and joining clubs keep the mind busy and reduce loneliness.</p><p>The third habit is good sleep. Most adults need about seven to nine hours each night, and during deep sleep the brain is thought to sort memories and clear away waste. Keeping a <strong>consistent</strong> bedtime, a dark and quiet room, and less screen time in the evening can all improve the quality of rest. Many people also find that a short walk in daylight leaves people feeling more awake in the day and sleepy at night. Poor sleepers often find it harder to concentrate, and over time this may affect memory as well.</p><p>The final habit is a balanced diet. Vegetables, fruit, nuts, whole grains, and oily fish are often recommended, but experts warn people not to treat <strong>them</strong> as miracle cures. One review reportedly found that oily fish was the only food clearly linked to lower dementia risk, and the evidence for other foods was weaker. Finally, doctors advise people to drink little alcohol and to avoid smoking. Anyone whose memory problems begin to affect daily life should see a doctor soon. These small changes cost little, and together they give the brain the best chance to stay healthy.</p>"
+          },
+          "suggestion": "<p><b>Để phân tích và hoàn thành tốt bài đọc này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và xuyên suốt các đoạn để nắm mạch nội dung: đoạn 1 giới thiệu khả năng thích ứng (plasticity) của bộ não và 4 thói quen đơn giản; đoạn 2 nói về vận động thể chất đều đặn; đoạn 3 bàn về việc tiếp tục học hỏi và duy trì kết nối xã hội; đoạn 4 đề cập đến giấc ngủ chất lượng; đoạn 5 trình bày về chế độ ăn uống cân bằng, hạn chế rượu bia và thuốc lá; đoạn cuối tổng kết các thay đổi nhỏ kết hợp lại mang lại cơ hội tốt nhất cho bộ não. Do đó, đáp án cho ý chính và mục đích phải bao quát toàn diện việc các thói quen sinh hoạt đơn giản hàng ngày giúp giữ cho bộ não khỏe mạnh.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7, R1Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R1Q2</b>, tìm thông tin ở đoạn 2 về việc tập luyện thể chất (bằng chứng còn hỗn hợp nên bác sĩ mô tả tập luyện là hữu ích chứ không phải là chiếc khiên bảo vệ tuyệt đối - helps, but cannot guarantee protection).</li><li>Với <b>R1Q4</b>, quét định nghĩa \"cognitive reserve\" ở đoạn 3 (bộ não có thể hoạt động tốt ngay cả khi bị tổn thương).</li><li>Với <b>R1Q7</b>, quét từ vòng đánh giá \"one review\" ở đoạn 5 để xác định chỉ có cá béo (oily fish) là thực phẩm rõ ràng liên quan đến việc giảm nguy cơ sa sút trí tuệ.</li><li>Với câu phủ định <b>R1Q8</b>, đối soát kỹ các phương án tại đoạn 4 (ít dùng màn hình, giữ giờ đi ngủ đều đặn, phòng tối và yên tĩnh) để loại trừ chi tiết hoàn toàn không xuất hiện hoặc trái ngược như việc \"uống cà phê đậm đặc vào tối muộn\".</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"realistic\"</strong> ở đoạn 2 đi kèm với việc đi bộ nhanh 30 phút trong hầu hết các ngày là mục tiêu phù hợp với nhiều người trưởng thành, mang nghĩa có thể đạt được (possible to achieve).</li><li>Với <b>R1Q5</b>, từ <strong>\"consistent\"</strong> ở đoạn 4 đi kèm với việc duy trì giờ đi ngủ đều đặn mỗi đêm để cải thiện chất lượng nghỉ ngơi, mang nghĩa đều đặn và ổn định (regular and steady).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Xác định đại từ <strong>\"them\"</strong> trong cụm \"...experts warn people not to treat *them* as miracle cures\" ở đoạn 5. Áp dụng quy tắc đối chiếu danh từ chỉ thực phẩm được khuyến nghị ngay trước đó (vegetables, fruit, nuts, whole grains, and oily fish) để thấy đây là từ thay thế cho các loại thực phẩm này (the foods).</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ các đoạn 4 và 5 về việc không có một thực phẩm thần kỳ nào ngăn chặn hoàn toàn mọi vấn đề, thay vào đó nhiều thói quen nhỏ kết hợp lại với nhau đóng vai trò quan trọng hơn bất kỳ loại thực phẩm đơn lẻ nào.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu với các câu hỏi tra cứu thông tin trực tiếp (<b>R1Q2, R1Q4, R1Q7, R1Q8</b>) và từ vựng, quy chiếu (<b>R1Q3, R1Q5, R1Q6</b>). Tiếp theo, giải quyết câu hỏi suy luận (<b>R1Q9</b>). Cuối cùng, hoàn thành các câu hỏi khái quát về ý chính và mục đích tác giả (<b>R1Q1, R1Q10</b>) để đạt kết quả xuất sắc nhất.</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Memory loss is certain for everyone and nothing can be done",
+                "Simple daily habits can help keep the brain healthy as people age",
+                "Expensive brain training games are the only way to stay sharp",
+                "Doctors say that sleeping for ten hours each night cures dementia"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do doctors say about exercise?</span>",
+              "options": [
+                "It can replace sleep and good food completely",
+                "Walking harms the heart of most older adults",
+                "Only young people should ever try any exercise",
+                "It helps, but it cannot guarantee protection"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"realistic\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "possible to achieve",
+                "hard to explain",
+                "easy to forget",
+                "quick to finish"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does cognitive reserve mean?</span>",
+              "options": [
+                "People need to spend a lot of money on brain games",
+                "The size of the brain decides how quickly people think",
+                "The brain can work well even when it is damaged",
+                "Everyone is born with the same amount of mental ability"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"consistent\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "new and unusual",
+                "regular and steady",
+                "slow and painful",
+                "bright and noisy"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "the experts",
+                "the people",
+                "the cures",
+                "the foods"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did one review reportedly find?</span>",
+              "options": [
+                "Fruit and nuts removed the risk of memory problems completely",
+                "Whole grains protected most people better than any other food",
+                "Only oily fish was clearly linked to lower risk",
+                "Sweet snacks improved memory in nearly every person tested"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a way to improve sleep?</span>",
+              "options": [
+                "Drinking strong coffee late at night",
+                "Using screens less during the evening hours",
+                "Keeping a regular bedtime on most nights",
+                "Making the bedroom both dark and quiet"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4 and 5 about brain health?</span>",
+              "options": [
+                "Brain health depends only on how many hours people sleep",
+                "Older people should stop exercising to protect their memory better",
+                "Doctors agree that one special food prevents every memory problem",
+                "Several small habits together matter more than any single miracle food"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To compare the best brain training apps sold in shops",
+                "To give practical advice for keeping the brain healthy",
+                "To explain how doctors perform surgery on damaged brains",
+                "To persuade readers to buy vitamins from a particular company"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "From Soil to Harvest: The Fundamentals of Successful Farming",
+            "text": "<p>Successful farming depends on far more than planting seeds and waiting for rain. Soil, water, climate, markets, and labour all influence what a farmer can grow, and the choices made in one season shape the opportunities and risks of the next. This passage explains how soil health, crop rotation, pest control, and careful planning work together to produce reliable harvests.</p><p>Healthy soil is the foundation of every farm, and it is best understood as a living system rather than simply a growing medium. Organic matter improves its structure, holds water, and feeds the organisms that release nutrients to plants. Growing the same crop in the same field year after year, known as monocropping, may <strong>deplete</strong> particular nutrients and encourage pests and weeds that specialise in that crop.</p><p>Crop rotation offers a practical and well-tested answer to the problem of declining soil fertility. By growing different crops in sequence on the same land, farmers reduce their dependence on one set of nutrients and interrupt the life cycles of pests. Legumes such as clover and alfalfa are especially valuable because bacteria in their root nodules fix nitrogen from the air, and the residue releases it for later crops, so legumes often precede nitrogen-hungry plants.</p><p>The idea is far from new, since farmers in many regions have alternated crops for centuries. Medieval Europe gradually moved from a two-field to a three-field system between the ninth and eleventh centuries, so that two-thirds of the land was planted each year instead of half. In the eighteenth century, Charles Townshend popularised a four-crop sequence of wheat, turnips, barley, and clover, which fed livestock throughout the year and is often seen as central to the British Agricultural Revolution. During the Green Revolution, however, richer countries relied more on chemical fertilisers than on rotation.</p><p>Rotation also protects crops from disease and reduces the chance that resistant pests will develop. Plants in the same family tend to share pests, so a sensible sequence avoids planting close relatives in successive seasons. Cover crops and grasses help to <strong>suppress</strong> weeds by competing with them for light and water, and their roots and residues also protect the surface from erosion. In one decade-long study, a fall rye cover crop planted after a potato harvest reportedly reduced runoff by as much as 43 per cent.</p><p>Rotation is not free of difficulty. Vegetables are often the most profitable row crops, but <strong>they</strong> have shallow roots and little biomass, which speeds the breakdown of organic matter in the soil. Poor planning can unbalance nutrients or allow pathogens to accumulate, and these problems may take years to appear and years to correct. Farmers must therefore plan carefully around soil, climate, markets, and the labour available to them.</p><p>Despite these demands, the economic case is strong. Rotated crops often yield more than the same crops grown repeatedly, a result known as the rotation effect, and spreading production across several crops also spreads financial risk. Over time, purchases of fertiliser and herbicide can fall, and different planting and harvest dates let farmers use the same machinery and workers across more land. In erratic climates, some growers even practise opportunity cropping, planting only when soil moisture and timing are favourable.</p>"
+          },
+          "suggestion": "<p><b>Để phân tích và hoàn thành tốt bài đọc này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu các đoạn để nắm mạch nội dung: đoạn 1 giới thiệu vai trò của đất, nước, khí hậu và luân canh trong việc tạo ra các vụ mùa đáng tin cậy; đoạn 2 định nghĩa sức khỏe đất và tác hại của việc trồng một loại cây liên tục (monocropping); đoạn 3 giải thích lợi ích của luân canh và cây họ đậu (legumes) cố định đạm; đoạn 4 điểm lại lịch sử từ hệ thống canh tác ba đồng ruộng thời Trung cổ đến Cách mạng Nông nghiệp Anh; đoạn 5 bàn về việc luân canh bảo vệ cây trồng khỏi sâu bệnh và chống xói mòn; đoạn 6 nhắc đến những khó khăn khi trồng rau và yêu cầu lập kế hoạch cẩn trọng; đoạn cuối khẳng định lợi ích kinh tế mạnh mẽ và sự đa dạng hóa rủi ro. Do đó, đáp án cho ý chính và mục đích phải bao quát toàn diện việc đất khỏe và luân canh hỗ trợ canh tác thành công.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7, R2Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R2Q2</b>, tìm thông tin ở đoạn 2 về việc trồng cùng một loại cây lặp đi lặp lại khiến dinh dưỡng cạn kiệt và sâu bệnh chuyên biệt gia tăng (certain nutrients may run low and specialist pests may increase).</li><li>Với <b>R2Q4</b>, quét từ khóa \"legumes\" ở đoạn 3 để xác định vi khuẩn trong rễ cây họ đậu cố định nitơ cho các vụ mùa sau.</li><li>Với <b>R2Q7</b>, quét thông tin về hệ thống ba đồng ruộng ở đoạn 4 để thấy tỷ lệ đất được gieo trồng hằng năm tăng lên so với trước đó (từ một nửa lên hai phần ba - a significantly larger share of land was planted annually).</li><div></div><li>Với câu phủ định <b>R2Q8</b>, đối soát kỹ các chi tiết tại đoạn 5 (cây cùng họ chung sâu bệnh, cây vụ đông giảm dòng chảy sau khoai tây, cây phủ cạnh tranh ánh sáng và nước với cỏ dại) để loại trừ chi tiết sai lệch hoàn toàn không xuất hiện như việc \"luân canh làm cho việc tưới tiêu trở nên hoàn toàn không cần thiết ở mọi vùng hạn hán\".</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <strong>\"deplete\"</strong> ở đoạn 2 đi kèm với việc trồng liên tục một loại cây làm cạn kiệt các chất dinh dưỡng cụ thể, mang nghĩa dần cạn kiệt / sử dụng dần cạn kiệt (slowly use up).</li><li>Với <b>R2Q5</b>, từ <strong>\"suppress\"</strong> ở đoạn 5 đi kèm với việc cây phủ (cover crops) cạnh tranh ánh sáng và nước để kìm hãm cỏ dại, mang nghĩa kìm hãm / ngăn chặn (hold back).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Xác định đại từ <strong>\"they\"</strong> trong mệnh đề \"...profitable row crops, but *they* have shallow roots...\" ở đoạn 6. Áp dụng quy tắc đối chiếu danh từ số nhiều đứng ngay trước đó trong câu (\"Vegetables are often the most profitable row crops...\") để thấy đây là từ thay thế cho các loại rau củ (Vegetables).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp thông tin từ các đoạn 3, 4 và 6 về việc luân canh đã chứng minh được tính hữu ích qua nhiều thế kỷ nhưng đòi hỏi phải lập kế hoạch thông minh, kỹ lưỡng và có hiểu biết.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu với các câu hỏi tra cứu thông tin trực tiếp (<b>R2Q2, R2Q4, R2Q7, R2Q8</b>) và từ vựng, quy chiếu (<b>R2Q3, R2Q5, R2Q6</b>). Tiếp theo, giải quyết câu hỏi suy luận (<b>R2Q9</b>). Cuối cùng, hoàn thành các câu hỏi khái quát về ý chính và mục đích tác giả (<b>R2Q1, R2Q10</b>) để đạt kết quả hoàn hảo.</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Chemical fertilisers have made crop rotation unnecessary on modern farms",
+                "Medieval farmers understood soil science better than any scientist today",
+                "Reliable harvests depend on healthy soil, rotated crops, and careful planning",
+                "Growing a single profitable crop is the safest farming strategy"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what may happen when the same crop is grown repeatedly?</span>",
+              "options": [
+                "Certain nutrients may run low and specialist pests may increase",
+                "Organic matter increases quickly and fills the soil with useful bacteria",
+                "The crop yields rise steadily because weeds no longer grow nearby",
+                "Rainfall is absorbed so well that irrigation becomes entirely unnecessary later"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"deplete\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "quickly fill up",
+                "carefully save up",
+                "gently spread out",
+                "slowly use up"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why are legumes especially valuable?</span>",
+              "options": [
+                "Their deep roots break up the hard layers of clay soil",
+                "Bacteria in their roots fix nitrogen that later crops can use",
+                "They grow so quickly that weeds have almost no time to appear",
+                "Their leaves provide shade that keeps the soil cool and moist"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"suppress\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "grow faster",
+                "bring in",
+                "hold back",
+                "spread out"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"they\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "Vegetables",
+                "Farmers",
+                "Pathogens",
+                "Nutrients"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what changed under the three-field system?</span>",
+              "options": [
+                "Livestock were removed from farms and replaced by wheat only",
+                "Farmers began using chemical fertilisers on almost every single field",
+                "Half of all farms were abandoned within a single decade",
+                "A significantly larger share of land was planted annually"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Plants in one family often sharing the same pests",
+                "Rotation making irrigation unnecessary in all dry regions",
+                "A fall rye cover crop reducing runoff after potatoes",
+                "Cover crops competing with weeds for light and water"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 3, 4, and 6 about crop rotation?</span>",
+              "options": [
+                "It was abandoned entirely once chemical fertilisers became widely available",
+                "It produces higher profits only for farmers who grow vegetables",
+                "It has long proved useful but requires careful and informed planning",
+                "It is a recent invention originating during the Green Revolution"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To explain how healthy soil and crop rotation support successful farming",
+                "To argue that chemical fertilisers should be banned from all farms worldwide",
+                "To describe the daily routine of a medieval farmer in rural England",
+                "To compare the profits of vegetable growers in many different countries"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Octopus: An Alien Intelligence in the Ocean",
+            "text": "<p>Few animals provoke as much wonder as the octopus, a soft-bodied mollusc that lives for only a few years yet solves problems that baffle many vertebrates. Scientists have long been fascinated by this creature because its nervous system, body plan, and behaviour differ so greatly from our own. This passage examines how octopuses are built, how they hide, and what their behaviour reveals about intelligence.</p><p>An octopus has more than 500 million neurons, a number roughly comparable to that of a dog. Remarkably, about two-thirds of these neurons lie in the arms rather than in the central brain, which allows each arm to act with a degree of independence. A severed arm can reportedly continue to move and respond to stimuli for a time.</p><p>The body of an octopus is equally unusual. It has three hearts, one that pumps blood around the body and two that serve the gills, and its blood is bluish because it relies on a copper-based protein rather than iron. The animal's soft, <strong>pliable</strong> body has no skeleton or hard shell, so it can squeeze through gaps about 2.5 centimetres wide. When it swims, the main heart is said to stop beating, which explains why octopuses mostly crawl.</p><p>Camouflage is the most famous skill of the octopus, and it depends entirely on the skin. Its skin contains many chromatophores, small sacs of yellow, orange, red, brown, or black pigment, and these cells work with reflective iridophores and white leucophores to change colour and pattern within moments. This display is costly, however, because fully activating the system uses energy nearly equal to the animal's resting metabolic rate. Defences also include ink, jet propulsion, mimicry, and in some species the shedding of an arm that later regrows.</p><p>Behaviour provides the strongest evidence of intelligence. Veined octopuses have been seen collecting discarded coconut shells and carrying them across the seabed to build shelters, which is often cited as an example of tool use. In laboratory mazes and puzzles, octopuses appear to form both short-term and long-term memories, and they can be trained to distinguish shapes and patterns. Most species are solitary, so learning from other animals is probably rare.</p><p>Yet octopus intelligence raises a puzzle, because most species live for only a few years. <strong>[1]</strong> Males die soon after mating, and females die after their eggs hatch. <strong>[2]</strong> That solitude may help explain why octopuses seem to depend on individual trial and error rather than on teaching. <strong>[3]</strong> Some researchers have interpreted behavioural evidence as suggesting that octopuses are sentient and may feel pain in ways that deserve careful ethical consideration, although the question remains scientifically contested and difficult to test. <strong>[4]</strong> Claims that octopuses learn by watching one another remain disputed, so researchers continue to design new experiments.</p><p>Octopus brains are organised very differently from <strong>those</strong> of mammals, yet they support learning, memory, and problem solving, and this suggests that intelligence can evolve along more than one path. Their evolutionary line separated from ours very long ago, so the octopus is often described as an independent experiment in building a mind. Even so, the octopus remains an <strong>enigmatic</strong> creature whose inner life we can only infer.</p>"
+          },
+          "suggestion": "<p><b>Để phân tích và hoàn thành tốt bài đọc này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu các đoạn để nắm mạch nội dung: đoạn 1 giới thiệu sự tò mò về loài bạch tuộc với hệ thần kinh và hành vi khác biệt; đoạn 2 nói về hơn 500 triệu nơ-ron phân bố chủ yếu ở các xúc tu; đoạn 3 mô tả cấu trúc cơ thể đặc biệt (3 trái tim, máu xanh chứa đồng, cơ thể mềm dẻo không xương); đoạn 4 bàn về khả năng ngụy trang tinh vi bằng tế bào sắc tố (chromatophores); đoạn 5 phân tích hành vi thể hiện trí thông minh (thu thập vỏ dừa làm nơi trú ẩn, học tập qua thử và sai); đoạn 6 đề cập đến vòng đời ngắn ngủi và câu hỏi về cảm giác đau đớn; và đoạn cuối tổng kết rằng sự tiến hóa của trí tuộc bạch tuộc là một minh chứng cho thấy trí tuệ có thể phát triển theo những hướng hoàn toàn khác biệt. Do đó, đáp án cho ý chính và mục đích phải bao quát toàn diện cấu trúc giải phẫu và hành vi tiết lộ trí thông minh bất thường của loài vật này.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R3Q2</b>, tìm thông tin ở đoạn 2 để xác định phần lớn nơ-ron của bạch tuộc nằm ở các xúc tu thay vì bộ não trung tâm (In the arms, not the central brain).</li><li>Với <b>R3Q5</b>, quét từ khóa \"coconut shells\" ở đoạn 5 để ghi nhận hành vi bạch tuộc dừa thu thập các mảnh vỏ dừa vứt đi và mang chúng qua đáy biển để xây dựng nơi trú ẩn (carrying them across the seabed to build shelters).</li><li>Với câu phủ định <b>R3Q8</b>, đối soát kỹ các chi tiết tại đoạn 3 (3 trái tim với 2 tim phục vụ mang, máu xanh chứa đồng, khả năng chui qua khe hẹp) để loại trừ chi tiết sai lệch hoàn toàn trái ngược với thực tế bài viết: \"A thick shell protecting the soft body\" (trong bài khẳng định bạch tuộc có cơ thể mềm, không có xương hay lớp vỏ cứng bảo vệ).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <strong>\"pliable\"</strong> ở đoạn 3 đi kèm với việc bạch tuộc không có xương hay vỏ cứng và có thể chui qua các khe hẹp khoảng 2.5 cm, mang nghĩa mềm dẻo, dễ uốn cong (easy to bend).</li><li>Với <b>R3Q7</b>, từ <strong>\"enigmatic\"</strong> ở đoạn 7 đi kèm với việc đời sống nội tâm của loài này chúng ta chỉ có thể suy luận, mang nghĩa bí ẩn, khó hiểu (hard to understand).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào chỗ trống (R3Q4):</b> Đọc các vị trí [1], [2], [3], [4] ở đoạn 6. Câu cần điền là: 'Such a cycle leaves no chance for parents to teach their young, so each animal must learn alone.' (Chu kỳ sống như vậy không để lại cơ hội nào cho bố mẹ dạy dỗ con cái, vì vậy mỗi con vật phải tự học một mình). Vị trí [2] nằm ngay sau câu nói về việc con đực chết sau khi giao phối và con cái chết sau khi trứng nở ('[1] Males die soon after mating, and females die after their eggs hatch. [2] That solitude may help explain...'). Rất logic khi cụm từ 'Such a cycle' liên kết trực tiếp ngay sau vòng đời kết thúc sớm của bố mẹ, dẫn dắt đến sự cô độc và việc con non phải tự học ở câu tiếp theo.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Xác định đại từ sở hữu <strong>\"those\"</strong> trong cụm \"Octopus brains are organised very differently from *those* of mammals...\" ở đoạn 7. Áp dụng quy tắc đối chiếu danh từ tương đương trong cấu trúc so sánh song song để thấy từ này thay thế cho bộ não của động vật có vú (the brains).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 về việc trí tuệ của bạch tuộc tiến hóa theo một hướng độc lập hoàn toàn so với động vật có vú, cho thấy tư duy có thể hình thành theo những cách thức vô cùng khác biệt.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu với các câu hỏi tra cứu thông tin trực tiếp (<b>R3Q2, R3Q5, R3Q8</b>) và từ vựng, quy chiếu (<b>R3Q3, R3Q6, R3Q7</b>). Tiếp theo, giải quyết câu hỏi điền vị trí đoạn văn đòi hỏi tư duy liên kết logic (<b>R3Q4</b>). Cuối cùng, hoàn thành các câu hỏi suy luận và ý chính tổng quan (<b>R3Q1, R3Q9, R3Q10</b>) để đạt kết quả tối đa.</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Octopuses are intelligent mainly because they live in large social groups",
+                "Scientists have proved that octopuses feel exactly the same emotions as dogs",
+                "Colour change is the only evidence that octopuses can think and learn",
+                "The octopus shows that complex intelligence can evolve in a body unlike ours"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, where are most of an octopus's neurons located?</span>",
+              "options": [
+                "Mostly in the eyes and the surrounding soft tissue",
+                "Within the three hearts that pump blue blood",
+                "In the arms, not the central brain",
+                "Spread evenly across the mantle and the beak"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"pliable\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "easy to bend",
+                "hard to see",
+                "slow to heal",
+                "quick to tire"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a cycle leaves no chance for parents to teach their young, so each animal must learn alone.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what are veined octopuses seen doing with coconut shells?</span>",
+              "options": [
+                "Cracking them open to reach the food hidden inside",
+                "Hiding eggs inside them until the young emerge",
+                "Using them as weapons against hungry sharks",
+                "Carrying them across the seabed to build shelters"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"those\"</strong> in paragraph 7 refers to _______.</span>",
+              "options": [
+                "the brains",
+                "the mammals",
+                "the neurons",
+                "the animals"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"enigmatic\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "easy to predict",
+                "quick to react",
+                "hard to understand",
+                "simple to describe"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Three hearts, two of which serve the gills",
+                "A thick shell protecting the soft body",
+                "Blue blood coloured by a protein containing copper",
+                "The ability to pass through very narrow gaps"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about octopus intelligence?</span>",
+              "options": [
+                "It depends entirely on a hard skeleton and a large social group",
+                "It is identical to mammal intelligence because both animals share brains",
+                "Only species that live for many decades can show real intelligence",
+                "It probably evolved independently, showing that minds can arise in quite different ways"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To examine how octopus anatomy and behaviour reveal an unusual intelligence",
+                "To persuade readers that octopuses should never be kept in public aquariums",
+                "To explain how fishermen catch octopuses using traps and clay pots",
+                "To describe the diet and breeding habits of all cephalopods"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Boun Bang Fai: Ritual, Rain, and the Politics of Tradition in the Mekong Basin",
+            "text": "<p>Every year, as the dry season gives way to the first rains, villages across northeastern Thailand and Laos fill with the noise of homemade rockets. The festival, known in Lao as Boun Bang Fai, is a merit-making ceremony that blends Buddhist ritual, music, dance, and fierce competition. This passage examines its origins, its rituals, and the politics that now surround it.</p><p>The festival is traditionally held by ethnic Lao people at the start of the wet season, in the sixth lunar month, which usually falls in May or June. It combines temple rituals with processions, floats, and the competitive firing of bamboo rockets. Yasothon in Thailand, for example, has held its festival every mid-May since the province separated from Ubon Ratchathani in 1972, whereas other towns choose the first weekend of June.</p><p>The festival is presumed to have evolved from pre-Buddhist fertility rites intended to encourage rain, and it probably predates the arrival of black powder in the ninth century. Folk tales describe rockets fired skyward to send messages to Phaya Thaen, the god of rain. In the version told in Yasothon and Nong Khai, Phaya Thaen <strong>withheld</strong> the rains for seven years, seven months, and seven days, until King Toad led an army of small creatures against him. The god eventually sued for peace, so the rains are said to bring on the rockets.</p><p>Rockets are classified by size, with the names of the larger classes taken from the Lao words for 10,000, 100,000, and 1,000,000. <strong>[1]</strong> The largest rockets are reportedly about nine metres long and carry around 120 kilograms of black powder, and they can climb to altitudes measured in kilometres. <strong>[2]</strong> Judges score each launch on apparent height, distance travelled, and the beauty of the vapour trail left behind. <strong>[3]</strong> A rocket that fails brings humiliation to its builders, who are reportedly thrown into a muddy pond and made to drink the local rice spirit. <strong>[4]</strong> That seriousness has a darker side, because in 1999 a 120-kilogram rocket reportedly exploded about two seconds after launch, killing four people and wounding eleven.</p><p>The launch itself is only the climax of a much longer and noisier celebration. Villagers carry decorated money trees around the ordination hall and present them to monks, while street parades feature pickup trucks carrying rockets, accompanied by khene pipes, cymbals, and long drums. Contestants chant and dance, and many floats illustrate the legend of Phadaeng and Nang Ai, a tale <strong>whose</strong> source poem is reportedly full of sexual innuendo, puns, and double meanings.</p><p>Because the festival is so visible, it has become <strong>entangled</strong> with politics. The Tourism Authority of Thailand has promoted it in recent years, especially in Yasothon and Nong Khai, and village floats may carry government messages. The anthropologist Charles Keyes has argued that postcolonial rulers in mainland Southeast Asia incorporated indigenous symbols into national cultures, yet he noted that the festival remains far more elaborate in villages than in cities. During the political protests of April 2010, Red Shirt demonstrators reportedly fired bang fai rockets in central Bangkok, turning a rural ritual into a symbol of dissent.</p><p>Safety and urbanisation have also reshaped the festival. In Laos, the event once centred on the Mekong riverbank in Vientiane but has moved to nearby villages, partly because of urban growth and safety measures. Among Lao communities in France and the United States, only small handmade rockets are reportedly fired. Even so, the ritual endures because it serves several purposes at once, offering villagers merit, entertainment, competition, and a way to appeal to the sky for rain.</p>"
+          },
+          "suggestion": "<p><b>Để phân tích và hoàn thành tốt bài đọc này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu các đoạn để nắm mạch nội dung: đoạn 1 giới thiệu lễ hội pháo thăng thiên kết hợp nghi lễ Phật giáo, âm nhạc và sự cạnh tranh; đoạn 2 nói về thời gian tổ chức vào đầu mùa mưa (tháng 5 hoặc tháng 6); đoạn 3 bàn về nguồn gốc tiền Phật giáo và truyền thuyết Phaya Thaen; đoạn 4 mô tả kích thước pháo, tiêu chí chấm thi và hình phạt vui nhộn cho đội thua; đoạn 5 đề cập đến các hoạt động rước tiền, múa hát và tích truyện Phadaeng và Nang Ai; đoạn 6 trình bày sự gắn kết của lễ hội với chính trị và các cuộc biểu tình; đoạn cuối nói về vấn đề an toàn, đô thị hóa và sự thay đổi trong cách tổ chức. Do đó, đáp án cho ý chính và mục đích phải bao quát toàn diện việc lễ hội hòa quyện giữa niềm tin, sự cạnh tranh và ý nghĩa chính trị cũng như khám phá nguồn gốc và các nghi thức của nó.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R4Q2</b>, tìm thông tin ở đoạn 2 để xác định lễ hội diễn ra vào đầu mùa mưa (at the start of the wet season).</li><li>Với <b>R4Q5</b>, quét thông tin chấm điểm ở đoạn 4 để ghi nhận các tiêu chí: chiều cao rõ, khoảng cách bay và vẻ đẹp của vệt khói (height, distance, and the beauty of the vapour trail).</li><li>Với câu phủ định <b>R4Q8</b>, đối soát kỹ các chi tiết tại đoạn 6 (sự quảng bá của Tổng cục Du lịch, thông tin chính phủ trên xe hoa, pháo được bắn bởi người biểu tình ở Bangkok năm 2010) để loại trừ chi tiết hoàn toàn không xuất hiện như \"lệnh cấm quốc gia đối với mọi lễ hội làng\".</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <strong>\"withheld\"</strong> ở đoạn 3 đi kèm với việc Phaya Thaen không cho mưa rơi trong 7 năm 7 tháng 7 ngày, mang nghĩa từ chối cho / từ chối ban phát (refused to give).</li><li>Với <b>R4Q7</b>, từ <strong>\"entangled\"</strong> ở đoạn 6 đi kèm với việc lễ hội bị lôi kéo, gắn chặt vào các hoạt động chính trị và thông điệp của chính phủ, mang nghĩa hòa lẫn vào nhau / gắn kết chặt chẽ (closely mixed up).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào chỗ trống (R4Q4):</b> Đọc các vị trí [1], [2], [3], [4] ở đoạn 4. Câu cần điền là: 'Such a penalty is meant playfully, yet it shows how seriously villages take the contest.' (Hình phạt như vậy mang tính trêu đùa, nhưng nó cho thấy các ngôi làng coi trọng cuộc thi này đến mức nào). Vị trí [4] nằm ngay sau câu nói về hình phạt ném đội làm pháo hỏng xuống ao bùn và bắt uống rượu gạo địa phương, và đứng trước câu 'That seriousness has a darker side...'. Rất logic khi cụm từ 'Such a penalty' liên kết trực tiếp ngay sau mô tả về hình phạt ở câu trước.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Xác định đại từ sở hữu <strong>\"whose\"</strong> trong mệnh đề \"...a tale *whose* source poem is reportedly full of sexual innuendo...\" ở đoạn 5. Áp dụng quy tắc đối chiếu danh từ chỉ tác phẩm/truyền thuyết đứng ngay trước đó (\"the legend of Phadaeng and Nang Ai\") để thấy đây là từ thay thế cho câu chuyện/truyền thuyết này (the legend).</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 về việc lễ hội không chỉ giữ gìn truyền thống mà còn chịu sự chi phối và định hình bởi người dân, các nhà quản lý, yếu tố chính trị và các mối quan ngại về an toàn.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu với các câu hỏi tra cứu thông tin trực tiếp (<b>R4Q2, R4Q5, R4Q8</b>) và từ vựng, quy chiếu (<b>R4Q3, R4Q6, R4Q7</b>). Tiếp theo, giải quyết câu hỏi điền vị trí đoạn văn đòi hỏi tư duy liên kết logic (<b>R4Q4</b>). Cuối cùng, hoàn thành các câu hỏi suy luận và ý chính tổng quan (<b>R4Q1, R4Q9, R4Q10</b>) để đạt kết quả xuất sắc nhất.</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Rocket festivals exist only in Laos and have never spread elsewhere",
+                "The festival was invented recently by tourism officials to attract visitors",
+                "The rocket festival blends faith and rivalry but also carries political meaning today",
+                "Safety rules have completely ended the firing of rockets across Southeast Asia"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, when does the festival traditionally take place?</span>",
+              "options": [
+                "During the coldest weeks of the northern winter",
+                "At the start of the wet season",
+                "Immediately after the main rice harvest has ended",
+                "On the final weekend of every calendar year"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"withheld\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "refused to give",
+                "agreed to share",
+                "began to measure",
+                "promised to send"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a penalty is meant playfully, yet it shows how seriously villages take the contest.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, how are rockets judged?</span>",
+              "options": [
+                "On the loudness of the bang and the colour of smoke",
+                "On height, distance, and the beauty of the vapour trail",
+                "By the number of villagers who help to carry them",
+                "Only on how quickly the builders finish their work"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whose\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "the monks",
+                "the floats",
+                "the legend",
+                "the drums"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"entangled\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "kept far apart",
+                "quickly cut off",
+                "freely open to",
+                "closely mixed up"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "A national law forbidding every village festival",
+                "Promotion of the festival by the Tourism Authority",
+                "Government messages carried on some of the village floats",
+                "Rockets fired by protesters in Bangkok in 2010"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about the festival?</span>",
+              "options": [
+                "Foreign visitors, rather than villagers, now control every aspect of the festival",
+                "Its religious meaning disappeared as soon as the government became involved",
+                "Its meaning is shaped by villagers, officials, and safety concerns, not just tradition",
+                "Only Thailand permits rockets, so Laos has abandoned the ritual completely"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To warn tourists about the dangers of attending rocket launches in Isan",
+                "To examine the origins, rituals, and political uses of a festival",
+                "To compare how Buddhist temples in Laos and Thailand raise money",
+                "To teach readers how to build a safe bamboo rocket"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. Your foreign friend is planning to visit your country and has asked you for some travel advice.</p> Your friend wants to know which places to visit and what outdoor activities they can try during the trip.",
+          "content": "<p class='mb-1'>Write an email to your friend giving suggestions for their visit to your country.</p><ul><li>Recommend some interesting places they should visit.</li><li>Suggest outdoor activities they can participate in.</li><li>Give some useful advice to help them prepare for the trip.</li></ul>",
+          "description": "Write an email responding to your friend. You should write at least 120 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (email thân mật) gửi cho bạn bè nên cần sử dụng giọng văn gần gũi, tự nhiên.</li><li>Bạn cần trả lời 3 yêu cầu chính: giới thiệu địa điểm tham quan, đề xuất hoạt động ngoài trời và đưa ra lời khuyên chuẩn bị.</li><li>Cần đảm bảo bài viết tối thiểu 120 từ và phát triển đầy đủ các ý trong đề.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Mở đầu bằng lời chào thân mật. Ví dụ: Dear Anna,</li><li><strong>Opening:</strong> Thể hiện sự vui mừng khi bạn đến thăm đất nước của mình. Ví dụ: I am so excited to hear that you are going to visit my country.</li><li><strong>Body:</strong> Đoạn 1 giới thiệu địa điểm nổi bật; đoạn 2 nói về hoạt động ngoài trời và các chuẩn bị cần thiết.</li><li><strong>Closing:</strong> Thể hiện mong muốn bạn có chuyến đi vui vẻ. Ví dụ: I hope you will have an amazing trip.</li><li><strong>Sign-off:</strong> Kết thúc bằng Best wishes hoặc See you soon.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì hiện tại đơn để giới thiệu địa điểm và cấu trúc should/can để đưa lời khuyên.</li><li>Thêm lý do giải thích tại sao địa điểm hoặc hoạt động đó đáng trải nghiệm.</li><li>Tránh chỉ liệt kê danh sách địa điểm mà không có mô tả.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Tourist destination:</strong> Điểm đến du lịch</li><li><strong>Natural landscape:</strong> Cảnh quan thiên nhiên</li><li><strong>Outdoor activities:</strong> Hoạt động ngoài trời</li><li><strong>Local culture:</strong> Văn hóa địa phương</li><li><strong>Travel preparation:</strong> Chuẩn bị cho chuyến đi</li><li><strong>Explore new places:</strong> Khám phá địa điểm mới</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>Besides:</strong> Bên cạnh đó</li><li><strong>Moreover:</strong> Hơn nữa</li><li><strong>For example:</strong> Ví dụ</li><li><strong>Finally:</strong> Cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I am delighted to hear that:</strong> Tôi rất vui khi nghe rằng</li><li><strong>You will definitely enjoy:</strong> Bạn chắc chắn sẽ thích</li><li><strong>I highly recommend:</strong> Tôi rất khuyến khích</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Viết như một bài giới thiệu du lịch thay vì email cho bạn.</li><li>Không đưa ra lời khuyên chuẩn bị cho chuyến đi.</li><li>Dùng quá nhiều từ khó nhưng thiếu ý tưởng cụ thể.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã trả lời đủ ba yêu cầu chưa.</li><li>Đảm bảo email có mở đầu và kết thúc phù hợp.</li><li>Kiểm tra lỗi ngữ pháp, chính tả và số lượng từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tưởng tượng bạn đang tư vấn cho một người bạn thật sự chuẩn bị đến thăm quê hương mình.</li><li>Tập trung vào thông tin hữu ích, rõ ràng và cách diễn đạt tự nhiên.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Nowadays, many people use the Internet and social media platforms to make new friends and communicate with others.</p><p class='mb-1'>Some people believe that making friends online brings many benefits, while others argue that it can create several problems.</p><p class='mb-1'><strong>Discuss the advantages and disadvantages of making friends online.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages and disadvantages of making friends online. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng <strong>Advantages and Disadvantages Essay</strong>, yêu cầu phân tích cả lợi ích và hạn chế của việc kết bạn trên mạng.</li><li>Bạn cần trình bày cân bằng hai mặt, không chỉ tập trung vào ưu điểm hoặc nhược điểm.</li><li>Cần đạt tối thiểu 250 từ và có lý do, ví dụ để hỗ trợ các luận điểm.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu sự phổ biến của việc kết bạn online và nêu rằng nó có cả lợi ích lẫn bất lợi. Ví dụ: Making friends online has become a common activity in the digital age.</li><li><strong>Body 1:</strong> Trình bày advantages như mở rộng mối quan hệ, kết nối với người ở nhiều nơi và trao đổi văn hóa.</li><li><strong>Body 2:</strong> Trình bày disadvantages như thiếu tương tác trực tiếp, thông tin giả và rủi ro về quyền riêng tư.</li><li><strong>Conclusion:</strong> Tóm tắt hai mặt và đưa ra nhận xét chung về việc sử dụng mạng xã hội hợp lý.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng hiện tại đơn để mô tả xu hướng xã hội và hiện tại hoàn thành để nói về sự phát triển của công nghệ.</li><li>Mỗi đoạn thân bài cần có câu chủ đề, giải thích và ví dụ cụ thể.</li><li>Dùng từ nối để thể hiện sự so sánh giữa hai mặt của vấn đề.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Social media platforms:</strong> Nền tảng mạng xã hội</li><li><strong>Online friendship:</strong> Tình bạn trực tuyến</li><li><strong>Communication skills:</strong> Kỹ năng giao tiếp</li><li><strong>Personal information:</strong> Thông tin cá nhân</li><li><strong>Privacy risk:</strong> Rủi ro về quyền riêng tư</li><li><strong>Global connection:</strong> Kết nối toàn cầu</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>On the one hand:</strong> Một mặt</li><li><strong>On the other hand:</strong> Mặt khác</li><li><strong>Furthermore:</strong> Hơn nữa</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>For instance:</strong> Ví dụ</li><li><strong>In conclusion:</strong> Tóm lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Building relationships through the Internet:</strong> Cách diễn đạt khác cho making friends online.</li><li><strong>Digital communication:</strong> Cách nói học thuật hơn cho online communication.</li><li><strong>Face-to-face interaction:</strong> Tương tác trực tiếp ngoài đời.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>One major advantage is that:</strong> Một lợi ích lớn là.</li><li><strong>A possible drawback is that:</strong> Một hạn chế có thể là.</li><li><strong>It is important to use social media responsibly:</strong> Điều quan trọng là sử dụng mạng xã hội có trách nhiệm.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê ưu điểm và nhược điểm mà không giải thích.</li><li>Không đưa ví dụ thực tế để hỗ trợ ý tưởng.</li><li>Lặp lại quá nhiều từ friend hoặc online.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra đã đề cập cả advantages và disadvantages chưa.</li><li>Đảm bảo bài viết đủ 250 từ.</li><li>Rà soát lỗi ngữ pháp, từ nối và sự liên kết giữa các đoạn.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy nhìn vấn đề từ hai góc độ để bài viết có tính phân tích.</li><li>Ưu tiên lập luận rõ ràng và ví dụ phù hợp hơn là sử dụng quá nhiều từ vựng khó.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "cooking",
+            "social events"
+          ],
+          "questions": [
+            "Do you often cook at home?",
+            "What kind of food do you usually cook?",
+            "When did you cook for the first time?",
+            "How often do you join social events?",
+            "What kinds of social events do you enjoy?",
+            "Do you prefer small gatherings or big events? Why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 là phần tương tác xã hội gồm <strong>6 câu hỏi trong khoảng 3 phút</strong>. Bạn cần trả lời tự nhiên về những chủ đề quen thuộc trong cuộc sống.</li><li><strong>Topic A (Cooking):</strong> Ba câu hỏi đầu tập trung vào thói quen nấu ăn, món ăn thường nấu và trải nghiệm lần đầu nấu ăn.</li><li><strong>Topic B (Social Events):</strong> Ba câu hỏi sau nói về việc tham gia sự kiện xã hội, sở thích về các loại sự kiện và lựa chọn giữa buổi gặp mặt nhỏ hoặc sự kiện lớn.</li><li>Tiêu chí đánh giá gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>. Bạn nên mở rộng câu trả lời bằng lý do và ví dụ cá nhân.</li><li>Nên dành khoảng <strong>25–35 giây cho mỗi câu hỏi</strong> để thể hiện khả năng phát triển ý.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>ARE (Answer – Reason – Example)</strong>: trả lời câu hỏi, giải thích lý do và đưa ví dụ.</li><li><strong>Ví dụ Topic A:</strong> Yes, I often cook at home because it is healthier and I can choose the ingredients by myself. For example, I usually cook simple dishes like fried rice or noodles.</li><li><strong>Ví dụ Topic B:</strong> I prefer small gatherings because they allow me to have deeper conversations with my friends.</li><li>Luôn tự hỏi thêm <strong>Why?</strong> và <strong>How?</strong> để kéo dài câu trả lời.</li><li>Khi chuyển từ cooking sang social events, có thể dùng câu: Besides my daily activities, I also enjoy joining social events with other people.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định, sử dụng từ đệm như well, actually, I think để tránh khoảng lặng.</li><li>Dùng hiện tại đơn để nói về thói quen và quá khứ đơn khi kể về lần đầu trải nghiệm.</li><li>Nếu quên từ vựng, hãy mô tả ý nghĩa bằng từ đơn giản hơn.</li><li><strong>Topic A:</strong> prepare meals (chuẩn bị bữa ăn), cooking skills (kỹ năng nấu ăn), homemade food (đồ ăn tự nấu).</li><li><strong>Topic B:</strong> social gathering (buổi gặp mặt), build relationships (xây dựng mối quan hệ), create memories (tạo kỷ niệm).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>cook from scratch: tự nấu ăn từ nguyên liệu ban đầu</li><li>try new recipes: thử công thức nấu ăn mới</li><li>save money by cooking at home: tiết kiệm tiền bằng cách nấu ở nhà</li><li>attend social events: tham gia sự kiện xã hội</li><li>spend quality time with others: dành thời gian ý nghĩa với người khác</li><li>make new friends: kết bạn mới</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all: trước hết</li><li>Besides: bên cạnh đó</li><li>For example: ví dụ như</li><li>However: tuy nhiên</li><li>Therefore: vì vậy</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I personally think cooking is useful because it helps people become more independent. (Tôi nghĩ nấu ăn hữu ích vì giúp con người tự lập hơn)</li><li>In my opinion, social events are important because they help people connect with each other. (Theo tôi, sự kiện xã hội quan trọng vì giúp mọi người kết nối)</li><li>I believe small gatherings are better because people can communicate more comfortably. (Tôi tin các buổi gặp nhỏ tốt hơn vì mọi người giao tiếp thoải mái hơn)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời quá ngắn như Yes hoặc No mà không giải thích.</li><li>Ở Topic A, tránh chỉ kể tên món ăn mà cần nói thêm cảm xúc hoặc lý do.</li><li>Ở Topic B, tránh chỉ nói events are fun mà không giải thích lợi ích.</li><li>Dùng sai thì khi kể về lần đầu nấu ăn.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu: That is an interesting question, let me think for a second.</li><li>Nếu quên từ về cooking, hãy nói về food, ingredients hoặc daily routines.</li><li>Nếu bí ở social events, hãy chuyển sang nói về friends, communication hoặc relationships.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Xem đây là một cuộc trò chuyện tự nhiên với giám khảo.</li><li>Chuyển chủ đề linh hoạt và tránh học thuộc câu trả lời cứng nhắc.</li><li>Sự tự nhiên và khả năng phát triển ý quan trọng hơn từ vựng khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your family wants to plan a trip together and needs to choose the best way to prepare for it.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Make the plan by yourself</li><li>Option 2: Hire a travel agent to make the plan</li><li>Option 3: Ask a friend who has had a similar trip for advice</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>, yêu cầu bạn so sánh ba cách chuẩn bị cho chuyến đi gia đình.</li><li>Bạn cần đánh giá dựa trên các yếu tố như chi phí, sự tiện lợi, kinh nghiệm và mức độ phù hợp.</li><li>Tiêu chí chấm điểm gồm khả năng phân tích, so sánh và đưa ra lựa chọn cuối cùng.</li><li>Thời gian khoảng <strong>4 phút</strong>, nên phân tích từng lựa chọn trước khi kết luận.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>State opinion – Give reason – Compare – Conclude</strong>.</li><li>Option 1: Planning by yourself gives more freedom, but it can take a lot of time and effort.</li><li>Option 2: A travel agent is convenient and professional, but it may cost more money.</li><li>Option 3: Asking an experienced friend provides useful advice, but the information may not cover everything.</li><li>Hãy liên hệ với nhu cầu thực tế của gia đình như ngân sách, thời gian và sở thích.</li><li>Dùng từ nối như however, while, although để so sánh ưu nhược điểm.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn thay vì nói riêng từng phương án.</li><li>Dùng hiện tại đơn để nói về lợi ích chung và cấu trúc so sánh khi đánh giá.</li><li>Nếu quên từ trip planning, có thể dùng travel preparation hoặc organize a trip.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>plan a family trip: lên kế hoạch chuyến đi gia đình</li><li>save time and effort: tiết kiệm thời gian và công sức</li><li>provide useful advice: cung cấp lời khuyên hữu ích</li><li>have personal experience: có kinh nghiệm cá nhân</li><li>fit the family's needs: phù hợp với nhu cầu gia đình</li><li>make a wise decision: đưa ra quyết định sáng suốt</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>On the one hand: một mặt</li><li>On the other hand: mặt khác</li><li>Compared with: so với</li><li>Although: mặc dù</li><li>In conclusion: kết luận</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I would choose Option 3 because personal experience can provide practical information. (Tôi chọn phương án 3 vì kinh nghiệm thực tế rất hữu ích)</li><li>Compared with the other options, this choice is more balanced. (So với các lựa chọn khác, lựa chọn này cân bằng hơn)</li><li>From my perspective, the best plan should save time and meet everyone's expectations. (Theo tôi, kế hoạch tốt nên tiết kiệm thời gian và đáp ứng mong đợi của mọi người)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói ưu điểm của lựa chọn mình chọn mà không phân tích các lựa chọn khác.</li><li>Lặp lại good hoặc convenient quá nhiều.</li><li>Không đưa ra quyết định rõ ràng ở cuối bài.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Quay về các yếu tố quen thuộc như cost, time, experience và convenience.</li><li>Dùng câu: Let's evaluate this option from a different perspective.</li><li>Nếu bị kẹt ở một phương án, hãy chuyển sang phương án tiếp theo.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như người tổ chức chuyến đi thực tế.</li><li>Một lựa chọn tốt không chỉ thuận tiện mà còn phù hợp với nhiều thành viên trong gia đình.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The benefits of doing sports",
+          "mindmap": {
+            "title": "Benefits of Sports",
+            "ideas": [
+              "Improving physical health and maintaining a healthy lifestyle",
+              "Reducing stress and improving mental well-being",
+              "Developing teamwork and social skills",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What sports are popular in your country?",
+            "Why do many people find it difficult to play sports?",
+            "What can motivate people to do sports regularly?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Topic Development</strong>, yêu cầu bạn trình bày về lợi ích của việc chơi thể thao dựa trên sơ đồ tư duy.</li><li>Các ý chính gồm sức khỏe thể chất, giảm căng thẳng, kỹ năng xã hội và thêm ý cá nhân.</li><li>Tiêu chí đánh giá gồm khả năng phát triển ý, dùng từ phù hợp và trình bày logic.</li><li>Thời gian khoảng <strong>5 phút</strong>, nên dành phần lớn thời gian cho bài nói chính và chuẩn bị follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>IDEA (Introduction – Detail – Example – Add)</strong>.</li><li><strong>Ví dụ 1:</strong> Doing sports brings many benefits because it helps people stay healthy and improve their quality of life.</li><li><strong>Ví dụ 2:</strong> Besides physical benefits, sports also help people build relationships and work better with others.</li><li>Đi theo mindmap để tránh lặp ý và đảm bảo bài nói đầy đủ.</li><li>Thêm ví dụ về môn thể thao phổ biến như football, badminton hoặc swimming.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng câu chuyển ý như Another important benefit is... để liên kết các ý.</li><li>Dùng hiện tại đơn để nói về lợi ích chung và hiện tại hoàn thành khi nói về trải nghiệm.</li><li>Có thể thay thế do sports bằng take part in physical activities.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>maintain physical health: duy trì sức khỏe thể chất</li><li>reduce stress levels: giảm mức độ căng thẳng</li><li>stay physically active: duy trì hoạt động thể chất</li><li>develop teamwork skills: phát triển kỹ năng làm việc nhóm</li><li>build self-confidence: xây dựng sự tự tin</li><li>lead a healthier lifestyle: có lối sống lành mạnh hơn</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>Firstly: đầu tiên</li><li>Moreover: hơn nữa</li><li>For instance: ví dụ</li><li>However: tuy nhiên</li><li>Overall: nhìn chung</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I believe sports are important because they benefit both the body and the mind. (Tôi tin thể thao quan trọng vì tốt cho cả cơ thể và tinh thần)</li><li>In my opinion, reducing stress is one of the biggest benefits of sports. (Theo tôi, giảm căng thẳng là lợi ích lớn của thể thao)</li><li>From my perspective, people should make time for exercise despite their busy schedules. (Theo tôi, mọi người nên dành thời gian tập luyện dù bận rộn)</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>What sports are popular in your country?</strong> – Football and badminton are very popular because they are enjoyable and easy to play.</li><li><strong>Why do many people find it difficult to play sports?</strong> – Many people are busy with work or study and do not have enough time.</li><li><strong>What can motivate people to do sports regularly?</strong> – Setting clear goals and exercising with friends can help people stay motivated.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê lợi ích mà không giải thích hoặc đưa ví dụ.</li><li>Quên trả lời các ý trong mindmap.</li><li>Dành quá nhiều thời gian cho một ý duy nhất.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Liên hệ với trải nghiệm tập luyện của bản thân.</li><li>Dùng câu: That is a complex issue. If we evaluate it from a societal viewpoint...</li><li>Nếu quên từ chuyên ngành, hãy mô tả bằng cách đơn giản hơn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn thể thao không chỉ là hoạt động giải trí mà còn là cách phát triển bản thân.</li><li>Sự logic và mạch lạc quan trọng hơn việc dùng từ quá khó.</li><li>Luôn thêm ví dụ thực tế để bài nói thuyết phục hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

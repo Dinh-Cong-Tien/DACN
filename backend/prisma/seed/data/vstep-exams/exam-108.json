@@ -1,0 +1,622 @@
+{
+  "id": "exam-108",
+  "title": "Đề thi VLU 108",
+  "duration": 172,
+  "date": "2026-07-19",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "How the Oscars Are Organized",
+            "text": "<p>The Academy Awards, better known as the Oscars, are among the most famous events in the entertainment world today. Each year, millions of viewers around the globe tune in to watch the ceremony and see which films, actors, and directors receive the film industry's top honor. The awards began in 1929, when a small private dinner was held to celebrate outstanding achievement in motion pictures. Since that first quiet gathering of only a few hundred guests, the event has grown into a massive televised <b>spectacle</b> — complete with famous hosts, elaborate stage design, and nearly a century of history behind every golden statue handed out on stage.</p><p>Before any winner can ever be announced, films and performances must go through a long nomination process that takes several months to complete. The Academy of Motion Picture Arts and Sciences, the organization responsible for the awards, invites qualified film professionals — including directors, actors, writers, and editors — to become voting members of the group. Each branch of the Academy nominates films and individuals working within its own specific area of the industry; for instance, only professional editors are permitted to nominate candidates for the Best Film Editing category. <b>This</b> branch-based system means that experienced experts, rather than casual moviegoers, ultimately decide who deserves a nomination in each individual craft.</p><p>Once the full list of nominees has been publicly announced, a second and truly final round of voting begins among all members. Unlike the earlier branch-specific nomination stage, every member of the Academy, regardless of which profession they work in, may vote in the final round for almost every category, including Best Picture itself. Voters are expected to watch or review as many of the nominated films as they reasonably can before submitting a ranked ballot online through a secure system. An independent accounting firm then collects and counts these ballots in complete secrecy, and not even the Academy's own leadership learns the final results until the night of the live ceremony.</p><p>On the night of the ceremony, the event itself becomes an enormous television production that often lasts more than three hours from start to finish. A host usually opens the show with a series of jokes about the past year in film, and presenters — frequently past winners themselves — read the nominees aloud before opening a sealed envelope to reveal the winner. Millions of people around the world watch the broadcast live, and the show is translated into dozens of languages for international audiences. A few of the more technical categories are sometimes presented earlier in the evening and later edited into the main broadcast simply to save time.</p><p>Winning an Oscar can change a career almost overnight, bringing new job offers, larger paychecks, and lasting public recognition to actors and filmmakers alike. For a film itself, an Oscar win — especially in the Best Picture category — can often lead to a noticeable rise in ticket sales and renewed public interest long after its original theatrical release has ended. Because of this powerful <b>influence</b>, film studios spend enormous sums of money every single year promoting their movies directly to Academy voters, hoping to improve their chances of earning both a nomination and, eventually, a win.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 1 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R1Q1, R1Q5, R1Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực tiếp có sẵn trong bài đọc:<ul><li>Với <b>R1Q1</b>, quét từ khóa <i>\"Best Film Editing\"</i> ở đoạn 2 để thấy người quyết định đề cử: chỉ có các biên tập viên chuyên nghiệp mới được đề cử hạng mục này (Only professional editors decide).</li><li>Với <b>R1Q5</b>, quét thông tin về quá trình đếm phiếu bầu ở đoạn 3 để thấy điều diễn ra sau khi bỏ phiếu: một công ty kiểm toán độc lập sẽ kiểm phiếu trong sự bảo mật tuyệt đối (An independent accounting firm counts them in complete secrecy).</li><li>Với <b>R1Q8</b>, quét đoạn 4-5 để thấy tác động của việc đoạt giải Oscar đối với bản thân bộ phim: dẫn đến doanh số bán vé cao hơn và thu hút lại sự chú ý của công chúng (leads to higher ticket sales and renewed public interest).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q2, R1Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q2</b>, từ <strong>\"spectacle\"</strong> ở đoạn 1 được dùng để chỉ sự kiện truyền hình hoành tráng, quy mô lớn. Từ này đồng nghĩa với một màn trình diễn/chương trình hoành tráng (a grand show).</li><li>Với <b>R1Q7</b>, từ <strong>\"influence\"</strong> ở đoạn 5 mô tả sức ảnh hưởng của giải thưởng đến nền công nghiệp điện ảnh và công chúng. Từ này đồng nghĩa với tác động, ảnh hưởng (effect).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q6):</b> Đọc quét các nội dung diễn ra trong buổi phát sóng lễ trao giải ở đoạn 4: người dẫn chương trình (host), người trao giải mở phong bì niêm phong (presenters opening sealed envelopes) và các hạng mục kỹ thuật bị chỉnh sửa để tiết kiệm thời gian. Phương án \"khán giả bình chọn trực tiếp cho bộ phim yêu thích trong chương trình\" là chi tiết <i>không hề được nhắc đến</i>.</li><li><b>Dạng câu hỏi Quy chiếu (R1Q4):</b> Tập trung vào đại từ <strong>\"this\"</strong> (hoặc cụm \"This branch-based system\") ở đoạn 2. Đọc ngược về các câu trước nói về quy trình đề cử theo từng chi nhánh/chuyên môn. Từ này quy chiếu thẳng đến quy trình đề cử theo ngành/chi nhánh cụ thể (the branch-specific nomination process).</li><li><b>Dạng câu hỏi Ý chính (R1Q3) và Mục đích của tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và các đoạn chính để thấy chủ đề xuyên suốt: bài viết giải thích toàn bộ quy trình bầu chọn phức tạp của giải Oscar cùng tác động/sức ảnh hưởng toàn cầu của buổi lễ (The Oscars involve a complex voting process and global ceremony impact). Tác giả viết bài nhằm giải thích từng bước cách tổ chức giải Oscar và lý do kết quả lại quan trọng (To explain step by step how the Oscars are organized and why the outcome matters).</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Đọc đoạn 3 và đoạn 4 về việc giữ bí mật kết quả đến phút chót. Việc này cho thấy mục đích giữ sự công bằng và tạo sự hồi hộp, kịch tính cho tất cả mọi người theo dõi (Keeping results secret preserves fairness and excitement for everyone).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi có vị trí định vị rõ ràng như <b>Từ vựng</b> (R1Q2, R1Q7) và <b>Quy chiếu</b> (R1Q4). Tiếp theo, dùng kỹ thuật đọc quét nhanh để hoàn thành các câu <b>Chi tiết</b> (R1Q1, R1Q5, R1Q8) và câu hỏi <b>Loại trừ</b> (R1Q6). Cuối cùng, tổng hợp tinh thần toàn bài để chọn đáp án chính xác cho các câu hỏi tư duy tổng hợp gồm <b>Suy luận</b> (R1Q9), <b>Ý chính</b> (R1Q3) và <b>Mục đích của tác giả</b> (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what determines whether a film gets nominated for the Best Film Editing category?</span>",
+              "options": [
+                "Only professional actors decide.",
+                "Directors and writers decide together.",
+                "All voting members of the Academy decide.",
+                "Only professional editors decide."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"spectacle\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "an official nomination",
+                "a brief show",
+                "a pair of glasses",
+                "a grand show"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Winning an Oscar brings greater financial benefits than personal recognition.",
+                "Only professional editors are permitted to nominate candidates for editing.",
+                "The Oscars involve a complex voting process and global ceremony impact.",
+                "Every major film award worldwide uses the same multi-stage voting process."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "the Academy's voting members",
+                "the final round of voting",
+                "the branch-specific nomination process",
+                "the Best Film Editing category"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happens to the ballots after members vote in the final round?</span>",
+              "options": [
+                "Each branch counts the ballots related to its own category only.",
+                "The Academy's own leadership reviews the ballots before the ceremony.",
+                "The ballots are displayed publicly before winners are revealed.",
+                "An independent accounting firm counts them in complete secrecy."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as part of the ceremony broadcast?</span>",
+              "options": [
+                "A host opening the show with jokes",
+                "Presenters revealing winners from sealed envelopes",
+                "Live audience voting for favorite films during the show",
+                "Technical categories sometimes edited into the broadcast to save time"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"influence\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "wealth",
+                "control",
+                "nomination",
+                "effect"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, how does winning an Oscar typically affect a film itself?</span>",
+              "options": [
+                "It leads to higher ticket sales and renewed public interest.",
+                "It increases box office numbers only in the year of release.",
+                "It mainly increases interest among film critics rather than general audiences.",
+                "It usually results in a new contract for the film's original director."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the secrecy of the voting results?</span>",
+              "options": [
+                "Keeping results secret preserves fairness and excitement for everyone.",
+                "The accounting firm hides results because leaders cannot be trusted.",
+                "Voters submit ranked ballots online through a secure, confidential system.",
+                "The secret counting system was created because of the live broadcast."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in writing this passage?</span>",
+              "options": [
+                "To explain step by step how the Oscars are organized and why the outcome matters.",
+                "To argue that the ceremony broadcast has become too long for modern audiences.",
+                "To criticize how much money film studios spend campaigning for nominations each year.",
+                "To entertain readers with dramatic behind-the-scenes stories from past ceremonies."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Listening as a Marketing Strategy",
+            "text": "<p>Rather than relying on advertising budgets alone, many small restaurants have discovered that their most effective marketing tool is something far simpler: careful listening. Over the past several years, a growing number of local eateries have <b>overhauled</b> their entire approach to attracting customers, shifting away from traditional advertisements and toward strategies built directly around customer feedback and menu experimentation. This shift did not happen overnight, nor was it driven purely by trend-chasing; it emerged gradually as owners noticed that word-of-mouth recommendations tended to outperform paid promotions, sometimes by a significant margin.</p><p>One of the clearest examples of this shift involves menu redesign. Instead of keeping a fixed menu for years at a time, an increasing number of restaurants now treat their menu as a living document, subject to regular revision based on what customers actually order — and, just as importantly, what they leave uneaten. Dishes that consistently underperform are quietly removed, while popular items are sometimes expanded into full sections of their own. This process, while seemingly straightforward, requires restaurants to track ordering patterns closely over time, a task that many owners say is more demanding than it initially appears.</p><p>Collecting useful feedback, however, is not as simple as placing a comment card near the register. Many diners, research suggests, are reluctant to voice complaints directly to staff, preferring instead to share their opinions anonymously or not at all. To work around <b>this tendency</b>, some restaurants have begun using short digital surveys sent after a meal, while others train servers to ask specific, low-pressure questions rather than the generic \"How was everything?\" Timing matters too: feedback requested immediately after a difficult experience, some managers report, tends to be more emotionally charged and therefore less actionable than feedback gathered a day or two later.</p><p>Whether these feedback-driven changes actually increase profits remains a matter of some debate among industry analysts, though early evidence tends to suggest a modest positive effect, at least for smaller, independently owned establishments. Large chain restaurants, by contrast, may benefit less from this approach, since their menus are typically standardized across dozens or hundreds of locations, making item-by-item customization difficult to implement at scale. Some analysts argue that the reported gains are more closely tied to renewed customer attention than to the menu changes themselves — a distinction that is not always easy to isolate in the data.</p><p>Beyond the menu itself, several of the same restaurants that have embraced feedback-driven redesign have also invested in staff training focused on hospitality rather than pure efficiency. Servers are increasingly encouraged to remember returning customers' preferences, flag recurring complaints to management, and treat casual conversation as a legitimate source of market research rather than a distraction from their other duties. This does not mean efficiency is ignored entirely — busy restaurants still track wait times and turnover rates — but rather that these operational metrics are increasingly considered alongside, rather than instead of, customer sentiment.</p><p>Not every restaurant that adopts these methods sees dramatic results, and a few owners have reported that the added administrative work — tracking feedback, adjusting menus, retraining staff — outweighs any measurable benefit, particularly in the short term. Even so, <b>proponents</b> argue that the approach builds a kind of customer loyalty that traditional advertising rarely achieves, since diners who feel genuinely heard are, according to several restaurant owners interviewed, more likely to return and to recommend the restaurant to others than those who were simply targeted by an advertisement.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu đoạn 1 và tinh thần toàn bài để nắm được nội dung xuyên suốt: nhiều nhà hàng nhỏ đang chuyển hướng từ quảng cáo truyền thống sang việc lắng nghe phản hồi của khách hàng và điều chỉnh thực đơn linh hoạt.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q4, R2Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q4</b>, từ <strong>\"overhauled\"</strong> ở đoạn 1 mô tả việc thay đổi toàn bộ chiến lược thu hút khách hàng. Từ này mang nghĩa cải tổ, thiết kế lại hoàn toàn.</li><li>Với <b>R2Q8</b>, từ <strong>\"proponents\"</strong> ở đoạn 6 chỉ những người lập luận ủng hộ phương pháp này (trái ngược với những ý kiến hoài nghi). Từ này mang nghĩa những người ủng hộ.</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R2Q3):</b> Đọc câu ngay phía trước trong đoạn 3. Cụm <strong>\"this tendency\"</strong> quy chiếu trực tiếp đến tâm lý ngần ngại, không muốn góp ý trực tiếp với nhân viên của khách hàng.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q6, R2Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực tiếp trong bài đọc:<ul><li>Với <b>R2Q2</b>, quét thông tin ở đoạn 2 về việc chỉnh sửa thực đơn: quyết định giữ hay bỏ một món ăn dựa trên việc theo dõi dữ liệu gọi món và mức độ kém hiệu quả của món đó qua thời gian.</li><li>Với <b>R2Q6</b>, quét từ khóa <i>\"large chain restaurants\"</i> ở đoạn 4 để thấy lý do các chuỗi lớn khó áp dụng: do thực đơn của họ được chuẩn hóa trên hàng loạt chi nhánh nên khó thay đổi linh hoạt từng món.</li><li>Với <b>R2Q9</b>, quét từ khóa <i>\"industry analysts\"</i> ở đoạn 4 để thấy nhận định về lợi nhuận: bằng chứng ban đầu cho thấy hiệu quả tích cực ở mức khiêm tốn, chủ yếu đối với các nhà hàng nhỏ, độc lập.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q5):</b> Đọc quét các phương pháp thu thập phản hồi ở đoạn 2 và đoạn 3 (khảo sát điện tử, nhân viên hỏi câu hỏi cụ thể, theo dõi món ăn bỏ thừa). Phương án đề cập đến việc \"tặng mã giảm giá để đổi lấy đánh giá tích cực trên mạng\" là chi tiết <i>không hề được nhắc đến</i>.</li><li><b>Dạng câu hỏi Suy luận (R2Q10) và Thái độ tác giả (R2Q7):</b> Dựa vào khả năng phân tích và tổng hợp thông tin:<ul><li>Với <b>R2Q10</b>, kết hợp thông tin đoạn 3 và đoạn 5 để thấy mối liên hệ giữa phản hồi và đào tạo nhân viên: các nhà hàng chú trọng phản hồi thường kết hợp đào tạo nhân viên lắng nghe và phát hiện các vấn đề mà khách hàng thường xuyên phản ánh.</li><li>Với <b>R2Q7</b>, phân tích cách tác giả trình bày cả ưu điểm lẫn những thách thức/hạn chế ở đoạn 4 và đoạn 6 để thấy thái độ ủng hộ có sự cân nhắc, khách quan.</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi có vị trí định vị rõ ràng như <b>Từ vựng</b> (R2Q4, R2Q8) và <b>Quy chiếu</b> (R2Q3). Tiếp theo, dùng kỹ thuật đọc quét nhanh để hoàn thành các câu <b>Chi tiết</b> (R2Q2, R2Q6, R2Q9) và câu <b>Loại trừ</b> (R2Q5). Cuối cùng, dựa trên bức tranh tổng thể của bài đọc để xử lý các câu <b>Ý chính</b> (R2Q1), <b>Suy luận</b> (R2Q10) và <b>Thái độ tác giả</b> (R2Q7).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Asking for customer feedback guarantees a major profit surge.",
+                "Post-meal digital surveys are the best feedback collection tool.",
+                "Small restaurants pivot from traditional ads to feedback-driven strategies.",
+                "Large chain restaurants benefit more from feedback than small ones."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what determines whether a menu item stays or is removed?</span>",
+              "options": [
+                "Whether rival chain restaurants offer a similar dish on their menu.",
+                "Whether servers personally recommend the dish to management.",
+                "Whether the dish requires ingredients that are hard to source.",
+                "Whether it consistently underperforms based on ordering patterns."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"this tendency\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "Diners' hesitation to voice complaints directly to restaurant staff.",
+                "Short digital surveys sent to customers after completing a meal.",
+                "The habit of sharing opinions anonymously on internet platforms.",
+                "The comment cards placed near the register for voluntary feedback."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"overhauled\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "completely redesigned",
+                "overworked",
+                "slightly adjusted",
+                "advertised"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a method restaurants use to gather customer feedback?</span>",
+              "options": [
+                "Servers asking specific, low-pressure questions instead of generic ones.",
+                "Offering discounts in exchange for positive online reviews.",
+                "Tracking which dishes are left uneaten by customers.",
+                "All restaurants send digital surveys after every meal."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>Based on the passage, why might large chain restaurants benefit less from feedback-driven menu changes than small independent restaurants?</span>",
+              "options": [
+                "Their customers are less willing to complete digital survey forms.",
+                "Standardized multi-location menus make item-by-item updates difficult.",
+                "Their staff lack training to treat conversations as market research.",
+                "They receive far less actionable feedback overall from diners."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward feedback-driven restaurant marketing strategies?</span>",
+              "options": [
+                "Cautiously supportive, acknowledging both real benefits and real limitations of the approach.",
+                "Strongly critical, focused mainly on the added administrative burden mentioned near the end.",
+                "Fully convinced that these methods guarantee greater restaurant profits.",
+                "Purely neutral, simply listing feedback methods without evaluating their effectiveness."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"proponents\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "opponents",
+                "restaurant owners",
+                "supporters",
+                "skeptics"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do industry analysts say about whether feedback-driven menu changes increase profits?</span>",
+              "options": [
+                "Analysts prove feedback-driven changes always boost restaurant profits.",
+                "Analysts agree the changes have no measurable effect on revenues.",
+                "Analysts note the profit gains come primarily from lower ingredient costs.",
+                "Early evidence suggests modest positive gains for small independent eateries."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the relationship between customer feedback and staff training?</span>",
+              "options": [
+                "Staff are trained mainly to increase operational speed and efficiency.",
+                "Training programs lead restaurants to redesign menus more frequently.",
+                "Servers learn to ask generic questions to speed up service times.",
+                "Feedback-focused eateries often train staff to notice customer concerns."
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Unresolved Engineering of Ancient Monumental Structures",
+            "text": "<p>Archaeologists have long debated not whether ancient societies were capable of monumental construction, but how, given tools that modern engineers would consider primitive, they achieved precision that in some cases exceeds what casual observers assume was possible without powered machinery. Structures such as certain megalithic sites, whose foundation stones weigh many tons and were transported considerable distances over uneven terrain, continue to resist a single, universally accepted explanation — not because no plausible methods exist, but because the surviving evidence rarely specifies which of several plausible methods was actually used, and different sites appear to have combined techniques in ways that resist a single unifying model.</p><p>Sledges, log rollers, and ramps built from packed earth are the explanations most frequently proposed, and experimental archaeology — in which researchers physically attempt to replicate ancient construction using only period-appropriate tools — has demonstrated that each of these methods is mechanically sufficient on its own. What experimental replication has not settled, however, is which combination of techniques any specific ancient workforce actually relied upon, since a method being physically possible does not establish that it was the method historically employed; the labor, coordination, and organizational capacity required to move stones at the observed scale would still have demanded a workforce numbering, by some estimates, in the low thousands, sustained over years or even decades.</p><p>Where the puzzle deepens considerably is in the domain of precision rather than raw movement. At several ancient sites, stones weighing tens of tons were fitted together with joints so tight that even a thin blade cannot be inserted between them, a level of tolerance that some modern stonemasons — working with contemporary measuring instruments — have struggled to replicate using only historically documented techniques. <b>This</b> has led a minority of researchers to argue that some undocumented method of stone-softening or surface abrasion, distinct from anything directly attested in surviving textual records, may have supplemented purely mechanical shaping; the mainstream position, by contrast, holds that painstaking manual grinding, repeated over enormous stretches of time by large trained crews, sufficiently accounts for the observed precision without requiring any lost technique.</p><p>Complicating the picture further, isotopic and geological analysis of quarry sites — a comparatively recent addition to the archaeological toolkit — has in several instances revealed that stone sources lay far closer to construction sites than earlier surveys, conducted before such analysis was routinely available, had assumed. This <b>proximity</b> reduces, though it does not eliminate, the sheer scale of transportation the builders would have needed to manage, and it has quietly shifted scholarly emphasis away from long-distance haulage as the central engineering challenge and toward quarrying, shaping, and precise placement instead — a reordering of priorities that some popular accounts, still relying on older transportation-focused narratives, have yet to catch up with.</p><p>Environmental context matters as much as tool availability, since the same climate and terrain that shaped what materials were locally available also constrained which construction methods were even feasible in the first place. Arid regions with minimal vegetation, for instance, would have offered builders far fewer viable options for rollers or fibrous rope than forested regions, which suggests that the diversity of engineering solutions documented across different ancient cultures may reflect environmental necessity as much as, or more than, independent cultural innovation — two explanations that are not mutually exclusive and that most current scholarship treats as operating together rather than as competing alternatives.</p><p>None of this <b>ambiguity</b> should be mistaken for genuine mystery in the sense popularized by speculative media, which tend to favor explanations involving lost civilizations or external intervention. Nearly every serious researcher in the field agrees that human ingenuity, organized labor, and centuries of accumulated trial-and-error fully account for what remains standing today; what is still debated is not whether ordinary humans built these structures, but which specific sequence of ordinary techniques any given ancient workforce combined to do so, and reconstructing that sequence with confidence, absent direct textual documentation from the builders themselves, may in some cases never be fully achievable.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 3 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q4, R3Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q4</b>, từ <strong>\"proximity\"</strong> ở đoạn 4 nói về việc nguồn đá nằm gần công trường hơn so với dự đoán trước đây. Từ này đồng nghĩa với sự gần kề, khoảng cách gần (nearness).</li><li>Với <b>R3Q5</b> (Từ vựng/Ngữ cảnh), từ <strong>\"ambiguity\"</strong> ở đoạn 6 chỉ sự mơ hồ, chưa rõ ràng giữa các phương pháp mà giới khoa học vẫn đang tranh luận. Từ này đồng nghĩa với sự chưa thể khẳng định/không chắc chắn (unresolved uncertainty).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R3Q3):</b> Đọc câu ngay phía trước trong đoạn 3 nói về việc các thợ đá hiện đại khó lòng tái hiện độ khít hoàn hảo của các khớp nối đá bằng kỹ thuật cổ xưa. Đại từ <strong>\"This\"</strong> quy chiếu thẳng tới khó khăn trong việc tái hiện độ chính xác này.</li><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực tiếp trong bài đọc:<ul><li>Với <b>R3Q1</b>, quét từ khóa <i>\"experimental archaeology\"</i> ở đoạn 2 để thấy kết quả thử nghiệm: các công cụ như xe trượt, con lăn, đường dốc đều đủ khả năng về mặt cơ học, nhưng chưa thể khẳng định sự kết hợp cụ thể nào đã được dùng trong lịch sử.</li><li>Với <b>R3Q5</b>, quét thông tin về việc chuyển dịch trọng tâm nghiên cứu ở đoạn 4: do phân tích địa chất cho thấy mỏ đá nằm gần công trường xây dựng hơn so với ước tính ban đầu.</li><li>Với <b>R3Q8</b>, quét đoạn cuối về điểm chung của các nhà nghiên cứu nghiêm túc: tất cả đều đồng ý rằng sức lao động con người và kỹ thuật tích lũy (ordinary human labor) giải thích cho các công trình tồn tại, chứ không phải các yếu tố bí ẩn.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q6):</b> Đọc quét các yếu tố ảnh hưởng đến kỹ thuật xây dựng ở đoạn 2 và đoạn 5 (khí hậu, địa hình, thực vật sẵn có, năng lực tổ chức lực lượng lao động). Phương án đề cập đến \"yếu tố niềm tin tôn giáo cụ thể\" là chi tiết <i>không hề được nhắc đến</i> trong bài.</li><li><b>Dạng câu hỏi Ý chính (R3Q2), Suy luận (R3Q7) và Thái độ tác giả (R3Q10):</b> Dựa vào kỹ năng đọc lướt tổng thể và phân tích lập luận:<ul><li>Với <b>R3Q2</b>, tổng hợp ý chính toàn bài: con người thời cổ đại hoàn toàn dùng sức người và kỹ thuật thông thường để xây dựng, nhưng sự kết hợp chính xác giữa các phương pháp vẫn còn chưa chắc chắn.</li><li>Với <b>R3Q7</b>, đọc đoạn 5 về mối quan hệ giữa môi trường và sáng tạo văn hóa: bài đọc chỉ ra hai yếu tố này hoạt động song hành cùng nhau chứ không loại trừ lẫn nhau.</li><li>Với <b>R3Q10</b>, đọc đoạn 6 về các giả thuyết về văn minh bị mất hay can thiệp bên ngoài: tác giả thể hiện thái độ bác bỏ, coi đó là sự suy đoán vô căn cứ khác hẳn với sự mơ hồ khoa học thực sự.</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị nhanh như <b>Từ vựng</b> (R3Q4, R3Q9) và <b>Quy chiếu</b> (R3Q3). Dùng kỹ năng đọc quét để xử lý chính xác các câu hỏi <b>Chi tiết</b> (R3Q1, R3Q5, R3Q8) và câu <b>Loại trừ</b> (R3Q6). Cuối cùng, kết hợp thông tin toàn bài để hoàn thành các câu tổng hợp như <b>Ý chính</b> (R3Q2), <b>Suy luận</b> (R3Q7) và <b>Thái độ tác giả</b> (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does experimental archaeology actually demonstrate about ancient construction methods?</span>",
+              "options": [
+                "That modern stonemasons have fully replicated ancient precision using only historically documented grinding techniques.",
+                "That ancient workforces definitely relied on ramps rather than rollers or sledges for stone transport.",
+                "That period-appropriate tools were incapable of moving stones at the scale observed at ancient sites.",
+                "That sledges, rollers, and ramps were each mechanically sufficient, though not which combination was historically used."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Modern stonemasons cannot replicate ancient precision using historical tools.",
+                "Ancient builders relied on human techniques, but specific combinations remain uncertain.",
+                "Speculative theories offer the best explanation for ancient monumental construction.",
+                "Isotopic analysis has fully resolved how ancient stones were transported."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"This\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "The mainstream position that manual grinding accounts for precision.",
+                "The existence of surviving textual records documenting ancient methods.",
+                "The low-thousands workforce estimate discussed in the previous section.",
+                "The difficulty modern stonemasons face replicating precise joint construction."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"proximity\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "scarcity",
+                "nearness",
+                "abundance",
+                "composition"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>Based on the passage, why has scholarly emphasis shifted away from long-distance haulage as the central engineering challenge?</span>",
+              "options": [
+                "Geological analysis showed quarries were closer than previously assumed.",
+                "Experimental archaeology proved sledges moved stones over distances easily.",
+                "Popular accounts persuaded researchers that transport was never challenging.",
+                "Researchers determined ancient builders never needed to transport stones."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> presented as a factor shaping which construction techniques an ancient culture could use?</span>",
+              "options": [
+                "The local climate and terrain available to a given culture",
+                "The specific religious beliefs a culture held about monument-building",
+                "The organizational capacity required to sustain a large workforce over time",
+                "Whether vegetation suitable for rollers or rope was locally available"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the relationship between environmental necessity and cultural innovation in ancient engineering?</span>",
+              "options": [
+                "Environmental necessity fully replaces cultural innovation as an explanation once climate data is available.",
+                "Environmental necessity only mattered in forested regions, not in arid ones.",
+                "The two factors likely worked together rather than as competing, mutually exclusive explanations.",
+                "Cultural innovation is the only meaningful explanation, with environment playing a negligible role."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the final paragraph, what specific point do serious researchers in the field agree on?</span>",
+              "options": [
+                "Lost civilizations or external intervention explain the most precise joints.",
+                "Ordinary human labor and accumulated technique account for surviving structures.",
+                "Popular media accounts are generally more accurate than scientific consensus.",
+                "The exact sequence of techniques used has now been conclusively documented."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"ambiguity\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "certainty",
+                "unresolved uncertainty",
+                "physical evidence",
+                "public interest"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward speculative explanations involving lost civilizations?</span>",
+              "options": [
+                "Sympathetic, suggesting they may eventually be validated by isotopic analysis.",
+                "Dismissive, treating them as distinct from genuine scholarly ambiguity.",
+                "Neutral, presenting them as equally credible alongside mainstream theories.",
+                "Uncertain, declining to take a clear position on their overall plausibility."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Contested Authenticity of Reality Television",
+            "text": "<p>Not only does reality television present itself as an unscripted window into ordinary or extraordinary lives, but it also, somewhat paradoxically, relies on production techniques — selective editing, engineered situations, and carefully cast participants — that arguably shape outcomes as deliberately as any scripted drama, even though the genre's commercial appeal rests almost entirely on audiences believing, or at least suspending disbelief about, its claim to spontaneity. Industry insiders have long acknowledged, in interviews that rarely make it into mainstream coverage, that the term \"unscripted\" is itself something of a misnomer, since producers routinely construct scenarios, sequence footage for dramatic effect, and in some documented cases feed participants suggested lines under the guise of prompting a natural reaction.</p><p>While early academic treatments of the genre tended to dismiss it as culturally negligible, more recent scholarship — drawing on production interviews unavailable to earlier researchers — suggests instead that reality television functions as a genuinely <b>hybrid</b> form, one that resists easy classification as either documentary or drama, and that <b>this</b> hybridity may itself explain much of its enduring commercial success, since audiences appear to derive pleasure less from resolving the question of what is real and what is constructed than from the sustained uncertainty of not quite knowing which parts of a given episode fall into which category.</p><p>Casting, perhaps more than any single editing technique, may in fact do the most work in shaping outcomes that later appear spontaneous on screen. Producers frequently select participants specifically for personality traits likely to generate conflict, deploying detailed psychological screening that goes well beyond what audiences typically assume happens before filming even begins — a process some former casting directors describe as effectively predetermining a season's dramatic arc before a single scene is shot, though the degree to which this predetermination fully accounts for what eventually airs, as opposed to merely narrowing the range of likely outcomes, remains a matter some industry insiders continue to dispute even among themselves.</p><p>The financial incentives underlying these practices are not incidental but structural: because reality programming is markedly cheaper to produce than scripted drama, requiring no writers' room and comparatively modest performer fees, networks have strong economic reasons to sustain the genre's claim to authenticity even as internal production practices, according to several insider accounts, increasingly resemble those of scripted television in most respects that matter to the finished broadcast. Whether this <b>convergence</b> will eventually collapse the distinction between the two categories entirely, or whether audiences will continue to accept — and perhaps even prefer — the fiction of unscriptedness regardless of how thoroughly it is undermined by known production practices, remains genuinely unresolved, and reasonable industry analysts appear to disagree.</p><p>Audience research complicates the picture still further, since it suggests that most viewers are not simply unaware of these constructed elements but are instead engaged in what some scholars term \"informed suspension of disbelief\" — a state in which viewers know, at least in general terms, that situations are engineered and editing is selective, yet still choose to experience the genre as though it were substantially spontaneous, a stance that some researchers argue may not necessarily indicate audience gullibility so much as a deliberate, consciously chosen mode of engagement with the format. Whether this knowing complicity ultimately strengthens or subtly erodes the genre's cultural legitimacy is itself contested, with some scholars arguing the former and others the latter, and no clear consensus has yet emerged from the available research.</p><p>Regulatory bodies in several countries have, in recent years, begun to grapple with where reality programming should sit within existing broadcast classification systems, since the genre does not map cleanly onto categories developed for either documentary or scripted fiction, and disclosure requirements — where they exist at all — vary considerably by jurisdiction and are enforced with inconsistent rigor. This regulatory uncertainty is not merely a bureaucratic footnote, since how a program is classified can determine which advertising standards, labor protections, and truth-in-broadcasting rules apply to it, meaning the unresolved question of what reality television actually is carries consequences well beyond the academic debate over authenticity.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 4 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q4, R4Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q4</b>, từ <strong>\"hybrid\"</strong> ở đoạn 2 mô tả hình thức kết hợp giữa tài liệu và kịch bản. Từ này đồng nghĩa với việc kết hợp hai hình thức (combining two forms).</li><li>Với <b>R4Q9</b>, từ <strong>\"convergence\"</strong> ở đoạn 4 nói về sự xích lại gần nhau giữa thực tế và kịch bản dàn dựng. Từ này đồng nghĩa với sự tương đồng/xích lại gần nhau (growing similarity).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R4Q3):</b> Đọc câu ngay phía trước trong đoạn 2. Từ <strong>\"this\"</strong> (hoặc \"this hybridity\") quy chiếu trực tiếp đến việc thể loại này khó xếp loại rạch ròi thành tài liệu hay kịch bản thuần túy (the genre's resistance to easy classification).</li><li><b>Dạng câu hỏi Chi tiết (R4Q1, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực tiếp trong bài đọc:<ul><li>Với <b>R4Q1</b>, quét đoạn 1 về thuật ngữ <i>\"unscripted\"</i>: những người trong ngành thừa nhận từ này dễ gây hiểu nhầm (misnomer) do nhà sản xuất cố tình dàn dựng kịch bản và sắp xếp lại cảnh quay.</li><li>Với <b>R4Q5</b>, quét từ khóa <i>\"casting\"</i> ở đoạn 3 để thấy vấn đề còn tranh cãi: liệu việc tuyển chọn diễn viên quyết định hoàn toàn diễn biến mùa giải hay chỉ thu hẹp các khả năng có thể xảy ra.</li><li>*Với <b>R4Q8</b>, quét thuật ngữ <i>\"informed suspension of disbelief\"</i> ở đoạn 5: dùng để chỉ những người xem dù biết chương trình được dàn dựng nhưng vẫn tự nguyện đón nhận như thể nó diễn ra tự nhiên.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q6):</b> Đọc quét các lý do nhà mạng duy trì tính \"chân thực\" ở đoạn 4 (chi phí rẻ, không cần đội ngũ biên kịch, thù lao diễn viên thấp). Phương án đề cập đến \"cơ quan quản lý yêu cầu dán nhãn chân thực\" là chi tiết <i>không hề được nhắc đến</i>.</li><li><b>Dạng câu hỏi Ý chính (R4Q2), Suy luận (R4Q7) và Thái độ tác giả (R4Q10):</b> Dựa vào kỹ năng đọc lướt tổng thể và phân tích lập luận:<ul><li>Với <b>R4Q2</b>, tổng hợp nội dung toàn bài: sự tranh cãi về tính chân thực của truyền hình thực tế dưới tác động của kỹ thuật sản xuất, động cơ tài chính và sự chấp nhận của khán giả.</li><li>Với <b>R4Q7</b>, đọc đoạn 4 để thấy lý do ranh giới có thể bị xóa bỏ: do kỹ thuật sản xuất thực tế ngày càng giống truyền hình kịch bản trong khi động cơ tài chính vẫn thúc đẩy duy trì vỏ bọc chân thực.</li><li>Với <b>R4Q10</b>, nhận diện thái độ của tác giả qua toàn bài: mang tính phân tích, khách quan, đưa ra nhiều góc nhìn của các nhà nghiên cứu mà không đưa ra kết luận phiến diện hay áp đặt.</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị nhanh như <b>Từ vựng</b> (R4Q4, R4Q9) và <b>Quy chiếu</b> (R4Q3). Tiếp theo, dùng kỹ năng đọc quét để trả lời các câu <b>Chi tiết</b> (R4Q1, R4Q5, R4Q8) và câu <b>Loại trừ</b> (R4Q6). Cuối cùng, tổng hợp tinh thần toàn bài để chọn đáp án cho các câu hỏi tư duy gồm <b>Ý chính</b> (R4Q2), <b>Suy luận</b> (R4Q7) và <b>Thái độ tác giả</b> (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do industry insiders acknowledge about the term \"unscripted\"?</span>",
+              "options": [
+                "It is misleading because producers deliberately construct scenarios and edit footage.",
+                "It accurately described early reality television but has since become outdated.",
+                "Only a tiny minority of reality shows still depend on scripted production elements.",
+                "It correctly reflects how the majority of modern reality television is produced."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Reality TV's authenticity claims are contested by production practices and audience habits.",
+                "Audiences remain largely ignorant of how production techniques shape reality broadcasts.",
+                "Scripted drama is regarded as fundamentally more authentic by contemporary scholars.",
+                "Regulatory agencies have successfully integrated reality shows into standard TV categories."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "early academic scholarship dismissing the genre as culturally negligible",
+                "audiences resolving the question of what is real and what is constructed",
+                "the genre's resistance to easy classification as either documentary or drama",
+                "the availability of production interviews to more recent researchers"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"hybrid\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "combining two forms",
+                "purely fictional",
+                "commercially negligible",
+                "entirely documentary"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what remains genuinely disputed about the role of casting?</span>",
+              "options": [
+                "Whether casting predetermines a season's arc or simply narrows potential outcomes.",
+                "Whether modern reality television productions rely on casting practices at all.",
+                "Whether former casting directors are willing to share their techniques publicly.",
+                "Whether psychological evaluation costs more than hiring a traditional writers' room."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> presented as a reason networks have incentive to sustain reality television's claim to authenticity?</span>",
+              "options": [
+                "Reality programming is markedly cheaper to produce than scripted drama.",
+                "The genre requires no writers' room and comparatively modest performer fees.",
+                "Regulatory bodies currently require networks to label all content as authentic.",
+                "Internal production practices increasingly resemble scripted television in ways that matter to the broadcast."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about why the distinction between reality and scripted television might eventually collapse?</span>",
+              "options": [
+                "Production techniques are converging while financial motives push conflicting authenticity claims.",
+                "Regulatory institutions have formally combined both genres under a single framework.",
+                "Traditional writers' rooms have become standard operational procedure for reality TV.",
+                "Global audiences have largely abandoned watching reality TV programs altogether."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does \"informed suspension of disbelief\" describe?</span>",
+              "options": [
+                "Viewers who know content is constructed yet deliberately choose to treat it as real.",
+                "Viewers who are genuinely unaware that situations in reality TV are engineered.",
+                "Regulators who intentionally permit reality shows to bypass transparency requirements.",
+                "Viewers who decline to watch reality programs because they recognize their artificial nature."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"convergence\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "financial loss",
+                "growing similarity",
+                "regulatory oversight",
+                "complete separation"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall stance toward the debate on reality television's authenticity?</span>",
+              "options": [
+                "Dismissive, regarding audience research as irrelevant to the core ongoing debate.",
+                "Convinced, asserting that reality TV must be categorized identically to scripted drama.",
+                "Critical, condemning TV networks for deceiving viewers regarding production realities.",
+                "Analytical, presenting multiple scholarly viewpoints without stating a final conclusion."
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "formal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You are planning to visit a pet store to buy a pet and would like to arrange your visit in advance.</p> Write a letter to the pet store manager.",
+          "content": "<p class='mb-1'>I am interested in visiting your pet store to purchase a pet and would like to arrange the details beforehand.</p><ul><li>Let them know when you would like to visit the store</li><li>Mention what kind of animal you are interested in</li><li>Inform them of your budget for the pet</li></ul>",
+          "description": "Write a formal letter to the pet store manager. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><p>Đây là dạng <strong>Formal Letter</strong> (Thư trang trọng) vì người viết gửi cho cửa hàng thú cưng với mục đích trao đổi thông tin trước khi đến mua, nên văn phong cần lịch sự, rõ ràng. Đề bài yêu cầu bạn cung cấp ba nội dung chính: thời gian bạn muốn đến cửa hàng, loại thú cưng bạn quan tâm, và ngân sách bạn dự định chi. Bài viết cần đạt tối thiểu <strong>120 từ</strong> và phải trả lời đầy đủ cả ba nội dung được gợi ý.</p><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi trang trọng. Ví dụ: Dear Sir/Madam,</li><li><strong>Opening:</strong> Nêu lý do viết thư. Ví dụ: I am writing to inquire about purchasing a pet from your store and to arrange a suitable time for my visit.</li><li><strong>Body 1:</strong> Thời gian muốn đến. Ví dụ: I would like to visit your store this Saturday morning, if that is convenient for you.</li><li><strong>Body 2:</strong> Loại thú cưng quan tâm. Ví dụ: I am particularly interested in adopting a small dog, as I believe it would be a great companion for my family.</li><li><strong>Body 3:</strong> Ngân sách dự định. Ví dụ: In terms of budget, I am prepared to spend up to three million dong on the pet and any necessary accessories.</li><li><strong>Closing & Sign-off:</strong> Cảm ơn và kết thư. Ví dụ: I look forward to your reply. Yours faithfully, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng cấu trúc câu lịch sự (I would like to..., I am writing to...) thay vì diễn đạt trực tiếp, thân mật. Mỗi đoạn nên tập trung vào một nội dung để bố cục rõ ràng, mạch lạc. Tránh dùng từ ngữ suồng sã trong thư trang trọng.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Pet store:</strong> Cửa hàng thú cưng</li><li><strong>Adopt a pet:</strong> Nhận nuôi thú cưng</li><li><strong>Budget:</strong> Ngân sách</li><li><strong>Accessories:</strong> Phụ kiện</li><li><strong>Suitable time:</strong> Thời gian phù hợp</li><li><strong>Companion animal:</strong> Thú cưng làm bạn đồng hành</li><li><strong>Vaccination record:</strong> Hồ sơ tiêm phòng</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly:</strong> Trước hết</li><li><strong>In addition / Furthermore:</strong> Bên cạnh đó</li><li><strong>In terms of:</strong> Về mặt</li><li><strong>Therefore:</strong> Do đó</li><li><strong>Finally:</strong> Cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I would greatly appreciate your assistance:</strong> Tôi sẽ rất biết ơn nếu nhận được sự hỗ trợ từ bạn</li><li><strong>I look forward to hearing from you soon:</strong> Tôi mong sớm nhận được phản hồi từ bạn</li><li><strong>I am very excited about the possibility of adopting a pet:</strong> Tôi rất háo hức về khả năng nhận nuôi một thú cưng</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Sử dụng ngôn ngữ quá thân mật, không phù hợp với thư trang trọng.</li><li>Không đề cập đầy đủ cả ba nội dung được gợi ý trong đề bài.</li><li>Quên phần chào hỏi trang trọng hoặc phần kết thư đúng chuẩn.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã đề cập đủ thời gian đến, loại thú cưng và ngân sách chưa.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 120 từ.</li><li>Xem lại văn phong đã đủ trang trọng, lịch sự hay chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy đặt mình vào vai một khách hàng nghiêm túc muốn mua thú cưng và cần trao đổi thông tin rõ ràng với cửa hàng. Sự lịch sự và cụ thể trong nội dung sẽ giúp bức thư trở nên chuyên nghiệp và thuyết phục hơn.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>In many households, it is still common for mothers to take on the majority of domestic responsibilities, from cooking and cleaning to taking care of children.</p><p class='mb-1'>However, an increasing number of families are now choosing to share household chores among all family members instead of leaving the burden to the mother alone.</p><p class='mb-1'><strong>Discuss the advantages of sharing household chores among family members.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages of sharing household chores among family members instead of leaving them to the mother alone. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><p>Đây là dạng bài <strong>Advantages Essay</strong> (Bài luận về lợi ích), yêu cầu bạn tập trung phân tích các lợi ích của việc chia sẻ việc nhà giữa các thành viên trong gia đình thay vì để một mình người mẹ đảm nhận. Vì đề chỉ yêu cầu \"advantages\", bạn nên tập trung khai thác sâu các lợi ích thay vì bàn về nhược điểm. Bài viết yêu cầu tối thiểu <strong>250 từ</strong> và cần có ví dụ cụ thể để minh hoạ cho từng luận điểm.</p><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu chủ đề và nêu rằng bài viết sẽ phân tích các lợi ích. Ví dụ: Sharing household chores among all family members brings a range of benefits that go beyond simply lightening the mother's workload.</li><li><strong>Body 1:</strong> Topic sentence nêu lợi ích thứ nhất, giải thích, cho ví dụ. Ví dụ: Firstly, distributing housework helps reduce the physical and mental burden placed on the mother, allowing her more time to rest and pursue her own interests.</li><li><strong>Body 2:</strong> Topic sentence nêu lợi ích thứ hai, giải thích, cho ví dụ. Ví dụ: Secondly, when children participate in household chores from a young age, they develop a stronger sense of responsibility and important life skills.</li><li><strong>Conclusion:</strong> Tóm tắt lại các lợi ích và đưa ra nhận định chung. Ví dụ: In conclusion, sharing household chores not only benefits the mother but also strengthens family bonds and helps children grow into responsible individuals.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng thì Hiện tại đơn để diễn đạt sự thật và xu hướng chung. Mỗi đoạn thân bài nên phát triển ý bằng cách giải thích và đưa ví dụ cụ thể để tăng tính thuyết phục. Câu chủ đề ở phần mở bài cần nêu rõ bài viết sẽ tập trung vào các lợi ích.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Household chores:</strong> Việc nhà</li><li><strong>Domestic responsibilities:</strong> Trách nhiệm trong gia đình</li><li><strong>Sense of responsibility:</strong> Tinh thần trách nhiệm</li><li><strong>Family bond:</strong> Sự gắn kết gia đình</li><li><strong>Workload:</strong> Khối lượng công việc</li><li><strong>Life skills:</strong> Kỹ năng sống</li><li><strong>Gender equality:</strong> Bình đẳng giới</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly / Secondly:</strong> Thứ nhất / Thứ hai (Liệt kê ý)</li><li><strong>Moreover / Furthermore:</strong> Hơn nữa (Thêm ý)</li><li><strong>In addition:</strong> Bên cạnh đó</li><li><strong>As a result / Consequently:</strong> Do đó (Nguyên nhân - kết quả)</li><li><strong>For example / For instance:</strong> Ví dụ như (Đưa ví dụ)</li><li><strong>In conclusion / To sum up:</strong> Tóm lại (Kết luận)</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Domestic tasks / housework:</strong> Thay cho \"household chores\".</li><li><strong>Distributing responsibilities equally:</strong> Thay cho \"sharing household chores\".</li><li><strong>Easing the mother's burden:</strong> Thay cho \"not leaving it to the mother alone\".</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>One of the most notable benefits is that...:</strong> Dùng để giới thiệu một lợi ích nổi bật.</li><li><strong>This not only helps... but also...:</strong> Dùng để mở rộng thêm một lợi ích liên quan.</li><li><strong>Compared to a situation where only the mother does the housework, ... proves to be more beneficial:</strong> Dùng để so sánh hai tình huống.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Lạc đề sang bàn về nhược điểm trong khi đề chỉ yêu cầu lợi ích.</li><li>Không có ví dụ cụ thể để minh hoạ cho các luận điểm, khiến bài viết chung chung.</li><li>Thiếu câu chủ đề rõ ràng ở đầu mỗi đoạn thân bài.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem bài viết có tập trung đúng vào các lợi ích như đề yêu cầu không.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 250 từ.</li><li>Xem lại các từ nối đã được sử dụng hợp lý giữa các đoạn chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tập trung khai thác sâu các lợi ích cụ thể thay vì liệt kê chung chung. Sự rõ ràng trong lập luận cùng với ví dụ thực tế sẽ giúp bài viết thuyết phục hơn.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "online courses",
+            "public transportation"
+          ],
+          "questions": [
+            "Have you ever taken an online course before?",
+            "What do you like most about learning online?",
+            "What difficulties do you face when studying online?",
+            "How often do you use public transportation?",
+            "What are the advantages of using public transportation?",
+            "Do you think more people should use public transportation instead of private vehicles?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần 1 kéo dài 3 phút với 6 câu hỏi, kiểm tra khả năng giao tiếp xã hội tự nhiên của bạn.</li><li><strong>Topic A (Học trực tuyến - Online course):</strong> Câu 1-3 hỏi về trải nghiệm học online, điều thích nhất và khó khăn gặp phải - kiểm tra khả năng kể lại trải nghiệm và phân tích.</li><li><strong>Topic B (Giao thông công cộng):</strong> Câu 4-6 hỏi về tần suất sử dụng, lợi ích và quan điểm về việc khuyến khích sử dụng phương tiện công cộng - kiểm tra khả năng đưa ra ý kiến cá nhân.</li><li>Tiêu chí chấm điểm gồm: Fluency, Vocabulary, Grammar, Pronunciation.</li><li>Nên phân bổ khoảng 25-35 giây mỗi câu, cân bằng thời gian giữa Topic A và Topic B.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>ARE</strong> (Answer - Reason - Example) để câu trả lời có chiều sâu.</li><li><strong>Ví dụ Topic A:</strong> \"Yes, I have taken several online courses, mainly about English speaking skills, because I wanted to improve my fluency at my own pace.\"</li><li><strong>Ví dụ Topic B:</strong> \"I use public transportation quite often, especially the bus, because it's cheaper and more convenient than driving.\"</li><li>Luôn tự hỏi Why?/How? sau khi trả lời để mở rộng ý.</li><li>Dùng câu chuyển ý mượt mà khi chuyển từ Topic A sang Topic B, ví dụ: \"Besides studying online, getting around the city is also something I do regularly.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định, dùng từ đệm như \"well\", \"actually\" để tránh khoảng lặng dài.</li><li>Về thì: dùng Hiện tại hoàn thành khi nói về kinh nghiệm (I have taken...), Hiện tại đơn khi nói về thói quen (I usually take the bus...).</li><li>Nếu bí từ, hãy diễn giải, ví dụ thay \"self-paced learning\" bằng \"studying at your own speed\".</li><li>Từ vựng Topic A: \"flexible schedule\" (lịch học linh hoạt), \"to lose motivation\" (mất động lực), \"technical issues\" (trục trặc kỹ thuật).</li><li>Từ vựng Topic B: \"to reduce traffic congestion\" (giảm ùn tắc giao thông), \"eco-friendly\" (thân thiện với môi trường), \"affordable\" (giá cả phải chăng).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"to study at my own pace\" - học theo tốc độ của riêng mình</li><li>\"a lack of face-to-face interaction\" - thiếu sự tương tác trực tiếp</li><li>\"to stay disciplined\" - giữ kỷ luật</li><li>\"to ease traffic jams\" - giảm bớt kẹt xe</li><li>\"a cost-effective option\" - lựa chọn tiết kiệm chi phí</li><li>\"to reduce carbon emissions\" - giảm khí thải carbon</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"Firstly / Secondly\" - Thứ nhất / Thứ hai, dùng để liệt kê ý</li><li>\"In addition\" - Thêm vào đó, dùng để bổ sung ý</li><li>\"However\" - Tuy nhiên, dùng khi đối lập ý</li><li>\"As a result\" - Kết quả là, dùng nêu hệ quả</li><li>\"For example\" - Ví dụ như, dùng khi đưa ra minh chứng</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"Personally, I think...\" - ví dụ: \"Personally, I think online learning suits busy people best.\" (Cá nhân tôi nghĩ...)</li><li>\"In my opinion...\" - ví dụ: \"In my opinion, public transportation should be improved to attract more users.\" (Theo ý kiến của tôi...)</li><li>\"From my point of view...\" - ví dụ: \"From my point of view, using the bus helps reduce pollution.\" (Theo quan điểm của tôi...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes/No\" rồi im lặng mà không giải thích thêm - lỗi nghiêm trọng nhất.</li><li>Với Topic A: chỉ nói \"I like it\" mà không nêu lý do cụ thể.</li><li>Với Topic B: trả lời chung chung \"I sometimes use it\" mà không nêu tần suất hay lợi ích cụ thể.</li><li>Chia sai thì khi kể về kinh nghiệm học tập.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu giờ: \"That's an interesting question, let me think for a second.\"</li><li>Nếu quên từ, hãy mô tả đặc điểm thay vì dừng lại giữa chừng.</li><li>Với Topic A, nếu quên từ, có thể mô tả: \"a way of learning through the internet\".</li><li>Với Topic B, nếu quên từ chuyên biệt, hãy mô tả đơn giản như \"a vehicle that many people can ride together\".</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây là một cuộc trò chuyện thân mật với giám khảo.</li><li>Chuyển đổi tâm thế linh hoạt khi chuyển từ Topic A sang Topic B để tránh nói lẫn lộn hai chủ đề.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố dùng từ vựng phức tạp gây vấp váp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>You and a friend are planning a farewell gift for a colleague who is leaving the company.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A framed photo of the two of you together</li><li>Option 2: A handmade gift</li><li>Option 3: A dinner party at a restaurant</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống xoay quanh việc chuẩn bị quà chia tay cho một đồng nghiệp sắp rời công ty, với 3 lựa chọn: ảnh kỷ niệm đóng khung, quà tự làm, hoặc tổ chức tiệc tại nhà hàng.</li><li>Tiêu chí chấm điểm gồm Fluency, Vocabulary, Grammar và khả năng lập luận logic.</li><li>Thời gian: 4 phút, khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E</strong> (Introduction - Comparison/Body - End): giới thiệu tình huống, so sánh 3 lựa chọn, kết luận lựa chọn tốt nhất.</li><li>Option 1 (framed photo): \"A framed photo is a sentimental keepsake that captures shared memories, though it may feel a bit ordinary for a farewell gift.\"</li><li>Option 2 (handmade gift): \"A handmade gift shows genuine effort and personal thought, making it more meaningful, but it requires time and creative skill to prepare.\"</li><li>Option 3 (dinner party): \"A dinner party allows everyone to celebrate together and say a proper goodbye, though it can be costly and harder to organize on short notice.\"</li><li>Neo lập luận vào bối cảnh tình bạn đồng nghiệp thực tế, ví dụ nhắc đến mối quan hệ lâu năm hoặc ngân sách nhóm.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách biệt, ví dụ: \"Unlike a framed photo, which is a static memento, a dinner party creates new memories before the farewell.\"</li><li>Về thì: dùng modal verbs (would/could) để đưa ra dự đoán, ví dụ \"This gift would show how much we appreciate our colleague's contribution.\"</li><li>Paraphrase từ \"meaningful\" bằng \"heartfelt\" hoặc \"touching\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"a sentimental value\" - giá trị tình cảm</li><li>\"to show appreciation\" - thể hiện sự trân trọng</li><li>\"a personal touch\" - sự chăm chút cá nhân</li><li>\"a heartfelt gesture\" - cử chỉ chân thành</li><li>\"to bid farewell\" - nói lời tạm biệt</li><li>\"a memorable send-off\" - buổi tiễn đưa đáng nhớ</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"On the other hand\" - Mặt khác, dùng để đối lập ý</li><li>\"Compared to\" - So với, dùng để so sánh</li><li>\"Nevertheless\" - Tuy nhiên, dùng khi nêu điểm bất lợi</li><li>\"Taking everything into account\" - Xét tổng thể, dùng khi kết luận</li><li>\"Similarly\" - Tương tự, dùng khi hai lựa chọn có điểm chung</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I would go for...\" - ví dụ: \"I would go for the handmade gift because it feels more personal.\" (Tôi sẽ chọn...)</li><li>\"If I had to choose, I'd say...\" - ví dụ: \"If I had to choose, I'd say the dinner party is the most memorable option.\" (Nếu phải chọn, tôi sẽ nói...)</li><li>\"What appeals to me most is...\" - ví dụ: \"What appeals to me most is the effort put into a handmade gift.\" (Điều hấp dẫn tôi nhất là...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"good\"/\"nice\" liên tục thay vì dùng tính từ học thuật hơn như \"sentimental\", \"practical\", \"costly\".</li><li>Không đưa ra kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng chuyên biệt, hãy chuyển hướng sang bàn về yếu tố chi phí hoặc thời gian chuẩn bị.</li><li>Dùng câu giờ: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một lựa chọn, hãy chuyển sang phân tích lựa chọn tiếp theo rồi quay lại sau.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một người bạn thân thiết đang lên kế hoạch - lựa chọn nào thể hiện tình cảm chân thành nhất.</li><li>Dù chọn phương án nào, vẫn nên đưa ra một gợi ý cải thiện nhỏ để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "Effective solutions to reduce obesity in modern society",
+          "mindmap": {
+            "title": "Solutions to Reduce Obesity",
+            "ideas": [
+              "Eating less fast food",
+              "Exercising regularly",
+              "Cooking meals at home",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What types of fast food are popular in your country?",
+            "Why do many people choose to eat fast food?",
+            "Apart from obesity, what other health problems can fast food cause?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển ý về các giải pháp giảm tình trạng béo phì, dựa trên 3 nhánh mindmap và 1 ý tưởng cá nhân (nhánh thứ 4 có thể là \"raising public awareness through education and media campaigns\").</li><li>Tiêu chí chấm điểm gồm Fluency, Vocabulary, Grammar, khả năng phát triển ý mạch lạc.</li><li>Thời gian 5 phút: khoảng 3-3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>FEEL</strong> (Point - Explanation - Example - Link) để phát triển từng nhánh mindmap mạch lạc.</li><li><strong>Ví dụ 1 (mở bài):</strong> \"Today, I would like to talk about some effective solutions to reduce obesity, which has become a serious health issue in modern society.\"</li><li><strong>Ví dụ 2 (nhánh cá nhân):</strong> \"In addition, raising public awareness through school education and media campaigns can help people understand the long-term risks of poor eating habits.\"</li><li>Khi nói về \"Eating less fast food\", nên nêu ví dụ cụ thể như hạn chế đồ ăn nhanh chứa nhiều dầu mỡ và đường.</li><li>Bám sát mindmap để tránh lặp ý hoặc lạc đề giữa các nhánh.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng cụm từ chuyển tiếp mượt mà giữa các nhánh mindmap, ví dụ \"Moving on to my next point...\"</li><li>Về thì: dùng Hiện tại đơn cho sự thật hiển nhiên (Regular exercise helps...) kết hợp Hiện tại hoàn thành cho xu hướng gần đây (Obesity rates have increased significantly...).</li><li>Paraphrase từ \"obesity\" bằng \"excessive weight gain\" hoặc \"being overweight\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"a balanced diet\" - chế độ ăn cân bằng</li><li>\"to burn calories\" - đốt cháy calo</li><li>\"processed food\" - thực phẩm chế biến sẵn</li><li>\"a sedentary lifestyle\" - lối sống ít vận động</li><li>\"to maintain a healthy weight\" - duy trì cân nặng khỏe mạnh</li><li>\"high in fat and sugar\" - chứa nhiều chất béo và đường</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"To begin with\" - Trước hết, dùng khi mở đầu nhánh ý đầu tiên</li><li>\"Furthermore\" - Hơn nữa, dùng để bổ sung ý</li><li>\"Not only... but also...\" - Không chỉ... mà còn..., dùng để nhấn mạnh hai giải pháp</li><li>\"On top of that\" - Bên cạnh đó, dùng khi thêm ý mới</li><li>\"In conclusion\" - Tóm lại, dùng khi kết luận bài nói</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I firmly believe that...\" - ví dụ: \"I firmly believe that cooking at home is one of the healthiest choices people can make.\" (Tôi tin chắc rằng...)</li><li>\"It seems to me that...\" - ví dụ: \"It seems to me that fast food consumption is closely linked to busy lifestyles.\" (Đối với tôi có vẻ như...)</li><li>\"There is no doubt that...\" - ví dụ: \"There is no doubt that regular exercise plays a key role in weight management.\" (Không nghi ngờ gì rằng...)</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>\"What types of fast food are popular in your country?\" - Trả lời: các loại phổ biến như gà rán, khoai tây chiên, bánh mì kẹp thịt, và trà sữa cũng thường được xem là một dạng đồ ăn nhanh.</li><li>\"Why do many people choose to eat fast food?\" - Trả lời: vì sự tiện lợi, giá cả phải chăng và tiết kiệm thời gian, đặc biệt với người có lịch trình bận rộn.</li><li>\"Apart from obesity, what other health problems can fast food cause?\" - Trả lời: có thể gây ra các bệnh như tiểu đường, tim mạch, huyết áp cao do hàm lượng đường và chất béo bão hòa cao.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê ý mà không giải thích hay đưa ví dụ cụ thể, khiến bài nói thiếu chiều sâu.</li><li>Quên nhánh ý cá nhân (nhánh thứ 4) - nên chuẩn bị trước một ý tưởng riêng.</li><li>Nói quá lâu ở phần mở đầu khiến không còn thời gian trả lời follow-up questions.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ đến thói quen ăn uống hằng ngày của bản thân hoặc gia đình để có thêm ví dụ.</li><li>Dùng câu giờ học thuật: \"That is a complex issue. If we evaluate it from a health perspective...\"</li><li>Nếu quên từ chuyên môn, hãy dùng từ đồng nghĩa đơn giản hoặc mô tả ngắn gọn thay vì dừng lại.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ thực tế từ góc độ sức khỏe cộng đồng - vì sao cần kết hợp nhiều giải pháp thay vì chỉ dựa vào một biện pháp duy nhất.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố then chốt để đạt điểm cao, quan trọng hơn số lượng từ vựng khó.</li><li>Luôn giữ giọng nói tự tin và có trách nhiệm, vì đây là chủ đề liên quan đến sức khỏe cộng đồng.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

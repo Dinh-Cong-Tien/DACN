@@ -1,0 +1,1079 @@
+{
+  "id": "exam-31",
+  "title": "Đề thi 31",
+  "duration": 172,
+  "sections": [
+    {
+      "type": "listening",
+      "label": "Listening",
+      "timeLimit": 40,
+      "totalQuestions": 35,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> There are eight questions in this part. For each question there are four options and a short recording. For each question, choose the correct answer A, B, C or D. You now have 45 seconds to look through the questions and the options in each question.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-11/part1-1.mp3"
+          },
+          "tapescript": "<p><b>1. Which box of chocolates do they buy?</b></p><ul><li><b>Speaker 1:</b> Which box of chocolate should we get Mom for her birthday?</li><li><b>Speaker 2:</b> Those round boxes with the flowers are nice.</li><li><b>Speaker 1:</b> Yes. But that square box is cheaper.</li><li><b>Speaker 2:</b> But it’s mom’s birthday. Let’s get the big round one. We’ve got enough money.</li><li><b>Speaker 1:</b> Ok</li></ul><p><b>2. When is Wendy’s birthday?</b></p><ul><li><b>Speaker 1:</b> Wendy, You’re 21 on Saturday, aren’t you?</li><li><b>Speaker 2:</b> No. My birthday is on May 18th</li><li><b>Speaker 1:</b> Well, Saturday isn’t 18th?</li><li><b>Speaker 2:</b> No, it’s not. It’s the 16th</li></ul><p><b>3. How much petrol does the woman want?</b></p><ul><li><b>Speaker 1:</b> Could you put 30 litres of petrol in my car please?</li><li><b>Speaker 2:</b> Did you say 13 litres?</li><li><b>Speaker 1:</b> No, 30 litres. Filling up please.</li></ul><p><b>4. What time is the woman’s hair appointment?</b></p><ul><li><b>Speaker 1:</b> I’d like to make an appointment to have my hair cut, please. This Friday or Saturday in the morning if you manage it.</li><li><b>Speaker 2:</b> Let me see. We can do Friday. At 10 or 11:30 then on Saturday, there’s 9:30 or 12 o’clock</li><li><b>Speaker 1:</b> I’ll take the earlier one on Saturday, please.</li></ul><p><b>5. Where is the TV guide?</b></p><ul><li><b>Speaker 1:</b> Have you seen the TV guide?</li><li><b>Speaker 2:</b> Isn’t it on the top of the television? I had it while I was watching a film last night.</li><li><b>Speaker 1:</b> I expect to have left by the chair then. Here it is, under the cushion when nobody can find it. You should put it back in its place by the telephone then we all know where it is</li></ul><p><b>6. What does the man decide to take Tracy?</b></p><ul><li><b>Speaker 1:</b> I’m going to see Tracy in hospital. But I can’t think of what to take her. People always take flowers.</li><li><b>Speaker 2:</b> So she has lots already for sure. I always think it’s nice to have something to read myself but as Tracy got her Walkman with her. What about something to listen to?</li><li><b>Speaker 1:</b> What a good idea. It’s better than taking sweets certainly because I know she’s on special diet while she’s in hospital.</li></ul><p><b>7. Which sport has the man just started?</b></p><ul><li><b>Speaker 1:</b> Hi. How was your holiday?</li><li><b>Speaker 2:</b> Great. Really good windsurfing and sailing. You know how much I enjoy them and horse riding. I really want to go again. Now I’ve tried it. And the swimming pool was wonderful, too, much warmer than the one I usually swim in. Holidays are just too short.</li></ul><p><b>8. What was damaged in the storm?</b></p><ul><li><b>Speaker 1:</b> Was the roof of your house alright after the storm, Anna? I saw a workman there with a ladder today.</li><li><b>Speaker 2:</b> I had the roof repaired recently so that wasn’t a problem. The workman was putting some new glass in an upstairs window. I think a branch from a tree broke it when it fell off in the wind. I was quite lucky it didn’t damage my car which was parked right under the tree.</li></ul>",
+          "questions": [
+            {
+              "id": "L1Q1",
+              "type": "mcq",
+              "question": "Which box of chocolates do they buy?",
+              "options": [
+                "the small round one",
+                "the big round one",
+                "the square one",
+                "the oval one"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q2",
+              "type": "mcq",
+              "question": "When's Wendy's birthday?",
+              "options": [
+                "16th May",
+                "18th May",
+                "21st May",
+                "26th May"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q3",
+              "type": "mcq",
+              "question": "How much petrol does the woman want?",
+              "options": [
+                "13 litres",
+                "30 litres",
+                "33 litres",
+                "43 litres"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q4",
+              "type": "mcq",
+              "question": "What time is the woman's hair appointment?",
+              "options": [
+                "Saturday at 9.30 am",
+                "Saturday at 12.00",
+                "Friday at 10.00",
+                "Friday at 11.30"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L1Q5",
+              "type": "mcq",
+              "question": "Where's the TV guide?",
+              "options": [
+                "top of the TV",
+                "by the chair",
+                "under the cushion",
+                "by the telephone"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L1Q6",
+              "type": "mcq",
+              "question": "What does the man decide to take Tracy?",
+              "options": [
+                "flowers",
+                "a CD",
+                "sweets",
+                "fruit"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q7",
+              "type": "mcq",
+              "question": "Which sport has the man just started?",
+              "options": [
+                "windsurfing",
+                "sailing",
+                "horse-riding",
+                "swimming"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L1Q8",
+              "type": "mcq",
+              "question": "What was damaged in the storm?",
+              "options": [
+                "the house roof",
+                "window glass",
+                "a car",
+                "a tree"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> In this part, you will hear THREE conversations. The conversations will not be repeated. There are four questions for each conversation. For each question, choose the correct answer A, B, C or D.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-22/part1-2.mp3"
+          },
+          "tapescript": "<p><b>Conversation 1 (Q.9-12)</b></p><ul><li><b>W:</b> Jack Salter is a young Canadian who has just won the young photographer of the year competition. Jack, is that right you started out taking photos of street signs?</li><li><b>M:</b> That’s right. I’ve been serious about photography for about a year, maybe a year and a half but I’ve been taking photos ever since I was little. I probably first picked up a camera when I was about seven and went around taking photos of street signs of all shapes and sizes. My mother tells me it was all down to my being attracted to the bright colours. I guess she’s right.</li><li><b>W:</b> Can you tell me a little about the winning photograph?</li><li><b>M:</b> It was the first day of dry weather for a while and I decided to go out and play around with some new kit for my camera. I started off in my own yard. There wasn’t much to photograph though until this butterfly happened to land on a large flower, and fortunately I was able to get what turned out to be the prizewinning photo.</li><li><b>W:</b> Were you happy with the photograph?</li><li><b>M:</b> I was lucky actually, because on the camera screen the butterfly didn’t look terribly amazing. I could see that it was in a great position and the background scene was nice and clear but you couldn’t see the pattern on its wings because of the size of the screen. It was only when I saw the picture on the computer that I realized how good it was.</li><li><b>W:</b> What do you think of the other photos from the competition?</li><li><b>M:</b> I’ve seen the work on display with mine and the standard is hard to believe. There are photos of animals and plants from all over the world and you can see the work of photographers from places as far apart as Russia and Australia.</li><li><b>W:</b> Has anything changed for you since winning the competition?</li><li><b>M:</b> That’s a hard question. Before winning I’d been concentrating mainly on taking photos of people, although after coming to London for the exhibition and talking to all the other photographers I intend to get more into doing shots of landscapes in different countries.</li><li><b>W:</b> Do you have any advice for young people starting out in photography?</li><li><b>M:</b> Don’t make excuses. My entry was taken with an excellent camera but that’s not everything. My method is just to get out there, and do it and you don’t have to go far to get the shot, you’ll find something. You’ll start to love it.</li></ul><p><b>Conversation 2 (Q.13-16)</b></p><ul><li><b>M:</b> My guest today is Amy Rowntree, who’s a fashion designer. Amy, when did you decide you wanted a career in fashion?</li><li><b>W:</b> Well, I started experimenting with the clothes I wore myself while I was still at school. It wasn’t until I left school and worked as an assistant in a big store though that I knew I wanted a career in fashion. It was after that I got involved in running fashion shows.</li><li><b>M:</b> So, what skills does a fashion designer need?</li><li><b>W:</b> Well, you need to know how to turn your first idea into clothes that are ready for someone to wear. It’s useful to know about materials like wool and cotton. The essential thing though is a knowledge of the techniques used in creating clothes. You also have to be patient, especially at the start of your career.</li><li><b>M:</b> What do you find most enjoyable about working in fashion?</li><li><b>W:</b> It’s pleasing to see an idea come to life when you see the clothes in a show. It’s also great to go from being completely unknown, to fashion stores knowing exactly who you are when you ring up that’s the best thing about it for me it’s hard work selling my designs but it’s good to earn money doing something you love.</li><li><b>M:</b> And what about the current fashion scene?</li><li><b>W:</b> I feel that the main aim now is to make clothes easy for people to wear. I understand that’s important and actually sports clothes are what make the most money for the fashion industry. But I think you need to design really beautiful clothes too. I’d like to see more of fashion as a kind of art.</li><li><b>M:</b> Do you find it easy to think of new designs?</li><li><b>W:</b> Oh, yes. I get ideas all the time, and I draw them so that I don’t forget them. And I take photos too. I often get my ideas from things I see when I’m out in streets and parks. I don’t get many ideas from clothes in museums although I know other designers do.</li><li><b>M:</b> And are you working on any new projects at the moment?</li><li><b>W:</b> Well, my big ambition is to put on a fashion show in New York, but no luck yet! I’ve been asked to design the clothes for a film though, so I’m working on that. It’ll be out next summer. And I’m talking with a big store in London about the possibility of doing a special range of suits for men.</li><li><b>M:</b> Really</li></ul><p><b>Conversation 3 (Q.17-20)</b></p><ul><li><b>M:</b> Right, Sandra. You wanted to see me to get some feedback on your group’s proposal. The one you’re submitting for the Geography Society field trip competition. I’ve had a look through your proposal and I think it’s a really good choice. In fact, I only have a few things to say about it but even in an outline document like this you really have to be careful to avoid typos and problems with layout in the proposal and even in the contents page. So read it through carefully before submitting it, okay?</li><li><b>W:</b> Will do.</li><li><b>M:</b> And I’ve made a few notes on the proposal about things which could have been better sequenced.</li><li><b>W:</b> Okay.</li><li><b>M:</b> As for the writing itself, I’ve annotated the proposal and where I thought it could be improved. Generally speaking, I feel you’ve often used complex structures and long sentences for the sake of it and as a consequence although your paragraphing and inclusion of subheadings help … it’s quite hard to follow your train of thought at times. So cut them down a bit, can you?</li><li><b>W:</b> Really?</li><li><b>M:</b> Yes. And don’t forget simple formatting like numbering.</li><li><b>W:</b> Didn’t I use page numbers?</li><li><b>M:</b> I didn’t mean that. Look, you’ve remembered to include headers and footers, which is good, but listing ideas clearly is important. Number them or use bullet points, which is even clearer. Then you’ll focus the reader on your main points. I thought your suggestion to go to the Navajo Tribal Park was a very good idea.</li><li><b>W:</b> I’ve always wanted to go there. My father was a great fan of cowboy films and the Wild West so I was subjected to seeing all the epics, many of which were shot there. As a consequence, it feels very familiar to me and it’s awesome both geographically and visually, so it’s somewhere I’ve always wanted to visit. The subsequent research I did and the online photographs made me even keener.</li></ul>",
+          "questions": [
+            {
+              "id": "L2Q9",
+              "type": "mcq",
+              "question": "Why did Jack start taking photos in his own yard?",
+              "options": [
+                "He wanted to test some new camera equipment",
+                "He hoped to find an attractive flower",
+                "He wanted to make use of the dry weather",
+                "He was looking for unusual street signs"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q10",
+              "type": "mcq",
+              "question": "What was Jack's first reaction to the winning photograph?",
+              "options": [
+                "He thought it looked more professional than expected",
+                "He was unable to judge its quality properly",
+                "He felt the background reduced its overall quality",
+                "He believed the photograph had not worked at all"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q11",
+              "type": "mcq",
+              "question": "What made the other competition entries particularly impressive to Jack?",
+              "options": [
+                "They showed a remarkable range of wildlife",
+                "They demonstrated exceptionally high-quality work",
+                "They were produced using similar photographic methods",
+                "They represented photographers from many different countries"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q12",
+              "type": "mcq",
+              "question": "How has the competition influenced Jack's future interests?",
+              "options": [
+                "He wants to learn from more experienced photographers",
+                "He plans to exhibit his work in London again",
+                "He intends to continue concentrating on portraits",
+                "He wants to explore landscapes in other countries"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L2Q13",
+              "type": "mcq",
+              "question": "According to Amy, what is particularly important when turning an idea into clothing?",
+              "options": [
+                "Having a detailed knowledge of different fabrics",
+                "Understanding the methods used to make garments",
+                "Being patient while building a successful career",
+                "Knowing how to make an original idea wearable"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q14",
+              "type": "mcq",
+              "question": "What does Amy value most about becoming established in fashion?",
+              "options": [
+                "Being able to earn a living from creative work",
+                "Having her designs recognized by major stores",
+                "Watching her original ideas appear in fashion shows",
+                "Being able to sell more designs to individual customers"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q15",
+              "type": "mcq",
+              "question": "What tends to give Amy ideas for new designs?",
+              "options": [
+                "Observing things during everyday trips outside",
+                "Discussing current trends with other designers",
+                "Examining clothing displayed in museums",
+                "Studying images of traditional fashion"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q16",
+              "type": "mcq",
+              "question": "Which project is Amy actually working on now?",
+              "options": [
+                "Organizing a major fashion event in New York",
+                "Developing a new range of men's suits",
+                "Opening a fashion store in central London",
+                "Creating clothes for a film production"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L2Q17",
+              "type": "mcq",
+              "question": "What does the tutor regard as a problem with the proposal's presentation?",
+              "options": [
+                "Some basic errors have been left in the document",
+                "The contents page contains too much information",
+                "The outline does not provide enough supporting detail",
+                "The proposal does not follow the competition requirements"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q18",
+              "type": "mcq",
+              "question": "Why does the tutor think Sandra's writing is sometimes difficult to follow?",
+              "options": [
+                "She does not divide her ideas into enough sections",
+                "She uses unnecessarily complicated sentence structures",
+                "She provides too little explanation for her main points",
+                "She relies too heavily on headings and bullet points"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q19",
+              "type": "mcq",
+              "question": "What does the tutor suggest Sandra should use to present her ideas more clearly?",
+              "options": [
+                "Shorter paragraphs and additional headings",
+                "Page numbers and more detailed footnotes",
+                "Numbered points or bullet-point lists",
+                "Headers and footers with clearer titles"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q20",
+              "type": "mcq",
+              "question": "Why does Sandra feel a strong connection with the Navajo Tribal Park?",
+              "options": [
+                "Her recent research has made the area more familiar",
+                "She has studied the area's geography in considerable detail",
+                "She has seen the location in many films from her childhood",
+                "She has always been interested in its natural landscape"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> You will hear three different talks or lectures. In each talk or lecture there are five questions. For each question, choose the correct answer A, B, C or D. You will hear the talks or lectures only once.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-03/part1-3.mp3"
+          },
+          "tapescript": "<p><b>Talk/Lecture 1</b></p><p>I was a small child when I left Vietnam and moved with my family to live in America. For me and my little brother, it didn't take long before we felt American, but for my parents and two older sisters, it was a different story. The biggest problem for my mother was the language. We were living in New York and although there were quite a lot of Vietnamese families near us they didn't work in the stores. This meant my mother had to take me with her when she went shopping and I was usually at school.</p><p>For my father the most important thing when we arrived was to find a job. Luckily he had friends who knew us in Vietnam and they helped him get a job in a factory. It was hard for him to do that sort of work. In Saigon he had been a doctor.</p><p>My two older sisters went to high school. They worked hard and did well and the school gave them extra English lessons. Even now, though, they speak with Vietnamese accents. My brother and I are lucky. We may look Vietnamese but we speak with American accents!</p><p>My family found the way of life very different. In Vietnam my mother used to spend a lot of time visiting her sisters and brothers and looking after her mother and father. She feels quite lonely now. She says that in America you live inside your house but in Vietnam you take your house outside onto the street and share your life with everybody. I don't remember that but I do find the winters are quite hard to put up with in New York. It's very cold and snows a lot.</p><p>My mother still wears traditional Vietnamese clothes at home and always cooks us rice and noodles. I must admit I prefer burgers and chips! Although my friends like to visit us I often feel a bit embarrassed by my parents' way of life. They do not understand Americans and I think I am more American than Vietnamese now. I suppose it is sad for them to have such a strange daughter.</p><p><b>Talk/Lecture 2:</b></p><p>In American schools, almost every classroom is a mix of boys and girls. However, it was not always this way. In the past, schools did not teach girls subjects like science and math. In 1972, a law called Title IX was made in America. It gave girls an equal chance at education. Since then, boys and girls have been taught together.</p><p>Recently, though, some schools are reconsidering separating classes. This is different than in the past, however. Girls still learn the same subjects as boys. They just study without boys in the classroom. Why? Well, scientists know that boys and girls learn differently.</p><p>They also behave differently in the classroom. Boys are louder and more confident. They like to talk and show what they know. In general, girls are quieter. They prefer to listen and think carefully before they give their answers. When boys and girls are together, the boys can be too dominant. Also, boys and girls can bother each other. Instead of thinking about the lesson, they think about each other. In a separated classroom, they behave better and can focus on studying.</p><p>Another reason for separated classes is that boys and girls often like different things. For instance, boys prefer stories with action and adventure. In an all-boys English class, the teacher can choose books that will be interesting to boys. This way, they will be more excited about the stories.</p><p>Not all the classes are separated - just the main subjects like English, math, science, and social studies. Still, some teachers think that separate education is not good. They worry that boys and girls will not learn how to work well together. Right now, less than six hundred schools are trying separate classrooms. Time will show if it is a good idea or something that should be left in the past.</p><p><b>Talk/Lecture 3:</b></p><p>Hi! I'd like to welcome all of you to the international student orientation at Norwalk College. I hope that your travels from your home country have been easy and that you all are settling in well. I believe I've met everyone, but just in case, I'm the director for international student affairs - the person you can come to if you are having problems with your classes, your housing, visas... You are always welcome to stop by my office.</p><p>We'll have several short workshops today and will be talking about some common issues that international students face. The first one that I want to deal with is about communication, and in particular, non-verbal communication.</p><p>Now all of you have been studying English for some time. You have a good vocabulary, and you probably know all about verb tenses and modals, and can ask directions, and order from a menu. But communication is not only verbal. That is, talking is not the only language we use to communicate. Another way we communicate is through non-verbal communication, or body language.</p><p>The term body language means the movements we use and the facial expressions we have (like smiling or frowning), the way we sit or stand, the way we touch or look at someone, the distance we stand from another person. Some psychologists say that more than 60% of our communication is actually done through body language. We do it without thinking, or without ever having been specifically taught what the gestures or expressions mean. The problem is that body language is a little bit different in each culture and this can often cause some problems with communication.</p><p>Here's an example. In many places it may be a little rude or disrespectful to look at another person directly in their eyes as you talk with them, so many international students will avoid this eye contact. But in America, we expect it. We think of eye contact as a sign of honesty and straightforwardness. American parents actually encourage their children to look people in the eye when speaking. Just imagine a conversation where an international student was trying to be respectful by not looking into the eyes of her American classmate. The American might wonder why her classmate wouldn't look directly at her, and the international classmate would be wondering why she was being stared at. The end result is an awkward and frustrating interaction.</p><p>Here's another one. Americans shake hands firmly when they greet each other because to Americans, a firm handshake signifies strength and power. But a soft or limp handshake is considered a sign of weakness. In some cultures, handshakes are less common, or a gentle, soft handshake is acceptable. So students need to know that when shaking hands, it's important to be firm.</p><p>In America, a \"thumbs up\" sign.</p>",
+          "questions": [
+            {
+              "id": "L3Q21",
+              "type": "mcq",
+              "question": "What can be inferred about why the speaker had to go shopping with her mother?",
+              "options": [
+                "No Vietnamese families lived in the area.",
+                "No Vietnamese worked in the local stores.",
+                "She was usually busy with school.",
+                "Her mother had never learned English."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q22",
+              "type": "mcq",
+              "question": "What was the deeper difficulty in the father's factory job?",
+              "options": [
+                "He had few friends to help him settle in.",
+                "He struggled to communicate in English at work.",
+                "He found the physical labor unfamiliar and tiring.",
+                "It was a step down from his medical career."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q23",
+              "type": "mcq",
+              "question": "What does the difference between the sisters' and siblings' accents suggest?",
+              "options": [
+                "Age at arrival may affect how easily people acquire a new accent.",
+                "Extra English lessons are ineffective for most immigrant students.",
+                "Older students usually prefer to keep their original accents.",
+                "Younger students receive more language support at school."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q24",
+              "type": "mcq",
+              "question": "What does the contrast between the mother's nostalgia and the speaker's comment on winter mainly reveal?",
+              "options": [
+                "Both mother and daughter miss the same things.",
+                "The mother exaggerates her homesickness on purpose.",
+                "The two generations struggle with change differently.",
+                "The daughter secretly agrees with her mother."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q25",
+              "type": "mcq",
+              "question": "What does the speaker's final comment suggest about her relationship with her parents?",
+              "options": [
+                "She feels completely comfortable with their differences.",
+                "She feels somewhat distant from her parents' way of life.",
+                "She feels proud that her family has kept its traditions.",
+                "She feels responsible for helping her parents fit in."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q26",
+              "type": "mcq",
+              "question": "What can be inferred about US schools before Title IX?",
+              "options": [
+                "Girls couldn't study certain subjects like boys.",
+                "Girls were banned from attending school entirely.",
+                "Girls scored lower than boys on tests.",
+                "Girls needed parental approval to enroll anywhere."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q27",
+              "type": "mcq",
+              "question": "How does today's reason for separate classes differ from the past?",
+              "options": [
+                "It follows an updated version of the same law.",
+                "It still limits which subjects girls may take.",
+                "It only happens in schools without mixed classes.",
+                "It aims to improve learning, not restrict subjects."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q28",
+              "type": "mcq",
+              "question": "What combined effect do boys' behavior and attraction have in mixed classes?",
+              "options": [
+                "Girls dominate discussion while boys lose interest.",
+                "Boys and girls compete, which boosts motivation.",
+                "Boys dominate talk while mutual distraction hurts focus.",
+                "Boys distract others while girls stay focused."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q29",
+              "type": "mcq",
+              "question": "Why does the talk mention boys liking action stories?",
+              "options": [
+                "To argue boys generally read less than girls.",
+                "To show teachers can match books to interests.",
+                "To claim action stories are more educational.",
+                "To prove separate classes raise reading scores."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q30",
+              "type": "mcq",
+              "question": "What is the tone of the speaker's conclusion on separate classes?",
+              "options": [
+                "Confident that it will replace mixed classrooms soon.",
+                "Strongly opposed to allowing it in any school.",
+                "Cautiously uncertain, since the idea is still new.",
+                "Completely neutral, offering no opinion either way."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q31",
+              "type": "mcq",
+              "question": "Why start the workshop with non-verbal communication?",
+              "options": [
+                "Good English skills don't prevent body-language misunderstandings.",
+                "Most students still struggle with basic grammar.",
+                "Non-verbal skills are tested on the entrance exam.",
+                "The college offers no separate speaking classes."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q32",
+              "type": "mcq",
+              "question": "What does the eye-contact example mainly illustrate?",
+              "options": [
+                "International students are often too shy for eye contact.",
+                "Americans consider any eye contact to be aggressive.",
+                "Misunderstandings occur only when nobody has studied culture.",
+                "A polite gesture in one culture may seem odd elsewhere."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q33",
+              "type": "mcq",
+              "question": "What point do both the eye-contact and handshake examples support?",
+              "options": [
+                "Americans are generally less polite than other cultures.",
+                "Body language customs are identical but interpreted differently.",
+                "The same gesture can carry different meanings culturally.",
+                "Physical contact should be avoided while traveling abroad."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q34",
+              "type": "mcq",
+              "question": "Why does the speaker emphasize that people use body language \"without thinking\"?",
+              "options": [
+                "People may use cultural gestures without realizing how others interpret them.",
+                "People usually communicate more clearly through gestures than words.",
+                "People can easily learn body language by memorizing common gestures.",
+                "People naturally understand gestures from other cultures."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q35",
+              "type": "mcq",
+              "question": "What do the eye-contact and handshake examples suggest international students should do?",
+              "options": [
+                "Be aware that familiar gestures may have different meanings in America.",
+                "Avoid physical greetings until they fully understand American culture.",
+                "Replace all of their usual gestures with American ones.",
+                "Ask professors to explain every gesture before using it."
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Meditation and Yoga: Ancient Practices in the Modern World",
+            "text": "<p>Meditation and yoga trace their roots back thousands of years to ancient India, where <b>they</b> developed as parts of a broader spiritual and philosophical tradition. Early practitioners believed that training the mind through quiet reflection could lead to a calm, settled state, while physical postures were designed to prepare the body for long periods of stillness. Over centuries, these two practices became closely linked, each reinforcing benefits associated with the other. Many of the earliest written descriptions of yogic postures and breathing techniques appear in religious texts that also emphasize ethical conduct and self-discipline.</p><p>In recent decades, meditation and yoga have spread far beyond their original cultural setting and are now practiced by millions of people around the world. Gyms, community centers, and even workplaces offer regular classes, and mobile applications allow beginners to follow guided sessions from home. Some people are drawn to yoga mainly for its physical benefits, such as improved flexibility and muscle strength, while others focus on the mental side, using meditation to manage everyday stress. Choosing the right style often takes some trial and error. Several distinct styles have emerged, ranging from gentle, slow-paced sessions suitable for older adults to <b>vigorous</b> forms that resemble a full workout.</p><p>A growing body of scientific research has examined how these practices affect the body and mind. Several studies have found that regular meditation can lower levels of cortisol, a hormone closely linked to stress, and may also help reduce blood pressure over time. Researchers have also reported improvements in sleep quality among people who meditate consistently for several weeks. Most experts agree, however, that the benefits tend to appear <b>gradually</b> rather than immediately, and that short, irregular sessions produce far weaker results than a steady, ongoing routine. Some findings remain limited by small sample sizes, so scientists continue to call for larger, longer-term studies.</p><p>For beginners, both meditation and yoga are relatively easy to start, since neither requires special equipment beyond a comfortable mat or cushion. Many instructors recommend starting with short sessions, perhaps ten minutes a day, before gradually increasing the duration as the body and mind adjust. People with existing health conditions, particularly joint or back problems, are usually advised to consult a doctor or an experienced instructor before attempting more demanding postures. With patience and regular practice, most people find that these ancient techniques offer a simple, accessible way to support both physical and mental well-being.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q2):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn 1 (nguồn gốc và sự phát triển toàn cầu của thiền & yoga) kết hợp với các đoạn tiếp theo (lợi ích sức khỏe, tính dễ tiếp cận cho người mới bắt đầu) và đoạn cuối. Lựa chọn phương án bao quát bức tranh tổng thể: thiền và yoga đã lan rộng ra toàn cầu và hoàn toàn phù hợp, dễ tiếp cận cho cả người mới bắt đầu.</li><li><b>Dạng câu hỏi Chi tiết (R1Q1, R1Q4 & R1Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R1Q1</b>, quét từ khóa \"early practitioners\", \"training the mind\" ở đoạn 1. Tìm thông tin về niềm tin của những người thực hành thời kỳ đầu: việc rèn luyện tâm trí giúp đạt trạng thái tĩnh lặng, bình thản nhờ sự trợ giúp của việc giữ yên cơ thể (physical stillness).</li><li>Với <b>R1Q4</b>, quét từ khóa \"several weeks\", \"consistently\" ở đoạn 3. Đoạn văn nêu rõ những người kiên trì thiền định trong nhiều tuần có sự cải thiện rõ rệt về chất lượng giấc ngủ (sleep quality).</li><li>Với <b>R1Q9</b>, quét các từ khóa \"consult a doctor\", \"demanding yoga postures\" ở đoạn cuối cùng. Nhận diện đối tượng được khuyên nên tham khảo ý kiến bác sĩ: những người đang có các vấn đề về khớp hoặc lưng (existing joint or back problems).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q6):</b> Đọc quét đoạn 3 để kiểm tra danh sách các lợi ích của thiền được liệt kê: giảm mức hormone căng thẳng (cortisol), hạ huyết áp (blood pressure) và cải thiện giấc ngủ (sleep quality). Phương án đề cập đến việc giảm nguy cơ chấn thương khớp hoặc lưng là chi tiết <i>không hề được đề cập</i> làm lợi ích trực tiếp của thiền.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3 - R1Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R1Q3</b>, từ <strong>\"vigorous\"</strong> ở đoạn 2 mô tả các hình thức tập luyện đòi hỏi nhiều năng lượng, cường độ cao trái ngược với tư thế tĩnh. Do đó, từ này đồng nghĩa với giàu năng lượng, mạnh mẽ (energetic).</li><li>Với <b>R1Q7</b>, từ <strong>\"gradually\"</strong> ở đoạn 3 mô tả quá trình các lợi ích sức khỏe xuất hiện một cách từng bước, từ từ qua thời gian rèn luyện. Từ này sát nghĩa nhất với chậm rãi, từ từ (slowly).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R1Q5):</b> Tìm đại từ <strong>\"they\"</strong> ở đoạn 1. Áp dụng quy tắc đọc ngược lại câu phía trước để xác định danh từ số nhiều được thay thế: câu trước giới thiệu về thiền và yoga (meditation and yoga) như hai phương pháp rèn luyện tâm - thân lâu đời. Đại từ này quy chiếu trực tiếp đến thiền và yoga.</li><li><b>Dạng câu hỏi Suy luận (R1Q8):</b> Kết hợp thông tin ở đoạn 3 về tầm quan trọng của việc duy trì thói quen tập luyện đều đặn (steady routine) để đạt hiệu quả tối ưu. Từ đó suy luận rằng những người chỉ tập thiền ngắn hạn hoặc không đều đặn sẽ nhận được kết quả yếu hơn/ít hơn nhiều so với người tập luyện kiên trì.</li><li><b>Dạng câu hỏi Thái độ của tác giả (R1Q10):</b> Phân tích sắc thái ngôn từ toàn bài: tác giả ghi nhận những lợi ích sức khỏe thực tế đã được khoa học chứng minh của thiền và yoga, nhưng đồng thời lưu ý người tập cần có sự kiên nhẫn và cẩn trọng đối với các bài tập thể chất nặng. Thái độ này thể hiện sự ủng hộ có cẩn trọng (cautiously positive).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết nhanh các câu hỏi <b>Quy chiếu</b> (R1Q5) và <b>Từ vựng</b> (R1Q3, R1Q7). Tiếp theo, tận dụng kỹ năng đọc quét định vị từ khóa để hoàn thành nhóm câu <b>Chi tiết</b> (R1Q1, R1Q4, R1Q9) và <b>Loại trừ</b> (R1Q6). Sau cùng, liên kết tư duy logic toàn bài để chọn đáp án cho các câu hỏi tổng hợp gồm <b>Suy luận</b> (R1Q8), <b>Thái độ tác giả</b> (R1Q10) và <b>Ý chính toàn bài</b> (R1Q2).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did early practitioners believe training the mind could achieve?</span>",
+              "options": [
+                "Better results only when combined with strict dietary rules",
+                "The complete elimination of any need for physical practice",
+                "A calm, settled state supported by physical stillness",
+                "Improved memory mainly for use in religious ceremonies"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Yoga without meditation is far more effective for serious health conditions",
+                "Scientific research proves meditation is the single best remedy for stress",
+                "Meditation and yoga spread globally and remain accessible to beginners",
+                "Meditation and yoga are difficult techniques best suited for experts"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"vigorous\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "vigilant",
+                "energetic",
+                "peaceful",
+                "traditional"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did researchers report about people who meditate consistently for several weeks?</span>",
+              "options": [
+                "Their sleep quality tended to improve",
+                "Their cortisol levels increased before dropping sharply",
+                "Their blood pressure rose noticeably at first",
+                "Their need for physical exercise disappeared completely"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"they\"</strong> in paragraph 1 refers to _______.</span>",
+              "options": [
+                "ancient religious texts",
+                "meditation and yoga",
+                "physical postures",
+                "early practitioners"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a benefit of regular meditation?</span>",
+              "options": [
+                "Improved quality of sleep",
+                "Lower levels of a stress-related hormone",
+                "Reduced blood pressure over time",
+                "Reduced risk of developing joint or back injuries"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"gradually\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "immediately",
+                "gratefully",
+                "slowly",
+                "rarely"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred about people who only practice meditation for short, irregular sessions?</span>",
+              "options": [
+                "Their blood pressure will rise as a direct result of the irregular sessions",
+                "They should switch entirely to yoga instead of meditation",
+                "They are likely to see much weaker results than those with a steady routine",
+                "They will still experience the exact same benefits as regular practitioners"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>According to the last paragraph, who is specifically advised to consult a doctor before attempting demanding yoga postures?</span>",
+              "options": [
+                "People who attend workplace wellness classes",
+                "People who have practiced yoga for over a year",
+                "People who prefer meditation over physical exercise",
+                "People with existing joint or back problems"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward meditation and yoga?</span>",
+              "options": [
+                "Strongly critical of yoga practice while favoring meditation techniques",
+                "Entirely neutral without expressing any personal view on the topic",
+                "Openly skeptical about the overall health benefits of both practices",
+                "Cautiously positive, noting real benefits along with patience"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Dust Bowl: An Environmental Crisis in Texas",
+            "text": "<p>During the 1930s, large areas of Texas and neighboring states became the center of one of the most severe environmental disasters in American history. What later became known as the Dust Bowl was not simply the product of a prolonged drought; rather, it emerged from a combination of natural conditions and decades of farming practices that had stripped the region's native grasses from millions of acres of land. Those grasses, deeply rooted and well suited to the semi-arid climate, had long held the topsoil in place even during dry periods.</p><p>Once farmers replaced native grassland with wheat and other row crops, the soil lost the protection it had relied on for centuries. When a severe drought struck in the early 1930s, the exposed, loosened topsoil had nothing left to hold it down, and <b>it</b> was this vulnerability—more than the drought alone—that turned a difficult season into a lasting <b>catastrophe</b>. Powerful winds swept across the dry fields, lifting enormous clouds of dust that could darken the sky for hours and, in the worst storms, travel hundreds of miles before finally settling. Farming families in the Texas Panhandle watched crops fail season after season, while fine dust worked its way into homes, wells, and even the lungs of those who could not avoid breathing it.</p><p>The human toll of the disaster extended well beyond ruined harvests. Thousands of families, unable to earn a living from land that no longer produced reliable crops, eventually abandoned their farms altogether. Many made the difficult decision to migrate toward California and other western states in search of work, joining a much larger wave of displacement that reshaped rural communities across the southern Plains. Not every family left, however; some stayed and adapted their methods, while government relief programs offered temporary assistance to those struggling the most.</p><p>In response to the crisis, federal and state agencies introduced a range of new farming techniques intended to prevent a similar disaster from happening again. Contour plowing, shelterbelts of trees planted to break the wind, and crop rotation were all promoted as ways to keep soil in place. While these measures did not fully undo the damage already done, they gradually reduced the likelihood of dust storms on a similar scale and reshaped how farmers across the Plains approached the land for generations afterward. Many of the conservation principles introduced during this period continue to influence agricultural policy today, long after the immediate crisis subsided.</p><p>Historians studying the period generally agree that the Dust Bowl offers an early and <b>instructive</b> example of how human activity can intensify a naturally occurring environmental event. Although drought conditions would likely have caused hardship regardless of farming practices, the scale and duration of the disaster owed a great deal to choices made well before the drought began. This lesson, some argue, remains relevant to environmental policy debates that continue in the present day.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q2):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu đầu tiên của đoạn 1 (thảm họa Dust Bowl) kết hợp với câu chủ đề của đoạn 2 (sự kết hợp giữa hạn hán và kỹ thuật canh tác) và đoạn 5 (bài học lịch sử cho chính sách). Lựa chọn phương án bao quát bức tranh tổng thể: Dust Bowl bắt nguồn từ sự kết hợp giữa thiên tai hạn hán và các quyết định canh tác của con người, dẫn đến những thay đổi lớn trong nông nghiệp.</li><li><b>Dạng câu hỏi Chi tiết (R2Q1, R4Q4 & R2Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R2Q1</b>, quét các từ khóa \"native grasses\", \"before farming\" ở đoạn 1. Đoạn văn mô tả vai trò của cỏ bản địa là giữ cho lớp đất mặt cố định ngay cả trong những thời kỳ khô hạn (held the topsoil in place even during dry periods).</li><li>Với <b>R2Q4</b>, quét từ khóa \"shelterbelts of trees\" ở đoạn 4. Tìm lý do việc trồng các dải cây chắn gió được áp dụng: nhằm cản lực gió (break the wind) và giữ đất ở nguyên vị trí.</li><li>Với <b>R2Q9</b>, quét các từ khóa \"no longer earn a living\", \"abandoned\" ở đoạn 3. Nhận diện số phận của nhiều gia đình: họ buộc phải rời bỏ trang trại và di cư về phía tây (California) để tìm kiếm việc làm.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q6):</b> Đọc quét đoạn 3 để kiểm tra danh sách các phản ứng của người dân trước cuộc khủng hoảng: ở lại và thích nghi phương pháp mới (stayed and adapted), di cư sang các bang phía tây (migrate toward California), và dựa vào các chương trình cứu trợ của chính phủ (government relief programs). Tìm phương án chứa thông tin <i>không hề xuất hiện trong bài</i> (như việc đệ đơn kiện chính quyền liên bang).</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3 - R2Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R2Q3</b>, từ <strong>\"catastrophe\"</strong> ở đoạn 2 mô tả thảm họa môi trường nghiêm trọng do đợt hạn hán và đất bị xói mòn gây ra. Từ này đồng nghĩa với thảm họa, thiên tai (disaster).</li><li>Với <b>R2Q7</b>, từ <strong>\"instructive\"</strong> ở đoạn 5 mô tả sự kiện Dust Bowl là một ví dụ mang tính bài học/giáo dục sâu sắc cho các nhà hoạch định chính sách môi trường. Từ này sát nghĩa nhất với mang tính giáo dục, bài học (educational).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R2Q5):</b> Tìm đại từ <strong>\"it\"</strong> trong cấu trúc nhấn mạnh ở đoạn 2: \"...and it was this vulnerability...\". Áp dụng quy tắc đọc ngược lại vế trước để xác định thực thể tạo ra sự tổn thương: tình trạng đất mặt bị phơi ra và tơi xốp do mất lớp cỏ bảo vệ. Đại từ này quy chiếu trực tiếp đến sự tổn thương của lớp đất mặt tơi xốp.</li><li><b>Dạng câu hỏi Suy luận (R2Q8):</b> Đọc đoạn 5 về đánh giá của các nhà lịch sử. Tác giả nhấn mạnh rằng mặc dù hạn hán tự nhiên sẽ gây ra khó khăn, nhưng chính các quyết định canh tác từ trước đó đã làm trầm trọng thêm đáng kể quy mô và mức độ tàn phá của thảm họa. Tìm phương án phản ánh đúng mối quan hệ suy luận này.</li><li><b>Dạng câu hỏi Mục đích của tác giả (R2Q10):</b> Phân tích mục tiêu xuyên suốt bài viết: tác giả trình bày nguyên nhân lịch sử, hậu quả xã hội và các giải pháp nông nghiệp nhằm chứng minh cách tác động của con người kết hợp với điều kiện tự nhiên tạo nên một thảm họa môi trường. Chọn phương án miêu tả chính xác mục đích giải thích sự kết hợp này.</li></ul><p><b>Lời khuyên:</b> Bắt đầu bài làm bằng việc xử lý nhanh các câu hỏi <b>Quy chiếu</b> (R2Q5) và <b>Từ vựng</b> (R2Q3, R2Q7). Kế tiếp, tận dụng kỹ năng đọc quét để hoàn thành nhóm câu hỏi <b>Chi tiết</b> (R2Q1, R2Q4, R2Q9) và <b>Loại trừ</b> (R2Q6). Sau cùng, xâu chuỗi logic thông tin để chọn đáp án cho các câu tổng hợp bao gồm <b>Suy luận</b> (R2Q8), <b>Mục đích tác giả</b> (R2Q10) và <b>Ý chính toàn bài</b> (R2Q2).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what role did native grasses play before farming expanded in the region?</span>",
+              "options": [
+                "They were deliberately planted by early wheat farmers",
+                "They kept the topsoil in place even during dry periods",
+                "They were mainly valued as feed for livestock",
+                "They prevented any drought from occurring in the region"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "The Dust Bowl stemmed from drought and farming choices, driving major changes",
+                "Government relief programs served as the primary factor ending the crisis",
+                "Farmers in Texas strongly opposed every modern conservation technique introduced",
+                "The widespread disaster resulted strictly from severe natural drought conditions alone"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"catastrophe\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "category",
+                "improvement",
+                "disaster",
+                "controversy"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what was the purpose of planting shelterbelts of trees?</span>",
+              "options": [
+                "To offer temporary housing for displaced farming families",
+                "To provide additional farmland once wheat crops had failed",
+                "To replace the need for contour plowing entirely",
+                "To break the force of the wind and help keep soil in place"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "the wheat crop",
+                "the severe drought",
+                "the Texas Panhandle",
+                "the exposed, loosened topsoil's vulnerability"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a response families had to the crisis?</span>",
+              "options": [
+                "Staying and adapting their farming methods",
+                "Filing formal lawsuits against the federal government",
+                "Migrating toward California and other western states",
+                "Relying on government relief programs"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"instructive\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "educational",
+                "controversial",
+                "destructive",
+                "instant"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the relationship between the drought and the scale of the Dust Bowl disaster?</span>",
+              "options": [
+                "The drought alone was fully responsible, regardless of any farming practices",
+                "Government relief programs were the main reason the drought became so severe",
+                "Farming decisions made before the drought significantly worsened its effects",
+                "The scale of the disaster had no connection to how the land had been farmed"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happened to many families who could no longer earn a living from their land?</span>",
+              "options": [
+                "They eventually abandoned their farms and migrated in search of work",
+                "They received guaranteed employment through new federal agencies",
+                "They switched permanently to raising livestock instead of crops",
+                "They were required by law to sell their land to the government"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in writing this passage?</span>",
+              "options": [
+                "To criticize local farming families directly for poor land management choices",
+                "To show how human actions combined with natural conditions created a disaster",
+                "To prove that federal conservation programs ultimately failed across affected regions",
+                "To recount personal survivor stories from families during the severe drought"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Uneven Landscape of American Retirement Savings",
+            "text": "<p>A worker who retires today at sixty-five with a median-sized nest egg is, statistically speaking, an outlier rather than a typical case. Surveys conducted over the past decade consistently show that nearly half of American households nearing retirement age hold less than fifty thousand dollars in dedicated retirement accounts, a figure that falls well short of what most financial planners consider sufficient to sustain even a modest standard of living for two or three decades. What complicates the picture further is that this shortfall is not evenly distributed; rather, it clusters sharply around income level, industry, and generation, producing a system in which comfortable retirement has become less a universal expectation and more a privilege tied to particular career paths.</p><p>Divide households into five income groups, and the <b>disparity</b> becomes stark: the top fifth holds roughly two-thirds of all retirement wealth in the country, while the bottom two-fifths combined hold barely five percent. This is not simply because wealthier households save a larger fraction of a similar income; higher earners are also more likely to work for employers who offer matching contributions, a benefit that can effectively double a worker's own savings rate over a career. Lower earners, by contrast, more frequently hold jobs — retail, food service, contract-based gig work — where no such matching exists, so even a disciplined saver among them accumulates far less by retirement age than an equally disciplined saver at a firm with a generous plan.</p><p>Generational data complicates a story that is sometimes told as simply \"older generations saved more.\" Baby boomers, now mostly at or near retirement, do hold considerably more in retirement accounts on average than millennials did at the same age, adjusted for inflation — but boomers also benefited from an era of more widespread pension coverage, coverage that has sharply declined for younger workers even as wages have not kept pace with the cost of housing and education. It would therefore be misleading to attribute the generational savings gap purely to differences in financial discipline; structural shifts in how employers compensate workers explain a substantial share of the difference.</p><p>Employer-sponsored plans remain the primary savings vehicle for most Americans who save at all, yet participation is far from universal. Only around half of private-sector workers currently have access to any employer-sponsored retirement plan, and access itself varies enormously by firm size: large corporations overwhelmingly offer such plans, while small businesses, which employ a substantial share of the American workforce, frequently do not. The rapid growth of gig and contract work over the past fifteen years has widened this gap further, since independent contractors are, by definition, excluded from employer-sponsored benefits altogether and must rely entirely on personal initiative to save.</p><p>Race and ethnicity add another layer that income alone does not fully explain. Even among households with comparable earnings, Black and Hispanic families hold measurably less in retirement savings than white families, a gap researchers attribute to a combination of factors — lower rates of employer plan access in industries where these groups are overrepresented, less accumulated family wealth to draw on during financial emergencies, and, in some studies, longer average gaps in employment history. Some economists caution that <b>these figures</b> likely understate the true disparity, since survey-based wealth data tends to <b>undercount</b> households at the very bottom of the distribution.</p><p>In response to widening gaps, a number of states have introduced auto-enrollment retirement programs for workers whose employers do not offer a plan, automatically deducting a small percentage of pay into a state-managed account unless the worker actively opts out. Early results from these programs are promising: participation rates under auto-enrollment tend to run far higher than under systems requiring workers to sign up voluntarily, since default behavior turns out to matter enormously in retirement decisions. Whether these state-level programs can meaningfully close a gap built up over decades, however, remains to be seen, and several researchers note that a few percentage points of automatic savings cannot fully substitute for stable, well-paid employment with employer matching.</p><p>Projecting these trends forward carries real uncertainty. Some analysts argue that rising longevity, if it continues at recent rates, will only widen the gap between households that can comfortably self-fund thirty years of retirement and those that cannot, while others suggest that expanding auto-enrollment nationally, combined with possible reforms to Social Security, could narrow the disparity somewhat over the coming decades. What most researchers agree on, cautiously, is that the current trajectory — left unaddressed — points toward a retirement system that increasingly sorts Americans by the jobs they held decades earlier rather than by how carefully they managed their money.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn 1 (thực trạng thâm hụt tài khoản hưu trí không đồng đều) kết hợp với các đoạn tiếp theo về chênh lệch thu nhập, yếu tố thế hệ, sắc tộc và các chính sách can thiệp. Lựa chọn phương án bao quát bức tranh tổng thể: khoản tiết kiệm hưu trí phản ánh các rào cản mang tính cấu trúc về thu nhập và hệ thống hơn là kỷ luật cá nhân đơn thuần.</li><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R3Q1</b>, quét các từ khóa \"higher earners\", \"accumulate more\", \"matching\" ở đoạn 2. Nhận diện lý do người có thu nhập cao tích lũy nhiều hơn: họ dễ làm việc cho các chủ lao động có chính sách đóng góp tương ứng (matching contributions) giúp gia tăng tỷ lệ tiết kiệm.</li><li>Với <b>R3Q5</b>, quét các từ khóa \"millennials\", \"boomers\", \"same age\" ở đoạn 3. Tìm các yếu tố cấu trúc giải thích sự khác biệt: sự suy giảm trợ cấp hưu trí (pension coverage) cùng với mức tăng lương chậm hơn chi phí nhà ở và giáo dục gia tăng.</li><li>Với <b>R3Q8</b>, quét các từ khóa \"auto-enrollment\", \"voluntary sign-up\" ở đoạn 6. Tìm nguyên nhân các chương trình tự động đăng ký đạt tỷ lệ tham gia cao hơn: tâm lý duy trì hành vi mặc định (default behavior) có tác động rất lớn đến quyết định của người lao động.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q6):</b> Đọc quét đoạn 4 & 5 về các nguyên nhân gây ra khoảng cách tiết kiệm theo sắc tộc dù có cùng mức thu nhập: ít được tiếp cận các gói hưu trí của doanh nghiệp, khoảng trống lịch sử làm việc kéo dài hơn, và ít có tài sản gia đình tích lũy cho tình huống khẩn cấp. Tìm phương án đưa ra thông tin <i>không hề xuất hiện trong bài</i> (như việc bị loại trừ hoàn toàn về mặt pháp lý khỏi các kế hoạch hưu trí).</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q2, R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R3Q2</b>, từ <strong>\"disparity\"</strong> ở đoạn 2 mô tả sự chênh lệch lớn về tài sản hưu trí giữa nhóm 20% giàu nhất và nhóm 40% thấp nhất. Do đó, từ này đồng nghĩa với sự mất cân bằng, chênh lệch (imbalance).</li><li>Với <b>R3Q7</b>, từ <strong>\"undercount\"</strong> ở đoạn 5 mô tả việc các số liệu thống kê trung bình có thể tính thiếu/đếm sót mức độ nghiêm trọng thực tế của khoảng cách tài sản. Từ này sát nghĩa nhất với đếm thiếu, thống kê thấp hơn thực tế (misrepresent by counting too few).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R3Q4):</b> Tìm cụm từ <strong>\"these figures\"</strong> ở đoạn 5. Áp dụng quy tắc đọc ngược lại câu/đoạn trước để xác định số liệu được nhắc tới: các con số thể hiện khoảng cách hưu trí giữa các nhóm sắc tộc có cùng mức thu nhập. Cụm từ quy chiếu trực tiếp đến các con số khoảng cách sắc tộc này.</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Đọc đoạn 6 & 7 về tác động của các chương trình tự động đăng ký hưu trí cấp tiểu bang. Mặc dù giúp tăng tỷ lệ tham gia của người lao động, tác giả lưu ý rằng bản thân các chương trình này khó có thể bù đắp hoàn toàn hàng thập kỷ bất lợi mang tính cấu trúc. Tác phẩm suy luận rằng các chính sách này làm tăng tỷ lệ tham gia nhưng chưa đủ để giải quyết triệt để bất bình đẳng lâu đời.</li><li><b>Dạng câu hỏi Thái độ của tác giả (R3Q10):</b> Phân tích giọng văn đoạn kết: tác giả đánh giá cao nỗ lực cải cách hành chính nhưng đồng thời nhấn mạnh sự phức tạp và các rủi ro cấu trúc chưa thể giải quyết nhanh chóng. Thái độ này thể hiện sự quan ngại có cẩn trọng (cautiously concerned).</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bằng cách xử lý nhanh nhóm câu hỏi <b>Quy chiếu</b> (R3Q4) và <b>Từ vựng</b> (R3Q2, R3Q7). Tiếp theo, tận dụng kỹ năng đọc quét định vị từ khóa để hoàn thành nhóm câu <b>Chi tiết</b> (R3Q1, R3Q5, R3Q8) và <b>Loại trừ</b> (R3Q6). Sau cùng, xâu chuỗi logic thông tin để chọn đáp án chuẩn xác cho các câu tổng hợp bao gồm <b>Suy luận</b> (R3Q9), <b>Thái độ tác giả</b> (R3Q10) và <b>Ý chính toàn bài</b> (R3Q3).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do higher earners tend to accumulate more retirement savings than lower earners with similar saving discipline?</span>",
+              "options": [
+                "They are legally required to contribute a larger fixed percentage of their income",
+                "They receive automatic government subsidies unavailable to lower-income workers",
+                "They typically retire several years later than lower-income workers do",
+                "They are more likely to work for employers offering matching contributions that boost their savings rate"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"disparity\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "estimate",
+                "dispersal",
+                "consistency",
+                "imbalance"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Gig economy reliance serves as the sole factor driving systemic retirement shortfalls",
+                "Retirement savings reflect structural income and systemic gaps rather than individual discipline",
+                "State-level automatic enrolment schemes have effectively resolved nationwide retirement disparities",
+                "Older demographic groups consistently demonstrated superior financial discipline across their working careers"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"these figures\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "state auto-enrollment participation rates",
+                "employer matching contribution percentages",
+                "the racial gaps in retirement savings among comparable-income households",
+                "projected longevity trends for future retirees"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>What is one structural factor — beyond generational spending habits — that helps explain why millennials have saved less than boomers did at the same age?</span>",
+              "options": [
+                "Millennial workers remain largely unaware of basic tax-advantaged retirement accounts",
+                "Cultural preferences have shifted toward prioritizing immediate lifestyle and discretionary travel expenses",
+                "Pension coverage declined while wage growth lagged behind rising housing and education costs",
+                "Federal legislation reduced maximum annual contribution thresholds for private-sector retirement plans"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as contributing to the racial retirement savings gap among households with comparable earnings?</span>",
+              "options": [
+                "Lower employer plan access in industries where these groups are overrepresented",
+                "Longer average gaps in employment history in some studies",
+                "A complete legal exclusion of these groups from all employer-sponsored plans",
+                "Less accumulated family wealth available during financial emergencies"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"undercount\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "exclude deliberately",
+                "misrepresent by counting too few",
+                "recalculate periodically",
+                "overestimate"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do auto-enrollment programs tend to achieve higher participation than voluntary sign-up systems?</span>",
+              "options": [
+                "Default behavior strongly drives worker participation choices",
+                "Employees are legally prohibited from opting out of automatic enrolment options",
+                "Voluntary enrolment systems remain restricted exclusively to short-term independent contractors",
+                "State-managed automatic schemes provide substantially higher employer contribution rates"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>Based on the passage, what can be inferred about the likely effect of state auto-enrollment programs on the overall savings gap?</span>",
+              "options": [
+                "They have already been proven to eliminate the racial and generational gaps described earlier in the passage",
+                "They have had no measurable effect on participation rates among any group of workers",
+                "They primarily benefit high earners who already have access to employer-sponsored plans",
+                "They may raise participation but are unlikely on their own to fully offset decades of structural disadvantage"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the future of the American retirement savings gap?</span>",
+              "options": [
+                "Optimistic, expecting existing administrative reforms to eliminate structural disparities rapidly",
+                "Cautiously concerned, highlighting troubling trends while acknowledging uncertainty",
+                "Dismissive, regarding systemic savings inequalities as insignificant policy concerns",
+                "Critical, placing primary responsibility on individual workers for poor long-term financial planning"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Naming Practices Across Diasporas: A Comparative Look at Cambodian-American and Korean-American Names",
+            "text": "<p>Names do more than identify a person; they may also, some researchers argue, encode a family's negotiation with belonging, memory, and assimilation pressure, though the strength of that encoding appears to vary considerably depending on which diaspora community is examined. A study conducted by a researcher at the University of Toronto, drawing on several decades of naming records from two immigrant communities in North America, suggests that Cambodian-American and Korean-American families have arrived at strikingly different — and not always predictable — naming strategies since their respective waves of migration began in the twentieth century.</p><p>Korean-American naming patterns, the study found, have shifted in a fairly linear direction over successive generations: names that pair a Korean given name with an English middle name were common among children born to first-generation immigrant parents, whereas by the third generation, fully Anglicized given names — with a Korean name retained only as a private or ceremonial marker — had become the dominant pattern. This <b>trajectory</b>, the researcher notes, does not appear to reflect a rejection of heritage so much as a calculated response to workplace and school environments in which an unfamiliar given name was, anecdotally at least, associated with subtler forms of professional disadvantage.</p><p>Cambodian-American naming patterns, however — complicated by the community's arrival under very different historical circumstances, largely as refugees following the Cambodian genocide of the late 1970s rather than through the more voluntary migration pathways that shaped much of Korean immigration — did not follow this same linear Anglicization curve. Names in refugee-processing documentation were frequently altered, misspelled, or reordered by immigration officials unfamiliar with Khmer naming conventions, in which family names traditionally precede given names; this bureaucratic disruption, rather than any generational preference, accounts for a substantial share of the naming irregularities the researcher documented across Cambodian-American records, particularly among those who arrived as adults in the first wave.</p><p>What may be surprising is that later-generation Cambodian-American parents, rather than continuing toward fuller Anglicization as Korean-American families largely did, have in some documented cases reversed course, deliberately giving children traditional Khmer given names that their own immigrant parents had, under pressure or confusion, abandoned. The researcher is careful to note that this reversal should not be read as a uniform trend across the entire community — the available records suggest <b>it</b> characterizes a meaningful minority of families rather than the majority — but where it does occur, it appears concentrated among third-generation parents who did not personally experience the disruption of the refugee resettlement process firsthand.</p><p><b>[1]</b> Several explanations for this divergence have been proposed, none of which the researcher treats as fully conclusive on its own. <b>[2]</b> One is that Korean immigration, occurring under comparatively more stable and voluntary conditions, allowed for a more gradual, less traumatic negotiation between heritage and assimilation, whereas Cambodian naming was shaped abruptly by crisis rather than by gradual family deliberation. <b>[3]</b> Another is that the Khmer-heritage reclamation observed in later generations may parallel broader patterns documented among other refugee-origin communities, in which a generation once removed from direct trauma feels more freedom to reconnect with practices their parents had, out of necessity, set aside. <b>[4]</b> A third, more tentative explanation holds that increased public visibility of Cambodian cultural heritage in recent decades may have reduced some of the professional stigma that once made Anglicization feel necessary, though the researcher stresses that this factor alone cannot account for the pattern's concentration among specifically third-generation families.</p><p>It would be a mistake, the researcher cautions, to treat either community's naming trajectory as representative of immigrant naming practices generally, since the historical circumstances of migration — whether voluntary or forced, gradual or abrupt — appear to shape naming outcomes as much as, or more than, generational distance from the country of origin does. Even within the Cambodian-American sample, families who arrived through later, more stable migration pathways showed naming patterns closer to the Korean-American trajectory than to those of refugee-era arrivals, a finding the researcher considers among the study's more significant contributions.</p><p>Taken together, these findings suggest that naming is not simply a passive marker of assimilation proceeding at a fixed generational pace, but rather an active, sometimes reversible negotiation shaped by the specific conditions under which a family's migration occurred. Whether this pattern would replicate among other diaspora communities with similarly divergent migration histories, the researcher acknowledges, remains an open question that would require comparative data this study did not attempt to gather.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu đầu tiên của đoạn 1 (tên gọi thể hiện thuộc tính văn hóa) kết hợp với nhận định xuyên suốt toàn bài so sánh giữa hai cộng đồng nhập cư: hoàn cảnh di cư (bối cảnh lịch sử, tự nguyện hay tị nạn) tác động mạnh mẽ đến quy luật đặt tên hơn là khoảng cách thế hệ đơn thuần.</li><li><b>Dạng câu hỏi Chi tiết (R4Q3 & R4Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R4Q3</b>, quét các từ khóa \"Korean-American\", \"Cambodian-American\", \"trajectories\" ở đoạn 2 & 3. Đối sánh nguyên nhân: sự chuyển dịch của cộng đồng người Hàn mang tính tự nguyện/chủ động thích nghi với môi trường làm việc, trong khi sự thay đổi ở cộng đồng người Campuchia xuất phát từ những xáo trộn thủ tục hành chính khi tị nạn.</li><li>Với <b>R4Q7</b>, quét các từ khóa \"significant findings\", \"later Cambodian immigrants\" ở đoạn 5. Nhận diện phát hiện quan trọng của nhà nghiên cứu: các nhóm nhập cư Campuchia sau này (di cư tự nguyện) có xu hướng đặt tên tương tự như mô hình của người Mỹ gốc Hàn hơn là nhóm tị nạn giai đoạn đầu.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q5):</b> Đọc quét đoạn 5 để kiểm tra các lý thuyết được đưa ra để giải thích cho sự đảo ngược (quay lại dùng tên Khmer truyền thống) ở thế hệ thứ ba: thế hệ trẻ cảm thấy tự do hơn khi kết nối lại với cội nguồn, sự gia tăng nhận diện văn hóa Campuchia giúp giảm định kiến xã hội. Tìm phương án đưa ra thông tin <i>không hề xuất hiện trong bài</i> (như một chính sách quốc gia khuyến khích khôi phục tên gốc).</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q2 - R4Q6):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R4Q2</b>, từ <strong>\"trajectory\"</strong> ở đoạn 2 mô tả hướng phát triển/chuyển biến của quy luật đặt tên qua các thế hệ. Do đó, từ này đồng nghĩa với đường hướng/tiến trình phát triển theo thời gian (path of development over time).</li><li>Với <b>R4Q6</b>, từ <strong>\"tentative\"</strong> ở đoạn 5 mô tả các giải thích hiện tại vẫn chỉ là giả thuyết ban đầu, chưa được khẳng định tuyệt đối. Từ này sát nghĩa nhất với mang tính tạm thời, chưa chắc chắn (provisional and uncertain).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R4Q4):</b> Tìm đại từ <strong>\"it\"</strong> ở đoạn 4. Áp dụng quy tắc đọc ngược lại câu phía trước: vế trước thảo luận về hiện tượng các gia đình thế hệ thứ ba quay trở lại sử dụng tên gọi truyền thống Khmer cho con cái. Đại từ này quy chiếu trực tiếp đến sự đảo ngược về xu hướng đặt tên truyền thống này.</li><li><b>Dạng câu hỏi Chèn câu vào vị trí phù hợp (R4Q8):</b> Đọc kỹ câu cần chèn: câu này đưa ra phản biện (\"Yet each explanation...\") rằng các lý thuyết hiện tại chưa giải thích được tại sao sự đảo ngược lại tập trung chủ yếu ở thế hệ thứ ba mà không phải thế hệ thứ hai. Vị trí chèn phù hợp nhất là vị trí <b>[4]</b>, ngay sau khi bài viết vừa liệt kê xong các giả thuyết giải thích ở đoạn 5.</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Đọc tổng thể bài viết và chú ý đến đánh giá của tác giả ở đoạn 1 và đoạn cuối. Mặc dù khoảng cách thế hệ có ảnh hưởng, nhưng việc so sánh hai nhóm người nhập cư cho thấy yếu tố thế hệ đơn thuần là không đủ để giải thích nếu không tính đến hoàn cảnh/bối cảnh di cư.</li><li><b>Dạng câu hỏi Thái độ của tác giả (R4Q10):</b> Xem xét đoạn kết của bài viết khi đề cập đến việc mở rộng kết quả nghiên cứu sang các cộng đồng nhập cư khác. Tác giả thể hiện thái độ thận trọng, xem việc áp dụng rộng rãi kết quả này là một câu hỏi mở cần thêm các nghiên cứu thực nghiệm trong tương lai (cautious, open question needing further research).</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bài làm bằng việc hoàn thành nhanh nhóm câu hỏi <b>Quy chiếu</b> (R4Q4) và <b>Từ vựng</b> (R4Q2, R4Q6). Tiếp theo, tận dụng kỹ năng đọc quét định vị từ khóa để xử lý các câu hỏi <b>Chi tiết</b> (R4Q3, R4Q7), <b>Loại trừ</b> (R4Q5) và <b>Chèn câu</b> (R4Q8). Sau cùng, xâu chuỗi lập luận logic toàn bài để chọn đáp án chuẩn xác cho các câu tổng hợp bao gồm <b>Suy luận</b> (R4Q9), <b>Thái độ tác giả</b> (R4Q10) và <b>Ý chính toàn bài</b> (R4Q1).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Korean-American families abandoned traditional names soon after arrival",
+                "Migration circumstances shape naming patterns more than generational distance alone",
+                "Bureaucratic errors fully account for naming changes across all communities",
+                "All North American immigrant groups fully Anglicize names by the third generation"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"trajectory\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "cultural celebration",
+                "path of development over time",
+                "official document",
+                "sudden reversal"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>Why did Korean-American and Cambodian-American naming patterns follow different trajectories in their early generations?</span>",
+              "options": [
+                "Cambodian families arrived much earlier and had more time to adapt gradually",
+                "Korean shifts were voluntary, whereas Cambodian changes stemmed from bureaucratic disruptions",
+                "Korean families were legally required to adopt Anglicized names upon entry",
+                "Korean archives were destroyed during resettlement, leaving only Cambodian records"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "the linear trajectory of Cambodian name Anglicization",
+                "the trend of restoring traditional Khmer given names",
+                "the bureaucratic alteration of immigrant documents",
+                "the overall shift toward Korean-style naming patterns"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> presented as a proposed explanation for the Cambodian-American naming reversal?</span>",
+              "options": [
+                "Younger generations feeling freer to reconnect with cultural heritage",
+                "Korean immigration occurring under far more stable historical conditions",
+                "Greater public visibility of Cambodian culture reducing social stigma",
+                "A national policy encouraging refugee families to restore original names"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"tentative\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "widely disproven",
+                "provisional and uncertain",
+                "firmly established",
+                "officially documented"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the researcher consider one of the study's more significant findings?</span>",
+              "options": [
+                "All Cambodian-American families systematically restored traditional Khmer names over time",
+                "Later Cambodian immigrants mirrored Korean-American patterns more than refugee-era arrivals",
+                "Later Korean arrivals exhibited naming trends similar to early Cambodian refugees",
+                "Naming irregularities occurred at identical frequencies across all surveyed families"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Yet each explanation, taken alone, struggles to account for why the reversal appears concentrated so specifically among third-generation rather than second-generation parents.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>Based on the passage as a whole, what can be inferred about the researcher's view of generational distance as an explanation for naming change?</span>",
+              "options": [
+                "Generational distance serves as the single primary predictor of naming shifts",
+                "Generational distance bears no meaningful connection to immigrant naming trends",
+                "Generational distance influences Korean families but has zero effect on Cambodians",
+                "Generational distance alone is insufficient, as migration context plays an equally strong role"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward generalizing these findings to other immigrant communities?</span>",
+              "options": [
+                "Certain that migration context is irrelevant when examining other diaspora groups",
+                "Dismissive, regarding the study's conclusions as inapplicable outside these two groups",
+                "Cautious, treating broader generalizations as an open question needing further research",
+                "Fully confident that identical patterns will emerge across every immigrant community"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You have received an email from your friend Davidson.</p> Davidson and his group are planning a trip to your country and would like some advice before their visit.",
+          "content": "<p class='mb-1'>Davidson wrote:</p><p class='mb-1'><em>Hi, My group and I are planning to visit your country soon, and we are really excited about the trip.</em></p><ul><li>Give your opinion about staying at Daewoo Hotel.</li><li>Recommend one or two places for shopping for the adults in the group.</li><li>Suggest sports facilities or activities for the children.</li></ul>",
+          "description": "Write an email responding to Davidson. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> gửi cho bạn bè nên văn phong cần thân thiện, tự nhiên và dễ hiểu.</li><li>Đề bài yêu cầu trả lời đầy đủ 3 ý chính: đánh giá về Daewoo Hotel, gợi ý địa điểm mua sắm và giới thiệu nơi chơi thể thao cho trẻ em.</li><li>Bạn cần viết tối thiểu 120 từ nhưng nên viết khoảng 150–180 từ để bài viết phát triển đầy đủ ý.</li><li>Cần trả lời trực tiếp tất cả các câu hỏi trong email để tránh mất điểm Task Fulfillment.</li><li>Giọng văn nên thể hiện sự nhiệt tình và sẵn sàng giúp đỡ bạn bè.</li><li>Đây là email thân mật nên có thể sử dụng contractions như “it’s”, “you’ll”, “they’re”.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Mở đầu bằng “Dear Davidson,” hoặc “Hi Davidson,”.</li><li><strong>Opening:</strong> Cảm ơn email và thể hiện sự vui mừng. Ví dụ: “It was great to hear from you. I’m really excited that you and your group are coming to my country.”</li><li><strong>Body paragraph 1:</strong> Đưa ra nhận xét về Daewoo Hotel như vị trí thuận tiện, dịch vụ tốt hoặc gần trung tâm.</li><li><strong>Body paragraph 2:</strong> Gợi ý nơi mua sắm như trung tâm thương mại hoặc chợ nổi tiếng. Ví dụ: “You should visit Vincom Center because it has many international brands.”</li><li><strong>Body paragraph 3:</strong> Đề xuất nơi chơi thể thao cho trẻ như sân bóng đá, hồ bơi hoặc công viên thể thao.</li><li><strong>Closing:</strong> Kết thúc thân thiện. Ví dụ: “I hope you will all have a wonderful time here.”</li><li><strong>Sign-off:</strong> Dùng “Best wishes,”, “Take care,” hoặc “See you soon,”.</li><li>Mỗi đoạn nên có khoảng 2–3 câu để bài viết cân đối và rõ ràng.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại đơn để mô tả khách sạn, trung tâm mua sắm và cơ sở thể thao.</li><li>Dùng tính từ miêu tả để làm bài viết sinh động hơn như “convenient”, “modern”, “comfortable”.</li><li>Tránh lặp lại từ “good” hoặc “nice”; hãy thay bằng “excellent”, “suitable”, “well-equipped”.</li><li>Sử dụng từ nối để tạo sự liên kết giữa các ý.</li><li>Kết hợp câu đơn và câu phức để tăng điểm Grammar.</li><li>Nên đưa ví dụ cụ thể để bài viết thuyết phục hơn.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Luxury hotel:</strong> khách sạn sang trọng</li><li><strong>Shopping mall:</strong> trung tâm mua sắm</li><li><strong>Local market:</strong> chợ địa phương</li><li><strong>Sports center:</strong> trung tâm thể thao</li><li><strong>Swimming pool:</strong> hồ bơi</li><li><strong>Well-equipped:</strong> được trang bị đầy đủ</li><li><strong>Convenient location:</strong> vị trí thuận tiện</li><li><strong>Entertainment activities:</strong> hoạt động giải trí</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> trước hết</li><li><strong>Besides:</strong> bên cạnh đó</li><li><strong>Moreover:</strong> hơn nữa</li><li><strong>For example:</strong> ví dụ</li><li><strong>Finally:</strong> cuối cùng</li><li><strong>As a result:</strong> kết quả là</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I’m really happy that you’re coming:</strong> Mình rất vui vì các bạn sắp đến.</li><li><strong>I’m sure you’ll enjoy your stay:</strong> Mình chắc chắn các bạn sẽ thích chuyến đi.</li><li><strong>The children will probably have a great time:</strong> Bọn trẻ có lẽ sẽ rất thích.</li><li><strong>I hope my suggestions are helpful:</strong> Mình hy vọng những gợi ý này hữu ích.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không trả lời đầy đủ tất cả các câu hỏi trong email.</li><li>Dùng văn phong quá trang trọng thay vì thân thiện.</li><li>Viết quá ít ý khiến bài thiếu phát triển.</li><li>Lặp từ đơn giản quá nhiều lần.</li><li>Sai thì động từ khi mô tả địa điểm hoặc hoạt động.</li><li>Quên lời kết hoặc chữ ký cuối email.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra xem đã trả lời đủ cả 3 yêu cầu chưa.</li><li>Đếm số từ để đảm bảo bài đạt trên 120 từ.</li><li>Đọc lại lỗi chính tả và ngữ pháp.</li><li>Kiểm tra xem các đoạn có được sắp xếp logic không.</li><li>Đảm bảo có mở đầu và kết thúc đầy đủ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tưởng tượng bạn đang tư vấn thật cho bạn bè của mình.</li><li>Ưu tiên sự rõ ràng và đầy đủ thông tin hơn việc dùng từ quá khó.</li><li>Mỗi đoạn nên tập trung vào một nội dung chính.</li><li>Sự thân thiện và tự nhiên sẽ giúp bài viết thuyết phục hơn.</li><li>Hoàn thành đúng yêu cầu đề bài là yếu tố quan trọng nhất để đạt điểm cao.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Food delivery services have become increasingly popular in many countries. More people now order meals online instead of cooking at home or eating at restaurants.</p><p class='mb-1'>Although food delivery services provide many benefits such as convenience and time-saving, they also create some disadvantages related to health, cost and the environment.</p><p class='mb-1'><strong>Discuss the advantages and disadvantages of food delivery services. Include reasons and examples to support your ideas.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages and disadvantages of food delivery services. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Advantages and Disadvantages Essay</strong>. Bạn cần phân tích cả lợi ích và bất lợi của dịch vụ giao đồ ăn.</li><li>Từ khóa quan trọng gồm “food delivery services”, “advantages”, “disadvantages”, “online ordering”.</li><li>Bạn cần trình bày cân bằng cả hai mặt thay vì chỉ tập trung vào ưu điểm hoặc nhược điểm.</li><li>Bài yêu cầu ít nhất 250 từ nhưng nên viết khoảng 280–320 từ để phát triển ý đầy đủ.</li><li>Cần đưa ra lý do và ví dụ thực tế như ứng dụng giao đồ ăn, người bận rộn hoặc tác động môi trường.</li><li>Tránh hiểu sai đề thành bài Opinion Essay vì nhiệm vụ chính là thảo luận cả hai mặt.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu chủ đề và định hướng bài viết. Ví dụ: “In recent years, food delivery services have become an important part of modern life.”</li><li><strong>Body Paragraph 1:</strong> Trình bày ưu điểm như tiết kiệm thời gian, tiện lợi và nhiều lựa chọn món ăn.</li><li><strong>Body Paragraph 2:</strong> Phân tích nhược điểm như chi phí cao, thức ăn không lành mạnh hoặc rác thải nhựa.</li><li><strong>Body Paragraph 3:</strong> Có thể đưa thêm ví dụ thực tế hoặc giải thích tác động đến lối sống.</li><li><strong>Conclusion:</strong> Tóm tắt cả hai mặt và đưa ra nhận xét chung. Ví dụ: “In conclusion, food delivery services offer convenience, but people should use them wisely.”</li><li>Mỗi đoạn thân bài nên có câu chủ đề rõ ràng và ví dụ minh họa.</li><li>Nên triển khai theo cấu trúc: Topic sentence → Explanation → Example → Result.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại đơn để nói về xu hướng xã hội và thói quen hiện nay.</li><li>Kết hợp câu đơn và câu phức với “because”, “although”, “while”, “which”.</li><li>Tránh lặp lại cụm “food delivery services” bằng các cách diễn đạt như “meal delivery apps” hoặc “online food ordering services”.</li><li>Phát triển ý bằng ví dụ thực tế như GrabFood, ShopeeFood hoặc Uber Eats.</li><li>Sử dụng từ nối hợp lý để bài viết logic và mạch lạc.</li><li>Không nên viết quá nhiều ý nhỏ trong cùng một đoạn.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Convenience:</strong> sự tiện lợi</li><li><strong>Fast-paced lifestyle:</strong> lối sống bận rộn</li><li><strong>Takeaway meal:</strong> đồ ăn mang đi</li><li><strong>Delivery application:</strong> ứng dụng giao hàng</li><li><strong>Packaging waste:</strong> rác thải bao bì</li><li><strong>Unhealthy eating habits:</strong> thói quen ăn uống không lành mạnh</li><li><strong>Customer satisfaction:</strong> sự hài lòng của khách hàng</li><li><strong>Additional charges:</strong> chi phí phát sinh</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly:</strong> thứ nhất</li><li><strong>In addition:</strong> thêm vào đó</li><li><strong>However:</strong> tuy nhiên</li><li><strong>For example:</strong> ví dụ</li><li><strong>As a result:</strong> kết quả là</li><li><strong>Therefore:</strong> vì vậy</li><li><strong>On the other hand:</strong> mặt khác</li><li><strong>In conclusion:</strong> kết luận lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Food delivery services → online meal delivery:</strong> dịch vụ giao bữa ăn trực tuyến</li><li><strong>Order food online → purchase meals through apps:</strong> đặt đồ ăn qua ứng dụng</li><li><strong>Busy people → individuals with hectic schedules:</strong> những người có lịch trình bận rộn</li><li><strong>Restaurant meals → ready-made dishes:</strong> món ăn chế biến sẵn</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>One major advantage is that food delivery saves time:</strong> Một lợi ích lớn là giao đồ ăn giúp tiết kiệm thời gian.</li><li><strong>A significant drawback is the increase in plastic waste:</strong> Một bất lợi đáng kể là sự gia tăng rác thải nhựa.</li><li><strong>Compared to cooking at home, ordering food is more convenient:</strong> So với nấu ăn tại nhà, đặt đồ ăn tiện lợi hơn.</li><li><strong>People should use delivery services in moderation:</strong> Mọi người nên sử dụng dịch vụ giao đồ ăn ở mức hợp lý.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ viết về ưu điểm hoặc chỉ viết về nhược điểm.</li><li>Không đưa ví dụ cụ thể để hỗ trợ luận điểm.</li><li>Lặp lại cùng một từ hoặc cấu trúc câu quá nhiều.</li><li>Viết đoạn văn quá dài nhưng thiếu ý chính.</li><li>Dùng từ nối chưa hợp lý khiến bài thiếu liên kết.</li><li>Viết quá ít từ dẫn đến ý chưa phát triển đầy đủ.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem bài đã thảo luận đủ cả advantages và disadvantages chưa.</li><li>Đảm bảo bài đạt ít nhất 250 từ.</li><li>Đọc lại lỗi chính tả và ngữ pháp.</li><li>Kiểm tra xem mỗi đoạn đã có câu chủ đề rõ ràng chưa.</li><li>Đảm bảo các ví dụ phù hợp với ý chính.</li><li>Kiểm tra phần kết luận đã tóm tắt đúng nội dung chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tập trung vào việc phân tích nguyên nhân và tác động một cách logic.</li><li>Không cần dùng quá nhiều từ học thuật nếu chưa chắc cách sử dụng.</li><li>Mỗi đoạn chỉ nên tập trung vào một ý lớn.</li><li>Ví dụ thực tế sẽ giúp bài viết thuyết phục hơn.</li><li>Sự mạch lạc và cân bằng giữa hai mặt là yếu tố quan trọng nhất.</li><li>Hoàn thành đầy đủ yêu cầu đề bài sẽ giúp bạn đạt điểm B2 dễ dàng hơn.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "your high school years",
+            "traveling"
+          ],
+          "questions": [
+            "What do you remember most about your high school years?",
+            "Did you have a favorite subject in high school? Why did you like it?",
+            "Do you still keep in touch with your high school friends?",
+            "Do you enjoy traveling?",
+            "What kind of places do you like to visit when you travel?",
+            "What was the most memorable trip you have ever taken?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này gồm 6 câu hỏi trong 3 phút, đánh giá khả năng giao tiếp tự nhiên, phản xạ ngôn ngữ và khả năng kể lại trải nghiệm cá nhân.</li><li><strong>Topic A (Thời trung học):</strong> Câu 1–3 hỏi về kỷ niệm thời trung học, môn học yêu thích và mối quan hệ với bạn bè cũ.</li><li><strong>Topic B (Du lịch):</strong> Câu 4–6 hỏi về sở thích du lịch, loại địa điểm yêu thích và chuyến đi đáng nhớ nhất.</li><li>Giám khảo đánh giá dựa trên độ trôi chảy, vốn từ vựng, ngữ pháp và phát âm.</li><li>Nên dành khoảng 25–35 giây cho mỗi câu và cân bằng thời gian giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc ARE: Answer → Reason → Example để trả lời đầy đủ và tự nhiên.</li><li><strong>Ví dụ Topic A:</strong> What I remember most about high school is the friendships I made, because we supported each other through exams and daily challenges. For example, my close friends and I still meet up every year during Tet.</li><li><strong>Ví dụ Topic B:</strong> Yes, I really enjoy traveling, because it allows me to experience new cultures and relax from daily routines. For instance, I recently visited Da Lat and loved the cool weather there.</li><li>Luôn tự hỏi Why? hoặc Can you tell me more? để kéo dài câu trả lời một cách tự nhiên.</li><li>Dùng câu chuyển ý: Besides talking about high school, I would also like to share my thoughts on traveling.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định, dùng từ đệm khi cần thời gian suy nghĩ thay vì im lặng kéo dài.</li><li>Dùng quá khứ đơn khi kể lại kỷ niệm và hiện tại hoàn thành khi nói về những nơi đã từng đến.</li><li>Nếu quên từ vựng, hãy mô tả khái niệm bằng từ đơn giản hơn thay vì dừng lại.</li><li>Từ vựng Topic A: form lifelong friendships (hình thành tình bạn lâu dài), a memorable milestone (một cột mốc đáng nhớ), extracurricular activities (hoạt động ngoại khóa).</li><li>Từ vựng Topic B: explore new cultures (khám phá nền văn hóa mới), a breathtaking view (khung cảnh ngoạn mục), broaden my horizons (mở rộng tầm nhìn).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>a turning point in my life – bước ngoặt trong cuộc đời tôi</li><li>keep in touch with old friends – giữ liên lạc với bạn cũ</li><li>academic pressure – áp lực học tập</li><li>an unforgettable experience – một trải nghiệm khó quên</li><li>step out of my comfort zone – bước ra khỏi vùng an toàn</li><li>immerse myself in local culture – hòa mình vào văn hóa địa phương</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước hết</li><li>In addition – ngoài ra</li><li>For example – ví dụ</li><li>On top of that – hơn thế nữa</li><li>Therefore – vì vậy</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>In my opinion, high school years shape a person's character more than any other stage of life. – Theo tôi, những năm trung học định hình tính cách con người hơn bất kỳ giai đoạn nào khác.</li><li>I personally think staying connected with old classmates brings a great sense of belonging. – Cá nhân tôi nghĩ giữ liên lạc với bạn học cũ mang lại cảm giác gắn kết sâu sắc.</li><li>From my perspective, traveling is one of the best ways to learn about the world beyond textbooks. – Theo tôi, du lịch là một trong những cách tốt nhất để tìm hiểu thế giới ngoài sách vở.</li><li>As far as I am concerned, exploring new places helps me become more open-minded. – Theo tôi, khám phá những nơi mới giúp tôi cởi mở hơn.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời Yes hoặc No mà không giải thích thêm lý do – lỗi nghiêm trọng nhất.</li><li>Chỉ liệt kê tên môn học mà không nói rõ lý do yêu thích.</li><li>Nhầm lẫn giữa mô tả địa điểm và kể lại toàn bộ hành trình chuyến đi quá dài dòng.</li><li>Dùng sai thì khi kể kỷ niệm, nên dùng quá khứ đơn thay vì hiện tại.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: That is an interesting question, let me think for a moment.</li><li>Mô tả khái niệm thay vì cố nhớ từ chính xác.</li><li>Nếu bí ý ở Topic A, hãy nói về một giáo viên hoặc một sự kiện cụ thể thời trung học.</li><li>Nếu bí ý ở Topic B, hãy chuyển sang mô tả một địa điểm bạn muốn đến trong tương lai.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây là cuộc trò chuyện tự nhiên với giám khảo, không phải bài kiểm tra căng thẳng.</li><li>Khi chuyển từ Topic A sang Topic B, hãy làm mới tư duy để tránh nhầm lẫn chủ đề.</li><li>Sự tự nhiên và mạch lạc quan trọng hơn việc cố dùng từ vựng khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your school is organizing a farewell festival for graduating students.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Invite a special guest speaker to share experiences with the students</li><li>Option 2: Let students organize and run the festival activities themselves</li><li>Option 3: Hire a professional event company to manage the festival</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống yêu cầu bạn lựa chọn cách tổ chức lễ hội chia tay dành cho học sinh cuối cấp sao cho hiệu quả và ý nghĩa nhất.</li><li>Cần đánh giá đầy đủ cả ba phương án trước khi đưa ra quyết định cuối cùng.</li><li>Tiêu chí chấm điểm gồm lập luận, vốn từ vựng, ngữ pháp và độ trôi chảy.</li><li>Thời gian khoảng 4 phút, nên dành khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E: Introduction → Comparison → End để trình bày mạch lạc.</li><li>Option 1: Mời khách mời đặc biệt mang lại nguồn cảm hứng và câu chuyện thực tế nhưng có thể tốn chi phí và khó sắp xếp lịch trình.</li><li>Option 2: Để học sinh tự tổ chức giúp phát huy tính sáng tạo và kỹ năng làm việc nhóm nhưng có thể thiếu kinh nghiệm quản lý sự kiện.</li><li>Option 3: Thuê công ty sự kiện chuyên nghiệp đảm bảo chất lượng chương trình nhưng chi phí cao và ít mang dấu ấn cá nhân của học sinh.</li><li>Liên hệ đến trải nghiệm thực tế khi tham gia các hoạt động ngoại khóa ở trường.</li><li>Dùng từ nối đối lập để so sánh ưu và nhược điểm giữa các lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các phương án với nhau thay vì phân tích tách biệt từng lựa chọn.</li><li>Dùng hiện tại đơn để mô tả đặc điểm từng lựa chọn và câu điều kiện loại 1 khi dự đoán kết quả của mỗi phương án.</li><li>Nếu quên từ chuyên biệt, hãy mô tả tình huống hoặc cảm giác thay vì từ chính xác.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>an inspiring guest speaker – diễn giả khách mời truyền cảm hứng</li><li>develop organizational skills – phát triển kỹ năng tổ chức</li><li>a sense of ownership – cảm giác làm chủ hoạt động</li><li>a well-run event – một sự kiện được tổ chức chuyên nghiệp</li><li>a memorable farewell – một buổi chia tay đáng nhớ</li><li>within the school's budget – trong ngân sách của nhà trường</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>On the one hand – một mặt</li><li>On the other hand – mặt khác</li><li>However – tuy nhiên</li><li>Moreover – hơn nữa</li><li>As a result – kết quả là</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I would choose to let students organize the festival themselves because it gives them a valuable hands-on experience. – Tôi sẽ chọn để học sinh tự tổ chức lễ hội vì mang lại trải nghiệm thực tế quý giá cho các em.</li><li>Compared to hiring a professional company, inviting a guest speaker is a more cost-effective and meaningful option. – So với thuê công ty chuyên nghiệp, mời diễn giả khách mời là lựa chọn tiết kiệm và ý nghĩa hơn.</li><li>In my view, hiring a professional company should only be considered if the school has sufficient budget. – Theo tôi, thuê công ty chuyên nghiệp chỉ nên được cân nhắc nếu nhà trường có đủ ngân sách.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói về lựa chọn yêu thích mà bỏ qua phân tích hai phương án còn lại.</li><li>Lặp lại từ good hoặc bad quá nhiều thay vì dùng tính từ đa dạng hơn.</li><li>Không đưa ra quyết định rõ ràng ở phần kết luận.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng, hãy chuyển sang nói về chi phí hoặc thời gian chuẩn bị cho sự kiện.</li><li>Dùng câu: Let's look at this option from a different angle.</li><li>Nếu bí ở một lựa chọn, hãy tạm chuyển sang lựa chọn khác rồi quay lại sau.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một học sinh hoặc giáo viên đang thực sự lên kế hoạch cho lễ hội chia tay của trường.</li><li>Đưa ra đề xuất kết hợp, ví dụ để học sinh tự tổ chức nhưng mời thêm một khách mời truyền cảm hứng, để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "Effective ways to learn English",
+          "mindmap": {
+            "title": "Learning English Effectively",
+            "ideas": [
+              "Practicing through real-life communication",
+              "Using online resources and apps",
+              "Building consistent study habits",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What difficulties do learners often face when studying English?",
+            "Do you think watching movies or listening to music can help improve English skills?",
+            "What advice would you give to someone who wants to improve their English quickly?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề tập trung vào các phương pháp học tiếng Anh hiệu quả trong bối cảnh hiện đại.</li><li>Ba nhánh chính gồm luyện tập qua giao tiếp thực tế, sử dụng tài nguyên và ứng dụng trực tuyến, và xây dựng thói quen học tập đều đặn.</li><li>Ý tưởng thứ tư có thể là học qua phim ảnh, âm nhạc hoặc tham gia câu lạc bộ tiếng Anh.</li><li>Tiêu chí chấm điểm gồm phát triển ý, tính mạch lạc, từ vựng và ngữ pháp.</li><li>Thời gian khoảng 5 phút, trong đó khoảng 3–3,5 phút cho bài nói chính và phần còn lại cho câu hỏi phụ.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc FEEL: Point → Explanation → Example → Link để phát triển từng nhánh ý.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about some effective ways to learn English.</li><li><strong>Ví dụ 2:</strong> Another aspect worth mentioning is how watching English movies with subtitles can naturally improve listening skills.</li><li>Đưa ví dụ thực tế về việc luyện nói với người bản xứ, dùng ứng dụng học từ vựng hoặc đặt mục tiêu học tập rõ ràng mỗi tuần.</li><li>Bám sát sơ đồ tư duy để tránh lan man và lặp ý.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng câu chuyển ý mượt mà giữa các nhánh để bài nói mạch lạc hơn.</li><li>Dùng hiện tại đơn cho sự thật chung và hiện tại hoàn thành khi nói về tiến bộ đã đạt được qua thời gian.</li><li>Có thể paraphrase learn English bằng improve English proficiency, master the language hoặc develop language skills.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>immerse myself in the language – đắm mình trong ngôn ngữ</li><li>expand my vocabulary – mở rộng vốn từ vựng</li><li>improve pronunciation – cải thiện phát âm</li><li>a consistent study routine – thói quen học tập đều đặn</li><li>practice speaking with native speakers – luyện nói với người bản xứ</li><li>interactive language apps – ứng dụng học ngôn ngữ tương tác</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>To begin with – trước tiên</li><li>Furthermore – hơn nữa</li><li>Another important factor is – một yếu tố quan trọng khác là</li><li>For instance – chẳng hạn</li><li>In conclusion – tóm lại</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I strongly believe that real-life communication is the most effective way to improve English fluency. – Tôi tin rằng giao tiếp thực tế là cách hiệu quả nhất để cải thiện độ trôi chảy tiếng Anh.</li><li>From my perspective, online resources make learning English more accessible and flexible than ever before. – Theo tôi, tài nguyên trực tuyến giúp việc học tiếng Anh dễ tiếp cận và linh hoạt hơn bao giờ hết.</li><li>In my opinion, consistency matters more than intensity when it comes to language learning. – Theo tôi, sự đều đặn quan trọng hơn cường độ khi học ngôn ngữ.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>What difficulties do learners often face when studying English? → Many learners struggle with pronunciation, lack of practice opportunities and fear of making mistakes when speaking.</li><li>Do you think watching movies or listening to music can help improve English skills? → Yes, they help learners pick up natural expressions, improve listening comprehension and get used to different accents.</li><li>What advice would you give to someone who wants to improve their English quickly? → I would advise them to practice daily, immerse themselves in English media and speak as often as possible, even if they make mistakes.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê phương pháp học mà không đưa ví dụ cụ thể minh họa.</li><li>Quên phát triển ý tưởng cá nhân ở nhánh thứ tư.</li><li>Dành quá nhiều thời gian cho bài nói chính, không còn thời gian trả lời follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ đến trải nghiệm học tiếng Anh của bản thân mà không nêu chi tiết cá nhân nhạy cảm.</li><li>Dùng câu: That is a complex issue. If we evaluate it from a learner's perspective...</li><li>Nếu quên từ chuyên ngành, hãy dùng từ đơn giản hoặc mô tả khái niệm.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn chủ đề từ góc độ người học, công nghệ và môi trường học tập để có cái nhìn toàn diện.</li><li>Tính logic và sự liên kết giữa các ý là yếu tố quan trọng nhất để đạt điểm cao.</li><li>Giữ giọng điệu tích cực, tập trung vào giải pháp thực tế thay vì chỉ liệt kê lý thuyết.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

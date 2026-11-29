@@ -1,0 +1,728 @@
+{
+ "topic": "Job & Study",
+ "slug": "job-and-study",
+ "isHot": true,
+ "image": "/img/words/job-and-study.webp",
+ "words": [
+  {
+   "vocabulary": "Apprenticeship",
+   "typeOfWord": "n",
+   "transcribed": "/əˈprentɪʃɪp/",
+   "viWord": "Chế độ học việc",
+   "sentenceSample": "She completed a three-year apprenticeship with a leading engineering firm before qualifying as a technician.",
+   "viSentenceSample": "Cô ấy đã hoàn thành chương trình học nghề ba năm tại một công ty kỹ thuật hàng đầu trước khi đạt chứng chỉ kỹ thuật viên."
+  },
+  {
+   "vocabulary": "Tenure",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtenjər/",
+   "viWord": "Quyền biên chế",
+   "sentenceSample": "After six years of outstanding research, she was finally granted tenure at the university.",
+   "viSentenceSample": "Sau sáu năm nghiên cứu xuất sắc, cuối cùng cô ấy đã được cấp quyền biên chế tại trường đại học."
+  },
+  {
+   "vocabulary": "Sabbatical",
+   "typeOfWord": "n",
+   "transcribed": "/səˈbætɪkl/",
+   "viWord": "Kỳ nghỉ nghiên cứu",
+   "sentenceSample": "The professor took a sabbatical to write a book on post-colonial literature without the burden of teaching duties.",
+   "viSentenceSample": "Giáo sư đã nghỉ phép nghiên cứu để viết một cuốn sách về văn học hậu thuộc địa mà không phải gánh nặng nhiệm vụ giảng dạy."
+  },
+  {
+   "vocabulary": "Redundancy",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈdʌndənsi/",
+   "viWord": "Tình trạng bị sa thải do dư thừa nhân lực",
+   "sentenceSample": "Following the merger, over two hundred staff members faced redundancy as duplicate roles were eliminated.",
+   "viSentenceSample": "Sau vụ sáp nhập, hơn hai trăm nhân viên đối mặt với tình trạng bị sa thải do dư thừa nhân lực khi các vị trí trùng lặp bị loại bỏ."
+  },
+  {
+   "vocabulary": "Accreditation",
+   "typeOfWord": "n",
+   "transcribed": "/əˌkredɪˈteɪʃn/",
+   "viWord": "Sự công nhận chính thức",
+   "sentenceSample": "The business school lost its accreditation after an audit revealed significant shortcomings in its curriculum.",
+   "viSentenceSample": "Trường kinh doanh mất sự công nhận chính thức sau khi một cuộc kiểm toán phát hiện ra những thiếu sót đáng kể trong chương trình giảng dạy."
+  },
+  {
+   "vocabulary": "Outsourcing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaʊtsɔːrsɪŋ/",
+   "viWord": "Thuê ngoài",
+   "sentenceSample": "The company's decision to pursue outsourcing of its IT department led to significant cost savings in the short term.",
+   "viSentenceSample": "Quyết định thuê ngoài bộ phận IT của công ty đã dẫn đến tiết kiệm chi phí đáng kể trong ngắn hạn."
+  },
+  {
+   "vocabulary": "Dissertation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdɪsəˈteɪʃn/",
+   "viWord": "Luận văn",
+   "sentenceSample": "Her dissertation on cognitive biases in financial decision-making was praised by the examining committee.",
+   "viSentenceSample": "Luận văn của cô về sai lệch nhận thức trong việc ra quyết định tài chính được hội đồng chấm thi khen ngợi."
+  },
+  {
+   "vocabulary": "Mentorship",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmentərʃɪp/",
+   "viWord": "Mối quan hệ cố vấn",
+   "sentenceSample": "The graduate credited her mentorship with a senior partner as the main reason for her rapid career progression.",
+   "viSentenceSample": "Người tốt nghiệp ghi nhận mối quan hệ cố vấn với một đối tác cấp cao là lý do chính cho sự thăng tiến sự nghiệp nhanh chóng của cô."
+  },
+  {
+   "vocabulary": "Vocational training",
+   "typeOfWord": "n",
+   "transcribed": "/vəʊˈkeɪʃənl ˈtreɪnɪŋ/",
+   "viWord": "Đào tạo nghề",
+   "sentenceSample": "Vocational training programmes were expanded to address the skills gap in the construction and manufacturing sectors.",
+   "viSentenceSample": "Các chương trình đào tạo nghề được mở rộng để giải quyết khoảng cách kỹ năng trong ngành xây dựng và sản xuất."
+  },
+  {
+   "vocabulary": "Headhunting",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhedhʌntɪŋ/",
+   "viWord": "Săn đầu người",
+   "sentenceSample": "She was approached through headhunting by a rival firm offering nearly double her current salary.",
+   "viSentenceSample": "Cô ấy được tiếp cận thông qua hoạt động săn đầu người bởi một công ty đối thủ đưa ra mức lương gần gấp đôi mức hiện tại."
+  },
+  {
+   "vocabulary": "Benchmarking",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbentʃmɑːrkɪŋ/",
+   "viWord": "So sánh chuẩn mực",
+   "sentenceSample": "The HR department used benchmarking against industry leaders to redesign the company's compensation structure.",
+   "viSentenceSample": "Bộ phận nhân sự đã sử dụng phương pháp so sánh chuẩn mực với các công ty dẫn đầu ngành để thiết kế lại cơ cấu đãi ngộ của công ty."
+  },
+  {
+   "vocabulary": "Plagiarism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpleɪdʒərɪzəm/",
+   "viWord": "Đạo văn",
+   "sentenceSample": "The student was expelled after software detected widespread plagiarism throughout their submitted thesis.",
+   "viSentenceSample": "Sinh viên bị đuổi học sau khi phần mềm phát hiện tình trạng đạo văn lan rộng trong toàn bộ luận văn đã nộp."
+  },
+  {
+   "vocabulary": "Whistleblowing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɪslbləʊɪŋ/",
+   "viWord": "Tố cáo nội bộ",
+   "sentenceSample": "Whistleblowing protections were strengthened after several employees faced retaliation for reporting financial misconduct.",
+   "viSentenceSample": "Các biện pháp bảo vệ người tố cáo nội bộ đã được tăng cường sau khi một số nhân viên phải đối mặt với hành động trả thù vì đã tố giác hành vi tài chính sai trái."
+  },
+  {
+   "vocabulary": "Peer review",
+   "typeOfWord": "n",
+   "transcribed": "/pɪər rɪˈvjuː/",
+   "viWord": "Phản biện đồng nghiệp",
+   "sentenceSample": "The research paper underwent a rigorous peer review process before being accepted for publication in the journal.",
+   "viSentenceSample": "Bài báo nghiên cứu đã trải qua quá trình phản biện đồng nghiệp nghiêm ngặt trước khi được chấp nhận đăng trên tạp chí."
+  },
+  {
+   "vocabulary": "Glass ceiling",
+   "typeOfWord": "n",
+   "transcribed": "/ɡlɑːs ˈsiːlɪŋ/",
+   "viWord": "Rào cản vô hình thăng tiến",
+   "sentenceSample": "Despite her qualifications and results, she felt she had hit the glass ceiling when a less experienced male colleague was promoted.",
+   "viSentenceSample": "Dù có bằng cấp và thành tích tốt, cô cảm thấy mình đã chạm phải rào cản vô hình thăng tiến khi một đồng nghiệp nam ít kinh nghiệm hơn được thăng chức."
+  },
+  {
+   "vocabulary": "Probationary period",
+   "typeOfWord": "n",
+   "transcribed": "/prəˈbeɪʃəneri ˈpɪəriəd/",
+   "viWord": "Thời gian thử việc",
+   "sentenceSample": "All new hires undergo a three-month probationary period before their employment is confirmed.",
+   "viSentenceSample": "Tất cả nhân viên mới đều trải qua thời gian thử việc ba tháng trước khi hợp đồng lao động được xác nhận."
+  },
+  {
+   "vocabulary": "Upskilling",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʌpskɪlɪŋ/",
+   "viWord": "Nâng cao kỹ năng",
+   "sentenceSample": "The company invested heavily in upskilling its workforce to keep pace with rapid advances in automation technology.",
+   "viSentenceSample": "Công ty đã đầu tư mạnh vào việc nâng cao kỹ năng cho lực lượng lao động để theo kịp những tiến bộ nhanh chóng trong công nghệ tự động hóa."
+  },
+  {
+   "vocabulary": "Remuneration",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˌmjuːnəˈreɪʃn/",
+   "viWord": "Thù lao",
+   "sentenceSample": "The board approved a revised remuneration package for senior executives that included bonuses linked to sustainability targets.",
+   "viSentenceSample": "Hội đồng quản trị đã thông qua gói thù lao sửa đổi cho các giám đốc cấp cao bao gồm tiền thưởng gắn với các mục tiêu bền vững."
+  },
+  {
+   "vocabulary": "Competency framework",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒmpɪtənsi ˈfreɪmwɜːrk/",
+   "viWord": "Khung năng lực",
+   "sentenceSample": "The new competency framework defined the skills and behaviours expected at each level of the organisation.",
+   "viSentenceSample": "Khung năng lực mới xác định các kỹ năng và hành vi được kỳ vọng ở từng cấp độ của tổ chức."
+  },
+  {
+   "vocabulary": "Lateral move",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlætərəl muːv/",
+   "viWord": "Di chuyển ngang",
+   "sentenceSample": "He made a deliberate lateral move into the marketing department to broaden his experience before seeking promotion.",
+   "viSentenceSample": "Anh ấy đã thực hiện một sự di chuyển ngang có chủ đích sang bộ phận marketing để mở rộng kinh nghiệm trước khi tìm kiếm sự thăng tiến."
+  },
+  {
+   "vocabulary": "Freelancing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfriːlɑːnsɪŋ/",
+   "viWord": "Làm việc tự do",
+   "sentenceSample": "After a decade in corporate law, she transitioned to freelancing, allowing her to choose her clients and working hours.",
+   "viSentenceSample": "Sau một thập kỷ trong lĩnh vực luật doanh nghiệp, cô chuyển sang làm việc tự do, cho phép cô tự chọn khách hàng và giờ làm việc."
+  },
+  {
+   "vocabulary": "Academic integrity",
+   "typeOfWord": "n",
+   "transcribed": "/ˌækəˈdemɪk ɪnˈteɡrɪti/",
+   "viWord": "Liêm chính học thuật",
+   "sentenceSample": "The university's academic integrity policy was updated to address the growing misuse of AI writing tools by students.",
+   "viSentenceSample": "Chính sách liêm chính học thuật của trường đại học đã được cập nhật để giải quyết tình trạng lạm dụng ngày càng tăng của các công cụ viết AI bởi sinh viên."
+  },
+  {
+   "vocabulary": "Empirical research",
+   "typeOfWord": "n",
+   "transcribed": "/ɪmˈpɪrɪkl rɪˈsɜːrtʃ/",
+   "viWord": "Nghiên cứu thực nghiệm",
+   "sentenceSample": "The policy proposal was grounded in empirical research drawn from longitudinal studies spanning fifteen years.",
+   "viSentenceSample": "Đề xuất chính sách được xây dựng dựa trên nghiên cứu thực nghiệm từ các nghiên cứu dọc trải dài mười lăm năm."
+  },
+  {
+   "vocabulary": "Collective bargaining",
+   "typeOfWord": "n",
+   "transcribed": "/kəˌlektɪv ˈbɑːrɡɪnɪŋ/",
+   "viWord": "Thương lượng tập thể",
+   "sentenceSample": "Collective bargaining between the union and management resulted in a 7% pay rise and improved working conditions.",
+   "viSentenceSample": "Thương lượng tập thể giữa công đoàn và ban quản lý đã dẫn đến mức tăng lương 7% và cải thiện điều kiện làm việc."
+  },
+  {
+   "vocabulary": "Induction programme",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈdʌkʃn ˈprəʊɡræm/",
+   "viWord": "Chương trình định hướng nhân viên mới",
+   "sentenceSample": "The induction programme introduced new staff to the company's culture, systems, and key stakeholders over two weeks.",
+   "viSentenceSample": "Chương trình định hướng nhân viên mới đã giới thiệu cho nhân viên mới về văn hóa, hệ thống và các bên liên quan chính của công ty trong hai tuần."
+  },
+  {
+   "vocabulary": "Postdoctoral research",
+   "typeOfWord": "n",
+   "transcribed": "/ˌpəʊstˈdɒktərəl rɪˈsɜːrtʃ/",
+   "viWord": "Nghiên cứu sau tiến sĩ",
+   "sentenceSample": "He undertook two years of postdoctoral research at MIT before being offered a permanent academic position.",
+   "viSentenceSample": "Anh ấy đã thực hiện hai năm nghiên cứu sau tiến sĩ tại MIT trước khi được đề nghị một vị trí học thuật lâu dài."
+  },
+  {
+   "vocabulary": "Workforce diversity",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɜːrkfɔːrs daɪˈvɜːrsɪti/",
+   "viWord": "Sự đa dạng lực lượng lao động",
+   "sentenceSample": "Studies consistently show that workforce diversity leads to more innovative problem-solving and stronger business outcomes.",
+   "viSentenceSample": "Các nghiên cứu liên tục chỉ ra rằng sự đa dạng lực lượng lao động dẫn đến giải quyết vấn đề sáng tạo hơn và kết quả kinh doanh tốt hơn."
+  },
+  {
+   "vocabulary": "Performance appraisal",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈfɔːrməns əˈpreɪzl/",
+   "viWord": "Đánh giá hiệu suất công việc",
+   "sentenceSample": "Annual performance appraisals were replaced with quarterly check-ins to provide more timely feedback to employees.",
+   "viSentenceSample": "Đánh giá hiệu suất công việc hàng năm đã được thay thế bằng các buổi kiểm tra hàng quý để cung cấp phản hồi kịp thời hơn cho nhân viên."
+  },
+  {
+   "vocabulary": "Flexi-time",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfleksi taɪm/",
+   "viWord": "Giờ làm việc linh hoạt",
+   "sentenceSample": "The introduction of flexi-time allowed employees to better balance their professional responsibilities with family commitments.",
+   "viSentenceSample": "Việc áp dụng giờ làm việc linh hoạt giúp nhân viên cân bằng tốt hơn giữa trách nhiệm nghề nghiệp và cam kết gia đình."
+  },
+  {
+   "vocabulary": "Consultancy",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈsʌltənsi/",
+   "viWord": "Dịch vụ tư vấn chuyên nghiệp",
+   "sentenceSample": "After retiring from the civil service, he set up a consultancy advising government bodies on procurement strategy.",
+   "viSentenceSample": "Sau khi nghỉ hưu khỏi công chức, ông thành lập một dịch vụ tư vấn chuyên nghiệp để tư vấn cho các cơ quan chính phủ về chiến lược mua sắm."
+  },
+  {
+   "vocabulary": "Labour turnover",
+   "typeOfWord": "n",
+   "transcribed": "/ˈleɪbər ˈtɜːrnəʊvər/",
+   "viWord": "Tỷ lệ nghỉ việc",
+   "sentenceSample": "High labour turnover in the hospitality sector raised concerns about the long-term sustainability of its staffing model.",
+   "viSentenceSample": "Tỷ lệ nghỉ việc cao trong ngành khách sạn làm dấy lên lo ngại về tính bền vững lâu dài của mô hình nhân sự."
+  },
+  {
+   "vocabulary": "Cognitive load",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒɡnɪtɪv ləʊd/",
+   "viWord": "Tải nhận thức",
+   "sentenceSample": "Good instructional design reduces cognitive load by breaking complex concepts into smaller, sequential steps.",
+   "viSentenceSample": "Thiết kế giảng dạy tốt giúp giảm tải nhận thức bằng cách chia nhỏ các khái niệm phức tạp thành các bước tuần tự nhỏ hơn."
+  },
+  {
+   "vocabulary": "Constructive dismissal",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈstrʌktɪv dɪˈsmɪsl/",
+   "viWord": "Sa thải gián tiếp",
+   "sentenceSample": "She brought a claim for constructive dismissal after her employer changed her working conditions without consultation.",
+   "viSentenceSample": "Cô đã khởi kiện về tội sa thải gián tiếp sau khi người sử dụng lao động thay đổi điều kiện làm việc của cô mà không tham khảo ý kiến."
+  },
+  {
+   "vocabulary": "Transferable skills",
+   "typeOfWord": "n",
+   "transcribed": "/trænsˈfɜːrəbl skɪlz/",
+   "viWord": "Kỹ năng có thể chuyển đổi",
+   "sentenceSample": "Employers increasingly value transferable skills such as communication, adaptability, and analytical thinking.",
+   "viSentenceSample": "Nhà tuyển dụng ngày càng coi trọng các kỹ năng có thể chuyển đổi như giao tiếp, thích nghi và tư duy phân tích."
+  },
+  {
+   "vocabulary": "Matriculation",
+   "typeOfWord": "n",
+   "transcribed": "/məˌtrɪkjuˈleɪʃn/",
+   "viWord": "Thủ tục nhập học đại học",
+   "sentenceSample": "Matriculation requirements for the medical programme included minimum grade thresholds in chemistry and biology.",
+   "viSentenceSample": "Yêu cầu ghi danh chính thức vào chương trình y khoa bao gồm các ngưỡng điểm tối thiểu về hóa học và sinh học."
+  },
+  {
+   "vocabulary": "Attrition rate",
+   "typeOfWord": "n",
+   "transcribed": "/əˈtrɪʃn reɪt/",
+   "viWord": "Tỷ lệ hao mòn nhân lực",
+   "sentenceSample": "The high attrition rate among first-year students prompted the faculty to revise its academic support services.",
+   "viSentenceSample": "Tỷ lệ hao mòn nhân lực cao trong số sinh viên năm nhất đã thúc đẩy khoa sửa đổi các dịch vụ hỗ trợ học thuật."
+  },
+  {
+   "vocabulary": "White-collar",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈwaɪt ˈkɒlər/",
+   "viWord": "Lao động văn phòng",
+   "sentenceSample": "Automation is increasingly threatening white-collar professions that were previously considered immune to technological disruption.",
+   "viSentenceSample": "Tự động hóa ngày càng đe dọa các nghề lao động văn phòng mà trước đây được coi là miễn nhiễm với sự gián đoạn công nghệ."
+  },
+  {
+   "vocabulary": "Succession planning",
+   "typeOfWord": "n",
+   "transcribed": "/səkˈseʃn ˈplænɪŋ/",
+   "viWord": "Kế hoạch kế thừa nhân sự",
+   "sentenceSample": "Robust succession planning ensured the company maintained operational continuity when the CEO unexpectedly resigned.",
+   "viSentenceSample": "Kế hoạch kế thừa nhân sự vững chắc đảm bảo công ty duy trì hoạt động liên tục khi CEO đột ngột từ chức."
+  },
+  {
+   "vocabulary": "Scholarly article",
+   "typeOfWord": "n",
+   "transcribed": "/ˈskɒlərli ˈɑːrtɪkl/",
+   "viWord": "Bài báo học thuật",
+   "sentenceSample": "Students were required to cite at least ten scholarly articles from peer-reviewed journals in their dissertations.",
+   "viSentenceSample": "Sinh viên được yêu cầu trích dẫn ít nhất mười bài báo học thuật từ các tạp chí có phản biện ngang hàng trong luận văn của họ."
+  },
+  {
+   "vocabulary": "Equity stake",
+   "typeOfWord": "n",
+   "transcribed": "/ˈekwɪti steɪk/",
+   "viWord": "Cổ phần sở hữu",
+   "sentenceSample": "Senior employees were offered an equity stake in the company as part of a long-term retention strategy.",
+   "viSentenceSample": "Nhân viên cấp cao được đề nghị cổ phần sở hữu trong công ty như một phần của chiến lược giữ chân nhân tài dài hạn."
+  },
+  {
+   "vocabulary": "Occupational hazard",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɒkjuˈpeɪʃənl ˈhæzərd/",
+   "viWord": "Nguy cơ nghề nghiệp",
+   "sentenceSample": "Prolonged screen exposure is increasingly recognised as an occupational hazard for office-based workers.",
+   "viSentenceSample": "Tiếp xúc màn hình kéo dài ngày càng được công nhận là một nguy cơ nghề nghiệp đối với những người làm việc tại văn phòng."
+  },
+  {
+   "vocabulary": "Lifelong learning",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlaɪflɒŋ ˈlɜːrnɪŋ/",
+   "viWord": "Học tập suốt đời",
+   "sentenceSample": "Rapid technological change has made lifelong learning not merely desirable but essential for remaining professionally competitive.",
+   "viSentenceSample": "Sự thay đổi công nghệ nhanh chóng đã khiến học tập suốt đời không chỉ là điều mong muốn mà còn là điều thiết yếu để duy trì khả năng cạnh tranh nghề nghiệp."
+  },
+  {
+   "vocabulary": "Debrief",
+   "typeOfWord": "v",
+   "transcribed": "/ˌdiːˈbriːf/",
+   "viWord": "Rút kinh nghiệm sau sự kiện",
+   "sentenceSample": "The project team gathered to debrief after the product launch, identifying what had gone well and what needed improving.",
+   "viSentenceSample": "Nhóm dự án tập hợp để rút kinh nghiệm sau buổi ra mắt sản phẩm, xác định những gì diễn ra tốt và những gì cần cải thiện."
+  },
+  {
+   "vocabulary": "Knowledge transfer",
+   "typeOfWord": "n",
+   "transcribed": "/ˈnɒlɪdʒ ˈtrænsfɜːr/",
+   "viWord": "Chuyển giao kiến thức",
+   "sentenceSample": "Effective knowledge transfer from retiring specialists to younger colleagues was identified as a critical organisational priority.",
+   "viSentenceSample": "Chuyển giao kiến thức hiệu quả từ các chuyên gia sắp nghỉ hưu sang các đồng nghiệp trẻ hơn được xác định là ưu tiên quan trọng của tổ chức."
+  },
+  {
+   "vocabulary": "Paradigm shift",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpærədaɪm ʃɪft/",
+   "viWord": "Sự thay đổi mô thức",
+   "sentenceSample": "The widespread adoption of remote work represented a paradigm shift in how organisations think about productivity.",
+   "viSentenceSample": "Việc áp dụng rộng rãi làm việc từ xa đã đại diện cho sự thay đổi mô thức trong cách các tổ chức nghĩ về năng suất."
+  },
+  {
+   "vocabulary": "Soft skills",
+   "typeOfWord": "n",
+   "transcribed": "/sɒft skɪlz/",
+   "viWord": "Kỹ năng mềm",
+   "sentenceSample": "Recruiters increasingly emphasise soft skills such as empathy, resilience, and collaboration alongside technical qualifications.",
+   "viSentenceSample": "Nhà tuyển dụng ngày càng nhấn mạnh kỹ năng mềm như sự đồng cảm, khả năng phục hồi và hợp tác bên cạnh các bằng cấp kỹ thuật."
+  },
+  {
+   "vocabulary": "Hard skills",
+   "typeOfWord": "n",
+   "transcribed": "/hɑːrd skɪlz/",
+   "viWord": "Kỹ năng cứng",
+   "sentenceSample": "Data analysis, coding, and financial modelling are hard skills that remain in high demand across multiple industries.",
+   "viSentenceSample": "Phân tích dữ liệu, lập trình và mô hình tài chính là những kỹ năng cứng vẫn được cầu cao trong nhiều ngành công nghiệp."
+  },
+  {
+   "vocabulary": "Pedagogy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpedəɡɒdʒi/",
+   "viWord": "Phương pháp sư phạm",
+   "sentenceSample": "The faculty adopted a student-centred pedagogy that emphasised enquiry-based learning over passive instruction.",
+   "viSentenceSample": "Khoa đã áp dụng phương pháp sư phạm lấy học sinh làm trung tâm, nhấn mạnh vào học tập qua khám phá thay vì giảng dạy thụ động."
+  },
+  {
+   "vocabulary": "Grievance procedure",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡriːvəns prəˈsiːdʒər/",
+   "viWord": "Quy trình khiếu nại nội bộ",
+   "sentenceSample": "The employee followed the formal grievance procedure after her complaints about workplace harassment were ignored.",
+   "viSentenceSample": "Nhân viên đã thực hiện quy trình khiếu nại nội bộ chính thức sau khi các khiếu nại về quấy rối nơi làm việc của cô bị phớt lờ."
+  },
+  {
+   "vocabulary": "Blended learning",
+   "typeOfWord": "n",
+   "transcribed": "/ˈblendɪd ˈlɜːrnɪŋ/",
+   "viWord": "Học tập kết hợp",
+   "sentenceSample": "The university's shift to blended learning allowed students to access recorded lectures at their own pace outside class hours.",
+   "viSentenceSample": "Sự chuyển đổi của trường đại học sang học tập kết hợp cho phép sinh viên truy cập các bài giảng được ghi lại theo tốc độ của riêng họ ngoài giờ học."
+  },
+  {
+   "vocabulary": "Organisational culture",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɔːɡənaɪˈzeɪʃənl ˈkʌltʃər/",
+   "viWord": "Văn hóa tổ chức",
+   "sentenceSample": "A toxic organisational culture was cited as the primary reason for the mass departure of senior talent.",
+   "viSentenceSample": "Văn hóa tổ chức độc hại được nêu là lý do chính cho sự ra đi hàng loạt của nhân tài cấp cao."
+  },
+  {
+   "vocabulary": "Critical thinking",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkrɪtɪkl ˈθɪŋkɪŋ/",
+   "viWord": "Tư duy phản biện",
+   "sentenceSample": "Critical thinking is consistently ranked as one of the most sought-after graduate attributes by employers worldwide.",
+   "viSentenceSample": "Tư duy phản biện liên tục được xếp hạng là một trong những thuộc tính sinh viên tốt nghiệp được tìm kiếm nhiều nhất bởi nhà tuyển dụng trên toàn thế giới."
+  },
+  {
+   "vocabulary": "Outsider perspective",
+   "typeOfWord": "n",
+   "transcribed": "/ˌaʊtˈsaɪdər pəˈspektɪv/",
+   "viWord": "Góc nhìn từ bên ngoài",
+   "sentenceSample": "Bringing in an external consultant provided an outsider perspective that internal teams had been unable to offer.",
+   "viSentenceSample": "Mời một chuyên gia tư vấn bên ngoài đã cung cấp góc nhìn từ bên ngoài mà các nhóm nội bộ không thể đưa ra được."
+  },
+  {
+   "vocabulary": "Maternity leave",
+   "typeOfWord": "n",
+   "transcribed": "/məˈtɜːrnɪti liːv/",
+   "viWord": "Nghỉ thai sản",
+   "sentenceSample": "She returned to a senior role after twelve months of maternity leave, having negotiated a flexible working arrangement.",
+   "viSentenceSample": "Cô trở lại vị trí cấp cao sau mười hai tháng nghỉ thai sản, sau khi đã thương lượng được thỏa thuận làm việc linh hoạt."
+  },
+  {
+   "vocabulary": "Scope creep",
+   "typeOfWord": "n",
+   "transcribed": "/skəʊp kriːp/",
+   "viWord": "Mở rộng phạm vi ngoài kế hoạch",
+   "sentenceSample": "Scope creep added three months to the project timeline and significantly exceeded the original budget.",
+   "viSentenceSample": "Việc mở rộng phạm vi ngoài kế hoạch đã thêm ba tháng vào tiến độ dự án và vượt quá ngân sách ban đầu đáng kể."
+  },
+  {
+   "vocabulary": "Secondment",
+   "typeOfWord": "n",
+   "transcribed": "/sɪˈkɒndmənt/",
+   "viWord": "Biệt phái tạm thời",
+   "sentenceSample": "She accepted a six-month secondment to the Brussels office to broaden her international experience.",
+   "viSentenceSample": "Cô chấp nhận biệt phái tạm thời sáu tháng đến văn phòng Brussels để mở rộng kinh nghiệm quốc tế."
+  },
+  {
+   "vocabulary": "Intellectual property",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntəˈlektʃuəl ˈprɒpəti/",
+   "viWord": "Sở hữu trí tuệ",
+   "sentenceSample": "The employment contract contained a clause assigning all intellectual property created during working hours to the employer.",
+   "viSentenceSample": "Hợp đồng lao động có điều khoản chuyển nhượng toàn bộ sở hữu trí tuệ được tạo ra trong giờ làm việc cho người sử dụng lao động."
+  },
+  {
+   "vocabulary": "Overqualified",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌəʊvəˈkwɒlɪfaɪd/",
+   "viWord": "Có bằng cấp vượt quá yêu cầu công việc",
+   "sentenceSample": "Several candidates were rejected for being overqualified, as the employer feared they would quickly seek more senior positions.",
+   "viSentenceSample": "Một số ứng viên bị từ chối vì có bằng cấp vượt quá yêu cầu công việc, do nhà tuyển dụng lo ngại họ sẽ nhanh chóng tìm kiếm vị trí cấp cao hơn."
+  },
+  {
+   "vocabulary": "Constructive feedback",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈstrʌktɪv ˈfiːdbæk/",
+   "viWord": "Phản hồi mang tính xây dựng",
+   "sentenceSample": "The tutor provided constructive feedback that highlighted both the strengths and areas for improvement in the essay.",
+   "viSentenceSample": "Gia sư đã cung cấp phản hồi mang tính xây dựng nêu bật cả điểm mạnh và những lĩnh vực cần cải thiện trong bài luận."
+  },
+  {
+   "vocabulary": "Pay equity",
+   "typeOfWord": "n",
+   "transcribed": "/peɪ ˈekwɪti/",
+   "viWord": "Công bằng tiền lương",
+   "sentenceSample": "The government's pay equity legislation required organisations to publish annual gender pay gap reports.",
+   "viSentenceSample": "Luật công bằng tiền lương của chính phủ yêu cầu các tổ chức công bố báo cáo khoảng cách lương theo giới tính hàng năm."
+  },
+  {
+   "vocabulary": "Corporate ladder",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɔːrpərət ˈlædər/",
+   "viWord": "Nấc thang sự nghiệp doanh nghiệp",
+   "sentenceSample": "He was determined to climb the corporate ladder quickly and accepted every challenging assignment offered to him.",
+   "viSentenceSample": "Anh quyết tâm leo lên nấc thang sự nghiệp doanh nghiệp nhanh chóng và chấp nhận mọi nhiệm vụ thử thách được giao."
+  },
+  {
+   "vocabulary": "Interdisciplinary",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪntərˈdɪsɪplɪneri/",
+   "viWord": "Liên ngành",
+   "sentenceSample": "The interdisciplinary nature of the programme attracted students from backgrounds ranging from engineering to social sciences.",
+   "viSentenceSample": "Tính liên ngành của chương trình đã thu hút sinh viên đến từ các nền tảng khác nhau từ kỹ thuật đến khoa học xã hội."
+  },
+  {
+   "vocabulary": "Qualitative research",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkwɒlɪtətɪv rɪˈsɜːrtʃ/",
+   "viWord": "Nghiên cứu định tính",
+   "sentenceSample": "Qualitative research methods such as in-depth interviews revealed nuances that survey data alone could not capture.",
+   "viSentenceSample": "Các phương pháp nghiên cứu định tính như phỏng vấn chuyên sâu đã tiết lộ những sắc thái mà dữ liệu khảo sát đơn thuần không thể nắm bắt được."
+  },
+  {
+   "vocabulary": "Quantitative research",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkwɒntɪtətɪv rɪˈsɜːrtʃ/",
+   "viWord": "Nghiên cứu định lượng",
+   "sentenceSample": "Quantitative research involving over five thousand participants provided statistically significant evidence for the hypothesis.",
+   "viSentenceSample": "Nghiên cứu định lượng với hơn năm nghìn người tham gia đã cung cấp bằng chứng có ý nghĩa thống kê cho giả thuyết."
+  },
+  {
+   "vocabulary": "Non-disclosure agreement",
+   "typeOfWord": "n",
+   "transcribed": "/nɒn dɪsˈkləʊʒər əˈɡriːmənt/",
+   "viWord": "Thỏa thuận bảo mật",
+   "sentenceSample": "All consultants were required to sign a non-disclosure agreement before gaining access to proprietary company data.",
+   "viSentenceSample": "Tất cả các chuyên gia tư vấn phải ký thỏa thuận bảo mật trước khi được tiếp cận dữ liệu độc quyền của công ty."
+  },
+  {
+   "vocabulary": "Hypothesis",
+   "typeOfWord": "n",
+   "transcribed": "/haɪˈpɒθɪsɪs/",
+   "viWord": "Giả thuyết nghiên cứu",
+   "sentenceSample": "The researchers formulated a hypothesis that sleep deprivation significantly impairs short-term memory consolidation.",
+   "viSentenceSample": "Các nhà nghiên cứu đã hình thành một giả thuyết nghiên cứu rằng thiếu ngủ làm suy giảm đáng kể quá trình củng cố trí nhớ ngắn hạn."
+  },
+  {
+   "vocabulary": "Toxic positivity",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtɒksɪk ˌpɒzɪˈtɪvɪti/",
+   "viWord": "Tích cực độc hại",
+   "sentenceSample": "Managers were trained to recognise toxic positivity and instead create space for employees to voice genuine concerns.",
+   "viSentenceSample": "Các nhà quản lý được đào tạo để nhận ra tính tích cực độc hại và thay vào đó tạo không gian để nhân viên bày tỏ những lo ngại thực sự."
+  },
+  {
+   "vocabulary": "Implicit bias",
+   "typeOfWord": "n",
+   "transcribed": "/ɪmˈplɪsɪt ˈbaɪəs/",
+   "viWord": "Định kiến tiềm ẩn",
+   "sentenceSample": "Implicit bias training helped hiring managers become aware of unconscious assumptions affecting their recruitment decisions.",
+   "viSentenceSample": "Đào tạo về định kiến tiềm ẩn đã giúp các nhà quản lý tuyển dụng nhận thức được những giả định vô thức ảnh hưởng đến quyết định tuyển dụng của họ."
+  },
+  {
+   "vocabulary": "Annotated bibliography",
+   "typeOfWord": "n",
+   "transcribed": "/ˈænəteɪtɪd bɪbliˈɒɡrəfi/",
+   "viWord": "Danh mục tài liệu có chú thích",
+   "sentenceSample": "The assignment required students to submit an annotated bibliography evaluating the relevance of each source.",
+   "viSentenceSample": "Bài tập yêu cầu sinh viên nộp danh mục tài liệu có chú thích đánh giá mức độ liên quan của từng nguồn."
+  },
+  {
+   "vocabulary": "Turnaround time",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtɜːrnaraʊnd taɪm/",
+   "viWord": "Thời gian xử lý hoàn thành",
+   "sentenceSample": "The department's turnaround time for processing applications was reduced from six weeks to ten days after restructuring.",
+   "viSentenceSample": "Thời gian xử lý hoàn thành đơn xin việc của phòng ban đã được rút ngắn từ sáu tuần xuống còn mười ngày sau khi tái cơ cấu."
+  },
+  {
+   "vocabulary": "Stakeholder",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsteɪkhəʊldər/",
+   "viWord": "Bên liên quan",
+   "sentenceSample": "All key stakeholders were consulted during the policy review to ensure the final document reflected diverse perspectives.",
+   "viSentenceSample": "Tất cả các bên liên quan chính được tham khảo trong quá trình xem xét chính sách để đảm bảo tài liệu cuối cùng phản ánh các quan điểm đa dạng."
+  },
+  {
+   "vocabulary": "Delegation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdelɪˈɡeɪʃn/",
+   "viWord": "Sự ủy quyền",
+   "sentenceSample": "Effective delegation freed the manager to focus on strategic priorities rather than routine operational tasks.",
+   "viSentenceSample": "Sự ủy quyền hiệu quả giúp người quản lý tập trung vào các ưu tiên chiến lược thay vì các nhiệm vụ vận hành thường ngày."
+  },
+  {
+   "vocabulary": "Reskilling",
+   "typeOfWord": "n",
+   "transcribed": "/ˈriːskɪlɪŋ/",
+   "viWord": "Đào tạo lại kỹ năng mới",
+   "sentenceSample": "Government-funded reskilling programmes targeted workers displaced by automation in the manufacturing sector.",
+   "viSentenceSample": "Các chương trình đào tạo lại kỹ năng mới do chính phủ tài trợ nhắm vào những công nhân bị thay thế bởi tự động hóa trong ngành sản xuất."
+  },
+  {
+   "vocabulary": "Ethical dilemma",
+   "typeOfWord": "n",
+   "transcribed": "/ˈeθɪkl dɪˈlemə/",
+   "viWord": "Tình huống lưỡng nan đạo đức",
+   "sentenceSample": "The case study presented students with an ethical dilemma involving conflicts between corporate profit and environmental responsibility.",
+   "viSentenceSample": "Nghiên cứu tình huống đã đặt sinh viên vào một tình huống lưỡng nan đạo đức liên quan đến xung đột giữa lợi nhuận doanh nghiệp và trách nhiệm môi trường."
+  },
+  {
+   "vocabulary": "Industry placement",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪndəstri ˈpleɪsmənt/",
+   "viWord": "Thực tập doanh nghiệp theo chương trình học",
+   "sentenceSample": "The engineering degree included a compulsory twelve-month industry placement designed to integrate theory with professional practice.",
+   "viSentenceSample": "Bằng kỹ thuật bao gồm một kỳ thực tập doanh nghiệp bắt buộc mười hai tháng được thiết kế để tích hợp lý thuyết với thực hành nghề nghiệp."
+  },
+  {
+   "vocabulary": "Meritocracy",
+   "typeOfWord": "n",
+   "transcribed": "/ˌmerɪˈtɒkrəsi/",
+   "viWord": "Chế độ trọng dụng nhân tài",
+   "sentenceSample": "Critics argued that the firm's supposed meritocracy masked deep-seated biases that disadvantaged women and minorities.",
+   "viSentenceSample": "Các nhà phê bình cho rằng chế độ trọng dụng nhân tài được cho là của công ty che giấu những thành kiến sâu xa gây bất lợi cho phụ nữ và các nhóm thiểu số."
+  },
+  {
+   "vocabulary": "Key performance indicator",
+   "typeOfWord": "n",
+   "transcribed": "/kiː pəˈfɔːrməns ˈɪndɪkeɪtər/",
+   "viWord": "Chỉ số hiệu suất chính",
+   "sentenceSample": "Each team leader was assigned specific key performance indicators against which their quarterly progress would be measured.",
+   "viSentenceSample": "Mỗi trưởng nhóm được giao các chỉ số hiệu suất chính cụ thể để đo lường tiến độ hàng quý của họ."
+  },
+  {
+   "vocabulary": "Imposter syndrome",
+   "typeOfWord": "n",
+   "transcribed": "/ɪmˈpɒstər ˈsɪndrəʊm/",
+   "viWord": "Hội chứng kẻ mạo danh",
+   "sentenceSample": "Many high-achieving professionals experience imposter syndrome, secretly fearing that their success is undeserved.",
+   "viSentenceSample": "Nhiều chuyên gia thành đạt cao trải qua hội chứng kẻ mạo danh, thầm lo sợ rằng thành công của họ là không xứng đáng."
+  },
+  {
+   "vocabulary": "Academic rigour",
+   "typeOfWord": "n",
+   "transcribed": "/ˌækəˈdemɪk ˈrɪɡər/",
+   "viWord": "Tính nghiêm túc học thuật",
+   "sentenceSample": "The journal rejected the paper due to a lack of academic rigour in the data collection and analysis methods.",
+   "viSentenceSample": "Tạp chí từ chối bài báo do thiếu tính nghiêm túc học thuật trong các phương pháp thu thập và phân tích dữ liệu."
+  },
+  {
+   "vocabulary": "Brain drain",
+   "typeOfWord": "n",
+   "transcribed": "/breɪn dreɪn/",
+   "viWord": "Chảy máu chất xám",
+   "sentenceSample": "The country's inability to retain its graduates contributed to a severe brain drain that hampered economic development.",
+   "viSentenceSample": "Sự không có khả năng giữ lại sinh viên tốt nghiệp của đất nước đã góp phần vào tình trạng chảy máu chất xám nghiêm trọng cản trở phát triển kinh tế."
+  },
+  {
+   "vocabulary": "Contractual obligation",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈtræktʃuəl ˌɒblɪˈɡeɪʃn/",
+   "viWord": "Nghĩa vụ hợp đồng",
+   "sentenceSample": "Failing to meet the project deadline would constitute a breach of contractual obligation and expose the firm to penalties.",
+   "viSentenceSample": "Không đáp ứng thời hạn dự án sẽ cấu thành vi phạm nghĩa vụ hợp đồng và khiến công ty phải chịu các hình phạt."
+  },
+  {
+   "vocabulary": "Multitasking",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmʌltiˌtɑːskɪŋ/",
+   "viWord": "Đa nhiệm",
+   "sentenceSample": "Research suggests that multitasking reduces overall productivity and increases the likelihood of errors in complex tasks.",
+   "viSentenceSample": "Nghiên cứu cho thấy rằng đa nhiệm làm giảm năng suất tổng thể và tăng khả năng xảy ra lỗi trong các nhiệm vụ phức tạp."
+  },
+  {
+   "vocabulary": "Thought leadership",
+   "typeOfWord": "n",
+   "transcribed": "/θɔːt ˈliːdərʃɪp/",
+   "viWord": "Lãnh đạo tư tưởng",
+   "sentenceSample": "Publishing original research and speaking at conferences helped her establish thought leadership in the field of AI ethics.",
+   "viSentenceSample": "Xuất bản nghiên cứu gốc và phát biểu tại các hội nghị đã giúp cô xây dựng lãnh đạo tư tưởng trong lĩnh vực đạo đức AI."
+  },
+  {
+   "vocabulary": "Employability",
+   "typeOfWord": "n",
+   "transcribed": "/ɪmˌplɔɪəˈbɪlɪti/",
+   "viWord": "Khả năng có việc làm",
+   "sentenceSample": "Universities are under growing pressure to demonstrate how their programmes enhance graduates' employability.",
+   "viSentenceSample": "Các trường đại học đang chịu áp lực ngày càng tăng để chứng minh cách các chương trình của họ nâng cao khả năng có việc làm của sinh viên tốt nghiệp."
+  },
+  {
+   "vocabulary": "Cross-functional team",
+   "typeOfWord": "n",
+   "transcribed": "/krɒs ˈfʌŋkʃənl tiːm/",
+   "viWord": "Nhóm liên chức năng",
+   "sentenceSample": "A cross-functional team comprising engineers, marketers, and financial analysts was assembled to develop the new product.",
+   "viSentenceSample": "Một nhóm liên chức năng gồm các kỹ sư, nhà tiếp thị và chuyên viên phân tích tài chính được tập hợp để phát triển sản phẩm mới."
+  },
+  {
+   "vocabulary": "Equity in education",
+   "typeOfWord": "n",
+   "transcribed": "/ˈekwɪti ɪn ˌedʒuˈkeɪʃn/",
+   "viWord": "Công bằng trong giáo dục",
+   "sentenceSample": "Achieving equity in education requires addressing systemic barriers that prevent disadvantaged students from reaching their potential.",
+   "viSentenceSample": "Đạt được công bằng trong giáo dục đòi hỏi phải giải quyết các rào cản hệ thống ngăn cản học sinh khó khăn phát huy hết tiềm năng của họ."
+  },
+  {
+   "vocabulary": "Remote onboarding",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈməʊt ˈɒnbɔːrdɪŋ/",
+   "viWord": "Định hướng nhân viên mới từ xa",
+   "sentenceSample": "Effective remote onboarding proved challenging as new employees struggled to build relationships without face-to-face interaction.",
+   "viSentenceSample": "Định hướng nhân viên mới từ xa hiệu quả đã trở nên thách thức khi nhân viên mới gặp khó khăn trong việc xây dựng mối quan hệ mà không có tương tác trực tiếp."
+  },
+  {
+   "vocabulary": "Collaborative learning",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈlæbərətɪv ˈlɜːrnɪŋ/",
+   "viWord": "Học tập hợp tác",
+   "sentenceSample": "Collaborative learning environments encourage students to construct knowledge together rather than passively absorbing information.",
+   "viSentenceSample": "Môi trường học tập hợp tác khuyến khích sinh viên cùng nhau xây dựng kiến thức thay vì thụ động tiếp thu thông tin."
+  },
+  {
+   "vocabulary": "Talent retention",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtælənt rɪˈtenʃn/",
+   "viWord": "Giữ chân nhân tài",
+   "sentenceSample": "Talent retention strategies included flexible working, enhanced benefits, and clear pathways for career development.",
+   "viSentenceSample": "Các chiến lược giữ chân nhân tài bao gồm làm việc linh hoạt, phúc lợi nâng cao và lộ trình rõ ràng cho sự phát triển nghề nghiệp."
+  },
+  {
+   "vocabulary": "Institutional knowledge",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪnstɪˈtjuːʃənl ˈnɒlɪdʒ/",
+   "viWord": "Kiến thức nội tại tổ chức",
+   "sentenceSample": "Long-serving employees carry institutional knowledge that is difficult to document and near-impossible to replace quickly.",
+   "viSentenceSample": "Những nhân viên lâu năm mang theo kiến thức nội tại tổ chức khó có thể ghi chép và gần như không thể thay thế nhanh chóng."
+  }
+ ]
+}

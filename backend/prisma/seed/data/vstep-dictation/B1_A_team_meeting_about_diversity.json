@@ -1,0 +1,268 @@
+{
+  "id": "B1_A_team_meeting_about_diversity",
+  "title": "B1 A Team Meeting About Diversity",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b1/B1_A_team_meeting_about_diversity.mp3"
+  },
+  "duration": 152.22,
+  "total": 32,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.48,
+      "end": 6.24,
+      "en": "As you know, our team has grown a lot in the past year and we feel we need to address the diversity in the team.",
+      "vi": "Như mọi người đã biết, năm vừa qua nhóm mình đã lớn mạnh lên rất nhiều, và chúng tôi thấy cần quan tâm đến vấn đề đa dạng trong nhóm.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 6.56,
+      "end": 9.52,
+      "en": "How do you mean address the diversity?",
+      "vi": "Chị nói \"quan tâm đến vấn đề đa dạng\" là sao?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 10.32,
+      "end": 18.64,
+      "en": "Well, we all know that diversity in teams is a good thing, but it can also be a challenge for some people to respect and value people's differences.",
+      "vi": "À, ai cũng biết sự đa dạng trong nhóm là điều tốt, nhưng với một số người, tôn trọng và trân trọng sự khác biệt của người khác cũng có thể là chuyện không dễ.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 19.12,
+      "end": 21.36,
+      "en": "We've got a really diverse team here.",
+      "vi": "Nhóm mình ở đây thực sự rất đa dạng.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 21.68,
+      "end": 26.25,
+      "en": "People of different nationalities, backgrounds, religions, ages.",
+      "vi": "Có người khác quốc tịch, khác xuất thân, khác tôn giáo, khác tuổi tác.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 26.65,
+      "end": 30.01,
+      "en": "And sometimes I don't feel we make the most of this.",
+      "vi": "Và đôi khi tôi thấy chúng ta chưa tận dụng được hết điều đó.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 30.33,
+      "end": 40.41,
+      "en": "Yes, and even if it isn't specifically challenging, many people are simply unaware of the isolation that some team members may feel because they are different.",
+      "vi": "Đúng vậy, và kể cả khi không hẳn là khó khăn, nhiều người đơn giản là không nhận ra một số thành viên có thể thấy lạc lõng vì họ khác biệt.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 40.97,
+      "end": 42.89,
+      "en": "So what does this mean?",
+      "vi": "Vậy thì sao?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 43.53,
+      "end": 45.05,
+      "en": "What are we going to do?",
+      "vi": "Chúng ta sẽ làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 45.45,
+      "end": 48.17,
+      "en": "Well, we need to create a workplace charter.",
+      "vi": "À, chúng ta cần xây dựng một bộ quy tắc ứng xử nơi làm việc.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 48.57,
+      "end": 54.66,
+      "en": "You know, one that promotes equality, diversity and inclusion.",
+      "vi": "Một bộ quy tắc đề cao sự bình đẳng, đa dạng và hòa nhập ấy.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 55.22,
+      "end": 57.38,
+      "en": "That sounds like a good idea.",
+      "vi": "Nghe có vẻ là ý hay.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 57.62,
+      "end": 62.58,
+      "en": "But will people just see it as something the management team has created?",
+      "vi": "Nhưng liệu mọi người có chỉ coi nó là thứ do ban lãnh đạo đặt ra không?",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 63.06,
+      "end": 65.62,
+      "en": "Maybe they won't even pay attention to it.",
+      "vi": "Có khi họ còn chẳng để ý đến.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 66.02,
+      "end": 66.66,
+      "en": "I know.",
+      "vi": "Tôi biết chứ.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 67.22,
+      "end": 70.5,
+      "en": "That's why we're going to involve everyone in creating it.",
+      "vi": "Vì thế chúng ta sẽ để mọi người cùng tham gia xây dựng.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 71.22,
+      "end": 72.34,
+      "en": "That's a good idea.",
+      "vi": "Ý hay đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 72.66,
+      "end": 79.23,
+      "en": "We could run some workshops and get ideas from the employees about how we can create a more inclusive workplace.",
+      "vi": "Chúng ta có thể tổ chức vài buổi workshop để lấy ý kiến nhân viên về cách tạo ra một môi trường làm việc hòa nhập hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 79.79,
+      "end": 88.19,
+      "en": "Exactly. I was thinking that before that we could run some team building sessions so they can experience the value of diversity for themselves.",
+      "vi": "Đúng vậy. Tôi đang nghĩ trước đó, ta có thể tổ chức vài buổi team building để mọi người tự cảm nhận được giá trị của sự đa dạng.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 88.59,
+      "end": 90.51,
+      "en": "Yes, I like that.",
+      "vi": "Vâng, tôi thích ý đó.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 91.39,
+      "end": 99.55,
+      "en": "Many people see diversity as something negative often because there are different opinions or ways of doing things.",
+      "vi": "Nhiều người coi sự đa dạng là điều tiêu cực, thường là vì có nhiều ý kiến hoặc cách làm khác nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 99.87,
+      "end": 109.27,
+      "en": "Yes, I know, but if there's no diversity, then the risk is that we all work in the same way, think the same and see the world the same.",
+      "vi": "Vâng, tôi biết, nhưng nếu không có sự đa dạng, thì nguy cơ là ai cũng làm việc giống nhau, nghĩ giống nhau và nhìn thế giới giống nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 110.31,
+      "end": 114.15,
+      "en": "This makes it hard to be creative and to innovate.",
+      "vi": "Như vậy thì rất khó sáng tạo và đổi mới.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 114.79,
+      "end": 116.47,
+      "en": "I completely agree, Nina.",
+      "vi": "Tôi hoàn toàn đồng ý, Nina.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 116.71,
+      "end": 119.43,
+      "en": "Ok, so what do you want us to do?",
+      "vi": "Được rồi, vậy chị muốn chúng tôi làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 120.23,
+      "end": 129.4,
+      "en": "Stefano, can you look for a successful trainer who specializes in running workshops and team building sessions on diversity and inclusion?",
+      "vi": "Stefano, anh tìm giúp một chuyên gia đào tạo có tiếng, chuyên tổ chức workshop và team building về đa dạng và hòa nhập được không?",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 129.59,
+      "end": 131.27,
+      "en": "Sure, I'll be happy to.",
+      "vi": "Vâng, tôi rất sẵn lòng.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 131.67,
+      "end": 137.82,
+      "en": "And Brenda, can you find a fun venue somewhere that is quite diverse itself?",
+      "vi": "Còn Brenda, chị tìm giúp một địa điểm thú vị nào đó, mà bản thân nơi đó cũng mang tính đa dạng nhé?",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 138.46,
+      "end": 141.5,
+      "en": "Something that's not the usual Semner style environment?",
+      "vi": "Đừng chọn kiểu phòng hội thảo thông thường.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 142.14,
+      "end": 143.74,
+      "en": "Sure, that'll be fun.",
+      "vi": "Vâng, chắc sẽ vui lắm đây.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 144.22,
+      "end": 150.62,
+      "en": "And I'm going to do some further research into how other organizations are benefiting from their diversity.",
+      "vi": "Còn tôi sẽ tìm hiểu thêm xem các tổ chức khác đang được hưởng lợi từ sự đa dạng như thế nào.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 150.94,
+      "end": 152.7,
+      "en": "I can share this with the whole team.",
+      "vi": "Tôi sẽ chia sẻ lại với cả nhóm.",
+      "canSkip": false
+    }
+  ]
+}

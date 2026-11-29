@@ -1,0 +1,90 @@
+{
+  "id": "exam-05",
+  "title": "Đề thi SGU 05",
+  "duration": 172,
+  "date": "2026-06-27",
+  "sections": [
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your English friend, Daniel.</p> Daniel is doing a school project about how young people use social media in different countries. Read part of his email below.",
+          "content": "<p class='mb-1'>I'm collecting information about teenagers' and young adults' social media habits around the world. I'd like to know more about your experience and opinions.</p><ul><li>Describe your social media habits and how often you use different platforms.</li><li>Explain the benefits of using social media in your daily life.</li><li>Mention any advice for using social media in a safe and responsible way.</li></ul>",
+          "description": "Write an email responding to Daniel. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><p>Đây là dạng Informal Email gửi cho bạn bè. Bạn cần trả lời đầy đủ ba yêu cầu: mô tả thói quen sử dụng mạng xã hội, nêu lợi ích và đưa ra lời khuyên sử dụng an toàn. Bài viết nên dài từ 140–170 từ để đảm bảo phát triển ý đầy đủ mặc dù yêu cầu tối thiểu là 120 từ. Hãy sử dụng giọng văn thân thiện, tự nhiên và trả lời đúng từng ý trong đề.</p><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Dear Daniel,</li><li><strong>Opening:</strong> Thank your friend for the email. Ví dụ: <em>Thanks for your email. I'm happy to tell you about how I use social media.</em></li><li><strong>Body 1:</strong> Trình bày tần suất sử dụng, nền tảng thường dùng và mục đích sử dụng.</li><li><strong>Body 2:</strong> Giải thích lợi ích như học tập, giải trí, giữ liên lạc, cập nhật tin tức.</li><li><strong>Body 3:</strong> Đưa ra lời khuyên như giới hạn thời gian, kiểm tra thông tin và bảo vệ quyền riêng tư.</li><li><strong>Closing:</strong> I hope this information is useful for your project.</li><li><strong>Sign-off:</strong> Best wishes,</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng thì hiện tại đơn để mô tả thói quen và hiện tại tiếp diễn nếu nói về xu hướng. Kết hợp câu đơn, câu ghép và câu phức. Mỗi lợi ích nên được giải thích bằng một ví dụ ngắn.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Social networking sites – Mạng xã hội.</li><li>Stay in touch – Giữ liên lạc.</li><li>Online community – Cộng đồng trực tuyến.</li><li>Share experiences – Chia sẻ trải nghiệm.</li><li>Reliable information – Thông tin đáng tin cậy.</li><li>Privacy settings – Cài đặt quyền riêng tư.</li><li>Screen time – Thời gian sử dụng thiết bị.</li><li>Educational content – Nội dung giáo dục.</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>First of all – Trước hết.</li><li>Besides – Bên cạnh đó.</li><li>Moreover – Hơn nữa.</li><li>For example – Ví dụ.</li><li>As a result – Kết quả là.</li><li>Finally – Cuối cùng.</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li>I really enjoy using social media because...</li><li>I find it extremely useful for...</li><li>In my opinion, it makes my life much easier.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ kể tên ứng dụng mà không mô tả thói quen.</li><li>Không giải thích vì sao mạng xã hội mang lại lợi ích.</li><li>Bỏ qua phần lời khuyên sử dụng an toàn.</li><li>Dùng ngôn ngữ quá trang trọng.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Đảm bảo trả lời đủ cả ba gạch đầu dòng.</li><li>Kiểm tra số từ.</li><li>Kiểm tra lỗi chia động từ, giới từ và chính tả.</li><li>Đảm bảo có mở bài và kết bài.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy viết như đang chia sẻ trải nghiệm thật với một người bạn. Không cần dùng từ quá khó; sự rõ ràng, đầy đủ và mạch lạc luôn quan trọng hơn.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Many parents today encourage their children to become independent from an early age instead of relying on their family for most decisions.</p><p class='mb-1'>Some people believe that developing independence helps children become more successful and responsible adults.</p><p class='mb-1'><strong>Discuss the advantages of children's independence from their parents. Include reasons and relevant examples to support your answer.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages of children's independence from their parents. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><p>Đây là dạng Advantages Essay. Đề bài chỉ yêu cầu phân tích các lợi ích của việc trẻ em trở nên độc lập với cha mẹ, không yêu cầu nêu bất lợi. Bạn nên tập trung vào 2–3 lợi ích chính và phát triển mỗi ý bằng giải thích cùng ví dụ. Bài nên dài khoảng 270–320 từ.</p><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Paraphrase đề và giới thiệu luận điểm. Ví dụ: <em>Nowadays, many parents encourage their children to be independent from an early age.</em></li><li><strong>Body 1:</strong> Lợi ích thứ nhất: phát triển kỹ năng giải quyết vấn đề và khả năng ra quyết định.</li><li><strong>Body 2:</strong> Lợi ích thứ hai: tăng tính trách nhiệm, sự tự tin và khả năng thích nghi.</li><li><strong>Body 3 (nếu cần):</strong> Lợi ích lâu dài đối với học tập, công việc và cuộc sống.</li><li><strong>Conclusion:</strong> Tóm tắt các lợi ích và khẳng định vai trò của tính tự lập.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng thì hiện tại đơn để trình bày quan điểm chung. Mỗi đoạn thân bài nên có Topic sentence, Explanation, Example và Mini-conclusion. Hạn chế lặp lại từ independence bằng các cách diễn đạt khác như self-reliance hoặc the ability to take responsibility.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Independence – Tính tự lập.</li><li>Self-reliance – Khả năng tự lực.</li><li>Responsibility – Trách nhiệm.</li><li>Decision-making skills – Kỹ năng ra quyết định.</li><li>Problem-solving ability – Khả năng giải quyết vấn đề.</li><li>Critical thinking – Tư duy phản biện.</li><li>Self-confidence – Sự tự tin.</li><li>Life skills – Kỹ năng sống.</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>Firstly – Thứ nhất.</li><li>Furthermore – Hơn nữa.</li><li>In addition – Ngoài ra.</li><li>For example – Ví dụ.</li><li>Therefore – Vì vậy.</li><li>As a result – Kết quả là.</li><li>In conclusion – Kết luận.</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li>Developing self-reliance.</li><li>Learning to make decisions without depending on parents.</li><li>Preparing children for adult life.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li>One major advantage is that...</li><li>This enables children to...</li><li>As they grow older, they are more likely to...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Viết sang cả nhược điểm dù đề chỉ hỏi lợi ích.</li><li>Không có ví dụ minh họa cho từng luận điểm.</li><li>Các đoạn thân bài quá ngắn và thiếu giải thích.</li><li>Lặp lại cùng một ý dưới nhiều cách diễn đạt khác nhau.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Đảm bảo tất cả các đoạn đều tập trung vào lợi ích.</li><li>Kiểm tra xem mỗi đoạn đã có Topic sentence và ví dụ chưa.</li><li>Kiểm tra lỗi ngữ pháp, chia động từ và mạo từ.</li><li>Đảm bảo bài đạt ít nhất 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Không cần đưa quá nhiều lợi ích. Hai hoặc ba luận điểm được phân tích sâu, có ví dụ cụ thể và liên kết logic sẽ giúp bài đạt điểm cao hơn nhiều so với việc liệt kê nhiều ý nhưng giải thích sơ sài.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "your family responsibilities",
+            "money and happiness"
+          ],
+          "questions": [
+            "What responsibilities do you have in your family?",
+            "Do you think every family member should share household responsibilities? Why?",
+            "How have your responsibilities in the family changed as you have grown up?",
+            "Do you think making a lot of money is important? Why or why not?",
+            "Do you think money can make people happy?",
+            "What is more important, earning a high income or having a happy life? Why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 gồm 6 câu hỏi trong khoảng 3 phút nhằm đánh giá khả năng phản xạ, diễn đạt ý kiến và giao tiếp tự nhiên.</li><li><strong>Topic A (Family Responsibilities):</strong> Ba câu đầu tập trung vào trách nhiệm trong gia đình, việc chia sẻ công việc nhà và sự thay đổi trách nhiệm theo độ tuổi.</li><li><strong>Topic B (Money and Happiness):</strong> Ba câu sau hỏi về vai trò của tiền bạc, mối liên hệ giữa tiền và hạnh phúc cũng như quan điểm cá nhân.</li><li>Giám khảo đánh giá độ trôi chảy, vốn từ, ngữ pháp và phát âm.</li><li>Mỗi câu nên trả lời khoảng 25–35 giây và luôn có lý do hoặc ví dụ.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc ARE: Answer → Reason → Example.</li><li><strong>Ví dụ Topic A:</strong> I usually help my parents with housework because I want to share the responsibilities. For example, I wash the dishes every evening.</li><li><strong>Ví dụ Topic B:</strong> I think money is important because it helps us meet our basic needs. However, it cannot replace love or good relationships.</li><li>Luôn tự hỏi Why hoặc Can you give an example? để mở rộng câu trả lời.</li><li>Khi chuyển ý có thể dùng: Speaking of that, I also think...</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm đệm như Well, Actually, To be honest để tránh ngập ngừng.</li><li>Dùng hiện tại đơn cho thói quen, hiện tại hoàn thành nếu nói về sự thay đổi theo thời gian.</li><li>Nếu quên từ hãy diễn đạt bằng từ đơn giản.</li><li>Vocabulary Topic A: household chores, take responsibility, support my family, share the workload.</li><li>Vocabulary Topic B: financial security, quality of life, material possessions, emotional well-being.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>do household chores – làm việc nhà</li><li>take responsibility for – chịu trách nhiệm</li><li>support family members – hỗ trợ các thành viên</li><li>earn a living – kiếm sống</li><li>financial stability – sự ổn định tài chính</li><li>bring true happiness – mang lại hạnh phúc thực sự</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all</li><li>Besides</li><li>For example</li><li>However</li><li>Therefore</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I personally believe...</li><li>From my point of view...</li><li>If you ask me...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trả lời Yes hoặc No.</li><li>Không đưa ví dụ khi nói về trách nhiệm gia đình.</li><li>Nói cực đoan rằng tiền luôn hoặc không bao giờ mang lại hạnh phúc.</li><li>Dùng sai thì khi nói về sự thay đổi trách nhiệm.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: That is an interesting question. Let me think for a second.</li><li>Nếu bí ý về gia đình hãy kể việc nhà hằng ngày.</li><li>Nếu bí ý về tiền hãy nói về nhu cầu cơ bản, sức khỏe và các mối quan hệ.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy nói tự nhiên như đang trò chuyện.</li><li>Đưa ra quan điểm cân bằng thay vì quá cực đoan.</li><li>Ưu tiên sự mạch lạc hơn từ vựng quá khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your cousin has received three job offers after graduation and asks for your advice.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A job with a high salary</li><li>Option 2: A job that matches his interests</li><li>Option 3: A job with a friendly working environment</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng lựa chọn giải pháp với ba công việc khác nhau.</li><li>Cần phân tích ưu và nhược điểm của cả ba lựa chọn trước khi kết luận.</li><li>Khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Dùng cấu trúc I-C-E: Introduction → Comparison → Ending.</li><li>Option 1: Lương cao giúp ổn định tài chính nhưng có thể áp lực.</li><li>Option 2: Công việc đúng sở thích giúp có động lực và gắn bó lâu dài.</li><li>Option 3: Môi trường thân thiện giúp giảm căng thẳng và nâng cao hiệu quả làm việc.</li><li>Liên hệ với mục tiêu nghề nghiệp dài hạn của người mới tốt nghiệp.</li></ul><p><strong>3. Chiến lược đạt điểm cao:</strong></p><ul><li>So sánh trực tiếp giữa các lựa chọn.</li><li>Dùng hiện tại đơn và điều kiện loại 2 nếu muốn giả định.</li><li>Nếu quên từ interest hãy nói something he really enjoys doing.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>competitive salary – mức lương hấp dẫn</li><li>career satisfaction – sự hài lòng nghề nghiệp</li><li>friendly colleagues – đồng nghiệp thân thiện</li><li>work-life balance – cân bằng công việc và cuộc sống</li><li>long-term career – sự nghiệp lâu dài</li><li>professional development – phát triển nghề nghiệp</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không phân tích đủ ba lựa chọn.</li><li>Không đưa ra quyết định cuối cùng.</li><li>Lập luận thiếu so sánh.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý:</strong></p><ul><li>Đánh giá theo ba tiêu chí: tiền, hạnh phúc và cơ hội phát triển.</li><li>Dùng câu đệm để có thời gian suy nghĩ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Đưa ra lời khuyên thực tế từ góc nhìn của người tư vấn.</li><li>Thể hiện tư duy cân bằng thay vì chỉ tập trung vào tiền.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The Benefits of Failure",
+          "mindmap": {
+            "title": "Benefits of Failure",
+            "ideas": [
+              "Learning valuable lessons",
+              "Building resilience and confidence",
+              "Motivation for future success",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Why are many people afraid of failure?",
+            "How can parents and teachers help children deal with failure?",
+            "Do you think failure is more valuable than success? Why or why not?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu giải thích những lợi ích mà thất bại mang lại.</li><li>Ba nhánh chính gồm bài học kinh nghiệm, khả năng vượt khó và động lực thành công; nhánh cuối có thể bổ sung ví dụ thực tế hoặc kinh nghiệm cá nhân.</li><li>Khoảng 3 phút cho bài nói chính và thời gian còn lại cho câu hỏi phụ.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói:</strong></p><ul><li>Dùng cấu trúc IDEA: Introduction → Detail → Example → Wrap up.</li><li>Mở bài: Today I would like to talk about the benefits of failure.</li><li>Mỗi ý đều nên có ví dụ từ học tập hoặc cuộc sống.</li><li>Kết luận bằng thông điệp tích cực rằng thất bại là cơ hội để phát triển.</li></ul><p><strong>3. Chiến lược đạt điểm cao:</strong></p><ul><li>Dùng từ nối mượt mà giữa các ý.</li><li>Dùng hiện tại đơn cho quan điểm chung và quá khứ đơn khi kể trải nghiệm.</li><li>Có thể thay failure bằng setback hoặc unsuccessful experience.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>learn from mistakes – học từ sai lầm</li><li>gain experience – tích lũy kinh nghiệm</li><li>develop resilience – phát triển khả năng vượt khó</li><li>overcome challenges – vượt qua thử thách</li><li>step toward success – bước đệm tới thành công</li><li>never give up – không bỏ cuộc</li></ul><p><strong>4. Gợi ý trả lời câu hỏi phụ:</strong></p><ul><li>Nhiều người sợ thất bại vì sợ bị đánh giá hoặc mất tự tin.</li><li>Cha mẹ và giáo viên nên động viên thay vì chỉ trích.</li><li>Thất bại và thành công đều quan trọng, nhưng thất bại thường mang lại nhiều bài học hơn.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói thất bại là tốt mà không giải thích.</li><li>Không đưa ví dụ.</li><li>Bỏ quên ý tưởng cá nhân.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Nhìn thất bại dưới góc độ phát triển bản thân.</li><li>Giữ lập luận logic và luôn kết nối với thực tế.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

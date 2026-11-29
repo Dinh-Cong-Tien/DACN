@@ -1,0 +1,808 @@
+{
+ "topic": "Count & Time",
+ "slug": "count-and-time",
+ "isHot": false,
+ "image": "/img/words/count-and-time.webp",
+ "words": [
+  {
+   "vocabulary": "Minute",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɪnɪt/",
+   "viWord": "Phút",
+   "sentenceSample": "The meeting lasted only ten minutes.",
+   "viSentenceSample": "Cuộc họp chỉ kéo dài mười phút."
+  },
+  {
+   "vocabulary": "Hour",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaʊər/",
+   "viWord": "Giờ",
+   "sentenceSample": "It takes an hour to get to school by bus.",
+   "viSentenceSample": "Mất một giờ để đến trường bằng xe buýt."
+  },
+  {
+   "vocabulary": "Day",
+   "typeOfWord": "n",
+   "transcribed": "/deɪ/",
+   "viWord": "Ngày",
+   "sentenceSample": "She exercises every day to stay healthy.",
+   "viSentenceSample": "Cô ấy tập thể dục mỗi ngày để giữ sức khỏe."
+  },
+  {
+   "vocabulary": "Week",
+   "typeOfWord": "n",
+   "transcribed": "/wiːk/",
+   "viWord": "Tuần",
+   "sentenceSample": "I visit my grandparents once a week.",
+   "viSentenceSample": "Tôi thăm ông bà một lần mỗi tuần."
+  },
+  {
+   "vocabulary": "Month",
+   "typeOfWord": "n",
+   "transcribed": "/mʌnθ/",
+   "viWord": "Tháng",
+   "sentenceSample": "The project will finish next month.",
+   "viSentenceSample": "Dự án sẽ hoàn thành vào tháng tới."
+  },
+  {
+   "vocabulary": "Year",
+   "typeOfWord": "n",
+   "transcribed": "/jɪr/",
+   "viWord": "Năm",
+   "sentenceSample": "They moved to this city last year.",
+   "viSentenceSample": "Họ chuyển đến thành phố này vào năm ngoái."
+  },
+  {
+   "vocabulary": "Calendar",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkælɪndər/",
+   "viWord": "Lịch",
+   "sentenceSample": "Please check the calendar for the meeting date.",
+   "viSentenceSample": "Vui lòng kiểm tra lịch để xem ngày họp."
+  },
+  {
+   "vocabulary": "Clock",
+   "typeOfWord": "n",
+   "transcribed": "/klɑːk/",
+   "viWord": "Đồng hồ",
+   "sentenceSample": "The clock on the wall is five minutes fast.",
+   "viSentenceSample": "Chiếc đồng hồ trên tường chạy nhanh năm phút."
+  },
+  {
+   "vocabulary": "Date",
+   "typeOfWord": "n",
+   "transcribed": "/deɪt/",
+   "viWord": "Ngày tháng",
+   "sentenceSample": "I forgot the date of her birthday.",
+   "viSentenceSample": "Tôi quên ngày tháng sinh nhật của cô ấy."
+  },
+  {
+   "vocabulary": "Number",
+   "typeOfWord": "n",
+   "transcribed": "/ˈnʌmbər/",
+   "viWord": "Con số",
+   "sentenceSample": "Can you write this number on the board?",
+   "viSentenceSample": "Bạn có thể viết con số này lên bảng không?"
+  },
+  {
+   "vocabulary": "Count",
+   "typeOfWord": "v",
+   "transcribed": "/kaʊnt/",
+   "viWord": "Đếm",
+   "sentenceSample": "The teacher asked the children to count from one to twenty.",
+   "viSentenceSample": "Giáo viên yêu cầu các em đếm từ một đến hai mươi."
+  },
+  {
+   "vocabulary": "Measure",
+   "typeOfWord": "v",
+   "transcribed": "/ˈmeʒər/",
+   "viWord": "Đo lường",
+   "sentenceSample": "We need to measure the room before buying furniture.",
+   "viSentenceSample": "Chúng ta cần đo lường căn phòng trước khi mua đồ nội thất."
+  },
+  {
+   "vocabulary": "Add",
+   "typeOfWord": "v",
+   "transcribed": "/æd/",
+   "viWord": "Cộng",
+   "sentenceSample": "Please add these numbers together.",
+   "viSentenceSample": "Hãy cộng những con số này lại với nhau."
+  },
+  {
+   "vocabulary": "Subtract",
+   "typeOfWord": "v",
+   "transcribed": "/səbˈtrækt/",
+   "viWord": "Trừ",
+   "sentenceSample": "Students learned how to subtract large numbers.",
+   "viSentenceSample": "Học sinh học cách trừ các số lớn."
+  },
+  {
+   "vocabulary": "Estimate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈestɪmeɪt/",
+   "viWord": "Ước tính",
+   "sentenceSample": "Can you estimate how many people attended the event?",
+   "viSentenceSample": "Bạn có thể ước tính có bao nhiêu người tham dự sự kiện không?"
+  },
+  {
+   "vocabulary": "Last",
+   "typeOfWord": "v",
+   "transcribed": "/læst/",
+   "viWord": "Kéo dài",
+   "sentenceSample": "The movie lasted more than two hours.",
+   "viSentenceSample": "Bộ phim kéo dài hơn hai giờ."
+  },
+  {
+   "vocabulary": "Daily",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdeɪli/",
+   "viWord": "Hằng ngày",
+   "sentenceSample": "Reading is part of her daily routine.",
+   "viSentenceSample": "Đọc sách là một phần trong thói quen hằng ngày của cô ấy."
+  },
+  {
+   "vocabulary": "Weekly",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈwiːkli/",
+   "viWord": "Hằng tuần",
+   "sentenceSample": "The team has a weekly meeting every Monday.",
+   "viSentenceSample": "Nhóm có cuộc họp hằng tuần vào mỗi thứ Hai."
+  },
+  {
+   "vocabulary": "Monthly",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmʌnθli/",
+   "viWord": "Hằng tháng",
+   "sentenceSample": "She receives a monthly salary from the company.",
+   "viSentenceSample": "Cô ấy nhận lương hằng tháng từ công ty."
+  },
+  {
+   "vocabulary": "Annual",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈænjuəl/",
+   "viWord": "Hằng năm",
+   "sentenceSample": "The school holds an annual sports event.",
+   "viSentenceSample": "Trường tổ chức sự kiện thể thao hằng năm."
+  },
+  {
+   "vocabulary": "Early",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɜːrli/",
+   "viWord": "Sớm",
+   "sentenceSample": "We caught the early train to avoid traffic.",
+   "viSentenceSample": "Chúng tôi bắt chuyến tàu sớm để tránh kẹt xe."
+  },
+  {
+   "vocabulary": "Late",
+   "typeOfWord": "adj",
+   "transcribed": "/leɪt/",
+   "viWord": "Muộn",
+   "sentenceSample": "He was late for class this morning.",
+   "viSentenceSample": "Anh ấy đến lớp muộn sáng nay."
+  },
+  {
+   "vocabulary": "Ancient",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈeɪnʃənt/",
+   "viWord": "Cổ xưa",
+   "sentenceSample": "People used ancient methods to measure time.",
+   "viSentenceSample": "Con người từng sử dụng các phương pháp cổ xưa để đo thời gian."
+  },
+  {
+   "vocabulary": "Exact",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪɡˈzækt/",
+   "viWord": "Chính xác",
+   "sentenceSample": "Can you tell me the exact time?",
+   "viSentenceSample": "Bạn có thể cho tôi biết thời gian chính xác không?"
+  },
+  {
+   "vocabulary": "Twice",
+   "typeOfWord": "adv",
+   "transcribed": "/twaɪs/",
+   "viWord": "Hai lần",
+   "sentenceSample": "I visit the gym twice a week.",
+   "viSentenceSample": "Tôi đến phòng tập hai lần một tuần."
+  },
+  {
+   "vocabulary": "Often",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈɔːfən/",
+   "viWord": "Thường xuyên",
+   "sentenceSample": "She often arrives at work before eight.",
+   "viSentenceSample": "Cô ấy thường xuyên đến chỗ làm trước tám giờ."
+  },
+  {
+   "vocabulary": "Usually",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈjuːʒuəli/",
+   "viWord": "Thường",
+   "sentenceSample": "We usually have dinner at seven o'clock.",
+   "viSentenceSample": "Chúng tôi thường ăn tối lúc bảy giờ."
+  },
+  {
+   "vocabulary": "Sometimes",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈsʌmtaɪmz/",
+   "viWord": "Đôi khi",
+   "sentenceSample": "I sometimes forget important dates.",
+   "viSentenceSample": "Đôi khi tôi quên những ngày quan trọng."
+  },
+  {
+   "vocabulary": "Never",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈnevər/",
+   "viWord": "Không bao giờ",
+   "sentenceSample": "He never misses his morning exercise.",
+   "viSentenceSample": "Anh ấy không bao giờ bỏ lỡ bài tập thể dục buổi sáng."
+  },
+  {
+   "vocabulary": "Soon",
+   "typeOfWord": "adv",
+   "transcribed": "/suːn/",
+   "viWord": "Sớm",
+   "sentenceSample": "The train will arrive soon.",
+   "viSentenceSample": "Chuyến tàu sẽ đến sớm thôi."
+  },
+  {
+   "vocabulary": "At midnight",
+   "typeOfWord": "phrase",
+   "transcribed": "/æt ˈmɪdnaɪt/",
+   "viWord": "Vào nửa đêm",
+   "sentenceSample": "The celebration ended at midnight.",
+   "viSentenceSample": "Buổi lễ kết thúc vào nửa đêm."
+  },
+  {
+   "vocabulary": "At noon",
+   "typeOfWord": "phrase",
+   "transcribed": "/æt nuːn/",
+   "viWord": "Vào buổi trưa",
+   "sentenceSample": "We usually have lunch at noon.",
+   "viSentenceSample": "Chúng tôi thường ăn trưa vào buổi trưa."
+  },
+  {
+   "vocabulary": "On time",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɒn taɪm/",
+   "viWord": "Đúng giờ",
+   "sentenceSample": "She always arrives on time for meetings.",
+   "viSentenceSample": "Cô ấy luôn đến đúng giờ trong các cuộc họp."
+  },
+  {
+   "vocabulary": "In time",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪn taɪm/",
+   "viWord": "Kịp lúc",
+   "sentenceSample": "We reached the station in time for the train.",
+   "viSentenceSample": "Chúng tôi đến ga kịp lúc để lên tàu."
+  },
+  {
+   "vocabulary": "From now on",
+   "typeOfWord": "phrase",
+   "transcribed": "/frəm naʊ ɒn/",
+   "viWord": "Từ bây giờ",
+   "sentenceSample": "From now on, I will manage my time better.",
+   "viSentenceSample": "Từ bây giờ, tôi sẽ quản lý thời gian tốt hơn."
+  },
+  {
+   "vocabulary": "For a while",
+   "typeOfWord": "phrase",
+   "transcribed": "/fɔːr ə waɪl/",
+   "viWord": "Trong một lúc",
+   "sentenceSample": "Please wait here for a while.",
+   "viSentenceSample": "Vui lòng đợi ở đây trong một lúc."
+  },
+  {
+   "vocabulary": "Half",
+   "typeOfWord": "n",
+   "transcribed": "/hæf/",
+   "viWord": "Một nửa",
+   "sentenceSample": "Half of the students arrived early.",
+   "viSentenceSample": "Một nửa số học sinh đến sớm."
+  },
+  {
+   "vocabulary": "Quarter",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkwɔːrtər/",
+   "viWord": "Một phần tư",
+   "sentenceSample": "A quarter of the class was absent today.",
+   "viSentenceSample": "Một phần tư lớp học đã vắng mặt hôm nay."
+  },
+  {
+   "vocabulary": "Total",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtoʊtl/",
+   "viWord": "Tổng số",
+   "sentenceSample": "The total was higher than we expected.",
+   "viSentenceSample": "Tổng số cao hơn chúng tôi mong đợi."
+  },
+  {
+   "vocabulary": "Period",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɪriəd/",
+   "viWord": "Khoảng thời gian",
+   "sentenceSample": "The project was completed within a short period.",
+   "viSentenceSample": "Dự án được hoàn thành trong một khoảng thời gian ngắn."
+  },
+  {
+   "vocabulary": "Second",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsekənd/",
+   "viWord": "Giây",
+   "sentenceSample": "The runner won by just one second.",
+   "viSentenceSample": "Người chạy thắng chỉ với một giây."
+  },
+  {
+   "vocabulary": "Century",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsentʃəri/",
+   "viWord": "Thế kỷ",
+   "sentenceSample": "This building was constructed in the last century.",
+   "viSentenceSample": "Tòa nhà này được xây dựng vào thế kỷ trước."
+  },
+  {
+   "vocabulary": "Decade",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdekeɪd/",
+   "viWord": "Thập kỷ",
+   "sentenceSample": "Technology has changed rapidly over the past decade.",
+   "viSentenceSample": "Công nghệ đã thay đổi nhanh chóng trong thập kỷ qua."
+  },
+  {
+   "vocabulary": "Previous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpriːviəs/",
+   "viWord": "Trước đó",
+   "sentenceSample": "I learned this lesson in the previous class.",
+   "viSentenceSample": "Tôi đã học bài này trong buổi học trước đó."
+  },
+  {
+   "vocabulary": "Future",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfjuːtʃər/",
+   "viWord": "Tương lai",
+   "sentenceSample": "Good habits can shape your future.",
+   "viSentenceSample": "Những thói quen tốt có thể định hình tương lai của bạn."
+  },
+  {
+   "vocabulary": "Past",
+   "typeOfWord": "n",
+   "transcribed": "/pæst/",
+   "viWord": "Quá khứ",
+   "sentenceSample": "We should learn from the past.",
+   "viSentenceSample": "Chúng ta nên học hỏi từ quá khứ."
+  },
+  {
+   "vocabulary": "Recently",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈriːsntli/",
+   "viWord": "Gần đây",
+   "sentenceSample": "She has been very busy recently.",
+   "viSentenceSample": "Cô ấy đã rất bận gần đây."
+  },
+  {
+   "vocabulary": "Immediately",
+   "typeOfWord": "adv",
+   "transcribed": "/ɪˈmiːdiətli/",
+   "viWord": "Ngay lập tức",
+   "sentenceSample": "Please call me immediately if there is a problem.",
+   "viSentenceSample": "Hãy gọi cho tôi ngay lập tức nếu có vấn đề."
+  },
+  {
+   "vocabulary": "Every day",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈevri deɪ/",
+   "viWord": "Mỗi ngày",
+   "sentenceSample": "He reads English books every day.",
+   "viSentenceSample": "Anh ấy đọc sách tiếng Anh mỗi ngày."
+  },
+  {
+   "vocabulary": "From time to time",
+   "typeOfWord": "phrase",
+   "transcribed": "/frəm taɪm tə taɪm/",
+   "viWord": "Thỉnh thoảng",
+   "sentenceSample": "We visit our old teachers from time to time.",
+   "viSentenceSample": "Chúng tôi thỉnh thoảng thăm các thầy cô cũ."
+  },
+  {
+   "vocabulary": "Moment",
+   "typeOfWord": "n",
+   "transcribed": "/ˈməʊmənt/",
+   "viWord": "Khoảnh khắc",
+   "sentenceSample": "It was a special moment for the whole family.",
+   "viSentenceSample": "Đó là một khoảnh khắc đặc biệt đối với cả gia đình."
+  },
+  {
+   "vocabulary": "Age",
+   "typeOfWord": "n",
+   "transcribed": "/eɪdʒ/",
+   "viWord": "Tuổi",
+   "sentenceSample": "Children of the same age often play together.",
+   "viSentenceSample": "Những đứa trẻ cùng tuổi thường chơi với nhau."
+  },
+  {
+   "vocabulary": "Birthday",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbɜːθdeɪ/",
+   "viWord": "Sinh nhật",
+   "sentenceSample": "We celebrated her birthday with a small party.",
+   "viSentenceSample": "Chúng tôi tổ chức sinh nhật của cô ấy bằng một bữa tiệc nhỏ."
+  },
+  {
+   "vocabulary": "Anniversary",
+   "typeOfWord": "n",
+   "transcribed": "/ˌænɪˈvɜːsəri/",
+   "viWord": "Ngày kỷ niệm",
+   "sentenceSample": "My parents will celebrate their wedding anniversary next week.",
+   "viSentenceSample": "Bố mẹ tôi sẽ kỷ niệm ngày cưới vào tuần tới."
+  },
+  {
+   "vocabulary": "Schedule",
+   "typeOfWord": "n",
+   "transcribed": "/ˈskedʒuːl/",
+   "viWord": "Lịch trình",
+   "sentenceSample": "My work schedule is very busy this month.",
+   "viSentenceSample": "Lịch trình làm việc của tôi rất bận trong tháng này."
+  },
+  {
+   "vocabulary": "Deadline",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdedlaɪn/",
+   "viWord": "Hạn chót",
+   "sentenceSample": "We must finish the report before the deadline.",
+   "viSentenceSample": "Chúng tôi phải hoàn thành báo cáo trước hạn chót."
+  },
+  {
+   "vocabulary": "Timer",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtaɪmər/",
+   "viWord": "Bộ hẹn giờ",
+   "sentenceSample": "Set the timer for twenty minutes.",
+   "viSentenceSample": "Hãy đặt bộ hẹn giờ trong hai mươi phút."
+  },
+  {
+   "vocabulary": "Watch",
+   "typeOfWord": "n",
+   "transcribed": "/wɒtʃ/",
+   "viWord": "Đồng hồ đeo tay",
+   "sentenceSample": "He checked his watch before leaving the office.",
+   "viSentenceSample": "Anh ấy kiểm tra đồng hồ đeo tay trước khi rời văn phòng."
+  },
+  {
+   "vocabulary": "Alarm",
+   "typeOfWord": "n",
+   "transcribed": "/əˈlɑːm/",
+   "viWord": "Báo thức",
+   "sentenceSample": "I set my alarm for six o'clock.",
+   "viSentenceSample": "Tôi đặt báo thức lúc sáu giờ."
+  },
+  {
+   "vocabulary": "Duration",
+   "typeOfWord": "n",
+   "transcribed": "/djʊˈreɪʃən/",
+   "viWord": "Khoảng thời gian",
+   "sentenceSample": "The duration of the class is ninety minutes.",
+   "viSentenceSample": "Thời lượng của lớp học là chín mươi phút."
+  },
+  {
+   "vocabulary": "Delay",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈleɪ/",
+   "viWord": "Trì hoãn",
+   "sentenceSample": "Bad weather may delay our flight.",
+   "viSentenceSample": "Thời tiết xấu có thể trì hoãn chuyến bay của chúng tôi."
+  },
+  {
+   "vocabulary": "Hurry",
+   "typeOfWord": "v",
+   "transcribed": "/ˈhʌri/",
+   "viWord": "Vội vàng",
+   "sentenceSample": "We need to hurry or we will be late.",
+   "viSentenceSample": "Chúng ta cần vội vàng nếu không sẽ bị muộn."
+  },
+  {
+   "vocabulary": "Spend",
+   "typeOfWord": "v",
+   "transcribed": "/spend/",
+   "viWord": "Dành",
+   "sentenceSample": "I spend two hours studying English every day.",
+   "viSentenceSample": "Tôi dành hai giờ học tiếng Anh mỗi ngày."
+  },
+  {
+   "vocabulary": "Save",
+   "typeOfWord": "v",
+   "transcribed": "/seɪv/",
+   "viWord": "Tiết kiệm",
+   "sentenceSample": "Online learning can save a lot of time.",
+   "viSentenceSample": "Học trực tuyến có thể tiết kiệm rất nhiều thời gian."
+  },
+  {
+   "vocabulary": "Waste",
+   "typeOfWord": "v",
+   "transcribed": "/weɪst/",
+   "viWord": "Lãng phí",
+   "sentenceSample": "Don't waste your time on unimportant things.",
+   "viSentenceSample": "Đừng lãng phí thời gian vào những việc không quan trọng."
+  },
+  {
+   "vocabulary": "Plan",
+   "typeOfWord": "v",
+   "transcribed": "/plæn/",
+   "viWord": "Lập kế hoạch",
+   "sentenceSample": "She plans her day carefully every morning.",
+   "viSentenceSample": "Cô ấy lập kế hoạch cho ngày của mình cẩn thận mỗi sáng."
+  },
+  {
+   "vocabulary": "Regular",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈreɡjələr/",
+   "viWord": "Đều đặn",
+   "sentenceSample": "Exercise is a regular part of his life.",
+   "viSentenceSample": "Tập thể dục là một phần đều đặn trong cuộc sống của anh ấy."
+  },
+  {
+   "vocabulary": "Temporary",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtempərəri/",
+   "viWord": "Tạm thời",
+   "sentenceSample": "This office is only a temporary workplace.",
+   "viSentenceSample": "Văn phòng này chỉ là nơi làm việc tạm thời."
+  },
+  {
+   "vocabulary": "Permanent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpɜːmənənt/",
+   "viWord": "Vĩnh viễn",
+   "sentenceSample": "He is looking for a permanent job.",
+   "viSentenceSample": "Anh ấy đang tìm một công việc vĩnh viễn."
+  },
+  {
+   "vocabulary": "Current",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkʌrənt/",
+   "viWord": "Hiện tại",
+   "sentenceSample": "What is your current address?",
+   "viSentenceSample": "Địa chỉ hiện tại của bạn là gì?"
+  },
+  {
+   "vocabulary": "Upcoming",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈʌpkʌmɪŋ/",
+   "viWord": "Sắp tới",
+   "sentenceSample": "We are preparing for the upcoming exam.",
+   "viSentenceSample": "Chúng tôi đang chuẩn bị cho kỳ thi sắp tới."
+  },
+  {
+   "vocabulary": "Recent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈriːsnt/",
+   "viWord": "Gần đây",
+   "sentenceSample": "Recent changes have improved the system.",
+   "viSentenceSample": "Những thay đổi gần đây đã cải thiện hệ thống."
+  },
+  {
+   "vocabulary": "Yesterday",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈjestədeɪ/",
+   "viWord": "Hôm qua",
+   "sentenceSample": "I finished the assignment yesterday.",
+   "viSentenceSample": "Tôi đã hoàn thành bài tập hôm qua."
+  },
+  {
+   "vocabulary": "Tomorrow",
+   "typeOfWord": "adv",
+   "transcribed": "/təˈmɒrəʊ/",
+   "viWord": "Ngày mai",
+   "sentenceSample": "We will have an important meeting tomorrow.",
+   "viSentenceSample": "Chúng tôi sẽ có một cuộc họp quan trọng vào ngày mai."
+  },
+  {
+   "vocabulary": "Already",
+   "typeOfWord": "adv",
+   "transcribed": "/ɔːlˈredi/",
+   "viWord": "Đã",
+   "sentenceSample": "She has already finished her homework.",
+   "viSentenceSample": "Cô ấy đã hoàn thành bài tập về nhà rồi."
+  },
+  {
+   "vocabulary": "Yet",
+   "typeOfWord": "adv",
+   "transcribed": "/jet/",
+   "viWord": "Chưa",
+   "sentenceSample": "Have you finished the report yet?",
+   "viSentenceSample": "Bạn đã hoàn thành báo cáo chưa?"
+  },
+  {
+   "vocabulary": "Once in a while",
+   "typeOfWord": "phrase",
+   "transcribed": "/wʌns ɪn ə waɪl/",
+   "viWord": "Thỉnh thoảng",
+   "sentenceSample": "We eat out once in a while.",
+   "viSentenceSample": "Chúng tôi thỉnh thoảng ăn ngoài."
+  },
+  {
+   "vocabulary": "At the moment",
+   "typeOfWord": "phrase",
+   "transcribed": "/æt ðə ˈməʊmənt/",
+   "viWord": "Lúc này",
+   "sentenceSample": "She is busy at the moment.",
+   "viSentenceSample": "Cô ấy đang bận lúc này."
+  },
+  {
+   "vocabulary": "From then on",
+   "typeOfWord": "phrase",
+   "transcribed": "/frəm ðen ɒn/",
+   "viWord": "Từ đó trở đi",
+   "sentenceSample": "From then on, he studied much harder.",
+   "viSentenceSample": "Từ đó trở đi, anh ấy học chăm chỉ hơn nhiều."
+  },
+  {
+   "vocabulary": "In the future",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪn ðə ˈfjuːtʃər/",
+   "viWord": "Trong tương lai",
+   "sentenceSample": "People may work from home more in the future.",
+   "viSentenceSample": "Mọi người có thể làm việc tại nhà nhiều hơn trong tương lai."
+  },
+  {
+   "vocabulary": "This morning",
+   "typeOfWord": "phrase",
+   "transcribed": "/ðɪs ˈmɔːnɪŋ/",
+   "viWord": "Sáng nay",
+   "sentenceSample": "I saw my teacher this morning.",
+   "viSentenceSample": "Tôi gặp giáo viên của mình sáng nay."
+  },
+  {
+   "vocabulary": "Tonight",
+   "typeOfWord": "adv",
+   "transcribed": "/təˈnaɪt/",
+   "viWord": "Tối nay",
+   "sentenceSample": "We are going to watch a movie tonight.",
+   "viSentenceSample": "Chúng tôi sẽ xem phim tối nay."
+  },
+  {
+   "vocabulary": "Immediately after",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪˈmiːdiətli ˈɑːftər/",
+   "viWord": "Ngay sau khi",
+   "sentenceSample": "Please call me immediately after the meeting.",
+   "viSentenceSample": "Hãy gọi cho tôi ngay sau khi cuộc họp kết thúc."
+  },
+  {
+   "vocabulary": "Take turns",
+   "typeOfWord": "phrase",
+   "transcribed": "/teɪk tɜːnz/",
+   "viWord": "Lần lượt",
+   "sentenceSample": "The students take turns answering the questions.",
+   "viSentenceSample": "Các học sinh lần lượt trả lời câu hỏi."
+  },
+  {
+   "vocabulary": "Forever",
+   "typeOfWord": "adv",
+   "transcribed": "/fəˈrevər/",
+   "viWord": "Mãi mãi",
+   "sentenceSample": "True friendship can last forever.",
+   "viSentenceSample": "Tình bạn thật sự có thể kéo dài mãi mãi."
+  },
+  {
+   "vocabulary": "Sometimes later",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈsʌmtaɪmz ˈleɪtər/",
+   "viWord": "Lúc khác",
+   "sentenceSample": "We can discuss this problem sometime later.",
+   "viSentenceSample": "Chúng ta có thể thảo luận vấn đề này vào lúc khác."
+  },
+  {
+   "vocabulary": "Lifetime",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlaɪftaɪm/",
+   "viWord": "Cả đời",
+   "sentenceSample": "This experience was once in a lifetime.",
+   "viSentenceSample": "Trải nghiệm này chỉ có một lần trong cả đời."
+  },
+  {
+   "vocabulary": "Era",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪərə/",
+   "viWord": "Thời đại",
+   "sentenceSample": "Technology has changed rapidly in the digital era.",
+   "viSentenceSample": "Công nghệ đã thay đổi nhanh chóng trong thời đại số."
+  },
+  {
+   "vocabulary": "Generation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdʒenəˈreɪʃən/",
+   "viWord": "Thế hệ",
+   "sentenceSample": "Each generation has different habits.",
+   "viSentenceSample": "Mỗi thế hệ có những thói quen khác nhau."
+  },
+  {
+   "vocabulary": "Sequence",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsiːkwəns/",
+   "viWord": "Trình tự",
+   "sentenceSample": "Please put the pictures in the correct sequence.",
+   "viSentenceSample": "Hãy sắp xếp các bức tranh theo đúng trình tự."
+  },
+  {
+   "vocabulary": "Frequently",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈfriːkwəntli/",
+   "viWord": "Thường xuyên",
+   "sentenceSample": "He frequently checks his email during work.",
+   "viSentenceSample": "Anh ấy thường xuyên kiểm tra email trong giờ làm việc."
+  },
+  {
+   "vocabulary": "Rarely",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈreəli/",
+   "viWord": "Hiếm khi",
+   "sentenceSample": "She rarely eats fast food.",
+   "viSentenceSample": "Cô ấy hiếm khi ăn đồ ăn nhanh."
+  },
+  {
+   "vocabulary": "Eventually",
+   "typeOfWord": "adv",
+   "transcribed": "/ɪˈventʃuəli/",
+   "viWord": "Cuối cùng",
+   "sentenceSample": "After many attempts, they eventually succeeded.",
+   "viSentenceSample": "Sau nhiều lần thử, cuối cùng họ đã thành công."
+  },
+  {
+   "vocabulary": "Nowadays",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈnaʊədeɪz/",
+   "viWord": "Ngày nay",
+   "sentenceSample": "Nowadays, many people work online.",
+   "viSentenceSample": "Ngày nay, nhiều người làm việc trực tuyến."
+  },
+  {
+   "vocabulary": "Meanwhile",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈmiːnwaɪl/",
+   "viWord": "Trong khi đó",
+   "sentenceSample": "She cooked dinner; meanwhile, I cleaned the kitchen.",
+   "viSentenceSample": "Cô ấy nấu bữa tối; trong khi đó, tôi dọn bếp."
+  },
+  {
+   "vocabulary": "By then",
+   "typeOfWord": "phrase",
+   "transcribed": "/baɪ ðen/",
+   "viWord": "Vào lúc đó",
+   "sentenceSample": "By then, everyone had gone home.",
+   "viSentenceSample": "Vào lúc đó, mọi người đã về nhà."
+  },
+  {
+   "vocabulary": "At first",
+   "typeOfWord": "phrase",
+   "transcribed": "/æt fɜːst/",
+   "viWord": "Lúc đầu",
+   "sentenceSample": "At first, I found English difficult.",
+   "viSentenceSample": "Lúc đầu, tôi thấy tiếng Anh khó."
+  },
+  {
+   "vocabulary": "Right away",
+   "typeOfWord": "phrase",
+   "transcribed": "/raɪt əˈweɪ/",
+   "viWord": "Ngay lập tức",
+   "sentenceSample": "Please reply to this message right away.",
+   "viSentenceSample": "Vui lòng trả lời tin nhắn này ngay lập tức."
+  },
+  {
+   "vocabulary": "Ahead of time",
+   "typeOfWord": "phrase",
+   "transcribed": "/əˈhed əv taɪm/",
+   "viWord": "Trước thời hạn",
+   "sentenceSample": "We finished the project ahead of time.",
+   "viSentenceSample": "Chúng tôi hoàn thành dự án trước thời hạn."
+  },
+  {
+   "vocabulary": "Day by day",
+   "typeOfWord": "phrase",
+   "transcribed": "/deɪ baɪ deɪ/",
+   "viWord": "Từng ngày",
+   "sentenceSample": "Her English is improving day by day.",
+   "viSentenceSample": "Tiếng Anh của cô ấy đang cải thiện từng ngày."
+  }
+ ]
+}

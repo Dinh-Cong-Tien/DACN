@@ -1,0 +1,952 @@
+{
+ "topic": "Psychology & Personality",
+ "slug": "psychology-and-personality",
+ "isHot": false,
+ "image": "/img/words/psychology-and-personality.webp",
+ "words": [
+  {
+   "vocabulary": "Unscrupulous",
+   "typeOfWord": "adj",
+   "transcribed": "/ʌnˈskruːpjələs/",
+   "viWord": "không có đạo đức",
+   "sentenceSample": "The company was run by an unscrupulous businessman who ignored safety rules.",
+   "viSentenceSample": "Công ty được điều hành bởi một doanh nhân không có đạo đức, người đã phớt lờ các quy tắc an toàn."
+  },
+  {
+   "vocabulary": "Gregariousness",
+   "typeOfWord": "n",
+   "transcribed": "/ɡrɪˈɡeriəsnəs/",
+   "viWord": "tính thích giao du",
+   "sentenceSample": "His gregariousness made him an excellent salesperson.",
+   "viSentenceSample": "Tính thích giao du của anh ấy đã khiến anh ấy trở thành một nhân viên bán hàng xuất sắc."
+  },
+  {
+   "vocabulary": "Ambivalent",
+   "typeOfWord": "adj",
+   "transcribed": "/æmˈbɪvələnt/",
+   "viWord": "mâu thuẫn",
+   "sentenceSample": "He felt ambivalent about the job offer because it required moving far away.",
+   "viSentenceSample": "Anh ấy cảm thấy mâu thuẫn về lời đề nghị công việc vì nó yêu cầu phải chuyển đi xa."
+  },
+  {
+   "vocabulary": "Arrogant",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈærəɡənt/",
+   "viWord": "kiêu ngạo",
+   "sentenceSample": "Nobody liked the new boss because he was extremely arrogant.",
+   "viSentenceSample": "Không ai thích ông chủ mới vì ông ta cực kỳ kiêu ngạo."
+  },
+  {
+   "vocabulary": "Meticulousness",
+   "typeOfWord": "n",
+   "transcribed": "/məˈtɪkjələsnəs/",
+   "viWord": "sự tỉ mỉ",
+   "sentenceSample": "The engineer’s meticulousness ensured that the bridge was safe.",
+   "viSentenceSample": "Sự tỉ mỉ của người kỹ sư đã đảm bảo rằng cây cầu được an toàn."
+  },
+  {
+   "vocabulary": "Self-esteem",
+   "typeOfWord": "n",
+   "transcribed": "/ˌself ɪˈstiːm/",
+   "viWord": "lòng tự trọng",
+   "sentenceSample": "Constant criticism can significantly lower a child's self-esteem.",
+   "viSentenceSample": "Sự chỉ trích liên tục có thể làm giảm đáng kể lòng tự trọng của một đứa trẻ."
+  },
+  {
+   "vocabulary": "Fastidious",
+   "typeOfWord": "adj",
+   "transcribed": "/fæˈstɪdiəs/",
+   "viWord": "khó tính",
+   "sentenceSample": "She is so fastidious about cleanliness that she washes her hands every ten minutes.",
+   "viSentenceSample": "Cô ấy khó tính về sự sạch sẽ đến mức cô ấy rửa tay mười phút một lần."
+  },
+  {
+   "vocabulary": "Bigoted",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈbɪɡətɪd/",
+   "viWord": "cố chấp",
+   "sentenceSample": "He was so bigoted that he refused to listen to anyone else's viewpoint.",
+   "viSentenceSample": "Anh ta quá cố chấp đến nỗi từ chối lắng nghe quan điểm của bất kỳ ai khác."
+  },
+  {
+   "vocabulary": "Cynical",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsɪnɪkl/",
+   "viWord": "hoài nghi",
+   "sentenceSample": "He has grown cynical about the motives of politicians.",
+   "viSentenceSample": "Anh ấy dần trở nên hoài nghi về động cơ của các chính trị gia."
+  },
+  {
+   "vocabulary": "Inquisitiveness",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈkwɪzətɪvnəs/",
+   "viWord": "tính tò mò",
+   "sentenceSample": "The child's natural inquisitiveness led her to ask many questions.",
+   "viSentenceSample": "Tính tò mò tự nhiên của đứa trẻ đã dẫn dắt nó đặt ra nhiều câu hỏi."
+  },
+  {
+   "vocabulary": "Ego",
+   "typeOfWord": "n",
+   "transcribed": "/ˈiːɡoʊ/",
+   "viWord": "cái tôi",
+   "sentenceSample": "His large ego made it difficult for him to accept constructive criticism.",
+   "viSentenceSample": "Cái tôi lớn của anh ta khiến anh ta khó chấp nhận những lời chỉ trích mang tính xây dựng."
+  },
+  {
+   "vocabulary": "Inhibited",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪnˈhɪbɪtɪd/",
+   "viWord": "gượng gạo",
+   "sentenceSample": "The boy felt too inhibited to dance in front of the large crowd.",
+   "viSentenceSample": "Cậu bé cảm thấy quá gượng gạo để nhảy múa trước đám đông lớn."
+  },
+  {
+   "vocabulary": "Altruism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæltruɪzəm/",
+   "viWord": "lòng vị tha",
+   "sentenceSample": "The foundation was built on the principle of altruism and helping others.",
+   "viSentenceSample": "Tổ chức được xây dựng trên nguyên tắc lòng vị tha và giúp đỡ người khác."
+  },
+  {
+   "vocabulary": "Philanthropic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌfɪlənˈθrɑːpɪk/",
+   "viWord": "nhân đạo",
+   "sentenceSample": "The billionaire is known for his philanthropic activities across the globe.",
+   "viSentenceSample": "Vị tỷ phú nổi tiếng với các hoạt động nhân đạo trên khắp thế giới."
+  },
+  {
+   "vocabulary": "Anxiety",
+   "typeOfWord": "n",
+   "transcribed": "/æŋˈzaɪəti/",
+   "viWord": "sự lo âu",
+   "sentenceSample": "Exam season often causes high levels of anxiety among students.",
+   "viSentenceSample": "Mùa thi thường gây ra mức độ lo âu cao trong học sinh."
+  },
+  {
+   "vocabulary": "Zealous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈzeləs/",
+   "viWord": "nhiệt huyết",
+   "sentenceSample": "The zealous young activist worked long hours to promote the cause.",
+   "viSentenceSample": "Nhà hoạt động trẻ nhiệt huyết đã làm việc nhiều giờ để thúc đẩy chính nghĩa."
+  },
+  {
+   "vocabulary": "Vain",
+   "typeOfWord": "adj",
+   "transcribed": "/veɪn/",
+   "viWord": "tự phụ",
+   "sentenceSample": "She is so vain that she spends hours looking at herself in the mirror.",
+   "viSentenceSample": "Cô ấy tự phụ đến mức dành hàng giờ để ngắm mình trong gương."
+  },
+  {
+   "vocabulary": "Assertively",
+   "typeOfWord": "adv",
+   "transcribed": "/əˈsɜːrtɪvli/",
+   "viWord": "một cách quả quyết",
+   "sentenceSample": "She spoke up assertively to defend her ideas during the board meeting.",
+   "viSentenceSample": "Cô ấy đã lên tiếng một cách quả quyết để bảo vệ ý tưởng của mình trong cuộc họp hội đồng quản trị."
+  },
+  {
+   "vocabulary": "Diligent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdɪlɪdʒənt/",
+   "viWord": "siêng năng",
+   "sentenceSample": "The student was so diligent that she finished the project two weeks early.",
+   "viSentenceSample": "Học sinh đó siêng năng đến mức cô ấy đã hoàn thành dự án sớm hai tuần."
+  },
+  {
+   "vocabulary": "Cognitive",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkɑːɡnətɪv/",
+   "viWord": "thuộc về nhận thức",
+   "sentenceSample": "Puzzles are great for improving cognitive development in young children.",
+   "viSentenceSample": "Trò chơi đố vui rất tốt cho việc cải thiện sự phát triển nhận thức ở trẻ nhỏ."
+  },
+  {
+   "vocabulary": "Discreet",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪˈskriːt/",
+   "viWord": "thận trọng",
+   "sentenceSample": "The doctor was very discreet about his patients' private information.",
+   "viSentenceSample": "Vị bác sĩ rất thận trọng về thông tin riêng tư của bệnh nhân."
+  },
+  {
+   "vocabulary": "Perceptive",
+   "typeOfWord": "adj",
+   "transcribed": "/pərˈseptɪv/",
+   "viWord": "tinh ý",
+   "sentenceSample": "He is very perceptive and can often tell how people are feeling.",
+   "viSentenceSample": "Anh ấy rất tinh ý và thường có thể biết mọi người đang cảm thấy thế nào."
+  },
+  {
+   "vocabulary": "Miserly",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmaɪzərli/",
+   "viWord": "keo kiệt",
+   "sentenceSample": "The miserly old man refused to spend even a penny on repairs.",
+   "viSentenceSample": "Lão già keo kiệt từ chối chi dù chỉ một đồng xu để sửa chữa."
+  },
+  {
+   "vocabulary": "Sullen",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsʌlən/",
+   "viWord": "ủ rũ",
+   "sentenceSample": "The child sat in a corner with a sullen expression after being scolded.",
+   "viSentenceSample": "Đứa trẻ ngồi trong góc với vẻ mặt ủ rũ sau khi bị mắng."
+  },
+  {
+   "vocabulary": "Malleable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmæliəbl/",
+   "viWord": "dễ uốn nắn",
+   "sentenceSample": "Young children's minds are very malleable and influenced by their environment.",
+   "viSentenceSample": "Tâm trí của trẻ nhỏ rất dễ uốn nắn và bị ảnh hưởng bởi môi trường xung quanh."
+  },
+  {
+   "vocabulary": "Resilient",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈzɪliənt/",
+   "viWord": "kiên cường",
+   "sentenceSample": "Children are often more resilient than adults when facing difficult changes.",
+   "viSentenceSample": "Trẻ em thường kiên cường hơn người lớn khi đối mặt với những thay đổi khó khăn."
+  },
+  {
+   "vocabulary": "Indecisive",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪndɪˈsaɪsɪv/",
+   "viWord": "do dự",
+   "sentenceSample": "He is so indecisive that he takes forever to choose a dish at a restaurant.",
+   "viSentenceSample": "Anh ta do dự đến mức mất cả buổi chỉ để chọn một món ăn tại nhà hàng."
+  },
+  {
+   "vocabulary": "Conscientious",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌkɑːnʃiˈenʃəs/",
+   "viWord": "tận tâm",
+   "sentenceSample": "A conscientious worker always pays attention to the smallest details.",
+   "viSentenceSample": "Một người công nhân tận tâm luôn chú ý đến những chi tiết nhỏ nhất."
+  },
+  {
+   "vocabulary": "Modest",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmɑːdɪst/",
+   "viWord": "khiêm tốn",
+   "sentenceSample": "Despite his massive success, he remains very modest about his achievements.",
+   "viSentenceSample": "Mặc dù đạt được thành công to lớn, anh ấy vẫn rất khiêm tốn về những thành tựu của mình."
+  },
+  {
+   "vocabulary": "Sociable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsoʊʃəbl/",
+   "viWord": "hòa đồng",
+   "sentenceSample": "She is a very sociable person who makes friends easily.",
+   "viSentenceSample": "Cô ấy là một người rất hòa đồng, người kết bạn rất dễ dàng."
+  },
+  {
+   "vocabulary": "Impulsivity",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪmpʌlˈsɪvəti/",
+   "viWord": "sự bốc đồng",
+   "sentenceSample": "His impulsivity often led him into financial trouble.",
+   "viSentenceSample": "Sự bốc đồng của anh ấy thường dẫn anh ấy vào những rắc rối tài chính."
+  },
+  {
+   "vocabulary": "Altruist",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæltruɪst/",
+   "viWord": "người vị tha",
+   "sentenceSample": "He is a true altruist who spends all his free time helping the homeless.",
+   "viSentenceSample": "Anh ấy là một người vị tha thực sự, người dành toàn bộ thời gian rảnh rỗi để giúp đỡ những người vô gia cư."
+  },
+  {
+   "vocabulary": "Inquisitive",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪnˈkwɪzətɪv/",
+   "viWord": "ham học hỏi",
+   "sentenceSample": "An inquisitive mind is essential for anyone pursuing a career in science.",
+   "viSentenceSample": "Một tâm trí ham học hỏi là điều cần thiết cho bất kỳ ai theo đuổi sự nghiệp khoa học."
+  },
+  {
+   "vocabulary": "Vigilant",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvɪdʒɪlənt/",
+   "viWord": "cảnh giác",
+   "sentenceSample": "You must remain vigilant against potential online scams.",
+   "viSentenceSample": "Bạn phải luôn cảnh giác trước các chiêu trò lừa đảo trực tuyến tiềm ẩn."
+  },
+  {
+   "vocabulary": "Callous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkæləs/",
+   "viWord": "nhẫn tâm",
+   "sentenceSample": "The manager's callous disregard for the employees' safety led to many complaints.",
+   "viSentenceSample": "Sự coi thường nhẫn tâm của người quản lý đối với sự an toàn của nhân viên đã dẫn đến nhiều lời phàn nàn."
+  },
+  {
+   "vocabulary": "Pompous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpɑːmpəs/",
+   "viWord": "vênh váo",
+   "sentenceSample": "He came across as pompous and arrogant during the interview.",
+   "viSentenceSample": "Anh ta tỏ ra vênh váo và kiêu ngạo trong suốt cuộc phỏng vấn."
+  },
+  {
+   "vocabulary": "Assertive",
+   "typeOfWord": "adj",
+   "transcribed": "/əˈsɜːrtɪv/",
+   "viWord": "quả quyết",
+   "sentenceSample": "You should be more assertive when expressing your opinions in meetings.",
+   "viSentenceSample": "Bạn nên quả quyết hơn khi bày tỏ ý kiến của mình trong các cuộc họp."
+  },
+  {
+   "vocabulary": "Stingy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstɪndʒi/",
+   "viWord": "bủn xỉn",
+   "sentenceSample": "He's really stingy and never offers to buy a drink.",
+   "viSentenceSample": "Anh ta thực sự bủn xỉn và không bao giờ đề nghị mua đồ uống."
+  },
+  {
+   "vocabulary": "Benevolent",
+   "typeOfWord": "adj",
+   "transcribed": "/bəˈnevələnt/",
+   "viWord": "nhân từ",
+   "sentenceSample": "The benevolent donor provided enough funds to build a new library.",
+   "viSentenceSample": "Nhà quyên góp nhân từ đã cung cấp đủ kinh phí để xây dựng một thư viện mới."
+  },
+  {
+   "vocabulary": "Versatile",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvɜːrsətl/",
+   "viWord": "linh hoạt",
+   "sentenceSample": "A versatile employee can adapt to many different roles within the company.",
+   "viSentenceSample": "Một nhân viên linh hoạt có thể thích nghi với nhiều vai trò khác nhau trong công ty."
+  },
+  {
+   "vocabulary": "Hypersensitive",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌhaɪpərˈsensətɪv/",
+   "viWord": "quá nhạy cảm",
+   "sentenceSample": "She is hypersensitive to any kind of criticism, even when it is helpful.",
+   "viSentenceSample": "Cô ấy quá nhạy cảm với bất kỳ loại chỉ trích nào, ngay cả khi nó có ích."
+  },
+  {
+   "vocabulary": "Extroversion",
+   "typeOfWord": "n",
+   "transcribed": "/ˌekstrəˈvɜːrʒn/",
+   "viWord": "sự hướng ngoại",
+   "sentenceSample": "His extroversion makes him the life of every party.",
+   "viSentenceSample": "Sự hướng ngoại của anh ấy khiến anh ấy trở thành tâm điểm của mọi bữa tiệc."
+  },
+  {
+   "vocabulary": "Morose",
+   "typeOfWord": "adj",
+   "transcribed": "/məˈroʊs/",
+   "viWord": "buồn rầu",
+   "sentenceSample": "After his team lost the game, he became morose and refused to talk.",
+   "viSentenceSample": "Sau khi đội của anh ấy thua trận, anh ấy trở nên buồn rầu và từ chối nói chuyện."
+  },
+  {
+   "vocabulary": "Subconscious",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsʌbˈkɑːnʃəs/",
+   "viWord": "tiềm thức",
+   "sentenceSample": "Our dreams often reveal thoughts hidden in our subconscious.",
+   "viSentenceSample": "Những giấc mơ của chúng ta thường tiết lộ những suy nghĩ ẩn giấu trong tiềm thức."
+  },
+  {
+   "vocabulary": "Stoic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstoʊɪk/",
+   "viWord": "khắc kỷ",
+   "sentenceSample": "He maintained a stoic expression despite the pain.",
+   "viSentenceSample": "Anh ấy vẫn giữ một vẻ mặt khắc kỷ bất chấp cơn đau."
+  },
+  {
+   "vocabulary": "Volatile",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvɑːlətl/",
+   "viWord": "dễ thay đổi",
+   "sentenceSample": "His volatile temper makes it difficult for him to keep a job.",
+   "viSentenceSample": "Tính tình dễ thay đổi của anh ta khiến anh ta khó giữ được công việc."
+  },
+  {
+   "vocabulary": "Vindictive",
+   "typeOfWord": "adj",
+   "transcribed": "/vɪnˈdɪktɪv/",
+   "viWord": "hay thù hằn",
+   "sentenceSample": "He was accused of being vindictive after he tried to ruin his rival's career.",
+   "viSentenceSample": "Anh ta bị cáo buộc là hay thù hằn sau khi cố gắng hủy hoại sự nghiệp của đối thủ."
+  },
+  {
+   "vocabulary": "Resilience",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈzɪliəns/",
+   "viWord": "khả năng phục hồi",
+   "sentenceSample": "The community showed great resilience after the natural disaster.",
+   "viSentenceSample": "Cộng đồng đã cho thấy khả năng phục hồi tuyệt vời sau thảm họa thiên nhiên."
+  },
+  {
+   "vocabulary": "Extroverted",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈekstrəvɜːrtɪd/",
+   "viWord": "hướng ngoại",
+   "sentenceSample": "She is very extroverted and enjoys meeting new people at parties.",
+   "viSentenceSample": "Cô ấy rất hướng ngoại và thích gặp gỡ những người mới tại các bữa tiệc."
+  },
+  {
+   "vocabulary": "Impulsive",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪmˈpʌlsɪv/",
+   "viWord": "hấp tấp",
+   "sentenceSample": "He made an impulsive decision to quit his job without a backup plan.",
+   "viSentenceSample": "Anh ấy đã đưa ra một quyết định hấp tấp là nghỉ việc mà không có kế hoạch dự phòng."
+  },
+  {
+   "vocabulary": "Perseverance",
+   "typeOfWord": "n",
+   "transcribed": "/ˌpɜːrsəˈvɪərəns/",
+   "viWord": "sự kiên trì",
+   "sentenceSample": "Success requires hard work and perseverance.",
+   "viSentenceSample": "Thành công đòi hỏi sự chăm chỉ và kiên trì."
+  },
+  {
+   "vocabulary": "Sympathetic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌsɪmpəˈθetɪk/",
+   "viWord": "thông cảm",
+   "sentenceSample": "She was very sympathetic when I told her about my problems.",
+   "viSentenceSample": "Cô ấy đã rất thông cảm khi tôi kể cho cô ấy nghe về những vấn đề của mình."
+  },
+  {
+   "vocabulary": "Gregarious",
+   "typeOfWord": "adj",
+   "transcribed": "/ɡrɪˈɡeriəs/",
+   "viWord": "thích giao du",
+   "sentenceSample": "Being a gregarious person, she always hosts weekend gatherings for her friends.",
+   "viSentenceSample": "Là một người thích giao du, cô ấy luôn tổ chức các buổi tụ tập cuối tuần cho bạn bè."
+  },
+  {
+   "vocabulary": "Rationality",
+   "typeOfWord": "n",
+   "transcribed": "/ˌræʃəˈnæləti/",
+   "viWord": "sự hợp lý",
+   "sentenceSample": "In a crisis, it is important to maintain your rationality.",
+   "viSentenceSample": "Trong một cuộc khủng hoảng, điều quan trọng là phải giữ vững sự hợp lý của bạn."
+  },
+  {
+   "vocabulary": "Candid",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkændɪd/",
+   "viWord": "thẳng thắn",
+   "sentenceSample": "We had a candid discussion about the company's future.",
+   "viSentenceSample": "Chúng tôi đã có một cuộc thảo luận thẳng thắn về tương lai của công ty."
+  },
+  {
+   "vocabulary": "Stubborn",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstʌbərn/",
+   "viWord": "bướng bỉnh",
+   "sentenceSample": "He was too stubborn to admit that he was wrong.",
+   "viSentenceSample": "Anh ta quá bướng bỉnh để thừa nhận rằng mình đã sai."
+  },
+  {
+   "vocabulary": "Meticulous",
+   "typeOfWord": "adj",
+   "transcribed": "/məˈtɪkjələs/",
+   "viWord": "tỉ mỉ",
+   "sentenceSample": "He is meticulous about his work and never makes a mistake.",
+   "viSentenceSample": "Anh ấy rất tỉ mỉ trong công việc và không bao giờ mắc lỗi."
+  },
+  {
+   "vocabulary": "Melancholically",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌmelənˈkɑːlɪkli/",
+   "viWord": "một cách u sầu",
+   "sentenceSample": "He looked melancholically out at the rain-soaked garden.",
+   "viSentenceSample": "Anh nhìn một cách u sầu ra khu vườn ướt sũng nước mưa."
+  },
+  {
+   "vocabulary": "Empathy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈempəθi/",
+   "viWord": "sự thấu cảm",
+   "sentenceSample": "Having empathy allows you to understand and share the feelings of others.",
+   "viSentenceSample": "Có sự thấu cảm cho phép bạn hiểu và chia sẻ cảm xúc của người khác."
+  },
+  {
+   "vocabulary": "Insecurity",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪnsɪˈkjʊrəti/",
+   "viWord": "sự bất an",
+   "sentenceSample": "Feeling constant insecurity can prevent you from reaching your full potential.",
+   "viSentenceSample": "Cảm giác bất an liên tục có thể ngăn cản bạn đạt được tiềm năng tối đa của mình."
+  },
+  {
+   "vocabulary": "Temperamental",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌtemprəˈmentl/",
+   "viWord": "thay đổi thất thường",
+   "sentenceSample": "He is a very talented artist, but he can be quite temperamental at times.",
+   "viSentenceSample": "Anh ấy là một nghệ sĩ rất tài năng, nhưng đôi khi anh ấy có thể thay đổi thất thường."
+  },
+  {
+   "vocabulary": "Superiority complex",
+   "typeOfWord": "phrase",
+   "transcribed": "/suːˌpɪriˈɔːrəti ˈkɑːmpleks/",
+   "viWord": "phức cảm tự tôn",
+   "sentenceSample": "His superiority complex often makes his colleagues feel small and unimportant.",
+   "viSentenceSample": "Phức cảm tự tôn của anh ta thường khiến đồng nghiệp cảm thấy nhỏ bé và không quan trọng."
+  },
+  {
+   "vocabulary": "Amiable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈeɪmiəbl/",
+   "viWord": "tử tế",
+   "sentenceSample": "Our new neighbor is a very amiable man who always greets us with a smile.",
+   "viSentenceSample": "Người hàng xóm mới của chúng tôi là một người đàn ông rất tử tế, luôn chào đón chúng tôi bằng một nụ cười."
+  },
+  {
+   "vocabulary": "Prudence",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpruːdns/",
+   "viWord": "sự thận trọng",
+   "sentenceSample": "Financial prudence is key to a stable retirement.",
+   "viSentenceSample": "Sự thận trọng về tài chính là chìa khóa cho một kỳ nghỉ hưu ổn định."
+  },
+  {
+   "vocabulary": "Gullible",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡʌləbl/",
+   "viWord": "nhẹ dạ",
+   "sentenceSample": "He is so gullible that he believes everything he reads on social media.",
+   "viSentenceSample": "Anh ta nhẹ dạ đến mức tin vào mọi thứ mình đọc được trên mạng xã hội."
+  },
+  {
+   "vocabulary": "Egotistical",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌiːɡəˈtɪstɪkl/",
+   "viWord": "tự cao tự đại",
+   "sentenceSample": "It is difficult to have a conversation with someone so egotistical.",
+   "viSentenceSample": "Thật khó để trò chuyện với một người quá tự cao tự đại."
+  },
+  {
+   "vocabulary": "Empathetic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌempəˈθetɪk/",
+   "viWord": "thấu cảm",
+   "sentenceSample": "An empathetic listener can make a person feel truly understood.",
+   "viSentenceSample": "Một người lắng nghe thấu cảm có thể khiến một người cảm thấy thực sự được thấu hiểu."
+  },
+  {
+   "vocabulary": "Temperament",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtemprəmənt/",
+   "viWord": "khí chất",
+   "sentenceSample": "The baby has a calm temperament and rarely cries.",
+   "viSentenceSample": "Đứa trẻ có khí chất bình tĩnh và hiếm khi khóc."
+  },
+  {
+   "vocabulary": "Amiability",
+   "typeOfWord": "n",
+   "transcribed": "/ˌeɪmiəˈbɪləti/",
+   "viWord": "sự tử tế",
+   "sentenceSample": "Everyone liked him for his natural amiability.",
+   "viSentenceSample": "Mọi người đều thích anh ấy vì sự tử tế tự nhiên của anh ấy."
+  },
+  {
+   "vocabulary": "Pessimistically",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌpesɪˈmɪstɪkli/",
+   "viWord": "một cách bi quan",
+   "sentenceSample": "Some experts reacted pessimistically to the new economic data.",
+   "viSentenceSample": "Một số chuyên gia đã phản ứng một cách bi quan trước dữ liệu kinh tế mới."
+  },
+  {
+   "vocabulary": "Capricious",
+   "typeOfWord": "adj",
+   "transcribed": "/kəˈprɪʃəs/",
+   "viWord": "thất thường",
+   "sentenceSample": "The weather here is capricious; it can be sunny one minute and raining the next.",
+   "viSentenceSample": "Thời tiết ở đây thật thất thường; vừa nắng đó rồi lại mưa ngay được."
+  },
+  {
+   "vocabulary": "Extrovert",
+   "typeOfWord": "n",
+   "transcribed": "/ˈekstrəvɜːrt/",
+   "viWord": "người hướng ngoại",
+   "sentenceSample": "An extrovert usually gains energy from being around other people.",
+   "viSentenceSample": "Một người hướng ngoại thường có thêm năng lượng khi ở bên cạnh những người khác."
+  },
+  {
+   "vocabulary": "Hypocritical",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌhɪpəˈkrɪtɪkl/",
+   "viWord": "đạo đức giả",
+   "sentenceSample": "It was hypocritical of him to complain about others being late when he is never on time.",
+   "viSentenceSample": "Thật đạo đức giả khi anh ta phàn nàn về việc người khác đến muộn trong khi anh ta không bao giờ đúng giờ."
+  },
+  {
+   "vocabulary": "Obsessive",
+   "typeOfWord": "adj",
+   "transcribed": "/əbˈsesɪv/",
+   "viWord": "ám ảnh",
+   "sentenceSample": "He has an obsessive interest in collecting old stamps.",
+   "viSentenceSample": "Anh ta có một sự quan tâm ám ảnh đối với việc sưu tầm tem cũ."
+  },
+  {
+   "vocabulary": "Apathetic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌæpəˈθetɪk/",
+   "viWord": "thờ ơ",
+   "sentenceSample": "Many young people are apathetic about politics these days.",
+   "viSentenceSample": "Nhiều người trẻ ngày nay thờ ơ với chính trị."
+  },
+  {
+   "vocabulary": "Pessimistic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌpesɪˈmɪstɪk/",
+   "viWord": "bi quan",
+   "sentenceSample": "It is hard to work with someone who has such a pessimistic view of life.",
+   "viSentenceSample": "Thật khó để làm việc với ai đó có cái nhìn bi quan về cuộc sống như vậy."
+  },
+  {
+   "vocabulary": "Cognition",
+   "typeOfWord": "n",
+   "transcribed": "/kɑːɡˈnɪʃn/",
+   "viWord": "quá trình nhận thức",
+   "sentenceSample": "As people age, their speed of cognition may slow down slightly.",
+   "viSentenceSample": "Khi con người già đi, tốc độ của quá trình nhận thức có thể chậm lại một chút."
+  },
+  {
+   "vocabulary": "Phlegmatic",
+   "typeOfWord": "adj",
+   "transcribed": "/fleɡˈmætɪk/",
+   "viWord": "thản nhiên",
+   "sentenceSample": "His phlegmatic nature helped him stay calm during the emergency.",
+   "viSentenceSample": "Bản tính thản nhiên đã giúp anh ấy giữ được bình tĩnh trong suốt tình huống khẩn cấp."
+  },
+  {
+   "vocabulary": "Superficial",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌsuːpərˈfɪʃl/",
+   "viWord": "nông cạn",
+   "sentenceSample": "Their conversation was very superficial, covering only the weather and TV shows.",
+   "viSentenceSample": "Cuộc trò chuyện của họ rất nông cạn, chỉ đề cập đến thời tiết và các chương trình truyền hình."
+  },
+  {
+   "vocabulary": "Belligerent",
+   "typeOfWord": "adj",
+   "transcribed": "/bəˈlɪdʒərənt/",
+   "viWord": "hung hăng",
+   "sentenceSample": "He became belligerent after drinking too much at the bar.",
+   "viSentenceSample": "Anh ta trở nên hung hăng sau khi uống quá nhiều tại quán bar."
+  },
+  {
+   "vocabulary": "Optimistic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɑːptɪˈmɪstɪk/",
+   "viWord": "lạc quan",
+   "sentenceSample": "Despite the challenges, he remains optimistic about the future.",
+   "viSentenceSample": "Bất chấp những thử thách, anh ấy vẫn lạc quan về tương lai."
+  },
+  {
+   "vocabulary": "Witty",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈwɪti/",
+   "viWord": "hóm hỉnh",
+   "sentenceSample": "His witty remarks kept everyone entertained during the dinner party.",
+   "viSentenceSample": "Những lời nhận xét hóm hỉnh của anh ấy đã làm mọi người giải trí trong suốt bữa tiệc tối."
+  },
+  {
+   "vocabulary": "Self-actualization",
+   "typeOfWord": "n",
+   "transcribed": "/ˌself ˌæktʃuələˈzeɪʃn/",
+   "viWord": "sự tự thể hiện bản thân",
+   "sentenceSample": "Psychologists believe that self-actualization is the highest level of human need.",
+   "viSentenceSample": "Các nhà tâm lý học tin rằng sự tự thể hiện bản thân là cấp độ cao nhất của nhu cầu con người."
+  },
+  {
+   "vocabulary": "Introversion",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntrəˈvɜːrʒn/",
+   "viWord": "sự hướng nội",
+   "sentenceSample": "Introversion is often misunderstood as being shy or antisocial.",
+   "viSentenceSample": "Sự hướng nội thường bị hiểu lầm là nhút nhát hoặc chống đối xã hội."
+  },
+  {
+   "vocabulary": "Assertiveness",
+   "typeOfWord": "n",
+   "transcribed": "/əˈsɜːrtɪvnəs/",
+   "viWord": "sự quyết đoán",
+   "sentenceSample": "Training in assertiveness can help employees communicate more effectively.",
+   "viSentenceSample": "Đào tạo về sự quyết đoán có thể giúp nhân viên giao tiếp hiệu quả hơn."
+  },
+  {
+   "vocabulary": "Phobia",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfoʊbiə/",
+   "viWord": "nỗi ám ảnh",
+   "sentenceSample": "Many people have a phobia of spiders or tight spaces.",
+   "viSentenceSample": "Nhiều người có một nỗi ám ảnh về nhện hoặc không gian hẹp."
+  },
+  {
+   "vocabulary": "Introvert",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪntrəvɜːrt/",
+   "viWord": "người hướng nội",
+   "sentenceSample": "As an introvert, he prefers spending his evenings reading a book.",
+   "viSentenceSample": "Là một người hướng nội, anh ấy thích dành những buổi tối của mình để đọc một cuốn sách."
+  },
+  {
+   "vocabulary": "Sanguine",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsæŋɡwɪn/",
+   "viWord": "lạc quan",
+   "sentenceSample": "He is sanguine about the company's future despite the recent losses.",
+   "viSentenceSample": "Anh ấy lạc quan về tương lai của công ty bất chấp những tổn thất gần đây."
+  },
+  {
+   "vocabulary": "Charismatic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌkærɪzˈmætɪk/",
+   "viWord": "có sức lôi cuốn",
+   "sentenceSample": "The charismatic leader was able to inspire the entire team.",
+   "viSentenceSample": "Người lãnh đạo có sức lôi cuốn đã có thể truyền cảm hứng cho cả đội."
+  },
+  {
+   "vocabulary": "Skepticism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈskeptɪsɪzəm/",
+   "viWord": "sự hoài nghi",
+   "sentenceSample": "Her claims were met with a great deal of skepticism.",
+   "viSentenceSample": "Những tuyên bố của cô ấy đã vấp phải rất nhiều sự hoài nghi."
+  },
+  {
+   "vocabulary": "Altruistic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌæltruˈɪstɪk/",
+   "viWord": "vị tha",
+   "sentenceSample": "Volunteering at the shelter was an altruistic act to help the community.",
+   "viSentenceSample": "Tình nguyện tại nhà lưu trú là một hành động vị tha để giúp đỡ cộng đồng."
+  },
+  {
+   "vocabulary": "Optimistically",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌɑːptɪˈmɪstɪkli/",
+   "viWord": "một cách lạc quan",
+   "sentenceSample": "Despite the problems, they are looking optimistically toward the coming year.",
+   "viSentenceSample": "Bất chấp những vấn đề, họ đang nhìn một cách lạc quan về năm tới."
+  },
+  {
+   "vocabulary": "Melancholy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmelənkɑːli/",
+   "viWord": "sự u sầu",
+   "sentenceSample": "A deep sense of melancholy came over him as he watched the rain.",
+   "viSentenceSample": "Một cảm giác u sầu sâu sắc bao trùm lấy anh khi anh ngắm nhìn cơn mưa."
+  },
+  {
+   "vocabulary": "Dogmatic",
+   "typeOfWord": "adj",
+   "transcribed": "/dɔːɡˈmætɪk/",
+   "viWord": "độc đoán",
+   "sentenceSample": "The teacher's dogmatic approach made it hard for students to discuss their ideas.",
+   "viSentenceSample": "Cách tiếp cận độc đoán của giáo viên khiến học sinh khó thảo luận về ý tưởng của mình."
+  },
+  {
+   "vocabulary": "Vulnerable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvʌlnərəbl/",
+   "viWord": "dễ bị tổn thương",
+   "sentenceSample": "Opening up about your feelings can make you feel vulnerable.",
+   "viSentenceSample": "Mở lòng về cảm xúc của mình có thể khiến bạn cảm thấy dễ bị tổn thương."
+  },
+  {
+   "vocabulary": "Altruistically",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌæltruˈɪstɪkli/",
+   "viWord": "một cách vị tha",
+   "sentenceSample": "He acted altruistically by donating his life savings to charity.",
+   "viSentenceSample": "Anh ấy đã hành động một cách vị tha bằng cách quyên góp số tiền tiết kiệm cả đời cho tổ chức từ thiện."
+  },
+  {
+   "vocabulary": "Prudent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpruːdnt/",
+   "viWord": "thận trọng",
+   "sentenceSample": "It is always prudent to save some money for a rainy day.",
+   "viSentenceSample": "Luôn luôn thận trọng khi tiết kiệm một ít tiền cho những ngày khó khăn."
+  },
+  {
+   "vocabulary": "Introverted",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɪntrəvɜːrtɪd/",
+   "viWord": "hướng nội",
+   "sentenceSample": "Introverted people often prefer quiet environments to recharge their energy.",
+   "viSentenceSample": "Những người hướng nội thường thích môi trường yên tĩnh để nạp lại năng lượng."
+  },
+  {
+   "vocabulary": "Conscientiousness",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɑːnʃiˈenʃəsnəs/",
+   "viWord": "sự tận tâm",
+   "sentenceSample": "Conscientiousness is a key predictor of job performance.",
+   "viSentenceSample": "Sự tận tâm là một yếu tố dự báo chính về hiệu suất công việc."
+  },
+  {
+   "vocabulary": "Taciturn",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtæsɪtɜːrn/",
+   "viWord": "ít nói",
+   "sentenceSample": "The professor was known for being taciturn and rarely spoke outside of lectures.",
+   "viSentenceSample": "Vị giáo sư nổi tiếng là người ít nói và hiếm khi nói chuyện ngoài giờ giảng."
+  },
+  {
+   "vocabulary": "Compassionate",
+   "typeOfWord": "adj",
+   "transcribed": "/kəmˈpæʃənət/",
+   "viWord": "lòng trắc ẩn",
+   "sentenceSample": "The doctor was known for being very compassionate towards his patients.",
+   "viSentenceSample": "Vị bác sĩ nổi tiếng là người có rất nhiều lòng trắc ẩn đối với bệnh nhân của mình."
+  },
+  {
+   "vocabulary": "Ostentatious",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɑːstenˈteɪʃəs/",
+   "viWord": "phô trương",
+   "sentenceSample": "They lead an ostentatious lifestyle with expensive cars and large parties.",
+   "viSentenceSample": "Họ có một lối sống phô trương với những chiếc xe đắt tiền và những bữa tiệc lớn."
+  },
+  {
+   "vocabulary": "Rational",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈræʃnəl/",
+   "viWord": "hợp lý",
+   "sentenceSample": "We need to make a rational decision based on the facts provided.",
+   "viSentenceSample": "Chúng ta cần đưa ra một quyết định hợp lý dựa trên những sự thật được cung cấp."
+  },
+  {
+   "vocabulary": "Magnanimous",
+   "typeOfWord": "adj",
+   "transcribed": "/mæɡˈnænɪməs/",
+   "viWord": "hào hiệp",
+   "sentenceSample": "The winner was magnanimous and praised his opponent's hard work.",
+   "viSentenceSample": "Người chiến thắng đã rất hào hiệp và ca ngợi sự làm việc chăm chỉ của đối thủ."
+  },
+  {
+   "vocabulary": "Melancholic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌmelənˈkɑːlɪk/",
+   "viWord": "u sầu",
+   "sentenceSample": "The melancholic music perfectly matched his somber mood.",
+   "viSentenceSample": "Bản nhạc u sầu hoàn toàn phù hợp với tâm trạng u ám của anh ấy."
+  },
+  {
+   "vocabulary": "Inferiority complex",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪnˌfɪriˈɔːrəti ˈkɑːmpleks/",
+   "viWord": "phức cảm tự ti",
+   "sentenceSample": "He suffered from an inferiority complex throughout his high school years.",
+   "viSentenceSample": "Anh ấy đã phải chịu đựng một phức cảm tự ti trong suốt những năm trung học."
+  },
+  {
+   "vocabulary": "Intuition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntuˈɪʃn/",
+   "viWord": "trực giác",
+   "sentenceSample": "Often, an experienced detective relies on intuition to solve a case.",
+   "viSentenceSample": "Thường thì, một thám tử giàu kinh nghiệm dựa vào trực giác để giải quyết một vụ án."
+  },
+  {
+   "vocabulary": "Submissive",
+   "typeOfWord": "adj",
+   "transcribed": "/səbˈmɪsɪv/",
+   "viWord": "dễ bảo",
+   "sentenceSample": "He has a very submissive personality and rarely stands up for himself.",
+   "viSentenceSample": "Anh ấy có tính cách rất dễ bảo và hiếm khi tự bảo vệ mình."
+  },
+  {
+   "vocabulary": "Narcissism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈnɑːrsɪsɪzəm/",
+   "viWord": "tính tự phụ",
+   "sentenceSample": "Narcissism can prevent individuals from forming healthy, lasting relationships.",
+   "viSentenceSample": "Tính tự phụ có thể ngăn cản các cá nhân hình thành các mối quan hệ lành mạnh, bền vững."
+  },
+  {
+   "vocabulary": "Ambivert",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæmbivɜːrt/",
+   "viWord": "người hướng trung",
+   "sentenceSample": "An ambivert can be social or solitary depending on the situation.",
+   "viSentenceSample": "Một người hướng trung có thể hòa đồng hoặc đơn độc tùy thuộc vào tình huống."
+  },
+  {
+   "vocabulary": "Meliorism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmiːliərɪzəm/",
+   "viWord": "thuyết cải thiện",
+   "sentenceSample": "His belief in meliorism drives him to work tirelessly for social reform.",
+   "viSentenceSample": "Niềm tin của anh ấy vào thuyết cải thiện thúc đẩy anh ấy làm việc không mệt mỏi cho cải cách xã hội."
+  },
+  {
+   "vocabulary": "Narcissistic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌnɑːrsɪˈsɪstɪk/",
+   "viWord": "tự phụ",
+   "sentenceSample": "His narcissistic behavior made it difficult for him to maintain friendships.",
+   "viSentenceSample": "Hành vi tự phụ của anh ta khiến anh ta khó duy trì các mối quan hệ bạn bè."
+  },
+  {
+   "vocabulary": "Affable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈæfəbl/",
+   "viWord": "lịch thiệp",
+   "sentenceSample": "He was an affable host who made everyone feel welcome immediately.",
+   "viSentenceSample": "Anh ấy là một người chủ nhà lịch thiệp, người khiến mọi người cảm thấy được chào đón ngay lập tức."
+  },
+  {
+   "vocabulary": "Rationalize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈræʃnəlaɪz/",
+   "viWord": "hợp lý hóa",
+   "sentenceSample": "It is common for people to rationalize their mistakes to feel better about themselves.",
+   "viSentenceSample": "Mọi người thường hợp lý hóa những sai lầm của mình để cảm thấy tốt hơn về bản thân."
+  },
+  {
+   "vocabulary": "Resolute",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈrezəluːt/",
+   "viWord": "kiên quyết",
+   "sentenceSample": "She remained resolute in her decision to change her career path.",
+   "viSentenceSample": "Cô ấy vẫn kiên quyết trong quyết định thay đổi con đường sự nghiệp của mình."
+  },
+  {
+   "vocabulary": "Aloof",
+   "typeOfWord": "adj",
+   "transcribed": "/əˈluːf/",
+   "viWord": "xa cách",
+   "sentenceSample": "He remained aloof from the others, preferring to work alone.",
+   "viSentenceSample": "Anh ta vẫn giữ vẻ xa cách với những người khác, thích làm việc một mình hơn."
+  },
+  {
+   "vocabulary": "Neurotic",
+   "typeOfWord": "adj",
+   "transcribed": "/nʊˈrɑːtɪk/",
+   "viWord": "hay lo lắng thái quá",
+   "sentenceSample": "He tends to be quite neurotic about minor health issues.",
+   "viSentenceSample": "Anh ấy có xu hướng hay lo lắng thái quá về các vấn đề sức khỏe nhỏ."
+  },
+  {
+   "vocabulary": "Quixotic",
+   "typeOfWord": "adj",
+   "transcribed": "/kwɪkˈsɑːtɪk/",
+   "viWord": "hão huyền",
+   "sentenceSample": "It was a quixotic project that was destined to fail from the start.",
+   "viSentenceSample": "Đó là một dự án hão huyền chắc chắn sẽ thất bại ngay từ đầu."
+  }
+ ]
+}

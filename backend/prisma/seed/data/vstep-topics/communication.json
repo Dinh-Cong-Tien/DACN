@@ -1,0 +1,696 @@
+{
+ "topic": "Communication",
+ "slug": "communication",
+ "isHot": true,
+ "image": "/img/words/communication.webp",
+ "words": [
+  {
+   "vocabulary": "Rhetoric",
+   "typeOfWord": "n",
+   "transcribed": "/ˈretərɪk/",
+   "viWord": "Thuật hùng biện",
+   "sentenceSample": "The politician's speech was full of rhetoric but lacked concrete policy proposals.",
+   "viSentenceSample": "Bài phát biểu của chính trị gia đầy ngôn từ hùng biện nhưng thiếu các đề xuất chính sách cụ thể."
+  },
+  {
+   "vocabulary": "Discourse",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɪskɔːrs/",
+   "viWord": "Diễn ngôn",
+   "sentenceSample": "Academic discourse on climate change has shifted significantly over the past decade.",
+   "viSentenceSample": "Diễn ngôn học thuật về biến đổi khí hậu đã thay đổi đáng kể trong thập kỷ qua."
+  },
+  {
+   "vocabulary": "Nuance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈnjuːɑːns/",
+   "viWord": "Sắc thái",
+   "sentenceSample": "Effective communication requires an understanding of cultural nuances.",
+   "viSentenceSample": "Giao tiếp hiệu quả đòi hỏi sự hiểu biết về các sắc thái văn hóa."
+  },
+  {
+   "vocabulary": "Assertiveness",
+   "typeOfWord": "n",
+   "transcribed": "/əˈsɜːrtɪvnəs/",
+   "viWord": "Sự quyết đoán trong giao tiếp",
+   "sentenceSample": "Assertiveness in the workplace allows employees to express needs without being aggressive.",
+   "viSentenceSample": "Sự quyết đoán trong môi trường làm việc cho phép nhân viên bày tỏ nhu cầu mà không cần tỏ ra hung hăng."
+  },
+  {
+   "vocabulary": "Verbatim",
+   "typeOfWord": "adv",
+   "transcribed": "/vɜːrˈbeɪtɪm/",
+   "viWord": "Nguyên văn",
+   "sentenceSample": "The journalist quoted the minister verbatim to avoid any misrepresentation.",
+   "viSentenceSample": "Nhà báo trích dẫn lời bộ trưởng nguyên văn để tránh bất kỳ sự sai lệch nào."
+  },
+  {
+   "vocabulary": "Implicit",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪmˈplɪsɪt/",
+   "viWord": "Ngầm hiểu",
+   "sentenceSample": "There was an implicit agreement among the team members not to discuss the issue publicly.",
+   "viSentenceSample": "Có một sự đồng thuận ngầm hiểu giữa các thành viên nhóm là không thảo luận vấn đề này công khai."
+  },
+  {
+   "vocabulary": "Coherent",
+   "typeOfWord": "adj",
+   "transcribed": "/koʊˈhɪərənt/",
+   "viWord": "Mạch lạc",
+   "sentenceSample": "A coherent argument is essential when presenting a case to a jury.",
+   "viSentenceSample": "Lập luận mạch lạc là điều cần thiết khi trình bày vụ án trước bồi thẩm đoàn."
+  },
+  {
+   "vocabulary": "Infer",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈfɜːr/",
+   "viWord": "Suy ra",
+   "sentenceSample": "From his hesitation, she could infer that he was not comfortable with the proposal.",
+   "viSentenceSample": "Từ sự do dự của anh ấy, cô có thể suy ra rằng anh ấy không thoải mái với đề xuất đó."
+  },
+  {
+   "vocabulary": "Intercultural communication",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɪntəˈkʌltʃərəl kəˌmjuːnɪˈkeɪʃn/",
+   "viWord": "Giao tiếp liên văn hóa",
+   "sentenceSample": "Intercultural communication skills are highly valued in multinational corporations.",
+   "viSentenceSample": "Kỹ năng giao tiếp liên văn hóa được đánh giá cao trong các tập đoàn đa quốc gia."
+  },
+  {
+   "vocabulary": "Ambiguity",
+   "typeOfWord": "n",
+   "transcribed": "/ˌæmbɪˈɡjuːɪti/",
+   "viWord": "Sự mơ hồ",
+   "sentenceSample": "The ambiguity of the instructions led to confusion among the team members.",
+   "viSentenceSample": "Sự mơ hồ của các hướng dẫn đã gây ra sự nhầm lẫn trong các thành viên nhóm."
+  },
+  {
+   "vocabulary": "Subtext",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsʌbtekst/",
+   "viWord": "Ý nghĩa ẩn sau lời nói",
+   "sentenceSample": "Skilled negotiators are adept at reading the subtext behind a client's objections.",
+   "viSentenceSample": "Những nhà đàm phán lành nghề rất giỏi đọc ngầm ý đằng sau những phản đối của khách hàng."
+  },
+  {
+   "vocabulary": "Circumlocution",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsɜːrkəmloʊˈkjuːʃn/",
+   "viWord": "Lối nói vòng vo",
+   "sentenceSample": "His answer was full of circumlocution, making it hard to identify his actual position.",
+   "viSentenceSample": "Câu trả lời của anh ấy đầy lối nói vòng vo, khiến khó xác định lập trường thực sự của anh ấy."
+  },
+  {
+   "vocabulary": "Mediation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌmiːdiˈeɪʃn/",
+   "viWord": "Sự hòa giải",
+   "sentenceSample": "Mediation is often more effective than litigation in resolving workplace disputes.",
+   "viSentenceSample": "Hòa giải thường hiệu quả hơn kiện tụng trong việc giải quyết tranh chấp tại nơi làm việc."
+  },
+  {
+   "vocabulary": "Connotation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒnəˈteɪʃn/",
+   "viWord": "Hàm ý",
+   "sentenceSample": "The word 'slim' has a more positive connotation than 'thin' in many contexts.",
+   "viSentenceSample": "Từ 'slim' có hàm ý tích cực hơn từ 'thin' trong nhiều ngữ cảnh."
+  },
+  {
+   "vocabulary": "Denotation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdiːnoʊˈteɪʃn/",
+   "viWord": "Nghĩa đen",
+   "sentenceSample": "The denotation of 'home' is simply a place of residence, but its connotations are much richer.",
+   "viSentenceSample": "Nghĩa đen của 'home' đơn giản là nơi cư trú, nhưng hàm ý của nó phong phú hơn nhiều."
+  },
+  {
+   "vocabulary": "Miscommunication",
+   "typeOfWord": "n",
+   "transcribed": "/ˌmɪskəˌmjuːnɪˈkeɪʃn/",
+   "viWord": "Sự hiểu nhầm trong giao tiếp",
+   "sentenceSample": "A simple miscommunication led to the entire project being delayed by a week.",
+   "viSentenceSample": "Một sự hiểu nhầm đơn giản đã khiến toàn bộ dự án bị trì hoãn một tuần."
+  },
+  {
+   "vocabulary": "Vernacular",
+   "typeOfWord": "n",
+   "transcribed": "/vərˈnækjulər/",
+   "viWord": "Tiếng địa phương",
+   "sentenceSample": "The novel was praised for its authentic use of regional vernacular.",
+   "viSentenceSample": "Cuốn tiểu thuyết được khen ngợi vì sử dụng tiếng địa phương khu vực một cách chân thực."
+  },
+  {
+   "vocabulary": "Propagate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈprɒpəɡeɪt/",
+   "viWord": "Lan truyền",
+   "sentenceSample": "Social media platforms can propagate misinformation at an alarming speed.",
+   "viSentenceSample": "Các nền tảng mạng xã hội có thể lan truyền thông tin sai lệch với tốc độ đáng báo động."
+  },
+  {
+   "vocabulary": "Concise",
+   "typeOfWord": "adj",
+   "transcribed": "/kənˈsaɪs/",
+   "viWord": "Súc tích",
+   "sentenceSample": "A concise email is more likely to be read and acted upon than a lengthy one.",
+   "viSentenceSample": "Một email súc tích có nhiều khả năng được đọc và phản hồi hơn một email dài dòng."
+  },
+  {
+   "vocabulary": "Tone of voice",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌtoʊn əv ˈvɔɪs/",
+   "viWord": "Giọng điệu trong giao tiếp",
+   "sentenceSample": "The tone of voice used in a message can completely change how it is received.",
+   "viSentenceSample": "Giọng điệu trong một tin nhắn có thể thay đổi hoàn toàn cách nó được tiếp nhận."
+  },
+  {
+   "vocabulary": "Nonverbal cues",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌnɒnˈvɜːrbəl kjuːz/",
+   "viWord": "Tín hiệu phi ngôn ngữ",
+   "sentenceSample": "Nonverbal cues such as eye contact and posture play a crucial role in face-to-face communication.",
+   "viSentenceSample": "Các tín hiệu phi ngôn ngữ như giao tiếp bằng mắt và tư thế đóng vai trò quan trọng trong giao tiếp trực tiếp."
+  },
+  {
+   "vocabulary": "Oratory",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɒrətri/",
+   "viWord": "Nghệ thuật diễn thuyết",
+   "sentenceSample": "His powerful oratory inspired thousands to join the social movement.",
+   "viSentenceSample": "Nghệ thuật diễn thuyết mạnh mẽ của ông đã truyền cảm hứng cho hàng nghìn người tham gia phong trào xã hội."
+  },
+  {
+   "vocabulary": "Dissemination",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˌsemɪˈneɪʃn/",
+   "viWord": "Sự phổ biến",
+   "sentenceSample": "The rapid dissemination of news through digital platforms has transformed journalism.",
+   "viSentenceSample": "Sự phổ biến nhanh chóng của tin tức qua các nền tảng kỹ thuật số đã làm thay đổi báo chí."
+  },
+  {
+   "vocabulary": "Framing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfreɪmɪŋ/",
+   "viWord": "Cách định khung thông tin",
+   "sentenceSample": "The framing of a news story can significantly influence how audiences perceive an event.",
+   "viSentenceSample": "Cách định khung một câu chuyện tin tức có thể ảnh hưởng đáng kể đến cách khán giả nhìn nhận một sự kiện."
+  },
+  {
+   "vocabulary": "Soliloquy",
+   "typeOfWord": "n",
+   "transcribed": "/səˈlɪləkwi/",
+   "viWord": "Độc thoại",
+   "sentenceSample": "The character's soliloquy at the end of the second act revealed his true intentions.",
+   "viSentenceSample": "Đoạn độc thoại của nhân vật ở cuối màn hai đã tiết lộ ý định thực sự của anh ấy."
+  },
+  {
+   "vocabulary": "Hedge",
+   "typeOfWord": "v",
+   "transcribed": "/hedʒ/",
+   "viWord": "Nói dè dặt",
+   "sentenceSample": "Politicians often hedge their statements to avoid committing to a definitive position.",
+   "viSentenceSample": "Các chính trị gia thường nói dè dặt để tránh cam kết với một lập trường dứt khoát."
+  },
+  {
+   "vocabulary": "Elicit",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈlɪsɪt/",
+   "viWord": "Gợi ra",
+   "sentenceSample": "The interviewer used open-ended questions to elicit more detailed responses.",
+   "viSentenceSample": "Người phỏng vấn dùng câu hỏi mở để gợi ra những câu trả lời chi tiết hơn."
+  },
+  {
+   "vocabulary": "Interpersonal skills",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɪntəˈpɜːrsənl skɪlz/",
+   "viWord": "Kỹ năng giao tiếp giữa người với người",
+   "sentenceSample": "Strong interpersonal skills are among the most valued attributes in any professional setting.",
+   "viSentenceSample": "Kỹ năng giao tiếp giữa người với người mạnh mẽ là một trong những phẩm chất được đánh giá cao nhất trong bất kỳ môi trường chuyên nghiệp nào."
+  },
+  {
+   "vocabulary": "Distort",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈstɔːrt/",
+   "viWord": "Bóp méo",
+   "sentenceSample": "Tabloid newspapers are often accused of distorting facts to increase readership.",
+   "viSentenceSample": "Các tờ báo lá cải thường bị cáo buộc bóp méo sự thật để tăng lượng độc giả."
+  },
+  {
+   "vocabulary": "Monologue",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɒnəlɒɡ/",
+   "viWord": "Độc thoại",
+   "sentenceSample": "A good leader knows when to turn a monologue into a dialogue with the team.",
+   "viSentenceSample": "Một nhà lãnh đạo tốt biết khi nào nên biến lời nói một chiều thành cuộc đối thoại với nhóm."
+  },
+  {
+   "vocabulary": "Debrief",
+   "typeOfWord": "v",
+   "transcribed": "/ˌdiːˈbriːf/",
+   "viWord": "Trao đổi",
+   "sentenceSample": "The team gathered to debrief after the product launch and discuss lessons learned.",
+   "viSentenceSample": "Nhóm tập hợp để trao đổi sau khi ra mắt sản phẩm và thảo luận về bài học kinh nghiệm."
+  },
+  {
+   "vocabulary": "Understate",
+   "typeOfWord": "v",
+   "transcribed": "/ˌʌndərˈsteɪt/",
+   "viWord": "Nói nhẹ đi",
+   "sentenceSample": "The report tended to understate the severity of the environmental damage caused.",
+   "viSentenceSample": "Báo cáo có xu hướng nói nhẹ đi mức độ nghiêm trọng của thiệt hại môi trường gây ra."
+  },
+  {
+   "vocabulary": "Overstate",
+   "typeOfWord": "v",
+   "transcribed": "/ˌoʊvərˈsteɪt/",
+   "viWord": "Phóng đại",
+   "sentenceSample": "It would be easy to overstate the impact of social media on modern elections.",
+   "viSentenceSample": "Sẽ rất dễ phóng đại tác động của mạng xã hội đối với các cuộc bầu cử hiện đại."
+  },
+  {
+   "vocabulary": "Candid",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkændɪd/",
+   "viWord": "Thẳng thắn",
+   "sentenceSample": "His candid admission of the company's mistakes impressed the shareholders.",
+   "viSentenceSample": "Sự thừa nhận thẳng thắn của anh ấy về những sai lầm của công ty đã gây ấn tượng với các cổ đông."
+  },
+  {
+   "vocabulary": "Tactful",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtæktfl/",
+   "viWord": "Tế nhị",
+   "sentenceSample": "A tactful manager knows how to deliver criticism without demoralizing the team.",
+   "viSentenceSample": "Một người quản lý tế nhị biết cách đưa ra lời phê bình mà không làm nản lòng nhóm."
+  },
+  {
+   "vocabulary": "Rebuttal",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈbʌtl/",
+   "viWord": "Lời phản bác",
+   "sentenceSample": "The defense attorney offered a compelling rebuttal to the prosecution's evidence.",
+   "viSentenceSample": "Luật sư bào chữa đưa ra lời phản bác thuyết phục đối với bằng chứng của bên công tố."
+  },
+  {
+   "vocabulary": "Liaison",
+   "typeOfWord": "n",
+   "transcribed": "/liˈeɪzɒn/",
+   "viWord": "Người/kênh kết nối trung gian",
+   "sentenceSample": "She was appointed as liaison between the community and the local government.",
+   "viSentenceSample": "Cô được bổ nhiệm làm người kết nối trung gian giữa cộng đồng và chính quyền địa phương."
+  },
+  {
+   "vocabulary": "Forthright",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfɔːrθraɪt/",
+   "viWord": "Thẳng thắn",
+   "sentenceSample": "He was forthright about the project's limitations from the very beginning.",
+   "viSentenceSample": "Anh ấy rất thẳng thắn về những hạn chế của dự án ngay từ đầu."
+  },
+  {
+   "vocabulary": "Grapevine",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡreɪpvaɪn/",
+   "viWord": "Tin đồn không chính thức",
+   "sentenceSample": "I heard through the grapevine that the company is planning major layoffs.",
+   "viSentenceSample": "Tôi nghe qua kênh thông tin không chính thức rằng công ty đang lên kế hoạch sa thải lớn."
+  },
+  {
+   "vocabulary": "Counterargument",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkaʊntərˈɑːrɡjumənt/",
+   "viWord": "Lập luận phản bác",
+   "sentenceSample": "Anticipating a counterargument strengthens the overall credibility of your position.",
+   "viSentenceSample": "Dự đoán trước lập luận phản bác giúp tăng cường độ tin cậy tổng thể của lập trường của bạn."
+  },
+  {
+   "vocabulary": "Corroborate",
+   "typeOfWord": "v",
+   "transcribed": "/kəˈrɒbəreɪt/",
+   "viWord": "Xác nhận/củng cố",
+   "sentenceSample": "Multiple witnesses were called to corroborate the account given by the plaintiff.",
+   "viSentenceSample": "Nhiều nhân chứng được triệu tập để xác nhận lời khai của nguyên đơn."
+  },
+  {
+   "vocabulary": "Undercommunicate",
+   "typeOfWord": "v",
+   "transcribed": "/ˌʌndərkəˈmjuːnɪkeɪt/",
+   "viWord": "Giao tiếp thiếu",
+   "sentenceSample": "Leaders who undercommunicate often find that their teams lack direction and clarity.",
+   "viSentenceSample": "Các nhà lãnh đạo giao tiếp thiếu thường thấy rằng nhóm của họ thiếu định hướng và sự rõ ràng."
+  },
+  {
+   "vocabulary": "Intonation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntəˈneɪʃn/",
+   "viWord": "Ngữ điệu",
+   "sentenceSample": "The intonation of a sentence can completely alter its intended meaning.",
+   "viSentenceSample": "Ngữ điệu của một câu có thể thay đổi hoàn toàn ý nghĩa dự định của nó."
+  },
+  {
+   "vocabulary": "Repudiate",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈpjuːdieɪt/",
+   "viWord": "Bác bỏ",
+   "sentenceSample": "The company issued a statement to repudiate the allegations made in the press.",
+   "viSentenceSample": "Công ty đã ra tuyên bố bác bỏ những cáo buộc được đưa ra trên báo chí."
+  },
+  {
+   "vocabulary": "Spokesperson",
+   "typeOfWord": "n",
+   "transcribed": "/ˈspoʊkspɜːrsn/",
+   "viWord": "Người phát ngôn",
+   "sentenceSample": "The government's spokesperson briefed journalists on the latest policy changes.",
+   "viSentenceSample": "Người phát ngôn của chính phủ đã thông báo cho các nhà báo về những thay đổi chính sách mới nhất."
+  },
+  {
+   "vocabulary": "Cacophony",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈkɒfəni/",
+   "viWord": "Sự hỗn loạn âm thanh",
+   "sentenceSample": "The cacophony of competing voices made it impossible to hear anyone clearly.",
+   "viSentenceSample": "Sự hỗn loạn âm thanh của những giọng nói cạnh tranh nhau khiến không thể nghe ai rõ ràng."
+  },
+  {
+   "vocabulary": "Euphemism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈjuːfəmɪzəm/",
+   "viWord": "Cách nói giảm nói tránh",
+   "sentenceSample": "'Downsizing' is a common euphemism used by companies when they are laying off workers.",
+   "viSentenceSample": "'Downsizing' là cách nói giảm nói tránh phổ biến mà các công ty dùng khi sa thải nhân viên."
+  },
+  {
+   "vocabulary": "Enunciate",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈnʌnsieɪt/",
+   "viWord": "Phát âm rõ ràng",
+   "sentenceSample": "Public speakers must enunciate every word clearly to be understood by a large audience.",
+   "viSentenceSample": "Diễn giả trước công chúng phải phát âm rõ ràng từng từ để được khán giả đông hiểu."
+  },
+  {
+   "vocabulary": "Semiotics",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsiːmiˈɒtɪks/",
+   "viWord": "Ký hiệu học",
+   "sentenceSample": "Semiotics helps us understand how symbols and signs carry meaning in different cultures.",
+   "viSentenceSample": "Ký hiệu học giúp chúng ta hiểu cách các biểu tượng và dấu hiệu mang ý nghĩa trong các nền văn hóa khác nhau."
+  },
+  {
+   "vocabulary": "Prolific",
+   "typeOfWord": "adj",
+   "transcribed": "/prəˈlɪfɪk/",
+   "viWord": "Sáng tác nhiều",
+   "sentenceSample": "She is a prolific writer who publishes several articles every month.",
+   "viSentenceSample": "Cô ấy là một cây bút sáng tác nhiều xuất bản nhiều bài báo mỗi tháng."
+  },
+  {
+   "vocabulary": "Cryptic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkrɪptɪk/",
+   "viWord": "Bí ẩn",
+   "sentenceSample": "His cryptic message left everyone wondering what he truly meant.",
+   "viSentenceSample": "Tin nhắn bí ẩn của anh ấy khiến mọi người tự hỏi ý thực sự của anh ấy là gì."
+  },
+  {
+   "vocabulary": "Verbosity",
+   "typeOfWord": "n",
+   "transcribed": "/vɜːrˈbɒsɪti/",
+   "viWord": "Sự dài dòng",
+   "sentenceSample": "The professor's verbosity made it difficult for students to identify the key points.",
+   "viSentenceSample": "Sự dài dòng của giáo sư khiến sinh viên khó xác định các điểm chính."
+  },
+  {
+   "vocabulary": "Impede communication",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪmˈpiːd kəˌmjuːnɪˈkeɪʃn/",
+   "viWord": "Cản trở giao tiếp",
+   "sentenceSample": "Cultural differences and language barriers can significantly impede communication between teams.",
+   "viSentenceSample": "Sự khác biệt văn hóa và rào cản ngôn ngữ có thể cản trở đáng kể giao tiếp giữa các nhóm."
+  },
+  {
+   "vocabulary": "Sycophantic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌsɪkəˈfæntɪk/",
+   "viWord": "Xu nịnh",
+   "sentenceSample": "The sycophantic praise from his subordinates made him blind to the project's real flaws.",
+   "viSentenceSample": "Những lời khen ngợi xu nịnh từ cấp dưới khiến anh ấy không nhận ra những khuyết điểm thực sự của dự án."
+  },
+  {
+   "vocabulary": "Semantics",
+   "typeOfWord": "n",
+   "transcribed": "/sɪˈmæntɪks/",
+   "viWord": "Ngữ nghĩa học",
+   "sentenceSample": "The dispute was largely a matter of semantics rather than genuine disagreement.",
+   "viSentenceSample": "Cuộc tranh cãi phần lớn là vấn đề về ngữ nghĩa hơn là sự bất đồng thực sự."
+  },
+  {
+   "vocabulary": "Proofread",
+   "typeOfWord": "v",
+   "transcribed": "/ˈpruːfriːd/",
+   "viWord": "Đọc soát lỗi",
+   "sentenceSample": "Always proofread your written work before sending it to avoid embarrassing mistakes.",
+   "viSentenceSample": "Luôn đọc soát lỗi bài viết của bạn trước khi gửi để tránh những lỗi xấu hổ."
+  },
+  {
+   "vocabulary": "Stance",
+   "typeOfWord": "n",
+   "transcribed": "/stæns/",
+   "viWord": "Lập trường",
+   "sentenceSample": "The organization has taken a firm stance against any form of discrimination.",
+   "viSentenceSample": "Tổ chức đã có lập trường vững chắc chống lại mọi hình thức phân biệt đối xử."
+  },
+  {
+   "vocabulary": "Deflect",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈflekt/",
+   "viWord": "Né tránh",
+   "sentenceSample": "The CEO skillfully deflected questions about the company's financial losses.",
+   "viSentenceSample": "Giám đốc điều hành đã khéo léo né tránh những câu hỏi về thua lỗ tài chính của công ty."
+  },
+  {
+   "vocabulary": "Engross",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈɡroʊs/",
+   "viWord": "Thu hút hoàn toàn",
+   "sentenceSample": "A good storyteller can engross an audience for hours without losing their attention.",
+   "viSentenceSample": "Một người kể chuyện giỏi có thể thu hút khán giả trong nhiều giờ mà không làm mất sự chú ý của họ."
+  },
+  {
+   "vocabulary": "Innuendo",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪnjuˈendoʊ/",
+   "viWord": "Lời ám chỉ",
+   "sentenceSample": "The speech was filled with political innuendo that left the audience reading between the lines.",
+   "viSentenceSample": "Bài phát biểu đầy những ám chỉ chính trị khiến khán giả phải tự suy đoán ý nghĩa."
+  },
+  {
+   "vocabulary": "Reiterate",
+   "typeOfWord": "v",
+   "transcribed": "/riˈɪtəreɪt/",
+   "viWord": "Nhắc lại",
+   "sentenceSample": "The chairman reiterated the importance of transparency at every level of the organization.",
+   "viSentenceSample": "Chủ tịch nhắc lại tầm quan trọng của sự minh bạch ở mọi cấp độ của tổ chức."
+  },
+  {
+   "vocabulary": "Preamble",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpriːæmbl/",
+   "viWord": "Lời mở đầu",
+   "sentenceSample": "After a lengthy preamble, the speaker finally got to the main point of the presentation.",
+   "viSentenceSample": "Sau một lời mở đầu dài dòng, diễn giả cuối cùng đã đi vào điểm chính của bài thuyết trình."
+  },
+  {
+   "vocabulary": "Vernacular expression",
+   "typeOfWord": "phrase",
+   "transcribed": "/vərˈnækjulər ɪkˈspreʃn/",
+   "viWord": "Cách nói địa phương",
+   "sentenceSample": "The translator struggled to find equivalents for the vernacular expressions in the original text.",
+   "viSentenceSample": "Người dịch vất vả tìm kiếm các từ tương đương cho những cách nói địa phương trong văn bản gốc."
+  },
+  {
+   "vocabulary": "Contextualize",
+   "typeOfWord": "v",
+   "transcribed": "/kənˈtekstʃuəlaɪz/",
+   "viWord": "Đặt vào bối cảnh",
+   "sentenceSample": "It is important to contextualize historical events before drawing conclusions.",
+   "viSentenceSample": "Điều quan trọng là phải đặt các sự kiện lịch sử vào bối cảnh trước khi rút ra kết luận."
+  },
+  {
+   "vocabulary": "Diatribe",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdaɪətraɪb/",
+   "viWord": "Bài phát biểu công kích dữ dội",
+   "sentenceSample": "His diatribe against the new policy shocked many of his colleagues.",
+   "viSentenceSample": "Bài phát biểu công kích dữ dội của anh ấy chống lại chính sách mới đã gây sốc cho nhiều đồng nghiệp."
+  },
+  {
+   "vocabulary": "Prosody",
+   "typeOfWord": "n",
+   "transcribed": "/ˈprɒsədi/",
+   "viWord": "Ngữ âm học về nhịp điệu và âm điệu",
+   "sentenceSample": "The actor studied prosody to master the rhythmic patterns of Shakespearean verse.",
+   "viSentenceSample": "Diễn viên nghiên cứu ngữ âm học về nhịp điệu để thành thạo các mẫu nhịp điệu trong thơ Shakespeare."
+  },
+  {
+   "vocabulary": "Incoherent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪnkoʊˈhɪərənt/",
+   "viWord": "Thiếu mạch lạc",
+   "sentenceSample": "The witness's incoherent account of events made it difficult for the jury to follow.",
+   "viSentenceSample": "Lời kể thiếu mạch lạc của nhân chứng về các sự kiện khiến bồi thẩm đoàn khó theo dõi."
+  },
+  {
+   "vocabulary": "Anecdote",
+   "typeOfWord": "n",
+   "transcribed": "/ˈænɪkdoʊt/",
+   "viWord": "Câu chuyện nhỏ",
+   "sentenceSample": "She opened her speech with a personal anecdote that immediately connected with the audience.",
+   "viSentenceSample": "Cô ấy mở đầu bài phát biểu bằng một câu chuyện cá nhân ngay lập tức kết nối với khán giả."
+  },
+  {
+   "vocabulary": "Prolix",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈproʊlɪks/",
+   "viWord": "Dài dòng lê thê",
+   "sentenceSample": "The prolix legal document could have been reduced to a third of its length without losing meaning.",
+   "viSentenceSample": "Tài liệu pháp lý dài dòng lê thê có thể được rút ngắn xuống còn một phần ba mà không mất ý nghĩa."
+  },
+  {
+   "vocabulary": "Interlocutor",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntəˈlɒkjutər/",
+   "viWord": "Người đối thoại",
+   "sentenceSample": "A skilled interlocutor knows how to guide a conversation without dominating it.",
+   "viSentenceSample": "Một người đối thoại lành nghề biết cách dẫn dắt cuộc trò chuyện mà không thống lĩnh nó."
+  },
+  {
+   "vocabulary": "Catharsis",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈθɑːrsɪs/",
+   "viWord": "Sự giải tỏa cảm xúc",
+   "sentenceSample": "Writing in a journal can provide a sense of catharsis for people dealing with difficult emotions.",
+   "viSentenceSample": "Viết nhật ký có thể mang lại cảm giác giải tỏa cảm xúc cho những người đang đối mặt với cảm xúc khó khăn."
+  },
+  {
+   "vocabulary": "Counterintuitive",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌkaʊntərɪnˈtjuːɪtɪv/",
+   "viWord": "Trái với trực giác",
+   "sentenceSample": "It seems counterintuitive, but speaking more slowly often makes you more persuasive.",
+   "viSentenceSample": "Có vẻ trái với trực giác, nhưng nói chậm hơn thường làm bạn thuyết phục hơn."
+  },
+  {
+   "vocabulary": "Solicit feedback",
+   "typeOfWord": "phrase",
+   "transcribed": "/səˈlɪsɪt ˈfiːdbæk/",
+   "viWord": "Chủ động xin ý kiến phản hồi",
+   "sentenceSample": "Good managers regularly solicit feedback from their teams to identify areas for improvement.",
+   "viSentenceSample": "Những người quản lý giỏi thường xuyên chủ động xin ý kiến phản hồi từ nhóm để xác định những lĩnh vực cần cải thiện."
+  },
+  {
+   "vocabulary": "Circumvent",
+   "typeOfWord": "v",
+   "transcribed": "/ˌsɜːrkəmˈvent/",
+   "viWord": "Né tránh",
+   "sentenceSample": "He cleverly circumvented the reporter's probing question with a well-crafted deflection.",
+   "viSentenceSample": "Anh ấy khéo léo né tránh câu hỏi khai thác của phóng viên bằng một cách lảng tránh được dàn dựng khéo."
+  },
+  {
+   "vocabulary": "Transcribe",
+   "typeOfWord": "v",
+   "transcribed": "/trænˈskraɪb/",
+   "viWord": "Ghi chép lại",
+   "sentenceSample": "The secretary was asked to transcribe the entire meeting for the official record.",
+   "viSentenceSample": "Thư ký được yêu cầu ghi chép lại toàn bộ cuộc họp để lưu vào hồ sơ chính thức."
+  },
+  {
+   "vocabulary": "Mince words",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌmɪns ˈwɜːrdz/",
+   "viWord": "Nói giảm nhẹ",
+   "sentenceSample": "The director did not mince words when addressing the team's poor performance.",
+   "viSentenceSample": "Giám đốc không nói giảm nhẹ khi đề cập đến hiệu suất kém của nhóm."
+  },
+  {
+   "vocabulary": "Plausible",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈplɔːzəbl/",
+   "viWord": "Nghe có vẻ hợp lý",
+   "sentenceSample": "The company's explanation for the delay seemed plausible at first but raised doubts later.",
+   "viSentenceSample": "Lời giải thích của công ty về sự chậm trễ ban đầu có vẻ hợp lý nhưng sau đó gây ra nghi ngờ."
+  },
+  {
+   "vocabulary": "Elaborate",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈlæbəreɪt/",
+   "viWord": "Giải thích chi tiết hơn",
+   "sentenceSample": "Could you elaborate on your earlier point about market expansion?",
+   "viSentenceSample": "Bạn có thể giải thích chi tiết hơn về điểm trước đó của bạn về việc mở rộng thị trường không?"
+  },
+  {
+   "vocabulary": "Disinformation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdɪsɪnfəˈmeɪʃn/",
+   "viWord": "Thông tin sai lệch có chủ đích",
+   "sentenceSample": "Disinformation spread through social media can undermine trust in public institutions.",
+   "viSentenceSample": "Thông tin sai lệch có chủ đích lan truyền qua mạng xã hội có thể làm suy yếu niềm tin vào các tổ chức công."
+  },
+  {
+   "vocabulary": "Impeccable",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪmˈpekəbl/",
+   "viWord": "Hoàn hảo",
+   "sentenceSample": "Her impeccable command of the language impressed even native speakers.",
+   "viSentenceSample": "Khả năng sử dụng ngôn ngữ hoàn hảo của cô đã gây ấn tượng ngay cả với người bản ngữ."
+  },
+  {
+   "vocabulary": "Accentuate",
+   "typeOfWord": "v",
+   "transcribed": "/ækˈsentʃueɪt/",
+   "viWord": "Nhấn mạnh",
+   "sentenceSample": "The speaker used pauses strategically to accentuate the most important points.",
+   "viSentenceSample": "Diễn giả sử dụng các khoảng dừng một cách chiến lược để nhấn mạnh những điểm quan trọng nhất."
+  },
+  {
+   "vocabulary": "Moot point",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌmuːt ˈpɔɪnt/",
+   "viWord": "Vấn đề không còn ý nghĩa tranh luận",
+   "sentenceSample": "Whether the deal was fair is now a moot point since both parties have already signed.",
+   "viSentenceSample": "Liệu thỏa thuận có công bằng hay không giờ là vấn đề không còn ý nghĩa tranh luận vì cả hai bên đã ký."
+  },
+  {
+   "vocabulary": "Transliterate",
+   "typeOfWord": "v",
+   "transcribed": "/trænsˈlɪtəreɪt/",
+   "viWord": "Phiên âm",
+   "sentenceSample": "Names from Arabic are often difficult to transliterate accurately into the Roman alphabet.",
+   "viSentenceSample": "Tên từ tiếng Ả Rập thường khó phiên âm chính xác sang bảng chữ cái La tinh."
+  },
+  {
+   "vocabulary": "Garrulous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡærələs/",
+   "viWord": "Lắm mồm",
+   "sentenceSample": "Her garrulous nature sometimes made meetings run significantly over time.",
+   "viSentenceSample": "Bản tính lắm mồm của cô đôi khi khiến các cuộc họp kéo dài hơn đáng kể so với dự kiến."
+  },
+  {
+   "vocabulary": "Taciturn",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtæsɪtɜːrn/",
+   "viWord": "Ít nói/trầm lặng",
+   "sentenceSample": "The new employee was so taciturn that his colleagues struggled to get to know him.",
+   "viSentenceSample": "Nhân viên mới ít nói đến mức các đồng nghiệp khó có thể làm quen với anh ấy."
+  },
+  {
+   "vocabulary": "Lingua franca",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌlɪŋɡwə ˈfræŋkə/",
+   "viWord": "Ngôn ngữ chung",
+   "sentenceSample": "English has become the lingua franca of international business and academia.",
+   "viSentenceSample": "Tiếng Anh đã trở thành ngôn ngữ chung của kinh doanh quốc tế và giới học thuật."
+  }
+ ]
+}

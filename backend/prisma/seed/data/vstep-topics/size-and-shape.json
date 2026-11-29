@@ -1,0 +1,808 @@
+{
+ "topic": "Size & Shape",
+ "slug": "size-and-shape",
+ "isHot": false,
+ "image": "/img/words/size-and-shape.webp",
+ "words": [
+  {
+   "vocabulary": "Size",
+   "typeOfWord": "n",
+   "transcribed": "/saɪz/",
+   "viWord": "Kích thước",
+   "sentenceSample": "The size of this room is perfect for our family.",
+   "viSentenceSample": "Kích thước của căn phòng này rất phù hợp với gia đình chúng tôi."
+  },
+  {
+   "vocabulary": "Shape",
+   "typeOfWord": "n",
+   "transcribed": "/ʃeɪp/",
+   "viWord": "Hình dạng",
+   "sentenceSample": "The toy has a strange shape.",
+   "viSentenceSample": "Món đồ chơi có hình dạng kỳ lạ."
+  },
+  {
+   "vocabulary": "Circle",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɜːrkl/",
+   "viWord": "Hình tròn",
+   "sentenceSample": "Draw a circle in the middle of the paper.",
+   "viSentenceSample": "Hãy vẽ một hình tròn ở giữa tờ giấy."
+  },
+  {
+   "vocabulary": "Square",
+   "typeOfWord": "n",
+   "transcribed": "/skwer/",
+   "viWord": "Hình vuông",
+   "sentenceSample": "The table has a square shape.",
+   "viSentenceSample": "Chiếc bàn có hình vuông."
+  },
+  {
+   "vocabulary": "Triangle",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtraɪæŋɡl/",
+   "viWord": "Hình tam giác",
+   "sentenceSample": "Children learn how to draw a triangle at school.",
+   "viSentenceSample": "Trẻ em học cách vẽ hình tam giác ở trường."
+  },
+  {
+   "vocabulary": "Rectangle",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrek.tæŋ.ɡl/",
+   "viWord": "Hình chữ nhật",
+   "sentenceSample": "The screen is shaped like a rectangle.",
+   "viSentenceSample": "Màn hình có hình dạng giống hình chữ nhật."
+  },
+  {
+   "vocabulary": "Line",
+   "typeOfWord": "n",
+   "transcribed": "/laɪn/",
+   "viWord": "Đường thẳng",
+   "sentenceSample": "Please draw a straight line on the board.",
+   "viSentenceSample": "Vui lòng vẽ một đường thẳng lên bảng."
+  },
+  {
+   "vocabulary": "Edge",
+   "typeOfWord": "n",
+   "transcribed": "/edʒ/",
+   "viWord": "Cạnh",
+   "sentenceSample": "Be careful with the sharp edge of the knife.",
+   "viSentenceSample": "Hãy cẩn thận với cạnh sắc của con dao."
+  },
+  {
+   "vocabulary": "Corner",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɔːrnər/",
+   "viWord": "Góc",
+   "sentenceSample": "There is a lamp in the corner of the room.",
+   "viSentenceSample": "Có một chiếc đèn ở góc phòng."
+  },
+  {
+   "vocabulary": "Surface",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɜːrfɪs/",
+   "viWord": "Bề mặt",
+   "sentenceSample": "The surface of the table is smooth.",
+   "viSentenceSample": "Bề mặt của chiếc bàn rất nhẵn."
+  },
+  {
+   "vocabulary": "Measure",
+   "typeOfWord": "v",
+   "transcribed": "/ˈmeʒər/",
+   "viWord": "Đo",
+   "sentenceSample": "We need to measure the width of the door.",
+   "viSentenceSample": "Chúng ta cần đo chiều rộng của cánh cửa."
+  },
+  {
+   "vocabulary": "Fit",
+   "typeOfWord": "v",
+   "transcribed": "/fɪt/",
+   "viWord": "Vừa vặn",
+   "sentenceSample": "This shirt fits me perfectly.",
+   "viSentenceSample": "Chiếc áo này vừa vặn hoàn hảo với tôi."
+  },
+  {
+   "vocabulary": "Expand",
+   "typeOfWord": "v",
+   "transcribed": "/ɪkˈspænd/",
+   "viWord": "Mở rộng",
+   "sentenceSample": "The company plans to expand its office next year.",
+   "viSentenceSample": "Công ty dự định mở rộng văn phòng vào năm tới."
+  },
+  {
+   "vocabulary": "Shrink",
+   "typeOfWord": "v",
+   "transcribed": "/ʃrɪŋk/",
+   "viWord": "Co lại",
+   "sentenceSample": "Wool clothes may shrink after washing.",
+   "viSentenceSample": "Quần áo len có thể co lại sau khi giặt."
+  },
+  {
+   "vocabulary": "Fold",
+   "typeOfWord": "v",
+   "transcribed": "/fəʊld/",
+   "viWord": "Gấp",
+   "sentenceSample": "Please fold the paper in half.",
+   "viSentenceSample": "Vui lòng gấp tờ giấy làm đôi."
+  },
+  {
+   "vocabulary": "Large",
+   "typeOfWord": "adj",
+   "transcribed": "/lɑːrdʒ/",
+   "viWord": "Lớn",
+   "sentenceSample": "They live in a large house near the park.",
+   "viSentenceSample": "Họ sống trong một ngôi nhà lớn gần công viên."
+  },
+  {
+   "vocabulary": "Small",
+   "typeOfWord": "adj",
+   "transcribed": "/smɔːl/",
+   "viWord": "Nhỏ",
+   "sentenceSample": "She keeps her keys in a small bag.",
+   "viSentenceSample": "Cô ấy để chìa khóa trong một chiếc túi nhỏ."
+  },
+  {
+   "vocabulary": "Huge",
+   "typeOfWord": "adj",
+   "transcribed": "/hjuːdʒ/",
+   "viWord": "Khổng lồ",
+   "sentenceSample": "The museum has a huge collection of paintings.",
+   "viSentenceSample": "Bảo tàng có một bộ sưu tập tranh khổng lồ."
+  },
+  {
+   "vocabulary": "Tiny",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtaɪni/",
+   "viWord": "Rất nhỏ",
+   "sentenceSample": "A tiny insect landed on my hand.",
+   "viSentenceSample": "Một con côn trùng rất nhỏ đậu lên tay tôi."
+  },
+  {
+   "vocabulary": "Tall",
+   "typeOfWord": "adj",
+   "transcribed": "/tɔːl/",
+   "viWord": "Cao",
+   "sentenceSample": "That tall building can be seen from far away.",
+   "viSentenceSample": "Tòa nhà cao đó có thể được nhìn thấy từ xa."
+  },
+  {
+   "vocabulary": "Short",
+   "typeOfWord": "adj",
+   "transcribed": "/ʃɔːrt/",
+   "viWord": "Ngắn",
+   "sentenceSample": "The meeting was shorter than expected.",
+   "viSentenceSample": "Cuộc họp ngắn hơn mong đợi."
+  },
+  {
+   "vocabulary": "Long",
+   "typeOfWord": "adj",
+   "transcribed": "/lɒŋ/",
+   "viWord": "Dài",
+   "sentenceSample": "She has long hair.",
+   "viSentenceSample": "Cô ấy có mái tóc dài."
+  },
+  {
+   "vocabulary": "Wide",
+   "typeOfWord": "adj",
+   "transcribed": "/waɪd/",
+   "viWord": "Rộng",
+   "sentenceSample": "The road is wide enough for two cars.",
+   "viSentenceSample": "Con đường đủ rộng cho hai chiếc xe."
+  },
+  {
+   "vocabulary": "Narrow",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈnærəʊ/",
+   "viWord": "Hẹp",
+   "sentenceSample": "The street is too narrow for buses.",
+   "viSentenceSample": "Con phố quá hẹp cho xe buýt."
+  },
+  {
+   "vocabulary": "Deep",
+   "typeOfWord": "adj",
+   "transcribed": "/diːp/",
+   "viWord": "Sâu",
+   "sentenceSample": "The lake is very deep in the middle.",
+   "viSentenceSample": "Hồ rất sâu ở giữa."
+  },
+  {
+   "vocabulary": "Shallow",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈʃæləʊ/",
+   "viWord": "Nông",
+   "sentenceSample": "This part of the river is shallow.",
+   "viSentenceSample": "Phần này của con sông khá nông."
+  },
+  {
+   "vocabulary": "Thick",
+   "typeOfWord": "adj",
+   "transcribed": "/θɪk/",
+   "viWord": "Dày",
+   "sentenceSample": "He wore a thick coat in winter.",
+   "viSentenceSample": "Anh ấy mặc một chiếc áo khoác dày vào mùa đông."
+  },
+  {
+   "vocabulary": "Thin",
+   "typeOfWord": "adj",
+   "transcribed": "/θɪn/",
+   "viWord": "Mỏng",
+   "sentenceSample": "The ice is too thin to walk on.",
+   "viSentenceSample": "Lớp băng quá mỏng để đi trên đó."
+  },
+  {
+   "vocabulary": "Heavy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈhevi/",
+   "viWord": "Nặng",
+   "sentenceSample": "This box is too heavy for me to carry.",
+   "viSentenceSample": "Chiếc hộp này quá nặng để tôi mang."
+  },
+  {
+   "vocabulary": "Light",
+   "typeOfWord": "adj",
+   "transcribed": "/laɪt/",
+   "viWord": "Nhẹ",
+   "sentenceSample": "This bag is light and easy to carry.",
+   "viSentenceSample": "Chiếc túi này nhẹ và dễ mang."
+  },
+  {
+   "vocabulary": "Round",
+   "typeOfWord": "adj",
+   "transcribed": "/raʊnd/",
+   "viWord": "Tròn",
+   "sentenceSample": "The table has a round top.",
+   "viSentenceSample": "Chiếc bàn có mặt tròn."
+  },
+  {
+   "vocabulary": "Flat",
+   "typeOfWord": "adj",
+   "transcribed": "/flæt/",
+   "viWord": "Phẳng",
+   "sentenceSample": "Place the book on a flat surface.",
+   "viSentenceSample": "Đặt cuốn sách lên một bề mặt phẳng."
+  },
+  {
+   "vocabulary": "Curved",
+   "typeOfWord": "adj",
+   "transcribed": "/kɜːrvd/",
+   "viWord": "Cong",
+   "sentenceSample": "The bridge has a beautifully curved design.",
+   "viSentenceSample": "Cây cầu có thiết kế cong đẹp mắt."
+  },
+  {
+   "vocabulary": "Straight",
+   "typeOfWord": "adj",
+   "transcribed": "/streɪt/",
+   "viWord": "Thẳng",
+   "sentenceSample": "Draw a straight line with a ruler.",
+   "viSentenceSample": "Hãy vẽ một đường thẳng bằng thước."
+  },
+  {
+   "vocabulary": "Oval",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈəʊvəl/",
+   "viWord": "Hình bầu dục",
+   "sentenceSample": "The mirror is oval and elegant.",
+   "viSentenceSample": "Chiếc gương có hình bầu dục và thanh lịch."
+  },
+  {
+   "vocabulary": "Evenly",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈiːvənli/",
+   "viWord": "Đều nhau",
+   "sentenceSample": "Cut the cake evenly for everyone.",
+   "viSentenceSample": "Hãy cắt chiếc bánh đều nhau cho mọi người."
+  },
+  {
+   "vocabulary": "Closely",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈkləʊsli/",
+   "viWord": "Sát nhau",
+   "sentenceSample": "The houses are built closely together.",
+   "viSentenceSample": "Những ngôi nhà được xây sát nhau."
+  },
+  {
+   "vocabulary": "In half",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪn hɑːf/",
+   "viWord": "Làm đôi",
+   "sentenceSample": "She cut the apple in half.",
+   "viSentenceSample": "Cô ấy cắt quả táo làm đôi."
+  },
+  {
+   "vocabulary": "Full size",
+   "typeOfWord": "phrase",
+   "transcribed": "/fʊl saɪz/",
+   "viWord": "Kích thước đầy đủ",
+   "sentenceSample": "The poster was printed in full size.",
+   "viSentenceSample": "Tấm áp phích được in với kích thước đầy đủ."
+  },
+  {
+   "vocabulary": "At the center",
+   "typeOfWord": "phrase",
+   "transcribed": "/æt ðə ˈsentər/",
+   "viWord": "Ở trung tâm",
+   "sentenceSample": "Place the logo at the center of the page.",
+   "viSentenceSample": "Đặt logo ở trung tâm của trang."
+  },
+  {
+   "vocabulary": "Length",
+   "typeOfWord": "n",
+   "transcribed": "/leŋθ/",
+   "viWord": "Chiều dài",
+   "sentenceSample": "What is the length of this table?",
+   "viSentenceSample": "Chiều dài của chiếc bàn này là bao nhiêu?"
+  },
+  {
+   "vocabulary": "Width",
+   "typeOfWord": "n",
+   "transcribed": "/wɪdθ/",
+   "viWord": "Chiều rộng",
+   "sentenceSample": "The width of the road has increased.",
+   "viSentenceSample": "Chiều rộng của con đường đã tăng lên."
+  },
+  {
+   "vocabulary": "Height",
+   "typeOfWord": "n",
+   "transcribed": "/haɪt/",
+   "viWord": "Chiều cao",
+   "sentenceSample": "The height of the tree is impressive.",
+   "viSentenceSample": "Chiều cao của cái cây thật ấn tượng."
+  },
+  {
+   "vocabulary": "Depth",
+   "typeOfWord": "n",
+   "transcribed": "/depθ/",
+   "viWord": "Độ sâu",
+   "sentenceSample": "The depth of the pool is two meters.",
+   "viSentenceSample": "Độ sâu của hồ bơi là hai mét."
+  },
+  {
+   "vocabulary": "Diameter",
+   "typeOfWord": "n",
+   "transcribed": "/daɪˈæmɪtər/",
+   "viWord": "Đường kính",
+   "sentenceSample": "The diameter of the wheel is fifty centimeters.",
+   "viSentenceSample": "Đường kính của bánh xe là năm mươi xăng-ti-mét."
+  },
+  {
+   "vocabulary": "Equal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈiːkwəl/",
+   "viWord": "Bằng nhau",
+   "sentenceSample": "The two sides of the box are equal in length.",
+   "viSentenceSample": "Hai cạnh của chiếc hộp bằng nhau về chiều dài."
+  },
+  {
+   "vocabulary": "Uneven",
+   "typeOfWord": "adj",
+   "transcribed": "/ʌnˈiːvən/",
+   "viWord": "Không đều",
+   "sentenceSample": "The road surface is uneven after the storm.",
+   "viSentenceSample": "Bề mặt đường không đều sau cơn bão."
+  },
+  {
+   "vocabulary": "Similar",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsɪmələr/",
+   "viWord": "Tương tự",
+   "sentenceSample": "These two designs look very similar.",
+   "viSentenceSample": "Hai thiết kế này trông rất tương tự."
+  },
+  {
+   "vocabulary": "Different",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdɪfrənt/",
+   "viWord": "Khác nhau",
+   "sentenceSample": "The twins have different personalities.",
+   "viSentenceSample": "Hai anh em sinh đôi có tính cách khác nhau."
+  },
+  {
+   "vocabulary": "Side by side",
+   "typeOfWord": "phrase",
+   "transcribed": "/saɪd baɪ saɪd/",
+   "viWord": "Cạnh nhau",
+   "sentenceSample": "The two chairs stand side by side near the window.",
+   "viSentenceSample": "Hai chiếc ghế đặt cạnh nhau gần cửa sổ."
+  },
+  {
+   "vocabulary": "Area",
+   "typeOfWord": "n",
+   "transcribed": "/ˈeəriə/",
+   "viWord": "Diện tích",
+   "sentenceSample": "The area of the garden is larger than I expected.",
+   "viSentenceSample": "Diện tích khu vườn lớn hơn tôi mong đợi."
+  },
+  {
+   "vocabulary": "Volume",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvɒljuːm/",
+   "viWord": "Thể tích",
+   "sentenceSample": "The bottle has a volume of two liters.",
+   "viSentenceSample": "Chiếc chai có thể tích hai lít."
+  },
+  {
+   "vocabulary": "Radius",
+   "typeOfWord": "n",
+   "transcribed": "/ˈreɪdiəs/",
+   "viWord": "Bán kính",
+   "sentenceSample": "The radius of the circle is five centimeters.",
+   "viSentenceSample": "Bán kính của hình tròn là năm xăng-ti-mét."
+  },
+  {
+   "vocabulary": "Angle",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæŋɡl/",
+   "viWord": "Góc",
+   "sentenceSample": "This angle is exactly ninety degrees.",
+   "viSentenceSample": "Góc này chính xác là chín mươi độ."
+  },
+  {
+   "vocabulary": "Cube",
+   "typeOfWord": "n",
+   "transcribed": "/kjuːb/",
+   "viWord": "Hình lập phương",
+   "sentenceSample": "The ice cube melted quickly in the sun.",
+   "viSentenceSample": "Viên đá hình lập phương tan nhanh dưới nắng."
+  },
+  {
+   "vocabulary": "Sphere",
+   "typeOfWord": "n",
+   "transcribed": "/sfɪər/",
+   "viWord": "Hình cầu",
+   "sentenceSample": "The Earth is nearly a perfect sphere.",
+   "viSentenceSample": "Trái Đất gần như là một hình cầu hoàn hảo."
+  },
+  {
+   "vocabulary": "Cylinder",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɪlɪndər/",
+   "viWord": "Hình trụ",
+   "sentenceSample": "The can has the shape of a cylinder.",
+   "viSentenceSample": "Chiếc lon có hình dạng của một hình trụ."
+  },
+  {
+   "vocabulary": "Cone",
+   "typeOfWord": "n",
+   "transcribed": "/kəʊn/",
+   "viWord": "Hình nón",
+   "sentenceSample": "The ice cream is served in a cone.",
+   "viSentenceSample": "Kem được phục vụ trong một chiếc ốc quế hình nón."
+  },
+  {
+   "vocabulary": "Pattern",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpætən/",
+   "viWord": "Hoa văn",
+   "sentenceSample": "The carpet has a beautiful floral pattern.",
+   "viSentenceSample": "Tấm thảm có hoa văn hoa đẹp mắt."
+  },
+  {
+   "vocabulary": "Curve",
+   "typeOfWord": "n",
+   "transcribed": "/kɜːv/",
+   "viWord": "Đường cong",
+   "sentenceSample": "The road has a sharp curve ahead.",
+   "viSentenceSample": "Con đường phía trước có một khúc cua gắt."
+  },
+  {
+   "vocabulary": "Stretch",
+   "typeOfWord": "v",
+   "transcribed": "/stretʃ/",
+   "viWord": "Kéo giãn",
+   "sentenceSample": "Be careful not to stretch the fabric too much.",
+   "viSentenceSample": "Hãy cẩn thận đừng kéo giãn tấm vải quá mức."
+  },
+  {
+   "vocabulary": "Reduce",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈdjuːs/",
+   "viWord": "Giảm bớt",
+   "sentenceSample": "We need to reduce the size of the image.",
+   "viSentenceSample": "Chúng ta cần giảm kích thước của hình ảnh."
+  },
+  {
+   "vocabulary": "Enlarge",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈlɑːdʒ/",
+   "viWord": "Phóng to",
+   "sentenceSample": "Can you enlarge this photo for me?",
+   "viSentenceSample": "Bạn có thể phóng to bức ảnh này cho tôi không?"
+  },
+  {
+   "vocabulary": "Rotate",
+   "typeOfWord": "v",
+   "transcribed": "/rəʊˈteɪt/",
+   "viWord": "Xoay",
+   "sentenceSample": "Please rotate the picture to the left.",
+   "viSentenceSample": "Vui lòng xoay bức ảnh sang trái."
+  },
+  {
+   "vocabulary": "Divide",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈvaɪd/",
+   "viWord": "Chia",
+   "sentenceSample": "Divide the cake into eight equal pieces.",
+   "viSentenceSample": "Hãy chia chiếc bánh thành tám phần bằng nhau."
+  },
+  {
+   "vocabulary": "Compact",
+   "typeOfWord": "adj",
+   "transcribed": "/kəmˈpækt/",
+   "viWord": "Nhỏ gọn",
+   "sentenceSample": "This compact camera is easy to carry.",
+   "viSentenceSample": "Chiếc máy ảnh nhỏ gọn này dễ mang theo."
+  },
+  {
+   "vocabulary": "Massive",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmæsɪv/",
+   "viWord": "Đồ sộ",
+   "sentenceSample": "The city built a massive bridge across the river.",
+   "viSentenceSample": "Thành phố xây một cây cầu đồ sộ bắc qua sông."
+  },
+  {
+   "vocabulary": "Mini",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmɪni/",
+   "viWord": "Cỡ nhỏ",
+   "sentenceSample": "She bought a mini refrigerator for her room.",
+   "viSentenceSample": "Cô ấy mua một chiếc tủ lạnh cỡ nhỏ cho phòng mình."
+  },
+  {
+   "vocabulary": "Gigantic",
+   "typeOfWord": "adj",
+   "transcribed": "/dʒaɪˈɡæntɪk/",
+   "viWord": "Khổng lồ",
+   "sentenceSample": "A gigantic statue stands in the center of the park.",
+   "viSentenceSample": "Một bức tượng khổng lồ đứng ở trung tâm công viên."
+  },
+  {
+   "vocabulary": "Miniature",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmɪnətʃər/",
+   "viWord": "Thu nhỏ",
+   "sentenceSample": "The museum displays a miniature model of the city.",
+   "viSentenceSample": "Bảo tàng trưng bày một mô hình thu nhỏ của thành phố."
+  },
+  {
+   "vocabulary": "Vertical",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvɜːtɪkl/",
+   "viWord": "Thẳng đứng",
+   "sentenceSample": "Draw a vertical line down the page.",
+   "viSentenceSample": "Hãy vẽ một đường thẳng đứng xuống trang giấy."
+  },
+  {
+   "vocabulary": "Horizontal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌhɒrɪˈzɒntl/",
+   "viWord": "Nằm ngang",
+   "sentenceSample": "The picture hangs in a horizontal position.",
+   "viSentenceSample": "Bức tranh được treo ở vị trí nằm ngang."
+  },
+  {
+   "vocabulary": "Diagonal",
+   "typeOfWord": "adj",
+   "transcribed": "/daɪˈæɡənl/",
+   "viWord": "Chéo",
+   "sentenceSample": "A diagonal line divides the square into two parts.",
+   "viSentenceSample": "Một đường chéo chia hình vuông thành hai phần."
+  },
+  {
+   "vocabulary": "Symmetrical",
+   "typeOfWord": "adj",
+   "transcribed": "/sɪˈmetrɪkl/",
+   "viWord": "Đối xứng",
+   "sentenceSample": "Butterfly wings are usually symmetrical.",
+   "viSentenceSample": "Cánh bướm thường đối xứng."
+  },
+  {
+   "vocabulary": "Asymmetrical",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌeɪsɪˈmetrɪkl/",
+   "viWord": "Không đối xứng",
+   "sentenceSample": "The artist created an asymmetrical design.",
+   "viSentenceSample": "Người nghệ sĩ tạo ra một thiết kế không đối xứng."
+  },
+  {
+   "vocabulary": "Perfectly",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈpɜːfɪktli/",
+   "viWord": "Hoàn hảo",
+   "sentenceSample": "The pieces fit together perfectly.",
+   "viSentenceSample": "Các mảnh ghép khớp với nhau hoàn hảo."
+  },
+  {
+   "vocabulary": "Roughly",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈrʌfli/",
+   "viWord": "Xấp xỉ",
+   "sentenceSample": "The room is roughly twenty square meters.",
+   "viSentenceSample": "Căn phòng rộng xấp xỉ hai mươi mét vuông."
+  },
+  {
+   "vocabulary": "Exactly",
+   "typeOfWord": "adv",
+   "transcribed": "/ɪɡˈzæktli/",
+   "viWord": "Chính xác",
+   "sentenceSample": "The two boxes are exactly the same size.",
+   "viSentenceSample": "Hai chiếc hộp có kích thước hoàn toàn giống nhau."
+  },
+  {
+   "vocabulary": "In a row",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪn ə rəʊ/",
+   "viWord": "Thành hàng",
+   "sentenceSample": "The students stood in a row for the photo.",
+   "viSentenceSample": "Các học sinh đứng thành hàng để chụp ảnh."
+  },
+  {
+   "vocabulary": "In the middle",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪn ðə ˈmɪdl/",
+   "viWord": "Ở giữa",
+   "sentenceSample": "A fountain stands in the middle of the square.",
+   "viSentenceSample": "Một đài phun nước nằm ở giữa quảng trường."
+  },
+  {
+   "vocabulary": "On the left",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɒn ðə left/",
+   "viWord": "Ở bên trái",
+   "sentenceSample": "The library is on the left side of the road.",
+   "viSentenceSample": "Thư viện ở bên trái con đường."
+  },
+  {
+   "vocabulary": "On the right",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɒn ðə raɪt/",
+   "viWord": "Ở bên phải",
+   "sentenceSample": "The supermarket is on the right of the bank.",
+   "viSentenceSample": "Siêu thị ở bên phải ngân hàng."
+  },
+  {
+   "vocabulary": "At the top",
+   "typeOfWord": "phrase",
+   "transcribed": "/æt ðə tɒp/",
+   "viWord": "Ở trên cùng",
+   "sentenceSample": "Write your name at the top of the page.",
+   "viSentenceSample": "Hãy viết tên của bạn ở trên cùng của trang."
+  },
+  {
+   "vocabulary": "At the bottom",
+   "typeOfWord": "phrase",
+   "transcribed": "/æt ðə ˈbɒtəm/",
+   "viWord": "Ở dưới cùng",
+   "sentenceSample": "The answers are at the bottom of the page.",
+   "viSentenceSample": "Các đáp án ở dưới cùng của trang."
+  },
+  {
+   "vocabulary": "Beside",
+   "typeOfWord": "adv",
+   "transcribed": "/bɪˈsaɪd/",
+   "viWord": "Bên cạnh",
+   "sentenceSample": "She sat beside her best friend.",
+   "viSentenceSample": "Cô ấy ngồi bên cạnh người bạn thân nhất."
+  },
+  {
+   "vocabulary": "Inside",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌɪnˈsaɪd/",
+   "viWord": "Bên trong",
+   "sentenceSample": "Please wait inside the building.",
+   "viSentenceSample": "Vui lòng đợi bên trong tòa nhà."
+  },
+  {
+   "vocabulary": "Outside",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌaʊtˈsaɪd/",
+   "viWord": "Bên ngoài",
+   "sentenceSample": "The children are playing outside.",
+   "viSentenceSample": "Những đứa trẻ đang chơi bên ngoài."
+  },
+  {
+   "vocabulary": "Nearby",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌnɪəˈbaɪ/",
+   "viWord": "Gần đó",
+   "sentenceSample": "There is a small shop nearby.",
+   "viSentenceSample": "Có một cửa hàng nhỏ ở gần đó."
+  },
+  {
+   "vocabulary": "Far away",
+   "typeOfWord": "phrase",
+   "transcribed": "/fɑːr əˈweɪ/",
+   "viWord": "Xa xa",
+   "sentenceSample": "The mountains look beautiful far away.",
+   "viSentenceSample": "Những ngọn núi trông đẹp ở phía xa xa."
+  },
+  {
+   "vocabulary": "Close to",
+   "typeOfWord": "phrase",
+   "transcribed": "/kləʊs tuː/",
+   "viWord": "Gần với",
+   "sentenceSample": "Our house is close to the city center.",
+   "viSentenceSample": "Nhà chúng tôi gần với trung tâm thành phố."
+  },
+  {
+   "vocabulary": "Opposite",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɒpəzɪt/",
+   "viWord": "Đối diện",
+   "sentenceSample": "The post office is opposite the bank.",
+   "viSentenceSample": "Bưu điện ở đối diện ngân hàng."
+  },
+  {
+   "vocabulary": "In front of",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪn frʌnt əv/",
+   "viWord": "Phía trước",
+   "sentenceSample": "There is a garden in front of the house.",
+   "viSentenceSample": "Có một khu vườn phía trước ngôi nhà."
+  },
+  {
+   "vocabulary": "Behind",
+   "typeOfWord": "phrase",
+   "transcribed": "/bɪˈhaɪnd/",
+   "viWord": "Phía sau",
+   "sentenceSample": "The parking lot is behind the building.",
+   "viSentenceSample": "Bãi đỗ xe ở phía sau tòa nhà."
+  },
+  {
+   "vocabulary": "Around",
+   "typeOfWord": "phrase",
+   "transcribed": "/əˈraʊnd/",
+   "viWord": "Xung quanh",
+   "sentenceSample": "Trees grow around the lake.",
+   "viSentenceSample": "Cây cối mọc xung quanh hồ."
+  },
+  {
+   "vocabulary": "Across from",
+   "typeOfWord": "phrase",
+   "transcribed": "/əˈkrɒs frəm/",
+   "viWord": "Đối diện với",
+   "sentenceSample": "The café is across from the station.",
+   "viSentenceSample": "Quán cà phê ở đối diện với nhà ga."
+  },
+  {
+   "vocabulary": "Next to",
+   "typeOfWord": "phrase",
+   "transcribed": "/nekst tuː/",
+   "viWord": "Kế bên",
+   "sentenceSample": "She sat next to her brother on the bus.",
+   "viSentenceSample": "Cô ấy ngồi kế bên anh trai trên xe buýt."
+  },
+  {
+   "vocabulary": "Centered",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsentəd/",
+   "viWord": "Căn giữa",
+   "sentenceSample": "The title is centered on the page.",
+   "viSentenceSample": "Tiêu đề được căn giữa trên trang."
+  },
+  {
+   "vocabulary": "Balanced",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈbælənst/",
+   "viWord": "Cân đối",
+   "sentenceSample": "The design looks simple but balanced.",
+   "viSentenceSample": "Thiết kế trông đơn giản nhưng cân đối."
+  },
+  {
+   "vocabulary": "Sharp",
+   "typeOfWord": "adj",
+   "transcribed": "/ʃɑːp/",
+   "viWord": "Sắc nhọn",
+   "sentenceSample": "Be careful with the sharp corners of the metal.",
+   "viSentenceSample": "Hãy cẩn thận với các góc sắc nhọn của kim loại."
+  },
+  {
+   "vocabulary": "Smooth",
+   "typeOfWord": "adj",
+   "transcribed": "/smuːð/",
+   "viWord": "Nhẵn mịn",
+   "sentenceSample": "The stone feels smooth to the touch.",
+   "viSentenceSample": "Viên đá có cảm giác nhẵn mịn khi chạm vào."
+  }
+ ]
+}

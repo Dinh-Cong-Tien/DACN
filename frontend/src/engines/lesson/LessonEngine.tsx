@@ -1,10 +1,12 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { CheckCircle2, ChevronRight, ClipboardCheck, History, Lock, RotateCcw, Volume2, X, BookmarkPlus, HelpCircle, Video, NotebookText, ChevronDown } from 'lucide-react';
+import { Award, CheckCircle2, ChevronRight, ClipboardCheck, Layers, History, Lock, RotateCcw, Volume2, X, BookmarkPlus, HelpCircle, Video, NotebookText, ChevronDown } from 'lucide-react';
 import type { Course, DictionaryEntry, Lesson } from '@/shared/types';
 import { LessonKnowledge } from './LessonKnowledge';
 import { LessonTranscript } from './LessonTranscript';
 import { LessonExercises } from './LessonExercises';
 import { LessonArticle } from './LessonArticle';
+import { LessonFlashcards } from './LessonFlashcards';
+import { useCourseMastery, useLessonDeck } from '@/shared/api/learner';
 import { catalogApi } from '@/shared/api/catalog';
 import { api, errorMessage, tokenStore } from '@/shared/api/client';
 import { cn, formatClock } from '@/shared/utils';
@@ -108,8 +110,17 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
   const [done, setDone] = useState(lesson.isCompleted);
   const exercises = lesson.exercises ?? [];
   const passPct = lesson.passScorePct ?? 70;
-  // bài video có bài tập: 2 bước Video bài giảng → Bài tập (?buoc=bai-tap mở thẳng bài tập)
-  const [step, setStep] = useState<'video' | 'exercise'>(() => (new URLSearchParams(window.location.search).get('buoc') === 'bai-tap' ? 'exercise' : 'video'));
+  // bước học: Video bài giảng → Bài tập → Flashcard (?buoc=bai-tap | flashcard mở thẳng bước đó)
+  const [step, setStep] = useState<'video' | 'exercise' | 'flashcard'>(() => {
+    const b = new URLSearchParams(window.location.search).get('buoc');
+    return b === 'bai-tap' ? 'exercise' : b === 'flashcard' ? 'flashcard' : 'video';
+  });
+  // flashcard của bài = từ vựng của bài (tiến độ SM-2 chung với flashcard theo buổi); bài không có từ vựng → không có bước này
+  const { data: deck } = useLessonDeck(course.id, lesson.id, !lesson.isLocked && lesson.type !== 'QUIZ');
+  const cardCount = deck?.cards.length ?? 0;
+  // mức thành thạo: hoàn thành → "nắm chắc" (bài tập ≥ 80% + nhớ ≥ 80% từ vựng của bài)
+  const { data: mastery } = useCourseMastery(course.id);
+  const mine = mastery?.lessons[lesson.id];
 
   useEffect(() => {
     setDone(lesson.isCompleted);
@@ -155,15 +166,17 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
   const firstOpen = allLessons.find((l) => !l.isCompleted && !l.isLocked);
   const isQuiz = lesson.type === 'QUIZ' && exercises.length > 0;
   const showExercise = isQuiz || (step === 'exercise' && exercises.length > 0);
+  const showFlash = !isQuiz && !lesson.isLocked && step === 'flashcard' && cardCount > 0;
+  const hideVideo = showExercise || showFlash;
 
   // sang phần bài tập → tạm dừng video (player chỉ bị ẩn, không bị gỡ)
   useEffect(() => {
-    if (!showExercise || !source) return;
+    if (!hideVideo || !source) return;
     videoRef.current?.pause();
     const w = iframeRef.current?.contentWindow;
     if (source.kind === 'vimeo') w?.postMessage(JSON.stringify({ method: 'pause' }), '*');
     if (source.kind === 'youtube') w?.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*');
-  }, [showExercise, source]);
+  }, [hideVideo, source]);
   // học viên học trên video: dưới video chỉ giữ phần "Tóm tắt" (vài ý chính), không hiện cả bài chữ
   const keyPoints = useMemo(() => summaryOf(lesson.content), [lesson.content]);
   // mục lục: mở sẵn chương chứa bài đang học, cuộn bài đó vào giữa khung (không cuộn cả trang)
@@ -194,18 +207,58 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
   return (
     <div className="grid grid-cols-1 xl:grid-cols-[1fr_340px] gap-6">
       <div className="space-y-5 min-w-0">
-        {/* Bước học: Video bài giảng / Bài đọc → Bài tập */}
-        {!lesson.isLocked && lesson.type !== 'QUIZ' && exercises.length > 0 && (
+        {/* Bước học: Video bài giảng → Bài tập → Flashcard */}
+        {!lesson.isLocked && lesson.type !== 'QUIZ' && (exercises.length > 0 || cardCount > 0) && (
           <div className="lesson-steps" role="tablist" aria-label="Các bước của bài học">
             <button type="button" role="tab" aria-selected={step === 'video'} className={cn('lesson-step', step === 'video' && 'is-current')} onClick={() => setStep('video')}>
               <span className="lesson-step__no">1</span>
               <Video className="h-4 w-4" /> Video bài giảng
             </button>
-            <ChevronRight className="h-4 w-4 shrink-0 text-slate-300" aria-hidden />
-            <button type="button" role="tab" aria-selected={step === 'exercise'} className={cn('lesson-step', step === 'exercise' && 'is-current', done && 'is-done')} onClick={() => setStep('exercise')}>
-              <span className="lesson-step__no">{done ? <CheckCircle2 className="h-3.5 w-3.5" /> : 2}</span>
-              <ClipboardCheck className="h-4 w-4" /> Bài tập · {exercises.length} câu
-            </button>
+            {exercises.length > 0 && (
+              <>
+                <ChevronRight className="h-4 w-4 shrink-0 text-slate-300" aria-hidden />
+                <button type="button" role="tab" aria-selected={step === 'exercise'} className={cn('lesson-step', step === 'exercise' && 'is-current', done && 'is-done')} onClick={() => setStep('exercise')}>
+                  <span className="lesson-step__no">{done ? <CheckCircle2 className="h-3.5 w-3.5" /> : 2}</span>
+                  <ClipboardCheck className="h-4 w-4" /> Bài tập · {exercises.length} câu
+                </button>
+              </>
+            )}
+            {cardCount > 0 && (
+              <>
+                <ChevronRight className="h-4 w-4 shrink-0 text-slate-300" aria-hidden />
+                <button type="button" role="tab" aria-selected={step === 'flashcard'} className={cn('lesson-step', step === 'flashcard' && 'is-current')} onClick={() => setStep('flashcard')}>
+                  <span className="lesson-step__no">{exercises.length > 0 ? 3 : 2}</span>
+                  <Layers className="h-4 w-4" /> Flashcard · {cardCount} từ
+                </button>
+              </>
+            )}
+          </div>
+        )}
+
+        {/* Mức thành thạo của bài */}
+        {mine && !lesson.isLocked && lesson.type !== 'QUIZ' && (mine.hasExercises || mine.words > 0) && (
+          <div className={cn('flex flex-wrap items-center gap-x-3 gap-y-1.5 rounded-xl border px-4 py-2.5 text-[12px]', mine.mastered ? 'border-amber-400/50 bg-amber-400/[0.08]' : 'border-slate-200 bg-white')}>
+            <span className="inline-flex items-center gap-1.5 font-semibold text-slate-800">
+              <Award className={cn('h-4 w-4', mine.mastered ? 'text-amber-500' : 'text-slate-400')} />
+              {mine.mastered ? 'Bạn đã nắm chắc bài này' : 'Để nắm chắc bài:'}
+            </span>
+            {!mine.mastered && (
+              <>
+                <span className={cn('inline-flex items-center gap-1', (mine.completed || done) ? 'text-emerald-700' : 'text-slate-500')}>
+                  <CheckCircle2 className="h-3.5 w-3.5" /> Hoàn thành bài
+                </span>
+                {mine.hasExercises && (
+                  <button type="button" onClick={() => setStep('exercise')} className={cn('inline-flex items-center gap-1 hover:underline', (mine.score ?? 0) >= (mastery?.masteryPct ?? 80) ? 'text-emerald-700' : 'text-slate-500')}>
+                    <ClipboardCheck className="h-3.5 w-3.5" /> Bài tập ≥ {mastery?.masteryPct ?? 80}%{mine.score !== null ? ` (hiện ${mine.score}%)` : ''}
+                  </button>
+                )}
+                {mine.words > 0 && (
+                  <button type="button" onClick={() => cardCount && setStep('flashcard')} className={cn('inline-flex items-center gap-1 hover:underline', mine.learned / mine.words >= (mastery?.masteryPct ?? 80) / 100 ? 'text-emerald-700' : 'text-slate-500')}>
+                    <Layers className="h-3.5 w-3.5" /> Nhớ {mine.learned}/{mine.words} từ (cần {Math.ceil((mine.words * (mastery?.masteryPct ?? 80)) / 100)})
+                  </button>
+                )}
+              </>
+            )}
           </div>
         )}
 
@@ -220,8 +273,12 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
             onPassed={(pct) => complete(pct)}
             onNext={goNext}
             onBackToVideo={isQuiz ? undefined : () => setStep('video')}
+            onFlashcard={!isQuiz && cardCount > 0 ? () => setStep('flashcard') : undefined}
+            flashcardCount={cardCount}
           />
         )}
+
+        {showFlash && <LessonFlashcards key={lesson.id} courseId={course.id} lessonId={lesson.id} lessonTitle={lesson.title} onBackToExercise={exercises.length ? () => setStep('exercise') : undefined} onNext={goNext} />}
 
         {/* Bài đang khoá (học tuần tự): báo rõ và dẫn tới bài cần học trước */}
         {lesson.isLocked && (
@@ -244,7 +301,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
         )}
 
         {/* Player */}
-        <Card padding="none" className={cn('overflow-hidden animate-scale-in', (showExercise || lesson.isLocked) && 'hidden')}>
+        <Card padding="none" className={cn('overflow-hidden animate-scale-in', (hideVideo || lesson.isLocked) && 'hidden')}>
           {source && source.kind !== 'file' ? (
             <div className="relative bg-black aspect-video">
               <iframe ref={iframeRef} src={embedSrc(source, resumeAt)} title={lesson.title} className="w-full h-full" allow="autoplay; fullscreen; picture-in-picture" allowFullScreen />
@@ -313,7 +370,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
         </Card>
 
         {/* Ý chính của bài (phần Tóm tắt) — ngắn gọn dưới video */}
-        {!showExercise && !lesson.isLocked && lesson.type !== 'QUIZ' && keyPoints ? (
+        {!hideVideo && !lesson.isLocked && lesson.type !== 'QUIZ' && keyPoints ? (
           <Card className="space-y-3">
             <div className="flex items-center gap-2 text-sm font-bold text-indigo-600">
               <NotebookText className="h-4 w-4" /> Ý chính của bài
@@ -323,10 +380,10 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
         ) : null}
 
         {/* Script chạy theo thời gian video — chỉ khi bài có lời thoại thật (phụ đề admin tải lên) */}
-        {!showExercise && source && lesson.transcript?.length ? <LessonTranscript lines={lesson.transcript} now={watch.now} onSeek={(sec) => watch.seek(sec, true)} onWord={onWordClick} /> : null}
+        {!hideVideo && source && lesson.transcript?.length ? <LessonTranscript lines={lesson.transcript} now={watch.now} onSeek={(sec) => watch.seek(sec, true)} onWord={onWordClick} /> : null}
 
         {/* Kiến thức trong bài */}
-        {!showExercise && (lesson.knowledge || lesson.articleGraph) && <LessonKnowledge knowledge={lesson.knowledge} articleGraph={lesson.articleGraph} onWord={onWordClick} />}
+        {!hideVideo && (lesson.knowledge || lesson.articleGraph) && <LessonKnowledge knowledge={lesson.knowledge} articleGraph={lesson.articleGraph} onWord={onWordClick} />}
       </div>
 
       {/* Mục lục khoá: dính theo màn hình, cuộn riêng; chỉ mở chương đang học (bấm tên chương để mở/gập) */}
@@ -375,7 +432,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
                               className={cn('flex w-full items-center gap-3 border-l-2 px-4 py-2.5 text-left transition-colors', isActive ? 'border-indigo-600 bg-indigo-50/70' : 'border-transparent hover:bg-slate-50', l.isLocked && 'cursor-not-allowed opacity-50')}
                             >
                               <span className={cn('flex h-8 w-8 shrink-0 items-center justify-center rounded-lg', isDone ? 'bg-emerald-100 text-emerald-600' : isActive ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-500')}>
-                                {l.isLocked ? <Lock className="h-3.5 w-3.5" /> : isDone ? <CheckCircle2 className="h-4 w-4" /> : <Icon className="h-4 w-4" />}
+                                {l.isLocked ? <Lock className="h-3.5 w-3.5" /> : mastery?.lessons[l.id]?.mastered ? <Award className="h-4 w-4 text-amber-500" /> : isDone ? <CheckCircle2 className="h-4 w-4" /> : <Icon className="h-4 w-4" />}
                               </span>
                               <span className="min-w-0 flex-1">
                                 <span className={cn('block truncate text-sm', isActive ? 'font-bold text-indigo-900' : 'font-medium text-slate-700')}>{l.title}</span>

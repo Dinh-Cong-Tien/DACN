@@ -1,0 +1,622 @@
+{
+  "id": "exam-99",
+  "title": "Đề thi VLU 99",
+  "duration": 172,
+  "date": "2026-07-11",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Mekong Delta Under Climate Pressure",
+            "text": "<p>Stretching across nine provinces in southern Vietnam, the Mekong Delta has long supplied nearly half of the country's rice output and sustains close to seventeen million people who depend on its rivers and canals for their daily livelihoods. Centuries of seasonal flooding once deposited fresh silt across the floodplains every year, keeping the soil fertile without artificial intervention. Now, though, a growing body of research suggests that the disruptions of the past two decades, taken together, may be reshaping the delta more profoundly than any single flood season ever did.</p><p>Saltwater intrusion has become the delta's most visible symptom of change, even though it is only one strand of a more tangled cause. Rising sea levels push brine further inland during the dry season, but the problem is <strong>intensified</strong> by dozens of hydropower dams built upstream in recent years, which trap sediment and reduce the freshwater flow that would otherwise push seawater back. In some provinces, salinity now reaches areas that were considered safe for freshwater rice cultivation only a decade ago, forcing local authorities to redraw agricultural zoning maps more frequently than before.</p><p>Farmers in the hardest-hit districts have responded unevenly. Some have shifted from rice to shrimp farming, a switch that tends to be more profitable in saline conditions but requires capital many smallholders lack. Others have persisted with rice, absorbing yield losses that, according to provincial agricultural offices, sometimes exceed thirty percent in a single season. A smaller number have simply abandoned their land altogether, a decision that reflects not carelessness but the narrowing of viable options as the growing season shortens each year.</p><p>The delta's mangrove forests, which once buffered the coastline against storms and provided nursery habitat for fish and shrimp, have shrunk considerably since the 1990s, partly due to aquaculture expansion and partly due to the same sediment starvation driving saltwater intrusion further inland. Fishermen report that catches of several native species have declined noticeably, though scientists caution that overfishing and habitat loss are difficult to <strong>disentangle</strong> as separate causes. What is clearer is that the ecological cushion the delta once relied upon during extreme weather events is thinner than it was a generation ago.</p><p>These pressures have accelerated migration out of the delta, particularly among younger residents who see limited prospects in agriculture. Provincial statistics indicate that outmigration rates in several Mekong districts now exceed the national rural average, with many young people moving to industrial zones near Ho Chi Minh City. <strong>Those</strong> who remain are disproportionately older, and some local officials worry that the loss of working-age labor could, over time, undermine the very adaptation efforts the delta needs most.</p><p>Government and international agencies have funded a range of adaptation projects, from sluice gates that regulate salinity to pilot programs promoting salt-tolerant rice varieties. Early results from a handful of these programs appear encouraging, though independent researchers note that pilot success does not always translate into results at scale. Whether the delta's residents can adapt as quickly as the environment is changing around them remains, for now, an open question rather than a settled one.</p>"
+          },
+          "suggestion": "<p><b>Do mình không có thời gian nên gợi ý sẽ thêm sau, bạn có thể sử dụng Gemini để hỏi chi tiết nhé.</b></p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is one factor, besides rising sea levels, that has <strong>intensified</strong> saltwater intrusion in the Mekong Delta?</span>",
+              "options": [
+                "Downstream dams built specifically to block seawater from returning to the ocean",
+                "Rising sea levels acting alone, without any other contributing factor",
+                "Upstream hydropower dams trapping sediment and reducing the freshwater flow that pushes back seawater",
+                "Delayed updates to provincial agricultural zoning maps"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea conveyed by the passage as a whole?</span>",
+              "options": [
+                "Adaptation programs funded by government and international agencies have largely resolved the delta's environmental challenges",
+                "Multiple interacting environmental and human-made pressures are increasingly straining the Mekong Delta's ecosystems and the livelihoods that depend on them, with adaptation efforts showing only partial success so far",
+                "Migration out of the Mekong Delta has become the dominant force reshaping the region's economy and demographics",
+                "Saltwater intrusion caused by rising sea levels is the single most urgent problem threatening rice farmers in the Mekong Delta"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"intensified\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "eliminated",
+                "worsened",
+                "regulated",
+                "intended"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a way farmers in the Mekong Delta have responded to rising salinity?</span>",
+              "options": [
+                "Switching from rice cultivation to shrimp farming",
+                "Continuing to grow rice despite significant yield losses",
+                "Abandoning their land as the growing season shortens",
+                "Installing individual desalination systems on their own farms"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what pattern do provincial statistics reveal about outmigration from several Mekong districts?</span>",
+              "options": [
+                "It is concentrated among farmers who have shifted to shrimp aquaculture rather than left the delta entirely",
+                "It exceeds the national rural average, driven largely by younger residents moving to industrial zones near Ho Chi Minh City",
+                "It exceeds the national urban average, driven mainly by older residents relocating to coastal provinces",
+                "It has remained roughly stable compared to the national rural average over the past decade"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"Those\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "provincial officials",
+                "young migrants",
+                "industrial workers",
+                "residents who stay"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"disentangle\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "separate",
+                "monitor",
+                "connect",
+                "eliminate"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, why have the delta's mangrove forests shrunk since the 1990s?</span>",
+              "options": [
+                "Due to a combination of aquaculture expansion and sediment starvation linked to saltwater intrusion",
+                "Due to declining rainfall reducing the freshwater needed by mangrove ecosystems",
+                "Due to overfishing alone, which scientists have identified as the primary cause",
+                "Due to hydropower dam construction directly flooding mangrove areas downstream"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the relationship between outmigration and the delta's ability to adapt to environmental change?</span>",
+              "options": [
+                "The delta's mangrove forests have shrunk since the 1990s due to overlapping human and environmental causes",
+                "Adaptation efforts have driven younger residents to leave the delta for urban opportunities",
+                "Younger residents are migrating mainly because local adaptation programs have already failed",
+                "The loss of working-age residents may weaken the delta's capacity to sustain the adaptation programs it depends on"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the Mekong Delta's prospects for adapting to environmental change?</span>",
+              "options": [
+                "Confidently optimistic that current adaptation programs will fully resolve the delta's challenges",
+                "Indifferent, presenting the delta's situation as a purely factual matter without any evaluative stance",
+                "Sharply critical of government and international efforts as inadequate and poorly designed",
+                "Cautiously uncertain, hopeful about early results but unwilling to call the outcome settled"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "How Generations Diverge in Their Social Media Habits",
+            "text": "<p>Surveys tracking social media use across age groups in recent years reveal a pattern that many marketers have been slow to fully appreciate: it is not merely which platforms people use, but why, that increasingly separates one generation from the next. What looks, on the surface, like simple platform loyalty often conceals a deeper divergence in how different age cohorts define the purpose of being online at all.</p><p>Facebook's user base, once synonymous with social media itself, has aged considerably since the platform's early years, and this shift has occurred even as total user numbers have remained relatively stable. Users over forty now make up the fastest-growing segment of Facebook's audience, largely because the platform functions for them as a place to maintain long-term connections with extended family, former classmates, and community groups rather than to discover new content. Younger users, by contrast, tend to treat a Facebook account as something inherited from an earlier internet era rather than a space they actively choose.</p><p>Instagram occupies a middle ground generationally, retaining strong engagement among millennials while gradually losing its grip on the youngest teenagers, who increasingly describe the platform as <strong>curated</strong> to the point of feeling inauthentic. The app's algorithm, which prioritizes visually polished content and rewards consistency of posting, tends to favor users who already have some experience building a personal brand, a skill more commonly associated with users in their late twenties and thirties than with those just entering adulthood. Even so, Instagram's messaging feature has quietly become one of its most-used functions across nearly every age group, suggesting that private communication may be doing more to retain users than public posting is.</p><p>Snapchat, meanwhile, has carved out a distinct niche among the youngest users, not because its features are unavailable elsewhere, but because its ephemeral format, messages and images that disappear after being viewed, aligns closely with what many teenagers say they want from digital communication: interactions that feel low-stakes and temporary rather than permanent and searchable. Streaks, the app's feature that rewards consecutive days of messaging between friends, have become for some users less a form of entertainment than a low-grade social obligation, one that several surveyed teenagers described as more exhausting than enjoyable, even as they continued to maintain them.</p><p>Underlying these platform-specific patterns is a broader generational divide in attitudes toward privacy and self-presentation. Older users tend to treat social media posts as relatively permanent records, worth curating carefully because they may be seen by employers or distant relatives years later; younger users, having grown up with platforms explicitly designed around disappearing content, appear less concerned with permanence and more concerned with controlling exactly who sees a given post in the moment it is shared. <strong>This</strong> does not mean younger users care less about privacy overall, if anything, research suggests the opposite, but rather that they define it differently, as a matter of audience control rather than content longevity.</p><p>For advertisers, this generational sorting has practical consequences. Campaigns built around polished, <strong>aspirational</strong> imagery continue to perform well on Instagram among older users, but the same approach frequently underperforms on Snapchat, where audiences respond more favorably to content that looks unedited or spontaneously filmed, even when it is not. Some brands have responded by producing entirely separate creative content for each platform rather than repurposing a single campaign across all three, a costlier strategy that several marketing analysts argue has nonetheless proven necessary.</p><p>Whether this generational sorting represents a permanent fracturing of social media use or simply a phase that will shift again as today's teenagers age is not yet clear. What does seem likely, based on the patterns observed so far, is that no single platform is likely to serve every generation equally well again, at least not in the way Facebook once did.</p>"
+          },
+          "suggestion": "<p><b>Do mình không có thời gian nên gợi ý sẽ thêm sau, bạn có thể sử dụng Gemini để hỏi chi tiết nhé.</b></p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do users over forty represent Facebook's fastest-growing segment?</span>",
+              "options": [
+                "Because they use the platform mainly to discover long-term connections with family and former classmates rather than to maintain new content",
+                "Because they use the platform mainly to maintain long-term connections with coworkers and former classmates rather than to discover new products",
+                "Because they use the platform mainly to maintain long-term connections with family and former classmates rather than to discover new content",
+                "Because they use the platform mainly to maintain short-term connections with family and current classmates rather than to discover new content"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"curated\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "carefully arranged",
+                "artificially inflated",
+                "publicly shared",
+                "randomly generated"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Facebook has lost nearly all of its users to Instagram and Snapchat over the past decade",
+                "Advertisers have universally abandoned Instagram in favor of Snapchat-style unedited content",
+                "Different generations use major social media platforms for different underlying purposes, and this divergence is reshaping how platforms function and how advertisers approach them",
+                "Younger users are far less concerned about online privacy than older generations"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a reason younger users are drawn to Snapchat?</span>",
+              "options": [
+                "Industry-leading data encryption compared to competing platforms",
+                "The low-stakes, temporary feel of everyday interactions",
+                "The temporary, disappearing nature of its messages and images",
+                "The streaks feature, which nearly all users say they thoroughly enjoy"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"This\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "advertisers' targeting strategies",
+                "employers' hiring decisions",
+                "older users' careful curation habits",
+                "younger users' shift in privacy concern"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does Instagram's algorithm tend to favor?</span>",
+              "options": [
+                "Users who already have experience building a public image through polished, consistent posting",
+                "Users who already have experience building a personal brand through polished, consistent posting",
+                "Users who already have experience building a personal brand through polished, occasional posting",
+                "Users who recently started building a personal brand through polished, consistent posting"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about why some brands create separate content for Snapchat rather than reusing Instagram campaigns?</span>",
+              "options": [
+                "Because Instagram's messaging feature has become one of its most-used functions across nearly every age group",
+                "Because content that appears polished and aspirational, effective on Instagram, tends to feel out of place with Snapchat audiences who prefer unedited, spontaneous-looking material",
+                "Because Snapchat's younger audience actively distrusts all forms of paid advertising regardless of style",
+                "Because Instagram's algorithm requires brands to produce Snapchat-specific content before posting on Instagram"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"aspirational\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "targeted",
+                "reflecting a desired, higher status",
+                "unattainable",
+                "conversational"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do several surveyed teenagers describe Snapchat's streaks feature?</span>",
+              "options": [
+                "As more exhausting than entertaining, even though they occasionally maintain them",
+                "As more exhausting than enjoyable, even though they rarely continue maintaining them",
+                "As more enjoyable than exhausting, even though they continue maintaining them",
+                "As more exhausting than enjoyable, even though they continue maintaining them"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the future of generational platform sorting on social media?</span>",
+              "options": [
+                "Confidently predictive, asserting that today's generational divide in platform use will persist indefinitely",
+                "Nostalgic, mourning the decline of Facebook as the dominant social platform",
+                "Cautiously observational, noting a clear current pattern while remaining uncertain whether it will persist",
+                "Strongly advisory, primarily aiming to instruct advertisers on which platform to invest in"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Denim's Long Road from Workwear to Wardrobe Staple",
+            "text": "<p>That a fabric once reserved for miners and railroad workers would, within a century, become one of the most universally worn garments on earth is a trajectory few textile historians would have predicted at its origin. <strong>[1]</strong> The twill weave now associated almost exclusively with jeans traces back to at least two competing lineages, one from the French city of Nîmes, whose \"serge de Nîmes\" is frequently, though not uncontroversially, cited as the etymological root of \"denim,\" and another from the Italian port of Genoa, where a similar cotton fustian was already being woven and exported to sailors decades earlier.</p><p>Popular accounts tend to credit a single inventive moment: Jacob Davis, a tailor working with rivets to reinforce trouser pockets for laborers, approaching Levi Strauss in 1872 because he lacked the funds to patent the technique himself. <strong>[2]</strong> What <b>this</b> account tends to compress, however, is that riveted reinforcement solved a problem that had already been partially, if unevenly, addressed by generations of workwear tailors using double-stitching and heavier canvas; the rivet was less a singular breakthrough than the final, patentable refinement of a problem multiple tradespeople had been circling for years.</p><p>For roughly seven decades after the 1873 patent, denim trousers remained functionally coded: they signaled manual labor, and outside of mining camps, ranches, and factory floors, they were rarely worn as everyday dress. <strong>[3]</strong> The shift began not in fashion capitals but in Hollywood westerns of the 1930s, where denim's association with rugged frontier masculinity was, somewhat <b>paradoxically</b>, romanticized for urban audiences who had never worked a ranch in their lives; the garment's meaning was being rewritten by viewers who encountered it only on screen, not by the laborers who actually wore it daily.</p><p>It was the countercultural movements of the 1950s and 1960s that completed denim's symbolic inversion, though the process was neither linear nor universally embraced. Youth subcultures adopted jeans precisely because of their working-class associations, using the garment to signal rejection of the tailored formality favored by an older generation; some schools in the United States responded by explicitly banning jeans from classrooms well into the 1970s, a fact that complicates any narrative suggesting denim's acceptance was smooth or quick. <strong>[4]</strong> By the time designer labels began stitching their names onto back pockets in the late 1970s, the fabric had already completed an unlikely journey from workwear to rebellion to, eventually, luxury.</p><p>This final pivot into luxury retailing is where denim's history becomes genuinely difficult to summarize in a single sentence, because two seemingly contradictory trends unfolded simultaneously rather than sequentially. On one hand, mass-market denim became cheaper and more globally standardized as production shifted overseas, particularly to South and Southeast Asia, where labor costs were lower; on the other, a parallel market of premium, small-batch denim emerged, often marketed on the basis of selvedge weaving techniques and raw, unwashed finishing that deliberately imitated the roughness of nineteenth-century workwear. That premium buyers would pay a substantial markup to approximate the discomfort their labor-class predecessors had no choice but to endure is one of the stranger ironies in the fabric's already unlikely history.</p><p>Environmental scrutiny of denim production has intensified considerably since the early 2000s, driven largely by revelations about the water intensity of conventional cotton cultivation and the toxicity of certain dyeing and distressing processes, particularly those involving potassium permanganate spraying to achieve a faded look. Some manufacturers have responded with laser-distressing techniques and closed-loop water systems, though independent assessments suggest that these innovations, while genuinely reducing per-garment impact, have not offset the environmental cost of an industry whose overall output has continued to expand rather than contract, meaning that aggregate impact may not have improved even where per-unit impact has.</p><p>Whether denim's next transformation will be driven primarily by sustainability pressure, by shifting consumer aesthetics, or by some combination not yet visible from within the industry is a question that even denim historians are reluctant to answer with confidence, given how consistently the fabric's past transformations have defied prediction from those closest to it at the time.</p>"
+          },
+          "suggestion": "<p><b>Do mình không có thời gian nên gợi ý sẽ thêm sau, bạn có thể sử dụng Gemini để hỏi chi tiết nhé.</b></p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea conveyed by the passage as a whole?</span>",
+              "options": [
+                "Denim's rise to popularity was driven almost entirely by Hollywood westerns romanticizing frontier labor for urban audiences",
+                "Environmental concerns have now become the single most important factor shaping how denim is marketed to consumers",
+                "Jacob Davis and Levi Strauss single-handedly created the modern denim industry through the 1873 rivet patent",
+                "Denim's meaning has shifted repeatedly across distinct eras, and each transformation, from workwear to rebellion to luxury to sustainability concern, has proven difficult for contemporaries to anticipate in advance"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the popular account of the 1873 rivet patent tend to compress or oversimplify?</span>",
+              "options": [
+                "The fact that the rivet technique was a refinement of a problem workwear tailors had already been partially addressing through double-stitching and heavier canvas, rather than a wholly singular breakthrough",
+                "The fact that Jacob Davis invented the rivet technique entirely independently of any prior workwear tailoring tradition",
+                "The fact that riveted trousers were immediately adopted by fashion designers rather than laborers",
+                "The fact that Levi Strauss patented the rivet technique before Jacob Davis approached him with the idea"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "the 1873 patent filing itself",
+                "the 1872 meeting between Davis and Strauss",
+                "the double-stitching technique used by earlier tailors",
+                "the popular account of a single inventive moment"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"paradoxically\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "gradually",
+                "predictably",
+                "seemingly contradictorily",
+                "deliberately"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as part of denim's history?</span>",
+              "options": [
+                "Designer labels stitching their names onto back pockets in the late 1970s",
+                "Manufacturers using laser-distressing techniques to reduce environmental impact",
+                "Some U.S. schools banning jeans from classrooms into the 1970s",
+                "A government-mandated global quota limiting denim exports during the 1980s"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, how did countercultural youth in the 1950s and 1960s use denim?</span>",
+              "options": [
+                "To signal rejection of working-class labor by adopting tailored, formal garments instead",
+                "To signal rejection of tailored formality by deliberately adopting a garment associated with working-class labor",
+                "To signal support for tailored formality by rejecting a garment associated with working-class labor",
+                "To signal alignment with Hollywood western fashion trends of the same decade"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the irony described in paragraph 5?</span>",
+              "options": [
+                "Nineteenth-century laborers deliberately chose rough, unwashed denim as a fashion statement",
+                "Premium buyers pay extra for raw, unwashed denim that imitates the very discomfort nineteenth-century laborers had no choice but to endure",
+                "Mass-market denim producers have begun copying premium selvedge weaving techniques to reduce costs",
+                "Premium buyers reject raw, unwashed denim because it too closely resembles nineteenth-century laborers' clothing"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Yet acceptance, once it began, still met resistance from institutions determined to preserve older dress codes.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What does the passage suggest about the overall environmental impact of denim production despite recent innovations?</span>",
+              "options": [
+                "Aggregate environmental impact has decreased in direct proportion to the reduction in per-garment impact",
+                "Environmental scrutiny has led manufacturers to abandon potassium permanganate spraying altogether",
+                "Environmental impact has been eliminated entirely through laser-distressing and closed-loop water systems",
+                "Aggregate environmental impact may not have improved even as per-garment impact has decreased, because overall industry output has continued to expand"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward predicting denim's future transformations?</span>",
+              "options": [
+                "Reluctant and cautious, given how consistently past transformations have defied prediction by those closest to the industry",
+                "Confidently certain that sustainability pressure alone will determine the fabric's next transformation",
+                "Dismissive of the idea that denim will undergo any further meaningful transformation",
+                "Optimistic that consumer aesthetics will reverse denim's environmental problems within the decade"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Is Homeschooling the Superior Path? The Evidence Resists a Simple Verdict",
+            "text": "<p>Advocacy for homeschooling has, over the past two decades, increasingly leaned on academic outcome data, most prominently studies showing homeschooled students outperforming public school peers on standardized test averages. What such comparisons rarely disclose prominently, however, is that most available data derives from voluntary, self-selected samples, families who choose to submit test scores rather than a randomized or even representative cross-section of the homeschooling population, meaning the observed gap may reflect who chooses to report rather than what homeschooling itself causally produces.</p><p>Researchers attempting to correct for this selection problem have arrived at a more qualified picture. Some studies controlling for parental education and household income, both of which correlate independently with homeschooling uptake and with academic performance, find that a meaningful portion, though not necessarily all, of the raw test-score advantage disappears once these variables are accounted for. <b>This</b> does not establish that homeschooling confers no benefit; it does suggest that the commonly cited comparison overstates the causal contribution of the educational format itself relative to the socioeconomic circumstances of the families who select into it.</p><p>Socialization concerns, long a staple of skeptical commentary, have proven similarly resistant to a tidy conclusion. Early critiques suggesting broad social deficits among homeschooled children have not held up well against more recent, methodologically stronger studies, several of which find comparable or even superior measures of social confidence and community involvement among homeschooled populations, particularly those embedded in active co-op networks. Yet this finding itself carries an important qualifier: the benefit appears concentrated among families with access to such networks, which tend to require financial resources, geographic proximity to other homeschoolers, and parental time availability that not every homeschooling family possesses in equal measure.</p><p>A separate and comparatively under-examined dimension concerns curricular breadth rather than test performance or socialization. <b>[1]</b> Because homeschooling curricula are, in most jurisdictions, subject to considerably lighter oversight than public school standards, the range of subject exposure varies enormously between households, from families offering instruction that meets or exceeds conventional breadth to a smaller but documented minority providing instruction that regulatory bodies in several states have <b>flagged</b> as substantially deficient in core subjects. <b>[2]</b> This variance is <b>[3]</b> rarely captured by aggregate outcome studies, <b>[4]</b> which tend to average across a population whose internal diversity may matter more than its mean.</p><p>Advocates and critics alike tend to converge, somewhat unexpectedly, on one point: the quality of homeschooling outcomes appears to depend less on the format itself than on parental capacity, whether measured in time, educational background, or financial resources, to sustain rigorous instruction over many years without the institutional scaffolding that public schools provide by default. Where that capacity is present in abundance, outcomes documented in the research literature are frequently strong; where it is thin or intermittently available, the same literature documents considerably more mixed and, in some flagged cases, concerning results.</p><p>This capacity-dependence has a further implication that the outcome-focused debate tends to obscure: because families with greater capacity are also more likely to choose homeschooling in the first place, any comparison between homeschooled and conventionally schooled populations is comparing groups that differ systematically before instruction even begins, not two randomly equivalent groups experiencing different treatments. Some researchers have therefore argued that the more useful question is not whether homeschooling outperforms public schooling on average, but under what specific combinations of resources and oversight it does or does not do so.</p><p>None of this settles the debate definitively, nor, based on the trajectory of the research so far, does it seem likely to. What the accumulated evidence does suggest, cautiously, is that the question \"is homeschooling the best method\" may itself be malformed, presupposing a single answer to a question whose true answer is contingent on family circumstances the aggregate data was never well suited to capture in the first place.</p>"
+          },
+          "suggestion": "<p><b>Do mình không có thời gian nên gợi ý sẽ thêm sau, bạn có thể sử dụng Gemini để hỏi chi tiết nhé.</b></p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea conveyed by the passage as a whole?</span>",
+              "options": [
+                "Socialization outcomes are the single most reliable measure for determining whether homeschooling is a superior educational method",
+                "Regulatory oversight of homeschooling curricula is uniformly weak across all jurisdictions, making outcome comparisons meaningless",
+                "Homeschooling consistently outperforms public schooling once socioeconomic factors are properly controlled for in research studies",
+                "Homeschooling outcomes appear to depend more heavily on parental capacity and resources than on the educational format itself, which complicates any simple verdict about whether homeschooling is objectively superior"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happens to the raw test-score advantage of homeschooled students once studies control for parental education and household income?</span>",
+              "options": [
+                "It disappears entirely, proving homeschooling confers no measurable academic benefit whatsoever",
+                "It remains completely unchanged, since parental education and income do not correlate with homeschooling uptake",
+                "A meaningful portion, though not necessarily all of it, disappears, suggesting the format's causal contribution is often overstated relative to family socioeconomic circumstances",
+                "It increases further, confirming that homeschooling itself is the primary driver of academic outperformance"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"This\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "the fact that homeschooling families tend to have higher household incomes than average",
+                "the fact that public schools provide institutional scaffolding that homeschooling lacks",
+                "the fact that some studies find part of the test-score gap disappears after controlling for parental education and income",
+                "the fact that standardized test averages are always self-reported by homeschooling families"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"flagged\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "celebrated",
+                "identified as concerning",
+                "randomly selected",
+                "financially rewarded"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor influencing homeschooling outcomes?</span>",
+              "options": [
+                "A national standardized curriculum mandated identically across all homeschooling households",
+                "Access to active co-op networks for socialization",
+                "Financial resources available to the family",
+                "Parental time availability for sustaining rigorous instruction"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, among which homeschooled populations does the socialization benefit appear most concentrated?</span>",
+              "options": [
+                "Those whose parents hold advanced academic degrees, independent of any co-op network access",
+                "Those living in rural areas regardless of access to co-op networks or financial resources",
+                "Those who rely exclusively on standardized online curricula without in-person community involvement",
+                "Those embedded in active co-op networks, which tend to require financial resources, geographic proximity, and parental time availability"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about why comparisons between homeschooled and conventionally schooled populations are described as problematic?</span>",
+              "options": [
+                "Because families with greater capacity are more likely to choose homeschooling in the first place, so the two groups differ systematically before instruction even begins, unlike randomly equivalent groups",
+                "Because standardized tests are not administered to public school students at all",
+                "Because public schools deliberately select only high-performing students for standardized testing",
+                "Because homeschooling regulations are identical across every jurisdiction, eliminating any meaningful variation"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'This unevenness, rarely visible in summary statistics, may matter as much as any average difference in outcomes.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What does the passage suggest is a more useful question than simply asking whether homeschooling outperforms public schooling on average?</span>",
+              "options": [
+                "Under what specific combinations of resources and oversight homeschooling does or does not produce strong outcomes",
+                "Whether socialization outcomes matter more than academic outcomes in any educational format",
+                "Whether standardized testing should be abolished entirely for all students, homeschooled or otherwise",
+                "Whether public schools should adopt homeschooling curricula wholesale within the next decade"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the question of whether homeschooling is the best educational method?</span>",
+              "options": [
+                "Strongly critical of homeschooling advocates while fully endorsing public schooling as categorically superior",
+                "Dismissively certain that the entire debate is not worth serious academic attention",
+                "Cautiously skeptical of the question's framing, suggesting it presupposes a single answer that the evidence cannot actually support",
+                "Firmly convinced that homeschooling is superior once selection bias is corrected for in the data"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You have just been on a camping trip, and your friend has emailed you asking about it.</p> Read part of their email below.",
+          "content": "<p class='mb-1'>I heard you went camping last weekend! I've never been camping before, so I'd love to hear all about it.</p><ul><li>Where did you go camping and who did you go with?</li><li>What activities did you do during the trip?</li><li>Would you recommend camping to me? Why or why not?</li></ul>",
+          "description": "Write an email responding to your friend. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (Thư thân mật) trả lời bạn bè về một chuyến cắm trại vừa trải qua.</li><li>Đề bài có <strong>3 yêu cầu chính</strong> cần trả lời đầy đủ: (1) đi cắm trại ở đâu và với ai, (2) đã làm những hoạt động gì trong chuyến đi, (3) có giới thiệu bạn mình đi cắm trại không và vì sao.</li><li>Bài viết cần đạt tối thiểu <strong>120 từ</strong>, giọng văn thân mật, sinh động, thể hiện cảm xúc thật khi kể chuyện.</li><li>Cần trả lời đủ cả 3 ý, tránh chỉ kể chung chung mà bỏ sót câu hỏi nào.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Lan,</li><li><strong>Opening:</strong> Cảm ơn thư và dẫn vào chủ đề. Ví dụ: It's great to hear from you! I'd love to tell you all about my camping trip.</li><li><strong>Body 1 (Địa điểm và bạn đồng hành):</strong> Ví dụ: I went camping by a lake in Da Lat with two of my close friends.</li><li><strong>Body 2 (Hoạt động):</strong> Ví dụ: We spent our time hiking, cooking over a campfire, and stargazing at night.</li><li><strong>Body 3 (Lời khuyên):</strong> Ví dụ: I would definitely recommend it to you, as it's a wonderful way to relax and reconnect with nature.</li><li><strong>Closing & Sign-off:</strong> Ví dụ: Let me know if you'd like to join us next time! Best wishes, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì <strong>quá khứ đơn</strong> để kể lại các hoạt động đã xảy ra trong chuyến đi.</li><li>Dùng tính từ miêu tả cảm xúc và trải nghiệm để bài viết sinh động hơn.</li><li>Tránh lặp từ \"camping\" nhiều lần, hãy thay bằng \"the trip\", \"the experience\".</li><li>Nên đưa lý do cụ thể khi đưa ra lời khuyên để thuyết phục hơn.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Pitch a tent:</strong> Dựng lều</li><li><strong>Campfire:</strong> Lửa trại</li><li><strong>Stargazing:</strong> Ngắm sao</li><li><strong>Reconnect with nature:</strong> Kết nối lại với thiên nhiên</li><li><strong>Breathtaking scenery:</strong> Cảnh vật tuyệt đẹp</li><li><strong>Fresh air:</strong> Không khí trong lành</li><li><strong>Hiking trail:</strong> Đường mòn leo núi</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>To begin with:</strong> Trước hết</li><li><strong>After that:</strong> Sau đó</li><li><strong>Besides:</strong> Bên cạnh đó</li><li><strong>In my opinion:</strong> Theo ý kiến của tôi</li><li><strong>All in all:</strong> Nhìn chung</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>It was such an amazing experience:</strong> Đó thực sự là một trải nghiệm tuyệt vời</li><li><strong>I really enjoyed...:</strong> Tôi thực sự thích...</li><li><strong>I would definitely recommend...:</strong> Tôi chắc chắn sẽ giới thiệu...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Kể chuyện chung chung mà không nêu rõ địa điểm hoặc bạn đồng hành.</li><li>Quên đưa ra lời khuyên hoặc không giải thích lý do cho lời khuyên đó.</li><li>Dùng sai thì, đặc biệt là dùng hiện tại đơn thay vì quá khứ đơn khi kể chuyện.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã trả lời đủ 3 ý: địa điểm/bạn đồng hành, hoạt động, lời khuyên.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 120 từ.</li><li>Kiểm tra thì quá khứ đã được dùng nhất quán khi kể chuyện.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy viết như thể bạn đang thực sự kể lại một kỷ niệm vui cho bạn thân nghe. Sự chân thật, chi tiết cụ thể và cảm xúc tự nhiên sẽ giúp bài viết ghi điểm cao.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "discussion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Since the pandemic, working from home has become a common practice for many employees around the world.</p><p class='mb-1'>Some people believe that this arrangement strengthens family bonds by allowing parents to spend more time with their children, while others argue that it blurs the boundary between work and family life, ultimately harming parent-child relationships.</p><p class='mb-1'><strong>Discuss both views and give your own opinion.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss both views and give your own opinion about the impact of working from home on the relationship between parents and children. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Discussion Essay</strong>, yêu cầu thảo luận cả hai quan điểm trái ngược về ảnh hưởng của làm việc tại nhà đến mối quan hệ cha mẹ - con cái trước khi đưa ra ý kiến cá nhân.</li><li>Bạn cần trình bày rõ quan điểm cho rằng làm việc tại nhà giúp gắn kết gia đình, và quan điểm cho rằng nó làm mờ ranh giới công việc - gia đình, gây ảnh hưởng tiêu cực.</li><li>Yêu cầu tối thiểu là <strong>250 từ</strong>, cần có sự cân bằng giữa hai quan điểm trước khi đưa ra ý kiến riêng ở phần kết luận.</li><li>Tránh chỉ trình bày một phía hoặc nghiêng hẳn về một quan điểm ngay từ đầu bài, vì đây là lỗi nghiêm trọng trong dạng bài Discussion.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu hai quan điểm trái ngược về ảnh hưởng của làm việc tại nhà. Ví dụ: While some argue that working from home brings parents and children closer together, others believe it can actually damage their relationship.</li><li><strong>Body 1 (Quan điểm tích cực):</strong> Topic sentence, giải thích, ví dụ. Ví dụ: On the one hand, working from home allows parents to spend more quality time with their children, such as having meals together and helping with homework.</li><li><strong>Body 2 (Quan điểm tiêu cực):</strong> Topic sentence, giải thích, ví dụ. Ví dụ: On the other hand, many parents struggle to separate work from family time, which can lead to increased stress and less genuine attention given to their children.</li><li><strong>Conclusion:</strong> Đưa ra quan điểm cá nhân, tóm tắt. Ví dụ: In conclusion, although working from home offers valuable opportunities for family bonding, I believe its benefits depend largely on how well parents manage their time and boundaries.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì <strong>hiện tại đơn</strong> cho sự thật chung và quan điểm phổ biến của mọi người.</li><li>Phát triển ý theo cấu trúc: câu chủ đề - giải thích - ví dụ - mini kết luận cho mỗi đoạn thân bài.</li><li>Cần có <strong>thesis statement</strong> rõ ràng ở mở bài nêu rằng bài sẽ thảo luận cả hai quan điểm.</li><li>Tránh lặp từ \"working from home\" liên tục, hãy thay bằng các cách diễn đạt khác.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Remote work:</strong> Làm việc từ xa</li><li><strong>Quality time:</strong> Thời gian chất lượng (bên gia đình)</li><li><strong>Work-life balance:</strong> Cân bằng giữa công việc và cuộc sống</li><li><strong>Blur the boundary:</strong> Làm mờ ranh giới</li><li><strong>Parent-child bond:</strong> Mối gắn kết cha mẹ - con cái</li><li><strong>Emotional attachment:</strong> Sự gắn bó về mặt tình cảm</li><li><strong>Burnout:</strong> Kiệt sức vì công việc</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Contrast - On the one hand/On the other hand:</strong> Một mặt/Mặt khác</li><li><strong>Contrast - However/Nevertheless:</strong> Tuy nhiên</li><li><strong>Adding - In addition/Moreover:</strong> Thêm vào đó</li><li><strong>Example - For instance/Such as:</strong> Ví dụ như</li><li><strong>Conclusion - In conclusion/Overall:</strong> Tóm lại/Nhìn chung</li><li><strong>Personal opinion - From my point of view:</strong> Theo quan điểm của tôi</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Remote working arrangements:</strong> Thay cho \"working from home\".</li><li><strong>The relationship between parents and their offspring:</strong> Cách diễn đạt khác cho \"parent-child relationship\".</li><li><strong>Family cohesion:</strong> Thay cho \"family bonds\".</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh:</strong></p><ul><li><strong>While I acknowledge that..., I believe...:</strong> Mặc dù tôi thừa nhận rằng..., tôi tin rằng...</li><li><strong>Unlike those who argue that..., I feel that...:</strong> Không giống như những người cho rằng..., tôi cảm thấy rằng...</li><li><strong>It largely depends on...:</strong> Điều đó phần lớn phụ thuộc vào...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trình bày một quan điểm mà bỏ qua quan điểm còn lại.</li><li>Đưa ra ý kiến cá nhân ngay từ đầu bài thay vì thảo luận khách quan trước.</li><li>Thiếu ví dụ cụ thể để minh họa cho mỗi quan điểm, khiến lập luận thiếu thuyết phục.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã có Thesis Statement rõ ràng ở mở bài chưa.</li><li>Đảm bảo đã thảo luận đầy đủ cả hai quan điểm trước khi nêu ý kiến cá nhân.</li><li>Đếm số từ để chắc chắn đạt tối thiểu 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tư duy theo trình tự logic: trước tiên trình bày lợi ích của việc làm việc tại nhà đối với mối quan hệ gia đình, sau đó phân tích những tác hại tiềm ẩn, và cuối cùng đưa ra ý kiến cá nhân có lý lẽ cân bằng, thuyết phục.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "the weather",
+            "your hobbies"
+          ],
+          "questions": [
+            "What is the weather usually like in your hometown?",
+            "What is your favorite season of the year? Why?",
+            "Does bad weather ever affect your daily activities? How?",
+            "What do you like to do in your free time?",
+            "How did you discover this hobby?",
+            "Do you think hobbies are important for a person's life? Why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này có <strong>2 chủ đề nhỏ</strong>: <strong>Topic A (Weather)</strong> và <strong>Topic B (Hobbies)</strong>.</li><li><strong>Topic A (Weather):</strong> Ba câu hỏi đầu kiểm tra khả năng mô tả thời tiết nơi mình sống, sở thích về mùa và ảnh hưởng của thời tiết đến cuộc sống hằng ngày.</li><li><strong>Topic B (Hobbies):</strong> Ba câu hỏi sau kiểm tra khả năng nói về sở thích cá nhân, nguồn gốc của sở thích đó và quan điểm về tầm quan trọng của việc có sở thích.</li><li>Tiêu chí đánh giá gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>.</li><li>Thời gian Part 1 là <strong>3 phút</strong>, nên dành khoảng 25–35 giây cho mỗi câu hỏi, cân bằng đều giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong> để trả lời đầy đủ và có chiều sâu.</li><li><strong>Ví dụ Topic A:</strong> \"The weather in my hometown is usually hot and humid in summer, but it gets quite cool and pleasant around December.\"</li><li><strong>Ví dụ Topic B:</strong> \"My favorite hobby is playing the guitar because it allows me to relax and express my emotions after a stressful day.\"</li><li>Luôn tự hỏi Why?/How? để mở rộng câu trả lời, tránh nói quá ngắn.</li><li>Khi chuyển từ Topic A sang Topic B, dùng câu chuyển ý tự nhiên như \"Speaking of the seasons, they actually remind me of one of my favorite hobbies.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định, dùng từ đệm để tránh khoảng lặng dài.</li><li>Dùng <strong>hiện tại đơn</strong> khi nói về đặc điểm thời tiết chung và thói quen sở thích, dùng <strong>quá khứ đơn</strong> khi kể về thời điểm bắt đầu một sở thích.</li><li>Nếu bí từ, hãy diễn đạt bằng từ đơn giản hơn thay vì im lặng.</li><li>Từ vựng cho Topic A: humid, chilly, unpredictable weather, a pleasant climate.</li><li>Từ vựng cho Topic B: unwind, a creative outlet, develop a passion for, recharge my energy.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>a pleasant climate</strong> (một khí hậu dễ chịu)</li><li><strong>unpredictable weather</strong> (thời tiết khó lường)</li><li><strong>disrupt daily routines</strong> (làm gián đoạn sinh hoạt hằng ngày)</li><li><strong>a creative outlet</strong> (một cách để thể hiện sự sáng tạo)</li><li><strong>develop a passion for something</strong> (phát triển niềm đam mê với điều gì đó)</li><li><strong>recharge my energy</strong> (nạp lại năng lượng)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly</strong> - trước hết, dùng để mở đầu ý.</li><li><strong>Besides</strong> - bên cạnh đó, dùng để bổ sung ý.</li><li><strong>For example</strong> - ví dụ như, dùng khi minh họa.</li><li><strong>However</strong> - tuy nhiên, dùng khi đối chiếu ý kiến.</li><li><strong>That's why</strong> - đó là lý do vì sao, dùng để nêu kết quả.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>Personally, I think...</strong> Ví dụ: \"Personally, I think autumn is the most beautiful season because the weather is mild and comfortable.\"</li><li><strong>In my opinion...</strong> Ví dụ: \"In my opinion, having a hobby helps people reduce stress and enjoy life more.\"</li><li><strong>I would say that...</strong> Ví dụ: \"I would say that bad weather can really affect people's mood and productivity.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes\"/\"No\" rồi im lặng mà không giải thích thêm - lỗi nghiêm trọng nhất.</li><li>Ở Topic A, chỉ liệt kê tên các mùa mà không mô tả cụ thể đặc điểm hay cảm nhận.</li><li>Ở Topic B, nói sở thích quá chung chung như \"I like reading\" mà không giải thích lý do hay ví dụ cụ thể.</li><li>Phát âm sai trọng âm từ: <strong>'weather</strong> khác với <strong>'whether</strong>.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: \"That's an interesting question, let me think for a second.\"</li><li>Nếu quên từ, hãy mô tả khái niệm bằng từ đơn giản hơn.</li><li>Với Topic A, nếu bí ý, hãy so sánh thời tiết ở quê mình với một nơi khác mà bạn biết.</li><li>Với Topic B, nếu bí ý, hãy kể về một kỷ niệm cụ thể liên quan đến sở thích đó.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Coi đây như một cuộc trò chuyện thân mật với giám khảo, không phải bài kiểm tra căng thẳng.</li><li>Khi chuyển từ Topic A sang Topic B, hãy \"reset\" tâm lý để bắt đầu câu chuyện mới.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your university's Science Club wants to organize an event to attract more members and raise interest in science.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Invite a well-known scientist to give a guest talk</li><li>Option 2: Organize a science book donation drive</li><li>Option 3: Hold a science quiz and game competition</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>. Câu lạc bộ Khoa học của trường muốn tổ chức một sự kiện để thu hút thêm thành viên và khơi dậy hứng thú với khoa học, với ba lựa chọn: mời diễn giả nổi tiếng, quyên góp sách khoa học, hoặc tổ chức cuộc thi đố vui/trò chơi khoa học.</li><li>Ba lựa chọn khác nhau về mức độ thu hút, chi phí tổ chức và tính tương tác với sinh viên.</li><li>Thời gian là <strong>4 phút</strong>; cần phân tích cả ba phương án trước khi đưa ra kết luận.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Introduction – Comparison – Conclusion</strong> để trình bày mạch lạc.</li><li><strong>Option 1 (Mời diễn giả):</strong> \"Inviting a well-known scientist could inspire students greatly, but it may involve high costs and scheduling difficulties.\"</li><li><strong>Option 2 (Quyên góp sách):</strong> \"A book donation drive is easy to organize and promotes reading, though it may not generate as much excitement or immediate interest.\"</li><li><strong>Option 3 (Thi đố vui/trò chơi):</strong> \"A quiz and game competition would be the most interactive option, encouraging active participation while making science fun and accessible.\"</li><li>Nên neo lập luận vào bối cảnh thực tế của việc thu hút sinh viên tham gia câu lạc bộ.</li><li>Dùng từ nối tương phản như \"however\", \"whereas\" để chuyển giữa ưu và nhược điểm của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách rời, ví dụ: \"Unlike a guest talk, which requires a large budget, a quiz competition can be organized at a much lower cost while still engaging students.\"</li><li>Dùng modal verbs (would, could, should) khi giả định và đề xuất giải pháp.</li><li>Paraphrase \"interesting\" bằng \"engaging\" hoặc \"appealing\"; paraphrase \"organize\" bằng \"host\" hoặc \"arrange\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>spark interest in science</strong> (khơi dậy hứng thú với khoa học)</li><li><strong>attract new members</strong> (thu hút thành viên mới)</li><li><strong>hands-on experience</strong> (trải nghiệm thực hành trực tiếp)</li><li><strong>raise awareness of a subject</strong> (nâng cao nhận thức về một lĩnh vực)</li><li><strong>foster a sense of community</strong> (xây dựng tinh thần cộng đồng)</li><li><strong>a cost-effective activity</strong> (một hoạt động tiết kiệm chi phí)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Compared with</strong> - so với, dùng khi so sánh hai lựa chọn.</li><li><strong>Whereas</strong> - trong khi đó, dùng để đối lập.</li><li><strong>Nevertheless</strong> - tuy nhiên, dùng để chuyển ý ngược lại.</li><li><strong>Taking everything into account</strong> - xét tất cả các yếu tố, dùng trước kết luận.</li><li><strong>In terms of</strong> - xét về mặt, dùng khi so sánh theo tiêu chí cụ thể.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>If I had to choose, I would go with...</strong> Ví dụ: \"If I had to choose, I would go with the quiz competition because it actively involves students rather than making them passive listeners.\"</li><li><strong>I'm more inclined towards...</strong> Ví dụ: \"I'm more inclined towards an interactive event rather than a lecture-style talk.\"</li><li><strong>All things considered...</strong> Ví dụ: \"All things considered, a science quiz competition seems the most practical and engaging choice for the club.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"good\"/\"interesting\" quá nhiều thay vì dùng tính từ học thuật hơn.</li><li>Không có kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng liên quan đến một lựa chọn, chuyển hướng sang nói về chi phí tổ chức hoặc mức độ thu hút sinh viên.</li><li>Dùng câu chờ ý: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một lựa chọn, hãy bình tĩnh chuyển sang phân tích lựa chọn tiếp theo.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Đặt mình vào vị trí ban tổ chức câu lạc bộ - lựa chọn nào vừa tiết kiệm chi phí vừa thu hút được nhiều sinh viên tham gia?</li><li>Dù chọn phương án nào, hãy đưa thêm một gợi ý bổ sung, ví dụ có thể kết hợp quyên góp sách trong buổi thi đố vui, để thể hiện tư duy sáng tạo và linh hoạt.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "Face-to-face communication is more beneficial than other types of communication",
+          "mindmap": {
+            "title": "Face-to-Face Communication",
+            "ideas": [
+              "Ability to convey emotions and body language clearly",
+              "Reduces misunderstandings compared to text-based communication",
+              "Builds stronger and more trusting relationships",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Do you think technology has weakened face-to-face communication skills?",
+            "In what situations is online communication more suitable than face-to-face communication?",
+            "How can people improve their face-to-face communication skills?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển bài nói về việc giao tiếp trực tiếp có lợi hơn so với các hình thức giao tiếp khác, dựa trên ba nhánh chính và một nhánh ý kiến cá nhân.</li><li>Ba nhánh chính gồm: khả năng truyền tải cảm xúc và ngôn ngữ cơ thể rõ ràng, giảm hiểu lầm so với giao tiếp qua văn bản, và xây dựng mối quan hệ bền chặt và đáng tin cậy hơn.</li><li><strong>Gợi ý cho nhánh thứ 4 (ý kiến cá nhân):</strong> có thể phát triển theo hướng giao tiếp trực tiếp giúp phản hồi tức thì và giải quyết vấn đề nhanh chóng hơn so với nhắn tin hay email.</li><li>Thời gian là <strong>5 phút</strong>: khoảng 3–3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>IDEA (Introduction – Detail – Example – Add/wrap up)</strong> để trình bày từng nhánh của sơ đồ tư duy.</li><li><strong>Ví dụ mở bài:</strong> \"Today, I'd like to talk about why face-to-face communication is more beneficial than other types of communication.\"</li><li><strong>Ví dụ cho nhánh ý kiến cá nhân:</strong> \"In my opinion, face-to-face communication also allows for immediate feedback, which helps solve problems much faster than exchanging messages online.\"</li><li>Nên đưa ví dụ thực tế như hiểu lầm khi nhắn tin do thiếu ngữ điệu hoặc biểu cảm khuôn mặt.</li><li>Bám sát sơ đồ tư duy để tránh lặp ý hoặc lạc đề sang chủ đề khác.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm từ chuyển ý mượt mà khi chuyển từ nhánh này sang nhánh khác của sơ đồ tư duy.</li><li>Về thì: dùng <strong>hiện tại đơn</strong> cho sự thật chung, dùng <strong>hiện tại hoàn thành</strong> khi nói về xu hướng giao tiếp đã thay đổi theo thời gian.</li><li>Paraphrase \"face-to-face communication\" bằng \"in-person interaction\" hoặc \"direct conversation\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>body language</strong> (ngôn ngữ cơ thể)</li><li><strong>convey emotions accurately</strong> (truyền tải cảm xúc một cách chính xác)</li><li><strong>avoid misunderstandings</strong> (tránh những hiểu lầm)</li><li><strong>build trust and rapport</strong> (xây dựng sự tin tưởng và gắn kết)</li><li><strong>instant feedback</strong> (phản hồi tức thì)</li><li><strong>a deeper connection</strong> (một sự kết nối sâu sắc hơn)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>To begin with</strong> - trước hết, dùng để mở đầu nhánh đầu tiên.</li><li><strong>Moving on to</strong> - chuyển sang, dùng khi chuyển nhánh ý.</li><li><strong>Furthermore</strong> - hơn nữa, dùng để bổ sung ý.</li><li><strong>In addition to that</strong> - thêm vào đó, dùng để mở rộng ý.</li><li><strong>To sum up</strong> - tóm lại, dùng khi kết luận.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I firmly believe that...</strong> Ví dụ: \"I firmly believe that face-to-face communication remains the most effective way to build genuine relationships.\"</li><li><strong>It seems to me that...</strong> Ví dụ: \"It seems to me that text messages often fail to convey tone, which can easily lead to misunderstandings.\"</li><li><strong>What strikes me most is...</strong> Ví dụ: \"What strikes me most is how much easier it is to resolve conflicts when talking face to face.\"</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"Do you think technology has weakened face-to-face communication skills?\"</strong> - Có phần đúng, vì nhiều người trẻ hiện nay dành quá nhiều thời gian nhắn tin và ít luyện tập giao tiếp trực tiếp, khiến họ cảm thấy ngại ngùng khi nói chuyện trực diện.</li><li><strong>\"In what situations is online communication more suitable than face-to-face communication?\"</strong> - Giao tiếp trực tuyến phù hợp hơn khi cần trao đổi nhanh với người ở xa, hoặc khi cần lưu lại thông tin bằng văn bản để tham khảo sau này.</li><li><strong>\"How can people improve their face-to-face communication skills?\"</strong> - Có thể cải thiện bằng cách chủ động tham gia các hoạt động nhóm, luyện tập lắng nghe tích cực, và hạn chế phụ thuộc vào điện thoại khi trò chuyện với người khác.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê lợi ích mà không giải thích cụ thể - luôn cần đưa ví dụ minh họa.</li><li>Quên nhánh ý kiến cá nhân - nên chuẩn bị trước nhánh thứ tư này.</li><li>Nói quá dài ở phần mở đầu khiến không còn thời gian trả lời câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Neo vào trải nghiệm cá nhân khi bí ý, ví dụ một lần hiểu lầm do nhắn tin và được giải quyết nhanh chóng khi nói chuyện trực tiếp.</li><li>Câu chờ ý học thuật: \"That is an interesting point. If we look at it from a psychological perspective...\"</li><li>Dùng từ đồng nghĩa hoặc mô tả đơn giản nếu quên từ vựng chuyên môn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ thực tế và liên hệ với trải nghiệm giao tiếp hằng ngày của bản thân khi nói về chủ đề này.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố quyết định điểm số.</li><li>Luôn giữ giọng điệu tự nhiên, tránh đọc thuộc lòng như một bài văn mẫu.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

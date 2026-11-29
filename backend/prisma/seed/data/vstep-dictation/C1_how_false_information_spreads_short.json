@@ -1,0 +1,460 @@
+{
+  "id": "C1_how_false_information_spreads_short",
+  "title": "C1 How False Information Spreads",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/C1_how_false_information_spreads_short.mp3"
+  },
+  "duration": 331.87,
+  "total": 56,
+  "segments": [
+    {
+      "id": 1,
+      "start": 2.88,
+      "end": 10.56,
+      "en": "Hi everyone. On today's Tech Times podcast, we're lucky to have Sam Wogan, a well known digital journalist, with us.",
+      "vi": "Xin chào mọi người. Hôm nay trong podcast Tech Times, chúng ta rất vui được đón tiếp Sam Wogan, một nhà báo công nghệ số nổi tiếng.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 11.36,
+      "end": 15.68,
+      "en": "So Sam, what interesting techie topic would you like to talk about today?",
+      "vi": "Vậy Sam, hôm nay anh muốn nói về chủ đề công nghệ thú vị nào?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 16.16,
+      "end": 23.1,
+      "en": "Hi Brad. Today I'd like to talk about some of the reasons why we shouldn't automatically believe everything we read online",
+      "vi": "Chào Brad. Hôm nay tôi muốn nói về một số lý do vì sao chúng ta không nên mặc định tin mọi thứ đọc được trên mạng",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 23.15,
+      "end": 27.12,
+      "en": "and how false information spreads so easily with the help of technology.",
+      "vi": "và vì sao thông tin sai lệch lại lan truyền dễ dàng đến vậy nhờ công nghệ.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 28.19,
+      "end": 31.55,
+      "en": "One of the reasons for this is a phenomenon known as circular reporting.",
+      "vi": "Một trong những nguyên nhân là hiện tượng được gọi là \"báo cáo vòng tròn\".",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 32.19,
+      "end": 34.83,
+      "en": "Circular reporting, what's that?",
+      "vi": "Báo cáo vòng tròn ư? Đó là gì vậy?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 35.23,
+      "end": 41.79,
+      "en": "Well, it's basically reports which are based on other reports rather than on the primary evidence or source.",
+      "vi": "Về cơ bản, đó là những bản tin dựa trên các bản tin khác chứ không dựa trên bằng chứng hay nguồn gốc ban đầu.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 42.19,
+      "end": 46.6,
+      "en": "To the reader, it looks like the information is coming from several different independent sources,",
+      "vi": "Với người đọc, có vẻ như thông tin đến từ nhiều nguồn độc lập khác nhau,",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 46.8,
+      "end": 53.23,
+      "en": "which normally means it can be trusted, but in actual fact, all the reports are based on each other.",
+      "vi": "điều thường có nghĩa là đáng tin, nhưng thực ra tất cả các bản tin đều dựa vào nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 53.99,
+      "end": 61.91,
+      "en": "Imagine a piece of false information is published, for example, on Wikipedia, and then is referenced in a newspaper article or other publication.",
+      "vi": "Hãy tưởng tượng một thông tin sai được đăng, ví dụ trên Wikipedia, rồi được dẫn lại trong một bài báo hoặc ấn phẩm khác.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 62.39,
+      "end": 69.829,
+      "en": "Then in turn, the original Wikipedia entry references or quotes the article as validation that the information is true.",
+      "vi": "Sau đó, đến lượt mục từ Wikipedia ban đầu lại dẫn hoặc trích bài báo ấy như bằng chứng xác nhận thông tin là đúng.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 70.31,
+      "end": 75.03,
+      "en": "In a nutshell, it's the confirmation of false information by more than one publication.",
+      "vi": "Tóm lại, đó là việc thông tin sai được nhiều ấn phẩm cùng \"xác nhận\".",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 75.67,
+      "end": 78.87,
+      "en": "Okay, let me see if I've understood this correctly.",
+      "vi": "Được rồi, để tôi xem mình hiểu đúng chưa nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 79.4,
+      "end": 84.2,
+      "en": "So someone writes an article on Wikipedia which contains some false information.",
+      "vi": "Tức là có người viết một bài trên Wikipedia chứa thông tin sai.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 84.76,
+      "end": 91,
+      "en": "That's right. False information which is not referenced or checked and in no way is obvious as being false.",
+      "vi": "Đúng vậy. Thông tin sai đó không có nguồn dẫn, không được kiểm chứng, và hoàn toàn không lộ rõ là sai.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 91.32,
+      "end": 99,
+      "en": "Okay, and then this false information is copied from Wikipedia by a journalist and included in a newspaper article.",
+      "vi": "Rồi thông tin sai này được một nhà báo sao chép từ Wikipedia và đưa vào một bài báo.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 99.24,
+      "end": 102.52,
+      "en": "Yes. Or other type of article as if it were true information.",
+      "vi": "Vâng. Hoặc một dạng bài viết khác, như thể đó là thông tin đúng.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 103.16,
+      "end": 110.99,
+      "en": "And then Wikipedia references the newspaper article which verifies the information in the original Wikipedia article as being true.",
+      "vi": "Và sau đó Wikipedia lại dẫn nguồn bài báo đó, khẳng định thông tin trong mục từ gốc là đúng.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 111.7,
+      "end": 117.3,
+      "en": "That's right. And sometimes it's not just one newspaper article that cites the false information.",
+      "vi": "Chính xác. Và đôi khi không chỉ một bài báo trích dẫn thông tin sai ấy.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 118.02,
+      "end": 124.58,
+      "en": "Several publications may include it. And so it becomes very difficult to prove that the original information is false.",
+      "vi": "Nhiều ấn phẩm có thể cùng đăng. Vì thế rất khó chứng minh thông tin ban đầu là sai.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 124.98,
+      "end": 126.34,
+      "en": "Let me give you an example.",
+      "vi": "Để tôi lấy một ví dụ.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 127.22,
+      "end": 132.58,
+      "en": "A few Years ago, a 17 year old American student was on holiday with his family in Brazil.",
+      "vi": "Vài năm trước, một nam sinh Mỹ 17 tuổi đi nghỉ cùng gia đình ở Brazil.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 132.9,
+      "end": 140.02,
+      "en": "He spotted what he believed to be an aardvark, but which was in fact a type of Brazilian raccoon called a coati.",
+      "vi": "Cậu thấy một con vật mà cậu tưởng là lợn đất, nhưng thực ra là một loài gấu mèo Brazil gọi là coati.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 140.67,
+      "end": 145.2,
+      "en": "When the boy got home after his holiday, he went online and changed the Wikipedia entry",
+      "vi": "Khi về nhà sau kỳ nghỉ, cậu lên mạng và sửa mục từ Wikipedia",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 145.3,
+      "end": 150.43,
+      "en": "by adding the name Brazilian aardvark to the information on the article as a sort of joke.",
+      "vi": "thêm cái tên \"lợn đất Brazil\" vào bài viết như một trò đùa.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 150.75,
+      "end": 153.79,
+      "en": "And then he forgot about it and thought nothing more of it.",
+      "vi": "Rồi cậu quên bẵng đi và không nghĩ gì thêm.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 154.27,
+      "end": 158.1,
+      "en": "However, what started to happen was that articles and blogs",
+      "vi": "Tuy nhiên, điều xảy ra là các bài báo và blog",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 158.2,
+      "end": 164.99,
+      "en": "began to quote the information from Wikipedia and then those articles were re reported as evidence in Wikipedia.",
+      "vi": "trích dẫn thông tin từ Wikipedia, rồi những bài đó lại được dẫn ngược làm bằng chứng trên Wikipedia.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 165.31,
+      "end": 170.99,
+      "en": "Before long, everyone was talking about the Brazilian aardvark as if it were factual information.",
+      "vi": "Chẳng bao lâu, ai cũng nói về \"lợn đất Brazil\" như thể đó là sự thật.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 171.97,
+      "end": 176.81,
+      "en": "So when information makes its way from a Wikipedia page into a published article",
+      "vi": "Vậy là khi thông tin đi từ một trang Wikipedia sang một bài báo đã xuất bản",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 176.9,
+      "end": 181.41,
+      "en": "the article could be spreading false information without Even realizing it.",
+      "vi": "bài báo đó có thể đang lan truyền thông tin sai mà không hề hay biết.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 181.65,
+      "end": 189.73,
+      "en": "Exactly. It makes you wonder how many hoaxes initiated by people in this way have ended up as truths in many people's minds.",
+      "vi": "Chính xác. Thật khiến người ta tự hỏi có bao nhiêu trò lừa bịp kiểu này đã trở thành \"sự thật\" trong đầu nhiều người.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 189.97,
+      "end": 193.57,
+      "en": "Just because people copy and paste vandalized Wikipedia pages.",
+      "vi": "Chỉ vì người ta sao chép và dán từ những trang Wikipedia bị phá hoại.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 194.13,
+      "end": 197.57,
+      "en": "That's not to say that all information on Wikipedia is false by any means.",
+      "vi": "Điều đó không có nghĩa là mọi thông tin trên Wikipedia đều sai, hoàn toàn không phải vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 197.97,
+      "end": 203.09,
+      "en": "There's a ton of really valid information there and it is constantly being updated.",
+      "vi": "Ở đó có rất nhiều thông tin thật sự đáng giá và luôn được cập nhật liên tục.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 203.64,
+      "end": 208.04,
+      "en": "Many people consider it to be the most up to date and unbiased encyclopedia in the world.",
+      "vi": "Nhiều người coi đây là bách khoa toàn thư cập nhật nhất và khách quan nhất thế giới.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 208.44,
+      "end": 216.04,
+      "en": "However, it is the open structure of Wikipedia compared to a traditional encyclopaedia, which makes it a target to be tampered with.",
+      "vi": "Tuy nhiên, chính cấu trúc mở của Wikipedia so với bách khoa toàn thư truyền thống khiến nó trở thành mục tiêu bị can thiệp.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 216.76,
+      "end": 221.96,
+      "en": "So we just have to be aware that there may be a certain amount of inaccuracies on Wikipedia.",
+      "vi": "Vậy chúng ta chỉ cần ý thức rằng trên Wikipedia có thể có một số điểm không chính xác.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 222.28,
+      "end": 231.6,
+      "en": "Yes, and it's also worth mentioning that circular reporting is not just restricted to harmless information like the Brazilian aardvark, isn't it?",
+      "vi": "Đúng vậy, và cũng đáng nói là báo cáo vòng tròn không chỉ giới hạn ở những thông tin vô hại như con lợn đất Brazil, đúng không?",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 232,
+      "end": 238.7,
+      "en": "No. For example, some time ago, claims that certain vaccines could cause autism in children",
+      "vi": "Không. Ví dụ, cách đây một thời gian, những tuyên bố rằng một số loại vắc-xin có thể gây tự kỷ ở trẻ em",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 238.8,
+      "end": 242.64,
+      "en": "were published in a prestigious medical publication by a British surgeon.",
+      "vi": "đã được một bác sĩ phẫu thuật người Anh đăng trên một tạp chí y khoa uy tín.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 243.12,
+      "end": 248.64,
+      "en": "The problem was that the unsupported claims were picked up by the media and the news spread like wildfire.",
+      "vi": "Vấn đề là những tuyên bố thiếu căn cứ ấy bị truyền thông nhặt lấy, và tin tức lan nhanh như cháy rừng.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 249.04,
+      "end": 256.16,
+      "en": "Soon enough, the general public were understandably concerned about the risks, and huge numbers of parents refused to vaccinate their children.",
+      "vi": "Chẳng bao lâu, công chúng lo lắng về các rủi ro, điều này cũng dễ hiểu, và rất nhiều bậc phụ huynh từ chối tiêm chủng cho con.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 257.2,
+      "end": 263.36,
+      "en": "Consequently, in recent years, we have seen an increase in the number of children suffering childhood diseases such as measles.",
+      "vi": "Hậu quả là những năm gần đây, chúng ta chứng kiến số trẻ mắc các bệnh thời thơ ấu như sởi tăng lên.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 263.92,
+      "end": 267.36,
+      "en": "By the time the claims were proven unfounded, the damage was done.",
+      "vi": "Đến khi những tuyên bố đó được chứng minh là vô căn cứ thì thiệt hại đã xảy ra.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 267.52,
+      "end": 272.4,
+      "en": "And even to this day, some people still believe that there is a link between vaccines and autism.",
+      "vi": "Và thậm chí đến tận hôm nay, vẫn còn người tin rằng có mối liên hệ giữa vắc-xin và chứng tự kỷ.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 272.96,
+      "end": 278.32,
+      "en": "It just goes to show how difficult it is sometimes for the truth to be heard. Absolutely.",
+      "vi": "Điều đó cho thấy đôi khi sự thật khó được lắng nghe đến mức nào. Hoàn toàn đúng.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 279.12,
+      "end": 283.04,
+      "en": "So in practical terms, how can we be sure that what we're reading is true?",
+      "vi": "Vậy trên thực tế, làm sao chúng ta chắc chắn những gì mình đọc là đúng?",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 283.93,
+      "end": 289.9,
+      "en": "Well, we can take certain steps, such as checking the original source of the information and if at all possible",
+      "vi": "Chúng ta có thể thực hiện một số bước, chẳng hạn kiểm tra nguồn gốc ban đầu của thông tin và nếu có thể",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 290,
+      "end": 296.57,
+      "en": "checking that the original source is reliable and not just taken from either Wikipedia, Facebook or the media.",
+      "vi": "kiểm tra xem nguồn gốc đó có đáng tin không, chứ không phải chỉ lấy lại từ Wikipedia, Facebook hay truyền thông.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 297.21,
+      "end": 303.13,
+      "en": "Right. So we need to be a little more critical and not just believe everything we read online.",
+      "vi": "Đúng rồi. Vậy chúng ta cần phản biện hơn một chút và đừng tin mọi thứ mình đọc trên mạng.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 303.53,
+      "end": 308.41,
+      "en": "That's right. Although it's difficult because we want information quickly and immediately.",
+      "vi": "Đúng vậy. Dù điều đó khó, vì chúng ta muốn có thông tin nhanh và ngay lập tức.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 308.65,
+      "end": 313.69,
+      "en": "So it's not always viable to spend time checking the sources of information, even though we should.",
+      "vi": "Nên không phải lúc nào cũng khả thi để dành thời gian kiểm tra nguồn thông tin, mặc dù chúng ta nên làm vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 314.27,
+      "end": 319.87,
+      "en": "And we should certainly try and reflect on the information and decide ourselves if we think it's true or not.",
+      "vi": "Và chắc chắn chúng ta nên thử suy ngẫm về thông tin và tự quyết định xem mình có tin nó hay không.",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 320.19,
+      "end": 327.63,
+      "en": "If you feel unsure about the validity of certain information, then there's no harm in looking into it further to check how true it actually is.",
+      "vi": "Nếu bạn cảm thấy không chắc về độ xác thực của một thông tin nào đó, thì tìm hiểu thêm để kiểm tra xem nó thật sự đúng đến đâu cũng chẳng hại gì.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 328.11,
+      "end": 334.75,
+      "en": "That's very true. We often take things at face value and don't really take the time to think critically about them.",
+      "vi": "Rất đúng. Chúng ta thường tin vào bề ngoài của sự việc mà không thật sự dành thời gian suy nghĩ phản biện về chúng.",
+      "canSkip": false
+    }
+  ]
+}

@@ -1,0 +1,856 @@
+{
+ "topic": "Work",
+ "slug": "work",
+ "isHot": false,
+ "image": "/img/words/work.webp",
+ "words": [
+  {
+   "vocabulary": "Job",
+   "typeOfWord": "n",
+   "transcribed": "/dʒɒb/",
+   "viWord": "Công việc",
+   "sentenceSample": "I'm looking for a new job.",
+   "viSentenceSample": "Tôi đang tìm một công việc mới."
+  },
+  {
+   "vocabulary": "Initiative",
+   "typeOfWord": "n",
+   "transcribed": "/ɪˈnɪʃətɪv/",
+   "viWord": "Sự chủ động",
+   "sentenceSample": "She showed great initiative in solving the problem.",
+   "viSentenceSample": "Cô ấy đã thể hiện sự chủ động tuyệt vời trong việc giải quyết vấn đề."
+  },
+  {
+   "vocabulary": "Experience",
+   "typeOfWord": "n",
+   "transcribed": "/ɪkˈspɪəriəns/",
+   "viWord": "Kinh nghiệm",
+   "sentenceSample": "She has five years of work experience.",
+   "viSentenceSample": "Cô ấy có năm năm kinh nghiệm làm việc."
+  },
+  {
+   "vocabulary": "Profession",
+   "typeOfWord": "n",
+   "transcribed": "/prəˈfeʃn/",
+   "viWord": "Nghề nghiệp chuyên môn",
+   "sentenceSample": "Teaching is a respected profession.",
+   "viSentenceSample": "Giảng dạy là một nghề nghiệp chuyên môn được tôn trọng."
+  },
+  {
+   "vocabulary": "Consultant",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈsʌltənt/",
+   "viWord": "Cố vấn",
+   "sentenceSample": "He works as a financial consultant.",
+   "viSentenceSample": "Anh ấy làm việc như một cố vấn tài chính."
+  },
+  {
+   "vocabulary": "Redundant",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈdʌndənt/",
+   "viWord": "Bị sa thải do dư thừa",
+   "sentenceSample": "Many workers were made redundant last year.",
+   "viSentenceSample": "Nhiều công nhân đã bị sa thải do dư thừa vào năm ngoái."
+  },
+  {
+   "vocabulary": "Worker",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɜːkə(r)/",
+   "viWord": "Công nhân",
+   "sentenceSample": "The factory worker is operating the machine.",
+   "viSentenceSample": "Người công nhân nhà máy đang vận hành máy móc."
+  },
+  {
+   "vocabulary": "Employer",
+   "typeOfWord": "n",
+   "transcribed": "/ɪmˈplɔɪər/",
+   "viWord": "Người sử dụng lao động",
+   "sentenceSample": "The employer offered her a full-time position.",
+   "viSentenceSample": "Người sử dụng lao động đề nghị cô ấy một vị trí toàn thời gian."
+  },
+  {
+   "vocabulary": "Apply",
+   "typeOfWord": "v",
+   "transcribed": "/əˈplaɪ/",
+   "viWord": "Nộp đơn",
+   "sentenceSample": "She decided to apply for a new job.",
+   "viSentenceSample": "Cô ấy quyết định nộp đơn xin một công việc mới."
+  },
+  {
+   "vocabulary": "Uniform",
+   "typeOfWord": "n",
+   "transcribed": "/ˈjuːnɪfɔːm/",
+   "viWord": "Đồng phục",
+   "sentenceSample": "Nurses have to wear a uniform.",
+   "viSentenceSample": "Y tá phải mặc đồng phục."
+  },
+  {
+   "vocabulary": "Hire",
+   "typeOfWord": "v",
+   "transcribed": "/ˈhaɪə(r)/",
+   "viWord": "Thuê",
+   "sentenceSample": "We need to hire more staff.",
+   "viSentenceSample": "Chúng tôi cần thuê thêm nhân viên."
+  },
+  {
+   "vocabulary": "Business",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbɪznəs/",
+   "viWord": "Việc kinh doanh",
+   "sentenceSample": "He runs a small business in the town.",
+   "viSentenceSample": "Anh ấy điều hành một việc kinh doanh nhỏ trong thị trấn."
+  },
+  {
+   "vocabulary": "Sales",
+   "typeOfWord": "n",
+   "transcribed": "/seɪlz/",
+   "viWord": "Doanh số/Bán hàng",
+   "sentenceSample": "Sales have increased by 10% this month.",
+   "viSentenceSample": "Doanh số đã tăng 10% trong tháng này."
+  },
+  {
+   "vocabulary": "Workplace",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɜːkpleɪs/",
+   "viWord": "Nơi làm việc",
+   "sentenceSample": "Safety is important in the workplace.",
+   "viSentenceSample": "An toàn rất quan trọng tại nơi làm việc."
+  },
+  {
+   "vocabulary": "Efficient",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈfɪʃnt/",
+   "viWord": "Hiệu quả",
+   "sentenceSample": "We need a more efficient way of working.",
+   "viSentenceSample": "Chúng ta cần một cách làm việc hiệu quả hơn."
+  },
+  {
+   "vocabulary": "Occupation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɒkjuˈpeɪʃn/",
+   "viWord": "Nghề nghiệp",
+   "sentenceSample": "Please state your occupation on the form.",
+   "viSentenceSample": "Vui lòng ghi rõ nghề nghiệp của bạn vào mẫu đơn."
+  },
+  {
+   "vocabulary": "Client",
+   "typeOfWord": "n",
+   "transcribed": "/ˈklaɪənt/",
+   "viWord": "Khách hàng",
+   "sentenceSample": "The lawyer is meeting with a new client.",
+   "viSentenceSample": "Luật sư đang gặp gỡ một khách hàng mới."
+  },
+  {
+   "vocabulary": "Management",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmænɪdʒmənt/",
+   "viWord": "Sự quản lý",
+   "sentenceSample": "She is studying business management.",
+   "viSentenceSample": "Cô ấy đang học quản trị kinh doanh."
+  },
+  {
+   "vocabulary": "Position",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈzɪʃən/",
+   "viWord": "Vị trí công việc",
+   "sentenceSample": "He applied for a manager position.",
+   "viSentenceSample": "Anh ấy ứng tuyển vào vị trí quản lý."
+  },
+  {
+   "vocabulary": "Promotion",
+   "typeOfWord": "n",
+   "transcribed": "/prəˈməʊʃən/",
+   "viWord": "Sự thăng chức",
+   "sentenceSample": "He received a promotion after two years.",
+   "viSentenceSample": "Anh ấy được thăng chức sau hai năm."
+  },
+  {
+   "vocabulary": "Apprentice",
+   "typeOfWord": "n",
+   "transcribed": "/əˈprentɪs/",
+   "viWord": "Người học việc",
+   "sentenceSample": "He is an apprentice in a carpentry shop.",
+   "viSentenceSample": "Anh ấy là một người học việc trong một xưởng mộc."
+  },
+  {
+   "vocabulary": "Leadership",
+   "typeOfWord": "n",
+   "transcribed": "/ˈliːdəʃɪp/",
+   "viWord": "Khả năng lãnh đạo",
+   "sentenceSample": "Good leadership is vital for the company.",
+   "viSentenceSample": "Khả năng lãnh đạo tốt là cực kỳ quan trọng đối với công ty."
+  },
+  {
+   "vocabulary": "Responsibility",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˌspɒnsəˈbɪləti/",
+   "viWord": "Trách nhiệm",
+   "sentenceSample": "This job has a lot of responsibility.",
+   "viSentenceSample": "Công việc này có nhiều trách nhiệm."
+  },
+  {
+   "vocabulary": "Punctual",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpʌŋktʃuəl/",
+   "viWord": "Đúng giờ",
+   "sentenceSample": "It is important to be punctual for work.",
+   "viSentenceSample": "Việc đúng giờ khi đi làm là rất quan trọng."
+  },
+  {
+   "vocabulary": "Networking",
+   "typeOfWord": "n",
+   "transcribed": "/ˈnetwɜːkɪŋ/",
+   "viWord": "Kết nối mạng lưới",
+   "sentenceSample": "Networking is key to finding new clients.",
+   "viSentenceSample": "Kết nối mạng lưới là chìa khóa để tìm khách hàng mới."
+  },
+  {
+   "vocabulary": "Industry",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪndəstri/",
+   "viWord": "Ngành công nghiệp",
+   "sentenceSample": "The fashion industry is very competitive.",
+   "viSentenceSample": "Ngành công nghiệp thời trang rất cạnh tranh."
+  },
+  {
+   "vocabulary": "Deadline",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdedlaɪn/",
+   "viWord": "Hạn chót",
+   "sentenceSample": "The deadline for the report is Friday.",
+   "viSentenceSample": "Hạn chót nộp báo cáo là thứ Sáu."
+  },
+  {
+   "vocabulary": "Appointment",
+   "typeOfWord": "n",
+   "transcribed": "/əˈpɔɪntmənt/",
+   "viWord": "Cuộc hẹn",
+   "sentenceSample": "I have an appointment with a client.",
+   "viSentenceSample": "Tôi có một cuộc hẹn với một khách hàng."
+  },
+  {
+   "vocabulary": "Employee",
+   "typeOfWord": "n",
+   "transcribed": "/ɪmˈplɔɪiː/",
+   "viWord": "Nhân viên",
+   "sentenceSample": "Each employee must follow company rules.",
+   "viSentenceSample": "Mỗi nhân viên phải tuân theo quy định của công ty."
+  },
+  {
+   "vocabulary": "Pension",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpenʃn/",
+   "viWord": "Lương hưu",
+   "sentenceSample": "He lives on his pension now.",
+   "viSentenceSample": "Bây giờ ông ấy sống bằng lương hưu."
+  },
+  {
+   "vocabulary": "Employment",
+   "typeOfWord": "n",
+   "transcribed": "/ɪmˈplɔɪmənt/",
+   "viWord": "Việc làm",
+   "sentenceSample": "It's hard to find employment in this city.",
+   "viSentenceSample": "Rất khó để tìm được việc làm ở thành phố này."
+  },
+  {
+   "vocabulary": "Part-time",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌpɑːrt ˈtaɪm/",
+   "viWord": "Bán thời gian",
+   "sentenceSample": "She works part-time while studying at university.",
+   "viSentenceSample": "Cô ấy làm việc bán thời gian khi đang học đại học."
+  },
+  {
+   "vocabulary": "Negotiate",
+   "typeOfWord": "v",
+   "transcribed": "/nɪˈɡəʊʃieɪt/",
+   "viWord": "Đàm phán",
+   "sentenceSample": "They are trying to negotiate a better deal.",
+   "viSentenceSample": "Họ đang cố gắng đàm phán một thỏa thuận tốt hơn."
+  },
+  {
+   "vocabulary": "Ambition",
+   "typeOfWord": "n",
+   "transcribed": "/æmˈbɪʃn/",
+   "viWord": "Tham vọng",
+   "sentenceSample": "His ambition is to become the CEO.",
+   "viSentenceSample": "Tham vọng của anh ấy là trở thành Giám đốc điều hành."
+  },
+  {
+   "vocabulary": "Creative",
+   "typeOfWord": "adj",
+   "transcribed": "/kriˈeɪtɪv/",
+   "viWord": "Sáng tạo",
+   "sentenceSample": "We need a creative person for the designer role.",
+   "viSentenceSample": "Chúng tôi cần một người sáng tạo cho vai trò nhà thiết kế."
+  },
+  {
+   "vocabulary": "Application",
+   "typeOfWord": "n",
+   "transcribed": "/ˌæplɪˈkeɪʃn/",
+   "viWord": "Đơn xin việc",
+   "sentenceSample": "I sent my application to three different companies.",
+   "viSentenceSample": "Tôi đã gửi đơn xin việc đến ba công ty khác nhau."
+  },
+  {
+   "vocabulary": "Workload",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɜːkləʊd/",
+   "viWord": "Khối lượng công việc",
+   "sentenceSample": "Her workload is very heavy this month.",
+   "viSentenceSample": "Khối lượng công việc của cô ấy rất nhiều trong tháng này."
+  },
+  {
+   "vocabulary": "Teamwork",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtiːmwɜːrk/",
+   "viWord": "Làm việc nhóm",
+   "sentenceSample": "Teamwork helps improve productivity.",
+   "viSentenceSample": "Làm việc nhóm giúp cải thiện năng suất."
+  },
+  {
+   "vocabulary": "Director",
+   "typeOfWord": "n",
+   "transcribed": "/dəˈrektə(r)/",
+   "viWord": "Giám đốc",
+   "sentenceSample": "The director is leading the meeting.",
+   "viSentenceSample": "Giám đốc đang điều hành cuộc họp."
+  },
+  {
+   "vocabulary": "Shift",
+   "typeOfWord": "n",
+   "transcribed": "/ʃɪft/",
+   "viWord": "Ca làm việc",
+   "sentenceSample": "He works the night shift at the factory.",
+   "viSentenceSample": "Anh ấy làm ca đêm tại nhà máy."
+  },
+  {
+   "vocabulary": "Project",
+   "typeOfWord": "n",
+   "transcribed": "/ˈprɒdʒekt/",
+   "viWord": "Dự án",
+   "sentenceSample": "She is working on a new project.",
+   "viSentenceSample": "Cô ấy đang làm một dự án mới."
+  },
+  {
+   "vocabulary": "Receptionist",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈsepʃənɪst/",
+   "viWord": "Nhân viên lễ tân",
+   "sentenceSample": "The receptionist greeted us warmly.",
+   "viSentenceSample": "Nhân viên lễ tân đã chào đón chúng tôi nồng nhiệt."
+  },
+  {
+   "vocabulary": "Vacancy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈveɪkənsi/",
+   "viWord": "Vị trí tuyển dụng",
+   "sentenceSample": "There is a vacancy in the marketing department.",
+   "viSentenceSample": "Có một vị trí tuyển dụng trong phòng marketing."
+  },
+  {
+   "vocabulary": "Office",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɒfɪs/",
+   "viWord": "Văn phòng",
+   "sentenceSample": "He works in an office in the city center.",
+   "viSentenceSample": "Anh ấy làm việc trong một văn phòng ở trung tâm thành phố."
+  },
+  {
+   "vocabulary": "Schedule",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʃedjuːl/",
+   "viWord": "Lịch trình",
+   "sentenceSample": "I have a very busy schedule today.",
+   "viSentenceSample": "Tôi có một lịch trình rất bận rộn hôm nay."
+  },
+  {
+   "vocabulary": "Staff",
+   "typeOfWord": "n",
+   "transcribed": "/stɑːf/",
+   "viWord": "Nhân viên",
+   "sentenceSample": "The company has over 200 staff.",
+   "viSentenceSample": "Công ty có hơn 200 nhân viên."
+  },
+  {
+   "vocabulary": "Income",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪnkʌm/",
+   "viWord": "Thu nhập",
+   "sentenceSample": "His monthly income is quite high.",
+   "viSentenceSample": "Thu nhập hàng tháng của anh ấy khá cao."
+  },
+  {
+   "vocabulary": "Success",
+   "typeOfWord": "n",
+   "transcribed": "/səkˈses/",
+   "viWord": "Thành công",
+   "sentenceSample": "Hard work is the key to success.",
+   "viSentenceSample": "Làm việc chăm chỉ là chìa khóa để thành công."
+  },
+  {
+   "vocabulary": "Stressful",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstresfl/",
+   "viWord": "Căng thẳng",
+   "sentenceSample": "Working in a hospital can be very stressful.",
+   "viSentenceSample": "Làm việc trong bệnh viện có thể rất căng thẳng."
+  },
+  {
+   "vocabulary": "Resign",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈzaɪn/",
+   "viWord": "Từ chức/Nghỉ việc",
+   "sentenceSample": "She decided to resign from her position.",
+   "viSentenceSample": "Cô ấy quyết định nghỉ việc khỏi vị trí của mình."
+  },
+  {
+   "vocabulary": "Motivation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌməʊtɪˈveɪʃn/",
+   "viWord": "Động lực",
+   "sentenceSample": "Money is not his only motivation.",
+   "viSentenceSample": "Tiền không phải là động lực duy nhất của anh ấy."
+  },
+  {
+   "vocabulary": "Workshop",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɜːkʃɒp/",
+   "viWord": "Hội thảo",
+   "sentenceSample": "They attended a workshop on digital marketing.",
+   "viSentenceSample": "Họ đã tham dự một hội thảo về tiếp thị kỹ thuật số."
+  },
+  {
+   "vocabulary": "Supervisor",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsuːpəvaɪzə(r)/",
+   "viWord": "Người giám sát",
+   "sentenceSample": "Ask your supervisor if you have any questions.",
+   "viSentenceSample": "Hãy hỏi người giám sát của bạn nếu bạn có bất kỳ câu hỏi nào."
+  },
+  {
+   "vocabulary": "Duty",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdjuːti/",
+   "viWord": "Nhiệm vụ",
+   "sentenceSample": "It is your duty to lock the office.",
+   "viSentenceSample": "Nhiệm vụ của bạn là khóa văn phòng."
+  },
+  {
+   "vocabulary": "Department",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈpɑːtmənt/",
+   "viWord": "Phòng ban",
+   "sentenceSample": "He works in the sales department.",
+   "viSentenceSample": "Anh ấy làm việc ở phòng kinh doanh."
+  },
+  {
+   "vocabulary": "Company",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌmpəni/",
+   "viWord": "Công ty",
+   "sentenceSample": "He works for a software company.",
+   "viSentenceSample": "Anh ấy làm việc cho một công ty phần mềm."
+  },
+  {
+   "vocabulary": "Overtime",
+   "typeOfWord": "n",
+   "transcribed": "/ˈəʊvətaɪm/",
+   "viWord": "Làm thêm giờ",
+   "sentenceSample": "She worked overtime last weekend.",
+   "viSentenceSample": "Cô ấy đã làm thêm giờ cuối tuần trước."
+  },
+  {
+   "vocabulary": "Boss",
+   "typeOfWord": "n",
+   "transcribed": "/bɒs/",
+   "viWord": "Sếp",
+   "sentenceSample": "My boss is very strict but fair.",
+   "viSentenceSample": "Sếp của tôi rất nghiêm khắc nhưng công bằng."
+  },
+  {
+   "vocabulary": "Meeting",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmiːtɪŋ/",
+   "viWord": "Cuộc họp",
+   "sentenceSample": "We have a meeting at 9 a.m.",
+   "viSentenceSample": "Chúng tôi có cuộc họp lúc 9 giờ sáng."
+  },
+  {
+   "vocabulary": "Flexible",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfleksəbl/",
+   "viWord": "Linh hoạt",
+   "sentenceSample": "My working hours are very flexible.",
+   "viSentenceSample": "Giờ làm việc của tôi rất linh hoạt."
+  },
+  {
+   "vocabulary": "Factory",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfæktri/",
+   "viWord": "Nhà máy",
+   "sentenceSample": "He works in a car factory.",
+   "viSentenceSample": "Anh ấy làm việc trong một nhà máy sản xuất ô tô."
+  },
+  {
+   "vocabulary": "Wages",
+   "typeOfWord": "n",
+   "transcribed": "/ˈweɪdʒɪz/",
+   "viWord": "Tiền công",
+   "sentenceSample": "The workers are demanding higher wages.",
+   "viSentenceSample": "Các công nhân đang yêu cầu tiền công cao hơn."
+  },
+  {
+   "vocabulary": "Conference",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒnfərəns/",
+   "viWord": "Hội nghị",
+   "sentenceSample": "They are attending a business conference.",
+   "viSentenceSample": "Họ đang tham dự một hội nghị kinh doanh."
+  },
+  {
+   "vocabulary": "Temporary",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtempərəri/",
+   "viWord": "Tạm thời",
+   "sentenceSample": "She has a temporary contract.",
+   "viSentenceSample": "Cô ấy có một hợp đồng tạm thời."
+  },
+  {
+   "vocabulary": "Executive",
+   "typeOfWord": "n",
+   "transcribed": "/ɪɡˈzekjətɪv/",
+   "viWord": "Cấp điều hành",
+   "sentenceSample": "She is a senior executive in the firm.",
+   "viSentenceSample": "Cô ấy là một cấp điều hành cấp cao trong công ty."
+  },
+  {
+   "vocabulary": "Recruit",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈkruːt/",
+   "viWord": "Tuyển dụng",
+   "sentenceSample": "The company plans to recruit more staff.",
+   "viSentenceSample": "Công ty dự định tuyển thêm nhân viên."
+  },
+  {
+   "vocabulary": "Qualification",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkwɒlɪfɪˈkeɪʃn/",
+   "viWord": "Trình độ chuyên môn",
+   "sentenceSample": "Nursing requires a specific qualification.",
+   "viSentenceSample": "Nghề điều dưỡng yêu cầu một trình độ chuyên môn cụ thể."
+  },
+  {
+   "vocabulary": "Salary",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsæləri/",
+   "viWord": "Lương",
+   "sentenceSample": "She is satisfied with her monthly salary.",
+   "viSentenceSample": "Cô ấy hài lòng với mức lương hàng tháng của mình."
+  },
+  {
+   "vocabulary": "Earn",
+   "typeOfWord": "v",
+   "transcribed": "/ɜːn/",
+   "viWord": "Kiếm tiền",
+   "sentenceSample": "How much does she earn a month?",
+   "viSentenceSample": "Cô ấy kiếm được bao nhiêu tiền một tháng?"
+  },
+  {
+   "vocabulary": "Career",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈrɪə(r)/",
+   "viWord": "Sự nghiệp",
+   "sentenceSample": "She wants to build a career in marketing.",
+   "viSentenceSample": "Cô ấy muốn xây dựng sự nghiệp trong ngành tiếp thị."
+  },
+  {
+   "vocabulary": "Full-time",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌfʊl ˈtaɪm/",
+   "viWord": "Toàn thời gian",
+   "sentenceSample": "He has a full-time job at a bank.",
+   "viSentenceSample": "Anh ấy có một công việc toàn thời gian tại ngân hàng."
+  },
+  {
+   "vocabulary": "Training",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtreɪnɪŋ/",
+   "viWord": "Đào tạo",
+   "sentenceSample": "New employees receive training before starting work.",
+   "viSentenceSample": "Nhân viên mới được đào tạo trước khi bắt đầu làm việc."
+  },
+  {
+   "vocabulary": "Bonus",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbəʊnəs/",
+   "viWord": "Tiền thưởng",
+   "sentenceSample": "All employees received a bonus at the end of the year.",
+   "viSentenceSample": "Tất cả nhân viên đều nhận được tiền thưởng vào cuối năm."
+  },
+  {
+   "vocabulary": "Reference",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrefrəns/",
+   "viWord": "Thư giới thiệu",
+   "sentenceSample": "I need a reference from my previous boss.",
+   "viSentenceSample": "Tôi cần một thư giới thiệu từ sếp cũ của mình."
+  },
+  {
+   "vocabulary": "Task",
+   "typeOfWord": "n",
+   "transcribed": "/tɑːsk/",
+   "viWord": "Nhiệm vụ",
+   "sentenceSample": "He finished his task early.",
+   "viSentenceSample": "Anh ấy hoàn thành nhiệm vụ sớm."
+  },
+  {
+   "vocabulary": "Applicant",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæplɪkənt/",
+   "viWord": "Ứng viên",
+   "sentenceSample": "The company interviewed five applicants.",
+   "viSentenceSample": "Công ty đã phỏng vấn năm ứng viên."
+  },
+  {
+   "vocabulary": "Competent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkɒmpɪtənt/",
+   "viWord": "Có năng lực",
+   "sentenceSample": "She is a very competent secretary.",
+   "viSentenceSample": "Cô ấy là một thư ký rất có năng lực."
+  },
+  {
+   "vocabulary": "Manager",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmænɪdʒə/",
+   "viWord": "Quản lý",
+   "sentenceSample": "The manager is responsible for the team.",
+   "viSentenceSample": "Người quản lý chịu trách nhiệm cho nhóm."
+  },
+  {
+   "vocabulary": "Quit",
+   "typeOfWord": "v",
+   "transcribed": "/kwɪt/",
+   "viWord": "Nghỉ việc",
+   "sentenceSample": "She decided to quit her job and travel.",
+   "viSentenceSample": "Cô ấy quyết định nghỉ việc và đi du lịch."
+  },
+  {
+   "vocabulary": "Team",
+   "typeOfWord": "n",
+   "transcribed": "/tiːm/",
+   "viWord": "Nhóm",
+   "sentenceSample": "She works well in a team.",
+   "viSentenceSample": "Cô ấy làm việc tốt trong nhóm."
+  },
+  {
+   "vocabulary": "Assistant",
+   "typeOfWord": "n",
+   "transcribed": "/əˈsɪstənt/",
+   "viWord": "Trợ lý",
+   "sentenceSample": "The manager's assistant is very helpful.",
+   "viSentenceSample": "Trợ lý của quản lý rất đắc lực."
+  },
+  {
+   "vocabulary": "Unemployed",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʌnɪmˈplɔɪd/",
+   "viWord": "Thất nghiệp",
+   "sentenceSample": "He has been unemployed for six months.",
+   "viSentenceSample": "Anh ấy đã thất nghiệp sáu tháng."
+  },
+  {
+   "vocabulary": "Resume",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrezjuːmeɪ/",
+   "viWord": "Sơ yếu lý lịch",
+   "sentenceSample": "Send your resume to our HR department.",
+   "viSentenceSample": "Gửi sơ yếu lý lịch của bạn cho bộ phận nhân sự của chúng tôi."
+  },
+  {
+   "vocabulary": "Goal",
+   "typeOfWord": "n",
+   "transcribed": "/ɡəʊl/",
+   "viWord": "Mục tiêu",
+   "sentenceSample": "Our main goal is to increase sales.",
+   "viSentenceSample": "Mục tiêu chính của chúng tôi là tăng doanh số."
+  },
+  {
+   "vocabulary": "Degree",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈɡriː/",
+   "viWord": "Bằng cấp",
+   "sentenceSample": "A university degree is necessary for this role.",
+   "viSentenceSample": "Bằng đại học là cần thiết cho vai trò này."
+  },
+  {
+   "vocabulary": "Skill",
+   "typeOfWord": "n",
+   "transcribed": "/skɪl/",
+   "viWord": "Kỹ năng",
+   "sentenceSample": "Communication skills are important at work.",
+   "viSentenceSample": "Kỹ năng giao tiếp rất quan trọng trong công việc."
+  },
+  {
+   "vocabulary": "Interview",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪntəvjuː/",
+   "viWord": "Buổi phỏng vấn",
+   "sentenceSample": "She has a job interview tomorrow.",
+   "viSentenceSample": "Cô ấy có buổi phỏng vấn xin việc vào ngày mai."
+  },
+  {
+   "vocabulary": "Retire",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈtaɪər/",
+   "viWord": "Nghỉ hưu",
+   "sentenceSample": "My father plans to retire next year.",
+   "viSentenceSample": "Bố tôi dự định nghỉ hưu vào năm tới."
+  },
+  {
+   "vocabulary": "Headquarters",
+   "typeOfWord": "n",
+   "transcribed": "/ˌhedˈkwɔːtəz/",
+   "viWord": "Trụ sở chính",
+   "sentenceSample": "The company's headquarters are in New York.",
+   "viSentenceSample": "Trụ sở chính của công ty ở New York."
+  },
+  {
+   "vocabulary": "Commute",
+   "typeOfWord": "v",
+   "transcribed": "/kəˈmjuːt/",
+   "viWord": "Đi làm bằng phương tiện",
+   "sentenceSample": "She commutes to London every day by train.",
+   "viSentenceSample": "Cô ấy đi làm đến London mỗi ngày bằng tàu hỏa."
+  },
+  {
+   "vocabulary": "Candidate",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkændɪdət/",
+   "viWord": "Ứng cử viên",
+   "sentenceSample": "There are many candidates for this job.",
+   "viSentenceSample": "Có rất nhiều ứng cử viên cho công việc này."
+  },
+  {
+   "vocabulary": "Dismiss",
+   "typeOfWord": "v",
+   "transcribed": "/dɪsˈmɪs/",
+   "viWord": "Sa thải",
+   "sentenceSample": "He was dismissed for being late.",
+   "viSentenceSample": "Anh ấy đã bị sa thải vì đi muộn."
+  },
+  {
+   "vocabulary": "Labor",
+   "typeOfWord": "n",
+   "transcribed": "/ˈleɪbə(r)/",
+   "viWord": "Lao động",
+   "sentenceSample": "The project required a lot of manual labor.",
+   "viSentenceSample": "Dự án yêu cầu rất nhiều lao động tay chân."
+  },
+  {
+   "vocabulary": "Graduate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈɡrædʒueɪt/",
+   "viWord": "Tốt nghiệp",
+   "sentenceSample": "She graduated and then found a job.",
+   "viSentenceSample": "Cô ấy tốt nghiệp và sau đó tìm được một công việc."
+  },
+  {
+   "vocabulary": "Benefit",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbenɪfɪt/",
+   "viWord": "Phúc lợi",
+   "sentenceSample": "Health insurance is a key employee benefit.",
+   "viSentenceSample": "Bảo hiểm y tế là một phúc lợi chính cho nhân viên."
+  },
+  {
+   "vocabulary": "Unemployment",
+   "typeOfWord": "n",
+   "transcribed": "/ˌʌnɪmˈplɔɪmənt/",
+   "viWord": "Sự thất nghiệp",
+   "sentenceSample": "Unemployment is a major problem in the area.",
+   "viSentenceSample": "Sự thất nghiệp là một vấn đề lớn trong khu vực."
+  },
+  {
+   "vocabulary": "Objective",
+   "typeOfWord": "n",
+   "transcribed": "/əbˈdʒektɪv/",
+   "viWord": "Mục tiêu",
+   "sentenceSample": "Our main objective is to reduce costs.",
+   "viSentenceSample": "Mục tiêu chính của chúng tôi là giảm chi phí."
+  },
+  {
+   "vocabulary": "Intern",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪntɜːn/",
+   "viWord": "Thực tập sinh",
+   "sentenceSample": "He is working as an intern this summer.",
+   "viSentenceSample": "Anh ấy đang làm việc như một thực tập sinh vào mùa hè này."
+  },
+  {
+   "vocabulary": "Accountant",
+   "typeOfWord": "n",
+   "transcribed": "/əˈkaʊntənt/",
+   "viWord": "Kế toán viên",
+   "sentenceSample": "She works as an accountant for a large bank.",
+   "viSentenceSample": "Cô ấy làm kế toán viên cho một ngân hàng lớn."
+  },
+  {
+   "vocabulary": "Customer",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌstəmə(r)/",
+   "viWord": "Khách hàng",
+   "sentenceSample": "The customer is always right.",
+   "viSentenceSample": "Khách hàng luôn luôn đúng."
+  },
+  {
+   "vocabulary": "Employ",
+   "typeOfWord": "v",
+   "transcribed": "/ɪmˈplɔɪ/",
+   "viWord": "Thuê làm việc",
+   "sentenceSample": "The factory employs over 200 workers.",
+   "viSentenceSample": "Nhà máy thuê hơn 200 công nhân làm việc."
+  },
+  {
+   "vocabulary": "Hardworking",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌhɑːd ˈwɜːkɪŋ/",
+   "viWord": "Chăm chỉ",
+   "sentenceSample": "She is the most hardworking person I know.",
+   "viSentenceSample": "Cô ấy là người chăm chỉ nhất mà tôi biết."
+  },
+  {
+   "vocabulary": "Freelance",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfriːlɑːns/",
+   "viWord": "Làm việc tự do",
+   "sentenceSample": "He is a freelance graphic designer.",
+   "viSentenceSample": "Anh ấy là một nhà thiết kế đồ họa làm việc tự do."
+  },
+  {
+   "vocabulary": "Guidance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡaɪdns/",
+   "viWord": "Sự hướng dẫn",
+   "sentenceSample": "New staff need guidance from managers.",
+   "viSentenceSample": "Nhân viên mới cần sự hướng dẫn từ quản lý."
+  },
+  {
+   "vocabulary": "Colleague",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒliːɡ/",
+   "viWord": "Đồng nghiệp",
+   "sentenceSample": "She has a good relationship with her colleagues.",
+   "viSentenceSample": "Cô ấy có mối quan hệ tốt với các đồng nghiệp."
+  },
+  {
+   "vocabulary": "Contract",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒntrækt/",
+   "viWord": "Hợp đồng",
+   "sentenceSample": "He signed a two-year contract with the company.",
+   "viSentenceSample": "Anh ấy ký hợp đồng hai năm với công ty."
+  }
+ ]
+}

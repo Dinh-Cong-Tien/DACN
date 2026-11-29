@@ -70,7 +70,7 @@ export const StudentLessonPage: React.FC = () => {
         onComplete={(lid, scorePct) =>
           progress
             .mutateAsync({ lessonId: lid, action: 'complete', scorePct })
-            .then(() => ['progress', 'path'].forEach((k) => qc.invalidateQueries({ queryKey: ['learner', k] })))
+            .then(() => ['progress', 'path', 'course-mastery'].forEach((k) => qc.invalidateQueries({ queryKey: ['learner', k] })))
             .catch((e) => {
               toast.error('Chưa lưu được tiến độ', errorMessage(e));
               throw e;

@@ -1,0 +1,244 @@
+{
+  "id": "B1_Worklife_balance",
+  "title": "B1 Worklife Balance",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b1/B1_Worklife_balance.mp3"
+  },
+  "duration": 153.94,
+  "total": 29,
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.16,
+      "end": 9.3,
+      "en": "Good morning everyone. On today's show, we've got Chris Benson with us,",
+      "vi": "Xin chào quý vị. Trong chương trình hôm nay, chúng ta có sự góp mặt của Chris Benson,",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 9.4,
+      "end": 18.32,
+      "en": "the author of no more 9 to 5, the new best selling book about work life balance in the current working world.",
+      "vi": "tác giả cuốn No More 9 to 5, cuốn sách bán chạy mới về cân bằng công việc và cuộc sống trong thế giới việc làm ngày nay.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 18.88,
+      "end": 23.12,
+      "en": "Good morning, Chris. Thanks for coming. Thanks for having me, Anna.",
+      "vi": "Chào buổi sáng, Chris. Cảm ơn anh đã đến. Cảm ơn chị đã mời tôi, Anna.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 23.44,
+      "end": 30.24,
+      "en": "So, Chris, tell us about your book and how the concept of a work life balance has been changing.",
+      "vi": "Chris, anh hãy kể cho chúng tôi về cuốn sách của mình, và khái niệm cân bằng công việc và cuộc sống đã thay đổi ra sao.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 31.26,
+      "end": 39.74,
+      "en": "Well, in the more traditional workplaces, people's working lives and their private lives are or were clearly divided.",
+      "vi": "À, ở những môi trường làm việc truyền thống, công việc và đời sống riêng của mọi người đang, hoặc đã từng, được tách bạch rõ ràng.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 40.3,
+      "end": 45.58,
+      "en": "People often work from 9 in the morning until 5 or 6 in the evening.",
+      "vi": "Người ta thường làm việc từ 9 giờ sáng đến 5, 6 giờ chiều.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 45.82,
+      "end": 50.06,
+      "en": "People sometimes stay late in the office and work in the evenings.",
+      "vi": "Thỉnh thoảng có người ở lại văn phòng muộn để làm buổi tối.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 50.3,
+      "end": 52.62,
+      "en": "This is called working overtime.",
+      "vi": "Việc này được gọi là làm thêm giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 52.94,
+      "end": 55.42,
+      "en": "Okay, and what else?",
+      "vi": "Vâng, còn gì nữa không?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 55.9,
+      "end": 63.6,
+      "en": "Well, in these environments, it isn't common for people to work at the weekend or while they're on holiday.",
+      "vi": "À, trong những môi trường này, người ta ít khi làm việc vào cuối tuần hay trong kỳ nghỉ.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 64.08,
+      "end": 68.56,
+      "en": "They can clearly separate their working lives and their private lives.",
+      "vi": "Họ có thể tách bạch rõ ràng công việc với đời sống riêng.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 69.12,
+      "end": 75.1,
+      "en": "And the evenings, weekends and holidays are free to focus on non work areas of life",
+      "vi": "Và buổi tối, cuối tuần, kỳ nghỉ là để dành cho những mảng khác ngoài công việc,",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 75.2,
+      "end": 81.6,
+      "en": "such as hobbies, interests, sports, spending time with the family and friends and so on.",
+      "vi": "như sở thích, thể thao, dành thời gian cho gia đình, bạn bè, vân vân.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 82.08,
+      "end": 85.89,
+      "en": "It's important and healthy not to spend all your time just working.",
+      "vi": "Không dành hết thời gian cho công việc là điều quan trọng và lành mạnh.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 85.97,
+      "end": 92.93,
+      "en": "Right? Right. So what has changed? How are things different now?",
+      "vi": "Đúng không? Đúng vậy. Vậy điều gì đã thay đổi? Giờ mọi thứ khác đi thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 93.49,
+      "end": 99.5,
+      "en": "Well, for a start, most people can now access their work emails from their mobile phones,",
+      "vi": "Trước hết, giờ hầu hết mọi người đều có thể xem email công việc trên điện thoại,",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 99.6,
+      "end": 107.01,
+      "en": "so they are more likely to quickly reply to an important mail in the evening or at the weekend.",
+      "vi": "nên họ dễ trả lời ngay một email quan trọng vào buổi tối hay cuối tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 107.41,
+      "end": 112.3,
+      "en": "The same goes for laptops. It's easier to access your work in the evenings from home",
+      "vi": "Laptop cũng vậy. Buổi tối ở nhà, việc mở công việc ra làm dễ hơn nhiều,",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 112.4,
+      "end": 115.73,
+      "en": "or even from your hotel when you're on holiday.",
+      "vi": "thậm chí cả khi đang ở khách sạn trong kỳ nghỉ.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 116.37,
+      "end": 119.57,
+      "en": "That doesn't sound like much of a work life balance.",
+      "vi": "Nghe chẳng có vẻ gì là cân bằng công việc và cuộc sống cả.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 120.13,
+      "end": 122.21,
+      "en": "It sounds like all work.",
+      "vi": "Nghe như toàn là công việc thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 122.53,
+      "end": 127.41,
+      "en": "Exactly. But this new mobility brings a lot of advantages with it.",
+      "vi": "Đúng vậy. Nhưng việc có thể làm ở bất cứ đâu cũng mang lại nhiều lợi ích.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 127.89,
+      "end": 131.09,
+      "en": "More people are now able to work flexibly.",
+      "vi": "Giờ nhiều người có thể làm việc linh hoạt hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 131.49,
+      "end": 135.61,
+      "en": "So if they need to leave the office early one afternoon to be with their family,",
+      "vi": "Nên nếu một buổi chiều nào đó cần về sớm với gia đình,",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 135.8,
+      "end": 140.61,
+      "en": "they can catch up on work that evening from home or somewhere else.",
+      "vi": "thì tối đó họ có thể làm bù ở nhà hoặc ở đâu đó.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 141.17,
+      "end": 142.21,
+      "en": "That sounds good.",
+      "vi": "Nghe hay đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 142.69,
+      "end": 148.8,
+      "en": "So what you're saying is that although traditional divisions between work and life are fading,",
+      "vi": "Vậy ý anh là, dù ranh giới truyền thống giữa công việc và cuộc sống đang mờ dần,",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 148.9,
+      "end": 156.53,
+      "en": "many employees now have more freedom to do their work from different locations and at different times.",
+      "vi": "giờ nhiều nhân viên lại được tự do hơn trong việc làm ở đâu và làm lúc nào.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 156.929,
+      "end": 158.1,
+      "en": "Yes, that's it.",
+      "vi": "Vâng, đúng vậy.",
+      "canSkip": false
+    }
+  ]
+}

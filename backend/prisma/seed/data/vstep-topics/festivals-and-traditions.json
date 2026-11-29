@@ -1,0 +1,712 @@
+{
+ "topic": "Festivals & Traditions",
+ "slug": "festivals-and-traditions",
+ "isHot": false,
+ "image": "/img/words/festivals-and-traditions.webp",
+ "words": [
+  {
+   "vocabulary": "Fortune",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfɔːtʃuːn/",
+   "viWord": "Vận may",
+   "sentenceSample": "People go to the temple to pray for good fortune in the new year.",
+   "viSentenceSample": "Mọi người đi chùa để cầu vận may cho năm mới."
+  },
+  {
+   "vocabulary": "Respectful",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈspektfl/",
+   "viWord": "Lễ phép/Tôn trọng",
+   "sentenceSample": "Children should be respectful when talking to older relatives.",
+   "viSentenceSample": "Trẻ em nên lễ phép khi nói chuyện với những người họ hàng lớn tuổi."
+  },
+  {
+   "vocabulary": "Modern",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmɒdn/",
+   "viWord": "Hiện đại",
+   "sentenceSample": "Modern celebrations are often different from ancient traditions.",
+   "viSentenceSample": "Các lễ kỷ niệm hiện đại thường khác với các truyền thống cổ xưa."
+  },
+  {
+   "vocabulary": "Religious",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈlɪdʒəs/",
+   "viWord": "Thuộc về tôn giáo",
+   "sentenceSample": "Easter is a major religious holiday for Christians.",
+   "viSentenceSample": "Phục sinh là một ngày lễ tôn giáo lớn đối với những người theo đạo Thiên Chúa."
+  },
+  {
+   "vocabulary": "Inherit",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈherɪt/",
+   "viWord": "Thừa kế",
+   "sentenceSample": "Young generations should inherit and protect their cultural values.",
+   "viSentenceSample": "Thế hệ trẻ nên thừa kế và bảo vệ các giá trị văn hóa của mình."
+  },
+  {
+   "vocabulary": "Decorate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdekəreɪt/",
+   "viWord": "Trang trí",
+   "sentenceSample": "We usually decorate our house with flowers before Tet.",
+   "viSentenceSample": "Chúng tôi thường trang trí nhà cửa bằng hoa trước Tết."
+  },
+  {
+   "vocabulary": "Offering",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɒfərɪŋ/",
+   "viWord": "Vật cúng tế",
+   "sentenceSample": "Fruit and flowers are placed on the altar as an offering.",
+   "viSentenceSample": "Trái cây và hoa được đặt trên bàn thờ như một vật cúng tế."
+  },
+  {
+   "vocabulary": "Peach blossom",
+   "typeOfWord": "phrase",
+   "transcribed": "/piːtʃ ˈblɒsəm/",
+   "viWord": "Hoa đào",
+   "sentenceSample": "Peach blossom is a symbol of Tet in Northern Vietnam.",
+   "viSentenceSample": "Hoa đào là một biểu tượng của Tết ở miền Bắc Việt Nam."
+  },
+  {
+   "vocabulary": "Generous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdʒenərəs/",
+   "viWord": "Hào phóng",
+   "sentenceSample": "It is a tradition to be generous to those in need during holidays.",
+   "viSentenceSample": "Hào phóng với những người gặp khó khăn trong các ngày lễ là một truyền thống."
+  },
+  {
+   "vocabulary": "Spiritual",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈspɪrɪtʃuəl/",
+   "viWord": "Thuộc về tâm linh",
+   "sentenceSample": "Visiting pagodas is a spiritual activity during the first days of the year.",
+   "viSentenceSample": "Đi chùa là một hoạt động tâm linh trong những ngày đầu năm."
+  },
+  {
+   "vocabulary": "Symbolize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsɪmbəlaɪz/",
+   "viWord": "Tượng trưng cho",
+   "sentenceSample": "The red color is used to symbolize luck and happiness.",
+   "viSentenceSample": "Màu đỏ được sử dụng để tượng trưng cho sự may mắn và hạnh phúc."
+  },
+  {
+   "vocabulary": "Vibrant",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvaɪbrənt/",
+   "viWord": "Rực rỡ/Sống động",
+   "sentenceSample": "The city becomes more vibrant with lights and decorations during the festival.",
+   "viSentenceSample": "Thành phố trở nên rực rỡ hơn với ánh đèn và đồ trang trí trong lễ hội."
+  },
+  {
+   "vocabulary": "Perform",
+   "typeOfWord": "v",
+   "transcribed": "/pəˈfɔːm/",
+   "viWord": "Biểu diễn",
+   "sentenceSample": "Local artists will perform lion dances in the street.",
+   "viSentenceSample": "Các nghệ sĩ địa phương sẽ biểu diễn múa lân trên đường phố."
+  },
+  {
+   "vocabulary": "Guest",
+   "typeOfWord": "n",
+   "transcribed": "/ɡest/",
+   "viWord": "Khách",
+   "sentenceSample": "The host always welcomes the guest with a warm smile.",
+   "viSentenceSample": "Chủ nhà luôn chào đón khách với một nụ cười ấm áp."
+  },
+  {
+   "vocabulary": "Specialty",
+   "typeOfWord": "n",
+   "transcribed": "/ˈspeʃəlti/",
+   "viWord": "Đặc sản",
+   "sentenceSample": "Chung cake is a traditional specialty during the Lunar New Year.",
+   "viSentenceSample": "Bánh Chưng là một đặc sản truyền thống trong dịp Tết Nguyên Đán."
+  },
+  {
+   "vocabulary": "Lunar calendar",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈluːnə(r) ˈkælɪndə(r)/",
+   "viWord": "Âm lịch",
+   "sentenceSample": "Tet is calculated based on the lunar calendar.",
+   "viSentenceSample": "Tết được tính dựa trên âm lịch."
+  },
+  {
+   "vocabulary": "Feast",
+   "typeOfWord": "n",
+   "transcribed": "/fiːst/",
+   "viWord": "Yến tiệc",
+   "sentenceSample": "The family prepared a large feast to celebrate the holiday.",
+   "viSentenceSample": "Gia đình đã chuẩn bị một yến tiệc lớn để ăn mừng ngày lễ."
+  },
+  {
+   "vocabulary": "Gathering",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡæðərɪŋ/",
+   "viWord": "Cuộc tụ họp",
+   "sentenceSample": "A family gathering is an important part of any traditional holiday.",
+   "viSentenceSample": "Một cuộc tụ họp gia đình là một phần quan trọng của bất kỳ ngày lễ truyền thống nào."
+  },
+  {
+   "vocabulary": "Pagoda",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈɡəʊdə/",
+   "viWord": "Chùa",
+   "sentenceSample": "My grandmother goes to the pagoda every full moon day.",
+   "viSentenceSample": "Bà tôi đi chùa vào mỗi ngày rằm."
+  },
+  {
+   "vocabulary": "Parade",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈreɪd/",
+   "viWord": "Cuộc diễu hành",
+   "sentenceSample": "Thousands of people watched the colorful parade in the city center.",
+   "viSentenceSample": "Hàng ngàn người đã xem cuộc diễu hành đầy màu sắc ở trung tâm thành phố."
+  },
+  {
+   "vocabulary": "Grateful",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡreɪtfl/",
+   "viWord": "Biết ơn",
+   "sentenceSample": "Thanksgiving is a time to be grateful for the harvest.",
+   "viSentenceSample": "Lễ Tạ ơn là thời gian để biết ơn về vụ mùa."
+  },
+  {
+   "vocabulary": "Mooncake",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmuːnkeɪk/",
+   "viWord": "Bánh trung thu",
+   "sentenceSample": "We share mooncakes while watching the full moon.",
+   "viSentenceSample": "Chúng tôi chia sẻ bánh trung thu khi ngắm trăng tròn."
+  },
+  {
+   "vocabulary": "Unity",
+   "typeOfWord": "n",
+   "transcribed": "/ˈjuːnəti/",
+   "viWord": "Sự đoàn kết",
+   "sentenceSample": "The festival is a symbol of unity and peace among people.",
+   "viSentenceSample": "Lễ hội là một biểu tượng của sự đoàn kết và hòa bình giữa mọi người."
+  },
+  {
+   "vocabulary": "Sticky rice",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈstɪki raɪs/",
+   "viWord": "Gạo nếp",
+   "sentenceSample": "Sticky rice is the main ingredient of Banh Chung.",
+   "viSentenceSample": "Gạo nếp là thành phần chính của bánh chưng."
+  },
+  {
+   "vocabulary": "Public holiday",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌpʌblɪk ˈhɒlədeɪ/",
+   "viWord": "Ngày lễ",
+   "sentenceSample": "Independence Day is a major public holiday in my country.",
+   "viSentenceSample": "Ngày Quốc khánh là một ngày lễ lớn ở nước tôi."
+  },
+  {
+   "vocabulary": "Festival",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfestɪvl/",
+   "viWord": "Lễ hội",
+   "sentenceSample": "The Mid-Autumn Festival is a special time for children in Vietnam.",
+   "viSentenceSample": "Tết Trung thu là một khoảng thời gian đặc biệt đối với trẻ em ở Việt Nam."
+  },
+  {
+   "vocabulary": "Preparation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌprepəˈreɪʃn/",
+   "viWord": "Sự chuẩn bị",
+   "sentenceSample": "Preparation for Tet often begins many weeks in advance.",
+   "viSentenceSample": "Sự chuẩn bị cho Tết thường bắt đầu trước nhiều tuần."
+  },
+  {
+   "vocabulary": "Ancient",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈeɪnʃənt/",
+   "viWord": "Cổ xưa",
+   "sentenceSample": "This ancient custom has been kept for hundreds of years.",
+   "viSentenceSample": "Phong tục cổ xưa này đã được giữ gìn trong hàng trăm năm."
+  },
+  {
+   "vocabulary": "Lantern",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlæntən/",
+   "viWord": "Đèn lồng",
+   "sentenceSample": "During the Mid-Autumn festival, children carry colorful lanterns.",
+   "viSentenceSample": "Trong lễ hội Trung thu, trẻ em mang theo những chiếc đèn lồng đầy màu sắc."
+  },
+  {
+   "vocabulary": "Costume",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒstjuːm/",
+   "viWord": "Trang phục",
+   "sentenceSample": "Many people wear a special costume during the carnival.",
+   "viSentenceSample": "Nhiều người mặc trang phục đặc biệt trong suốt lễ hội hóa trang."
+  },
+  {
+   "vocabulary": "Participate",
+   "typeOfWord": "v",
+   "transcribed": "/pɑːˈtɪsɪpeɪt/",
+   "viWord": "Tham gia",
+   "sentenceSample": "Many tourists participate in the water festival in Thailand.",
+   "viSentenceSample": "Nhiều khách du lịch tham gia vào lễ hội nước ở Thái Lan."
+  },
+  {
+   "vocabulary": "New Year's Eve",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌnjuː jɪəz ˈiːv/",
+   "viWord": "Đêm giao thừa",
+   "sentenceSample": "Families gather together on New Year's Eve for dinner.",
+   "viSentenceSample": "Các gia đình tụ họp cùng nhau vào đêm giao thừa để ăn tối."
+  },
+  {
+   "vocabulary": "Unique",
+   "typeOfWord": "adj",
+   "transcribed": "/juˈniːk/",
+   "viWord": "Độc đáo",
+   "sentenceSample": "Each ethnic group in Vietnam has its unique festival.",
+   "viSentenceSample": "Mỗi dân tộc ở Việt Nam đều có lễ hội độc đáo riêng."
+  },
+  {
+   "vocabulary": "Folk game",
+   "typeOfWord": "phrase",
+   "transcribed": "/fəʊk ɡeɪm/",
+   "viWord": "Trò chơi dân gian",
+   "sentenceSample": "Children enjoy playing folk games like tug-of-war during the festival.",
+   "viSentenceSample": "Trẻ em thích chơi các trò chơi dân gian như kéo co trong suốt lễ hội."
+  },
+  {
+   "vocabulary": "Blessing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈblesɪŋ/",
+   "viWord": "Lời chúc phúc",
+   "sentenceSample": "People go to church to ask for a blessing for their family.",
+   "viSentenceSample": "Mọi người đi nhà thờ để xin lời chúc phúc cho gia đình mình."
+  },
+  {
+   "vocabulary": "Altar",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɔːltə(r)/",
+   "viWord": "Bàn thờ",
+   "sentenceSample": "Vietnamese families often place food and incense on the ancestor altar.",
+   "viSentenceSample": "Các gia đình Việt Nam thường đặt thức ăn và hương trên bàn thờ tổ tiên."
+  },
+  {
+   "vocabulary": "Lion dance",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈlaɪən dɑːns/",
+   "viWord": "Múa lân",
+   "sentenceSample": "The lion dance is a popular activity during the New Year.",
+   "viSentenceSample": "Múa lân là một hoạt động phổ biến trong dịp năm mới."
+  },
+  {
+   "vocabulary": "Community",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈmjuːnəti/",
+   "viWord": "Cộng đồng",
+   "sentenceSample": "Festivals help to strengthen the ties within the community.",
+   "viSentenceSample": "Các lễ hội giúp thắt chặt các mối liên kết trong cộng đồng."
+  },
+  {
+   "vocabulary": "Traditional",
+   "typeOfWord": "adj",
+   "transcribed": "/trəˈdɪʃənl/",
+   "viWord": "Thuộc về truyền thống",
+   "sentenceSample": "Ao Dai is the traditional dress of Vietnamese women.",
+   "viSentenceSample": "Áo dài là trang phục truyền thống của phụ nữ Việt Nam."
+  },
+  {
+   "vocabulary": "Celebrate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈselɪbreɪt/",
+   "viWord": "Kỷ niệm",
+   "sentenceSample": "People often celebrate Christmas with their families and friends.",
+   "viSentenceSample": "Mọi người thường kỷ niệm Giáng sinh cùng với gia đình và bạn bè."
+  },
+  {
+   "vocabulary": "Entertainment",
+   "typeOfWord": "n",
+   "transcribed": "/ˌentəˈteɪnmənt/",
+   "viWord": "Sự giải trí",
+   "sentenceSample": "The festival provides various forms of entertainment for visitors.",
+   "viSentenceSample": "Lễ hội cung cấp nhiều hình thức giải trí khác nhau cho du khách."
+  },
+  {
+   "vocabulary": "Preserve",
+   "typeOfWord": "v",
+   "transcribed": "/prɪˈzɜːv/",
+   "viWord": "Bảo tồn",
+   "sentenceSample": "It is our duty to preserve traditional crafts for future generations.",
+   "viSentenceSample": "Nhiệm vụ của chúng ta là bảo tồn các nghề thủ công truyền thống cho các thế hệ tương lai."
+  },
+  {
+   "vocabulary": "Exchange",
+   "typeOfWord": "v",
+   "transcribed": "/ɪksˈtʃeɪndʒ/",
+   "viWord": "Trao đổi",
+   "sentenceSample": "Friends exchange gifts and cards at Christmas.",
+   "viSentenceSample": "Bạn bè trao đổi quà và thiệp vào dịp Giáng sinh."
+  },
+  {
+   "vocabulary": "Banh Chung",
+   "typeOfWord": "n",
+   "transcribed": "/baːɲ tʃuŋ/",
+   "viWord": "Bánh chưng",
+   "sentenceSample": "Banh Chung is a square sticky rice cake for Tet.",
+   "viSentenceSample": "Bánh chưng là một loại bánh gạo nếp hình vuông cho dịp Tết."
+  },
+  {
+   "vocabulary": "Drum",
+   "typeOfWord": "n",
+   "transcribed": "/drʌm/",
+   "viWord": "Cái trống",
+   "sentenceSample": "The sound of the drum marks the beginning of the festival.",
+   "viSentenceSample": "Tiếng trống đánh dấu sự bắt đầu của lễ hội."
+  },
+  {
+   "vocabulary": "Commemorate",
+   "typeOfWord": "v",
+   "transcribed": "/kəˈmeməreɪt/",
+   "viWord": "Tưởng niệm",
+   "sentenceSample": "The ceremony is held to commemorate the heroes of the nation.",
+   "viSentenceSample": "Buổi lễ được tổ chức để tưởng niệm những anh hùng của dân tộc."
+  },
+  {
+   "vocabulary": "Ancestor",
+   "typeOfWord": "n",
+   "transcribed": "/ˈænsestə(r)/",
+   "viWord": "Tổ tiên",
+   "sentenceSample": "Many families visit their ancestors' graves during the spring festival.",
+   "viSentenceSample": "Nhiều gia đình đi thăm mộ tổ tiên trong lễ hội mùa xuân."
+  },
+  {
+   "vocabulary": "Mask",
+   "typeOfWord": "n",
+   "transcribed": "/mɑːsk/",
+   "viWord": "Mặt nạ",
+   "sentenceSample": "People wear scary masks during Halloween.",
+   "viSentenceSample": "Mọi người đeo những chiếc mặt nạ đáng sợ trong dịp Halloween."
+  },
+  {
+   "vocabulary": "Procession",
+   "typeOfWord": "n",
+   "transcribed": "/prəˈseʃn/",
+   "viWord": "Đoàn rước",
+   "sentenceSample": "The religious procession moved slowly through the village streets.",
+   "viSentenceSample": "Đoàn rước tôn giáo di chuyển chậm rãi qua các con phố trong làng."
+  },
+  {
+   "vocabulary": "Decoration",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdekəˈreɪʃn/",
+   "viWord": "Đồ trang trí",
+   "sentenceSample": "We put up red decoration items to bring luck for the new year.",
+   "viSentenceSample": "Chúng tôi treo những món đồ trang trí màu đỏ để mang lại may mắn cho năm mới."
+  },
+  {
+   "vocabulary": "Reunion",
+   "typeOfWord": "n",
+   "transcribed": "/ˌriːˈjuːniən/",
+   "viWord": "Sự sum họp",
+   "sentenceSample": "Tet is the time for family reunion after a long year of working.",
+   "viSentenceSample": "Tết là thời gian để gia đình sum họp sau một năm dài làm việc."
+  },
+  {
+   "vocabulary": "Occasion",
+   "typeOfWord": "n",
+   "transcribed": "/əˈkeɪʒn/",
+   "viWord": "Dịp",
+   "sentenceSample": "Wedding is a formal occasion in most cultures.",
+   "viSentenceSample": "Đám cưới là một dịp trang trọng trong hầu hết các nền văn hóa."
+  },
+  {
+   "vocabulary": "Observe",
+   "typeOfWord": "v",
+   "transcribed": "/əbˈzɜːv/",
+   "viWord": "Tuân theo",
+   "sentenceSample": "It's important to observe local traditions when visiting a new country.",
+   "viSentenceSample": "Việc tuân theo truyền thống địa phương khi đến thăm một quốc gia mới là rất quan trọng."
+  },
+  {
+   "vocabulary": "Show respect",
+   "typeOfWord": "phrase",
+   "transcribed": "/ʃəʊ rɪˈspekt/",
+   "viWord": "Thể hiện sự tôn trọng",
+   "sentenceSample": "We should show respect to elderly people during holidays.",
+   "viSentenceSample": "Chúng ta nên thể hiện sự tôn trọng với người già trong các ngày lễ."
+  },
+  {
+   "vocabulary": "Tradition",
+   "typeOfWord": "n",
+   "transcribed": "/trəˈdɪʃn/",
+   "viWord": "Truyền thống",
+   "sentenceSample": "It is a tradition to give lucky money to children during Tet.",
+   "viSentenceSample": "Tặng tiền lì xì cho trẻ em trong dịp Tết là một truyền thống."
+  },
+  {
+   "vocabulary": "Special",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈspeʃl/",
+   "viWord": "Đặc biệt",
+   "sentenceSample": "We wear special clothes on New Year's Day.",
+   "viSentenceSample": "Chúng tôi mặc quần áo đặc biệt vào ngày đầu năm mới."
+  },
+  {
+   "vocabulary": "Handicraft",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhændikrɑːft/",
+   "viWord": "Nghề thủ công",
+   "sentenceSample": "Traditional festivals often showcase local handicraft products.",
+   "viSentenceSample": "Các lễ hội truyền thống thường trưng bày các sản phẩm nghề thủ công địa phương."
+  },
+  {
+   "vocabulary": "Legendary",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈledʒəndri/",
+   "viWord": "Thuộc về huyền thoại",
+   "sentenceSample": "The story of Saint Giong is a legendary tale of bravery.",
+   "viSentenceSample": "Câu chuyện về Thánh Gióng là một câu chuyện huyền thoại về lòng dũng cảm."
+  },
+  {
+   "vocabulary": "Invite",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈvaɪt/",
+   "viWord": "Mời",
+   "sentenceSample": "We often invite our relatives to dinner on the first day of Tet.",
+   "viSentenceSample": "Chúng tôi thường mời họ hàng đến ăn tối vào ngày đầu tiên của Tết."
+  },
+  {
+   "vocabulary": "Good luck",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɡʊd lʌk/",
+   "viWord": "Sự may mắn",
+   "sentenceSample": "People believe that red envelopes bring good luck.",
+   "viSentenceSample": "Mọi người tin rằng những phong bao lì xì mang lại sự may mắn."
+  },
+  {
+   "vocabulary": "Hometown",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhəʊmtaʊn/",
+   "viWord": "Quê nhà",
+   "sentenceSample": "Many people return to their hometown for the spring festival.",
+   "viSentenceSample": "Nhiều người trở về quê nhà để đón lễ hội mùa xuân."
+  },
+  {
+   "vocabulary": "Prosperity",
+   "typeOfWord": "n",
+   "transcribed": "/prɒˈsperəti/",
+   "viWord": "Sự thịnh vượng",
+   "sentenceSample": "Red is believed to bring wealth and prosperity to the house.",
+   "viSentenceSample": "Màu đỏ được tin là mang lại sự giàu sang và thịnh vượng cho ngôi nhà."
+  },
+  {
+   "vocabulary": "Joy",
+   "typeOfWord": "n",
+   "transcribed": "/dʒɔɪ/",
+   "viWord": "Niềm vui",
+   "sentenceSample": "The children's faces were full of joy when they saw the fireworks.",
+   "viSentenceSample": "Khuôn mặt của lũ trẻ tràn đầy niềm vui khi chúng nhìn thấy pháo hoa."
+  },
+  {
+   "vocabulary": "Gather",
+   "typeOfWord": "v",
+   "transcribed": "/ˈɡæðə(r)/",
+   "viWord": "Tập hợp",
+   "sentenceSample": "Families gather to enjoy a big dinner on the first day of the festival.",
+   "viSentenceSample": "Các gia đình tập hợp để thưởng thức một bữa tối lớn vào ngày đầu tiên của lễ hội."
+  },
+  {
+   "vocabulary": "Generational",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌdʒenəˈreɪʃənl/",
+   "viWord": "Thuộc về thế hệ",
+   "sentenceSample": "Festivals help bridge the generational gap between old and young people.",
+   "viSentenceSample": "Các lễ hội giúp thu hẹp khoảng cách thế hệ giữa người già và người trẻ."
+  },
+  {
+   "vocabulary": "Lucky money",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈlʌki ˈmʌni/",
+   "viWord": "Tiền lì xì",
+   "sentenceSample": "Children are always excited to receive lucky money.",
+   "viSentenceSample": "Trẻ em luôn hào hứng khi được nhận tiền lì xì."
+  },
+  {
+   "vocabulary": "Cultural heritage",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkʌltʃərəl ˈherɪtɪdʒ/",
+   "viWord": "Di sản văn hóa",
+   "sentenceSample": "Xoan singing is part of the cultural heritage of Vietnam.",
+   "viSentenceSample": "Hát Xoan là một phần của di sản văn hóa Việt Nam."
+  },
+  {
+   "vocabulary": "Joyful",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdʒɔɪfl/",
+   "viWord": "Vui vẻ",
+   "sentenceSample": "Spring festivals create a joyful mood for everyone in the community.",
+   "viSentenceSample": "Các lễ hội mùa xuân tạo ra một tâm trạng vui vẻ cho mọi người trong cộng đồng."
+  },
+  {
+   "vocabulary": "Heritage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈherɪtɪdʒ/",
+   "viWord": "Di sản",
+   "sentenceSample": "We must work together to protect our cultural heritage.",
+   "viSentenceSample": "Chúng ta phải cùng nhau làm việc để bảo vệ di sản văn hóa của mình."
+  },
+  {
+   "vocabulary": "Firework",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfaɪəwɜːk/",
+   "viWord": "Pháo hoa",
+   "sentenceSample": "Everyone gathered to watch the firework display on New Year's Eve.",
+   "viSentenceSample": "Mọi người tập trung để xem màn trình diễn pháo hoa vào đêm giao thừa."
+  },
+  {
+   "vocabulary": "Worship",
+   "typeOfWord": "v",
+   "transcribed": "/ˈwɜːʃɪp/",
+   "viWord": "Thờ cúng",
+   "sentenceSample": "Vietnamese people worship their ancestors to show respect.",
+   "viSentenceSample": "Người Việt Nam thờ cúng tổ tiên để thể hiện sự tôn trọng."
+  },
+  {
+   "vocabulary": "Full moon",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌfʊl ˈmuːn/",
+   "viWord": "Trăng tròn",
+   "sentenceSample": "The Mid-Autumn festival is held when the full moon is brightest.",
+   "viSentenceSample": "Lễ hội Trung thu được tổ chức khi trăng tròn và sáng nhất."
+  },
+  {
+   "vocabulary": "Ritual",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrɪtʃuəl/",
+   "viWord": "Nghi lễ",
+   "sentenceSample": "Burning incense is a common ritual in many temples.",
+   "viSentenceSample": "Thắp hương là một nghi lễ phổ biến ở nhiều ngôi chùa."
+  },
+  {
+   "vocabulary": "Belief",
+   "typeOfWord": "n",
+   "transcribed": "/bɪˈliːf/",
+   "viWord": "Niềm tin",
+   "sentenceSample": "It is a popular belief that clean houses attract good luck.",
+   "viSentenceSample": "Có một niềm tin phổ biến rằng nhà cửa sạch sẽ thu hút sự may mắn."
+  },
+  {
+   "vocabulary": "Apricot blossom",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈeɪprɪkɒt ˈblɒsəm/",
+   "viWord": "Hoa mai",
+   "sentenceSample": "People in Southern Vietnam prefer apricot blossom for Tet.",
+   "viSentenceSample": "Người dân miền Nam Việt Nam ưa chuộng hoa mai cho dịp Tết."
+  },
+  {
+   "vocabulary": "Relative",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrelətɪv/",
+   "viWord": "Họ hàng",
+   "sentenceSample": "During holidays, we usually visit our relatives in the countryside.",
+   "viSentenceSample": "Trong các kỳ nghỉ, chúng tôi thường đi thăm họ hàng ở dưới quê."
+  },
+  {
+   "vocabulary": "Spirit",
+   "typeOfWord": "n",
+   "transcribed": "/ˈspɪrɪt/",
+   "viWord": "Tinh thần",
+   "sentenceSample": "The holiday spirit is felt everywhere in the city.",
+   "viSentenceSample": "Tinh thần ngày lễ được cảm nhận ở khắp mọi nơi trong thành phố."
+  },
+  {
+   "vocabulary": "Banh Giay",
+   "typeOfWord": "n",
+   "transcribed": "/baːɲ zaːj/",
+   "viWord": "Bánh giầy",
+   "sentenceSample": "Banh Giay represents the sky in the ancient legend.",
+   "viSentenceSample": "Bánh giầy tượng trưng cho bầu trời trong truyền thuyết cổ xưa."
+  },
+  {
+   "vocabulary": "Legend",
+   "typeOfWord": "n",
+   "transcribed": "/ˈledʒənd/",
+   "viWord": "Truyền thuyết",
+   "sentenceSample": "The legend of Banh Chung and Banh Giay is very famous in Vietnam.",
+   "viSentenceSample": "Truyền thuyết về Bánh Chưng và Bánh Giầy rất nổi tiếng ở Việt Nam."
+  },
+  {
+   "vocabulary": "Incense",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪnsens/",
+   "viWord": "Hương/Nhang",
+   "sentenceSample": "They burned incense to remember their grandparents.",
+   "viSentenceSample": "Họ đã thắp nhang để nhớ về ông bà của mình."
+  },
+  {
+   "vocabulary": "Values",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvæljuːz/",
+   "viWord": "Giá trị",
+   "sentenceSample": "Traditional holidays teach children about family values.",
+   "viSentenceSample": "Các ngày lễ truyền thống dạy trẻ em về các giá trị gia đình."
+  },
+  {
+   "vocabulary": "Pray",
+   "typeOfWord": "v",
+   "transcribed": "/preɪ/",
+   "viWord": "Cầu nguyện",
+   "sentenceSample": "Many people pray for peace and happiness in the new year.",
+   "viSentenceSample": "Nhiều người cầu nguyện cho hòa bình và hạnh phúc trong năm mới."
+  },
+  {
+   "vocabulary": "Custom",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌstəm/",
+   "viWord": "Phong tục",
+   "sentenceSample": "Taking off shoes before entering a house is a common custom in Asia.",
+   "viSentenceSample": "Cởi giày trước khi vào nhà là một phong tục phổ biến ở châu Á."
+  },
+  {
+   "vocabulary": "Atmosphere",
+   "typeOfWord": "n",
+   "transcribed": "/ˈætməsfɪə(r)/",
+   "viWord": "Bầu không khí",
+   "sentenceSample": "The festive atmosphere makes everyone feel happy and excited.",
+   "viSentenceSample": "Bầu không khí lễ hội khiến mọi người cảm thấy vui vẻ và phấn khích."
+  },
+  {
+   "vocabulary": "Shrine",
+   "typeOfWord": "n",
+   "transcribed": "/ʃraɪn/",
+   "viWord": "Điện thờ/Miếu",
+   "sentenceSample": "Local people often visit the small shrine to pray for rain.",
+   "viSentenceSample": "Người dân địa phương thường đến ngôi miếu nhỏ để cầu mưa."
+  },
+  {
+   "vocabulary": "Sticky",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstɪki/",
+   "viWord": "Dẻo/Dính",
+   "sentenceSample": "Sticky rice is a common ingredient in traditional Asian cakes.",
+   "viSentenceSample": "Gạo nếp là thành phần phổ biến trong các loại bánh truyền thống châu Á."
+  },
+  {
+   "vocabulary": "Dragon boat race",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈdræɡən bəʊt reɪs/",
+   "viWord": "Đua thuyền rồng",
+   "sentenceSample": "The dragon boat race is an exciting event in many festivals.",
+   "viSentenceSample": "Đua thuyền rồng là một sự kiện thú vị trong nhiều lễ hội."
+  },
+  {
+   "vocabulary": "Remind",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈmaɪnd/",
+   "viWord": "Nhắc nhở",
+   "sentenceSample": "Traditions remind us of our history and where we come from.",
+   "viSentenceSample": "Truyền thống nhắc nhở chúng ta về lịch sử và nơi chúng ta bắt đầu."
+  }
+ ]
+}

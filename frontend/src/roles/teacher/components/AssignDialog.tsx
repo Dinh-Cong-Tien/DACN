@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Check, Search } from 'lucide-react';
-import { useTeacherClasses, useTeacherLibrary, type AssignmentInput, type LibPrompt } from '@/shared/api/teacher';
-import { useDictationList } from '@/shared/api/learner';
+import { useLibTranslation, useTeacherClasses, useTeacherLibrary, type AssignmentInput, type LibPrompt } from '@/shared/api/teacher';
+import { useDictationList, useStudyPlan } from '@/shared/api/learner';
 import { OUTSIDE_PARTS, PART_FORMAT, describeTarget, partName, promptName } from '@/shared/constants/teacher';
 import type { AssignmentTarget, AssignmentType } from '@/shared/types';
 import { assignmentHref, cn } from '@/shared/utils';
@@ -26,7 +26,10 @@ const KINDS: { key: AssignKind; label: string }[] = [
   { key: 'WRITING', label: 'Đề Viết' },
   { key: 'SPEAKING', label: 'Đề Nói' },
   { key: 'DICTATION', label: 'Chép chính tả' },
+  { key: 'TRANSLATION', label: 'Luyện dịch' },
+  { key: 'FLASHCARD', label: 'Flashcard buổi' },
 ];
+const TR_GROUP: Record<string, string> = { GRAMMAR: 'Cấu trúc ngữ pháp', LETTER: 'Dịch thư (Task 1)', ESSAY: 'Dịch bài luận (Task 2)' };
 
 const TIMES = [10, 15, 20, 30, 45, 60, 90, 120];
 
@@ -63,6 +66,9 @@ export const AssignDialog: React.FC<{ open: boolean; onClose: () => void; onSave
   const [taskId, setTaskId] = useState('');
   const [partId, setPartId] = useState('');
   const [passageId, setPassageId] = useState('');
+  const [trLessonId, setTrLessonId] = useState('');
+  const [sessionNo, setSessionNo] = useState(1);
+  const translationLib = useLibTranslation(open && kind === 'TRANSLATION').data ?? [];
   const dictations = (useDictationList().data ?? []).filter((d) => fitsExam(d.examType));
   const [promptQ, setPromptQ] = useState('');
   const [title, setTitle] = useState('');
@@ -92,6 +98,8 @@ export const AssignDialog: React.FC<{ open: boolean; onClose: () => void; onSave
     setTaskId(t?.kind === 'WRITING' ? t.taskId : '');
     setPartId(t?.kind === 'SPEAKING' ? t.partId : '');
     setPassageId(t?.kind === 'DICTATION' ? t.passageId : '');
+    setTrLessonId(t?.kind === 'TRANSLATION' ? t.lessonId : '');
+    setSessionNo(t?.kind === 'FLASHCARD' ? t.sessionNo : 1);
     setPromptQ('');
     setTime('auto');
     setTitleEdited(false);
@@ -117,6 +125,12 @@ export const AssignDialog: React.FC<{ open: boolean; onClose: () => void; onSave
   const writing = lib.writing.find((w) => w.id === taskId) ?? lib.writing.find((w) => w.examType === exam);
   const speaking = lib.speaking.find((w) => w.id === partId) ?? lib.speaking.find((w) => w.examType === exam);
   const dictation = dictations.find((d) => d.id === passageId) ?? dictations[0];
+  const trLesson = translationLib.find((l) => l.id === trLessonId) ?? translationLib[0];
+  // Flashcard buổi: chia buổi theo lịch học của khoá (cùng cách chia với trang khoá học của học viên)
+  const plan = useStudyPlan(open && kind === 'FLASHCARD' ? course?.id : undefined).data;
+  const flashSessions = (plan?.sessions ?? []).filter((s) => s.flashcards && !s.flashcards.review);
+  // buổi đang chọn không có từ vựng (vd. buổi 1 là bài nhập môn) → lấy buổi có từ vựng đầu tiên
+  const flashNo = flashSessions.some((s) => s.no === sessionNo) ? sessionNo : flashSessions[0]?.no;
 
   const target: AssignmentTarget | null = useMemo(() => {
     switch (kind) {
@@ -139,10 +153,15 @@ export const AssignDialog: React.FC<{ open: boolean; onClose: () => void; onSave
         return speaking ? { kind, partId: speaking.id } : null;
       case 'DICTATION':
         return dictation ? { kind, passageId: dictation.id } : null;
+      case 'TRANSLATION':
+        return trLesson ? { kind, lessonId: trLesson.id } : null;
+      case 'FLASHCARD':
+        return course && flashNo ? { kind, courseId: course.id, sessionNo: flashNo } : null;
     }
-  }, [kind, parts, test, full, testParts, time, suggested, lessonIds, course, lessons, grammar, vocab, writing, speaking, dictation]);
+  }, [kind, parts, test, full, testParts, time, suggested, lessonIds, course, lessons, grammar, vocab, writing, speaking, dictation, trLesson, flashNo]);
 
-  const type: AssignmentType = kind === 'EXAM' ? (full ? 'MOCK_TEST' : 'PRACTICE') : kind === 'WRITING' ? 'ESSAY' : kind;
+  // Luyện dịch / Flashcard buổi lưu bằng loại bài có sẵn (GRAMMAR / VOCAB) — phân biệt qua target.kind
+  const type: AssignmentType = kind === 'EXAM' ? (full ? 'MOCK_TEST' : 'PRACTICE') : kind === 'WRITING' ? 'ESSAY' : kind === 'TRANSLATION' ? 'GRAMMAR' : kind === 'FLASHCARD' ? 'VOCAB' : kind;
 
   // Tiêu đề gợi ý theo nội dung, tới khi giáo viên tự sửa
   const autoTitle = useMemo(() => {
@@ -168,8 +187,12 @@ export const AssignDialog: React.FC<{ open: boolean; onClose: () => void; onSave
         return speaking ? `Speaking · ${promptName(speaking, 'SPEAKING')}` : 'Speaking';
       case 'DICTATION':
         return `Chép chính tả — ${dictation?.title ?? ''}`;
+      case 'TRANSLATION':
+        return `Luyện dịch — ${trLesson?.title ?? ''}`;
+      case 'FLASHCARD':
+        return `Flashcard — ${course?.title ?? ''} · Buổi ${target.sessionNo}`;
     }
-  }, [target, full, test, testParts, parts, lessons, course, grammar, vocab, writing, speaking, dictation]);
+  }, [target, full, test, testParts, parts, lessons, course, grammar, vocab, writing, speaking, dictation, trLesson]);
   useEffect(() => {
     if (!titleEdited) setTitle(autoTitle);
   }, [autoTitle, titleEdited]);
@@ -395,6 +418,48 @@ export const AssignDialog: React.FC<{ open: boolean; onClose: () => void; onSave
                 ))}
               </select>
               <span className="mt-1.5 block text-[12px] text-slate-500">Học viên nghe và chép từng câu; điểm là % chép đúng, chấm tự động khi nộp.</span>
+            </label>
+          )}
+
+          {kind === 'TRANSLATION' && (
+            <label className="block">
+              <Label>Bài luyện dịch Việt – Anh (VSTEP)</Label>
+              {exam !== 'VSTEP' && cls && classTrack(cls) !== 'THPT' && <span className="mb-2 block rounded-lg bg-amber-50 px-3 py-2 text-[13px] text-amber-800">Luyện dịch là nội dung VSTEP — chỉ giao được cho lớp VSTEP.</span>}
+              <select value={trLesson?.id ?? ''} onChange={(e) => setTrLessonId(e.target.value)} className={fieldCls}>
+                {(['GRAMMAR', 'LETTER', 'ESSAY'] as const).map((g) => (
+                  <optgroup key={g} label={TR_GROUP[g]}>
+                    {translationLib
+                      .filter((l) => l.group === g)
+                      .map((l) => (
+                        <option key={l.id} value={l.id}>
+                          {l.title}
+                          {l.level ? ` · ${l.level}` : ''} · {l.sentences} câu
+                        </option>
+                      ))}
+                  </optgroup>
+                ))}
+              </select>
+              <span className="mt-1.5 block text-[12px] text-slate-500">Học viên dịch từng câu, hệ thống so với câu mẫu. Bài tự chấm khi đạt ≥ 80% số câu (câu đạt ≥ 70 điểm); điểm = % câu đạt.</span>
+            </label>
+          )}
+
+          {kind === 'FLASHCARD' && (
+            <label className="block">
+              <Label>Buổi học · {course?.title ?? 'khoá học'}</Label>
+              {!course ? (
+                <span className="block rounded-lg bg-amber-50 px-3 py-2 text-[13px] text-amber-800">Lớp chưa gắn khoá học — chọn khoá ở mục Bài giảng trước.</span>
+              ) : !flashSessions.length ? (
+                <span className="block text-sm text-slate-500">{plan ? 'Khoá học chưa có buổi nào có từ vựng.' : 'Đang tải lịch buổi học…'}</span>
+              ) : (
+                <select value={flashNo} onChange={(e) => setSessionNo(Number(e.target.value))} className={fieldCls}>
+                  {flashSessions.map((s) => (
+                    <option key={s.no} value={s.no}>
+                      Buổi {s.no} · {s.sectionTitle} · {s.flashcards!.total} từ
+                    </option>
+                  ))}
+                </select>
+              )}
+              <span className="mt-1.5 block text-[12px] text-slate-500">Học viên học flashcard từ vựng của buổi (lật thẻ, trắc nghiệm, gõ từ, nghe – viết). Tự chấm khi nhớ ≥ 80% số từ; điểm = % từ đã nhớ.</span>
             </label>
           )}
 

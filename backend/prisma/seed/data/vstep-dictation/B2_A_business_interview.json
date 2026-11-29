@@ -1,0 +1,324 @@
+{
+  "id": "B2_A_business_interview",
+  "title": "B2 A Business Interview",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b2/B2_A_business_interview.mp3"
+  },
+  "duration": 181.82,
+  "total": 39,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.16,
+      "end": 1.44,
+      "en": "Welcome to today's show.",
+      "vi": "Chào mừng quý vị đến với chương trình hôm nay.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 1.68,
+      "end": 4.88,
+      "en": "We are very happy to have Ana Oliveira as our guest today.",
+      "vi": "Chúng tôi rất vui được đón Ana Oliveira làm khách mời hôm nay.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 5.44,
+      "end": 13.68,
+      "en": "Anna is the creator and founder of Homeworks, Spelled with an X, we should note an app which helps teenagers with their homework.",
+      "vi": "Ana là người lập ra Homeworks, xin lưu ý là viết với chữ X, một ứng dụng giúp các bạn tuổi teen làm bài tập về nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 13.92,
+      "end": 15.28,
+      "en": "Thanks for coming in, Anna.",
+      "vi": "Cảm ơn chị đã đến, Ana.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 15.28,
+      "end": 16.399,
+      "en": "Thanks for having me.",
+      "vi": "Cảm ơn anh đã mời tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 16.72,
+      "end": 19.36,
+      "en": "So tell us about your app. How does it work?",
+      "vi": "Chị kể cho chúng tôi nghe về ứng dụng của mình đi. Nó hoạt động thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 19.92,
+      "end": 25.68,
+      "en": "Well, teenagers and their parents have numerous challenges when it comes to homework these days.",
+      "vi": "À, ngày nay các bạn tuổi teen và bố mẹ gặp rất nhiều khó khăn với chuyện bài tập về nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 25.86,
+      "end": 32.41,
+      "en": "In many families, both parents work and don't have much available time to help their kids with their homework.",
+      "vi": "Ở nhiều gia đình, cả bố lẫn mẹ đều đi làm, không có nhiều thời gian kèm con học.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 32.65,
+      "end": 37.97,
+      "en": "And even if they do have time to help, they may not be able to offer support with the content.",
+      "vi": "Mà kể cả có thời gian, họ cũng chưa chắc đã giúp được về mặt kiến thức.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 38.57,
+      "end": 45.05,
+      "en": "What I mean is they may not know or at least remember enough in any given subject to support.",
+      "vi": "Ý tôi là họ có thể không biết, hoặc ít nhất là không còn nhớ đủ kiến thức của môn đó để giúp con.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 45.45,
+      "end": 54.65,
+      "en": "You mean they might not be able to remember complex maths or might have never studied certain subjects such as biology or economics themselves?",
+      "vi": "Ý chị là họ có thể không nhớ nổi mấy bài toán phức tạp, hoặc thậm chí chưa từng học những môn như sinh học hay kinh tế?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 55.08,
+      "end": 62.52,
+      "en": "Exactly. So they might want to support their children with their homework, but have neither the time nor the knowledge to do so.",
+      "vi": "Đúng vậy. Nên dù muốn kèm con làm bài tập, họ lại chẳng có thời gian mà cũng chẳng đủ kiến thức.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 62.76,
+      "end": 65.9,
+      "en": "I see. So the app helps solve this problem.",
+      "vi": "Tôi hiểu rồi. Vậy ứng dụng giúp giải quyết vấn đề này.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 66.04,
+      "end": 67.68,
+      "en": "Yes, and more.",
+      "vi": "Vâng, và còn hơn thế nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 68.04,
+      "end": 77.88,
+      "en": "The next issue is that tutors can be expensive and there may be long waiting lists for specialist tutors in the town or region you live in.",
+      "vi": "Vấn đề tiếp theo là thuê gia sư có thể khá đắt, và nơi bạn sống có khi phải xếp hàng chờ rất lâu mới có gia sư chuyên môn.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 78.36,
+      "end": 83.92,
+      "en": "Our Homeworks app brings students and tutors together online.",
+      "vi": "Ứng dụng Homeworks kết nối học sinh với gia sư qua mạng.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 84.2,
+      "end": 90.66,
+      "en": "Students can search a database of pre approved tutors and sign up for live online support.",
+      "vi": "Học sinh có thể tìm trong danh sách các gia sư đã được duyệt sẵn và đăng ký học trực tuyến.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 91.14,
+      "end": 93.96,
+      "en": "They don't need to be in the same town or city.",
+      "vi": "Hai bên không cần ở cùng một thị trấn hay thành phố.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 94.18,
+      "end": 95.54,
+      "en": "That sounds really great.",
+      "vi": "Nghe tuyệt thật đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 95.78,
+      "end": 96.34,
+      "en": "It is.",
+      "vi": "Đúng vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 96.58,
+      "end": 107.62,
+      "en": "And this approach also enables us to offer the tutoring services at lower prices because there's no traveling time involved for the tutor to get to the student's home.",
+      "vi": "Cách làm này cũng giúp chúng tôi đưa ra mức phí gia sư thấp hơn, vì gia sư không mất thời gian đi lại đến nhà học sinh.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 108.26,
+      "end": 117.3,
+      "en": "And tutors who live in remote areas are happy to get access to more students and be able to work from home, even at lower rates.",
+      "vi": "Còn gia sư sống ở vùng xa thì rất vui vì có thêm nhiều học sinh và được làm việc tại nhà, dù mức phí có thấp hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 117.83,
+      "end": 119.03,
+      "en": "This all sounds great.",
+      "vi": "Nghe tuyệt quá.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 119.19,
+      "end": 121.03,
+      "en": "So how did you come up with the idea?",
+      "vi": "Vậy chị nảy ra ý tưởng này như thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 121.19,
+      "end": 125.87,
+      "en": "Well, as you might guess, I was one of those parents I described earlier.",
+      "vi": "À, chắc anh cũng đoán được, tôi từng là một trong những phụ huynh như tôi vừa kể.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 126.07,
+      "end": 129,
+      "en": "I really wanted to help my son with his homework",
+      "vi": "Tôi rất muốn kèm con trai làm bài tập,",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 129.2,
+      "end": 136.47,
+      "en": "but I was either too busy with work or I didn't actually know anything about the subjects he was having difficulty with.",
+      "vi": "nhưng hoặc là tôi quá bận việc, hoặc là tôi chẳng biết gì về những môn con đang học kém.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 137.11,
+      "end": 144.14,
+      "en": "Also, we live in an area where there aren't many tutors and the ones that are there are either very expensive",
+      "vi": "Thêm nữa, chỗ chúng tôi sống không có nhiều gia sư, mà có thì hoặc rất đắt",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 144.21,
+      "end": 146.05,
+      "en": "Or have long waiting lists.",
+      "vi": "hoặc phải chờ rất lâu.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 146.21,
+      "end": 148.77,
+      "en": "Yes, I can understand your predicament.",
+      "vi": "Vâng, tôi hiểu cảnh khó xử của chị.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 149.01,
+      "end": 155.81,
+      "en": "Well, it sounds like a very useful app that is clearly meeting a need and its popularity obviously speaks for itself.",
+      "vi": "Nghe có vẻ đây là một ứng dụng rất hữu ích, rõ ràng đáp ứng đúng nhu cầu, và mức độ phổ biến của nó đã nói lên tất cả.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 155.89,
+      "end": 156.45,
+      "en": "Thank you.",
+      "vi": "Cảm ơn anh.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 157.17,
+      "end": 158.85,
+      "en": "So, do you have plans for the future?",
+      "vi": "Vậy chị có kế hoạch gì cho tương lai không?",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 159.25,
+      "end": 165.09,
+      "en": "We've just secured some funding and hope to expand the range of services we offer using the app.",
+      "vi": "Chúng tôi vừa gọi được vốn và hy vọng sẽ mở rộng thêm các dịch vụ trên ứng dụng.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 165.25,
+      "end": 166.85,
+      "en": "We wish you the best of luck.",
+      "vi": "Chúc chị gặp nhiều may mắn.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 167.01,
+      "end": 168.53,
+      "en": "Thanks again for coming in.",
+      "vi": "Một lần nữa cảm ơn chị đã đến.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 169.25,
+      "end": 177.98,
+      "en": "That was Ana Oliveira, founder of the tutoring app Homeworks with an X. Don't forget, which is available for both Apple and Android devices.",
+      "vi": "Vừa rồi là Ana Oliveira, nhà sáng lập ứng dụng gia sư Homeworks với chữ X. Xin đừng quên, ứng dụng có trên cả thiết bị Apple và Android.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 178.3,
+      "end": 180.7,
+      "en": "Join us again next week for another business interview.",
+      "vi": "Hẹn gặp lại quý vị tuần sau trong một cuộc phỏng vấn doanh nhân khác.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 180.78,
+      "end": 181.98,
+      "en": "Have a great week, everyone.",
+      "vi": "Chúc mọi người một tuần thật tuyệt.",
+      "canSkip": false
+    }
+  ]
+}

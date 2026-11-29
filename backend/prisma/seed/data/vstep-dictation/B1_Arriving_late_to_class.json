@@ -1,0 +1,276 @@
+{
+  "id": "B1_Arriving_late_to_class",
+  "title": "B1 Arriving Late To Class",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b1/B1_Arriving_late_to_class.mp3"
+  },
+  "duration": 119.94,
+  "total": 33,
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.04,
+      "end": 6.16,
+      "en": "Sorry. Sorry. Excuse me. I'm just. Just coming to sit over here.",
+      "vi": "Xin lỗi. Xin lỗi. Cho mình qua chút. Mình chỉ... vào ngồi đây thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 8,
+      "end": 14,
+      "en": "Phew. Hey, how's it going? So, what have I missed?",
+      "vi": "Phù. Này, khỏe không? Mình lỡ mất gì chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 14.24,
+      "end": 16.92,
+      "en": "Nothing. It just started around five minutes ago.",
+      "vi": "Chưa có gì. Mới bắt đầu được khoảng năm phút thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 17.04,
+      "end": 18.88,
+      "en": "Did he say anything about the midterm?",
+      "vi": "Thầy có nói gì về bài thi giữa kỳ không?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 18.96,
+      "end": 21.68,
+      "en": "What? About the midterm tests.",
+      "vi": "Gì cơ? Về bài thi giữa kỳ ấy.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 21.76,
+      "end": 24.56,
+      "en": "Did he say anything about when he was going to hand them back?",
+      "vi": "Thầy có nói bao giờ trả bài không?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 24.64,
+      "end": 26.44,
+      "en": "He's almost finished marking them.",
+      "vi": "Thầy gần chấm xong rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 26.44,
+      "end": 28.65,
+      "en": "He said we get them next Tuesday.",
+      "vi": "Thầy bảo thứ Ba tuần sau sẽ trả.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 29.05,
+      "end": 31.29,
+      "en": "I'm sorry, I didn't catch that.",
+      "vi": "Xin lỗi, mình nghe không rõ.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 31.29,
+      "end": 32.33,
+      "en": "When do we get them?",
+      "vi": "Bao giờ thì được trả bài?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 32.65,
+      "end": 34.33,
+      "en": "Tuesday. Next Tuesday.",
+      "vi": "Thứ Ba. Thứ Ba tuần sau.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 34.65,
+      "end": 39.61,
+      "en": "Okay, got it. Sorry. What page are we meant to be on?",
+      "vi": "Rồi, hiểu rồi. Xin lỗi nhé. Đang học đến trang mấy rồi?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 39.61,
+      "end": 45.77,
+      "en": "Page 34. Page 34. Oh, wait. I don't have my textbook.",
+      "vi": "Trang 34. Trang 34. Ôi, khoan. Mình quên mang sách rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 45.8,
+      "end": 50.97,
+      "en": "Can I share with you? Wow, this is hard stuff.",
+      "vi": "Cho mình xem chung với được không? Trời, bài này khó thật.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 52.09,
+      "end": 58.46,
+      "en": "What does SEO mean? What? SEO. This is all about SEO.",
+      "vi": "SEO là gì thế? Gì cơ? SEO. Cả bài này nói về SEO.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 58.46,
+      "end": 59.98,
+      "en": "But he hasn't said what it means.",
+      "vi": "Nhưng thầy chưa giải thích nó là gì.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 60.7,
+      "end": 64.78,
+      "en": "Search Engine Optimization. How to appear on Internet searches.",
+      "vi": "Tối ưu hóa công cụ tìm kiếm. Tức là làm sao để xuất hiện trong kết quả tìm kiếm trên mạng.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 64.86,
+      "end": 67.58,
+      "en": "Internet searches. Right, right. Okay.",
+      "vi": "Tìm kiếm trên mạng. À, à. Rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 68.3,
+      "end": 69.66,
+      "en": "He said what it meant.",
+      "vi": "Thầy giải thích rồi mà.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 69.9,
+      "end": 73.1,
+      "en": "What? He explained it before you got here.",
+      "vi": "Hả? Thầy giải thích trước lúc bạn đến.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 73.18,
+      "end": 77.42,
+      "en": "Oh, right. Okay. Can you be quiet?",
+      "vi": "À, ra thế. Rồi. Các bạn trật tự được không?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 77.42,
+      "end": 79.1,
+      "en": "I'm trying to listen to the lecture.",
+      "vi": "Mình đang cố nghe giảng.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 79.42,
+      "end": 85.39,
+      "en": "So am I. Sorry, sorry. One more question.",
+      "vi": "Mình cũng vậy. Xin lỗi, xin lỗi. Hỏi thêm câu nữa thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 85.87,
+      "end": 88.51,
+      "en": "What does this have to do with the American Revolution?",
+      "vi": "Cái này thì liên quan gì đến Cách mạng Mỹ?",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 88.75,
+      "end": 91.55,
+      "en": "What? I don't get it.",
+      "vi": "Hả? Mình không hiểu.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 91.55,
+      "end": 96.11,
+      "en": "Why is he talking about search engines in a course on the American Revolution?",
+      "vi": "Sao thầy lại nói về công cụ tìm kiếm trong môn Cách mạng Mỹ?",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 96.83,
+      "end": 98.19,
+      "en": "What are you talking about?",
+      "vi": "Bạn đang nói gì thế?",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 98.35,
+      "end": 100.67,
+      "en": "This is a class on software engineering.",
+      "vi": "Đây là lớp kỹ thuật phần mềm mà.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 101.15,
+      "end": 103.71,
+      "en": "You mean it's not early American history?",
+      "vi": "Ý bạn là đây không phải lớp lịch sử nước Mỹ thời kỳ đầu à?",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 105.71,
+      "end": 106.91,
+      "en": "You're in the wrong class.",
+      "vi": "Bạn vào nhầm lớp rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 107.7,
+      "end": 111.54,
+      "en": "Oh, wow. Now it all makes sense. I'm so sorry.",
+      "vi": "Ôi trời. Giờ thì hiểu rồi. Mình xin lỗi nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 111.78,
+      "end": 116.1,
+      "en": "It's fine. Here, I'll just. Excuse me. I'm in the wrong class.",
+      "vi": "Không sao đâu. Đây, để mình... Cho mình qua với. Mình vào nhầm lớp.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 116.26,
+      "end": 120.98,
+      "en": "Excuse me. Thanks. Sorry. Oh, just. Sorry.",
+      "vi": "Xin lỗi. Cảm ơn. Xin lỗi. Ối, cho qua chút. Xin lỗi.",
+      "canSkip": false
+    }
+  ]
+}

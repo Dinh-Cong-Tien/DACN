@@ -1,0 +1,300 @@
+{
+  "id": "A1_Ordering_in_a_cafe",
+  "title": "A1 Ordering In A Cafe",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_Ordering_in_a_cafe.mp3"
+  },
+  "duration": 94.89,
+  "total": 36,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.48,
+      "end": 2.56,
+      "en": "Can I have an orange juice, please?",
+      "vi": "Cho tôi một ly nước cam nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 2.96,
+      "end": 4.16,
+      "en": "Regular or large?",
+      "vi": "Cỡ thường hay cỡ lớn ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 4.88,
+      "end": 6.32,
+      "en": "How big is a large?",
+      "vi": "Cỡ lớn thì to cỡ nào?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 6.88,
+      "end": 8,
+      "en": "This is a large.",
+      "vi": "Đây là cỡ lớn.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 8.32,
+      "end": 9.6,
+      "en": "This is a regular.",
+      "vi": "Còn đây là cỡ thường.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 9.76,
+      "end": 12.8,
+      "en": "I'll have a large then, please. Without ice.",
+      "vi": "Vậy cho tôi cỡ lớn nhé. Không đá.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 13.2,
+      "end": 14.56,
+      "en": "Ok, coming up.",
+      "vi": "Vâng, có ngay ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 15.36,
+      "end": 18.56,
+      "en": "Sorry, I wanted freshly squeezed orange juice.",
+      "vi": "Xin lỗi, tôi muốn nước cam vắt tươi.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 18.88,
+      "end": 21.68,
+      "en": "I'm afraid we only have bottled juices.",
+      "vi": "Tiếc quá, quán chỉ có nước ép đóng chai thôi ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 22.24,
+      "end": 25.84,
+      "en": "Oh, then I'll have an apple juice instead, please.",
+      "vi": "Ồ, vậy cho tôi nước táo nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 26.37,
+      "end": 27.01,
+      "en": "Here you go.",
+      "vi": "Của bạn đây ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 27.33,
+      "end": 29.57,
+      "en": "That's 3 pounds 50, please.",
+      "vi": "Của bạn hết 3 bảng 50 ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 29.97,
+      "end": 30.45,
+      "en": "Thanks.",
+      "vi": "Cảm ơn.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 30.93,
+      "end": 31.57,
+      "en": "Thank you.",
+      "vi": "Cảm ơn bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 32.61,
+      "end": 33.81,
+      "en": "Can I help anyone?",
+      "vi": "Ai cần gọi món không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 34.21,
+      "end": 35.01,
+      "en": "Who's next?",
+      "vi": "Ai tiếp theo ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 35.89,
+      "end": 37.49,
+      "en": "You were first, I think.",
+      "vi": "Hình như bạn đến trước.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 37.81,
+      "end": 39.17,
+      "en": "What teas do you have?",
+      "vi": "Quán có những loại trà nào?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 39.49,
+      "end": 42.45,
+      "en": "Breakfast tea. Mint and green tea.",
+      "vi": "Trà English Breakfast, trà bạc hà và trà xanh.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 43.41,
+      "end": 46.05,
+      "en": "Mint tea and a slice of lemon cake, please.",
+      "vi": "Cho tôi trà bạc hà và một miếng bánh chanh.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 46.37,
+      "end": 48.29,
+      "en": "To eat in or take away?",
+      "vi": "Dùng tại quán hay mang đi ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 48.61,
+      "end": 49.65,
+      "en": "Take away, please.",
+      "vi": "Mang đi nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 50.37,
+      "end": 51.17,
+      "en": "There you go.",
+      "vi": "Của bạn đây ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 51.41,
+      "end": 53.89,
+      "en": "That'll be 4 pounds 20, please.",
+      "vi": "Của bạn hết 4 bảng 20 ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 54.41,
+      "end": 56.49,
+      "en": "Oh, sorry, I've only got a 50.",
+      "vi": "Ồ, xin lỗi, tôi chỉ có tờ 50 thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 57.21,
+      "end": 58.09,
+      "en": "That's okay.",
+      "vi": "Không sao ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 58.89,
+      "end": 66.33,
+      "en": "Here's your change. 5, 10, 30, 50. Who's next?",
+      "vi": "Tiền thừa của bạn đây. 5, 10, 30, 50. Ai tiếp theo ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 66.65,
+      "end": 67.27,
+      "en": "Can I have a...",
+      "vi": "Cho tôi một...",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 67.57,
+      "end": 70.17,
+      "en": "Sorry, I think I was in front of you.",
+      "vi": "Xin lỗi, hình như tôi đứng trước bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 70.33,
+      "end": 71.77,
+      "en": "Oh, sorry.",
+      "vi": "Ồ, xin lỗi.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 72.41,
+      "end": 75.29,
+      "en": "Can I have a chocolate chip cookie, please?",
+      "vi": "Cho tôi một chiếc bánh quy sô-cô-la nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 75.61,
+      "end": 77.05,
+      "en": "Would you like a drink with that?",
+      "vi": "Bạn có muốn dùng kèm đồ uống không?",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 77.21,
+      "end": 79.21,
+      "en": "No, thanks. Just the cookie.",
+      "vi": "Không, cảm ơn. Chỉ bánh quy thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 79.45,
+      "end": 82.53,
+      "en": "Okay then. That's 95p please.",
+      "vi": "Vâng. Của bạn hết 95 xu ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 82.83,
+      "end": 85.39,
+      "en": "Thanks. I think that's right.",
+      "vi": "Cảm ơn. Chắc là đủ rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 85.79,
+      "end": 95.37,
+      "en": "50, 70, 80, 85, 90, 92, 94. Yep, 95. Thank you.",
+      "vi": "50, 70, 80, 85, 90, 92, 94. À, 95. Cảm ơn bạn.",
+      "canSkip": false
+    }
+  ]
+}

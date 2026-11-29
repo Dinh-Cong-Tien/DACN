@@ -1,0 +1,1079 @@
+{
+  "id": "exam-35",
+  "title": "Đề thi 35",
+  "duration": 172,
+  "sections": [
+    {
+      "type": "listening",
+      "label": "Listening",
+      "timeLimit": 40,
+      "totalQuestions": 35,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> In this part, you will hear EIGHT short announcements or instructions. There is one question for each announcement or instruction. For each question, choose the right answer A, B, C or D. Then, on the answer sheet, find the number of the question and fill in the space that corresponds to the letter of the answer that you have chosen.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-22/part1-1.mp3"
+          },
+          "tapescript": "<p><b>Question 1.</b></p><ul><li>There’s a lorry on fire in Smith street in Bridgend town centre. A lot of people have stopped to watch and delays are building up. You’re advised to take Lodge lane instead. On the westbound carriageway of the M4, an overturned car is blocking two lanes of traffic before junction 32, that’s the turning for Bridgend. Police advise drivers to turn off at junction 31 for an alternative route to avoid delays…</li></ul><p><b>Question 2.</b></p><ul><li>Hi David. It’s Susan here. It’s about meeting later on. I know we said eight o’clock at the Crown, but it looks like I’m stuck in the office for a while we’ve got a bit of a problem so if I don’t ring again do you think you could come and get me at about nine?</li></ul><p><b>Question 3.</b></p><ul><li>This is a customer announcement. We have a range of special offers in several departments. In our fashion department on the first floor we have a sale in men’s’ designer shirts. On the second floor in household goods, there are special offers in kitchenware and small appliances. And in our food hall on the ground floor some outstanding discounts on cuts of beef…</li></ul><p><b>Question 4.</b></p><ul><li>Residents of Newbury upon Thames whose homes were bought by the government to make way for a planned by pass are to be offered their houses back again. Eleven families were moved out in 1991, but now the scheme has been put on hold following government spending cuts. Under a new law the former residents are allowed to buy back their former houses at the price they were given on leaving.</li></ul><p><b>Question 5.</b></p><ul><li>Hello, this is the claims manager from Royal Solihull Insurance. I’m ringing concerning your claim. I was hoping to arrange for one of our representatives to call and discuss your recent burglary with you. Um… We can’t arrange a payment until we’ve had this discussion. Would you like to call one of our secretaries on 01214285976 and we can fix up a time? Please don’t forget to quote the burglary reference number…</li></ul><p><b>Question 6.</b></p><ul><li>Police are asking old age pensioners to be on the look out for a thief who is posing as a gas board official. The thief, who is a well-dressed young man, calls at pensioners’ homes and tells them he is checking for gas leaks. While in the house, he steals any money he can find. Police have issued a special message for pensioners today advising them that gas board officials always wear a uniform and carry an official identity card.</li></ul><p><b>Question 7.</b></p><ul><li>Thank you for calling the Putney museum. I’m afraid all our telephonists are busy at the moment. If you want to wait you should press 3 after the short tone and your call will be stacked. If you have an enquiry about opening times, you can hear a recorded message by pressing 2 after the short tone. If you want to speak to a member of staff and you know their extension, you can dial their number after the short tone. If you want to leave a message, please speak after the long tone.</li></ul><p><b>Question 8.</b></p><ul><li>If you want to buy a house in the London area and you’re on a limited budget, where’s the best place to look? Of course a central location is what many of us want, but houses in the centre are no bargain. If you want to move out to the leafy suburbs you’ll also have to have a lot of money in the bank. To my mind, the best place to start is in the established or shall we say former suburbs. That’s where you’ll find the real bargains.</li></ul>",
+          "questions": [
+            {
+              "id": "L1Q1",
+              "type": "mcq",
+              "question": "What should drivers to Bridgend do?",
+              "options": [
+                "drive down Lodge Lane",
+                "turn off at junction 32",
+                "drive down Smith Street",
+                "cancel the drive"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L1Q2",
+              "type": "mcq",
+              "question": "What is David supposed to do?",
+              "options": [
+                "pick Susan up at the office",
+                "meet Susan at 9 o'clock",
+                "ring Susan at the office",
+                "meet Susan at 8 o'clock"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q3",
+              "type": "mcq",
+              "question": "Which is NOT on special offers?",
+              "options": [
+                "men's designer shirts",
+                "fruits",
+                "kitchenware",
+                "beef"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q4",
+              "type": "mcq",
+              "question": "Why was the construction of the bypass cancelled?",
+              "options": [
+                "the residents did not want to move their homes",
+                "there was another plan to build houses there",
+                "the government reduced spending",
+                "the bypass was of no use at all"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L1Q5",
+              "type": "mcq",
+              "question": "Who is the caller?",
+              "options": [
+                "the claims director of an insurance firm",
+                "a representative of an insurance firm",
+                "a secretary of an insurance firm",
+                "a burglar"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L1Q6",
+              "type": "mcq",
+              "question": "Who are the police searching for?",
+              "options": [
+                "a gas board official",
+                "a well-dressed man",
+                "an old age pensioner",
+                "a witness"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q7",
+              "type": "mcq",
+              "question": "What should you do if you want to speak to a member of staff?",
+              "options": [
+                "press 3",
+                "press 2",
+                "speak after the tone",
+                "dial his extension"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L1Q8",
+              "type": "mcq",
+              "question": "Where are the cheapest houses to be found?",
+              "options": [
+                "in the new suburbs",
+                "in the old suburbs",
+                "in the City centre",
+                "out of town"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> You will hear three different conversations. In each conversation there are four questions. For each question, choose the correct answer A, B, C or D. You will hear the conversations only once.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-03/part1-2.mp3"
+          },
+          "tapescript": "<p><b>Conversation 1:</b></p><ul><li><b>Kate:</b> I don’t remember much of that lecture. The doctor gave me this medicine for my cough, but I don’t like it; it seems to make me awfully sleepy and I can’t follow my lectures.</li><li><b>George:</b> Well, if you don’t take it, none of us will be able to follow our lectures; all we’ll hear is you coughing!</li><li><b>Kate:</b> Oh dear, do you think I’ll annoy everybody?</li><li><b>George:</b> Yes. You could study at home for a couple of days; you know, have some time off until it gets better.</li><li><b>Kate:</b> Oh, I couldn’t do that! I’d miss too much and I get really uncomfortable when I have a lot of catching up to do. Last year I missed a whole week when I fell off my bike and had that enormous bandage on my hand. It took me ages to do all the work when I came back.</li><li><b>George:</b> Oh, you worry too much. You can work at home. Just get Mr. Gray to tell you which parts of the course-book we’ll be covering and read it yourself at home. All he does is go through the book anyway; you might as well do it yourself.</li><li><b>Kate:</b> Oh, that’s a bit unfair! I think Mr. Gray’s really nice. He’s always willing to stay behind after class if you don’t understand something.</li><li><b>George:</b> Being ‘really nice’ and never in a hurry doesn’t make him a good lecturer. Anyway, I think you should look after your health first and ours! If we sit in that small, hot room with you for the next three days, we’ll all have your cough by the end of it.</li><li><b>Kate:</b> Mm, perhaps you’re right. I don’t care about myself, but I wouldn’t like other people to blame me for their illnesses. I have got a bit of a temperature now, too; so maybe I’ll go and see Mr. Gray after lunch and tell him I won’t be at this afternoon’s lecture.</li><li><b>George:</b> Or the next two ... come on, you’ve got to get better.</li><li><b>Kate:</b> I suppose you’re right.</li><li><b>George:</b> Then we can all go out as we planned at the weekend.</li><li><b>Kate:</b> OK then, I don’t want to miss that... and I do feel ill...</li></ul><p><b>Conversation 2:</b></p><ul><li><b>Man:</b> What shall we do tonight? Shall we go out somewhere?</li><li><b>Woman:</b> No, I’m tired. I’ve had a really hard day.</li><li><b>Man:</b> That’s a bit boring! Come on, let’s go to a cinema or see that new play at the theatre.</li><li><b>Woman:</b> Not tonight. Why don’t we rent a video and stay in?</li><li><b>Man:</b> Well, I’d rather go out... but if you’re tired ... OK. So what shall we have? How about that new Italian film?</li><li><b>Woman:</b> No, far too serious for me. I’d fall asleep! Why can’t we get something funny, a film with Rik Moranis or someone like that.</li><li><b>Man:</b> A comedy? No thanks. I’m not wasting my money.</li><li><b>Woman:</b> Well, I’ll pay, if you’re going to be difficult about it.</li><li><b>Man:</b> I’m not being difficult; I just don’t want to see a comedy.</li><li><b>Woman:</b> Fine. What else do you suggest then?</li><li><b>Man:</b> How about a Robert de Niro?</li><li><b>Woman:</b> We’ve seen them all.</li><li><b>Man:</b> Maybe, but they’re great films. Let’s watch one again.</li><li><b>Woman:</b> Now you’re suggesting something that’s a real waste of money! And I hate seeing films twice, you know that.</li><li><b>Man:</b> OK, OK. What, then?</li><li><b>Woman:</b> Oh, forget it. We’re obviously not going to agree anyway!</li><li><b>Man:</b> No, I tell you what, you go down to the video shop and choose a film. Whatever it is, I’ll watch it.</li><li><b>Woman:</b> Really? And you won’t be difficult or make me feel guilty?</li><li><b>Man:</b> No. Go on, off you go. I’ll make something to eat while you’re out.</li><li><b>Woman:</b> Great. See you in a few minutes then.</li><li><b>Man:</b> Bye.</li></ul><p><b>Conversation 3:</b></p><ul><li><b>Girl:</b> Hi, Ben! Only one more week at college, and then the summer holidays begin. Great, isn’t it!</li><li><b>Boy:</b> I don’t know. It might get a bit boring. I don’t think I’ve got enough money to go anywhere nice for a holiday this year.</li><li><b>Girl:</b> It would be nice to have lots of money to spend, but a good holiday doesn’t have to be expensive!</li><li><b>Boy:</b> Oh yes it does! The best holiday I ever had was a few years ago when I went to Greece. I want to fly off somewhere hot, and lie on the beach and go swimming.</li><li><b>Girl:</b> Yes. Well, I can’t afford to do that, either.</li><li><b>Boy:</b> So, what are you doing this summer?</li><li><b>Girl:</b> I’m going on a walking holiday in Scotland with some friends. We went last year. We really enjoyed it. We walked all day and spent the nights in Youth Hostels. Why don’t you come with us? We’re going for two weeks. It won’t cost much, and you’ll come home feeling really relaxed and fit.</li><li><b>Boy:</b> I’m not sure. Walking all day sounds like hard work to me. And surely you’re not hoping for lots of sunshine in Scotland?</li><li><b>Girl:</b> It did rain a bit last year, but most of the time it was sunny. Anyway, it’s not good walking in the heat. You have to stop all the time to rest and have drinks.</li><li><b>Boy:</b> Well, I like the sun, and I like to stay in comfortable hotels, not Youth Hostels!</li><li><b>Girl:</b> But they are comfortable. They’re basic, and the food’s often not very good, but they’re very clean and cheap. In fact, I prefer them to hotels because the people are always so friendly.</li><li><b>Boy:</b> Maybe. Look Lisa, thanks a lot for asking me, but I think I’ll just stay home and get bored!</li></ul>",
+          "questions": [
+            {
+              "id": "L2Q9",
+              "type": "mcq",
+              "question": "Why can't Kate simply stop taking her cough medicine, according to George?",
+              "options": [
+                "Because her constant coughing would stop the whole class from concentrating.",
+                "Because the medicine is needed before she can enter the lecture hall.",
+                "Because Mr. Gray insists that ill students always take their medicine.",
+                "Because missing the medicine would make her notes incomplete."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q10",
+              "type": "mcq",
+              "question": "Why does Kate refuse to simply study from home instead of attending lectures?",
+              "options": [
+                "Because staying at home alone would make her feel more unwell.",
+                "Because she thinks Mr. Gray's lectures cannot be replaced by reading alone.",
+                "Because she dislikes falling behind and having work to catch up on.",
+                "Because she promised her classmates she would never miss a class."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q11",
+              "type": "mcq",
+              "question": "What happened to Kate last year that caused her to fall behind in her studies?",
+              "options": [
+                "She broke her leg while taking part in a sports competition.",
+                "She injured her hand in a cycling accident and missed a week of lectures.",
+                "She travelled abroad for almost a month and missed her exams.",
+                "She suffered from a bad cold that lasted for several weeks."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q12",
+              "type": "mcq",
+              "question": "What does Kate finally decide to do about her lectures?",
+              "options": [
+                "She decides to attend every lecture despite still feeling unwell.",
+                "She asks George to take notes for her while she rests.",
+                "She plans to see a doctor before deciding what to do next.",
+                "She plans to tell Mr. Gray she will miss the next two lectures."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L2Q13",
+              "type": "mcq",
+              "question": "Why does the woman prefer to stay in rather than go out?",
+              "options": [
+                "She doesn't have enough money to go out tonight.",
+                "She feels exhausted after having a difficult day at work.",
+                "She is worried about the crowds in town tonight.",
+                "She wants to finish some housework before tomorrow."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q14",
+              "type": "mcq",
+              "question": "Why doesn't the woman want to watch the Italian film?",
+              "options": [
+                "She finds the actors in it uninteresting and dull.",
+                "She has already watched it several times before.",
+                "She thinks it will be too serious and might put her to sleep.",
+                "She thinks renting it would cost too much money."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q15",
+              "type": "mcq",
+              "question": "What is the man's attitude toward watching one of their old films again?",
+              "options": [
+                "He doesn't mind watching it again as he still enjoys it.",
+                "He refuses because he considers it a waste of money.",
+                "He agrees with her that repeating films is pointless.",
+                "He suggests it only because nothing else is available."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q16",
+              "type": "mcq",
+              "question": "How do the man and woman finally settle their disagreement about the evening?",
+              "options": [
+                "They decide to go to the cinema together after all.",
+                "She agrees to watch the old film again to please him.",
+                "They both agree to skip watching a film entirely.",
+                "He agrees to watch whatever film she picks while he cooks."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L2Q17",
+              "type": "mcq",
+              "question": "Why is the boy worried about the summer holidays?",
+              "options": [
+                "He doesn't think he can afford a good trip and fears boredom.",
+                "He has too much coursework left to finish before summer.",
+                "He is worried the weather will turn too cold.",
+                "He doesn't want to go on holiday without his friends."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q18",
+              "type": "mcq",
+              "question": "What does the girl believe about a good holiday?",
+              "options": [
+                "She believes only expensive holidays can be truly relaxing.",
+                "She thinks an enjoyable holiday doesn't need to be costly.",
+                "She thinks spending more money always leads to more fun.",
+                "She prefers travelling abroad rather than staying in Scotland."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q19",
+              "type": "mcq",
+              "question": "Why does the girl think a walking holiday suits her better than lying on a hot beach?",
+              "options": [
+                "It never rains at all during the walking trip.",
+                "Cool weather makes walking easier, while heat forces frequent rests.",
+                "Walking becomes faster and easier in very hot weather.",
+                "Youth Hostels can only be found in cooler countries."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q20",
+              "type": "mcq",
+              "question": "What does the boy finally decide about the girl's invitation?",
+              "options": [
+                "He accepts and agrees to join the walking holiday.",
+                "He asks for more time before giving her an answer.",
+                "He suggests they go to Greece together instead.",
+                "He turns it down and expects to stay home feeling bored."
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> You will hear three different talks or lectures. In each talk or lecture there are five questions. For each question, choose the correct answer A, B, C or D. You will hear the talks or lectures only once.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-09/part1-3.mp3"
+          },
+          "tapescript": "<p><b>Talk/Lecture 1:</b></p><p>Dolls have always fascinated me, and that’s why, five years ago, I was delighted to be offered the job of running a doll museum.</p><p>Dolls have existed for thousands of years, and the earliest dolls we know about we found in graves in ancient Egypt. I only wish we could get one or two for our museum. But we haven’t unfortunately got anything as old as that in the museum. All the same, we have got examples from Europe from the twelfth century, but my favorite early dolls are actually from the seventeenth century. They interest me not just because they are early, or fairly early, but also because of the clothes they are wearing. They have their original clothes, and from them we know what the owners wore, since dolls in those days were always dressed like their owners. They were made of the only material readily available for things like this at the time: solid wood and they were painted in great detail. In fact, on the best examples, like the ones in the museum, the detail includes the seventeenth-century make-up.</p><p>Dolls like these were very expensive then, and only the very rich could afford them. These days, they’re popular with collectors and if you want one today, you have to pay anything up to ten thousand pounds for a doll in perfect condition from this time! By the way, what makes them so valuable is that, as far as a collector is concerned, a doll is only worth collecting if it is in perfect condition, and that means having the original clothes.</p><p>Doll collecting has become very fashionable since the museum opened, with people interested in dolls from every period, including later dolls. There’s great interest in nineteenth-century examples, when dolls were no longer made of wood, but began to have soft bodies and real hair. They were very delicate and few have survived, meaning such a doll would be worth about two thousand pounds, perhaps a bit more. Later, in the nineteenth century, you could often take off the doll’s hair. If you can, you can often see the maker’s name underneath, and of course the right one increases a doll’s value.</p><p>There was a really big change in dolls at the beginning of the twentieth century. In the museum we have one of the earliest examples, from about 1909, of a doll that’s a model of a baby. Previously all dolls, the earliest ones, were little adults.</p><p><b>Talk/Lecture 2</b></p><p>Hello. I’m Stephen Mills. I will travel with you to the Tiger Tour in India, but I’m not your guide. I work as an artist and I’m going to take some photographs of tigers so that I can use them when I paint some pictures later. An expert guide will join the group when we arrive in India, but I’m leading the group until then.</p><p>We leave London on the 6th of November, arriving in India the following day. It’s a good time of year to visit the wildlife park where the tigers live. The rainy season finishes in October. And later in the year, the park gets more crowded and the tigers become shy.</p><p>We’ll spend ten days in the wildlife park. There are twenty other types of animals and three hundred types of bird to see as well as tigers. There are eighteen of us altogether and everything is organized for your comfort by the tour company. For example, although we’re in the jungle, we won’t have to sleep in tents! The hotels where we’ll stay are all very comfortable.</p><p>To be sure of seeing tigers, we’ll stay in two different parts of the wildlife park. We’ll spend three days in the north, where we’ll travel around in an open truck, and the rest of the time in the south, where we’ll travel around on elephants. That should be fun!</p><p>On the way back to London, we have dinner and one night’s bed and breakfast in the Indian capital, Delhi. There you can either go sightseeing or go shopping, whichever you prefer. But please note that lunch is not provided on our day of departure, as the plane leaves at two in the afternoon.</p><p>Now, if there are any questions ....</p><p><b>Talk/Lecture 3:</b></p><p>Announcer: For the second in our series about locally-run businesses, we meet Simon Winridge, co-founder of the hugely-successfully Winridge Forest Railway Park. Welcome, Simon. Now, perhaps you can begin by telling us a little bit about how it all started.</p><p>Man: Well, during the 1970s, my wife, Liz and I had just acquired 80 acres of sheep-farming land, and we decided to settle down and have children. Pretty soon we had a daughter, Sarah, and a son, Duncan. The place was wonderful for the kids: they particularly loved trains and gradually built up an enormous network of miniature railway track. I began to develop larger-scale models of locomotives but we didn’t think anything more of it until I went on a trip to a theme park near Birmingham and decided we could do a much better job! So we set up a small one ourselves based on the miniature railway and we opened to the public for just a month that year, 1984- in July- our driest month- because our children said they didn’t want our guests to have a miserable, wet visit. I dealt with Park business and Liz carried on with the farm work.</p><p>It soon became clear that we were onto a winner. We began to extend the railway track and lay it among more interesting landscape by planting trees, which in turn attracted more wildlife, and by making cuttings through the rock.</p><p>Nowadays, we’re open all year round and we’re pleased to say that Winridge is one of the most popular visitor attractions in the area- with 50.000 visitors a year- a million and a half people have been through our doors since we opened.</p>",
+          "questions": [
+            {
+              "id": "L2Q21",
+              "type": "mcq",
+              "question": "How is the history of dolls mainly presented in the talk?",
+              "options": [
+                "By tracing major changes in dolls across different periods.",
+                "By focusing mainly on the most expensive dolls in the museum.",
+                "By explaining why the speaker prefers European dolls to others.",
+                "By describing how the museum obtained its oldest exhibits."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q22",
+              "type": "mcq",
+              "question": "Why does the speaker particularly value the seventeenth-century dolls?",
+              "options": [
+                "They are the oldest examples in the museum.",
+                "Their clothing provides evidence about contemporary dress.",
+                "They were affordable enough for ordinary families.",
+                "Their designs were copied from ancient Egyptian dolls."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q23",
+              "type": "mcq",
+              "question": "What makes a seventeenth-century doll especially desirable to collectors?",
+              "options": [
+                "Its age compared with other surviving dolls.",
+                "The material used to make its body.",
+                "Its survival with its original clothing intact.",
+                "The amount of detail in its painted face."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q24",
+              "type": "mcq",
+              "question": "What may be discovered by removing the hair of some nineteenth-century dolls?",
+              "options": [
+                "The maker's name, which may increase their value.",
+                "The name of the person who originally owned them.",
+                "Evidence of the material used for their bodies.",
+                "The date when the doll was first sold."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q25",
+              "type": "mcq",
+              "question": "What does the museum's 1909 doll indicate about earlier dolls?",
+              "options": [
+                "They were mainly produced as toys for babies.",
+                "They had already begun to resemble real infants.",
+                "They changed very little after the seventeenth century.",
+                "They were generally designed as miniature adults."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q26",
+              "type": "mcq",
+              "question": "What is Stephen's main contribution to the tour?",
+              "options": [
+                "He provides artistic material for paintings he plans to create.",
+                "He gives expert advice about the behaviour of tigers.",
+                "He organizes the group's accommodation in India.",
+                "He provides professional guidance throughout the safari."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q27",
+              "type": "mcq",
+              "question": "Why is the timing of the trip particularly suitable for seeing tigers?",
+              "options": [
+                "The animals become more active during the colder months.",
+                "The park is quieter after the rainy season but before crowds increase.",
+                "The rainy season provides ideal conditions for wildlife photography.",
+                "Most other visitors leave the park at the end of October."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q28",
+              "type": "mcq",
+              "question": "What does Stephen emphasize about the accommodation?",
+              "options": [
+                "It offers relatively comfortable conditions despite the jungle setting.",
+                "It allows visitors to experience traditional jungle camping.",
+                "It is located outside the wildlife park for greater convenience.",
+                "It changes location whenever the group moves between areas."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q29",
+              "type": "mcq",
+              "question": "Why will the group stay in two different parts of the park?",
+              "options": [
+                "To experience different types of accommodation.",
+                "To avoid travelling during the busiest period.",
+                "To improve their chances of finding tigers.",
+                "To see more animals outside the main wildlife area."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q30",
+              "type": "mcq",
+              "question": "Why should travellers make their own lunch arrangements on the final day?",
+              "options": [
+                "The group's flight leaves in the early afternoon.",
+                "The hotel will have closed before lunchtime.",
+                "Breakfast will be served later than usual that morning.",
+                "The tour company only provides food in Delhi at night."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q31",
+              "type": "mcq",
+              "question": "What role did the children play in the development of the business?",
+              "options": [
+                "Their interest in wildlife encouraged the family to leave farming.",
+                "Their dislike of outdoor activities led to more indoor facilities.",
+                "Their interest in theme parks persuaded the family to move to Birmingham.",
+                "Their interest in trains provided the idea for its main attraction."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q32",
+              "type": "mcq",
+              "question": "What finally convinced Simon that the railway could become a public attraction?",
+              "options": [
+                "The railway had already become popular with local visitors.",
+                "The family needed an alternative source of income.",
+                "His children suggested turning the farm into a theme park.",
+                "A visit to another theme park made him believe they could do better."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q33",
+              "type": "mcq",
+              "question": "Why was July chosen for the park's first opening?",
+              "options": [
+                "It normally offered the best weather for visitors.",
+                "It was the quietest period for the family farm.",
+                "It attracted the largest number of schoolchildren.",
+                "It was when other theme parks were usually closed."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q34",
+              "type": "mcq",
+              "question": "What does the park's history show about its development?",
+              "options": [
+                "It remained mainly a family activity despite becoming more popular.",
+                "It moved away from railways as other attractions became more important.",
+                "It gradually grew from a short seasonal project into a permanent attraction.",
+                "It reduced its opening period after attracting too many visitors."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q35",
+              "type": "mcq",
+              "question": "Which statement best summarizes the park's visitor figures?",
+              "options": [
+                "It has received about 1.5 million visitors annually since opening.",
+                "It receives about 50,000 visitors annually and 1.5 million overall.",
+                "It currently receives 1.5 million visitors, up from 50,000 originally.",
+                "It received 50,000 visitors in total during its first few years."
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "More Than Green Space: What City Parks Actually Do for a Neighborhood",
+            "text": "<p>When people think about a city park, they usually picture grass, trees, and maybe a playground where children can run around. That picture is not wrong, but it leaves out most of what a well-used park actually does for the people who live near it. A good park is not just empty green space between buildings — it is a place where neighbors who would otherwise never speak to each other end up sharing a bench, watching the same football game, or waiting for the same food truck.</p><p>One of the clearest benefits of a park is simply that it gives people a free place to be active. Not everyone can afford a gym membership or a home with a garden, so a park with open grass, walking paths, and outdoor equipment often becomes the only <b>realistic</b> place for regular exercise. Doctors and health researchers have pointed out for years that people who live within a short walk of a park tend to exercise more often than people who do not, even when nothing else about their daily routine is different. A ten-minute walk to a park is usually enough to make a real difference in how often someone chooses to move their body.</p><p>Parks also matter for mental health, in ways that are easy to underestimate. Spending even twenty minutes among trees and grass has been shown to lower stress levels for many people, and a short walk through a quiet park can noticeably improve someone's mood after a difficult day at work. This effect appears to be strongest for people who live in crowded, noisy parts of a city, where a park offers one of the only quiet outdoor spaces available to <b>them</b>.</p><p>Beyond exercise and mental health, parks bring neighbors together in ways that few other public spaces manage to do. Unlike a shopping mall or a cinema, a park does not require anyone to spend money to belong there. Families having a picnic, teenagers playing basketball, and older residents playing chess at a stone table can all use the same park at the same time without getting in each other's way. Over months and years, these small, repeated interactions help neighbors recognize each other and feel more comfortable in their own neighborhood.</p><p>Of course, not every park delivers these benefits equally. A park that is poorly <b>maintained</b>, badly lit, or seen as unsafe at night will keep people away no matter how much green space it contains, and some neighborhoods still lack easy access to any decent park at all. Cities that want their residents to be healthier and more connected to each other need to treat park maintenance and safety as seriously as they treat the parks themselves, since a park that people are afraid to use cannot deliver any of these benefits in practice.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho bài đọc này, bạn nên áp dụng các chiến thuật chi tiết theo từng dạng câu hỏi dưới đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết về con số / dữ kiện (R1Q1, R1Q2):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm số liệu chính xác trong văn bản.<ul><li>Với <b>R1Q1</b>, quét cụm từ chỉ thời gian đi bộ đến công viên trong đoạn 2. Đoạn văn nhắc tới mốc thời gian đi bộ đủ để tạo ra sự khác biệt rõ rệt trong thói quen vận động thể chất của một người (<i>\"A ten-minute walk to a park...\"</i>).</li><li>Với <b>R1Q2</b>, định vị thông tin thời gian thư giãn ở đoạn 3. Tìm mốc thời gian dành ra giữa cây xanh và thảm cỏ giúp giảm đáng kể mức độ căng thẳng (<i>\"Spending even twenty minutes among trees and grass...\"</i>).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q8):</b> Áp dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, xác định vị trí từ <strong>\"realistic\"</strong> ở đoạn 2. Ngữ cảnh đề cập không phải ai cũng có điều kiện tài chính để đăng ký phòng tập gym hay sở hữu nhà có sân vườn riêng, nên công viên trở thành lựa chọn khả thi, thực tế nhất cho việc tập thể dục thường xuyên. Hãy chọn từ mang ý nghĩa thực tiễn, khả thi.</li><li>Với <b>R1Q8</b>, từ <strong>\"maintained\"</strong> ở đoạn 5 nằm trong ngữ cảnh nói về chất lượng hạ tầng công viên. Một công viên bảo trì kém, thiếu ánh sáng hoặc không an toàn sẽ khiến người dân e ngại. Vì vậy, bảo trì công viên tương đương với việc duy trì và giữ gìn ở trạng thái tốt.</li></ul></li><li><b>Dạng câu hỏi Ý chính toàn bài (R1Q4):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc tổng quan câu mở đầu và câu kết của các đoạn: đoạn 1 đặt vấn đề công viên không chỉ là khoảng xanh trống; đoạn 2 nói về sức khỏe thể chất; đoạn 3 nói về sức khỏe tinh thần; đoạn 4 nhấn mạnh tính kết nối cộng đồng; đoạn 5 đề cập đến điều kiện quản lý/an toàn. Lựa chọn phương án tổng hợp đầy đủ các giá trị về thể chất, tinh thần và xã hội mà công viên mang lại.</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q5):</b> Đối soát kỹ các đối tượng được đề cập ở đoạn 4 khi nói về việc nhiều nhóm người cùng sử dụng công viên mà không ảnh hưởng lẫn nhau. Tìm các nhóm đối tượng xuất hiện trong bài (gia đình dã ngoại, thanh thiếu niên chơi bóng rổ, người lớn tuổi chơi cờ) và loại trừ, phương án không được nhắc tới liên quan đến hoạt động công sở/họp hành kinh doanh.</li><li><b>Dạng câu hỏi Quy chiếu (R1Q6):</b> Tập trung vào đại từ <strong>\"them\"</strong> ở cuối đoạn 3. Đọc lại câu trước đó để xác định danh từ số nhiều làm chủ ngữ hoặc tân ngữ hợp logic: đoạn văn đang bàn về lợi ích giải tỏa stress của công viên đối với nhóm dân cư sinh sống ở những khu vực đô thị chật chội, đông đúc và ồn ào.</li><li><b>Dạng câu hỏi Hệ quả / Chi tiết ở đoạn cuối (R1Q7):</b> Tìm cụm từ <i>\"poorly maintained, badly lit, or seen as unsafe\"</i> ở đầu đoạn 5. Tác giả chỉ ra trực tiếp rằng dù chứa nhiều khoảng xanh đến đâu, một công viên không đảm bảo an toàn và bảo dưỡng tốt sẽ khiến người dân tránh xa và không thể phát huy tác dụng.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Kết hợp thông tin ở đoạn 2, 3, 4 và đoạn 5 về vai trò của công viên đối với sức khỏe và đời sống cộng đồng. Nếu một khu dân cư thiếu tiếp cận với một công viên tử tế, suy luận logic là cư dân ở đó sẽ chịu thiệt thòi hoặc bỏ lỡ các lợi ích về sức khỏe, tinh thần và sự gắn kết xã hội đã mô tả.</li><li><b>Dạng câu hỏi Thái độ tác giả (R1Q10):</b> Phân tích giọng văn xuyên suốt bài đọc. Tác giả đánh giá cao vai trò thiết thực của công viên đối với đời sống đô thị, nhưng đồng thời cũng đưa ra góc nhìn thực tế và lưu ý rằng các lợi ích này chỉ đạt được nếu công viên được quản lý, bảo dưỡng và giữ gìn an toàn. Thái độ này thể hiện sự trân trọng chân thành đi kèm với tinh thần nhắc nhở khách quan.</li></ul><p><b>Lời khuyên làm bài:</b> Bạn nên ưu tiên xử lý nhanh nhóm câu hỏi định vị thông tin trực tiếp và từ vựng (<b>R1Q1, R1Q2, R1Q3, R1Q6, R1Q8</b>) bằng kỹ năng quét từ khóa (Scanning). Tiếp theo, hoàn thành các câu hỏi loại trừ và hệ quả (<b>R1Q5, R1Q7</b>). Cuối cùng, dựa trên bức tranh tổng thể đã nắm rõ, chọn đáp án cho nhóm câu hỏi yêu cầu tư duy tổng hợp và suy luận sâu hơn (<b>R1Q4, R1Q9, R1Q10</b>).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, how long a walk to a park is usually enough to make a real difference in how often someone exercises?</span>",
+              "options": [
+                "a thirty-minute walk",
+                "a ten-minute walk",
+                "a two-hour walk",
+                "a one-minute walk"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, roughly how much time spent among trees and grass has been shown to lower stress levels for many people?</span>",
+              "options": [
+                "two hours",
+                "five minutes",
+                "a full day",
+                "twenty minutes"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"realistic\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "imaginary",
+                "practical",
+                "temporary",
+                "expensive"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Only wealthy neighborhoods can afford to build and maintain good parks.",
+                "Good parks provide physical, mental, and social benefits to local residents.",
+                "Parks are mainly useful as decoration between buildings in a city.",
+                "Shopping malls and cinemas bring neighbors together better than parks do."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as an example of people using a park at the same time?</span>",
+              "options": [
+                "teenagers playing basketball",
+                "older residents playing chess",
+                "office workers holding a business meeting",
+                "families having a picnic"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "trees and grass",
+                "doctors and health researchers",
+                "quiet outdoor spaces",
+                "people who live in crowded"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happens to a park that is poorly maintained, badly lit, or seen as unsafe at night?</span>",
+              "options": [
+                "It automatically becomes more popular because it feels more private.",
+                "It is quickly repaired by the city before residents notice any problem.",
+                "It attracts more visitors looking for a quiet place to relax.",
+                "It keeps people away no matter how much green space it contains."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"maintained\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "kept in good condition",
+                "rarely visited",
+                "privately owned",
+                "built recently"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about a neighborhood that lacks easy access to any decent park?</span>",
+              "options": [
+                "Its residents may lose out on key health and community benefits.",
+                "It will have no effect at all on how connected residents feel to their neighbors.",
+                "Its residents will automatically build their own private parks instead.",
+                "Its residents will exercise exactly as much as residents who live near a good park."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the value of city parks?</span>",
+              "options": [
+                "Dismissive, viewing parks as a minor and largely unnecessary part of city life.",
+                "Genuinely appreciative, while cautioning that a park's benefits depend on it being safe and well kept.",
+                "Uncritically enthusiastic, suggesting every park delivers the same benefits regardless of condition.",
+                "Neutral to the point of expressing no real opinion about parks at all."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Engineering Wonder: The Hidden Systems Behind a Disneyland Day",
+            "text": "<p>Visitors who spend a day at Disneyland rarely think about the invisible systems keeping the experience running smoothly, yet a single day at the park depends on a level of logistical planning that would not look out of place in an airport control tower. Behind every parade, every ride restart, and every seemingly spontaneous character appearance sits a tightly coordinated operation designed specifically so that guests never notice it is there.</p><p>Crowd flow management is arguably the least visible but most consequential of these systems. Park designers position attractions, food stands, and pathways so that visitor movement is subtly guided without anyone feeling directed, using techniques such as gently curving walkways that obscure how far a queue actually stretches and <b>staggered</b> ride opening times that prevent every attraction from filling up at once. A queue that curves out of sight can feel shorter than a straight one of identical length, which is precisely why so few queues at the park run in a straight line for any real distance.</p><p>Beneath the visible park lies a network of utility tunnels, sometimes called the \"utilidors,\" through which staff move costumes, supplies, and even themselves between different themed areas without crossing through guest-facing spaces. <b>This tunnel system</b>, most extensively developed at the Florida property, allows a costumed character to disappear near one attraction and reappear minutes later on the opposite side of the park, reinforcing the illusion that each themed land exists as its own self-contained world untouched by the mechanics of the other.</p><p>Ride maintenance follows a philosophy that differs sharply from ordinary industrial upkeep: rather than waiting for a breakdown, engineers rely on predictive schedules that replace parts well before they show any sign of failure, since a mid-day shutdown does more damage to visitor experience than the cost of an early replacement ever would. Some attractions are taken fully offline overnight for inspection routines that a typical guest would never notice, precisely because the goal is for a ride to appear as though it has always simply worked, with no visible history of adjustment or repair.</p><p>Weather planning receives comparably serious attention, though it rarely gets acknowledged as engineering at all. Drainage systems beneath walkways are designed to clear sudden downpours within minutes rather than hours, and covered waiting areas are positioned along routes likely to see the heaviest rain-driven foot traffic, allowing the park to keep functioning through weather that might otherwise close an ordinary outdoor venue for the rest of the day.</p><p>Staff training compounds all of these physical systems with a behavioral one. Employees, referred to internally as \"cast members,\" are trained not merely in customer service but in a form of continuous, subtle improvisation — maintaining character consistency, redirecting guests without appearing to give directions, and <b>defusing</b> minor complaints before they escalate into visible disruptions that other guests might notice and imitate.</p><p>Taken together, these systems reveal a park whose most impressive engineering achievement may not be any single ride but the surrounding infrastructure engineered specifically to remain unseen, allowing the fantasy on the surface to function as though no infrastructure exists at all.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho Part 2 của bài đọc này, bạn nên áp dụng các chiến thuật chi tiết theo từng dạng câu hỏi dưới đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết & Nguyên nhân (R2Q1, R2Q5, R2Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để định vị thông tin trực tiếp trong bài đọc.<ul><li>Với <b>R2Q1</b>, quét từ khóa <i>\"straight line\"</i> hoặc <i>\"queues\"</i> ở đoạn 2 để tìm lý do tại sao các hàng chờ hiếm khi chạy theo đường thẳng. Đoạn văn nêu rõ việc uốn cong hàng chờ giúp che khuất độ dài thực tế, khiến thời gian chờ đợi có cảm giác ngắn hơn và dễ chịu hơn đối với du khách (<i>\"A queue that curves out of sight can feel shorter...\"</i>).</li><li>Với <b>R2Q5</b>, định vị đoạn 4 về <i>\"Ride maintenance\"</i>. Tìm triết lý bảo trì khác biệt của công viên: kỹ sư chủ động thay thế linh kiện theo lịch trình dự đoán từ trước chứ không chờ đến khi máy móc gặp sự cố hay hỏng hóc mới sửa chữa.</li><li>Với <b>R2Q8</b>, quét cụm từ <i>\"drainage systems\"</i> hoặc <i>\"downpours\"</i> ở đoạn 5 để tìm cách vận hành của hệ thống thoát nước. Bài đọc khẳng định hệ thống được thiết kế để xử lý các cơn mưa rào đột ngột trong vòng vài phút thay vì vài giờ.</li></ul></li><li><b>Dạng câu hỏi Ý chính & Mục đích tác giả (R2Q2, R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt lấy ý tổng quát).<ul><li>Với <b>R2Q2</b>, lướt qua câu chủ đề của các đoạn: đoạn 1 giới thiệu các hệ thống vận hành ngầm; các đoạn tiếp theo giải thích về điều phối đám đông, đường hầm ngầm, bảo trì dự đoán, xử lý thời tiết và đào tạo nhân viên; đoạn cuối kết luận đỉnh cao hạ tầng là giữ cho mọi thứ diễn ra trơn tru mà du khách không nhận ra. Do đó, ý chính bài đọc xoay quanh việc Disneyland vận hành hoàn hảo nhờ vào các hệ thống vận hành ngầm và không thể nhìn thấy bằng mắt thường.</li><li>Với <b>R2Q10</b>, phân tích mục đích tổng thể của tác giả qua toàn bộ văn bản. Tác giả viết bài nhằm hé lộ và giải thích về quy mô kỹ thuật cũng như công tác hậu cần hậu trường giúp một ngày tham quan Disneyland diễn ra mượt mà.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, xác định vị trí từ <strong>\"staggered\"</strong> ở đoạn 2 đi kèm với <i>\"ride opening times\"</i>. Ngữ cảnh mô tả chiến thuật mở cửa các trò chơi vào các khung giờ lệch nhau để tránh việc tất cả du khách đổ xô vào một điểm cùng lúc. Vì vậy, từ này mang nghĩa là được sắp xếp rải rác hoặc xen kẽ theo thời gian.</li><li>Với <b>R2Q7</b>, từ <strong>\"defusing\"</strong> ở đoạn 6 mô tả kỹ năng xử lý của nhân viên (cast members) đối với các phàn nàn nhỏ của khách hàng (<i>\"minor complaints\"</i>) trước khi chúng bùng phát thành tranh cãi lớn. Từ này mang sắc thái xoa dịu, giải tỏa hoặc làm dịu đi sự căng thẳng.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q4):</b> Đối soát kỹ các hệ thống vận hành ngầm được tác giả liệt kê xuyên suốt bài viết. Bài học nhắc đến đường hầm ngầm utilidors (đoạn 3), bảo trì dự đoán (đoạn 4) và hệ thống thoát nước mưa (đoạn 5). Phương án đề cập đến thuật toán điều chỉnh giá vé theo giờ hoàn toàn không xuất hiện trong nội dung bài đọc.</li><li><b>Dạng câu hỏi Quy chiếu (R2Q6):</b> Tập trung vào cụm từ chỉ định <strong>\"This tunnel system\"</strong> ở đầu câu hai của đoạn 3. Đọc lại câu liền trước đó để tìm danh từ số nhiều/danh từ chỉ hệ thống được nhắc đến: câu trước đề cập trực tiếp đến mạng lưới đường hầm tiện ích nằm dưới lòng đất, còn được gọi là \"utilidors\".</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp logic từ tất cả các hệ thống được liệt kê (điều phối đám đông, hệ thống đường hầm, bảo trì thiết bị và đào tạo nhân viên). Tất cả các bộ phận này đều hướng tới một mục tiêu chung bao trùm được khẳng định ở đoạn đầu và đoạn cuối: giữ cho toàn bộ bộ máy vận hành kỹ thuật luôn \"vô hình\" trước mắt du khách để bảo vệ trải nghiệm ảo diệu bề nổi.</li></ul><p><b>Lời khuyên làm bài:</b> Để tối ưu thời gian làm bài ở Part 2, hãy ưu tiên xử lý các câu hỏi quy chiếu và từ vựng (<b>R2Q3, R2Q6, R2Q7</b>) bằng cách tra cứu nhanh ngữ cảnh. Kế tiếp, hoàn thành nhóm câu hỏi chi tiết và loại trừ (<b>R2Q1, R2Q4, R2Q5, R2Q8</b>) thông qua kỹ thuật quét từ khóa chính xác. Sau khi đã nắm vững mạch logic của các đoạn văn, bạn sẽ dễ dàng chinh phục nhóm câu hỏi tổng hợp tư duy gồm <b>R2Q2, R2Q9, R2Q10</b>.</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do so few queues at the park run in a straight line for any real distance?</span>",
+              "options": [
+                "Straight queues are more expensive to build than curved ones.",
+                "A curved queue feels shorter, making wait times seem more manageable.",
+                "Curved queues allow more attractions to be built in the same amount of space.",
+                "Straight queues are required by local safety regulations to include seating."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Cast members are trained primarily to perform in parades rather than to manage guest experience.",
+                "Disneyland's weather planning has made it immune to any operational disruption.",
+                "Disneyland's rides are the park's single most impressive engineering feat.",
+                "Disneyland relies on seamless, invisible systems to run smoothly."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"staggered\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "spaced out over time",
+                "cancelled entirely",
+                "randomly selected",
+                "extended indefinitely"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as part of the park's hidden operational systems?</span>",
+              "options": [
+                "drainage systems designed to clear sudden downpours quickly",
+                "predictive ride maintenance schedules",
+                "a centralized ticket-pricing algorithm adjusted hourly",
+                "a network of underground utility tunnels"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is the underlying philosophy behind the park's approach to ride maintenance?</span>",
+              "options": [
+                "Rides are only inspected once a year regardless of how often they are used.",
+                "Maintenance is performed only after a visible malfunction has already occurred.",
+                "Parts are replaced on predictive schedules before any failure occurs.",
+                "Guests are informed in advance whenever a ride undergoes maintenance."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"This tunnel system\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "the network of utility tunnels known as the \"utilidors\"",
+                "the predictive ride maintenance schedule",
+                "the drainage system beneath walkways",
+                "the covered waiting areas near ride entrances"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"defusing\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "deliberately ignoring",
+                "calming down",
+                "publicly recording",
+                "escalating further"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, how are drainage systems beneath walkways designed to respond to sudden downpours?</span>",
+              "options": [
+                "They are designed to clear sudden downpours within minutes rather than hours.",
+                "They are designed to slowly drain the park over the course of several hours.",
+                "They redirect rainwater exclusively toward the underground utility tunnels.",
+                "They are only activated when park attendance drops below a certain level."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the overall goal shared by crowd flow design, the tunnel system, ride maintenance, and staff training?</span>",
+              "options": [
+                "These systems were introduced mainly in response to guest complaints about ride wait times.",
+                "They all aim to keep the park's operations hidden from visitors.",
+                "Each system exists primarily to reduce the park's overall staffing costs.",
+                "Each system is designed independently with no shared purpose across departments."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in this passage?</span>",
+              "options": [
+                "To explain the hidden engineering behind a smooth Disneyland visit.",
+                "To criticize Disneyland for hiding its maintenance costs from the public.",
+                "To argue that Disneyland's weather planning is its most historically significant achievement.",
+                "To compare Disneyland's tunnel system unfavorably with that of other theme parks."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Limits of Self-Improvement: What the Research Actually Supports",
+            "text": "<p>Bookshops now devote entire sections to self-improvement, and productivity apps promise measurable transformation within weeks, yet psychologists who study behavior change increasingly warn that the industry's confident tone rarely matches the tentative, conditional findings underlying it. A closer look at the research suggests that most durable personal change owes less to willpower or motivation than to a handful of structural conditions that popular advice frequently overlooks entirely.</p><p>Carol Dweck's work on mindset is perhaps the most widely cited concept in this space, and it has been simplified, in translation from laboratory to bestseller, almost beyond recognition. The original studies distinguished between believing ability is fixed versus believing it can be developed through effort, and found modest but real effects on how students responded to academic setbacks specifically. What later popularizers added — the implication that any failure can be transformed into success through sheer belief — was never part of the original claim, and subsequent replication attempts have found the effect to be considerably smaller, and far more dependent on context, than early accounts suggested.</p><p>A similar gap between folk wisdom and evidence appears around habit formation. The frequently repeated claim that a new habit takes twenty-one days to form traces back to a 1960s plastic surgeon's informal observations about patients adjusting to their new appearance, not to any controlled study of habit acquisition; more rigorous recent research places the true figure much higher on average, while also showing enormous variation depending on the habit's complexity and how consistently it is practiced. Because that <b>entrenched</b> twenty-one-day figure sounds precise and actionable, it has persisted in popular advice for decades despite never having been empirically established in the first place.</p><p>Goal-setting research offers a more consistently supported picture, though even here the popular version oversimplifies. Merely stating an intention — \"I will exercise more\" — predicts behavior change poorly. What predicts it considerably better, across dozens of studies, is what researchers call an implementation intention: a specific if-then plan linking a concrete situational cue to a concrete action, such as committing to a particular time, place, and trigger for the behavior in advance. <strong>The gap between these two approaches</strong> is not a matter of degree but of a genuinely different psychological mechanism, since implementation intentions appear to work by automating the decision itself rather than relying on motivation at the moment of action.</p><p>Self-discipline, meanwhile, is often framed in popular writing as something to be maximized without limit, yet a growing body of research complicates this picture considerably. Studies comparing self-critical and self-compassionate approaches to failure have found that excessive self-criticism after a setback tends to reduce, rather than increase, the likelihood of trying again, apparently because it heightens the emotional cost of failure without offering any corresponding motivational benefit. Self-compassion, by contrast — treating one's own failures with the same patience one might extend to a friend — has been linked in several studies to greater persistence, though researchers caution that this finding does not extend to a license for indefinite self-indulgence.</p><p>What much of this research converges on, perhaps counterintuitively, is that individual willpower explains far less of sustained behavior change than structural and environmental factors do. Removing <b>friction</b> from a desired behavior — placing running shoes by the door, for instance — and adding friction to an undesired one tends to outperform purely motivational strategies in study after study, which may suggest that the self-improvement industry's heavy emphasis on mindset and discipline reflects what sells more easily than what the evidence actually supports.</p><p>None of this means personal effort is irrelevant, only that its role is narrower and more conditional than popular narratives suggest. The consistent thread across mindset, habit, goal-setting, and self-compassion research is not that trying harder fails, but that trying in a psychologically better-designed way succeeds far more reliably than trying with more intensity alone.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho Part 3 của bài đọc này, bạn nên áp dụng các chiến thuật chi tiết theo từng dạng câu hỏi dưới đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết & Nguồn gốc dữ kiện (R3Q1, R3Q4, R3Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để tìm kiếm trực tiếp thông tin trong bài đọc.<ul><li>Với <b>R3Q1</b>, định vị cụm từ <i>\"Carol Dweck's work\"</i> ở đoạn 2. Nghiên cứu gốc của bà chỉ ghi nhận hiệu ứng khiêm tốn và phụ thuộc nhiều vào ngữ cảnh (<i>\"modest but real effects... far more dependent on context\"</i>) đối với cách học sinh phản ứng với thất bại học tập, chứ không phải một công thức vạn năng.</li><li>Với <b>R3Q4</b>, quét mốc thời gian <i>\"twenty-one days\"</i> ở đoạn 3. Thông tin này bắt nguồn từ quan sát phi chính thức của một bác sĩ phẫu thuật thẩm mỹ thập niên 1960 về thời gian bệnh nhân thích nghi với diện mạo mới, chứ không đến từ bất kỳ nghiên cứu kiểm soát nào.</li><li>Với <b>R3Q9</b>, tìm cụm từ <i>\"excessive self-criticism\"</i> ở đoạn 5. Bài viết chỉ ra việc tự phê bình quá mức sau thất bại làm tăng chi phí cảm xúc mà không đem lại động lực, dẫn đến giảm khả năng thử lại của một người.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q8):</b> Áp dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <strong>\"entrenched\"</strong> ở đoạn 3 bổ nghĩa cho con số 21 ngày đã tồn tại dai dẳng trong lời khuyên phổ thông suốt nhiều thập kỷ. Do đó, từ này mang nghĩa là đã được ăn sâu, củng cố vững chắc (firmly established).</li><li>Với <b>R3Q8</b>, từ <strong>\"friction\"</strong> ở đoạn 6 xuất hiện trong ngữ cảnh giảm bớt thao tác cản trở (như để sẵn giày chạy ngoài cửa) để dễ thực hiện thói quen tốt. Vì vậy, \"friction\" ở đây đóng vai trò là rào cản hoặc sự cản trở (resistance or obstacles).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R3Q5):</b> Tập trung vào cụm từ chỉ định <strong>\"The gap between these two approaches\"</strong> ở đoạn 4. Đọc ngược lại câu trước để tìm hai phương pháp được so sánh: câu trước phân biệt giữa việc chỉ đơn thuần nêu ra ý định (<i>\"merely stating an intention\"</i>) và việc lập kế hoạch thực thi cụ thể (<i>\"implementation intention\"</i>).</li><li><b>Dạng câu hỏi Ý chính & Thái độ tác giả (R3Q6, R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt tổng thể).<ul><li>Với <b>R3Q6</b>, tổng hợp ý chính xuyên suốt các đoạn: ngành công nghiệp tự phát triển bản thân thường giản lược hóa các nghiên cứu; sự thay đổi bền vững phụ thuộc vào thiết kế cấu trúc/môi trường tâm lý hơn là ý chí thuần túy.</li><li>Với <b>R3Q10</b>, phân tích sắc thái ngôn từ của tác giả: nghi ngờ, hoài nghi trước những lời khẳng định tự tin của ngành tự lực (<i>\"skeptical of its confident tone/hype\"</i>), nhưng đồng thời vẫn công nhận giá trị của các phát hiện nghiên cứu nếu được áp dụng đúng cách.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q2):</b> Đối soát các yếu tố được khoa học hỗ trợ ở đoạn 4, 5, 6 (kế hoạch thực thi, lòng trắc ẩn với bản thân, giảm rào cản môi trường). Phương án khẳng định \"tối đa hóa việc tự phê bình sau thất bại\" bị tác giả bác bỏ trực tiếp ở đoạn 5.</li><li><b>Dạng câu hỏi Suy luận (R3Q7):</b> Tổng hợp logic từ các ví dụ ở đoạn 2 (nghiên cứu mindset của Dweck) và đoạn 3 (quy tắc 21 ngày). Từ đó suy luận được rằng sách báo phổ thông có xu hướng thổi phồng, phóng đại các kết quả nghiên cứu khiêm tốn thành những khẳng định mang tính giật gân, tuyệt đối hóa.</li></ul><p><b>Lời khuyên làm bài:</b> Ưu tiên hoàn thành trước các câu hỏi quy chiếu và từ vựng (<b>R3Q3, R3Q5, R3Q8</b>). Tiếp theo, giải quyết nhanh nhóm câu hỏi chi tiết định vị rõ ràng (<b>R3Q1, R3Q2, R3Q4, R3Q9</b>). Cuối cùng, tổng hợp mạch nội dung toàn bài để chọn đáp án cho các câu đòi hỏi suy luận và tư duy tổng thể (<b>R3Q6, R3Q7, R3Q10</b>).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Carol Dweck's original studies actually find about mindset?</span>",
+              "options": [
+                "Modest, context-specific effects on how students handled academic setbacks.",
+                "That believing ability is fixed produces better academic outcomes than believing it can be developed.",
+                "That mindset has no measurable effect on how people respond to setbacks of any kind.",
+                "That any failure could be transformed into success through sheer belief in one's abilities."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> presented as a factor genuinely supported by behavior-change research?</span>",
+              "options": [
+                "self-compassion following a setback, within reasonable limits",
+                "maximizing self-criticism after failure to sharpen future motivation",
+                "implementation intentions that link a specific cue to a specific action",
+                "removing environmental friction from a desired behavior"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"entrenched\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "firmly established",
+                "widely disputed",
+                "loosely defined",
+                "recently discovered"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, where does the popular claim that habits take twenty-one days to form actually originate?</span>",
+              "options": [
+                "A large-scale controlled study of habit acquisition conducted in the 1960s.",
+                "Informal observations by a plastic surgeon about patients adjusting to a new appearance.",
+                "A survey of self-improvement authors about their own personal experience.",
+                "Recent research measuring the average time needed to form a new habit."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"The gap between these two approaches\"</strong> in paragraph 4 refers to the difference between _______.</span>",
+              "options": [
+                "removing friction and adding friction to a behavior",
+                "merely stating an intention and forming a specific implementation intention",
+                "self-criticism and self-compassion after a setback",
+                "fixed mindset and growth mindset"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Self-compassion is scientifically proven to be more effective than any other behavior-change strategy in all situations.",
+                "Carol Dweck's mindset research has been fully discredited by later replication studies.",
+                "Personal effort is irrelevant to behavior change, since only environmental design matters.",
+                "Popular advice oversimplifies research; lasting change relies on structural design over willpower."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about how popular self-improvement writing tends to treat academic research?</span>",
+              "options": [
+                "It exaggerates modest research findings into overly dramatic claims.",
+                "It tends to accurately reproduce the exact statistical findings of the original studies.",
+                "It tends to ignore behavioral research entirely in favor of purely anecdotal advice.",
+                "It tends to focus exclusively on habit-formation research while ignoring mindset research."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"friction\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "resistance or obstacles",
+                "public criticism",
+                "emotional attachment",
+                "financial cost"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what tends to happen after excessive self-criticism following a setback?</span>",
+              "options": [
+                "It has no measurable effect on whether someone tries again.",
+                "It works only for people who also practice self-compassion at the same time.",
+                "It tends to reduce, rather than increase, the likelihood of trying again.",
+                "It reliably increases the likelihood of trying again by heightening motivation."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the self-improvement industry, as expressed across the passage?</span>",
+              "options": [
+                "Neutral, offering no evaluation of the gap between research and popular claims.",
+                "Uncritically supportive of popular self-improvement advice as currently presented.",
+                "Entirely dismissive, viewing all self-improvement research as unfounded.",
+                "Skeptical of its hype, yet open to valid findings."
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Invisible in Plain Sight: Rethinking How Schools Identify Student Homelessness",
+            "text": "<p>Not only does student homelessness resist easy counting, but the very term may itself mislead policymakers into imagining a narrower problem than actually exists, since the population it describes rarely matches the image of a family sleeping outdoors that the word most readily evokes. The overwhelming majority of students affected are, at any given time, staying temporarily with relatives or family friends — an arrangement researchers term <b>\"doubling up\"</b> — a status that satisfies most legal definitions of homelessness while looking, to teachers and classmates alike, entirely unremarkable from the outside.</p><p>This near-total invisibility complicates every stage of the policy response, beginning with identification itself. Schools are generally required to ask enrollment questions designed to surface housing instability, yet families experiencing it frequently decline to disclose their situation, whether from fear of child-welfare intervention, a reluctance to be defined by the arrangement, or simply because the family does not consider their own circumstance to fit what the word \"homeless\" is assumed to mean. Because identification depends so heavily on voluntary disclosure, official counts are widely regarded among researchers as substantial undercounts, though the degree of undercounting is difficult to establish with precision and appears to vary considerably by district and by how enrollment questions are worded.</p><p>Academic consequences, once a student is identified, tend to compound rather than remain isolated to a single domain. Frequent moves between temporary housing arrangements often force corresponding school changes, and each transfer tends to disrupt not only continuity of instruction but also the informal social relationships — a trusted teacher, a familiar peer group — that research increasingly treats as protective factors in their own right rather than as incidental comforts. <strong>[1]</strong> Attendance records for these students show elevated rates of both absence and tardiness, though researchers caution against attributing this straightforwardly to motivation, since transportation logistics from an unstable or distant temporary residence plausibly account for a meaningful share of the pattern. <strong>[2]</strong></p><p>Legal protections exist specifically to counter some of these disruptions, most notably provisions requiring that a student be allowed to remain enrolled at their original school even after a housing move, with transportation arranged accordingly, rather than being forced to transfer immediately to a new zoned school. <strong>[3]</strong> In practice, however, awareness of <b>this right</b> varies considerably among both families and school staff, and some districts report that transportation logistics alone can undermine the protection even where the legal right is technically honored on paper.</p><p>Beyond attendance and continuity, homelessness appears to interact with academic performance in ways that are difficult to <b>disentangle</b> from co-occurring stressors. Standardized test scores for identified students trail those of stably housed peers by a margin that researchers describe as consistent but modest in size, which may suggest that housing instability functions as one compounding stressor among several rather than as a single overwhelming determinant of achievement on its own. <strong>[4]</strong></p><p>Some districts have experimented with designating a specific staff liaison responsible for connecting affected families with transportation, school supplies, and referrals to outside housing services, a role required in some form by federal guidance though implemented with considerable variation in staffing and funding across districts. Early evaluations of these liaison positions report improved attendance and identification rates in the districts that fund the role adequately, though researchers note that these evaluations rarely include a comparison group rigorous enough to rule out other simultaneous interventions.</p><p>What emerges from this body of research is not a simple story of neglect but one of a support system straining against a population that is, by its very nature, difficult to see, count, and reach — a mismatch between the visibility that policy responses generally require and the invisibility that housing instability, for reasons both practical and psychological, tends to produce.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho Part 4 của bài đọc này, bạn nên áp dụng các chiến thuật chi tiết theo từng dạng câu hỏi dưới đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết & Nguyên nhân (R4Q1, R4Q6):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm trực tiếp thông tin trong bài đọc.<ul><li>Với <b>R4Q1</b>, quét cụm từ <i>\"official counts\"</i> hoặc <i>\"undercounts\"</i> ở đoạn 2. Lý do chính được chỉ ra là vì việc xác định phụ thuộc rất lớn vào sự tự nguyện khai báo, trong khi nhiều gia đình lại chủ động từ chối chia sẻ tình trạng của họ.</li><li>Với <b>R4Q6</b>, định vị đoạn 3 về tỷ lệ nghỉ học và đi muộn (<i>\"absence and tardiness\"</i>). Các nhà nghiên cứu cảnh báo không nên vội vã quy kết nguyên nhân thuần túy do động lực học tập của học sinh, vì hậu cần di chuyển/giao thông từ nơi ở không ổn định đóng vai trò rất quan trọng.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, xác định vị trí thuật ngữ <strong>\"doubling up\"</strong> ở đoạn 1. Ngay phía trước, tác giả giải thích cụm từ này dùng để chỉ việc ở tạm nhờ nhà người thân hoặc bạn bè của gia đình (<i>\"staying temporarily with relatives or family friends\"</i>).</li><li>Với <b>R4Q8</b>, từ <strong>\"disentangle\"</strong> ở đoạn 5 xuất hiện trong câu bàn về việc tác động của tình trạng vô gia cư rất khó để tách biệt riêng rẽ khỏi các yếu tố gây căng thẳng khác cùng xảy ra đồng thời. Do đó, từ này đồng nghĩa với việc bóc tách hay phân loại riêng ra (separate out).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R4Q5):</b> Tập trung vào cụm từ chỉ định <strong>\"this right\"</strong> ở đoạn 4. Đọc lại câu trước để tìm quyền lợi pháp lý được đề cập: quy định cho phép học sinh tiếp tục học tại trường cũ dù đã chuyển chỗ ở và được hỗ trợ phương tiện đi lại tương ứng.</li><li><b>Dạng câu hỏi Ý chính & Mục đích tác giả (R4Q4, R4Q10):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt tổng thể).<ul><li>Với <b>R4Q4</b>, tổng hợp thông tin mở đầu và kết luận: bản chất \"vô hình\" (ngầm, khó phát hiện) của học sinh vô gia cư chính là rào cản lớn nhất khiến các hệ thống hỗ trợ khó tiếp cận và vận hành hiệu quả.</li><li>Với <b>R4Q10</b>, phân tích mục đích của tác giả: giải thích cách mà sự ẩn danh/vô hình của đối tượng này làm suy giảm hiệu quả từ khâu thống kê, bảo vệ pháp lý cho đến các chương trình hỗ trợ.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q2):</b> Đối soát các lý do khiến gia đình không muốn khai báo được liệt kê ở đoạn 2 (sợ bị cơ quan bảo vệ trẻ em can thiệp, không muốn bị dán nhãn, hoặc không nghĩ hoàn cảnh của mình là \"vô gia cư\"). Phương án đề cập đến niềm tin rằng việc khai báo sẽ giúp tăng điểm thi chuẩn hóa hoàn toàn là chi tiết không xuất hiện.</li><li><b>Dạng câu hỏi Suy luận (R4Q7, R4Q9):</b> Kết hợp thông tin và logic giữa các đoạn.<ul><li>Với <b>R4Q7</b>, từ đoạn 4 suy luận rằng một quy định pháp lý dù có tồn tại trên văn bản thì vẫn có thể bị vô hiệu hóa trên thực tế do các rào cản hậu cần như giao thông vận tải hay sự thiếu hiểu biết của các bên.</li><li>Với <b>R4Q9</b>, ở đoạn 5 tác giả chỉ ra khoảng cách điểm thi giữa các nhóm học sinh chỉ ở mức khiêm tốn (modest), cho thấy việc thiếu hụt chỗ ở chỉ là một trong nhiều yếu tố cộng hưởng chứ không phải là nguyên nhân duy nhất mang tính quyết định.</li></ul></li></ul><p><b>Lời khuyên làm bài:</b> Ưu tiên giải quyết nhanh các câu hỏi quy chiếu và từ vựng định vị rõ vị trí (<b>R4Q3, R4Q5, R4Q8</b>). Tiếp đó, hoàn thành nhóm câu hỏi chi tiết, loại trừ và suy luận cụ thể (<b>R4Q1, R4Q2, R4Q6, R4Q7, R4Q9</b>). Sau khi nắm trọn vẹn mạch lập luận của văn bản, bạn sẽ dễ dàng chốt đáp án đúng cho hai câu tổng hợp ý chính và mục đích tác giả (<b>R4Q4, R4Q10</b>).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do official counts of student homelessness tend to be regarded as undercounts?</span>",
+              "options": [
+                "Because most affected families are unaware that they qualify for any legal protections at all.",
+                "Because federal guidance explicitly prohibits schools from asking about housing status.",
+                "Because counting relies on voluntary disclosure, which many families decline.",
+                "Because standardized test scores are the only method schools use to identify affected students."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a reason families might decline to disclose housing instability?</span>",
+              "options": [
+                "not considering their situation to fit the assumed meaning of \"homeless\"",
+                "reluctance to be defined by the arrangement",
+                "fear of child-welfare intervention",
+                "a belief that disclosure would automatically improve their standardized test scores"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"doubling up\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "enrolling simultaneously in two different schools",
+                "living in an emergency shelter designed for families",
+                "sleeping outdoors without any temporary housing",
+                "staying temporarily with relatives or family friends"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Standardized test scores are the most reliable method for identifying homeless students.",
+                "Student homelessness is primarily a problem of inadequate legal protection rather than one of identification.",
+                "Liaison programs have been proven, through rigorous controlled studies, to fully resolve the identification problem.",
+                "The invisible nature of student homelessness severely hinders support systems."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"this right\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "the right to a designated staff liaison in every school district",
+                "the right to receive free standardized test preparation",
+                "the right to stay in one's original school with transportation provided",
+                "the right to decline enrollment questions about housing status"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do researchers caution against when interpreting elevated absence and tardiness rates among affected students?</span>",
+              "options": [
+                "Assuming that liaison programs are the sole cause of any attendance changes observed.",
+                "Concluding that attendance records are entirely unrelated to housing instability.",
+                "Blaming poor motivation alone when transportation obstacles play a key role.",
+                "Assuming that absence rates are lower for these students than for stably housed peers."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the relationship between legal protections and their real-world effect?</span>",
+              "options": [
+                "Legal protections apply only to families who have already been formally identified through standardized testing.",
+                "Legal protections can exist on paper but still fail due to practical logistics.",
+                "School staff are always fully aware of these protections, so implementation gaps do not occur.",
+                "Legal protections have fully eliminated the academic disruptions caused by frequent school transfers."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"disentangle\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "permanently resolve",
+                "statistically inflate",
+                "publicly announce",
+                "separate out"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What degree of certainty does the passage assign to the claim that housing instability alone determines academic achievement?</span>",
+              "options": [
+                "The passage takes no position on academic achievement of any kind.",
+                "High certainty — the passage states this as a firmly established, direct cause of low achievement.",
+                "Low certainty — it acts as one of several factors rather than the main cause.",
+                "Complete certainty that housing instability has no relationship to achievement whatsoever."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in this passage?</span>",
+              "options": [
+                "To prove conclusively that standardized test score gaps are caused entirely by housing instability.",
+                "To explain how the unseen nature of student homelessness undermines support efforts.",
+                "To recommend that all students be required to disclose their housing status upon enrollment.",
+                "To argue that liaison programs should be eliminated because they lack rigorous evaluation."
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You have received an email from your friend asking for advice about buying a new phone.</p> Read part of the email below.",
+          "content": "<p class='mb-1'>Hi,</p><p class='mb-1'>I accidentally dropped my phone and it’s completely broken now. I’m thinking of buying a new one, but I’m not sure which brand to choose.</p><ul><li>Tell your friend which phone brand you chose recently.</li><li>Describe the strengths and weaknesses of your phone.</li><li>Say whether you would recommend it and give additional advice for choosing a good phone.</li></ul>",
+          "description": "Write an email responding to your friend. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (email thân mật) gửi cho bạn bè để đưa lời khuyên về việc mua điện thoại.</li><li>Giọng văn nên thân thiện, tự nhiên và mang tính chia sẻ kinh nghiệm cá nhân.</li><li>Đề bài yêu cầu trả lời đầy đủ 4 ý: thương hiệu điện thoại bạn đã mua, ưu điểm, nhược điểm và lời khuyên khi chọn điện thoại.</li><li>Bạn cần viết tối thiểu 120 từ, nhưng nên viết khoảng 150–180 từ để phát triển ý đầy đủ hơn.</li><li>Nên đưa ví dụ thực tế từ trải nghiệm sử dụng điện thoại của bản thân.</li><li>Không nên chỉ liệt kê tính năng mà cần giải thích vì sao chúng hữu ích hoặc bất tiện.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Dùng lời chào thân mật như “Hi Tom,” hoặc “Dear Anna,”.</li><li><strong>Opening:</strong> Bày tỏ sự tiếc nuối về việc điện thoại bị hỏng. Ví dụ: “I’m sorry to hear that your phone is broken.”</li><li><strong>Body paragraph 1:</strong> Giới thiệu thương hiệu và mẫu điện thoại bạn đang dùng.</li><li><strong>Body paragraph 2:</strong> Trình bày ưu điểm như camera tốt, pin khỏe hoặc hiệu năng nhanh.</li><li><strong>Body paragraph 3:</strong> Nêu nhược điểm và đưa lời khuyên khi chọn điện thoại.</li><li><strong>Closing:</strong> Kết thúc bằng lời khuyên hoặc hy vọng bạn của bạn sẽ chọn được điện thoại phù hợp.</li><li><strong>Sign-off:</strong> Dùng cách kết thư như “Best wishes,” hoặc “Take care,”.</li><li>Mỗi đoạn nên có khoảng 2–4 câu để bài viết rõ ràng và dễ theo dõi.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại đơn để mô tả tính năng và trải nghiệm sử dụng điện thoại.</li><li>Dùng thì Quá khứ đơn khi nhắc đến việc mua điện thoại tháng trước.</li><li>Tránh lặp lại từ “phone” quá nhiều bằng cách thay bằng “device”, “smartphone” hoặc “mobile”.</li><li>Sử dụng các từ nối để bài viết mạch lạc hơn.</li><li>Kết hợp câu đơn và câu phức để tăng điểm Grammar.</li><li>Đưa ra nhận xét cân bằng giữa ưu điểm và nhược điểm để bài viết tự nhiên hơn.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Smartphone:</strong> Điện thoại thông minh</li><li><strong>Battery life:</strong> Thời lượng pin</li><li><strong>High-quality camera:</strong> Camera chất lượng cao</li><li><strong>User-friendly:</strong> Dễ sử dụng</li><li><strong>Storage capacity:</strong> Dung lượng lưu trữ</li><li><strong>Affordable price:</strong> Giá cả hợp lý</li><li><strong>Operating system:</strong> Hệ điều hành</li><li><strong>Screen resolution:</strong> Độ phân giải màn hình</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>Besides:</strong> Bên cạnh đó</li><li><strong>Moreover:</strong> Hơn nữa</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>In my opinion:</strong> Theo ý kiến của mình</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I’m sorry to hear about your phone:</strong> Mình rất tiếc khi nghe về điện thoại của bạn</li><li><strong>I’m really satisfied with this phone:</strong> Mình thực sự hài lòng với chiếc điện thoại này</li><li><strong>I highly recommend it:</strong> Mình rất khuyến khích bạn mua nó</li><li><strong>I hope you can find a suitable phone soon:</strong> Mình hy vọng bạn sớm tìm được điện thoại phù hợp</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Quên trả lời một trong các câu hỏi của đề bài.</li><li>Chỉ nói ưu điểm mà không đề cập nhược điểm.</li><li>Lặp lại quá nhiều từ “good” hoặc “phone”.</li><li>Dùng văn phong quá trang trọng trong email thân mật.</li><li>Sai thì động từ khi kể trải nghiệm cá nhân.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra xem đã trả lời đủ tất cả câu hỏi chưa.</li><li>Đảm bảo bài viết dài trên 120 từ.</li><li>Kiểm tra lỗi chính tả và chia động từ.</li><li>Đảm bảo email có mở đầu và kết thúc phù hợp.</li><li>Xem lại các từ nối để bài viết mạch lạc hơn.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tưởng tượng bạn đang thật sự tư vấn cho một người bạn thân.</li><li>Sự rõ ràng và thực tế quan trọng hơn việc dùng từ vựng quá khó.</li><li>Nên đưa ví dụ từ trải nghiệm cá nhân để email tự nhiên hơn.</li><li>Mỗi đoạn nên tập trung vào một ý chính để tránh lan man.</li><li>Hoàn thành đầy đủ yêu cầu đề bài là yếu tố quan trọng nhất để đạt điểm tốt.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "opinion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Many university students choose to take part-time jobs while continuing their studies.</p><p class='mb-1'>Some people believe that working part-time helps students gain financial independence and practical experience, while others think students should spend all their time focusing on academic work.</p><p class='mb-1'><strong>Write an essay to give your opinion on whether university students should take part-time jobs. Include reasons and examples to support your answer.</strong></p>",
+          "description": "Write an essay to an educated reader to give your opinion on whether university students should take part-time jobs. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Opinion Essay</strong> yêu cầu đưa ra quan điểm cá nhân về việc sinh viên đại học có nên làm thêm hay không.</li><li>Bạn cần nêu rõ quan điểm của mình ngay từ mở bài và duy trì xuyên suốt bài viết.</li><li>Từ khóa quan trọng gồm: “part-time jobs”, “university students”, “financial support”, “focus on studies”.</li><li>Bài viết cần có lý do và ví dụ cụ thể để bảo vệ quan điểm.</li><li>Yêu cầu tối thiểu là 250 từ, nhưng nên viết khoảng 280–330 từ để phát triển ý đầy đủ hơn.</li><li>Không nên viết trung lập hoàn toàn vì đề yêu cầu “give your opinion”.</li><li>Cần tránh lạc đề sang vấn đề thất nghiệp hoặc giáo dục nói chung.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu chủ đề và nêu quan điểm rõ ràng. Ví dụ: “In my opinion, university students should take part-time jobs if they can balance work and study effectively.”</li><li><strong>Body paragraph 1:</strong> Trình bày lợi ích của việc làm thêm như kiếm thu nhập và phát triển kỹ năng.</li><li><strong>Body paragraph 2:</strong> Thảo luận những khó khăn như áp lực thời gian hoặc ảnh hưởng đến kết quả học tập.</li><li><strong>Body paragraph 3:</strong> Giải thích tại sao bạn vẫn đồng ý hoặc không đồng ý với việc làm thêm.</li><li><strong>Conclusion:</strong> Khẳng định lại quan điểm và tóm tắt ý chính.</li><li>Mỗi đoạn thân bài nên theo cấu trúc: Topic sentence → Explanation → Example → Mini conclusion.</li><li>Ví dụ Topic sentence: “One major advantage of part-time work is financial independence.”</li><li>Ví dụ đưa ví dụ: “For example, many students work in cafés to pay for books and living expenses.”</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại đơn để trình bày ý kiến và thực tế phổ biến.</li><li>Kết hợp câu đơn, câu ghép và câu phức để tăng tính đa dạng ngữ pháp.</li><li>Tránh lặp lại “part-time job” bằng cách dùng “temporary work”, “student employment” hoặc “part-time employment”.</li><li>Sử dụng ví dụ thực tế để làm luận điểm thuyết phục hơn.</li><li>Dùng các từ nối hợp lý để chuyển ý mượt mà giữa các đoạn.</li><li>Đảm bảo có thesis statement rõ ràng trong mở bài.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Financial independence:</strong> Sự độc lập tài chính</li><li><strong>Work experience:</strong> Kinh nghiệm làm việc</li><li><strong>Time management:</strong> Quản lý thời gian</li><li><strong>Academic performance:</strong> Kết quả học tập</li><li><strong>Living expenses:</strong> Chi phí sinh hoạt</li><li><strong>Practical skills:</strong> Kỹ năng thực tế</li><li><strong>Work-study balance:</strong> Cân bằng giữa học và làm</li><li><strong>Career preparation:</strong> Chuẩn bị nghề nghiệp</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly:</strong> Thứ nhất</li><li><strong>Furthermore:</strong> Hơn nữa</li><li><strong>In addition:</strong> Thêm vào đó</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>For example:</strong> Ví dụ như</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>In conclusion:</strong> Kết luận lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Part-time jobs → temporary employment:</strong> Công việc tạm thời</li><li><strong>University students → college students:</strong> Sinh viên đại học</li><li><strong>Focus on studies → concentrate on academic work:</strong> Tập trung vào việc học</li><li><strong>Earn money → gain financial support:</strong> Kiếm hỗ trợ tài chính</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>In my opinion, students can benefit greatly from part-time work.</strong> Theo tôi, sinh viên có thể hưởng lợi nhiều từ công việc làm thêm.</li><li><strong>One possible drawback is that...</strong> Một hạn chế có thể là...</li><li><strong>Compared with students who do not work...</strong> So với sinh viên không đi làm...</li><li><strong>Students should manage their schedules carefully.</strong> Sinh viên nên quản lý lịch trình cẩn thận.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không nêu rõ quan điểm cá nhân trong mở bài.</li><li>Chỉ nói lợi ích mà không đề cập mặt hạn chế.</li><li>Không đưa ví dụ cụ thể để hỗ trợ ý kiến.</li><li>Lặp lại từ “student” hoặc “job” quá nhiều.</li><li>Viết đoạn văn quá ngắn và thiếu phát triển ý.</li><li>Dùng từ nối không hợp lý khiến bài thiếu liên kết.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem quan điểm cá nhân đã rõ ràng chưa.</li><li>Đảm bảo bài viết có mở bài, thân bài và kết bài đầy đủ.</li><li>Đếm nhanh số lượng từ để chắc chắn trên 250 từ.</li><li>Kiểm tra lỗi ngữ pháp và chính tả.</li><li>Xem lại các từ nối để đảm bảo tính mạch lạc.</li><li>Đọc lại kết luận để chắc chắn nó phù hợp với quan điểm đã nêu.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Không cần dùng ý tưởng quá phức tạp; hãy ưu tiên sự rõ ràng và logic.</li><li>Mỗi luận điểm nên được giải thích và có ví dụ minh họa.</li><li>Bài viết tốt ở mức B1–B2 là bài có lập luận rõ ràng và ít lỗi ngữ pháp cơ bản.</li><li>Đừng cố sử dụng quá nhiều từ học thuật nếu bạn không chắc cách dùng.</li><li>Hãy luôn bám sát yêu cầu đề bài và duy trì quan điểm nhất quán trong toàn bài.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "planning trips",
+            "recycling"
+          ],
+          "questions": [
+            "Do you usually plan your trips in advance?",
+            "What do you usually prepare before going on a trip?",
+            "Do you prefer traveling alone or with a travel plan made by someone else?",
+            "Do you often recycle things at home?",
+            "What kinds of items do you usually recycle?",
+            "Why do you think recycling is important nowadays?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần 1 kéo dài 3 phút và gồm 6 câu hỏi chia làm 2 chủ đề nhỏ, mỗi chủ đề 3 câu.</li><li><strong>Topic A (Lên kế hoạch du lịch):</strong> câu 1-3 hỏi về thói quen lập kế hoạch trước chuyến đi, những gì cần chuẩn bị và sở thích tự lên kế hoạch hay không.</li><li><strong>Topic B (Tái chế):</strong> câu 4-6 hỏi về thói quen tái chế, loại đồ vật thường tái chế và tầm quan trọng của việc tái chế.</li><li>Tiêu chí chấm điểm gồm Độ trôi chảy, Từ vựng, Ngữ pháp và Phát âm.</li><li>Phân bổ khoảng 25-30 giây cho mỗi câu, cân bằng thời gian giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc Answer-Reason-Example (ARE) cho mỗi câu trả lời.</li><li><strong>Ví dụ Topic A:</strong> \"I always plan my trips carefully because it helps me save money and avoid unexpected problems.\"</li><li><strong>Ví dụ Topic B:</strong> \"I usually recycle paper and plastic bottles because they can easily be reused to make new products.\"</li><li>Luôn tự hỏi Why?/How? để mở rộng câu trả lời thay vì dừng lại quá sớm.</li><li>Dùng một câu chuyển tiếp ngắn khi đổi từ Topic A sang Topic B, ví dụ: \"Besides traveling, I would also like to talk about my recycling habits.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định, dùng filler words tự nhiên khi cần thời gian suy nghĩ thay vì im lặng.</li><li>Thì: dùng Hiện tại đơn cho thói quen (I usually book my flights a few months in advance), dùng Hiện tại hoàn thành khi nói về kinh nghiệm (I have started recycling more since last year).</li><li>Áp dụng kỹ thuật diễn giải (paraphrase) khi quên từ, ví dụ thay 'plan' bằng 'organize' hoặc 'arrange'.</li><li>Từ vựng Topic A nên dùng: book in advance, itinerary, budget for a trip, research destinations.</li><li>Từ vựng Topic B nên dùng: reduce waste, reusable materials, sort garbage, eco-friendly habits.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>plan ahead (lên kế hoạch trước)</li><li>book accommodation in advance (đặt chỗ ở trước)</li><li>research the destination (tìm hiểu về điểm đến)</li><li>sort out recyclable items (phân loại đồ tái chế)</li><li>reduce plastic waste (giảm rác thải nhựa)</li><li>eco-friendly habits (thói quen thân thiện với môi trường)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all (trước hết) - dùng để mở đầu ý đầu tiên</li><li>In addition (thêm vào đó) - dùng để bổ sung ý</li><li>However (tuy nhiên) - dùng để nêu điểm trái ngược</li><li>Besides (bên cạnh đó) - dùng để thêm chi tiết</li><li>Overall (nhìn chung) - dùng khi tổng kết ý</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>Topic A:</strong> \"Personally, I think planning ahead makes a trip much less stressful.\" (Cá nhân tôi nghĩ lên kế hoạch trước giúp chuyến đi bớt căng thẳng hơn)</li><li><strong>Topic A:</strong> \"In my view, a good travel plan should always include a backup option.\" (Theo tôi, một kế hoạch du lịch tốt nên luôn có phương án dự phòng)</li><li><strong>Topic B:</strong> \"I would say that recycling is a small action with a big impact on the environment.\" (Tôi cho rằng tái chế là một hành động nhỏ nhưng có tác động lớn đến môi trường)</li><li><strong>Topic B:</strong> \"From my point of view, everyone should be responsible for sorting their own waste.\" (Theo quan điểm của tôi, mọi người nên có trách nhiệm phân loại rác của chính mình)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời Yes/No rồi im lặng mà không giải thích thêm - đây là lỗi nghiêm trọng nhất.</li><li>Topic A: chỉ nói chung chung mà không đưa ra ví dụ cụ thể về việc chuẩn bị chuyến đi.</li><li>Topic B: nhầm lẫn giữa 'recycle' và 'reuse' khi diễn đạt.</li><li>Sai thì động từ khi nói về thói quen hoặc trải nghiệm.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng filler phrase: \"That is an interesting question, let me think for a second.\"</li><li>Mô tả vòng vo (circumlocution) nếu quên từ chính xác, ví dụ thay vì 'itinerary' có thể nói 'the schedule for the trip'.</li><li><strong>Topic A fallback:</strong> nếu bí ý, chuyển sang kể về một chuyến đi mà bạn đã lên kế hoạch kỹ lưỡng.</li><li><strong>Topic B fallback:</strong> nếu bí ý, chuyển sang nói chung về ý thức bảo vệ môi trường trong gia đình.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Coi đây như một cuộc trò chuyện tự nhiên với giám khảo, không phải một bài kiểm tra căng thẳng.</li><li>Reset tư duy rõ ràng khi chuyển từ chủ đề du lịch sang chủ đề tái chế.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố gắng dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your friend has just graduated and is looking for a job related to health and wellness.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Become a nutritionist</li><li>Option 2: Become a healthcare worker</li><li>Option 3: Become a counselor</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống: bạn của bạn vừa tốt nghiệp và đang tìm việc trong lĩnh vực sức khỏe, cần được tư vấn nên chọn nghề nào.</li><li>Ba lựa chọn cần phân tích: chuyên gia dinh dưỡng, nhân viên y tế/sức khỏe, và nhân viên tư vấn.</li><li>Tiêu chí chấm điểm gồm Độ trôi chảy, Từ vựng, Ngữ pháp và khả năng lập luận logic.</li><li>Thời gian làm bài là 4 phút, khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E: Introduction (giới thiệu tình huống) - Comparison/Body (so sánh 3 lựa chọn) - End (kết luận và chọn phương án tốt nhất).</li><li><strong>Option 1:</strong> phù hợp nếu bạn ấy yêu thích dinh dưỡng và sức khỏe cộng đồng, nhưng cần chứng chỉ chuyên môn và thời gian đào tạo.</li><li><strong>Option 2:</strong> có nhu cầu tuyển dụng cao và ổn định nhưng công việc có thể áp lực và đòi hỏi thể lực tốt.</li><li><strong>Option 3:</strong> phù hợp nếu bạn ấy giỏi lắng nghe và thấu hiểu người khác, nhưng đòi hỏi kỹ năng giao tiếp và tâm lý vững vàng.</li><li>Tip: luôn gắn lập luận vào bối cảnh thực tế của một người mới ra trường đang tìm việc để bài nói thuyết phục hơn.</li><li>Tip: dùng từ nối tương phản như 'however', 'whereas' khi chuyển giữa ưu và nhược điểm của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết ba lựa chọn với nhau thay vì trình bày tách biệt, ví dụ so sánh Option 1 với Option 2 trước khi chuyển sang Option 3.</li><li>Thì: dùng câu điều kiện loại 1 khi dự đoán tương lai, ví dụ \"If she becomes a nutritionist, she will need to pursue additional certifications.\"</li><li>Kỹ thuật diễn giải cho chủ đề này, ví dụ thay 'nutritionist' bằng 'diet expert' hoặc 'health advisor'.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>dietary advice (lời khuyên về chế độ ăn uống)</li><li>healthcare sector (lĩnh vực chăm sóc sức khỏe)</li><li>mental well-being (sức khỏe tinh thần)</li><li>professional certification (chứng chỉ chuyên môn)</li><li>job stability (sự ổn định công việc)</li><li>interpersonal skills (kỹ năng giao tiếp cá nhân)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>On the one hand (một mặt) - mở đầu điểm đầu tiên khi so sánh</li><li>On the other hand (mặt khác) - dùng khi nêu điểm đối lập</li><li>In contrast (ngược lại) - nhấn mạnh sự khác biệt</li><li>Nevertheless (tuy nhiên) - dùng để bổ sung ý trái ngược</li><li>Taking everything into account (xét tổng thể) - dùng khi kết luận</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I would recommend Option 2 because the healthcare sector always has a high demand for workers.\"</li><li>\"Compared to becoming a counselor, working as a nutritionist requires more specialized certification.\"</li><li>\"If I were in her position, I would choose the option that best matches my personal strengths and interests.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen một lựa chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ 'good'/'bad' thay vì dùng tính từ học thuật hơn như 'demanding', 'rewarding'.</li><li>Không đưa ra kết luận rõ ràng ở cuối bài, khiến bài nói thiếu tính thuyết phục.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng chuyên ngành y tế, chuyển hướng sang yếu tố thu nhập hoặc cơ hội việc làm để tiếp tục lập luận.</li><li>Dùng câu chuyển hướng: \"Let's evaluate this option from a different perspective.\"</li><li>Giữ bình tĩnh, nếu bí ý ở một lựa chọn thì chuyển sang lựa chọn tiếp theo và quay lại sau nếu còn thời gian.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ từ góc độ người tư vấn nghề nghiệp, cân nhắc cả sở thích cá nhân lẫn nhu cầu thị trường lao động.</li><li>Đưa ra gợi ý cải thiện ngay cả cho lựa chọn đã chọn, ví dụ đề xuất bạn ấy tham gia thực tập trước khi quyết định chính thức, để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The benefits of participating in extracurricular activities",
+          "mindmap": {
+            "title": "Benefits of Extracurricular Activities",
+            "ideas": [
+              "Learning more skills",
+              "Balancing academic and personal life",
+              "Building social relationships",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What kinds of extracurricular activities are most popular among students?",
+            "Do you think extracurricular activities should be compulsory at school?",
+            "How can students balance extracurricular activities with their studies?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề và 3 nhánh mindmap được cho sẵn: learning more skills, balancing life, building social relationships, cộng thêm ý cá nhân (gợi ý nhánh thứ 4: boosting self-confidence through new experiences).</li><li>Tiêu chí chấm điểm gồm Độ trôi chảy, Từ vựng, Ngữ pháp và tính mạch lạc trong lập luận.</li><li>Thời gian là 5 phút, nên dành khoảng 3-3.5 phút cho phần nói chính, phần còn lại cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc IDEA: Introduction - Detail - Example - Add/wrap up cho từng nhánh mindmap.</li><li><strong>Ví dụ 1 (mở bài):</strong> \"Today, I would like to talk about the benefits that extracurricular activities bring to students.\"</li><li><strong>Ví dụ 2 (ý cá nhân):</strong> \"In addition to the three benefits mentioned, I also think these activities help students become more confident in social situations.\"</li><li>Tip: với chủ đề này nên đưa ra ví dụ thực tế từ hoạt động ngoại khóa bạn từng tham gia để bài nói thuyết phục hơn.</li><li>Tip: bám sát mindmap theo thứ tự để tránh lặp ý hoặc lạc đề.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng cụm từ chuyển tiếp mượt mà giữa các nhánh mindmap, ví dụ \"Another significant benefit is...\"</li><li>Thì: dùng Hiện tại đơn cho các sự thật chung (Extracurricular activities help students develop teamwork skills) và Hiện tại hoàn thành cho kinh nghiệm tích lũy (I have joined several clubs since I started university).</li><li>Paraphrase: có thể thay 'extracurricular activities' bằng 'out-of-class activities' hoặc 'after-school programs' để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>develop soft skills (phát triển kỹ năng mềm)</li><li>work-life balance (cân bằng giữa học tập và cuộc sống)</li><li>build meaningful relationships (xây dựng các mối quan hệ ý nghĩa)</li><li>boost self-confidence (tăng cường sự tự tin)</li><li>broaden one's horizons (mở rộng tầm nhìn)</li><li>time management skills (kỹ năng quản lý thời gian)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>Firstly (trước hết) - mở đầu nhánh đầu tiên</li><li>Moreover (hơn nữa) - bổ sung ý</li><li>In addition to that (thêm vào đó) - dùng khi thêm ý cá nhân</li><li>As a result (kết quả là) - nêu hệ quả</li><li>To sum up (tóm lại) - dùng khi kết luận</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I strongly believe that extracurricular activities are just as important as academic studies.\"</li><li>\"It seems to me that these activities help students discover their true interests and strengths.\"</li><li>\"From my perspective, joining a club has taught me skills that I could never learn in a classroom.\"</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"What kinds of extracurricular activities are most popular among students?\"</strong> - Các câu lạc bộ thể thao, âm nhạc, tình nguyện và câu lạc bộ học thuật thường thu hút nhiều học sinh tham gia.</li><li><strong>\"Do you think extracurricular activities should be compulsory at school?\"</strong> - Không nên bắt buộc hoàn toàn, nhưng trường nên khuyến khích và tạo điều kiện để học sinh tự nguyện tham gia.</li><li><strong>\"How can students balance extracurricular activities with their studies?\"</strong> - Học sinh nên lập thời gian biểu hợp lý, ưu tiên nhiệm vụ quan trọng và không tham gia quá nhiều hoạt động cùng lúc.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê các lợi ích mà không giải thích hoặc đưa ví dụ cụ thể.</li><li>Quên chuẩn bị ý cá nhân cho nhánh thứ 4, khiến bài nói thiếu chiều sâu.</li><li>Nói quá lâu ở phần chính, không còn đủ thời gian trả lời tốt các câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Gắn vấn đề vào trải nghiệm cá nhân khi tham gia câu lạc bộ hoặc hoạt động ngoại khóa để dễ triển khai ý.</li><li>Dùng câu học thuật để câu giờ: \"That is a complex issue. If we evaluate it from a personal development viewpoint...\"</li><li>Nếu quên từ vựng chuyên môn, dùng từ đồng nghĩa đơn giản hơn hoặc mô tả ngắn gọn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ thực tế từ góc độ một học sinh hoặc sinh viên đã từng trải nghiệm hoạt động ngoại khóa.</li><li>Sự mạch lạc và logic trong cách triển khai ý quan trọng hơn việc dùng từ vựng phức tạp.</li><li>Luôn kết nối các nhánh mindmap với nhau để bài nói có tính thống nhất thay vì rời rạc.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

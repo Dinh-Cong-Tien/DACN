@@ -274,3 +274,80 @@ Khi hội đồng hỏi về dự án, bạn nên tập trung nhấn mạnh vào
 2. **Khác biệt về Tính chuẩn mực:** *"Điểm thi TOEIC không nhân 5 đơn thuần mà nội suy phi tuyến tính chuẩn ETS. Điểm thi VSTEP phân tách rõ ràng từng kỹ năng và tự động xếp bậc B1-B2-C1 theo khung năng lực 6 bậc của Bộ GD&ĐT."*
 3. **Khác biệt về Quy mô và Phân quyền:** *"Hệ thống được thiết kế theo chuẩn phân cấp giáo dục 5 cấp (Guest, Student, Teacher, Academic Head, Admin). Trưởng bộ môn đóng vai trò người gác cổng chuyên môn, kiểm định đề thi và thanh tra chấm bài tự luận."*
 4. **Khác biệt về Kiến trúc:** *"Áp dụng Monorepo với Turborepo, tầng Packages Shared dùng chung đảm bảo tính nhất quán tuyệt đối về kiểu dữ liệu (DTO Types, Zod Schemas) và thuật toán giữa Frontend và Backend."*
+
+---
+
+## VI. NHẬT KÝ CẬP NHẬT & MỨC ĐỘ HOÀN THIỆN (từ 18/11/2026)
+
+> Phần I–V giữ nguyên nội dung gốc. Mục này ghi **những gì đã thay đổi**: cột *Trước* là trạng thái cũ, cột *Sau* là trạng thái hiện tại.
+> Mức hoàn thiện: 🟢 100% chạy thật · 🟡 đang làm · 🔵 dự định.
+
+### 1. Luyện Reading TOEIC chuyên sâu (Part 5 · 6 · 7) — tính năng mới
+
+| Giai đoạn | Tính năng | Làm được gì | Mức | Commit |
+| :---: | :--- | :--- | :---: | :---: |
+| 1 | **Đo thời gian từng câu** | Luyện Part, phòng thi thử, Reading đều lưu số giây / câu (trước luôn = 0) | 🟢 100% | `50edff7` |
+| 1 | **Trang Luyện Reading** `/app/reading` | Điểm Reading ước tính 5–495 + khoảng tin cậy, mốc tiếp theo cần đúng thêm bao nhiêu câu, Part mất điểm nhiều nhất | 🟢 100% | `50edff7` |
+| 1 | **Thống kê theo Part** | Độ chính xác 200 câu gần nhất, giây / câu so nhịp chuẩn (P5 20s · P6 30s · P7 60s), % câu quá nhịp | 🟢 100% | `50edff7` |
+| 1 | **Part 5 theo chủ điểm** | 22 chủ điểm ngữ pháp + từ vựng, lọc yếu / chưa luyện / đã vững, 10–20 câu / phiên, ưu tiên câu chưa làm → câu từng sai | 🟢 100% | `50edff7` |
+| 1 | **Speed Part 5** | 15 câu / 5 phút hoặc 30 câu / 10 phút, đồng hồ từng câu, kỷ lục, câu quá 20s, làm vội mà sai, bản đồ từng câu + xem lại | 🟢 100% | `50edff7` |
+| 2 | **Part 7 theo dạng câu hỏi** `/app/reading/part-7` | 9 dạng (ý chính, chi tiết, thông tin đúng, suy luận, NOT, từ đồng nghĩa, chèn câu, ý người viết, đối chiếu nhiều đoạn); độ chính xác + nhịp + mẹo từng dạng, gợi ý dạng yếu nhất | 🟢 100% | `1aa92c4` |
+| 2 | **Đoạn kép / đoạn ba** | Văn bản hiện dạng tab "Văn bản 1 · E-mail…"; 8 bộ đoạn kép + 6 bộ đoạn ba soạn mới (có câu đối chiếu) | 🟢 100% | `1aa92c4` |
+| 2 | **Đọc lướt – tìm nhanh** | Đoạn văn ẩn → đọc câu hỏi trước, bấm "Mở đoạn văn" mới dò; đo riêng giây tìm đáp án | 🟢 100% | `1aa92c4` |
+| 2 | **Part 6 có văn bản gốc** | 8 bộ mới (4 chỗ trống, có câu chọn câu phù hợp); chỗ trống hiện ô đánh số (1)–(4) | 🟢 100% | `1aa92c4` |
+| 2 | Gắn dạng câu tự động | 2.783 câu Part 7 được gắn dạng theo mẫu câu hỏi (admin sửa được nhãn) | 🟢 100% | `1aa92c4` |
+| 3 | **Mô phỏng Reading** `/app/reading/mo-phong` | Đề 100 câu / 75 phút hoặc 50 câu / 38 phút đúng cấu trúc; mốc "xong Part 5 trước 10:00", "Part 6 trước 18:00", cảnh báo khi trễ; tự nộp khi hết giờ | 🟢 100% | `1750a5a` |
+| 3 | **Phân tích sau mô phỏng** | Điểm Reading quy đổi, từng Part: đúng / bỏ trống / thời gian so chuẩn / phút xong so mốc; dạng câu Part 7; lời khuyên | 🟢 100% | `1750a5a` |
+| 3 | **Từ vựng trong đoạn văn** | Bôi đen / nhấp đúp từ → nghĩa (tự tra dạng gốc: elevators → elevator) → lưu sổ từ (SRS) kèm câu trong đoạn; từ chưa có thì tự nhập nghĩa | 🟢 100% | `1750a5a` |
+| 3 | **Mục tiêu Reading** | Từ mục tiêu TOEIC tổng → Reading cần ≈ 1/2, còn thiếu bao nhiêu câu đúng / 100, ngày thi | 🟢 100% | `1750a5a` |
+
+> **Lưu ý dữ liệu:** 26 đề nhập sẵn chỉ có bản dịch tiếng Việt cho Part 6/7 → hệ thống tự bỏ qua khi luyện. Kho luyện hiện có: 217 đoạn đơn, 8 đoạn kép, 6 đoạn ba, 8 bộ Part 6 (tiếng Anh). Dạng *chèn câu* và *ý người viết* còn ít câu → cần bổ sung.
+
+### 2. Cập nhật tính năng đã có
+
+| Mã | Tính năng | Trước | Sau | Mức | Commit |
+| :---: | :--- | :--- | :--- | :---: | :---: |
+| 1.1 | Trang chủ – 5 bước | Điện thoại bị lệch (trục thời gian mép trái) | Thẳng hàng, ẩn trục trên điện thoại | 🟢 | `0cf03af` |
+| 2.3 | Ảnh đại diện | Lưu file trên ổ server → mất sau mỗi lần deploy (404) | Lưu thẳng trong CSDL | 🟢 | `8a551db` |
+| 3.2 | Khoá học – lịch học | Chỉ có danh sách chương / bài | Chia **buổi học** theo mục tiêu (phút/ngày, ngày học), trạng thái xong / lỡ / hôm nay, cúp, xếp lại lịch | 🟢 | `46473dc` `9bd9b91` |
+| 3.2 | Khoá học – giao diện | Kiểu landing (hero lớn) | Đầu trang gọn + **roadmap** timeline [ngày · mốc · thẻ buổi], gom theo **tháng/năm**, dạng lưới thẻ nhỏ | 🟢 | `431007e` `05e9808` `fa67a98` `5a13efc` `863edf9` |
+| 3.2 | Theo buổi ↔ Theo chương | 2 chế độ tách rời | Nối 2 chiều: buổi → mở chương, chương hiện "Buổi a–b" | 🟢 | `e72f8b4` |
+| 3.2 | Thứ tự học TOEIC / VSTEP | Phát âm đứng sau từ vựng (buổi 11 mới học) | **Học hết phát âm trước**, rồi nền tảng → ngữ pháp → từng Part | 🟢 | `d4551fd` |
+| 3.2 | Thẻ buổi | Liệt kê 10 dòng "Bài tập …" | Gộp "Bài tập · N bài", 3 mục đầu + Xem thêm, nút Vào học / Học bù | 🟢 | `1e643e9` `863edf9` |
+| 3.13 | Trang Khoá học | "TOEIC · Phần 1", câu "Một khoá trọn gói" | "TOEIC · Khoá N", số khoá trong nhóm; học viên thấy **Lớp + mã học viên** của mình | 🟢 | `7aa4ac1` `66baae8` |
+| 3.15 | Luyện điểm yếu | Khung vàng viền đen, bóng dày ("nhựa") | Phẳng, chọn số câu dạng nút, nhóm nguyên nhân có thanh tỉ lệ | 🟢 | `63e7664` |
+| 3.11 | Ôn tập – số cần ôn | Báo 100 (bị giới hạn danh sách) ≠ Sổ tay lỗi sai 126 | Đếm đủ: tổng / câu sai / từ vựng khớp nhau | 🟢 | `a424c8f` |
+| 3.17 | Lớp của tôi | Có mã lớp, không có mã học viên; "Phòng 401" | **Mã học viên `T202A2.01.Gia Bảo`** (mã lớp . STT . tên); "Hình thức: Online" + nút Vào phòng học | 🟢 | `dd7a765` `afc783e` |
+| 4.1 | Quản lý lớp (GV) | Danh sách học viên không STT | Cột **STT + Mã học viên**, xếp theo STT; STT tự cấp khi vào lớp, giữ khi vào lại | 🟢 | `dd7a765` |
+| 4.3 | Lịch dạy / phòng học | Ô "Phòng" (phòng vật lý) | **Link phòng học online** (Google Meet / Zoom / Teams); trùng phòng = 2 lớp cùng link cùng giờ | 🟢 | `afc783e` |
+| — | Chủ điểm ngữ pháp | 40/48 chủ điểm chỉ có "Tổng quan", khối "Ví dụ:" trống | 184 quy tắc mới: giải thích, **ví dụ**, **lỗi hay gặp**, mẹo Part 5/6 | 🟢 | `6551c0a` |
+| — | Giao diện điện thoại | Phòng thi chèn chữ; Lộ trình lệch đường kẻ; Tổng quan tràn mép phải | Sửa cả 3; quét tự động 114 trang (5 vai trò) × 2 cỡ màn hình: không tràn, không lỗi JS / API | 🟢 | `a424c8f` |
+| — | Mã khoá học | — | Thử thêm `TOEIC-01`… rồi **gỡ bỏ** (mã dùng ở cấp lớp) | ⚪ đã gỡ | `50362c3` → `3ca88c9` |
+
+### 3. Phòng thi & trang kết quả (20/11/2026)
+
+| Mã | Tính năng | Trước | Sau | Mức | Commit |
+| :---: | :--- | :--- | :--- | :---: | :---: |
+| 3.6 | Phòng thi – chuyển câu | Có nút Câu trước / Câu tiếp | Như thi thật: đồng hồ chạy liên tục, chuyển câu bằng **Bảng câu hỏi** (giữ phím tắt mũi tên) | 🟢 | `be83e7a` |
+| 3.7 | Script nghe | Không có | Mỗi câu Nghe có nút **Mở script**; lời chép **từ chính file audio** (Part 3/4: 596/598 đoạn · Part 1/2: 720/854 câu); tô dòng đáp án đúng, dòng làm căn cứ, câu đang xem | 🟡 85% | `6de088c` `2b809ad` |
+| 3.7 | Lời giải Nghe | Chỉ ghi đáp án | Lời giải bám script: trích câu trong audio + paraphrase (914 mẫu Part 1–4) | 🟢 | `2b809ad` |
+| 3.7 | Tra nghĩa khi xem lại | Không có | Bôi đen từ / cụm từ → **khung nghĩa hiện ngay** (từ điển, không có thì dịch máy) → Lưu (phím H); từ đã lưu được tô sáng | 🟢 | `6de088c` |
+| 3.7 | Từ vựng & ngữ pháp trong đề | Danh sách mọi từ gặp trong đề (nhiều từ cũ, dễ) kèm số lần | Thử làm theo Part rồi **gỡ bỏ** theo yêu cầu; học từ bằng cách bôi đen trong bài (khung nghĩa + Lưu) | ⚪ đã gỡ | `be83e7a` `2971d86` → `a5d9897` |
+| 3.7 | Điều hướng khi xem lại | Danh sách dài, phải cuộn tìm câu (vd. câu 100); nhảy câu hay lệch | Kiểu phòng thi: **mỗi lần một câu / một nhóm câu**, bấm số ở **Bảng câu hỏi** là hiện ngay; lọc Tất cả / Sai / Chưa trả lời / Đánh dấu trong bảng, ô "Đến câu", nút ‹ › và phím ← → | 🟢 | `2971d86` `e77ef45` |
+| 3.7 | Trạng thái câu | Nhãn "Bỏ trống" dễ hiểu nhầm; nhiều khung lồng nhau | Nhãn **Đúng / Sai · chọn X / Chưa trả lời**; đáp án chọn sai tô đỏ + dấu X; câu chung đoạn gom 1 khung | 🟢 | `2971d86` |
+| 3.7 | Màu lời giải (nền tối) | Nền pastel sáng, chữ chìm | Màu trạng thái đủ tương phản ở cả nền sáng / tối | 🟢 | `2971d86` |
+
+| — | Rà soát tổng thể (21/11) | Trang kết quả sập khi mở không kèm mã lượt; endpoint luyện tập công khai trả đáp án cả câu đang thi; nghĩa học viên tự nhập lẫn vào từ điển chung; phím tắt phòng thi bắt cả khi đang gõ | Sửa cả 4; thêm giới hạn tra nghĩa 60 lượt/phút, không tra phương án câu chưa trả lời; quét 11 trang × 2 giao diện: không lỗi JS / API / tràn ngang | 🟢 | `a0adc66` |
+| — | Từ cần nhớ (21/11) | Từ học viên bôi đen + Lưu không có chỗ xem; link Xem sổ từ dẫn tới sổ flashcard lẫn từ chưa lưu | Trang riêng /app/vocabulary/saved (câu gốc, ngày lưu, tìm, sắp xếp, xoá); thanh Tra nghĩa nhanh và trang Từ vựng có lối vào | 🟢 | `cb5e57c` `9559b24` |
+| — | Sổ tay lỗi sai (21/11) | Nhiều khối màu, bóng cứng, nhãn chồng chéo, lời giải dồn một đoạn | Danh sách một khung, đúng/sai hai dòng rõ ràng, lời giải tách từng bước, cột phải trung tính | 🟢 | `e886639` |
+| — | Rà soát tổng thể (24/11) | Trang Từ vựng tràn ngang 116px trên điện thoại; ~140 chữ giao diện chưa có bản dịch English (một số dịch nửa vời: "Lọc questions", "Sổ words") | Nút đầu trang tự xuống dòng (PageHeader dùng chung); bổ sung bản dịch; quét 15 trang × 3 chế độ + 23 trang × 2 cỡ: 0 lỗi JS / API / tràn ngang | 🟢 | `99030c4` |
+| — | Test chạy thật toàn hệ thống (24/11) | Quét 5 vai trò × 2 giao diện (~560 lượt mở trang) + ~45 luồng chức năng chạy thật (đăng ký → khởi tạo → kiểm tra đầu vào, luyện Part, thi thử → xem lại, flashcard, ôn SM-2, Viết/Nói, Reading; GV mở lớp → HV vào lớp → giao bài → nộp → chấm → phúc khảo; soạn câu → duyệt; admin tài khoản, tin tức, đặt lại mật khẩu) | 9 lỗi tìm thấy và đã sửa (xem các dòng dưới) | 🟢 | `1d8c1ae` `92ba51d` `1389ada` |
+| — | Luyện theo Part 1/2 hết câu (24/11) | Seed lời giải nghe (20/11) làm trigger questions_versioning đẩy 913 câu Part 1–4 về chờ duyệt: Part 2 báo "Chưa có câu hỏi", Part 1 chỉ 1 câu, TBM thấy 913 câu chờ duyệt | Seed giữ nguyên trạng thái/version; khôi phục 913 câu local; thêm fix-listening-status.ts cho CSDL đã chạy seed cũ (Render) | 🟢 | `1d8c1ae` |
+| — | Bài Viết/Nói được giao (24/11) | Nộp từ Lớp của tôi thành "Tự luyện", bài tập vẫn chưa nộp; bài Nói TOEIC được giao không mở được (trang chỉ có 3 phần VSTEP); tiêu đề luôn ghi VSTEP | Link gắn ?assignment= cho Viết/Nói; trang Nói tải thêm đề được giao, có tranh; tiêu đề theo kỳ thi | 🟢 | `92ba51d` |
+| — | Tin tức (admin) & menu bảng (24/11) | Không có ô nội dung, Tạo mới = đăng ngay bài trống lên /blog; menu … trong bảng bị dòng dưới đè, không bấm được Xoá | Ô Nội dung + Nháp/Xuất bản, chặn xuất bản bài trống, ngày đăng chỉ đặt lần đầu; Dropdown vẽ qua portal | 🟢 | `1389ada` |
+| — | Lỗi nhỏ khác (24/11) | Lịch sử làm bài có link kết quả thiếu mã đề (trang trống); trang ngữ pháp tràn ngang 32px trên điện thoại | Lọc lượt làm đề; công thức dài được ngắt dòng | 🟢 | `92ba51d` |
+| — | Lộ trình theo buổi (trang khoá học, 24/11) | "Dạng lộ trình" là đường dọc liệt kê bài; buổi học xếp vào mọi ngày học T2–T6 (ngày nào cũng học), không có ôn tập | Bảng thẻ "Buổi n" kiểu study plan: Bài học mới / Kiểm tra / Ôn lần 1 (sau 2 buổi) / Ôn lần 2 (sau 6 buổi), có chú thích màu; buổi cách nhau ≥ 1 ngày nghỉ (T2, T4, T6) | 🟢 | `7298240` |
+| — | Khoá học bổ sung (25/11) | Mỗi mục chỉ 1 khoá trọn gói; lớp mới của khoá nào cũng ra mã T… / V… | +4 khoá: TOEIC 550+ và 750+ Nghe – Đọc, VSTEP B1 và B2 4 kỹ năng (31 bài/khoá, bài tập & đề riêng không trùng khoá cũ / đề thi thử, mục Kỹ năng = phương pháp học); mã lớp riêng P / Q / S / U | 🟢 | `1a8e47d` |
+| — | Khoá học theo lớp (25/11) | Học viên nào cũng thấy và học được mọi khoá | Học viên chỉ thấy / học khoá của lớp đang học (API chặn 403 NOT_IN_CLASS, giao diện hướng dẫn nhập mã lớp); khách, GV, TBM, admin thấy tất cả; lộ trình cá nhân chỉ lấy bài của khoá trong lớp | 🟢 | `0921c2b` |
+
+> **Còn lại:** 132 câu Part 1/2 chưa chép xong audio (tiến trình dừng do máy thiếu RAM) → tạm hiện script dựng từ câu hỏi + đáp án; 2 đoạn Part 4 có file audio gần như không có tiếng.

@@ -1,0 +1,268 @@
+{
+  "id": "A2_Understanding_an_explanation",
+  "title": "A2 Understanding An Explanation",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_Understanding_an_explanation.mp3"
+  },
+  "duration": 129.47,
+  "total": 32,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.48,
+      "end": 3.92,
+      "en": "Okay, before we continue, does anybody have a question?",
+      "vi": "Được rồi, trước khi học tiếp, có ai có câu hỏi gì không?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 5.04,
+      "end": 7.44,
+      "en": "Oh, lots of questions. I see.",
+      "vi": "Ồ, nhiều câu hỏi quá. Cô hiểu rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 8.32,
+      "end": 11.84,
+      "en": "Okay, we'll go one at a time. Yes.",
+      "vi": "Được rồi, mình hỏi lần lượt từng bạn nhé. Mời em.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 12.4,
+      "end": 15.92,
+      "en": "Thank you. You talked about Fibonacci numbers in the lecture.",
+      "vi": "Em cảm ơn cô. Trong bài giảng cô có nói về các số Fibonacci.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 16.72,
+      "end": 19.84,
+      "en": "Sorry, I don't understand. Can you explain?",
+      "vi": "Xin lỗi cô, em chưa hiểu. Cô giải thích lại được không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 20.16,
+      "end": 22.4,
+      "en": "Of course. What do you want to know?",
+      "vi": "Tất nhiên rồi. Em muốn biết điều gì?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 23.12,
+      "end": 29.66,
+      "en": "Ok, I hope this isn't a silly question, but what does Fibonacci actually mean?",
+      "vi": "Dạ, mong là câu hỏi này không ngớ ngẩn quá, nhưng rốt cuộc Fibonacci nghĩa là gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 30.46,
+      "end": 34.38,
+      "en": "No question is ever silly. It's always good to ask.",
+      "vi": "Không có câu hỏi nào ngớ ngẩn cả. Cứ hỏi là tốt.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 35.42,
+      "end": 37.74,
+      "en": "Okay. It's the name of a person.",
+      "vi": "Được rồi. Đó là tên một người.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 38.54,
+      "end": 42.62,
+      "en": "Fibonacci was an European mathematician in the Middle Ages.",
+      "vi": "Fibonacci là một nhà toán học người châu Âu sống ở thời Trung cổ.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 43.26,
+      "end": 51.02,
+      "en": "Ah, okay, thanks. So we know he was a person, but what are the Fibonacci numbers?",
+      "vi": "À, vâng, em cảm ơn cô. Vậy là ta biết đó là tên người, nhưng các số Fibonacci là gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 51.18,
+      "end": 55.51,
+      "en": "I don't get it. The Fibonacci numbers are a sequence of numbers.",
+      "vi": "Em chưa hiểu lắm. Các số Fibonacci là một dãy số.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 55.91,
+      "end": 63.11,
+      "en": "They go 1, 1, 2, 3, 5, 8 and so on.",
+      "vi": "Dãy số đó là 1, 1, 2, 3, 5, 8, cứ thế tiếp tục.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 63.59,
+      "end": 65.11,
+      "en": "Do you see the sequence?",
+      "vi": "Em có thấy quy luật của dãy số không?",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 65.35,
+      "end": 66.87,
+      "en": "Do you see how it works?",
+      "vi": "Em có thấy nó được tạo ra thế nào không?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 67.43,
+      "end": 71.03,
+      "en": "Not sure. OK, this is how it works.",
+      "vi": "Em không chắc ạ. Được rồi, nó như thế này.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 71.35,
+      "end": 76.79,
+      "en": "The first number is 1, then 1, again, then 2.",
+      "vi": "Số đầu tiên là 1, rồi lại 1, rồi đến 2.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 77.27,
+      "end": 80.95,
+      "en": "The third number is the first number plus the second number.",
+      "vi": "Số thứ ba bằng số thứ nhất cộng số thứ hai.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 81.63,
+      "end": 85.23,
+      "en": "The fourth number is the second number plus the third number.",
+      "vi": "Số thứ tư bằng số thứ hai cộng số thứ ba.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 85.79,
+      "end": 87.87,
+      "en": "1 Plus 2 is 3.",
+      "vi": "1 cộng 2 bằng 3.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 88.35,
+      "end": 93.55,
+      "en": "The fifth number is the third number, 2, plus the fourth number, 3.",
+      "vi": "Số thứ năm bằng số thứ ba là 2, cộng số thứ tư là 3.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 93.95,
+      "end": 97.31,
+      "en": "So the fifth number in a Fibonacci sequence is 5.",
+      "vi": "Vậy số thứ năm trong dãy Fibonacci là 5.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 98.35,
+      "end": 101.07,
+      "en": "Ah, I think I understand now.",
+      "vi": "À, giờ thì em nghĩ là em hiểu rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 101.63,
+      "end": 103.31,
+      "en": "But what about their importance?",
+      "vi": "Nhưng tại sao chúng lại quan trọng ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 103.71,
+      "end": 105.47,
+      "en": "You said these were very important.",
+      "vi": "Cô có nói là chúng rất quan trọng.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 106.11,
+      "end": 108.27,
+      "en": "Yes. Let me explain.",
+      "vi": "Đúng vậy. Để cô giải thích nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 108.67,
+      "end": 112.67,
+      "en": "This sequence of numbers is important because we see it in many things.",
+      "vi": "Dãy số này quan trọng vì ta bắt gặp nó ở rất nhiều thứ.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 112.99,
+      "end": 115.63,
+      "en": "Fibonacci numbers are common in geometry.",
+      "vi": "Các số Fibonacci rất hay gặp trong hình học.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 115.95,
+      "end": 118.59,
+      "en": "They are common in nature, for example, in plants.",
+      "vi": "Chúng cũng hay gặp trong tự nhiên, chẳng hạn ở cây cối.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 119.07,
+      "end": 120.99,
+      "en": "We see this sequence everywhere.",
+      "vi": "Chúng ta thấy dãy số này ở khắp nơi.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 121.07,
+      "end": 122.83,
+      "en": "Could you give us some more examples?",
+      "vi": "Cô cho chúng em thêm vài ví dụ được không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 123.47,
+      "end": 129.95,
+      "en": "Okay, well, we don't have time right now, but I can bring more examples in for next class, okay?",
+      "vi": "Ừ, giờ thì không còn thời gian nữa rồi, nhưng buổi sau cô sẽ mang thêm ví dụ đến, được không?",
+      "canSkip": false
+    }
+  ]
+}

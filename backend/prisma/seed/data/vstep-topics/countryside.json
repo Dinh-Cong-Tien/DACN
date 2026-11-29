@@ -1,0 +1,632 @@
+{
+ "topic": "Countryside",
+ "slug": "countryside",
+ "isHot": true,
+ "image": "/img/words/countryside.webp",
+ "words": [
+  {
+   "vocabulary": "Stunning",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstʌnɪŋ/",
+   "viWord": "Tuyệt đẹp",
+   "sentenceSample": "From the hill, there is a stunning view of the valley.",
+   "viSentenceSample": "Từ trên đồi, có một tầm nhìn tuyệt đẹp ra thung lũng."
+  },
+  {
+   "vocabulary": "Plough",
+   "typeOfWord": "v",
+   "transcribed": "/plaʊ/",
+   "viWord": "Cày",
+   "sentenceSample": "Farmers traditionally used oxen to plough the fields.",
+   "viSentenceSample": "Nông dân theo truyền thống thường dùng bò để cày ruộng."
+  },
+  {
+   "vocabulary": "Paddy field",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpædi fiːld/",
+   "viWord": "Ruộng lúa",
+   "sentenceSample": "Vietnam is famous for its beautiful green paddy fields.",
+   "viSentenceSample": "Việt Nam nổi tiếng với những ruộng lúa xanh đẹp mắt."
+  },
+  {
+   "vocabulary": "Cottage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒtɪdʒ/",
+   "viWord": "Nhà tranh/Nhà nhỏ",
+   "sentenceSample": "They stayed in a charming stone cottage by the lake.",
+   "viSentenceSample": "Họ ở trong một ngôi nhà nhỏ bằng đá duyên dáng bên hồ."
+  },
+  {
+   "vocabulary": "Hedge",
+   "typeOfWord": "n",
+   "transcribed": "/hedʒ/",
+   "viWord": "Hàng rào cây xanh",
+   "sentenceSample": "The garden was surrounded by a neatly trimmed hedge.",
+   "viSentenceSample": "Khu vườn được bao quanh bởi một hàng rào cây xanh được tỉa gọn gàng."
+  },
+  {
+   "vocabulary": "Manure",
+   "typeOfWord": "n",
+   "transcribed": "/məˈnjʊə(r)/",
+   "viWord": "Phân động vật",
+   "sentenceSample": "Manure is a great natural fertilizer for the garden.",
+   "viSentenceSample": "Phân động vật là loại phân bón tự nhiên tuyệt vời cho khu vườn."
+  },
+  {
+   "vocabulary": "Village",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvɪlɪdʒ/",
+   "viWord": "Ngôi làng",
+   "sentenceSample": "I grew up in a small fishing village by the sea.",
+   "viSentenceSample": "Tôi lớn lên trong một ngôi làng chài nhỏ ven biển."
+  },
+  {
+   "vocabulary": "Rustic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈrʌstɪk/",
+   "viWord": "Mộc mạc/Đậm chất quê",
+   "sentenceSample": "The restaurant has a rustic charm with its wooden furniture.",
+   "viSentenceSample": "Nhà hàng có vẻ đẹp mộc mạc với đồ nội thất bằng gỗ."
+  },
+  {
+   "vocabulary": "Cultivate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈkʌltɪveɪt/",
+   "viWord": "Canh tác",
+   "sentenceSample": "Farmers cultivate rice here.",
+   "viSentenceSample": "Nông dân trồng lúa ở đây."
+  },
+  {
+   "vocabulary": "Greenhouse",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡriːnhaʊs/",
+   "viWord": "Nhà kính",
+   "sentenceSample": "Tomatoes are grown in the greenhouse during winter.",
+   "viSentenceSample": "Cà chua được trồng trong nhà kính vào mùa đông."
+  },
+  {
+   "vocabulary": "Pesticide",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpestɪsaɪd/",
+   "viWord": "Thuốc trừ sâu",
+   "sentenceSample": "The farmer is trying to reduce the use of chemical pesticides.",
+   "viSentenceSample": "Người nông dân đang cố gắng giảm việc sử dụng thuốc trừ sâu hóa học."
+  },
+  {
+   "vocabulary": "Spectacular",
+   "typeOfWord": "adj",
+   "transcribed": "/spekˈtækjələr/",
+   "viWord": "Ngoạn mục",
+   "sentenceSample": "The countryside is spectacular.",
+   "viSentenceSample": "Vùng nông thôn rất ngoạn mục."
+  },
+  {
+   "vocabulary": "Reap",
+   "typeOfWord": "v",
+   "transcribed": "/riːp/",
+   "viWord": "Gặt/Thu hoạch",
+   "sentenceSample": "Farmers are ready to reap the grain.",
+   "viSentenceSample": "Nông dân đã sẵn sàng thu hoạch ngũ cốc."
+  },
+  {
+   "vocabulary": "Well",
+   "typeOfWord": "n",
+   "transcribed": "/wel/",
+   "viWord": "Cái giếng",
+   "sentenceSample": "In the past, people fetched water from the village well.",
+   "viSentenceSample": "Trong quá khứ, người dân lấy nước từ cái giếng của làng."
+  },
+  {
+   "vocabulary": "Sprout",
+   "typeOfWord": "v",
+   "transcribed": "/spraʊt/",
+   "viWord": "Nảy mầm",
+   "sentenceSample": "The seeds will begin to sprout in a few days.",
+   "viSentenceSample": "Hạt giống sẽ bắt đầu nảy mầm trong vài ngày tới."
+  },
+  {
+   "vocabulary": "Coastal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkəʊstl/",
+   "viWord": "Ven biển",
+   "sentenceSample": "Nha Trang is a coastal city.",
+   "viSentenceSample": "Nha Trang là thành phố ven biển."
+  },
+  {
+   "vocabulary": "Stream",
+   "typeOfWord": "n",
+   "transcribed": "/striːm/",
+   "viWord": "Dòng suối",
+   "sentenceSample": "A clear stream flows through the bottom of the garden.",
+   "viSentenceSample": "Một dòng suối trong vắt chảy qua phía dưới khu vườn."
+  },
+  {
+   "vocabulary": "Vineyard",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvɪnjɑːd/",
+   "viWord": "Vườn nho",
+   "sentenceSample": "We visited a vineyard in France and tasted the local wine.",
+   "viSentenceSample": "Chúng tôi đã đến thăm một vườn nho ở Pháp và nếm thử rượu vang địa phương."
+  },
+  {
+   "vocabulary": "Grassy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡrɑːsi/",
+   "viWord": "Phủ đầy cỏ",
+   "sentenceSample": "We found a lovely grassy spot for our picnic.",
+   "viSentenceSample": "Chúng tôi tìm thấy một chỗ phủ đầy cỏ tuyệt đẹp để đi dã ngoại."
+  },
+  {
+   "vocabulary": "Yield",
+   "typeOfWord": "n",
+   "transcribed": "/jiːld/",
+   "viWord": "Sản lượng",
+   "sentenceSample": "New farming methods have increased the crop yield.",
+   "viSentenceSample": "Các phương pháp canh tác mới đã làm tăng sản lượng cây trồng."
+  },
+  {
+   "vocabulary": "Irrigate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈɪrɪɡeɪt/",
+   "viWord": "Tưới tiêu",
+   "sentenceSample": "They use water from the river to irrigate their crops.",
+   "viSentenceSample": "Họ dùng nước từ con sông để tưới tiêu cho cây trồng của mình."
+  },
+  {
+   "vocabulary": "Graze",
+   "typeOfWord": "v",
+   "transcribed": "/ɡreɪz/",
+   "viWord": "Gặm cỏ",
+   "sentenceSample": "The horses were left to graze in the field.",
+   "viSentenceSample": "Những con ngựa được để gặm cỏ trên cánh đồng."
+  },
+  {
+   "vocabulary": "Seedling",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsiːdlɪŋ/",
+   "viWord": "Cây con",
+   "sentenceSample": "The seedlings need to be protected from the frost.",
+   "viSentenceSample": "Những cây con cần được bảo vệ khỏi sương giá."
+  },
+  {
+   "vocabulary": "Cattle",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkætl/",
+   "viWord": "Gia súc",
+   "sentenceSample": "He moved his cattle into the valley.",
+   "viSentenceSample": "Anh ấy di chuyển gia súc xuống thung lũng."
+  },
+  {
+   "vocabulary": "Unspoilt",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʌnˈspɔɪlt/",
+   "viWord": "Nguyên sơ",
+   "sentenceSample": "We found a beautiful, unspoilt beach in the north.",
+   "viSentenceSample": "Chúng tôi tìm thấy một bãi biển nguyên sơ, tuyệt đẹp ở phía bắc."
+  },
+  {
+   "vocabulary": "Canal",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈnæl/",
+   "viWord": "Kênh đào",
+   "sentenceSample": "In Amsterdam we had a boat ride on the canals.",
+   "viSentenceSample": "Ở Amsterdam chúng tôi đi thuyền trên các kênh đào."
+  },
+  {
+   "vocabulary": "Lush",
+   "typeOfWord": "adj",
+   "transcribed": "/lʌʃ/",
+   "viWord": "Tươi tốt",
+   "sentenceSample": "The valley was lush and green after the spring rains.",
+   "viSentenceSample": "Thung lũng tươi tốt và xanh mướt sau những cơn mưa xuân."
+  },
+  {
+   "vocabulary": "Meadow",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmedəʊ/",
+   "viWord": "Đồng cỏ",
+   "sentenceSample": "Children were picking wildflowers in the sunlit meadow.",
+   "viSentenceSample": "Trẻ em đang hái hoa dại trên đồng cỏ ngập nắng."
+  },
+  {
+   "vocabulary": "Cave",
+   "typeOfWord": "n",
+   "transcribed": "/keɪv/",
+   "viWord": "Hang động",
+   "sentenceSample": "We found ourselves in a dark cave.",
+   "viSentenceSample": "Chúng tôi thấy mình ở trong một hang động tối."
+  },
+  {
+   "vocabulary": "Reservoir",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrezəvwɑː(r)/",
+   "viWord": "Hồ chứa nước",
+   "sentenceSample": "The reservoir supplies water to the entire region.",
+   "viSentenceSample": "Hồ chứa nước cung cấp nước cho toàn bộ khu vực."
+  },
+  {
+   "vocabulary": "Valley",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvæli/",
+   "viWord": "Thung lũng",
+   "sentenceSample": "The village is tucked away in a deep valley.",
+   "viSentenceSample": "Ngôi làng nằm ẩn mình trong một thung lũng sâu."
+  },
+  {
+   "vocabulary": "Cliff",
+   "typeOfWord": "n",
+   "transcribed": "/klɪf/",
+   "viWord": "Vách đá",
+   "sentenceSample": "Steep cliffs towered above the river.",
+   "viSentenceSample": "Những vách đá dựng đứng phía trên con sông."
+  },
+  {
+   "vocabulary": "Dairy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdeəri/",
+   "viWord": "Thuộc về sữa",
+   "sentenceSample": "This farm produces both dairy and meat products.",
+   "viSentenceSample": "Trang trại này sản xuất cả các sản phẩm sữa và thịt."
+  },
+  {
+   "vocabulary": "Ranch",
+   "typeOfWord": "n",
+   "transcribed": "/rɑːntʃ/",
+   "viWord": "Trang trại chăn nuôi gia súc lớn",
+   "sentenceSample": "They own a huge cattle ranch in Texas.",
+   "viSentenceSample": "Họ sở hữu một trang trại chăn nuôi gia súc lớn ở Texas."
+  },
+  {
+   "vocabulary": "Scenery",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsiːnəri/",
+   "viWord": "Phong cảnh",
+   "sentenceSample": "The scenery in the countryside is breathtaking.",
+   "viSentenceSample": "Phong cảnh ở vùng nông thôn thật ngoạn mục."
+  },
+  {
+   "vocabulary": "Fertile",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfɜːtaɪl/",
+   "viWord": "Màu mỡ",
+   "sentenceSample": "The valley has very fertile soil for growing grapes.",
+   "viSentenceSample": "Thung lũng có đất rất màu mỡ để trồng nho."
+  },
+  {
+   "vocabulary": "Inland",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌɪnˈlænd/",
+   "viWord": "Vào nội địa",
+   "sentenceSample": "The farm is located ten miles inland from the coast.",
+   "viSentenceSample": "Trang trại nằm cách bờ biển mười dặm vào đất liền."
+  },
+  {
+   "vocabulary": "Forester",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfɒrɪstə(r)/",
+   "viWord": "Người làm lâm nghiệp",
+   "sentenceSample": "The forester is responsible for managing the local woodland.",
+   "viSentenceSample": "Người làm lâm nghiệp chịu trách nhiệm quản lý khu rừng địa phương."
+  },
+  {
+   "vocabulary": "Mill",
+   "typeOfWord": "n",
+   "transcribed": "/mɪl/",
+   "viWord": "Nhà máy xay",
+   "sentenceSample": "The mill grinds wheat.",
+   "viSentenceSample": "Nhà máy xay nghiền lúa mì."
+  },
+  {
+   "vocabulary": "Fodder",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfɒdə(r)/",
+   "viWord": "Thức ăn gia súc",
+   "sentenceSample": "In winter, farmers have to buy fodder for their cattle.",
+   "viSentenceSample": "Vào mùa đông, nông dân phải mua thức ăn gia súc cho đàn bò của họ."
+  },
+  {
+   "vocabulary": "Peaceful",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpiːsfl/",
+   "viWord": "Yên bình",
+   "sentenceSample": "The countryside is much more peaceful than the city.",
+   "viSentenceSample": "Vùng nông thôn yên bình hơn nhiều so với thành phố."
+  },
+  {
+   "vocabulary": "Acre",
+   "typeOfWord": "n",
+   "transcribed": "/ˈeɪkə(r)/",
+   "viWord": "Mẫu Anh",
+   "sentenceSample": "He owns fifty acres of farmland in the valley.",
+   "viSentenceSample": "Anh ấy sở hữu năm mươi mẫu Anh đất nông nghiệp ở thung lũng."
+  },
+  {
+   "vocabulary": "Tractor",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtræktə(r)/",
+   "viWord": "Máy kéo",
+   "sentenceSample": "The tractor is an essential machine for modern farming.",
+   "viSentenceSample": "Máy kéo là một loại máy móc thiết yếu cho nông nghiệp hiện đại."
+  },
+  {
+   "vocabulary": "Pasture",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɑːstʃə(r)/",
+   "viWord": "Đồng cỏ chăn thả",
+   "sentenceSample": "The cows were put out to pasture for the summer.",
+   "viSentenceSample": "Những con bò được đưa ra đồng cỏ chăn thả vào mùa hè."
+  },
+  {
+   "vocabulary": "Fertilizer",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfɜːtəlaɪzə(r)/",
+   "viWord": "Phân bón",
+   "sentenceSample": "Artificial fertilizers are often used to improve soil quality.",
+   "viSentenceSample": "Phân bón nhân tạo thường được dùng để cải thiện chất lượng đất."
+  },
+  {
+   "vocabulary": "Shepherd",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʃepəd/",
+   "viWord": "Người chăn cừu",
+   "sentenceSample": "The shepherd watched over his flock all night.",
+   "viSentenceSample": "Người chăn cừu canh giữ đàn cừu của mình suốt đêm."
+  },
+  {
+   "vocabulary": "Boundary",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbaʊndri/",
+   "viWord": "Ranh giới",
+   "sentenceSample": "The river forms the natural boundary between the two farms.",
+   "viSentenceSample": "Con sông tạo thành ranh giới tự nhiên giữa hai trang trại."
+  },
+  {
+   "vocabulary": "Wheat",
+   "typeOfWord": "n",
+   "transcribed": "/wiːt/",
+   "viWord": "Lúa mì",
+   "sentenceSample": "Wheat is the main ingredient used to make bread.",
+   "viSentenceSample": "Lúa mì là nguyên liệu chính được sử dụng để làm bánh mì."
+  },
+  {
+   "vocabulary": "Livestock",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlaɪvstɒk/",
+   "viWord": "Gia súc",
+   "sentenceSample": "The market sells livestock such as cows, pigs, and goats.",
+   "viSentenceSample": "Chợ bán gia súc như bò, lợn và dê."
+  },
+  {
+   "vocabulary": "Bay",
+   "typeOfWord": "n",
+   "transcribed": "/beɪ/",
+   "viWord": "Vịnh",
+   "sentenceSample": "Ha Long Bay is one of the most famous tourist attractions in Vietnam.",
+   "viSentenceSample": "Vịnh Hạ Long là một trong những điểm du lịch nổi tiếng nhất Việt Nam."
+  },
+  {
+   "vocabulary": "Rural",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈrʊərəl/",
+   "viWord": "Thuộc về nông thôn",
+   "sentenceSample": "Life in rural areas is usually quieter than in cities.",
+   "viSentenceSample": "Cuộc sống ở vùng nông thôn thường yên tĩnh hơn ở thành phố."
+  },
+  {
+   "vocabulary": "Irrigation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪrɪˈɡeɪʃn/",
+   "viWord": "Sự tưới tiêu",
+   "sentenceSample": "The farmers installed a new irrigation system for the fields.",
+   "viSentenceSample": "Các bác nông dân đã lắp đặt một hệ thống tưới tiêu mới cho các cánh đồng."
+  },
+  {
+   "vocabulary": "Barn",
+   "typeOfWord": "n",
+   "transcribed": "/bɑːn/",
+   "viWord": "Kho thóc/Chuồng bò",
+   "sentenceSample": "The farmer stored the hay in the large wooden barn.",
+   "viSentenceSample": "Người nông dân cất cỏ khô trong kho thóc lớn bằng gỗ."
+  },
+  {
+   "vocabulary": "Countryside",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌntrisaɪd/",
+   "viWord": "Nông thôn/Vùng quê",
+   "sentenceSample": "We enjoyed a long walk in the beautiful English countryside.",
+   "viSentenceSample": "Chúng tôi tận hưởng chuyến đi bộ dài ở vùng quê nước Anh xinh đẹp."
+  },
+  {
+   "vocabulary": "Poultry",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpəʊltri/",
+   "viWord": "Gia cầm",
+   "sentenceSample": "He keeps poultry like chickens and ducks for eggs.",
+   "viSentenceSample": "Ông ấy nuôi gia cầm như gà và vịt để lấy trứng."
+  },
+  {
+   "vocabulary": "Soil",
+   "typeOfWord": "n",
+   "transcribed": "/sɔɪl/",
+   "viWord": "Đất trồng",
+   "sentenceSample": "Vegetables grow best in loose, organic soil.",
+   "viSentenceSample": "Rau phát triển tốt nhất trên đất hữu cơ tơi xốp."
+  },
+  {
+   "vocabulary": "Hay",
+   "typeOfWord": "n",
+   "transcribed": "/heɪ/",
+   "viWord": "Cỏ khô",
+   "sentenceSample": "The farmer brought in the hay before it started to rain.",
+   "viSentenceSample": "Người nông dân mang cỏ khô vào trước khi trời bắt đầu mưa."
+  },
+  {
+   "vocabulary": "Harvest",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhɑːrvɪst/",
+   "viWord": "Vụ thu hoạch",
+   "sentenceSample": "Farmers are busy during the harvest.",
+   "viSentenceSample": "Nông dân rất bận trong mùa thu hoạch."
+  },
+  {
+   "vocabulary": "Bale",
+   "typeOfWord": "n",
+   "transcribed": "/beɪl/",
+   "viWord": "Kiện hàng",
+   "sentenceSample": "They stacked the bales of hay inside the barn.",
+   "viSentenceSample": "Họ xếp những kiện cỏ khô vào trong kho thóc."
+  },
+  {
+   "vocabulary": "Orchard",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɔːtʃəd/",
+   "viWord": "Vườn cây ăn quả",
+   "sentenceSample": "The apple trees in the orchard are full of fruit.",
+   "viSentenceSample": "Những cây táo trong vườn cây ăn quả đầy trái."
+  },
+  {
+   "vocabulary": "Crop",
+   "typeOfWord": "n",
+   "transcribed": "/krɒp/",
+   "viWord": "Mùa vụ/Cây trồng",
+   "sentenceSample": "The heavy rain damaged the rice crop this year.",
+   "viSentenceSample": "Trận mưa lớn đã làm hư hại mùa vụ lúa năm nay."
+  },
+  {
+   "vocabulary": "Agricultural",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌæɡrɪˈkʌltʃərəl/",
+   "viWord": "Thuộc nông nghiệp",
+   "sentenceSample": "The country's economy is mainly agricultural.",
+   "viSentenceSample": "Nền kinh tế của đất nước chủ yếu dựa vào nông nghiệp."
+  },
+  {
+   "vocabulary": "Pond",
+   "typeOfWord": "n",
+   "transcribed": "/pɒnd/",
+   "viWord": "Cái ao",
+   "sentenceSample": "The ducks are swimming in the small pond.",
+   "viSentenceSample": "Những con vịt đang bơi trong cái ao nhỏ."
+  },
+  {
+   "vocabulary": "Terrace",
+   "typeOfWord": "n",
+   "transcribed": "/ˈterəs/",
+   "viWord": "Ruộng bậc thang",
+   "sentenceSample": "Terrace farming is common in mountainous regions.",
+   "viSentenceSample": "Canh tác ruộng bậc thang rất phổ biến ở các vùng miền núi."
+  },
+  {
+   "vocabulary": "Organic",
+   "typeOfWord": "adj",
+   "transcribed": "/ɔːˈɡænɪk/",
+   "viWord": "Hữu cơ",
+   "sentenceSample": "More people are choosing to buy organic vegetables.",
+   "viSentenceSample": "Nhiều người đang lựa chọn mua rau hữu cơ."
+  },
+  {
+   "vocabulary": "Villager",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvɪlɪdʒər/",
+   "viWord": "Người dân làng",
+   "sentenceSample": "Many villagers moved to the city.",
+   "viSentenceSample": "Nhiều người dân làng đã chuyển lên thành phố."
+  },
+  {
+   "vocabulary": "Settlement",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsetlmənt/",
+   "viWord": "Khu định cư",
+   "sentenceSample": "The remains of an ancient Roman settlement were found here.",
+   "viSentenceSample": "Tàn tích của một khu định cư La Mã cổ đại đã được tìm thấy ở đây."
+  },
+  {
+   "vocabulary": "Remote",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈməʊt/",
+   "viWord": "Hẻo lánh",
+   "sentenceSample": "The village is situated in a remote mountain area.",
+   "viSentenceSample": "Ngôi làng nằm trong một khu vực miền núi hẻo lánh."
+  },
+  {
+   "vocabulary": "Barren",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈbærən/",
+   "viWord": "Cằn cỗi",
+   "sentenceSample": "The landscape was dry and barren.",
+   "viSentenceSample": "Cảnh quan khô khốc và cằn cỗi."
+  },
+  {
+   "vocabulary": "Flock",
+   "typeOfWord": "n",
+   "transcribed": "/flɒk/",
+   "viWord": "Đàn",
+   "sentenceSample": "A flock of sheep was grazing on the hillside.",
+   "viSentenceSample": "Một đàn cừu đang gặm cỏ trên sườn đồi."
+  },
+  {
+   "vocabulary": "Agriculture",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæɡrɪkʌltʃər/",
+   "viWord": "Nông nghiệp",
+   "sentenceSample": "50% of the country's population depends on agriculture.",
+   "viSentenceSample": "50% dân số của đất nước phụ thuộc vào nông nghiệp."
+  },
+  {
+   "vocabulary": "Silo",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsaɪləʊ/",
+   "viWord": "Tháp chứa",
+   "sentenceSample": "A tall concrete silo stood next to the main barn.",
+   "viSentenceSample": "Một tháp chứa bằng bê tông cao đứng cạnh kho thóc chính."
+  },
+  {
+   "vocabulary": "Backdrop",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbækdrɒp/",
+   "viWord": "Khung cảnh nền",
+   "sentenceSample": "The mountains provided a dramatic backdrop for our picnic.",
+   "viSentenceSample": "Những ngọn núi tạo nên khung cảnh nền ấn tượng cho buổi dã ngoại của chúng tôi."
+  },
+  {
+   "vocabulary": "Backwater",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbækwɔːtə(r)/",
+   "viWord": "Nơi hẻo lánh",
+   "sentenceSample": "He moved from the city to a quiet rural backwater.",
+   "viSentenceSample": "Anh ấy chuyển từ thành phố đến một vùng nông thôn hẻo lánh yên tĩnh."
+  },
+  {
+   "vocabulary": "Wool",
+   "typeOfWord": "n",
+   "transcribed": "/wʊl/",
+   "viWord": "Len/Lông cừu",
+   "sentenceSample": "The sheep's wool is sheared once a year.",
+   "viSentenceSample": "Lông cừu được xén mỗi năm một lần."
+  },
+  {
+   "vocabulary": "Wilderness",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɪldənəs/",
+   "viWord": "Vùng hoang dã",
+   "sentenceSample": "They spent a week hiking in the Alaskan wilderness.",
+   "viSentenceSample": "Họ đã dành một tuần đi bộ đường dài ở vùng hoang dã Alaska."
+  },
+  {
+   "vocabulary": "Peasant",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpeznt/",
+   "viWord": "Nông dân",
+   "sentenceSample": "Food was given to poor peasants.",
+   "viSentenceSample": "Thức ăn được phân phát cho những nông dân nghèo."
+  },
+  {
+   "vocabulary": "Woodland",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwʊdlənd/",
+   "viWord": "Vùng rừng",
+   "sentenceSample": "Ancient woodland covers a large part of the estate.",
+   "viSentenceSample": "Vùng rừng cổ thụ bao phủ một phần lớn khu bất động sản."
+  }
+ ]
+}

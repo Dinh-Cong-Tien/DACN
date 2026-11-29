@@ -1,0 +1,484 @@
+{
+  "id": "C1_Sleeping_for_exam_success_short",
+  "title": "C1 Sleeping For Exam Success",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/C1_Sleeping_for_exam_success_short.mp3"
+  },
+  "duration": 305.97,
+  "total": 59,
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.32,
+      "end": 14.72,
+      "en": "Good afternoon. So we're fast approaching exam season and I can already see a lot of tired faces here in front of me.",
+      "vi": "Chào buổi chiều. Mùa thi đang đến rất gần, và tôi đã thấy khá nhiều gương mặt mệt mỏi trước mặt mình.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 17.6,
+      "end": 22.2,
+      "en": "Well, today we are lucky enough to have Professor Manson from the University of Denton",
+      "vi": "Hôm nay chúng ta rất may mắn được đón giáo sư Manson từ Đại học Denton",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 22.3,
+      "end": 26.72,
+      "en": "talk to us about how sleep can help us pass those all important exams.",
+      "vi": "đến nói về việc giấc ngủ giúp chúng ta vượt qua những kỳ thi quan trọng ra sao.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 27.52,
+      "end": 34,
+      "en": "So without any further ado, I'd like you to give a big round of applause and stay wide awake for Professor Manson.",
+      "vi": "Không dài dòng nữa, xin mọi người một tràng pháo tay thật lớn, và hãy thật tỉnh táo để nghe giáo sư Manson.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 39.2,
+      "end": 47.76,
+      "en": "Good afternoon. Looking around this room now takes me back to when I was your age and life seemed to be a never ending chain of exams and assignments.",
+      "vi": "Chào các em. Nhìn quanh khán phòng này, tôi lại nhớ hồi bằng tuổi các em, khi cuộc sống như một chuỗi thi cử và bài tập bất tận.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 49.04,
+      "end": 55.06,
+      "en": "At that time, organisation was not my forte and too often I found myself up all hours of the night before an exam,",
+      "vi": "Hồi đó tôi không giỏi sắp xếp, và rất hay thức trắng đêm trước kỳ thi,",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 55.1,
+      "end": 59.06,
+      "en": "cramming every last piece of information I could in an attempt to remember something.",
+      "vi": "cố nhồi nhét từng mẩu thông tin cuối cùng để mong nhớ được chút gì đó.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 59.78,
+      "end": 61.46,
+      "en": "Does that sound familiar to any of you?",
+      "vi": "Nghe có quen với em nào không?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 63.46,
+      "end": 65.06,
+      "en": "Can I just see a show of hands?",
+      "vi": "Cho tôi xem bao nhiêu em giơ tay nhé?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 65.06,
+      "end": 69.46,
+      "en": "How many of you this term have had no more than three or four hours sleep before an exam?",
+      "vi": "Học kỳ này có bao nhiêu em chỉ ngủ ba, bốn tiếng trước hôm thi?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 71.62,
+      "end": 73.78,
+      "en": "Ok, so that's a clear majority.",
+      "vi": "Được rồi, rõ ràng là đa số.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 74.66,
+      "end": 78.98,
+      "en": "And it has to be said that last minute revision can do wonders for the short term memory.",
+      "vi": "Phải nói là ôn thi nước rút có thể giúp trí nhớ ngắn hạn rất nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 79.54,
+      "end": 83.26,
+      "en": "But what is in fact even more beneficial is a good night's sleep.",
+      "vi": "Nhưng thực ra, còn có lợi hơn nữa là một giấc ngủ ngon.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 84.86,
+      "end": 88.8,
+      "en": "So I'd like to explain to you now, especially you all night crammers,",
+      "vi": "Vì vậy giờ tôi muốn giải thích cho các em, nhất là các em hay thức trắng đêm nhồi nhét,",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 89,
+      "end": 93.58,
+      "en": "the link between sleep and memory and how a good night's kip can improve your exam results.",
+      "vi": "mối liên hệ giữa giấc ngủ và trí nhớ, và một giấc ngủ ngon có thể giúp các em thi tốt hơn ra sao.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 94.7,
+      "end": 100.06,
+      "en": "Now, could everyone take a minute to work out on average, how many hours sleep they get every night?",
+      "vi": "Bây giờ, mọi người hãy dành một phút tính xem trung bình mỗi đêm mình ngủ mấy tiếng nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 103.82,
+      "end": 106.14,
+      "en": "Can I see a show of hands for more than 10 hours?",
+      "vi": "Ai ngủ hơn 10 tiếng thì giơ tay nào?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 108.39,
+      "end": 112.39,
+      "en": "Okay, none of you? How about between eight and 10 hours?",
+      "vi": "Được rồi, không ai à? Thế từ tám đến 10 tiếng?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 114.07,
+      "end": 117.51,
+      "en": "A handful of you? Okay, so what about between six and eight hours?",
+      "vi": "Vài em à? Được rồi, thế từ sáu đến tám tiếng thì sao?",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 119.99,
+      "end": 123.43,
+      "en": "Right, that's a popular option. And any of you fewer than six hours?",
+      "vi": "À, nhiều em chọn mức này. Còn có em nào ngủ dưới sáu tiếng không?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 125.43,
+      "end": 127.91,
+      "en": "Ok, so you're the guys we most need to worry about.",
+      "vi": "Được rồi, vậy các em là những người đáng lo nhất đây.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 128.87,
+      "end": 135.27,
+      "en": "According to the National Sleep foundation in Washington, newborn babies need anything between 14 and 17 hours sleep.",
+      "vi": "Theo Quỹ Giấc ngủ Quốc gia ở Washington, trẻ sơ sinh cần ngủ từ 14 đến 17 tiếng.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 135.62,
+      "end": 140.9,
+      "en": "And this amount gradually decreases the older we get until as adults we need around seven or eight hours sleep.",
+      "vi": "Con số này giảm dần khi ta lớn lên, cho đến khi trưởng thành thì ta cần ngủ khoảng bảy, tám tiếng.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 140.9,
+      "end": 147.22,
+      "en": "But you'll be interested to know that the 14 to 17 age group should be aiming for 8 to 10 hours sleep a night.",
+      "vi": "Nhưng có lẽ các em sẽ muốn biết là lứa tuổi từ 14 đến 17 nên ngủ từ 8 đến 10 tiếng mỗi đêm.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 149.7,
+      "end": 152.42,
+      "en": "So you can already see that most of us are not getting enough sleep.",
+      "vi": "Vậy là các em đã thấy hầu hết chúng ta đều ngủ không đủ.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 152.5,
+      "end": 156.82,
+      "en": "And this is something we need to think about. Sleep is essential.",
+      "vi": "Và đây là điều ta cần suy nghĩ. Giấc ngủ là thiết yếu.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 157.38,
+      "end": 160.98,
+      "en": "The human body simply can't survive without it. End of story.",
+      "vi": "Cơ thể con người không thể sống thiếu nó. Chấm hết.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 161.75,
+      "end": 165.75,
+      "en": "While we're asleep, the body checks that all our vital functions, such as growth,",
+      "vi": "Trong lúc ta ngủ, cơ thể kiểm tra để đảm bảo mọi chức năng sống như sự tăng trưởng,",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 165.8,
+      "end": 169.75,
+      "en": "circulatory systems and our immune system are in good working order.",
+      "vi": "hệ tuần hoàn và hệ miễn dịch đều hoạt động tốt.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 170.39,
+      "end": 177.51,
+      "en": "And while we're snoring away, our brains are very active, restructuring information we've collected during the day and consolidating memories.",
+      "vi": "Và trong lúc ta ngáy khò khò, bộ não lại làm việc rất tích cực, sắp xếp lại thông tin thu nhận trong ngày và củng cố ký ức.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 179.27,
+      "end": 182.1,
+      "en": "So let me explain memory Consolidation",
+      "vi": "Vậy để tôi giải thích về quá trình củng cố trí nhớ.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 182.2,
+      "end": 187.04,
+      "en": "Memory Consolidation is what happens when information is moved from our short term memory to our long term memory",
+      "vi": "Củng cố trí nhớ là khi thông tin được chuyển từ trí nhớ ngắn hạn sang trí nhớ dài hạn,",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 187.14,
+      "end": 191.08,
+      "en": "with the help of a major part of the brain called the hippocampus.",
+      "vi": "nhờ một bộ phận quan trọng của não gọi là hồi hải mã.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 192.2,
+      "end": 193.24,
+      "en": "This is it folks.",
+      "vi": "Đây rồi các em.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 193.32,
+      "end": 198.51,
+      "en": "This is the big moment when all those facts and figures that you've crammed into your short term memory",
+      "vi": "Đây chính là thời khắc quan trọng, khi tất cả những dữ kiện, con số các em nhồi vào trí nhớ ngắn hạn",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 198.6,
+      "end": 202.04,
+      "en": "are processed and consolidated in your long term memory.",
+      "vi": "được xử lý và lưu lại trong trí nhớ dài hạn.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 203.159,
+      "end": 206.76,
+      "en": "However, as you're probably aware, we don't always remember everything.",
+      "vi": "Tuy nhiên, chắc các em cũng biết, không phải lúc nào ta cũng nhớ hết mọi thứ.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 207.64,
+      "end": 210.3,
+      "en": "One reason we remember certain things better than others",
+      "vi": "Một lý do khiến ta nhớ điều này tốt hơn điều kia",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 210.35,
+      "end": 214.44,
+      "en": "relates to the environment or conditions we were in when we originally made the memories.",
+      "vi": "là do môi trường hay hoàn cảnh lúc ta ghi nhớ điều đó.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 215.47,
+      "end": 219.92,
+      "en": "What experts have discovered is the more emotions that are activated when we make a memory",
+      "vi": "Các chuyên gia đã phát hiện ra rằng khi ghi nhớ điều gì đó, cảm xúc được khơi dậy càng nhiều",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 220,
+      "end": 222.51,
+      "en": "the more likely we are to consolidate that memory.",
+      "vi": "thì ta càng dễ ghi nhớ lâu.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 223.63,
+      "end": 227.58,
+      "en": "So for example, the more interesting or fun you find a biology lesson",
+      "vi": "Ví dụ, em càng thấy một tiết sinh học thú vị, vui vẻ,",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 227.7,
+      "end": 231.87,
+      "en": "the more chance there is of you remembering information from it. Ok teachers.",
+      "vi": "thì càng có nhiều khả năng em nhớ được kiến thức trong đó. Các thầy cô lưu ý nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 235.63,
+      "end": 239.72,
+      "en": "And not only that, we actually need to review information again and again",
+      "vi": "Không chỉ vậy, ta còn cần ôn lại thông tin nhiều lần,",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 239.8,
+      "end": 243.14,
+      "en": "after certain periods of time to help the consolidation process.",
+      "vi": "sau những khoảng thời gian nhất định, để hỗ trợ quá trình củng cố.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 243.46,
+      "end": 246.2,
+      "en": "Which is why well planned exam revision timetables",
+      "vi": "Đó là lý do một lịch ôn thi được lên kế hoạch kỹ càng",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 246.3,
+      "end": 250.1,
+      "en": "are far more effective in the long term than short term cramming the night before.",
+      "vi": "hiệu quả hơn nhiều về lâu dài so với nhồi nhét vào đêm trước hôm thi.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 251.94,
+      "end": 255.2,
+      "en": "And one reason why it's important to get enough hours of sleep",
+      "vi": "Và một lý do khiến việc ngủ đủ giấc rất quan trọng",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 255.3,
+      "end": 259.06,
+      "en": "is that this process of consolidation happens during certain stages of sleep.",
+      "vi": "là vì quá trình củng cố này diễn ra ở một số giai đoạn nhất định của giấc ngủ.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 260.26,
+      "end": 263.06,
+      "en": "So you're probably aware that there are different stages of sleep.",
+      "vi": "Chắc các em đã biết giấc ngủ có nhiều giai đoạn.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 263.78,
+      "end": 266.9,
+      "en": "The initial stages of sleep are a much lighter type of sleep.",
+      "vi": "Những giai đoạn đầu là giấc ngủ nông hơn nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 267.31,
+      "end": 271.88,
+      "en": "And it's not until we reach the later stages of deep sleep, what we call slow wave sleep",
+      "vi": "Và phải đến các giai đoạn sau, khi ngủ sâu, mà ta gọi là giấc ngủ sóng chậm",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 271.98,
+      "end": 275.87,
+      "en": "because the brain waves are much slower, that we consolidate our memories.",
+      "vi": "vì sóng não chậm hơn nhiều, ta mới củng cố được ký ức.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 276.59,
+      "end": 282.67,
+      "en": "These slow waves help move the information we have collected and stored in the hippocampus to our long term memory.",
+      "vi": "Những sóng chậm này giúp chuyển thông tin ta đã thu thập và lưu ở hồi hải mã sang trí nhớ dài hạn.",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 283.63,
+      "end": 288.2,
+      "en": "So what we have here is enough evidence to conclude that the best way to help you pass your exams",
+      "vi": "Vậy là chúng ta có đủ cơ sở để kết luận rằng cách tốt nhất để thi tốt",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 288.3,
+      "end": 291.63,
+      "en": "is to learn the information in a fun, interesting way.",
+      "vi": "là học kiến thức theo cách vui và thú vị,",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 291.79,
+      "end": 295.89,
+      "en": "Review it regularly, and most importantly, get plenty of good quality sleep.",
+      "vi": "ôn lại thường xuyên, và quan trọng nhất là ngủ đủ và ngủ ngon.",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "start": 296.61,
+      "end": 302.53,
+      "en": "And before you all drift off into a peaceful slumber, I'd like you to ask any questions you might have.",
+      "vi": "Và trước khi tất cả các em chìm vào giấc ngủ êm đềm, mời các em đặt câu hỏi nếu có.",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "start": 310.85,
+      "end": 314.29,
+      "en": "Thank you, Professor. Okay, any questions?",
+      "vi": "Cảm ơn giáo sư. Nào, có ai có câu hỏi không?",
+      "canSkip": false
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { catalogApi } from '@/shared/api/catalog';
-import { tokenStore } from '@/shared/api/client';
+import { apiUrl, tokenStore } from '@/shared/api/client';
 
 /** Nguồn video của bài: Vimeo / YouTube nhúng iframe, còn lại là file video trực tiếp (<video>) */
 export type VideoSource = { kind: 'vimeo' | 'youtube'; id: string } | { kind: 'file'; url: string };
@@ -66,7 +66,7 @@ export function useWatchPosition(opts: {
       if (beacon) {
         // trang đang đóng: axios có thể bị huỷ → dùng fetch keepalive
         const token = tokenStore.get()?.accessToken;
-        void fetch(`/api/v1/catalog/lessons/${lessonId}/progress`, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: `Bearer ${token}` } : {}) }, body: JSON.stringify(body) }).catch(() => undefined);
+        void fetch(apiUrl(`/api/v1/catalog/lessons/${lessonId}/progress`), { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: `Bearer ${token}` } : {}) }, body: JSON.stringify(body) }).catch(() => undefined);
       } else void catalogApi.lessonProgress(lessonId, body).catch(() => undefined);
     },
     [authed, lessonId]

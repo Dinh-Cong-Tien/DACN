@@ -58,6 +58,12 @@ export function describeTarget(t: AssignmentTarget): string {
       return 'Bài viết nộp cho giáo viên chấm';
     case 'SPEAKING':
       return 'Bài nói nộp cho giáo viên chấm';
+    case 'DICTATION':
+      return 'Nghe và chép từng câu, chấm theo % chép đúng';
+    case 'TRANSLATION':
+      return 'Dịch từng câu Việt → Anh · tự hoàn thành khi đạt 80% số câu';
+    case 'FLASHCARD':
+      return `Flashcard Buổi ${t.sessionNo} · tự hoàn thành khi nhớ 80% số từ`;
     default:
       return '';
   }

@@ -13,11 +13,10 @@ import { ActionButton } from '@/pages/marketing/shared/PageKit';
 import { VipBadge, VipNotice } from '@/shared/components/vip/VipBadge';
 import { openUpgrade } from '@/shared/stores/uiStore';
 
-/** Phần không làm trong phòng thi (VSTEP Viết / Nói có trang luyện riêng) */
-const OUTSIDE_EXAM: Record<string, { label: string; to: string }> = {
-  VSTEP_WRITING: { label: 'Làm ở trang Luyện Viết', to: '/app/writing' },
-  VSTEP_SPEAKING: { label: 'Làm ở trang Luyện Nói', to: '/app/speaking' },
-};
+/** Phần không làm trong phòng thi — hiện mọi phần (cả VSTEP Viết / Nói) đều làm trong phòng thi */
+const OUTSIDE_EXAM: Record<string, { label: string; to: string }> = {};
+/** Đơn vị đếm theo phần: Viết tính "bài", Nói tính "phần" */
+const UNIT: Record<string, string> = { VSTEP_WRITING: 'bài', VSTEP_SPEAKING: 'phần' };
 
 /** Quyền lợi chính của gói VIP (khớp bảng so sánh ở trang Bảng giá) */
 const VIP_PERKS = ['Mở các đề VIP', 'Không giới hạn đề thi thử', 'Flashcard và tra từ không giới hạn'];
@@ -25,6 +24,7 @@ const VIP_PERKS = ['Mở các đề VIP', 'Không giới hạn đề thi thử',
 const TIME_CHOICES = [5, 10, 15, 20, 30, 45, 60, 75, 90, 120];
 
 const RULES_FULL = ['Audio phát một lần, không tua lại.', 'Hết giờ hệ thống tự nộp bài.', 'Phím F để đánh dấu câu cần xem lại.', 'Câu sai được lưu vào Sổ tay lỗi sai.'];
+const RULES_VSTEP = ['Làm lần lượt Nghe → Đọc → Viết → Nói, audio phát một lần.', 'Viết gõ bài ngay trong phòng thi, có đếm số từ.', 'Nói ghi âm bằng micro (cần cho phép trình duyệt dùng micro).', 'Nghe & Đọc chấm ngay; Viết & Nói giáo viên chấm, đủ điểm 4 kỹ năng mới quy đổi bậc.'];
 
 /**
  * Chi tiết một đề: một khung chọn Part + thời gian (thay cho trang "Luyện theo Part" riêng trước đây).
@@ -165,7 +165,7 @@ const TestDetail: React.FC<{ test: MockTestSummary }> = ({ test }) => {
                       </span>
                     ) : (
                       <>
-                        {p.questions} câu
+                        {p.questions} {UNIT[p.id] ?? 'câu'}
                         <span className="block text-[12px] text-slate-400">~{p.minutes ?? Math.ceil(p.questions / 2)} phút</span>
                       </>
                     )}
@@ -199,7 +199,7 @@ const TestDetail: React.FC<{ test: MockTestSummary }> = ({ test }) => {
           {/* Full test: nhắc quy định phòng thi; luyện tập: nói rõ cách tính kết quả */}
           {full ? (
             <ul className="mt-5 grid gap-x-6 gap-y-1.5 text-[13px] text-slate-500 sm:grid-cols-2">
-              {RULES_FULL.map((r) => (
+              {(test.examType === 'VSTEP' ? RULES_VSTEP : RULES_FULL).map((r) => (
                 <li key={r} className="flex gap-2">
                   <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />
                   {r}

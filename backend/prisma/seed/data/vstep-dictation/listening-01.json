@@ -1,0 +1,676 @@
+{
+  "id": "listening-01",
+  "title": "Listening 01",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-01/part1-3.mp3"
+  },
+  "duration": 559.44,
+  "total": 83,
+  "segments": [
+    {
+      "id": 1,
+      "start": 16.48,
+      "end": 22,
+      "en": "Questions 21 to 25. You will hear a talk about learning a language.",
+      "vi": "Câu 21 đến 25. Bạn sẽ nghe một bài nói về việc học ngoại ngữ.",
+      "canSkip": true
+    },
+    {
+      "id": 2,
+      "start": 31.76,
+      "end": 33.88,
+      "en": "I want to talk about learning languages.",
+      "vi": "Tôi muốn nói về việc học ngoại ngữ.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 34.88,
+      "end": 42.48,
+      "en": "I've lived in many different countries, both in Western Europe, the Middle east, and now here in Hong Kong.",
+      "vi": "Tôi đã sống ở nhiều nước khác nhau, ở Tây Âu, Trung Đông, và giờ là ở Hồng Kông.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 43.12,
+      "end": 48.8,
+      "en": "And during all of that time, I've learned five or six different languages to one degree or another.",
+      "vi": "Suốt thời gian đó, tôi đã học được năm, sáu ngoại ngữ ở các mức độ khác nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 49.04,
+      "end": 55.5,
+      "en": "I love learning languages. Not only are they important when you move to a country, I just find them fascinating.",
+      "vi": "Tôi rất thích học ngoại ngữ. Không chỉ vì ngoại ngữ quan trọng khi bạn chuyển đến một đất nước, mà đơn giản là tôi thấy chúng rất thú vị.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 56.8,
+      "end": 60.84,
+      "en": "Before I came to Hong Kong, I lived in Barcelona, Spain for 10 years.",
+      "vi": "Trước khi đến Hồng Kông, tôi đã sống ở Barcelona, Tây Ban Nha trong 10 năm.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 61.12,
+      "end": 66.08,
+      "en": "And when I first arrived, the most important thing was being able to communicate with people locally.",
+      "vi": "Và khi mới đến, điều quan trọng nhất là có thể giao tiếp với người dân địa phương.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 66.72,
+      "end": 71.28,
+      "en": "I don't attend classes. I don't think I'm particularly good in classes.",
+      "vi": "Tôi không đi học ở lớp nào. Tôi nghĩ mình học trên lớp không giỏi lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 71.68,
+      "end": 79.44,
+      "en": "I prefer to learn by just talking to people, finding out what I need to say by looking at dictionaries and listening carefully.",
+      "vi": "Tôi thích học bằng cách nói chuyện với mọi người, tự tìm cách diễn đạt bằng cách tra từ điển và lắng nghe thật kỹ.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 80.32,
+      "end": 87.88,
+      "en": "Other things that helped me when I first moved to Spain were watching the typical kinds of programs we see every day on on channels around the world.",
+      "vi": "Những thứ khác giúp tôi khi mới sang Tây Ban Nha là xem những chương trình quen thuộc mà kênh truyền hình nào trên thế giới cũng có.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 89.08,
+      "end": 93.98,
+      "en": "For example, the weather. This is great because they always say the same things.",
+      "vi": "Ví dụ như bản tin thời tiết. Cái này rất hay vì lúc nào họ cũng nói những câu giống nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 94.2,
+      "end": 97.64,
+      "en": "So you can really quickly hear the same words repeated again and again.",
+      "vi": "Nên bạn sẽ nhanh chóng được nghe đi nghe lại cùng những từ đó.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 97.8,
+      "end": 99.8,
+      "en": "And the pictures help, of course.",
+      "vi": "Và tất nhiên là hình ảnh cũng giúp ích.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 100.2,
+      "end": 106.72,
+      "en": "Other types of program that helped me learn Spanish quickly were things like game shows where the same thing happens.",
+      "vi": "Các chương trình khác giúp tôi học tiếng Tây Ban Nha nhanh là các gameshow, cũng lặp đi lặp lại như vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 106.6,
+      "end": 113.24,
+      "en": "They have a catchphrase or a slogan that they repeat endlessly when contestants win or when they're called to compete.",
+      "vi": "Họ có một câu cửa miệng hay khẩu hiệu mà họ nhắc đi nhắc lại mỗi khi thí sinh thắng hoặc khi gọi thí sinh lên thi.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 114.55,
+      "end": 117.37,
+      "en": "As well as that, I used to pick up the Spanish newspapers.",
+      "vi": "Ngoài ra, tôi còn hay mua báo tiếng Tây Ban Nha.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 117.75,
+      "end": 122.87,
+      "en": "First of all, I just accepted there was no way I was going to understand anything but one or two words.",
+      "vi": "Lúc đầu, tôi chấp nhận là mình sẽ chẳng hiểu gì ngoài một, hai từ.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 123.35,
+      "end": 126.95,
+      "en": "But gradually I found that I learned lots of new things about this.",
+      "vi": "Nhưng dần dần tôi thấy mình học được rất nhiều điều mới từ đó.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 127.03,
+      "end": 131.91,
+      "en": "I was interested because I wanted to know what was happening in the country I lived in.",
+      "vi": "Tôi thấy hứng thú vì muốn biết chuyện gì đang xảy ra ở đất nước mình đang sống.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 132.71,
+      "end": 135.67,
+      "en": "But I also knew that I could learn a lot of language this way.",
+      "vi": "Nhưng tôi cũng biết là học ngoại ngữ theo cách này sẽ được rất nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 135.91,
+      "end": 143.21,
+      "en": "So I'd take a dictionary with me sometimes, or I'd notice a word and I'd ask other people what they what it meant.",
+      "vi": "Nên thỉnh thoảng tôi mang theo từ điển, hoặc để ý một từ rồi hỏi người khác xem nghĩa là gì.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 144.61,
+      "end": 155.17,
+      "en": "Anyway, by far the best practice I ever had was just talking to people in the street or in shops where I'd rehearse in my head what I wanted to say beforehand, before I went in.",
+      "vi": "Nhưng cách luyện tập tốt nhất với tôi chính là nói chuyện với mọi người ngoài phố hay trong cửa hàng, tôi thường nhẩm trước trong đầu những gì muốn nói rồi mới bước vào.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 155.49,
+      "end": 158.13,
+      "en": "Usually I made a right mess of it, first of all.",
+      "vi": "Lúc đầu tôi thường nói rối tung cả lên.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 158.53,
+      "end": 162.7,
+      "en": "But after you get over the embarrassment, it's quite funny, really.",
+      "vi": "Nhưng khi đã vượt qua được sự ngượng ngùng thì thấy cũng khá buồn cười.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 162.73,
+      "end": 165.69,
+      "en": "And people are very sympathetic and supporting in most cases.",
+      "vi": "Mà phần lớn mọi người đều rất thông cảm và sẵn lòng giúp đỡ.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 167.01,
+      "end": 171.32,
+      "en": "It took me a long time to develop a good level of Spanish.",
+      "vi": "Tôi mất rất lâu mới nói tiếng Tây Ban Nha được tốt.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 171.54,
+      "end": 180.66,
+      "en": "I lived there for 10 years, and I think I'm very fluent now, but I think for the first two years that I was there, it was quite a struggle to hold a decent conversation.",
+      "vi": "Tôi sống ở đó 10 năm, và tôi nghĩ giờ mình nói rất trôi chảy, nhưng hai năm đầu, để nói chuyện cho ra hồn thật sự rất chật vật.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 181.06,
+      "end": 184.74,
+      "en": "There were always lots of words and expressions that I didn't pick up on.",
+      "vi": "Lúc nào cũng có rất nhiều từ ngữ và cách diễn đạt mà tôi không nắm được.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 185.3,
+      "end": 194.2,
+      "en": "In particular were the colloquial expressions, idioms, that kind of thing that people use in everyday talk but you don't necessarily see written down.",
+      "vi": "Nhất là các cách nói khẩu ngữ, thành ngữ, những thứ người ta dùng khi nói chuyện hằng ngày nhưng ít khi thấy viết ra.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 194.9,
+      "end": 199.2,
+      "en": "I didn't find those very easy to learn at all, but it was a lot of fun.",
+      "vi": "Tôi thấy những thứ đó chẳng dễ học chút nào, nhưng rất vui.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 199.25,
+      "end": 204.4,
+      "en": "And people, as I said, are really supporting when they know that you're genuinely interested in learning their language.",
+      "vi": "Và như tôi đã nói, mọi người rất nhiệt tình giúp đỡ khi biết bạn thật lòng muốn học ngôn ngữ của họ.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 205.17,
+      "end": 212.1,
+      "en": "Questions 26 to 30. You will hear a talk about aging Society.",
+      "vi": "Câu 26 đến 30. Bạn sẽ nghe một bài nói về xã hội già hóa.",
+      "canSkip": true
+    },
+    {
+      "id": 33,
+      "start": 212.21,
+      "end": 221,
+      "en": "Hello Ladies and gentlemen, it gives me great pleasure to introduce our keynote speaker for Today's plenary address, Dr. Howard Miller.",
+      "vi": "Xin chào quý vị, tôi rất hân hạnh được giới thiệu diễn giả chính của phiên toàn thể hôm nay, Tiến sĩ Howard Miller.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 221.41,
+      "end": 233.51,
+      "en": "Dr. Miller, professor of Sociology at Washington University, has written numerous articles and books on the issues facing older Americans in our graying society for the past 15 years.",
+      "vi": "Tiến sĩ Miller, giáo sư Xã hội học tại Đại học Washington, trong 15 năm qua đã viết rất nhiều bài báo và sách về những vấn đề mà người cao tuổi ở Mỹ phải đối mặt trong một xã hội đang già hóa.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 233.55,
+      "end": 234.63,
+      "en": "Dr. Miller,.",
+      "vi": "Xin mời Tiến sĩ Miller.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 240.17,
+      "end": 242.2,
+      "en": "Thank you for that introduction.",
+      "vi": "Cảm ơn lời giới thiệu.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 242.21,
+      "end": 249.99,
+      "en": "Today I'd like to preface my remarks from a story from my own life, which I feel highlights our common concerns that bring us here together.",
+      "vi": "Hôm nay tôi muốn mở đầu bằng một câu chuyện của chính mình, mà tôi nghĩ sẽ cho thấy rõ những mối quan tâm chung đã đưa chúng ta đến đây.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 250.33,
+      "end": 259.69,
+      "en": "Several years ago, when my grandparents were well into their 80s and they were faced with the reality of no longer being able to adequately care for themselves,",
+      "vi": "Vài năm trước, khi ông bà tôi đã ngoài 80 và phải đối mặt với thực tế là không còn tự chăm sóc bản thân được nữa,",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 259.7,
+      "end": 266.8,
+      "en": "my grandfather spoke of his greatest fear, that of leaving the only home they had known for the past 60 years.",
+      "vi": "ông tôi nói về nỗi sợ lớn nhất của ông: phải rời bỏ ngôi nhà duy nhất mà ông bà đã sống suốt 60 năm.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 267.49,
+      "end": 277.51,
+      "en": "Fighting back the tears, he spoke proudly of the fact that he had built their home from the ground up and that he had pounded every nail and laid every brick in the process.",
+      "vi": "Cố kìm nước mắt, ông tự hào kể rằng chính tay ông đã xây ngôi nhà từ móng, tự đóng từng chiếc đinh, xếp từng viên gạch.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 277.65,
+      "end": 286.6,
+      "en": "The prospect of having to sell their home and give up their independence and move into a retirement home was an extremely traumatic experience for them.",
+      "vi": "Viễn cảnh phải bán nhà, từ bỏ cuộc sống tự lập để vào viện dưỡng lão là một cú sốc lớn với ông bà.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 286.67,
+      "end": 290.93,
+      "en": "It was, in my grandfather's own words, like having a limb severed off.",
+      "vi": "Theo lời ông tôi, nó giống như bị chặt đi một phần cơ thể.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 291.07,
+      "end": 295.79,
+      "en": "He was quite emphatic, exclaiming that he felt he wasn't important anymore.",
+      "vi": "Ông nói rất quả quyết rằng ông cảm thấy mình không còn quan trọng nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 295.87,
+      "end": 301.59,
+      "en": "For them and some older Americans, their so called golden years are at times not so pleasant.",
+      "vi": "Với ông bà tôi và một số người cao tuổi khác ở Mỹ, cái gọi là \"tuổi vàng\" đôi khi chẳng mấy dễ chịu.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 301.63,
+      "end": 308.21,
+      "en": "For this period can mean the decline of not only one's health, but the loss of identity and self worth.",
+      "vi": "Bởi giai đoạn này không chỉ là lúc sức khỏe suy giảm, mà còn là lúc đánh mất bản sắc và giá trị bản thân.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 308.35,
+      "end": 317.78,
+      "en": "In many societies, this self identity is closely related with our social status, occupation, material possessions or independence.",
+      "vi": "Ở nhiều xã hội, bản sắc cá nhân gắn chặt với địa vị xã hội, nghề nghiệp, của cải hay sự tự lập.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 318.06,
+      "end": 329.94,
+      "en": "Furthermore, we often live in societies that value that which is new or in vogue, and our own usage of lexicon in the English language often does not bode well for older American.",
+      "vi": "Hơn nữa, chúng ta thường sống trong những xã hội đề cao cái mới, cái hợp thời, và ngay cả cách chúng ta dùng từ trong tiếng Anh cũng thường bất lợi cho người cao tuổi.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 329.96,
+      "end": 338.54,
+      "en": "I mean, how would your family react if you came home tonight elated, exclaiming hey, come to the living room and see the old black and white TV I brought.",
+      "vi": "Ý tôi là, gia đình bạn sẽ phản ứng thế nào nếu tối nay bạn về nhà, hớn hở reo lên: \"Này, ra phòng khách xem cái tivi đen trắng cũ tôi mang về này!\"",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 338.7,
+      "end": 344.58,
+      "en": "Unfortunately, the word old conjures up images of the need to replace or discard.",
+      "vi": "Đáng tiếc là chữ \"cũ\" (old) gợi lên hình ảnh của thứ cần thay thế hoặc vứt bỏ.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 345.29,
+      "end": 355.05,
+      "en": "Now, many of the lectures given at this conference have focused on the issues of pension reform, medical care, and the development of public facilities for senior citizens.",
+      "vi": "Nhiều bài phát biểu tại hội nghị này tập trung vào cải cách lương hưu, chăm sóc y tế và xây dựng các công trình công cộng cho người cao tuổi.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 355.13,
+      "end": 366.17,
+      "en": "And while these are vital issues that must be addressed, I'd like to focus my comments on an underlying issue that will affect the overall success of the other programs mentioned.",
+      "vi": "Dù đó là những vấn đề thiết yếu cần giải quyết, tôi muốn tập trung vào một vấn đề gốc rễ sẽ quyết định sự thành công chung của các chương trình kể trên.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 366.41,
+      "end": 377.1,
+      "en": "This has to do with realigning our perspectives on what it means to be part of this group and finding meaningful roles the elderly can play and should play in our societies.",
+      "vi": "Đó là việc thay đổi cách nhìn về ý nghĩa của việc là một người cao tuổi, và tìm ra những vai trò có ý nghĩa mà người cao tuổi có thể và nên đảm nhận trong xã hội.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 380.5,
+      "end": 386.96,
+      "en": "About questions 31 to 35. You will hear a talk about British festivals.",
+      "vi": "Câu 31 đến 35. Bạn sẽ nghe một bài nói về các lễ hội ở Anh.",
+      "canSkip": true
+    },
+    {
+      "id": 54,
+      "start": 387.16,
+      "end": 389.64,
+      "en": "I'm going to talk about British festivals.",
+      "vi": "Tôi sẽ nói về các lễ hội ở Anh.",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 390.28,
+      "end": 401.5,
+      "en": "I'm sure you've heard about the Notting Hill Carnival in London and the Edinburgh Festival, but today we're going to look at a lot more that you might not know about.",
+      "vi": "Chắc các bạn đã nghe nói về Lễ hội Notting Hill ở London và Liên hoan Edinburgh, nhưng hôm nay chúng ta sẽ tìm hiểu thêm nhiều lễ hội khác mà có thể các bạn chưa biết.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 402.13,
+      "end": 408.55,
+      "en": "Actually, a lot of these are not exactly festivals, but strange races or competitions.",
+      "vi": "Thật ra nhiều cái không hẳn là lễ hội mà là những cuộc đua hay cuộc thi kỳ quặc.",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 409.01,
+      "end": 412.35,
+      "en": "Some of them are ancient and some are modern.",
+      "vi": "Có cái từ thời xa xưa, có cái thì hiện đại.",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "start": 412.85,
+      "end": 418.93,
+      "en": "So let's start in January in the north of Scotland with the burning of the clavy.",
+      "vi": "Hãy bắt đầu từ tháng Giêng ở miền bắc Scotland với lễ đốt Clavie.",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "start": 419.57,
+      "end": 424.93,
+      "en": "This is a whiskey barrel which is set alight, then carried through the streets as a bonfire.",
+      "vi": "Đó là một thùng rượu whisky được châm lửa rồi khiêng đi khắp các con phố như một đống lửa.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "start": 425.94,
+      "end": 432.26,
+      "en": "It's an ancient tradition which always takes place on the 11th of January, the first day of the year.",
+      "vi": "Đây là truyền thống cổ, luôn diễn ra vào ngày 11 tháng Giêng, ngày đầu năm",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "start": 432.66,
+      "end": 444.02,
+      "en": "According to an older form of the calendar, the bonfire brings good luck for the coming year and people used to keep bits of burnt wood as protection against evil spirits.",
+      "vi": "theo lịch cũ. Ngọn lửa mang lại may mắn cho năm mới, và người ta từng giữ lại mẩu gỗ cháy để trừ tà.",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "start": 445.3,
+      "end": 453.88,
+      "en": "At the end of January, even further north in the Shetland Islands, there's another fire festival, the Up Helia.",
+      "vi": "Cuối tháng Giêng, xa hơn về phía bắc ở quần đảo Shetland, có một lễ hội lửa khác là Up Helly Aa.",
+      "canSkip": false
+    },
+    {
+      "id": 63,
+      "start": 454.46,
+      "end": 461.22,
+      "en": "This seems like an ancient festival, but has actually only been going for about 130 years.",
+      "vi": "Nghe thì tưởng là lễ hội cổ, nhưng thật ra mới có khoảng 130 năm thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 64,
+      "start": 461.42,
+      "end": 463.66,
+      "en": "Well, it is fairly old I suppose.",
+      "vi": "Thì cũng khá lâu rồi, tôi nghĩ vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 65,
+      "start": 465.5,
+      "end": 471.82,
+      "en": "People carry fire lit torches and a Viking boat through the streets, then set fire to the boat.",
+      "vi": "Người ta cầm đuốc và khiêng một chiếc thuyền Viking đi khắp phố, rồi châm lửa đốt thuyền.",
+      "canSkip": false
+    },
+    {
+      "id": 66,
+      "start": 472.3,
+      "end": 474.7,
+      "en": "There's lots of dancing. It's good fun.",
+      "vi": "Mọi người nhảy múa rất nhiều. Vui lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 67,
+      "start": 475.9,
+      "end": 485.91,
+      "en": "Now to the north of England on Shrove Tuesday in February, otherwise known as Pancake Day, a special pancake bell is rung in Scarborough.",
+      "vi": "Giờ đến miền bắc nước Anh vào Thứ Ba Xưng tội trong tháng Hai, hay còn gọi là Ngày Bánh Kếp, ở Scarborough người ta rung một chiếc chuông bánh kếp đặc biệt.",
+      "canSkip": false
+    },
+    {
+      "id": 68,
+      "start": 486.29,
+      "end": 489.57,
+      "en": "Everyone goes down to the road next to the beach where they skip.",
+      "vi": "Mọi người kéo nhau ra con đường cạnh bãi biển để nhảy dây.",
+      "canSkip": false
+    },
+    {
+      "id": 69,
+      "start": 489.89,
+      "end": 494.69,
+      "en": "Yep, they jump over long ropes, up to 15 people to one rope.",
+      "vi": "Đúng vậy. Họ nhảy dây dài, có khi tới 15 người cùng nhảy một dây.",
+      "canSkip": false
+    },
+    {
+      "id": 70,
+      "start": 495.97,
+      "end": 500.85,
+      "en": "And they have pancake races. This is quite common in the UK.",
+      "vi": "Họ còn đua bánh kếp nữa. Trò này khá phổ biến ở Anh.",
+      "canSkip": false
+    },
+    {
+      "id": 71,
+      "start": 500.91,
+      "end": 504.1,
+      "en": "Running with a frying pan and tossing a pancake at the same time.",
+      "vi": "Vừa chạy vừa cầm chảo tung bánh kếp.",
+      "canSkip": false
+    },
+    {
+      "id": 72,
+      "start": 505.93,
+      "end": 513.37,
+      "en": "Another kind of race takes place in Spring cheese rolling in Gloucestershire in the south west of England.",
+      "vi": "Một kiểu đua khác diễn ra vào mùa xuân: lăn phô mai ở Gloucestershire, miền tây nam nước Anh.",
+      "canSkip": false
+    },
+    {
+      "id": 73,
+      "start": 513.85,
+      "end": 520.73,
+      "en": "Round cheeses in round boxes are sent rolling down a hill and people run after them and try and catch them.",
+      "vi": "Những bánh phô mai tròn trong hộp tròn được thả lăn xuống đồi, mọi người đuổi theo và cố bắt lấy.",
+      "canSkip": false
+    },
+    {
+      "id": 74,
+      "start": 521.609,
+      "end": 525.83,
+      "en": "The hill is very steep so people often fall over.",
+      "vi": "Đồi rất dốc nên người ta hay bị ngã.",
+      "canSkip": false
+    },
+    {
+      "id": 75,
+      "start": 526.09,
+      "end": 530.97,
+      "en": "If you take part in this, you need to be very fit and wear your oldest jeans.",
+      "vi": "Nếu tham gia, bạn phải thật khỏe và mặc chiếc quần jeans cũ nhất của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 76,
+      "start": 532.22,
+      "end": 536.94,
+      "en": "Nowadays, this strange custom attracts visitors from all over the world.",
+      "vi": "Ngày nay, phong tục kỳ lạ này thu hút du khách từ khắp nơi trên thế giới.",
+      "canSkip": false
+    },
+    {
+      "id": 77,
+      "start": 537.66,
+      "end": 541.74,
+      "en": "But the people from the local village are usually the ones who catch the cheese.",
+      "vi": "Nhưng người bắt được phô mai thường lại là dân làng sở tại.",
+      "canSkip": false
+    },
+    {
+      "id": 78,
+      "start": 543.5,
+      "end": 548.14,
+      "en": "From people racing to animals. Very tiny animals.",
+      "vi": "Từ đua người chuyển sang đua vật. Những con vật rất nhỏ.",
+      "canSkip": false
+    },
+    {
+      "id": 79,
+      "start": 548.94,
+      "end": 554.2,
+      "en": "World Championship snail racing takes place in a village in Norfolk.",
+      "vi": "Giải vô địch thế giới đua ốc sên được tổ chức ở một ngôi làng ở Norfolk.",
+      "canSkip": false
+    },
+    {
+      "id": 80,
+      "start": 555.58,
+      "end": 561.8,
+      "en": "The snails have to race from an inner circle to an outer circle and the winner gets a lot of lettuce.",
+      "vi": "Những chú ốc phải bò từ vòng tròn trong ra vòng tròn ngoài, và con thắng cuộc được thưởng cả đống rau diếp.",
+      "canSkip": false
+    },
+    {
+      "id": 81,
+      "start": 562.36,
+      "end": 566.24,
+      "en": "There's a party and barbecue for the snail owners and observers.",
+      "vi": "Có cả tiệc và tiệc nướng cho chủ ốc sên và khán giả.",
+      "canSkip": false
+    },
+    {
+      "id": 82,
+      "start": 566.84,
+      "end": 572.36,
+      "en": "This custom began in the 1960s after a local man saw something similar in France.",
+      "vi": "Phong tục này bắt đầu từ những năm 1960, sau khi một người dân địa phương thấy trò tương tự ở Pháp.",
+      "canSkip": false
+    },
+    {
+      "id": 83,
+      "start": 573.16,
+      "end": 575.92,
+      "en": "In the uk, we don't eat snails, by the way.",
+      "vi": "À, nhân tiện, ở Anh không ai ăn ốc sên đâu nhé.",
+      "canSkip": false
+    }
+  ]
+}

@@ -1,0 +1,622 @@
+{
+  "id": "exam-118",
+  "title": "Đề thi VLU 118",
+  "duration": 172,
+  "date": "2026-07-31",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Plastic Problem",
+            "text": "<p>Plastic has become one of the most common materials in modern life. It is cheap to produce, light to carry, and easy to shape into almost any form, so factories use it to make everything from food containers and toys to medical tools and car parts. Global plastic production has grown enormously since the middle of the twentieth century. In 1950, factories worldwide made about two million tons of plastic; today that figure has climbed past four hundred million tons a year, and it continues to rise as more industries switch to plastic parts.</p><p>A large share of this plastic does not stay in use for long. Packaging, bags, and bottles are often thrown away within days or even minutes of purchase, yet the material itself is remarkably <strong>durable</strong> and can survive in the environment for centuries. Scientists estimate that around eight million tons of plastic waste enter the world's oceans every year, carried by rivers, wind, and careless disposal near coastlines. Food residue left inside packaging before it is thrown away also makes the material more difficult to recycle once it reaches a processing plant. Once in the water, larger pieces slowly break apart into microplastics — fragments smaller than five millimetres — which fish and seabirds frequently mistake for food.</p><p>Recycling is often presented as the main answer to plastic waste, but the process is harder than it sounds. Studies suggest that only about nine percent of all the plastic ever produced has actually been recycled; most of the rest has been burned, buried in landfills, or discarded directly into nature. One major <strong>obstacle</strong> is that many products combine several different types of plastic, and these types cannot be melted down together without weakening the final material. Because of this, workers must sort plastic carefully by type before it can be processed at all.</p><p>In response to these problems, governments and companies have begun exploring alternatives. Some countries have banned single-use plastic bags and straws, forcing shops to offer paper or cloth options instead. Even though customers sometimes complain about the change, most environmental groups argue that <strong>this</strong> represents real progress toward reducing overall waste. The sorting equipment needed to separate different types of plastic is also expensive, and many local governments simply cannot afford to install it, so some communities send their collected plastic abroad instead, where it may still end up in open dumps. Scientists are also developing bioplastics made from corn starch or seaweed, which break down naturally within months rather than centuries.</p><p>Plastic is unlikely to disappear from everyday life anytime soon, since it remains cheaper and more useful than most substitutes available today. However, small changes — from carrying reusable bags to supporting stronger recycling programs — can significantly slow the flow of waste into rivers and oceans, giving both wildlife and future generations a cleaner environment to live in.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q3, R1Q4):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R1Q2</b>, quét từ khóa \"oceans\" ở đoạn 2 để đối chiếu con số rác thải nhựa đi vào đại dương mỗi năm (chú ý phân biệt đơn vị số lượng \"eight million\" và tần suất \"yearly\" hay \"monthly\").</li><li>Với <b>R1Q3</b>, quét từ khóa \"recycled\" ở đoạn 3 để xác định tỷ lệ phần trăm thực tế đã được tái chế (chú ý con số \"nine percent\").</li><li>Với <b>R1Q4</b>, quét cụm từ \"melted down together\" ở đoạn 3 để tìm lý do kỹ thuật khiến nhiều sản phẩm nhựa không thể nấu chảy cùng nhau (do được kết hợp từ nhiều loại nhựa khác nhau - different plastic types).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q6, R1Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q6</b>, từ <strong>\"durable\"</strong> ở đoạn 2 mô tả đặc tính có thể tồn tại nhiều thế kỷ trong môi trường của chất liệu nhựa. Ngữ cảnh này thể hiện sự bền bỉ, lâu dài (long-lasting).</li><li>Với <b>R1Q7</b>, từ <strong>\"obstacle\"</strong> ở đoạn 3 mô tả việc kết hợp nhiều loại nhựa gây cản trở cho quá trình tái chế. Từ này đồng nghĩa với khó khăn, trở ngại (difficulty).</li></ul></li><li><b>Dạng câu hỏi Ý chính & Thái độ tác giả (R1Q1, R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt câu chủ đề các đoạn).<ul><li>Với <b>R1Q1</b>, tổng hợp ý từ đoạn 1 đến đoạn 3: sự hữu ích của nhựa khiến sản lượng tăng vọt, tạo nên vấn đề rác thải khổng lồ mà riêng tái chế chưa thể xử lý dứt điểm.</li><li>Với <b>R1Q10</b>, nhận diện sắc thái ở đoạn cuối: tác giả thẳng thắn thừa nhận nhựa khó biến mất ngay nhưng tin rằng những thay đổi nhỏ sẽ mang lại môi trường sạch hơn, thể hiện sự hy vọng có cơ sở/thận trọng (cautiously hopeful).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R1Q8):</b> Đọc ngược lại câu trước đại từ chỉ định <strong>\"this\"</strong> ở đoạn 4 để tìm đối tượng số ít/hành động được đại diện cho tiến trình giảm rác thải (chỉ việc cấm các sản phẩm nhựa dùng một lần - plastic bans).</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q5):</b> Đối soát các lý do khiến tỷ lệ tái chế thấp được đề cập trong bài (dư lượng thực phẩm ở đoạn 2, phối hợp nhiều loại nhựa và chi phí thiết bị đắt đỏ ở đoạn 3 và 4). Chi tiết không xuất hiện trong bài (như việc có quá ít nhà máy tái chế) là phương án cần chọn.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Kết hợp thông tin ở đoạn cuối về tính rẻ, tiện lợi của nhựa cùng với thực tế các sản phẩm thay thế chưa thể thế chỗ hoàn toàn để suy luận rằng nhựa vẫn sẽ tiếp tục được sử dụng rộng rãi.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi quy chiếu (R1Q8) và từ vựng (R1Q6, R1Q7) để tiết kiệm thời gian. Tiếp theo, áp dụng đọc quét định vị từ khóa cho các câu hỏi chi tiết (R1Q2, R1Q3, R1Q4) và loại trừ (R1Q5). Cuối cùng, tổng hợp bức tranh toàn cảnh để chọn chính xác đáp án cho các câu hỏi tổng hợp như suy luận (R1Q9), ý chính (R1Q1) và thái độ tác giả (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Most countries have now completely banned all single-use plastic products.",
+                "Recycling programs have already solved most of the world's plastic waste.",
+                "Plastic's usefulness has created a waste problem recycling alone cannot solve.",
+                "Food and drink packaging is the main cause of ocean pollution."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, roughly how much plastic waste enters the world's oceans each year?</span>",
+              "options": [
+                "Around eight million tons of plastic reach the ocean monthly.",
+                "Around eighty million tons of plastic reach the ocean yearly.",
+                "Around eight million tons of plastic reach the ocean yearly.",
+                "Around eight thousand tons of plastic reach the ocean yearly."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, what percentage of all plastic ever produced has actually been recycled?</span>",
+              "options": [
+                "Most of it has been burned or buried instead.",
+                "About nine percent has actually been recycled so far.",
+                "About nine percent is recycled only in developed regions.",
+                "About ninety percent has actually been recycled so far."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why can many plastic products not be melted down together during recycling?</span>",
+              "options": [
+                "They are usually contaminated with dangerous industrial chemicals.",
+                "They still contain food residue from their packaging.",
+                "The equipment needed to sort them is too costly.",
+                "They are made of several different plastic types."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a reason plastic recycling rates remain low?</span>",
+              "options": [
+                "Many products combine several different types of plastic.",
+                "Packaging often still contains leftover food residue.",
+                "Sorting equipment is too expensive for many governments.",
+                "There are too few recycling plants worldwide."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"durable\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "recyclable",
+                "flexible",
+                "indestructible",
+                "long-lasting"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"obstacle\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "disaster",
+                "difficulty",
+                "objective",
+                "requirement"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "the cloth options",
+                "customer complaints",
+                "environmental groups",
+                "the plastic bans"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the future of plastic use?</span>",
+              "options": [
+                "Plastic will likely remain widely used despite growing efforts to reduce waste.",
+                "Governments have banned single-use plastic bags in some countries.",
+                "Lower recycling costs caused plastic production to increase rapidly since 1950.",
+                "Bioplastics will completely replace traditional plastic within a few years."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the future of plastic waste reduction?</span>",
+              "options": [
+                "Entirely focused on explaining recycling statistics.",
+                "Confident that plastic waste will disappear soon.",
+                "Cautiously hopeful that gradual changes can help.",
+                "Alarmed and pessimistic about ocean pollution."
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Rise of Solar Power",
+            "text": "<p>Although coal and natural gas still generate most of the world's electricity, solar power has expanded faster than any other energy source over the past decade. The price of photovoltaic panels has fallen by more than eighty percent since 2010, a decline driven largely by manufacturing scale and steady technological refinement. In many regions, these lower costs now allow solar installations to compete directly with fossil fuel plants even without government subsidies, a shift that would have seemed unlikely to most energy analysts only fifteen years ago.</p><p>Solar panels generate electricity through a process called the photovoltaic effect, in which sunlight striking a semiconductor material knocks electrons loose and creates an electrical current. Roughly ninety percent of panels sold today rely on silicon, valued for its reliability and low production cost. A newer material called perovskite has drawn strong research interest, since laboratory tests suggest it may eventually push efficiency well beyond silicon's limits; whether perovskite panels can hold <strong>that performance</strong> after years of outdoor heat and moisture, however, remains uncertain.</p><p>Global installed solar capacity passed one thousand gigawatts in 2022, and annual additions have continued to grow at double-digit rates ever since. China alone accounts for roughly a third of new installations worldwide, having invested heavily in both domestic solar farms and the manufacturing plants that supply panels to other countries. India and several Southeast Asian nations have followed a similar path more recently, expanding capacity quickly as equipment costs continue to decline.</p><p>A basic limitation of solar power is that panels only generate electricity while the sun is shining, and output shifts considerably with weather and season. Grid operators must therefore pair solar farms with battery storage or keep other power sources available to cover gaps in production. Battery prices have fallen alongside panel costs, yet storage large enough to support a regional grid still adds substantial expense, a burden smaller utilities often find difficult to absorb.</p><p>Utility-scale solar farms require considerable land, and in some agricultural regions this has put developers and farmers in competition for the same fields. Rooftop installations avoid the problem entirely, since they occupy space that already serves another purpose. Floating arrays, mounted on reservoirs and other bodies of water, offer a related solution: they generate power without converting additional land, and the water beneath can even help keep panels cooler and slightly more efficient.</p><p>Manufacturing photovoltaic panels is itself energy- and resource-intensive, drawing on raw materials, including rare minerals whose extraction has raised environmental and labor concerns in mining regions. Critics argue the solar industry cannot be called fully sustainable until it addresses these <strong>upstream</strong> impacts directly. Supporters counter that panels generate far more clean energy over their lifetime than manufacturing consumes, keeping the net effect on carbon emissions strongly positive.</p><p>Industry forecasts suggest that solar could become the leading source of new electricity generation capacity worldwide within the next decade, provided that storage technology and grid infrastructure continue to improve at their current pace. Some analysts caution, however, that this <strong>trajectory</strong> depends heavily on sustained government policy support and on international cooperation to secure stable supply chains for raw materials, and that either could slow progress considerably if it falters.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q3, R2Q4):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R2Q2</b>, quét mốc thời gian \"2010\" ở đoạn 1 để đối chiếu con số phần trăm giá tấm pin quang điện (photovoltaic panels) đã giảm (chú ý phân biệt con số \"eighty percent\" và mốc năm \"2010\").</li><li>Với <b>R2Q3</b>, quét từ khóa \"China\" ở đoạn 3 để định vị thị phần lắp đặt mới (\"new installations worldwide\") mà Trung Quốc chiếm giữ (chú ý tỷ lệ \"roughly a third\").</li><li>Với <b>R2Q4</b>, quét cụm từ \"floating solar arrays\" (hệ thống điện mặt trời nổi) ở các đoạn sau để tìm ưu điểm được nhắc đến (giúp tránh việc phải chuyển đổi thêm diện tích đất đai).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q6, R2Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q6</b>, từ <strong>\"trajectory\"</strong> ở đoạn 7 mô tả hướng phát triển, lộ trình hay con đường tiến trình của năng lượng mặt trời. Ngữ cảnh này sát nghĩa nhất với lộ trình, hướng đi (course).</li><li>Với <b>R2Q7</b>, từ <strong>\"upstream\"</strong> ở đoạn 6 chỉ các công đoạn đầu nguồn/tiền đề trong chuỗi cung ứng sản xuất. Từ này tương đương về nghĩa với các công đoạn đi trước (preceding).</li></ul></li><li><b>Dạng câu hỏi Ý chính & Thái độ tác giả (R2Q1, R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt câu chủ đề các đoạn).<ul><li>Với <b>R2Q1</b>, tổng hợp mạch bài đọc từ sự phát triển nhanh chóng của năng lượng mặt trời đến các thách thức thực tế về lưu trữ, đất đai và sản xuất mà ngành này đang gặp phải.</li><li>Với <b>R2Q10</b>, nhận diện thái độ xuyên suốt của tác giả: tích cực, lạc quan trước tiềm năng nhưng vẫn nhìn nhận rõ ràng các giới hạn thực tế (optimistic but aware of real limitations).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R2Q8):</b> Đọc ngược lại câu trước cụm từ <strong>\"that performance\"</strong> ở đoạn 2 để xác định danh từ/khái niệm được thay thế (chỉ hiệu suất vượt trội của vật liệu perovskite trong các thử nghiệm phòng thí nghiệm).</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q5):</b> Đối soát các thách thức được liệt kê trong bài (sự biến động theo thời tiết/mùa ở đoạn 4, nhu cầu đất đai ở đoạn 5, mối lo về môi trường/lao động ở đoạn 6). Chi tiết không được đề cập (như việc tấm pin suy giảm chất lượng nhanh chóng chỉ sau vài năm) là đáp án cần chọn.</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Kết hợp thông tin về chi phí ở đoạn 1 và đoạn 4: dù giá tấm pin giảm mạnh nhưng các chi phí liên quan như hệ thống lưu trữ pin vẫn rất đắt đỏ, từ đó suy luận rằng giá pin giảm không đồng nghĩa với việc toàn bộ dự án quy mô lớn sẽ tự động trở nên rẻ.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi quy chiếu (R2Q8) và từ vựng (R2Q6, R2Q7) để tích lũy điểm nhanh. Tiếp theo, áp dụng kỹ thuật đọc quét định vị từ khóa cho các câu hỏi chi tiết (R2Q2, R2Q3, R2Q4) và loại trừ (R2Q5). Cuối cùng, tổng hợp logic toàn bài đọc để xử lý chính xác câu hỏi suy luận (R2Q9), ý chính (R2Q1) và thái độ tác giả (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Solar power will completely replace fossil fuels within ten years.",
+                "Solar power is growing quickly but still faces real challenges.",
+                "Manufacturing problems make solar panels environmentally worse than fossil fuels.",
+                "Falling panel prices have made solar cheaper than coal everywhere."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, by how much has the price of photovoltaic panels fallen since 2010?</span>",
+              "options": [
+                "By more than eighty percent since 2010.",
+                "By more than eighty percent since 2020.",
+                "Because it expanded faster than other energy sources.",
+                "By more than eighteen percent since 2010."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, roughly what share of new solar installations worldwide does China account for?</span>",
+              "options": [
+                "Roughly one third of new installations.",
+                "Roughly one third of total electricity worldwide.",
+                "Roughly one half of new installations.",
+                "It has invested heavily in solar manufacturing plants."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is one advantage of floating solar arrays mentioned in the passage?</span>",
+              "options": [
+                "They avoid converting additional land for power.",
+                "They completely eliminate the need for battery storage.",
+                "They require far less maintenance than rooftop panels.",
+                "The water beneath the panels keeps them cooler."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a challenge facing solar power?</span>",
+              "options": [
+                "Panels degrade rapidly after only a few years.",
+                "All utility-scale solar farms need enormous amounts of land.",
+                "Manufacturing panels raises environmental and labor concerns.",
+                "Panel output varies with weather and season."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"trajectory\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "territory",
+                "course",
+                "investment",
+                "acceleration"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"upstream\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "unstable",
+                "preceding",
+                "underground",
+                "downstream"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"that performance\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "silicon's low cost",
+                "perovskite's higher efficiency",
+                "the laboratory tests",
+                "outdoor heat and moisture"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the overall affordability of large-scale solar projects?</span>",
+              "options": [
+                "Overall project costs have fallen at the same pace.",
+                "Rising battery costs caused solar panel prices to fall.",
+                "Falling panel prices alone do not guarantee cheap large-scale projects.",
+                "China accounts for roughly a third of all installations."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the future of solar power?</span>",
+              "options": [
+                "Optimistic but aware of real limitations.",
+                "Fully confident that solar will dominate energy.",
+                "Strongly critical of the solar industry's practices.",
+                "Focused only on explaining panel manufacturing costs."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Traffic and Mobility: Vietnam in Comparative Perspective",
+            "text": "<p>While many rapidly urbanizing countries eventually shift the bulk of their commuting from two wheels to four, Vietnam's cities have followed a markedly different path, in which motorbikes remain the dominant means of daily transport even as incomes rise. Motorbikes account for a large majority of registered vehicles in Hanoi and Ho Chi Minh City, <strong>a pattern</strong> that sets Vietnam apart from most regional neighbors, where car ownership has expanded far more quickly relative to population growth.</p><p>This <strong>divergence</strong> is rooted partly in history and partly in economics. Motorbikes became affordable in Vietnam decades before cars did, and the narrow streets of many older urban districts were never designed for heavy four-wheeled traffic. Even as household incomes have climbed, the relative cost of owning a car — including import tariffs considerably higher than in several neighboring economies — has kept ownership out of reach for many urban households.</p><p>Other countries facing similar space constraints have pursued different solutions. The Netherlands invested heavily in cycling infrastructure decades ago, so that bicycles now account for a substantial share of urban trips in cities such as Amsterdam. Singapore addressed congestion primarily through pricing, requiring drivers to bid for a certificate before registering a car, while expanding a rail network extensive enough to make private ownership unnecessary for most journeys. Tokyo built one of the world's densest commuter rail systems, around which the city's later growth was organized.</p><p>Vietnam's reliance on motorbikes carries costs of its own. Motorbike accidents account for a disproportionate share of road fatalities nationwide, and rush-hour congestion has worsened even as motorbike ownership itself begins to <strong>plateau</strong>, largely because car numbers have started rising from a low base. Air quality monitors in central Hanoi frequently record pollution among the worst of any capital in the region, a problem researchers attribute partly to the sheer density of small engines operating at street level rather than to any single dominant source.</p><p>In response, both major cities have invested in urban rail intended to shift trips away from private vehicles. Hanoi's first metro line opened after years of delay, and ridership, while growing, remains modest relative to designed capacity. Ho Chi Minh City has similar ambitions for its own network, though planners caution that rail alone is unlikely to change commuting habits unless paired with restrictions on motorbike use — a step that has proven politically difficult.</p><p>Proposals to restrict motorbikes from central districts have circulated for years, and while some officials argue such measures would reduce congestion and pollution, others caution that removing the primary transport for low-income commuters before adequate transit exists could deepen mobility problems instead. Whether restriction would do more good than harm appears to depend heavily on how quickly rail and bus networks can be expanded.</p><p>Vietnam's traffic patterns therefore reflect a transitional moment rather than a fixed arrangement. Whether the country eventually converges toward a transit-oriented model, some hybrid arrangement, or a continued motorbike-centered status quo will likely depend less on any single project than on how policymakers balance affordability, convenience, and the costs of congestion.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q3, R3Q4):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R3Q2</b>, quét từ khóa \"Singapore\" ở đoạn 3 để xác định giải pháp chính chống ùn tắc (yêu cầu đấu thầu mua quyền đăng ký xe - Certificate of Entitlement / competitive bidding).</li><li>Với <b>R3Q3</b>, quét cụm từ \"Hanoi's metro\" và \"ridership\" ở đoạn 5 để tìm tình trạng lượng khách đi tàu điện (tăng trưởng nhưng vẫn chưa đạt công suất thiết kế - grown but remains below designed capacity).</li><li>Với <b>R3Q4</b>, quét từ khóa \"air quality\" ở đoạn 4 để tìm nguyên nhân chất lượng không khí kém (do mật độ cao của các động cơ nhỏ ở tầm thấp - high density of small engines at street level).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q6, R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q6</b>, từ <strong>\"divergence\"</strong> ở đoạn 2 mô tả sự khác biệt giữa con đường phát triển giao thông của Việt Nam so với các quốc gia khác. Từ này sát nghĩa nhất với sự khác biệt (difference).</li><li>Với <b>R3Q7</b>, từ <strong>\"plateau\"</strong> ở đoạn 4 mô tả tình trạng việc sử dụng xe máy chững lại, không tăng thêm nữa sau một giai đoạn. Từ này đồng nghĩa với giai đoạn chững lại/đi ngang (level off).</li></ul></li><li><b>Dạng câu hỏi Ý chính & Thái độ tác giả (R3Q1, R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt câu chủ đề các đoạn).<ul><li>Với <b>R3Q1</b>, tổng hợp ý toàn bài: văn hóa xe máy tại Việt Nam bắt nguồn từ các yếu tố lịch sử và kinh tế, hiện đang đứng trước nhiều thách thức về hạ tầng và ô nhiễm.</li><li>Với <b>R3Q10</b>, nhận diện thái độ xuyên suốt của tác giả: khách quan, mang tính phân tích và đưa ra góc nhìn đa chiều về một bài toán giao thông chưa có lời giải dứt điểm (neutral and analytical).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R3Q8):</b> Đọc ngược lại câu trước cụm từ <strong>\"a pattern\"</strong> ở đoạn 1 để xác định xu hướng/mô hình được nhắc đến (xu hướng tiếp tục thống trị của xe máy ngay cả khi thu nhập tăng).</li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q5):</b> Đối soát các giải pháp được đề cập ở phần cuối bài đọc (xây dựng hệ thống đường sắt đô thị, hạn chế xe máy ở khu trung tâm, thay thế xe máy bằng xe buýt và tàu điện). Phương án không được đề cập (như việc tăng thuế nhiên liệu) chính là đáp án cần chọn.</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Kết hợp thông tin ở các đoạn cuối: đầu tư tàu điện ngầm là chưa đủ nếu không đi kèm các chính sách hạn chế phương tiện cá nhân phù hợp để thay đổi thói quen di chuyển của người dân.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bằng cách giải quyết các câu hỏi quy chiếu (R3Q8) và từ vựng (R3Q6, R3Q7) để hoàn thành nhanh các câu dễ. Tiếp theo, sử dụng kỹ thuật đọc quét định vị từ khóa cho nhóm câu hỏi chi tiết (R3Q2, R3Q3, R3Q4) và loại trừ (R3Q5). Cuối cùng, tổng hợp mạch lập luận của toàn bài đọc để xử lý chính xác câu hỏi suy luận (R3Q9), ý chính (R3Q1) và thái độ tác giả (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Vietnam's motorbike-based traffic reflects historical and economic factors now being challenged.",
+                "Import tariffs alone explain why Vietnamese households prefer motorbikes.",
+                "Vietnam has already shifted decisively toward a car-dominated transport system.",
+                "Every rapidly urbanizing country eventually replaces motorbikes with private cars."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how did Singapore primarily address traffic congestion?</span>",
+              "options": [
+                "By banning private car ownership within the city entirely.",
+                "By investing heavily in dedicated cycling infrastructure citywide.",
+                "By building one of the world's densest rail networks.",
+                "By requiring competitive bidding for vehicle registration rights."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, what has happened to Hanoi's metro ridership since the line opened?</span>",
+              "options": [
+                "It has declined steadily since opening despite promotion.",
+                "It has already exceeded its full designed capacity.",
+                "The line opened after years of delay and overruns.",
+                "It has grown but remains below designed capacity."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do transport researchers partly attribute Hanoi's poor air quality to?</span>",
+              "options": [
+                "Traffic accidents involving motorbikes account for many fatalities.",
+                "A single large factory located near the city center.",
+                "The high density of small engines at street level.",
+                "The large number of private cars now on roads."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a strategy for reducing Vietnam's traffic problems?</span>",
+              "options": [
+                "Restricting motorbike use in central districts.",
+                "Eventually replacing motorbikes entirely with buses and rail.",
+                "Building urban rail systems in all major cities.",
+                "Raising fuel taxes on private vehicles."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"divergence\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "diversity",
+                "conflict",
+                "expansion",
+                "difference"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"plateau\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "collapse",
+                "accelerate",
+                "peak",
+                "level off"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"a pattern\"</strong> in paragraph 1 refers to _______.</span>",
+              "options": [
+                "registered vehicle numbers",
+                "the two major cities",
+                "continued motorbike dominance",
+                "rising household incomes"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the likely effectiveness of Vietnam's metro investments, according to the passage?</span>",
+              "options": [
+                "Rail investment alone will probably not transform commuting without complementary restrictions on motorbikes.",
+                "Modest ridership caused planners to abandon further metro expansion plans.",
+                "Hanoi's metro line opened after years of delay and cost overruns.",
+                "Rail investment alone will fully replace motorbikes as the primary mode within years."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall stance on Vietnam's transport future, as conveyed in the passage?</span>",
+              "options": [
+                "Strongly pessimistic about the success of Hanoi's metro.",
+                "Neutral and analytical, presenting the situation as still unresolved.",
+                "Focused narrowly on criticizing import tariff policies.",
+                "Confident that Vietnam will soon resemble Singapore's transport system."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "A Walk Through Cúc Phương: What an Old-Growth Forest Still Has to Teach",
+            "text": "<p>Not until a visitor has walked beneath the thousand-year-old trees of Cúc Phương does the sheer scale of Vietnam's oldest national park become fully apparent. Established in 1962 as the country's first protected forest, the park spans roughly twenty-two thousand hectares of limestone terrain across three provinces, sheltering an ecosystem that has, by most scientific accounts, remained largely undisturbed for centuries longer than the park itself has formally existed.</p><p>The park's biological richness is difficult to overstate, though quantifying it precisely has proven resistant to consensus among researchers. Estimates of recorded plant species range from just under two thousand to well over twenty-two hundred, a <strong>discrepancy</strong> that likely reflects differences in survey methodology as much as any genuine change in the forest itself. What is less disputed is the park's role as a refuge for the Delacour's langur, a critically endangered primate found almost nowhere else on Earth in meaningful numbers.</p><p>That the park has become a center of last resort for several endangered species owes as much to deliberate intervention as to accident of geography. The Endangered Primate Rescue Center, established within Cúc Phương in the 1990s, now houses individuals <strong>confiscated</strong> from illegal wildlife trade alongside animals bred in captivity for eventual, though rarely realized, reintroduction. Conservationists at the center are, by their own admission, cautious about overstating its success; breeding programs have proven far easier to sustain than releasing captive-born primates into habitats capable of supporting them long-term.</p><p>For visitors, the park's appeal lies as much in its accessibility as in its remoteness. A network of marked trails allows travelers with only modest hiking experience to reach striking features, including a botanical garden of rare native species and, several kilometers deeper, a cave once inhabited by prehistoric humans whose remains were uncovered there in the 1960s. Guides note that visitors expecting a brief afternoon excursion are often surprised by how demanding the longer trails toward the ancient trees can become, particularly during the humid summer months.</p><p>Chief among the park's attractions is a cluster of trees, some reputedly over a thousand years old, reached only after a trek of several hours each way. Whether the oldest specimens truly predate the founding of the Vietnamese state by several centuries, as some guides claim, remains difficult to verify, since reliable dating of living tropical trees this size is notoriously challenging; even so, their girth and height leave little doubt that they have stood through a substantial portion of the region's recorded history.</p><p>Growing visitor numbers have brought the park financial sustainability that many protected areas in the region lack, <strong>[1]</strong> yet managers increasingly acknowledge that this popularity carries its own risks. <strong>[2]</strong> Erosion along the most heavily trafficked trails has accelerated in recent years, <strong>[3]</strong> and some ecologists worry, without yet having conclusive evidence, that disturbance near busy paths may be altering the behavior of wildlife that would otherwise avoid human activity. <strong>[4]</strong> Balancing continued access against these pressures has become, officials suggest, the defining management challenge of the coming decades.</p><p>Cúc Phương therefore occupies an uneasy but instructive position: a forest old enough to have outlasted centuries of change, now dependent for its survival on decisions made within a single generation. Whether current management proves equal to <strong>that task</strong> will likely become clear only gradually, as the coming years reveal whether conservation and tourism can be sustained together rather than at each other's expense.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q3):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R4Q2</b>, quét các từ khóa \"estimates\", \"plant species\", \"discrepancy\" ở đoạn 2 để định vị nguyên nhân chênh lệch số liệu (do sự khác biệt trong phương pháp khảo sát - differences in survey methodology).</li><li>Với <b>R4Q3</b>, quét cụm từ \"cautious about overstating its success\" ở đoạn 3 để xác định lý do các nhà bảo tồn thận trọng (việc thả linh trưởng sinh sản trong nuôi nhốt về lại tự nhiên vẫn gặp nhiều khó khăn).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q5, R4Q6):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q5</b>, từ <strong>\"discrepancy\"</strong> ở đoạn 2 mô tả sự chênh lệch giữa các con số ước tính loài thực vật (từ dưới 2,000 đến hơn 2,200). Từ này đồng nghĩa với sự không thống nhất/sự chênh lệch (inconsistency).</li><li>Với <b>R4Q6</b>, từ <strong>\"confiscated\"</strong> ở đoạn 3 mô tả hành động đối với các động vật bị buôn bán trái phép được thu hồi/tịch thu đưa về trung tâm cứu hộ. Từ này sát nghĩa nhất với việc tịch thu (seized).</li></ul></li><li><b>Dạng câu hỏi Ý chính & Thái độ tác giả (R4Q1, R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt câu chủ đề các đoạn).<ul><li>Với <b>R4Q1</b>, tổng hợp thông tin bài đọc về ý nghĩa sinh thái của Cúc Phương, từ thành tựu bảo tồn đến những thách thức thực tế. Ý chính tập trung vào việc tầm quan trọng sinh thái của công viên phụ thuộc vào sự quản lý cẩn trọng nhưng còn nhiều yếu tố chưa chắc chắn.</li><li>Với <b>R4Q10</b>, nhận diện thái độ của tác giả ở đoạn kết: vừa ghi nhận nỗ lực bảo tồn vừa nhìn nhận những thách thức phía trước, thể hiện thái độ lạc quan có thận trọng/dè chừng (cautiously optimistic).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu & Chèn câu (R4Q7, R4Q8):</b><ul><li>Với <b>R4Q7</b>, đọc ngược câu trước cụm từ <strong>\"that task\"</strong> ở đoạn 7 để tìm nhiệm vụ/mục tiêu được nhắc đến (việc đảm bảo sự tồn tại lâu dài của khu rừng - ensuring the forest's survival).</li><li>Với <b>R4Q8</b>, phân tích câu cần chèn liên quan đến phản ứng của kiểm lâm đối với áp lực du khách (\"limiting daily visitors\"). Vị trí <strong>[4]</strong> (thường nằm sau đoạn thảo luận về áp lực từ du lịch trên các tuyến đường đi bộ) là vị trí phù hợp nhất về mặt logic liên kết.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q4):</b> Đối soát thông tin trong bài về các đặc điểm của Cúc Phương. Chi tiết \"Vườn quốc gia Cúc Phương là di sản thế giới UNESCO đầu tiên của Việt Nam\" không được đề cập (bài chỉ nêu đây là rừng cấm/vườn quốc gia đầu tiên được thành lập năm 1962).</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tìm chi tiết đề cập đến độ tuổi của các cây cổ thụ hàng ngàn năm ở đoạn 1 và đoạn 5. Bài viết ngụ ý rằng mặc dù thông tin này rất phổ biến và hợp lý nhưng chưa có bằng chứng xác minh khoa học tuyệt đối chính xác.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bằng việc xử lý nhanh các câu hỏi từ vựng (R4Q5, R4Q6) và câu hỏi quy chiếu (R4Q7). Tiếp theo, áp dụng kỹ thuật đọc quét từ khóa cho nhóm câu hỏi chi tiết (R4Q2, R4Q3), câu hỏi loại trừ (R4Q4) và câu chèn vị trí (R4Q8). Cuối cùng, dựa trên bức tranh tổng thể và mạch lập luận của toàn bài đọc để giải quyết chính xác câu hỏi suy luận (R4Q9), ý chính (R4Q1) và thái độ tác giả (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "All of Vietnam's national parks face identical conservation challenges.",
+                "Cúc Phương's ecological significance now depends on careful, uncertain management.",
+                "Tourism pressures have already outweighed the park's conservation achievements.",
+                "The park is significant mainly because of its ancient trees' age."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what explains the range in estimates of the park's plant species?</span>",
+              "options": [
+                "Differences in how the plant surveys were conducted.",
+                "The park spans roughly twenty-two thousand hectares of terrain.",
+                "The park was established as a protected forest in 1962.",
+                "Significant habitat loss caused by ongoing deforestation nearby."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, why are conservationists at the rescue center cautious about claiming success?</span>",
+              "options": [
+                "Wild primate populations have grown too large to manage.",
+                "Breeding programs have consistently failed to produce offspring.",
+                "The center houses animals confiscated from illegal wildlife trade.",
+                "Releasing captive-born primates back into the wild remains difficult."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a feature or challenge associated with Cúc Phương?</span>",
+              "options": [
+                "Increased tourism has already caused irreversible ecological damage.",
+                "Estimates of plant species vary depending on survey methods.",
+                "The park was Vietnam's first UNESCO World Heritage site.",
+                "Every trail in the park leads to a prehistoric cave."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"discrepancy\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "discretion",
+                "improvement",
+                "contradiction",
+                "inconsistency"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"confiscated\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "confided",
+                "donated",
+                "destroyed",
+                "seized"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"that task\"</strong> in paragraph 7 refers to _______.</span>",
+              "options": [
+                "ensuring the forest's survival",
+                "a single generation",
+                "current park management",
+                "centuries of change"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Park rangers have responded by limiting the number of daily visitors permitted on the most sensitive trails.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the reliability of claims regarding the age of Cúc Phương's oldest trees?</span>",
+              "options": [
+                "Their age is plausible but not precisely confirmed by reliable evidence.",
+                "Scientific dating has confirmed the trees predate the Vietnamese state.",
+                "Difficulty verifying tree age caused local guides to invent their claims.",
+                "The park was established in 1962 as Vietnam's first protected forest."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward Cúc Phương's future, as conveyed in the passage?</span>",
+              "options": [
+                "Firmly confident that conservation will fully succeed.",
+                "Cautiously optimistic, though uncertain about long-term outcomes.",
+                "Full of certainty about the langur's recovery.",
+                "Focused solely on criticizing rising visitor numbers."
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. Your foreign friend, Sarah, has just invited you to go jogging with her in the park every morning.</p> Read part of her email below.",
+          "content": "<p class='mb-1'>I've just moved to your neighbourhood and I'm thinking of jogging in the park every morning. Would you like to join me?</p> By the way, do you know if there are any good gyms around here? Also, do you think going to the gym just twice a week would be enough exercise?",
+          "description": "You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><p>Đây là dạng <strong>Informal Email</strong> (thư gửi bạn thân) trả lời một người bạn nước ngoài về chủ đề tập thể dục. Đề bài yêu cầu trả lời đủ <strong>3 ý chính</strong>: (1) có đồng ý đi chạy bộ buổi sáng ở công viên cùng bạn ấy không và vì sao, (2) khu vực này có phòng gym tốt hay không, (3) đi phòng gym 2 lần/tuần thì có đủ bài tập không, theo quan điểm cá nhân của bạn. Bài viết cần tối thiểu <strong>120 từ</strong>, giọng văn thân mật, tự nhiên.</p><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Sarah,</li><li><strong>Opening:</strong> Cảm ơn lời mời và bày tỏ sự vui mừng. Ví dụ: Thanks so much for inviting me to join you! It sounds like a great idea.</li><li><strong>Body 1 (đồng ý/không đồng ý đi chạy bộ):</strong> Ví dụ: I'd love to go jogging with you every morning, as it would motivate me to exercise more regularly.</li><li><strong>Body 2 (phòng gym trong khu vực):</strong> Ví dụ: As for gyms, there's actually a well-equipped one just a few blocks from here that I've heard great things about.</li><li><strong>Body 3 (2 lần/tuần có đủ không):</strong> Ví dụ: Regarding your question, I think going to the gym twice a week might not be quite enough if you want to see real progress.</li><li><strong>Closing:</strong> Ví dụ: Let me know what time suits you best for our first run!</li><li><strong>Sign-off:</strong> Best wishes, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Dùng thì hiện tại đơn khi đưa ra ý kiến và sự thật chung, và động từ khuyết thiếu (would/might/could) khi bày tỏ quan điểm cá nhân một cách nhẹ nhàng, tránh khẳng định quá cứng nhắc. Nên đa dạng hóa cách diễn đạt để tránh lặp từ.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>go jogging:</strong> đi chạy bộ</li><li><strong>well-equipped:</strong> được trang bị đầy đủ</li><li><strong>stay in shape:</strong> giữ dáng, giữ sức khỏe</li><li><strong>work out:</strong> tập luyện</li><li><strong>physical fitness:</strong> thể lực</li><li><strong>membership fee:</strong> phí hội viên</li><li><strong>make progress:</strong> có tiến bộ</li><li><strong>routine:</strong> thói quen, lịch trình</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>As for...:</strong> Còn về...</li><li><strong>Regarding your question:</strong> Về câu hỏi của bạn</li><li><strong>Personally:</strong> Theo cá nhân tôi</li><li><strong>Besides:</strong> Bên cạnh đó</li><li><strong>Actually:</strong> Thực ra</li></ul><p><strong>Cách diễn đạt cảm xúc:</strong></p><ul><li><strong>I'd love to...:</strong> Tôi rất muốn...</li><li><strong>That sounds like a great idea:</strong> Nghe có vẻ là một ý tưởng hay</li><li><strong>I'm really looking forward to it:</strong> Tôi thực sự rất mong chờ điều đó</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Bỏ sót một trong ba câu hỏi của đề bài, đặc biệt là câu hỏi về tần suất tập gym.</li><li>Trả lời quá ngắn gọn, thiếu giải thích lý do cho ý kiến của mình.</li><li>Dùng văn phong quá trang trọng cho một bức thư bạn bè.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Đếm lại số từ, đảm bảo đạt tối thiểu 120 từ.</li><li>Kiểm tra đã trả lời đủ cả 3 ý trong đề chưa.</li><li>Rà soát chính tả và cách chia thì động từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy trả lời như đang thực sự trò chuyện với một người bạn nước ngoài thân thiện. Đưa ra ý kiến rõ ràng kèm lý do ngắn gọn sẽ giúp bài viết tự nhiên và thuyết phục hơn.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "opinion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>When choosing a job, people consider a wide range of factors, from salary and working environment to personal interests and career growth opportunities.</p><p class='mb-1'>While some believe that salary is the most important factor, others argue that job satisfaction and future prospects matter more.</p><p class='mb-1'><strong>In your opinion, what is the most important factor when choosing a job? Give reasons and examples to support your answer.</strong></p>",
+          "description": "Write an essay to an educated reader to give your opinion on what the most important factor is when choosing a job. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><p>Đây là dạng bài <strong>Opinion Essay</strong>. Bạn cần đưa ra và bảo vệ <strong>một quan điểm rõ ràng</strong> về yếu tố quan trọng nhất khi lựa chọn công việc, không cần trình bày cả hai mặt như dạng Discussion. Cần có lý do và ví dụ cụ thể để thuyết phục người đọc. Bài viết cần tối thiểu <strong>250 từ</strong>, tránh việc liệt kê chung chung nhiều yếu tố mà không tập trung vào một quan điểm chính.</p><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu vấn đề và nêu rõ quan điểm cá nhân. Ví dụ: While many factors influence career choices, I believe that job satisfaction is the most important factor when choosing a job.</li><li><strong>Body 1 (lý do 1):</strong> Ví dụ: Firstly, when people genuinely enjoy their work, they tend to be more motivated and productive in the long run.</li><li><strong>Body 2 (lý do 2):</strong> Ví dụ: Secondly, job satisfaction contributes significantly to mental well-being, whereas a high salary alone cannot compensate for constant stress and unhappiness.</li><li><strong>Body 3 (phản biện quan điểm đối lập - tùy chọn):</strong> Ví dụ: Although some may argue that salary should come first, money without fulfilment often leads to burnout and job-hopping.</li><li><strong>Conclusion:</strong> Khẳng định lại quan điểm. Ví dụ: In conclusion, I firmly believe that job satisfaction outweighs other factors when it comes to choosing a career.</li></ul><p><strong>Mỗi đoạn thân bài nên theo cấu trúc:</strong> Topic sentence → Giải thích → Ví dụ minh họa → Kết mini-đoạn, giúp lập luận chặt chẽ và thuyết phục.</p><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng các cấu trúc thể hiện quan điểm cá nhân (I believe, In my opinion, From my perspective) và câu so sánh để làm nổi bật yếu tố được chọn so với các yếu tố khác. Cần có thesis statement rõ ràng ngay từ phần mở bài.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>job satisfaction:</strong> sự hài lòng với công việc</li><li><strong>career prospects:</strong> triển vọng nghề nghiệp</li><li><strong>work-life balance:</strong> cân bằng công việc-cuộc sống</li><li><strong>burnout:</strong> kiệt sức vì công việc</li><li><strong>職 fulfilment:</strong> sự thỏa mãn (lưu ý: dùng \"fulfilment\")</li><li><strong>competitive salary:</strong> mức lương cạnh tranh</li><li><strong>professional growth:</strong> sự phát triển nghề nghiệp</li><li><strong>working environment:</strong> môi trường làm việc</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly / Secondly (Thứ tự):</strong> Thứ nhất / Thứ hai</li><li><strong>Moreover / Furthermore (Thêm ý):</strong> Hơn nữa</li><li><strong>Although / Despite (Đối lập):</strong> Mặc dù</li><li><strong>For example / For instance (Ví dụ):</strong> Ví dụ như</li><li><strong>Therefore / As a result (Nguyên nhân-kết quả):</strong> Do đó</li><li><strong>In conclusion / Overall (Kết luận):</strong> Tóm lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>the most important factor:</strong> có thể thay bằng \"the key determinant\"</li><li><strong>choosing a job:</strong> có thể thay bằng \"selecting a career path\"</li><li><strong>salary:</strong> có thể thay bằng \"financial compensation\" hoặc \"income\"</li></ul><p><strong>Cách diễn đạt ý kiến:</strong></p><ul><li><strong>In my opinion / From my point of view:</strong> Theo quan điểm của tôi</li><li><strong>I am firmly convinced that...:</strong> Tôi hoàn toàn tin rằng...</li><li><strong>It seems to me that...:</strong> Đối với tôi thì dường như...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê nhiều yếu tố mà không nêu rõ quan điểm cá nhân nhất quán.</li><li>Thiếu ví dụ cụ thể để minh họa cho lý do đưa ra.</li><li>Không có thesis statement rõ ràng ở phần mở bài.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã đạt tối thiểu 250 từ chưa.</li><li>Đảm bảo quan điểm cá nhân được thể hiện nhất quán xuyên suốt bài.</li><li>Xem lại phần kết luận đã khẳng định lại quan điểm rõ ràng chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy chọn một quan điểm duy nhất và bảo vệ nó xuyên suốt bài viết bằng lý lẽ và ví dụ thuyết phục, thay vì cố gắng đề cập đến quá nhiều yếu tố khiến bài viết thiếu trọng tâm.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "healthy eating",
+            "parks"
+          ],
+          "questions": [
+            "Do you enjoy eating healthy food? Why or why not?",
+            "Would you like to follow a Mediterranean diet? Why or why not?",
+            "What dishes would you like to share if your friends came over to your place?",
+            "What is your favorite park and why do you like it?",
+            "How often do you go to that park?",
+            "What do you like most about spending time in parks in general?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần 1 kéo dài <strong>3 phút</strong> với <strong>6 câu hỏi</strong> chia thành 2 chủ đề nhỏ, giúp giám khảo đánh giá khả năng giao tiếp tự nhiên ngay từ đầu bài thi.</li><li><strong>Topic A (Ăn uống lành mạnh):</strong> Câu 1-3 hỏi về sở thích ăn uống lành mạnh, quan điểm về chế độ ăn Địa Trung Hải và món ăn muốn chia sẻ với bạn bè, kiểm tra vốn từ về ẩm thực và khả năng bày tỏ sở thích cá nhân.</li><li><strong>Topic B (Công viên yêu thích):</strong> Câu 4-6 hỏi về công viên yêu thích, tần suất ghé thăm và cảm nhận chung về không gian công viên, kiểm tra khả năng miêu tả địa điểm và giải thích lý do yêu thích.</li><li>Tiêu chí chấm điểm gồm <strong>Fluency</strong>, <strong>Vocabulary</strong>, <strong>Grammar</strong> và <strong>Pronunciation</strong>.</li><li>Nên phân bổ khoảng <strong>25-35 giây</strong> cho mỗi câu, tránh trả lời quá dài ở Topic A khiến Topic B bị thiếu thời gian.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Áp dụng cấu trúc <strong>Answer - Reason - Example (ARE)</strong> để câu trả lời có chiều sâu thay vì chỉ nói một câu ngắn gọn.</li><li><strong>Ví dụ Topic A:</strong> \"I really enjoy eating healthy food because it keeps me energetic and helps me avoid getting sick often.\"</li><li><strong>Ví dụ Topic B:</strong> \"My favorite park is the one near my house because it has a peaceful lake and plenty of trees for shade.\"</li><li>Luôn tự hỏi <strong>Why?/How?</strong> sau khi trả lời để mở rộng ý, tránh câu trả lời cụt lủn.</li><li>Khi chuyển từ Topic A sang Topic B, dùng câu chuyển tiếp mượt mà, ví dụ: \"Speaking of healthy habits, going to the park is actually another thing I try to do regularly.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ nhịp nói ổn định, dùng từ đệm như \"well\", \"actually\", \"to be honest\" để tránh im lặng kéo dài khi suy nghĩ.</li><li>Dùng <strong>thì hiện tại đơn</strong> để nói về thói quen và sở thích chung (I usually..., I tend to...) và <strong>would like to</strong> khi nói về mong muốn (I would like to try a Mediterranean diet).</li><li>Nếu quên từ, hãy diễn giải thay vì im lặng, ví dụ thay vì \"nutritious\" có thể nói \"food that is good for your body\".</li><li>Từ vựng cho Topic A: <strong>a balanced diet</strong> (chế độ ăn cân bằng), <strong>fresh produce</strong> (nông sản tươi), <strong>share a meal</strong> (chia sẻ bữa ăn).</li><li>Từ vựng cho Topic B: <strong>green space</strong> (không gian xanh), <strong>fresh air</strong> (không khí trong lành), <strong>unwind</strong> (thư giãn).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>low in fat and sugar</strong> - ít chất béo và đường (Topic A)</li><li><strong>rich in fruits and vegetables</strong> - giàu trái cây và rau củ (Topic A)</li><li><strong>a home-cooked feast</strong> - bữa tiệc tự nấu tại nhà (Topic A)</li><li><strong>a peaceful escape</strong> - nơi trốn tránh yên bình (Topic B)</li><li><strong>jog around the park</strong> - chạy bộ quanh công viên (Topic B)</li><li><strong>a family-friendly spot</strong> - địa điểm phù hợp cho gia đình (Topic B)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>To begin with</strong> - trước tiên</li><li><strong>Besides that</strong> - bên cạnh đó</li><li><strong>Moreover</strong> - hơn nữa</li><li><strong>As for...</strong> - còn về...</li><li><strong>Overall</strong> - nhìn chung</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>Personally, I feel that...</strong> ví dụ: \"Personally, I feel that eating healthy makes a huge difference in my energy levels.\" (Cá nhân tôi cảm thấy rằng...)</li><li><strong>What I love most about...is...</strong> ví dụ: \"What I love most about my local park is how quiet it is in the early morning.\" (Điều tôi thích nhất về...là...)</li><li><strong>In my opinion, ...is worth trying</strong> ví dụ: \"In my opinion, the Mediterranean diet is definitely worth trying because it's both tasty and healthy.\" (Theo tôi, ...đáng để thử)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes\" hoặc \"No\" rồi im lặng - lỗi nghiêm trọng nhất khiến giám khảo không đánh giá được khả năng ngôn ngữ.</li><li>Ở Topic A, nhiều bạn chỉ nói \"I like healthy food\" mà không giải thích lý do hay nêu món ăn cụ thể.</li><li>Ở Topic B, nhiều bạn chỉ nói tên công viên mà không miêu tả được không gian hay cảm xúc khi ở đó.</li><li>Dùng sai thì, ví dụ dùng thì quá khứ khi miêu tả thói quen hiện tại.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: \"That's an interesting question, let me think about it for a second.\"</li><li>Nếu quên từ vựng cụ thể, hãy mô tả bằng từ đơn giản hơn thay vì dừng lại.</li><li>Với Topic A, nếu bí ý, hãy nói về một món ăn gia đình hay nấu hoặc một bữa ăn đáng nhớ.</li><li>Với Topic B, nếu bí ý, hãy chuyển sang kể về một không gian ngoài trời khác quen thuộc như sân trường hay bờ sông.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây như một cuộc trò chuyện thân mật với giám khảo, không phải một bài kiểm tra căng thẳng.</li><li>Khi chuyển từ Topic A sang Topic B, hãy \"reset\" tâm lý để tránh nhầm lẫn nội dung giữa hai chủ đề.</li><li>Sự tự nhiên và trôi chảy quan trọng hơn việc cố dùng từ vựng phức tạp mà không chắc chắn.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your friend has an important presentation coming up and wants to practice speaking beforehand.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Practice standing in front of a mirror</li><li>Option 2: Record herself and listen back to the recording</li><li>Option 3: Practice speaking in front of a small group of friends</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống đưa ra là giúp bạn thân chọn cách luyện tập trước khi thuyết trình quan trọng, với 3 lựa chọn: đứng trước gương, ghi âm và nghe lại, hoặc nói trước một nhóm bạn nhỏ.</li><li>Tiêu chí chấm điểm gồm khả năng phân tích, so sánh và đưa ra quyết định có lý lẽ thuyết phục.</li><li>Thời gian làm bài là <strong>4 phút</strong>, trong đó khoảng 1 phút chuẩn bị và 3 phút nói.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E (Introduction - Comparison/Body - End)</strong>: giới thiệu tình huống, so sánh 3 lựa chọn, sau đó kết luận và chọn phương án tốt nhất.</li><li><strong>Option 1 (Đứng trước gương):</strong> Giúp quan sát ngôn ngữ cơ thể và biểu cảm khuôn mặt, tuy nhiên không giúp cải thiện được giọng nói hay cách phát âm.</li><li><strong>Option 2 (Ghi âm và nghe lại):</strong> Giúp nhận ra lỗi phát âm, tốc độ nói và những từ đệm thừa, nhưng không tạo được cảm giác thực tế của việc đứng trước khán giả.</li><li><strong>Option 3 (Nói trước nhóm nhỏ):</strong> Giúp làm quen với cảm giác hồi hộp thật sự và nhận phản hồi trực tiếp, tuy nhiên có thể khiến người mới luyện tập cảm thấy áp lực hơn.</li><li>Nên gắn lập luận với ngữ cảnh thực tế, ví dụ mức độ tự tin hiện tại của bạn thân hoặc thời gian còn lại trước buổi thuyết trình.</li><li>Dùng từ nối tương phản để chuyển giữa ưu và nhược điểm của từng lựa chọn, ví dụ \"however\", \"on the other hand\".</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách rời, ví dụ so sánh trực tiếp Option 1 và Option 2 trước khi nói tới Option 3.</li><li>Dùng thì hiện tại đơn để miêu tả đặc điểm chung của từng phương pháp (Practicing in front of a mirror helps...) và thì tương lai gần khi nói về đề xuất (She will probably feel more confident...).</li><li>Sử dụng từ đồng nghĩa để tránh lặp lại \"good\" hoặc \"helpful\", ví dụ \"effective\", \"practical\", \"realistic\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>body language</strong> - ngôn ngữ cơ thể</li><li><strong>build confidence</strong> - xây dựng sự tự tin</li><li><strong>identify weaknesses</strong> - nhận ra điểm yếu</li><li><strong>constructive feedback</strong> - phản hồi mang tính xây dựng</li><li><strong>simulate a real audience</strong> - mô phỏng khán giả thật</li><li><strong>reduce stage fright</strong> - giảm cảm giác lo lắng khi đứng trước đám đông</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Compared to...</strong> - so với...</li><li><strong>On the other hand</strong> - mặt khác</li><li><strong>Nevertheless</strong> - tuy nhiên</li><li><strong>Taking everything into account</strong> - xét tất cả các yếu tố</li><li><strong>All things considered</strong> - nhìn chung, xét mọi mặt</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>If I were her, I would choose...</strong> ví dụ: \"If I were her, I would choose to practice in front of a small group because it feels the most realistic.\" (Nếu là cô ấy, tôi sẽ chọn...)</li><li><strong>I'm leaning towards...</strong> ví dụ: \"I'm leaning towards recording herself since it's the most convenient way to self-correct.\" (Tôi nghiêng về phía...)</li><li><strong>All things considered, I believe...</strong> ví dụ: \"All things considered, I believe practicing in front of a small group would be the most effective option.\" (Xét mọi mặt, tôi tin rằng...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của các lựa chọn còn lại.</li><li>Lặp lại từ \"good\" hoặc \"helpful\" nhiều lần thay vì dùng tính từ học thuật hơn.</li><li>Không đưa ra kết luận rõ ràng ở cuối bài, khiến giám khảo không biết bạn thực sự chọn phương án nào.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng chuyên biệt về kỹ năng thuyết trình, hãy chuyển hướng sang yếu tố cảm xúc hoặc thời gian, ví dụ \"it also helps her feel calmer on the actual day\".</li><li>Dùng câu đệm: \"Let's evaluate this option from a different perspective\" để có thêm thời gian suy nghĩ.</li><li>Nếu bí ý ở một lựa chọn, hãy bình tĩnh chuyển sang lựa chọn tiếp theo thay vì dừng lại quá lâu.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như người đưa ra lời khuyên thực sự cho bạn thân - đâu là cách luyện tập hiệu quả và thực tế nhất.</li><li>Đưa ra một vài gợi ý cải thiện ngay cả với lựa chọn được chọn để thể hiện tư duy phản biện, ví dụ có thể kết hợp ghi âm trước rồi mới nói trước nhóm nhỏ.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The impact of technology on learning",
+          "mindmap": {
+            "title": "Technology and Learning",
+            "ideas": [
+              "Over-reliance on technology",
+              "Reduced critical thinking",
+              "Information overload",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Do you think technology will completely replace traditional teaching methods?",
+            "How can people avoid becoming too dependent on technology?",
+            "What skills do students need to use technology effectively for learning?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển bài nói về ảnh hưởng của công nghệ đối với việc học, dựa trên 3 nhánh ý chính: sự phụ thuộc quá mức vào công nghệ, tư duy phản biện bị suy giảm, tình trạng quá tải thông tin, cùng nhánh ý tự do thứ 4.</li><li>Tiêu chí chấm điểm gồm khả năng phát triển ý, tính mạch lạc và vốn từ vựng học thuật liên quan đến công nghệ và giáo dục.</li><li>Thời gian là <strong>5 phút</strong>, bao gồm khoảng 3-3.5 phút cho bài nói chính và phần còn lại cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>FEEL (Point - Explanation - Example - Link)</strong> cho mỗi nhánh ý để đảm bảo có dẫn chứng cụ thể thay vì chỉ liệt kê ý chung chung.</li><li><strong>Câu mở đầu gợi ý:</strong> \"Today, I would like to talk about how technology has influenced the way students learn, both positively and negatively.\"</li><li><strong>Câu cho nhánh ý cá nhân:</strong> \"Besides these issues, I also think technology can create a false sense of understanding when students simply search for answers instead of truly learning.\"</li><li>Nên đưa ra ví dụ thực tế để tăng tính thuyết phục, ví dụ nhắc đến việc học sinh dùng công cụ tìm kiếm để giải bài tập ngay lập tức mà không suy nghĩ.</li><li>Bám sát sơ đồ tư duy để tránh lặp ý hoặc lan man sang chủ đề khác.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm từ chuyển tiếp mượt mà giữa các nhánh ý để bài nói liền mạch.</li><li>Kết hợp <strong>thì hiện tại đơn</strong> để nêu sự thật chung (Students rely heavily on technology) và <strong>hiện tại hoàn thành</strong> để nói về xu hướng tích lũy (Technology has changed the way we access information).</li><li>Paraphrase cụm từ chính \"technology\" bằng các cách diễn đạt khác như \"digital tools\" hoặc \"online resources\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>over-reliance on technology</strong> - sự phụ thuộc quá mức vào công nghệ</li><li><strong>critical thinking skills</strong> - kỹ năng tư duy phản biện</li><li><strong>information overload</strong> - quá tải thông tin</li><li><strong>instant access to information</strong> - tiếp cận thông tin ngay lập tức</li><li><strong>digital distractions</strong> - những thứ gây xao nhãng từ thiết bị số</li><li><strong>filter reliable sources</strong> - chọn lọc nguồn thông tin đáng tin cậy</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>First and foremost</strong> - trước hết</li><li><strong>Another downside is...</strong> - một nhược điểm khác là...</li><li><strong>Not only... but also...</strong> - không chỉ... mà còn...</li><li><strong>As a result</strong> - kết quả là</li><li><strong>To sum up</strong> - tóm lại</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>From my perspective, ...</strong> ví dụ: \"From my perspective, technology should support learning, not replace independent thinking.\" (Theo quan điểm của tôi, ...)</li><li><strong>It seems to me that...</strong> ví dụ: \"It seems to me that students today struggle to focus because of constant digital distractions.\" (Dường như đối với tôi rằng...)</li><li><strong>I would argue that...</strong> ví dụ: \"I would argue that learning how to evaluate information is more important than ever.\" (Tôi cho rằng...)</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"Do you think technology will completely replace traditional teaching methods?\"</strong> - Not entirely, because face-to-face interaction and guidance from teachers still play an irreplaceable role in learning.</li><li><strong>\"How can people avoid becoming too dependent on technology?\"</strong> - They can set specific times for offline study, practice solving problems independently first, and use technology only to check or supplement their work.</li><li><strong>\"What skills do students need to use technology effectively for learning?\"</strong> - They need strong information literacy, time management, and the ability to critically evaluate online sources.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê nhánh ý mà không giải thích hoặc đưa ví dụ cụ thể.</li><li>Quên nhánh ý cá nhân (nhánh thứ 4) - nên chuẩn bị trước để tránh bị động.</li><li>Dành quá nhiều thời gian cho bài nói chính, không còn thời gian trả lời câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ đến trải nghiệm học tập thực tế của bản thân với công nghệ để có thêm ví dụ.</li><li>Dùng câu học thuật để câu giờ: \"That is a complex issue. If we evaluate it from an educational perspective...\"</li><li>Nếu quên từ vựng chuyên môn, hãy dùng từ đồng nghĩa đơn giản hơn hoặc mô tả khái niệm bằng câu dễ hiểu.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy tư duy thực tế, nhìn nhận công nghệ như một công cụ hỗ trợ chứ không thay thế hoàn toàn con người.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố then chốt để đạt điểm cao.</li><li>Đừng ngại đưa ra góc nhìn cá nhân, vì điều đó giúp bài nói trở nên chân thực và thuyết phục hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

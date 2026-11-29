@@ -1,0 +1,622 @@
+{
+  "id": "exam-37",
+  "title": "Đề thi VLU 37",
+  "duration": 172,
+  "date": "2026-05-13",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Different Hobbies of Five Friends",
+            "text": "<p>Lan, Nam, Hoa, Duc, and Mai have been friends since they were eleven years old. They go to the same school in Hue, but they spend their free time in very different ways. Their teachers often say that the group is unusual, because most students choose friends who like the same activities. In this article, we meet the five friends and learn how their different hobbies have made their friendship stronger, and why they say that being different is a good thing.</p><p>Lan loves photography, and she takes her camera everywhere, from the busy market near her home to the quiet river at sunrise. She needs to be <strong>patient</strong>, because a good photo often takes a long time to capture. She has even won a small prize in a school photo contest. Nam, on the other hand, is full of energy, and he plays football for the school team three times a week and dreams of becoming a coach. He says that the game has taught him how to work with other people and how to stay calm when things go wrong.</p><p>Hoa enjoys cooking and has learned many traditional dishes from her grandmother. At weekends, she prepares lunch for the whole family, and her bun bo Hue is so good that the neighbours often ask for the recipe. She hopes to open a small restaurant one day. Duc is a <strong>skilful</strong> guitar player who practises for an hour every evening. He started with an old guitar from his uncle, and now he plays at school concerts and local cafes. He also writes simple songs about his friends and his hometown.</p><p>Mai prefers quiet activities, and the favourite one is growing flowers in the small garden behind the family home. She also reads a lot of novels, and she often shares the best stories with friends at lunchtime. Mai's father taught <strong>her</strong> how to choose seeds and how to look after young plants, and now the garden is full of roses and orchids that bloom in spring and summer. Mai says that working with plants is the best way to relax after a busy week at school.</p><p>Although the five friends enjoy different activities, they meet every Sunday afternoon at Lan's house. Lan shows her newest photos, Nam talks about the latest match he played, Hoa brings a plate of homemade snacks, and Duc plays a new song that he wrote during the week. Mai gives each friend a small flower from the garden, which they put on their desks at school. They agree that having different interests makes their conversations more interesting, because everyone has something new to teach the others. Their friendship shows that people do not need identical hobbies to enjoy each other's company and to support each other.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc phần mở đầu và kết luận để nắm bắt thông tin tổng quan: đoạn mở đầu giới thiệu 5 người bạn học cùng trường ở Huế với sở thích đa dạng giúp tình bạn thêm gắn kết; các đoạn thân bài lần lượt miêu tả chi tiết sở thích nhiếp ảnh, bóng đá, nấu ăn, chơi guitar và làm vườn; đoạn cuối nhấn mạnh việc có sở thích khác nhau giúp họ học hỏi lẫn nhau. Do đó, đáp án đúng phải khái quát đầy đủ việc 5 người bạn với sở thích khác nhau thích thú học hỏi từ nhau.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện có sẵn trong bài đọc:<ul><li>Với <b>R1Q2</b>, tìm từ khóa \"patient\" hoặc \"photography\" ở đoạn 2 để thấy Lan cần kiên nhẫn vì một bức ảnh đẹp thường mất nhiều thời gian để chụp (Good photographs often take a very long time).</li><li>Với <b>R1Q4</b>, quét từ khóa \"weekends\" hoặc \"cooking\" ở đoạn 3 để xác định việc Hoa làm vào cuối tuần: chuẩn bị bữa trưa cho cả gia đình (She prepares lunch for the whole family).</li><li>Với <b>R1Q7</b>, định vị thông tin tại đoạn 5 về các cuộc gặp gỡ chiều chủ nhật hàng tuần để nhận ra họ tụ họp tại nhà Lan (They meet together at Lan's house).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R1Q3</b>, từ <strong>\"patient\"</strong> ở đoạn 2 đi kèm với lý do chụp ảnh mất nhiều thời gian, mang ý nghĩa có thể chờ đợi, kiên nhẫn (able to wait).</li><li>Với <b>R1Q5</b>, từ <strong>\"skilful\"</strong> ở đoạn 3 miêu tả khả năng chơi guitar của Duc qua việc biểu diễn ở các buổi hòa nhạc trường và quán cà phê, đồng nghĩa với có tài, khéo léo (talented).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Tập trung phân tích đại từ <strong>\"her\"</strong> trong câu \"Mai's father taught *her* how to choose seeds...\" ở đoạn 4. Áp dụng quy tắc quy chiếu ngược lại với danh từ chỉ người vừa được nhắc đến ngay trước đó trong mạch ngữ cảnh để xác định chính là Mai.</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q8):</b> Đối chiếu từng phương án về cuộc gặp chủ nhật ở đoạn 5: Lan khoe ảnh mới (ý A), Nam kể về trận đấu (ý B), và Mai tặng hoa (ý D). Phương án nói về việc Duc nấu bữa tối cho cả nhóm hoàn toàn không xuất hiện trong bài (thực tế Hoa mang đồ ăn vặt nhà làm, còn Duc chơi đàn).</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ đoạn 4 và đoạn 5 về việc các bạn chia sẻ câu chuyện, âm nhạc, hoa và món ăn trong mỗi buổi chiều chủ nhật để học hỏi lẫn nhau. Từ đó suy luận ra các sở thích khác nhau giúp họ học hỏi lẫn nhau (Different interests help them learn from each other).</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bằng cách giải quyết nhanh các câu hỏi Từ vựng và Quy chiếu đại từ. Tiếp theo, sử dụng kỹ thuật đọc quét để xử lý chính xác các câu hỏi Chi tiết và Loại trừ. Cuối cùng, kết nối toàn bộ bức tranh văn bản để hoàn thành các câu hỏi mang tính tổng hợp cao như Ý chính, Mục đích tác giả và Suy luận.</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Football is the most important hobby for every student",
+                "Five friends with different hobbies enjoy learning from each other",
+                "Photography is far too expensive for most young people",
+                "Teachers want students to choose friends with similar interests"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why does Lan need to be patient?</span>",
+              "options": [
+                "Good photographs often take a very long time",
+                "Her camera is old and breaks down very often",
+                "The market near her home is often too crowded",
+                "Sunrise comes very early in the middle of winter"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"patient\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "very excited",
+                "easily bored",
+                "able to wait",
+                "quite angry"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does Hoa do at weekends?</span>",
+              "options": [
+                "Neighbours buy snacks from her small shop",
+                "Her grandmother visits and cooks for everyone",
+                "She teaches cooking lessons at the local school",
+                "She prepares lunch for the whole family"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"skilful\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "forgetful",
+                "talented",
+                "careless",
+                "unhappy"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"her\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "Mai",
+                "Hoa",
+                "Lan",
+                "Duc"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do the friends do every Sunday afternoon?</span>",
+              "options": [
+                "They play football in the school yard",
+                "They visit museums in the city centre",
+                "They study together at the public library",
+                "They meet together at Lan's house"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned about the friends' Sunday meetings?</span>",
+              "options": [
+                "Lan shows her newest photos to the group",
+                "Nam talks about the latest match he played",
+                "Duc cooks dinner for the whole group",
+                "Mai gives each friend a small garden flower"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4 and 5 about the five friends?</span>",
+              "options": [
+                "Different interests help them learn from each other",
+                "They argue about their hobbies every Sunday",
+                "Only Lan truly values these Sunday meetings",
+                "Mai might leave because gardening feels boring"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To persuade readers to buy a camera and guitar",
+                "To describe five friends and their different hobbies",
+                "To advertise cooking classes in the city of Hue",
+                "To explain the complicated rules of professional football"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Hanoi: A City with One Thousand Years of History",
+            "text": "<p>In 2010, Hanoi celebrated one thousand years since Emperor Lý Thái Tổ moved the capital to the banks of the Red River and renamed the city Thăng Long, meaning rising dragon. According to legend, the emperor saw a dragon rising from the river as he arrived, which was interpreted as an omen of lasting prosperity. Few capitals in Asia can trace so long a history, and Hanoi wears its past lightly, with ancient pagodas, colonial villas, and modern towers sharing the same streets. The result is a city in which history is part of daily life.</p><p>The Imperial Citadel of Thăng Long, recognised by UNESCO as a World Heritage Site in 2010, offers the clearest evidence of this long continuity. Excavations in the early 2000s revealed layers of foundations, drains, and pottery from successive dynasties, stretching from the seventh century to the nineteenth. Many of Hanoi's <strong>venerable</strong> monuments, such as the One Pillar Pagoda and the Temple of Literature, originate in the early centuries of the capital, although most have been rebuilt several times. Only a small part of the site has been fully explored, and archaeologists expect further discoveries.</p><p>The Old Quarter still preserves much of the commercial character of the medieval city. Its narrow streets were once organised by trade, which explains names such as Hang Bac, meaning silver, and Hang Dao, meaning dyed cloth, and craftsmen from nearby villages sold their goods here under guild rules. Later centuries added Chinese-style shophouses, Vietnamese temples, and French colonial buildings, giving the district an <strong>eclectic</strong> architecture that few other cities can match.</p><p>The modern history of Hanoi has been turbulent, and its consequences are visible everywhere. The city became the capital of French Indochina in 1902, and the colonial administration introduced wide boulevards, an opera house, and railway links that still shape the centre. After independence was declared in 1945, Hanoi endured decades of conflict, including heavy bombing during the war of the 1960s and 1970s, before becoming the capital of the reunified country in 1976. Economic reforms launched in the late 1980s then brought rapid growth, and the population has expanded to well over eight million.</p><p>Culture remains central to the identity of the city, and its traditions are still very much alive. Street food such as pho, bun cha, and egg coffee attracts visitors from around the world, while villages on the outskirts continue to produce ceramics, silk, and conical hats. In 2019, UNESCO added Hanoi to its Creative Cities Network in the field of design, recognising a growing community of young designers, many of <strong>whom</strong> draw on traditional motifs.</p><p>Success has brought pressures, however, and the city now faces difficult choices. Traffic congestion, air pollution, and rapid construction threaten both quality of life and the historic fabric of the city, and debates continue about how many old buildings and lakeside spaces should be preserved. Planners increasingly argue that heritage is not an obstacle to development but a resource, since it attracts tourism and gives residents a sense of belonging. If this balance can be maintained, Hanoi's second millennium may prove as distinctive as its first.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của các đoạn để nhận diện mạch nội dung: đoạn 1 và 2 giới thiệu nguồn gốc lịch sử lâu đời và Hoàng thành Thăng Long; đoạn 3 mô tả khu Phố cổ với kiến trúc đa dạng và các phố nghề; đoạn 4 và 5 bàn về giai đoạn lịch sử hiện đại, sự kiện năm 1976 và sự trỗi dậy của các nhà thiết kế trẻ cùng sự phát triển đương đại; đoạn 6 kết luận về sự cân bằng giữa quá khứ và tương lai. Do đó, đáp án đúng phải khái quát đầy đủ việc bề dày lịch sử của Hà Nội vẫn hiện hữu rõ nét qua các di tích, tuyến phố và văn hóa.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện:<ul><li>Với <b>R2Q2</b>, tìm từ khóa \"emperor\" và \"arrival\" ở đoạn 1 để thấy vị hoàng đế được cho là đã nhìn thấy một con rồng bay lên từ sông Hồng (\"A dragon ascending from the Red River\").</li><li>Với <b>R2Q4</b>, quét từ khóa \"excavations\" ở đoạn 2 để xác định kết quả khai quật đầu những năm 2000: các tầng móng, hệ thống thoát nước và gốm sứ từ nhiều triều đại khác nhau.</li><li>Với <b>R2Q7</b>, định vị thông tin tại đoạn 4 về năm 1976 để xác định Hà Nội trở thành thủ đô của đất nước thống nhất.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R2Q3</b>, từ <strong>\"venerable\"</strong> ở đoạn 2 đi kèm với các cấu trúc cổ kính, lâu đời mang lại sự tôn kính, đồng nghĩa với rất đáng kính trọng, lâu đời (much respected).</li><li>Với <b>R2Q5</b>, từ <strong>\"eclectic\"</strong> ở đoạn 3 miêu tả phong cách kiến trúc kết hợp đa dạng các trường phái (gồm cả đền thờ truyền thống và nhà ống thực dân), đồng nghĩa với phong phú, đa dạng, pha trộn (varied).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung phân tích đại từ quan hệ <strong>\"whom\"</strong> trong mệnh đề bổ nghĩa ở đoạn 5 (như \"young designers, *whom* the city now celebrates...\"). Đối chiếu ngược lại với danh từ chỉ người đứng ngay trước đó trong mạch ngữ cảnh để xác định chính là các nhà thiết kế trẻ (Young designers).</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q8):</b> Đối chiếu từng phương án về Phố cổ ở đoạn 3: đường phố từng được tổ chức theo phường nghề (ý B), thợ thủ công từ các làng lân cận đến bán hàng (ý C), và các cửa hàng kết hợp nhà ở xen kẽ với đền thờ (ý D). Phương án nhắc đến việc kỹ sư Pháp lên kế hoạch toàn bộ bố cục quận hoàn toàn không xuất hiện trong bài.</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp thông tin từ các đoạn 4, 5 và 6 về việc Hà Nội vừa giữ gìn di sản truyền thống, vừa đối mặt với áp lực phát triển đô thị nhanh chóng và những đổi mới kinh tế. Từ đó suy luận ra Hà Nội luôn biết cách cân bằng giữa tính liên tục của lịch sử với sự thay đổi nhanh chóng và áp lực gia tăng.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bằng cách giải quyết nhanh các câu hỏi Từ vựng và Quy chiếu đại từ. Tiếp theo, sử dụng kỹ thuật đọc quét để xử lý chính xác các câu hỏi Chi tiết và Loại trừ. Cuối cùng, kết nối toàn bộ bức tranh văn bản để hoàn thành các câu hỏi mang tính tổng hợp cao như Ý chính, Mục đích tác giả và Suy luận.</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Colonial rule destroyed every trace of Vietnam's earlier royal heritage",
+                "Modern buildings have completely replaced the medieval streets of Hanoi",
+                "Street food is the single reason travellers choose this capital",
+                "Hanoi's long history remains visible in its monuments, streets, and culture"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the emperor reportedly see on arrival?</span>",
+              "options": [
+                "A white horse running beside the river bank",
+                "A dragon ascending from the Red River",
+                "A bright comet crossing the clear evening sky",
+                "A golden temple appearing above the calm water"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"venerable\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "recently built",
+                "badly damaged",
+                "much respected",
+                "widely feared"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did excavations in the early 2000s reveal?</span>",
+              "options": [
+                "Layers of foundations, drains, and pottery from several dynasties",
+                "Royal tombs filled with gold, silk, and ancient weapons",
+                "Wooden river boats buried beneath the banks of Hanoi",
+                "A complete library of old manuscripts written during French rule"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"eclectic\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "uniform",
+                "dreary",
+                "modest",
+                "varied"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whom\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Foreign visitors",
+                "Local craftsmen",
+                "Young designers",
+                "UNESCO officials"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happened to Hanoi in 1976?</span>",
+              "options": [
+                "It lost its status as national capital to Saigon",
+                "It became the capital of the reunified country",
+                "It was renamed in honour of a French governor",
+                "It hosted the first modern Olympic Games in Asia"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned about the Old Quarter?</span>",
+              "options": [
+                "French engineers planned the whole district layout",
+                "Its streets were once organised according to trade",
+                "Craftsmen from nearby villages sold their goods there",
+                "Shophouses and temples share the same narrow streets"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4, 5, and 6 about modern Hanoi?</span>",
+              "options": [
+                "Foreign visitors now outnumber residents in the historic centre",
+                "Economic reforms have destroyed traditional crafts around the city",
+                "Hanoi balances historical continuity with rapid change and growing pressure",
+                "Heritage conservation is considered impossible by most city planners"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade foreign firms to build new industrial parks near Hanoi",
+                "To compare the history of Hanoi with other capitals in Asia",
+                "To describe the daily routine of Hanoi street food sellers",
+                "To explain how Hanoi's past continues to shape the city"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Who Learns English More Effectively: Adults or Children?",
+            "text": "<p>Many people believe that children learn foreign languages more easily than adults, and this belief shapes how schools, parents, and governments plan language education. Parents in Vietnam, for example, often enrol their children in English classes at the age of five or six because they fear that waiting will make the task harder. Yet the scientific evidence is more complicated than popular opinion tends to suggest today.</p><p>Children do have genuine advantages in some areas, and the clearest of these is pronunciation. Those who begin learning in early childhood are far more likely to speak without a noticeable foreign accent, and many researchers attribute this to an <strong>innate</strong> sensitivity to speech sounds that declines after puberty. Young learners also feel less embarrassed about making mistakes, so they speak more freely, practise more often, and absorb new expressions through play rather than formal study.</p><p>Adults, however, have strengths of their own. They already understand how grammar works in their first language, so they can grasp rules, patterns, and vocabulary more quickly in the early stages. In classroom experiments, older learners often outperform younger ones during the first months of study, partly because they can concentrate for longer and use deliberate strategies such as note-taking and self-testing. Their greater life experience also helps them to guess meaning from context.</p><p>Researchers who compare the two groups usually find that the setting matters at least as much as the age of the learner. <strong>[1]</strong> A child who moves to a new country is surrounded by the language at school, in shops, and on the playground for many hours each day. <strong>[2]</strong> As a result, many adults progress slowly despite working hard, and they often blame their age rather than their timetable. <strong>[3]</strong> Adults who live in the target country and use the language every day, however, usually improve much faster than classroom learners. <strong>[4]</strong> Studies of immigrants suggest that daily use matters more than starting age for everyday communication.</p><p>The idea that there is a critical period for language learning is usually traced to the neurologist Eric Lenneberg. Writing in the 1960s, <strong>he</strong> proposed that the brain becomes less flexible around puberty, and later studies of immigrants have shown that those who arrive in childhood tend to reach higher levels of accuracy. Most specialists now see this as a gradual decline rather than a sudden closing. The pattern also varies considerably between individuals.</p><p>Motivation and opportunity may be the decisive factors in the long run. Adults who study for professional reasons often show remarkable persistence, and when they receive sustained support over several years, the gap in everyday communication can be <strong>negligible</strong>. Even so, reaching a fully native-like accent remains rare among those who start late, which suggests that biology and environment both play a part.</p><p>In practical terms, both groups can succeed if the learning environment is well designed. Teachers should give young children plenty of play-based listening and speaking, whereas adults benefit from explicit explanations, realistic goals, and regular contact with native speakers. Rather than asking who learns better, educators would do well to ask how each learner can be given the time, support, and confidence to keep going.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của các đoạn để nhận diện mạch nội dung: đoạn 1 giới thiệu niềm tin phổ biến và thực tế phức tạp hơn; đoạn 2 bàn về lợi thế của trẻ em (phát âm, ít sợ sai); đoạn 3 nêu thế mạnh của người lớn (hiểu ngữ pháp, tập trung, chiến lược học); đoạn 4 nói về tầm quan trọng của môi trường và thời gian tiếp xúc; đoạn 5 đề cập đến lý thuyết thời kỳ tới hạn của Eric Lenneberg; đoạn 6 và 7 nhấn mạnh vai trò của động lực, sự hỗ trợ và môi trường. Do đó, đáp án đúng phải khái quát đầy đủ việc độ tuổi ảnh hưởng phức tạp nhưng môi trường và động lực đóng vai trò rất lớn.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện:<ul><li>Với <b>R3Q2</b>, tìm từ khóa \"pronunciation\" hoặc \"advantage\" ở đoạn 2 để thấy trẻ em có ưu thế rõ ràng trong việc nói không bị vướng điểm nhấn hay phát âm chuẩn bản xứ (Speaking without a noticeable foreign accent).</li><li>Với <b>R3Q4</b> (Điền câu văn vào vị trí trống), đọc kỹ câu cần chèn: \"Such constant exposure, however, is rarely available to adults who study for only a few hours each week.\" (Tuy nhiên, sự tiếp xúc liên tục như vậy hiếm khi có được ở người lớn, những người chỉ học vài giờ mỗi tuần). Quan sát đoạn 4: vị trí [2] nằm ngay sau câu mô tả đứa trẻ chuyển đến nước mới được vây quanh bởi ngôn ngữ cả ngày và ngay trước câu giải thích kết quả người lớn tiến bộ chậm dù làm việc chăm chỉ (tạo sự đối lập hoàn hảo với từ \"As a result\" ở ngay sau vị trí [2]), giúp câu chèn khớp vị trí [2] chính xác.</li><li>Với <b>R3Q5</b>, quét từ khóa \"rules and vocabulary quickly\" ở đoạn 3 để xác định nhờ vào việc họ đã hiểu cách ngữ pháp hoạt động trong ngôn ngữ mẹ đẻ của mình.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R3Q3</b>, từ <strong>\"innate\"</strong> ở đoạn 2 miêu tả độ nhạy cảm tự nhiên với âm thanh lời nói có từ khi sinh ra, đồng nghĩa với bẩm sinh (inborn).</li><li>Với <b>R3Q7</b>, từ <strong>\"negligible\"</strong> ở đoạn 6 đi kèm với khoảng cách biệt về giao tiếp hàng ngày giữa người lớn và trẻ em khi có đủ thời gian và hỗ trợ, mang ý nghĩa rất nhỏ, không đáng kể, đồng nghĩa với \"minimal\".</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Tập trung phân tích đại từ <strong>\"he\"</strong> trong câu \"Writing in the 1960s, *he* proposed...\" ở đoạn 5. Đối chiếu ngược lại với danh từ chỉ nhà thần kinh học được nhắc đến ở câu ngay trước đó để xác định chính là Eric Lenneberg.</li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q8):</b> Đối chiếu từng phương án với đoạn 4: người lớn thường đổ lỗi cho tuổi tác thay vì thời gian biểu (ý A), trẻ em nghe ngôn ngữ nhiều giờ mỗi ngày (ý B), và việc sử dụng tiếng Anh hàng ngày giúp người nhập cư tiến bộ nhanh hơn (ý D). Phương án nhắc đến việc hầu hết người lớn đều có gia sư riêng tại nhà hoàn toàn không xuất hiện trong bài.</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 cho thấy người lớn hoàn toàn có thể đạt trình độ cao nếu nhận đủ sự hỗ trợ, thời gian và thực hành thường xuyên. Từ đó suy luận ra người lớn có thể đạt được độ thành thạo cao với đủ sự hỗ trợ, thời gian và luyện tập đều đặn.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bằng cách giải quyết nhanh các câu hỏi Từ vựng, Quy chiếu và Câu hỏi chèn câu (R3Q4) để tận dụng ngữ cảnh cấu trúc. Tiếp theo, dùng kỹ thuật đọc quét để xử lý chính xác các câu Chi tiết và Loại trừ. Cuối cùng, kết nối toàn bộ bức tranh văn bản để hoàn thành các câu hỏi mang tính tổng hợp cao như Ý chính, Mục đích tác giả và Suy luận.</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Age affects language learning in complex ways, but environment and motivation matter greatly",
+                "Children always learn foreign languages faster than adults in every situation",
+                "Adults should avoid English study because their brains cannot adapt anymore",
+                "Language classes for young children are too expensive for most families"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, in which area do children have a clear advantage?</span>",
+              "options": [
+                "Understanding complex grammar rules and abstract vocabulary",
+                "Concentrating for long periods during classroom lessons",
+                "Speaking without a noticeable foreign accent",
+                "Remembering long lists of vocabulary items quickly"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"innate\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "forgotten",
+                "expensive",
+                "artificial",
+                "inborn"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such constant exposure, however, is rarely available to adults who study for only a few hours each week.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what helps adults learn rules and vocabulary quickly?</span>",
+              "options": [
+                "A natural talent for copying unfamiliar sounds exactly",
+                "Fewer worries about making mistakes in front of others",
+                "An early start in primary school classes",
+                "Their understanding of grammar in their first language"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"he\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Eric Lenneberg",
+                "A young learner",
+                "An adult immigrant",
+                "A classroom teacher"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"negligible\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "dramatic",
+                "minimal",
+                "permanent",
+                "puzzling"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned about language learning?</span>",
+              "options": [
+                "Adults often blame their age instead of their timetable",
+                "Children hear the language for many hours each day",
+                "Most adults have private tutors at home",
+                "Daily use of English helps immigrants improve faster"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about adult language learners?</span>",
+              "options": [
+                "Adults can reach high proficiency given enough support, time, and regular practice",
+                "Adults should never begin studying a foreign language after puberty",
+                "Young learners cannot benefit from structured classroom lessons at all",
+                "Native-like accents are easily achieved by learners who start late"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade parents to enrol toddlers in expensive English programmes abroad",
+                "To criticise teachers who use outdated methods when instructing older immigrant students",
+                "To describe how the human brain stores memories during sleep",
+                "To examine how age and context influence success in language learning"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "What Human Waste Can Teach Scientists",
+            "text": "<p>Few subjects make people as <strong>squeamish</strong> as human waste, and most of us flush it away without a second thought. Yet scientists increasingly regard faeces and sewage as rich sources of information, since they carry traces of everything from infections and diet to medication and illegal drugs. What was once a problem to be disposed of has become a valuable record of public health.</p><p>The best-known application of this approach is wastewater surveillance, which has expanded rapidly in recent years. Because infected people excrete viruses and bacteria, samples taken from sewage treatment plants can reveal how a disease is spreading through an entire community, without anyone needing to visit a clinic. Poliovirus has been tracked in this way for decades, and during the COVID-19 pandemic many countries monitored genetic traces of the coronavirus in sewage, which in some places signalled rising infections days before hospitals reported them. The approach is cheap, fast, and independent of whether people seek medical care.</p><p>The same technique can also reveal what a community consumes, which interests health and police authorities alike. <strong>[1]</strong> Every year, researchers in dozens of European cities measure chemical residues of cocaine, cannabis, and amphetamines in wastewater, and the findings are published in comparative reports. <strong>[2]</strong> Estimates of drug use have traditionally come from household questionnaires, which are inexpensive to circulate. <strong>[3]</strong> Wastewater analysis avoids this problem, since it measures what is actually excreted by everyone connected to the system. <strong>[4]</strong> Its limitation is that it cannot identify individuals, which is why privacy experts favour sampling large catchment areas.</p><p>Human faeces are equally informative at the individual level, because every sample is a snapshot of the gut. A single sample contains billions of microorganisms, and large projects have shown that the composition of this gut community differs with diet, age, and health. Researchers have linked unusual patterns to conditions such as obesity, diabetes, and inflammatory bowel disease, although in most cases it remains unclear whether the bacteria cause the illness or merely reflect it. Such findings have encouraged companies to market home testing kits, though their predictions remain unreliable.</p><p>The most dramatic medical use is the faecal microbiota transplant, in which material from a healthy donor is introduced into the bowel of a sick person. It is now an established treatment for recurrent Clostridioides difficile infection, and clinical trials have reported cure rates far higher than those achieved with antibiotics alone in patients <strong>who</strong> had suffered repeated relapses. Scientists are testing similar transplants for other disorders, but results so far have been mixed.</p><p>Human waste also helps archaeologists to reconstruct the distant past in remarkable detail. Fossilised droppings, known as coprolites, preserve seeds, bones, fibres, and even DNA, allowing researchers to identify what ancient people ate and which parasites infected them. Analyses of material from several prehistoric sites suggest that early farming communities often suffered from intestinal worms, and that diets varied far more with the seasons than historians once assumed.</p><p>Finally, sewage is increasingly seen as a resource rather than merely a hazard. Treatment plants can capture methane to generate electricity, recover phosphorus for fertiliser, and even produce dried biosolids for farmland, although investment in such technology has been <strong>sporadic</strong> and public acceptance remains uneven. The scientific value of human waste, in other words, is matched by its practical potential, and both will grow if societies can overcome their reluctance to look at what they leave behind.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của các đoạn để nhận diện mạch nội dung: đoạn 1 giới thiệu chất thải không chỉ là rác mà là nguồn thông tin y tế công cộng phong phú; đoạn 2 bàn về giám sát nước thải; đoạn 3 nói về việc theo dõi tiêu thụ chất cấm; đoạn 4 đề cập đến vi sinh vật đường ruột; đoạn 5 nói về cấy ghép hệ vi sinh phân; đoạn 6 bàn về phân hóa thạch (coprolites) giúp khảo cổ học hiểu quá khứ; đoạn 7 kết luận về tiềm năng thu hồi năng lượng, tài nguyên nhưng còn vấp phải sự e ngại của công cộng. Do đó, đáp án đúng phải khái quát đầy đủ việc chất thải mang lại thông tin giá trị cho y tế, sức khỏe, lịch sử và thu hồi tài nguyên.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện:<ul><li>Với <b>R4Q2</b>, tìm từ khóa \"sewage samples\" hoặc \"disease is spreading\" ở đoạn 2 để thấy người bệnh bài tiết virus và vi khuẩn qua chất thải giúp mẫu nước thải phản ánh tình trạng lây lan bệnh.</li><li>Với <b>R4Q4</b> (Điền câu văn vào vị trí trống), đọc kỹ câu cần chèn: 'Such questionnaires, however, depend on respondents being honest about illegal behaviour.' (Tuy nhiên, các bảng hỏi như vậy phụ thuộc vào việc người trả lời thành thật về hành vi phạm pháp). Quan sát đoạn 3: vị trí [3] nằm ngay sau câu nói về việc ước tính sử dụng ma túy truyền thống dựa trên bảng hỏi hộ gia đình và ngay trước câu \"Wastewater analysis avoids this problem...\" (Phân tích nước thải tránh được vấn đề này...), tạo nên mối liên kết quy chiếu logic hoàn hảo cho vị trí [3].</li><li>With <b>R4Q5</b>, quét từ khóa \"unusual patterns of gut bacteria\" ở đoạn 4 để xác định các trạng thái liên quan như béo phì, tiểu đường và bệnh viêm ruột.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R4Q3</b>, từ <strong>\"squeamish\"</strong> ở đoạn 1 đi kèm với cảm giác e dè, khó chịu khi nghĩ đến chất thải con người, mang nghĩa dễ thấy ghê tởm, dễ nản lòng (easily disgusted).</li><li>Với <b>R4Q7</b>, từ <strong>\"sporadic\"</strong> ở đoạn 7 đi kèm với việc đầu tư vào công nghệ thu hồi tài nguyên còn rời rạc, không thường xuyên, đồng nghĩa với không đều đặn (irregular).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Tập trung phân tích đại từ quan hệ <strong>\"who\"</strong> trong mệnh đề bổ nghĩa ở đoạn 5 (như \"patients *who* had suffered repeated relapses\"). Đối chiếu ngược lại với danh từ chỉ người đứng ngay trước đó trong mạch ngữ cảnh để xác định chính là bệnh nhân (Patients).</li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q8):</b> Đối chiếu từng phương án về coprolites ở đoạn 6: bảo tồn hạt, xương, sợi và DNA (ý A); xác định ký sinh trùng lây nhiễm (ý B); chế độ ăn thay đổi theo mùa (ý D). Phương án khẳng định tất cả chúng đều được phát hiện ở Ai Cập hoàn toàn không xuất hiện trong bài.</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 cho thấy chất thải có giá trị khoa học và thực tiễn to lớn, tuy nhiên sự miễn cưỡng của công chúng vẫn đang hạn chế việc ứng dụng rộng rãi hơn. Từ đó suy luận ra giá trị khoa học và thực tiễn của nó rất lớn nhưng sự e ngại của công chúng kìm hãm việc sử dụng rộng rãi.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bằng cách giải quyết nhanh các câu hỏi Từ vựng, Quy chiếu và Câu hỏi chèn câu (R4Q4) để tận dụng ngữ cảnh cấu trúc. Tiếp theo, dùng kỹ thuật đọc quét để xử lý nhanh các câu Chi tiết và Loại trừ. Cuối cùng, kết nối toàn bộ bức tranh văn bản để hoàn thành các câu hỏi mang tính tổng hợp cao như Ý chính, Mục đích tác giả và Suy luận.</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Wastewater monitoring has replaced hospitals as the source of disease data",
+                "Ancient droppings prove that prehistoric farmers had healthier diets than modern people",
+                "Faecal transplants are a safe cure for every disease affecting the gut",
+                "Human waste offers valuable information for medicine, public health, history, and resource recovery"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why can sewage samples reveal how a disease is spreading?</span>",
+              "options": [
+                "Clinics send patient records to sewage treatment plants",
+                "Infected people excrete viruses and bacteria",
+                "Hospitals refuse to report new cases promptly",
+                "Sewage contains chemicals that kill dangerous germs quickly"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"squeamish\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "easily disgusted",
+                "deeply curious",
+                "quite careless",
+                "mildly amused"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such questionnaires, however, depend on respondents being honest about illegal behaviour.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what have researchers linked to unusual patterns of gut bacteria?</span>",
+              "options": [
+                "Health conditions including obesity, diabetes, and inflammatory bowel disease",
+                "Shortages of clean water in rapidly growing coastal cities",
+                "Sudden changes in the rainfall patterns affecting tropical farming regions",
+                "Increased resistance to common antibiotics among hospital patients"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"who\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Donors",
+                "Doctors",
+                "Researchers",
+                "Patients"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"sporadic\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "constant",
+                "irregular",
+                "generous",
+                "impressive"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned about coprolites?</span>",
+              "options": [
+                "They preserve seeds, bones, fibres, and even DNA",
+                "Parasites that infected ancient people can be identified",
+                "They were all discovered in Egypt",
+                "Diets seem to have changed with the seasons"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about human waste?</span>",
+              "options": [
+                "Faecal transplants have now made antibiotics unnecessary for all bacterial infections",
+                "Archaeologists prefer droppings to written records because they are always more accurate",
+                "Treatment plants cannot recover any useful materials from the sewage they process",
+                "Its scientific and practical value is substantial, yet public reluctance limits wider use"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To show how scientists learn valuable information from human waste",
+                "To warn readers about dangerous diseases spreading through city sewage",
+                "To argue that governments should ban all home testing kits immediately",
+                "To compare ancient farming methods with modern agricultural practice"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your friend, Tom.</p> He and his group of friends are planning to visit your country from July 1st and would like some travel suggestions from you.",
+          "content": "<p class='mb-1'>Tom said that they wanted to have an exciting trip and avoid boring tourist activities.</p><ul><li>Recommend some interesting places for them to visit.</li><li>Advise them whether they should travel by public trains or by bicycle.</li><li>Suggest some fun activities because Tom said: “No boring, please!”</li></ul>",
+          "description": "Write an email responding to Tom. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> gửi cho bạn bè nên giọng văn cần thân thiện, tự nhiên và mang tính trò chuyện.</li><li>Đề bài yêu cầu trả lời đủ 3 ý chính: giới thiệu địa điểm thú vị, tư vấn phương tiện di chuyển và gợi ý các hoạt động vui vẻ, không nhàm chán.</li><li>Chi tiết “No boring, please!” cho thấy bạn nên đưa ra các hoạt động năng động, thú vị và mang tính trải nghiệm.</li><li>Bạn nên viết khoảng 140–180 từ để có đủ không gian phát triển ý.</li><li>Nên sử dụng các ví dụ cụ thể như chợ đêm, phố đi bộ, bãi biển, công viên giải trí hoặc địa điểm có hoạt động ngoài trời.</li><li>Không nên chỉ liệt kê địa điểm mà cần giải thích vì sao chúng thú vị.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Bắt đầu bằng “Dear Tom,” hoặc “Hi Tom,”.</li><li><strong>Opening:</strong> Thể hiện sự hào hứng khi bạn của bạn sắp đến thăm. Ví dụ: “I’m really excited that you and your friends are coming to my country.”</li><li><strong>Body paragraph 1:</strong> Gợi ý các địa điểm nổi bật và thú vị. Ví dụ: “You should definitely visit the night market and the beach area.”</li><li><strong>Body paragraph 2:</strong> Tư vấn phương tiện di chuyển. Có thể so sánh public trains và bicycles dựa trên sự tiện lợi hoặc trải nghiệm.</li><li><strong>Body paragraph 3:</strong> Gợi ý các hoạt động vui như street food tours, camping, cycling tours hoặc live music events.</li><li><strong>Closing:</strong> Kết thúc tích cực. Ví dụ: “I’m sure you will have an unforgettable trip here.”</li><li><strong>Sign-off:</strong> Sử dụng “Best wishes,” hoặc “See you soon,”.</li><li>Mỗi đoạn chỉ nên dài 2–3 câu để bài viết rõ ràng và logic.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì tương lai đơn khi nói về chuyến đi sắp tới.</li><li>Kết hợp các cấu trúc gợi ý như “You should…”, “I recommend…”, “It would be better to…”.</li><li>Tránh lặp từ “interesting” bằng các từ thay thế như “exciting”, “amazing”, “memorable” hoặc “fun”.</li><li>Sử dụng các cụm từ miêu tả du lịch để tăng điểm Vocabulary.</li><li>Kết hợp câu đơn và câu phức để bài viết tự nhiên hơn.</li><li>Dùng từ nối để liên kết ý thay vì viết các câu rời rạc.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Public transportation:</strong> phương tiện giao thông công cộng</li><li><strong>Night market:</strong> chợ đêm</li><li><strong>Sightseeing:</strong> tham quan</li><li><strong>Street food tour:</strong> tour khám phá ẩm thực đường phố</li><li><strong>Adventure activities:</strong> hoạt động mạo hiểm</li><li><strong>Cycling trip:</strong> chuyến đi bằng xe đạp</li><li><strong>Tourist attraction:</strong> điểm du lịch hấp dẫn</li><li><strong>Local culture:</strong> văn hóa địa phương</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> trước hết</li><li><strong>Moreover:</strong> hơn nữa</li><li><strong>In addition:</strong> thêm vào đó</li><li><strong>However:</strong> tuy nhiên</li><li><strong>As a result:</strong> kết quả là</li><li><strong>Finally:</strong> cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I’m sure you’ll love it:</strong> mình chắc chắn bạn sẽ thích nó</li><li><strong>You’re going to have so much fun:</strong> bạn sẽ có rất nhiều niềm vui</li><li><strong>I can’t wait to show you around:</strong> mình rất mong được dẫn bạn đi chơi</li><li><strong>The trip will be unforgettable:</strong> chuyến đi sẽ rất khó quên</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không trả lời đủ cả 3 yêu cầu của đề bài.</li><li>Chỉ liệt kê địa điểm mà không giải thích vì sao thú vị.</li><li>Dùng từ vựng quá đơn giản như “good” hoặc “nice” quá nhiều lần.</li><li>Viết thiếu mở bài hoặc kết bài.</li><li>Dùng sai thì động từ khi nói về kế hoạch tương lai.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra xem đã trả lời đầy đủ các bullet points chưa.</li><li>Đảm bảo bài có đủ mở đầu và kết thúc email.</li><li>Kiểm tra lỗi chính tả và chia động từ.</li><li>Kiểm tra số lượng từ đã trên 120 từ chưa.</li><li>Đọc lại để xem các ý đã liên kết logic chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tưởng tượng bạn đang thật sự lên kế hoạch du lịch cho bạn bè.</li><li>Ưu tiên các ý tưởng thực tế, thú vị và dễ phát triển.</li><li>Không cần dùng quá nhiều từ khó; sự rõ ràng và tự nhiên quan trọng hơn.</li><li>Hãy thể hiện sự nhiệt tình và thân thiện trong bài viết.</li><li>Điểm cao đến từ việc trả lời đúng yêu cầu và tổ chức bài logic.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "problem_solution",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Plastic waste has become one of the most serious environmental problems in many countries around the world.</p><p class='mb-1'>Large amounts of plastic are thrown away every day, causing pollution to land, rivers and oceans and threatening both human life and wildlife.</p><p class='mb-1'><strong>Discuss the effects of plastic waste on the environment and suggest some possible solutions to this problem.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the problems caused by plastic waste and suggest possible solutions. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Problem–Solution Essay</strong>, yêu cầu phân tích tác động của rác thải nhựa đối với môi trường và đề xuất giải pháp.</li><li>Từ khóa chính gồm “plastic waste”, “environment”, “effects” và “solutions”.</li><li>Bạn cần trình bày cả hai phần: hậu quả của rác thải nhựa và các biện pháp giải quyết.</li><li>Bài viết nên dài khoảng 280–320 từ để phát triển ý đầy đủ và logic.</li><li>Cần đưa ví dụ thực tế như ô nhiễm đại dương, động vật biển chết vì nuốt nhựa hoặc việc sử dụng túi nilon quá mức.</li><li>Không nên chỉ tập trung vào nguyên nhân mà quên phần giải pháp vì đó là yêu cầu bắt buộc của đề.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu vấn đề rác thải nhựa đang ngày càng nghiêm trọng. Ví dụ: “Plastic waste is becoming a major environmental issue in many parts of the world.”</li><li><strong>Body paragraph 1:</strong> Phân tích tác động tiêu cực như ô nhiễm đất, nước và ảnh hưởng đến động vật.</li><li><strong>Body paragraph 2:</strong> Nói về ảnh hưởng đến con người như sức khỏe, thực phẩm và chất lượng cuộc sống.</li><li><strong>Body paragraph 3:</strong> Đề xuất các giải pháp như tái chế, hạn chế nhựa dùng một lần và nâng cao nhận thức cộng đồng.</li><li><strong>Conclusion:</strong> Tóm tắt vấn đề và nhấn mạnh tầm quan trọng của hành động bảo vệ môi trường. Ví dụ: “In conclusion, governments and individuals should work together to reduce plastic pollution.”</li><li>Mỗi đoạn thân bài cần có câu chủ đề rõ ràng.</li><li>Sau mỗi ý chính nên có giải thích hoặc ví dụ minh họa cụ thể.</li><li>Nên sử dụng các từ nối để bài viết mạch lạc hơn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì hiện tại đơn để nói về các vấn đề môi trường hiện nay.</li><li>Kết hợp câu ghép và câu phức để tăng điểm Grammar.</li><li>Tránh lặp lại “plastic waste” bằng các từ thay thế như “plastic pollution”, “plastic products” hoặc “non-biodegradable waste”.</li><li>Sử dụng ví dụ thực tế để phát triển luận điểm thay vì chỉ liệt kê ý.</li><li>Dùng các cấu trúc chỉ nguyên nhân và kết quả để tăng tính học thuật.</li><li>Luôn có quan điểm rõ ràng và giải pháp cụ thể.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Plastic pollution:</strong> ô nhiễm nhựa</li><li><strong>Environmental damage:</strong> thiệt hại môi trường</li><li><strong>Marine animals:</strong> động vật biển</li><li><strong>Single-use plastic:</strong> nhựa dùng một lần</li><li><strong>Recycling programs:</strong> chương trình tái chế</li><li><strong>Biodegradable products:</strong> sản phẩm phân hủy sinh học</li><li><strong>Waste management:</strong> quản lý rác thải</li><li><strong>Public awareness:</strong> nhận thức cộng đồng</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly:</strong> thứ nhất</li><li><strong>Moreover:</strong> hơn nữa</li><li><strong>As a result:</strong> kết quả là</li><li><strong>For example:</strong> ví dụ</li><li><strong>However:</strong> tuy nhiên</li><li><strong>Therefore:</strong> vì vậy</li><li><strong>In addition:</strong> thêm vào đó</li><li><strong>In conclusion:</strong> kết luận lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Plastic rubbish:</strong> thay cho “plastic waste”</li><li><strong>Environmental contamination:</strong> thay cho “environmental pollution”</li><li><strong>Eco-friendly products:</strong> thay cho “environmentally safe products”</li><li><strong>Disposable plastic items:</strong> thay cho “single-use plastic”</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>One major problem is that…:</strong> một vấn đề lớn là…</li><li><strong>This can lead to serious environmental consequences:</strong> điều này có thể dẫn đến hậu quả môi trường nghiêm trọng</li><li><strong>A practical solution would be to…:</strong> một giải pháp thực tế là…</li><li><strong>Governments should encourage people to recycle more:</strong> chính phủ nên khuyến khích người dân tái chế nhiều hơn</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói về tác hại mà không đưa ra giải pháp.</li><li>Lặp lại từ “plastic” quá nhiều lần.</li><li>Không có ví dụ minh họa cho luận điểm.</li><li>Viết đoạn văn quá ngắn và thiếu phát triển ý.</li><li>Không có kết luận rõ ràng ở cuối bài.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã có cả phần problems và solutions chưa.</li><li>Đảm bảo mỗi đoạn đều có câu chủ đề rõ ràng.</li><li>Kiểm tra lỗi chính tả và ngữ pháp.</li><li>Kiểm tra xem từ nối đã được sử dụng hợp lý chưa.</li><li>Đếm sơ số lượng từ để chắc chắn trên 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tập trung vào các ý tưởng quen thuộc và dễ giải thích.</li><li>Không cần viết quá học thuật; điều quan trọng là logic và rõ ràng.</li><li>Ví dụ thực tế sẽ giúp bài viết thuyết phục hơn rất nhiều.</li><li>Luôn đảm bảo rằng mọi ý đều liên quan trực tiếp đến câu hỏi của đề bài.</li><li>Điểm cao đến từ việc hoàn thành đầy đủ yêu cầu và tổ chức bài tốt.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "parties",
+            "entertainment"
+          ],
+          "questions": [
+            "Do you enjoy going to parties? Why or why not?",
+            "What do you usually do at a party?",
+            "Do you prefer indoor parties or outdoor parties?",
+            "What do you usually do for entertainment in your free time?",
+            "Do you prefer indoor entertainment activities or outdoor activities?",
+            "Do entertainment activities help you reduce stress? Why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 của bài thi nói gồm 6 câu hỏi cá nhân quen thuộc trong khoảng 3 phút.</li><li><strong>Topic A (Parties):</strong> Các câu hỏi 1–3 xoay quanh việc tham gia tiệc, hoạt động trong bữa tiệc và sở thích giữa tiệc trong nhà hoặc ngoài trời. Chủ đề này kiểm tra khả năng mô tả trải nghiệm xã hội và diễn đạt sở thích.</li><li><strong>Topic B (Entertainment Activities):</strong> Các câu hỏi 4–6 tập trung vào hoạt động giải trí, sở thích cá nhân và lợi ích của giải trí đối với tinh thần. Chủ đề này kiểm tra khả năng nói về thói quen và cảm xúc cá nhân.</li><li>Tiêu chí chấm điểm gồm độ trôi chảy, phát âm, từ vựng và ngữ pháp.</li><li>Bạn nên trả lời khoảng 25–35 giây cho mỗi câu và chia thời gian đều cho hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Hãy sử dụng cấu trúc ARE: Answer – Reason – Example để phát triển câu trả lời.</li><li><strong>Ví dụ Topic A:</strong> I enjoy going to parties because they help me relax and connect with my friends. For example, I often attend birthday parties at weekends.</li><li><strong>Ví dụ Topic B:</strong> In my free time, I usually watch movies or listen to music because these activities help me reduce stress after studying.</li><li>Luôn tự hỏi “Why?” hoặc “How?” để mở rộng câu trả lời tự nhiên hơn.</li><li>Bạn có thể dùng câu như: Besides that, another reason is that... để chuyển ý mượt mà.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định và dùng fillers như “Actually”, “Well”, “To be honest” để tránh im lặng quá lâu.</li><li>Topic A chủ yếu sử dụng hiện tại đơn để nói về thói quen tham gia tiệc.</li><li>Topic B cũng dùng hiện tại đơn khi nói về hoạt động giải trí thường ngày.</li><li>Nếu quên từ, hãy dùng cách mô tả đơn giản thay vì dừng lại.</li><li>Vocabulary for Topic A: social gathering (buổi tụ họp xã hội), celebrate special occasions (ăn mừng dịp đặc biệt), interact with friends (giao lưu với bạn bè), lively atmosphere (bầu không khí sôi động).</li><li>Vocabulary for Topic B: entertainment activities (hoạt động giải trí), relieve stress (giảm căng thẳng), spend leisure time (dành thời gian rảnh), outdoor activities (hoạt động ngoài trời).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Have a great time – Có khoảng thời gian vui vẻ.</li><li>Enjoy the atmosphere – Thích không khí của buổi tiệc.</li><li>Catch up with friends – Gặp gỡ và trò chuyện với bạn bè.</li><li>Relax after a long day – Thư giãn sau một ngày dài.</li><li>Take part in activities – Tham gia hoạt động.</li><li>Improve mental health – Cải thiện sức khỏe tinh thần.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – Trước hết.</li><li>Besides that – Bên cạnh đó.</li><li>For example – Ví dụ.</li><li>As a result – Kết quả là.</li><li>On the other hand – Mặt khác.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I personally enjoy outdoor parties because they feel more comfortable and relaxing – Cá nhân tôi thích tiệc ngoài trời vì cảm thấy thoải mái hơn.</li><li>From my perspective, entertainment activities are necessary for students – Theo góc nhìn của tôi, hoạt động giải trí rất cần thiết cho sinh viên.</li><li>As far as I know, many young people enjoy parties to socialize with others – Theo tôi biết, nhiều người trẻ thích tiệc để giao lưu.</li><li>I believe entertainment helps people maintain a healthy balance in life – Tôi tin hoạt động giải trí giúp cân bằng cuộc sống.</li><li>Personally, I prefer simple parties with close friends – Cá nhân tôi thích những buổi tiệc đơn giản với bạn thân.</li><li>In my opinion, relaxing activities can improve productivity – Theo tôi, hoạt động thư giãn có thể cải thiện hiệu suất làm việc.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời quá ngắn chỉ bằng Yes hoặc No mà không giải thích.</li><li>Ở Topic A, nhiều bạn chỉ kể tên hoạt động trong tiệc mà không nói cảm xúc.</li><li>Ở Topic B, nhiều bạn lặp lại từ “fun” hoặc “interesting” quá nhiều.</li><li>Dùng sai thì hoặc nói quá nhanh khiến phát âm không rõ.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Bạn có thể dùng câu: That is an interesting question, let me think for a second.</li><li>Nếu quên từ, hãy mô tả chức năng hoặc cảm giác liên quan đến hoạt động đó.</li><li>Với Topic A, nếu bí ý hãy nói về đồ ăn, âm nhạc hoặc bạn bè trong bữa tiệc.</li><li>Với Topic B, nếu không nghĩ ra hoạt động giải trí hãy nói về việc xem phim hoặc nghe nhạc vì đây là ý dễ phát triển.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy xem Part 1 như một cuộc trò chuyện tự nhiên với giám khảo.</li><li>Khi chuyển từ Topic A sang Topic B, hãy thay đổi ví dụ và từ vựng để tránh lặp ý.</li><li>Sự tự nhiên và trôi chảy quan trọng hơn việc cố dùng từ quá khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>A new student has just joined your class and is not very good at English speaking skills. Your friend is thinking about the best way to improve speaking ability.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Join an English speaking course</li><li>Option 2: Join an English speaking club</li><li>Option 3: Organize English speaking activities with classmates</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống yêu cầu bạn đưa ra lời khuyên cho một học sinh mới có kỹ năng speaking còn yếu.</li><li>Ba lựa chọn gồm tham gia khóa học speaking, tham gia câu lạc bộ speaking và tổ chức hoạt động tiếng Anh với bạn cùng lớp.</li><li>Giám khảo đánh giá khả năng phân tích ưu nhược điểm và đưa ra quyết định hợp lý.</li><li>Thời gian khoảng 4 phút nên cần nói rõ ràng và logic.</li><li>Bạn nên liên hệ với thực tế học tiếng Anh của học sinh hoặc sinh viên để lập luận tự nhiên hơn.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Bạn có thể dùng cấu trúc I-C-E: Introduction – Comparison/Body – End để trình bày.</li><li>Option 1 có thể được phân tích là có giáo viên hướng dẫn chuyên nghiệp nhưng khá tốn tiền.</li><li>Option 2 có thể giúp tăng phản xạ giao tiếp và tạo môi trường thực hành tự nhiên.</li><li>Option 3 có thể tiết kiệm chi phí nhưng cần nhiều sự chủ động từ người tham gia.</li><li>Hãy dùng ví dụ thực tế như luyện speaking với bạn bè hoặc tham gia câu lạc bộ ở trường.</li><li>Sử dụng từ nối đối lập như However hoặc On the other hand để chuyển ý mượt hơn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Hãy liên kết các lựa chọn với nhau thay vì phân tích riêng lẻ hoàn toàn.</li><li>Dùng hiện tại đơn để nói về lợi ích chung của các phương pháp học tiếng Anh.</li><li>Có thể dùng câu điều kiện như: If students join a speaking club, they can improve their confidence quickly.</li><li>Nếu quên từ chuyên ngành, hãy diễn đạt bằng cụm từ đơn giản như “practice speaking with others”.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Improve communication skills – Cải thiện kỹ năng giao tiếp.</li><li>Gain more confidence – Có thêm sự tự tin.</li><li>Practice with native speakers – Luyện tập với người bản xứ.</li><li>Create a supportive environment – Tạo môi trường hỗ trợ.</li><li>Develop speaking fluency – Phát triển độ trôi chảy khi nói.</li><li>Learn through interaction – Học thông qua tương tác.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – Trước tiên.</li><li>In addition – Ngoài ra.</li><li>However – Tuy nhiên.</li><li>For instance – Chẳng hạn.</li><li>In conclusion – Tóm lại.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>In my opinion, joining a speaking club is the best choice because students can practice regularly – Theo tôi, tham gia câu lạc bộ speaking là lựa chọn tốt nhất vì học sinh có thể luyện tập thường xuyên.</li><li>I personally think speaking courses are useful because learners receive professional guidance – Cá nhân tôi nghĩ khóa học speaking hữu ích vì người học được hướng dẫn chuyên nghiệp.</li><li>Compared to organizing activities alone, joining a club is more convenient and motivating – So với tự tổ chức hoạt động, tham gia câu lạc bộ tiện lợi và tạo động lực hơn.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói ưu điểm của lựa chọn mình thích mà không đánh giá hai lựa chọn còn lại.</li><li>Lặp lại từ “good” hoặc “helpful” quá nhiều.</li><li>Kết luận không rõ ràng hoặc thay đổi lựa chọn giữa bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng, hãy chuyển sang nói về thời gian, chi phí hoặc môi trường học tập.</li><li>Bạn có thể dùng câu: Let's evaluate this option from another perspective để có thêm thời gian suy nghĩ.</li><li>Nếu bí ở một lựa chọn, hãy nhanh chóng chuyển sang lựa chọn khác thay vì dừng quá lâu.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một người đang thật sự tư vấn cho bạn mình.</li><li>Ngay cả khi chọn một option, bạn vẫn có thể đề xuất cách cải thiện để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "Advantages of owning a pet",
+          "mindmap": {
+            "title": "Owning a Pet",
+            "ideas": [
+              "Reducing loneliness",
+              "Encouraging exercise and outdoor activities",
+              "Making life more interesting and enjoyable",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Do you think people should keep dogs or cats as pets? Why?",
+            "What are some difficulties of owning a pet?",
+            "What can people learn from raising pets?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn nói về lợi ích của việc nuôi thú cưng.</li><li>Ba nhánh mindmap gồm giảm cô đơn, khuyến khích vận động và làm cuộc sống thú vị hơn.</li><li>Nhánh ý tưởng cá nhân có thể nói về việc học trách nhiệm hoặc cải thiện sức khỏe tinh thần.</li><li>Giám khảo đánh giá khả năng phát triển ý tưởng, đưa ví dụ và trả lời follow-up questions.</li><li>Thời gian khoảng 5 phút nên bạn cần cân bằng giữa phần main speech và phần hỏi đáp.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Bạn có thể dùng cấu trúc FEEL: Point – Explanation – Example – Link để triển khai bài nói.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about the benefits of owning a pet and why many people love animals.</li><li><strong>Ví dụ 2:</strong> Another advantage is that taking care of pets can teach people responsibility and patience.</li><li>Hãy sử dụng ví dụ thực tế như chó, mèo hoặc thú cưng bạn từng nuôi.</li><li>Bám sát mindmap để tránh lặp ý và nói lan man.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Sử dụng cụm chuyển ý như Moving on to the next point hoặc Another important benefit is that để nối các ý.</li><li>Dùng hiện tại đơn để nói về lợi ích chung của thú cưng.</li><li>Có thể dùng hiện tại hoàn thành để nói về trải nghiệm cá nhân với vật nuôi.</li><li>Bạn có thể paraphrase “owning a pet” bằng keeping animals at home hoặc raising pets.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Reduce feelings of loneliness – Giảm cảm giác cô đơn.</li><li>Improve mental health – Cải thiện sức khỏe tinh thần.</li><li>Encourage physical activity – Khuyến khích hoạt động thể chất.</li><li>Build responsibility – Xây dựng tinh thần trách nhiệm.</li><li>Provide emotional support – Mang lại sự hỗ trợ tinh thần.</li><li>Create a joyful atmosphere – Tạo bầu không khí vui vẻ.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – Trước tiên.</li><li>In addition – Ngoài ra.</li><li>For example – Ví dụ.</li><li>As a result – Kết quả là.</li><li>Finally – Cuối cùng.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>In my opinion, pets can become close companions for many people – Theo tôi, thú cưng có thể trở thành người bạn thân thiết của nhiều người.</li><li>I strongly believe owning a pet can improve mental health – Tôi tin mạnh mẽ rằng nuôi thú cưng có thể cải thiện sức khỏe tinh thần.</li><li>From my perspective, dogs are more suitable for active people because they encourage exercise – Theo góc nhìn của tôi, chó phù hợp với người năng động vì chúng khuyến khích vận động.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>Do you think people should keep dogs or cats as pets? Why?</strong> – I think both are good pets, but dogs are more active and friendly while cats are easier to take care of.</li><li><strong>What are some difficulties of owning a pet?</strong> – People may spend a lot of money and time taking care of animals.</li><li><strong>What can people learn from raising pets?</strong> – They can learn responsibility, patience and how to care for others.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê lợi ích mà không giải thích hoặc đưa ví dụ cụ thể.</li><li>Quên phát triển nhánh ý tưởng cá nhân trong mindmap.</li><li>Nói quá dài ở phần main speech dẫn đến thiếu thời gian cho follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu bí ý, hãy liên hệ đến thú cưng của bản thân hoặc của bạn bè.</li><li>Bạn có thể dùng câu: That is a complex issue. If we look at it from an emotional perspective...</li><li>Nếu quên từ khó, hãy mô tả bằng cụm từ đơn giản hơn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ từ góc nhìn thực tế của người nuôi thú cưng.</li><li>Sự logic và liên kết giữa các ý quan trọng hơn việc dùng quá nhiều từ khó.</li><li>Hãy nói tự nhiên như đang chia sẻ trải nghiệm thật của bản thân.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

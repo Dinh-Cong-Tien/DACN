@@ -9,6 +9,7 @@ import { useAttempts, useTests } from '@/shared/api/learner';
 import type { AttemptSummary } from '@/shared/types';
 import { cn, formatDate, formatDuration, formatNumber } from '@/shared/utils';
 import { VipBadge, useIsVip } from '@/shared/components/vip/VipBadge';
+import { ShowMore, VstepTestFilterBar, schoolName, schoolOfTest, skillOfTest, useVstepTestFilter } from '@/shared/components/exam/VstepTestFilter';
 
 type Filter = 'ALL' | 'FULL' | 'MINI' | 'FREE';
 
@@ -36,6 +37,11 @@ export const StudentMockTestsPage: React.FC = () => {
       }),
     [tab, filter, testList]
   );
+
+  // VSTEP: lọc theo kỹ năng / trường / tìm kiếm thay cho nhóm chip loại đề
+  const vstepAll = useMemo(() => testList.filter((t) => t.examType === 'VSTEP'), [testList]);
+  const vf = useVstepTestFilter(vstepAll);
+  const shown = tab === 'VSTEP' ? vf.shown : tests;
 
   const columns: Column<AttemptSummary>[] = [
     { key: 'testTitle', header: 'Đề thi', render: (r) => <span className="font-bold text-slate-900">{r.testTitle}</span> },
@@ -69,6 +75,12 @@ export const StudentMockTestsPage: React.FC = () => {
         description={tab === 'TOEIC' ? 'Đề chuẩn format ETS: full 200 câu hoặc luyện theo Part, bấm giờ thật, audio phát một lần. Nộp bài là có điểm quy đổi và câu sai tự vào sổ tay.' : 'Đề theo định dạng Bộ GD&ĐT đủ 4 kỹ năng. Nghe, Đọc chấm ngay khi nộp; Viết, Nói do giáo viên chấm.'}
       />
 
+      {tab === 'VSTEP' ? (
+        <div className="mb-5 animate-fade-down">
+          <VstepTestFilterBar f={vf} total={vstepAll.length} />
+          <p className="mt-3 text-[13px] text-slate-500">Hiển thị {vf.shown.length}/{vf.filtered.length} đề · đề đủ 4 kỹ năng trước, đề mới trước</p>
+        </div>
+      ) : (
       <div className="flex gap-2 flex-wrap mb-5 animate-fade-down">
         {(
           [
@@ -83,10 +95,11 @@ export const StudentMockTestsPage: React.FC = () => {
           </Chip>
         ))}
       </div>
+      )}
 
       {isLoading && <p className="text-sm text-slate-500 mb-6">Đang tải đề thi…</p>}
-      <div key={`${tab}-${filter}`} className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 mb-10">
-        {tests.map((t, i) => (
+      <div key={`${tab}-${filter}-${vf.school}-${vf.skill}`} className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 mb-4">
+        {shown.map((t, i) => (
           <Link key={t.id} to={`/app/mock-tests/${t.id}`} className="group block animate-fade-up" style={{ animationDelay: `${i * 50}ms` }}>
             <Card hard hover padding="none" className="h-full flex flex-col overflow-hidden">
               <div className="relative">
@@ -95,7 +108,7 @@ export const StudentMockTestsPage: React.FC = () => {
                   <Badge tone={t.examType === 'TOEIC' ? 'indigo' : 'emerald'} solid size="xs">
                     {t.examType}
                   </Badge>
-                  {t.tags?.slice(0, 2).map((tag) => (
+                  {(t.examType === 'VSTEP' ? [schoolName(schoolOfTest(t)), skillOfTest(t)] : (t.tags ?? []).slice(0, 2)).map((tag) => (
                     <Badge key={tag} tone="slate" solid size="xs">
                       {tag}
                     </Badge>
@@ -125,6 +138,9 @@ export const StudentMockTestsPage: React.FC = () => {
           </Link>
         ))}
       </div>
+      {tab === 'VSTEP' && vf.filtered.length === 0 && <p className="mb-6 rounded-xl border border-dashed border-slate-300 px-6 py-10 text-center text-sm text-slate-500">Không có đề phù hợp bộ lọc.</p>}
+      {tab === 'VSTEP' && <ShowMore more={vf.more} onClick={vf.showMore} />}
+      <div className="mb-10" />
 
       <Card hard className="animate-fade-up">
         <CardHeader title="Lịch sử làm bài" subtitle={`${attemptList.length} lượt thi gần nhất`} icon={<History />} action={best > 0 ? <Badge tone="emerald" solid icon={<Trophy className="w-3 h-3" />}>Cao nhất: {best}</Badge> : undefined} />

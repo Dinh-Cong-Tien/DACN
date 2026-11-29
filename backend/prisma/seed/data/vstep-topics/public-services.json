@@ -1,0 +1,632 @@
+{
+ "topic": "Public Services",
+ "slug": "public-services",
+ "isHot": false,
+ "image": "/img/words/public-services.webp",
+ "words": [
+  {
+   "vocabulary": "Non-profit",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌnɒn ˈprɒfɪt/",
+   "viWord": "phi lợi nhuận",
+   "sentenceSample": "The non-profit organization provides free meals for the homeless.",
+   "viSentenceSample": "Tổ chức phi lợi nhuận cung cấp bữa ăn miễn phí cho người vô gia cư."
+  },
+  {
+   "vocabulary": "Maintenance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmeɪntənəns/",
+   "viWord": "sự bảo trì",
+   "sentenceSample": "The maintenance of public roads is essential for road safety.",
+   "viSentenceSample": "Việc bảo trì các con đường công cộng là điều thiết yếu cho an toàn đường bộ."
+  },
+  {
+   "vocabulary": "Regulate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈreɡjuleɪt/",
+   "viWord": "điều tiết",
+   "sentenceSample": "The government needs to regulate the price of public transport.",
+   "viSentenceSample": "Chính phủ cần điều tiết giá của phương tiện giao thông công cộng."
+  },
+  {
+   "vocabulary": "Sanitation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsænɪˈteɪʃn/",
+   "viWord": "hệ thống vệ sinh",
+   "sentenceSample": "Poor sanitation can lead to the spread of many dangerous diseases.",
+   "viSentenceSample": "Hệ thống vệ sinh kém có thể dẫn đến sự lây lan của nhiều bệnh nguy hiểm."
+  },
+  {
+   "vocabulary": "Subsidize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsʌbsɪdaɪz/",
+   "viWord": "trợ cấp",
+   "sentenceSample": "The government decided to subsidize public housing for low-income families.",
+   "viSentenceSample": "Chính phủ đã quyết định trợ cấp nhà ở xã hội cho các gia đình có thu nhập thấp."
+  },
+  {
+   "vocabulary": "Underfunded",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʌndəˈfʌndɪd/",
+   "viWord": "thiếu kinh phí",
+   "sentenceSample": "Many public libraries are underfunded and struggle to buy new books.",
+   "viSentenceSample": "Nhiều thư viện công cộng đang thiếu kinh phí và gặp khó khăn trong việc mua sách mới."
+  },
+  {
+   "vocabulary": "Authority",
+   "typeOfWord": "n",
+   "transcribed": "/ɔːˈθɒrəti/",
+   "viWord": "chính quyền",
+   "sentenceSample": "The local authority is planning to build a new community center.",
+   "viSentenceSample": "Chính quyền địa phương đang lên kế hoạch xây dựng một trung tâm cộng đồng mới."
+  },
+  {
+   "vocabulary": "Settlement",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsetlmənt/",
+   "viWord": "sự định cư",
+   "sentenceSample": "The government is planning a new settlement for refugees.",
+   "viSentenceSample": "Chính phủ đang lên kế hoạch cho một sự định cư mới cho những người tị nạn."
+  },
+  {
+   "vocabulary": "Accountable",
+   "typeOfWord": "adj",
+   "transcribed": "/əˈkaʊntəbl/",
+   "viWord": "có trách nhiệm giải trình",
+   "sentenceSample": "Elected officials should be accountable to the public.",
+   "viSentenceSample": "Các quan chức được bầu chọn phải có trách nhiệm giải trình trước công chúng."
+  },
+  {
+   "vocabulary": "Systematic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌsɪstəˈmætɪk/",
+   "viWord": "có hệ thống",
+   "sentenceSample": "We need a systematic approach to improve city lighting.",
+   "viSentenceSample": "Chúng ta cần một cách tiếp cận có hệ thống để cải thiện chiếu sáng thành phố."
+  },
+  {
+   "vocabulary": "Structure",
+   "typeOfWord": "n",
+   "transcribed": "/ˈstrʌktʃə(r)/",
+   "viWord": "cấu trúc",
+   "sentenceSample": "The structure of public administration can be very complex.",
+   "viSentenceSample": "Cấu trúc của hành chính công có thể rất phức tạp."
+  },
+  {
+   "vocabulary": "Budget",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbʌdʒɪt/",
+   "viWord": "ngân sách",
+   "sentenceSample": "The city council has increased the budget for education this year.",
+   "viSentenceSample": "Hội đồng thành phố đã tăng ngân sách cho giáo dục trong năm nay."
+  },
+  {
+   "vocabulary": "Provide",
+   "typeOfWord": "v",
+   "transcribed": "/prəˈvaɪd/",
+   "viWord": "cung cấp",
+   "sentenceSample": "Public services provide essential support for all members of society.",
+   "viSentenceSample": "Các dịch vụ công cung cấp sự hỗ trợ thiết yếu cho tất cả các thành viên trong xã hội."
+  },
+  {
+   "vocabulary": "Taxpayer",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtækspeɪə(r)/",
+   "viWord": "người đóng thuế",
+   "sentenceSample": "Public services are funded by the money collected from every taxpayer.",
+   "viSentenceSample": "Các dịch vụ công được tài trợ bởi số tiền thu được từ mỗi người đóng thuế."
+  },
+  {
+   "vocabulary": "Landscape",
+   "typeOfWord": "v",
+   "transcribed": "/ˈlændskeɪp/",
+   "viWord": "làm đẹp cảnh quan",
+   "sentenceSample": "The council plans to landscape the area around the new town hall.",
+   "viSentenceSample": "Hội đồng có kế hoạch làm đẹp cảnh quan khu vực xung quanh tòa thị chính mới."
+  },
+  {
+   "vocabulary": "Waterworks",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɔːtəwɜːks/",
+   "viWord": "nhà máy nước",
+   "sentenceSample": "The city's waterworks ensure that every household has clean water.",
+   "viSentenceSample": "Nhà máy nước của thành phố đảm bảo rằng mỗi hộ gia đình đều có nước sạch."
+  },
+  {
+   "vocabulary": "Post office",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpəʊst ˌɒfɪs/",
+   "viWord": "bưu điện",
+   "sentenceSample": "I need to go to the post office to send this parcel to my parents.",
+   "viSentenceSample": "Tôi cần đến bưu điện để gửi kiện hàng này cho bố mẹ."
+  },
+  {
+   "vocabulary": "Welfare",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwelfeə(r)/",
+   "viWord": "phúc lợi",
+   "sentenceSample": "The state is responsible for the health and welfare of its citizens.",
+   "viSentenceSample": "Nhà nước chịu trách nhiệm về sức khỏe và phúc lợi của công dân."
+  },
+  {
+   "vocabulary": "Poverty",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɒvəti/",
+   "viWord": "sự nghèo đói",
+   "sentenceSample": "The government is committed to reducing poverty in rural areas.",
+   "viSentenceSample": "Chính phủ cam kết giảm sự nghèo đói ở các vùng nông thôn."
+  },
+  {
+   "vocabulary": "Efficiency",
+   "typeOfWord": "n",
+   "transcribed": "/ɪˈfɪʃnsi/",
+   "viWord": "sự hiệu quả",
+   "sentenceSample": "We need to improve the efficiency of our garbage collection service.",
+   "viSentenceSample": "Chúng ta cần cải thiện sự hiệu quả của dịch vụ thu gom rác."
+  },
+  {
+   "vocabulary": "Emergency",
+   "typeOfWord": "n",
+   "transcribed": "/iˈmɜːdʒənsi/",
+   "viWord": "trường hợp khẩn cấp",
+   "sentenceSample": "In case of an emergency, you should dial 911 immediately.",
+   "viSentenceSample": "Trong trường hợp khẩn cấp, bạn nên gọi số 911 ngay lập tức."
+  },
+  {
+   "vocabulary": "Pension",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpenʃn/",
+   "viWord": "lương hưu",
+   "sentenceSample": "After retiring, he receives a monthly pension from the government.",
+   "viSentenceSample": "Sau khi nghỉ hưu, ông ấy nhận lương hưu hàng tháng từ chính phủ."
+  },
+  {
+   "vocabulary": "Access",
+   "typeOfWord": "n",
+   "transcribed": "/ˈækses/",
+   "viWord": "quyền truy cập",
+   "sentenceSample": "Every citizen should have equal access to justice.",
+   "viSentenceSample": "Mọi công dân nên có quyền truy cập công lý bình đẳng."
+  },
+  {
+   "vocabulary": "Institution",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪnstɪˈtjuːʃn/",
+   "viWord": "tổ chức",
+   "sentenceSample": "The bank is a reliable financial institution in this city.",
+   "viSentenceSample": "Ngân hàng là một tổ chức tài chính đáng tin cậy trong thành phố này."
+  },
+  {
+   "vocabulary": "Justice",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdʒʌstɪs/",
+   "viWord": "công lý",
+   "sentenceSample": "The legal system aims to ensure justice for all citizens.",
+   "viSentenceSample": "Hệ thống pháp luật nhằm đảm bảo công lý cho mọi công dân."
+  },
+  {
+   "vocabulary": "Public transport",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpʌblɪk ˈtrænspɔːrt/",
+   "viWord": "phương tiện công cộng",
+   "sentenceSample": "Using public transport is a great way to reduce air pollution.",
+   "viSentenceSample": "Sử dụng phương tiện công cộng là một cách tuyệt vời để giảm ô nhiễm không khí."
+  },
+  {
+   "vocabulary": "Utility",
+   "typeOfWord": "n",
+   "transcribed": "/juːˈtɪləti/",
+   "viWord": "dịch vụ thiết yếu",
+   "sentenceSample": "Public utilities like water and electricity are essential for modern life.",
+   "viSentenceSample": "Các dịch vụ thiết yếu như nước và điện là không thể thiếu đối với cuộc sống hiện đại."
+  },
+  {
+   "vocabulary": "Transparency",
+   "typeOfWord": "n",
+   "transcribed": "/trænsˈpærənsi/",
+   "viWord": "sự minh bạch",
+   "sentenceSample": "Citizens demand more transparency in government spending.",
+   "viSentenceSample": "Công dân yêu cầu sự minh bạch hơn trong chi tiêu của chính phủ."
+  },
+  {
+   "vocabulary": "Implement",
+   "typeOfWord": "v",
+   "transcribed": "/ˈɪmplɪment/",
+   "viWord": "thực hiện",
+   "sentenceSample": "The council will implement new recycling rules starting next month.",
+   "viSentenceSample": "Hội đồng sẽ thực hiện các quy tắc tái chế mới bắt đầu từ tháng tới."
+  },
+  {
+   "vocabulary": "Legislation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌledʒɪsˈleɪʃn/",
+   "viWord": "pháp luật",
+   "sentenceSample": "New legislation was introduced to protect the environment.",
+   "viSentenceSample": "Pháp luật mới đã được đưa ra để bảo vệ môi trường."
+  },
+  {
+   "vocabulary": "Pavement",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpeɪvmənt/",
+   "viWord": "vỉa hè",
+   "sentenceSample": "Pedestrians should walk on the pavement for their safety.",
+   "viSentenceSample": "Người đi bộ nên đi trên vỉa hè để đảm bảo an toàn."
+  },
+  {
+   "vocabulary": "Citizen",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɪtɪzn/",
+   "viWord": "công dân",
+   "sentenceSample": "Every citizen should be aware of their rights and responsibilities.",
+   "viSentenceSample": "Mỗi công dân nên nhận thức được quyền và trách nhiệm của mình."
+  },
+  {
+   "vocabulary": "Community center",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈmjuːnəti ˈsentə(r)/",
+   "viWord": "trung tâm cộng đồng",
+   "sentenceSample": "Local residents often gather at the community center for cultural events.",
+   "viSentenceSample": "Cư dân địa phương thường tập trung tại trung tâm cộng đồng cho các sự kiện văn hóa."
+  },
+  {
+   "vocabulary": "Subsidy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsʌbsədi/",
+   "viWord": "tiền trợ cấp",
+   "sentenceSample": "The government provides a subsidy to farmers to help them stay in business.",
+   "viSentenceSample": "Chính phủ cung cấp tiền trợ cấp cho nông dân để giúp họ duy trì công việc kinh doanh."
+  },
+  {
+   "vocabulary": "Identity card",
+   "typeOfWord": "n",
+   "transcribed": "/aɪˈdentəti kɑːd/",
+   "viWord": "thẻ căn cước",
+   "sentenceSample": "You must show your identity card to enter the government building.",
+   "viSentenceSample": "Bạn phải xuất trình thẻ căn cước để vào tòa nhà chính phủ."
+  },
+  {
+   "vocabulary": "Library",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlaɪbrəri/",
+   "viWord": "thư viện",
+   "sentenceSample": "Students often go to the library to borrow books and study.",
+   "viSentenceSample": "Sinh viên thường đến thư viện để mượn sách và học tập."
+  },
+  {
+   "vocabulary": "Ambulance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæmbjələns/",
+   "viWord": "xe cứu thương",
+   "sentenceSample": "The ambulance arrived within minutes to take the patient to the hospital.",
+   "viSentenceSample": "Xe cứu thương đã đến trong vòng vài phút để đưa bệnh nhân đến bệnh viện."
+  },
+  {
+   "vocabulary": "Legislature",
+   "typeOfWord": "n",
+   "transcribed": "/ˈledʒɪslətʃə(r)/",
+   "viWord": "cơ quan lập pháp",
+   "sentenceSample": "The new law was passed by the national legislature yesterday.",
+   "viSentenceSample": "Luật mới đã được thông qua bởi cơ quan lập pháp quốc gia vào ngày hôm qua."
+  },
+  {
+   "vocabulary": "Expansion",
+   "typeOfWord": "n",
+   "transcribed": "/ɪkˈspænʃn/",
+   "viWord": "sự mở rộng",
+   "sentenceSample": "The expansion of the metro system will reduce traffic congestion.",
+   "viSentenceSample": "Sự mở rộng của hệ thống tàu điện ngầm sẽ giảm tắc nghẽn giao thông."
+  },
+  {
+   "vocabulary": "Publicity",
+   "typeOfWord": "n",
+   "transcribed": "/pʌbˈlɪsəti/",
+   "viWord": "sự công khai",
+   "sentenceSample": "There was a lot of publicity for the new public transport campaign.",
+   "viSentenceSample": "Có rất nhiều sự công khai cho chiến dịch giao thông công cộng mới."
+  },
+  {
+   "vocabulary": "Requirement",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈkwaɪəmənt/",
+   "viWord": "yêu cầu",
+   "sentenceSample": "Meeting basic safety requirements is essential for all public services.",
+   "viSentenceSample": "Đáp ứng các yêu cầu an toàn cơ bản là thiết yếu cho tất cả các dịch vụ công."
+  },
+  {
+   "vocabulary": "Debt",
+   "typeOfWord": "n",
+   "transcribed": "/det/",
+   "viWord": "khoản nợ",
+   "sentenceSample": "The government is trying to reduce the national debt.",
+   "viSentenceSample": "Chính phủ đang cố gắng giảm khoản nợ quốc gia."
+  },
+  {
+   "vocabulary": "Improve",
+   "typeOfWord": "v",
+   "transcribed": "/ɪmˈpruːv/",
+   "viWord": "cải thiện",
+   "sentenceSample": "New policies were introduced to improve the public health system.",
+   "viSentenceSample": "Các chính sách mới đã được đưa ra để cải thiện hệ thống y tế công cộng."
+  },
+  {
+   "vocabulary": "Administration",
+   "typeOfWord": "n",
+   "transcribed": "/ədˌmɪnɪˈstreɪʃn/",
+   "viWord": "sự quản lý",
+   "sentenceSample": "The local administration is responsible for maintaining the city's parks.",
+   "viSentenceSample": "Chính quyền địa phương chịu trách nhiệm duy trì các công viên của thành phố."
+  },
+  {
+   "vocabulary": "Accessibility",
+   "typeOfWord": "n",
+   "transcribed": "/əkˌsesəˈbɪləti/",
+   "viWord": "khả năng tiếp cận",
+   "sentenceSample": "The accessibility of public buildings for disabled people is being improved.",
+   "viSentenceSample": "Khả năng tiếp cận các tòa nhà công cộng cho người khuyết tật đang được cải thiện."
+  },
+  {
+   "vocabulary": "Department",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈpɑːtmənt/",
+   "viWord": "phòng ban",
+   "sentenceSample": "He works in the department of health at the city council.",
+   "viSentenceSample": "Anh ấy làm việc tại phòng ban y tế của hội đồng thành phố."
+  },
+  {
+   "vocabulary": "Public park",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpʌblɪk pɑːk/",
+   "viWord": "công viên công cộng",
+   "sentenceSample": "Families enjoy spending their weekends at the public park.",
+   "viSentenceSample": "Các gia đình thích dành những ngày cuối tuần của họ tại công viên công cộng."
+  },
+  {
+   "vocabulary": "Street lighting",
+   "typeOfWord": "n",
+   "transcribed": "/striːt ˈlaɪtɪŋ/",
+   "viWord": "hệ thống đèn đường",
+   "sentenceSample": "Good street lighting can help prevent crimes during the night.",
+   "viSentenceSample": "Hệ thống đèn đường tốt có thể giúp ngăn ngừa tội phạm vào ban đêm."
+  },
+  {
+   "vocabulary": "Municipality",
+   "typeOfWord": "n",
+   "transcribed": "/mjuːˌnɪsɪˈpæləti/",
+   "viWord": "đô thị",
+   "sentenceSample": "The municipality is responsible for local waste management.",
+   "viSentenceSample": "Chính quyền đô thị chịu trách nhiệm quản lý rác thải tại địa phương."
+  },
+  {
+   "vocabulary": "Council",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkaʊnsl/",
+   "viWord": "hội đồng",
+   "sentenceSample": "The city council voted to build a new sports center.",
+   "viSentenceSample": "Hội đồng thành phố đã bỏ phiếu xây dựng một trung tâm thể thao mới."
+  },
+  {
+   "vocabulary": "Residential",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌrezɪˈdenʃl/",
+   "viWord": "thuộc dân cư",
+   "sentenceSample": "Public services should be easily accessible in residential areas.",
+   "viSentenceSample": "Các dịch vụ công nên dễ dàng tiếp cận ở các khu vực thuộc dân cư."
+  },
+  {
+   "vocabulary": "Utilities",
+   "typeOfWord": "n",
+   "transcribed": "/juːˈtɪlətiz/",
+   "viWord": "dịch vụ tiện ích",
+   "sentenceSample": "Public utilities like electricity and water are essential for daily life.",
+   "viSentenceSample": "Các dịch vụ tiện ích công cộng như điện và nước là thiết yếu cho cuộc sống hàng ngày."
+  },
+  {
+   "vocabulary": "Availability",
+   "typeOfWord": "n",
+   "transcribed": "/əˌveɪləˈbɪləti/",
+   "viWord": "sự sẵn có",
+   "sentenceSample": "The availability of clean water is a basic human right.",
+   "viSentenceSample": "Sự sẵn có của nước sạch là một quyền cơ bản của con người."
+  },
+  {
+   "vocabulary": "Provision",
+   "typeOfWord": "n",
+   "transcribed": "/prəˈvɪʒn/",
+   "viWord": "sự cung cấp",
+   "sentenceSample": "The government is responsible for the provision of basic education.",
+   "viSentenceSample": "Chính phủ chịu trách nhiệm về sự cung cấp giáo dục cơ bản."
+  },
+  {
+   "vocabulary": "Bureaucracy",
+   "typeOfWord": "n",
+   "transcribed": "/bjʊəˈrɒkrəsi/",
+   "viWord": "thủ tục hành chính",
+   "sentenceSample": "Many people complain about the unnecessary bureaucracy when applying for a visa.",
+   "viSentenceSample": "Nhiều người phàn nàn về những thủ tục hành chính không cần thiết khi xin thị thực."
+  },
+  {
+   "vocabulary": "Fund",
+   "typeOfWord": "v",
+   "transcribed": "/fʌnd/",
+   "viWord": "tài trợ",
+   "sentenceSample": "The project is funded by taxes from local residents.",
+   "viSentenceSample": "Dự án này được tài trợ bởi thuế từ cư dân địa phương."
+  },
+  {
+   "vocabulary": "Resident",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrezɪdənt/",
+   "viWord": "cư dân",
+   "sentenceSample": "Local residents were invited to discuss the new park project.",
+   "viSentenceSample": "Cư dân địa phương đã được mời đến thảo luận về dự án công viên mới."
+  },
+  {
+   "vocabulary": "Benefit",
+   "typeOfWord": "v",
+   "transcribed": "/ˈbenɪfɪt/",
+   "viWord": "có lợi",
+   "sentenceSample": "Local communities will benefit from the new public library.",
+   "viSentenceSample": "Cộng đồng địa phương sẽ có lợi từ thư viện công cộng mới."
+  },
+  {
+   "vocabulary": "Security",
+   "typeOfWord": "n",
+   "transcribed": "/sɪˈkjʊərəti/",
+   "viWord": "an ninh",
+   "sentenceSample": "Security cameras have been installed to monitor public spaces.",
+   "viSentenceSample": "Camera an ninh đã được lắp đặt để giám sát các không gian công cộng."
+  },
+  {
+   "vocabulary": "Compulsory",
+   "typeOfWord": "adj",
+   "transcribed": "/kəmˈpʌlsəri/",
+   "viWord": "bắt buộc",
+   "sentenceSample": "In many countries, primary education is compulsory for all children.",
+   "viSentenceSample": "Ở nhiều quốc gia, giáo dục tiểu học là bắt buộc đối với tất cả trẻ em."
+  },
+  {
+   "vocabulary": "Reform",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈfɔːm/",
+   "viWord": "cải cách",
+   "sentenceSample": "The authorities plan to reform the healthcare system next year.",
+   "viSentenceSample": "Chính quyền có kế hoạch cải cách hệ thống chăm sóc sức khỏe vào năm tới."
+  },
+  {
+   "vocabulary": "Waste disposal",
+   "typeOfWord": "n",
+   "transcribed": "/weɪst dɪˈspəʊzl/",
+   "viWord": "xử lý rác thải",
+   "sentenceSample": "Effective waste disposal systems help keep the city clean and green.",
+   "viSentenceSample": "Hệ thống xử lý rác thải hiệu quả giúp giữ cho thành phố sạch và xanh."
+  },
+  {
+   "vocabulary": "Fire brigade",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfaɪə brɪɡeɪd/",
+   "viWord": "đội cứu hỏa",
+   "sentenceSample": "The fire brigade arrived quickly to put out the fire in the factory.",
+   "viSentenceSample": "Đội cứu hỏa đã đến nhanh chóng để dập tắt đám cháy trong nhà máy."
+  },
+  {
+   "vocabulary": "Facility",
+   "typeOfWord": "n",
+   "transcribed": "/fəˈsɪləti/",
+   "viWord": "cơ sở vật chất",
+   "sentenceSample": "This town lacks medical facilities for the elderly.",
+   "viSentenceSample": "Thị trấn này thiếu các cơ sở vật chất y tế cho người già."
+  },
+  {
+   "vocabulary": "Police station",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈliːs ˈsteɪʃn/",
+   "viWord": "đồn cảnh sát",
+   "sentenceSample": "If you lose your passport, you should report it to the nearest police station.",
+   "viSentenceSample": "Nếu bạn mất hộ chiếu, bạn nên trình báo tại đồn cảnh sát gần nhất."
+  },
+  {
+   "vocabulary": "Public housing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpʌblɪk ˈhaʊzɪŋ/",
+   "viWord": "nhà ở xã hội",
+   "sentenceSample": "The government is building more public housing for low-income families.",
+   "viSentenceSample": "Chính phủ đang xây dựng thêm nhà ở xã hội cho các gia đình có thu nhập thấp."
+  },
+  {
+   "vocabulary": "Allocation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌæləˈkeɪʃn/",
+   "viWord": "sự phân bổ",
+   "sentenceSample": "The unfair allocation of resources has led to many protests.",
+   "viSentenceSample": "Sự phân bổ tài nguyên không công bằng đã dẫn đến nhiều cuộc biểu tình."
+  },
+  {
+   "vocabulary": "Maintain",
+   "typeOfWord": "v",
+   "transcribed": "/meɪnˈteɪn/",
+   "viWord": "duy trì",
+   "sentenceSample": "It is important to maintain the quality of public healthcare.",
+   "viSentenceSample": "Việc duy trì chất lượng chăm sóc y tế công cộng là rất quan trọng."
+  },
+  {
+   "vocabulary": "Policy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɒləsi/",
+   "viWord": "chính sách",
+   "sentenceSample": "The government is developing a new policy on environmental protection.",
+   "viSentenceSample": "Chính phủ đang xây dựng một chính sách mới về bảo vệ môi trường."
+  },
+  {
+   "vocabulary": "Grant",
+   "typeOfWord": "n",
+   "transcribed": "/ɡrɑːnt/",
+   "viWord": "khoản trợ cấp",
+   "sentenceSample": "The university received a grant to conduct research on renewable energy.",
+   "viSentenceSample": "Trường đại học đã nhận được một khoản trợ cấp để thực hiện nghiên cứu về năng lượng tái tạo."
+  },
+  {
+   "vocabulary": "Infrastructure",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪnfrəstrʌktʃə(r)/",
+   "viWord": "cơ sở hạ tầng",
+   "sentenceSample": "Investment in infrastructure is necessary for economic growth.",
+   "viSentenceSample": "Đầu tư vào cơ sở hạ tầng là cần thiết cho sự tăng trưởng kinh tế."
+  },
+  {
+   "vocabulary": "Electricity supply",
+   "typeOfWord": "n",
+   "transcribed": "/ɪˌlekˈtrɪsəti səˈplaɪ/",
+   "viWord": "nguồn cung cấp điện",
+   "sentenceSample": "Heavy storms caused a disruption in the electricity supply yesterday.",
+   "viSentenceSample": "Những cơn bão lớn đã gây ra sự gián đoạn nguồn cung cấp điện vào ngày hôm qua."
+  },
+  {
+   "vocabulary": "Civic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsɪvɪk/",
+   "viWord": "thuộc về công dân",
+   "sentenceSample": "Voting is a civic duty that everyone should take seriously.",
+   "viSentenceSample": "Bỏ phiếu là một nghĩa vụ thuộc về công dân mà mọi người nên thực hiện nghiêm túc."
+  },
+  {
+   "vocabulary": "Social welfare",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsəʊʃl ˈwelfeə(r)/",
+   "viWord": "phúc lợi xã hội",
+   "sentenceSample": "Many people rely on social welfare during times of unemployment.",
+   "viSentenceSample": "Nhiều người dựa vào phúc lợi xã hội trong những thời điểm thất nghiệp."
+  },
+  {
+   "vocabulary": "Efficient",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈfɪʃnt/",
+   "viWord": "hiệu quả",
+   "sentenceSample": "An efficient public transport system can save people a lot of time.",
+   "viSentenceSample": "Một hệ thống giao thông công cộng hiệu quả có thể tiết kiệm rất nhiều thời gian cho mọi người."
+  },
+  {
+   "vocabulary": "Governmental",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɡʌvənˈmentl/",
+   "viWord": "thuộc về chính phủ",
+   "sentenceSample": "The project received significant governmental support this year.",
+   "viSentenceSample": "Dự án đã nhận được sự hỗ trợ đáng kể thuộc về chính phủ trong năm nay."
+  },
+  {
+   "vocabulary": "Counseling",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkaʊnsəlɪŋ/",
+   "viWord": "tư vấn",
+   "sentenceSample": "The center provides free counseling services for students with mental health issues.",
+   "viSentenceSample": "Trung tâm cung cấp các dịch vụ tư vấn miễn phí cho sinh viên gặp vấn đề về sức khỏe tâm thần."
+  },
+  {
+   "vocabulary": "Healthcare",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhelθkeə(r)/",
+   "viWord": "chăm sóc y tế",
+   "sentenceSample": "The government is trying to improve the quality of healthcare for citizens.",
+   "viSentenceSample": "Chính phủ đang cố gắng cải thiện chất lượng chăm sóc y tế cho người dân."
+  }
+ ]
+}

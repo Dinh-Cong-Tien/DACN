@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tính năng đã hoàn thiện — OrbiLingo</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --card: #ffffff; --ink: #1c1f24; --muted: #646b75; --line: #e4e2dc;
+    --head: #f1efea; --accent: #2f6f5e; --chip: #eef3f1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15171a; --card: #1d2024; --ink: #e8e9eb; --muted: #9aa1aa; --line: #2e3238; --head: #23272c; --accent: #7cc4ad; --chip: #22302c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 32px 16px 64px; }
+  header h1 { margin: 0 0 4px; font-size: 26px; letter-spacing: -0.01em; }
+  header p { margin: 0; color: var(--muted); font-size: 14px; }
+  nav { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 12px 0; margin: 20px 0 8px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 6px; }
+  nav a { color: var(--ink); text-decoration: none; font-size: 13px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); }
+  nav a:hover { border-color: var(--accent); color: var(--accent); }
+  section { margin-top: 28px; scroll-margin-top: 64px; }
+  h2 { font-size: 18px; margin: 0 0 10px; display: flex; align-items: baseline; gap: 10px; }
+  h2 .n { color: var(--muted); font-weight: 500; font-size: 13px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 9px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--head); font-weight: 600; font-size: 13px; color: var(--muted); }
+  tr:last-child td { border-bottom: 0; }
+  td:first-child, th:first-child { width: 44px; text-align: center; color: var(--muted); }
+  td:nth-child(2) { font-weight: 600; white-space: nowrap; }
+  .courses td:first-child { width: auto; text-align: left; color: var(--ink); }
+  .courses td:nth-child(2) { font-weight: 500; white-space: normal; }
+  .code { display: inline-block; min-width: 26px; text-align: center; font-weight: 700; color: var(--accent); background: var(--chip); border-radius: 6px; padding: 1px 7px; }
+  @media (max-width: 640px) { td:nth-child(2) { white-space: normal; } th, td { padding: 8px 10px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Tính năng đã hoàn thiện — OrbiLingo</h1>
+    <p>Cập nhật 25/11/2026. Chỉ liệt kê chức năng đã chạy thật với dữ liệu thật (giao diện + API).</p>
+  </header>
+
+  <nav>
+    <a href="#cong-khai">Trang công khai</a>
+    <a href="#tai-khoan">Tài khoản</a>
+    <a href="#hoc-vien">Học viên</a>
+    <a href="#giao-vien">Giáo viên</a>
+    <a href="#truong-bo-mon">Trưởng bộ môn</a>
+    <a href="#quan-tri">Quản trị viên</a>
+    <a href="#khoa-hoc">Khoá học</a>
+  </nav>
+
+  <section id="cong-khai">
+    <h2>1. Trang công khai (khách) <span class="n">8 chức năng</span></h2>
+    <div class="card"><table>
+      <tr><th>#</th><th>Chức năng</th><th>Ý chính</th></tr>
+      <tr><td>1</td><td>Trang chủ</td><td>Giới thiệu nền tảng, cách học 5 bước, câu hỏi thường gặp</td></tr>
+      <tr><td>2</td><td>Trang TOEIC / VSTEP</td><td>Cấu trúc đề từng Part / từng kỹ năng</td></tr>
+      <tr><td>3</td><td>Danh sách khoá học</td><td>Khoá theo mục TOEIC / VSTEP / THPT, xem chương và bài</td></tr>
+      <tr><td>4</td><td>Kho đề thi thử</td><td>Xem danh sách đề, làm đề miễn phí</td></tr>
+      <tr><td>5</td><td>Làm thử nhanh</td><td>Vài câu kiểm tra trình độ, không cần tài khoản</td></tr>
+      <tr><td>6</td><td>Quy đổi điểm</td><td>TOEIC ↔ VSTEP ↔ CEFR ↔ IELTS</td></tr>
+      <tr><td>7</td><td>Tin tức &amp; kinh nghiệm</td><td>Bài viết của giáo viên, theo chuyên mục</td></tr>
+      <tr><td>8</td><td>Bảng giá, Liên hệ, Trợ giúp</td><td>Các trang thông tin</td></tr>
+    </table></div>
+  </section>
+
+  <section id="tai-khoan">
+    <h2>2. Tài khoản <span class="n">5 chức năng</span></h2>
+    <div class="card"><table>
+      <tr><th>#</th><th>Chức năng</th><th>Ý chính</th></tr>
+      <tr><td>1</td><td>Đăng ký / Đăng nhập</td><td>Email + mật khẩu; có sẵn đăng nhập Google / Facebook (cần khai báo mã ứng dụng)</td></tr>
+      <tr><td>2</td><td>Khởi tạo sau đăng ký</td><td>Chọn kỳ thi, điểm mục tiêu, lịch học, kỹ năng → bài kiểm tra đầu vào → lộ trình</td></tr>
+      <tr><td>3</td><td>Quên mật khẩu</td><td>Gửi yêu cầu → admin cấp mật khẩu tạm</td></tr>
+      <tr><td>4</td><td>Hồ sơ &amp; Cài đặt</td><td>Đổi thông tin, ảnh đại diện, mật khẩu; giao diện Sáng / Tối; Tiếng Việt / English</td></tr>
+      <tr><td>5</td><td>Thông báo</td><td>Bài tập mới, điểm, phúc khảo, thông báo chung; đánh dấu đã đọc</td></tr>
+    </table></div>
+  </section>
+
+  <section id="hoc-vien">
+    <h2>3. Học viên <span class="n">18 chức năng</span></h2>
+    <div class="card"><table>
+      <tr><th>#</th><th>Chức năng</th><th>Ý chính</th></tr>
+      <tr><td>1</td><td>Tổng quan</td><td>Chuỗi ngày học, XP, việc cần làm hôm nay, tiến độ</td></tr>
+      <tr><td>2</td><td>Lộ trình cá nhân</td><td>3 chặng Nền tảng → Chuyên sâu → Thực chiến, sinh theo mục tiêu</td></tr>
+      <tr><td>3</td><td>Khoá học theo lớp</td><td>Chỉ thấy và học khoá của lớp mình; mở khoá khác → hướng dẫn nhập mã lớp</td></tr>
+      <tr><td>4</td><td>Lịch học theo buổi</td><td>Thẻ "Buổi n": bài mới, kiểm tra, ôn lần 1, ôn lần 2; nghỉ ít nhất 1 ngày giữa 2 buổi</td></tr>
+      <tr><td>5</td><td>Bài học</td><td>Video, kiến thức trong bài, phương pháp học; bài tập đạt 70% mới mở bài sau</td></tr>
+      <tr><td>6</td><td>Luyện theo Part</td><td>Chọn Part và số câu, chấm ngay, có lời giải</td></tr>
+      <tr><td>7</td><td>Thi thử</td><td>Phòng thi như thật: đồng hồ, bảng câu hỏi, đánh dấu câu, tự lưu bài</td></tr>
+      <tr><td>8</td><td>Kết quả &amp; xem lại</td><td>Điểm quy đổi, tỉ lệ đúng từng Part, lời giải, script nghe</td></tr>
+      <tr><td>9</td><td>Luyện Reading</td><td>Part 5 theo chủ điểm, Speed Part 5, Part 7 theo dạng câu, mô phỏng Reading 75 phút</td></tr>
+      <tr><td>10</td><td>Sổ tay lỗi sai</td><td>Tự lưu câu sai, phân loại nguyên nhân, lời giải từng bước</td></tr>
+      <tr><td>11</td><td>Luyện điểm yếu</td><td>Đề cấp tốc từ chủ điểm hay sai</td></tr>
+      <tr><td>12</td><td>Từ vựng &amp; Flashcard</td><td>Theo chủ đề, ôn lặp lại ngắt quãng SM-2</td></tr>
+      <tr><td>13</td><td>Từ cần nhớ</td><td>Bôi đen từ để tra nghĩa → Lưu; trang riêng xem lại</td></tr>
+      <tr><td>14</td><td>Ngữ pháp</td><td>48 chủ điểm: quy tắc, ví dụ, lỗi hay gặp</td></tr>
+      <tr><td>15</td><td>Chép chính tả</td><td>Nghe câu ngắn, gõ lại, chỉ ra chỗ sai</td></tr>
+      <tr><td>16</td><td>Luyện Viết / Nói</td><td>Viết có đếm từ; Nói thu âm; gửi giáo viên chấm</td></tr>
+      <tr><td>17</td><td>Lớp của tôi</td><td>Vào lớp bằng mã, mã học viên, thông báo lớp, nộp bài, xem điểm, phúc khảo</td></tr>
+      <tr><td>18</td><td>Tiến độ, thành tích, xếp hạng</td><td>Biểu đồ tiến bộ, huy hiệu, bảng xếp hạng XP</td></tr>
+    </table></div>
+  </section>
+
+  <section id="giao-vien">
+    <h2>4. Giáo viên <span class="n">8 chức năng</span></h2>
+    <div class="card"><table>
+      <tr><th>#</th><th>Chức năng</th><th>Ý chính</th></tr>
+      <tr><td>1</td><td>Quản lý lớp</td><td>Mở lớp theo khoá, mã lớp riêng từng khoá (T, P, Q, V, S, U…), danh sách học viên</td></tr>
+      <tr><td>2</td><td>Lịch dạy &amp; điểm danh</td><td>Buổi học có link phòng online; điểm danh Có mặt / Vắng / Trễ</td></tr>
+      <tr><td>3</td><td>Theo dõi học viên</td><td>Tiến độ, tỉ lệ nộp bài, cảnh báo học viên có nguy cơ</td></tr>
+      <tr><td>4</td><td>Giao bài</td><td>Trắc nghiệm, Viết, Nói, bài trong khoá; hạn nộp, đóng bài</td></tr>
+      <tr><td>5</td><td>Chấm bài</td><td>Chấm Viết / Nói theo tiêu chí, nhận xét</td></tr>
+      <tr><td>6</td><td>Sổ điểm</td><td>Điểm từng học viên, xuất Excel</td></tr>
+      <tr><td>7</td><td>Soạn câu hỏi &amp; đề</td><td>Tạo câu, nhập đề từ file Word, gửi trưởng bộ môn duyệt</td></tr>
+      <tr><td>8</td><td>Tài liệu &amp; video</td><td>Đăng tài liệu lớp, video bài giảng</td></tr>
+    </table></div>
+  </section>
+
+  <section id="truong-bo-mon">
+    <h2>5. Trưởng bộ môn <span class="n">6 chức năng</span></h2>
+    <div class="card"><table>
+      <tr><th>#</th><th>Chức năng</th><th>Ý chính</th></tr>
+      <tr><td>1</td><td>Quản lý bộ môn</td><td>Giáo viên, lớp, học viên thuộc bộ môn</td></tr>
+      <tr><td>2</td><td>Duyệt nội dung</td><td>Duyệt / từ chối câu hỏi, đề, bài giảng trước khi xuất bản</td></tr>
+      <tr><td>3</td><td>Phúc khảo</td><td>Tiếp nhận khiếu nại điểm, phản hồi chấp nhận / không chấp nhận</td></tr>
+      <tr><td>4</td><td>Kiểm tra chấm bài</td><td>Xem lại bài giáo viên đã chấm</td></tr>
+      <tr><td>5</td><td>Lịch &amp; dự giờ</td><td>Lịch dạy toàn bộ môn, đăng ký dự giờ</td></tr>
+      <tr><td>6</td><td>Báo cáo</td><td>So sánh kết quả giữa các lớp, tỉ lệ đạt chuẩn</td></tr>
+    </table></div>
+  </section>
+
+  <section id="quan-tri">
+    <h2>6. Quản trị viên <span class="n">9 chức năng</span></h2>
+    <div class="card"><table>
+      <tr><th>#</th><th>Chức năng</th><th>Ý chính</th></tr>
+      <tr><td>1</td><td>Tài khoản</td><td>Tạo, khoá / mở khoá, xoá, đổi vai trò, đặt lại mật khẩu</td></tr>
+      <tr><td>2</td><td>Nội dung</td><td>Khoá học, câu hỏi, đề thi, nhãn kỹ năng</td></tr>
+      <tr><td>3</td><td>Lớp học</td><td>Xem và quản lý mọi lớp</td></tr>
+      <tr><td>4</td><td>Tin tức</td><td>Viết bài, Nháp / Xuất bản</td></tr>
+      <tr><td>5</td><td>Gói &amp; thanh toán</td><td>Gói VIP, mã giảm giá, duyệt chuyển khoản</td></tr>
+      <tr><td>6</td><td>Hỗ trợ</td><td>Phiếu yêu cầu từ người dùng (quên mật khẩu, báo lỗi)</td></tr>
+      <tr><td>7</td><td>Thông báo hàng loạt</td><td>Gửi cho tất cả hoặc từng nhóm</td></tr>
+      <tr><td>8</td><td>Nhật ký thao tác</td><td>Ai làm gì, lúc nào</td></tr>
+      <tr><td>9</td><td>Hệ thống &amp; số liệu</td><td>Tình trạng dịch vụ, người dùng, doanh thu</td></tr>
+    </table></div>
+  </section>
+
+  <section id="khoa-hoc">
+    <h2>7. Khoá học hiện có <span class="n">9 khoá</span></h2>
+    <div class="card"><table class="courses">
+      <tr><th>Mục</th><th>Khoá</th><th>Mã lớp</th></tr>
+      <tr><td>TOEIC</td><td>Luyện thi TOEIC toàn diện (182 bài)</td><td><span class="code">T</span></td></tr>
+      <tr><td>TOEIC</td><td>TOEIC 550+ Nghe – Đọc chuyên sâu (31 bài)</td><td><span class="code">P</span></td></tr>
+      <tr><td>TOEIC</td><td>TOEIC 750+ Nghe – Đọc nâng cao (31 bài)</td><td><span class="code">Q</span></td></tr>
+      <tr><td>VSTEP</td><td>Luyện thi VSTEP toàn diện (179 bài)</td><td><span class="code">V</span></td></tr>
+      <tr><td>VSTEP</td><td>VSTEP B1 – Chuyên sâu 4 kỹ năng (31 bài)</td><td><span class="code">S</span></td></tr>
+      <tr><td>VSTEP</td><td>VSTEP B2 – Chuyên sâu 4 kỹ năng (31 bài)</td><td><span class="code">U</span></td></tr>
+      <tr><td>THPT</td><td>Tiếng Anh 10 / 11 / 12, Ôn thi tốt nghiệp</td><td><span class="code">A</span> <span class="code">B</span> <span class="code">C</span> <span class="code">G</span></td></tr>
+    </table></div>
+  </section>
+</div>
+</body>
+</html>

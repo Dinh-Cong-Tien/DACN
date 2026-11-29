@@ -1,0 +1,532 @@
+{
+  "id": "listening-02",
+  "title": "Listening 02",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-02/part1-2.mp3"
+  },
+  "duration": 349.42,
+  "total": 65,
+  "segments": [
+    {
+      "id": 1,
+      "start": 14.88,
+      "end": 25.24,
+      "en": "Questions 9 to 12. You will hear a telephone conversation between a male insurance agent and a female client who wants to make changes to her policy.",
+      "vi": "Câu 9 đến 12. Bạn sẽ nghe cuộc điện thoại giữa một nam nhân viên bảo hiểm và một nữ khách hàng muốn thay đổi hợp đồng bảo hiểm của mình.",
+      "canSkip": true
+    },
+    {
+      "id": 2,
+      "start": 25.8,
+      "end": 29.92,
+      "en": "Good morning. Tauber Insurance Company. How can I help you?",
+      "vi": "Công ty Bảo hiểm Tauber xin nghe. Tôi có thể giúp gì cho chị?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 29.88,
+      "end": 33.84,
+      "en": "Good morning. I want to alter my insurance policy.",
+      "vi": "Chào anh. Tôi muốn thay đổi hợp đồng bảo hiểm.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 34.28,
+      "end": 38,
+      "en": "Is that for your house contents or vehicle?",
+      "vi": "Bảo hiểm tài sản trong nhà hay bảo hiểm xe ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 38.12,
+      "end": 39.28,
+      "en": "My vehicle.",
+      "vi": "Bảo hiểm xe.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 39.72,
+      "end": 42.32,
+      "en": "Can you give me the number of the policy, please?",
+      "vi": "Chị cho tôi xin số hợp đồng được không?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 42.68,
+      "end": 51.3,
+      "en": "Certainly. I have it here in front of me. It's ZQW5900.",
+      "vi": "Được chứ. Tôi có sẵn ngay đây. Số ZQW5900.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 51.81,
+      "end": 54.49,
+      "en": "And what make and model of car is it?",
+      "vi": "Xe của chị là hãng nào, mẫu gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 54.69,
+      "end": 57.29,
+      "en": "It's a Mazda. A Mazda Marvel.",
+      "vi": "Xe Mazda. Mazda Marvel.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 57.57,
+      "end": 59.85,
+      "en": "And what's the CC rating?",
+      "vi": "Dung tích động cơ là bao nhiêu ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 60.29,
+      "end": 62.49,
+      "en": "Sorry, what do you mean?",
+      "vi": "Xin lỗi, ý anh là sao?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 62.69,
+      "end": 70.25,
+      "en": "How big is the engine? Is it 1500 or 1800cc, for example?",
+      "vi": "Động cơ cỡ nào ạ? Ví dụ 1500 hay 1800cc?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 70.53,
+      "end": 76.73,
+      "en": "Oh, that. It's actually much bigger than that. It's 2500cc.",
+      "vi": "À, cái đó. Thật ra lớn hơn thế nhiều. 2500cc.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 77.56,
+      "end": 83.36,
+      "en": "Thank you. Now, I just have to ask you a few questions to verify your identity.",
+      "vi": "Cảm ơn chị. Giờ tôi cần hỏi chị vài câu để xác minh danh tính.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 83.72,
+      "end": 85.84,
+      "en": "What name is the policy under?",
+      "vi": "Hợp đồng đứng tên ai ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 85.96,
+      "end": 87.12,
+      "en": "Heathcote.",
+      "vi": "Heathcote.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 87.56,
+      "end": 90.32,
+      "en": "Let me just bring that up on the computer.",
+      "vi": "Để tôi mở hồ sơ trên máy tính.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 90.6,
+      "end": 94.08,
+      "en": "Yes, can I just confirm your first name, please?",
+      "vi": "Vâng, chị cho tôi xác nhận lại tên riêng được không?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 94.28,
+      "end": 99.68,
+      "en": "Well, my first name is Lisa, but I'm known by my middle name, Marie.",
+      "vi": "À, tên riêng của tôi là Lisa, nhưng mọi người thường gọi tôi bằng tên đệm là Marie.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 100.28,
+      "end": 106.49,
+      "en": "Right, I see both here, but Lisa is the one I want for ID purposes.",
+      "vi": "Vâng, ở đây có cả hai, nhưng để xác minh thì tôi cần tên Lisa.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 106.77,
+      "end": 110.73,
+      "en": "And your date of birth? Lisa. I mean, Marie.",
+      "vi": "Còn ngày sinh của chị ạ? Lisa. À nhầm, Marie.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 110.85,
+      "end": 114.01,
+      "en": "22-8-1955.",
+      "vi": "22-8-1955.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 114.45,
+      "end": 115.31,
+      "en": "Correct.",
+      "vi": "Chính xác.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 115.45,
+      "end": 125.37,
+      "en": "Questions 13 to 16. You will hear a conversation between a clerk at the inquiries desk of a transport company and a man who is asking for travel information.",
+      "vi": "Câu 13 đến 16. Bạn sẽ nghe cuộc hội thoại giữa một nhân viên quầy thông tin của công ty vận tải và một người đàn ông đang hỏi thông tin đi lại.",
+      "canSkip": true
+    },
+    {
+      "id": 25,
+      "start": 125.73,
+      "end": 128.21,
+      "en": "Good morning, Travel Link. How can I help you?",
+      "vi": "Travel Link xin nghe. Tôi có thể giúp gì cho anh?",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 128.32,
+      "end": 134.2,
+      "en": "Good morning. I live in Bayswater and I'd like to get to Harbour city tomorrow before 11am.",
+      "vi": "Chào chị. Tôi sống ở Bayswater và muốn đến thành phố Harbour trước 11 giờ sáng mai.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 134.3,
+      "end": 136.83,
+      "en": "Well, to get to Bayswater.",
+      "vi": "Vâng, để đến Bayswater...",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 136.87,
+      "end": 141.33,
+      "en": "No, no, I live in Bayswater. My destination is Harbour City.",
+      "vi": "Không, không, tôi sống ở Bayswater. Tôi muốn đến thành phố Harbour.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 141.23,
+      "end": 148.59,
+      "en": "Oh, sorry. Right, so that's Bayswater to Harbour City. Are you planning to travel by bus or train?",
+      "vi": "Ồ, xin lỗi anh. Vâng, vậy là từ Bayswater đến thành phố Harbour. Anh định đi xe buýt hay tàu hỏa?",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 148.71,
+      "end": 152.67,
+      "en": "I don't mind, really. Whichever option is faster, I suppose.",
+      "vi": "Tôi sao cũng được. Chắc là cách nào nhanh hơn thì đi.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 152.79,
+      "end": 157.31,
+      "en": "Well, if you catch a railway express, that'll get you there in under an hour.",
+      "vi": "Vâng, nếu đi tàu tốc hành thì chưa đến một tiếng là anh tới nơi.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 157.91,
+      "end": 163.55,
+      "en": "Let's see. Yes, if you can make the 9:30am express, I'd recommend you do that.",
+      "vi": "Để tôi xem nào. Vâng, nếu anh kịp chuyến tốc hành 9 rưỡi sáng thì tôi khuyên anh nên đi chuyến đó.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 164.03,
+      "end": 167.03,
+      "en": "Great. Which station does that leave from?",
+      "vi": "Tuyệt. Tàu chạy từ ga nào vậy?",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 167.07,
+      "end": 169.99,
+      "en": "Helendale is the nearest train station to you.",
+      "vi": "Ga gần anh nhất là ga Helendale.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 169.95,
+      "end": 171.67,
+      "en": "Did you say Helensvale?",
+      "vi": "Chị nói Helensvale phải không?",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 171.71,
+      "end": 178.109,
+      "en": "No, Helendale. That's H E L E N D A L E.",
+      "vi": "Không, Helendale. Đánh vần là H-E-L-E-N-D-A-L-E.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 178.71,
+      "end": 182.39,
+      "en": "What's the best way to get to the Helendale station, then?",
+      "vi": "Vậy đi đến ga Helendale bằng cách nào là tốt nhất?",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 182.43,
+      "end": 185.11,
+      "en": "Well, hang on a minute while I look into that.",
+      "vi": "Vâng, anh đợi một chút để tôi tra nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 186.51,
+      "end": 189.83,
+      "en": "Now, it seems to me that you have two options.",
+      "vi": "Có vẻ anh có hai cách.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 190.34,
+      "end": 196.14,
+      "en": "Option one would be to take the 706 bus from the Bayswater shopping centre to Central Street.",
+      "vi": "Cách thứ nhất là đi xe buýt 706 từ trung tâm mua sắm Bayswater đến phố Central.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 196.58,
+      "end": 201.34,
+      "en": "When you get there, you transfer to another bus which will take you to the station.",
+      "vi": "Đến đó thì anh đổi sang một xe buýt khác ra ga.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 201.7,
+      "end": 211.34,
+      "en": "Or the second option, if you don't mind walking a couple of kilometres, is to go directly to Central street and get straight on the bus going to the train station.",
+      "vi": "Cách thứ hai, nếu anh không ngại đi bộ vài cây số, là đi bộ thẳng ra phố Central và lên luôn xe buýt ra ga tàu.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 211.54,
+      "end": 213.9,
+      "en": "OK, which bus is that?",
+      "vi": "Vâng, xe buýt số mấy ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 214.02,
+      "end": 216.94,
+      "en": "The 792 will take you to the station.",
+      "vi": "Xe 792 sẽ đưa anh ra ga.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 217.29,
+      "end": 220.69,
+      "en": "I guess the walk will be good for me, so that might be the better option.",
+      "vi": "Chắc đi bộ cũng tốt cho sức khỏe, nên có lẽ cách đó hay hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 220.89,
+      "end": 234.85,
+      "en": "Questions 17 to 20. You will hear part of an interview with a girl called Eleanor, a young filmmaker who wrote, directed and starred in her own film Eleanor.",
+      "vi": "Câu 17 đến 20. Bạn sẽ nghe một phần cuộc phỏng vấn với Eleanor, một nhà làm phim trẻ đã tự viết kịch bản, đạo diễn và đóng chính trong bộ phim của mình.",
+      "canSkip": true
+    },
+    {
+      "id": 47,
+      "start": 234.89,
+      "end": 247.17,
+      "en": "Before we talk about how a 16 year old can write, direct and star in her own film, tell me a bit about the character of Susie, the girl you played in your film Stolen Dream.",
+      "vi": "Trước khi nói về chuyện làm sao một cô bé 16 tuổi có thể tự viết, đạo diễn và đóng chính trong phim của mình, em kể cho tôi nghe một chút về Susie, nhân vật em đóng trong phim Stolen Dream nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 248.05,
+      "end": 257.61,
+      "en": "She's artistic and doesn't really care what people think or say about her or get upset about how people behave.",
+      "vi": "Cô ấy có tâm hồn nghệ sĩ, không mấy bận tâm người khác nghĩ gì, nói gì về mình, cũng chẳng buồn phiền vì cách người khác cư xử.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 258.29,
+      "end": 265.05,
+      "en": "I'm a lot like that too. I don't worry too much about other people's opinions of me.",
+      "vi": "Em cũng khá giống vậy. Em không lo lắng nhiều về việc người khác nghĩ gì về mình.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 265.49,
+      "end": 271.13,
+      "en": "So is being free of worry a message you wanted to communicate to your audience?",
+      "vi": "Vậy sống không lo âu có phải là thông điệp em muốn gửi đến khán giả không?",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 271.65,
+      "end": 274.59,
+      "en": "In a way, you need to be free.",
+      "vi": "Theo một nghĩa nào đó, đó là mình cần được tự do.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 274.95,
+      "end": 281.71,
+      "en": "You shouldn't be tied to your background, where you were born or anything you haven't chosen for yourself.",
+      "vi": "Mình không nên bị trói buộc bởi xuất thân, nơi mình sinh ra hay bất cứ điều gì mình không tự chọn.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 282.55,
+      "end": 292.35,
+      "en": "People have dreams and I guess I'm saying that they should have belief in themselves that they can make those dreams come real.",
+      "vi": "Ai cũng có ước mơ, và em nghĩ điều em muốn nói là mọi người nên tin rằng mình có thể biến ước mơ thành hiện thực.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 293.51,
+      "end": 297.07,
+      "en": "It must have been an exciting atmosphere to work in.",
+      "vi": "Hẳn là bầu không khí làm việc rất sôi nổi.",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 297.43,
+      "end": 301.13,
+      "en": "Was making the film like your own dream coming true?",
+      "vi": "Làm bộ phim này có phải là giấc mơ của em thành hiện thực không?",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 301.34,
+      "end": 307.94,
+      "en": "Indefinitely. Although it wasn't easy, I had very little time or money.",
+      "vi": "Chắc chắn rồi. Dù không hề dễ dàng, em có rất ít thời gian và tiền bạc.",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 308.46,
+      "end": 314.98,
+      "en": "People told me to relax, but I knew I couldn't. If I didn't work, no one else would.",
+      "vi": "Mọi người bảo em cứ thoải mái, nhưng em biết mình không thể. Nếu em không làm thì chẳng ai làm cả.",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "start": 315.5,
+      "end": 322.66,
+      "en": "But after a week or so, because everyone on the film was facing the same challenge, we came together.",
+      "vi": "Nhưng sau khoảng một tuần, vì cả đoàn phim đều cùng đối mặt với một thử thách, mọi người đã gắn bó với nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "start": 323.42,
+      "end": 329.3,
+      "en": "When we all left at the end, it was sad because it was like a family breaking up.",
+      "vi": "Khi quay xong và mọi người chia tay, em thấy buồn lắm, cứ như một gia đình phải chia xa vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "start": 330.19,
+      "end": 332.79,
+      "en": "Tell me about a typical day's filming.",
+      "vi": "Em kể về một ngày quay phim bình thường đi.",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "start": 333.23,
+      "end": 336.95,
+      "en": "I don't think there was a typical day really.",
+      "vi": "Em nghĩ thật ra chẳng có ngày nào bình thường cả.",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "start": 337.55,
+      "end": 341.43,
+      "en": "Each day I got up at five to start at six.",
+      "vi": "Ngày nào em cũng dậy lúc năm giờ để sáu giờ bắt đầu quay.",
+      "canSkip": false
+    },
+    {
+      "id": 63,
+      "start": 341.95,
+      "end": 347.67,
+      "en": "I'd film two or three scenes in the morning and the same again after lunch.",
+      "vi": "Buổi sáng em quay hai, ba cảnh, sau bữa trưa lại quay chừng ấy cảnh nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 64,
+      "start": 348.19,
+      "end": 353.11,
+      "en": "That way I had a goal and knew how much I was achieving each day.",
+      "vi": "Như vậy em có mục tiêu và biết mỗi ngày mình làm được bao nhiêu.",
+      "canSkip": false
+    },
+    {
+      "id": 65,
+      "start": 354.03,
+      "end": 364.3,
+      "en": "Sometimes, if we needed to, we'd work on until late, till 3am One time I really enjoyed my Sundays off.",
+      "vi": "Có hôm nếu cần, tụi em làm đến khuya, đến tận 3 giờ sáng. Có những lúc em thực sự rất quý những ngày Chủ nhật được nghỉ.",
+      "canSkip": false
+    }
+  ]
+}

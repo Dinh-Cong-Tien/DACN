@@ -1,0 +1,808 @@
+{
+ "topic": "Learning foreign languages",
+ "slug": "learning-foreign-languages",
+ "isHot": true,
+ "image": "/img/words/learning-foreign-languages.webp",
+ "words": [
+  {
+   "vocabulary": "Confidence",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒnfɪdəns/",
+   "viWord": "Sự tự tin",
+   "sentenceSample": "Confidence helps you speak better.",
+   "viSentenceSample": "Sự tự tin giúp bạn nói tốt hơn."
+  },
+  {
+   "vocabulary": "Bilingual",
+   "typeOfWord": "adj",
+   "transcribed": "/baɪˈlɪŋɡwəl/",
+   "viWord": "Song ngữ",
+   "sentenceSample": "He is bilingual in English and French.",
+   "viSentenceSample": "Anh ấy song ngữ tiếng Anh và tiếng Pháp."
+  },
+  {
+   "vocabulary": "Read",
+   "typeOfWord": "v",
+   "transcribed": "/riːd/",
+   "viWord": "Đọc",
+   "sentenceSample": "I like to read news in English.",
+   "viSentenceSample": "Tôi thích đọc tin tức bằng tiếng Anh."
+  },
+  {
+   "vocabulary": "Application",
+   "typeOfWord": "n",
+   "transcribed": "/ˌæplɪˈkeɪʃn/",
+   "viWord": "Ứng dụng",
+   "sentenceSample": "I use a mobile application to learn vocabulary.",
+   "viSentenceSample": "Tôi sử dụng một ứng dụng di động để học từ vựng."
+  },
+  {
+   "vocabulary": "Native speaker",
+   "typeOfWord": "n",
+   "transcribed": "/ˈneɪtɪv ˈspiːkər/",
+   "viWord": "Người bản xứ",
+   "sentenceSample": "Talking to native speakers helps learning.",
+   "viSentenceSample": "Nói chuyện với người bản xứ giúp học tốt hơn."
+  },
+  {
+   "vocabulary": "Conversation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒnvərˈseɪʃən/",
+   "viWord": "Cuộc hội thoại",
+   "sentenceSample": "We had a long conversation in English.",
+   "viSentenceSample": "Chúng tôi có một cuộc hội thoại dài bằng tiếng Anh."
+  },
+  {
+   "vocabulary": "Intonation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntəˈneɪʃn/",
+   "viWord": "Ngữ điệu",
+   "sentenceSample": "English uses intonation to show feelings.",
+   "viSentenceSample": "Tiếng Anh sử dụng ngữ điệu để thể hiện cảm xúc."
+  },
+  {
+   "vocabulary": "Interpret",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈtɜːrprɪt/",
+   "viWord": "Phiên dịch",
+   "sentenceSample": "She can interpret for foreign guests.",
+   "viSentenceSample": "Cô ấy có thể phiên dịch cho khách nước ngoài."
+  },
+  {
+   "vocabulary": "Reading skill",
+   "typeOfWord": "n",
+   "transcribed": "/ˈriːdɪŋ skɪl/",
+   "viWord": "Kỹ năng đọc",
+   "sentenceSample": "Reading skill improves with practice.",
+   "viSentenceSample": "Kỹ năng đọc cải thiện khi luyện tập."
+  },
+  {
+   "vocabulary": "Spell",
+   "typeOfWord": "v",
+   "transcribed": "/spel/",
+   "viWord": "Đánh vần",
+   "sentenceSample": "Can you spell your name for me, please?",
+   "viSentenceSample": "Bạn có thể đánh vần tên của bạn cho tôi không?"
+  },
+  {
+   "vocabulary": "Dialect",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdaɪəlekt/",
+   "viWord": "Tiếng địa phương",
+   "sentenceSample": "He speaks a local dialect of Chinese.",
+   "viSentenceSample": "Anh ấy nói một phương ngữ địa phương của tiếng Trung."
+  },
+  {
+   "vocabulary": "Pronounce",
+   "typeOfWord": "v",
+   "transcribed": "/prəˈnaʊns/",
+   "viWord": "Phát âm",
+   "sentenceSample": "He cannot pronounce this word.",
+   "viSentenceSample": "Anh ấy không thể phát âm từ này."
+  },
+  {
+   "vocabulary": "Study plan",
+   "typeOfWord": "n",
+   "transcribed": "/ˈstʌdi plæn/",
+   "viWord": "Kế hoạch học tập",
+   "sentenceSample": "You should have a clear study plan.",
+   "viSentenceSample": "Bạn nên có kế hoạch học tập rõ ràng."
+  },
+  {
+   "vocabulary": "Prefix",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpriːfɪks/",
+   "viWord": "Tiền tố",
+   "sentenceSample": "'Un-' is a common prefix meaning 'not'.",
+   "viSentenceSample": "'Un-' là một tiền tố phổ biến có nghĩa là 'không'."
+  },
+  {
+   "vocabulary": "Pronunciation",
+   "typeOfWord": "n",
+   "transcribed": "/prəˌnʌnsiˈeɪʃən/",
+   "viWord": "Phát âm",
+   "sentenceSample": "Good pronunciation is important.",
+   "viSentenceSample": "Phát âm tốt rất quan trọng."
+  },
+  {
+   "vocabulary": "Vowel",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvaʊəl/",
+   "viWord": "Nguyên âm",
+   "sentenceSample": "'A', 'e', 'i', 'o', 'u' are vowels.",
+   "viSentenceSample": "'A', 'e', 'i', 'o', 'u' là các nguyên âm."
+  },
+  {
+   "vocabulary": "Accent",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæksent/",
+   "viWord": "Giọng nói",
+   "sentenceSample": "She has a strong English accent.",
+   "viSentenceSample": "Cô ấy có giọng tiếng Anh rất rõ."
+  },
+  {
+   "vocabulary": "Learning environment",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɜːrnɪŋ ɪnˈvaɪrənmənt/",
+   "viWord": "Môi trường học tập",
+   "sentenceSample": "A good learning environment helps students.",
+   "viSentenceSample": "Môi trường học tập tốt giúp học sinh tiến bộ."
+  },
+  {
+   "vocabulary": "Exam",
+   "typeOfWord": "n",
+   "transcribed": "/ɪɡˈzæm/",
+   "viWord": "Kỳ thi",
+   "sentenceSample": "I am studying hard for my final English exam.",
+   "viSentenceSample": "Tôi đang học tập chăm chỉ cho kỳ thi tiếng Anh cuối kỳ."
+  },
+  {
+   "vocabulary": "Language center",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlæŋɡwɪdʒ ˈsentər/",
+   "viWord": "Trung tâm ngoại ngữ",
+   "sentenceSample": "She studies at a language center.",
+   "viSentenceSample": "Cô ấy học tại một trung tâm ngoại ngữ."
+  },
+  {
+   "vocabulary": "Syllable",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɪləbl/",
+   "viWord": "Âm tiết",
+   "sentenceSample": "The word 'apple' has two syllables.",
+   "viSentenceSample": "Từ 'apple' có hai âm tiết."
+  },
+  {
+   "vocabulary": "Online",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɒnˈlaɪn/",
+   "viWord": "Trực tuyến",
+   "sentenceSample": "There are many free online resources for learners.",
+   "viSentenceSample": "Có nhiều tài liệu trực tuyến miễn phí dành cho người học."
+  },
+  {
+   "vocabulary": "Understand",
+   "typeOfWord": "v",
+   "transcribed": "/ˌʌndərˈstænd/",
+   "viWord": "Hiểu",
+   "sentenceSample": "I can understand simple conversations.",
+   "viSentenceSample": "Tôi có thể hiểu các cuộc hội thoại đơn giản."
+  },
+  {
+   "vocabulary": "Lesson",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlesn/",
+   "viWord": "Bài học",
+   "sentenceSample": "The lesson starts at 8 o'clock sharp.",
+   "viSentenceSample": "Bài học bắt đầu vào đúng 8 giờ."
+  },
+  {
+   "vocabulary": "Article",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɑːtɪkl/",
+   "viWord": "Mạo từ",
+   "sentenceSample": "In English, 'a', 'an', and 'the' are articles.",
+   "viSentenceSample": "Trong tiếng Anh, 'a', 'an', và 'the' là các mạo từ."
+  },
+  {
+   "vocabulary": "Learner",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɜːnə(r)/",
+   "viWord": "Người học",
+   "sentenceSample": "English learners often find listening hard.",
+   "viSentenceSample": "Người học tiếng Anh thường thấy kỹ năng nghe khó."
+  },
+  {
+   "vocabulary": "Literature",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɪtrətʃə(r)/",
+   "viWord": "Văn học",
+   "sentenceSample": "Reading literature is a great way to learn a language.",
+   "viSentenceSample": "Đọc văn học là một cách tuyệt vời để học một ngôn ngữ."
+  },
+  {
+   "vocabulary": "Paragraph",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpærəɡrɑːf/",
+   "viWord": "Đoạn văn",
+   "sentenceSample": "Please write a paragraph about your family.",
+   "viSentenceSample": "Vui lòng viết một đoạn văn về gia đình bạn."
+  },
+  {
+   "vocabulary": "Repeat",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈpiːt/",
+   "viWord": "Lặp lại",
+   "sentenceSample": "Please repeat the sentence.",
+   "viSentenceSample": "Vui lòng lặp lại câu."
+  },
+  {
+   "vocabulary": "Fluent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfluːənt/",
+   "viWord": "Thông thạo",
+   "sentenceSample": "She is fluent in Japanese.",
+   "viSentenceSample": "Cô ấy thông thạo tiếng Nhật."
+  },
+  {
+   "vocabulary": "Mother tongue",
+   "typeOfWord": "n",
+   "transcribed": "/ˌmʌðə ˈtʌŋ/",
+   "viWord": "Tiếng mẹ đẻ",
+   "sentenceSample": "My mother tongue is Vietnamese.",
+   "viSentenceSample": "Tiếng mẹ đẻ của tôi là tiếng Việt."
+  },
+  {
+   "vocabulary": "Fluency",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfluːənsi/",
+   "viWord": "Sự trôi chảy",
+   "sentenceSample": "My goal is to achieve fluency in German.",
+   "viSentenceSample": "Mục tiêu của tôi là đạt được sự trôi chảy trong tiếng Đức."
+  },
+  {
+   "vocabulary": "Singular",
+   "typeOfWord": "n/adj",
+   "transcribed": "/ˈsɪŋɡjələ(r)/",
+   "viWord": "Số ít",
+   "sentenceSample": "Is the word 'people' singular or plural?",
+   "viSentenceSample": "Từ 'people' là số ít hay số nhiều?"
+  },
+  {
+   "vocabulary": "Test",
+   "typeOfWord": "n",
+   "transcribed": "/test/",
+   "viWord": "Bài kiểm tra",
+   "sentenceSample": "We have a vocabulary test every Friday.",
+   "viSentenceSample": "Chúng tôi có một bài kiểm tra từ vựng vào mỗi thứ Sáu."
+  },
+  {
+   "vocabulary": "Synonym",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɪnənɪm/",
+   "viWord": "Từ đồng nghĩa",
+   "sentenceSample": "'Happy' and 'joyful' are synonyms.",
+   "viSentenceSample": "'Happy' và 'joyful' là các từ đồng nghĩa."
+  },
+  {
+   "vocabulary": "Language barrier",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlæŋɡwɪdʒ ˈbæriər/",
+   "viWord": "Rào cản ngôn ngữ",
+   "sentenceSample": "Language barrier can cause misunderstandings.",
+   "viSentenceSample": "Rào cản ngôn ngữ có thể gây hiểu lầm."
+  },
+  {
+   "vocabulary": "Intermediate",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪntəˈmiːdiət/",
+   "viWord": "Trung cấp",
+   "sentenceSample": "She is currently in an intermediate class.",
+   "viSentenceSample": "Hiện tại cô ấy đang ở một lớp học trung cấp."
+  },
+  {
+   "vocabulary": "Level",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlevl/",
+   "viWord": "Cấp độ",
+   "sentenceSample": "What is your current level of English?",
+   "viSentenceSample": "Cấp độ tiếng Anh hiện tại của bạn là gì?"
+  },
+  {
+   "vocabulary": "Course",
+   "typeOfWord": "n",
+   "transcribed": "/kɔːrs/",
+   "viWord": "Khóa học",
+   "sentenceSample": "I joined an English course last month.",
+   "viSentenceSample": "Tôi đã tham gia một khóa học tiếng Anh tháng trước."
+  },
+  {
+   "vocabulary": "Part of speech",
+   "typeOfWord": "n",
+   "transcribed": "/ˌpɑːt əv ˈspiːtʃ/",
+   "viWord": "Từ loại",
+   "sentenceSample": "What part of speech is the word 'beautiful'?",
+   "viSentenceSample": "Từ 'beautiful' thuộc từ loại nào?"
+  },
+  {
+   "vocabulary": "Accuracy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈækjərəsi/",
+   "viWord": "Sự chính xác",
+   "sentenceSample": "Teachers look for accuracy in students' writing.",
+   "viSentenceSample": "Giáo viên tìm kiếm sự chính xác trong bài viết của học sinh."
+  },
+  {
+   "vocabulary": "Language",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlæŋɡwɪdʒ/",
+   "viWord": "Ngôn ngữ",
+   "sentenceSample": "How many languages do you speak?",
+   "viSentenceSample": "Bạn nói được bao nhiêu ngôn ngữ?"
+  },
+  {
+   "vocabulary": "Speak",
+   "typeOfWord": "v",
+   "transcribed": "/spiːk/",
+   "viWord": "Nói",
+   "sentenceSample": "Don't be shy to speak English in class.",
+   "viSentenceSample": "Đừng ngại nói tiếng Anh trong lớp."
+  },
+  {
+   "vocabulary": "Memorize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈmeməraɪz/",
+   "viWord": "Ghi nhớ",
+   "sentenceSample": "You should memorize new words daily.",
+   "viSentenceSample": "Bạn nên ghi nhớ từ mới mỗi ngày."
+  },
+  {
+   "vocabulary": "Improve",
+   "typeOfWord": "v",
+   "transcribed": "/ɪmˈpruːv/",
+   "viWord": "Cải thiện",
+   "sentenceSample": "Reading books helps improve vocabulary.",
+   "viSentenceSample": "Đọc sách giúp cải thiện từ vựng."
+  },
+  {
+   "vocabulary": "Noun",
+   "typeOfWord": "n",
+   "transcribed": "/naʊn/",
+   "viWord": "Danh từ",
+   "sentenceSample": "A noun is a word for a person, place, or thing.",
+   "viSentenceSample": "Danh từ là từ chỉ người, địa điểm hoặc sự vật."
+  },
+  {
+   "vocabulary": "Rule",
+   "typeOfWord": "n",
+   "transcribed": "/ruːl/",
+   "viWord": "Quy tắc",
+   "sentenceSample": "Grammar rules help you form correct sentences.",
+   "viSentenceSample": "Các quy tắc ngữ pháp giúp bạn hình thành các câu chính xác."
+  },
+  {
+   "vocabulary": "Grammar",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡræmər/",
+   "viWord": "Ngữ pháp",
+   "sentenceSample": "Grammar is important in writing.",
+   "viSentenceSample": "Ngữ pháp rất quan trọng trong viết."
+  },
+  {
+   "vocabulary": "Study",
+   "typeOfWord": "v",
+   "transcribed": "/ˈstʌdi/",
+   "viWord": "Học",
+   "sentenceSample": "How often do you study English?",
+   "viSentenceSample": "Bạn học tiếng Anh bao lâu một lần?"
+  },
+  {
+   "vocabulary": "Meaning",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmiːnɪŋ/",
+   "viWord": "Nghĩa",
+   "sentenceSample": "I don't understand the meaning of this sentence.",
+   "viSentenceSample": "Tôi không hiểu nghĩa của câu này."
+  },
+  {
+   "vocabulary": "Speaking skill",
+   "typeOfWord": "n",
+   "transcribed": "/ˈspiːkɪŋ skɪl/",
+   "viWord": "Kỹ năng nói",
+   "sentenceSample": "Speaking skill requires confidence.",
+   "viSentenceSample": "Kỹ năng nói cần sự tự tin."
+  },
+  {
+   "vocabulary": "Language skill",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlæŋɡwɪdʒ skɪl/",
+   "viWord": "Kỹ năng ngôn ngữ",
+   "sentenceSample": "Language skills are important for jobs.",
+   "viSentenceSample": "Kỹ năng ngôn ngữ quan trọng cho công việc."
+  },
+  {
+   "vocabulary": "Adverb",
+   "typeOfWord": "n",
+   "transcribed": "/ˈædvɜːb/",
+   "viWord": "Trạng từ",
+   "sentenceSample": "An adverb describes a verb or adjective.",
+   "viSentenceSample": "Một trạng từ mô tả một động từ hoặc tính từ."
+  },
+  {
+   "vocabulary": "Listening skill",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɪsnɪŋ skɪl/",
+   "viWord": "Kỹ năng nghe",
+   "sentenceSample": "Listening skill needs daily practice.",
+   "viSentenceSample": "Kỹ năng nghe cần luyện tập hàng ngày."
+  },
+  {
+   "vocabulary": "Certificate",
+   "typeOfWord": "n",
+   "transcribed": "/səˈtɪfɪkət/",
+   "viWord": "Chứng chỉ",
+   "sentenceSample": "I received a certificate after finishing the level.",
+   "viSentenceSample": "Tôi đã nhận được chứng chỉ sau khi hoàn thành cấp độ."
+  },
+  {
+   "vocabulary": "Writing skill",
+   "typeOfWord": "n",
+   "transcribed": "/ˈraɪtɪŋ skɪl/",
+   "viWord": "Kỹ năng viết",
+   "sentenceSample": "Writing skill improves slowly.",
+   "viSentenceSample": "Kỹ năng viết cải thiện chậm."
+  },
+  {
+   "vocabulary": "Linguistics",
+   "typeOfWord": "n",
+   "transcribed": "/lɪŋˈɡwɪstɪks/",
+   "viWord": "Ngôn ngữ học",
+   "sentenceSample": "He decided to study linguistics at university.",
+   "viSentenceSample": "Anh ấy quyết định nghiên cứu ngôn ngữ học tại trường đại học."
+  },
+  {
+   "vocabulary": "Immerse",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈmɜːs/",
+   "viWord": "Đắm chìm",
+   "sentenceSample": "The best way to learn is to immerse yourself in the language.",
+   "viSentenceSample": "Cách tốt nhất để học là đắm chìm trong ngôn ngữ đó."
+  },
+  {
+   "vocabulary": "Skill",
+   "typeOfWord": "n",
+   "transcribed": "/skɪl/",
+   "viWord": "Kỹ năng",
+   "sentenceSample": "Listening is an essential language skill.",
+   "viSentenceSample": "Nghe là một kỹ năng ngôn ngữ thiết yếu."
+  },
+  {
+   "vocabulary": "Context",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒntekst/",
+   "viWord": "Ngữ cảnh",
+   "sentenceSample": "Try to guess the meaning of the word from context.",
+   "viSentenceSample": "Hãy thử đoán nghĩa của từ dựa trên ngữ cảnh."
+  },
+  {
+   "vocabulary": "Phrase",
+   "typeOfWord": "n",
+   "transcribed": "/freɪz/",
+   "viWord": "Cụm từ",
+   "sentenceSample": "This phrase is commonly used.",
+   "viSentenceSample": "Cụm từ này được dùng phổ biến."
+  },
+  {
+   "vocabulary": "Dictionary",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɪkʃəneri/",
+   "viWord": "Từ điển",
+   "sentenceSample": "I always carry a dictionary.",
+   "viSentenceSample": "Tôi luôn mang theo từ điển."
+  },
+  {
+   "vocabulary": "Communicate",
+   "typeOfWord": "v",
+   "transcribed": "/kəˈmjuːnɪkeɪt/",
+   "viWord": "Giao tiếp",
+   "sentenceSample": "It helps you communicate with foreigners.",
+   "viSentenceSample": "Nó giúp bạn giao tiếp với người nước ngoài."
+  },
+  {
+   "vocabulary": "Ask questions",
+   "typeOfWord": "v",
+   "transcribed": "/æsk ˈkwestʃənz/",
+   "viWord": "Đặt câu hỏi",
+   "sentenceSample": "Don't be afraid to ask questions.",
+   "viSentenceSample": "Đừng ngại đặt câu hỏi."
+  },
+  {
+   "vocabulary": "Learning method",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɜːrnɪŋ ˈmeθəd/",
+   "viWord": "Phương pháp học",
+   "sentenceSample": "Everyone has a different learning method.",
+   "viSentenceSample": "Mỗi người có một phương pháp học khác nhau."
+  },
+  {
+   "vocabulary": "Proficiency",
+   "typeOfWord": "n",
+   "transcribed": "/prəˈfɪʃnsi/",
+   "viWord": "Sự thông thạo",
+   "sentenceSample": "The job requires proficiency in English.",
+   "viSentenceSample": "Công việc yêu cầu sự thông thạo tiếng Anh."
+  },
+  {
+   "vocabulary": "Alphabet",
+   "typeOfWord": "n",
+   "transcribed": "/ˈælfəbet/",
+   "viWord": "Bảng chữ cái",
+   "sentenceSample": "The Greek alphabet is different from the English one.",
+   "viSentenceSample": "Bảng chữ cái tiếng Hy Lạp khác với tiếng Anh."
+  },
+  {
+   "vocabulary": "Write",
+   "typeOfWord": "v",
+   "transcribed": "/raɪt/",
+   "viWord": "Viết",
+   "sentenceSample": "I write a diary in English to practice.",
+   "viSentenceSample": "Tôi viết nhật ký bằng tiếng Anh để luyện tập."
+  },
+  {
+   "vocabulary": "Voice",
+   "typeOfWord": "n",
+   "transcribed": "/vɔɪs/",
+   "viWord": "Giọng nói",
+   "sentenceSample": "She has a very clear speaking voice.",
+   "viSentenceSample": "Cô ấy có một giọng nói rất rõ ràng."
+  },
+  {
+   "vocabulary": "Mistake",
+   "typeOfWord": "n",
+   "transcribed": "/mɪˈsteɪk/",
+   "viWord": "Lỗi sai",
+   "sentenceSample": "Making mistakes is normal when learning.",
+   "viSentenceSample": "Mắc lỗi là điều bình thường khi học."
+  },
+  {
+   "vocabulary": "Translate",
+   "typeOfWord": "v",
+   "transcribed": "/trænsˈleɪt/",
+   "viWord": "Dịch",
+   "sentenceSample": "Can you translate this sentence?",
+   "viSentenceSample": "Bạn có thể dịch câu này không?"
+  },
+  {
+   "vocabulary": "Language exam",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlæŋɡwɪdʒ ɪɡˈzæm/",
+   "viWord": "Kỳ thi ngôn ngữ",
+   "sentenceSample": "He is preparing for a language exam.",
+   "viSentenceSample": "Anh ấy đang chuẩn bị cho kỳ thi ngôn ngữ."
+  },
+  {
+   "vocabulary": "Elementary",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌelɪˈmentri/",
+   "viWord": "Sơ cấp",
+   "sentenceSample": "This course is for students at elementary level.",
+   "viSentenceSample": "Khóa học này dành cho học sinh ở trình độ sơ cấp."
+  },
+  {
+   "vocabulary": "Self-study",
+   "typeOfWord": "n",
+   "transcribed": "/ˌself ˈstʌdi/",
+   "viWord": "Tự học",
+   "sentenceSample": "Self-study requires discipline.",
+   "viSentenceSample": "Tự học đòi hỏi kỷ luật."
+  },
+  {
+   "vocabulary": "Vocabulary",
+   "typeOfWord": "n",
+   "transcribed": "/vəˈkæbjələri/",
+   "viWord": "Từ vựng",
+   "sentenceSample": "Vocabulary is key to communication.",
+   "viSentenceSample": "Từ vựng là chìa khóa để giao tiếp."
+  },
+  {
+   "vocabulary": "Exception",
+   "typeOfWord": "n",
+   "transcribed": "/ɪkˈsepʃn/",
+   "viWord": "Ngoại lệ",
+   "sentenceSample": "There is an exception to every grammar rule.",
+   "viSentenceSample": "Luôn có ngoại lệ cho mọi quy tắc ngữ pháp."
+  },
+  {
+   "vocabulary": "Online learning",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɒnlaɪn ˈlɜːrnɪŋ/",
+   "viWord": "Học trực tuyến",
+   "sentenceSample": "Online learning is very popular now.",
+   "viSentenceSample": "Học trực tuyến hiện rất phổ biến."
+  },
+  {
+   "vocabulary": "Advanced",
+   "typeOfWord": "adj",
+   "transcribed": "/ədˈvɑːnst/",
+   "viWord": "Nâng cao",
+   "sentenceSample": "This textbook is for advanced learners only.",
+   "viSentenceSample": "Cuốn sách giáo khoa này chỉ dành cho người học nâng cao."
+  },
+  {
+   "vocabulary": "Plural",
+   "typeOfWord": "n/adj",
+   "transcribed": "/ˈplʊərəl/",
+   "viWord": "Số nhiều",
+   "sentenceSample": "The plural of 'child' is 'children'.",
+   "viSentenceSample": "Số nhiều của 'child' là 'children'."
+  },
+  {
+   "vocabulary": "Punctuation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌpʌŋktʃuˈeɪʃn/",
+   "viWord": "Dấu câu",
+   "sentenceSample": "Remember to use correct punctuation in your writing.",
+   "viSentenceSample": "Hãy nhớ sử dụng dấu câu chính xác trong bài viết của bạn."
+  },
+  {
+   "vocabulary": "Definition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdefɪˈnɪʃn/",
+   "viWord": "Định nghĩa",
+   "sentenceSample": "Look up the definition of this word in the dictionary.",
+   "viSentenceSample": "Hãy tra định nghĩa của từ này trong từ điển."
+  },
+  {
+   "vocabulary": "Formal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfɔːml/",
+   "viWord": "Trang trọng",
+   "sentenceSample": "You should use formal language in a job application.",
+   "viSentenceSample": "Bạn nên sử dụng ngôn ngữ trang trọng trong đơn xin việc."
+  },
+  {
+   "vocabulary": "Suffix",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsʌfɪks/",
+   "viWord": "Hậu tố",
+   "sentenceSample": "The suffix '-ly' often forms adverbs.",
+   "viSentenceSample": "Hậu tố '-ly' thường tạo thành các trạng từ."
+  },
+  {
+   "vocabulary": "Tutor",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtjuːtə(r)/",
+   "viWord": "Gia sư",
+   "sentenceSample": "My private tutor helps me with grammar.",
+   "viSentenceSample": "Gia sư riêng giúp tôi phần ngữ pháp."
+  },
+  {
+   "vocabulary": "Take notes",
+   "typeOfWord": "v",
+   "transcribed": "/teɪk noʊts/",
+   "viWord": "Ghi chép",
+   "sentenceSample": "Students should take notes in class.",
+   "viSentenceSample": "Học sinh nên ghi chép trong lớp."
+  },
+  {
+   "vocabulary": "Conjugate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈkɒndʒuɡeɪt/",
+   "viWord": "Chia động từ",
+   "sentenceSample": "Students must learn how to conjugate French verbs.",
+   "viSentenceSample": "Học sinh phải học cách chia các động từ tiếng Pháp."
+  },
+  {
+   "vocabulary": "Slang",
+   "typeOfWord": "n",
+   "transcribed": "/slæŋ/",
+   "viWord": "Từ lóng",
+   "sentenceSample": "You shouldn't use slang in formal letters.",
+   "viSentenceSample": "Bạn không nên sử dụng từ lóng trong các lá thư trang trọng."
+  },
+  {
+   "vocabulary": "Practice",
+   "typeOfWord": "v",
+   "transcribed": "/ˈpræktɪs/",
+   "viWord": "Luyện tập",
+   "sentenceSample": "You should practice speaking every day.",
+   "viSentenceSample": "Bạn nên luyện nói mỗi ngày."
+  },
+  {
+   "vocabulary": "Workbook",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɜːkbʊk/",
+   "viWord": "Sách bài tập",
+   "sentenceSample": "Open your workbook to page twenty.",
+   "viSentenceSample": "Mở sách bài tập của bạn đến trang hai mươi."
+  },
+  {
+   "vocabulary": "Spelling",
+   "typeOfWord": "n",
+   "transcribed": "/ˈspelɪŋ/",
+   "viWord": "Chính tả",
+   "sentenceSample": "The spelling of this word is quite difficult.",
+   "viSentenceSample": "Chính tả của từ này khá khó."
+  },
+  {
+   "vocabulary": "Subtitle",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsʌbtaɪtl/",
+   "viWord": "Phụ đề",
+   "sentenceSample": "Watching movies with subtitles helps me learn.",
+   "viSentenceSample": "Xem phim có phụ đề giúp tôi học tập."
+  },
+  {
+   "vocabulary": "Review",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈvjuː/",
+   "viWord": "Ôn tập",
+   "sentenceSample": "You should review lessons regularly.",
+   "viSentenceSample": "Bạn nên ôn bài thường xuyên."
+  },
+  {
+   "vocabulary": "Foreign",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfɒrən/",
+   "viWord": "Nước ngoài",
+   "sentenceSample": "Learning a foreign language is very useful.",
+   "viSentenceSample": "Học một ngôn ngữ nước ngoài rất hữu ích."
+  },
+  {
+   "vocabulary": "Antonym",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæntənɪm/",
+   "viWord": "Từ trái nghĩa",
+   "sentenceSample": "'Hot' is the antonym of 'cold'.",
+   "viSentenceSample": "'Hot' là từ trái nghĩa của 'cold'."
+  },
+  {
+   "vocabulary": "Adjective",
+   "typeOfWord": "n",
+   "transcribed": "/ˈædʒɪktɪv/",
+   "viWord": "Tính từ",
+   "sentenceSample": "Adjectives like 'big' and 'small' describe things.",
+   "viSentenceSample": "Các tính từ như 'big' và 'small' mô tả các sự vật."
+  },
+  {
+   "vocabulary": "Verb",
+   "typeOfWord": "n",
+   "transcribed": "/vɜːb/",
+   "viWord": "Động từ",
+   "sentenceSample": "A verb is a word that expresses an action.",
+   "viSentenceSample": "Động từ là một từ thể hiện một hành động."
+  },
+  {
+   "vocabulary": "Listen",
+   "typeOfWord": "v",
+   "transcribed": "/ˈlɪsn/",
+   "viWord": "Nghe",
+   "sentenceSample": "You should listen to English podcasts daily.",
+   "viSentenceSample": "Bạn nên nghe podcast tiếng Anh hàng ngày."
+  },
+  {
+   "vocabulary": "Idiom",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪdiəm/",
+   "viWord": "Thành ngữ",
+   "sentenceSample": "An idiom is a group of words with a special meaning.",
+   "viSentenceSample": "Thành ngữ là một nhóm từ có ý nghĩa đặc biệt."
+  },
+  {
+   "vocabulary": "Preposition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌprepəˈzɪʃn/",
+   "viWord": "Giới từ",
+   "sentenceSample": "'In', 'on', and 'at' are common prepositions.",
+   "viSentenceSample": "'In', 'on', và 'at' là các giới từ phổ biến."
+  },
+  {
+   "vocabulary": "Sentence",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsentəns/",
+   "viWord": "Câu",
+   "sentenceSample": "A sentence must start with a capital letter.",
+   "viSentenceSample": "Một câu phải bắt đầu bằng một chữ cái viết hoa."
+  }
+ ]
+}

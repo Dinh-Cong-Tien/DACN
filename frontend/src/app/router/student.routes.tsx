@@ -28,6 +28,13 @@ import { StudentProfilePage } from '@/roles/student/pages/StudentProfilePage';
 import { StudentSettingsPage } from '@/roles/student/pages/StudentSettingsPage';
 import { StudentClassesPage } from '@/roles/student/pages/StudentClassesPage';
 import { NotificationsPage } from '@/roles/common/NotificationsPage';
+import { StudentSessionFlashcardPage } from '@/roles/student/pages/StudentSessionFlashcardPage';
+import { StudentSessionQuizPage } from '@/roles/student/pages/StudentSessionQuizPage';
+import { StudentWritingSpeakingPage } from '@/roles/student/pages/StudentWritingSpeakingPage';
+import { StudentToeicExtrasPage, StudentVstepExtrasPage } from '@/roles/student/pages/StudentExtrasPages';
+import { StudentTranslationPage } from '@/roles/student/pages/translation/StudentTranslationPage';
+import { StudentTranslationLessonPage } from '@/roles/student/pages/translation/StudentTranslationLessonPage';
+import { StudentMindmapDetailPage, StudentMindmapListPage } from '@/roles/student/pages/mindmap/StudentMindmapPages';
 import { StudentReadingPage } from '@/roles/student/pages/reading/StudentReadingPage';
 import { StudentReadingTopicsPage } from '@/roles/student/pages/reading/StudentReadingTopicsPage';
 import { StudentReadingSessionPage } from '@/roles/student/pages/reading/StudentReadingSessionPage';
@@ -57,6 +64,9 @@ export const studentRoutes: RouteObject[] = [
               { path: 'courses', element: <Navigate to="/courses" replace /> },
               { path: 'courses/:id', element: <StudentLessonPage /> },
               { path: 'courses/:id/lessons/:lessonId', element: <StudentLessonPage /> },
+              // Flashcard theo buổi học của khoá
+              { path: 'courses/:courseId/buoi/:no/flashcard', element: <StudentSessionFlashcardPage /> },
+              { path: 'courses/:courseId/buoi/:no/kiem-tra', element: <StudentSessionQuizPage /> },
               { path: 'practice', element: <StudentPracticePage /> },
               { path: 'practice/session/:part', element: <StudentPracticeSessionPage /> },
               { path: 'mock-tests', element: <StudentMockTestsPage /> },
@@ -73,12 +83,21 @@ export const studentRoutes: RouteObject[] = [
               { path: 'reading/part-7', element: <StudentReadingPart7Page /> },
               { path: 'reading/mo-phong', element: <StudentReadingSimPage /> },
               { path: 'dictation', element: <StudentDictationPage /> },
+              // Luyện bổ trợ VSTEP: luyện dịch Việt → Anh, mindmap chủ đề Nói / Viết
+              { path: 'translation', element: <StudentTranslationPage /> },
+              { path: 'translation/:id', element: <StudentTranslationLessonPage /> },
+              { path: 'mindmap', element: <StudentMindmapListPage /> },
+              { path: 'mindmap/:id', element: <StudentMindmapDetailPage /> },
               { path: 'vocabulary', element: <StudentVocabularyPage /> },
               { path: 'vocabulary/saved', element: <StudentSavedWordsPage /> },
               { path: 'vocabulary/flashcards', element: <StudentFlashcardPage /> },
               { path: 'vocabulary/flashcards/:topicId', element: <StudentFlashcardPage /> },
               { path: 'grammar', element: <StudentGrammarPage /> },
               { path: 'grammar/:slug', element: <StudentGrammarPage /> },
+              // Luyện Viết & Nói VSTEP: trang chọn kỹ năng
+              { path: 'writing-speaking', element: <StudentWritingSpeakingPage /> },
+              { path: 'vstep-extras', element: <StudentVstepExtrasPage /> },
+              { path: 'toeic-extras', element: <StudentToeicExtrasPage /> },
               { path: 'writing', element: <StudentWritingPage /> },
               { path: 'speaking', element: <StudentSpeakingPage /> },
               { path: 'progress', element: <StudentProgressPage /> },

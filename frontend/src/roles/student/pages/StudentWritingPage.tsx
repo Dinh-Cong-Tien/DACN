@@ -1,5 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { PenTool, Clock, Play, Send, Save, FileText, CheckCircle2, Pause } from 'lucide-react';
+import { PenTool, Clock, Play, Send, Save, FileText, CheckCircle2, Pause, Bot } from 'lucide-react';
+import { gradeAssignmentAi, gradeAttemptAi, previewAi, useAiStatus, useRefreshAiStatus, type AiFeedback } from '@/shared/api/aiGrading';
+import { AiFeedbackPanel } from '@/shared/components/ai/AiFeedbackPanel';
 import { useSearchParams } from 'react-router-dom';
 import { WRITING_CRITERIA } from '@/shared/constants/student';
 import { errorMessage } from '@/shared/api/client';
@@ -25,7 +27,7 @@ export const StudentWritingPage: React.FC = () => {
   const [params] = useSearchParams();
   const wanted = params.get('task');
   const assignmentId = params.get('assignment');
-  const { data: vstep = [] } = usePracticeTasks('writing', { examType: 'VSTEP' });
+  const { data: vstep = [] } = usePracticeTasks('writing', { examType: 'VSTEP', limit: 500 });
   // Đề được giao không thuộc 2 đề VSTEP mặc định (vd. đề TOEIC) → tải thêm để tìm
   const { data: allWriting = [] } = usePracticeTasks('writing', { limit: 300 });
   const VSTEP_WRITING_TASKS = useMemo(() => {
@@ -47,6 +49,25 @@ export const StudentWritingPage: React.FC = () => {
   const [summaryOpen, setSummaryOpen] = useState(false);
   const [checks, setChecks] = useState<Record<string, boolean>>({});
   const [submitted, setSubmitted] = useState<string[]>([]);
+  // Chấm sơ bộ bằng AI: chấm thử khi đang viết (không lưu) · tự chấm khi nộp (lưu bản nháp cho giáo viên)
+  const { data: ai } = useAiStatus();
+  const refreshAi = useRefreshAiStatus();
+  const [aiResult, setAiResult] = useState<{ taskId: string; data: AiFeedback } | null>(null);
+  const [aiBusy, setAiBusy] = useState(false);
+  const runAi = async (fn: () => Promise<AiFeedback>, label: string) => {
+    setAiBusy(true);
+    try {
+      const data = await fn();
+      setAiResult({ taskId: task.id, data });
+      toast.success(label, `Điểm tham khảo ${data.total}/10`);
+    } catch (e) {
+      toast.error('AI chưa chấm được', errorMessage(e));
+    } finally {
+      setAiBusy(false);
+      refreshAi();
+    }
+  };
+  const shownAi = aiResult?.taskId === task.id ? aiResult.data : null;
 
   useEffect(() => {
     setRunning(false);
@@ -73,18 +94,23 @@ export const StudentWritingPage: React.FC = () => {
   const submit = async () => {
     setSending(true);
     try {
+      let grade: (() => Promise<AiFeedback>) | null = null;
       if (assignmentId) {
         // Bài được giao: nộp vào bài nộp của lớp
         await submitAssignment.mutateAsync({ id: assignmentId, content: text });
+        grade = () => gradeAssignmentAi(assignmentId);
       } else {
         // Tự luyện: lưu thành lượt làm bài, giáo viên lớp bạn sẽ thấy trong hàng chờ chấm
         const r = await startAttempt({ questionIds: [task.id] });
         await submitAttempt(r.attempt.id, [{ questionId: task.id, textAnswer: text }], task.minutes * 60 - remaining);
+        grade = () => gradeAttemptAi(r.attempt.id, task.id);
       }
       setSummaryOpen(false);
       setSubmitted((s) => [...s, task.id]);
       setRunning(false);
-      toast.success('Đã nộp bài', 'Giáo viên sẽ chấm theo rubric 4 tiêu chí.');
+      toast.success('Đã nộp bài', ai?.enabled ? 'AI đang chấm sơ bộ — giáo viên sẽ chấm chính thức theo rubric 4 tiêu chí.' : 'Giáo viên sẽ chấm theo rubric 4 tiêu chí.');
+      // AI chấm sơ bộ bài vừa nộp (lưu cho giáo viên tham khảo) — không chặn việc nộp nếu AI lỗi
+      if (ai?.enabled && ai.left > 0 && grade) void runAi(grade, 'AI đã chấm sơ bộ bài nộp');
     } catch (e) {
       toast.error('Chưa nộp được bài', errorMessage(e));
     } finally {
@@ -100,6 +126,7 @@ export const StudentWritingPage: React.FC = () => {
   return (
     <div className="space-y-6">
       <PageHeader
+        crumbs={exam === 'VSTEP' ? [{ label: 'Luyện Viết & Nói', to: '/app/writing-speaking' }, { label: 'Luyện Viết' }] : undefined}
         title={
           <>
             Luyện <span className="mark-coral mark">Viết</span> {exam}
@@ -154,12 +181,28 @@ export const StudentWritingPage: React.FC = () => {
                 <Button size="sm" variant="ghost" leftIcon={<Save className="w-4 h-4" />} onClick={() => toast.info('Đã lưu nháp', 'Bản nháp được lưu tự động trên thiết bị này.')}>
                   Lưu nháp
                 </Button>
+                {ai?.enabled && (
+                  <Button
+                    size="sm"
+                    variant="outline"
+                    leftIcon={<Bot className="w-4 h-4" />}
+                    disabled={wordCount < 30 || ai.left === 0}
+                    loading={aiBusy}
+                    title={ai.left === 0 ? 'Đã hết lượt chấm AI hôm nay' : wordCount < 30 ? 'Viết ít nhất 30 từ để AI chấm' : `Còn ${ai.left} lượt hôm nay`}
+                    onClick={() => void runAi(() => previewAi(task.id, text), 'AI đã chấm thử')}
+                  >
+                    Chấm thử bằng AI
+                  </Button>
+                )}
                 <Button size="sm" variant="gradient" leftIcon={<Send className="w-4 h-4" />} disabled={wordCount === 0} onClick={() => setSummaryOpen(true)}>
                   Nộp bài
                 </Button>
               </div>
             </div>
           </div>
+          {aiBusy && !shownAi && <p className="rounded-xl border border-indigo-500/30 bg-indigo-500/[0.05] px-4 py-3 text-sm text-indigo-800">AI đang đọc và chấm bài theo 4 tiêu chí VSTEP… (khoảng 10–20 giây)</p>}
+          {shownAi && <AiFeedbackPanel data={shownAi} title={shownAi.stored ? 'AI chấm sơ bộ bài đã nộp' : 'AI chấm thử bài đang viết'} />}
+          {ai?.enabled && <p className="text-[12px] text-slate-500">Còn {ai.left}/{ai.limit} lượt chấm AI hôm nay. Chấm thử không gửi cho giáo viên — sửa bài theo gợi ý rồi nộp.</p>}
         </div>
 
         <aside className="space-y-4">

@@ -1,0 +1,622 @@
+{
+  "id": "exam-15",
+  "title": "Đề thi HUST 15",
+  "duration": 172,
+  "date": "2026-07-16",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Old and New: How Japanese Weddings Blend Two Traditions",
+            "text": "<p>When many people imagine a Japanese wedding, they picture a couple in traditional dress standing quietly in front of a shrine. That image is still true for some couples today, but it is only part of the picture, since most modern weddings in Japan actually combine older customs with newer, Western-style elements, and the exact mix often depends on the couple's own families and personal taste.</p><p>A traditional wedding usually takes place at a Shinto shrine and includes only a small number of guests, often just close family members. The bride wears a heavy white kimono called a shiromuku, and a Shinto priest leads the couple through a <b>quiet</b>, formal ceremony meant to introduce the new couple to the gods watched over by the shrine. Even the walk from the shrine gate to the main hall follows a set pattern, with the priest leading the way and the couple following a few steps behind, so that every part of the morning feels planned rather than casual.</p><p>One of the most important moments in this ceremony is a ritual called san-san-kudo. The bride, the groom, and members of both families take turns sipping rice wine from three flat cups, drinking three small sips from each cup in a fixed order. The number three is considered lucky, and the shared sips are meant to represent the joining of two families into one. Guests who are not part of the immediate family usually cannot see this part of the ceremony at all, since it takes place inside the shrine's main hall rather than in a space open to the public.</p><p>After the shrine ceremony, though, many couples move on to a large reception at a hotel or banquet hall, and this part of the day often looks very different. The bride may change out of her kimono into a white Western-style wedding dress, and later into a third outfit for photographs. Guests, for their part, are expected to bring cash gifts in special decorated envelopes, and there are clear, unwritten rules about how much money is considered appropriate to give, with the amount usually depending on how close the guest is to the couple and whether the guest is attending alone or with a partner, and giving too little or too much money is generally considered impolite by older relatives.</p><p>For many couples today, mixing these two styles is not seen as strange at all. Instead, <b>it</b> lets them honor family tradition through the quiet shrine ceremony while still enjoying a large celebration with friends afterward, and wedding planners say this <b>blended</b> approach has become the most common choice among couples getting married in Japan now, even though the cost of holding two very different parts of the day in one weekend can be considerably higher than choosing just one style alone, a trade-off most couples say they are happy to accept.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính toàn bài (R1Q3) & Mục đích tác giả (R1Q9):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu đoạn 1 và các đoạn tiếp theo để nắm mạch nội dung chính: Lễ cưới hiện đại ở Nhật Bản kết hợp giữa nghi thức truyền thống tại đền Thần đạo và các yếu tố phong cách phương Tây hiện đại. Do đó, phương án đúng phải thể hiện bức tranh tổng thể về sự kết hợp hài hòa hai văn hóa này, tránh các đáp án quá phiến diện (chỉ nói về áo kimono hoặc khẳng định lễ cưới truyền thống bị bỏ hoàn toàn).</li><li><b>Dạng câu hỏi Chi tiết (R1Q1, R1Q6, R1Q10):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R1Q1</b>, quét từ khóa <i>\"small number of guests\"</i> hoặc <i>\"attends\"</i> ở đoạn 2 để xác định đối tượng tham dự lễ cưới truyền thống tại đền (thường chỉ gồm một số ít khách là thành viên thân thiết trong gia đình).</li><li>Với <b>R1Q6</b>, quét từ khóa <i>\"san-san-kudo\"</i> ở đoạn 3 để tìm thông tin về diễn biến nghi lễ (cô dâu, chú rể và hai gia đình lần lượt uống 3 ngụm rượu sake từ 3 chiếc chén).</li><li>Với <b>R1Q10</b>, quét từ khóa <i>\"reception\"</i> và <i>\"cash gifts\"</i> ở đoạn 4 để tìm nghĩa vụ của khách mời khi dự tiệc (mang tiền mừng trong các phong bao đặc biệt được trang trí).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q4):</b> Rà soát các chi tiết thuộc nghi lễ Thần đạo truyền thống được liệt kê ở đoạn 2 và 3 (diễn ra tại đền Shinto, cô dâu mặc kimono shiromuku, nghi thức uống rượu san-san-kudo). Phương án khẳng định \"buổi lễ được tiếp nối ngay lập tức bằng màn bắn pháo hoa\" không hề xuất hiện trong bài đọc.</li><li><b>Dạng câu hỏi Quy chiếu (R1Q5):</b> Với đại từ <strong>\"it\"</strong> ở đầu đoạn 5 (<i>\"Instead, it lets them honor family tradition...\"</i>), đọc ngược lại câu trước đó ở đoạn 4/5 để tìm chủ ngữ logic: câu trước đề cập đến việc phối hợp hai phong cách (mixing/combining these two styles). Do đó, \"it\" quy chiếu đến việc kết hợp lễ cưới truyền thống với tiệc cưới phong cách phương Tây.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q2, R1Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R1Q2</b>, từ <strong>\"quiet\"</strong> ở đoạn 2 mô tả không khí không gian buổi lễ trang nghiêm tại đền Thần đạo, tương đương với trạng thái êm đềm, không ồn ào (<i>calm and without loud noise</i>).</li><li>Với <b>R1Q8</b>, từ <strong>\"blended\"</strong> ở đoạn 5 mô tả phương pháp tổ chức đám cưới phối hợp cả hai phong cách. Từ đồng nghĩa thích hợp nhất là kết hợp lại thành một hướng tiếp cận chung (<i>combined together into a single approach</i>).</li></ul></li><li><b>Dạng câu hỏi Suy luận (R1Q7):</b> Tổng hợp thông tin từ đoạn 5. Bài viết nêu rõ việc kết hợp hai phong cách không bị coi là kỳ lạ mà ngược lại đã trở thành lựa chọn phổ biến nhất hiện nay. Từ đó suy luận được rằng phần lớn các cặp đôi người Nhật xem đây là một hình thức tổ chức bình thường và được xã hội chấp nhận rộng rãi.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị nhanh như <b>Từ vựng</b> (R1Q2, R1Q8) và <b>Quy chiếu</b> (R1Q5). Kế tiếp, dùng kỹ thuật đọc quét từ khóa để hoàn thành nhóm câu <b>Chi tiết</b> (R1Q1, R1Q6, R1Q10) và câu <b>Loại trừ</b> (R1Q4). Cuối cùng, dựa trên tư duy logic toàn văn bản để xử lý nhóm câu vĩ mô gồm <b>Suy luận</b> (R1Q7), <b>Ý chính toàn bài</b> (R1Q3) và <b>Mục đích tác giả</b> (R1Q9).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, who typically attends a traditional Shinto shrine wedding ceremony?</span>",
+              "options": [
+                "Local community members who live near the shrine.",
+                "Only the bride and groom, with no other guests present.",
+                "Only a small number of guests, usually close family members.",
+                "A large group of friends and coworkers invited to the reception."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"quiet\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "private and hidden from all guests",
+                "calm and without loud noise",
+                "slow-moving and long-lasting",
+                "completely silent with no talking at all"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "The bride wears a white kimono called a shiromuku during the shrine ceremony.",
+                "Western-style wedding elements are now more important to Japanese couples than any traditional shrine customs.",
+                "Nearly all Japanese couples today skip the traditional shrine ceremony completely.",
+                "Modern Japanese weddings usually blend traditional and Western elements."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as part of a traditional Shinto wedding ceremony?</span>",
+              "options": [
+                "The ceremony is followed immediately by a fireworks display.",
+                "The bride wears a heavy white kimono called a shiromuku.",
+                "It takes place at a Shinto shrine.",
+                "The couple and families share sips of rice wine from three cups."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "mixing traditional shrine ceremonies with Western-style receptions",
+                "san-san-kudo ritual performed during the ceremony",
+                "the cash gifts guests bring in decorated envelopes",
+                "the shiromuku kimono worn during the shrine ceremony"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happens during the san-san-kudo ritual?</span>",
+              "options": [
+                "The couple and families sip rice wine from three cups.",
+                "Guests place cash gifts into decorated envelopes.",
+                "The bride changes into a white Western-style dress.",
+                "The couple exchanges rings in front of the shrine priest."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about how Japanese couples today generally view combining traditional and Western wedding elements?</span>",
+              "options": [
+                "The bride typically wears a heavy white kimono called a shiromuku during the shrine portion of the ceremony.",
+                "Wedding planners created the blended style in order to convince couples to abandon the shrine ceremony entirely.",
+                "Older Japanese couples strongly disapprove of combining the two wedding styles.",
+                "Most couples see it as a normal, accepted way to celebrate rather than something unusual."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"blended\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "performed smoothly without any mistakes",
+                "combined together into a single approach",
+                "completely replaced by something entirely new",
+                "carefully planned many months in advance"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What is the author's purpose in describing both the shrine ceremony and the reception in the passage?</span>",
+              "options": [
+                "To illustrate how modern Japanese weddings integrate two distinct traditions.",
+                "To argue that traditional shrine ceremonies are disappearing entirely in Japan.",
+                "To explain the religious meaning behind every Shinto wedding ritual in detail.",
+                "To criticize couples who choose a Western-style reception over a traditional one."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, what are guests expected to do at the reception?</span>",
+              "options": [
+                "Give customary cash gifts in decorated envelopes.",
+                "Help the bride change outfits between the ceremony and reception.",
+                "Wear formal kimono matching the bride's outfit.",
+                "Give a short speech about the couple during the ceremony."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Vietnam's Rapidly Shifting AI Landscape",
+            "text": "<p>Vietnam's engagement with artificial intelligence has shifted rapidly over the past several years, moving from a handful of university research groups experimenting with early machine-learning models to a landscape that now includes government strategy documents, dedicated funding programs, and a growing number of homegrown startups building AI products for both domestic and regional markets. Where discussions of the field were once confined largely to a small circle of specialists, they now regularly appear in mainstream business and policy conversations as well.</p><p>Central to this shift has been a national strategy that sets targets for AI adoption across sectors such as healthcare, agriculture, and manufacturing by the end of the decade, alongside plans to expand the pool of specialists trained in the field; whether these targets are met, however, will depend heavily on how quickly supporting infrastructure — reliable data systems, computing capacity, and clear regulatory guidance — can be built out to match the ambition of the strategy itself. Officials involved in drafting the plan have acknowledged as much publicly, framing the targets less as guarantees than as a direction the country intends to move toward as quickly as circumstances allow.</p><p>Universities have responded by expanding AI-related coursework and, in some cases, launching entirely new degree programs, though several administrators note that demand for qualified instructors has outpaced the supply of graduates capable of teaching at that level, creating a <b>bottleneck</b> that funding alone cannot immediately resolve, since training a new generation of instructors typically takes years longer than simply approving a budget for additional classrooms or equipment.</p><p>Foreign interest has grown alongside domestic efforts. International chipmakers and technology firms have signed cooperation agreements with Vietnamese partners covering everything from workforce training to the construction of data centers, and several multinational companies have opened smaller research units in the country, drawn partly by comparatively lower operating costs and a young, technically inclined workforce. A handful of these arrangements also include commitments to train local engineers directly, though it remains unclear how many of the resulting jobs will involve substantive research work rather than more routine technical support.</p><p>Domestic startups, meanwhile, have begun attracting notable rounds of venture funding, particularly in areas such as language processing for Vietnamese — a market underserved by large international AI models — and software tools aimed at small and medium-sized businesses that cannot afford custom-built systems. Investors in these rounds often point to Vietnam's large, digitally active population as a reason for optimism, even though several of the companies involved remain small by regional standards.</p><p>Not every observer views this <b>trajectory</b> with equal optimism. Some industry analysts caution that much of the country's current activity remains concentrated in application-layer products built on top of foreign-developed models, rather than in the more fundamental research needed to produce genuinely original systems, and argue that without deeper investment in that foundational research, Vietnam risks remaining a consumer rather than a producer of core AI technology. Supporters of the current approach respond that building strong application-layer products is itself a reasonable first stage of development, and that foundational research becomes more realistic only once a country has accumulated enough capital, talent, and institutional experience to sustain it.</p><p>Whether the country closes <b>that gap</b> will likely depend on the same factors already shaping its progress so far: how effectively the education pipeline can be scaled, whether regulatory frameworks keep pace with rapid deployment, and whether early venture-funded successes are followed by sustained investment rather than short-term enthusiasm. None of these questions is likely to be resolved quickly, and most analysts following the sector suggest that the coming several years, rather than any single policy announcement, will ultimately determine which direction the country's AI ambitions actually take.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính toàn bài (R2Q3) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn mở đầu và đoạn kết (đoạn 7) cùng với góc nhìn cảnh báo ở đoạn 6 để nắm thông điệp chính: Ngành AI tại Việt Nam đang phát triển nhanh chóng ở nhiều mặt, nhưng tương lai lâu dài phụ thuộc vào việc khắc phục các nút thắt về hạ tầng, nhân lực và nghiên cứu gốc. Tránh chọn các đáp án quá phiến diện hoặc quá lạc quan.</li><li><b>Dạng câu hỏi Chi tiết (R2Q1, R2Q5, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R2Q1</b>, quét các từ khóa <i>\"universities face\"</i> và <i>\"challenge\"</i> ở đoạn 3 để tìm khó khăn của các trường đại học (thiếu hụt đội ngũ giảng viên đủ trình độ chuyên môn).</li><li>Với <b>R2Q5</b>, quét từ khóa <i>\"foreign technology firms\"</i> hoặc <i>\"open research units\"</i> ở đoạn 4 để xác định lý do thu hút doanh nghiệp nước ngoài (chi phí vận hành thấp hơn và lực lượng lao động trẻ, nhạy bén về kỹ thuật).</li><li>Với <b>R2Q7</b>, tìm từ khóa <i>\"startups\"</i> và <i>\"venture funding\"</i> ở đoạn 5 để xem các mảng thu hút vốn đầu tư (xử lý ngôn ngữ tiếng Việt và công cụ phần mềm cho doanh nghiệp vừa và nhỏ).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q6):</b> Định vị đoạn 7 nơi tác giả tổng hợp các yếu tố ảnh hưởng đến khả năng thu hẹp khoảng cách AI của Việt Nam (quy mô giáo dục, khung pháp lý, và nguồn vốn dài hạn). Phương án đề cập đến việc \"chính phủ giảm thuế TNDN cho các công ty AI nước ngoài\" hoàn toàn không được đề cập trong bài đọc.</li><li><b>Dạng câu hỏi Quy chiếu (R2Q4):</b> Với cụm từ <strong>\"that gap\"</strong> ở đoạn 7, áp dụng quy tắc đọc ngược lại ngữ cảnh đoạn 6 ngay trước đó: đoạn 6 phân tích sự chênh lệch giữa việc chỉ phát triển các ứng dụng trên mô hình có sẵn (application-layer) và việc nghiên cứu nền tảng cốt lõi (foundational research). Cụm từ này quy chiếu thẳng đến khoảng cách giữa hai mảng nghiên cứu này.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q2, R2Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R2Q2</b>, từ <strong>\"bottleneck\"</strong> ở đoạn 3 mô tả việc thiếu giảng viên làm chậm quá trình mở rộng đào tạo. Nghĩa chính xác nhất là điểm nghẽn gây cản trở/làm chậm tiến độ chung.</li><li>Với <b>R2Q9</b>, từ <strong>\"trajectory\"</strong> ở đoạn 6 mô tả hướng phát triển AI của Việt Nam qua các giai đoạn. Từ đồng nghĩa thích hợp là đường hướng/tiến trình phát triển theo thời gian.</li></ul></li><li><b>Dạng câu hỏi Suy luận (R2Q8):</b> Kết hợp thông tin ở đoạn 6 và đoạn 7. Bài viết chỉ ra rằng nếu chỉ dừng lại ở việc phát triển ứng dụng trên nền tảng của nước ngoài thì sự phát triển khó bền vững; do đó sự tăng trưởng lâu dài phụ thuộc rất lớn vào việc đầu tư sâu hơn vào nghiên cứu cốt lõi.</li></ul><p><b>Lời khuyên:</b> Ưu tiên giải quyết nhanh các câu hỏi định vị rõ vị trí như <b>Từ vựng</b> (R2Q2, R2Q9) và <b>Quy chiếu</b> (R2Q4). Tiếp theo, dùng kỹ năng đọc quét từ khóa để hoàn thành nhóm câu <b>Chi tiết</b> (R2Q1, R2Q5, R2Q7) và câu <b>Loại trừ</b> (R2Q6). Cuối cùng, tổng hợp logic toàn bài để xử lý các câu đòi hỏi tư duy vĩ mô như <b>Suy luận</b> (R2Q8), <b>Mục đích tác giả</b> (R2Q10) và <b>Ý chính toàn bài</b> (R2Q3).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what challenge do universities face in expanding AI education?</span>",
+              "options": [
+                "A shortage of qualified instructors able to teach at the needed level.",
+                "Low student interest in enrolling in AI-related coursework.",
+                "Insufficient funding allocated by the government for new degree programs.",
+                "A lack of reliable data systems needed to support AI research."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"bottleneck\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "a complete and permanent stop to all progress",
+                "a point that restricts or slows overall progress",
+                "a type of financial investment fund",
+                "a narrow physical container for liquids"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Foreign investment matters far less to Vietnam's AI progress than domestic startup funding does.",
+                "Vietnamese universities have launched new AI degree programs to meet rising demand for coursework.",
+                "Vietnam's AI sector grows quickly, yet its long-term future hinges on fixing key structural gaps.",
+                "Vietnam has already become a global leader in producing original AI research and technology."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"that gap\"</strong> in paragraph 7 refers to _______.</span>",
+              "options": [
+                "the divide between application tools and foundational research",
+                "the difference in funding between university programs and private startups",
+                "the shortage of instructors qualified to teach AI courses",
+                "the difference between domestic and foreign investment levels in Vietnam's AI sector"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what has attracted foreign technology firms to open research units in Vietnam?</span>",
+              "options": [
+                "Comparatively lower operating costs and a young, technically inclined workforce.",
+                "Access to a domestic market of consumers willing to pay premium prices for AI products.",
+                "Government subsidies covering the full cost of new data centers.",
+                "Vietnam's advanced position in producing original AI research."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor that will influence whether Vietnam closes the gap between application-layer AI and foundational AI research?</span>",
+              "options": [
+                "Whether regulatory frameworks keep pace with rapid deployment.",
+                "Whether venture funding continues over the long term rather than fading after initial enthusiasm.",
+                "Whether the government reduces corporate tax rates for foreign AI companies.",
+                "How effectively the education pipeline can be scaled."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, in which areas have domestic Vietnamese AI startups attracted notable venture funding?</span>",
+              "options": [
+                "Language processing for Vietnamese and software tools for small and medium-sized businesses.",
+                "Government-funded infrastructure projects for national data centers.",
+                "Large-scale chip manufacturing for international technology companies.",
+                "Foundational research aimed at building original AI models from scratch."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the sustainability of Vietnam's current AI growth, based on the passage?</span>",
+              "options": [
+                "Vietnam's AI growth will certainly continue at its current pace regardless of any changes to research investment.",
+                "Its continued growth may depend more on deeper investment in foundational research than on the pace of current application-layer development.",
+                "Vietnamese universities have expanded AI-related coursework and launched new degree programs.",
+                "Foreign firms opened research units in Vietnam because domestic startups had already achieved major breakthroughs in foundational AI research."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"trajectory\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "a sudden and permanent stop to progress",
+                "a legal document outlining a business agreement",
+                "a physical location where research takes place",
+                "the general path or direction something follows over time"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's purpose in paragraph 6?</span>",
+              "options": [
+                "To argue that foreign investment in Vietnam's AI sector should be banned.",
+                "To offer a cautious critique that tempers earlier optimism.",
+                "To criticize Vietnamese universities for failing to train enough AI specialists.",
+                "To declare that Vietnam's AI development has completely failed to produce any meaningful progress."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "From Fringe to Mainstream: The Uncertain Science Behind Organic Food",
+            "text": "<p>Organic food occupies a strange position in the modern grocery aisle: still marketed, in many ways, as an alternative to \"conventional\" agriculture, even as it has grown into a multi-billion-dollar segment of that same mainstream food industry, sold in the very supermarket chains it was once defined against.</p><p>What actually qualifies a product as \"organic\" is less universal than shoppers often assume. Regulatory bodies in different countries maintain their own certification standards, and although most schemes share a broad emphasis on avoiding synthetic pesticides, fertilizers, and genetically modified organisms, the specific rules — permitted exceptions, inspection frequency, allowable input substances — vary enough that a product certified organic in one jurisdiction would not necessarily qualify under another's standard. Even the length of the transition period a farm must complete before its produce can carry the label differs from one certification body to the next, adding yet another layer of inconsistency to what shoppers often assume is a single, universal standard.</p><p>It is this <b>patchwork</b> of standards, more than any single scientific consensus, that shaped how the modern organic sector developed. The movement's roots trace back to early twentieth-century agricultural reformers who objected to the growing use of synthetic fertilizers on both philosophical and practical grounds, but organic food remained a fringe interest for decades, confined largely to small farms and specialty shops, until formal certification systems emerged toward the end of the century and gave retailers a standardized label they could market at scale. That single development, more than any breakthrough in agricultural science, is generally credited with turning organic food from a niche philosophy into a recognizable commercial category.</p><p>That labeling shift, once in place, coincided with — and arguably helped drive — a period of rapid market growth, as organic products moved from dedicated health-food stores into ordinary supermarkets. Consumers who choose organic products cite a range of motivations, including perceived health benefits, environmental concerns, and animal welfare standards, though survey data suggests these motivations are not always well informed by what the certification itself actually guarantees, since an organic label speaks primarily to production methods rather than to nutritional content or environmental outcome directly. Retailers, for their part, have generally had little incentive to correct this misunderstanding, since a premium-priced product perceived as healthier and more environmentally responsible sells more readily than one accurately described as simply produced under a different set of farming rules.</p><p>Whether organic food is meaningfully more nutritious than conventionally grown alternatives remains a contested question. Several large-scale reviews of the nutritional literature have found modestly higher levels of certain compounds, such as some antioxidants, in organic produce, but researchers conducting these reviews caution that the differences are often small, inconsistent across studies, and do not necessarily translate into any measurable difference in health outcomes for someone eating an otherwise ordinary diet. Where the evidence is somewhat firmer is in measures of pesticide residue, which tends to be consistently lower in organic produce, though researchers note that residue levels in conventionally grown food generally remain well within established safety limits regardless.</p><p>The environmental case is similarly complicated, though for different reasons. Organic farming methods generally reduce the use of synthetic chemical inputs and can improve certain measures of soil health, but they also tend to produce lower yields per unit of land than conventional methods do. Critics of a wholesale shift toward organic production argue that, because more land would then be needed to produce the same amount of food, any localized environmental benefit could be <b>offset</b> by the broader ecological cost of converting additional land to agricultural use elsewhere. Proponents of organic methods counter that yield comparisons vary considerably by crop and region.</p><p>None of <b>this</b> necessarily means the price premium consumers pay for organic products is unjustified, since that premium may reflect labor costs, certification fees, or lower yields as much as it reflects any verified nutritional or environmental advantage — but it does suggest that the marketing language surrounding organic food has, in places, outpaced what the underlying research can currently confirm, leaving consumers to weigh a genuinely uncertain body of evidence against a label that often implies more certainty than the science actually supports.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính toàn bài (R3Q3) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn mở đầu và đoạn kết (đoạn 7) để phác thảo thông điệp chính: Ngành thực phẩm hữu cơ phát triển mạnh nhờ nhãn chứng nhận chuẩn hóa, mặc dù các bằng chứng khoa học về lợi ích dinh dưỡng và môi trường vẫn còn nhiều điểm chưa thực sự rõ ràng. Do đó, hãy chọn các đáp án phản ánh đúng sự chênh lệch giữa thông điệp tiếp thị/quy mô thị trường và bằng chứng khoa học thực tế.</li><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q5, R3Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R3Q1</b>, quét cụm từ <i>\"certification itself actually guarantees\"</i> hoặc <i>\"speaks primarily to\"</i> ở đoạn 4 để xác định bản chất của nhãn chứng nhận (chỉ rõ phương pháp sản xuất chứ không trực tiếp đảm bảo hàm lượng dinh dưỡng hay kết quả môi trường).</li><li>Với <b>R3Q5</b>, quét từ khóa <i>\"fringe interest\"</i> ở đoạn 3 để tìm nguyên nhân (do chưa xuất hiện các hệ thống chứng nhận chính thức giúp bán lẻ quy mô lớn).</li><li>Với <b>R3Q7</b>, tìm các từ khóa <i>\"trade-off\"</i>, <i>\"critics\"</i>, <i>\"yields\"</i> ở đoạn 6 để xem đánh đổi khi mở rộng nông nghiệp hữu cơ (năng suất thấp hơn đòi hỏi chuyển đổi thêm nhiều diện tích đất, làm triệt tiêu lợi ích môi trường cục bộ).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q6):</b> Định vị đoạn 4 nơi liệt kê động lực mua hàng của người tiêu dùng (lợi ích sức khỏe cảm nhận được, mối quan tâm môi trường, phúc lợi động vật, giả định về dinh dưỡng). Phương án đề cập đến \"mong muốn hỗ trợ cụ thể các trang trại nhỏ của gia đình\" hoàn toàn không được nhắc tới.</li><li><b>Dạng câu hỏi Quy chiếu (R3Q4):</b> Với đại từ chỉ định <strong>\"this\"</strong> ở đầu đoạn 7 (<i>\"None of this necessarily means...\"</i>), áp dụng quy tắc đọc ngược lại nội dung của 2 đoạn văn trước đó (đoạn 5 và 6) – nơi tổng hợp các bằng chứng khoa học còn chưa đồng nhất và còn nhiều tranh cãi về dinh dưỡng lẫn môi trường. Vì vậy, \"this\" quy chiếu đến chính tập hợp bằng chứng chưa rõ ràng này.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q2, R3Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R3Q2</b>, từ <strong>\"patchwork\"</strong> ở đoạn 3 mô tả thực trạng các bộ tiêu chuẩn hữu cơ khác nhau, thiếu nhất quán giữa các quốc gia. Từ đồng nghĩa thích hợp là một sự kết hợp không đồng nhất/phức tạp giữa các quy tắc khác nhau.</li><li>Với <b>R3Q9</b>, từ <strong>\"offset\"</strong> ở đoạn 6 mô tả việc chi phí sinh thái do mở rộng đất trồng làm triệt tiêu lợi ích môi trường tại chỗ. Nghĩa chính xác là bị bù trừ hoặc triệt tiêu lẫn nhau (<i>counterbalanced or canceled out by</i>).</li></ul></li><li><b>Dạng câu hỏi Suy luận (R3Q8):</b> Kết hợp thông tin ở đoạn 7. Bài viết chỉ ra rằng mức giá chênh lệch (price premium) của thực phẩm hữu cơ có thể đến từ chi phí nhân công, phí chứng nhận hoặc năng suất thấp hơn chứ không hoàn toàn phản ánh lợi ích khoa học đã được kiểm chứng.</li></ul><p><b>Lời khuyên:</b> Ưu tiên làm trước các câu hỏi định vị rõ ràng như <b>Từ vựng</b> (R3Q2, R3Q9) và <b>Quy chiếu</b> (R3Q4). Kế tiếp, dùng kỹ năng đọc quét từ khóa để hoàn thành nhóm câu <b>Chi tiết</b> (R3Q1, R3Q5, R3Q7) và <b>Loại trừ</b> (R3Q6). Cuối cùng, tổng hợp logic toàn bài để giải quyết các câu vĩ mô như <b>Suy luận</b> (R3Q8), <b>Mục đích tác giả</b> (R3Q10) và <b>Ý chính toàn bài</b> (R3Q3).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does an organic certification label primarily indicate?</span>",
+              "options": [
+                "The number of inspections a farm undergoes each year.",
+                "The specific environmental impact of growing that particular batch of food.",
+                "The exact nutritional value of the food compared with conventional alternatives.",
+                "The farming methods used rather than nutritional or environmental results."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"patchwork\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "an inconsistent mixture of different",
+                "a type of decorative fabric quilt",
+                "a temporary emergency measure",
+                "a single unified rule applied everywhere"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Scientific studies have consistently proven organic food to be both more nutritious and more environmentally friendly than conventional food.",
+                "Nearly all consumers who buy organic food fully understand exactly what the certification does and does not guarantee.",
+                "Organic certification standards vary considerably from one country's regulatory body to another.",
+                "The organic industry expanded through standardized labels despite mixed scientific support."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this\"</strong> at the beginning of paragraph 7 refers to _______.</span>",
+              "options": [
+                "the decision by early reformers to object to synthetic fertilizers",
+                "the mixed scientific evidence on health and environmental benefits",
+                "the variation in certification standards across different countries",
+                "the growth of organic products from specialty stores into mainstream supermarkets"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, why did organic food remain a \"fringe interest\" for decades?</span>",
+              "options": [
+                "Because standardized certification systems that could support large-scale retail marketing had not yet emerged.",
+                "Because government regulations banned the sale of organic products until recently.",
+                "Because conventional farming methods produced significantly higher-quality food at the time.",
+                "Because early agricultural reformers lacked any philosophical objection to synthetic fertilizers."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a reason consumers choose organic products?</span>",
+              "options": [
+                "Environmental concerns.",
+                "Perceived health benefits.",
+                "An assumption among some buyers that the organic label directly guarantees higher nutritional content.",
+                "A desire to support small, family-owned farms specifically."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what trade-off do critics raise regarding a large-scale shift to organic farming?</span>",
+              "options": [
+                "Organic farming requires significantly more synthetic chemical inputs than conventional methods.",
+                "Organic certification fees are too expensive for small farms to afford.",
+                "Lower yields require converting more land, offsetting local eco-benefits.",
+                "Consumers are unwilling to pay the price premium organic food currently commands."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>What does the passage suggest about the relationship between the organic price premium and its scientifically verified benefits?</span>",
+              "options": [
+                "Organic farming methods generally reduce the use of synthetic chemical inputs compared with conventional methods.",
+                "Because organic food carries a price premium, researchers have concluded it must offer superior environmental benefits.",
+                "The premium is entirely explained by the proven nutritional superiority of organic food over conventional alternatives.",
+                "The premium may reflect production costs rather than proven scientific perks."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"offset\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "delayed until a later date by",
+                "financially compensated for with a cash payment by",
+                "counterbalanced or canceled out by",
+                "completely eliminated by"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's purpose in discussing both the nutritional and environmental research?</span>",
+              "options": [
+                "To prove that conventional farming methods are scientifically superior to organic methods in every respect.",
+                "To show that organic benefits are more uncertain than marketing implies.",
+                "To argue that organic food provides no benefits whatsoever compared with conventional food.",
+                "To criticize consumers for choosing to buy organic products."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Great Smog of 1952: A Disaster Measured in Disputed Numbers",
+            "text": "<p>Not only did visibility in London drop to near zero in some neighborhoods during the first week of December 1952, but the fog that caused it would go on to kill far more people than anyone at the time realized, making what became known as the Great Smog one of the deadliest environmental disasters in modern British history without initially being recognized as one at all.</p><p>The immediate cause was meteorological: an unusually still, cold high-pressure system settled over the city and created what is known as a temperature inversion, in which a layer of warm air trapped a layer of colder air — and the pollutants suspended within it — close to the ground, preventing the usual vertical mixing that would otherwise have dispersed the smoke. Compounding this, postwar fuel shortages had pushed many households toward burning cheaper, lower-grade coal with a higher sulphur content, so that the smoke pouring from tens of thousands of chimneys that week was unusually rich in sulphur dioxide and fine particulate matter. Industrial emissions and diesel exhaust from the city's buses and trains added further pollutants to a mixture that, under normal weather conditions, would have dispersed within hours rather than lingering for days.</p><p>For five days, the resulting smog brought much of the city to a standstill. Buses required a person walking ahead with a lantern to guide the driver; flights were grounded; indoor events, including a concert at Sadler's Wells, were reportedly cancelled because the smog had begun seeping into the auditorium itself. What was not immediately apparent, however, was the toll the smog was taking on respiratory health, since many of the deaths it caused were recorded, at the time, simply as ordinary cases of bronchitis or pneumonia rather than being connected to the fog outside.</p><p>It is this misattribution that complicates any confident death toll for the event. Official figures compiled in the immediate aftermath put the number at around four thousand deaths, a figure based largely on comparing the week's mortality statistics with those of a typical December. Later epidemiological studies, applying more sophisticated statistical methods to reconstruct excess mortality over a longer window following the smog, have suggested considerably higher totals, with some researchers estimating that the true figure may have exceeded twelve thousand once delayed deaths from prolonged respiratory damage are included — though how far to extend that window, and how to separate smog-related deaths from other seasonal causes, remains a matter of genuine methodological disagreement rather than a settled question.</p><p>What is less disputed is the policy response the disaster eventually provoked. Public and political pressure, though slower to build than the scale of the event might suggest, contributed to the passage of the Clean Air Act in 1956, which established designated \"smoke control areas\" in which only smokeless fuels could be burned and gave local authorities new powers to regulate industrial emissions. Implementation, however, was gradual rather than immediate, with many households continuing to burn coal for years afterward as smokeless alternatives remained more expensive and less widely available.</p><p>Some historians caution against treating the Clean Air Act as a simple, direct response to the Great Smog alone. The broader shift away from coal — driven by the increasing availability of gas, electricity, and oil for domestic heating — was already underway before 1952, they note, which makes it difficult to <b>isolate</b> how much of the resulting improvement in air quality can be attributed specifically to the legislation rather than to economic trends that would likely have continued regardless. This does not mean the legislation was irrelevant, these historians add, only that crediting it as the singular turning point risks oversimplifying a change that several overlapping forces were already pushing in the same direction.</p><p><b>This same uncertainty</b>, ironically, runs through how the Great Smog itself is remembered. The unresolved question of exactly how many people died has been <b>invoked</b> both to underscore the disaster's severity — since even the lower official estimate was substantial — and, by more cautious historians, as a reminder not to treat any single figure as definitive simply because it has been repeated often enough to feel authoritative. Whether the event's long-term political impact would have been meaningfully different had the lower, contemporaneous estimate never been revised upward is a question that, like the precise death toll itself, is unlikely ever to be settled with confidence.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính toàn bài (R4Q3) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn mở đầu và hai đoạn cuối (đoạn 6 & 7) để nắm mạch nội dung: Bài viết phân tích thảm họa sương mù năm 1952 gây ra lượng tử vong lớn ngoài dự tính ban đầu và phản ứng chính sách sau đó (Đạo luật Clean Air Act 1956), đồng thời chỉ ra những tranh cãi về số lượng tử vong thực tế lẫn đóng góp riêng lẻ của đạo luật này so với xu hướng kinh tế. Hãy chọn các đáp án tổng quát thể hiện tính hai mặt và những điểm chưa hoàn toàn thống nhất này.</li><li><b>Dạng câu hỏi Chi tiết (R4Q1, R4Q5, R4Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R4Q1</b>, quét từ khóa <i>\"temperature inversion\"</i> ở đoạn 2 để tìm yếu tố kết hợp gây ra sương mù độc hại (việc các hộ gia đình đốt than kém chất lượng có hàm lượng lưu huỳnh cao do thiếu hụt nhiên liệu sau chiến tranh).</li><li>Với <b>R4Q5</b>, quét từ khóa <i>\"not immediately apparent\"</i> hoặc <i>\"recorded\"</i> ở đoạn 3 để xác định lý do nhiều ca tử vong không được nhận diện ban đầu (do được ghi nhận là các bệnh hô hấp thông thường như viêm phế quản hay viêm phổi).</li><li>Với <b>R4Q7</b>, quét cụm từ <i>\"Clean Air Act in 1956\"</i> ở đoạn 5 để tìm nội dung cụ thể mà đạo luật quy định (thiết lập các khu vực kiểm soát khói chỉ cho phép đốt nhiên liệu không khói).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q6):</b> Định vị đoạn 4 nói về những bất đồng trong việc tính toán số người chết (khoảng thời gian tính các ca tử vong muộn, việc tách biệt với các nguyên nhân theo mùa, và việc ghi nhận ban đầu dưới tên bệnh hô hấp khác). Phương án đề cập đến việc \"thiếu hồ sơ y tế từ các bệnh viện khu vực\" không hề xuất hiện trong bài đọc.</li><li><b>Dạng câu hỏi Quy chiếu (R4Q4):</b> Với cụm từ <strong>\"This same uncertainty\"</strong> ở đầu đoạn 7, áp dụng quy tắc đọc ngược lại ngữ cảnh cuối đoạn 6 và các đoạn trước: bài viết đang đề cập đến sự không chắc chắn trong việc đo lường con số tử vong lẫn việc tách biệt tác động của đạo luật với xu hướng kinh tế. Do đó, cụm từ quy chiếu trực tiếp đến sự khó khăn trong việc xác định con số và nguyên nhân chính xác.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q2, R4Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R4Q2</b>, từ <strong>\"invoked\"</strong> ở đoạn 7 đi kèm với việc đưa ra số liệu để củng cố cho lập luận về mức độ nghiêm trọng. Nghĩa chính xác là trích dẫn/dẫn chứng để ủng hộ một luận điểm (<i>cited or referred to in support of an argument</i>).</li><li>Với <b>R4Q9</b>, từ <strong>\"isolate\"</strong> ở đoạn 6 mô tả việc tách riêng đóng góp của đạo luật khỏi các xu hướng kinh tế khác. Từ đồng nghĩa phù hợp nhất là tách biệt và xác định một nguyên nhân cụ thể giữa nhiều nguyên nhân (<i>to separate out and identify one specific cause among several</i>).</li></ul></li><li><b>Dạng câu hỏi Suy luận (R4Q8):</b> Kết hợp thông tin ở đoạn 5 và 6. Đạo luật Clean Air Act ra đời do áp lực từ thảm họa, nhưng sự chuyển dịch sang gas, điện và dầu vốn đã diễn ra từ trước, khiến việc đánh giá tác động riêng lẻ của đạo luật trở nên phức tạp hơn.</li></ul><p><b>Lời khuyên:</b> Ưu tiên làm trước các câu hỏi định vị nhanh như <b>Từ vựng</b> (R4Q2, R4Q9) và <b>Quy chiếu</b> (R4Q4). Kế tiếp, dùng kỹ năng đọc quét từ khóa để hoàn thành nhóm câu <b>Chi tiết</b> (R4Q1, R4Q5, R4Q7) và <b>Loại trừ</b> (R4Q6). Cuối cùng, tổng hợp mạch tư duy toàn bài để trả lời chính xác nhóm câu hỏi vĩ mô gồm <b>Suy luận</b> (R4Q8), <b>Mục đích tác giả</b> (R4Q10) và <b>Ý chính toàn bài</b> (R4Q3).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what combined with the temperature inversion to make the 1952 smog especially dangerous?</span>",
+              "options": [
+                "Households burning lower-grade coal with higher sulphur content due to postwar fuel shortages.",
+                "Buses being unable to operate without a person walking ahead with a lantern.",
+                "A shortage of coal that forced most households to stop heating their homes entirely.",
+                "A sudden increase in vehicle traffic across the city that week."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"invoked\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "cited or referred to in support of an argument",
+                "financially compensated for",
+                "legally prohibited from being discussed",
+                "physically summoned to appear in person"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "The Clean Air Act of 1956 was clearly the sole cause of Britain's long-term improvement in air quality, independent of any other economic trends.",
+                "Historians now universally agree on the exact number of deaths caused by the Great Smog.",
+                "The 1952 Great Smog caused major unrecognized casualties, leading to policy debates over its exact long-term impact.",
+                "A temperature inversion trapped smoke and pollutants close to the ground over London for five days in December 1952."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"This same uncertainty\"</strong> at the beginning of paragraph 7 refers to _______.</span>",
+              "options": [
+                "the decision by Parliament to pass the Clean Air Act in 1956",
+                "the five-day period during which the smog reduced visibility across London",
+                "the challenge of measuring exact figures and causes for both casualties and legislative impact",
+                "the disagreement among historians about when gas and electricity became widely available"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, why were many smog-related deaths not initially recognized as such?</span>",
+              "options": [
+                "They were classified as routine cases of bronchitis or pneumonia instead of smog-related illnesses.",
+                "Most affected residents had already left the city before the smog worsened.",
+                "Hospitals refused to treat patients during the five days of the smog.",
+                "Government officials deliberately hid the true death toll from the public."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a reason the exact death toll of the Great Smog remains disputed?</span>",
+              "options": [
+                "Uncertainty about how far to extend the time window used to count delayed deaths.",
+                "Disagreement over how to separate smog-related deaths from other seasonal causes.",
+                "The fact that many deaths were originally recorded under ordinary respiratory diagnoses rather than linked to the smog.",
+                "Missing medical records from local regional hospitals during the winter months."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the Clean Air Act of 1956 specifically establish?</span>",
+              "options": [
+                "A nationwide ban on all coal burning starting immediately in 1956.",
+                "Mandatory lantern-guided bus routes during periods of low visibility.",
+                "Designated \"smoke control areas\" where only smokeless fuels could be burned.",
+                "A fixed compensation fund for families of smog victims."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>What does the passage suggest about the relationship between the Great Smog and the Clean Air Act of 1956?</span>",
+              "options": [
+                "The temperature inversion prevented the usual vertical mixing that would have dispersed the smoke.",
+                "The Act was passed immediately after the smog and single-handedly caused all subsequent improvements in British air quality.",
+                "The Act was spurred by the event, but shifting energy trends complicate its sole impact.",
+                "Because gas and electricity became more widely available, the government was pressured into causing the Great Smog to occur."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"isolate\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "to completely eliminate any possible cause",
+                "to separate out and identify one specific cause among several",
+                "to financially insure against a future risk",
+                "to physically quarantine a sick person"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's purpose in paragraph 6?</span>",
+              "options": [
+                "To argue that the Clean Air Act had no effect on air quality whatsoever.",
+                "To challenge the simplistic view that the Clean Air Act single-handedly solved air pollution.",
+                "To criticize historians for failing to study the Great Smog in enough detail.",
+                "To prove definitively that economic trends, not legislation, caused all improvements in air quality."
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your friend, Alex, who has just written a guidebook about your city and wants your feedback before publishing it.</p> He asked you to review it. Read part of his email below.",
+          "content": "<p class='mb-1'>I've finally finished writing a guidebook about your city and I'd really appreciate your honest feedback before I send it to the publisher.</p><ul><li>What did you think of the information included in the guidebook?</li><li>Were there any important places or details missing?</li><li>What suggestions do you have to improve it?</li></ul>",
+          "description": "Write an email responding to Alex, giving him your feedback about his guidebook. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (Thư thân mật) gửi cho bạn bè, văn phong cần gần gũi nhưng vẫn thể hiện sự nhận xét chân thành, mang tính xây dựng.</li><li>Đề bài yêu cầu đưa ra <strong>nhận xét/phản hồi</strong>, nên cần cân bằng giữa khen ngợi và góp ý cải thiện.</li><li>Có 3 ý chính cần trả lời đầy đủ: nhận xét về nội dung, những điểm còn thiếu, và đề xuất cải thiện.</li><li>Bài viết cần đạt tối thiểu <strong>120 từ</strong>, nếu thiếu ý sẽ bị trừ điểm Task Fulfillment.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Alex,</li><li><strong>Opening:</strong> Bày tỏ sự vui mừng và dẫn vào chủ đề. Ví dụ: Congratulations on finishing your guidebook! I really enjoyed reading it and I'm happy to share my thoughts.</li><li><strong>Body 1:</strong> Nhận xét về nội dung. Ví dụ: Overall, I think the guidebook does a great job of introducing the city's history and highlighting popular tourist attractions in a clear, easy-to-follow way.</li><li><strong>Body 2:</strong> Điểm còn thiếu. Ví dụ: However, I noticed that there wasn't much information about local food and hidden gems that only residents usually know about.</li><li><strong>Body 3:</strong> Đề xuất cải thiện. Ví dụ: I'd suggest adding a section on street food recommendations and maybe some maps to help tourists navigate more easily.</li><li><strong>Closing:</strong> Kết thúc và động viên. Ví dụ: I'm sure the guidebook will be a great success once these small additions are made. Let me know if you need more feedback!</li><li><strong>Sign-off:</strong> Best wishes, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì quá khứ đơn khi kể lại trải nghiệm đọc sách, kết hợp thì hiện tại đơn khi đưa ra nhận xét chung.</li><li>Dùng cấu trúc so sánh và đề xuất (I'd suggest, it would be better if) để phần góp ý mang tính xây dựng.</li><li>Đảm bảo mỗi đoạn tập trung vào một khía cạnh nhận xét, tránh gộp nhiều ý vào một câu quá dài.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Guidebook:</strong> Sách hướng dẫn du lịch</li><li><strong>Tourist attraction:</strong> Điểm thu hút khách du lịch</li><li><strong>Hidden gem:</strong> Địa điểm ít người biết nhưng thú vị</li><li><strong>Local cuisine:</strong> Ẩm thực địa phương</li><li><strong>Well-organized:</strong> Được tổ chức tốt, rõ ràng</li><li><strong>Informative:</strong> Nhiều thông tin hữu ích</li><li><strong>Constructive feedback:</strong> Phản hồi mang tính xây dựng</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Overall:</strong> Nhìn chung</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>In addition:</strong> Bên cạnh đó</li><li><strong>I'd suggest:</strong> Tôi đề xuất</li><li><strong>Finally:</strong> Cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I really enjoyed reading...:</strong> Diễn đạt sự thích thú</li><li><strong>I'm impressed by...:</strong> Diễn đạt sự ấn tượng</li><li><strong>I'm sure it will be a great success:</strong> Diễn đạt sự tin tưởng, động viên</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen ngợi chung chung mà không đưa ra nhận xét cụ thể về nội dung.</li><li>Bỏ sót một trong ba ý chính được yêu cầu trong đề bài.</li><li>Góp ý quá gay gắt hoặc thiếu tế nhị, không phù hợp với văn phong thư thân mật.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã trả lời đủ 3 ý (nhận xét, điểm thiếu, đề xuất) chưa.</li><li>Đếm lại số từ, đảm bảo đạt trên 120 từ.</li><li>Kiểm tra lỗi chính tả và thì động từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy viết như đang thực sự góp ý chân thành cho một người bạn thân, cân bằng giữa khen ngợi và những đề xuất cải thiện mang tính xây dựng.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Advertising has become an integral part of modern business, appearing everywhere from television and social media to billboards and public transport.</p><p class='mb-1'>While advertising helps companies promote their products and boost sales, it has also been criticized for misleading consumers and encouraging unnecessary spending.</p><p class='mb-1'><strong>Discuss the benefits and drawbacks of advertising.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages and disadvantages of advertising. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Advantages/Disadvantages Essay</strong>, yêu cầu bạn trình bày cả lợi ích và hạn chế của hoạt động quảng cáo.</li><li>Từ khóa quan trọng cần bám sát: \"advertising\", \"benefits\", \"drawbacks\".</li><li>Cần đảm bảo cân bằng giữa hai phần lợi ích và hạn chế, tránh thiên lệch hoàn toàn về một phía.</li><li>Yêu cầu tối thiểu là <strong>250 từ</strong>.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu chủ đề quảng cáo và nêu vấn đề sẽ thảo luận. Ví dụ: Advertising has become an essential part of the modern business world, bringing both significant benefits and notable drawbacks.</li><li><strong>Body 1 (Lợi ích - Topic sentence → Explanation → Example):</strong> Trình bày lợi ích. Ví dụ: One major benefit of advertising is that it helps businesses reach a wider audience and increase brand awareness. For example, small companies can use social media ads to attract customers from different regions at a relatively low cost.</li><li><strong>Body 2 (Lợi ích khác):</strong> Ví dụ: In addition, advertising provides consumers with useful information about new products and services, helping them make more informed purchasing decisions.</li><li><strong>Body 3 (Hạn chế):</strong> Trình bày hạn chế. Ví dụ: However, advertising also has notable drawbacks, as some companies use exaggerated or misleading claims to persuade consumers, which can lead to unnecessary spending and disappointment.</li><li><strong>Conclusion:</strong> Tóm tắt và nêu ý kiến cá nhân. Ví dụ: In conclusion, while advertising plays a crucial role in promoting businesses and informing consumers, stricter regulations are needed to prevent misleading practices.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì hiện tại đơn để nêu thực trạng chung, kết hợp câu bị động khi mô tả tác động (e.g., consumers can be misled by exaggerated claims).</li><li>Phát triển ý bằng cách giải thích - ví dụ cụ thể - kết luận nhỏ cho mỗi đoạn thân bài.</li><li>Tránh lặp từ \"advertising\" nhiều lần bằng cách paraphrase như \"promotional activities\", \"marketing campaigns\".</li><li>Luôn có câu luận điểm rõ ràng ở phần mở bài.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Advertising:</strong> Quảng cáo</li><li><strong>Brand awareness:</strong> Nhận diện thương hiệu</li><li><strong>Consumer:</strong> Người tiêu dùng</li><li><strong>Misleading claim:</strong> Lời tuyên bố gây hiểu lầm</li><li><strong>Purchasing decision:</strong> Quyết định mua hàng</li><li><strong>Unnecessary spending:</strong> Chi tiêu không cần thiết</li><li><strong>Marketing campaign:</strong> Chiến dịch tiếp thị</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>One major benefit is...:</strong> Một lợi ích chính là (nêu lợi ích)</li><li><strong>In addition / Moreover:</strong> Hơn nữa (thêm ý)</li><li><strong>However / On the other hand:</strong> Tuy nhiên (đối lập, nêu hạn chế)</li><li><strong>As a result / Consequently:</strong> Do đó (nguyên nhân - kết quả)</li><li><strong>For instance / For example:</strong> Ví dụ như (đưa dẫn chứng)</li><li><strong>In conclusion / Overall:</strong> Tóm lại (kết luận)</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Promotional activities:</strong> Thay cho \"advertising\"</li><li><strong>Exaggerated statements:</strong> Thay cho \"misleading claims\"</li><li><strong>Buying behavior:</strong> Thay cho \"purchasing decisions\"</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh:</strong></p><ul><li><strong>Despite its drawbacks, X remains beneficial because...:</strong> Dùng để cân bằng giữa lợi ích và hạn chế</li><li><strong>In my opinion, stricter regulations are needed:</strong> Dùng để nêu quan điểm cá nhân về giải pháp</li><li><strong>It cannot be denied that...:</strong> Dùng để nhấn mạnh một sự thật hiển nhiên</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ tập trung viết về lợi ích hoặc hạn chế mà bỏ qua phần còn lại.</li><li>Không có ví dụ cụ thể để minh họa cho các luận điểm đưa ra.</li><li>Thiếu câu chủ đề rõ ràng ở đầu mỗi đoạn thân bài.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã trình bày cân bằng cả lợi ích và hạn chế chưa.</li><li>Đảm bảo có câu luận điểm rõ ràng ở mở bài và ý kiến cá nhân ở kết luận.</li><li>Đếm lại số từ, đảm bảo đạt trên 250 từ và kiểm tra lỗi ngữ pháp cơ bản.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy trình bày cả hai mặt của vấn đề một cách khách quan và cân bằng, sau đó đưa ra kết luận dựa trên sự cân nhắc kỹ lưỡng để bài viết có tính thuyết phục cao.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "breakfast",
+            "your favorite drink"
+          ],
+          "questions": [
+            "What do you usually have for breakfast?",
+            "Do you think breakfast is an important meal of the day? Why?",
+            "Have your breakfast habits changed over the years?",
+            "What is your favorite drink?",
+            "Do you prefer hot or cold drinks?",
+            "How often do you buy drinks from a shop instead of making them yourself?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này kéo dài 3 phút với 6 câu hỏi, chia thành 2 chủ đề nhỏ hoàn toàn khác nhau.</li><li><strong>Topic A (Bữa sáng):</strong> Câu 1-3 kiểm tra khả năng nói về thói quen ăn uống buổi sáng và quan điểm về tầm quan trọng của bữa sáng.</li><li><strong>Topic B (Đồ uống yêu thích):</strong> Câu 4-6 kiểm tra khả năng nói về sở thích đồ uống và thói quen mua sắm liên quan.</li><li>Tiêu chí chấm điểm: Độ trôi chảy (Fluency), Từ vựng (Vocabulary), Ngữ pháp (Grammar), Phát âm (Pronunciation).</li><li>Phân bổ thời gian: khoảng 25-30 giây mỗi câu, cân bằng đều giữa Topic A và Topic B.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc Answer - Reason - Example (ARE): Trả lời trực tiếp → giải thích lý do → đưa ví dụ cụ thể.</li><li><strong>Ví dụ Topic A:</strong> \"I usually have a simple breakfast like bread and eggs because it's quick to prepare. For example, on busy mornings, I just grab a banana and a cup of milk.\"</li><li><strong>Ví dụ Topic B:</strong> \"My favorite drink is iced coffee because it wakes me up in the morning. For instance, I usually buy one on my way to school.\"</li><li>Luôn tự hỏi Why?/How? để mở rộng câu trả lời thay vì dừng lại ở một câu ngắn.</li><li>Khi chuyển từ Topic A sang Topic B, có thể dùng câu chuyển ý tự nhiên như \"Speaking of morning routines, I'd also like to mention the drinks I enjoy...\" để tạo sự mạch lạc.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định, dùng các từ đệm (filler) như \"well\", \"actually\" để tránh im lặng kéo dài.</li><li>Về thì: dùng thì hiện tại đơn khi nói về thói quen chung, thì hiện tại hoàn thành khi nói về sự thay đổi qua thời gian (has changed).</li><li>Nếu bí từ, hãy diễn giải (paraphrase) thay vì im lặng, ví dụ thay vì \"skip breakfast\" có thể nói \"not eat anything in the morning\".</li><li>Từ vựng cho Topic A: \"a nutritious meal\" (bữa ăn giàu dinh dưỡng), \"kick-start the day\" (khởi động ngày mới), \"grab something quick\" (ăn nhanh gì đó), \"skip a meal\" (bỏ bữa).</li><li>Từ vựng cho Topic B: \"a refreshing beverage\" (đồ uống giải khát), \"an acquired taste\" (vị cần thời gian để quen), \"caffeine boost\" (tăng năng lượng nhờ caffeine), \"a go-to drink\" (đồ uống ưa thích).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"the most important meal of the day\" (bữa ăn quan trọng nhất trong ngày)</li><li>\"fuel my body\" (nạp năng lượng cho cơ thể)</li><li>\"a balanced breakfast\" (bữa sáng cân bằng)</li><li>\"quench my thirst\" (giải khát)</li><li>\"a signature drink\" (đồ uống đặc trưng)</li><li>\"treat myself\" (tự thưởng cho bản thân)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"In addition\" (thêm vào đó)</li><li>\"For instance\" (ví dụ như)</li><li>\"As a result\" (kết quả là)</li><li>\"On top of that\" (hơn thế nữa)</li><li>\"Overall\" (nhìn chung)</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"Personally, I think...\" – ví dụ: \"Personally, I think breakfast gives me energy for the whole morning.\" (Cá nhân tôi nghĩ rằng...)</li><li>\"What I really enjoy is...\" – ví dụ: \"What I really enjoy is trying different flavors of tea.\" (Điều tôi thực sự thích là...)</li><li>\"From my point of view...\" – ví dụ: \"From my point of view, skipping breakfast can affect concentration.\" (Theo quan điểm của tôi...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes/No\" rồi im lặng mà không giải thích thêm – đây là lỗi nghiêm trọng nhất.</li><li>Với Topic A, thí sinh thường chỉ liệt kê món ăn mà không giải thích lý do lựa chọn.</li><li>Với Topic B, thí sinh hay chỉ nói tên đồ uống mà không so sánh giữa nóng và lạnh hoặc thói quen mua sắm.</li><li>Dùng sai thì khi nói về sự thay đổi thói quen, ví dụ dùng thì hiện tại đơn thay vì hiện tại hoàn thành.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: \"That's an interesting question, let me think for a second.\"</li><li>Nếu quên từ, hãy miêu tả khái niệm bằng từ đơn giản hơn thay vì dừng lại.</li><li>Với Topic A, nếu không nhớ tên món ăn cụ thể, có thể nói chung chung như \"something light and quick to eat\".</li><li>Với Topic B, nếu không nhớ tên đồ uống cụ thể, có thể nói chung chung như \"a cold beverage with a sweet taste\".</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây như một cuộc trò chuyện thân mật, không phải một bài kiểm tra khô khan.</li><li>Khi chuyển từ Topic A sang Topic B, hãy \"reset\" tâm lý và tập trung vào chủ đề mới thay vì cố gắng liên kết gượng ép.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố gắng dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>You are going to give a presentation in a public speaking class and need to choose a topic.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Vietnamese cuisine</li><li>Option 2: Vietnamese culture</li><li>Option 3: Vietnamese traditions</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống: Bạn có một buổi thuyết trình trong lớp học nói trước công chúng và cần chọn chủ đề phù hợp trong 3 lựa chọn.</li><li>Tiêu chí chấm điểm: khả năng phân tích, so sánh, lập luận logic và ngôn ngữ sử dụng.</li><li>Thời gian: 4 phút, khoảng 1 phút chuẩn bị ý tưởng và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E (Introduction - Comparison/Body - End): Giới thiệu tình huống → So sánh 3 phương án → Kết luận chọn phương án.</li><li><strong>Option 1 (Ẩm thực Việt Nam):</strong> \"Vietnamese cuisine is a topic that is easy to relate to and can captivate the audience through descriptions of flavors and dishes.\"</li><li><strong>Option 2 (Văn hóa Việt Nam):</strong> \"Vietnamese culture covers a broad range of aspects, from festivals to daily customs, offering rich content for a presentation.\"</li><li><strong>Option 3 (Truyền thống Việt Nam):</strong> \"Vietnamese traditions, such as ancestor worship or Tet holiday customs, can provide a deeper and more meaningful topic.\"</li><li>Dùng từ nối tương phản (however, on the other hand) để chuyển giữa ưu và nhược điểm của từng phương án.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các phương án với nhau thay vì nói tách biệt, ví dụ: \"Compared to Option 1, Option 3 requires more research but can leave a stronger impression on the audience.\"</li><li>Về thì: dùng thì hiện tại đơn khi nêu lợi ích chung, dùng câu điều kiện (If I choose this topic, the audience would find it more engaging) khi đưa ra dự đoán kết quả.</li><li>Nếu quên từ chuyên ngành, có thể diễn giải bằng cụm từ đơn giản như \"the way people live and celebrate\" thay vì \"customs\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"a captivating topic\" (chủ đề cuốn hút)</li><li>\"cultural heritage\" (di sản văn hóa)</li><li>\"deeply rooted traditions\" (truyền thống ăn sâu bén rễ)</li><li>\"relatable to the audience\" (dễ liên hệ với khán giả)</li><li>\"require thorough research\" (đòi hỏi nghiên cứu kỹ lưỡng)</li><li>\"leave a lasting impression\" (để lại ấn tượng lâu dài)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"On the other hand\" (mặt khác)</li><li>\"Compared to\" (so với)</li><li>\"In terms of\" (về mặt)</li><li>\"Nevertheless\" (tuy nhiên)</li><li>\"Taking everything into account\" (xét tổng thể)</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I would argue that...\" – ví dụ: \"I would argue that Vietnamese cuisine is the easiest topic to present engagingly.\" (Tôi cho rằng...)</li><li>\"In my opinion, the most suitable choice is...\" (Theo tôi, lựa chọn phù hợp nhất là...)</li><li>\"If I had to choose, I would go with...\" (Nếu phải chọn, tôi sẽ chọn...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen phương án đã chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"good\"/\"bad\" quá nhiều, nên thay bằng tính từ học thuật hơn như \"engaging\", \"informative\", \"meaningful\".</li><li>Không đưa ra kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu bí từ vựng, hãy chuyển hướng sang mức độ dễ tìm hiểu tài liệu hoặc sự quen thuộc với chủ đề.</li><li>Dùng câu đệm: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một phương án, hãy bình tĩnh chuyển sang phương án tiếp theo thay vì dừng lại quá lâu.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy đặt mình vào vị trí một người thuyết trình thực tế, cân nhắc khả năng thu hút khán giả và mức độ am hiểu về chủ đề.</li><li>Dù chọn phương án nào, nên đưa ra một vài gợi ý cải thiện để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The benefits of doing research for university students",
+          "mindmap": {
+            "title": "Benefits of Doing Research",
+            "ideas": [
+              "Improving critical thinking skills",
+              "Deepening subject knowledge",
+              "Enhancing future career opportunities",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Do you think all students should be required to do research during university?",
+            "What challenges do students often face when doing research?",
+            "How can universities encourage more students to get involved in research?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề nói về lợi ích của việc sinh viên làm nghiên cứu, gồm 3 nhánh gợi ý và 1 nhánh ý tưởng cá nhân.</li><li>Nhánh thứ 4 gợi ý: học sinh có thể nói thêm về việc mở rộng mối quan hệ học thuật (networking) với giảng viên hoặc các nhà nghiên cứu khác.</li><li>Tiêu chí chấm điểm: khả năng phát triển ý tưởng mạch lạc và trả lời câu hỏi follow-up.</li><li>Thời gian: 5 phút, khoảng 3-3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc IDEA (Introduction - Detail - Example - Add/wrap up) để phát triển từng nhánh một cách rõ ràng.</li><li><strong>Ví dụ 1:</strong> \"Today, I would like to talk about the benefits that doing research brings to university students, which extend well beyond the classroom.\"</li><li><strong>Ví dụ 2:</strong> \"Another factor I would like to add is that research allows students to build connections with professors and other researchers in their field.\"</li><li>Bám sát sơ đồ tư duy để tránh lặp ý hoặc lạc đề.</li><li>Đảm bảo dành đủ thời gian cho cả 3 nhánh chính trước khi thêm ý tưởng cá nhân.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm từ chuyển tiếp mượt mà giữa các nhánh, ví dụ \"Turning to another benefit of doing research...\"</li><li>Về thì: dùng thì hiện tại đơn để nêu sự thật chung, thì hiện tại hoàn thành để nói về trải nghiệm tích lũy (has helped, has improved).</li><li>Paraphrase cụm từ chính \"doing research\" bằng các cách diễn đạt khác như \"conducting academic studies\" hoặc \"engaging in research projects\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"critical thinking skills\" (kỹ năng tư duy phản biện)</li><li>\"in-depth understanding\" (hiểu biết sâu sắc)</li><li>\"analytical abilities\" (khả năng phân tích)</li><li>\"academic achievement\" (thành tích học thuật)</li><li>\"a competitive edge\" (lợi thế cạnh tranh)</li><li>\"contribute to a field of study\" (đóng góp cho một lĩnh vực nghiên cứu)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"Firstly / Secondly / Finally\" (thứ nhất/thứ hai/cuối cùng)</li><li>\"Moving on to\" (chuyển sang)</li><li>\"This leads to\" (điều này dẫn đến)</li><li>\"Apart from that\" (bên cạnh đó)</li><li>\"To sum up\" (tóm lại)</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"It is widely believed that...\" – ví dụ: \"It is widely believed that research experience significantly boosts students' academic profiles.\" (Người ta thường tin rằng...)</li><li>\"From my perspective...\" – ví dụ: \"From my perspective, doing research helps students think more independently.\" (Theo quan điểm của tôi...)</li><li>\"I strongly believe that...\" – ví dụ: \"I strongly believe that research skills are valuable in almost any career path.\" (Tôi tin chắc rằng...)</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>\"Do you think all students should be required to do research during university?\" – Có thể trả lời rằng không nhất thiết bắt buộc với tất cả nhưng nên khuyến khích, vì không phải ngành học nào cũng phù hợp với nghiên cứu.</li><li>\"What challenges do students often face when doing research?\" – Có thể nhấn mạnh khó khăn về thời gian, thiếu kinh nghiệm hoặc khó tiếp cận nguồn tài liệu.</li><li>\"How can universities encourage more students to get involved in research?\" – Có thể đề xuất tổ chức các buổi hội thảo, cung cấp học bổng nghiên cứu hoặc kết nối sinh viên với giảng viên hướng dẫn.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê lợi ích mà không giải thích hay đưa ví dụ cụ thể.</li><li>Quên chuẩn bị nhánh ý tưởng cá nhân, dẫn đến bài nói thiếu chiều sâu.</li><li>Nói quá lâu ở phần chính, không còn thời gian trả lời câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ đến trải nghiệm học tập hoặc làm bài tập lớn thực tế của bản thân.</li><li>Câu đệm học thuật: \"That is a complex issue. If we evaluate it from an academic viewpoint...\"</li><li>Nếu quên từ chuyên môn, hãy dùng từ đồng nghĩa đơn giản hơn hoặc miêu tả khái niệm.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Nên nhìn nhận vấn đề từ góc độ của cả sinh viên và mục tiêu phát triển học thuật lâu dài để bài nói toàn diện hơn.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố quan trọng nhất để đạt điểm cao.</li><li>Giữ thái độ tích cực, tập trung vào giá trị thực tiễn mà nghiên cứu mang lại.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

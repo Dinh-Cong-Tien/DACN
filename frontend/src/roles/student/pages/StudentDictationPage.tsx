@@ -1,24 +1,54 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Headphones, Play, Square, Check, ArrowRight, RotateCcw, Trophy, Eye, EyeOff, Volume2 } from 'lucide-react';
-import { useDocumentTitle } from '@/shared/hooks';
+import { Headphones, Play, Square, Check, ArrowRight, RotateCcw, Trophy, Eye, EyeOff, Volume2, ListMusic, Repeat, Lightbulb } from 'lucide-react';
+import { useDocumentTitle, useParamState } from '@/shared/hooks';
 import { Badge, Button, Card, CardHeader, PageHeader, ProgressBar, RingProgress, StatCard, Textarea } from '@/shared/components/ui';
 import { Stagger } from '@/shared/components/motion';
 import { cn } from '@/shared/utils';
 import { toast } from '@/shared/stores/uiStore';
-import { submitDictation, useDictationList, useDictationPassage } from '@/shared/api/learner';
+import { submitDictation, useDictationList, useDictationPassage, type DictationPassage } from '@/shared/api/learner';
 import { useQueryClient } from '@tanstack/react-query';
 
 interface DictationItem {
   id: string;
   text: string;
   textVi?: string;
+  /** đoạn audio thật của câu (ms) — có thì phát từ file nghe gốc, không thì đọc bằng giọng máy */
+  startMs?: number | null;
+  endMs?: number | null;
   level: 'Dễ' | 'Vừa' | 'Khó';
   topic: string;
 }
 
+/** Loại lỗi nghe sót — để biết mình hay sót gì: số, tên riêng, âm cuối (-s/-ed/-ing), từ chức năng */
+type MissKind = 'NUMBER' | 'NAME' | 'ENDING' | 'FUNCTION' | 'OTHER';
+const MISS_LABEL: Record<MissKind, { label: string; tip: string }> = {
+  NUMBER: { label: 'Số, giờ, giá tiền', tip: 'Chú ý số đếm, -teen / -ty (fifteen / fifty), giờ và giá tiền — hay xuất hiện ở Part 3–4.' },
+  NAME: { label: 'Tên riêng', tip: 'Tên người, công ty, địa điểm: nghe kỹ phần đầu từ và trọng âm, có thể ghi tạm theo âm.' },
+  ENDING: { label: 'Âm cuối -s / -ed / -ing', tip: 'Âm cuối thường đọc nhẹ hoặc nối sang từ sau: để ý số nhiều, thì quá khứ, -ing.' },
+  FUNCTION: { label: 'Từ chức năng', tip: 'Mạo từ, giới từ, trợ động từ (a, the, to, of, is, have…) bị đọc lướt — dựa vào ngữ pháp để điền.' },
+  OTHER: { label: 'Từ nội dung', tip: 'Từ mới hoặc nghe chưa rõ: nghe lại ở tốc độ 0.75× và tra nghĩa sau khi kiểm tra.' },
+};
+const FUNC_WORDS = new Set('a an the to of in on at for from by with about into over under and or but so if as than that this these those there it its is are was were be been being am do does did have has had will would can could should may might must not no i you he she we they me him her us them my your his our their what which who whom whose when where why how up out off'.split(' '));
+const NUM_WORDS = new Set('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion first second third half quarter percent dollars dollar cents pm am'.split(' '));
+const stem = (w: string) => w.replace(/'s$/, '').replace(/(ing|ed|es|s|d)$/, '');
+function missKind(word: string, shown: string, index: number, typed: string[]): MissKind {
+  if (/\d/.test(word) || NUM_WORDS.has(word)) return 'NUMBER';
+  if (index > 0 && /^[A-Z]/.test(shown) && word !== 'i') return 'NAME';
+  if (word.length > 3 && typed.some((t) => t !== word && t.length >= 3 && stem(t) === stem(word))) return 'ENDING';
+  if (FUNC_WORDS.has(word)) return 'FUNCTION';
+  return 'OTHER';
+}
+/** Gợi ý: chữ cái đầu của mỗi từ, phần còn lại thay bằng gạch dưới */
+const hintOf = (text: string) => text.split(/\s+/).map((w) => w.replace(/^([^A-Za-z0-9]*[A-Za-z0-9])([A-Za-z0-9'’-]*)/, (_m, a: string, b: string) => a + '_'.repeat(b.length))).join(' ');
+
 /** Bậc CEFR của bài nghe → độ khó hiển thị */
 const LEVEL_OF = (cefr?: string | null): DictationItem['level'] => (!cefr || cefr === 'A1' || cefr === 'A2' ? 'Dễ' : cefr === 'B1' ? 'Vừa' : 'Khó');
+
+/** Nhóm bài trong danh sách: bài cắt từ đề VSTEP theo Part, còn lại theo cấp độ */
+const PART_LABEL: Record<string, string> = { VSTEP_L1: 'Part 1', VSTEP_L2: 'Part 2', VSTEP_L3: 'Part 3' };
+const groupOf = (p: DictationPassage) => (p.part && PART_LABEL[p.part] ? PART_LABEL[p.part] : p.level ?? 'Khác');
+const GROUP_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'Part 1', 'Part 2', 'Part 3', 'Khác'];
 
 const normalize = (s: string) => s.toLowerCase().replace(/[^a-z0-9\s']/g, '').split(/\s+/).filter(Boolean);
 
@@ -51,28 +81,49 @@ export const StudentDictationPage: React.FC = () => {
   const [rate, setRate] = useState(1);
   const [playing, setPlaying] = useState(false);
   const [finished, setFinished] = useState(false);
+  // lặp câu (nghe đi nghe lại tới khi bấm dừng) · gợi ý chữ cái đầu · thống kê lỗi nghe sót cả bài
+  const [loop, setLoop] = useState(false);
+  const loopRef = useRef(false);
+  loopRef.current = loop;
+  const loopTimer = useRef<number | undefined>(undefined);
+  const [hint, setHint] = useState(false);
+  const [hintsUsed, setHintsUsed] = useState(0);
+  const [misses, setMisses] = useState<Record<MissKind, string[]>>({ NUMBER: [], NAME: [], ENDING: [], FUNCTION: [], OTHER: [] });
   const qc = useQueryClient();
   const typedAll = useRef<string[]>([]);
   const started = useRef(Date.now());
   // Bài nghe thật trong ngân hàng (passages DICTATION); mỗi câu của bài là một lượt chép
   const { data: list = [] } = useDictationList();
-  const [passageIdx, setPassageIdx] = useState(0);
+  // Kỳ thi (?exam=VSTEP) → nhóm (cấp độ / Part) → bài
+  const [exam, setExam] = useParamState<'TOEIC' | 'VSTEP'>('exam', ['TOEIC', 'VSTEP'], 'TOEIC');
+  const [group, setGroup] = useState('ALL');
+  const [pickedId, setPickedId] = useState<string | null>(null);
   // Bài giáo viên giao: /app/dictation?passage=<id>&assignment=<id> → mở đúng bài, nộp kèm mã bài tập
   const [params] = useSearchParams();
   const assignedPassage = params.get('passage');
   const assignmentId = params.get('assignment') ?? undefined;
   useEffect(() => {
     if (!assignedPassage || !list.length) return;
-    const i = list.findIndex((p) => p.id === assignedPassage);
-    if (i >= 0) setPassageIdx(i);
-  }, [assignedPassage, list]);
-  const passageId = list[passageIdx]?.id;
+    const p = list.find((x) => x.id === assignedPassage);
+    if (!p) return;
+    setExam(p.examType ?? 'TOEIC');
+    setPickedId(p.id);
+  }, [assignedPassage, list]); // eslint-disable-line react-hooks/exhaustive-deps
+  const lessons = useMemo(() => list.filter((p) => (p.examType ?? 'TOEIC') === exam), [list, exam]);
+  const groups = useMemo(() => [...new Set(lessons.map(groupOf))].sort((a, b) => GROUP_ORDER.indexOf(a) - GROUP_ORDER.indexOf(b)), [lessons]);
+  const shownLessons = group === 'ALL' ? lessons : lessons.filter((p) => groupOf(p) === group);
+  useEffect(() => setGroup('ALL'), [exam]);
+  const passageId = pickedId && lessons.some((p) => p.id === pickedId) ? pickedId : lessons[0]?.id;
+  const pick = (id: string) => {
+    setPickedId(id);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
   const { data: passage, isLoading } = useDictationPassage(passageId);
   const ITEMS: DictationItem[] = useMemo(
     () =>
       (passage?.segments ?? [])
         .filter((s) => s.text.trim())
-        .map((s, i) => ({ id: `${passage!.id}-${i}`, text: s.text.trim(), level: LEVEL_OF(passage!.level as string | undefined), topic: String(passage!.title ?? '').split(' — ')[0] || 'Nghe hiểu' })),
+        .map((s, i) => ({ id: `${passage!.id}-${i}`, text: s.text.trim(), textVi: s.textVi, startMs: s.startMs ?? null, endMs: s.endMs ?? null, level: LEVEL_OF(passage!.level as string | undefined), topic: String(passage!.title ?? '').split(' — ')[0] || 'Nghe hiểu' })),
     [passage]
   );
   useEffect(() => {
@@ -96,14 +147,54 @@ export const StudentDictationPage: React.FC = () => {
     return target.map((w, i) => ({ word: shown[i] ?? w, ok: hit[i] }));
   }, [target, typed, item]);
   const accuracy = target.length ? Math.round((diff.filter((d) => d.ok).length / target.length) * 100) : 0;
+  // từ nghe sót của câu này, phân loại
+  const missed = useMemo(() => diff.map((d, i) => ({ ...d, i })).filter((d) => !d.ok).map((d) => ({ word: d.word, kind: missKind(target[d.i], d.word, d.i, typed) })), [diff, target, typed]);
+
+  // Phát đúng đoạn audio của câu trong file nghe gốc (dừng ở mốc kết thúc của câu)
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const clip = passage?.audioUrl && item.startMs != null && item.endMs != null ? { src: passage.audioUrl, from: item.startMs / 1000, to: item.endMs / 1000 } : null;
+  const playClip = () => {
+    if (!clip) return false;
+    let a = audioRef.current;
+    if (!a || a.src !== clip.src) {
+      a?.pause();
+      a = new Audio(clip.src);
+      a.preload = 'auto';
+      audioRef.current = a;
+    }
+    const el = a;
+    const stopAt = clip.to + 0.15;
+    el.ontimeupdate = () => {
+      if (el.currentTime >= stopAt) {
+        el.pause();
+        setPlaying(false);
+        if (loopRef.current) loopTimer.current = window.setTimeout(() => playClip(), 900);
+      }
+    };
+    el.onended = el.onerror = () => setPlaying(false);
+    el.playbackRate = rate;
+    el.currentTime = Math.max(0, clip.from - 0.1);
+    setPlaying(true);
+    setPlays((p) => p + 1);
+    el.play().catch(() => {
+      setPlaying(false);
+      toast.error('Chưa phát được audio', 'Kiểm tra kết nối mạng rồi bấm nghe lại.');
+    });
+    return true;
+  };
 
   const speak = () => {
+    if (playClip()) return;
     try {
       window.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(item.text);
       u.lang = 'en-US';
       u.rate = rate;
-      u.onend = u.onerror = () => setPlaying(false);
+      u.onend = () => {
+        setPlaying(false);
+        if (loopRef.current) loopTimer.current = window.setTimeout(() => speak(), 900);
+      };
+      u.onerror = () => setPlaying(false);
       setPlaying(true);
       window.speechSynthesis.speak(u);
       setPlays((p) => p + 1);
@@ -113,7 +204,9 @@ export const StudentDictationPage: React.FC = () => {
   };
 
   const stop = () => {
+    window.clearTimeout(loopTimer.current);
     window.speechSynthesis.cancel();
+    audioRef.current?.pause();
     setPlaying(false);
   };
   // dừng đọc khi đổi câu / rời trang
@@ -122,6 +215,11 @@ export const StudentDictationPage: React.FC = () => {
   const check = () => {
     if (!input.trim()) return toast.warning('Hãy nhập câu bạn nghe được');
     setChecked(true);
+    setMisses((m) => {
+      const n = { ...m };
+      missed.forEach((x) => (n[x.kind] = [...n[x.kind], x.word]));
+      return n;
+    });
     if (accuracy === 100) toast.success('Chính xác 100%!', 'Tai nghe của bạn rất tốt.');
   };
 
@@ -132,6 +230,7 @@ export const StudentDictationPage: React.FC = () => {
     setInput('');
     setChecked(false);
     setShowVi(false);
+    setHint(false);
     setPlays(0);
     if (index + 1 < ITEMS.length) setIndex((i) => i + 1);
     else {
@@ -144,7 +243,10 @@ export const StudentDictationPage: React.FC = () => {
     }
   };
 
-  const nextPassage = () => list.length && setPassageIdx((i) => (i + 1) % list.length);
+  const nextPassage = () => {
+    const i = lessons.findIndex((p) => p.id === passageId);
+    if (lessons.length) pick(lessons[(i + 1) % lessons.length].id);
+  };
 
   const restart = () => {
     setIndex(0);
@@ -153,6 +255,9 @@ export const StudentDictationPage: React.FC = () => {
     setResults([]);
     setFinished(false);
     setPlays(0);
+    setHint(false);
+    setHintsUsed(0);
+    setMisses({ NUMBER: [], NAME: [], ENDING: [], FUNCTION: [], OTHER: [] });
   };
 
   if (finished) {
@@ -183,11 +288,46 @@ export const StudentDictationPage: React.FC = () => {
               </div>
             ))}
           </div>
+          {(() => {
+            const rows = (Object.keys(MISS_LABEL) as MissKind[]).map((k) => ({ k, words: misses[k] })).filter((r) => r.words.length).sort((a, b) => b.words.length - a.words.length);
+            const totalMiss = rows.reduce((a, r) => a + r.words.length, 0);
+            if (!totalMiss) return <p className="text-sm font-semibold text-emerald-700">Không sót từ nào{hintsUsed ? ` · dùng gợi ý ${hintsUsed} câu` : ''} — rất tốt!</p>;
+            return (
+              <div className="space-y-2 text-left">
+                <p className="text-sm font-semibold text-slate-900">
+                  Lỗi hay gặp · {totalMiss} từ nghe sót{hintsUsed ? ` · dùng gợi ý ${hintsUsed} câu` : ''}
+                </p>
+                {rows.map((r) => (
+                  <div key={r.k} className="rounded-xl border border-slate-200 bg-white p-3">
+                    <div className="flex items-center gap-3">
+                      <span className="w-40 shrink-0 text-[13px] font-semibold text-slate-800">{MISS_LABEL[r.k].label}</span>
+                      <span className="h-2 flex-1 overflow-hidden rounded-full bg-slate-500/15">
+                        <span className="block h-full rounded-full bg-rose-500" style={{ width: `${Math.round((r.words.length / totalMiss) * 100)}%` }} />
+                      </span>
+                      <span className="w-8 text-right text-xs font-bold tabular-nums text-slate-600">{r.words.length}</span>
+                    </div>
+                    <p className="mt-1.5 text-[12px] text-slate-500">{MISS_LABEL[r.k].tip}</p>
+                    <p className="mt-1.5 flex flex-wrap gap-1">
+                      {[...new Set(r.words)].slice(0, 12).map((w) => (
+                        <span key={w} className="rounded bg-rose-500/10 px-1.5 py-0.5 text-[12px] font-semibold text-rose-700">
+                          {w}
+                        </span>
+                      ))}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            );
+          })()}
           <div className="flex gap-2 justify-center">
             <Button variant="outline" leftIcon={<RotateCcw className="w-4 h-4" />} onClick={restart}>
               Luyện lại
             </Button>
-            <Button to="/app/practice">Về luyện tập</Button>
+            {lessons.length > 1 && (
+              <Button rightIcon={<ArrowRight className="w-4 h-4" />} onClick={nextPassage}>
+                Bài nghe tiếp theo
+              </Button>
+            )}
           </div>
         </Card>
       </div>
@@ -205,13 +345,48 @@ export const StudentDictationPage: React.FC = () => {
         }
         description="Nghe câu tiếng Anh và gõ lại chính xác từng từ. Hệ thống so khớp từng từ và chỉ ra chỗ bạn nghe sót."
         actions={
-          list.length > 1 ? (
-            <Button variant="outline" size="sm" leftIcon={<ArrowRight className="w-4 h-4" />} onClick={nextPassage}>
-              Đổi bài nghe
-            </Button>
-          ) : undefined
+          <div role="radiogroup" aria-label="Kỳ thi" className="inline-flex rounded-lg border border-slate-300 bg-white p-0.5">
+            {(['TOEIC', 'VSTEP'] as const).map((x) => (
+              <button key={x} type="button" role="radio" aria-checked={exam === x} onClick={() => setExam(x)} className={cn('rounded-md px-3 py-1.5 text-[13px] font-semibold', exam === x ? 'bg-slate-900 text-white' : 'text-slate-600 hover:text-slate-900')}>
+                {x} <span className="tabular-nums opacity-60">{list.filter((p) => (p.examType ?? 'TOEIC') === x).length}</span>
+              </button>
+            ))}
+          </div>
         }
       />
+
+      {/* Chọn bài nghe: nhóm theo cấp độ (A1–C1) hoặc Part của đề */}
+      <section className="mb-6 rounded-2xl border border-slate-200 bg-white p-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="flex items-center gap-2 font-semibold text-slate-900">
+            <ListMusic className="h-4 w-4 text-indigo-600" /> Chọn bài nghe
+            {passage && <span className="font-normal text-slate-500">· đang luyện: {String(passage.title)}</span>}
+          </p>
+          <div className="flex flex-wrap gap-1.5">
+            {['ALL', ...groups].map((g) => (
+              <button key={g} type="button" onClick={() => setGroup(g)} className={cn('rounded-full border px-3 py-1 text-xs font-semibold', group === g ? 'border-slate-900 bg-slate-900 text-white' : 'border-slate-200 text-slate-600 hover:border-slate-400')}>
+                {g === 'ALL' ? 'Tất cả' : g} <span className="tabular-nums opacity-60">{g === 'ALL' ? lessons.length : lessons.filter((p) => groupOf(p) === g).length}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+        {group !== 'ALL' && group.startsWith('Part') && <p className="mt-2 text-[12px] text-slate-500">Bài cắt từ đề VSTEP: {group === 'Part 1' ? 'thông báo, chỉ dẫn ngắn' : group === 'Part 2' ? 'hội thoại hai người' : 'bài giảng, bài nói dài'}.</p>}
+        <ul className="mt-3 grid max-h-64 grid-cols-1 gap-1.5 overflow-y-auto pr-1 sm:grid-cols-2 lg:grid-cols-3">
+          {shownLessons.map((p) => (
+            <li key={p.id}>
+              <button
+                type="button"
+                onClick={() => pick(p.id)}
+                className={cn('flex w-full items-center gap-2 rounded-lg border px-3 py-2 text-left text-[13px] transition-colors', p.id === passageId ? 'border-indigo-500/60 bg-indigo-500/[0.08] font-semibold text-slate-900' : 'border-slate-200 text-slate-700 hover:bg-slate-500/[0.05]')}
+              >
+                <span className="shrink-0 rounded bg-slate-500/10 px-1.5 text-[11px] font-bold text-slate-600">{groupOf(p)}</span>
+                <span className="min-w-0 flex-1 truncate">{String(p.title).replace(/^VSTEP\s+/, '')}</span>
+                <span className="shrink-0 tabular-nums text-[11px] text-slate-400">{p.sentences ?? 0} câu</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      </section>
       {!ITEMS.length && <p className="text-sm text-slate-500 mb-4">{isLoading || !list.length ? 'Đang tải bài nghe…' : 'Bài nghe chưa có câu nào.'}</p>}
 
       <Stagger className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mb-6" step={70}>
@@ -243,10 +418,12 @@ export const StudentDictationPage: React.FC = () => {
             </button>
             <div className="min-w-0 flex-1 basis-[11rem]">
               <p className="text-sm font-semibold text-slate-900">{playing ? 'Đang phát…' : plays ? 'Nghe lại' : 'Nghe câu'}</p>
-              <p className="text-xs text-slate-500">{plays ? `Đã nghe ${plays} lần` : 'Chưa nghe lần nào'} · Ctrl + Space để nghe lại</p>
+              <p className="text-xs text-slate-500">
+                {plays ? `Đã nghe ${plays} lần` : 'Chưa nghe lần nào'} · {clip ? 'audio gốc của bài' : 'giọng đọc máy'} · Ctrl + Space để nghe lại
+              </p>
             </div>
             <div role="radiogroup" aria-label="Tốc độ đọc" className="inline-flex rounded-lg border border-slate-200 bg-white p-0.5">
-              {[0.75, 1, 1.25].map((r) => (
+              {[0.5, 0.75, 1, 1.25].map((r) => (
                 <button
                   key={r}
                   type="button"
@@ -259,7 +436,36 @@ export const StudentDictationPage: React.FC = () => {
                 </button>
               ))}
             </div>
+            <button
+              type="button"
+              aria-pressed={loop}
+              onClick={() => {
+                if (loop) window.clearTimeout(loopTimer.current);
+                setLoop((v) => !v);
+              }}
+              title="Tự phát lại câu sau mỗi lần nghe xong, tới khi bấm dừng"
+              className={cn('inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition-colors', loop ? 'border-indigo-500 bg-indigo-500/10 text-indigo-700' : 'border-slate-200 bg-white text-slate-600 hover:text-slate-900')}
+            >
+              <Repeat className="h-3.5 w-3.5" /> Lặp câu
+            </button>
           </div>
+
+          {/* Gợi ý chữ cái đầu */}
+          {!checked && (
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  if (!hint) setHintsUsed((n) => n + 1);
+                  setHint((v) => !v);
+                }}
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-700 hover:underline"
+              >
+                <Lightbulb className="h-3.5 w-3.5" /> {hint ? 'Ẩn gợi ý' : 'Gợi ý chữ cái đầu'}
+              </button>
+              {hint && <span className="rounded-lg bg-amber-500/10 px-3 py-1.5 font-mono text-[13px] tracking-wide text-slate-800">{hintOf(item.text)}</span>}
+            </div>
+          )}
 
           <div className="mt-4">
             <Textarea label="Bạn nghe được gì?" placeholder="Gõ lại câu vừa nghe…" hint="Ctrl + Enter để kiểm tra" value={input} onChange={(e) => setInput(e.target.value)}
@@ -285,6 +491,19 @@ export const StudentDictationPage: React.FC = () => {
                   </span>
                 ))}
               </div>
+              {missed.length > 0 && (
+                <p className="flex flex-wrap items-center gap-1.5 text-[12px] text-slate-500">
+                  Sót:{' '}
+                  {(Object.keys(MISS_LABEL) as MissKind[])
+                    .map((k) => ({ k, n: missed.filter((x) => x.kind === k).length }))
+                    .filter((x) => x.n)
+                    .map((x) => (
+                      <span key={x.k} className="rounded-full bg-rose-500/10 px-2 py-0.5 font-semibold text-rose-700">
+                        {MISS_LABEL[x.k].label} · {x.n}
+                      </span>
+                    ))}
+                </p>
+              )}
               {item.textVi && (
                 <>
                   <button onClick={() => setShowVi((v) => !v)} className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-700 hover:underline">

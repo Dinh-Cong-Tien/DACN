@@ -1,0 +1,284 @@
+{
+  "id": "a1-test2-p3",
+  "title": "A1 Books, Shopping And TV",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/a1-test2-p3.mp3"
+  },
+  "duration": 153.1,
+  "total": 34,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.4,
+      "end": 3.66,
+      "en": "1. Which book is Fred reading?",
+      "vi": "1. Fred đang đọc cuốn sách nào?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 7.3,
+      "end": 11.66,
+      "en": "What's that book you're reading, Fred? It's a storybook.",
+      "vi": "Cậu đang đọc sách gì thế, Fred? Truyện đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 12.58,
+      "end": 17.5,
+      "en": "Is it a school book? No, it isn't. I only read it at home.",
+      "vi": "Sách ở trường à? Không phải. Tớ chỉ đọc ở nhà thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 18.26,
+      "end": 23.9,
+      "en": "What's it about? Is it about the moon? No, it's about stars.",
+      "vi": "Truyện về cái gì thế? Về mặt trăng à? Không, về các vì sao.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 27.63,
+      "end": 29.91,
+      "en": "2. What did Paul buy?",
+      "vi": "2. Paul đã mua gì?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 33.55,
+      "end": 35.83,
+      "en": "Did you go shopping this afternoon, Paul?",
+      "vi": "Chiều nay cậu có đi mua sắm không, Paul?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 36.03,
+      "end": 39.35,
+      "en": "Yes, I did. I wanted a computer game.",
+      "vi": "Có. Tớ muốn mua một trò chơi điện tử.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 39.55,
+      "end": 44.47,
+      "en": "Did you buy it? No, I didn't. I bought some new shoes.",
+      "vi": "Cậu mua được chưa? Chưa. Tớ lại mua một đôi giày mới.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 44.83,
+      "end": 50.15,
+      "en": "What color? Brown. Oh, and I bought a jacket.",
+      "vi": "Màu gì thế? Màu nâu. À, tớ còn mua một chiếc áo khoác nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 50.59,
+      "end": 54.36,
+      "en": "A black one. Shoes and a jacket. Great.",
+      "vi": "Màu đen. Giày và áo khoác. Tuyệt quá.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 58.16,
+      "end": 61.96,
+      "en": "3. What TV programs does Jim like?",
+      "vi": "3. Jim thích những chương trình TV nào?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 65.6,
+      "end": 70.6,
+      "en": "What TV programmes do you like, Jim? I like sports programs.",
+      "vi": "Cậu thích xem chương trình TV nào, Jim? Tớ thích các chương trình thể thao.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 70.8,
+      "end": 73.72,
+      "en": "Do you like football? No, I don't.",
+      "vi": "Cậu có thích bóng đá không? Không, tớ không thích.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 73.68,
+      "end": 77.48,
+      "en": "What about basketball? Yes, I like basketball.",
+      "vi": "Thế còn bóng rổ? Có, tớ thích bóng rổ.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 78.1,
+      "end": 83.34,
+      "en": "Tennis? What about baseball? No, I don't like baseball.",
+      "vi": "Quần vợt thì sao? Còn bóng chày? Không, tớ không thích bóng chày.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 86.9,
+      "end": 90.06,
+      "en": "4. What would Sally like to eat?",
+      "vi": "4. Sally muốn ăn gì?",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 93.619,
+      "end": 96.38,
+      "en": "Are you hungry, Sally? Yes, I am.",
+      "vi": "Con có đói không, Sally? Có ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 96.74,
+      "end": 98.54,
+      "en": "Can we buy something to eat?",
+      "vi": "Mình mua gì ăn được không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 98.66,
+      "end": 99.74,
+      "en": "What would you like?",
+      "vi": "Con muốn ăn gì?",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 100.74,
+      "end": 103.82,
+      "en": "I'd like some French fries and an orange juice.",
+      "vi": "Con muốn ăn khoai tây chiên và uống nước cam.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 104.09,
+      "end": 106.29,
+      "en": "French fries and an orange juice.",
+      "vi": "Khoai tây chiên và nước cam.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 106.97,
+      "end": 111.09,
+      "en": "And Can I have some ice cream? No, it's a cold day.",
+      "vi": "Con ăn kem được không ạ? Không được, hôm nay trời lạnh.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 111.21,
+      "end": 117.25,
+      "en": "Let's have some soup. Oh, no, not soup. I want ice cream.",
+      "vi": "Mình ăn súp nhé. Ôi không, con không ăn súp đâu. Con muốn ăn kem cơ.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 117.05,
+      "end": 119.65,
+      "en": "Ok, ok. You can have ice cream.",
+      "vi": "Thôi được rồi. Con được ăn kem.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 119.85,
+      "end": 122.45,
+      "en": "French fries, orange juice and ice cream.",
+      "vi": "Khoai tây chiên, nước cam và kem.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 125.93,
+      "end": 129.09,
+      "en": "5. What does Jill want to do today?",
+      "vi": "5. Hôm nay Jill muốn làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 132.98,
+      "end": 134.62,
+      "en": "What do you want to do today, Jill?",
+      "vi": "Hôm nay con muốn làm gì, Jill?",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 135.14,
+      "end": 136.78,
+      "en": "I'd like to watch TV.",
+      "vi": "Con muốn xem TV.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 137.14,
+      "end": 138.94,
+      "en": "Wouldn't you like to go to the cinema?",
+      "vi": "Con không muốn đi xem phim à?",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 139.3,
+      "end": 140.54,
+      "en": "Can we go on Saturday?",
+      "vi": "Thứ Bảy mình đi được không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 141.14,
+      "end": 142.86,
+      "en": "I can't go with you on Saturday.",
+      "vi": "Thứ Bảy bố không đi với con được.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 143.14,
+      "end": 145.66,
+      "en": "That's ok. Ben can go with me.",
+      "vi": "Không sao đâu ạ. Anh Ben đi với con được mà.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 146.02,
+      "end": 149.98,
+      "en": "So it's TV today? The cinema on Saturday? That's right.",
+      "vi": "Vậy hôm nay xem TV, thứ Bảy đi xem phim nhé? Đúng rồi ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 150.1,
+      "end": 153.5,
+      "en": "And your homework? I did it this morning.",
+      "vi": "Thế bài tập về nhà thì sao? Con làm xong từ sáng rồi ạ.",
+      "canSkip": false
+    }
+  ]
+}

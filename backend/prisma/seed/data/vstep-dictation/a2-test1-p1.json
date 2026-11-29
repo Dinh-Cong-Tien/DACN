@@ -1,0 +1,228 @@
+{
+  "id": "a2-test1-p1",
+  "title": "A2 My Brother's New Job",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/a2-test1-p1.mp3"
+  },
+  "duration": 132.53,
+  "total": 27,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.4,
+      "end": 3.18,
+      "en": "1. Where does her brother work?",
+      "vi": "1. Anh trai cô ấy làm việc ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 6.9,
+      "end": 8.62,
+      "en": "Where does your brother work?",
+      "vi": "Anh trai cậu làm việc ở đâu thế?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 9.22,
+      "end": 13.98,
+      "en": "Well, he wanted to work on a farm, but she couldn't find a job like that.",
+      "vi": "À, anh ấy muốn làm ở trang trại, nhưng không tìm được việc nào như thế.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 14.26,
+      "end": 16.46,
+      "en": "Oh. Where is he working then?",
+      "vi": "Ồ. Thế giờ anh ấy làm ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 16.82,
+      "end": 20.46,
+      "en": "He's found a job in a big factory outside the town.",
+      "vi": "Anh ấy tìm được việc ở một nhà máy lớn ngoài thị trấn.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 20.9,
+      "end": 22.3,
+      "en": "It's near the airport.",
+      "vi": "Gần sân bay ấy.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 25.94,
+      "end": 28.48,
+      "en": "2. How does he go to work?",
+      "vi": "2. Anh ấy đi làm bằng gì?",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 32.12,
+      "end": 35.68,
+      "en": "How does he go to work every day? Is there a bus?",
+      "vi": "Hằng ngày anh ấy đi làm bằng gì? Có xe buýt không?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 36.28,
+      "end": 40.24,
+      "en": "Well, there is a bus, but it's very slow.",
+      "vi": "À, có xe buýt, nhưng chậm lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 40.92,
+      "end": 44,
+      "en": "He doesn't walk, does he? It's too far.",
+      "vi": "Chắc anh ấy không đi bộ đâu nhỉ? Xa quá mà.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 44.44,
+      "end": 50,
+      "en": "No, my dad gave him a big new motorbike. It's very fast.",
+      "vi": "Không, bố tớ tặng anh ấy một chiếc xe máy mới to lắm. Chạy nhanh cực.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 54.05,
+      "end": 56.89,
+      "en": "3. When does he start work?",
+      "vi": "3. Anh ấy bắt đầu làm việc lúc mấy giờ?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 60.77,
+      "end": 64.73,
+      "en": "That's good. What time does he have to start work in the morning?",
+      "vi": "Hay đấy. Buổi sáng anh ấy phải bắt đầu làm lúc mấy giờ?",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 65.49,
+      "end": 70.01,
+      "en": "He has to get up at half past six. That's very early.",
+      "vi": "Anh ấy phải dậy lúc sáu rưỡi. Sớm quá nhỉ.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 70.53,
+      "end": 72.97,
+      "en": "He doesn't start work then, does he?",
+      "vi": "Chắc không phải lúc đó anh ấy bắt đầu làm luôn chứ?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 73.25,
+      "end": 78.25,
+      "en": "No, work starts at 8, but he needs half an hour to get there.",
+      "vi": "Không, 8 giờ mới vào làm, nhưng anh ấy mất nửa tiếng để đến chỗ làm.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 82.02,
+      "end": 84.62,
+      "en": "4. What does he do for lunch?",
+      "vi": "4. Anh ấy ăn trưa thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 88.42,
+      "end": 90.62,
+      "en": "So does he come home at lunchtime?",
+      "vi": "Vậy buổi trưa anh ấy có về nhà không?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 91.06,
+      "end": 95.5,
+      "en": "No, he only has 30 minutes, so he can't come home.",
+      "vi": "Không, anh ấy chỉ được nghỉ 30 phút nên không về nhà được.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 96.02,
+      "end": 97.66,
+      "en": "Is there a restaurant?",
+      "vi": "Ở đó có nhà hàng không?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 98.58,
+      "end": 103.74,
+      "en": "Yes, but he doesn't like the food, so my mum makes him some sandwiches.",
+      "vi": "Có, nhưng anh ấy không thích đồ ăn ở đó, nên mẹ tớ làm bánh sandwich cho anh ấy.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 107.47,
+      "end": 111.67,
+      "en": "5. What did he do before he started this job?",
+      "vi": "5. Trước khi làm công việc này, anh ấy đã làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 115.55,
+      "end": 118.15,
+      "en": "What did your brother do before this job?",
+      "vi": "Trước công việc này anh trai cậu làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 118.67,
+      "end": 122.31,
+      "en": "Well, after he finished school he went to university.",
+      "vi": "À, học xong phổ thông thì anh ấy vào đại học.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 123.15,
+      "end": 126.47,
+      "en": "In a city? No, it was in the country.",
+      "vi": "Ở thành phố à? Không, ở vùng quê.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 126.83,
+      "end": 129.91,
+      "en": "It was a very nice place, just by a river.",
+      "vi": "Chỗ đó đẹp lắm, ngay cạnh một con sông.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 130.19,
+      "end": 132.93,
+      "en": "Mum and I went to see him there last summer.",
+      "vi": "Mùa hè năm ngoái mẹ với tớ có đến đó thăm anh ấy.",
+      "canSkip": false
+    }
+  ]
+}

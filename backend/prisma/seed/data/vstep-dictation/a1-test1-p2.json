@@ -1,0 +1,268 @@
+{
+  "id": "a1-test1-p2",
+  "title": "A1 Pat's Family And Shopping",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/a1-test1-p2.mp3"
+  },
+  "duration": 133.36,
+  "total": 32,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.94,
+      "end": 3.78,
+      "en": "1. Which one is Pat's mother?",
+      "vi": "1. Ai là mẹ của Pat?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 7.02,
+      "end": 8.74,
+      "en": "Is your mother here, Pat?",
+      "vi": "Mẹ cậu có ở đây không, Pat?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 9.34,
+      "end": 12.18,
+      "en": "Yes, she's in the garden with my aunts.",
+      "vi": "Có, mẹ tớ đang ở ngoài vườn với các cô của tớ.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 13.26,
+      "end": 15.38,
+      "en": "Has your mother got straight hair?",
+      "vi": "Mẹ cậu có tóc thẳng không?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 15.74,
+      "end": 17.78,
+      "en": "No, her hair is curly.",
+      "vi": "Không, tóc mẹ tớ xoăn.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 18.14,
+      "end": 21.3,
+      "en": "Oh. Is she the one in the red dress?",
+      "vi": "Ồ. Có phải cô mặc váy đỏ kia không?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 21.98,
+      "end": 24.42,
+      "en": "No, she's wearing trousers today.",
+      "vi": "Không, hôm nay mẹ tớ mặc quần dài.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 28.23,
+      "end": 31.07,
+      "en": "2. What does Pat want to buy?",
+      "vi": "2. Pat muốn mua gì?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 34.63,
+      "end": 36.67,
+      "en": "Where are you going to go now, Pat?",
+      "vi": "Giờ cậu định đi đâu thế, Pat?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 37.11,
+      "end": 38.59,
+      "en": "I'm going shopping.",
+      "vi": "Tớ đi mua sắm.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 39.51,
+      "end": 40.91,
+      "en": "What do you want to buy?",
+      "vi": "Cậu muốn mua gì?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 42.23,
+      "end": 47.15,
+      "en": "It's my birthday on Sunday and I want something new to wear at my party.",
+      "vi": "Chủ nhật này là sinh nhật tớ, tớ muốn có đồ mới để mặc trong bữa tiệc.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 48.55,
+      "end": 50.43,
+      "en": "Do you want some new trousers?",
+      "vi": "Cậu muốn mua quần mới à?",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 50.95,
+      "end": 56.36,
+      "en": "No, I like a skirt because my mum gave me a beautiful blue sweater.",
+      "vi": "Không, tớ thích một chiếc chân váy vì mẹ vừa tặng tớ một chiếc áo len màu xanh rất đẹp.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 59.92,
+      "end": 63.48,
+      "en": "3. What was the weather like here yesterday?",
+      "vi": "3. Hôm qua thời tiết ở đây thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 66.88,
+      "end": 70.36,
+      "en": "We went to the mountains yesterday and it rained.",
+      "vi": "Hôm qua bọn tớ lên núi và trời mưa.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 70.88,
+      "end": 72.76,
+      "en": "What was the weather like here, Pat?",
+      "vi": "Ở đây thời tiết thế nào, Pat?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 73.36,
+      "end": 75.08,
+      "en": "It was a beautiful day.",
+      "vi": "Trời đẹp lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 75.6,
+      "end": 76.84,
+      "en": "Was it sunny?",
+      "vi": "Có nắng không?",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 76.8,
+      "end": 79.95,
+      "en": "It was sunny. It wasn't cloudy at all.",
+      "vi": "Nắng đẹp. Chẳng có tí mây nào cả.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 83.43,
+      "end": 85.63,
+      "en": "4. Where's Peter?",
+      "vi": "4. Peter đang ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 88.95,
+      "end": 91,
+      "en": "Where's your brother, Pat?",
+      "vi": "Anh trai cậu đâu rồi, Pat?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 91.3,
+      "end": 94.19,
+      "en": "Peter. I think he's playing outside.",
+      "vi": "Anh Peter á. Tớ nghĩ anh ấy đang chơi ở ngoài.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 95.03,
+      "end": 96.67,
+      "en": "Is he in the garden?",
+      "vi": "Anh ấy ở ngoài vườn à?",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 97.03,
+      "end": 100.59,
+      "en": "No, he isn't. He isn't on the balcony.",
+      "vi": "Không phải. Anh ấy cũng không ở ngoài ban công.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 101.11,
+      "end": 104.43,
+      "en": "I know. He went to the playground with his friends.",
+      "vi": "Tớ biết rồi. Anh ấy ra sân chơi với bạn rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 108.58,
+      "end": 111.5,
+      "en": "5. What will they take on the picnic?",
+      "vi": "5. Họ sẽ mang gì đi dã ngoại?",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 114.9,
+      "end": 117.98,
+      "en": "What do you want to eat on our picnic tomorrow, Pat?",
+      "vi": "Mai đi dã ngoại con muốn ăn gì, Pat?",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 118.66,
+      "end": 120.78,
+      "en": "Something we can eat with our hands.",
+      "vi": "Món gì mình cầm tay ăn được ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 121.54,
+      "end": 126.54,
+      "en": "What about sandwiches? No, we always take sandwiches.",
+      "vi": "Bánh sandwich nhé? Không ạ, lần nào mình cũng mang sandwich rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 126.82,
+      "end": 131.26,
+      "en": "Can we take burgers? I don't like cold burgers.",
+      "vi": "Mình mang bánh mì kẹp thịt được không? Mẹ không thích bánh mì kẹp thịt nguội đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 131.78,
+      "end": 134.3,
+      "en": "Shall we take sausages? Ok.",
+      "vi": "Hay mình mang xúc xích nhé? Được ạ.",
+      "canSkip": false
+    }
+  ]
+}

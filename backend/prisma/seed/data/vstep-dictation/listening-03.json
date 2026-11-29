@@ -1,0 +1,556 @@
+{
+  "id": "listening-03",
+  "title": "Listening 03",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-03/part1-2.mp3"
+  },
+  "duration": 378.19,
+  "total": 68,
+  "segments": [
+    {
+      "id": 1,
+      "start": 15.36,
+      "end": 19.72,
+      "en": "Now open your question paper and look at the Conversation 1.",
+      "vi": "Bây giờ hãy mở đề và xem Đoạn hội thoại 1.",
+      "canSkip": true
+    },
+    {
+      "id": 2,
+      "start": 33.13,
+      "end": 35.33,
+      "en": "I don't remember much of that lecture.",
+      "vi": "Mình chẳng nhớ mấy về bài giảng đó.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 36.17,
+      "end": 39.77,
+      "en": "The doctor gave me this medicine for my cough, but I don't like.",
+      "vi": "Bác sĩ cho mình thuốc ho này, nhưng mình không thích uống.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 40.27,
+      "end": 44.77,
+      "en": "It seems to make me awfully sleepy, and I can't follow my lectures.",
+      "vi": "Hình như nó làm mình buồn ngủ kinh khủng, nghe giảng chẳng vào gì cả.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 44.85,
+      "end": 51.09,
+      "en": "Well, if you don't take it, none of us will be able to follow our lectures. All we'll hear is you coughing.",
+      "vi": "Ừ, nhưng nếu cậu không uống thì cả lớp chẳng ai nghe giảng được đâu. Chỉ nghe thấy tiếng cậu ho thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 51.49,
+      "end": 54.73,
+      "en": "Oh, dear. Do you think I'll annoy everybody?",
+      "vi": "Ôi trời. Cậu nghĩ mình làm phiền mọi người à?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 54.8,
+      "end": 61.85,
+      "en": "Yes. You could study at home for a couple of days. You know, have some time off until it gets better.",
+      "vi": "Ừ. Cậu có thể ở nhà học vài hôm. Nghỉ ngơi cho đến khi khỏe hơn ấy.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 61.97,
+      "end": 69.93,
+      "en": "Oh, I couldn't do that. I'd miss too much. And I get really uncomfortable when I have a lot of catching up to do.",
+      "vi": "Ồ, mình không làm thế được. Mình sẽ bị lỡ nhiều bài lắm. Mà mình rất khó chịu khi phải học bù nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 70.29,
+      "end": 76.09,
+      "en": "Last year I missed a whole week when I fell off my bike and had that enormous bandage on my hand.",
+      "vi": "Năm ngoái mình phải nghỉ cả tuần khi bị ngã xe đạp, tay quấn băng to tướng.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 76.78,
+      "end": 79.67,
+      "en": "It took me ages to do all the work when I came back.",
+      "vi": "Lúc đi học lại mình mất cả buổi mới làm xong hết bài.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 79.8,
+      "end": 83.62,
+      "en": "Oh, you worry too much. You can work at home.",
+      "vi": "Ôi, cậu lo xa quá. Ở nhà cậu vẫn học được mà.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 84.22,
+      "end": 90.5,
+      "en": "Just get Mr. Gray to tell you which parts of the course book we'll be covering and read it yourself at home.",
+      "vi": "Cứ nhờ thầy Gray cho biết sẽ học phần nào trong giáo trình rồi tự đọc ở nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 90.94,
+      "end": 95.3,
+      "en": "All he does is go through the book anyway. You might as well do it yourself.",
+      "vi": "Dù sao thầy cũng chỉ giảng theo sách thôi. Cậu tự học cũng được.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 95.4,
+      "end": 99.62,
+      "en": "Oh, that's a bit unfair. I think Mr. Gray's really nice.",
+      "vi": "Ồ, nói vậy hơi bất công đấy. Mình thấy thầy Gray tốt lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 99.98,
+      "end": 104.3,
+      "en": "He's always willing to stay behind after class if you don't understand something.",
+      "vi": "Thầy lúc nào cũng sẵn lòng ở lại sau giờ học nếu mình có gì chưa hiểu.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 104.34,
+      "end": 109.42,
+      "en": "Being really nice and never in a hurry doesn't make him a good lecturer.",
+      "vi": "Tốt bụng và không bao giờ vội vàng đâu có nghĩa là giảng hay.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 109.86,
+      "end": 114.54,
+      "en": "Anyway, I think you should look after your health first and ours.",
+      "vi": "Mà thôi, mình nghĩ cậu nên lo cho sức khỏe của cậu trước, và cả của tụi mình nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 114.82,
+      "end": 121.42,
+      "en": "If we sit in that small hot room with you for the next three days, we'll all have your cough by the end of it.",
+      "vi": "Ba ngày tới mà ngồi trong cái phòng nhỏ nóng nực đó với cậu thì kiểu gì cả lớp cũng bị ho giống cậu.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 122.34,
+      "end": 129.82,
+      "en": "Perhaps you're right. I don't care about myself, but I wouldn't like other people to blame me for their illnesses.",
+      "vi": "Có lẽ cậu nói đúng. Mình thì không sao, nhưng mình không muốn bị người khác trách là lây bệnh cho họ.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 130.709,
+      "end": 141.149,
+      "en": "I have got a bit of a temperature now, too, so maybe I'll go and see Mr. Gray after lunch and tell him I won't be at this afternoon's lecture or the next two.",
+      "vi": "Giờ mình cũng hơi sốt nữa, nên chắc ăn trưa xong mình sẽ đi gặp thầy Gray, báo là mình nghỉ buổi chiều nay và hai buổi tiếp theo.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 141.669,
+      "end": 143.869,
+      "en": "Come on. You've got to get better.",
+      "vi": "Đúng rồi. Cậu phải khỏe lại chứ.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 144.069,
+      "end": 145.549,
+      "en": "I suppose you're right.",
+      "vi": "Chắc cậu nói đúng.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 145.909,
+      "end": 148.669,
+      "en": "Then we can all go out as we planned at the weekend.",
+      "vi": "Rồi cuối tuần cả bọn còn đi chơi như đã hẹn.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 148.949,
+      "end": 154,
+      "en": "Ok, then. I don't want to miss that. And I do feel ill.",
+      "vi": "Ừ, vậy nhé. Mình không muốn lỡ buổi đó đâu. Mà mình thấy mệt thật.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 157,
+      "end": 161,
+      "en": "Now, open your questions paper and look at Conversation 2.",
+      "vi": "Bây giờ hãy mở đề và xem Đoạn hội thoại 2.",
+      "canSkip": true
+    },
+    {
+      "id": 26,
+      "start": 175.92,
+      "end": 179.16,
+      "en": "What should we do tonight? Shall we go out somewhere?",
+      "vi": "Tối nay mình làm gì nhỉ? Mình đi chơi đâu đó nhé?",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 179.44,
+      "end": 183.16,
+      "en": "No, I'm tired. I've had a really hard day.",
+      "vi": "Thôi, em mệt lắm. Hôm nay em vất vả cả ngày rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 183.54,
+      "end": 189.66,
+      "en": "That's a bit boring. Come on, let's go to a cinema or see that new play at the theatre.",
+      "vi": "Thế thì chán quá. Đi mà, mình đi xem phim hoặc xem vở kịch mới ở nhà hát đi.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 189.78,
+      "end": 194.46,
+      "en": "Not tonight. Why don't we rent a video and stay in?",
+      "vi": "Tối nay thì thôi. Hay mình thuê băng video về nhà xem?",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 194.82,
+      "end": 203.66,
+      "en": "Well, I'd rather go out, but if you're tired. Ok, so what shall we have? How about that new Italian film?",
+      "vi": "Ừ, anh thì thích ra ngoài hơn, nhưng nếu em mệt thì thôi. Được rồi, vậy xem phim gì? Bộ phim Ý mới ra thì sao?",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 204.18,
+      "end": 208.3,
+      "en": "No, far too serious for me. I'd fall asleep.",
+      "vi": "Không, nặng nề quá. Em sẽ ngủ gật mất.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 209.23,
+      "end": 214.39,
+      "en": "Why can't we get something funny? A film with Rick Moranis or someone like that.",
+      "vi": "Sao không xem cái gì vui vui? Một phim có Rick Moranis hay ai đó tương tự.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 214.51,
+      "end": 218.63,
+      "en": "A comedy? No, thanks. I'm not wasting my money.",
+      "vi": "Phim hài á? Thôi khỏi. Anh không phí tiền đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 218.7,
+      "end": 221.91,
+      "en": "Well, I'll pay if you're going to be difficult about it.",
+      "vi": "Thế thì em trả tiền, nếu anh cứ khó tính như vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 222.03,
+      "end": 226.15,
+      "en": "I'm not being difficult. I just don't want to see a comedy.",
+      "vi": "Anh có khó tính đâu. Anh chỉ không muốn xem phim hài thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 226.67,
+      "end": 229.83,
+      "en": "Fine. What else do you suggest then?",
+      "vi": "Được thôi. Thế anh muốn xem gì?",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 230.19,
+      "end": 232.07,
+      "en": "How about a Robert De Niro?",
+      "vi": "Phim của Robert De Niro thì sao?",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 231.95,
+      "end": 233.11,
+      "en": "We've seen them all.",
+      "vi": "Mình xem hết rồi còn gì.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 233.23,
+      "end": 236.63,
+      "en": "Maybe, but they're great films. Let's watch one again.",
+      "vi": "Có thể, nhưng phim hay mà. Xem lại một phim đi.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 237.06,
+      "end": 240.14,
+      "en": "Now you're suggesting something that's a real waste of money.",
+      "vi": "Giờ thì anh lại đề xuất thứ đúng là phí tiền.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 240.34,
+      "end": 243.26,
+      "en": "And I hate seeing films twice, you know that.",
+      "vi": "Mà em ghét xem phim hai lần, anh biết mà.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 243.3,
+      "end": 245.98,
+      "en": "Ok. Ok. What then?",
+      "vi": "Rồi, rồi. Thế xem gì?",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 245.86,
+      "end": 249.5,
+      "en": "Oh, forget it. We're obviously not going to agree anyway.",
+      "vi": "Ôi, thôi bỏ đi. Đằng nào mình cũng chẳng thống nhất được.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 250.74,
+      "end": 258.06,
+      "en": "No, I tell you what. You go down to the video shop and choose a film. Whatever it is, I'll watch it.",
+      "vi": "Không, thế này nhé. Em ra tiệm băng đĩa chọn một phim. Phim gì anh cũng xem.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 258.5,
+      "end": 262,
+      "en": "Really? And you won't be difficult or make me feel guilty?",
+      "vi": "Thật không? Anh sẽ không khó chịu hay làm em thấy có lỗi chứ?",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 262.18,
+      "end": 268.08,
+      "en": "No. Go on, off you go. I'll make something to eat while you're out.",
+      "vi": "Không. Đi đi. Trong lúc em đi, anh nấu gì đó ăn.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 268.04,
+      "end": 271.84,
+      "en": "Great. See you in a few minutes then. Bye.",
+      "vi": "Tuyệt. Vậy lát nữa gặp anh nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 275,
+      "end": 279,
+      "en": "Now open your questions paper and look at Conversation 3.",
+      "vi": "Bây giờ hãy mở đề và xem Đoạn hội thoại 3.",
+      "canSkip": true
+    },
+    {
+      "id": 49,
+      "start": 292.92,
+      "end": 298.76,
+      "en": "Hi, Ben. Only one more week at college and then the summer holidays begin. Great, isn't it?",
+      "vi": "Chào Ben. Chỉ còn một tuần học nữa là nghỉ hè rồi. Tuyệt nhỉ?",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 298.8,
+      "end": 300.96,
+      "en": "I don't know, it might get a bit boring.",
+      "vi": "Không biết nữa, có khi lại hơi chán.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 301.32,
+      "end": 305.36,
+      "en": "I don't think I've got enough money to go anywhere nice for a holiday this year.",
+      "vi": "Năm nay chắc mình không đủ tiền đi nghỉ ở đâu cho ra hồn.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 305.4,
+      "end": 310.4,
+      "en": "It would be nice to have lots of money to spend. But a good holiday doesn't have to be expensive.",
+      "vi": "Có nhiều tiền tiêu thì thích thật. Nhưng một kỳ nghỉ vui đâu nhất thiết phải tốn kém.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 310.6,
+      "end": 316.72,
+      "en": "Oh, yes, it does. The best holiday I ever had was a few years ago when I went to Greece.",
+      "vi": "Ồ, có chứ. Kỳ nghỉ tuyệt nhất mình từng có là vài năm trước khi mình đi Hy Lạp.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 316.93,
+      "end": 321.37,
+      "en": "I want to fly off somewhere hot and lie on the beach and go swimming.",
+      "vi": "Mình muốn bay đến một nơi thật nóng, nằm dài trên bãi biển và đi bơi.",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 321.41,
+      "end": 324.41,
+      "en": "Yes, well, I can't afford to do that either.",
+      "vi": "Ừ, nhưng mình cũng không đủ tiền làm thế.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 325.01,
+      "end": 326.97,
+      "en": "So what are you doing this summer?",
+      "vi": "Vậy hè này cậu làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 326.77,
+      "end": 330.09,
+      "en": "I'm going on a walking holiday in Scotland with some friends.",
+      "vi": "Mình sẽ đi bộ đường dài ở Scotland với mấy người bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "start": 330.45,
+      "end": 333.53,
+      "en": "We went last year and we really enjoyed it.",
+      "vi": "Năm ngoái tụi mình đã đi và rất thích.",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "start": 333.73,
+      "end": 337.61,
+      "en": "We walked all day and spent the nights in youth hostels.",
+      "vi": "Tụi mình đi bộ cả ngày, tối ngủ ở nhà nghỉ thanh niên.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "start": 337.97,
+      "end": 341.29,
+      "en": "Why don't you come with us? We're going for two weeks.",
+      "vi": "Sao cậu không đi cùng tụi mình? Tụi mình đi hai tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "start": 341.57,
+      "end": 346.33,
+      "en": "It won't cost much and you'll come home feeling really relaxed and fit.",
+      "vi": "Chẳng tốn mấy đâu, mà về nhà cậu sẽ thấy rất thư thái và khỏe khoắn.",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "start": 347.5,
+      "end": 354.9,
+      "en": "I'm not sure. Walking all day sounds like hard work to me. And surely you're not hoping for lots of sunshine in Scotland?",
+      "vi": "Mình không chắc. Đi bộ cả ngày nghe mệt lắm. Mà cậu đâu có mong ở Scotland trời nắng nhiều đúng không?",
+      "canSkip": false
+    },
+    {
+      "id": 63,
+      "start": 355.26,
+      "end": 362.26,
+      "en": "It did rain a bit last year, but most of the time it was sunny anyway. It's not good walking in the heat.",
+      "vi": "Năm ngoái cũng có mưa chút ít, nhưng phần lớn thời gian vẫn nắng. Mà đi bộ trời nóng cũng không hay.",
+      "canSkip": false
+    },
+    {
+      "id": 64,
+      "start": 362.3,
+      "end": 365.62,
+      "en": "You have to stop all the time to rest and have drinks.",
+      "vi": "Cứ phải dừng lại suốt để nghỉ và uống nước.",
+      "canSkip": false
+    },
+    {
+      "id": 65,
+      "start": 366.14,
+      "end": 370.82,
+      "en": "Well, I like the sun. And I like to stay in comfortable hotels.",
+      "vi": "Ừ, nhưng mình thích nắng. Và thích ở khách sạn tiện nghi.",
+      "canSkip": false
+    },
+    {
+      "id": 66,
+      "start": 371.02,
+      "end": 381.07,
+      "en": "Not youth hostels, but they are comfortable, they're basic and the food's often not very good, but they're very clean and cheap.",
+      "vi": "Không phải nhà nghỉ thanh niên. Nhưng chúng cũng thoải mái mà, đơn giản thôi, đồ ăn thường không ngon lắm, nhưng rất sạch và rẻ.",
+      "canSkip": false
+    },
+    {
+      "id": 67,
+      "start": 381.75,
+      "end": 385.87,
+      "en": "In fact, I prefer them to hotels because the people are always so friendly.",
+      "vi": "Thật ra mình còn thích chúng hơn khách sạn, vì mọi người ở đó lúc nào cũng rất thân thiện.",
+      "canSkip": false
+    },
+    {
+      "id": 68,
+      "start": 385.91,
+      "end": 393.55,
+      "en": "Mmm, maybe. Look, Lisa, thanks a lot for asking me, but I think I'll just stay home and get bored.",
+      "vi": "Ừm, có thể. Nghe này Lisa, cảm ơn cậu đã rủ, nhưng chắc mình sẽ ở nhà ngồi chán thôi.",
+      "canSkip": false
+    }
+  ]
+}

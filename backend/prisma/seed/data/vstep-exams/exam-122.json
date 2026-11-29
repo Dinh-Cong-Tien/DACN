@@ -1,0 +1,622 @@
+{
+  "id": "exam-122",
+  "title": "Đề thi VLU 122",
+  "duration": 172,
+  "date": "2026-08-02",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The History of the Coffeehouse",
+            "text": "<p>Coffee is believed to have first been discovered in Ethiopia, where local legend says a goat herder noticed his goats becoming energetic after eating berries from a certain bush. From there, the practice of brewing coffee spread across the Red Sea into Yemen, where people began drinking it regularly by the fifteenth century. As the drink grew popular, small shops selling coffee started to appear, giving people a new place to meet and talk. Traders carried the habit further along established routes, introducing coffee to new regions one city at a time.</p><p>These early coffeehouses spread quickly through major cities of the Ottoman world, including Mecca, Cairo, and Istanbul. Unlike taverns, which served alcohol, coffeehouses offered a place where people could gather without the effects of drinking, so conversations tended to stay clearer and often lasted for hours. Customers came to hear music, play games, discuss local news, and sometimes debate religion and politics. Some rulers grew nervous about these gatherings and tried, without much success, to shut coffeehouses down, worried that open discussion might encourage unwanted criticism of their rule.</p><p>Coffee eventually reached Europe through trade routes, arriving first in Venice before spreading north to cities such as London and Paris. In London, coffeehouses became known as penny universities, since a customer could pay just one penny for a cup of coffee and spend hours listening to educated discussions on science, business, and current events. Many important institutions, including early insurance companies and stock exchanges, actually began inside these busy, crowded coffeehouses. In Paris, cafes became closely linked with writers and philosophers, who used <strong>them</strong> as informal meeting places to share new ideas, some of which later shaped major political movements.</p><p>By the twentieth century, coffee culture had spread across the globe, and coffee itself had become one of the most widely traded goods in the world. Large coffee chains opened in cities everywhere, making the drink more convenient but, according to some critics, less <strong>distinctive</strong> than the coffeehouses of earlier centuries. In response, a newer movement focused on specialty and locally roasted coffee has grown steadily, emphasizing quality and the story behind each cup rather than speed alone. Small independent cafes in many cities now compete directly with these larger chains for <strong>loyal</strong> customers.</p><p>Today, cafes serve many different purposes beyond simply selling coffee. Many people use them as informal offices, meeting friends, studying, or working on laptops for hours at a time. Despite all these changes, the basic idea behind the coffeehouse has stayed remarkably consistent since its earliest days: a shared space where people can gather, talk, and exchange ideas over a warm drink. Whatever form the modern cafe takes, this social function appears likely to continue for generations to come.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R1Q1, R1Q5, R1Q10):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để tìm kiếm dữ kiện trực tiếp có sẵn trong bài đọc:<ul><li>Với <b>R1Q1</b>, quét các từ khóa \"goat herder\" ở đoạn 1 để xác định điều anh ta nhận ra (dê trở nên năng động hơn sau khi ăn một loại quả mọng).</li><li>Với <b>R1Q5</b>, quét từ khóa \"penny universities\" ở đoạn 3 để xác định mức chi phí và thời gian (khách hàng chỉ trả 1 xu cho nhiều giờ thảo luận trí tuệ).</li><li>Với <b>R1Q10</b>, quét cụm từ \"specialty coffee movement\" ở đoạn 4 để tìm yếu tố được nhấn mạnh (chất lượng và câu chuyện đằng sau mỗi tách cà phê).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q2, R1Q8):</b> Áp dụng kỹ thuật <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R1Q2</b>, đọc ngữ cảnh đoạn 4 mô tả các chuỗi cà phê tuy tiện lợi nhưng ít có nét độc đáo/riêng biệt (<strong>\"distinctive\"</strong>) để chọn từ đồng nghĩa phù hợp (unique).</li><li>Với <b>R1Q8</b>, xét ngữ cảnh đoạn 4 nói về những khách hàng trung thành/gắn bó (<strong>\"loyal\"</strong>) để tìm từ đồng nghĩa thích hợp (faithful).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R1Q4):</b> Đọc ngược lại câu trước ở đoạn 3 để xác định danh từ số nhiều chỉ địa điểm (quán quán cà phê / cafes) mà các nhà văn và triết gia sử dụng làm nơi gặp mặt.</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q6):</b> Tổng hợp các hoạt động ở quán cà phê thời Ottoman trong đoạn 2 (nghe nhạc, chơi trò chơi, bàn tin tức và tranh luận), đối soát 4 phương án để chọn chi tiết không được đề cập (xem kịch do diễn viên lưu diễn biểu diễn).</li><li><b>Dạng câu hỏi Suy luận (R1Q7):</b> Kết hợp thông tin ở cuối đoạn 2 về việc các nhà cầm quyền lo ngại những buổi tụ họp có thể kích động sự chỉ trích đối với chính quyền họ để chọn đáp án suy luận chính xác.</li><li><b>Dạng câu hỏi Ý chính & Mục đích của tác giả (R1Q3, R1Q9):</b> Phân tích lập luận toàn cục của bài đọc:<ul><li>Với <b>R1Q3</b>, tổng hợp nội dung xuyên suốt từ nguồn gốc lịch sử đến hiện tại để chọn ý chính bao quát (quán cà phê từ lâu đã đóng vai trò là không gian giao lưu xã hội).</li><li>Với <b>R1Q9</b>, nhận diện mục đích chính của tác giả là mô tả quá trình phát triển của quán cà phê và vai trò xã hội lâu dài của chúng.</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành trước các câu hỏi định vị vị trí nhanh như <b>Quy chiếu</b> (R1Q4) và <b>Từ vựng</b> (R1Q2, R1Q8). Tiếp theo, áp dụng kỹ thuật đọc quét cho các câu hỏi <b>Chi tiết</b> (R1Q1, R1Q5, R1Q10) và câu <b>Loại trừ</b> (R1Q6). Cuối cùng, dựa trên bức tranh thông tin toàn cảnh đã nắm bắt, bạn sẽ dễ dàng xử lý các câu đòi hỏi tính tổng hợp cao gồm <b>Suy luận</b> (R1Q7), <b>Ý chính toàn bài</b> (R1Q3) và <b>Mục đích của tác giả</b> (R1Q9).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the goat herder notice?</span>",
+              "options": [
+                "His goats became energetic after eating certain berries.",
+                "His camels became energetic after eating certain berries.",
+                "His goats became energetic after drinking a certain tea.",
+                "His goats became sleepy after eating certain berries."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"distinctive\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "expensive",
+                "distant",
+                "unique",
+                "popular"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Coffee is now less popular worldwide than in earlier centuries.",
+                "Only European coffeehouses mattered in the history of coffee culture.",
+                "Modern coffee chains have completely replaced independent local cafes.",
+                "Coffeehouses have long served as social gathering places, from origins to today."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "new ideas",
+                "cafes",
+                "writers",
+                "philosophers"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is true about London's penny universities?</span>",
+              "options": [
+                "Customers in Paris paid one penny for hours of discussion.",
+                "Customers paid one pound for hours of educated discussion.",
+                "Customers paid one penny for a few minutes of discussion.",
+                "Customers paid one penny for hours of educated discussion."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as an activity in Ottoman coffeehouses?</span>",
+              "options": [
+                "Hearing music played by local performers during the evening.",
+                "Watching theatrical stage performances put on by traveling actors.",
+                "Discussing local news and debating religion and politics.",
+                "Playing games with friends while drinking coffee together."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about why some rulers tried to shut coffeehouses down?</span>",
+              "options": [
+                "They were following orders from European trading partners.",
+                "They wanted to increase tax revenue from coffee sales.",
+                "They believed coffee itself was harmful to people's health.",
+                "They may have worried open talk could invite criticism."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"loyal\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "royal",
+                "wealthy",
+                "convenient",
+                "faithful"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To argue that Ethiopia deserves sole credit for coffee culture.",
+                "To convince readers to stop visiting large coffee chains.",
+                "To provide a detailed guide for opening a coffee shop.",
+                "To describe how coffeehouses developed and their lasting social role."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the specialty coffee movement emphasize?</span>",
+              "options": [
+                "Quality, while ignoring where each cup of coffee comes from.",
+                "Lower prices rather than quality or story.",
+                "Speed and convenience over quality and story.",
+                "Quality and the story behind each cup of coffee."
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Weaving Silk From Lotus Stems in Hanoi",
+            "text": "<p>Among Vietnam's many traditional crafts, few are as unusual or as labor-intensive as weaving fabric from lotus stems. Unlike ordinary silk, which comes from the cocoons of silkworms, lotus silk is drawn from thin fibers hidden inside the stem of the lotus plant, a flower already deeply associated with Vietnamese culture and Buddhist symbolism. Turning these fragile threads into wearable cloth requires patience that few other textile techniques demand.</p><p>The process begins the moment a lotus stem is cut, since the fibers inside begin to dry and lose their usefulness within just a few hours. Artisans must snap each stem carefully, then pull and twist the exposed threads by hand to draw out delicate strands of fiber. These strands are rolled together on a flat surface to form a single continuous thread, a step that demands a steady hand and considerable practice to avoid breaking the fragile material.</p><p>The craft owes much of its modern revival to Phan Thi Thuan, a weaver from Phung Xa village on the outskirts of Hanoi, who spent years experimenting with lotus fibers after decades of working with traditional silkworm silk. Her persistence eventually produced a reliable method for turning lotus stems into workable thread, a technical achievement that had <strong>eluded</strong> many earlier attempts by other artisans in the region.</p><p>The scale of labor involved is difficult to overstate. Producing just one meter of lotus silk fabric can require several thousand lotus stems, each processed almost entirely by hand within a narrow window of time after harvesting. Because of this intensity, a single skilled weaver can typically complete only a very limited length of fabric per month, which keeps overall production small no matter how much demand might exist.</p><p>This scarcity, combined with the fabric's soft texture and natural, faintly herbal scent, has helped lotus silk attract attention well beyond Vietnam. Some international fashion houses have expressed interest in the material, drawn partly by its novelty and partly by its environmentally friendly production process, which avoids the synthetic dyes and chemical treatments common in much of the textile industry. Prices for finished lotus silk products remain correspondingly high, reflecting the sheer number of hours embedded in every piece, a cost few casual buyers are willing to cover, though collectors continue to seek <strong>them</strong> out.</p><p>Despite this growing recognition, the craft faces real challenges in surviving into the next generation. Very few artisans currently possess the specialized skill needed to extract and weave lotus fiber reliably, and the physically demanding, low-yield nature of the work makes it a difficult sell to younger workers who might otherwise pursue faster-paying trades. Training programs have begun in some villages, though it remains unclear whether enough new weavers will commit to mastering such a <strong>painstaking</strong> craft.</p><p>Whether lotus silk weaving expands into a larger, sustainable industry or remains a rare specialty practiced by only a handful of artisans will likely depend on finding buyers willing to pay for its labor rather than its speed of production. For now, the craft persists mainly through the dedication of individuals determined not to let a distinctly Vietnamese tradition disappear.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R2Q1, R2Q5, R2Q10):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để tìm kiếm dữ kiện trực tiếp trong đoạn văn:<ul><li>Với <b>R2Q1</b>, quét từ khóa \"harvesting\" hoặc \"narrow window of time\" ở đoạn 4 để tìm quy định thời gian xử lý tơ sen (phải xử lý trong vòng vài giờ sau khi cắt cọng sen).</li><li>Với <b>R2Q5</b>, quét cụm từ \"one meter of lotus silk fabric\" ở đoạn 4 để xác định lượng nguyên liệu cần thiết (cần tới hàng nghìn cọng sen cho 1 mét vải).</li><li>Với <b>R2Q10</b>, quét tên riêng \"Phan Thi Thuan\" ở đoạn 3 để tìm thông tin về nền tảng kinh nghiệm (bà đã làm việc với lụa tơ tằm nhiều thập kỷ trước khi thử nghiệm với tơ sen).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q2, R2Q8):</b> Áp dụng kỹ thuật <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R2Q2</b>, xét ngữ cảnh đoạn 3 nói về một thành tựu kỹ thuật từng làm vướng mắc/mới lẩn tránh (<strong>\"eluded\"</strong>) nỗ lực của nhiều nghệ nhân trước đó để tìm từ đồng nghĩa (escaped).</li><li>Với <b>R2Q8</b>, xét ngữ cảnh đoạn 6 mô tả nghề dệt tơ sen đòi hỏi sự tỉ mỉ, cẩn trọng và công phu rất lớn (<strong>\"painstaking\"</strong>) để chọn từ đồng nghĩa phù hợp (meticulous).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R2Q4):</b> Đọc ngược lại câu liền trước ở đoạn 5 để tìm danh từ số nhiều chỉ đối tượng (các sản phẩm lụa sen / lotus silk products) mà những nhà sưu tầm tiếp tục tìm kiếm.</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q6):</b> Tổng hợp các lý do lụa sen thu hút sự chú ý quốc tế ở đoạn 5 (kết cấu mềm mại, hương thơm tự nhiên, quy trình thân thiện với môi trường, tính khan hiếm), đối soát 4 phương án để chọn chi tiết không hề được đề cập (khả năng chống phai màu dưới ánh nắng).</li><li><b>Dạng câu hỏi Suy luận (R2Q7):</b> Kết hợp các dữ kiện ở đoạn cuối về tương lai của nghề dệt tơ sen để suy luận rằng sự tồn tại của nó phụ thuộc vào việc tìm kiếm những người mua sẵn sàng trả giá tương xứng cho công sức lao động.</li><li><b>Dạng câu hỏi Ý chính & Mục đích của tác giả (R2Q3, R2Q9):</b> Phân tích lập luận toàn cục của văn bản:<ul><li>Với <b>R2Q3</b>, tổng hợp nội dung toàn bài nói về một làng nghề truyền thống quý hiếm, tốn nhiều công sức nhưng đang đứng trước tương lai không chắc chắn để chọn ý chính bao quát.</li><li>Với <b>R2Q9</b>, nhận diện mục đích viết chính của tác giả nhằm mô tả một nghề thủ công hiếm có của Việt Nam cùng những thách thức thực tế mà nó đang phải đối mặt.</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành trước các câu hỏi định vị vị trí nhanh như <b>Quy chiếu</b> (R2Q4) và <b>Từ vựng</b> (R2Q2, R2Q8). Tiếp theo, áp dụng kỹ thuật đọc quét cho các câu hỏi <b>Chi tiết</b> (R2Q1, R2Q5, R2Q10) và câu <b>Loại trừ</b> (R2Q6). Cuối cùng, dựa trên bức tranh thông tin toàn cảnh đã ráp nối, bạn sẽ dễ dàng xử lý các câu đòi hỏi tính tổng hợp cao gồm <b>Suy luận</b> (R2Q7), <b>Ý chính toàn bài</b> (R2Q3) và <b>Mục đích của tác giả</b> (R2Q9).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is true about processing lotus fibers?</span>",
+              "options": [
+                "They must be processed within a few hours after the stem is cut.",
+                "They must be processed before the stem is cut, not after.",
+                "They must be processed within a few days after the stem is cut.",
+                "They can be processed at any time without any time pressure."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"eluded\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "funded",
+                "alluded",
+                "impressed",
+                "escaped"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "International fashion houses now mass-produce garments using lotus silk.",
+                "Silkworm silk has been entirely replaced by lotus silk in Vietnam.",
+                "Lotus silk weaving is a rare, labor-intensive craft with an uncertain future.",
+                "Lotus silk weaving has become a large, fully industrialized sector."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "collectors",
+                "lotus silk products",
+                "casual buyers",
+                "hours"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is true about producing lotus silk fabric?</span>",
+              "options": [
+                "Several meters of fabric require just one thousand stems total.",
+                "One meter of fabric can require only a few dozen stems.",
+                "One meter of silkworm silk requires several thousand lotus stems.",
+                "One meter of fabric can require several thousand lotus stems."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a reason lotus silk attracts international attention?</span>",
+              "options": [
+                "Its soft texture and natural, faintly herbal scent overall.",
+                "Its scarcity, since production of the fabric remains small.",
+                "Its resistance to fading when exposed to direct sunlight.",
+                "Its environmentally friendly production process without synthetic dyes."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the future of lotus silk weaving?</span>",
+              "options": [
+                "Phan Thi Thuan developed a reliable method for the thread.",
+                "It will certainly disappear completely within the next few years.",
+                "It may depend on finding buyers who value the labor involved.",
+                "Rising buyer demand has caused fewer artisans to learn it."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"painstaking\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "painless",
+                "boring",
+                "meticulous",
+                "expensive"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To describe a rare Vietnamese craft and the challenges it faces.",
+                "To promote a specific fashion brand that uses lotus silk.",
+                "To argue that lotus silk should fully replace silkworm silk.",
+                "To criticize young workers for abandoning traditional crafts."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is true about Phan Thi Thuan's background?</span>",
+              "options": [
+                "She began working with silkworm silk only after mastering lotus silk.",
+                "She worked with silkworm silk for decades before trying lotus fiber.",
+                "She worked with lotus silk for decades before trying silkworm silk.",
+                "She had no prior experience with any form of silk weaving."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Left-Handedness: Weighing the Pros and Cons",
+            "text": "<p>Roughly one in ten people worldwide is left-handed, a proportion that has stayed remarkably stable across cultures and historical periods studied so far. For centuries, left-handedness carried a social stigma, often linked in folklore and language to clumsiness, dishonesty, or even bad luck. Modern science treats the trait far more neutrally, viewing it as one ordinary outcome of how the brain organizes motor control, rather than as a defect requiring correction.</p><p>The biological basis of handedness remains only partly understood, despite decades of scientific attention. Researchers have identified a modest genetic component, since handedness tends to run in families, though no single gene determines it outright. Brain lateralization, the tendency for each hemisphere to specialize in different functions, appears closely tied to hand preference, but scientists still debate exactly how prenatal development settles on one dominant hand rather than the other.</p><p>Left-handedness carries certain situational advantages, particularly in combat-style sports such as fencing, boxing, and tennis. Right-handed opponents, who train mostly against other right-handers, often find a left-handed opponent's angles and timing unfamiliar, giving left-handed athletes a disproportionate presence at elite levels of these sports. Some researchers have also proposed that left-handed individuals show slightly greater cognitive flexibility on certain tasks, though this finding remains contested and the effect, if real, appears small. Sports scientists sometimes call this the fighting-left-hander hypothesis.</p><p>Everyday life, by contrast, often works against left-handed people, since most common tools and environments were designed with right-handed users in mind. Scissors, school desks, and even some kitchen equipment can feel awkward or genuinely difficult for a left-handed user to operate comfortably. These frictions are minor individually but can accumulate into a persistent, low-level inconvenience that right-handed people rarely have to think about, though many left-handed adults report noticing <strong>it</strong> daily nonetheless.</p><p>Older research once suggested more serious risks, including claims that left-handed people had shorter average lifespans and faced higher rates of certain health problems. Much of this research has since been seriously questioned on methodological grounds. A key issue was a cohort effect: many older left-handed adults in these studies had been forcibly switched to right-handed writing as children. This common practice from decades ago likely <strong>confounded</strong> whatever the original data seemed to show.</p><p>Social attitudes toward left-handedness have shifted considerably since the mid-twentieth century, and the practice of forcing left-handed children to switch hands has become far less common in most countries. Manufacturers now sell specialized left-handed scissors, desks, and other tools far more widely than before, gradually reducing the everyday friction earlier generations of left-handers simply had to tolerate without complaint. Schools in many countries have also grown noticeably more <strong>accommodating</strong> of left-handed students in recent decades.</p><p>Taken together, the evidence suggests that being left-handed is neither a hidden advantage nor a meaningful disadvantage in any general sense. Whatever benefits or drawbacks exist appear to depend heavily on specific context, from the sport being played to the tools available in a given kitchen. Framing handedness as inherently good or bad, the current research suggests, misses just how situational its effects actually are.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q5, R3Q10):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để tìm kiếm dữ kiện trực tiếp trong bài đọc:<ul><li>Với <b>R3Q1</b>, quét từ khóa \"combat-style sports\" ở đoạn 3 để tìm nguyên nhân vận động viên thuận tay trái có lợi thế (đối thủ thuận tay phải chưa quen với góc đánh và nhịp độ của họ).</li><li>Với <b>R3Q5</b>, quét các từ khóa liên quan đến \"older left-handed adults\" ở đoạn 5 để xác định thực trạng (nhiều người thời thơ ấu từng bị ép đổi sang viết tay phải).</li><li>Với <b>R3Q10</b>, quét thuật ngữ \"Brain lateralization\" ở đoạn 2 để tìm định nghĩa chính xác (xu hướng mỗi bán cầu não đảm nhận/chuyên môn hóa các chức năng khác nhau).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q2, R3Q8):</b> Áp dụng kỹ thuật <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R3Q2</b>, đọc ngữ cảnh đoạn 5 nói về các nghiên cứu cũ bị làm sai lệch/gây nhiễu (<strong>\"confounded\"</strong>) do chọn mẫu không chuẩn để tìm từ đồng nghĩa thích hợp (distorted).</li><li>Với <b>R3Q8</b>, xét ngữ cảnh đoạn 6 mô tả thái độ xã hội ngày nay cởi mở/thích ứng tốt hơn (<strong>\"accommodating\"</strong>) đối với người thuận tay trái để chọn từ đồng nghĩa (adaptable).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R3Q4):</b> Đọc ngược lại câu trước ở đoạn 4 để xác định danh từ chỉ sự phiền ngoái/bất tiện nhỏ (the inconvenience) mà người thuận tay trái nhận thấy hàng ngày.</li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q6):</b> Tổng hợp danh sách vật dụng được đề cập ở đoạn 4 (kéo, bàn học, dụng cụ bếp), đối soát 4 phương án để chọn chi tiết không được nhắc đến (bàn phím máy tính / computer keyboards).</li><li><b>Dạng câu hỏi Suy luận (R3Q7):</b> Kết hợp các dữ kiện ở đoạn 5 về sai lệch trong phương pháp chọn mẫu của các nghiên cứu cũ để suy ra kết luận về độ tin cậy của các rủi ro sức khỏe được đưa ra trước đó.</li><li><b>Dạng câu hỏi Ý chính & Mục đích của tác giả (R3Q3, R3Q9):</b> Phân tích lập luận toàn cục của văn bản:<ul><li>Với <b>R3Q3</b>, tổng hợp nội dung xuyên suốt bài viết từ lợi thế thể thao đến những bất tiện sinh hoạt để chọn ý chính bao quát (việc thuận tay trái mang lại cả ưu điểm lẫn nhược điểm tùy ngữ cảnh).</li><li>Với <b>R3Q9</b>, nhận diện mục đích chính của tác giả là đưa ra cái nhìn cân bằng, tổng quan về các khía cạnh tích cực và tiêu cực của người thuận tay trái.</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành trước các câu hỏi định vị vị trí nhanh như <b>Quy chiếu</b> (R3Q4) và <b>Từ vựng</b> (R3Q2, R3Q8). Tiếp theo, áp dụng kỹ thuật đọc quét cho các câu hỏi <b>Chi tiết</b> (R3Q1, R3Q5, R3Q10) và câu <b>Loại trừ</b> (R3Q6). Cuối cùng, dựa trên bức tranh thông tin toàn cảnh đã ráp nối, bạn sẽ dễ dàng xử lý các câu đòi hỏi tính tổng hợp cao gồm <b>Suy luận</b> (R3Q7), <b>Ý chính toàn bài</b> (R3Q3) và <b>Mục đích của tác giả</b> (R3Q9).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do left-handed athletes often have an advantage in combat sports?</span>",
+              "options": [
+                "Left-handed athletes are often physically stronger than right-handed athletes.",
+                "Left-handed opponents often find right-handed angles and timing unfamiliar.",
+                "Right-handed opponents often find left-handed angles and timing unfamiliar.",
+                "Left-handed athletes often train more hours than right-handed athletes."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"confounded\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "confirmed",
+                "funded",
+                "distorted",
+                "compounded"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Being left-handed is a serious health risk, current research shows.",
+                "Left-handed people are naturally more intelligent than right-handed people.",
+                "Left-handedness brings minor advantages and disadvantages depending on context.",
+                "No everyday tools are still designed for right-handed users today."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "the inconvenience",
+                "right-handed people",
+                "left-handed adults",
+                "kitchen equipment"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is true about older left-handed adults in early health studies?</span>",
+              "options": [
+                "Many right-handed adults had been forced to switch hands as children.",
+                "Many younger left-handed adults had been forced to switch hands.",
+                "Many had been forced to switch to right-handed writing as children.",
+                "Many had refused to switch to right-handed writing as children."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as an everyday item that can be difficult for left-handed people?</span>",
+              "options": [
+                "Some kitchen equipment designed for right-handed use.",
+                "School desks built for right-handed students.",
+                "Scissors that are shaped for right-handed use.",
+                "Computer keyboards designed mainly for right-handed typing."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about older studies linking left-handedness to health risks?</span>",
+              "options": [
+                "Their conclusions proved left-handedness causes no health risks whatsoever.",
+                "Their conclusions may have resulted from a flaw in participant selection.",
+                "Being forced to switch hands as a child caused left-handedness.",
+                "Left-handedness carries situational advantages in combat-style sports today."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"accommodating\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "expensive",
+                "strict",
+                "adaptable",
+                "accompanying"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To promote a specific brand of left-handed scissors and desks.",
+                "To give a balanced overview of the pros and cons of left-handedness.",
+                "To argue all historical research on left-handedness was fraudulent.",
+                "To convince left-handed readers to switch to their right hand."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does brain lateralization refer to?</span>",
+              "options": [
+                "How each brain hemisphere specializes in different functions.",
+                "How each brain hemisphere performs identical functions overall.",
+                "How the left hemisphere alone controls all body movement.",
+                "How the right hemisphere controls only left-handed people."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "When Penguins Were Giants",
+            "text": "<p>The largest living penguin, the emperor penguin, stands at just over a meter tall, a size that already seems impressive to anyone watching one waddle across Antarctic ice. Fossil evidence, however, suggests that penguins were once considerably larger, with some ancient species reaching heights that would have brought them roughly level with an adult human. These giant penguins vanished long before humans existed, known to us only through fragments of bone recovered from ancient coastal rock.</p><p>Among the most striking fossil finds is Kumimanu biceae, a species described from bones discovered in New Zealand and estimated to have lived between fifty-five and sixty million years ago. Researchers calculated that this penguin likely stood around one and a half meters tall and weighed close to eighty kilograms, <strong>dwarfing</strong> any penguin alive today. Several other giant species have since been identified from similar fossil beds, suggesting that unusually large penguins were not a single evolutionary fluke but a recurring pattern in early penguin history.</p><p>Estimating the size of an animal known only from scattered bones is inherently uncertain work. Paleontologists typically rely on the dimensions of preserved limb bones, comparing them against scaling relationships observed in living penguins, to infer overall body size and mass. Because complete skeletons are rare, these estimates carry meaningful margins of error, and researchers are generally careful to describe such figures as best approximations rather than settled fact. A single new, more complete fossil can sometimes shift <strong>it</strong> considerably.</p><p>Why penguins grew so large in this early period remains a matter of ongoing debate, though one hypothesis has attracted particular attention. Shortly after the mass extinction that ended the age of dinosaurs, marine ecosystems lacked many of the large predators, such as seals and toothed whales, that dominate today's oceans. With fewer competitors and predators pursuing similar prey in coastal waters, some researchers argue, penguins may have been free to evolve toward considerably larger body sizes than would otherwise have been sustainable.</p><p>That relatively open ecological niche did not last indefinitely. As millions of years passed, marine mammals diversified substantially, and seals and early whales began competing directly with penguins for fish and squid in the same coastal waters. Many researchers suspect that this rising competition, combined with new predation pressure, gradually favored smaller, more maneuverable penguins over their giant ancestors. Pinning down the exact pace and mechanism of this shift, however, remains genuinely difficult using fossils alone.</p><p>Other explanations have also been proposed alongside the competition hypothesis, and the field has not settled on a single, agreed-upon account. Some researchers point to possible thermoregulation advantages tied to large body size in cold Southern Ocean waters. Others emphasize physical constraints on diving depth and swimming efficiency that may have limited how large a penguin could practically become while remaining an effective underwater hunter. Most specialists now treat these explanations as complementary rather than competing, since several pressures likely acted together rather than in isolation.</p><p>The <strong>fragmentary</strong> fossil record of giant penguins continues to be reshaped by new discoveries that refine scientists' understanding of the timeline involved. Each newly described species adds another data point to a picture that is still, by most paleontologists' own admission, more suggestive than definitive. What does seem clear is that today's comparatively modest penguins represent only one chapter in a much longer, and considerably larger-scaled, evolutionary story that fossil hunters are still piecing together.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R4Q1, R4Q5, R4Q10):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để tìm kiếm dữ kiện trực tiếp có sẵn trong bài đọc:<ul><li>Với <b>R4Q1</b>, quét từ khóa tên riêng \"Kumimanu biceae\" ở đoạn 1 để xác định thời gian và địa điểm sinh sống (New Zealand, khoảng 55 đến 60 triệu năm trước).</li><li>Với <b>R4Q5</b>, quét cụm từ \"estimate ancient penguin size\" ở đoạn 3 để tìm cách thức ước tính kích thước (so sánh kích thước xương với tỷ lệ tương quan từ chim cánh cụt hiện đại).</li><li>Với <b>R4Q10</b>, quét cụm từ \"shortly after the mass extinction\" ở đoạn 4 để tìm đặc điểm của hệ sinh thái biển (ban đầu thiếu vắng nhiều loài săn mồi lớn như hải cẩu và cá voi có răng).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q2, R4Q8):</b> Áp dụng kỹ thuật <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R4Q2</b>, đọc ngữ cảnh đoạn 2 mô tả vóc dáng to lớn của chim cánh cụt cổ đại làm lu mờ/vượt trội hoàn toàn (<strong>\"dwarfing\"</strong>) so với các loài chim cánh cụt hiện đại để chọn từ đồng nghĩa thích hợp (overshadowing).</li><li>Với <b>R4Q8</b>, xét ngữ cảnh đoạn 7 nói về hồ sơ hóa thạch còn chưa hoàn chỉnh/mảnh vỡ (<strong>\"fragmentary\"</strong>) của chim cánh cụt khổng lồ để tìm từ đồng nghĩa phù hợp (incomplete).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R4Q4):</b> Đọc ngược lại câu trước ở đoạn 3 để xác định danh từ số ít chỉ đối tượng (kết quả ước tính kích thước / the size estimate) mà đại từ <strong>\"it\"</strong> đang thế chỗ.</li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q6):</b> Tổng hợp các nguyên nhân được đề cập ở đoạn 5 và 6 giải thích cho sự suy giảm kích thước (sự cạnh tranh từ động vật biển, áp lực săn mồi mới, giới hạn thể chất khi lặn), đối soát 4 phương án để chọn chi tiết không được nhắc tới (sự giảm nhiệt độ nước biển đột ngột).</li><li><b>Dạng câu hỏi Suy luận (R4Q7):</b> Kết hợp các dữ kiện ở đoạn 6 về việc nhiều yếu tố tác động đồng thời (cạnh tranh, áp lực sinh học, giới hạn lặn) để suy luận rằng sự suy giảm kích thước là do sự kết hợp của nhiều áp lực khác nhau.</li><li><b>Dạng câu hỏi Ý chính & Mục đích của tác giả (R4Q3, R4Q9):</b> Phân tích lập luận toàn cục của bài đọc:<ul><li>Với <b>R4Q3</b>, tổng hợp nội dung xuyên suốt bài viết về việc hóa thạch cho thấy chim cánh cụt cổ đại lớn hơn nhiều so với hiện nay vì những lý do vẫn đang tiếp tục được tranh luận.</li><li>Với <b>R4Q9</b>, nhận diện mục đích viết chính của tác giả nhằm giải thích những gì hóa thạch tiết lộ về loài chim cánh cụt khổng lồ.</li></ul></li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành trước các câu hỏi định vị vị trí nhanh như <b>Quy chiếu</b> (R4Q4) và <b>Từ vựng</b> (R4Q2, R4Q8). Tiếp theo, thực hiện đọc quét dữ kiện cho các câu <b>Chi tiết</b> (R4Q1, R4Q5, R4Q10) và câu <b>Loại trừ</b> (R4Q6). Cuối cùng, dựa trên bức tranh thông tin toàn cảnh đã nắm bắt, bạn sẽ dễ dàng xử lý các câu đòi hỏi tính tổng hợp cao gồm <b>Suy luận</b> (R4Q7), <b>Ý chính toàn bài</b> (R4Q3) và <b>Mục đích của tác giả</b> (R4Q9).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, when and where did Kumimanu biceae live?</span>",
+              "options": [
+                "In Antarctica, between about fifty-five and sixty million years ago.",
+                "In New Zealand, between about fifty-five and sixty million years ago.",
+                "In New Zealand, more than one hundred million years ago.",
+                "In New Zealand, between about five and ten million years ago."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"dwarfing\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "protecting",
+                "resembling",
+                "dwelling",
+                "overshadowing"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Modern penguins are larger than any ancient penguin species ever was.",
+                "Fossils show ancient penguins were far larger, for reasons still debated.",
+                "Kumimanu biceae is the only giant penguin species ever found.",
+                "Scientists have fully confirmed why ancient penguins were so large."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "limb bones",
+                "living penguins",
+                "the size estimate",
+                "a fossil"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do paleontologists typically estimate ancient penguin size?</span>",
+              "options": [
+                "By comparing complete skeletons only, since partial bones are unusable.",
+                "By comparing bone dimensions with scaling relationships from living penguins.",
+                "By comparing bone dimensions with scaling relationships from living whales.",
+                "By comparing preserved feather patterns with coloring seen today."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a possible reason for the decline in penguin size over time?</span>",
+              "options": [
+                "Rising competition from diversifying marine mammals over time.",
+                "New predation pressure from seals and early whales.",
+                "A sudden, dramatic drop in ocean water temperature.",
+                "Physical constraints on diving depth and swimming efficiency."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about scientists' current understanding of the decline in giant penguin size?</span>",
+              "options": [
+                "Smaller penguin size caused marine mammals to diversify faster.",
+                "It likely resulted from several overlapping pressures, not one cause.",
+                "It has now been completely and definitively explained by fossils.",
+                "Kumimanu biceae weighed close to eighty kilograms when grown."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"fragmentary\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "worthless",
+                "expensive",
+                "fragrant",
+                "incomplete"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To argue that modern penguins should be considered endangered.",
+                "To prove definitively why giant penguins went extinct.",
+                "To provide a step-by-step guide to excavating penguin fossils.",
+                "To explain what fossils reveal about giant penguins."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, what was true of marine ecosystems shortly after the dinosaur extinction?</span>",
+              "options": [
+                "They were already full of large predators like seals and whales.",
+                "They lacked small fish that giant penguins needed to eat.",
+                "They lacked large predators, but penguins were also absent then.",
+                "They initially lacked many large predators like seals and toothed whales."
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You recently received an email from your foreign friend, Alex, who is planning to visit Vietnam for a holiday.</p> He asked you for some travel advice before his trip. Read part of his email below.",
+          "content": "<p class='mb-1'>I'm finally coming to Vietnam next month, and I have no idea where to start planning! Could you give me some advice?</p><ul><li>Where should I go and what should I do during my trip?</li><li>Could you recommend a museum worth visiting?</li><li>What local food should I definitely try while I'm there?</li></ul>",
+          "description": "Respond to Alex's email and answer all of his questions. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><p>Đây là dạng <strong>Informal Email</strong> gửi cho bạn bè nước ngoài, đưa ra lời khuyên du lịch. Bạn cần trả lời đầy đủ <strong>3 câu hỏi chính</strong>: nên đi đâu và làm gì, gợi ý một viện bảo tàng đáng ghé thăm, và món ăn địa phương nên thử. Yêu cầu tối thiểu <strong>120 từ</strong>, giọng văn thân mật, nhiệt tình như đang tư vấn cho một người bạn thân sắp đến chơi.</p><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Alex,</li><li><strong>Opening:</strong> Bày tỏ sự vui mừng khi nghe tin bạn sắp đến. Ví dụ: I was thrilled to hear you're finally coming to Vietnam next month!</li><li><strong>Body 1 (Where to go/activities):</strong> Gợi ý địa điểm và hoạt động. Ví dụ: You should definitely visit the Old Quarter in Hanoi and take a boat trip around Ha Long Bay.</li><li><strong>Body 2 (Museum):</strong> Đề xuất viện bảo tàng cụ thể. Ví dụ: I'd also recommend the Vietnam Museum of Ethnology, which gives a fascinating insight into the country's different ethnic groups.</li><li><strong>Body 3 (Food):</strong> Gợi ý món ăn đặc trưng. Ví dụ: As for food, you can't leave without trying pho and banh mi from a local street stall.</li><li><strong>Closing:</strong> Kết thúc thư và thể hiện sự mong chờ. Ví dụ: I can't wait to show you around when you arrive!</li><li><strong>Sign-off:</strong> Best wishes, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng thì Hiện tại đơn và cấu trúc gợi ý (should, why don't you, I'd recommend) để lời khuyên nghe tự nhiên, thân thiện. Kết hợp tên riêng địa danh cụ thể để bài viết chân thực hơn.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Tourist attraction:</strong> Điểm tham quan</li><li><strong>Old Quarter:</strong> Phố cổ</li><li><strong>Ethnic group:</strong> Dân tộc thiểu số</li><li><strong>Street food:</strong> Đồ ăn đường phố</li><li><strong>Cultural heritage:</strong> Di sản văn hóa</li><li><strong>Scenic spot:</strong> Địa điểm phong cảnh đẹp</li><li><strong>Local specialty:</strong> Đặc sản địa phương</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>Besides / Also:</strong> Bên cạnh đó</li><li><strong>As for:</strong> Còn về</li><li><strong>In addition:</strong> Thêm vào đó</li><li><strong>Finally:</strong> Cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I was thrilled to hear...:</strong> Tôi rất vui khi nghe...</li><li><strong>You can't leave without...:</strong> Bạn không thể rời đi mà chưa...</li><li><strong>I can't wait to...:</strong> Tôi rất mong chờ...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trả lời 1-2 trong số 3 câu hỏi mà đề bài yêu cầu.</li><li>Gợi ý địa điểm quá chung chung, không nêu tên cụ thể.</li><li>Dùng văn phong quá trang trọng thay vì giọng thân mật với bạn bè.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Đếm lại số từ, đảm bảo đạt tối thiểu 120 từ.</li><li>Kiểm tra đã trả lời đủ cả 3 câu hỏi (địa điểm, bảo tàng, món ăn) chưa.</li><li>Rà soát lỗi chính tả tên riêng địa danh, món ăn.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy viết như thể bạn đang thật sự hào hứng giới thiệu quê hương mình cho một người bạn nước ngoài. Sự cụ thể, chân thực trong từng gợi ý sẽ giúp bài viết tự nhiên và thuyết phục hơn.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "discussion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>With the rapid development of technology, many schools are now considering replacing printed textbooks with digital devices such as tablets and e-readers.</p><p class='mb-1'>Some people believe that schools should continue using traditional printed textbooks, while others think digital textbooks should completely replace them.</p><p class='mb-1'><strong>Discuss both views and give your own opinion.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss both views and give your own opinion about whether schools should continue using printed textbooks or replace them with digital textbooks. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><p>Đây là dạng bài <strong>Discussion Essay</strong>, bàn về việc trường học nên tiếp tục dùng sách giáo khoa in truyền thống hay thay thế hoàn toàn bằng sách điện tử/thiết bị số. Bạn cần trình bày <strong>cả hai quan điểm</strong> một cách cân bằng trước khi đưa ra ý kiến cá nhân. Yêu cầu tối thiểu <strong>250 từ</strong>, tránh chỉ nghiêng về một phía ngay từ đầu.</p><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu vấn đề và nêu hai luồng quan điểm. Ví dụ: With the growing use of technology in education, opinions are divided over whether printed textbooks should be replaced by digital ones.</li><li><strong>Body 1 (Quan điểm 1 - Printed textbooks):</strong> Topic sentence → Explanation → Example. Ví dụ: On the one hand, many people believe that printed textbooks are still essential because they reduce eye strain and help students concentrate better.</li><li><strong>Body 2 (Quan điểm 2 - Digital textbooks):</strong> Ví dụ: On the other hand, others argue that digital textbooks are more practical, as they are lighter, searchable, and often cheaper to update.</li><li><strong>Body 3 (Ý kiến cá nhân):</strong> Ví dụ: In my opinion, a combination of both formats would offer students the best of both worlds.</li><li><strong>Conclusion:</strong> Khẳng định lại quan điểm. Ví dụ: In conclusion, while digital textbooks bring convenience, printed materials still hold irreplaceable educational value.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng thì Hiện tại đơn để nêu sự thật và quan điểm chung, kết hợp cấu trúc so sánh (more...than, whereas) để làm nổi bật sự khác biệt giữa hai loại sách. Luôn có câu Thesis Statement rõ ràng ở mở bài.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Printed textbook:</strong> Sách giáo khoa in</li><li><strong>Digital device:</strong> Thiết bị kỹ thuật số</li><li><strong>Eye strain:</strong> Mỏi mắt</li><li><strong>Searchable content:</strong> Nội dung có thể tìm kiếm</li><li><strong>Cost-effective:</strong> Tiết kiệm chi phí</li><li><strong>Learning material:</strong> Tài liệu học tập</li><li><strong>Screen time:</strong> Thời gian sử dụng màn hình</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>On the one hand / On the other hand:</strong> Một mặt / Mặt khác (Thêm ý)</li><li><strong>However / Whereas:</strong> Tuy nhiên / Trong khi đó (Đối lập)</li><li><strong>As a result:</strong> Do đó (Nguyên nhân - kết quả)</li><li><strong>For example / For instance:</strong> Ví dụ như (Minh họa)</li><li><strong>In conclusion / To sum up:</strong> Tóm lại (Kết luận)</li><li><strong>Compared to:</strong> So với (So sánh)</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Conventional learning materials:</strong> Thay cho \"printed textbooks\".</li><li><strong>Electronic learning tools:</strong> Thay cho \"digital textbooks\".</li><li><strong>Educational institutions:</strong> Thay cho \"schools\".</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh:</strong></p><ul><li><strong>From my perspective...:</strong> Theo quan điểm của tôi...</li><li><strong>Unlike printed books, digital ones...:</strong> Không giống sách in, sách điện tử...</li><li><strong>A more balanced approach would be...:</strong> Một cách tiếp cận cân bằng hơn sẽ là...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trình bày một quan điểm mà bỏ qua quan điểm còn lại.</li><li>Không có Topic sentence rõ ràng ở mỗi đoạn thân bài.</li><li>Nhầm lẫn dạng bài Discussion với dạng bài Opinion (chỉ nêu ý kiến cá nhân ngay từ đầu).</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã có Thesis Statement rõ ràng ở mở bài chưa.</li><li>Đảm bảo cả hai quan điểm đều được thảo luận đầy đủ.</li><li>Rà soát lỗi ngữ pháp và sự liên kết giữa các đoạn.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Đừng vội nghiêng về một phía ngay từ đầu bài. Hãy phân tích khách quan cả hai luồng ý kiến trước, sau đó mới đưa ra quan điểm cá nhân dựa trên lập luận chặt chẽ.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "sports",
+            "TV programs"
+          ],
+          "questions": [
+            "Do you often play or watch sports?",
+            "What is your favorite sport and why?",
+            "Do you think sports are important for a person's health?",
+            "Do you often watch TV programs?",
+            "What type of TV program do you enjoy watching the most?",
+            "Do you prefer watching TV alone or with your family?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này kéo dài <strong>3 phút</strong> với <strong>6 câu hỏi</strong>, được giám khảo hỏi trực tiếp theo hình thức hội thoại tự nhiên.</li><li><strong>Chủ đề A (Thể thao):</strong> Ba câu hỏi đầu xoay quanh việc chơi/xem thể thao, môn thể thao yêu thích và tầm quan trọng của thể thao với sức khỏe.</li><li><strong>Chủ đề B (Chương trình TV):</strong> Ba câu hỏi sau khai thác thói quen xem TV, thể loại chương trình yêu thích và việc xem một mình hay cùng gia đình.</li><li>Tiêu chí chấm điểm gồm: <strong>Độ trôi chảy (Fluency)</strong>, <strong>Từ vựng (Vocabulary)</strong>, <strong>Ngữ pháp (Grammar)</strong> và <strong>Phát âm (Pronunciation)</strong>.</li><li>Nên phân bổ khoảng <strong>25–30 giây</strong> cho mỗi câu hỏi, tránh dồn quá nhiều thời gian cho một chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Áp dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong>: trả lời trực tiếp, đưa lý do, sau đó minh họa bằng ví dụ cụ thể.</li><li><strong>Ví dụ Chủ đề A:</strong> \"I play badminton twice a week with my classmates because it helps me stay fit and relieve stress after studying.\"</li><li><strong>Ví dụ Chủ đề B:</strong> \"I usually watch documentaries because they help me learn new things about the world while relaxing.\"</li><li>Luôn tự hỏi <strong>Why?/How?</strong> sau mỗi câu trả lời ngắn để mở rộng ý (bắt buộc).</li><li>Dùng một câu chuyển ý ngắn gọn khi chuyển từ Chủ đề A sang B, ví dụ: \"Now, moving on to my entertainment habits...\" (bắt buộc).</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói đều, sử dụng các từ đệm tự nhiên như \"well\", \"actually\" để tránh im lặng kéo dài.</li><li>Về thì: dùng <strong>hiện tại đơn</strong> khi nói về thói quen chơi thể thao và xem TV (\"I usually...\", \"I tend to...\"), dùng <strong>hiện tại hoàn thành</strong> nếu nhắc đến trải nghiệm tích lũy (\"I have watched this show since I was a kid\").</li><li>Nếu quên từ, hãy diễn giải bằng cách mô tả (paraphrase) thay vì dừng lại.</li><li>Từ vựng Chủ đề A: <strong>keep fit</strong> (giữ dáng), <strong>team spirit</strong> (tinh thần đồng đội), <strong>work up a sweat</strong> (đổ mồ hôi khi tập luyện), <strong>a sport enthusiast</strong> (người đam mê thể thao).</li><li>Từ vựng Chủ đề B: <strong>prime-time show</strong> (chương trình giờ vàng), <strong>reality TV</strong> (truyền hình thực tế), <strong>binge-watch</strong> (xem liền một mạch), <strong>broadcast</strong> (phát sóng).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>boost physical fitness</strong> (tăng cường thể lực) — Chủ đề A.</li><li><strong>relieve stress</strong> (giải tỏa căng thẳng) — Chủ đề A.</li><li><strong>a competitive spirit</strong> (tinh thần cạnh tranh) — Chủ đề A.</li><li><strong>an informative program</strong> (chương trình mang tính thông tin) — Chủ đề B.</li><li><strong>a great way to unwind</strong> (cách tuyệt vời để thư giãn) — Chủ đề B.</li><li><strong>family bonding time</strong> (thời gian gắn kết gia đình) — Chủ đề B.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Actually,</strong> – mở đầu ý kiến cá nhân tự nhiên (thực ra thì).</li><li><strong>In terms of...</strong> – giới hạn phạm vi câu trả lời (về mặt...).</li><li><strong>Apart from that,</strong> – bổ sung ý (bên cạnh đó).</li><li><strong>The main reason is that...</strong> – nêu lý do chính.</li><li><strong>Speaking of...</strong> – chuyển chủ đề mượt mà (nói đến...).</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"Personally, I think sports play a vital role in maintaining both physical and mental health.\" (Cá nhân tôi nghĩ...) — Chủ đề A.</li><li>\"From my point of view, team sports also teach valuable life skills like cooperation.\" (Theo quan điểm của tôi...) — Chủ đề A.</li><li>\"As far as I'm concerned, watching TV with family strengthens our relationship.\" (Theo tôi thì...) — Chủ đề B.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời cụt lủn kiểu \"Yes\" hoặc \"Football\" mà không giải thích thêm — đây là lỗi nghiêm trọng nhất.</li><li>Với Chủ đề A: nhầm lẫn giữa \"play\" (chơi thể thao) và \"do\" (dùng cho một số môn như gym, yoga).</li><li>Với Chủ đề B: chỉ liệt kê tên chương trình mà không giải thích lý do yêu thích.</li><li>Dùng sai thì, ví dụ dùng thì tương lai khi mô tả thói quen hiện tại.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu chêm: \"That's an interesting question, let me think for a moment\" để có thêm thời gian.</li><li>Nếu quên từ vựng cụ thể, hãy mô tả bằng từ đơn giản hơn, ví dụ thay vì \"badminton\" có thể nói \"a sport played with a racket and a shuttlecock\".</li><li>Với Chủ đề A, nếu không nhớ chi tiết, có thể nói chung chung về \"a sport that helps me stay active\" rồi phát triển thêm.</li><li>Với Chủ đề B, nếu bí ý tưởng, hãy liên hệ đến lợi ích giải trí và thư giãn của việc xem TV.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy xem đây như một cuộc trò chuyện thân mật, không phải một bài kiểm tra căng thẳng.</li><li>Khi chuyển từ Chủ đề A sang B, hãy \"reset\" tâm lý và coi đó là một câu hỏi hoàn toàn mới.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố gắng dùng từ vựng học thuật phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your class is organizing a potluck party and needs to choose one dish for the whole class to prepare together.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Fried spring rolls</li><li>Option 2: Fried rice</li><li>Option 3: Beef noodles</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống: lớp bạn đang tổ chức một buổi tiệc góp món (potluck) và cần chọn một món ăn để cả lớp cùng chuẩn bị.</li><li>Ba lựa chọn: <strong>chả giò (fried spring rolls)</strong>, <strong>cơm chiên (fried rice)</strong>, và <strong>mì bò (beef noodles)</strong>.</li><li>Tiêu chí chấm điểm: khả năng phân tích, so sánh và đưa ra kết luận thuyết phục, cùng với Fluency, Vocabulary, Grammar và Pronunciation.</li><li>Thời gian: <strong>4 phút</strong> — khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E (Introduction – Comparison/Body – End)</strong>: giới thiệu tình huống, phân tích lần lượt ba lựa chọn, sau đó kết luận và đưa ra lý do.</li><li><strong>Option 1 (chả giò):</strong> \"Fried spring rolls are easy to prepare in large quantities and popular with almost everyone, but they can be a bit greasy for some people.\"</li><li><strong>Option 2 (cơm chiên):</strong> \"Fried rice is simple, filling, and budget-friendly, though it might be seen as a less exciting choice for a party.\"</li><li><strong>Option 3 (mì bò):</strong> \"Beef noodles are hearty and flavorful, but they require more cooking skills and could be more expensive due to the beef.\"</li><li>Mẹo: luôn neo lập luận vào bối cảnh thực tế của một buổi tiệc lớp học (bắt buộc).</li><li>Mẹo: dùng từ nối tương phản như \"however\", \"on the other hand\" để chuyển giữa ưu và nhược điểm (bắt buộc).</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết ba lựa chọn với nhau thay vì nói tách biệt, ví dụ: \"Compared to Option 3, Option 1 is much easier and quicker to prepare for a large group.\"</li><li>Về thì: dùng <strong>câu điều kiện loại 1</strong> khi dự đoán hệ quả (\"If we choose beef noodles, we will need more time and ingredients\") và <strong>hiện tại đơn</strong> khi mô tả đặc điểm từng món ăn.</li><li>Paraphrase cụm \"prepare\" thành \"make\" hoặc \"cook\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>easy to prepare</strong> (dễ chuẩn bị).</li><li><strong>budget-friendly</strong> (tiết kiệm chi phí).</li><li><strong>a crowd-pleaser</strong> (món ăn được nhiều người yêu thích).</li><li><strong>time-consuming</strong> (tốn thời gian).</li><li><strong>a hearty meal</strong> (bữa ăn no bụng, thịnh soạn).</li><li><strong>suit different tastes</strong> (phù hợp với nhiều khẩu vị).</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>On the other hand,</strong> – nêu quan điểm đối lập (mặt khác).</li><li><strong>Compared to...,</strong> – so sánh giữa các lựa chọn.</li><li><strong>Taking everything into account,</strong> – tổng kết trước khi kết luận (xét tổng thể).</li><li><strong>Nevertheless,</strong> – nhấn mạnh điểm trái ngược (tuy nhiên).</li><li><strong>As a result,</strong> – nêu hệ quả (kết quả là).</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"If it were up to me, I would choose fried spring rolls because they are convenient and loved by most people.\" (Nếu là tôi...)</li><li>\"I would strongly recommend fried rice for its simplicity and low cost.\" (Tôi sẽ khuyên...)</li><li>\"In my opinion, beef noodles would make the party feel more special despite the extra effort.\" (Theo ý kiến của tôi...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen món ăn mình chọn mà không chỉ ra nhược điểm của các lựa chọn còn lại.</li><li>Lặp đi lặp lại từ \"delicious\"/\"good\" thay vì dùng tính từ đa dạng hơn như \"flavorful\", \"convenient\".</li><li>Không đưa ra kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng chuyên ngành ẩm thực, chuyển hướng sang yếu tố chi phí hoặc thời gian chuẩn bị để tiếp tục lập luận.</li><li>Dùng câu chêm: \"Let's evaluate this option from a different perspective\" để có thêm thời gian suy nghĩ.</li><li>Nếu bí ý ở một lựa chọn, hãy bình tĩnh chuyển sang phân tích lựa chọn tiếp theo.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một thành viên thực sự đang góp ý cho lớp — điều gì thực sự phù hợp với số đông.</li><li>Đưa ra một vài gợi ý cải thiện ngay cả cho lựa chọn được chọn để thể hiện tư duy phản biện.</li><li>Sự mạch lạc và logic trong lập luận quan trọng hơn việc dùng từ vựng phức tạp.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The benefits of traveling in a group",
+          "mindmap": {
+            "title": "Benefits of Group Traveling",
+            "ideas": [
+              "Sharing costs and reducing travel expenses",
+              "Feeling safer and more supported during the trip",
+              "Creating shared memories and stronger friendships",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What do you think are the main advantages of traveling with a group rather than alone?",
+            "Are there any disadvantages to traveling in a group?",
+            "Would you say group traveling is more suitable for young people or for families? Why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề: <strong>Lợi ích của việc đi du lịch theo nhóm</strong>, với 3 nhánh ý chính và 1 nhánh ý cá nhân (gợi ý nhánh thứ 4: học hỏi kỹ năng làm việc nhóm khi đi du lịch cùng nhau).</li><li>Tiêu chí chấm điểm: khả năng phát triển ý mạch lạc theo sơ đồ tư duy, cùng Fluency, Vocabulary, Grammar và Pronunciation.</li><li>Thời gian: <strong>5 phút</strong>; khoảng 3–3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>IDEA (Introduction – Detail – Example – Add/wrap up)</strong> vì chủ đề mang tính trải nghiệm xã hội, cần cả lý lẽ lẫn ví dụ thực tế.</li><li><strong>Ví dụ 1 (mở bài):</strong> \"Traveling in a group brings a variety of benefits, from saving money to creating unforgettable memories with others.\"</li><li><strong>Ví dụ 2 (nhánh cá nhân):</strong> \"Personally, I find that group trips also help me improve my teamwork and communication skills, since everyone has to plan and compromise together.\"</li><li>Mẹo: khi nói về từng nhánh ý, hãy đưa ra một ví dụ chuyến đi nhóm cụ thể để minh họa thay vì chỉ nói lý thuyết.</li><li>Mẹo: bám sát sơ đồ tư duy để tránh lan man, không lặp lại ý đã nói (bắt buộc).</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng cụm từ chuyển tiếp mượt mà giữa các nhánh ý, ví dụ \"Another advantage worth mentioning is...\".</li><li>Về thì: dùng <strong>hiện tại đơn</strong> để nêu sự thật/quan điểm chung (\"Group trips usually cost less per person\") và <strong>hiện tại hoàn thành</strong> để nói về trải nghiệm tích lũy (\"I have been on several trips with my classmates\").</li><li>Paraphrase \"traveling in a group\" bằng \"group trips\" hoặc \"traveling with others\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>split the cost</strong> (chia sẻ chi phí).</li><li><strong>a sense of security</strong> (cảm giác an toàn).</li><li><strong>build lasting friendships</strong> (xây dựng tình bạn lâu dài).</li><li><strong>share responsibilities</strong> (chia sẻ trách nhiệm).</li><li><strong>create shared memories</strong> (tạo ra những kỷ niệm chung).</li><li><strong>work as a team</strong> (làm việc theo nhóm).</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>To begin with,</strong> – mở đầu nhánh ý đầu tiên (trước hết).</li><li><strong>Moreover,</strong> – bổ sung ý (hơn nữa).</li><li><strong>Another point worth noting is...</strong> – chuyển sang nhánh ý mới.</li><li><strong>In addition to that,</strong> – mở rộng ý (thêm vào đó).</li><li><strong>To sum up,</strong> – kết luận (tóm lại).</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I would say that traveling in a group is one of the most cost-effective ways to explore new places.\" (Tôi cho rằng...)</li><li>\"From what I've experienced, group trips always leave me with stories I still talk about years later.\" (Theo những gì tôi trải nghiệm được...)</li><li>\"It seems to me that having companions makes unfamiliar destinations feel much less intimidating.\" (Đối với tôi thì có vẻ như...)</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"What do you think are the main advantages of traveling with a group rather than alone?\"</strong> – Lower costs, more safety, and the joy of sharing experiences with others.</li><li><strong>\"Are there any disadvantages to traveling in a group?\"</strong> – Conflicts over schedules or preferences, and less flexibility in decision-making.</li><li><strong>\"Would you say group traveling is more suitable for young people or for families? Why?\"</strong> – It suits both, but young people may enjoy the adventure and bonding aspect more, while families value the safety and shared responsibilities.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê ý mà không giải thích hoặc cho ví dụ cụ thể.</li><li>Quên nhánh ý cá nhân — nên chuẩn bị trước một trải nghiệm đi du lịch nhóm thực tế của bản thân.</li><li>Dành quá nhiều thời gian cho bài nói chính, không còn thời gian trả lời follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Neo vào một chuyến đi nhóm thực tế của bản thân hoặc bạn bè khi bí ý.</li><li>Câu chêm học thuật: \"That is a complex issue. If we evaluate it from a societal viewpoint...\"</li><li>Nếu quên từ vựng chuyên ngành, dùng mô tả đơn giản, ví dụ thay vì \"itinerary\" có thể nói \"a plan of places to visit during the trip\".</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ từ góc nhìn thực tế của một người trẻ thường xuyên đi du lịch cùng bạn bè hoặc gia đình.</li><li>Sự mạch lạc và logic trong luồng ý là yếu tố then chốt để đạt điểm cao.</li><li>Đừng cố nhồi nhét từ vựng khó, hãy ưu tiên truyền tải ý tưởng rõ ràng và tự nhiên.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

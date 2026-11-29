@@ -83,6 +83,17 @@ export const StudentExamPage: React.FC = () => {
   }, [payload?.attempt.id, askResume]);
 
   const test = payload?.test;
+  // Loại câu → trường lưu đáp án: trắc nghiệm = selectedKey, Viết = textAnswer, Nói = audioUrl
+  const kindOf = useMemo(() => {
+    const m = new Map<string, 'key' | 'text' | 'audio'>();
+    test?.sections.forEach((s) => s.questions.forEach((q) => m.set(q.id, q.type === 'ESSAY' ? 'text' : q.type === 'SPEAKING_RESPONSE' || q.type === 'SPEAKING_AUDIO' ? 'audio' : 'key')));
+    return m;
+  }, [test]);
+  const itemOf = (questionId: string, value: string | null | undefined): SaveAnswerItem => {
+    const k = kindOf.get(questionId) ?? 'key';
+    const v = value || null;
+    return k === 'text' ? { questionId, textAnswer: v } : k === 'audio' ? { questionId, audioUrl: v } : { questionId, selectedKey: v };
+  };
   useDocumentTitle(`Phòng thi · ${test?.title ?? summary?.title ?? ''}`);
 
   if (testError || startError)
@@ -100,7 +111,7 @@ export const StudentExamPage: React.FC = () => {
 
   if (askResume) {
     const total = test.sections.reduce((a, s) => a + s.questions.length, 0);
-    const answered = payload.attempt.answers.filter((a) => a.selectedKey).length;
+    const answered = payload.attempt.answers.filter((a) => a.selectedKey || a.textAnswer || a.audioUrl).length;
     const spent = payload.attempt.timeSpentSec ?? 0;
     const limit = payload.attempt.timeLimitSec;
     const left = limit ? Math.max(0, limit - spent) : null;
@@ -149,18 +160,18 @@ export const StudentExamPage: React.FC = () => {
       <ExamRunner
         key={payload.attempt.id}
         test={test}
-        initialAnswers={Object.fromEntries(payload.attempt.answers.filter((a) => a.selectedKey).map((a) => [a.questionId, a.selectedKey as string]))}
+        initialAnswers={Object.fromEntries(payload.attempt.answers.filter((a) => a.selectedKey || a.textAnswer || a.audioUrl).map((a) => [a.questionId, (a.selectedKey || a.textAnswer || a.audioUrl) as string]))}
         initialFlagged={payload.attempt.answers.filter((a) => a.isFlagged).map((a) => a.questionId)}
         // Làm tiếp: thời gian đã làm lưu lần cuối (thời gian thoát ra ngoài không bị tính)
         initialElapsedSec={payload.attempt.timeSpentSec ?? 0}
         onTick={(sec) => (elapsedRef.current = sec)}
-        onSaveAnswer={(questionId, key, timeMs) => pending.current.set(questionId, { ...pending.current.get(questionId), questionId, selectedKey: key, timeSpentMs: timeMs })}
-        onToggleFlag={(questionId, isFlagged, key) => pending.current.set(questionId, { ...pending.current.get(questionId), questionId, selectedKey: key ?? pending.current.get(questionId)?.selectedKey ?? null, isFlagged })}
+        onSaveAnswer={(questionId, key, timeMs) => pending.current.set(questionId, { ...pending.current.get(questionId), ...itemOf(questionId, key), timeSpentMs: timeMs })}
+        onToggleFlag={(questionId, isFlagged, key) => pending.current.set(questionId, { ...pending.current.get(questionId), ...(key !== undefined ? itemOf(questionId, key) : { questionId }), isFlagged })}
         onSubmitExam={(r) => {
           pending.current.clear();
           submittedRef.current = true;
           // kèm thời gian đã ở trên từng câu (thống kê nhịp giây / câu theo Part)
-          const answers: SaveAnswerItem[] = Object.entries(r.answers).map(([questionId, selectedKey]) => ({ questionId, selectedKey, isFlagged: r.flagged.includes(questionId) || undefined, timeSpentMs: r.timeMs[questionId] ? Math.round(r.timeMs[questionId]) : undefined }));
+          const answers: SaveAnswerItem[] = Object.entries(r.answers).map(([questionId, value]) => ({ ...itemOf(questionId, value), isFlagged: r.flagged.includes(questionId) || undefined, timeSpentMs: r.timeMs[questionId] ? Math.round(r.timeMs[questionId]) : undefined }));
           submit.mutate(
             { id: payload.attempt.id, answers, timeSpentSec: r.timeSpentSec },
             {

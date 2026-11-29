@@ -1,0 +1,284 @@
+{
+  "id": "A1_band_audition_short",
+  "title": "A1 Band Audition",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_band_audition_short.mp3"
+  },
+  "duration": 110.86,
+  "total": 34,
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.58,
+      "end": 3.42,
+      "en": "Oh, band auditions.",
+      "vi": "Ồ, ban nhạc đang tuyển thành viên này.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 3.9,
+      "end": 4.3,
+      "en": "Great.",
+      "vi": "Tuyệt quá.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 4.7,
+      "end": 6.22,
+      "en": "I'd love to be in a band.",
+      "vi": "Mình rất muốn được chơi trong một ban nhạc.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 9.74,
+      "end": 10.22,
+      "en": "Hi.",
+      "vi": "Chào các bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 10.78,
+      "end": 12.54,
+      "en": "Is this the band audition?",
+      "vi": "Đây có phải buổi thử giọng của ban nhạc không?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 13.34,
+      "end": 13.9,
+      "en": "Hello.",
+      "vi": "Chào bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 14.62,
+      "end": 15.1,
+      "en": "Yes.",
+      "vi": "Đúng rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 16.78,
+      "end": 19.1,
+      "en": "So you'd like to be in our band?",
+      "vi": "Vậy bạn muốn vào ban nhạc của bọn mình à?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 19.42,
+      "end": 19.9,
+      "en": "Yes.",
+      "vi": "Vâng.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 20.14,
+      "end": 21.34,
+      "en": "I love music.",
+      "vi": "Mình mê âm nhạc lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 21.98,
+      "end": 26.15,
+      "en": "Well, we need a singer, a guitarist and a drummer.",
+      "vi": "Bọn mình đang cần một ca sĩ, một người chơi guitar và một tay trống.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 26.2,
+      "end": 27.74,
+      "en": "Oh, I love singing.",
+      "vi": "Ồ, mình thích hát lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 28.24,
+      "end": 30.48,
+      "en": "Okay, so you can sing.",
+      "vi": "Được, vậy là bạn biết hát.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 31.36,
+      "end": 33.76,
+      "en": "Let's sing the beginning of this song.",
+      "vi": "Hát thử đoạn đầu bài này đi.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 34.32,
+      "end": 43.04,
+      "en": "Tonight I'm gonna have myself a real good time I feel alive. Right?",
+      "vi": "Tonight I'm gonna have myself a real good time, I feel alive... Thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 43.6,
+      "end": 46.56,
+      "en": "Okay, maybe not.",
+      "vi": "Ừm, chắc là không ổn rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 47.44,
+      "end": 49.2,
+      "en": "Can you play an instrument?",
+      "vi": "Bạn có chơi được nhạc cụ nào không?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 49.76,
+      "end": 51.68,
+      "en": "Well, I can play the guitar a little.",
+      "vi": "À, mình chơi guitar được chút chút.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 52,
+      "end": 53.44,
+      "en": "Okay, let's hear you.",
+      "vi": "Được, chơi thử nghe xem nào.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 53.68,
+      "end": 54.64,
+      "en": "What can you play?",
+      "vi": "Bạn chơi được bài gì?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 69.82,
+      "end": 70.46,
+      "en": "That's it?",
+      "vi": "Hết rồi à?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 71.74,
+      "end": 72.3,
+      "en": "Yeah.",
+      "vi": "Ừ.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 72.7,
+      "end": 74.38,
+      "en": "I can't remember anymore.",
+      "vi": "Mình không nhớ thêm được nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 76.38,
+      "end": 78.06,
+      "en": "Can you play the drums?",
+      "vi": "Bạn chơi trống được không?",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 78.14,
+      "end": 79.18,
+      "en": "Yeah, sure.",
+      "vi": "Được chứ.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 90.52,
+      "end": 91.64,
+      "en": "Okay. Okay, stop.",
+      "vi": "Rồi. Rồi, dừng lại đi.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 91.96,
+      "end": 92.68,
+      "en": "That's enough.",
+      "vi": "Thế đủ rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 95.32,
+      "end": 97.08,
+      "en": "What about the maracas?",
+      "vi": "Còn maracas thì sao?",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 97.4,
+      "end": 99,
+      "en": "Can you play the maracas?",
+      "vi": "Bạn lắc maracas được không?",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 99.16,
+      "end": 100.04,
+      "en": "Yes, I can.",
+      "vi": "Được, mình chơi được.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 101.4,
+      "end": 102.84,
+      "en": "Young and strong and.",
+      "vi": "Young and strong and...",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 104.68,
+      "end": 106.52,
+      "en": "Great. Great.",
+      "vi": "Tuyệt. Tuyệt lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 107.96,
+      "end": 108.92,
+      "en": "Thanks for coming.",
+      "vi": "Cảm ơn bạn đã đến nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 110.12,
+      "end": 112.44,
+      "en": "I'll call you next week.",
+      "vi": "Tuần sau bọn mình sẽ gọi cho bạn.",
+      "canSkip": false
+    }
+  ]
+}

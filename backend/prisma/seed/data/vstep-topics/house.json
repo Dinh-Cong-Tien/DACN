@@ -1,0 +1,888 @@
+{
+ "topic": "House",
+ "slug": "house",
+ "isHot": true,
+ "image": "/img/words/house.webp",
+ "words": [
+  {
+   "vocabulary": "Gate",
+   "typeOfWord": "n",
+   "transcribed": "/ɡeɪt/",
+   "viWord": "Cổng",
+   "sentenceSample": "Please remember to close the front gate.",
+   "viSentenceSample": "Làm ơn nhớ đóng cổng trước."
+  },
+  {
+   "vocabulary": "Dining room",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdaɪnɪŋ ruːm/",
+   "viWord": "Phòng ăn",
+   "sentenceSample": "We usually eat dinner in the dining room.",
+   "viSentenceSample": "Chúng tôi thường ăn tối ở phòng ăn."
+  },
+  {
+   "vocabulary": "Curtain",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɜːtn/",
+   "viWord": "Rèm cửa",
+   "sentenceSample": "She closed the curtain before sleeping.",
+   "viSentenceSample": "Cô ấy đóng rèm trước khi ngủ."
+  },
+  {
+   "vocabulary": "Fireplace",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfaɪəpleɪs/",
+   "viWord": "Lò sưởi",
+   "sentenceSample": "The cat is sitting near the fireplace.",
+   "viSentenceSample": "Con mèo đang ngồi gần lò sưởi."
+  },
+  {
+   "vocabulary": "Cushion",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʊʃn/",
+   "viWord": "Gối tựa",
+   "sentenceSample": "The sofa has four soft cushions.",
+   "viSentenceSample": "Ghế sofa có bốn chiếc gối tựa mềm mại."
+  },
+  {
+   "vocabulary": "Flat",
+   "typeOfWord": "n",
+   "transcribed": "/flæt/",
+   "viWord": "Căn hộ",
+   "sentenceSample": "They are looking for a flat to rent.",
+   "viSentenceSample": "Họ đang tìm một căn hộ để thuê."
+  },
+  {
+   "vocabulary": "Wall",
+   "typeOfWord": "n",
+   "transcribed": "/wɔːl/",
+   "viWord": "Tường",
+   "sentenceSample": "There is a painting on the wall.",
+   "viSentenceSample": "Có một bức tranh trên tường."
+  },
+  {
+   "vocabulary": "Repair",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈpeə(r)/",
+   "viWord": "Sửa chữa",
+   "sentenceSample": "My father is repairing the broken chair.",
+   "viSentenceSample": "Bố tôi đang sửa chiếc ghế bị hỏng."
+  },
+  {
+   "vocabulary": "Floor",
+   "typeOfWord": "n",
+   "transcribed": "/flɔː(r)/",
+   "viWord": "Sàn nhà",
+   "sentenceSample": "Please don't leave your toys on the floor.",
+   "viSentenceSample": "Làm ơn đừng để đồ chơi trên sàn nhà."
+  },
+  {
+   "vocabulary": "Sink",
+   "typeOfWord": "n",
+   "transcribed": "/sɪŋk/",
+   "viWord": "Bồn rửa",
+   "sentenceSample": "Please wash the dishes in the sink.",
+   "viSentenceSample": "Hãy rửa bát trong bồn rửa."
+  },
+  {
+   "vocabulary": "Tapestry",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtæpəstri/",
+   "viWord": "Thảm treo tường",
+   "sentenceSample": "A beautiful tapestry hangs in the hallway.",
+   "viSentenceSample": "Một bức thảm treo tường đẹp mắt treo ở hành lang."
+  },
+  {
+   "vocabulary": "Ceiling",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsiːlɪŋ/",
+   "viWord": "Trần nhà",
+   "sentenceSample": "The ceiling needs to be painted.",
+   "viSentenceSample": "Trần nhà cần được sơn lại."
+  },
+  {
+   "vocabulary": "Spoon",
+   "typeOfWord": "n",
+   "transcribed": "/spuːn/",
+   "viWord": "Cái thìa",
+   "sentenceSample": "Can I have a spoon for my soup?",
+   "viSentenceSample": "Tôi có thể xin một cái thìa để ăn súp không?"
+  },
+  {
+   "vocabulary": "Remote control",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈməʊt kənˌtrəʊl/",
+   "viWord": "Điều khiển từ xa",
+   "sentenceSample": "I can't find the remote control for the TV.",
+   "viSentenceSample": "Tôi không tìm thấy điều khiển TV."
+  },
+  {
+   "vocabulary": "Washing machine",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɒʃɪŋ məˌʃiːn/",
+   "viWord": "Máy giặt",
+   "sentenceSample": "The washing machine is running now.",
+   "viSentenceSample": "Máy giặt đang hoạt động."
+  },
+  {
+   "vocabulary": "Shelf",
+   "typeOfWord": "n",
+   "transcribed": "/ʃelf/",
+   "viWord": "Kệ",
+   "sentenceSample": "The books are on the shelf.",
+   "viSentenceSample": "Những quyển sách ở trên kệ."
+  },
+  {
+   "vocabulary": "Heating",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhiːtɪŋ/",
+   "viWord": "Hệ thống sưởi",
+   "sentenceSample": "The heating is turned on in winter.",
+   "viSentenceSample": "Hệ thống sưởi được bật vào mùa đông."
+  },
+  {
+   "vocabulary": "Kettle",
+   "typeOfWord": "n",
+   "transcribed": "/ˈketl/",
+   "viWord": "Ấm đun nước",
+   "sentenceSample": "The kettle is boiling water.",
+   "viSentenceSample": "Ấm đang đun nước."
+  },
+  {
+   "vocabulary": "Window frame",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɪndəʊ freɪm/",
+   "viWord": "Khung cửa sổ",
+   "sentenceSample": "The window frame is made of wood.",
+   "viSentenceSample": "Khung cửa sổ được làm bằng gỗ."
+  },
+  {
+   "vocabulary": "Knock",
+   "typeOfWord": "v",
+   "transcribed": "/nɒk/",
+   "viWord": "Gõ cửa",
+   "sentenceSample": "Please knock before entering the room.",
+   "viSentenceSample": "Làm ơn hãy gõ cửa trước khi vào phòng."
+  },
+  {
+   "vocabulary": "Duvet",
+   "typeOfWord": "n",
+   "transcribed": "/ˈduːveɪ/",
+   "viWord": "Chăn bông",
+   "sentenceSample": "I love sleeping under a warm duvet.",
+   "viSentenceSample": "Tôi thích ngủ dưới một chiếc chăn bông ấm áp."
+  },
+  {
+   "vocabulary": "Tap",
+   "typeOfWord": "n",
+   "transcribed": "/tæp/",
+   "viWord": "Vòi nước",
+   "sentenceSample": "Turn off the tap after washing hands.",
+   "viSentenceSample": "Tắt vòi nước sau khi rửa tay."
+  },
+  {
+   "vocabulary": "Bathroom",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbɑːθruːm/",
+   "viWord": "Phòng tắm",
+   "sentenceSample": "The bathroom is at the end of the hallway.",
+   "viSentenceSample": "Phòng tắm ở cuối hành lang."
+  },
+  {
+   "vocabulary": "Air conditioner",
+   "typeOfWord": "n",
+   "transcribed": "/ˈeə kənˌdɪʃənə(r)/",
+   "viWord": "Máy điều hòa",
+   "sentenceSample": "The air conditioner keeps the room cool.",
+   "viSentenceSample": "Máy điều hòa giữ cho phòng mát."
+  },
+  {
+   "vocabulary": "Neighbor",
+   "typeOfWord": "n",
+   "transcribed": "/ˈneɪbə(r)/",
+   "viWord": "Hàng xóm",
+   "sentenceSample": "Our neighbor is very friendly.",
+   "viSentenceSample": "Hàng xóm của chúng tôi rất thân thiện."
+  },
+  {
+   "vocabulary": "Doormat",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɔːmæt/",
+   "viWord": "Thảm chùi chân",
+   "sentenceSample": "Please clean your shoes on the doormat.",
+   "viSentenceSample": "Hãy lau giày trên thảm chùi chân."
+  },
+  {
+   "vocabulary": "Carpet",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɑːpɪt/",
+   "viWord": "Thảm lót sàn lớn",
+   "sentenceSample": "The red carpet covers the whole room.",
+   "viSentenceSample": "Tấm thảm đỏ bao phủ cả căn phòng."
+  },
+  {
+   "vocabulary": "Kitchen",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɪtʃɪn/",
+   "viWord": "Nhà bếp",
+   "sentenceSample": "I’m helping my mom in the kitchen.",
+   "viSentenceSample": "Tôi đang giúp mẹ trong bếp."
+  },
+  {
+   "vocabulary": "Doorbell",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɔːbel/",
+   "viWord": "Chuông cửa",
+   "sentenceSample": "Someone rang the doorbell.",
+   "viSentenceSample": "Có người bấm chuông cửa."
+  },
+  {
+   "vocabulary": "Garden",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡɑːdn/",
+   "viWord": "Khu vườn",
+   "sentenceSample": "My grandmother loves working in the garden.",
+   "viSentenceSample": "Bà tôi rất thích làm việc trong vườn."
+  },
+  {
+   "vocabulary": "Iron",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaɪən/",
+   "viWord": "Bàn ủi",
+   "sentenceSample": "She uses the iron to press clothes.",
+   "viSentenceSample": "Cô ấy dùng bàn ủi để ủi quần áo."
+  },
+  {
+   "vocabulary": "Garage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡærɑːʒ/",
+   "viWord": "Nhà để xe",
+   "sentenceSample": "The car is parked in the garage.",
+   "viSentenceSample": "Xe được đỗ trong nhà để xe."
+  },
+  {
+   "vocabulary": "Telephone",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtelɪfəʊn/",
+   "viWord": "Điện thoại",
+   "sentenceSample": "The telephone rang while I was in the shower.",
+   "viSentenceSample": "Điện thoại reo khi tôi đang tắm."
+  },
+  {
+   "vocabulary": "Upstairs",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌʌpˈsteəz/",
+   "viWord": "Ở trên lầu",
+   "sentenceSample": "She is sleeping in the bedroom upstairs.",
+   "viSentenceSample": "Cô ấy đang ngủ trong phòng ngủ ở trên lầu."
+  },
+  {
+   "vocabulary": "Tile",
+   "typeOfWord": "n",
+   "transcribed": "/taɪl/",
+   "viWord": "Gạch lát",
+   "sentenceSample": "The bathroom floor is covered with tile.",
+   "viSentenceSample": "Sàn phòng tắm được lát gạch."
+  },
+  {
+   "vocabulary": "Chimney",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtʃɪmni/",
+   "viWord": "Ống khói",
+   "sentenceSample": "Smoke comes out of the chimney.",
+   "viSentenceSample": "Khói bay ra từ ống khói."
+  },
+  {
+   "vocabulary": "Sheet",
+   "typeOfWord": "n",
+   "transcribed": "/ʃiːt/",
+   "viWord": "Ga trải giường",
+   "sentenceSample": "I need to change the bed sheets.",
+   "viSentenceSample": "Tôi cần thay ga trải giường."
+  },
+  {
+   "vocabulary": "Drawer",
+   "typeOfWord": "n",
+   "transcribed": "/drɔː(r)/",
+   "viWord": "Ngăn kéo",
+   "sentenceSample": "The keys are in the drawer.",
+   "viSentenceSample": "Chìa khóa ở trong ngăn kéo."
+  },
+  {
+   "vocabulary": "Dusty",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdʌsti/",
+   "viWord": "Đầy bụi",
+   "sentenceSample": "The old books were very dusty.",
+   "viSentenceSample": "Những cuốn sách cũ đầy bụi bặm."
+  },
+  {
+   "vocabulary": "Window",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɪndəʊ/",
+   "viWord": "Cửa sổ",
+   "sentenceSample": "Please open the window to let some fresh air in.",
+   "viSentenceSample": "Làm ơn mở cửa sổ để không khí trong lành vào."
+  },
+  {
+   "vocabulary": "Wardrobe",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɔːdrəʊb/",
+   "viWord": "Tủ quần áo",
+   "sentenceSample": "Her clothes are in the wardrobe.",
+   "viSentenceSample": "Quần áo của cô ấy ở trong tủ quần áo."
+  },
+  {
+   "vocabulary": "Entrance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈentrəns/",
+   "viWord": "Lối vào",
+   "sentenceSample": "The main entrance is always locked at night.",
+   "viSentenceSample": "Lối vào chính luôn được khóa vào ban đêm."
+  },
+  {
+   "vocabulary": "Dustbin",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdʌstbɪn/",
+   "viWord": "Thùng rác",
+   "sentenceSample": "Please put the wrapper in the dustbin.",
+   "viSentenceSample": "Làm ơn bỏ vỏ kẹo vào thùng rác."
+  },
+  {
+   "vocabulary": "Blanket",
+   "typeOfWord": "n",
+   "transcribed": "/ˈblæŋkɪt/",
+   "viWord": "Chăn",
+   "sentenceSample": "The blanket keeps me warm at night.",
+   "viSentenceSample": "Chiếc chăn giữ ấm cho tôi vào ban đêm."
+  },
+  {
+   "vocabulary": "Bake",
+   "typeOfWord": "v",
+   "transcribed": "/beɪk/",
+   "viWord": "Nướng",
+   "sentenceSample": "I love to bake cakes on weekends.",
+   "viSentenceSample": "Tôi thích nướng bánh vào cuối tuần."
+  },
+  {
+   "vocabulary": "Oven",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʌvn/",
+   "viWord": "Lò nướng",
+   "sentenceSample": "The chicken is roasting in the oven.",
+   "viSentenceSample": "Gà đang được quay trong lò nướng."
+  },
+  {
+   "vocabulary": "Toilet",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtɔɪlət/",
+   "viWord": "Nhà vệ sinh",
+   "sentenceSample": "The toilet is down the hall on the left.",
+   "viSentenceSample": "Nhà vệ sinh ở cuối hành lang bên tay trái."
+  },
+  {
+   "vocabulary": "Basement",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbeɪsmənt/",
+   "viWord": "Tầng hầm",
+   "sentenceSample": "They store old furniture in the basement.",
+   "viSentenceSample": "Họ cất đồ nội thất cũ trong tầng hầm."
+  },
+  {
+   "vocabulary": "Broom",
+   "typeOfWord": "n",
+   "transcribed": "/bruːm/",
+   "viWord": "Cái chổi",
+   "sentenceSample": "Use the broom to sweep the kitchen floor.",
+   "viSentenceSample": "Hãy dùng chổi để quét sàn nhà bếp."
+  },
+  {
+   "vocabulary": "Bedroom",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbedruːm/",
+   "viWord": "Phòng ngủ",
+   "sentenceSample": "My bedroom has a large window.",
+   "viSentenceSample": "Phòng ngủ của tôi có một chiếc cửa sổ lớn."
+  },
+  {
+   "vocabulary": "Roof",
+   "typeOfWord": "n",
+   "transcribed": "/ruːf/",
+   "viWord": "Mái nhà",
+   "sentenceSample": "The roof was damaged by the storm.",
+   "viSentenceSample": "Mái nhà bị hư hại bởi cơn bão."
+  },
+  {
+   "vocabulary": "Towel",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtaʊəl/",
+   "viWord": "Khăn tắm",
+   "sentenceSample": "Dry your hands with this towel.",
+   "viSentenceSample": "Hãy lau khô tay bằng chiếc khăn này."
+  },
+  {
+   "vocabulary": "Tidy",
+   "typeOfWord": "v",
+   "transcribed": "/ˈtaɪdi/",
+   "viWord": "Dọn dẹp",
+   "sentenceSample": "I need to tidy my room before guests arrive.",
+   "viSentenceSample": "Tôi cần dọn dẹp phòng trước khi khách đến."
+  },
+  {
+   "vocabulary": "Vase",
+   "typeOfWord": "n",
+   "transcribed": "/vɑːz/",
+   "viWord": "Lọ hoa",
+   "sentenceSample": "She put the roses in a glass vase.",
+   "viSentenceSample": "Cô ấy cắm những bông hồng vào một chiếc lọ hoa thủy tinh."
+  },
+  {
+   "vocabulary": "Stool",
+   "typeOfWord": "n",
+   "transcribed": "/stuːl/",
+   "viWord": "Ghế đẩu",
+   "sentenceSample": "He sat on a small stool.",
+   "viSentenceSample": "Anh ấy ngồi trên một chiếc ghế đẩu nhỏ."
+  },
+  {
+   "vocabulary": "Rent",
+   "typeOfWord": "v",
+   "transcribed": "/rent/",
+   "viWord": "Thuê",
+   "sentenceSample": "They decided to rent an apartment near the university.",
+   "viSentenceSample": "Họ quyết định thuê một căn hộ gần trường đại học."
+  },
+  {
+   "vocabulary": "Downstairs",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌdaʊnˈsteəz/",
+   "viWord": "Ở dưới lầu",
+   "sentenceSample": "My parents are watching TV downstairs.",
+   "viSentenceSample": "Bố mẹ tôi đang xem TV ở dưới lầu."
+  },
+  {
+   "vocabulary": "Lamp",
+   "typeOfWord": "n",
+   "transcribed": "/læmp/",
+   "viWord": "Đèn",
+   "sentenceSample": "He turned off the lamp before leaving.",
+   "viSentenceSample": "Anh ấy tắt đèn trước khi rời đi."
+  },
+  {
+   "vocabulary": "Rug",
+   "typeOfWord": "n",
+   "transcribed": "/rʌɡ/",
+   "viWord": "Thảm trải sàn",
+   "sentenceSample": "There is a colorful rug in the middle of the room.",
+   "viSentenceSample": "Có một tấm thảm trải sàn đầy màu sắc ở giữa phòng."
+  },
+  {
+   "vocabulary": "Socket",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɒkɪt/",
+   "viWord": "Ổ cắm điện",
+   "sentenceSample": "The socket is behind the table.",
+   "viSentenceSample": "Ổ cắm ở phía sau bàn."
+  },
+  {
+   "vocabulary": "Trash",
+   "typeOfWord": "n",
+   "transcribed": "/træʃ/",
+   "viWord": "Rác",
+   "sentenceSample": "Don't forget to take out the trash.",
+   "viSentenceSample": "Đừng quên mang rác ra ngoài."
+  },
+  {
+   "vocabulary": "Mop",
+   "typeOfWord": "v",
+   "transcribed": "/mɒp/",
+   "viWord": "Lau nhà",
+   "sentenceSample": "She mops the floor once a week.",
+   "viSentenceSample": "Cô ấy lau nhà mỗi tuần một lần."
+  },
+  {
+   "vocabulary": "Lock",
+   "typeOfWord": "v",
+   "transcribed": "/lɒk/",
+   "viWord": "Khóa",
+   "sentenceSample": "Don't forget to lock the door.",
+   "viSentenceSample": "Đừng quên khóa cửa nhé."
+  },
+  {
+   "vocabulary": "Bookcase",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbʊkkeɪs/",
+   "viWord": "Tủ sách",
+   "sentenceSample": "The bookcase is full of novels.",
+   "viSentenceSample": "Tủ sách đầy những cuốn tiểu thuyết."
+  },
+  {
+   "vocabulary": "Mirror",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɪrə(r)/",
+   "viWord": "Cái gương",
+   "sentenceSample": "He looked at himself in the mirror.",
+   "viSentenceSample": "Anh ấy tự soi mình trong gương."
+  },
+  {
+   "vocabulary": "Fence",
+   "typeOfWord": "n",
+   "transcribed": "/fens/",
+   "viWord": "Hàng rào",
+   "sentenceSample": "The fence surrounds the house.",
+   "viSentenceSample": "Hàng rào bao quanh ngôi nhà."
+  },
+  {
+   "vocabulary": "Key",
+   "typeOfWord": "n",
+   "transcribed": "/kiː/",
+   "viWord": "Chìa khóa",
+   "sentenceSample": "I can't find my house keys.",
+   "viSentenceSample": "Tôi không tìm thấy chìa khóa nhà."
+  },
+  {
+   "vocabulary": "Furniture",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfɜːnɪtʃə(r)/",
+   "viWord": "Đồ nội thất",
+   "sentenceSample": "The apartment comes with basic furniture.",
+   "viSentenceSample": "Căn hộ đi kèm với những đồ nội thất cơ bản."
+  },
+  {
+   "vocabulary": "Microwave",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmaɪkrəweɪv/",
+   "viWord": "Lò vi sóng",
+   "sentenceSample": "Heat the food in the microwave.",
+   "viSentenceSample": "Hâm nóng thức ăn trong lò vi sóng."
+  },
+  {
+   "vocabulary": "Sofa",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsəʊfə/",
+   "viWord": "Ghế sô pha",
+   "sentenceSample": "Sit down on the sofa and relax.",
+   "viSentenceSample": "Hãy ngồi xuống ghế sô pha và thư giãn đi."
+  },
+  {
+   "vocabulary": "Vacuum cleaner",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvækjuːm ˌkliːnə(r)/",
+   "viWord": "Máy hút bụi",
+   "sentenceSample": "She uses a vacuum cleaner every weekend.",
+   "viSentenceSample": "Cô ấy dùng máy hút bụi mỗi cuối tuần."
+  },
+  {
+   "vocabulary": "Fridge",
+   "typeOfWord": "n",
+   "transcribed": "/frɪdʒ/",
+   "viWord": "Tủ lạnh",
+   "sentenceSample": "Put the milk in the fridge.",
+   "viSentenceSample": "Hãy để sữa vào tủ lạnh."
+  },
+  {
+   "vocabulary": "Laundry",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɔːndri/",
+   "viWord": "Việc giặt giũ",
+   "sentenceSample": "I have to do the laundry every Sunday.",
+   "viSentenceSample": "Tôi phải giặt giũ vào mỗi Chủ nhật."
+  },
+  {
+   "vocabulary": "Light",
+   "typeOfWord": "n",
+   "transcribed": "/laɪt/",
+   "viWord": "Đèn/Ánh sáng",
+   "sentenceSample": "Turn off the light when you leave.",
+   "viSentenceSample": "Hãy tắt đèn khi bạn rời đi."
+  },
+  {
+   "vocabulary": "Cooker",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʊkə(r)/",
+   "viWord": "Bếp nấu",
+   "sentenceSample": "We bought a new electric cooker.",
+   "viSentenceSample": "Chúng tôi đã mua một chiếc bếp điện mới."
+  },
+  {
+   "vocabulary": "Comfortable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkʌmftəbl/",
+   "viWord": "Thoải mái",
+   "sentenceSample": "Our new sofa is very comfortable.",
+   "viSentenceSample": "Chiếc ghế sô pha mới của chúng tôi rất thoải mái."
+  },
+  {
+   "vocabulary": "Balcony",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbælkəni/",
+   "viWord": "Ban công",
+   "sentenceSample": "She grows flowers on her balcony.",
+   "viSentenceSample": "Cô ấy trồng hoa trên ban công."
+  },
+  {
+   "vocabulary": "Path",
+   "typeOfWord": "n",
+   "transcribed": "/pɑːθ/",
+   "viWord": "Lối đi",
+   "sentenceSample": "A gravel path leads to the front door.",
+   "viSentenceSample": "Một lối đi rải sỏi dẫn đến cửa trước."
+  },
+  {
+   "vocabulary": "Plug",
+   "typeOfWord": "n",
+   "transcribed": "/plʌɡ/",
+   "viWord": "Phích cắm",
+   "sentenceSample": "Insert the plug into the socket.",
+   "viSentenceSample": "Cắm phích vào ổ điện."
+  },
+  {
+   "vocabulary": "Plant",
+   "typeOfWord": "n",
+   "transcribed": "/plɑːnt/",
+   "viWord": "Cây cảnh",
+   "sentenceSample": "I have a small plant on my windowsill.",
+   "viSentenceSample": "Tôi có một cái cây cảnh nhỏ trên bậu cửa sổ."
+  },
+  {
+   "vocabulary": "Cupboard",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌbəd/",
+   "viWord": "Tủ đựng đồ",
+   "sentenceSample": "The plates are in the cupboard.",
+   "viSentenceSample": "Những cái đĩa ở trong tủ."
+  },
+  {
+   "vocabulary": "Messy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmesi/",
+   "viWord": "Bừa bộn",
+   "sentenceSample": "Her desk is always very messy.",
+   "viSentenceSample": "Bàn làm việc của cô ấy lúc nào cũng rất bừa bộn."
+  },
+  {
+   "vocabulary": "Stairs",
+   "typeOfWord": "n",
+   "transcribed": "/steəz/",
+   "viWord": "Cầu thang",
+   "sentenceSample": "The child ran up the stairs to his room.",
+   "viSentenceSample": "Đứa trẻ chạy lên cầu thang về phòng mình."
+  },
+  {
+   "vocabulary": "Wallpaper",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɔːlpeɪpə(r)/",
+   "viWord": "Giấy dán tường",
+   "sentenceSample": "The bedroom has flowery wallpaper.",
+   "viSentenceSample": "Phòng ngủ có giấy dán tường hình hoa."
+  },
+  {
+   "vocabulary": "Apartment",
+   "typeOfWord": "n",
+   "transcribed": "/əˈpɑːtmənt/",
+   "viWord": "Căn hộ",
+   "sentenceSample": "I live in a small apartment in the city center.",
+   "viSentenceSample": "Tôi sống trong một căn hộ nhỏ ở trung tâm thành phố."
+  },
+  {
+   "vocabulary": "Toaster",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtəʊstə(r)/",
+   "viWord": "Máy nướng bánh mì",
+   "sentenceSample": "The toaster makes breakfast quickly.",
+   "viSentenceSample": "Máy nướng bánh giúp làm bữa sáng nhanh chóng."
+  },
+  {
+   "vocabulary": "Hallway",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhɔːlweɪ/",
+   "viWord": "Hành lang",
+   "sentenceSample": "There are family photos in the hallway.",
+   "viSentenceSample": "Có ảnh gia đình ở hành lang."
+  },
+  {
+   "vocabulary": "Cabinet",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkæbɪnət/",
+   "viWord": "Tủ có ngăn",
+   "sentenceSample": "The medicine is kept in the bathroom cabinet.",
+   "viSentenceSample": "Thuốc được giữ trong tủ thuốc phòng tắm."
+  },
+  {
+   "vocabulary": "Soap",
+   "typeOfWord": "n",
+   "transcribed": "/səʊp/",
+   "viWord": "Xà phòng",
+   "sentenceSample": "There is no soap in the bathroom.",
+   "viSentenceSample": "Không có xà phòng trong nhà tắm."
+  },
+  {
+   "vocabulary": "Poster",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpəʊstə(r)/",
+   "viWord": "Áp phích",
+   "sentenceSample": "There is a movie poster on his wall.",
+   "viSentenceSample": "Có một tấm áp phích phim trên tường của anh ấy."
+  },
+  {
+   "vocabulary": "Armchair",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɑːmtʃeə(r)/",
+   "viWord": "Ghế bành",
+   "sentenceSample": "My grandfather sits in the armchair every evening.",
+   "viSentenceSample": "Ông tôi ngồi trên ghế bành mỗi tối."
+  },
+  {
+   "vocabulary": "Dishwasher",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɪʃwɒʃə(r)/",
+   "viWord": "Máy rửa bát",
+   "sentenceSample": "The dishwasher saves a lot of time.",
+   "viSentenceSample": "Máy rửa bát giúp tiết kiệm nhiều thời gian."
+  },
+  {
+   "vocabulary": "Pan",
+   "typeOfWord": "n",
+   "transcribed": "/pæn/",
+   "viWord": "Cái chảo",
+   "sentenceSample": "He fried an egg in a pan.",
+   "viSentenceSample": "Anh ấy chiên một quả trứng trong chảo."
+  },
+  {
+   "vocabulary": "Light switch",
+   "typeOfWord": "n",
+   "transcribed": "/laɪt swɪtʃ/",
+   "viWord": "Công tắc đèn",
+   "sentenceSample": "Turn off the light switch before leaving.",
+   "viSentenceSample": "Tắt công tắc đèn trước khi rời đi."
+  },
+  {
+   "vocabulary": "Empty",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈempti/",
+   "viWord": "Trống rỗng",
+   "sentenceSample": "The house has been empty for months.",
+   "viSentenceSample": "Ngôi nhà đã bị bỏ trống trong nhiều tháng."
+  },
+  {
+   "vocabulary": "Shower",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʃaʊə(r)/",
+   "viWord": "Vòi hoa sen",
+   "sentenceSample": "I usually take a shower in the morning.",
+   "viSentenceSample": "Tôi thường tắm vòi hoa sen vào buổi sáng."
+  },
+  {
+   "vocabulary": "Attic",
+   "typeOfWord": "n",
+   "transcribed": "/ˈætɪk/",
+   "viWord": "Gác mái",
+   "sentenceSample": "We keep old boxes in the attic.",
+   "viSentenceSample": "Chúng tôi giữ những chiếc hộp cũ trên gác mái."
+  },
+  {
+   "vocabulary": "Water heater",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɔːtə ˌhiːtə(r)/",
+   "viWord": "Máy nước nóng",
+   "sentenceSample": "The water heater is in the bathroom.",
+   "viSentenceSample": "Máy nước nóng ở trong phòng tắm."
+  },
+  {
+   "vocabulary": "Staircase",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsteəkeɪs/",
+   "viWord": "Cầu thang",
+   "sentenceSample": "The staircase is made of wood.",
+   "viSentenceSample": "Cầu thang được làm bằng gỗ."
+  },
+  {
+   "vocabulary": "Freezer",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfriːzə(r)/",
+   "viWord": "Ngăn đá",
+   "sentenceSample": "Store the ice cream in the freezer.",
+   "viSentenceSample": "Hãy cất kem trong ngăn đá."
+  },
+  {
+   "vocabulary": "Modern",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmɒdn/",
+   "viWord": "Hiện đại",
+   "sentenceSample": "They live in a modern house with big windows.",
+   "viSentenceSample": "Họ sống trong một ngôi nhà hiện đại với những cửa sổ lớn."
+  },
+  {
+   "vocabulary": "Desk",
+   "typeOfWord": "n",
+   "transcribed": "/desk/",
+   "viWord": "Bàn làm việc",
+   "sentenceSample": "He sits at his desk for eight hours a day.",
+   "viSentenceSample": "Anh ấy ngồi tại bàn làm việc tám tiếng mỗi ngày."
+  },
+  {
+   "vocabulary": "Neighborhood",
+   "typeOfWord": "n",
+   "transcribed": "/ˈneɪbəhʊd/",
+   "viWord": "Khu phố",
+   "sentenceSample": "It is a very quiet and safe neighborhood.",
+   "viSentenceSample": "Đó là một khu phố rất yên tĩnh và an toàn."
+  },
+  {
+   "vocabulary": "Bedside table",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbedsaɪd ˌteɪbl/",
+   "viWord": "Bàn đầu giường",
+   "sentenceSample": "She put her phone on the bedside table.",
+   "viSentenceSample": "Cô ấy đặt điện thoại lên bàn đầu giường."
+  },
+  {
+   "vocabulary": "Radiator",
+   "typeOfWord": "n",
+   "transcribed": "/ˈreɪdieɪtə(r)/",
+   "viWord": "Lò sưởi điện",
+   "sentenceSample": "The radiator is making a strange noise.",
+   "viSentenceSample": "Cái lò sưởi điện đang phát ra tiếng động lạ."
+  },
+  {
+   "vocabulary": "Living room",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɪvɪŋ ruːm/",
+   "viWord": "Phòng khách",
+   "sentenceSample": "We are watching a movie in the living room.",
+   "viSentenceSample": "Chúng tôi đang xem phim ở phòng khách."
+  },
+  {
+   "vocabulary": "Basin",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbeɪsn/",
+   "viWord": "Chậu rửa mặt",
+   "sentenceSample": "Wash your hands in the basin.",
+   "viSentenceSample": "Hãy rửa tay trong chậu rửa mặt."
+  },
+  {
+   "vocabulary": "Pillow",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɪləʊ/",
+   "viWord": "Gối",
+   "sentenceSample": "This pillow is very soft.",
+   "viSentenceSample": "Chiếc gối này rất mềm."
+  },
+  {
+   "vocabulary": "Space",
+   "typeOfWord": "n",
+   "transcribed": "/speɪs/",
+   "viWord": "Không gian",
+   "sentenceSample": "There isn't much space in this room.",
+   "viSentenceSample": "Không có nhiều không gian trong căn phòng này."
+  },
+  {
+   "vocabulary": "Yard",
+   "typeOfWord": "n",
+   "transcribed": "/jɑːd/",
+   "viWord": "Sân",
+   "sentenceSample": "The children are playing in the yard.",
+   "viSentenceSample": "Bọn trẻ đang chơi trong sân."
+  }
+ ]
+}

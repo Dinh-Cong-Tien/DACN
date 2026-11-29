@@ -1,0 +1,300 @@
+{
+  "id": "B1_the_weekend_short",
+  "title": "B1 The Weekend",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b1/B1_the_weekend_short.mp3"
+  },
+  "duration": 164.28,
+  "total": 36,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.32,
+      "end": 2.56,
+      "en": "So have you got any plans for the weekend?",
+      "vi": "Cuối tuần này cậu có kế hoạch gì chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 3.12,
+      "end": 7.12,
+      "en": "Yeah, me and my mates are going to this activity centre in the mountains.",
+      "vi": "Có, mình với mấy đứa bạn sẽ đi một khu vui chơi mạo hiểm trên núi.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 7.2,
+      "end": 10.08,
+      "en": "Oh, yeah, you can do all kinds of things.",
+      "vi": "Ồ, ở đó chơi được đủ thứ.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 10.48,
+      "end": 15.05,
+      "en": "It's a new centre. It sounds great. We're going to go dirt boarding.",
+      "vi": "Khu đó mới mở. Nghe hay đấy. Tụi mình sẽ chơi trượt ván địa hình.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 15.1,
+      "end": 18.96,
+      "en": "What's that? It's like skateboarding or snowboarding.",
+      "vi": "Là gì thế? Nó giống trượt ván hoặc trượt tuyết bằng ván.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 19.28,
+      "end": 23.04,
+      "en": "You have a board or deck to stand on and wheels.",
+      "vi": "Có một tấm ván để đứng lên, có gắn bánh xe.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 23.44,
+      "end": 27.6,
+      "en": "They're pretty strong because you go down rough mountain tracks on them.",
+      "vi": "Bánh khá chắc, vì phải trượt xuống những con đường núi gồ ghề.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 28.52,
+      "end": 33.3,
+      "en": "Steep, rough mountain tracks. Sounds a bit risky.",
+      "vi": "Đường núi vừa dốc vừa gồ ghề. Nghe hơi liều đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 33.4,
+      "end": 36.92,
+      "en": "Have you done it before? No, but I've done similar things.",
+      "vi": "Cậu chơi bao giờ chưa? Chưa, nhưng mình chơi mấy trò tương tự rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 37.48,
+      "end": 40.36,
+      "en": "Anyway, we're also going to go canyoning.",
+      "vi": "Mà tụi mình còn đi vượt thác nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 40.76,
+      "end": 44.84,
+      "en": "Before you ask, that's when you jump and swim down a river canyon.",
+      "vi": "Cậu khỏi hỏi, đó là nhảy và bơi xuôi theo dòng sông trong hẻm núi.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 45.16,
+      "end": 47.4,
+      "en": "You have to use ropes and special equipment.",
+      "vi": "Phải dùng dây thừng và thiết bị chuyên dụng.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 47.88,
+      "end": 50.44,
+      "en": "And maybe we'll go white water rafting too.",
+      "vi": "Có khi tụi mình còn đi chèo bè vượt ghềnh nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 51.4,
+      "end": 55.08,
+      "en": "Phew. It sounds far too difficult to me.",
+      "vi": "Phù. Nghe khó quá với mình.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 55.87,
+      "end": 60.19,
+      "en": "They have lots of things that you could do too, like zip wiring.",
+      "vi": "Ở đó cũng có nhiều trò cậu chơi được mà, như đu dây zipline.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 60.35,
+      "end": 64.03,
+      "en": "You know, when you go along a wire through the trees or down a mountain.",
+      "vi": "Cậu biết đấy, kiểu trượt theo sợi dây cáp xuyên qua rừng cây hay xuống núi ấy.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 64.59,
+      "end": 67.55,
+      "en": "Go down a mountain on a wire.",
+      "vi": "Trượt dây cáp xuống núi á.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 67.95,
+      "end": 70.35,
+      "en": "It's really easy and exciting too.",
+      "vi": "Dễ lắm mà lại còn kích thích nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 70.75,
+      "end": 75.63,
+      "en": "You just have to hold on and enjoy the ride. Or there's bungee jumping.",
+      "vi": "Chỉ cần bám chặt và tận hưởng thôi. Hoặc là nhảy bungee.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 76.19,
+      "end": 80.19,
+      "en": "Jump off a bridge on a long elastic band.",
+      "vi": "Nhảy từ trên cầu xuống với một sợi dây chun dài.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 80.91,
+      "end": 87.47,
+      "en": "Me? You've got to be joking. Anyway, I'm going away this weekend too.",
+      "vi": "Mình á? Cậu đùa à. Mà cuối tuần này mình cũng đi chơi xa đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 87.71,
+      "end": 92.35,
+      "en": "Thank you for asking. I was going to ask. So where are you going?",
+      "vi": "Cảm ơn đã hỏi nhé. Mình định hỏi mà. Thế cậu đi đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 92.75,
+      "end": 99.79,
+      "en": "Paris. I'm so excited. Paris, wow. Yeah, it'll be brilliant.",
+      "vi": "Paris. Mình háo hức lắm. Paris cơ á, chà. Ừ, chắc sẽ tuyệt lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 100.03,
+      "end": 104.2,
+      "en": "We're going to do all the sights, like go up the Eiffel Tower",
+      "vi": "Tụi mình sẽ đi hết các điểm tham quan, như lên tháp Eiffel,",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 104.3,
+      "end": 108.75,
+      "en": "and take a boat along the River Seine and see the old parts of the city.",
+      "vi": "đi thuyền trên sông Seine và dạo các khu phố cổ.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 109.23,
+      "end": 114.78,
+      "en": "It looks so beautiful in the photos. And then there are all the art galleries.",
+      "vi": "Trong ảnh đẹp quá trời. Rồi còn bao nhiêu phòng tranh nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 115.26,
+      "end": 116.86,
+      "en": "You know how much I like art.",
+      "vi": "Cậu biết mình mê nghệ thuật thế nào rồi đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 117.82,
+      "end": 122.94,
+      "en": "I can't wait to go round the Louvre and see all those famous paintings.",
+      "vi": "Mình nóng lòng muốn dạo quanh bảo tàng Louvre và ngắm mấy bức tranh nổi tiếng.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 123.26,
+      "end": 126.38,
+      "en": "I think the famous impressionist paintings are somewhere else.",
+      "vi": "Mình nghĩ mấy bức tranh ấn tượng nổi tiếng nằm ở chỗ khác cơ.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 126.7,
+      "end": 131.34,
+      "en": "Yeah, I know. They're in the Musee d'. Orsay. We're going there too.",
+      "vi": "Ừ, mình biết. Ở bảo tàng d'Orsay. Tụi mình cũng sẽ đến đó.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 131.66,
+      "end": 138.3,
+      "en": "And then I want to go to the Rodin Museum and see that famous statue, you know, the Thinker.",
+      "vi": "Rồi mình muốn đến bảo tàng Rodin xem bức tượng nổi tiếng ấy, cậu biết đấy, tượng Người suy tư.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 139.56,
+      "end": 146.68,
+      "en": "And of course, if we're in Paris, we'll just have to go shopping or look at the shops at least.",
+      "vi": "Và tất nhiên, đã đến Paris thì phải đi mua sắm, hoặc ít nhất là ngắm cửa hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 147.48,
+      "end": 151.96,
+      "en": "And then there's the restaurants. Just think French food.",
+      "vi": "Rồi còn nhà hàng nữa. Cứ nghĩ đến đồ ăn Pháp mà xem.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 152.28,
+      "end": 154.76,
+      "en": "You've got a lot planned for one weekend.",
+      "vi": "Cậu định làm nhiều thứ quá trong có một cuối tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 155.24,
+      "end": 157.8,
+      "en": "Oh, we're going for four days, actually.",
+      "vi": "À, thật ra tụi mình đi bốn ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 158.2,
+      "end": 164.6,
+      "en": "Oh, four days, very nice. And who are you going with? Oh, just a friend.",
+      "vi": "Ồ, bốn ngày, sướng thế. Thế cậu đi với ai? À, với một người bạn thôi.",
+      "canSkip": false
+    }
+  ]
+}

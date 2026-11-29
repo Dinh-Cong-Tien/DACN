@@ -1,7 +1,7 @@
 import { ThreeBackground } from '@/shared/components/three/ThreeBackground';
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowRight, Star, CheckCircle2, Play, Flame, Target, BookOpen, Users, FileText, AlertTriangle, RotateCcw, Compass, Headphones } from 'lucide-react';
+import { ArrowRight, Star, CheckCircle2, Play, Flame, Target, BookOpen, Users, FileText, AlertTriangle, RotateCcw, Compass, Headphones, Layers, GraduationCap, PenLine, Mic, BookOpenCheck, Crosshair, Calculator, FolderOpen } from 'lucide-react';
 import { Button, Card, SectionTitle } from '@/shared/components/ui';
 import { Reveal, Stagger, CountUp, Doodles, TypeLoop, RevealPhoto } from '@/shared/components/motion';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
@@ -90,6 +90,29 @@ const FeatureCard: React.FC<{
   </Link>
 );
 
+/** Thẻ điều hướng học tập (lưới "Bắt đầu học" / "Công cụ học tập"): icon + tên + mô tả ngắn, bố cục đồng nhất */
+const HubCard: React.FC<{ to: string; icon: React.ReactNode; tone: string; title: string; text: string; badge?: string; compact?: boolean }> = ({ to, icon, tone, title, text, badge, compact }) => (
+  <Link
+    to={to}
+    className={cn(
+      'group relative flex h-full gap-4 rounded-2xl border border-white/10 bg-white/[0.04] transition hover:-translate-y-1 hover:border-white/25 hover:bg-white/[0.07] light:border-slate-900/10 light:bg-white light:hover:border-slate-900/25 light:hover:shadow-card',
+      compact ? 'items-center p-4' : 'flex-col p-5 md:p-6'
+    )}
+  >
+    {badge && <span className="absolute right-4 top-4 rounded-md bg-amber-300 px-2 py-0.5 text-[10px] font-extrabold uppercase text-slate-900">{badge}</span>}
+    <span className={cn('flex shrink-0 items-center justify-center rounded-xl text-white shadow-lg', compact ? 'h-11 w-11 [&>svg]:h-5 [&>svg]:w-5' : 'h-12 w-12 [&>svg]:h-6 [&>svg]:w-6', tone)}>{icon}</span>
+    <div className="min-w-0 flex-1">
+      <h3 className={cn('font-display font-extrabold text-white light:text-slate-900', compact ? 'text-base' : 'text-lg')}>{title}</h3>
+      <p className={cn('mt-1 text-slate-400 light:text-slate-600 leading-relaxed', compact ? 'text-xs line-clamp-2' : 'text-sm')}>{text}</p>
+    </div>
+    {!compact && (
+      <span className="inline-flex items-center gap-1.5 text-sm font-bold text-amber-300 light:text-amber-700 transition-all group-hover:gap-2.5">
+        Vào học <ArrowRight className="h-4 w-4" />
+      </span>
+    )}
+  </Link>
+);
+
 /**
  * Một hàng trong 5 bước: ẩn khi ở ngoài khung nhìn, cuộn tới thì mờ dần hiện ra và trượt nhẹ lên.
  * Hiệu ứng tiết chế: chỉ opacity + dịch chuyển dọc nhỏ, các phần lệch nhau vài chục ms.
@@ -147,6 +170,26 @@ export const HomePage: React.FC = () => {
   // 4 số liệu thật: học viên, câu hỏi, đề thi, bài học
   const HOME_STATS = stats.filter((s) => s.key !== 'courses').slice(0, 4);
   const HOME_EXAM_TRACKS = examTracks({ toeic: tests.filter((t) => t.examType === 'TOEIC').length, vstep: tests.filter((t) => t.examType === 'VSTEP').length });
+  // Lưới học tập kiểu VSTEP Owl: 6 khu chính ngay dưới hero, 9 công cụ phụ trợ phía dưới
+  const HUB = [
+    { to: gate('/app/practice', '/auth/register'), icon: <Layers />, tone: 'bg-indigo-500', title: 'Luyện theo kỹ năng', text: 'Luyện từng Part TOEIC và từng kỹ năng VSTEP, có lời giải từng câu.', badge: 'Hot' },
+    { to: isStudent ? '/app/mock-tests' : '/mock-tests', icon: <FileText />, tone: 'bg-violet-500', title: 'Phòng thi thử', text: overview ? `${overview.tests} đề full test, đồng hồ và audio như thi thật.` : 'Đề full test, đồng hồ và audio như thi thật.' },
+    { to: gate('/app/vocabulary', '/auth/register'), icon: <BookOpen />, tone: 'bg-emerald-500', title: 'Từ vựng & Flashcard', text: 'Học từ theo chủ đề, ôn lại bằng thẻ nhớ đúng ngày.' },
+    { to: gate('/app/grammar', '/auth/register'), icon: <GraduationCap />, tone: 'bg-sky-500', title: 'Ngữ pháp', text: 'Chủ điểm ngữ pháp cốt lõi, tóm tắt ngắn và bài luyện kèm giải thích.' },
+    { to: gate('/app/dictation', '/auth/register'), icon: <Headphones />, tone: 'bg-rose-500', title: 'Nghe chép chính tả', text: 'Nghe từng câu, gõ lại và so sánh để luyện tai nghe chi tiết.' },
+    { to: gate('/app/learning-path', '/auth/register'), icon: <Compass />, tone: 'bg-amber-500', title: 'Lộ trình cá nhân', text: 'Lộ trình 3 chặng Nền tảng → Chuyên sâu → Thực chiến theo ngày thi.' },
+  ];
+  const TOOLS = [
+    { to: gate('/app/writing', '/auth/register'), icon: <PenLine />, tone: 'bg-orange-500', title: 'Luyện Viết', text: 'Viết theo đề, giáo viên chấm theo rubric.' },
+    { to: gate('/app/speaking', '/auth/register'), icon: <Mic />, tone: 'bg-pink-500', title: 'Luyện Nói', text: 'Ghi âm câu trả lời theo từng phần thi.' },
+    { to: gate('/app/reading', '/auth/register'), icon: <BookOpenCheck />, tone: 'bg-indigo-500', title: 'Reading chuyên sâu', text: 'Part 5 theo chủ điểm, Speed Part 5, Part 7.' },
+    { to: gate('/app/mistakes', '/auth/register'), icon: <AlertTriangle />, tone: 'bg-amber-500', title: 'Sổ tay lỗi sai', text: 'Câu sai tự lưu, luyện lại đúng chỗ yếu.' },
+    { to: gate('/app/review', '/auth/register'), icon: <RotateCcw />, tone: 'bg-violet-500', title: 'Ôn tập SM-2', text: overview ? `${overview.words.toLocaleString(appLocale())} từ vựng, nhắc ôn đúng ngày.` : 'Nhắc ôn từ vựng đúng ngày.' },
+    { to: gate('/app/drills', '/auth/register'), icon: <Crosshair />, tone: 'bg-rose-500', title: 'Luyện điểm yếu', text: 'Bài luyện tập trung vào phần đang mất điểm.' },
+    { to: isStudent ? '/app/classes' : '/courses', icon: <Users />, tone: 'bg-emerald-500', title: 'Lớp học với giáo viên', text: 'Mã mời, bài tập, chấm theo rubric.' },
+    { to: '/score-converter', icon: <Calculator />, tone: 'bg-sky-500', title: 'Quy đổi điểm', text: 'TOEIC, VSTEP, IELTS, CEFR.' },
+    { to: '/resources', icon: <FolderOpen />, tone: 'bg-teal-500', title: 'Kho tài liệu', text: 'Tài liệu ôn thi miễn phí.' },
+  ];
   const statsMonth = `${new Date().getMonth() + 1}/${new Date().getFullYear()}`;
   const { hash } = useLocation();
   // Link "Vào học" (/#goc-hoc-tap): cuộn tới khối Góc học tập
@@ -279,6 +322,17 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
+      {/* ================= BẮT ĐẦU HỌC (6 khu học chính, ngay dưới hero) ================= */}
+      <section className="relative isolate max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 space-y-10">
+        <div aria-hidden className="night-divider -z-10" />
+        <SectionTitle dark={isDark} eyebrow="Bắt đầu học" title={<>Hôm nay bạn muốn <span className="hero-gradient-text">luyện gì?</span></>} description="Chọn một khu học để bắt đầu. Tiến độ ở mọi khu đều được lưu và tổng hợp vào lộ trình của bạn." />
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+          {HUB.map((h) => (
+            <HubCard key={h.title} {...h} />
+          ))}
+        </div>
+      </section>
+
       {/* ================= GÓC HỌC TẬP (thay trang Tổng quan; chỉ khi học viên đã đăng nhập) ================= */}
       {/* theme-native: dùng lại bảng màu theo chế độ (trang chủ giữ bảng màu gốc), portal: thẻ viền mảnh như khu học viên */}
       {isStudent && (
@@ -289,6 +343,72 @@ export const HomePage: React.FC = () => {
           </div>
         </section>
       )}
+
+      {/* ================= CÔNG CỤ HỌC TẬP (lưới 3×3) ================= */}
+      <section className="relative isolate max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 space-y-10">
+        <div aria-hidden className="night-divider -z-10" />
+        <SectionTitle dark={isDark} eyebrow="Công cụ học tập" title={<>Công cụ <span className="hero-gradient-text">học tập</span></>} description="Các công cụ hỗ trợ luyện kỹ năng, ghi nhớ từ vựng và theo dõi điểm yếu." />
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">
+          {TOOLS.map((t) => (
+            <HubCard key={t.title} {...t} compact />
+          ))}
+        </div>
+      </section>
+
+      {/* ================= TOEIC vs VSTEP ================= */}
+      <section className="relative isolate max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 space-y-12">
+        <div aria-hidden className="night-divider -z-10" />
+        <div aria-hidden className="pointer-events-none absolute -z-10 rounded-full -left-[15vw] top-1/3 w-[600px] h-[500px] bg-indigo-500/10 blur-[150px]" />
+        <div aria-hidden className="pointer-events-none absolute -z-10 rounded-full -right-[15vw] top-1/3 w-[600px] h-[500px] bg-violet-500/10 blur-[150px]" />
+        <Reveal>
+          <SectionTitle dark={isDark} eyebrow="Hai kỳ thi, một nền tảng" title={<>Bạn thi <span className="text-indigo-300 light:text-indigo-700">TOEIC</span> hay <span className="text-violet-400 light:text-violet-600">VSTEP</span>?</>} description="Chọn kỳ thi khi bắt đầu, có thể đổi bất kỳ lúc nào. Mọi tiến độ được giữ nguyên." />
+        </Reveal>
+        <div className="grid md:grid-cols-2 gap-6">
+          {HOME_EXAM_TRACKS.map((t, i) => (
+            <Reveal key={t.id} delay={i * 120} className="h-full">
+              <ExamTrackCard track={t} />
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      {/* ================= COURSES STRIP ================= */}
+      <section className="relative isolate py-16 md:py-20">
+        <div aria-hidden className="night-divider -z-10" />
+        <div aria-hidden className="night-grid -z-10" />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <SectionTitle dark={isDark} align="left" eyebrow="Khoá học" title={<>Lộ trình học, <span className="hero-gradient-text">video có bản ghi.</span></>} description="Nhấn vào từ trong transcript để tra nghĩa. Mỗi bài có quiz củng cố." />
+            <Link to="/courses" className="group inline-flex shrink-0 items-center gap-1.5 font-semibold text-slate-200 hover:text-white light:text-slate-700 light:hover:text-slate-900">
+              Xem tất cả {courseList.length} khoá học <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
+            </Link>
+          </Reveal>
+          <Stagger className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {courseList.slice(0, 3).map((c) => (
+              <CourseTile key={c.id} course={c} />
+            ))}
+          </Stagger>
+        </div>
+      </section>
+
+      {/* ================= 5-STEP LOOP (zigzag) ================= */}
+      <section className="relative isolate max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 space-y-16">
+        <div aria-hidden className="night-divider -z-10" />
+        <div aria-hidden className="night-grid night-grid-top -inset-x-[20vw] -z-10" />
+        <div aria-hidden className="pointer-events-none absolute -z-10 rounded-full -right-[18vw] top-[18%] w-[560px] h-[560px] bg-amber-400/15 blur-[140px]" />
+        <div aria-hidden className="pointer-events-none absolute -z-10 rounded-full -left-[18vw] top-[38%] w-[560px] h-[560px] bg-fuchsia-500/20 blur-[140px]" />
+        <div aria-hidden className="pointer-events-none absolute -z-10 rounded-full -right-[18vw] top-[60%] w-[560px] h-[560px] bg-indigo-500/20 blur-[140px]" />
+        <div aria-hidden className="pointer-events-none absolute -z-10 rounded-full -left-[18vw] top-[80%] w-[560px] h-[560px] bg-violet-500/20 blur-[140px]" />
+        <Reveal>
+          <SectionTitle dark={isDark} eyebrow="Cách OrbiLingo hoạt động" title={<>Không làm đề vô định. <span className="hero-gradient-text">Làm đúng</span> việc cần làm.</>} description="Năm bước lặp lại mỗi tuần. Dữ liệu từ bài làm của bạn quyết định bước tiếp theo." />
+        </Reveal>
+        <div ref={loopBoxRef} className="relative space-y-14 md:space-y-28">
+          <LoopConnector containerRef={loopBoxRef} rowRefs={loopPhotoRefs} dark={isDark} />
+          {LOOP.map((step, i) => (
+            <StepRow key={step.n} index={i} step={step} rowRef={(el) => (loopPhotoRefs.current[i] = el)} />
+          ))}
+        </div>
+      </section>
 
       {/* ================= MARQUEE ================= */}
       <section className="relative isolate border-y border-white/10 bg-white/[0.02] light:border-slate-900/10 light:bg-white/50 py-5 space-y-3">
@@ -335,96 +455,6 @@ export const HomePage: React.FC = () => {
         </Stagger>
       </section>
 
-      {/* ================= 5-STEP LOOP (zigzag) ================= */}
-      <section className="relative isolate max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 space-y-16">
-        <div aria-hidden className="night-divider -z-10" />
-        <div aria-hidden className="night-grid night-grid-top -inset-x-[20vw] -z-10" />
-        <div aria-hidden className="pointer-events-none absolute -z-10 rounded-full -right-[18vw] top-[18%] w-[560px] h-[560px] bg-amber-400/15 blur-[140px]" />
-        <div aria-hidden className="pointer-events-none absolute -z-10 rounded-full -left-[18vw] top-[38%] w-[560px] h-[560px] bg-fuchsia-500/20 blur-[140px]" />
-        <div aria-hidden className="pointer-events-none absolute -z-10 rounded-full -right-[18vw] top-[60%] w-[560px] h-[560px] bg-indigo-500/20 blur-[140px]" />
-        <div aria-hidden className="pointer-events-none absolute -z-10 rounded-full -left-[18vw] top-[80%] w-[560px] h-[560px] bg-violet-500/20 blur-[140px]" />
-        <Reveal>
-          <SectionTitle dark={isDark} eyebrow="Cách OrbiLingo hoạt động" title={<>Không làm đề vô định. <span className="hero-gradient-text">Làm đúng</span> việc cần làm.</>} description="Năm bước lặp lại mỗi tuần. Dữ liệu từ bài làm của bạn quyết định bước tiếp theo." />
-        </Reveal>
-        <div ref={loopBoxRef} className="relative space-y-14 md:space-y-28">
-          <LoopConnector containerRef={loopBoxRef} rowRefs={loopPhotoRefs} dark={isDark} />
-          {LOOP.map((step, i) => (
-            <StepRow key={step.n} index={i} step={step} rowRef={(el) => (loopPhotoRefs.current[i] = el)} />
-          ))}
-        </div>
-      </section>
-
-      {/* ================= BENTO FEATURES ================= */}
-      <section className="relative isolate py-16 md:py-24">
-        <div aria-hidden className="night-divider -z-10" />
-        <div aria-hidden className="aurora -z-10" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-          <Reveal>
-            <SectionTitle dark={isDark} eyebrow="Tính năng" title={<>Mọi thứ cho một kỳ thi, <span className="hero-gradient-text">trong một chỗ.</span></>} description="Từ đề thi tới lớp học với giáo viên. Không cần cài thêm ứng dụng nào." />
-          </Reveal>
-          <div className="grid md:grid-cols-3 gap-4 md:gap-5">
-            <Reveal className="md:col-span-2 md:row-span-2">
-              <FeatureCard to="/mock-tests" photo={PHOTOS.library} icon={<FileText />} iconClass="bg-indigo-500" title="Phòng thi thử chuẩn ETS & Bộ GD&ĐT" text="Đồng hồ, audio phát một lần, chấm điểm ngay khi nộp." badge={overview ? `${overview.tests} đề` : undefined} cta="Vào phòng thi" large />
-            </Reveal>
-            <Reveal delay={100}>
-              <FeatureCard to={gate('/app/mistakes', '/auth/register')} photo={PHOTOS.lecture} icon={<AlertTriangle />} iconClass="bg-amber-300 text-slate-900" title="Sổ tay lỗi sai" text="Câu sai tự lưu, luyện lại đúng chỗ yếu." />
-            </Reveal>
-            <Reveal delay={200}>
-              <FeatureCard to={gate('/app/review', '/auth/register')} photo={PHOTOS.books} icon={<RotateCcw />} iconClass="bg-violet-500" title="Flashcard SM-2" text={overview ? `${overview.words.toLocaleString(appLocale())} từ vựng, nhắc ôn đúng ngày.` : 'Nhắc ôn từ vựng đúng ngày.'} />
-            </Reveal>
-            <Reveal delay={150}>
-              <FeatureCard to="/courses" photo={PHOTOS.classroom} icon={<Users />} iconClass="bg-emerald-500" title="Lớp học với giáo viên" text="Mã mời, bài tập, chấm theo rubric." />
-            </Reveal>
-            <Reveal delay={250} className="md:col-span-2">
-              <FeatureCard to={gate('/app/learning-path', '/auth/register')} photo={PHOTOS.meeting} icon={<Compass />} iconClass="bg-sky-500" title="Lộ trình 3 chặng" text="Tự chia tuần theo ngày thi của bạn.">
-                <div className="flex gap-2 mt-3 flex-wrap">
-                  {['Nền tảng', 'Chuyên sâu', 'Thực chiến'].map((t) => (
-                    <span key={t} className="px-2.5 py-1 rounded-md bg-white/15 backdrop-blur-sm text-xs font-semibold text-white">
-                      {t}
-                    </span>
-                  ))}
-                </div>
-              </FeatureCard>
-            </Reveal>
-          </div>
-        </div>
-      </section>
-
-      {/* ================= TOEIC vs VSTEP ================= */}
-      <section className="relative isolate max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 space-y-12">
-        <div aria-hidden className="night-divider -z-10" />
-        <div aria-hidden className="pointer-events-none absolute -z-10 rounded-full -left-[15vw] top-1/3 w-[600px] h-[500px] bg-indigo-500/10 blur-[150px]" />
-        <div aria-hidden className="pointer-events-none absolute -z-10 rounded-full -right-[15vw] top-1/3 w-[600px] h-[500px] bg-violet-500/10 blur-[150px]" />
-        <Reveal>
-          <SectionTitle dark={isDark} eyebrow="Hai kỳ thi, một nền tảng" title={<>Bạn thi <span className="text-indigo-300 light:text-indigo-700">TOEIC</span> hay <span className="text-violet-400 light:text-violet-600">VSTEP</span>?</>} description="Chọn kỳ thi khi bắt đầu, có thể đổi bất kỳ lúc nào. Mọi tiến độ được giữ nguyên." />
-        </Reveal>
-        <div className="grid md:grid-cols-2 gap-6">
-          {HOME_EXAM_TRACKS.map((t, i) => (
-            <Reveal key={t.id} delay={i * 120} className="h-full">
-              <ExamTrackCard track={t} />
-            </Reveal>
-          ))}
-        </div>
-      </section>
-
-      {/* ================= COURSES STRIP ================= */}
-      <section className="relative isolate py-16 md:py-20">
-        <div aria-hidden className="night-divider -z-10" />
-        <div aria-hidden className="night-grid -z-10" />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-          <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-            <SectionTitle dark={isDark} align="left" eyebrow="Khoá học" title={<>Lộ trình học, <span className="hero-gradient-text">video có bản ghi.</span></>} description="Nhấn vào từ trong transcript để tra nghĩa. Mỗi bài có quiz củng cố." />
-            <Link to="/courses" className="group inline-flex shrink-0 items-center gap-1.5 font-semibold text-slate-200 hover:text-white light:text-slate-700 light:hover:text-slate-900">
-              Xem tất cả {courseList.length} khoá học <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
-            </Link>
-          </Reveal>
-          <Stagger className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {courseList.slice(0, 3).map((c) => (
-              <CourseTile key={c.id} course={c} />
-            ))}
-          </Stagger>
-        </div>
-      </section>
 
       {/* ================= TESTIMONIALS (chỉ khi có cảm nhận học viên đã đồng ý công khai) ================= */}
       {TESTIMONIALS.length > 0 && (

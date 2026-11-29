@@ -1,0 +1,488 @@
+{
+ "topic": "Entertainment & Media",
+ "slug": "entertainment-and-media",
+ "isHot": false,
+ "image": "/img/words/entertainment-and-media.webp",
+ "words": [
+  {
+   "vocabulary": "Lyric",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɪrɪk/",
+   "viWord": "Lời bài hát",
+   "sentenceSample": "Paul Simon writes the lyrics for most of his songs.",
+   "viSentenceSample": "Paul Simon viết lời cho hầu hết các bài hát của ông."
+  },
+  {
+   "vocabulary": "Coverage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌvərɪdʒ/",
+   "viWord": "Sự đưa tin",
+   "sentenceSample": "Media coverage of the march focused on the few fights that broke out.",
+   "viSentenceSample": "Việc đưa tin của truyền thông về cuộc diễu hành tập trung vào vài vụ xô xát xảy ra."
+  },
+  {
+   "vocabulary": "Essentially",
+   "typeOfWord": "adv",
+   "transcribed": "/ɪˈsenʃəli/",
+   "viWord": "Về cơ bản",
+   "sentenceSample": "She was essentially a stage actress.",
+   "viSentenceSample": "Về cơ bản cô ấy là diễn viên sân khấu."
+  },
+  {
+   "vocabulary": "Melody",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmelədi/",
+   "viWord": "Giai điệu",
+   "sentenceSample": "He played a few well-known melodies.",
+   "viSentenceSample": "Anh ấy chơi vài giai điệu nổi tiếng."
+  },
+  {
+   "vocabulary": "Manuscript",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmænjuskrɪpt/",
+   "viWord": "Bản thảo",
+   "sentenceSample": "She has submitted a manuscript to an editor.",
+   "viSentenceSample": "Cô ấy đã gửi bản thảo cho biên tập viên."
+  },
+  {
+   "vocabulary": "Journalism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdʒɜːnəlɪzəm/",
+   "viWord": "Nghề báo",
+   "sentenceSample": "My son's planning to go into journalism.",
+   "viSentenceSample": "Con trai tôi dự định theo nghề báo."
+  },
+  {
+   "vocabulary": "Amusing",
+   "typeOfWord": "adj",
+   "transcribed": "/əˈmjuːzɪŋ/",
+   "viWord": "Hài hước",
+   "sentenceSample": "It was a very amusing film.",
+   "viSentenceSample": "Đó là một bộ phim rất hài hước."
+  },
+  {
+   "vocabulary": "Cutting",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌtɪŋ/",
+   "viWord": "Bài báo cắt ra",
+   "sentenceSample": "She had kept all the press cuttings about the murder.",
+   "viSentenceSample": "Cô ấy đã giữ tất cả các bài báo cắt ra về vụ giết người."
+  },
+  {
+   "vocabulary": "Classification",
+   "typeOfWord": "n",
+   "transcribed": "/ˌklæsɪfɪˈkeɪʃn/",
+   "viWord": "Sự phân loại",
+   "sentenceSample": "It is a style of music that defies classification.",
+   "viSentenceSample": "Đây là phong cách nhạc khó phân loại."
+  },
+  {
+   "vocabulary": "Merit",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmerɪt/",
+   "viWord": "Giá trị/Ưu điểm",
+   "sentenceSample": "Brierley's book has the merit of being both informative and readable.",
+   "viSentenceSample": "Cuốn sách của Brierley có ưu điểm là vừa nhiều thông tin vừa dễ đọc."
+  },
+  {
+   "vocabulary": "Enrich",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈrɪtʃ/",
+   "viWord": "Làm phong phú",
+   "sentenceSample": "Reading good literature can enrich all our lives.",
+   "viSentenceSample": "Đọc văn học hay có thể làm phong phú cuộc sống của chúng ta."
+  },
+  {
+   "vocabulary": "Line-up",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlaɪn ʌp/",
+   "viWord": "Danh sách đội hình",
+   "sentenceSample": "We've got a star-studded line-up of guests on tonight's show.",
+   "viSentenceSample": "Chúng tôi có danh sách khách mời toàn sao trong chương trình tối nay."
+  },
+  {
+   "vocabulary": "Distort",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈstɔːt/",
+   "viWord": "Bóp méo",
+   "sentenceSample": "Newspapers are often guilty of distorting the truth.",
+   "viSentenceSample": "Báo chí thường bị cho là bóp méo sự thật."
+  },
+  {
+   "vocabulary": "Compose",
+   "typeOfWord": "v",
+   "transcribed": "/kəmˈpəʊz/",
+   "viWord": "Sáng tác",
+   "sentenceSample": "Mozart composed his last opera shortly before he died.",
+   "viSentenceSample": "Mozart sáng tác vở opera cuối trước khi qua đời."
+  },
+  {
+   "vocabulary": "Anticipate",
+   "typeOfWord": "v",
+   "transcribed": "/ænˈtɪsɪpeɪt/",
+   "viWord": "Dự đoán",
+   "sentenceSample": "The eagerly anticipated movie will be released next month.",
+   "viSentenceSample": "Bộ phim được mong đợi sẽ ra mắt vào tháng tới."
+  },
+  {
+   "vocabulary": "Comprise",
+   "typeOfWord": "v",
+   "transcribed": "/kəmˈpraɪz/",
+   "viWord": "Bao gồm",
+   "sentenceSample": "The collection comprises 327 paintings.",
+   "viSentenceSample": "Bộ sưu tập bao gồm 327 bức tranh."
+  },
+  {
+   "vocabulary": "Leaflet",
+   "typeOfWord": "n",
+   "transcribed": "/ˈliːflət/",
+   "viWord": "Tờ rơi",
+   "sentenceSample": "A leaflet about the new bus services came through the door today.",
+   "viSentenceSample": "Một tờ rơi về dịch vụ xe buýt mới được gửi qua cửa hôm nay."
+  },
+  {
+   "vocabulary": "Depict",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈpɪkt/",
+   "viWord": "Mô tả",
+   "sentenceSample": "The artist had depicted her lying on a bed.",
+   "viSentenceSample": "Người họa sĩ đã mô tả cô ấy đang nằm trên giường."
+  },
+  {
+   "vocabulary": "Copyright",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒpiraɪt/",
+   "viWord": "Bản quyền",
+   "sentenceSample": "Who owns the copyright on this song?",
+   "viSentenceSample": "Ai sở hữu bản quyền bài hát này?"
+  },
+  {
+   "vocabulary": "Disclose",
+   "typeOfWord": "v",
+   "transcribed": "/dɪsˈkləʊz/",
+   "viWord": "Tiết lộ",
+   "sentenceSample": "She refused to disclose the source of her information.",
+   "viSentenceSample": "Cô ấy từ chối tiết lộ nguồn thông tin của mình."
+  },
+  {
+   "vocabulary": "Dub",
+   "typeOfWord": "v",
+   "transcribed": "/dʌb/",
+   "viWord": "Gán biệt danh",
+   "sentenceSample": "The media dubbed anorexia ‘the slimming disease’.",
+   "viSentenceSample": "Truyền thông gọi chứng biếng ăn là 'căn bệnh giảm cân'."
+  },
+  {
+   "vocabulary": "Imagery",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪmɪdʒəri/",
+   "viWord": "Hình ảnh/Hình tượng",
+   "sentenceSample": "The poem is full of religious imagery.",
+   "viSentenceSample": "Bài thơ đầy hình tượng tôn giáo."
+  },
+  {
+   "vocabulary": "Contributor",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈtrɪbjətər/",
+   "viWord": "Người đóng góp",
+   "sentenceSample": "I am a contributor to several blogs.",
+   "viSentenceSample": "Tôi là người đóng góp cho một số blog."
+  },
+  {
+   "vocabulary": "Exhibit",
+   "typeOfWord": "v/n",
+   "transcribed": "/ɪɡˈzɪbɪt/",
+   "viWord": "Triển lãm",
+   "sentenceSample": "Only one painting was exhibited in the artist's lifetime.",
+   "viSentenceSample": "Chỉ một bức tranh được trưng bày khi họa sĩ còn sống."
+  },
+  {
+   "vocabulary": "Fame",
+   "typeOfWord": "n",
+   "transcribed": "/feɪm/",
+   "viWord": "Danh tiếng",
+   "sentenceSample": "She found fame on the Broadway stage.",
+   "viSentenceSample": "Cô ấy nổi tiếng trên sân khấu Broadway."
+  },
+  {
+   "vocabulary": "Genuine",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdʒenjuɪn/",
+   "viWord": "Thật/Chân thật",
+   "sentenceSample": "Is the painting a genuine Picasso?",
+   "viSentenceSample": "Bức tranh có phải là Picasso thật không?"
+  },
+  {
+   "vocabulary": "Memoir",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmemwɑːr/",
+   "viWord": "Hồi ký",
+   "sentenceSample": "She has written a memoir of her encounters with famous movie stars over the years.",
+   "viSentenceSample": "Cô ấy đã viết hồi ký về những lần gặp gỡ các ngôi sao điện ảnh nổi tiếng."
+  },
+  {
+   "vocabulary": "Bow",
+   "typeOfWord": "v",
+   "transcribed": "/baʊ/",
+   "viWord": "Cúi chào",
+   "sentenceSample": "He bowed low to the assembled crowd.",
+   "viSentenceSample": "Anh ấy cúi chào đám đông."
+  },
+  {
+   "vocabulary": "Ink",
+   "typeOfWord": "n",
+   "transcribed": "/ɪŋk/",
+   "viWord": "Mực",
+   "sentenceSample": "Be careful. The ink is still wet.",
+   "viSentenceSample": "Cẩn thận. Mực vẫn còn ướt."
+  },
+  {
+   "vocabulary": "Influential",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪnfluˈenʃl/",
+   "viWord": "Có ảnh hưởng",
+   "sentenceSample": "Beethoven is one of the most influential composers of all time.",
+   "viSentenceSample": "Beethoven là một trong những nhà soạn nhạc có ảnh hưởng nhất mọi thời đại."
+  },
+  {
+   "vocabulary": "Aesthetic",
+   "typeOfWord": "adj",
+   "transcribed": "/iːsˈθetɪk/",
+   "viWord": "Thẩm mỹ",
+   "sentenceSample": "The songs have an aesthetic appeal to them.",
+   "viSentenceSample": "Những bài hát có sức hấp dẫn về mặt thẩm mỹ."
+  },
+  {
+   "vocabulary": "Logo",
+   "typeOfWord": "n",
+   "transcribed": "/ˈləʊɡəʊ/",
+   "viWord": "Biểu tượng",
+   "sentenceSample": "All over the world there are red and white paper cups bearing the company logo.",
+   "viSentenceSample": "Trên khắp thế giới có những chiếc cốc giấy đỏ trắng mang logo công ty."
+  },
+  {
+   "vocabulary": "Composer",
+   "typeOfWord": "n",
+   "transcribed": "/kəmˈpəʊzə/",
+   "viWord": "Nhà soạn nhạc",
+   "sentenceSample": "Verdi was a prolific composer of operas.",
+   "viSentenceSample": "Verdi là nhà soạn nhạc opera nổi tiếng."
+  },
+  {
+   "vocabulary": "Artwork",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɑːtwɜːk/",
+   "viWord": "Tác phẩm minh họa",
+   "sentenceSample": "Can you send me the finished artwork for the poster before Friday?",
+   "viSentenceSample": "Bạn có thể gửi tôi tác phẩm minh họa hoàn chỉnh trước thứ Sáu không?"
+  },
+  {
+   "vocabulary": "Duo",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdjuːəʊ/",
+   "viWord": "Bộ đôi",
+   "sentenceSample": "The famous magician duo Penn & Teller is having a new TV show.",
+   "viSentenceSample": "Bộ đôi ảo thuật gia nổi tiếng Penn & Teller đang có chương trình TV mới."
+  },
+  {
+   "vocabulary": "Classify",
+   "typeOfWord": "v",
+   "transcribed": "/ˈklæsɪfaɪ/",
+   "viWord": "Phân loại",
+   "sentenceSample": "The records are classified according to genre.",
+   "viSentenceSample": "Các bản ghi được phân loại theo thể loại."
+  },
+  {
+   "vocabulary": "Gig",
+   "typeOfWord": "n",
+   "transcribed": "/ɡɪɡ/",
+   "viWord": "Buổi biểu diễn",
+   "sentenceSample": "He played with the band at a recent gig.",
+   "viSentenceSample": "Anh ấy đã chơi cùng ban nhạc trong một buổi diễn gần đây."
+  },
+  {
+   "vocabulary": "Genuinely",
+   "typeOfWord": "adv",
+   "transcribed": "/ˈdʒenjuɪnli/",
+   "viWord": "Thật sự/Chân thành",
+   "sentenceSample": "She was genuinely sorry.",
+   "viSentenceSample": "Cô ấy thực sự xin lỗi."
+  },
+  {
+   "vocabulary": "Clip",
+   "typeOfWord": "n",
+   "transcribed": "/klɪp/",
+   "viWord": "Đoạn phim ngắn",
+   "sentenceSample": "Here is a clip from her latest movie.",
+   "viSentenceSample": "Đây là đoạn phim từ bộ phim mới nhất của cô ấy."
+  },
+  {
+   "vocabulary": "Authentic",
+   "typeOfWord": "adj",
+   "transcribed": "/ɔːˈθentɪk/",
+   "viWord": "Xác thực",
+   "sentenceSample": "I'm not sure if the painting is authentic.",
+   "viSentenceSample": "Tôi không chắc bức tranh có phải là thật không."
+  },
+  {
+   "vocabulary": "Biography",
+   "typeOfWord": "n",
+   "transcribed": "/baɪˈɒɡrəfi/",
+   "viWord": "Tiểu sử",
+   "sentenceSample": "The book gives biographies of all the major painters.",
+   "viSentenceSample": "Cuốn sách cung cấp tiểu sử của tất cả họa sĩ lớn."
+  },
+  {
+   "vocabulary": "Disclosure",
+   "typeOfWord": "n",
+   "transcribed": "/dɪsˈkləʊʒər/",
+   "viWord": "Sự tiết lộ",
+   "sentenceSample": "The newspaper made damaging disclosures of management incompetence.",
+   "viSentenceSample": "Tờ báo đã đưa ra những tiết lộ gây tổn hại về sự yếu kém của ban quản lý."
+  },
+  {
+   "vocabulary": "Mask",
+   "typeOfWord": "n",
+   "transcribed": "/mɑːsk/",
+   "viWord": "Mặt nạ",
+   "sentenceSample": "In the second part of the play, the actors take off their masks.",
+   "viSentenceSample": "Trong phần hai của vở kịch, các diễn viên tháo mặt nạ."
+  },
+  {
+   "vocabulary": "Footage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfʊtɪdʒ/",
+   "viWord": "Đoạn phim",
+   "sentenceSample": "The film contained some old newsreel footage.",
+   "viSentenceSample": "Bộ phim chứa một số đoạn phim thời sự cũ."
+  },
+  {
+   "vocabulary": "Evoke",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈvəʊk/",
+   "viWord": "Gợi lên",
+   "sentenceSample": "The music evoked memories of her youth.",
+   "viSentenceSample": "Âm nhạc gợi lên ký ức tuổi trẻ của cô ấy."
+  },
+  {
+   "vocabulary": "Essence",
+   "typeOfWord": "n",
+   "transcribed": "/ˈesəns/",
+   "viWord": "Bản chất",
+   "sentenceSample": "His paintings capture the essence of France.",
+   "viSentenceSample": "Các bức tranh của ông nắm bắt được bản chất của nước Pháp."
+  },
+  {
+   "vocabulary": "Inspiration",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪnspəˈreɪʃn/",
+   "viWord": "Cảm hứng",
+   "sentenceSample": "Love is a rich source of inspiration for an artist.",
+   "viSentenceSample": "Tình yêu là nguồn cảm hứng dồi dào cho nghệ sĩ."
+  },
+  {
+   "vocabulary": "Film-maker",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfɪlm meɪkər/",
+   "viWord": "Nhà làm phim",
+   "sentenceSample": "Alfred Hitchcock is one of the most influential filmmakers of all time.",
+   "viSentenceSample": "Alfred Hitchcock là một trong những nhà làm phim có ảnh hưởng nhất mọi thời đại."
+  },
+  {
+   "vocabulary": "Listing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɪstɪŋ/",
+   "viWord": "Danh sách",
+   "sentenceSample": "To find the correct TV channel, check the listings in your local newspaper.",
+   "viSentenceSample": "Để tìm kênh TV đúng, hãy kiểm tra danh sách trên báo địa phương."
+  },
+  {
+   "vocabulary": "Making",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmeɪkɪŋ/",
+   "viWord": "Quá trình sản xuất",
+   "sentenceSample": "There's an article on the making of the series.",
+   "viSentenceSample": "Có một bài viết về quá trình sản xuất bộ phim."
+  },
+  {
+   "vocabulary": "Bass",
+   "typeOfWord": "n",
+   "transcribed": "/beɪs/",
+   "viWord": "Âm trầm",
+   "sentenceSample": "He sings bass in our local choir.",
+   "viSentenceSample": "Anh ấy hát giọng trầm trong dàn hợp xướng địa phương."
+  },
+  {
+   "vocabulary": "Editorial",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌedɪˈtɔːriəl/",
+   "viWord": "Thuộc biên tập",
+   "sentenceSample": "The paper follows an editorial policy that puts great emphasis on foreign news.",
+   "viSentenceSample": "Tờ báo tuân theo chính sách biên tập nhấn mạnh tin tức quốc tế."
+  },
+  {
+   "vocabulary": "Animation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌænɪˈmeɪʃn/",
+   "viWord": "Hoạt hình",
+   "sentenceSample": "The first animation ever was made in the 1900s.",
+   "viSentenceSample": "Bộ phim hoạt hình đầu tiên được làm vào những năm 1900."
+  },
+  {
+   "vocabulary": "Debut",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdeɪbjuː/",
+   "viWord": "Buổi ra mắt đầu tiên",
+   "sentenceSample": "The band’s debut album was a huge success.",
+   "viSentenceSample": "Album ra mắt đầu tiên của ban nhạc là một thành công lớn."
+  },
+  {
+   "vocabulary": "Broadcaster",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbrɔːdkɑːstə/",
+   "viWord": "Phát thanh viên",
+   "sentenceSample": "She is a writer and broadcaster.",
+   "viSentenceSample": "Cô ấy là nhà văn và phát thanh viên."
+  },
+  {
+   "vocabulary": "Anonymous",
+   "typeOfWord": "adj",
+   "transcribed": "/əˈnɒnɪməs/",
+   "viWord": "Ẩn danh",
+   "sentenceSample": "He wished to remain anonymous.",
+   "viSentenceSample": "Anh ấy muốn giữ ẩn danh."
+  },
+  {
+   "vocabulary": "Composition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒmpəˈzɪʃn/",
+   "viWord": "Bài sáng tác",
+   "sentenceSample": "Moonlight Sonata was one of Beethoven’s finest compositions.",
+   "viSentenceSample": "Moonlight Sonata là một trong những tác phẩm hay nhất của Beethoven."
+  },
+  {
+   "vocabulary": "Choir",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkwaɪə/",
+   "viWord": "Dàn hợp xướng",
+   "sentenceSample": "The children's choir will perform some Christmas songs.",
+   "viSentenceSample": "Dàn hợp xướng trẻ em sẽ biểu diễn bài hát Giáng Sinh."
+  },
+  {
+   "vocabulary": "Audio",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɔːdiəʊ/",
+   "viWord": "Thuộc âm thanh",
+   "sentenceSample": "The audio quality at the show was really poor.",
+   "viSentenceSample": "Chất lượng âm thanh tại buổi diễn thực sự kém."
+  },
+  {
+   "vocabulary": "Mainstream",
+   "typeOfWord": "adj/n",
+   "transcribed": "/ˈmeɪnstriːm/",
+   "viWord": "Chủ đạo/Thịnh hành",
+   "sentenceSample": "This is the director's first mainstream Hollywood film.",
+   "viSentenceSample": "Đây là bộ phim Hollywood chính thống đầu tiên của đạo diễn."
+  }
+ ]
+}

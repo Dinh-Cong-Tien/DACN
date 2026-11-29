@@ -8,6 +8,7 @@ import { useDocumentTitle } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { Badge, Card, CardHeader, Column, DataTable, Heatmap, MiniBars, PageHeader, ProgressBar, RadarChart, Segmented, Sparkline, StatCard } from '@/shared/components/ui';
 import { Reveal } from '@/shared/components/motion';
+import { ProgressInsightsPanel } from '@/roles/student/components/ProgressInsightsPanel';
 
 export const StudentProgressPage: React.FC = () => {
   useDocumentTitle('Tiến độ & Phân tích');
@@ -61,6 +62,8 @@ export const StudentProgressPage: React.FC = () => {
         description="Theo dõi điểm số, độ chính xác theo từng Part và thói quen học tập."
         actions={<Segmented options={[{ value: '7', label: '7 ngày' }, { value: '30', label: '30 ngày' }]} value={range} onChange={setRange} />}
       />
+
+      <ProgressInsightsPanel data={progress?.insights} />
 
       <div className="grid grid-cols-2 xl:grid-cols-4 gap-4">
         <StatCard label="Điểm hiện tại" value={current} suffix={target ? `/ ${target}` : undefined} icon={<Target />} tone="indigo" delta={prev ? Math.round(((current - prev) / prev) * 100) : undefined} deltaLabel={prev ? 'so với lần trước' : undefined} hint={SCORE_HISTORY.length ? undefined : 'Chưa có đề TOEIC full'} />

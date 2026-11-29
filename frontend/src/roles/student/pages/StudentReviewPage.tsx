@@ -1,5 +1,6 @@
 import React, { useMemo, useRef, useState } from 'react';
-import { RotateCcw, CalendarDays, BookOpen, AlertTriangle, Play, Brain, ArrowLeft } from 'lucide-react';
+import { RotateCcw, CalendarDays, BookOpen, AlertTriangle, Play, Brain, ArrowLeft, Layers, ChevronRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { useDocumentTitle } from '@/shared/hooks';
 import { Badge, Button, Card, CardHeader, PageHeader, StatCard, Timeline } from '@/shared/components/ui';
 import { Stagger } from '@/shared/components/motion';
@@ -13,12 +14,13 @@ import { cn, formatDate } from '@/shared/utils';
 import { VocabCapture } from '@/shared/components/vocab/VocabCapture';
 import { toast } from '@/shared/stores/uiStore';
 
-const SM2_STEPS = [
-  { d: '1 ngày', desc: 'Lần ôn đầu tiên sau khi sai' },
-  { d: '3 ngày', desc: 'Nhớ đúng → giãn cách' },
-  { d: '7 ngày', desc: 'Củng cố trí nhớ dài hạn' },
-  { d: '14 ngày', desc: 'Kiểm tra trước khi "mastered"' },
-  { d: '30 ngày', desc: 'Ôn duy trì' },
+/** Khoảng ôn FSRS-5 khi lần nào cũng chọn "Nhớ" đúng hạn (tính bằng chính công thức đang dùng) */
+const FSRS_STEPS = [
+  { d: '3 ngày', desc: 'Lần đầu nhớ được' },
+  { d: '11 ngày', desc: 'Trí nhớ bắt đầu ổn định' },
+  { d: '35 ngày', desc: 'Củng cố dài hạn' },
+  { d: '3 tháng', desc: 'Gần như đã thuộc' },
+  { d: '9 tháng', desc: 'Ôn duy trì' },
 ];
 
 export const StudentReviewPage: React.FC = () => {
@@ -30,6 +32,10 @@ export const StudentReviewPage: React.FC = () => {
   const { data: myWords = [] } = useMyWords();
   const dueMistakes = due?.mistakes ?? [];
   const dueVocab = due?.words ?? [];
+  // flashcard khoá học đến hạn — mỗi dòng là một buổi, bấm vào ôn đúng buổi đó
+  const dueCourses = due?.courses ?? [];
+  const courseRows = dueCourses.flatMap((c) => c.sessions.map((s) => ({ ...s, courseId: c.courseId, title: c.title })));
+  const firstCourse = courseRows[0];
   // tổng đến hạn đếm đủ ở backend (danh sách chỉ tải tối đa 100 thẻ)
   const dueTotal = due?.totalDue ?? dueMistakes.length + dueVocab.length;
   const wrongIds = useRef(new Set<string>());
@@ -48,13 +54,13 @@ export const StudentReviewPage: React.FC = () => {
     return days;
   }, [openMistakes, myWords]);
 
-  // Kết thúc phiên ôn câu sai: nhớ đúng → chất lượng 4, sai → 1 (SM-2)
+  // Kết thúc phiên ôn câu sai: nhớ đúng → chất lượng 4, sai → 1 (FSRS)
   const finishReview = async (s: { correct: number; total: number }) => {
     try {
       for (const m of dueMistakes) await api.post('/learner/review', { mistakeId: m.id, quality: wrongIds.current.has(m.question.id) ? 1 : 4 });
       wrongIds.current.clear();
       ['review', 'mistakes', 'progress'].forEach((k) => qc.invalidateQueries({ queryKey: ['learner', k] }));
-      toast.success('Hoàn thành phiên ôn', `${s.total - (s.total - s.correct)}/${s.total} câu nhớ đúng. SM-2 đã cập nhật lịch.`);
+      toast.success('Hoàn thành phiên ôn', `${s.total - (s.total - s.correct)}/${s.total} câu nhớ đúng. Lịch ôn đã được cập nhật.`);
     } catch (e) {
       toast.error('Chưa lưu được kết quả ôn', errorMessage(e));
     }
@@ -88,13 +94,13 @@ export const StudentReviewPage: React.FC = () => {
             Lịch ôn <span className="mark">ngắt quãng</span>
           </>
         }
-        description="Thuật toán SM-2 nhắc bạn ôn đúng thời điểm sắp quên — ít thời gian hơn, nhớ lâu hơn."
+        description="Thuật toán FSRS dự đoán lúc bạn sắp quên từng thẻ và nhắc ôn đúng lúc đó — ít thẻ phải ôn hơn, nhớ lâu hơn."
       />
 
       <Stagger className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6" step={70}>
         <StatCard label="Cần ôn hôm nay" value={dueTotal} icon={<RotateCcw />} tone="violet" />
         <StatCard label="Câu sai" value={due?.dueMistakes ?? dueMistakes.length} icon={<AlertTriangle />} tone="amber" />
-        <StatCard label="Từ vựng" value={due?.dueWords ?? dueVocab.length} icon={<BookOpen />} tone="indigo" />
+        <StatCard label="Từ vựng" value={(due?.dueWords ?? dueVocab.length) + (due?.dueCourseWords ?? 0)} icon={<BookOpen />} tone="indigo" hint={due?.dueCourseWords ? `gồm ${due.dueCourseWords} từ khoá học` : 'sổ từ + flashcard khoá học'} />
         <StatCard label="7 ngày tới" value={due?.upcoming7d ?? upcoming.reduce((a, d) => a + d.mistakes + d.vocab, 0)} icon={<CalendarDays />} tone="sky" />
       </Stagger>
 
@@ -110,9 +116,14 @@ export const StudentReviewPage: React.FC = () => {
                   <Button variant="white" leftIcon={<Play className="w-4 h-4" />} disabled={dueMistakes.length === 0} onClick={() => setReviewing(true)}>
                     Ôn câu sai
                   </Button>
-                  <Button variant="ink" to="/app/vocabulary/flashcards">
-                    Ôn từ vựng
+                  <Button variant="ink" to="/app/vocabulary/flashcards" disabled={dueVocab.length === 0}>
+                    Ôn sổ từ
                   </Button>
+                  {firstCourse && (
+                    <Button variant="ink" leftIcon={<Layers className="w-4 h-4" />} to={`/app/courses/${firstCourse.courseId}/buoi/${firstCourse.no}/flashcard`}>
+                      Ôn từ khoá học · {due?.dueCourseWords}
+                    </Button>
+                  )}
                 </div>
               </div>
               <div className="relative min-h-[160px] border-t-2 md:border-t-0 md:border-l-2 border-slate-900">
@@ -124,7 +135,26 @@ export const StudentReviewPage: React.FC = () => {
           <Card hard className="animate-fade-up" style={{ animationDelay: '100ms' }}>
             <CardHeader title="Danh sách ôn hôm nay" icon={<AlertTriangle />} />
             <div className="space-y-2">
-              {dueMistakes.length + dueVocab.length === 0 && <p className="text-sm text-slate-500">Hôm nay không có mục nào cần ôn. Câu sai và từ đang học sẽ xuất hiện ở đây đúng ngày đến hạn.</p>}
+              {dueMistakes.length + dueVocab.length + courseRows.length === 0 && <p className="text-sm text-slate-500">Hôm nay không có mục nào cần ôn. Câu sai và từ đang học sẽ xuất hiện ở đây đúng ngày đến hạn.</p>}
+              {courseRows.map((r, i) => (
+                <Link
+                  key={`${r.courseId}-${r.no}`}
+                  to={`/app/courses/${r.courseId}/buoi/${r.no}/flashcard`}
+                  className="group flex items-center gap-3 p-3 rounded-xl border-2 border-slate-200 hover:border-slate-900 hover:bg-emerald-50 transition animate-fade-in"
+                  style={{ animationDelay: `${i * 40}ms` }}
+                >
+                  <span className="w-8 h-8 rounded-lg bg-emerald-600 border-2 border-slate-900 text-white flex items-center justify-center shrink-0">
+                    <Layers className="w-4 h-4" />
+                  </span>
+                  <p className="text-sm font-bold text-slate-900 flex-1 min-w-0 truncate">
+                    Flashcard Buổi {r.no} <span className="text-slate-500 font-medium">· {r.title}</span>
+                  </p>
+                  <Badge tone="emerald" size="xs">
+                    {r.due} từ đến hạn
+                  </Badge>
+                  <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-slate-900" />
+                </Link>
+              ))}
               {dueMistakes.map((m, i) => (
                 <div key={m.id} className="flex items-center gap-3 p-3 rounded-xl border-2 border-slate-200 hover:border-slate-900 hover:bg-amber-50 transition animate-fade-in" style={{ animationDelay: `${i * 40}ms` }}>
                   <span className="w-8 h-8 rounded-lg bg-violet-500 border-2 border-slate-900 text-white flex items-center justify-center shrink-0 text-xs font-display font-extrabold">{i + 1}</span>
@@ -164,16 +194,16 @@ export const StudentReviewPage: React.FC = () => {
             />
           </Card>
           <Card hard tone="cream" className="animate-slide-in-right" style={{ animationDelay: '100ms' }}>
-            <CardHeader title="SM-2 hoạt động thế nào?" icon={<Brain />} />
+            <CardHeader title="FSRS hoạt động thế nào?" icon={<Brain />} />
             <ol className="space-y-2">
-              {SM2_STEPS.map((s, i) => (
+              {FSRS_STEPS.map((s, i) => (
                 <li key={s.d} className="flex items-center gap-3 text-xs">
                   <span className={cn('w-16 shrink-0 text-center py-1 rounded-lg border-2 border-slate-900 font-display font-extrabold', i === 0 ? 'bg-violet-500 text-white' : i < 3 ? 'bg-amber-300 text-slate-900' : 'bg-indigo-600 text-white')}>{s.d}</span>
                   <span className="text-slate-700 font-semibold">{s.desc}</span>
                 </li>
               ))}
             </ol>
-            <p className="text-[11px] text-slate-500 mt-3 font-semibold">Nhớ sai → quay về mốc 1 ngày. Nhớ dễ → giãn cách nhanh hơn theo hệ số dễ (ease factor).</p>
+            <p className="text-[11px] text-slate-500 mt-3 font-semibold">Mỗi thẻ có độ ổn định (sau bao lâu còn nhớ 90%) và độ khó riêng. Quên → ôn lại ngày mai nhưng không mất hết tiến độ; ôn trễ mà vẫn nhớ → khoảng ôn tăng nhiều hơn; thẻ khó được nhắc dày hơn.</p>
           </Card>
         </div>
       </div>

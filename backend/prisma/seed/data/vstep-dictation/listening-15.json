@@ -1,0 +1,268 @@
+{
+  "id": "listening-15",
+  "title": "Listening 15",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-15/part1-1.mp3"
+  },
+  "duration": 235.12,
+  "total": 32,
+  "segments": [
+    {
+      "id": 1,
+      "start": 88.87,
+      "end": 94.63,
+      "en": "Question 1. What does the caller ask Ms. Cook to do?",
+      "vi": "Câu 1. Người gọi yêu cầu bà Cook làm gì?",
+      "canSkip": true
+    },
+    {
+      "id": 2,
+      "start": 95.67,
+      "end": 102.15,
+      "en": "Hi Ms. Cook, this is the Village Clinic calling to remind you about your appointment on Thursday at 4 o'clock.",
+      "vi": "Chào bà Cook, Phòng khám Village gọi để nhắc bà về lịch hẹn vào thứ Năm lúc 4 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 102.71,
+      "end": 107.27,
+      "en": "Please remember to bring your medical insurance card when you come for your appointment.",
+      "vi": "Khi đến khám, bà nhớ mang theo thẻ bảo hiểm y tế nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 117.04,
+      "end": 122.96,
+      "en": "Question 2. Who is Sachiko Suzuki?",
+      "vi": "Câu 2. Sachiko Suzuki là ai?",
+      "canSkip": true
+    },
+    {
+      "id": 5,
+      "start": 124.8,
+      "end": 131.12,
+      "en": "Hello, Mr. Forester, this is Sachiko Suzuki calling from Human Resources at Kitano Electronics.",
+      "vi": "Xin chào ông Forester, tôi là Sachiko Suzuki gọi từ phòng Nhân sự của Kitano Electronics.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 131.28,
+      "end": 136.64,
+      "en": "If you are available, we would like you to come in for an interview on Friday at 9 o'clock.",
+      "vi": "Nếu ông rảnh, chúng tôi muốn mời ông đến phỏng vấn vào thứ Sáu lúc 9 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 137.23,
+      "end": 140.51,
+      "en": "Please give me a call and let me know if you can come at this time.",
+      "vi": "Xin ông gọi cho tôi và cho biết ông có thể đến vào giờ này không.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 147.07,
+      "end": 152.35,
+      "en": "Question 3. What is the listener asked to do?",
+      "vi": "Câu 3. Người nghe được yêu cầu làm gì?",
+      "canSkip": true
+    },
+    {
+      "id": 9,
+      "start": 153.95,
+      "end": 157.55,
+      "en": "Hello, this is Jenny Jones from Jones Mobile Repairs.",
+      "vi": "Xin chào, tôi là Jenny Jones từ Jones Mobile Repairs.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 157.71,
+      "end": 161.47,
+      "en": "I'm calling to give you an update on the repair of your mobile phone.",
+      "vi": "Tôi gọi để báo cho bạn tình hình sửa chữa điện thoại của bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 161.95,
+      "end": 165.55,
+      "en": "Unfortunately, we will have to replace the speaker in your phone.",
+      "vi": "Tiếc là chúng tôi sẽ phải thay loa trong điện thoại của bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 166.12,
+      "end": 172.92,
+      "en": "Please call me back at 5551947 to let me know if you want me to order a new speaker.",
+      "vi": "Vui lòng gọi lại cho tôi theo số 5551947 để báo xem bạn có muốn tôi đặt loa mới không.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 179.16,
+      "end": 184.2,
+      "en": "Question 4. What is the purpose of this message?",
+      "vi": "Câu 4. Mục đích của tin nhắn này là gì?",
+      "canSkip": true
+    },
+    {
+      "id": 14,
+      "start": 186.12,
+      "end": 192.6,
+      "en": "Good morning, this is Maria Gray calling from Dilbert Furniture. This message is for Rebecca Rhodes.",
+      "vi": "Chào buổi sáng, tôi là Maria Gray gọi từ Dilbert Furniture. Tin nhắn này dành cho Rebecca Rhodes.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 192.96,
+      "end": 199.36,
+      "en": "I need to speak with her about the number of desks she requested and want to confirm her order before we ship her purchases.",
+      "vi": "Tôi cần trao đổi với chị ấy về số lượng bàn làm việc đã đặt và muốn xác nhận đơn hàng trước khi giao hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 204.72,
+      "end": 211.36,
+      "en": "Question 5. What is the main purpose of the call?",
+      "vi": "Câu 5. Mục đích chính của cuộc gọi là gì?",
+      "canSkip": true
+    },
+    {
+      "id": 17,
+      "start": 212.48,
+      "end": 215.44,
+      "en": "This is Julie calling from the Stylista Hair Salon.",
+      "vi": "Tôi là Julie gọi từ tiệm làm tóc Stylista.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 215.44,
+      "end": 220.08,
+      "en": "I'm trying to reach Mr. Andrews concerning the interview we scheduled for this afternoon.",
+      "vi": "Tôi đang cố liên lạc với ông Andrews về buổi phỏng vấn chúng ta đã hẹn chiều nay.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 220.93,
+      "end": 224.77,
+      "en": "I'm not feeling well today, so I'm afraid I'll have to cancel our meeting.",
+      "vi": "Hôm nay tôi không khỏe, nên tôi e là phải hủy cuộc gặp của chúng ta.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 225.33,
+      "end": 229.65,
+      "en": "However, we are very interested in your application for our hairstylist position.",
+      "vi": "Tuy nhiên, chúng tôi rất quan tâm đến hồ sơ ứng tuyển của ông cho vị trí thợ làm tóc.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 230.53,
+      "end": 237.89,
+      "en": "I hope to be back in the office tomorrow, so please call my secretary and let her know if you are available to meet with me tomorrow.",
+      "vi": "Tôi hy vọng ngày mai sẽ quay lại văn phòng, nên xin hãy gọi thư ký của tôi và cho cô ấy biết ông có rảnh gặp tôi vào ngày mai không.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 245.09,
+      "end": 251.42,
+      "en": "Question 6. What is Ms. Kim asked to do?",
+      "vi": "Câu 6. Cô Kim được yêu cầu làm gì?",
+      "canSkip": true
+    },
+    {
+      "id": 23,
+      "start": 253.26,
+      "end": 257.02,
+      "en": "Hello, Ms. Kim, this is Joe Wong from Romy Office Rentals.",
+      "vi": "Xin chào cô Kim, tôi là Joe Wong từ Romy Office Rentals.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 257.42,
+      "end": 260.86,
+      "en": "I'm calling because we won't be able to meet the delivery date.",
+      "vi": "Tôi gọi vì chúng tôi sẽ không giao hàng kịp như đã hẹn.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 261.26,
+      "end": 266.62,
+      "en": "Our salesperson made a mistake and ordered a different photocopier from what you requested.",
+      "vi": "Nhân viên bán hàng của chúng tôi đã nhầm lẫn và đặt một chiếc máy photocopy khác với loại cô yêu cầu.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 266.86,
+      "end": 269.82,
+      "en": "If we rush, we could deliver it to you by Friday night.",
+      "vi": "Nếu khẩn trương, chúng tôi có thể giao cho cô trước tối thứ Sáu.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 270.14,
+      "end": 274.86,
+      "en": "Can you please call and let me know if someone will be there in your office? Thanks.",
+      "vi": "Cô gọi lại báo giúp tôi xem lúc đó có người ở văn phòng không nhé? Cảm ơn cô.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 281.42,
+      "end": 291.66,
+      "en": "Question 7. Unfortunately, I must report that domestic sales have dropped by 17% over the last two quarters.",
+      "vi": "Câu 7. Tiếc là tôi phải báo cáo rằng doanh số trong nước đã giảm 17% trong hai quý vừa qua.",
+      "canSkip": true
+    },
+    {
+      "id": 29,
+      "start": 291.9,
+      "end": 299.66,
+      "en": "Although the sluggish domestic economy is a factor, the primary cause of this worrying development is increasing competition in the retail clothing sector.",
+      "vi": "Dù nền kinh tế trong nước trì trệ là một yếu tố, nguyên nhân chính của diễn biến đáng lo ngại này là sự cạnh tranh ngày càng tăng trong lĩnh vực bán lẻ quần áo.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 306.23,
+      "end": 314.15,
+      "en": "Question 8. This weekend is the first outing of the inline skating club for this season.",
+      "vi": "Câu 8. Cuối tuần này là buổi đi trượt đầu tiên trong mùa của câu lạc bộ trượt patin.",
+      "canSkip": true
+    },
+    {
+      "id": 31,
+      "start": 314.63,
+      "end": 319.59,
+      "en": "Remember, you are not allowed to skate with the club unless you wear an approved safety helmet.",
+      "vi": "Xin nhớ rằng, các bạn sẽ không được trượt cùng câu lạc bộ nếu không đội mũ bảo hiểm đạt chuẩn.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 320.07,
+      "end": 323.99,
+      "en": "You can ask Ria, the safety coordinator, if you are unsure about your gear.",
+      "vi": "Nếu không chắc về đồ bảo hộ của mình, các bạn có thể hỏi Ria, người phụ trách an toàn.",
+      "canSkip": false
+    }
+  ]
+}

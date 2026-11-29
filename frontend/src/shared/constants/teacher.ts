@@ -90,6 +90,10 @@ export function describeTarget(t: AssignmentTarget, lib: Pick<TeacherLibrary, 't
     }
     case 'DICTATION':
       return 'Chép chính tả · nghe và chép từng câu, chấm theo % chép đúng';
+    case 'TRANSLATION':
+      return 'Luyện dịch Việt – Anh · tự chấm khi đạt ≥ 80% số câu (câu đạt ≥ 70 điểm)';
+    case 'FLASHCARD':
+      return `Flashcard Buổi ${t.sessionNo} của khoá · tự chấm khi nhớ ≥ 80% số từ`;
   }
 }
 

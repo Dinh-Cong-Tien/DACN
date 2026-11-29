@@ -1,0 +1,622 @@
+{
+  "id": "exam-102",
+  "title": "Đề thi VLU 102",
+  "duration": 172,
+  "date": "2026-07-11",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "A Musical Tribute to the Sailors of the Islands",
+            "text": "<p>Each year, a handful of cultural programs attempt to bring the lives of soldiers stationed on Vietnam's remote island outposts to audiences who will never set foot there themselves, but few have managed to do so with the emotional reach of a musical program first staged three years ago and now touring several provinces annually. Built around a cycle of original songs rather than a single narrative arc, the program was conceived not as documentary reportage but as an attempt to translate distance and longing into something an urban audience could feel rather than merely learn about secondhand.</p><p>The program's musical direction rests largely with composer Dinh Bao, who spent several weeks aboard supply vessels traveling between mainland ports and the outposts before writing a single note. He has said in interviews that the songs were shaped less by what soldiers told him directly than by what he noticed they left unsaid — long pauses before answering questions about home, the way letters were reread until the paper softened. <b>That reluctance</b> to narrate their own hardship directly, he has suggested, told him more about the emotional weight of the posting than any complaint could have.</p><p>Life at the outposts, as depicted across the program's dozen musical numbers, is defined less by danger in the conventional sense than by the accumulation of small deprivations: fresh vegetables that arrive infrequently, phone signals that vanish for weeks during storm season, birthdays and anniversaries marked alone rather than with family. According to figures cited in the program's accompanying materials, several hundred servicemen currently rotate through these postings at any given time, a number that has stayed relatively steady even as the vessels supplying them have gradually improved. It is this quieter, cumulative form of hardship, rather than any single dramatic event, that the songs return to again and again.</p><p>Structurally, the program alternates between full-ensemble numbers depicting collective military routine and quieter solo pieces built around a single soldier's imagined letter home, a device that lets the production shift registers without losing narrative coherence. Between musical numbers, brief spoken interludes performed by actors reading from real letters — with names changed at the families' request — <b>anchor</b> the more stylized songs in testimony that audiences can trust as authentic, even where the melodies themselves are entirely invented.</p><p>Reception has been notably warmer among audiences who initially expected a straightforwardly patriotic tribute and instead encountered something quieter and more personal; several reviewers have remarked that the program earns its emotional impact precisely by resisting the temptation toward overt sentimentality in its opening numbers, saving its most affecting moments for the second half instead. Ticket demand has grown steadily enough that a fourth touring cycle, extending the program to two additional provinces, is already being planned for next year.</p><p>Asked what he most wants audiences to carry away from the program, Dinh Bao has repeatedly returned to a single idea: not sympathy for the soldiers as distant figures deserving pity, but a felt recognition of the ordinary, unglamorous persistence their daily routine actually requires, the sense that endurance itself, sustained quietly over months without applause, is the story worth telling.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho Part 1 của bài đọc này, bạn nên áp dụng các chiến thuật chi tiết theo từng dạng câu hỏi dưới đây:</b></p><ul><li><b>Dạng câu hỏi Nhan đề & Ý chính toàn bài (R1Q1):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn mở đầu và đoạn kết thúc để xác định chủ đề xuyên suốt: bài đọc xoay quanh một chương trình âm nhạc tái hiện cuộc sống, tình cảm và sự kiên trì lặng lẽ của các chiến sĩ trên các đảo xa. Nhan đề phù hợp nhất phải thể hiện được tinh thần tôn vinh âm nhạc dành cho các người lính/thủy thủ nơi hải đảo.</li><li><b>Dạng câu hỏi Định vị thông tin đoạn văn (R1Q2):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa). Tìm cụm từ chỉ số lượng chiến sĩ (<i>\"several hundred servicemen\"</i>). Số liệu này nằm trực tiếp ở đoạn 3, nơi mô tả những thiếu thốn nhỏ nhặt tích tụ hằng ngày của các quân nhân đang làm nhiệm vụ trên đảo.</li><li><b>Dạng câu hỏi Quy chiếu (R1Q3):</b> Tập trung vào từ chỉ định <strong>\"That\"</strong> ở đoạn 2 (trong cụm <i>\"That reluctance...\"</i>). Đọc lại câu liền trước đó để tìm hành vi được nhắc tới: các chiến sĩ ngập ngừng, dừng lại rất lâu trước khi trả lời về quê nhà, thể hiện sự e ngại / không muốn trực tiếp kể về những gian khổ của bản thân.</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q4):</b> Đối soát các chi tiết mô tả chương trình âm nhạc ở đoạn 1. Bài đọc ghi rõ chương trình <i>\"was conceived NOT as documentary reportage\"</i> (không được thiết kế như một bản báo cáo tư liệu). Do đó, phương án khẳng định chương trình được conceived như documentary reportage là phát biểu sai với thực tế bài viết.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q5, R1Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q5</b>, từ <strong>\"reluctance\"</strong> ở đoạn 2 mô tả thái độ không muốn chủ động than thở hay kể lể khó khăn của người lính. Từ này đồng nghĩa với sự miễn cưỡng, không sẵn lòng (unwillingness).</li><li>Với <b>R1Q7</b>, từ <strong>\"anchor\"</strong> ở đoạn 4 nói về vai trò của các đoạn đọc thư thật giữa các tiết mục âm nhạc: giúp \"gắn chặt\" hoặc làm chỗ dựa vững chắc (ground) cho các giai điệu nghệ thuật vào thực tế đời sống thật mà khán giả có thể tin tưởng.</li></ul></li><li><b>Dạng câu hỏi Chi tiết (R1Q6, R1Q9, R1Q10):</b> Quét từ khóa chính để định vị câu trả lời trực tiếp trong bài đọc.<ul><li>Với <b>R1Q6</b>, quét từ khóa <i>\"hardship\"</i> ở cuối đoạn 3 để tìm dạng gian khổ mà các bài hát thường xuyên nhắc tới: sự thiếu thốn nhỏ nhặt tích tụ hàng ngày (<i>\"quieter, cumulative form of hardship\"</i>).</li><li>Với <b>R1Q9</b>, quét từ <i>\"warm\"</i> hoặc <i>\"reception\"</i> ở đoạn 5. Khán giả đón nhận nồng nhiệt vì chương trình tiết chế cảm xúc bi lụy ở đầu và dành trọn tác động cảm xúc sâu sắc cho nửa sau (<i>\"resisting overt sentimentality... saving its most affecting moments for the second half\"</i>).</li><li>Với <b>R1Q10</b>, tìm thông điệp ở đoạn cuối (<i>\"take away / carry away\"</i>). Nhạc sĩ Đinh Bảo mong muốn khán giả nhận thức và đồng cảm với sự bền bỉ, kiên trì lặng lẽ trong công việc hàng ngày của người lính (<i>\"felt recognition of the ordinary, unglamorous persistence\"</i>).</li></ul></li><li><b>Dạng câu hỏi Suy luận (R1Q8):</b> Kết hợp thông tin ở đoạn 2. Nhạc sĩ chú ý đến những điều người lính không nói ra vì chính sự im lặng và những khoảng lặng đó lại bộc lộ sức nặng cảm xúc và bản chất công việc chân thực hơn bất kỳ lời phàn nàn trực tiếp nào.</li></ul><p><b>Lời khuyên làm bài:</b> Ưu tiên xử lý nhanh các câu hỏi quy chiếu và từ vựng có định vị rõ ràng (<b>R1Q3, R1Q5, R1Q7</b>). Tiếp theo, sử dụng kỹ thuật đọc quét từ khóa chính xác để giải quyết nhóm câu hỏi chi tiết và vị trí thông tin (<b>R1Q2, R1Q4, R1Q6, R1Q9, R1Q10</b>). Cuối cùng, dựa vào bức tranh toàn cảnh của bài viết để chọn đáp án đúng cho câu suy luận (<b>R1Q8</b>) và nhan đề bài đọc (<b>R1Q1</b>).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>Which of the following titles would best fit the passage as a whole?</span>",
+              "options": [
+                "A Musical Tribute to the Sailors of the Islands",
+                "How Supply Ships Reach Remote Outposts",
+                "A Review of This Year's Best Theater Productions",
+                "The History of Vietnamese Military Music"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, which paragraph provides a figure for the number of servicemen currently rotating through the outposts?</span>",
+              "options": [
+                "Paragraph 5, which describes audience reception of the program",
+                "Paragraph 3, which describes the accumulation of small deprivations at the outposts",
+                "Paragraph 2, which describes the composer's time aboard supply vessels",
+                "Paragraph 1, which introduces the program's musical structure"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"That\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "the interview format Dinh Bao used with soldiers",
+                "the softened paper of reread letters",
+                "the composer's decision to travel by supply vessel",
+                "the soldiers' reluctance to narrate their own hardship directly"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> true of the musical program as described in paragraph 1?</span>",
+              "options": [
+                "It is built around a cycle of original songs rather than a single narrative arc",
+                "It was conceived as documentary reportage rather than an emotional translation of experience",
+                "It is now touring several provinces annually",
+                "It was first staged three years before the time of writing"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"reluctance\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "unwillingness",
+                "confusion",
+                "curiosity",
+                "eagerness"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what kind of hardship do the program's songs return to most often?</span>",
+              "options": [
+                "The physical danger of storms damaging the supply vessels",
+                "The quieter, cumulative form of hardship built from small daily deprivations",
+                "Conflicts between soldiers stationed at different outposts",
+                "A single dramatic and life-threatening event experienced by the soldiers"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"anchor\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "confuse",
+                "ground",
+                "replace",
+                "postpone"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred about why Dinh Bao paid close attention to what soldiers left unsaid rather than what they told him directly?</span>",
+              "options": [
+                "Their silences and habits revealed the posting's true emotional weight.",
+                "Because he was primarily interested in documenting the technical details of outpost life",
+                "Because the soldiers refused to speak with him at all during his time aboard the supply vessels",
+                "Because military regulations prohibited soldiers from discussing their daily routines with visitors"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, why has audience reception been notably warm?</span>",
+              "options": [
+                "Because the program features well-known professional soldiers as its lead performers",
+                "Because ticket prices were lowered to attract a wider range of audiences",
+                "Because the program delivers a straightforwardly patriotic tribute exactly as most audiences expected",
+                "It avoids early sentimentality, saving emotional impact for later."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does Dinh Bao most want audiences to take away from the program?</span>",
+              "options": [
+                "Admiration for the composer's musical technique rather than the soldiers themselves",
+                "A felt recognition of the quiet persistence required in their routine",
+                "A sense of pity for soldiers as distant figures deserving sympathy",
+                "An understanding of the technical logistics behind supplying remote outposts"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Charting Vietnam's Path Toward Homegrown AI Talent",
+            "text": "<p>Conversations about artificial intelligence in Vietnam have, over the past several years, shifted noticeably in tone, moving from a near-exclusive focus on adopting foreign AI tools toward a growing, though still <b>contested</b>, belief that Vietnam might eventually develop AI systems of genuine international significance rather than remaining solely a consumer of technology built elsewhere.</p><p>Among the more prominent voices advancing this view is Dean, who leads the Faculty of Information Technology at one of Hanoi's larger technical universities and has, in recent interviews, argued that the country's long-standing strength in mathematics competitions, reflected in consistently strong results at international olympiads over several decades, translates more directly into AI research capability than is commonly assumed, given how heavily modern machine learning depends on exactly the kind of abstract mathematical reasoning those competitions reward.</p><p>Huy's confidence rests on more than competition results alone, however. He points to the rapid expansion of domestic programming communities and open-source contributions from Vietnamese developers over the past decade, alongside a marked increase in government funding directed at university AI research labs, as evidence that the underlying talent pipeline is not merely theoretical but is already producing measurable, if still early-stage, output. It is this combination — mathematical foundation, growing practical coding culture, and rising institutional investment — that he cites most often when asked to justify his optimism.</p><p>Skeptics within the same academic community are not dismissive of Vietnam's mathematical tradition but argue instead that translating competition mathematics into deployable AI research requires infrastructure, most notably computing power and large curated datasets, that Vietnam still lacks relative to countries where major AI labs are concentrated. Without access to comparable computational resources, these critics contend, even exceptionally talented researchers may find themselves conducting smaller-scale studies rather than the large-model research that currently defines the field's cutting edge.</p><p>A separate complication concerns retention rather than raw talent. Vietnamese universities have, for years, produced graduates who go on to build strong reputations at international technology companies, but a persistent pattern of skilled researchers relocating abroad for better-resourced positions has left domestic labs <b>thinner</b> than their graduate output alone would suggest. Some industry figures argue that closing this gap depends less on training more talent than on creating research conditions competitive enough to keep <b>them</b> in the country once trained.</p><p>Huy has acknowledged this retention concern directly but frames it somewhat differently, suggesting that a growing number of overseas-trained Vietnamese researchers are now beginning to return, drawn by newly funded domestic labs and a startup ecosystem that, while still modest by regional standards, has begun offering opportunities that did not exist even five years ago. However, building enough opportunities to fully integrate <b>them</b> into these institutions, he concedes, remains genuinely uncertain rather than something he is prepared to guarantee.</p><p>What emerges from these overlapping perspectives is less a settled prediction than an open question shaped by competing pressures: strong mathematical foundations and rising investment pulling in one direction, infrastructure gaps and talent retention pulling in the other, with the eventual balance likely to depend on decisions — about funding, infrastructure, and researcher retention — that have not yet been fully made.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho Part 2 của bài đọc này, bạn nên áp dụng các chiến thuật chi tiết theo từng dạng câu hỏi dưới đây:</b></p><ul><li><b>Dạng câu hỏi Nhan đề & Ý chính toàn bài (R2Q1):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc mở đầu và câu kết ở đoạn cuối để nắm thông điệp bao trùm: bài đọc bàn về tiềm năng, cơ hội cũng như những rào cản thách thức trong hành trình phát triển năng lực Trí tuệ nhân tạo (AI) nội địa của Việt Nam. Nhan đề phù hợp nhất cần thể hiện được lộ trình / con đường phát triển tài năng AI tự chủ này.</li><li><b>Dạng câu hỏi Định vị chi tiết (R2Q2, R2Q3):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R2Q2</b>, quét tên riêng <i>\"Dean\"</i> ở đoạn 2. Đoạn văn giới thiệu trực tiếp ông là Trưởng khoa CNTT tại một trường đại học kỹ thuật lớn ở Hà Nội.</li><li>Với <b>R2Q3</b>, quét từ khóa <i>\"evidence\"</i> hoặc <i>\"optimism\"</i> ở đoạn 3. Dean/Huy đưa ra bộ ba bằng chứng kết hợp bao gồm: nền tảng toán học tốt, cộng đồng lập trình/mã nguồn mở phát triển mạnh và nguồn vốn đầu tư tăng từ chính phủ.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q6, R2Q7):</b> Áp dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q6</b>, từ <strong>\"contested\"</strong> ở đoạn 1 bổ nghĩa cho niềm tin về khả năng phát triển AI của Việt Nam – một quan điểm vẫn đang nhận được nhiều ý kiến trái chiều, tranh luận. Do đó, từ này đồng nghĩa với bị nghi ngờ, gây tranh cãi (disputed).</li><li>Với <b>R2Q7</b>, từ <strong>\"thinner\"</strong> ở đoạn 5 mô tả tình trạng nhân sự tại các phòng nghiên cứu trong nước sau khi nhiều nhà nghiên cứu giỏi chuyển sang làm việc ở nước ngoài. Từ này chỉ trạng thái thưa thớt, mỏng / thiếu hụt nhân sự (less staffed).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q8, R2Q9):</b> Đọc ngược lại câu trước để tìm danh từ số nhiều làm chủ ngữ hoặc tân ngữ logic.<ul><li>Với <b>R2Q8</b>, đại từ <strong>\"them\"</strong> ở cuối đoạn 5 quy chiếu trực tiếp đến nhóm các nhà nghiên cứu có trình độ/tay nghề cao (<i>\"skilled researchers\"</i>) cần được giữ chân ở lại đất nước.</li><li>Với <b>R2Q9</b>, đại từ <strong>\"them\"</strong> ở đoạn 6 quy chiếu đến nhóm các nhà nghiên cứu người Việt được đào tạo ở nước ngoài (<i>\"overseas-trained Vietnamese researchers\"</i>) đang bắt đầu quay trở về.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q5):</b> Đối soát kỹ các yếu tố rào cản/luận điểm xuất hiện trong bài đọc (thiếu hụt năng lực tính toán/dữ liệu ở đoạn 4; truyền thống toán học ở đoạn 2; làn sóng chảy máu chất xám ở đoạn 5). Phương án đề cập đến luật cấm xuất khẩu phần mềm AI hoàn toàn không được nhắc tới.</li><li><b>Dạng câu hỏi Suy luận & Thái độ tác giả (R2Q4, R2Q10):</b> Kết hợp logic và giọng văn vĩ mô của tác giả.<ul><li>Với <b>R2Q4</b>, từ đoạn 4 suy luận rằng lý do các nhà phê bình hoài nghi là do thiếu thốn hạ tầng phần cứng (máy tính mạnh) và tập dữ liệu lớn, buộc các nghiên cứu nội địa chỉ dừng lại ở quy mô nhỏ thay vì các mô hình AI tiên phong.</li><li>Với <b>R2Q10</b>, đoạn cuối cùng thể hiện rõ quan điểm của tác giả: giữ thái độ trung lập, cân bằng và nhìn nhận vấn đề như một câu hỏi mở, khi có những lực đẩy lạc quan lẫn những rào cản thách thức kéo về hai phía.</li></ul></li></ul><p><b>Lời khuyên làm bài:</b> Để tối ưu tốc độ làm bài ở Part 2, bạn nên xử lý trước các câu hỏi quy chiếu và từ vựng có vị trí rõ ràng (<b>R2Q6, R2Q7, R2Q8, R2Q9</b>). Kế tiếp, hoàn thành nhóm câu hỏi chi tiết và loại trừ (<b>R2Q2, R2Q3, R2Q5</b>) bằng kỹ năng quét nhanh từ khóa. Cuối cùng, tổng hợp góc nhìn toàn bài để chốt đáp án chính xác cho các câu hỏi suy luận, thái độ tác giả và nhan đề (<b>R2Q1, R2Q4, R2Q10</b>).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>Which of the following titles would best fit the passage as a whole?</span>",
+              "options": [
+                "The History of Vietnam's University System",
+                "Charting Vietnam's Path Toward Homegrown AI Talent",
+                "How Vietnamese Students Win International Math Olympiads",
+                "A Guide to Studying Abroad in Computer Science"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, who is Dean?</span>",
+              "options": [
+                "Head of IT Faculty at a major Hanoi university",
+                "A skeptical researcher who doubts Vietnam's mathematical tradition",
+                "A government official responsible for national technology funding decisions",
+                "An overseas-trained researcher who recently returned to found a startup"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, what evidence does Dean cite to support his belief that Vietnamese students can develop AI?</span>",
+              "options": [
+                "Government funding increases alone, without reference to programming communities or mathematical tradition",
+                "The number of Vietnamese researchers who have already relocated abroad to join major AI labs",
+                "Math strengths, growing coding communities, and rising state funding",
+                "Vietnam's strong olympiad mathematics results alone, without reference to any other factor"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>What can be inferred about why skeptics believe Vietnam's mathematical talent may not translate directly into cutting-edge AI research?</span>",
+              "options": [
+                "Because talented researchers lack sufficient interest in pursuing AI as a career path",
+                "Because international math olympiads no longer reflect genuine mathematical ability",
+                "Lack of computing power and datasets limits work to smaller studies",
+                "Because Vietnam's universities do not currently teach advanced mathematics"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor in the debate over Vietnam's AI development?</span>",
+              "options": [
+                "A shortage of computing power and large curated datasets",
+                "A national law restricting the export of Vietnamese AI software abroad",
+                "Vietnam's mathematical tradition reflected in olympiad results",
+                "The relocation of skilled researchers to better-resourced positions overseas"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"contested\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "confirmed",
+                "disputed",
+                "forgotten",
+                "irrelevant"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"thinner\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "less staffed",
+                "better funded",
+                "more competitive",
+                "more advanced"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "skilled researchers",
+                "domestic universities",
+                "government officials",
+                "international companies"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "overseas-trained Vietnamese researchers",
+                "startup ecosystem investors",
+                "domestic university labs",
+                "foreign AI companies"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the question of whether Vietnam will develop internationally significant AI capability?</span>",
+              "options": [
+                "Firmly convinced that Vietnam's mathematical talent guarantees future AI success",
+                "Strongly critical of Dean's optimism as unsupported by any evidence",
+                "Dismissive of the entire debate as lacking any credible evidence on either side",
+                "Balanced and uncertain, highlighting pressures from both sides"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Reassessing Einstein's Path to Scientific Achievement",
+            "text": "<p>That Albert Einstein would come to symbolize scientific genius itself is, in one sense, an unlikely outcome given how unremarkable his early academic trajectory actually was; he struggled to secure a university teaching post after graduation, and it was only through a former classmate's father that he obtained a position evaluating patent applications in Bern, a job most historians now agree was less a detour from his scientific development than an unusual accelerant of it. The patent office required him to assess the technical feasibility of proposed inventions quickly and rigorously, a discipline that, several biographers argue, sharpened precisely the kind of conceptual clarity his subsequent physics would demand.</p><p>It was during this period, working outside any formal academic research institution, that Einstein produced four papers in 1905 now referred to collectively as his \"miracle year\" output, though the phrase itself somewhat flattens how differently each paper was received at the time. The paper explaining the photoelectric effect, which proposed that light itself could be understood as discrete packets of energy rather than a continuous wave, was initially met with skepticism even among physicists sympathetic to Einstein's other work, precisely because it challenged the wave theory of light that decades of experimental support had seemingly confirmed.</p><p>The special theory of relativity, published the same year, addressed a separate problem entirely: reconciling the behavior of light with the principle that physical laws should hold consistently regardless of an observer's motion. <b>[1]</b> Unlike the photoelectric paper, special relativity required no new experimental apparatus to propose, relying instead on thought experiments and mathematical reasoning, <b>[2] a methodological difference</b> that some contemporaries found either elegantly minimalist or suspiciously unverifiable, <b>[3]</b> depending on their existing <b>disposition</b> toward theoretical physics. <b>[4]</b></p><p>A full decade passed before Einstein extended these ideas into general relativity, published in 1915, which reframed gravity not as a force acting across space but as a consequence of mass curving space-time itself. The theory's confirmation came only in 1919, when astronomer Arthur Eddington's observations of starlight bending during a solar eclipse matched Einstein's predicted values closely enough to convert much of the remaining scientific skepticism, transforming Einstein almost overnight from a respected physicist into an internationally recognized public figure.</p><p>It is a detail frequently misremembered that Einstein's 1921 Nobel Prize was awarded specifically for general relativity; the Nobel committee's citation instead credited his earlier work on the photoelectric effect, a decision that reflected the committee's persistent unease about relativity's still-unresolved experimental status at the time rather than any judgment that the photoelectric paper was his more significant contribution. This distinction, though minor to a casual reader, illustrates how contested even the most celebrated of his ideas remained among specialists years after publication.</p><p>Einstein's later career, following his emigration to the United States in 1933 amid rising political persecution in Germany, diverged in a direction not fully anticipated by his earlier scientific output: rather than continuing to produce work with comparable impact, he devoted considerable energy to a decades-long, ultimately unsuccessful search for a unified field theory that would reconcile gravity with electromagnetism, a pursuit several colleagues at the time regarded as increasingly disconnected from where mainstream physics, particularly quantum mechanics, was heading.</p><p>His public role during this period extended well beyond physics; he became an outspoken advocate for civil rights and nuclear disarmament, positions that some biographers suggest were shaped as much by his experience of displacement and persecution as by any strictly scientific reasoning, complicating any narrative that treats his later activism as separate from, rather than continuous with, the convictions formed earlier in his life.</p><p>Taken together, Einstein's career resists the tidy arc often assigned to it in popular retellings: a supposed steady ascent from obscure patent clerk to celebrated genius understates how contested his early ideas were among peers, how narrowly the 1921 Nobel citation avoided his most famous theory, and how uncertain even his own later research proved relative to the trajectory of physics as a field.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho Part 3 của bài đọc này (chủ đề về sự nghiệp của Albert Einstein), bạn nên áp dụng các chiến thuật chi tiết theo từng dạng câu hỏi dưới đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Thái độ tác giả (R3Q1, R3Q10):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc tổng quan đoạn 1 và đoạn kết thúc để nắm mạch tư duy bao trùm của bài viết.<ul><li>Với <b>R3Q1</b>, đoạn cuối khẳng định sự nghiệp của Einstein chống lại mô hình phát triển phẳng/đơn giản trong văn hóa đại chúng (<i>\"resists the tidy arc often assigned to it in popular retellings\"</i>). Phương án đúng cần phản ánh rằng sự nghiệp thực tế của ông phức tạp, gây nhiều tranh cãi và chứa đựng nhiều yếu tố bất định hơn so me đồn truyền thống.</li><li>Với <b>R3Q10</b>, thái độ của tác giả thể hiện sự đánh giá mang tính phản biện (<i>critically revisionist</i>), cho rằng những câu chuyện truyền thông đã giản lược hóa và làm nhẹ đi những tranh cãi cũng như sự phức tạp trong sự nghiệp của ông.</li></ul></li><li><b>Dạng câu hỏi Chi tiết & Sự kiện (R3Q2, R3Q6):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R3Q2</b>, quét cụm từ <i>\"patent office\"</i> ở đoạn 1. Các nhà lịch sử hiện đại đồng ý đây không phải là bước lùi/đường vòng mà là chất xúc tác bất ngờ (<i>\"unusual accelerant of his scientific development\"</i>) rèn luyện cho ông tư duy rõ ràng.</li><li>Với <b>R3Q6</b>, quét mốc thời gian <i>\"1919\"</i> ở đoạn 4. Sự kiện giúp thuyết phục cộng đồng khoa học lúc bấy giờ chính là quan sát nhật thực của Arthur Eddington về hiện tượng bẻ cong ánh sáng.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q4):</b> Áp dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh). Xác định vị trí từ <strong>\"disposition\"</strong> ở đoạn 3 (<i>\"depending on their existing disposition toward theoretical physics\"</i>). Từ này chỉ khuynh hướng, thiên hướng hoặc quan điểm có sẵn của đồng nghiệp đối với vật lý lý thuyết, tương đương với <i>inclination</i>.</li><li><b>Dạng câu hỏi Quy chiếu đại từ/cụm từ (R3Q3):</b> Tập trung vào cụm từ chỉ định <strong>\"a methodological difference\"</strong> ở đoạn 3. Đọc lại câu liền trước đó: thuyết tương đối hẹp không cần thiết bị thí nghiệm mới mà dựa vào thí nghiệm tư duy (thought experiments), khác với bài báo về hiệu ứng quang điện vốn mang tính thực nghiệm.</li><li><b>Dạng câu hỏi Chèn câu vào đoạn văn (R3Q8):</b> Phân tích mối liên hệ logic của câu cần chèn: <i>\"This absence of experimental grounding was, for some, precisely the theory's appeal...\"</i>. Cụm <i>\"absence of experimental grounding\"</i> liên kết trực tiếp với vế trước ở vị trí <strong>[3]</strong> nói về việc dựa vào thí nghiệm tư duy thay vì thiết bị thực nghiệm (<i>\"relying instead on thought experiments... suspiciously unverifiable\"</i>).</li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q5):</b> Đối soát các thông tin về giải Nobel năm 1921 ở đoạn 5 (được trao cho hiệu ứng quang điện, ủy ban nghi ngại về thuyết tương đối, hay bị nhớ nhầm). Chi tiết giải thưởng được trao chung cho Einstein và Arthur Eddington hoàn toàn không được nhắc tới.</li><li><b>Dạng câu hỏi Suy luận (R3Q7, R3Q9):</b> Kết hợp thông tin ngữ cảnh để đưa ra kết luận logic.<ul><li>Với <b>R3Q7</b>, từ đoạn 5 suy luận rằng việc giải Nobel không trao cho Thuyết tương đối chỉ ra rằng lý thuyết nổi tiếng nhất của ông vẫn gây nhiều tranh cãi trong giới chuyên môn nhiều năm sau khi công bố.</li><li>Với <b>R3Q9</b>, từ đoạn 7 suy luận rằng trải nghiệm cá nhân về sự lưu vong và bức hại của Einstein đã góp phần định hình nên các hoạt động đấu tranh cho quyền công dân của ông sau này.</li></ul></li></ul><p><b>Lời khuyên làm bài:</b> Để tối ưu thời gian ở Part 3, hãy giải quyết trước các câu hỏi quy chiếu, chèn câu và từ vựng (<b>R3Q3, R3Q4, R3Q8</b>). Kế tiếp, hoàn thành nhóm câu hỏi chi tiết, loại trừ và suy luận cụ thể (<b>R3Q2, R3Q5, R3Q6, R3Q7, R3Q9</b>). Sau cùng, tổng hợp góc nhìn vĩ mô của toàn văn bản để chọn chính xác đáp án cho câu hỏi ý chính và thái độ tác giả (<b>R3Q1, R3Q10</b>).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea conveyed by the passage as a whole?</span>",
+              "options": [
+                "Einstein's career was more complex, contested, and uncertain than popular myths suggest.",
+                "Einstein's scientific reputation rests primarily on his political activism rather than on his physics research",
+                "Einstein's career followed a steady, uninterrupted rise from patent clerk to celebrated genius, exactly as popular retellings suggest",
+                "Einstein's most significant contribution to physics was his decades-long search for a unified field theory late in his career"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do most historians now regard Einstein's time at the patent office?</span>",
+              "options": [
+                "As a role entirely unrelated to the conceptual clarity of his later physics",
+                "As a wasted period that delayed his genuine scientific development by several years",
+                "As a position he held only briefly before immediately obtaining an academic post",
+                "As an unusual accelerant of his scientific development rather than a mere detour from it"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"a methodological difference\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "the reliance on thought experiments over new laboratory equipment",
+                "the disagreement between Einstein and Eddington over eclipse observations",
+                "the difference between special and general relativity in their year of publication",
+                "the difference between Einstein's early and later research on unified field theory"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"disposition\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "employment",
+                "location",
+                "inclination",
+                "publication"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as true regarding Einstein's 1921 Nobel Prize?</span>",
+              "options": [
+                "The Nobel committee's citation credited his work on the photoelectric effect",
+                "The committee harbored persistent unease about relativity's unresolved experimental status",
+                "It is frequently misremembered as having been awarded for general relativity",
+                "The prize was awarded jointly to Einstein and Arthur Eddington for their combined work"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what event in 1919 helped convert much of the remaining scientific skepticism toward general relativity?</span>",
+              "options": [
+                "Einstein's emigration to the United States following political persecution in Germany",
+                "Arthur Eddington's eclipse observations of starlight bending, which closely matched Einstein's predicted values",
+                "The publication of Einstein's paper on the photoelectric effect",
+                "The Nobel committee's decision to award Einstein the physics prize that year"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about why the 1921 Nobel citation for the photoelectric effect, rather than relativity, is described as a frequently misremembered detail?</span>",
+              "options": [
+                "The Nobel committee later retracted the prize once relativity was confirmed",
+                "It highlights that his famous theory remained controversial for years.",
+                "Einstein himself publicly disputed the committee's decision at the time",
+                "It proves that the photoelectric effect was scientifically more significant than general relativity"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'This absence of experimental grounding was, for some, precisely the theory's appeal rather than its weakness.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the relationship between Einstein's experience of displacement and his later civil rights activism?</span>",
+              "options": [
+                "Biographers agree unanimously that his activism had no connection whatsoever to his personal experiences",
+                "His activism began only after he had fully abandoned his search for a unified field theory",
+                "His personal experience of persecution likely helped shape his activism.",
+                "His experience of displacement led him to abandon political engagement entirely in favor of physics research"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the popular narrative of Einstein's career?</span>",
+              "options": [
+                "Focused exclusively on praising Einstein's political activism over his physics",
+                "Dismissive of Einstein's scientific contributions as overstated by history",
+                "Fully accepting, treating the popular steady-ascent narrative as an accurate summary of his life",
+                "Critical, contending that popular myths ignore his career's true complexity."
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Uncertain Reach of Prisoners' Legal Protections",
+            "text": "<p>International frameworks governing the treatment of incarcerated people, most notably the United Nations Standard Minimum Rules on the Treatment of Prisoners, commonly known as the Mandela Rules, articulate protections that read, on paper, as comprehensive: prohibitions on torture and prolonged solitary confinement, guarantees of adequate medical care, and requirements for meaningful contact with the outside world. Whether these standards translate into enforceable rights within any given national legal system, however, is a question the framework itself does not resolve, since the Mandela Rules function as non-binding guidance rather than as a treaty carrying direct legal force.</p><p><b>This gap</b> between articulated standard and enforceable right is not uniform across jurisdictions, and it would be a mistake to treat the challenge as identical everywhere it arises. In some legal systems, domestic courts have incorporated the Mandela Rules' language into constitutional protections against cruel and unusual punishment, effectively converting soft guidance into binding precedent through judicial interpretation rather than legislative action. In others, courts have explicitly declined to treat the Rules as creating any judicially enforceable obligation, reasoning that non-binding international guidance cannot, by itself, generate domestic legal rights absent explicit incorporating legislation.</p><p>Solitary confinement occupies a particularly contested position within this broader uncertainty. <b>[1]</b> A substantial body of psychological research, accumulated over several decades, links prolonged isolation to measurable harm, including heightened rates of anxiety, self-harm, and cognitive impairment, and this evidence has grown difficult for even skeptical courts to dismiss outright. <b>[2]</b> Yet the same research rarely specifies a universally applicable threshold at which isolation becomes harmful, since individual variation in tolerance appears considerable. <b>[3]</b> This gap is one that some correctional authorities have exploited to argue that any given duration of isolation, however extended, cannot be conclusively presumed harmful in the individual case before the court. <b>[4]</b></p><p>Sentencing reform advocates have, in recent years, increasingly framed prisoners' legal protections not merely as a matter of humane treatment during incarceration but as inseparable from broader questions about sentence length and proportionality, arguing that protections addressing conditions of confinement mean comparatively little if sentences themselves are calibrated with little regard to demonstrated rehabilitation. This framing has proven persuasive to some policymakers, though it has also drawn criticism from those who argue that conflating conditions-based reform with sentencing reform risks diluting political support for either objective by making the overall proposal harder to characterize and defend.</p><p>Recidivism data further complicates any straightforward account of what prisoner protections are meant to achieve. Programs emphasizing education and vocational training during incarceration are associated, in several long-term studies, with meaningfully lower reoffending rates after release, a finding that has been used to argue for expanded protections and services on essentially pragmatic, rather than purely humanitarian, grounds. Critics of this framing counter that justifying humane treatment primarily through its effect on recidivism risks implying, perhaps unintentionally, that protections would be less warranted for populations less likely to benefit measurably in those terms, an implication most reform advocates explicitly reject even as they continue to cite the recidivism data strategically.</p><p>Legal scholars examining this landscape have increasingly converged on a view that the central obstacle is not an absence of articulated standards, which by most accounts already exist in reasonably comprehensive form, but a persistent enforcement gap between what international and domestic frameworks <b>nominally</b> guarantee and what incarcerated individuals can realistically compel through litigation, particularly where courts remain reluctant to second-guess correctional administrators' operational judgments.</p><p>This deference to administrative judgment is not applied uniformly, however; several recent domestic rulings have narrowed it specifically in cases involving documented, repeated failures to provide adequate medical care, suggesting that judicial reluctance to intervene may be softening incrementally in particular categories of harm even as it persists broadly elsewhere, a pattern too recent and too unevenly distributed across jurisdictions to characterize confidently as a durable shift rather than a set of isolated exceptions.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho Part 4 của bài đọc này (chủ đề về quyền pháp lý và quy định giam giữ tù nhân), bạn nên áp dụng các chiến thuật chi tiết theo từng dạng câu hỏi dưới đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Thái độ tác giả (R4Q1, R4Q10):</b> Áp dụng kỹ năng <b>Skimming</b> (Đọc lướt tổng thể).<ul><li>Với <b>R4Q1</b>, đọc đoạn 1 và đoạn 6 để nắm tư tưởng bao trùm: rào cản cốt lõi không nằm ở việc thiếu các tiêu chuẩn quốc tế mà ở khoảng cách thực thi (enforcement gap) không đồng đều giữa các hệ thống pháp luật nội địa.</li><li>Với <b>R4Q10</b>, phân tích giọng văn xuyên suốt bài: tác giả sử dụng lối viết phân tích khách quan, cân bằng (<i>measured and analytical</i>), trình bày các luồng ý kiến trái chiều và thực trạng pháp lý đang phát triển chứ không đứng về một phía hay đưa ra kết luận phiến diện.</li></ul></li><li><b>Dạng câu hỏi Chi tiết & Nguyên nhân (R4Q2, R4Q6):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R4Q2</b>, quét tên riêng <i>\"Mandela Rules\"</i> ở đoạn 1. Các quy tắc này không tự động thành luật áp dụng trực tiếp vì chúng đóng vai trò là hướng dẫn không ràng buộc (<i>non-binding guidance</i>) chứ không phải hiệp ước quốc tế có hiệu lực pháp lý bắt buộc.</li><li>Với <b>R4Q6</b>, quét từ khóa <i>\"solitary confinement\"</i> hoặc <i>\"threshold\"</i> ở đoạn 3. Cơ quan quản lý viện dẫn lý do nghiên cứu tâm lý hiếm khi đưa ra ngưỡng tác hại cố định và sự biệt lập ảnh hưởng khác nhau tùy từng cá nhân.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q4):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh). Từ <strong>\"nominally\"</strong> ở đoạn 6 bổ nghĩa cho việc các quy định được đảm bảo \"trên danh nghĩa\" (trên văn bản) nhưng chưa chắc đã thực thi được trong thực tế (<i>in name but not necessarily in practice</i>).</li><li><b>Dạng câu hỏi Quy chiếu đại từ/cụm từ (R4Q3):</b> Tập trung vào cụm từ chỉ định <strong>\"This gap\"</strong> ở đầu đoạn 2. Đọc ngược lại đoạn 1 và câu liền trước: cụm này chỉ sự khác biệt/phân hóa giữa các quốc gia – nơi thì tòa án áp dụng Quy tắc Mandela thành tiền lệ pháp lý, nơi thì từ chối áp dụng.</li><li><b>Dạng câu hỏi Chèn câu vào đoạn văn (R4Q8):</b> Phân tích tính liên kết logic: câu cần chèn đề cập đến <i>\"This absence of a fixed threshold...\"</i>. Cụm <i>\"absence of a fixed threshold\"</i> (việc thiếu một ngưỡng cố định) nối tiếp trực tiếp sau câu ở vị trí <strong>[3]</strong> (đoạn 3), nơi vừa đề cập rằng nghiên cứu ít khi chỉ ra một ngưỡng tác hại áp dụng chung (<i>\"rarely specifies a universally applicable threshold\"</i>).</li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q5):</b> Đối soát các chỉ trích liên quan đến dữ liệu tái phạm (recidivism data) ở đoạn 5. Chi tiết cho rằng việc này \"đã được nhiều tòa án chứng minh là vi phạm trực tiếp các hiệp ước quyền con người quốc tế\" hoàn toàn không được nhắc đến trong văn bản.</li><li><b>Dạng câu hỏi Suy luận (R4Q7, R4Q9):</b> Kết hợp logic ngữ cảnh.<ul><li>Với <b>R4Q7</b>, từ đoạn 4 suy luận rằng các nhà chỉ trích lo ngại việc kết hợp cải cách điều kiện giam giữ với cải cách án phạt sẽ làm suy giảm sự ủng hộ chính trị và khiến đề xuất trở nên khó bảo vệ hơn.</li><li>Với <b>R4Q9</b>, từ đoạn 7 suy luận rằng việc thu hẹp sự nhượng bộ của tòa án trong các vụ việc y tế chưa thể coi là xu hướng bền vững vì thực tiễn này còn quá mới và phân bố không đều giữa các khu vực tài phán.</li></ul></li></ul><p><b>Lời khuyên làm bài:</b> Ưu tiên xử lý trước các câu hỏi quy chiếu, chèn câu và từ vựng (<b>R4Q3, R4Q4, R4Q8</b>). Kế tiếp, hoàn thành nhóm câu hỏi chi tiết, loại trừ và suy luận định vị rõ ràng (<b>R4Q2, R4Q5, R4Q6, R4Q7, R4Q9</b>). Sau cùng, tổng hợp mạch tư duy vĩ mô để chọn đáp án chính xác cho câu hỏi ý chính và thái độ tác giả (<b>R4Q1, R4Q10</b>).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea conveyed by the passage as a whole?</span>",
+              "options": [
+                "Solitary confinement has been definitively proven harmful beyond any reasonable dispute in every legal jurisdiction",
+                "Sentencing reform advocates and conditions-based reform advocates have fully united around a single, uncontested policy proposal",
+                "The primary issue is not lacking standards, but inconsistent domestic enforcement across jurisdictions and issues",
+                "The Mandela Rules function as a binding international treaty that all national courts are legally required to enforce directly"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do the Mandela Rules not automatically translate into enforceable domestic rights?</span>",
+              "options": [
+                "Because they were withdrawn by the United Nations shortly after being drafted",
+                "Because they apply only to pretrial detainees rather than convicted prisoners",
+                "Because no country has ever attempted to incorporate them into domestic law",
+                "Because they serve as non-binding guidance rather than a legally enforceable treaty"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"this gap\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "the gap between solitary confinement's psychological effects and its legal recognition",
+                "the split between courts enforcing the Mandela Rules and those rejecting them",
+                "the difference in funding levels between correctional systems in different countries",
+                "the difference between sentencing reform and conditions-based reform advocacy"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"nominally\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "only in a small number of jurisdictions",
+                "in name but not necessarily in practice",
+                "excessively and beyond reasonable limits",
+                "in a manner scientifically proven"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a criticism of framing prisoner protections around recidivism data?</span>",
+              "options": [
+                "It risks implying protections would be less warranted for populations less likely to benefit measurably",
+                "It shifts the justification for humane treatment onto pragmatic rather than purely humanitarian grounds",
+                "It has been proven by multiple courts to violate international human rights treaties directly",
+                "It is a framing most reform advocates explicitly reject even as they continue citing the data strategically"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do some correctional authorities argue that extended solitary confinement cannot be conclusively presumed harmful in an individual case?</span>",
+              "options": [
+                "Because correctional authorities have their own independent research contradicting all existing studies",
+                "Because courts have unanimously ruled that solitary confinement causes no measurable harm",
+                "Because psychological research has found no link whatsoever between isolation and harm",
+                "Because individual tolerance varies greatly and studies lack a universal harm threshold"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about why some critics oppose combining conditions-based reform with sentencing reform into a single advocacy framing?</span>",
+              "options": [
+                "Because merging the goals may weaken political support and complicate defense",
+                "Because sentencing reform has already been fully achieved in most jurisdictions",
+                "Because international law explicitly prohibits combining the two types of reform in a single proposal",
+                "Because they believe conditions-based reform is entirely unnecessary once sentencing reform is achieved"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'This absence of a fixed threshold has made the question harder to resolve through litigation alone.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about why the recent narrowing of judicial deference in medical care cases is not characterized as a durable shift?</span>",
+              "options": [
+                "Because courts have since reversed these rulings and restored full deference to correctional administrators",
+                "Because the rulings applied only to solitary confinement cases rather than medical care cases",
+                "Because every jurisdiction has now adopted the same narrowed standard of judicial deference",
+                "Because the trend is too recent and unevenly applied to confirm a lasting change"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the current state of prisoners' legal protections?</span>",
+              "options": [
+                "Strongly advocacy-driven, arguing unambiguously in favor of sentencing reform over conditions-based reform",
+                "Dismissive of international standards as entirely irrelevant to domestic legal outcomes",
+                "Confidently optimistic that enforcement gaps have already been largely resolved through recent court rulings",
+                "Balanced and analytical, presenting contrasting pressures and an evolving legal picture"
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "formal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You have failed to submit your final assignment to your professor on time.</p> Write an email to your professor apologizing for the delay, explaining the reason, and proposing a new deadline.",
+          "content": "<p class='mb-1'>You need to write to your professor regarding your late final assignment submission.</p><ul><li>Apologize for not submitting the final assignment on time</li><li>Explain the reason for the delay</li><li>Propose a new deadline for submission</li></ul>",
+          "description": "Write an email to your professor. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Formal Email</strong> (Thư trang trọng) gửi giáo sư để xin lỗi vì chưa nộp bài cuối kỳ đúng hạn.</li><li>Đề bài có <strong>3 yêu cầu chính</strong> cần trả lời đầy đủ: (1) xin lỗi vì nộp bài trễ, (2) giải thích lý do chậm trễ, (3) đề xuất hạn nộp bù mới.</li><li>Bài viết cần đạt tối thiểu <strong>120 từ</strong>, giọng văn trang trọng, chân thành, thể hiện sự tôn trọng với giáo sư.</li><li>Cần đưa ra lý do hợp lý, thuyết phục và đề xuất thời hạn cụ thể, không nói chung chung.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi trang trọng. Ví dụ: Dear Professor Smith,</li><li><strong>Opening:</strong> Nêu mục đích viết thư và lời xin lỗi. Ví dụ: I am writing to sincerely apologize for failing to submit my final assignment by the deadline.</li><li><strong>Body 1 (Giải thích lý do):</strong> Ví dụ: The delay was due to a sudden illness that required me to be hospitalized for several days, which prevented me from completing the assignment on time.</li><li><strong>Body 2 (Đề xuất hạn nộp bù):</strong> Ví dụ: I would be extremely grateful if you could grant me an extension until this Friday to submit my completed work.</li><li><strong>Closing:</strong> Bày tỏ sự thông cảm và cam kết. Ví dụ: I fully understand the inconvenience this may cause and assure you that I will submit the assignment as soon as possible.</li><li><strong>Sign-off:</strong> Ví dụ: Yours faithfully, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng <strong>ngôn ngữ trang trọng</strong>, tránh viết tắt và các cụm từ quá thân mật.</li><li>Sử dụng thì <strong>quá khứ đơn</strong> khi giải thích nguyên nhân và <strong>tương lai đơn</strong> khi đề xuất hoặc cam kết.</li><li>Lý do đưa ra cần cụ thể, hợp lý và không nên đổ lỗi cho người khác.</li><li>Tránh lặp từ \"apologize\" nhiều lần, hãy đa dạng hóa cách diễn đạt.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Final assignment:</strong> Bài tập cuối kỳ</li><li><strong>Miss a deadline:</strong> Trễ hạn nộp bài</li><li><strong>Grant an extension:</strong> Cho phép gia hạn</li><li><strong>Unforeseen circumstances:</strong> Hoàn cảnh không lường trước được</li><li><strong>Sincere apology:</strong> Lời xin lỗi chân thành</li><li><strong>Submit work:</strong> Nộp bài</li><li><strong>Inconvenience:</strong> Sự bất tiện</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Due to/Owing to:</strong> Do/bởi vì</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>Furthermore:</strong> Hơn nữa</li><li><strong>Nevertheless:</strong> Tuy nhiên</li><li><strong>In light of this:</strong> Trước tình hình này</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I am writing to sincerely apologize for...:</strong> Tôi viết thư này để chân thành xin lỗi vì...</li><li><strong>I would be extremely grateful if...:</strong> Tôi sẽ rất biết ơn nếu...</li><li><strong>I fully understand the inconvenience this may cause:</strong> Tôi hoàn toàn hiểu sự bất tiện mà điều này có thể gây ra</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Đưa ra lý do mơ hồ, thiếu thuyết phục hoặc đổ lỗi cho hoàn cảnh bên ngoài một cách thiếu chân thành.</li><li>Không đề xuất hạn nộp bù cụ thể, chỉ xin lỗi chung chung.</li><li>Giọng văn thiếu trang trọng, không phù hợp khi viết cho giáo sư.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã có đủ 3 ý: lời xin lỗi, lý do, đề xuất hạn nộp bù.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 120 từ.</li><li>Kiểm tra giọng văn đã đủ trang trọng, chân thành và tôn trọng.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tưởng tượng bạn đang thực sự cần xin lỗi giáo sư một cách chân thành và chuyên nghiệp. Lý do hợp lý cùng đề xuất cụ thể sẽ giúp bài viết thuyết phục và đạt điểm cao.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "discussion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Nowadays, an increasing number of students bring mobile phones to school, and this trend is no longer limited to older students but has also become common among secondary school pupils.</p><p class='mb-1'>While some people believe that allowing students to bring phones to school is beneficial, many teachers strongly oppose this practice, arguing that it causes more harm than good.</p><p class='mb-1'><strong>Discuss both views and give your own opinion.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss both views and give your own opinion about whether students should be allowed to bring mobile phones to school. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Discussion Essay</strong>, yêu cầu thảo luận cả hai quan điểm trái ngược về việc học sinh mang điện thoại đến trường trước khi đưa ra ý kiến cá nhân.</li><li>Bạn cần trình bày rõ quan điểm ủng hộ việc mang điện thoại đến trường và quan điểm phản đối của nhiều giáo viên.</li><li>Yêu cầu tối thiểu là <strong>250 từ</strong>, cần có sự cân bằng giữa hai quan điểm trước khi đưa ra ý kiến riêng ở phần kết luận.</li><li>Tránh chỉ trình bày một phía hoặc nghiêng hẳn về một quan điểm ngay từ đầu bài, vì đây là lỗi nghiêm trọng trong dạng bài Discussion.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu hai quan điểm trái ngược về việc học sinh mang điện thoại đến trường. Ví dụ: While some people argue that students should be allowed to bring mobile phones to school, many teachers believe this practice should be banned.</li><li><strong>Body 1 (Quan điểm ủng hộ):</strong> Topic sentence, giải thích, ví dụ. Ví dụ: On the one hand, allowing students to carry phones can be useful in emergencies, as it enables parents to stay in contact with their children at all times.</li><li><strong>Body 2 (Quan điểm phản đối):</strong> Topic sentence, giải thích, ví dụ. Ví dụ: On the other hand, many teachers argue that phones are a major source of distraction in the classroom, preventing students from concentrating on their lessons.</li><li><strong>Conclusion:</strong> Đưa ra quan điểm cá nhân, tóm tắt. Ví dụ: In conclusion, although mobile phones can serve practical purposes, I believe schools should implement strict regulations on their use during class hours.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì <strong>hiện tại đơn</strong> cho sự thật chung và quan điểm phổ biến của mọi người.</li><li>Phát triển ý theo cấu trúc: câu chủ đề - giải thích - ví dụ - mini kết luận cho mỗi đoạn thân bài.</li><li>Cần có <strong>thesis statement</strong> rõ ràng ở mở bài nêu rằng bài sẽ thảo luận cả hai quan điểm.</li><li>Tránh lặp từ \"mobile phone\" liên tục, hãy thay bằng các cách diễn đạt khác.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Distraction:</strong> Sự xao nhãng</li><li><strong>Stay in contact:</strong> Giữ liên lạc</li><li><strong>Academic performance:</strong> Kết quả học tập</li><li><strong>Emergency situation:</strong> Tình huống khẩn cấp</li><li><strong>Classroom discipline:</strong> Kỷ luật lớp học</li><li><strong>Cyberbullying:</strong> Bắt nạt qua mạng</li><li><strong>Strict regulation:</strong> Quy định nghiêm ngặt</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Contrast - On the one hand/On the other hand:</strong> Một mặt/Mặt khác</li><li><strong>Contrast - However/Nevertheless:</strong> Tuy nhiên</li><li><strong>Adding - In addition/Moreover:</strong> Thêm vào đó</li><li><strong>Example - For instance/Such as:</strong> Ví dụ như</li><li><strong>Conclusion - In conclusion/Overall:</strong> Tóm lại/Nhìn chung</li><li><strong>Personal opinion - As far as I am concerned:</strong> Theo quan điểm của tôi</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Carrying mobile devices to school:</strong> Thay cho \"bringing phones to school\".</li><li><strong>Secondary school pupils:</strong> Cách diễn đạt khác cho \"students in middle school\".</li><li><strong>A source of distraction:</strong> Thay cho \"something that distracts students\".</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh:</strong></p><ul><li><strong>While I acknowledge that..., I believe...:</strong> Mặc dù tôi thừa nhận rằng..., tôi tin rằng...</li><li><strong>Unlike those who argue that..., I feel that...:</strong> Không giống như những người cho rằng..., tôi cảm thấy rằng...</li><li><strong>From my perspective, ...:</strong> Theo quan điểm của tôi, ...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trình bày một quan điểm mà bỏ qua quan điểm còn lại.</li><li>Đưa ra ý kiến cá nhân ngay từ đầu bài thay vì thảo luận khách quan trước.</li><li>Thiếu ví dụ cụ thể để minh họa cho mỗi quan điểm.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã có Thesis Statement rõ ràng ở mở bài chưa.</li><li>Đảm bảo đã thảo luận đầy đủ cả hai quan điểm trước khi nêu ý kiến cá nhân.</li><li>Đếm số từ để chắc chắn đạt tối thiểu 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tư duy theo trình tự logic: trước tiên trình bày lợi ích của việc cho phép mang điện thoại đến trường, sau đó phân tích lý do phản đối của giáo viên, và cuối cùng đưa ra ý kiến cá nhân có lý lẽ rõ ràng, cân bằng.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "shopping",
+            "family outings"
+          ],
+          "questions": [
+            "Do you enjoy shopping?",
+            "Where do you usually go shopping?",
+            "What kinds of things do you usually buy when you go shopping?",
+            "Where does your family usually go for outings?",
+            "Do you prefer talking to your family or your friends? Why?",
+            "How often do you spend time talking with your family?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này có <strong>2 chủ đề nhỏ</strong>: <strong>Topic A (Shopping)</strong> và <strong>Topic B (Family)</strong>.</li><li><strong>Topic A (Shopping):</strong> Ba câu hỏi đầu kiểm tra khả năng nói về sở thích mua sắm, địa điểm mua sắm quen thuộc và những món đồ thường mua.</li><li><strong>Topic B (Family):</strong> Ba câu hỏi sau kiểm tra khả năng mô tả các hoạt động đi chơi cùng gia đình, sự so sánh giữa việc trò chuyện với gia đình và bạn bè, và tần suất trò chuyện với người thân.</li><li>Tiêu chí đánh giá gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>.</li><li>Thời gian Part 1 là <strong>3 phút</strong>, nên dành khoảng 25–35 giây cho mỗi câu hỏi, cân bằng đều giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong> để trả lời đầy đủ và có chiều sâu.</li><li><strong>Ví dụ Topic A:</strong> \"Yes, I enjoy shopping, especially for clothes and accessories, because it makes me feel more confident when I find something that suits my style.\"</li><li><strong>Ví dụ Topic B:</strong> \"My family often goes to the countryside for a short trip during holidays, which helps us relax and bond together.\"</li><li>Luôn tự hỏi Why?/How? để mở rộng câu trả lời, tránh nói quá ngắn.</li><li>Khi chuyển từ Topic A sang Topic B, dùng câu chuyển ý tự nhiên như \"Besides shopping, I'd also like to share a bit about how my family spends time together.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định, dùng từ đệm để tránh khoảng lặng dài.</li><li>Dùng <strong>hiện tại đơn</strong> khi nói về thói quen mua sắm và sinh hoạt gia đình, dùng <strong>so sánh</strong> khi đối chiếu việc trò chuyện với gia đình và bạn bè.</li><li>Nếu bí từ, hãy diễn đạt bằng từ đơn giản hơn thay vì im lặng.</li><li>Từ vựng cho Topic A: browse through items, a shopping mall, hunt for bargains, everyday essentials.</li><li>Từ vựng cho Topic B: family outing, open up to someone, a heart-to-heart talk, bond with one another.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>browse through items</strong> (xem qua các món đồ)</li><li><strong>hunt for bargains</strong> (săn hàng giảm giá)</li><li><strong>everyday essentials</strong> (những vật dụng thiết yếu hằng ngày)</li><li><strong>a family outing</strong> (một chuyến đi chơi của gia đình)</li><li><strong>a heart-to-heart talk</strong> (một cuộc trò chuyện chân thành, cởi mở)</li><li><strong>bond with one another</strong> (gắn kết với nhau)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly</strong> - trước hết, dùng để mở đầu ý.</li><li><strong>Besides</strong> - bên cạnh đó, dùng để bổ sung ý.</li><li><strong>For example</strong> - ví dụ như, dùng khi minh họa.</li><li><strong>Compared to</strong> - so với, dùng khi so sánh hai đối tượng.</li><li><strong>That's why</strong> - đó là lý do vì sao, dùng để nêu kết quả.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>Personally, I think...</strong> Ví dụ: \"Personally, I think shopping at local markets is more interesting than shopping online.\"</li><li><strong>In my opinion...</strong> Ví dụ: \"In my opinion, talking to family members feels more comfortable than talking to friends about personal matters.\"</li><li><strong>I would say that...</strong> Ví dụ: \"I would say that spending time with family is one of the most valuable parts of my week.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes\"/\"No\" rồi im lặng mà không giải thích thêm - lỗi nghiêm trọng nhất.</li><li>Ở Topic A, chỉ nói \"I like shopping\" mà không nêu cụ thể địa điểm hay món đồ thường mua.</li><li>Ở Topic B, so sánh gia đình và bạn bè một cách hời hợt mà không đưa ra ví dụ cụ thể.</li><li>Dùng sai thì khi nói về thói quen và sở thích cá nhân.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: \"That's an interesting question, let me think for a second.\"</li><li>Nếu quên từ, hãy mô tả khái niệm bằng từ đơn giản hơn.</li><li>Với Topic A, nếu bí ý, hãy kể về một lần mua sắm cụ thể gần đây.</li><li>Với Topic B, nếu bí ý, hãy kể về một chuyến đi chơi cụ thể cùng gia đình.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Coi đây như một cuộc trò chuyện thân mật với giám khảo, không phải bài kiểm tra căng thẳng.</li><li>Khi chuyển từ Topic A sang Topic B, hãy \"reset\" tâm lý để bắt đầu câu chuyện mới.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your friend is about to move to the United States to settle there, and you want to give them a farewell gift, but you can only choose one item.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A wristwatch</li><li>Option 2: A pair of headphones</li><li>Option 3: A framed photograph</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>. Bạn cần chọn một món quà chia tay phù hợp nhất cho người bạn sắp sang Mỹ định cư, trong ba lựa chọn: đồng hồ đeo tay, tai nghe, hoặc khung ảnh.</li><li>Ba lựa chọn khác nhau về tính thực dụng trong cuộc sống mới và giá trị tình cảm gắn liền với kỷ niệm cũ.</li><li>Thời gian là <strong>4 phút</strong>; cần phân tích cả ba phương án trước khi đưa ra kết luận.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Introduction – Comparison – Conclusion</strong> để trình bày mạch lạc.</li><li><strong>Option 1 (Đồng hồ):</strong> \"A wristwatch would be a practical accessory for daily life abroad, but it might not feel very personal or connected to our friendship.\"</li><li><strong>Option 2 (Tai nghe):</strong> \"Headphones would be useful during long flights or while adjusting to a new environment, though they are quite a common gift choice.\"</li><li><strong>Option 3 (Khung ảnh):</strong> \"A framed photograph would remind my friend of home and our friendship whenever they feel homesick in a new country, making it the most emotionally meaningful choice.\"</li><li>Nên neo lập luận vào bối cảnh thực tế của việc chuyển đến một đất nước mới và cảm giác nhớ nhà.</li><li>Dùng từ nối tương phản như \"however\", \"whereas\" để chuyển giữa ưu và nhược điểm của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách rời, ví dụ: \"Unlike a watch or headphones, which are practical items for everyday use, a photograph carries an emotional weight that can comfort someone far from home.\"</li><li>Dùng modal verbs (would, could, should) khi giả định và đề xuất giải pháp.</li><li>Paraphrase \"meaningful\" bằng \"sentimental\" hoặc \"heartfelt\"; paraphrase \"gift\" bằng \"present\" hoặc \"farewell token\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>a farewell gift</strong> (một món quà chia tay)</li><li><strong>settle in a new country</strong> (ổn định cuộc sống ở một đất nước mới)</li><li><strong>feel homesick</strong> (cảm thấy nhớ nhà)</li><li><strong>a sentimental value</strong> (giá trị tinh thần, ý nghĩa tình cảm)</li><li><strong>a practical accessory</strong> (một phụ kiện thực dụng)</li><li><strong>cherish the memories</strong> (trân trọng những kỷ niệm)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Compared with</strong> - so với, dùng khi so sánh hai lựa chọn.</li><li><strong>Whereas</strong> - trong khi đó, dùng để đối lập.</li><li><strong>Nevertheless</strong> - tuy nhiên, dùng để chuyển ý ngược lại.</li><li><strong>Taking everything into account</strong> - xét tất cả các yếu tố, dùng trước kết luận.</li><li><strong>In terms of</strong> - xét về mặt, dùng khi so sánh theo tiêu chí cụ thể.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>If I had to choose, I would go with...</strong> Ví dụ: \"If I had to choose, I would go with the framed photograph because it will remind my friend of home whenever they miss it.\"</li><li><strong>I'm more inclined towards...</strong> Ví dụ: \"I'm more inclined towards a sentimental gift rather than a purely practical one for such an occasion.\"</li><li><strong>All things considered...</strong> Ví dụ: \"All things considered, the photograph seems like the most thoughtful choice for someone moving far away.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"good\"/\"nice\" quá nhiều thay vì dùng tính từ học thuật hơn.</li><li>Không có kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng liên quan đến một lựa chọn, chuyển hướng sang nói về giá trị tinh thần hoặc tính thực dụng của món quà.</li><li>Dùng câu chờ ý: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một lựa chọn, hãy bình tĩnh chuyển sang phân tích lựa chọn tiếp theo.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Đặt mình vào vị trí người tặng quà cho bạn sắp đi xa - món quà nào vừa hữu ích vừa giúp bạn ấy bớt nhớ nhà?</li><li>Dù chọn phương án nào, hãy đưa thêm một gợi ý bổ sung, ví dụ có thể viết kèm một lời nhắn cá nhân, để thể hiện tư duy chu đáo và tinh tế.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The importance of teamwork skills for students",
+          "mindmap": {
+            "title": "Teamwork Skills",
+            "ideas": [
+              "The role of a leader in guiding a team",
+              "How sharing and combining ideas leads to better results",
+              "Benefits teamwork brings to studying and future careers",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What qualities make a good team leader?",
+            "Do you think working in a team is always better than working alone? Why?",
+            "How can students improve their teamwork skills?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển bài nói về tầm quan trọng của kỹ năng làm việc nhóm đối với sinh viên, dựa trên ba nhánh chính và một nhánh ý kiến cá nhân.</li><li>Ba nhánh chính gồm: vai trò của người trưởng nhóm trong việc dẫn dắt cả nhóm, việc chia sẻ và kết hợp ý tưởng giúp tạo ra kết quả tốt hơn, và những lợi ích mà làm việc nhóm mang lại cho việc học tập và sự nghiệp sau này.</li><li><strong>Gợi ý cho nhánh thứ 4 (ý kiến cá nhân):</strong> có thể phát triển theo hướng làm việc nhóm giúp rèn luyện khả năng giải quyết xung đột và thấu hiểu quan điểm của người khác.</li><li>Thời gian là <strong>5 phút</strong>: khoảng 3–3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>IDEA (Introduction – Detail – Example – Add/wrap up)</strong> để trình bày từng nhánh của sơ đồ tư duy.</li><li><strong>Ví dụ mở bài:</strong> \"Today, I'd like to talk about the importance of teamwork skills for students.\"</li><li><strong>Ví dụ cho nhánh ý kiến cá nhân:</strong> \"In my opinion, teamwork also helps me learn how to handle disagreements calmly and understand different points of view.\"</li><li>Nên đưa ví dụ thực tế như một dự án nhóm ở trường mà việc phân công vai trò rõ ràng giúp hoàn thành công việc hiệu quả hơn.</li><li>Bám sát sơ đồ tư duy để tránh lặp ý hoặc lạc đề sang chủ đề khác.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm từ chuyển ý mượt mà khi chuyển từ nhánh này sang nhánh khác của sơ đồ tư duy.</li><li>Về thì: dùng <strong>hiện tại đơn</strong> cho sự thật chung, dùng <strong>hiện tại hoàn thành</strong> khi nói về kinh nghiệm làm việc nhóm đã tích lũy được.</li><li>Paraphrase \"teamwork\" bằng \"collaborative work\" hoặc \"working collaboratively\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>guide the team effectively</strong> (dẫn dắt nhóm một cách hiệu quả)</li><li><strong>combine different ideas</strong> (kết hợp những ý tưởng khác nhau)</li><li><strong>divide tasks fairly</strong> (phân chia công việc công bằng)</li><li><strong>resolve conflicts</strong> (giải quyết xung đột)</li><li><strong>achieve a common goal</strong> (đạt được mục tiêu chung)</li><li><strong>enhance collaboration skills</strong> (nâng cao kỹ năng hợp tác)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>To begin with</strong> - trước hết, dùng để mở đầu nhánh đầu tiên.</li><li><strong>Moving on to</strong> - chuyển sang, dùng khi chuyển nhánh ý.</li><li><strong>Furthermore</strong> - hơn nữa, dùng để bổ sung ý.</li><li><strong>In addition to that</strong> - thêm vào đó, dùng để mở rộng ý.</li><li><strong>To sum up</strong> - tóm lại, dùng khi kết luận.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I firmly believe that...</strong> Ví dụ: \"I firmly believe that a good leader can make or break a team's success.\"</li><li><strong>It seems to me that...</strong> Ví dụ: \"It seems to me that combining different perspectives often leads to more creative solutions.\"</li><li><strong>What strikes me most is...</strong> Ví dụ: \"What strikes me most is how teamwork prepares students for real workplace situations.\"</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"What qualities make a good team leader?\"</strong> - Một trưởng nhóm giỏi cần có khả năng lắng nghe, phân công công việc hợp lý, và biết cách khích lệ tinh thần các thành viên trong nhóm.</li><li><strong>\"Do you think working in a team is always better than working alone? Why?\"</strong> - Không hẳn luôn tốt hơn; làm việc nhóm phù hợp với các dự án cần nhiều ý tưởng và kỹ năng khác nhau, nhưng làm việc cá nhân đôi khi hiệu quả hơn với các nhiệm vụ cần sự tập trung cao độ.</li><li><strong>\"How can students improve their teamwork skills?\"</strong> - Sinh viên có thể cải thiện bằng cách tích cực tham gia các dự án nhóm, luyện tập lắng nghe và tôn trọng ý kiến người khác, cũng như chủ động nhận trách nhiệm trong nhóm.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê lợi ích mà không giải thích cụ thể - luôn cần đưa ví dụ minh họa.</li><li>Quên nhánh ý kiến cá nhân - nên chuẩn bị trước nhánh thứ tư này.</li><li>Nói quá dài ở phần mở đầu khiến không còn thời gian trả lời câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Neo vào trải nghiệm làm việc nhóm thực tế của bản thân khi bí ý, ví dụ một dự án nhóm cụ thể ở trường.</li><li>Câu chờ ý học thuật: \"That is an interesting point. If we consider it from a practical standpoint...\"</li><li>Dùng từ đồng nghĩa hoặc mô tả đơn giản nếu quên từ vựng chuyên môn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ thực tế và liên hệ với trải nghiệm học tập cũng như định hướng nghề nghiệp trong tương lai.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố quyết định điểm số.</li><li>Luôn giữ giọng điệu tự nhiên, tránh đọc thuộc lòng như một bài văn mẫu.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

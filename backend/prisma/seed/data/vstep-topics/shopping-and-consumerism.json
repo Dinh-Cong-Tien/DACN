@@ -1,0 +1,728 @@
+{
+ "topic": "Shopping & Consumerism",
+ "slug": "shopping-and-consumerism",
+ "isHot": false,
+ "image": "/img/words/shopping-and-consumerism.webp",
+ "words": [
+  {
+   "vocabulary": "Reasonable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈriːznəbl/",
+   "viWord": "hợp lý",
+   "sentenceSample": "The prices at this local market are very reasonable.",
+   "viSentenceSample": "Giá cả tại khu chợ địa phương này rất hợp lý."
+  },
+  {
+   "vocabulary": "Budget",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbʌdʒɪt/",
+   "viWord": "ngân sách",
+   "sentenceSample": "We need to plan a budget for our monthly shopping.",
+   "viSentenceSample": "Chúng ta cần lập một ngân sách cho việc mua sắm hàng tháng."
+  },
+  {
+   "vocabulary": "Wallet",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɒlɪt/",
+   "viWord": "ví tiền",
+   "sentenceSample": "He realized he had left his wallet at home.",
+   "viSentenceSample": "Anh ấy nhận ra mình đã để quên ví tiền ở nhà."
+  },
+  {
+   "vocabulary": "Debit card",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdebɪt kɑːd/",
+   "viWord": "thẻ ghi nợ",
+   "sentenceSample": "You can pay by cash or debit card.",
+   "viSentenceSample": "Bạn có thể thanh toán bằng tiền mặt hoặc thẻ ghi nợ."
+  },
+  {
+   "vocabulary": "Guarantee",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɡærənˈtiː/",
+   "viWord": "giấy bảo hành",
+   "sentenceSample": "This television comes with a two-year guarantee.",
+   "viSentenceSample": "Chiếc tivi này đi kèm với giấy bảo hành hai năm."
+  },
+  {
+   "vocabulary": "Rip-off",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrɪp ɒf/",
+   "viWord": "giá quá đắt",
+   "sentenceSample": "Ten dollars for a bottle of water is a complete rip-off.",
+   "viSentenceSample": "Mười đô la cho một chai nước hoàn toàn là một cái giá quá đắt."
+  },
+  {
+   "vocabulary": "Fitting room",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfɪtɪŋ ruːm/",
+   "viWord": "phòng thử đồ",
+   "sentenceSample": "The fitting room is located at the back of the store.",
+   "viSentenceSample": "Phòng thử đồ nằm ở phía sau cửa hàng."
+  },
+  {
+   "vocabulary": "Luxury",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈlʌkʃəri/",
+   "viWord": "xa xỉ",
+   "sentenceSample": "They stayed in a luxury hotel during their vacation.",
+   "viSentenceSample": "Họ đã ở trong một khách sạn xa xỉ suốt kỳ nghỉ."
+  },
+  {
+   "vocabulary": "Change",
+   "typeOfWord": "n",
+   "transcribed": "/tʃeɪndʒ/",
+   "viWord": "tiền lẻ",
+   "sentenceSample": "Don't forget to get your change from the cashier.",
+   "viSentenceSample": "Đừng quên nhận lại tiền lẻ từ nhân viên thu ngân."
+  },
+  {
+   "vocabulary": "Shelf",
+   "typeOfWord": "n",
+   "transcribed": "/ʃelf/",
+   "viWord": "kệ hàng",
+   "sentenceSample": "The milk is on the bottom shelf of the fridge.",
+   "viSentenceSample": "Sữa nằm ở kệ hàng dưới cùng của tủ lạnh."
+  },
+  {
+   "vocabulary": "Bargain price",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈbɑːɡən praɪs/",
+   "viWord": "giá hời",
+   "sentenceSample": "I bought this laptop at a bargain price during the Black Friday sale.",
+   "viSentenceSample": "Tôi đã mua chiếc máy tính xách tay này với giá hời trong đợt giảm giá Black Friday."
+  },
+  {
+   "vocabulary": "Expensive",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪkˈspensɪv/",
+   "viWord": "đắt tiền",
+   "sentenceSample": "I'd love to buy that car, but it's too expensive.",
+   "viSentenceSample": "Tôi rất muốn mua chiếc xe đó, nhưng nó quá đắt tiền."
+  },
+  {
+   "vocabulary": "Consumer",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈsjuːmə(r)/",
+   "viWord": "người tiêu dùng",
+   "sentenceSample": "Consumers are becoming more concerned about the environment.",
+   "viSentenceSample": "Người tiêu dùng đang ngày càng quan tâm hơn đến môi trường."
+  },
+  {
+   "vocabulary": "Check out",
+   "typeOfWord": "v",
+   "transcribed": "/tʃek aʊt/",
+   "viWord": "thanh toán và rời đi",
+   "sentenceSample": "We are ready to check out once we find the milk.",
+   "viSentenceSample": "Chúng tôi đã sẵn sàng thanh toán và rời đi sau khi tìm thấy sữa."
+  },
+  {
+   "vocabulary": "Worth",
+   "typeOfWord": "adj",
+   "transcribed": "/wɜːθ/",
+   "viWord": "đáng giá",
+   "sentenceSample": "This painting is worth millions of dollars.",
+   "viSentenceSample": "Bức tranh này đáng giá hàng triệu đô la."
+  },
+  {
+   "vocabulary": "Voucher",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvaʊtʃə(r)/",
+   "viWord": "phiếu giảm giá",
+   "sentenceSample": "I have a ten-pound voucher for this bookstore.",
+   "viSentenceSample": "Tôi có một phiếu giảm giá mười bảng Anh cho hiệu sách này."
+  },
+  {
+   "vocabulary": "Cashier",
+   "typeOfWord": "n",
+   "transcribed": "/kæˈʃɪə(r)/",
+   "viWord": "nhân viên thu ngân",
+   "sentenceSample": "The cashier scanned the items and told me the total price.",
+   "viSentenceSample": "Nhân viên thu ngân quét các món đồ và cho tôi biết tổng giá."
+  },
+  {
+   "vocabulary": "Discount",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɪskaʊnt/",
+   "viWord": "giảm giá",
+   "sentenceSample": "The store is offering a 20% discount on all shoes this week.",
+   "viSentenceSample": "Cửa hàng đang giảm giá 20% cho tất cả các loại giày trong tuần này."
+  },
+  {
+   "vocabulary": "Bulk",
+   "typeOfWord": "n",
+   "transcribed": "/bʌlk/",
+   "viWord": "số lượng lớn",
+   "sentenceSample": "It is usually cheaper to buy goods in bulk.",
+   "viSentenceSample": "Mua hàng hóa với số lượng lớn thường rẻ hơn."
+  },
+  {
+   "vocabulary": "Cash",
+   "typeOfWord": "n",
+   "transcribed": "/kæʃ/",
+   "viWord": "tiền mặt",
+   "sentenceSample": "Do you prefer to pay in cash or by card?",
+   "viSentenceSample": "Bạn thích thanh toán bằng tiền mặt hay bằng thẻ?"
+  },
+  {
+   "vocabulary": "Catalog",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkætəlɒɡ/",
+   "viWord": "danh mục sản phẩm",
+   "sentenceSample": "You can order the furniture from their latest catalog.",
+   "viSentenceSample": "Bạn có thể đặt mua đồ nội thất từ danh mục sản phẩm mới nhất của họ."
+  },
+  {
+   "vocabulary": "In stock",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪn stɒk/",
+   "viWord": "còn hàng",
+   "sentenceSample": "I'm sorry, that model is not in stock at the moment.",
+   "viSentenceSample": "Tôi xin lỗi, mẫu đó hiện không còn hàng."
+  },
+  {
+   "vocabulary": "Defective",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪˈfektɪv/",
+   "viWord": "bị lỗi",
+   "sentenceSample": "You can return the product if it is defective.",
+   "viSentenceSample": "Bạn có thể trả lại sản phẩm nếu nó bị lỗi."
+  },
+  {
+   "vocabulary": "Supermarket",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsuːpəmɑːkɪt/",
+   "viWord": "siêu thị",
+   "sentenceSample": "I usually buy my groceries at the local supermarket.",
+   "viSentenceSample": "Tôi thường mua thực phẩm tại siêu thị địa phương."
+  },
+  {
+   "vocabulary": "Price tag",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpraɪs tæɡ/",
+   "viWord": "nhãn giá",
+   "sentenceSample": "I looked at the price tag and decided it was too expensive.",
+   "viSentenceSample": "Tôi nhìn vào nhãn giá và quyết định rằng nó quá đắt."
+  },
+  {
+   "vocabulary": "Expiry date",
+   "typeOfWord": "n",
+   "transcribed": "/ɪkˈspaɪəri deɪt/",
+   "viWord": "hạn sử dụng",
+   "sentenceSample": "Always check the expiry date before buying milk.",
+   "viSentenceSample": "Luôn kiểm tra hạn sử dụng trước khi mua sữa."
+  },
+  {
+   "vocabulary": "Complaint",
+   "typeOfWord": "n",
+   "transcribed": "/kəmˈpleɪnt/",
+   "viWord": "khiếu nại",
+   "sentenceSample": "The customer made a complaint about the poor service.",
+   "viSentenceSample": "Khách hàng đã đưa ra lời khiếu nại về dịch vụ kém."
+  },
+  {
+   "vocabulary": "Shopping mall",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʃɒpɪŋ mɔːl/",
+   "viWord": "trung tâm thương mại",
+   "sentenceSample": "We spent all day at the new shopping mall.",
+   "viSentenceSample": "Chúng tôi đã dành cả ngày tại trung tâm thương mại mới."
+  },
+  {
+   "vocabulary": "Market stall",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɑːkɪt stɔːl/",
+   "viWord": "sạp hàng ở chợ",
+   "sentenceSample": "She sells handmade jewelry at a market stall.",
+   "viSentenceSample": "Cô ấy bán trang sức thủ công tại một sạp hàng ở chợ."
+  },
+  {
+   "vocabulary": "Retail",
+   "typeOfWord": "n",
+   "transcribed": "/ˈriːteɪl/",
+   "viWord": "bán lẻ",
+   "sentenceSample": "The retail price of the phone is higher than the production cost.",
+   "viSentenceSample": "Giá bán lẻ của chiếc điện thoại cao hơn chi phí sản xuất."
+  },
+  {
+   "vocabulary": "Mass production",
+   "typeOfWord": "n",
+   "transcribed": "/ˌmæs prəˈdʌkʃn/",
+   "viWord": "sản xuất hàng loạt",
+   "sentenceSample": "Mass production has made products much cheaper for consumers.",
+   "viSentenceSample": "Sản xuất hàng loạt đã làm cho sản phẩm rẻ hơn nhiều đối với người tiêu dùng."
+  },
+  {
+   "vocabulary": "Promotional",
+   "typeOfWord": "adj",
+   "transcribed": "/prəˈməʊʃənl/",
+   "viWord": "thuộc về khuyến mãi",
+   "sentenceSample": "They gave out promotional samples to attract new customers.",
+   "viSentenceSample": "Họ đã phát các mẫu thuộc về khuyến mãi để thu hút khách hàng mới."
+  },
+  {
+   "vocabulary": "Out of stock",
+   "typeOfWord": "phrase",
+   "transcribed": "/aʊt əv stɒk/",
+   "viWord": "hết hàng",
+   "sentenceSample": "The item you want is out of stock until next week.",
+   "viSentenceSample": "Món đồ bạn muốn đã hết hàng cho đến tuần sau."
+  },
+  {
+   "vocabulary": "Afford",
+   "typeOfWord": "v",
+   "transcribed": "/əˈfɔːd/",
+   "viWord": "có đủ khả năng chi trả",
+   "sentenceSample": "Many students cannot afford to buy new textbooks.",
+   "viSentenceSample": "Nhiều sinh viên không có đủ khả năng chi trả để mua sách giáo khoa mới."
+  },
+  {
+   "vocabulary": "In bulk",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪn bʌlk/",
+   "viWord": "mua sỉ",
+   "sentenceSample": "Restaurants often purchase their ingredients in bulk.",
+   "viSentenceSample": "Các nhà hàng thường mua nguyên liệu của họ theo kiểu mua sỉ."
+  },
+  {
+   "vocabulary": "Haggle",
+   "typeOfWord": "v",
+   "transcribed": "/ˈhæɡl/",
+   "viWord": "mặc cả",
+   "sentenceSample": "It is common to haggle over prices in traditional markets.",
+   "viSentenceSample": "Mặc cả về giá là điều phổ biến ở các chợ truyền thống."
+  },
+  {
+   "vocabulary": "Browse",
+   "typeOfWord": "v",
+   "transcribed": "/braʊz/",
+   "viWord": "xem qua",
+   "sentenceSample": "I'm just happy to browse around the bookstore for hours.",
+   "viSentenceSample": "Tôi chỉ thấy hạnh phúc khi xem qua hiệu sách trong nhiều giờ."
+  },
+  {
+   "vocabulary": "Convenience store",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈviːniəns stɔː(r)/",
+   "viWord": "cửa hàng tiện lợi",
+   "sentenceSample": "I stopped at a convenience store to buy some water.",
+   "viSentenceSample": "Tôi đã dừng lại ở một cửa hàng tiện lợi để mua ít nước."
+  },
+  {
+   "vocabulary": "Self-service",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌself ˈsɜːvɪs/",
+   "viWord": "tự phục vụ",
+   "sentenceSample": "Many supermarkets now have self-service checkouts.",
+   "viSentenceSample": "Nhiều siêu thị hiện nay có các quầy thanh toán tự phục vụ."
+  },
+  {
+   "vocabulary": "Invoice",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪnvɔɪs/",
+   "viWord": "hóa đơn thanh toán",
+   "sentenceSample": "You will receive an invoice via email after your purchase.",
+   "viSentenceSample": "Bạn sẽ nhận được hóa đơn thanh toán qua email sau khi mua hàng."
+  },
+  {
+   "vocabulary": "Escalator",
+   "typeOfWord": "n",
+   "transcribed": "/ˈeskəleɪtə(r)/",
+   "viWord": "thang cuốn",
+   "sentenceSample": "Take the escalator to the second floor for children's toys.",
+   "viSentenceSample": "Đi thang cuốn lên tầng hai để mua đồ chơi trẻ em."
+  },
+  {
+   "vocabulary": "Brand new",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌbrænd ˈnjuː/",
+   "viWord": "mới tinh",
+   "sentenceSample": "He just bought a brand new car yesterday.",
+   "viSentenceSample": "Anh ấy vừa mua một chiếc xe hơi mới tinh ngày hôm qua."
+  },
+  {
+   "vocabulary": "Refund",
+   "typeOfWord": "n",
+   "transcribed": "/ˈriːfʌnd/",
+   "viWord": "tiền hoàn lại",
+   "sentenceSample": "If the product is faulty, you can ask for a full refund.",
+   "viSentenceSample": "Nếu sản phẩm bị lỗi, bạn có thể yêu cầu hoàn lại toàn bộ tiền."
+  },
+  {
+   "vocabulary": "Brand",
+   "typeOfWord": "n",
+   "transcribed": "/brænd/",
+   "viWord": "thương hiệu",
+   "sentenceSample": "She always buys the same brand of toothpaste.",
+   "viSentenceSample": "Cô ấy luôn mua cùng một thương hiệu kem đánh răng."
+  },
+  {
+   "vocabulary": "Shopaholic",
+   "typeOfWord": "n",
+   "transcribed": "/ˌʃɒpəˈhɒlɪk/",
+   "viWord": "người nghiện mua sắm",
+   "sentenceSample": "She is a real shopaholic; she goes to the mall every weekend.",
+   "viSentenceSample": "Cô ấy là một người nghiện mua sắm thực thụ; cô ấy đi trung tâm thương mại mỗi cuối tuần."
+  },
+  {
+   "vocabulary": "Overpriced",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌəʊvəˈpraɪst/",
+   "viWord": "quá đắt so với giá trị",
+   "sentenceSample": "The food in that restaurant is definitely overpriced.",
+   "viSentenceSample": "Thức ăn ở nhà hàng đó chắc chắn là quá đắt so với giá trị."
+  },
+  {
+   "vocabulary": "Advertise",
+   "typeOfWord": "v",
+   "transcribed": "/ˈædvətaɪz/",
+   "viWord": "quảng cáo",
+   "sentenceSample": "Many companies advertise their products on social media.",
+   "viSentenceSample": "Nhiều công ty quảng cáo sản phẩm của họ trên mạng xã hội."
+  },
+  {
+   "vocabulary": "Credit card",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkredɪt kɑːd/",
+   "viWord": "thẻ tín dụng",
+   "sentenceSample": "Is it possible to pay for the laptop with a credit card?",
+   "viSentenceSample": "Có thể thanh toán cho chiếc máy tính xách tay bằng thẻ tín dụng không?"
+  },
+  {
+   "vocabulary": "Sales clerk",
+   "typeOfWord": "n",
+   "transcribed": "/seɪlz klɑːk/",
+   "viWord": "nhân viên bán hàng",
+   "sentenceSample": "The sales clerk helped me find the right size.",
+   "viSentenceSample": "Nhân viên bán hàng đã giúp tôi tìm đúng kích cỡ."
+  },
+  {
+   "vocabulary": "Value for money",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈvæljuː fə(r) ˈmʌni/",
+   "viWord": "đáng đồng tiền bát gạo",
+   "sentenceSample": "This laptop offers great value for money.",
+   "viSentenceSample": "Chiếc máy tính xách tay này thực sự đáng đồng tiền bát gạo."
+  },
+  {
+   "vocabulary": "On sale",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɒn seɪl/",
+   "viWord": "đang được giảm giá",
+   "sentenceSample": "The winter coats are on sale at half price.",
+   "viSentenceSample": "Những chiếc áo khoác mùa đông đang được giảm giá với mức nửa giá."
+  },
+  {
+   "vocabulary": "Department store",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈpɑːtmənt stɔː(r)/",
+   "viWord": "cửa hàng bách hóa",
+   "sentenceSample": "You can find everything from clothes to kitchenware in a department store.",
+   "viSentenceSample": "Bạn có thể tìm thấy mọi thứ từ quần áo đến đồ dùng nhà bếp trong một cửa hàng bách hóa."
+  },
+  {
+   "vocabulary": "Purchase",
+   "typeOfWord": "v",
+   "transcribed": "/ˈpɜːtʃəs/",
+   "viWord": "mua sắm",
+   "sentenceSample": "You can purchase tickets online or at the counter.",
+   "viSentenceSample": "Bạn có thể mua vé trực tuyến hoặc tại quầy."
+  },
+  {
+   "vocabulary": "Trolley",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtrɒli/",
+   "viWord": "xe đẩy hàng",
+   "sentenceSample": "He filled his trolley with food for the party.",
+   "viSentenceSample": "Anh ấy đã đổ đầy xe đẩy hàng của mình đồ ăn cho bữa tiệc."
+  },
+  {
+   "vocabulary": "Delivery",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈlɪvəri/",
+   "viWord": "giao hàng",
+   "sentenceSample": "Do you charge extra for home delivery?",
+   "viSentenceSample": "Bạn có tính thêm phí giao hàng tận nhà không?"
+  },
+  {
+   "vocabulary": "Free of charge",
+   "typeOfWord": "phrase",
+   "transcribed": "/friː əv tʃɑːdʒ/",
+   "viWord": "miễn phí",
+   "sentenceSample": "The store provides gift wrapping free of charge.",
+   "viSentenceSample": "Cửa hàng cung cấp dịch vụ gói quà miễn phí."
+  },
+  {
+   "vocabulary": "Click and collect",
+   "typeOfWord": "phrase",
+   "transcribed": "/klɪk ənd kəˈlekt/",
+   "viWord": "đặt trực tuyến và nhận tại cửa hàng",
+   "sentenceSample": "I used click and collect to avoid the long delivery time.",
+   "viSentenceSample": "Tôi đã sử dụng dịch vụ đặt trực tuyến và nhận tại cửa hàng để tránh thời gian giao hàng lâu."
+  },
+  {
+   "vocabulary": "Order",
+   "typeOfWord": "v",
+   "transcribed": "/ˈɔːdə(r)/",
+   "viWord": "đặt hàng",
+   "sentenceSample": "I decided to order the shoes from their website.",
+   "viSentenceSample": "Tôi đã quyết định đặt hàng đôi giày từ trang web của họ."
+  },
+  {
+   "vocabulary": "Receipt",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈsiːt/",
+   "viWord": "hóa đơn",
+   "sentenceSample": "Please keep your receipt in case you want to return the item.",
+   "viSentenceSample": "Vui lòng giữ hóa đơn trong trường hợp bạn muốn trả lại món hàng."
+  },
+  {
+   "vocabulary": "Reduced",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈdjuːst/",
+   "viWord": "được giảm giá",
+   "sentenceSample": "The shop has many reduced items in the clearance section.",
+   "viSentenceSample": "Cửa hàng có nhiều mặt hàng được giảm giá trong khu vực thanh lý."
+  },
+  {
+   "vocabulary": "Refundable",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈfʌndəbl/",
+   "viWord": "có thể hoàn tiền",
+   "sentenceSample": "Please check if the tickets are refundable before buying.",
+   "viSentenceSample": "Vui lòng kiểm tra xem vé có thể hoàn tiền không trước khi mua."
+  },
+  {
+   "vocabulary": "Package",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpækɪdʒ/",
+   "viWord": "bưu kiện",
+   "sentenceSample": "The courier delivered a large package to my house this morning.",
+   "viSentenceSample": "Nhân viên chuyển phát đã giao một bưu kiện lớn đến nhà tôi sáng nay."
+  },
+  {
+   "vocabulary": "Promotion",
+   "typeOfWord": "n",
+   "transcribed": "/prəˈməʊʃn/",
+   "viWord": "chương trình khuyến mãi",
+   "sentenceSample": "The store is running a special promotion this month.",
+   "viSentenceSample": "Cửa hàng đang chạy một chương trình khuyến mãi đặc biệt trong tháng này."
+  },
+  {
+   "vocabulary": "Cost a fortune",
+   "typeOfWord": "phrase",
+   "transcribed": "/kɒst ə ˈfɔːtʃuːn/",
+   "viWord": "tốn rất nhiều tiền",
+   "sentenceSample": "That designer watch must have cost a fortune.",
+   "viSentenceSample": "Chiếc đồng hồ hàng hiệu đó chắc hẳn đã tốn rất nhiều tiền."
+  },
+  {
+   "vocabulary": "Aisle",
+   "typeOfWord": "n",
+   "transcribed": "/aɪl/",
+   "viWord": "lối đi giữa các kệ hàng",
+   "sentenceSample": "You can find the coffee in the next aisle.",
+   "viSentenceSample": "Bạn có thể tìm thấy cà phê ở lối đi giữa các kệ hàng tiếp theo."
+  },
+  {
+   "vocabulary": "Wasteful",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈweɪstfl/",
+   "viWord": "lãng phí",
+   "sentenceSample": "It is wasteful to buy things you don't really need.",
+   "viSentenceSample": "Thật là lãng phí khi mua những thứ bạn không thực sự cần."
+  },
+  {
+   "vocabulary": "Exchange",
+   "typeOfWord": "v",
+   "transcribed": "/ɪksˈtʃeɪndʒ/",
+   "viWord": "đổi",
+   "sentenceSample": "I'd like to exchange this shirt for a larger one.",
+   "viSentenceSample": "Tôi muốn đổi chiếc áo sơ mi này lấy một cái lớn hơn."
+  },
+  {
+   "vocabulary": "Queue",
+   "typeOfWord": "n",
+   "transcribed": "/kjuː/",
+   "viWord": "hàng đợi",
+   "sentenceSample": "There was a long queue outside the supermarket.",
+   "viSentenceSample": "Có một hàng đợi dài bên ngoài siêu thị."
+  },
+  {
+   "vocabulary": "Carrier bag",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkæriə bæɡ/",
+   "viWord": "túi đựng hàng",
+   "sentenceSample": "The store charges 10 pence for a plastic carrier bag.",
+   "viSentenceSample": "Cửa hàng tính phí 10 xu cho một chiếc túi đựng hàng bằng nhựa."
+  },
+  {
+   "vocabulary": "Counter",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkaʊntə(r)/",
+   "viWord": "quầy thanh toán",
+   "sentenceSample": "Please pay for your coffee at the counter.",
+   "viSentenceSample": "Vui lòng thanh toán tiền cà phê tại quầy thanh toán."
+  },
+  {
+   "vocabulary": "Pay in full",
+   "typeOfWord": "phrase",
+   "transcribed": "/peɪ ɪn fʊl/",
+   "viWord": "thanh toán toàn bộ",
+   "sentenceSample": "You must pay in full before we can ship the items.",
+   "viSentenceSample": "Bạn phải thanh toán toàn bộ trước khi chúng tôi có thể gửi hàng."
+  },
+  {
+   "vocabulary": "Trial",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtraɪəl/",
+   "viWord": "sự dùng thử",
+   "sentenceSample": "You can download the software for a 30-day free trial.",
+   "viSentenceSample": "Bạn có thể tải phần mềm để có 30 ngày dùng thử miễn phí."
+  },
+  {
+   "vocabulary": "Goods",
+   "typeOfWord": "n",
+   "transcribed": "/ɡʊdz/",
+   "viWord": "hàng hóa",
+   "sentenceSample": "The shop sells leather goods like bags and wallets.",
+   "viSentenceSample": "Cửa hàng bán các mặt hàng hóa bằng da như túi xách và ví."
+  },
+  {
+   "vocabulary": "Customer",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌstəmə(r)/",
+   "viWord": "khách hàng",
+   "sentenceSample": "The shop assistant was very helpful to every customer.",
+   "viSentenceSample": "Nhân viên bán hàng đã rất tận tình giúp đỡ mọi khách hàng."
+  },
+  {
+   "vocabulary": "Installment",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈstɔːlmənt/",
+   "viWord": "trả góp",
+   "sentenceSample": "You can pay for the sofa in monthly installments.",
+   "viSentenceSample": "Bạn có thể thanh toán cho chiếc ghế sofa bằng các đợt trả góp hàng tháng."
+  },
+  {
+   "vocabulary": "Loyalty card",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɔɪəlti kɑːd/",
+   "viWord": "thẻ khách hàng thân thiết",
+   "sentenceSample": "Do you have a loyalty card for this supermarket?",
+   "viSentenceSample": "Bạn có thẻ khách hàng thân thiết cho siêu thị này không?"
+  },
+  {
+   "vocabulary": "Display",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈspleɪ/",
+   "viWord": "sự trưng bày",
+   "sentenceSample": "The window display attracted many people to the shop.",
+   "viSentenceSample": "Sự trưng bày ở cửa sổ đã thu hút nhiều người đến cửa hàng."
+  },
+  {
+   "vocabulary": "Window shopping",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈwɪndəʊ ˈʃɒpɪŋ/",
+   "viWord": "đi ngắm đồ",
+   "sentenceSample": "They spent the afternoon window shopping in the city center.",
+   "viSentenceSample": "Họ dành cả buổi chiều đi ngắm đồ trong trung tâm thành phố."
+  },
+  {
+   "vocabulary": "Bargain hunter",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbɑːɡən hʌntə(r)/",
+   "viWord": "người săn hàng rẻ",
+   "sentenceSample": "The sales attract many bargain hunters every year.",
+   "viSentenceSample": "Các đợt giảm giá thu hút nhiều người săn hàng rẻ mỗi năm."
+  },
+  {
+   "vocabulary": "Second-hand",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌsekənd ˈhænd/",
+   "viWord": "đồ cũ",
+   "sentenceSample": "You can save a lot of money by buying second-hand clothes.",
+   "viSentenceSample": "Bạn có thể tiết kiệm rất nhiều tiền bằng cách mua quần áo đồ cũ."
+  },
+  {
+   "vocabulary": "Bargain",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbɑːɡən/",
+   "viWord": "món hời",
+   "sentenceSample": "This designer jacket was a real bargain at the sale.",
+   "viSentenceSample": "Chiếc áo khoác thiết kế này thực sự là một món hời trong đợt giảm giá."
+  },
+  {
+   "vocabulary": "Special offer",
+   "typeOfWord": "n",
+   "transcribed": "/ˈspeʃl ˈɒfə(r)/",
+   "viWord": "ưu đãi đặc biệt",
+   "sentenceSample": "Check our website for the latest special offer.",
+   "viSentenceSample": "Kiểm tra trang web của chúng tôi để biết ưu đãi đặc biệt mới nhất."
+  },
+  {
+   "vocabulary": "Online shopping",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɒnlaɪn ˈʃɒpɪŋ/",
+   "viWord": "mua sắm trực tuyến",
+   "sentenceSample": "Online shopping is very convenient for busy people.",
+   "viSentenceSample": "Mua sắm trực tuyến rất tiện lợi cho những người bận rộn."
+  },
+  {
+   "vocabulary": "Try on",
+   "typeOfWord": "v",
+   "transcribed": "/traɪ ɒn/",
+   "viWord": "thử đồ",
+   "sentenceSample": "Can I try on this dress in a smaller size?",
+   "viSentenceSample": "Tôi có thể thử đồ chiếc váy này với size nhỏ hơn không?"
+  },
+  {
+   "vocabulary": "Supplier",
+   "typeOfWord": "n",
+   "transcribed": "/səˈplaɪə(r)/",
+   "viWord": "nhà cung cấp",
+   "sentenceSample": "They are looking for a new supplier of organic vegetables.",
+   "viSentenceSample": "Họ đang tìm kiếm một nhà cung cấp rau hữu cơ mới."
+  },
+  {
+   "vocabulary": "Commission",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈmɪʃn/",
+   "viWord": "tiền hoa hồng",
+   "sentenceSample": "The sales assistant gets a 5% commission on every car sold.",
+   "viSentenceSample": "Nhân viên bán hàng nhận được 5% tiền hoa hồng trên mỗi chiếc xe bán được."
+  },
+  {
+   "vocabulary": "Wholesale",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhəʊlseɪl/",
+   "viWord": "bán buôn",
+   "sentenceSample": "They buy the goods at wholesale and sell them at retail.",
+   "viSentenceSample": "Họ mua hàng hóa theo giá bán buôn và bán lại theo giá bán lẻ."
+  },
+  {
+   "vocabulary": "Impulse buy",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɪmpʌls baɪ/",
+   "viWord": "mua sắm bốc đồng",
+   "sentenceSample": "That chocolate bar was an impulse buy while I was waiting in line.",
+   "viSentenceSample": "Thanh sô-cô-la đó là một lần mua sắm bốc đồng khi tôi đang đứng chờ hàng."
+  },
+  {
+   "vocabulary": "Counterfeit",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkaʊntəfɪt/",
+   "viWord": "giả mạo",
+   "sentenceSample": "It is illegal to sell counterfeit designer bags.",
+   "viSentenceSample": "Bán túi xách thiết kế giả mạo là bất hợp pháp."
+  },
+  {
+   "vocabulary": "Cheap",
+   "typeOfWord": "adj",
+   "transcribed": "/tʃiːp/",
+   "viWord": "rẻ",
+   "sentenceSample": "I found a cheap flight to London.",
+   "viSentenceSample": "Tôi đã tìm được một chuyến bay rẻ đến London."
+  }
+ ]
+}

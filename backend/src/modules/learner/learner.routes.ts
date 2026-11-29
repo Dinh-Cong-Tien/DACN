@@ -8,6 +8,10 @@ import { AVATAR_DIR, LESSON_VIDEO_DIR, practiceRouter, UPLOAD_DIR } from './prac
 import { progressRouter } from './progress';
 import { studyRouter } from './study';
 import { studyPlanRouter } from './study-plan';
+import { courseCardsRouter } from './course-cards';
+import { courseMasteryRouter } from './course-mastery';
+import { aiGradingRouter } from './ai-grading';
+import { translationRouter } from './translation';
 import { readingRouter } from './reading';
 import { translateRouter } from './translate';
 
@@ -25,6 +29,10 @@ learnerRouter.use('/lesson-videos', express.static(LESSON_VIDEO_DIR, { fallthrou
 learnerRouter.use(auth);
 learnerRouter.use(pathRouter);
 learnerRouter.use(studyPlanRouter);
+learnerRouter.use(courseCardsRouter);
+learnerRouter.use(courseMasteryRouter);
+learnerRouter.use(aiGradingRouter);
+learnerRouter.use(translationRouter);
 learnerRouter.use(attemptsRouter);
 learnerRouter.use(readingRouter);
 learnerRouter.use(translateRouter);

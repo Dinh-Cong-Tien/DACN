@@ -1,0 +1,504 @@
+{
+ "topic": "Economy & Money",
+ "slug": "economy-and-money",
+ "isHot": false,
+ "image": "/img/words/economy-and-money.webp",
+ "words": [
+  {
+   "vocabulary": "Valuable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvæl.jə.bəl/",
+   "viWord": "có giá trị",
+   "sentenceSample": "The museum houses many valuable paintings from the 18th century.",
+   "viSentenceSample": "Bảo tàng lưu giữ nhiều bức họa có giá trị từ thế kỷ 18."
+  },
+  {
+   "vocabulary": "Finance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfaɪ.næns/",
+   "viWord": "tài chính",
+   "sentenceSample": "The minister discussed the country's public finance in the meeting.",
+   "viSentenceSample": "Bộ trưởng đã thảo luận về tài chính công của đất nước trong cuộc họp."
+  },
+  {
+   "vocabulary": "Overdue",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌəʊ.vəˈdʒuː/",
+   "viWord": "quá hạn",
+   "sentenceSample": "You must pay this bill immediately because it is already overdue.",
+   "viSentenceSample": "Bạn phải thanh toán hóa đơn này ngay lập tức vì nó đã quá hạn."
+  },
+  {
+   "vocabulary": "Transaction",
+   "typeOfWord": "n",
+   "transcribed": "/trænˈzæk.ʃən/",
+   "viWord": "giao dịch",
+   "sentenceSample": "The online transaction was completed in just a few seconds.",
+   "viSentenceSample": "Giao dịch trực tuyến đã được hoàn thành chỉ trong vài giây."
+  },
+  {
+   "vocabulary": "Wealthy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈwel.θi/",
+   "viWord": "giàu có",
+   "sentenceSample": "He comes from a very wealthy family in the city.",
+   "viSentenceSample": "Anh ấy đến từ một gia đình rất giàu có trong thành phố."
+  },
+  {
+   "vocabulary": "Borrow",
+   "typeOfWord": "v",
+   "transcribed": "/ˈbɒr.əʊ/",
+   "viWord": "vay mượn",
+   "sentenceSample": "I need to borrow some money from my parents to pay the rent.",
+   "viSentenceSample": "Tôi cần vay mượn một ít tiền từ bố mẹ để trả tiền thuê nhà."
+  },
+  {
+   "vocabulary": "Mortgage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɔː.ɡɪdʒ/",
+   "viWord": "khoản vay thế chấp",
+   "sentenceSample": "They took out a mortgage to buy their first house.",
+   "viSentenceSample": "Họ đã vay một khoản vay thế chấp để mua ngôi nhà đầu tiên."
+  },
+  {
+   "vocabulary": "Credit card",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkred.ɪt kɑːrd/",
+   "viWord": "thẻ tín dụng",
+   "sentenceSample": "I prefer paying by credit card rather than carrying cash.",
+   "viSentenceSample": "Tôi thích thanh toán bằng thẻ tín dụng hơn là mang theo tiền mặt."
+  },
+  {
+   "vocabulary": "Inherit",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈher.ɪt/",
+   "viWord": "thừa kế",
+   "sentenceSample": "She is expected to inherit a large fortune from her aunt.",
+   "viSentenceSample": "Cô ấy dự kiến sẽ thừa kế một gia tài lớn từ dì của mình."
+  },
+  {
+   "vocabulary": "Withdraw",
+   "typeOfWord": "v",
+   "transcribed": "/wɪðˈdrɔː/",
+   "viWord": "rút tiền",
+   "sentenceSample": "I need to go to the ATM to withdraw some cash.",
+   "viSentenceSample": "Tôi cần đến máy ATM để rút một ít tiền mặt."
+  },
+  {
+   "vocabulary": "Fee",
+   "typeOfWord": "n",
+   "transcribed": "/fiː/",
+   "viWord": "lệ phí",
+   "sentenceSample": "The entrance fee to the museum is $10 for adults.",
+   "viSentenceSample": "Lệ phí vào cổng bảo tàng là 10 đô la cho người lớn."
+  },
+  {
+   "vocabulary": "Wallet",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɒl.ɪt/",
+   "viWord": "ví tiền",
+   "sentenceSample": "He realized he had left his wallet at home.",
+   "viSentenceSample": "Anh ấy nhận ra mình đã để quên ví tiền ở nhà."
+  },
+  {
+   "vocabulary": "Economy",
+   "typeOfWord": "n",
+   "transcribed": "/ɪˈkɒn.ə.mi/",
+   "viWord": "nền kinh tế",
+   "sentenceSample": "The country's economy is growing rapidly this year.",
+   "viSentenceSample": "Nền kinh tế của đất nước đang tăng trưởng nhanh chóng trong năm nay."
+  },
+  {
+   "vocabulary": "Save",
+   "typeOfWord": "v",
+   "transcribed": "/seɪv/",
+   "viWord": "tiết kiệm",
+   "sentenceSample": "She is trying to save money for her university fees.",
+   "viSentenceSample": "Cô ấy đang cố gắng tiết kiệm tiền để trả học phí đại học."
+  },
+  {
+   "vocabulary": "Trade",
+   "typeOfWord": "n",
+   "transcribed": "/treɪd/",
+   "viWord": "thương mại",
+   "sentenceSample": "International trade helps countries develop their economies.",
+   "viSentenceSample": "Thương mại quốc tế giúp các quốc gia phát triển nền kinh tế của họ."
+  },
+  {
+   "vocabulary": "Bargain",
+   "typeOfWord": "v",
+   "transcribed": "/ˈbɑː.ɡɪn/",
+   "viWord": "mặc cả",
+   "sentenceSample": "In many street markets, it is common to bargain for a better price.",
+   "viSentenceSample": "Ở nhiều chợ đường phố, việc mặc cả để có giá tốt hơn là điều phổ biến."
+  },
+  {
+   "vocabulary": "Debt-free",
+   "typeOfWord": "adj",
+   "transcribed": "/det friː/",
+   "viWord": "không mắc nợ",
+   "sentenceSample": "It took him five years to finally become debt-free.",
+   "viSentenceSample": "Anh ấy mất năm năm để cuối cùng không còn mắc nợ."
+  },
+  {
+   "vocabulary": "Loss",
+   "typeOfWord": "n",
+   "transcribed": "/lɒs/",
+   "viWord": "thua lỗ",
+   "sentenceSample": "The airline reported a heavy loss due to rising fuel prices.",
+   "viSentenceSample": "Hãng hàng không báo cáo khoản thua lỗ nặng nề do giá nhiên liệu tăng."
+  },
+  {
+   "vocabulary": "Budget",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbʌdʒ.ɪt/",
+   "viWord": "ngân sách",
+   "sentenceSample": "We need to plan a strict budget for our next project.",
+   "viSentenceSample": "Chúng ta cần lập một ngân sách nghiêm ngặt cho dự án tiếp theo."
+  },
+  {
+   "vocabulary": "Tax",
+   "typeOfWord": "n",
+   "transcribed": "/tæks/",
+   "viWord": "thuế",
+   "sentenceSample": "The government is planning to increase the sales tax.",
+   "viSentenceSample": "Chính phủ đang có kế hoạch tăng thuế bán hàng."
+  },
+  {
+   "vocabulary": "Discount",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɪs.kaʊnt/",
+   "viWord": "giảm giá",
+   "sentenceSample": "Students can get a 10% discount on books at this store.",
+   "viSentenceSample": "Sinh viên có thể được giảm giá 10% khi mua sách tại cửa hàng này."
+  },
+  {
+   "vocabulary": "Investment",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈvest.mənt/",
+   "viWord": "sự đầu tư",
+   "sentenceSample": "Education is a long-term investment in your future.",
+   "viSentenceSample": "Giáo dục là một sự đầu tư dài hạn vào tương lai của bạn."
+  },
+  {
+   "vocabulary": "Profit",
+   "typeOfWord": "n",
+   "transcribed": "/ˈprɒf.ɪt/",
+   "viWord": "lợi nhuận",
+   "sentenceSample": "The company made a huge profit after the new product launch.",
+   "viSentenceSample": "Công ty đã đạt được lợi nhuận khổng lồ sau khi tung ra sản phẩm mới."
+  },
+  {
+   "vocabulary": "Market",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɑː.kɪt/",
+   "viWord": "thị trường",
+   "sentenceSample": "The stock market went up after the news of the merger.",
+   "viSentenceSample": "Thị trường chứng khoán đã tăng lên sau tin tức về việc sáp nhập."
+  },
+  {
+   "vocabulary": "Salary",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsæl.ər.i/",
+   "viWord": "tiền lương",
+   "sentenceSample": "His monthly salary is paid directly into his bank account.",
+   "viSentenceSample": "Tiền lương hàng tháng của anh ấy được trả trực tiếp vào tài khoản ngân hàng."
+  },
+  {
+   "vocabulary": "Expensive",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪkˈspen.sɪv/",
+   "viWord": "đắt đỏ",
+   "sentenceSample": "Eating out at restaurants can be quite expensive.",
+   "viSentenceSample": "Ăn tiệm tại các nhà hàng có thể khá đắt đỏ."
+  },
+  {
+   "vocabulary": "In stock",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪn stɒk/",
+   "viWord": "còn hàng",
+   "sentenceSample": "I'm sorry, but that particular model is no longer in stock.",
+   "viSentenceSample": "Tôi xin lỗi, nhưng mẫu mã cụ thể đó không còn hàng nữa."
+  },
+  {
+   "vocabulary": "Interest",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪn.trəst/",
+   "viWord": "tiền lãi",
+   "sentenceSample": "The bank pays 5% interest on this savings account.",
+   "viSentenceSample": "Ngân hàng trả 5% tiền lãi cho tài khoản tiết kiệm này."
+  },
+  {
+   "vocabulary": "Bill",
+   "typeOfWord": "n",
+   "transcribed": "/bɪl/",
+   "viWord": "phiếu thanh toán",
+   "sentenceSample": "Don't forget to pay the electricity bill by Friday.",
+   "viSentenceSample": "Đừng quên trả phiếu thanh toán tiền điện trước thứ Sáu."
+  },
+  {
+   "vocabulary": "Inflation",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈfleɪ.ʃən/",
+   "viWord": "lạm phát",
+   "sentenceSample": "High inflation reduces the purchasing power of consumers.",
+   "viSentenceSample": "Lạm phát cao làm giảm sức mua của người tiêu dùng."
+  },
+  {
+   "vocabulary": "Afford",
+   "typeOfWord": "v",
+   "transcribed": "/əˈfɔːd/",
+   "viWord": "đủ khả năng chi trả",
+   "sentenceSample": "We can't afford to go on holiday this year.",
+   "viSentenceSample": "Chúng tôi không đủ khả năng chi trả để đi nghỉ mát năm nay."
+  },
+  {
+   "vocabulary": "Retailer",
+   "typeOfWord": "n",
+   "transcribed": "/ˈriː.teɪ.lər/",
+   "viWord": "nhà bán lẻ",
+   "sentenceSample": "Amazon is one of the world's largest online retailers.",
+   "viSentenceSample": "Amazon là một trong những nhà bán lẻ trực tuyến lớn nhất thế giới."
+  },
+  {
+   "vocabulary": "Exchange rate",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪksˈtʃeɪndʒ reɪt/",
+   "viWord": "tỷ giá hối đoái",
+   "sentenceSample": "What is the current exchange rate between the dollar and the dong?",
+   "viSentenceSample": "Tỷ giá hối đoái hiện tại giữa đồng đô la và đồng Việt Nam là bao nhiêu?"
+  },
+  {
+   "vocabulary": "Fortune",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfɔː.tʃuːn/",
+   "viWord": "gia tài",
+   "sentenceSample": "He made a fortune by selling his tech company.",
+   "viSentenceSample": "Anh ấy đã kiếm được một gia tài bằng cách bán công ty công nghệ của mình."
+  },
+  {
+   "vocabulary": "Pension",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpen.ʃən/",
+   "viWord": "lương hưu",
+   "sentenceSample": "My grandfather lives comfortably on his monthly pension.",
+   "viSentenceSample": "Ông tôi sống thoải mái bằng tiền lương hưu hàng tháng."
+  },
+  {
+   "vocabulary": "Currency",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌr.ən.si/",
+   "viWord": "tiền tệ",
+   "sentenceSample": "The Euro is the official currency of many European countries.",
+   "viSentenceSample": "Đồng Euro là đơn vị tiền tệ chính thức của nhiều quốc gia châu Âu."
+  },
+  {
+   "vocabulary": "Donation",
+   "typeOfWord": "n",
+   "transcribed": "/dəʊˈneɪ.ʃən/",
+   "viWord": "khoản quyên góp",
+   "sentenceSample": "The charity received a generous donation from a local businessman.",
+   "viSentenceSample": "Hội từ thiện đã nhận được một khoản quyên góp hào phóng từ một doanh nhân địa phương."
+  },
+  {
+   "vocabulary": "Invest",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈvest/",
+   "viWord": "đầu tư",
+   "sentenceSample": "Many people choose to invest their money in real estate.",
+   "viSentenceSample": "Nhiều người chọn đầu tư tiền của họ vào bất động sản."
+  },
+  {
+   "vocabulary": "Note",
+   "typeOfWord": "n",
+   "transcribed": "/nəʊt/",
+   "viWord": "tờ tiền",
+   "sentenceSample": "I only have a ten-pound note in my pocket.",
+   "viSentenceSample": "Tôi chỉ có một tờ tiền mười bảng trong túi."
+  },
+  {
+   "vocabulary": "Bank account",
+   "typeOfWord": "phrase",
+   "transcribed": "/bæŋk əˈkaʊnt/",
+   "viWord": "tài khoản ngân hàng",
+   "sentenceSample": "You need to provide your bank account number for the transfer.",
+   "viSentenceSample": "Bạn cần cung cấp số tài khoản ngân hàng để chuyển khoản."
+  },
+  {
+   "vocabulary": "Interest rate",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɪn.trəst reɪt/",
+   "viWord": "lãi suất",
+   "sentenceSample": "The central bank decided to lower the interest rate.",
+   "viSentenceSample": "Ngân hàng trung ương đã quyết định giảm lãi suất."
+  },
+  {
+   "vocabulary": "Waste",
+   "typeOfWord": "v",
+   "transcribed": "/weɪst/",
+   "viWord": "lãng phí",
+   "sentenceSample": "Don't waste your money on things you don't really need.",
+   "viSentenceSample": "Đừng lãng phí tiền của bạn vào những thứ bạn không thực sự cần."
+  },
+  {
+   "vocabulary": "Deposit",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈpɒz.ɪt/",
+   "viWord": "gửi tiền",
+   "sentenceSample": "She went to the bank to deposit her paycheck.",
+   "viSentenceSample": "Cô ấy đã đến ngân hàng để gửi tờ séc tiền lương của mình."
+  },
+  {
+   "vocabulary": "Bankrupt",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈbæŋ.krʌpt/",
+   "viWord": "phá sản",
+   "sentenceSample": "The small company went bankrupt after the financial crisis.",
+   "viSentenceSample": "Công ty nhỏ đã phá sản sau cuộc khủng hoảng tài chính."
+  },
+  {
+   "vocabulary": "Customer",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌs.tə.mər/",
+   "viWord": "khách hàng",
+   "sentenceSample": "The shop owner always welcomes every customer with a smile.",
+   "viSentenceSample": "Chủ cửa hàng luôn chào đón mọi khách hàng với một nụ cười."
+  },
+  {
+   "vocabulary": "Retail",
+   "typeOfWord": "n",
+   "transcribed": "/ˈriː.teɪl/",
+   "viWord": "bán lẻ",
+   "sentenceSample": "The retail sector is facing challenges from online shopping.",
+   "viSentenceSample": "Ngành bán lẻ đang đối mặt với những thách thức từ mua sắm trực tuyến."
+  },
+  {
+   "vocabulary": "Debt",
+   "typeOfWord": "n",
+   "transcribed": "/det/",
+   "viWord": "khoản nợ",
+   "sentenceSample": "He is working hard to pay off his credit card debt.",
+   "viSentenceSample": "Anh ấy đang làm việc chăm chỉ để trả hết khoản nợ thẻ tín dụng."
+  },
+  {
+   "vocabulary": "Loan",
+   "typeOfWord": "n",
+   "transcribed": "/ləʊn/",
+   "viWord": "khoản vay",
+   "sentenceSample": "The bank approved her loan for a new car.",
+   "viSentenceSample": "Ngân hàng đã phê duyệt khoản vay của cô ấy để mua xe mới."
+  },
+  {
+   "vocabulary": "Cashier",
+   "typeOfWord": "n",
+   "transcribed": "/kæˈʃɪər/",
+   "viWord": "nhân viên thu ngân",
+   "sentenceSample": "The cashier gave me the wrong amount of change.",
+   "viSentenceSample": "Nhân viên thu ngân đã đưa nhầm số tiền thối cho tôi."
+  },
+  {
+   "vocabulary": "Cash",
+   "typeOfWord": "n",
+   "transcribed": "/kæʃ/",
+   "viWord": "tiền mặt",
+   "sentenceSample": "Do you prefer to pay in cash or by credit card?",
+   "viSentenceSample": "Bạn thích thanh toán bằng tiền mặt hay bằng thẻ tín dụng?"
+  },
+  {
+   "vocabulary": "Currency exchange",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkʌr.ən.si ɪksˈtʃeɪndʒ/",
+   "viWord": "đổi ngoại tệ",
+   "sentenceSample": "You can find a currency exchange office at the airport.",
+   "viSentenceSample": "Bạn có thể tìm thấy một văn phòng đổi ngoại tệ tại sân bay."
+  },
+  {
+   "vocabulary": "Pricey",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpraɪ.si/",
+   "viWord": "đắt tiền",
+   "sentenceSample": "That hotel is a bit pricey for my budget.",
+   "viSentenceSample": "Khách sạn đó hơi đắt tiền so với ngân sách của tôi."
+  },
+  {
+   "vocabulary": "Lend",
+   "typeOfWord": "v",
+   "transcribed": "/lend/",
+   "viWord": "cho vay",
+   "sentenceSample": "Could you lend me some cash until tomorrow?",
+   "viSentenceSample": "Bạn có thể cho tôi vay một ít tiền mặt cho đến ngày mai không?"
+  },
+  {
+   "vocabulary": "Receipt",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈsiːt/",
+   "viWord": "hóa đơn",
+   "sentenceSample": "Please keep your receipt in case you want to return the item.",
+   "viSentenceSample": "Vui lòng giữ hóa đơn trong trường hợp bạn muốn trả lại món hàng."
+  },
+  {
+   "vocabulary": "Expense",
+   "typeOfWord": "n",
+   "transcribed": "/ɪkˈspens/",
+   "viWord": "chi phí",
+   "sentenceSample": "Travel is a major expense for the marketing department.",
+   "viSentenceSample": "Đi lại là một chi phí chính cho phòng marketing."
+  },
+  {
+   "vocabulary": "Wealth",
+   "typeOfWord": "n",
+   "transcribed": "/welθ/",
+   "viWord": "sự giàu có",
+   "sentenceSample": "The gap between wealth and poverty is increasing in many cities.",
+   "viSentenceSample": "Khoảng cách giữa sự giàu có và nghèo đói đang gia tăng ở nhiều thành phố."
+  },
+  {
+   "vocabulary": "Insurance",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈʃɔː.rəns/",
+   "viWord": "bảo hiểm",
+   "sentenceSample": "It is important to have travel insurance when going abroad.",
+   "viSentenceSample": "Việc có bảo hiểm du lịch khi đi nước ngoài là rất quan trọng."
+  },
+  {
+   "vocabulary": "Refund",
+   "typeOfWord": "n",
+   "transcribed": "/ˈriː.fʌnd/",
+   "viWord": "tiền hoàn lại",
+   "sentenceSample": "I returned the broken shirt and asked for a full refund.",
+   "viSentenceSample": "Tôi đã trả lại chiếc áo bị hỏng và yêu cầu hoàn lại toàn bộ tiền."
+  },
+  {
+   "vocabulary": "Accountant",
+   "typeOfWord": "n",
+   "transcribed": "/əˈkaʊn.tənt/",
+   "viWord": "kế toán viên",
+   "sentenceSample": "The accountant is checking all the financial records of the company.",
+   "viSentenceSample": "Kế toán viên đang kiểm tra tất cả hồ sơ tài chính của công ty."
+  },
+  {
+   "vocabulary": "Purchase",
+   "typeOfWord": "v",
+   "transcribed": "/ˈpɜː.tʃəs/",
+   "viWord": "mua sắm",
+   "sentenceSample": "You can purchase tickets online or at the station.",
+   "viSentenceSample": "Bạn có thể mua sắm vé trực tuyến hoặc tại nhà ga."
+  },
+  {
+   "vocabulary": "Income",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪŋ.kʌm/",
+   "viWord": "thu nhập",
+   "sentenceSample": "The family has a steady income from their small business.",
+   "viSentenceSample": "Gia đình có thu nhập ổn định từ việc kinh doanh nhỏ của họ."
+  },
+  {
+   "vocabulary": "Stock market",
+   "typeOfWord": "phrase",
+   "transcribed": "/stɒk ˈmɑː.kɪt/",
+   "viWord": "thị trường chứng khoán",
+   "sentenceSample": "Investors are worried about the sudden drop in the stock market.",
+   "viSentenceSample": "Các nhà đầu tư đang lo lắng về sự sụt giảm đột ngột của thị trường chứng khoán."
+  }
+ ]
+}

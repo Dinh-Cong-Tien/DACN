@@ -1,0 +1,728 @@
+{
+ "topic": "Global Issues",
+ "slug": "global-issues",
+ "isHot": false,
+ "image": "/img/words/global-issues.webp",
+ "words": [
+  {
+   "vocabulary": "Global warming",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɡləʊbl ˈwɔːmɪŋ/",
+   "viWord": "sự nóng lên toàn cầu",
+   "sentenceSample": "Global warming is causing the polar ice caps to melt at an alarming rate.",
+   "viSentenceSample": "Sự nóng lên toàn cầu đang khiến các tảng băng ở cực tan chảy với tốc độ đáng báo động."
+  },
+  {
+   "vocabulary": "Greenhouse gases",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɡriːnhaʊs ɡæsɪz/",
+   "viWord": "khí nhà kính",
+   "sentenceSample": "Reducing the emission of greenhouse gases is vital for slowing down global warming.",
+   "viSentenceSample": "Giảm phát thải khí nhà kính là điều quan trọng để làm chậm quá trình nóng lên toàn cầu."
+  },
+  {
+   "vocabulary": "Austerity",
+   "typeOfWord": "n",
+   "transcribed": "/ɔːˈsterəti/",
+   "viWord": "chính sách thắt lưng buộc bụng",
+   "sentenceSample": "The government introduced austerity measures to reduce the national debt.",
+   "viSentenceSample": "Chính phủ đã đưa ra các biện pháp thắt lưng buộc bụng để giảm nợ quốc gia."
+  },
+  {
+   "vocabulary": "Degradation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdeɡrəˈdeɪʃn/",
+   "viWord": "sự suy thoái",
+   "sentenceSample": "Environmental degradation is making it harder for people to find clean water.",
+   "viSentenceSample": "Sự suy thoái môi trường đang khiến người dân khó tìm được nước sạch hơn."
+  },
+  {
+   "vocabulary": "Intervene",
+   "typeOfWord": "v",
+   "transcribed": "/ˌɪntəˈviːn/",
+   "viWord": "can thiệp",
+   "sentenceSample": "The government had to intervene to prevent a total economic collapse.",
+   "viSentenceSample": "Chính phủ đã phải can thiệp để ngăn chặn sự sụp đổ kinh tế hoàn toàn."
+  },
+  {
+   "vocabulary": "Illiteracy",
+   "typeOfWord": "n",
+   "transcribed": "/ɪˈlɪtərəsi/",
+   "viWord": "nạn mù chữ",
+   "sentenceSample": "Government programs aim to reduce illiteracy among adults in rural areas.",
+   "viSentenceSample": "Các chương trình của chính phủ nhằm giảm nạn mù chữ trong người lớn ở vùng nông thôn."
+  },
+  {
+   "vocabulary": "Epidemic",
+   "typeOfWord": "n",
+   "transcribed": "/ˌepɪˈdemɪk/",
+   "viWord": "dịch bệnh",
+   "sentenceSample": "Health authorities are working hard to contain the flu epidemic.",
+   "viSentenceSample": "Các cơ quan y tế đang nỗ lực kiềm chế dịch cúm."
+  },
+  {
+   "vocabulary": "Eradicate",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈrædɪkeɪt/",
+   "viWord": "xóa sổ hoàn toàn",
+   "sentenceSample": "The world aims to eradicate polio through a massive vaccination campaign.",
+   "viSentenceSample": "Thế giới đặt mục tiêu xóa sổ hoàn toàn bệnh bại liệt thông qua một chiến dịch tiêm chủng khổng lồ."
+  },
+  {
+   "vocabulary": "Infrastructure",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪnfrəstrʌktʃə(r)/",
+   "viWord": "cơ sở hạ tầng",
+   "sentenceSample": "The city needs heavy investment to improve its aging infrastructure.",
+   "viSentenceSample": "Thành phố cần đầu tư mạnh để cải thiện cơ sở hạ tầng cũ kỹ."
+  },
+  {
+   "vocabulary": "Equality",
+   "typeOfWord": "n",
+   "transcribed": "/iˈkwɒləti/",
+   "viWord": "sự bình đẳng",
+   "sentenceSample": "Gender equality remains a challenge in many professional fields.",
+   "viSentenceSample": "Bình đẳng giới vẫn còn là một thách thức trong nhiều lĩnh vực chuyên môn."
+  },
+  {
+   "vocabulary": "Urbanization",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɜːbənaɪˈzeɪʃn/",
+   "viWord": "sự đô thị hóa",
+   "sentenceSample": "Rapid urbanization has led to many social and environmental problems.",
+   "viSentenceSample": "Đô thị hóa nhanh chóng đã dẫn đến nhiều vấn đề xã hội và môi trường."
+  },
+  {
+   "vocabulary": "Sustainability",
+   "typeOfWord": "n",
+   "transcribed": "/səˌsteɪnəˈbɪləti/",
+   "viWord": "sự phát triển bền vững",
+   "sentenceSample": "Environmental sustainability is a key goal for modern urban planning.",
+   "viSentenceSample": "Sự phát triển bền vững về môi trường là mục tiêu chính của quy hoạch đô thị hiện đại."
+  },
+  {
+   "vocabulary": "Diversity",
+   "typeOfWord": "n",
+   "transcribed": "/daɪˈvɜːsəti/",
+   "viWord": "sự đa dạng",
+   "sentenceSample": "Cultural diversity makes a society more vibrant and tolerant.",
+   "viSentenceSample": "Sự đa dạng văn hóa làm cho một xã hội trở nên rực rỡ và khoan dung hơn."
+  },
+  {
+   "vocabulary": "Coalition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkəʊəˈlɪʃn/",
+   "viWord": "sự liên minh",
+   "sentenceSample": "A coalition of environmental groups is protesting against the new coal mine.",
+   "viSentenceSample": "Một liên minh gồm các nhóm môi trường đang phản đối mỏ than mới."
+  },
+  {
+   "vocabulary": "Disparity",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈspærəti/",
+   "viWord": "sự chênh lệch",
+   "sentenceSample": "There is a massive economic disparity between the north and the south.",
+   "viSentenceSample": "Có một sự chênh lệch kinh tế khổng lồ giữa miền bắc và miền nam."
+  },
+  {
+   "vocabulary": "Exploitation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌeksplɔɪˈteɪʃn/",
+   "viWord": "sự khai thác bóc lột",
+   "sentenceSample": "Labor unions work to protect children from economic exploitation.",
+   "viSentenceSample": "Các công đoàn làm việc để bảo vệ trẻ em khỏi sự bóc lột kinh tế."
+  },
+  {
+   "vocabulary": "Ecosystem",
+   "typeOfWord": "n",
+   "transcribed": "/ˈiːkəʊsɪstəm/",
+   "viWord": "hệ sinh thái",
+   "sentenceSample": "Pollution can damage the delicate balance of a local ecosystem.",
+   "viSentenceSample": "Ô nhiễm có thể gây tổn hại đến sự cân bằng mỏng manh của một hệ sinh thái địa phương."
+  },
+  {
+   "vocabulary": "Terrorism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈterərɪzəm/",
+   "viWord": "nạn khủng bố",
+   "sentenceSample": "Global cooperation is needed to effectively combat international terrorism.",
+   "viSentenceSample": "Sự hợp tác toàn cầu là cần thiết để chống lại nạn khủng bố quốc tế một cách hiệu quả."
+  },
+  {
+   "vocabulary": "Marginalized",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmɑːdʒɪnəlaɪzd/",
+   "viWord": "bị gạt ra ngoài lề",
+   "sentenceSample": "Government policies should focus on supporting marginalized groups in society.",
+   "viSentenceSample": "Các chính sách của chính phủ nên tập trung vào việc hỗ trợ các nhóm bị gạt ra ngoài lề trong xã hội."
+  },
+  {
+   "vocabulary": "Corruption",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈrʌpʃn/",
+   "viWord": "nạn tham nhũng",
+   "sentenceSample": "Political corruption hinders economic growth and social justice.",
+   "viSentenceSample": "Tham nhũng chính trị cản trở tăng trưởng kinh tế và công bằng xã hội."
+  },
+  {
+   "vocabulary": "Renewable energy",
+   "typeOfWord": "phrase",
+   "transcribed": "/rɪˈnjuːəbl ˈenədʒi/",
+   "viWord": "năng lượng tái tạo",
+   "sentenceSample": "The transition to renewable energy is crucial for fighting climate change.",
+   "viSentenceSample": "Quá trình chuyển đổi sang năng lượng tái tạo là cực kỳ quan trọng để chống lại biến đổi khí hậu."
+  },
+  {
+   "vocabulary": "Tolerant",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtɒlərənt/",
+   "viWord": "khoan dung",
+   "sentenceSample": "We should strive to build a more tolerant and inclusive society.",
+   "viSentenceSample": "Chúng ta nên cố gắng xây dựng một xã hội khoan dung và hòa nhập hơn."
+  },
+  {
+   "vocabulary": "Intervention",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntəˈvenʃn/",
+   "viWord": "sự can thiệp",
+   "sentenceSample": "International military intervention was necessary to stop the ethnic cleansing.",
+   "viSentenceSample": "Sự can thiệp quân sự quốc tế là cần thiết để ngăn chặn cuộc thanh lọc sắc tộc."
+  },
+  {
+   "vocabulary": "Activism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæktɪvɪzəm/",
+   "viWord": "hoạt động tích cực",
+   "sentenceSample": "Student activism played a crucial role in bringing attention to climate change.",
+   "viSentenceSample": "Hoạt động tích cực của sinh viên đã đóng một vai trò quan trọng trong việc thu hút sự chú ý đến biến đổi khí hậu."
+  },
+  {
+   "vocabulary": "Unemployment",
+   "typeOfWord": "n",
+   "transcribed": "/ˌʌnɪmˈplɔɪmənt/",
+   "viWord": "nạn thất nghiệp",
+   "sentenceSample": "The government is implementing new policies to reduce the high rate of unemployment.",
+   "viSentenceSample": "Chính phủ đang thực hiện các chính sách mới để giảm tỷ lệ thất nghiệp cao."
+  },
+  {
+   "vocabulary": "Abolish",
+   "typeOfWord": "v",
+   "transcribed": "/əˈbɒlɪʃ/",
+   "viWord": "bãi bỏ",
+   "sentenceSample": "Activists are campaigning to abolish the death penalty worldwide.",
+   "viSentenceSample": "Các nhà hoạt động đang vận động để bãi bỏ án tử hình trên toàn thế giới."
+  },
+  {
+   "vocabulary": "Censorship",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsensəʃɪp/",
+   "viWord": "sự kiểm duyệt",
+   "sentenceSample": "Strict government censorship limits the freedom of the press in the country.",
+   "viSentenceSample": "Sự kiểm duyệt nghiêm ngặt của chính phủ làm hạn chế tự do báo chí trong nước."
+  },
+  {
+   "vocabulary": "Biodegradable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+   "viWord": "có thể phân hủy sinh học",
+   "sentenceSample": "Switching to biodegradable plastic can reduce ocean pollution.",
+   "viSentenceSample": "Chuyển sang nhựa có thể phân hủy sinh học có thể giảm ô nhiễm đại dương."
+  },
+  {
+   "vocabulary": "Biodiversity",
+   "typeOfWord": "n",
+   "transcribed": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+   "viWord": "đa dạng sinh học",
+   "sentenceSample": "Protecting biodiversity is essential for maintaining a healthy ecosystem.",
+   "viSentenceSample": "Bảo vệ đa dạng sinh học là điều cần thiết để duy trì một hệ sinh thái khỏe mạnh."
+  },
+  {
+   "vocabulary": "Overpopulation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌəʊvəˌpɒpjuˈleɪʃn/",
+   "viWord": "bùng nổ dân số",
+   "sentenceSample": "Overpopulation puts an immense strain on natural resources and infrastructure.",
+   "viSentenceSample": "Bùng nổ dân số gây áp lực cực lớn lên tài nguyên thiên nhiên và cơ sở hạ tầng."
+  },
+  {
+   "vocabulary": "Displacement",
+   "typeOfWord": "n",
+   "transcribed": "/dɪsˈpleɪsmənt/",
+   "viWord": "sự di tản",
+   "sentenceSample": "Climate change is leading to the displacement of communities in low-lying areas.",
+   "viSentenceSample": "Biến đổi khí hậu đang dẫn đến sự di tản của các cộng đồng ở những vùng trũng."
+  },
+  {
+   "vocabulary": "Refugee",
+   "typeOfWord": "n",
+   "transcribed": "/ˌrefjuˈdʒiː/",
+   "viWord": "người tị nạn",
+   "sentenceSample": "Thousands of refugees cross the border every day to escape the war.",
+   "viSentenceSample": "Hàng ngàn người tị nạn băng qua biên giới mỗi ngày để thoát khỏi chiến tranh."
+  },
+  {
+   "vocabulary": "Malnutrition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌmælnjuˈtrɪʃn/",
+   "viWord": "sự suy dinh dưỡng",
+   "sentenceSample": "Severe drought in the region has led to widespread malnutrition among children.",
+   "viSentenceSample": "Hạn hán nghiêm trọng trong khu vực đã dẫn đến tình trạng suy dinh dưỡng trên diện rộng ở trẻ em."
+  },
+  {
+   "vocabulary": "Poverty line",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈpɒvəti laɪn/",
+   "viWord": "chuẩn nghèo",
+   "sentenceSample": "Millions of people are still living below the poverty line in this region.",
+   "viSentenceSample": "Hàng triệu người vẫn đang sống dưới chuẩn nghèo ở khu vực này."
+  },
+  {
+   "vocabulary": "Democracy",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈmɒkrəsi/",
+   "viWord": "nền dân chủ",
+   "sentenceSample": "The citizens fought long and hard to establish a stable democracy.",
+   "viSentenceSample": "Người dân đã đấu tranh lâu dài và gian khổ để thiết lập một nền dân chủ ổn định."
+  },
+  {
+   "vocabulary": "Extinction",
+   "typeOfWord": "n",
+   "transcribed": "/ɪkˈstɪŋkʃn/",
+   "viWord": "sự tuyệt chủng",
+   "sentenceSample": "Habitat destruction is driving many rare species to the brink of extinction.",
+   "viSentenceSample": "Sự phá hủy môi trường sống đang đẩy nhiều loài quý hiếm đến bờ vực tuyệt chủng."
+  },
+  {
+   "vocabulary": "Scarcity",
+   "typeOfWord": "n",
+   "transcribed": "/ˈskeəsəti/",
+   "viWord": "sự khan hiếm",
+   "sentenceSample": "The scarcity of clean water is a growing problem in urban areas.",
+   "viSentenceSample": "Sự khan hiếm nước sạch là một vấn đề ngày càng tăng ở các vùng đô thị."
+  },
+  {
+   "vocabulary": "Non-governmental organization",
+   "typeOfWord": "n",
+   "transcribed": "/ˌnɒn ˌɡʌvnməntəl ˌɔːɡənaɪˈzeɪʃn/",
+   "viWord": "tổ chức phi chính phủ",
+   "sentenceSample": "Many non-governmental organizations provide medical care in war zones.",
+   "viSentenceSample": "Nhiều tổ chức phi chính phủ cung cấp dịch vụ chăm sóc y tế tại các vùng chiến sự."
+  },
+  {
+   "vocabulary": "Domestic violence",
+   "typeOfWord": "phrase",
+   "transcribed": "/dəˈmestɪk ˈvaɪələns/",
+   "viWord": "bạo lực gia đình",
+   "sentenceSample": "More resources are needed to support victims of domestic violence.",
+   "viSentenceSample": "Cần thêm nhiều nguồn lực để hỗ trợ các nạn nhân của bạo lực gia đình."
+  },
+  {
+   "vocabulary": "Drought",
+   "typeOfWord": "n",
+   "transcribed": "/draʊt/",
+   "viWord": "hạn hán",
+   "sentenceSample": "A long period of drought has caused crops to wither and die.",
+   "viSentenceSample": "Một thời kỳ hạn hán kéo dài đã làm cho cây trồng khô héo và chết."
+  },
+  {
+   "vocabulary": "Water scarcity",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈwɔːtə ˈskeəsəti/",
+   "viWord": "sự khan hiếm nước",
+   "sentenceSample": "Climate change is exacerbating water scarcity in many parts of Africa.",
+   "viSentenceSample": "Biến đổi khí hậu đang làm trầm trọng thêm tình trạng khan hiếm nước ở nhiều nơi tại Châu Phi."
+  },
+  {
+   "vocabulary": "Regulate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈreɡjuleɪt/",
+   "viWord": "điều tiết",
+   "sentenceSample": "New laws were passed to regulate the disposal of toxic waste.",
+   "viSentenceSample": "Các luật mới đã được thông qua để điều tiết việc thải bỏ chất thải độc hại."
+  },
+  {
+   "vocabulary": "Sanction",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsæŋkʃn/",
+   "viWord": "lệnh trừng phạt",
+   "sentenceSample": "The international community imposed an economic sanction against the aggressor.",
+   "viSentenceSample": "Cộng đồng quốc tế đã áp đặt một lệnh trừng phạt kinh tế chống lại kẻ xâm lược."
+  },
+  {
+   "vocabulary": "Boycott",
+   "typeOfWord": "v",
+   "transcribed": "/ˈbɔɪkɒt/",
+   "viWord": "tẩy chay",
+   "sentenceSample": "Consumers were urged to boycott products from companies that use child labor.",
+   "viSentenceSample": "Người tiêu dùng được kêu gọi tẩy chay các sản phẩm từ những công ty sử dụng lao động trẻ em."
+  },
+  {
+   "vocabulary": "Emissions",
+   "typeOfWord": "n",
+   "transcribed": "/iˈmɪʃnz/",
+   "viWord": "khí thải",
+   "sentenceSample": "Carbon emissions from factories must be reduced to meet climate goals.",
+   "viSentenceSample": "Khí thải carbon từ các nhà máy phải được giảm bớt để đạt được các mục tiêu khí hậu."
+  },
+  {
+   "vocabulary": "Reconciliation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌrekənsɪliˈeɪʃn/",
+   "viWord": "sự hòa giải",
+   "sentenceSample": "True reconciliation after a war takes generations of effort.",
+   "viSentenceSample": "Sự hòa giải thực sự sau một cuộc chiến tranh đòi hỏi nỗ lực của nhiều thế hệ."
+  },
+  {
+   "vocabulary": "Famine",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfæmɪn/",
+   "viWord": "nạn đói",
+   "sentenceSample": "The country is facing a potential famine due to consecutive crop failures.",
+   "viSentenceSample": "Quốc gia này đang đối mặt với một nạn đói tiềm tàng do mất mùa liên tiếp."
+  },
+  {
+   "vocabulary": "Mitigate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈmɪtɪɡeɪt/",
+   "viWord": "giảm nhẹ",
+   "sentenceSample": "Planting more trees can help mitigate the effects of carbon emissions.",
+   "viSentenceSample": "Trồng thêm cây có thể giúp giảm nhẹ các tác động của khí thải carbon."
+  },
+  {
+   "vocabulary": "Sanitation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsænɪˈteɪʃn/",
+   "viWord": "hệ thống vệ sinh",
+   "sentenceSample": "Poor sanitation can lead to the rapid spread of waterborne diseases.",
+   "viSentenceSample": "Hệ thống vệ sinh kém có thể dẫn đến sự lây lan nhanh chóng của các bệnh qua đường nước."
+  },
+  {
+   "vocabulary": "Extinct",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪkˈstɪŋkt/",
+   "viWord": "tuyệt chủng",
+   "sentenceSample": "Several species are at risk of becoming extinct due to habitat loss.",
+   "viSentenceSample": "Một số loài đang có nguy cơ bị tuyệt chủng do mất môi trường sống."
+  },
+  {
+   "vocabulary": "Devastate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdevəsteɪt/",
+   "viWord": "tàn phá",
+   "sentenceSample": "The hurricane continued to devastate coastal towns as it moved north.",
+   "viSentenceSample": "Cơn bão tiếp tục tàn phá các thị trấn ven biển khi nó di chuyển về phía bắc."
+  },
+  {
+   "vocabulary": "Fair trade",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌfeə ˈtreɪd/",
+   "viWord": "thương mại công bằng",
+   "sentenceSample": "Fair trade ensures that farmers in developing countries receive a reasonable price.",
+   "viSentenceSample": "Thương mại công bằng đảm bảo rằng nông dân ở các nước đang phát triển nhận được mức giá hợp lý."
+  },
+  {
+   "vocabulary": "Peacekeeping",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpiːskiːpɪŋ/",
+   "viWord": "gìn giữ hòa bình",
+   "sentenceSample": "The UN peacekeeping mission was established to monitor the border.",
+   "viSentenceSample": "Sứ mệnh gìn giữ hòa bình của LHQ được thiết lập để giám sát biên giới."
+  },
+  {
+   "vocabulary": "Integration",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntɪˈɡreɪʃn/",
+   "viWord": "sự hòa nhập",
+   "sentenceSample": "The successful integration of immigrants is vital for social harmony.",
+   "viSentenceSample": "Sự hòa nhập thành công của người nhập cư là quan trọng đối với sự hòa hợp xã hội."
+  },
+  {
+   "vocabulary": "Discrimination",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˌskrɪmɪˈneɪʃn/",
+   "viWord": "sự phân biệt đối xử",
+   "sentenceSample": "We must fight against all forms of racial discrimination in our society.",
+   "viSentenceSample": "Chúng ta phải đấu tranh chống lại mọi hình thức phân biệt chủng tộc trong xã hội."
+  },
+  {
+   "vocabulary": "Deforestation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+   "viWord": "nạn phá rừng",
+   "sentenceSample": "Deforestation leads to the loss of habitat for millions of species.",
+   "viSentenceSample": "Nạn phá rừng dẫn đến việc mất môi trường sống của hàng triệu loài sinh vật."
+  },
+  {
+   "vocabulary": "Preservation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌprezəˈveɪʃn/",
+   "viWord": "sự bảo tồn",
+   "sentenceSample": "The preservation of cultural heritage is important for future generations.",
+   "viSentenceSample": "Việc bảo tồn di sản văn hóa là quan trọng đối với các thế hệ tương lai."
+  },
+  {
+   "vocabulary": "Empowerment",
+   "typeOfWord": "n",
+   "transcribed": "/ɪmˈpaʊəmənt/",
+   "viWord": "sự trao quyền",
+   "sentenceSample": "The program focuses on the economic empowerment of women in rural areas.",
+   "viSentenceSample": "Chương trình tập trung vào việc trao quyền kinh tế cho phụ nữ ở nông thôn."
+  },
+  {
+   "vocabulary": "Diplomacy",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈpləʊməsi/",
+   "viWord": "ngoại giao",
+   "sentenceSample": "International conflicts should be resolved through diplomacy rather than force.",
+   "viSentenceSample": "Các xung đột quốc tế nên được giải quyết thông qua ngoại giao thay vì vũ lực."
+  },
+  {
+   "vocabulary": "Injustice",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈdʒʌstɪs/",
+   "viWord": "sự bất công",
+   "sentenceSample": "Many people took to the streets to protest against social injustice.",
+   "viSentenceSample": "Nhiều người đã xuống đường để phản đối sự bất công xã hội."
+  },
+  {
+   "vocabulary": "Conflict",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒnflɪkt/",
+   "viWord": "xung đột",
+   "sentenceSample": "Armed conflict has forced millions of people to flee their homes.",
+   "viSentenceSample": "Xung đột vũ trang đã buộc hàng triệu người phải rời bỏ nhà cửa."
+  },
+  {
+   "vocabulary": "Sustainable",
+   "typeOfWord": "adj",
+   "transcribed": "/səˈsteɪnəbl/",
+   "viWord": "bền vững",
+   "sentenceSample": "Developing sustainable energy sources is crucial for the future of our planet.",
+   "viSentenceSample": "Phát triển các nguồn năng lượng bền vững là cực kỳ quan trọng cho tương lai của hành tinh."
+  },
+  {
+   "vocabulary": "Endangered",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪnˈdeɪndʒəd/",
+   "viWord": "có nguy cơ tuyệt chủng",
+   "sentenceSample": "The giant panda is one of the most famous endangered species in the world.",
+   "viSentenceSample": "Gấu trúc khổng lồ là một trong những loài có nguy cơ tuyệt chủng nổi tiếng nhất thế giới."
+  },
+  {
+   "vocabulary": "Ceasefire",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsiːsfaɪə(r)/",
+   "viWord": "lệnh ngừng bắn",
+   "sentenceSample": "Both sides agreed to a temporary ceasefire to allow aid to reach civilians.",
+   "viSentenceSample": "Cả hai bên đã đồng ý một lệnh ngừng bắn tạm thời để cho phép viện trợ đến được với dân thường."
+  },
+  {
+   "vocabulary": "Sanctions",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsæŋkʃnz/",
+   "viWord": "lệnh trừng phạt",
+   "sentenceSample": "The international community imposed economic sanctions to pressure the regime to stop the war.",
+   "viSentenceSample": "Cộng đồng quốc tế đã áp đặt các lệnh trừng phạt kinh tế để gây áp lực buộc chế độ này phải chấm dứt chiến tranh."
+  },
+  {
+   "vocabulary": "Disaster relief",
+   "typeOfWord": "phrase",
+   "transcribed": "/dɪˈzɑːstə rɪˈliːf/",
+   "viWord": "cứu trợ thiên tai",
+   "sentenceSample": "International teams were sent to the region to assist with disaster relief.",
+   "viSentenceSample": "Các đội quốc tế đã được gửi đến khu vực để hỗ trợ cứu trợ thiên tai."
+  },
+  {
+   "vocabulary": "Prevalent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈprevələnt/",
+   "viWord": "thịnh hành",
+   "sentenceSample": "Child labor is still prevalent in some developing industries.",
+   "viSentenceSample": "Lao động trẻ em vẫn còn thịnh hành trong một số ngành công nghiệp đang phát triển."
+  },
+  {
+   "vocabulary": "Inequality",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪnɪˈkwɒləti/",
+   "viWord": "sự bất bình đẳng",
+   "sentenceSample": "Reducing income inequality is a major challenge for many governments.",
+   "viSentenceSample": "Giảm bất bình đẳng thu nhập là một thách thức lớn đối với nhiều chính phủ."
+  },
+  {
+   "vocabulary": "Poverty",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɒvəti/",
+   "viWord": "sự nghèo đói",
+   "sentenceSample": "Many international organizations are working to eradicate poverty in developing countries.",
+   "viSentenceSample": "Nhiều tổ chức quốc tế đang nỗ lực xóa nghèo đói ở các nước đang phát triển."
+  },
+  {
+   "vocabulary": "Globalization",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+   "viWord": "sự toàn cầu hóa",
+   "sentenceSample": "Globalization has led to increased economic integration between nations.",
+   "viSentenceSample": "Toàn cầu hóa đã dẫn đến sự hội nhập kinh tế ngày càng tăng giữa các quốc gia."
+  },
+  {
+   "vocabulary": "Compromise",
+   "typeOfWord": "v",
+   "transcribed": "/ˈkɒmprəmaɪz/",
+   "viWord": "thỏa hiệp",
+   "sentenceSample": "Neither side was willing to compromise during the peace talks.",
+   "viSentenceSample": "Không bên nào sẵn lòng thỏa hiệp trong các cuộc đàm phán hòa bình."
+  },
+  {
+   "vocabulary": "Migration",
+   "typeOfWord": "n",
+   "transcribed": "/maɪˈɡreɪʃn/",
+   "viWord": "sự di cư",
+   "sentenceSample": "Mass migration to cities has caused a housing crisis.",
+   "viSentenceSample": "Sự di cư hàng loạt đến các thành phố đã gây ra một cuộc khủng ho khủng về nhà ở."
+  },
+  {
+   "vocabulary": "Inflation",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈfleɪʃn/",
+   "viWord": "sự lạm phát",
+   "sentenceSample": "High inflation reduces the purchasing power of the average citizen.",
+   "viSentenceSample": "Lạm phát cao làm giảm sức mua của người dân bình thường."
+  },
+  {
+   "vocabulary": "Carbon footprint",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌkɑːbən ˈfʊtprɪnt/",
+   "viWord": "dấu chân carbon",
+   "sentenceSample": "Using public transportation is an effective way to reduce your individual carbon footprint.",
+   "viSentenceSample": "Sử dụng phương tiện giao thông công cộng là một cách hiệu quả để giảm dấu chân carbon cá nhân của bạn."
+  },
+  {
+   "vocabulary": "Vulnerable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvʌlnərəbl/",
+   "viWord": "dễ bị tổn thương",
+   "sentenceSample": "Elderly people are particularly vulnerable to extreme heat waves.",
+   "viSentenceSample": "Người già đặc biệt dễ bị tổn thương trước các đợt nắng nóng cực đoan."
+  },
+  {
+   "vocabulary": "Pollution",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈluːʃn/",
+   "viWord": "sự ô nhiễm",
+   "sentenceSample": "Air pollution in major cities has reached dangerous levels this year.",
+   "viSentenceSample": "Ô nhiễm không khí tại các thành phố lớn đã chạm mức nguy hiểm trong năm nay."
+  },
+  {
+   "vocabulary": "Prejudice",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpredʒədɪs/",
+   "viWord": "định kiến",
+   "sentenceSample": "Education is the most effective tool to overcome racial prejudice.",
+   "viSentenceSample": "Giáo dục là công cụ hiệu quả nhất để vượt qua định kiến chủng tộc."
+  },
+  {
+   "vocabulary": "Contaminate",
+   "typeOfWord": "v",
+   "transcribed": "/kənˈtæmɪneɪt/",
+   "viWord": "làm ô nhiễm",
+   "sentenceSample": "Industrial waste can contaminate local rivers and kill fish.",
+   "viSentenceSample": "Rác thải công nghiệp có thể làm ô nhiễm các con sông địa phương và làm cá chết."
+  },
+  {
+   "vocabulary": "Human rights",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌhjuːmən ˈraɪts/",
+   "viWord": "quyền con người",
+   "sentenceSample": "International law protects basic human rights regardless of nationality.",
+   "viSentenceSample": "Luật pháp quốc tế bảo vệ các quyền con người cơ bản bất kể quốc tịch."
+  },
+  {
+   "vocabulary": "Humanitarian aid",
+   "typeOfWord": "phrase",
+   "transcribed": "/hjuːˌmænɪˈteəriən eɪd/",
+   "viWord": "viện trợ nhân đạo",
+   "sentenceSample": "The UN is coordinating the delivery of humanitarian aid to the earthquake victims.",
+   "viSentenceSample": "Liên Hợp Quốc đang điều phối việc chuyển viện trợ nhân đạo đến các nạn nhân vụ động đất."
+  },
+  {
+   "vocabulary": "Deficit",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdefɪsɪt/",
+   "viWord": "sự thâm hụt",
+   "sentenceSample": "The trade deficit between the two nations continues to widen.",
+   "viSentenceSample": "Thâm hụt thương mại giữa hai quốc gia tiếp tục mở rộng."
+  },
+  {
+   "vocabulary": "Asylum",
+   "typeOfWord": "n",
+   "transcribed": "/əˈsaɪləm/",
+   "viWord": "sự tị nạn chính trị",
+   "sentenceSample": "The family applied for political asylum to escape persecution in their home country.",
+   "viSentenceSample": "Gia đình đã nộp đơn xin tị nạn chính trị để thoát khỏi sự ngược đãi ở quê nhà."
+  },
+  {
+   "vocabulary": "Exacerbate",
+   "typeOfWord": "v",
+   "transcribed": "/ɪɡˈzæsəbeɪt/",
+   "viWord": "làm trầm trọng thêm",
+   "sentenceSample": "The heavy rain will exacerbate the flood situation in the valley.",
+   "viSentenceSample": "Mưa lớn sẽ làm trầm trọng thêm tình hình lũ lụt ở thung lũng."
+  },
+  {
+   "vocabulary": "Waterborne",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈwɔːtəbɔːn/",
+   "viWord": "lây lan qua đường nước",
+   "sentenceSample": "Waterborne diseases are a major health concern in flood-affected regions.",
+   "viSentenceSample": "Các bệnh lây lan qua đường nước là mối lo ngại lớn về sức khỏe ở các vùng bị lũ lụt."
+  },
+  {
+   "vocabulary": "Preserve",
+   "typeOfWord": "v",
+   "transcribed": "/prɪˈzɜːv/",
+   "viWord": "bảo tồn",
+   "sentenceSample": "We must take immediate action to preserve our historic monuments.",
+   "viSentenceSample": "Chúng ta phải hành động ngay lập tức để bảo tồn các di tích lịch sử của mình."
+  },
+  {
+   "vocabulary": "Conservation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒnsəˈveɪʃn/",
+   "viWord": "sự bảo tồn",
+   "sentenceSample": "Wildlife conservation is necessary to prevent species from going extinct.",
+   "viSentenceSample": "Bảo tồn động vật hoang dã là cần thiết để ngăn các loài khỏi bị tuyệt chủng."
+  },
+  {
+   "vocabulary": "Shortage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʃɔːtɪdʒ/",
+   "viWord": "tình trạng thiếu hụt",
+   "sentenceSample": "The crop failure has led to a severe food shortage in the region.",
+   "viSentenceSample": "Mất mùa đã dẫn đến tình trạng thiếu hụt lương thực trầm trọng trong khu vực."
+  },
+  {
+   "vocabulary": "Greenhouse effect",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɡriːnhaʊs ɪˈfekt/",
+   "viWord": "hiệu ứng nhà kính",
+   "sentenceSample": "The greenhouse effect contributes significantly to climate change.",
+   "viSentenceSample": "Hiệu ứng nhà kính đóng góp đáng kể vào sự biến đổi khí hậu."
+  },
+  {
+   "vocabulary": "Overconsumption",
+   "typeOfWord": "n",
+   "transcribed": "/ˌəʊvəkənˈsʌmpʃn/",
+   "viWord": "sự tiêu thụ quá mức",
+   "sentenceSample": "Overconsumption of natural resources is a major threat to the environment.",
+   "viSentenceSample": "Sự tiêu thụ quá mức tài nguyên thiên nhiên là mối đe dọa lớn đối với môi trường."
+  },
+  {
+   "vocabulary": "Accountability",
+   "typeOfWord": "n",
+   "transcribed": "/əˌkaʊntəˈbɪləti/",
+   "viWord": "trách nhiệm giải trình",
+   "sentenceSample": "Greater accountability is needed to ensure that international aid reaches those in need.",
+   "viSentenceSample": "Cần có trách nhiệm giải trình cao hơn để đảm bảo rằng viện trợ quốc tế đến được với những người đang cần."
+  }
+ ]
+}

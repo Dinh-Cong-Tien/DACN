@@ -1,0 +1,1079 @@
+{
+  "id": "exam-54",
+  "title": "Đề thi 54",
+  "duration": 172,
+  "sections": [
+    {
+      "type": "listening",
+      "label": "Listening",
+      "timeLimit": 40,
+      "totalQuestions": 35,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> In this part, you will hear EIGHT short announcements or instructions. There is one question for each announcement or instruction. For each question, choose the right answer A, B, C or D. Then, on the answer sheet, find the number of the question and fill in the space that corresponds to the letter of the answer that you have chosen.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-13/part1-1.mp3"
+          },
+          "tapescript": "<p><b>Q1: Who is probably making talking on the phone?</b></p><ul><li>Hello, this is Gloria with Dr. Baum’s office. This is a reminder of your dental appointment for Thursday, May 22, at 1:00 p.m. Since you have several cavities to fill, please allow yourself at least three hours for the visit.</li></ul><p><b>Q2: Why has the meeting been relocated?</b></p><ul><li>Because the South Tower is undergoing renovations, the design team meeting scheduled for tomorrow morning has been moved to the North Tower conference room on the 12th floor. The meeting will still be held at 10:00.</li></ul><p><b>Q3: What is the main cause of decreased domestic sales?</b></p><ul><li>Unfortunately, I must report that domestic sales have dropped by 17 percent over the last two quarters. Although the sluggish domestic economy is a factor, the primary cause of this worrying development is increasing competition in the retail clothing sector.</li></ul><p><b>Q4: What should the listeners do before they skate?</b></p><ul><li>This weekend is the first outing of the in-line skating club for this season. Remember, you are not allowed to skate with the club unless you wear an approved safety helmet. You can ask Rea, the safety coordinator, if you are unsure about your gear.</li></ul><p><b>Q5: What profession does the speaker work in?</b></p><ul><li>As a woman and sports announcer, I’m often approached about giving speeches on women in sports.</li></ul><p><b>Q6: What is the purpose of Ricardo’s visit?</b></p><ul><li>Ricardo will be here in the U.S. for three months observing some of the managerial techniques and procedures we use at this office.</li></ul><p><b>Q7: What kind of business would be making this announcement?</b></p><ul><li>In order to improve customer service, we will be initiating a customer satisfaction survey. The survey will focus on several different areas, including courtesy and promptness by waiters or waitresses, cleanliness, and food quality and selection.</li></ul><p><b>Q8: Why has confidence increased?</b></p><ul><li>Investor confidence was bolstered by government data indicating inflation rose by barely two tenths of one percent last quarter, meaning that the National Bank is unlikely to raise interest rates.</li></ul>",
+          "questions": [
+            {
+              "id": "L1Q1",
+              "type": "mcq",
+              "question": "Who is probably making talking on the phone?",
+              "options": [
+                "The receptionist at a hotel",
+                "The receptionist at a dentist's",
+                "A travel agent",
+                "A real estate agent"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q2",
+              "type": "mcq",
+              "question": "Why has the meeting been relocated?",
+              "options": [
+                "Because a building is being renovated",
+                "Because the North Tower is being painted",
+                "Because the South Tower is sold",
+                "Because the North Tower is more spacious"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L1Q3",
+              "type": "mcq",
+              "question": "What is the main cause of decreased domestic sales?",
+              "options": [
+                "A weak economy",
+                "Competition",
+                "Retail clothing sector",
+                "Domestic economy"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q4",
+              "type": "mcq",
+              "question": "What should the listeners do before they skate?",
+              "options": [
+                "Get permission from the safety coordinator",
+                "Wear the proper safety equipment",
+                "Pay a nominal fee",
+                "Have membership cards"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q5",
+              "type": "mcq",
+              "question": "What profession does the speaker work in?",
+              "options": [
+                "Sports therapy",
+                "Sports broadcasting",
+                "Physical training",
+                "Sports fashion"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q6",
+              "type": "mcq",
+              "question": "What is the purpose of Ricardo's visit?",
+              "options": [
+                "To train staff members",
+                "To oversee a project",
+                "To learn business methods",
+                "To see a client"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L1Q7",
+              "type": "mcq",
+              "question": "What kind of business would be making this announcement?",
+              "options": [
+                "A gas station",
+                "A hotel",
+                "A restaurant",
+                "A store"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L1Q8",
+              "type": "mcq",
+              "question": "Why has confidence increased?",
+              "options": [
+                "Because of increased investment",
+                "Because of low inflation",
+                "Because of higher production",
+                "Because of government data"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> In this part, you will hear THREE conversations. The conversations will not be repeated. There are four questions for each conversation. For each question, choose the correct answer A, B, C or D.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-12/part1-2.mp3"
+          },
+          "tapescript": "<p><b>Conversation 1 (Q.9-12)</b></p><ul><li><b>W:</b> Mr. Stone, this is Susan White from the Speedy Medical Center. I am calling to remind you that you have an appointment with Dr. Johnson tomorrow at 11.</li><li><b>M:</b> Ah, yes, thank you for reminding me. You know, if you hadn't called, I would've completely forgotten all about it. I've been so busy lately.</li><li><b>W:</b> Well, we call all of our clients a day before their scheduled appointment. Anyway, please get here 10 minutes before your appointment since there are some forms that you have to fill out. Also, don't forget to bring your insurance information.</li><li><b>M:</b> Okay, I will remember to bring it with me. Thanks, and I will see you tomorrow then.</li></ul><p><b>Conversation 2 (Q.13-16)</b></p><ul><li><b>M:</b> I just read an article in the paper about the medical conference being held in the city this weekend. I'm really looking forward to going there.</li><li><b>W:</b> Really? I am thinking of going as well. I really want to listen to the talk on that study about soybeans. A lot of my patients have been mentioning it to me lately.</li><li><b>M:</b> Yes, my patients have been asking me about it, too. Hey, do you want to go together this Saturday?</li><li><b>W:</b> All right. My in-laws are coming for a visit this Sunday, so Saturday will be perfect.</li></ul><p><b>Conversation 3 (Q.17-20)</b></p><ul><li><b>W:</b> I think the customer was quite satisfied with the service we provided.</li><li><b>M:</b> Yes, I think he was especially happy because he thought the warranty had expired. He managed to get the repair done at no cost.</li><li><b>W:</b> Well, I am glad that we were able to help a good customer. You know, it's customers like that who will continue to come back to our store.</li><li><b>M:</b> Yes, I agree with you. I think it's very important that we try to keep all of our customers happy.</li></ul>",
+          "questions": [
+            {
+              "id": "L2Q9",
+              "type": "mcq",
+              "question": "Why is Susan calling Mr. Stone?",
+              "options": [
+                "To inform him about a change to his appointment.",
+                "To remind him about his upcoming appointment.",
+                "To ask whether he still needs to see the doctor.",
+                "To arrange a new appointment for him."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q10",
+              "type": "mcq",
+              "question": "What can be inferred about Mr. Stone?",
+              "options": [
+                "He has been unusually busy recently.",
+                "He often arrives late for appointments.",
+                "He works at the medical center.",
+                "He has decided to see another doctor."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q11",
+              "type": "mcq",
+              "question": "Why should Mr. Stone arrive early?",
+              "options": [
+                "He needs time to speak with the doctor.",
+                "He has to provide his medical history.",
+                "He needs to complete some paperwork.",
+                "He must confirm his insurance first."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q12",
+              "type": "mcq",
+              "question": "What does Susan specifically remind Mr. Stone to bring?",
+              "options": [
+                "His medical records.",
+                "His insurance information.",
+                "His appointment card.",
+                "His completed forms."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q13",
+              "type": "mcq",
+              "question": "What can be inferred about the two speakers?",
+              "options": [
+                "They both organize medical conferences.",
+                "They both work for a newspaper.",
+                "They both study food science.",
+                "They both work in healthcare."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L2Q14",
+              "type": "mcq",
+              "question": "Why is the woman particularly interested in the soybean study?",
+              "options": [
+                "She has been researching soybeans herself.",
+                "Her patients have been asking about it.",
+                "Her colleagues recommended the study to her.",
+                "She recently read about it in a journal."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q15",
+              "type": "mcq",
+              "question": "When do the speakers decide to attend the conference?",
+              "options": [
+                "This Sunday.",
+                "Next Saturday.",
+                "This Saturday.",
+                "Next Sunday."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q16",
+              "type": "mcq",
+              "question": "Why does the woman prefer Saturday?",
+              "options": [
+                "She has family visiting on Sunday.",
+                "She has another conference on Sunday.",
+                "Her husband is working on Sunday.",
+                "The conference ends before Saturday."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q17",
+              "type": "mcq",
+              "question": "What are the speakers mainly discussing?",
+              "options": [
+                "A problem with the store's warranty policy.",
+                "A customer who recently received assistance.",
+                "A new repair service offered by the store.",
+                "A complaint about the quality of a product."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q18",
+              "type": "mcq",
+              "question": "Why was the customer especially pleased with the service?",
+              "options": [
+                "He received a replacement product for free.",
+                "He was given a longer warranty period.",
+                "He got his repair without having to pay.",
+                "He received the repair sooner than expected."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q19",
+              "type": "mcq",
+              "question": "Why does the woman consider the customer valuable to the store?",
+              "options": [
+                "He is likely to continue using the store.",
+                "He regularly recommends the store to others.",
+                "He rarely asks for help with products.",
+                "He usually pays more than other customers."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q20",
+              "type": "mcq",
+              "question": "What do the speakers agree is important for the store?",
+              "options": [
+                "Reducing the cost of repairs.",
+                "Offering longer warranty periods.",
+                "Providing faster service than competitors.",
+                "Keeping loyal customers satisfied."
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> You will hear three different talks or lectures. In each talk or lecture there are five questions. For each question, choose the correct answer A, B, C or D. You will hear the talks or lectures only once.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-10/part1-3.mp3"
+          },
+          "tapescript": "<p><b>Talk 1:</b></p><p>Right, everyone - about the trip to the Jubilee Arts Centre next Wednesday. As you know, we have tickets for the Centre’s two theatres and the concert hall. Those of you with concert tickets will hear piano music by Chopin and Schumann. Those with tickets for the main theatre will see Shakespeare’s Twelfth Night, while people going to the smaller theatre will see The Wild Duck by Ibsen. Although all the theatre and concert tickets have gone, if anyone else would like to join us on the trip I can get tickets for the Arts Centre cinema to see the Australian comedy film, Spider and Rose.</p><p>The shows begin at half past seven, but we’ll leave early so you can spend time looking around the Arts Centre. The coach will leave here at 3:30 and arrive at the Arts Centre at about a quarter to five. Let me tell you what you can do there.</p><p>The Centre has a lot of art- lovers. In the Art Gallery there’s an exhibition of the history of Russian ballet. It has dresses and shoes worn by famous dancers and photos of past performances. With your student card, you can get in very cheaply. There are also some interesting free exhibitions. On the ground floor you can see prize- winning paintings from children’s competition, and gold jewellery made by Scottish artists. On the first floor there’s an exhibition of South American photographs, and there’s no charge for that either.</p><p>I know some of you hope to do some shopping. The Centre has a bookshop on the first floor and there’s a souvenir shop by the ticket office. If you’re more interested in clothes and shoes there’s a large shopping centre five minutes’ walk from the Arts Centre.</p><p>You’ll probably want to eat before the show. The Balcony Restaurant has a menu with a wide range of meals and waiter service, but it is rather expensive. Or there’s the Fountain Restaurant whose special three- course dinner is good value for money. There’s also Charlie’s coffee bar which serves coffee, sandwiches and cakes. You can get fruit juices and ice cream from the cinema kiosk.</p><p>After the shows the coach will pick us up at the Bridge Street exit. Everyone should be there by twenty past ten. The two plays will finish at around 10.10 or 10.15. I’m afraid concert- goers will have to wait, as the concert finishes earlier, at ten to ten.</p><p><b>Talk 2:</b></p><p>Announcer: And now for a few tips of you who are going to go walking this summer. Let’s look first of all at the type of bag that you should take with you. Rod Smith works in a shop that sells camping equipment and he feels he has a bag for every type of walking holiday. Rod, does it really make a difference what type of bag you use?</p><p>Rod: Yes, Jill, it certainly does. Bags come in every shape, colour and size now so it makes sense to pick one that is right for your needs. A backpack, for example, could quite rapidly ruin an otherwise good walking holiday if it doesn’t fit your back. In fact the fit is critical but the choice is so large now that it’s difficult to know how to make the right one. So- here are a few things to look for.</p><p>First of all size. A bag that holds thirty- five litres and has three outside pockets should be plenty big enough for a day- trip. For a four to five- day walking tour I would recommend a bag that holds seventy litres for a man and fifty to sixty litres for a woman. That’s along with a tent and a sleeping bag. An upright bag- that’s one that closes at the top- is better if you intend to climb a lot of hills.</p><p>What about the contents? Well, in order to really avoid the inconvenience of broken containers or crushed clothes, I suggest you go for a bag with a solid bottom. The best ones- but these are probably the most expensive have a leather base that is particularly resistant to wear and tear. A bag that has two compartments inside will allow you to find things more easily and separate out items such as creams that could leak in hot weather. Extra pockets on the outside of the bag are also useful if you want to carry any tools for climbing that are sharp or get dirty when you use them.</p><p>When you have to think about carrying your bag. If it’s a backpack, a wide cushioned belt will ease the strain on your back and hops and leave you with more energy for your walking activities. Shoulder straps also help lighten the load and these should be easy to adjust. There are many different types of strap on the market that can be adjusted in various different ways. Try several and compare them. It’s also a good idea to make sure there’s a horizontal bar that goes across your shoulders and stops the straps from falling off.</p><p>Well, if you choose your bag carefully and think about some of the things I’ve mentioned, you shouldn’t waste your money. Finally, make sure there are plenty of air holes in the padded part of your bag that touches your body. These are essential to allow sweat to escape and to make your walking or climbing holiday a comfortable one.</p><p><b>Talk 3:</b></p><p>Thank you all for coming to my talk this evening. It’s nice to see so many people in the audience. For those of you who don’t know very much about PS Camping let me start by giving some background information about the company.</p><p>The company started twenty-five years ago. It actually opened as a retail chain selling camping equipment, and then twenty years ago, it bought a small number of campsites in the UK, and began offering camping holidays. The company grew rapidly and has been providing holidays in continental Europe for the last fifteen years.</p><p>If you book a camping holiday with us, you’ll have a choice of over 300 sites. In Italy we now have some 64 sites that we either own, or have exclusive use of. France is where we have the majority of sites, and we currently have a project to expand into Switzerland. We also have a number of sites in northern Spain, particularly in the mountainous region of Picos de Europa. We’ve upgraded all these Spanish sites, and improved them considerably from their original three-star rating.</p><p>We believe holidays after superb facilities for the whole family. Parents who want their children to be fully occupied for all or part of the day can take advantage of our children’s activities. These are organized by our well-qualified and enthusiastic staff. Each day kicks off with a sports match, perhaps football, or volleyball, followed by an hour of drama for everyone. This may include singing or dancing, mime or other activities. In the afternoon, there’s a different art activity for each day of the week including a poster competition or modal making. What’s more, our sites are truly child-friendly, and, with this in mind, we operate a no-noise rule in the evenings. Children’s evening activities usually finished at 9:30, or occasionally 10, and from 10:30 holiday-makers are expected to be quiet in the areas where there are tents.</p><p>We want nothing to go wrong on a PS Camping holiday, but if it does, we also want all customers to be insured. If you haven’t organized an annual insurance policy of your own you’ll need to take out the low-cost cover we offer and we require that you arrange this when you make your holiday reservation.</p><p>There are many advantages to choosing PS Camping, and to recommending it to others. As a regular customer, you’ll be kept informed of special offers, and your friends can benefit from ten percent off their holidays, or book a luxury tent for the price of a standard one. In return, we’ll send you a thank-you present, which you can choose from a list of high-quality items.</p>",
+          "questions": [
+            {
+              "id": "L3Q21",
+              "type": "mcq",
+              "question": "What explains why additional students can only join the group for the cinema?",
+              "options": [
+                "Tickets for the other performances have already been sold.",
+                "The theatre performances are restricted to invited students.",
+                "The cinema is the only venue with seats still available.",
+                "Students without tickets cannot enter the concert hall."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q22",
+              "type": "mcq",
+              "question": "What is the main reason for arriving at the Arts Centre so early?",
+              "options": [
+                "The group needs extra time to collect their tickets.",
+                "Participants will have time to explore the Centre beforehand.",
+                "The journey is expected to be delayed by evening traffic.",
+                "The performances require everyone to arrive several hours early."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q23",
+              "type": "mcq",
+              "question": "Which exhibition requires visitors to pay unless they have a student card?",
+              "options": [
+                "The children's prize-winning paintings",
+                "The Scottish gold jewellery",
+                "The South American photography exhibition",
+                "The Russian ballet exhibition"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q24",
+              "type": "mcq",
+              "question": "What shopping option is available outside the Arts Centre itself?",
+              "options": [
+                "A specialist bookshop",
+                "A souvenir shop",
+                "A large clothes and shoe centre",
+                "A market selling local artwork"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q25",
+              "type": "mcq",
+              "question": "Which eating option would best suit someone wanting a relatively inexpensive meal with waiter service?",
+              "options": [
+                "Charlie's coffee bar",
+                "The Balcony Restaurant",
+                "The Fountain Restaurant",
+                "The cinema kiosk"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q26",
+              "type": "mcq",
+              "question": "What does Rod's job suggest about his knowledge of walking equipment?",
+              "options": [
+                "He organizes walking holidays for experienced climbers.",
+                "He sells camping equipment and advises customers about it.",
+                "He designs specialist bags for professional walkers.",
+                "He trains customers to use equipment safely outdoors."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q27",
+              "type": "mcq",
+              "question": "What type of trip is the 35-litre bag mainly intended for?",
+              "options": [
+                "A short day trip",
+                "A four-day trip",
+                "A five-day climbing tour",
+                "A week-long walking holiday"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q28",
+              "type": "mcq",
+              "question": "Why does Rod recommend a bag with two internal compartments?",
+              "options": [
+                "They make the bag easier to carry on steep climbs.",
+                "They help protect clothes from being crushed.",
+                "They make it easier to separate potentially leaking items.",
+                "They provide extra space for sharp climbing equipment."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q29",
+              "type": "mcq",
+              "question": "What does Rod recommend doing when choosing shoulder straps?",
+              "options": [
+                "Choosing the widest straps available",
+                "Trying different types before making a choice",
+                "Selecting straps made from leather",
+                "Using straps that cannot be adjusted"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q30",
+              "type": "mcq",
+              "question": "What problem are the air holes in the padded section designed to prevent?",
+              "options": [
+                "Excessive sweating while carrying the bag",
+                "Damage to the bag's leather base",
+                "Clothing becoming crushed inside the bag",
+                "Sharp tools damaging the outside pockets"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q31",
+              "type": "mcq",
+              "question": "What does the company's history suggest about the development of its business?",
+              "options": [
+                "It moved from selling equipment to providing holidays abroad.",
+                "It gradually stopped selling camping equipment in favour of holidays.",
+                "It began by operating European campsites before expanding into the UK.",
+                "It has focused exclusively on campsites since it was established."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q32",
+              "type": "mcq",
+              "question": "Which country currently represents the company's largest campsite network?",
+              "options": [
+                "Italy",
+                "Switzerland",
+                "Spain",
+                "France"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q33",
+              "type": "mcq",
+              "question": "Which activity forms a regular starting point for the children's daily programme?",
+              "options": [
+                "A sports match",
+                "An hour of drama",
+                "An art competition",
+                "A model-making session"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q34",
+              "type": "mcq",
+              "question": "What does the evening noise policy require campers to do?",
+              "options": [
+                "Stop children's activities before 9:30 pm",
+                "Leave the campsite before 10:00 pm",
+                "Keep quiet in tented areas from 10:30 pm",
+                "Avoid all outdoor activities after 9:30 pm"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q35",
+              "type": "mcq",
+              "question": "How does PS Camping reward existing customers who recommend it?",
+              "options": [
+                "By giving them a discount on their next holiday",
+                "By letting them choose a thank-you gift",
+                "By upgrading their friends to luxury accommodation",
+                "By providing free insurance for future holidays"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Self-Care: Small Habits, Lasting Benefits",
+            "text": "<p>When people hear the phrase self-care, they often picture something expensive, like a spa weekend or an exotic vacation. In reality, most experts who study daily habits say the opposite is true. The habits that make the biggest difference to how people feel are usually small, ordinary, and repeated often, rather than rare and costly. Drinking enough water, going to bed at a reasonable hour, and stepping outside for a few minutes each day rarely make headlines, yet these actions form the <strong>foundation</strong> that bigger efforts are built on. Over time, these small choices add up in ways that are easy to overlook while they are happening.</p><p>Maria Torres, a school counselor in Denver, noticed this pattern firsthand while working with stressed teenagers. At first, she tried teaching students complicated relaxation techniques that required quiet rooms and long blocks of free time, resources that busy teenagers rarely had. When she switched instead to suggesting tiny changes, such as taking three slow breaths before a test or drinking a full glass of water at lunch, students actually followed through, and many reported feeling calmer within just a few weeks. Torres now shares <strong>this approach</strong> with other counselors at conferences across the state.</p><p>Researchers studying habit formation offer a possible explanation for why small actions work so well. A habit that takes only a minute or two requires very little willpower to start, which means people are far more likely to actually do it on a difficult day. A large, demanding routine, by contrast, is the first thing to disappear when someone feels tired or overwhelmed, precisely the moments when self-care would help the most. Small habits, in other words, survive the exact conditions that cause bigger plans to fall apart.</p><p>None of this means that bigger acts of self-care, like therapy sessions or long vacations, are unimportant. Rather, small daily habits appear to work best as a foundation, supporting a person through ordinary weeks so that bigger efforts have something solid to build upon. A person who already drinks enough water and sleeps reasonably well, researchers suggest, tends to get more benefit from a single therapy session than someone starting from a place of constant exhaustion, since the smaller habits leave more energy available for real change.</p><p>For anyone unsure where to begin, most experts recommend picking just one small habit rather than trying to change everything at once. Trying to <strong>overhaul</strong> an entire daily routine in a single week often backfires, leading to burnout within days. Choosing one manageable habit, practicing it consistently for a few weeks, and only then adding a second change tends to produce results that last far longer than a dramatic, short-lived transformation. Small as they seem, these first steps are often what finally makes self-care feel possible instead of overwhelming.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích bài viết (R1Q4, R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của các đoạn để phác thảo mạch nội dung: đoạn 1 khẳng định chăm sóc bản thân đến từ những thói quen nhỏ hàng ngày; đoạn 2 đưa ra ví dụ thực tế về Maria Torres áp dụng thay đổi nhỏ cho học sinh; đoạn 3 lý giải cơ sở khoa học tại sao thói quen nhỏ dễ duy trì; đoạn 4 nhấn mạnh thói quen nhỏ làm nền tảng cho nỗ lực lớn; đoạn 5 đưa ra lời khuyên bắt đầu từng thói quen một. Do đó, phương án đúng phải bao quát trọn vẹn việc các thói quen nhỏ hàng ngày xây dựng nền tảng cho sức khỏe tinh thần/thể chất (small daily habits build the foundation for wellbeing) nhằm giải thích tầm quan trọng của chúng, tránh chọn các đáp án chỉ tập trung vào một nhân vật hay chi tiết hẹp.</li><li><b>Dạng câu hỏi Chi tiết trực tiếp (R1Q1, R1Q6, R1Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R1Q1</b>, quét từ khóa <i>\"originally try teaching\"</i> ở đoạn 2 để tìm thông tin: ban đầu Maria Torres dạy học sinh các kỹ thuật thư giãn phức tạp đòi hỏi phòng yên tĩnh và nhiều thời gian (complicated relaxation techniques requiring quiet rooms and long blocks of free time).</li><li>Với <b>R1Q6</b>, quét từ khóa <i>\"demanding routine\"</i> hoặc <i>\"overwhelmed\"</i> ở đoạn 3 để tìm hệ quả: một lịch trình lớn, đòi hỏi cao là thứ đầu tiên biến mất khi ai đó cảm thấy kiệt sức hay quá tải (first thing to disappear).</li><li>Với <b>R1Q9</b>, định vị cụm từ <i>\"unsure where to begin\"</i> ở đoạn 5 để tìm lời khuyên: chuyên gia khuyên nên chọn chỉ một thói quen nhỏ tại một thời điểm (picking just one small habit).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q3):</b> Rà soát kỹ danh sách các thói quen nhỏ được đề cập trong bài: uống đủ nước (đoạn 1), bước ra ngoài vài phút (đoạn 1), và hít thở sâu 3 lần trước bài kiểm tra (đoạn 2). Chi tiết viết nhật ký biết ơn mỗi tối (writing in a gratitude journal every night) hoàn toàn không được nhắc tới trong văn bản.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q2, R1Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q2</b>, từ <strong>\"foundation\"</strong> ở đoạn 1 mô tả vai trò nền móng ban đầu để xây dựng các nỗ lực lớn hơn, đồng nghĩa với điểm bắt đầu/nền tảng (starting point).</li><li>Với <b>R1Q7</b>, từ <strong>\"overhaul\"</strong> ở đoạn 5 (đi kèm <i>\"overhaul an entire daily routine\"</i>) mô tả việc thay đổi toàn bộ lịch trình hàng ngày trong một tuần, tương đương nghĩa với thay đổi hoàn toàn (completely change).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R1Q5):</b> Tập trung vào cụm từ in đậm <strong>\"this approach\"</strong> ở cuối đoạn 2. Đọc ngược lại câu trước để tìm phương pháp vừa được nhắc tới: đó chính là việc chuyển sang gợi ý những thay đổi nhỏ (suggesting tiny changes).</li><li><b>Dạng câu hỏi Suy luận (R1Q8):</b> Phân tích lập luận ở đoạn 4: <i>\"A person who already drinks enough water and sleeps reasonably well... tends to get more benefit from a single therapy session...\"</i>. Từ đó suy luận rằng người đã có sẵn các thói quen nhỏ lành mạnh sẽ thu được nhiều lợi ích hơn từ các nỗ lực chăm sóc bản thân lớn hơn như trị liệu (benefit more from bigger self-care efforts like therapy).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi có vị trí xác định nhanh như <b>Từ vựng</b> (R1Q2, R1Q7) và <b>Quy chiếu</b> (R1Q5). Kế tiếp, sử dụng kỹ thuật đọc quét nhanh để hoàn thành các câu hỏi <b>Chi tiết</b> (R1Q1, R1Q6, R1Q9) và câu hỏi <b>Loại trừ</b> (R1Q3). Cuối cùng, tổng hợp bức tranh thông tin toàn bài để dễ dàng chốt đáp án chính xác cho câu <b>Suy luận</b> (R1Q8), câu <b>Ý chính</b> (R1Q4) và <b>Mục đích bài viết</b> (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Maria Torres originally try teaching her students?</span>",
+              "options": [
+                "simple breathing exercises they could do anywhere",
+                "complicated relaxation techniques needing quiet rooms and free time",
+                "how to plan long study schedules",
+                "habits that require very little willpower to start"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"foundation\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "final result",
+                "decoration",
+                "fountain",
+                "starting point"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a small self-care habit?</span>",
+              "options": [
+                "writing in a gratitude journal every night",
+                "drinking enough water throughout the day",
+                "taking three slow breaths before a test",
+                "stepping outside for a few minutes each day"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Maria Torres teaches simple breathing exercises to local teenagers",
+                "expensive self-care activities generally matter far more than small habits",
+                "small daily habits build the foundation for wellbeing",
+                "every teenager in Denver now practices some form of daily self-care"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The words <strong>\"this approach\"</strong> in paragraph 2 refer to _______.</span>",
+              "options": [
+                "complicated relaxation techniques",
+                "suggesting tiny changes",
+                "quiet rooms and time",
+                "stressed teenagers"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happens to a large, demanding routine when someone feels overwhelmed?</span>",
+              "options": [
+                "it becomes easier to complete under pressure",
+                "it requires even more willpower than usual",
+                "it provides a solid foundation for therapy",
+                "it is usually the first thing to disappear"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"overhaul\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "completely change",
+                "slightly adjust",
+                "repair",
+                "overhear"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>It can be inferred from the passage that a person who already has healthy small habits would likely _______.</span>",
+              "options": [
+                "no longer need to attend therapy sessions",
+                "cause therapy sessions to become less effective overall",
+                "benefit more from bigger self-care efforts like therapy",
+                "practice three slow breaths before every test"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do most experts recommend for someone unsure where to begin with self-care?</span>",
+              "options": [
+                "attempting to change every single daily habit all at once",
+                "picking just one small habit at a time",
+                "scheduling a long relaxing vacation as soon as possible",
+                "asking a school counselor for a plan"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is most likely the author's main purpose in writing this passage?</span>",
+              "options": [
+                "to describe Maria Torres's career as a school counselor",
+                "to argue that therapy and vacations are a waste of money",
+                "to warn readers against changing too many habits at once",
+                "to explain why small habits matter more than people think"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Cycling and Cardiac Recovery: Rethinking Post-Surgical Rehabilitation",
+            "text": "<p>For decades, standard advice following major heart surgery has centered on caution: walk a little, rest often, and avoid anything that raises the heart rate too quickly. That advice is not wrong exactly, but a growing body of rehabilitation research suggests it may be more <strong>conservative</strong> than patients actually need, particularly once the initial recovery window has passed and a supervised program becomes appropriate. Some cardiologists now describe the old default as a reasonable starting point rather than a fixed ceiling on what recovering patients should attempt.</p><p>Cycling, of the stationary variety used in most rehabilitation clinics, has emerged as an unexpectedly strong candidate for structuring this later phase of recovery. Unlike walking, which places a patient's full body weight through the legs with every step, cycling supports the body's weight on a seat, allowing the cardiovascular system to be challenged without subjecting joints and surgical incision sites to the same repetitive impact. Clinics that have adopted cycling report fewer patients dropping out of rehabilitation programs during the weeks when soreness is typically at its worst.</p><p><strong>That distinction</strong> turns out to matter more than it might initially seem, since impact-related discomfort is one of the more common reasons patients quietly reduce their activity during early rehabilitation, well before any clinician notices a problem. A patient managing incision soreness with each step, researchers note, may simply walk less without ever reporting the discomfort, whereas the same patient on a stationary bike often reports being able to push somewhat harder before discomfort sets in.</p><p>None of this means cycling should simply replace walking in a rehabilitation program; most cardiac rehabilitation specialists still regard the two as complementary rather than competing options. Walking remains useful precisely because it mirrors the demands of daily life more closely, and a patient who can walk confidently is, in a practical sense, further along in recovery than one who can only manage a stationary bike.</p><p>What cycling appears to offer instead, according to several recent rehabilitation studies, is a lower-impact route toward the higher <strong>exertion</strong> levels that produce genuine cardiovascular benefit, levels many patients on foot-based programs alone reach more slowly, if they reach them at all. A cautious walking pace, however well intentioned, may simply never generate enough sustained effort to meaningfully strengthen the heart, even when practiced faithfully for months.</p><p>This finding carries a genuine caveat that researchers are careful not to obscure: not every post-surgical patient is medically cleared for the exertion levels cycling can make possible, and clearance decisions depend on factors specific to each patient's surgery and recovery that a general research finding cannot account for. The point is not that every patient should cycle harder, but that clinicians deciding on a rehabilitation program's structure now have real evidence to weigh alongside the older, walking-centered default.</p><p>Whether this evidence eventually reshapes standard rehabilitation protocols more broadly remains, several researchers caution, an open question, one that will likely depend on larger trials still working their way through review. For now, the more modest and defensible claim is that walking-only programs, common as they still are, may be leaving a measurable amount of cardiovascular benefit on the table for patients who could safely be doing more.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích bài viết (R2Q4, R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của các đoạn để phác thảo mạch nội dung: đoạn 1 giới thiệu lời khuyên truyền thống sau phẫu thuật tim có phần cẩn trọng quá mức; đoạn 2-3 chỉ ra đạp xe tại chỗ hỗ trợ giảm tác động lên khớp/vết mổ và giúp bệnh nhân gắng sức hơn; đoạn 4-5 so sánh đạp xe và đi bộ, nhấn mạnh đạp xe mang lại hiệu quả tim mạch cao hơn; đoạn 6-7 lưu ý cần sự cho phép của bác sĩ và kết luận đi bộ đơn thuần có thể bỏ lỡ lợi ích tim mạch. Do đó, phương án đúng phải bao quát trọn vẹn việc nghiên cứu gợi ý đạp xe mang lại những lợi ích mà chương trình chỉ đi bộ bỏ lỡ, nhằm trình bày các bằng chứng nghiên cứu mới thay vì thay thế hoàn toàn hay chỉ trích bác sĩ.</li><li><b>Dạng câu hỏi Chi tiết trực tiếp (R2Q1, R2Q6, R2Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R2Q1</b>, quét từ khóa <i>\"supports the body's weight\"</i> ở đoạn 2: đạp xe hỗ trợ trọng lượng cơ thể qua yên xe thay vì dồn lên chân (supports the body's weight on a seat).</li><li>Với <b>R2Q6</b>, quét cụm từ <i>\"stationary bike often reports\"</i> ở đoạn 3: bệnh nhân đạp xe thường báo cáo có thể cố gắng/gắng sức hơn một chút trước khi bị khó chịu (push somewhat harder before discomfort sets in).</li><li>Với <b>R2Q9</b>, định vị cụm từ <i>\"clearance decisions depend on\"</i> ở đoạn 6: quyết định cho phép gắng sức phụ thuộc vào các yếu tố cụ thể trong ca phẫu thuật và quá trình hồi phục của từng bệnh nhân (factors specific to each patient's surgery and recovery).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q3):</b> Rà soát kỹ các lý do đạp xe có lợi được đề cập trong bài: ít tác động lặp đi lặp lại lên khớp/vết mổ (đoạn 2), bệnh nhân báo cáo có thể gắng sức hơn (đoạn 3), và là con đường ít tác động để đạt mức gắng sức cao hơn (đoạn 5). Chi tiết về chi phí thấp hơn so với chương trình đi bộ (lower cost than walking-based rehabilitation programs) hoàn toàn không được nhắc tới.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q2, R28):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q2</b>, từ <strong>\"conservative\"</strong> ở đoạn 1 (đi kèm <i>\"centered on caution... more conservative than patients actually need\"</i>) mô tả mức độ thận trọng, cẩn trọng quá mức cần thiết, đồng nghĩa với thận trọng (cautious).</li><li>Với <b>R2Q8</b>, từ <strong>\"exertion\"</strong> ở đoạn 5 mô tả mức độ nỗ lực/gắng sức thể chất để tạo ra lợi ích cho hệ tim mạch, tương đương nghĩa với sự gắng sức/nỗ lực thể chất (physical effort).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R2Q5):</b> Tập trung vào cụm từ in đậm <strong>\"That distinction\"</strong> ở đầu đoạn 3. Đọc ngược lại câu cuối đoạn 2 để tìm sự khác biệt vừa được mô tả: đó là việc đạp xe giúp nâng đỡ trọng lượng cơ thể trên yên, giảm bớt tác động va chạm lên khớp và vết mổ so với đi bộ (cycling's lower joint impact).</li><li><b>Dạng câu hỏi Suy luận (R2Q7):</b> Phân tích sự kết nối giữa đoạn 3 (bệnh nhân đi bộ bị đau vết mổ nên quietly reduce activity) và đoạn 5 (cảnh báo nhịp độ đi bộ quá cẩn trọng không tạo đủ sustained effort). Từ đó suy luận được rằng sự khó chịu/đau đớn khi đi bộ có thể âm thầm giới hạn mức độ gắng sức của bệnh nhân, dẫn đến hiệu quả tim mạch không cao (discomfort may quietly limit how hard patients choose to exert).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị nhanh như <b>Từ vựng</b> (R2Q2, R2Q8) và <b>Quy chiếu</b> (R2Q5). Tiếp theo, tận dụng kỹ năng đọc quét từ khóa để giải quyết chính xác các câu <b>Chi tiết</b> (R2Q1, R2Q6, R2Q9) và câu <b>Loại trừ</b> (R2Q3). Sau cùng, tổng hợp góc nhìn logic toàn bài để dễ dàng chốt đáp án cho câu <b>Suy luận</b> (R2Q7), câu <b>Ý chính</b> (R2Q4) và <b>Mục đích bài viết</b> (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, how does cycling support a patient's body weight during rehabilitation?</span>",
+              "options": [
+                "through padded shoes designed for recovery",
+                "through a seat rather than through the legs",
+                "through a slower, more cautious walking pace",
+                "through handlebars that reduce strain on the arms"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"conservative\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "extremely risky",
+                "traditional",
+                "preservative",
+                "cautious"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a reason cycling may benefit post-surgical patients?</span>",
+              "options": [
+                "lower cost than walking-based rehabilitation programs",
+                "less repetitive impact on joints and incisions",
+                "patients report being able to push harder",
+                "a lower-impact route to higher exertion levels"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "cycling reduces soreness at surgical incision sites",
+                "walking is now considered obsolete for cardiac rehabilitation",
+                "cycling may offer benefits current walking-only programs miss",
+                "every cardiac patient should replace walking with cycling immediately"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The words <strong>\"That distinction\"</strong> in paragraph 3 refer to _______.</span>",
+              "options": [
+                "the initial recovery window",
+                "cycling's lower joint impact",
+                "supervised rehabilitation programs",
+                "incision soreness"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do patients on a stationary bike often report, compared to those managing incision soreness while walking?</span>",
+              "options": [
+                "needing to stop exercising much sooner than usual",
+                "avoiding anything that raises the heart rate quickly",
+                "feeling no difference between walking and cycling",
+                "being able to push somewhat harder before discomfort"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>Based on the passage, what can be inferred about why walking-only rehabilitation programs might fail to produce strong cardiovascular benefit?</span>",
+              "options": [
+                "discomfort may quietly limit how hard patients choose to exert",
+                "walking requires too much equipment for most patients",
+                "low cardiovascular benefit causes patients to feel more incision soreness",
+                "cycling supports body weight on a seat"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"exertion\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "extreme exhaustion",
+                "recovery time",
+                "physical effort",
+                "extortion"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does clearance for higher exertion levels depend on?</span>",
+              "options": [
+                "the type of stationary bike used in the clinic",
+                "factors specific to each patient's surgery and recovery",
+                "how much repetitive impact the joints can handle",
+                "how many weeks have passed since the surgery date"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is most likely the author's main purpose in writing this passage?</span>",
+              "options": [
+                "to prove that cycling is now required for all patients",
+                "to explain why walking mirrors the demands of daily life",
+                "to criticize cardiologists for using overly cautious advice",
+                "to present research suggesting cycling deserves a bigger role in rehabilitation"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Reconsidering Heroism: From Exceptional Individuals to Situational Behavior",
+            "text": "<p>For most of the twentieth century, heroism research proceeded from an assumption so basic it rarely needed stating outright: that heroes differ from everyone else in some measurable, stable way, whether courage, moral conviction, or an unusually low sensitivity to fear. Locate that trait, researchers reasoned, and one could in principle identify future heroes before circumstance ever tested them.</p><p>That assumption produced decades of studies searching for a coherent heroic personality, comparing decorated rescuers and whistleblowers against matched control groups on nearly every psychological dimension researchers could measure. The results, taken as a whole, were consistently <strong>underwhelming</strong>: while isolated studies occasionally reported small differences on this or that trait, no stable, replicable profile ever emerged that reliably distinguished people who acted heroically from those who, placed in similar circumstances, did not.</p><p>It was against this backdrop of accumulating null results that a competing explanation gained traction, one associated most prominently with psychologist Philip Zimbardo, who argued that heroism is best understood not as a fixed trait but as a behavior that particular situations make dramatically more or less likely, regardless of who happens to be standing in them. On this view, the more urgent question was never who is heroic, but which situational conditions reliably produce heroic action from whoever happens to be present.</p><p>Subsequent research into bystander intervention lent this reframing considerable support. Whether a bystander intervenes in an emergency, several decades of studies have found, depends far more reliably on situational variables, such as the number of other bystanders present, the ambiguity of the emergency, and the time available to act, than on any measured personality trait of the bystander. A person who intervenes decisively in one emergency configuration may, placed in a subtly different configuration moments later, do nothing at all, a finding difficult to square with any theory resting on stable individual difference.</p><p><strong>None of this</strong> has settled the matter as completely as the more enthusiastic situationist accounts sometimes suggest. Some researchers, working from longitudinal personality data, have identified modest but consistent correlations between heroic action and specific traits, most notably a documented tolerance for physical risk, correlations too small to support screening for future heroes but too consistent, these researchers argue, to dismiss as pure noise.</p><p>What has emerged from this back-and-forth is less a decisive victory for either camp than an interactionist model in which traits and situations jointly shape the probability of heroic action, with neither factor doing the explanatory work alone. <strong>[1]</strong> A person with somewhat higher risk tolerance, on this account, becomes measurably more likely to act only once placed in a situation that already favors intervention, such as one with few other bystanders present or an unambiguous emergency. <strong>[2]</strong> Strip away that favorable situation, and the trait's influence largely disappears. <strong>[3]</strong> The reverse holds too: a highly favorable situation can produce heroic action even in someone with unremarkable risk tolerance. <strong>[4]</strong></p><p>This <strong>reframing</strong> carries a genuinely practical implication that the older trait model never could: since favorable situations, not rare personalities, appear to be doing most of the explanatory work, training programs that teach potential bystanders to recognize and act within exactly those conditions may do more to produce heroic behavior than any effort spent trying to identify heroic individuals in advance.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích bài viết (R3Q6, R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc các câu chủ đề để nắm mạch lập luận: đoạn 1-2 giới thiệu quan điểm cũ cho rằng anh hùng có tính cách đặc thù nhưng các nghiên cứu đã thất bại trong việc chứng minh; đoạn 3-4 giới thiệu góc nhìn mới của Philip Zimbardo về yếu tố tình huống (situational factors) quyết định hành động anh hùng; đoạn 5-6 phân tích mô hình tương tác (interactionist model) kết hợp giữa tính cách và bối cảnh; đoạn 7 đưa ra ứng dụng thực tiễn cho các chương trình đào tạo. Phương án đúng phải bao quát sự chuyển dịch góc nhìn từ tính cách cá nhân sang tầm quan trọng của các yếu tố tình huống, tránh chọn các câu quá hẹp hoặc mang tính cực đoan.</li><li><b>Dạng câu hỏi Chi tiết trực tiếp (R3Q1, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R3Q1</b>, quét cụm từ <i>\"decorated rescuers\"</i> hoặc <i>\"control groups\"</i> ở đoạn 2: hàng thập kỷ nghiên cứu cho thấy không có chân dung tính cách anh hùng ổn định, có thể tái lập nào xuất hiện (no stable, replicable heroic personality profile ever emerged).</li><li>Với <b>R3Q8</b>, định vị cụm từ <i>\"longitudinal personality data\"</i> ở đoạn 5: các nhà nghiên cứu tìm thấy mối liên hệ khiêm tốn nhưng nhất quán với khả năng chấp nhận rủi ro thể chất (modest but consistent link to physical risk).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q3):</b> Rà soát kỹ các biến số tình huống ảnh hưởng đến sự can thiệp của người chứng kiến ở đoạn 4: số lượng người chứng kiến có mặt (R3Q3-A), thời gian có sẵn để hành động (R3Q3-B), và mức độ rõ ràng của tình huống khẩn cấp (R3Q3-C). Chi tiết về trình độ học vấn của người chứng kiến (the bystander's own level of education) hoàn toàn không được nhắc tới.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q2, R3Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q2</b>, từ <strong>\"underwhelming\"</strong> ở đoạn 2 (đối lập với kỳ vọng tìm ra tính cách đặc thù) mô tả kết quả nghiên cứu gây thất vọng, tương đương nghĩa với thất vọng (disappointing).</li><li>Với <b>R3Q9</b>, từ <strong>\"reframing\"</strong> ở đoạn 7 mô tả cách tiếp cận/nhìn nhận lại vấn đề theo một góc nhìn mới tích cực hơn, đồng nghĩa với góc nhìn mới (fresh perspective).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R3Q7):</b> Định vị cụm từ in đậm <strong>\"None of this\"</strong> ở đầu đoạn 5. Đọc ngược lại đoạn 4 để xác định nội dung được quy chiếu: cụm này chỉ toàn bộ các phát hiện/nghiên cứu về sự can thiệp của người chứng kiến phụ thuộc vào biến số tình huống (the bystander intervention findings).</li><li><b>Dạng câu hỏi Chèn câu vào đoạn văn (R3Q5):</b> Phân tích mối liên hệ logic của câu cần chèn: <i>\"Neither the trait alone nor the situation alone, in other words, is sufficient to explain the outcome; it is their combination that does the work.\"</i> Câu này tóm tắt và làm rõ hơn cho nhận định ở câu đầu đoạn 6 về mô hình tương tác (<i>\"interactionist model in which traits and situations jointly shape... with neither factor doing the explanatory work alone\"</i>). Do đó, vị trí <b>[1]</b> là điểm chèn logic và mạch lạc nhất.</li><li><b>Dạng câu hỏi Suy luận (R3Q4):</b> Phân tích lập luận ở đoạn 6: <i>\"Strip away that favorable situation, and the trait's influence largely disappears.\"</i> Khi đặt một người có khả năng chấp nhận rủi ro cao vào tình huống không thuận lợi (có quá nhiều người chứng kiến xung quanh khiến trách nhiệm bị phân tán), yếu tố tính cách này sẽ ít hoặc không có tác động đến việc họ có can thiệp hay không (their risk tolerance would have little effect either way).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị nhanh như <b>Từ vựng</b> (R3Q2, R3Q9) và <b>Quy chiếu</b> (R3Q7). Tiếp theo, ứng dụng kỹ thuật đọc quét để xử lý chính xác các câu <b>Chi tiết</b> (R3Q1, R3Q8) và câu <b>Loại trừ</b> (R3Q3). Sau khi phân tích mối quan hệ logic giữa các đoạn để hoàn thành câu <b>Chèn câu</b> (R3Q5) và <b>Suy luận</b> (R3Q4), bạn sẽ tự tin chốt đáp án cho câu <b>Ý chính</b> (R3Q6) và <b>Mục đích bài viết</b> (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did decades of studies comparing decorated rescuers to control groups find?</span>",
+              "options": [
+                "a clear and highly replicable heroic personality profile",
+                "no stable, replicable heroic personality profile ever emerged",
+                "bystanders with more risk tolerance intervened more often",
+                "rescuers scored much lower on measures of fear"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"underwhelming\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "shocking",
+                "expensive",
+                "overwhelming",
+                "disappointing"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a situational variable affecting bystander intervention?</span>",
+              "options": [
+                "the number of other bystanders present",
+                "how much time is actually available to act",
+                "whether the emergency itself is unambiguous",
+                "the bystander's own level of education"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Based on the passage, what can be inferred about a person with high risk tolerance placed in a situation with many other bystanders present?</span>",
+              "options": [
+                "they would definitely intervene faster than other bystanders",
+                "the presence of many bystanders would increase their risk tolerance",
+                "their risk tolerance would have little effect either way",
+                "the number of bystanders is one situational variable studied"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Neither the trait alone nor the situation alone, in other words, is sufficient to explain the outcome; it is their combination that does the work.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "bystanders intervene less often when more people are present",
+                "personality traits alone fully explain who becomes a hero",
+                "every situation can turn any person into a hero",
+                "situational factors predict heroic action better than personality traits alone"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The words <strong>\"None of this\"</strong> in paragraph 5 refer to _______.</span>",
+              "options": [
+                "Philip Zimbardo's career",
+                "the bystander intervention findings",
+                "decorated rescuers and whistleblowers",
+                "physical risk tolerance"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, what kind of trait correlation have some researchers found using longitudinal personality data?</span>",
+              "options": [
+                "a very strong and highly reliable link to moral conviction",
+                "a purely situational link to the ambiguity of emergencies",
+                "a modest but consistent link to physical risk",
+                "no correlation at all with any trait"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"reframing\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "fresh perspective",
+                "minor correction",
+                "photograph",
+                "refraining"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is most likely the author's main purpose in writing this passage?</span>",
+              "options": [
+                "to describe Philip Zimbardo's early career as a psychologist",
+                "to dismiss all personality research on heroism as worthless",
+                "to argue that bystander training programs always succeed",
+                "to explain how views on heroism shifted toward situational factors"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Defining and Detecting Fake News in the Digital Age",
+            "text": "<p>Few phrases have suffered as much definitional <strong>erosion</strong> in the past decade as fake news, a term that began, in most accounts, as a fairly narrow description of fabricated stories designed to mimic legitimate journalism for profit or political effect, before rapidly expanding into something closer to a general-purpose insult, deployed almost as readily against accurate reporting a speaker simply dislikes as against genuinely invented content. That expansion has not been accidental, several media scholars argue, since a label vague enough to cover both cases is also politically useful to anyone hoping to discredit unwelcome coverage without engaging its actual claims.</p><p>Researchers studying misinformation have responded to this definitional drift with a certain amount of exasperation, since a term applied to everything from outright fabrication to selective emphasis to honest reporting error offers little analytical traction; treating all three as a single phenomenon obscures rather than clarifies the distinct mechanisms, motivations, and remedies each actually requires. A journalist who omits an inconvenient detail, after all, is doing something meaningfully different from a troll farm manufacturing an event that never happened, even if both outputs might get labeled identically by an unhappy reader.</p><p>Several scholars have therefore proposed replacing the single umbrella term with a more <strong>granular</strong> taxonomy, distinguishing disinformation, deliberately fabricated content spread with intent to deceive, from misinformation, false content spread without that intent, often by users who sincerely believe what they are sharing, and from malinformation, genuine information deployed out of its original context specifically to cause harm. Under this framework, a satirical article mistaken for a real report and an intentionally fabricated conspiracy theory sit in entirely different analytical categories, however similar the two might look to a reader scrolling quickly past both.</p><p>Detection technology has evolved alongside this conceptual refinement, though not always in step with it. Early detection systems relied heavily on surface-level linguistic cues, such as excessive punctuation or emotionally charged vocabulary, an approach that proved reasonably effective against crude fabrications but collapsed almost entirely once bad actors learned, largely through simple trial and error, which stylistic tells automated systems were actually flagging.</p><p>More recent approaches lean instead on source credibility signals and cross-referencing against known fact-checking databases, a shift that has improved detection accuracy on average but introduced its own characteristic blind spot: content from an otherwise credible, previously reliable source that happens, on this particular occasion, to be wrong slips through many current systems more easily than an equally false claim published somewhere already flagged as disreputable.</p><p><strong>This asymmetry</strong> matters more than it might initially seem, since it means detection systems are systematically better calibrated to catch known bad actors than to catch a single false claim from an outlet with an otherwise strong track record, precisely the kind of claim most likely to be believed and shared uncritically by an audience that has, not unreasonably, learned to trust that source over time.</p><p>None of this suggests that current detection efforts are worthless, only that they remain, several researchers caution, a genuinely partial solution to a problem that keeps shifting shape faster than any single technical fix can fully track. What may ultimately matter more than perfecting detection technology, some of these same researchers suggest, is cultivating reading habits, such as routinely checking a claim against multiple independent sources before sharing it, robust enough to catch what automated systems, by design, are always somewhat likely to miss.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích bài viết (R4Q4, R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc các câu chủ đề để phác thảo mạch nội dung: đoạn 1-2 phân tích sự suy giảm ranh giới định nghĩa của thuật ngữ \"fake news\"; đoạn 3 đề xuất phân loại chi tiết hơn (disinformation, misinformation, malinformation); đoạn 4-6 chỉ ra quá trình phát triển của công nghệ phát hiện tin giả và các điểm mù/mất cân bằng (asymmetry/blind spot); đoạn 7 tổng kết. Phương án đúng phải bao quát trọn vẹn hai khía cạnh: thuật ngữ \"fake news\" quá rộng/mơ hồ và công nghệ nhận diện hiện tại vẫn chưa hoàn hảo/còn điểm hạn chế (the term fake news is too broad and detection remains imperfect).</li><li><b>Dạng câu hỏi Chi tiết trực tiếp (R4Q1, R4Q6, R4Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R4Q1</b>, quét từ khóa <i>\"originally describe\"</i> ở đoạn 1: thuật ngữ ban đầu mô tả các câu chuyện hư cấu bắt chước báo chí chính thống vì mục đích lợi nhuận hoặc chính trị (fabricated stories mimicking real journalism for profit or politics).</li><li>Với <b>R4Q6</b>, quét cụm từ <i>\"linguistic cues\"</i> ở đoạn 4: hệ thống nhận diện sớm thất bại vì kẻ xấu đã nắm được các dấu hiệu văn phong bị gắn cờ và học cách điều chỉnh (bad actors learned which stylistic tells were being flagged).</li><li>Với <b>R4Q9</b>, định vị cụm từ <i>\"believed and shared uncritically\"</i> ở đoạn 6: các thông tin sai lệch dễ được tin tưởng và chia sẻ nhất khi xuất phát từ một nguồn vốn dĩ đáng tin cậy (a claim from an otherwise trustworthy source).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q3):</b> Rà soát hệ thống phân loại (taxonomy) được đề xuất ở đoạn 3 gồm 3 nhóm: <i>disinformation</i> (cố ý lừa đảo), <i>misinformation</i> (vô tình lan truyền), và <i>malinformation</i> (dùng thông tin thật sai ngữ cảnh). Nhóm \"propaganda, content created by government agencies\" hoàn toàn không nằm trong phân loại này.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q2, R4Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q2</b>, từ <strong>\"erosion\"</strong> ở đoạn 1 (<i>\"definitional erosion\"</i>) mô tả sự suy giảm/mất dần tính chính xác của định nghĩa theo thời gian, tương đương nghĩa với sự suy yếu dần (gradual weakening).</li><li>Với <b>R4Q8</b>, từ <strong>\"granular\"</strong> ở đoạn 3 (<i>\"more granular taxonomy\"</i>) mô tả phân loại chia nhỏ, chi tiết và rõ ràng hơn so với một thuật ngữ bao quát chung, đồng nghĩa với chi tiết (detailed).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R4Q5):</b> Tập trung vào cụm từ in đậm <strong>\"This asymmetry\"</strong> ở đầu đoạn 6. Đọc ngược lại câu trước ở đoạn 5 để xác định đối tượng được nhắc tới: đó chính là điểm mù/sự chênh lệch trong khả năng phát hiện tin giả (the detection blind spot).</li><li><b>Dạng câu hỏi Suy luận (R4Q7):</b> Phân tích lập luận xuyên suốt đoạn 4 đến đoạn 6 về công nghệ nhận diện: mỗi khi phát triển một phương pháp nhận diện mới (từ dấu hiệu ngôn ngữ đến tín hiệu độ tin cậy của nguồn), các đối tượng phát tin giả lại thích ứng và tạo ra một điểm mù mới (each new detection method tends to create a fresh blind spot).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị thông tin nhanh như <b>Từ vựng</b> (R4Q2, R4Q8) và <b>Quy chiếu</b> (R4Q5). Tiếp theo, ứng dụng kỹ năng đọc quét từ khóa để chọn nhanh đáp án cho các câu hỏi <b>Chi tiết</b> (R4Q1, R4Q6, R4Q9) và câu <b>Loại trừ</b> (R4Q3). Sau cùng, tổng hợp sự phát triển logic toàn bài để chốt đáp án chính xác nhất cho câu <b>Suy luận</b> (R4Q7), câu <b>Ý chính</b> (R4Q4) và <b>Mục đích bài viết</b> (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the term \"fake news\" originally describe?</span>",
+              "options": [
+                "any accurate reporting that a particular speaker simply happens to dislike",
+                "fabricated stories mimicking real journalism for profit or politics",
+                "genuine information deliberately taken out of context to cause harm",
+                "honest reporting errors occasionally made by careful journalists"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"erosion\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "sudden collapse",
+                "expansion",
+                "invasion",
+                "gradual weakening"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a category in the proposed taxonomy for false content?</span>",
+              "options": [
+                "propaganda, content created by government agencies",
+                "disinformation, content spread deliberately to deceive",
+                "misinformation, spread without intent to deceive",
+                "malinformation, genuine content used out of context"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "misinformation is spread mainly by users who believe it",
+                "detection technology has now fully solved the problem of false content",
+                "the term fake news is too broad and detection remains imperfect",
+                "no useful distinction exists between any type of false content"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>The words <strong>\"This asymmetry\"</strong> in paragraph 6 refer to _______.</span>",
+              "options": [
+                "cross-referencing databases",
+                "the detection blind spot",
+                "source credibility signals",
+                "linguistic cues"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, why did early detection systems relying on linguistic cues eventually fail?</span>",
+              "options": [
+                "they were never effective against crude fabrications at all",
+                "credible sources began publishing occasional false claims",
+                "fact-checking databases became too large to search quickly",
+                "bad actors learned which stylistic tells were being flagged"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>Based on the passage, what can be inferred about the overall trajectory of misinformation detection technology?</span>",
+              "options": [
+                "each new detection method tends to create a fresh blind spot",
+                "detection technology has steadily improved with no remaining weaknesses",
+                "fresh blind spots caused researchers to invent linguistic cue detection",
+                "source credibility signals are used in current detection systems"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"granular\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "extremely vague",
+                "digital",
+                "detailed",
+                "granary"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what kind of false claim is most likely to be believed and shared uncritically?</span>",
+              "options": [
+                "a claim from a source already publicly flagged as disreputable",
+                "a claim from an otherwise trustworthy source",
+                "a claim using excessive punctuation and overly emotional vocabulary",
+                "a claim already fact-checked and confirmed false immediately"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is most likely the author's main purpose in writing this passage?</span>",
+              "options": [
+                "to describe how early linguistic-cue detection systems worked",
+                "to argue that all misinformation detection technology is useless",
+                "to promote one specific fact-checking database over others",
+                "to clarify the term fake news and assess detection efforts"
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your British friend, George, who is planning to visit Vietnam soon.</p> Read part of his email below.",
+          "content": "<p class='mb-1'>I am so excited about my upcoming trip to Vietnam! Since you live there, I was wondering if you could give me some advice.</p><ul><li>When is the best time of year to visit your country?</li><li>Could you give me some information about choosing a good hotel?</li><li>Where should I go for shopping and what should I do if I want to spend an afternoon doing sports?</li></ul>",
+          "description": "Write an email responding to George. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li><strong>Dạng đề:</strong> Thư thân mật (Informal Email) gửi cho bạn bè.</li><li><strong>Đối tượng:</strong> George, một người bạn đến từ Anh.</li><li><strong>Yêu cầu:</strong> Trả lời đầy đủ 4 ý: Thời điểm du lịch tốt nhất, tư vấn khách sạn, địa điểm mua sắm và hoạt động thể thao buổi chiều.</li><li><strong>Độ dài:</strong> Tối thiểu 120 từ.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật (e.g., Dear George, / Hi George,).</li><li><strong>Opening:</strong> Bày tỏ sự hào hứng về chuyến thăm của bạn (e.g., I was thrilled to hear that you are visiting Vietnam!).</li><li><strong>Body 1:</strong> Tư vấn thời điểm (Best dates) và khách sạn (Hotel info).</li><li><strong>Body 2:</strong> Gợi ý chỗ mua sắm (Shopping) và hoạt động thể thao (Sports).</li><li><strong>Closing:</strong> Chúc bạn có chuyến đi vui vẻ và mong sớm gặp lại.</li><li><strong>Sign-off:</strong> Best wishes, / Take care,.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng cấu trúc đưa ra lời khuyên: I suggest that..., You should..., If I were you...</li><li>Sử dụng các tính từ miêu tả tích cực để làm bài viết sinh động hơn.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Peak season:</strong> Mùa cao điểm du lịch</li><li><strong>Reasonable price:</strong> Giá cả hợp lý</li><li><strong>Local specialty:</strong> Đặc sản địa phương</li><li><strong>Bargain:</strong> Mặc cả / Trả giá</li><li><strong>Sport complex:</strong> Khu liên hợp thể thao</li><li><strong>Accommodation:</strong> Chỗ ở / Nơi lưu trú</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Regarding your question about:</strong> Liên quan đến câu hỏi của bạn về</li><li><strong>In terms of:</strong> Xét về mặt</li><li><strong>Additionally:</strong> Thêm vào đó</li><li><strong>Besides:</strong> Ngoài ra</li><li><strong>Anyway:</strong> Dù sao thì</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I am so glad to hear that...:</strong> Mình rất vui khi nghe rằng...</li><li><strong>You will definitely love it:</strong> Bạn chắc chắn sẽ thích nó thôi.</li><li><strong>I can't wait to see you:</strong> Mình nôn nóng được gặp bạn quá.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Quên không trả lời một trong các câu hỏi gợi ý (đặc biệt là phần sports).</li><li>Sử dụng văn phong quá trang trọng (Formal) không phù hợp với bạn bè.</li><li>Lỗi chia thì không nhất quán giữa hiện tại và tương lai.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Đếm số lượng từ để đảm bảo không dưới 120 từ.</li><li>Kiểm tra lại tên riêng (Vietnam, George) phải viết hoa.</li><li>Rà soát lỗi chính tả các từ vựng chủ chốt.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tưởng tượng bạn đang thực sự hướng dẫn một người bạn nước ngoài để đưa ra những lời khuyên chân thực và gần gũi nhất.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Nowadays, with the support of social media and television, it is becoming easier for people to become famous at a young age.</p><p class='mb-1'>While being a celebrity brings many benefits, it also involves several significant drawbacks.</p><p class='mb-1'><strong>Discuss the advantages and disadvantages of becoming famous.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages and disadvantages of becoming famous. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li><strong>Dạng bài:</strong> Advantages and Disadvantages (Phân tích lợi ích và tác hại).</li><li><strong>Chủ đề:</strong> Sự nổi tiếng (Becoming famous).</li><li><strong>Yêu cầu:</strong> Phân tích cân bằng cả hai mặt lợi và hại, có ví dụ minh họa rõ ràng.</li><li><strong>Độ dài:</strong> Tối thiểu 250 từ.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Dẫn dắt về xu hướng nổi tiếng hiện nay và nêu khái quát có cả lợi lẫn hại (e.g., While fame offers wealth and influence, it also comes with a loss of privacy).</li><li><strong>Body 1:</strong> Phân tích lợi ích (Thu nhập cao, cơ hội nghề nghiệp, tầm ảnh hưởng xã hội).</li><li><strong>Body 2:</strong> Phân tích tác hại (Áp lực dư luận, thiếu sự riêng tư, ảnh hưởng đến sức khỏe tâm thần).</li><li><strong>Conclusion:</strong> Tóm tắt lại các ý chính và đưa ra nhận định cá nhân về việc đối mặt với sự nổi tiếng.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng các cấu trúc câu phức (Complex sentences) và câu bị động để tăng tính học thuật.</li><li>Phát triển ý bằng phương pháp: Nêu ý chính -> Giải thích -> Ví dụ cụ thể.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Celebrity status:</strong> Vị thế người nổi tiếng</li><li><strong>Financial prosperity:</strong> Sự thịnh vượng về tài chính</li><li><strong>Public scrutiny:</strong> Sự soi xét của công chúng</li><li><strong>Privacy invasion:</strong> Sự xâm phạm quyền riêng tư</li><li><strong>Role model:</strong> Hình mẫu lý tưởng</li><li><strong>Mental health issues:</strong> Các vấn đề sức khỏe tâm thần</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>On the one hand:</strong> Một mặt là</li><li><strong>On the other hand:</strong> Mặt khác là</li><li><strong>Furthermore:</strong> Hơn thế nữa</li><li><strong>For instance:</strong> Ví dụ như</li><li><strong>In contrast:</strong> Ngược lại</li><li><strong>To sum up:</strong> Tóm lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Being in the limelight:</strong> Được dư luận chú ý (thay cho \"being famous\")</li><li><strong>Prominent individuals:</strong> Những cá nhân kiệt xuất/nổi tiếng</li><li><strong>Drawbacks / Downsides:</strong> Những mặt hạn chế (thay cho \"disadvantages\")</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>It is widely believed that...:</strong> Nhiều người tin rằng...</li><li><strong>The most notable advantage is...:</strong> Lợi ích đáng chú ý nhất là...</li><li><strong>One of the primary concerns is...:</strong> Một trong những lo ngại chính là...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ tập trung viết về lợi ích mà quên mất mặt hại (hoặc ngược lại).</li><li>Sử dụng từ vựng quá đơn giản như \"good\" hay \"bad\".</li><li>Thiếu ví dụ thực tế về các ngôi sao hoặc người nổi tiếng trên mạng xã hội.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra tính nhất quán của luận điểm (Thesis statement) ở mở bài và kết bài.</li><li>Rà soát lỗi hòa hợp giữa chủ ngữ và động từ.</li><li>Đảm bảo các đoạn văn có độ dài tương đối bằng nhau để tạo sự cân bằng.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy nhìn nhận sự nổi tiếng như một con dao hai lưỡi (double-edged sword) để có cái nhìn khách quan và đa chiều nhất.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "AI tools",
+            "languages"
+          ],
+          "questions": [
+            "Do you use any AI tools in your daily life?",
+            "What kind of AI tools or applications do you usually use?",
+            "Do you think AI is genuinely useful for you? Why or why not?",
+            "How many languages can you speak?",
+            "What benefits do you think learning a language brings?",
+            "Are you planning to learn any new language in the future?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này kéo dài 3 phút với 6 câu hỏi, chia thành 2 chủ đề nhỏ hoàn toàn khác nhau.</li><li><strong>Topic A (Công nghệ AI):</strong> Câu 1-3 kiểm tra khả năng nói về thói quen sử dụng công nghệ và đánh giá tính hữu ích của AI.</li><li><strong>Topic B (Ngôn ngữ):</strong> Câu 4-6 kiểm tra khả năng nói về kinh nghiệm học ngôn ngữ, lợi ích và dự định trong tương lai.</li><li>Tiêu chí chấm điểm: Độ trôi chảy (Fluency), Từ vựng (Vocabulary), Ngữ pháp (Grammar), Phát âm (Pronunciation).</li><li>Phân bổ thời gian: khoảng 25-30 giây mỗi câu, cân bằng đều giữa Topic A và Topic B.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc Answer - Reason - Example (ARE): Trả lời trực tiếp → giải thích lý do → đưa ví dụ cụ thể.</li><li><strong>Ví dụ Topic A:</strong> \"Yes, I use AI tools quite regularly, mainly chatbots for studying. For example, I often use an AI assistant to help explain difficult grammar rules.\"</li><li><strong>Ví dụ Topic B:</strong> \"I can speak two languages, Vietnamese and English. Learning English has really helped me access more study materials and connect with people from different countries.\"</li><li>Luôn tự hỏi Why?/How? để mở rộng câu trả lời thay vì dừng lại ở một câu ngắn.</li><li>Khi chuyển từ Topic A sang Topic B, có thể dùng câu chuyển ý tự nhiên như \"Speaking of useful skills in today's world, I'd also like to mention language learning...\" để tạo sự mạch lạc.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định, dùng các từ đệm (filler) như \"well\", \"actually\" để tránh im lặng kéo dài.</li><li>Về thì: dùng thì hiện tại đơn khi nói về thói quen chung, thì tương lai đơn (will) khi nói về dự định học ngôn ngữ mới.</li><li>Nếu bí từ, hãy diễn giải (paraphrase) thay vì im lặng, ví dụ thay vì \"generative AI\" có thể nói \"AI that can create content like text or images\".</li><li>Từ vựng cho Topic A: \"streamline tasks\" (tối ưu hóa công việc), \"a game-changer\" (yếu tố thay đổi cuộc chơi), \"rely on technology\" (phụ thuộc vào công nghệ), \"boost efficiency\" (tăng hiệu quả).</li><li>Từ vựng cho Topic B: \"broaden career opportunities\" (mở rộng cơ hội nghề nghiệp), \"fluent in a language\" (thông thạo một ngôn ngữ), \"immerse myself in\" (đắm mình vào), \"bridge cultural gaps\" (thu hẹp khoảng cách văn hóa).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"a helpful assistant\" (một trợ lý hữu ích)</li><li>\"save time and effort\" (tiết kiệm thời gian và công sức)</li><li>\"generate ideas quickly\" (tạo ra ý tưởng nhanh chóng)</li><li>\"expand my worldview\" (mở rộng tầm nhìn thế giới)</li><li>\"communicate with confidence\" (giao tiếp tự tin)</li><li>\"a valuable skill\" (một kỹ năng quý giá)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"In addition\" (thêm vào đó)</li><li>\"For instance\" (ví dụ như)</li><li>\"As a result\" (kết quả là)</li><li>\"On top of that\" (hơn thế nữa)</li><li>\"Overall\" (nhìn chung)</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"Personally, I think...\" – ví dụ: \"Personally, I think AI has made studying much more efficient.\" (Cá nhân tôi nghĩ rằng...)</li><li>\"What I find most useful is...\" – ví dụ: \"What I find most useful is being able to speak more than one language.\" (Điều tôi thấy hữu ích nhất là...)</li><li>\"From my point of view...\" – ví dụ: \"From my point of view, learning a new language is always worth the effort.\" (Theo quan điểm của tôi...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes/No\" rồi im lặng mà không giải thích thêm – đây là lỗi nghiêm trọng nhất.</li><li>Với Topic A, thí sinh thường chỉ nói tên ứng dụng AI mà không đánh giá được mức độ hữu ích cụ thể.</li><li>Với Topic B, thí sinh hay chỉ trả lời số lượng ngôn ngữ mà không nêu lợi ích hoặc dự định cụ thể.</li><li>Dùng sai thì khi nói về dự định tương lai, ví dụ dùng thì hiện tại thay vì thì tương lai.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: \"That's an interesting question, let me think for a second.\"</li><li>Nếu quên từ, hãy miêu tả khái niệm bằng từ đơn giản hơn thay vì dừng lại.</li><li>Với Topic A, nếu không nhớ tên công cụ AI cụ thể, có thể nói chung chung như \"an AI application on my phone\".</li><li>Với Topic B, nếu không nhớ từ vựng chuyên môn, có thể mô tả bằng ví dụ thực tế như một tình huống giao tiếp.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây như một cuộc trò chuyện thân mật, không phải một bài kiểm tra khô khan.</li><li>Khi chuyển từ Topic A sang Topic B, hãy \"reset\" tâm lý và tập trung vào chủ đề mới thay vì cố gắng liên kết gượng ép.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố gắng dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your school is organizing an extracurricular activity day and students need to choose which workshop to attend.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Art and craft workshop</li><li>Option 2: Cooking/food workshop</li><li>Option 3: Music workshop</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống: Trường tổ chức ngày hoạt động ngoại khóa và học sinh cần chọn một buổi workshop để tham gia, đưa ra 3 phương án lựa chọn.</li><li>Tiêu chí chấm điểm: khả năng phân tích, so sánh, lập luận logic và ngôn ngữ sử dụng.</li><li>Thời gian: 4 phút, khoảng 1 phút chuẩn bị ý tưởng và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E (Introduction - Comparison/Body - End): Giới thiệu tình huống → So sánh 3 phương án → Kết luận chọn phương án.</li><li><strong>Option 1 (Nghệ thuật thủ công):</strong> \"Joining an art and craft workshop allows students to express their creativity and develop fine motor skills.\"</li><li><strong>Option 2 (Ẩm thực/nấu ăn):</strong> \"A cooking workshop teaches practical life skills that students can use in their daily lives.\"</li><li><strong>Option 3 (Âm nhạc):</strong> \"A music workshop helps students relax, build confidence, and explore their artistic talents.\"</li><li>Dùng từ nối tương phản (however, on the other hand) để chuyển giữa ưu và nhược điểm của từng phương án.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các phương án với nhau thay vì nói tách biệt, ví dụ: \"Compared to Option 2, Option 1 focuses more on creativity rather than practical skills.\"</li><li>Về thì: dùng thì hiện tại đơn khi nêu lợi ích chung, dùng câu điều kiện (If I join the cooking workshop, I would learn useful skills) khi đưa ra dự đoán kết quả.</li><li>Nếu quên từ chuyên ngành, có thể diễn giải bằng cụm từ đơn giản như \"making things by hand\" thay vì \"craft-making\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"unleash creativity\" (khơi dậy sự sáng tạo)</li><li>\"practical life skills\" (kỹ năng sống thực tế)</li><li>\"boost self-confidence\" (tăng sự tự tin)</li><li>\"a hands-on activity\" (hoạt động thực hành)</li><li>\"discover hidden talents\" (khám phá tài năng tiềm ẩn)</li><li>\"relieve academic stress\" (giảm căng thẳng học tập)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"On the other hand\" (mặt khác)</li><li>\"Compared to\" (so với)</li><li>\"In terms of\" (về mặt)</li><li>\"Nevertheless\" (tuy nhiên)</li><li>\"Taking everything into account\" (xét tổng thể)</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I would argue that...\" – ví dụ: \"I would argue that the cooking workshop offers the most practical value.\" (Tôi cho rằng...)</li><li>\"In my opinion, the most enjoyable choice is...\" (Theo tôi, lựa chọn thú vị nhất là...)</li><li>\"If I had to choose, I would go with...\" (Nếu phải chọn, tôi sẽ chọn...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen phương án đã chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"good\"/\"bad\" quá nhiều, nên thay bằng tính từ học thuật hơn như \"engaging\", \"practical\", \"creative\".</li><li>Không đưa ra kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu bí từ vựng, hãy chuyển hướng sang mức độ hứng thú hoặc tính ứng dụng thực tế.</li><li>Dùng câu đệm: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một phương án, hãy bình tĩnh chuyển sang phương án tiếp theo thay vì dừng lại quá lâu.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy đặt mình vào vị trí một học sinh thực tế, cân nhắc sở thích cá nhân và giá trị học được từ mỗi hoạt động.</li><li>Dù chọn phương án nào, nên đưa ra một vài gợi ý cải thiện để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "Important factors to consider when choosing a job",
+          "mindmap": {
+            "title": "Choosing a Job",
+            "ideas": [
+              "Work environment",
+              "Personal development opportunities",
+              "Salary and benefits",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What kinds of jobs do young people often choose nowadays? Why?",
+            "What are the negative effects of job-hopping too frequently?",
+            "Do you think salary is the most important factor when choosing a job?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề nói về những yếu tố quan trọng khi lựa chọn công việc, gồm 3 nhánh gợi ý và 1 nhánh ý tưởng cá nhân.</li><li>Nhánh thứ 4 gợi ý: học sinh có thể nói thêm về sự cân bằng giữa công việc và cuộc sống (work-life balance) khi chọn nghề.</li><li>Tiêu chí chấm điểm: khả năng phát triển ý tưởng mạch lạc và trả lời câu hỏi follow-up.</li><li>Thời gian: 5 phút, khoảng 3-3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc IDEA (Introduction - Detail - Example - Add/wrap up) để phát triển từng nhánh một cách rõ ràng.</li><li><strong>Ví dụ 1:</strong> \"Today, I would like to talk about the important factors people should consider when choosing a job.\"</li><li><strong>Ví dụ 2:</strong> \"Another factor I would like to add is work-life balance, which has become increasingly important for young workers today.\"</li><li>Bám sát sơ đồ tư duy để tránh lặp ý hoặc lạc đề.</li><li>Đảm bảo dành đủ thời gian cho cả 3 nhánh chính trước khi thêm ý tưởng cá nhân.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm từ chuyển tiếp mượt mà giữa các nhánh, ví dụ \"Turning to another crucial factor...\"</li><li>Về thì: dùng thì hiện tại đơn để nêu sự thật chung, thì hiện tại hoàn thành để nói về xu hướng đã và đang diễn ra (has become, has changed).</li><li>Paraphrase cụm từ chính \"choosing a job\" bằng các cách diễn đạt khác như \"selecting a career path\" hoặc \"picking an occupation\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"a positive work environment\" (môi trường làm việc tích cực)</li><li>\"opportunities for growth\" (cơ hội phát triển)</li><li>\"a competitive salary\" (mức lương cạnh tranh)</li><li>\"job satisfaction\" (sự hài lòng trong công việc)</li><li>\"work-life balance\" (cân bằng công việc và cuộc sống)</li><li>\"career advancement\" (thăng tiến sự nghiệp)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"Firstly / Secondly / Finally\" (thứ nhất/thứ hai/cuối cùng)</li><li>\"Moving on to\" (chuyển sang)</li><li>\"This leads to\" (điều này dẫn đến)</li><li>\"Apart from that\" (bên cạnh đó)</li><li>\"To sum up\" (tóm lại)</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"It is widely believed that...\" – ví dụ: \"It is widely believed that a good work environment boosts productivity.\" (Người ta thường tin rằng...)</li><li>\"From my perspective...\" – ví dụ: \"From my perspective, personal growth matters more than salary in the long run.\" (Theo quan điểm của tôi...)</li><li>\"I strongly believe that...\" – ví dụ: \"I strongly believe that job satisfaction leads to better performance.\" (Tôi tin chắc rằng...)</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>\"What kinds of jobs do young people often choose nowadays? Why?\" – Có thể trả lời rằng nhiều bạn trẻ hiện nay chọn công việc trong lĩnh vực công nghệ hoặc sáng tạo nội dung vì tính linh hoạt và thu nhập hấp dẫn.</li><li>\"What are the negative effects of job-hopping too frequently?\" – Có thể nhấn mạnh việc thiếu ổn định, khó xây dựng kinh nghiệm chuyên sâu và có thể ảnh hưởng đến hồ sơ xin việc sau này.</li><li>\"Do you think salary is the most important factor when choosing a job?\" – Có thể cho rằng lương quan trọng nhưng không phải yếu tố duy nhất, môi trường làm việc và cơ hội phát triển cũng quan trọng không kém.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê các yếu tố mà không giải thích hay đưa ví dụ cụ thể.</li><li>Quên chuẩn bị nhánh ý tưởng cá nhân, dẫn đến bài nói thiếu chiều sâu.</li><li>Nói quá lâu ở phần chính, không còn thời gian trả lời câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ đến kinh nghiệm của bản thân hoặc quan sát từ bạn bè, người thân đi làm.</li><li>Câu đệm học thuật: \"That is a complex issue. If we evaluate it from a career-oriented viewpoint...\"</li><li>Nếu quên từ chuyên môn, hãy dùng từ đồng nghĩa đơn giản hơn hoặc miêu tả khái niệm.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Nên nhìn nhận vấn đề từ góc độ của cả cá nhân người lao động và nhà tuyển dụng để bài nói toàn diện hơn.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố quan trọng nhất để đạt điểm cao.</li><li>Giữ thái độ tích cực, tập trung vào giá trị lâu dài thay vì chỉ lợi ích trước mắt.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

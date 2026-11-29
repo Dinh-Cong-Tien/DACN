@@ -1,0 +1,622 @@
+{
+  "id": "exam-10",
+  "title": "Đề thi HCMUE 10",
+  "duration": 172,
+  "date": "2026-06-20",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Samurai: Origins, Way of Life, and Enduring Cultural Legacy",
+            "text": "<p>The samurai were the warriors of Japan, and their name is known all over the world. For centuries, they served powerful lords, fought in wars, and followed strict rules about loyalty and honour, and their story shows how Japanese society changed over time. This passage looks at where the samurai came from, how they lived, and why people still remember the samurai today.</p><p>The first samurai appeared in the Heian period, which lasted from 794 to 1185. By the year 792, the government had ended its conscript army, so it relied on wealthy families in the provinces who could afford horses and train in archery. Two powerful clans, the Minamoto and the Taira, then fought the Gempei War between 1180 and 1185. After the Minamoto won, Minamoto no Yoritomo set up a military government in Kamakura, and in 1192 he made his warrior followers, called gokenin, promise to give military service in return for privileges.</p><p>Samurai learned three main skills: swordsmanship, archery, and horsemanship. Mastery took many years, and only samurai were generally allowed to carry these weapons. Early high-ranking warriors wore heavy armour for fighting on horseback, while lower-ranking foot soldiers wore lighter armour. The katana became more common in later centuries and eventually became a symbol of rank. Warfare changed again when Portuguese traders brought muskets to Japan in 1543, and during the civil wars of the Sengoku period, which began in 1467, warlords used large numbers of foot soldiers with firearms.</p><p>In 1603, Tokugawa Ieyasu became shogun, and Japan entered a peace that lasted about 250 years. During this time, the samurai became a <strong>hereditary</strong> class, which meant that a samurai's status passed from parent to child. Without many wars to fight, most samurai worked as officials and administrators and received regular payments from their lords. Ideas from Confucianism taught loyalty between lord and follower, and many samurai were expected to be educated in literature, calligraphy, and poetry. Samurai women also had important roles, because they managed households and were often trained to use the naginata, a curved blade on a long pole, to defend their homes.</p><p>The Tokugawa peace ended in the nineteenth century, when Japan began to modernise. After 1868, the new government <strong>abolished</strong> the old domains in 1871, introduced conscription in 1873, and ended the samurai right to wear swords. Many former samurai were unhappy, and the Satsuma Rebellion of 1877, led by Saigō Takamori, was the last major armed revolt by former samurai against the new government. Even so, the samurai did not disappear from Japanese culture. Today samurai appear in films, manga, anime, and video games. The director Akira Kurosawa made several famous samurai films, such as Seven Samurai and Yojimbo, which influenced Western filmmakers, and many people still enjoy <strong>them</strong> today.</p>"
+          },
+          "suggestion": "<p><b>Để phân tích và hoàn thành tốt bài đọc này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề xuyên suốt các đoạn để nắm mạch nội dung: đoạn 1 giới thiệu tổng quan về samurai và sự thay đổi qua thời kỳ; các đoạn tiếp theo diễn giải nguồn gốc thành lập, kỹ năng chiến đấu, sự thay đổi vũ khí (súng hỏa mai), giai đoạn hòa bình dưới thời Tokugawa, đến thời kỳ hiện đại hóa và di sản văn hóa ngày nay. Do đó, đáp án cho ý chính và mục đích phải bao quát toàn diện sự tiến hóa lịch sử và di sản của lực lượng này, tránh chọn các ý quá hẹp hoặc sai lệch.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện có sẵn trong bài:<ul><li>Với <b>R1Q2</b>, tìm từ khóa \"gokenin\" ở đoạn 2 để thấy rõ điều kiện nhận đặc ân từ lãnh chúa Minamoto no Yoritomo.</li><li>Với mốc thời gian <b>R1Q4</b>, định vị năm \"1543\" ở đoạn 3 để biết sự kiện thương nhân Bồ Đào Nha mang vũ khí gì đến Nhật Bản.</li><li>Với <b>R1Q7</b>, quét từ khóa \"Tokugawa peace\" hoặc \"Tokugawa Ieyasu\" ở đoạn 4 để xác định công việc chính của phần lớn samurai trong 250 năm hòa bình.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"hereditary\"</strong> ở đoạn 4 đi kèm với vế giải thích phía sau về việc trạng thái của samurai được truyền từ cha mẹ sang con cái.</li><li>Với <b>R1Q5</b>, từ <strong>\"abolished\"</strong> ở đoạn 5 mô tả hành động của chính phủ mới vào năm 1871 đối với các lãnh địa cũ khi Nhật Bản bắt đầu hiện đại hóa.</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Xác định từ quy chiếu <strong>\"them\"</strong> ở câu cuối đoạn 5. Đọc ngược lại các danh từ số nhiều đứng trước đó trong đoạn (như phim samurai của Akira Kurosawa, anime, manga) để tìm đối tượng mà người hiện đại vẫn tiếp tục thưởng thức và đón nhận.</li><li><b>Dạng câu hỏi Phủ định / Không được đề cập (R1Q8):</b> Đối soát kỹ từng phương án với nội dung chi tiết được miêu tả tại đoạn 4 (về phụ nữ quản lý nhà cửa và dùng naginata, việc samurai được giáo dục văn chương, thơ ca, thư pháp, và sự kiện Ieyasu lên làm tướng quân khởi đầu thời kỳ hòa bình) để tìm ra chi tiết trái ngược hoặc hoàn toàn không xuất hiện trong văn bản.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Kết hợp thông tin từ đoạn 3 và đoạn 4: theo dõi sự chuyển dịch từ giai đoạn chiến tranh liên miên (dùng vũ khí, súng hỏa mai) sang giai đoạn hòa bình 250 năm (làm quan chức, hành chính, học tập thơ ca văn học), từ đó suy ra sự thay đổi cốt lõi trong bản chất công việc của họ.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bằng cách xử lý nhanh các câu hỏi tra cứu dữ kiện trực tiếp (<b>R1Q2, R1Q4, R1Q7</b>) và từ vựng (<b>R1Q3, R1Q5, R1Q6</b>). Sau đó, dùng phương pháp loại trừ cho câu hỏi chi tiết ẩn (<b>R1Q8</b>) và cuối cùng tổng hợp toàn bài để chọn đáp án chính xác cho các câu mang tính khái quát cao (<b>R1Q1, R1Q9, R1Q10</b>).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "The samurai were warriors whose role changed over many centuries",
+                "Foreign soldiers from Portugal became the very first samurai",
+                "Samurai women were more powerful than all the shoguns",
+                "Japan stopped using swords completely after the year 1192"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the gokenin have to do?</span>",
+              "options": [
+                "Pay regular taxes to the emperor every year",
+                "Teach foreign soldiers how to use modern muskets",
+                "Leave the capital and never return to Kamakura",
+                "Give military service in return for privileges"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"hereditary\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "learned from monks",
+                "inherited from parents",
+                "chosen by shoguns",
+                "earned in battle"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happened in 1543?</span>",
+              "options": [
+                "Samurai began to wear heavy mounted armour",
+                "The katana replaced all bows and arrows",
+                "Muskets were brought to Japan from Portugal",
+                "Samurai stopped using swords and relied on bows"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"abolished\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "officially ended",
+                "carefully rebuilt",
+                "quickly copied",
+                "greatly praised"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "anime series",
+                "manga stories",
+                "Western directors",
+                "samurai films"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did most samurai do during the Tokugawa peace?</span>",
+              "options": [
+                "They fought many wars against foreign armies",
+                "They became farmers and moved to villages",
+                "They worked as officials and administrators",
+                "They travelled abroad to study European weapons"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Women managing households and training with the naginata",
+                "Samurai being forbidden from learning to read",
+                "Many samurai being educated in poetry and calligraphy",
+                "Ieyasu becoming shogun and starting a long peace"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 3 and 4 about the samurai?</span>",
+              "options": [
+                "Their job changed from fighting to office work after wars",
+                "They fought constantly for two hundred and fifty years",
+                "They refused to use muskets because they feared change",
+                "They stopped being educated as soon as peace began"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To teach readers how to use a Japanese sword",
+                "To argue that modern armies should copy ancient tactics",
+                "To describe the history and legacy of the samurai",
+                "To advertise guided tours of famous old castles in Kyoto"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Speech and Language Difficulties in Children: Identification, Causes, and Intervention",
+            "text": "<p>Learning to speak is one of the most remarkable achievements of early childhood, yet for some children the process does not unfold as expected or as quickly. Language difficulties may be <strong>subtle</strong>, especially in children who are bright, sociable, and able to follow routines, and they are therefore easily missed or mistaken for shyness or poor behaviour. This passage examines identification, causes, and the forms of support that appear to help.</p><p>The best-known condition is developmental language disorder, which is diagnosed when language problems persist into school age without being explained by autism, intellectual disability, or another known medical condition. It is estimated to affect about 7 per cent of five-year-olds, or roughly one child in fifteen, which means that a typical class of thirty contains about two such children. Warning signs vary with the age of the child, but they can appear very early. At one year, a child may not babble or use gestures, at two the child may have no first words, and by four the child may still use mostly three-word phrases.</p><p>Not every early difficulty with talking signals a lasting disorder in a young child. Speech sound errors such as lisps are common in young children and are not language problems, since unexplained errors often resolve by the age of four or five. Similarly, about 40 per cent of four-year-olds who showed early delays and had no other risk factors have largely caught up by the age of five.</p><p>Genetic factors appear to play a large part in the development of the disorder. Identical twins usually resemble each other in language ability, and although the gene FOXP2 has been studied, the disorder is usually not caused by a single gene but by many small risks. Family environment is also linked to language outcomes, but twin studies show that the home environment alone does not explain the disorder.</p><p>Identification usually begins with a caregiver interview, observation, a hearing test, and standardised language tests. Parent questionnaires can help to flag children who need a fuller evaluation, and multilingual children should be assessed in every language they speak, although current practice is widely considered inadequate. Speech and language therapists deliver most treatment, and current approaches favour milieu methods embedded in natural communication for younger children and more <strong>explicit</strong> teaching for older ones. Direct one-to-one therapy has evidence of improving vocabulary and expressive language, whereas evidence for interventions targeting comprehension is limited, and randomised controlled trials are rare, so efficacy is hard to confirm.</p><p>The consequences of unrecognised difficulties can extend well beyond the classroom and into adult life. In a British study, 64 per cent of eleven-year-olds with the disorder scored above a clinical threshold for psychiatric difficulties, and 36 per cent were regularly bullied. Outcomes for children whose comprehension is affected are generally poorer than <strong>those</strong> for children with milder difficulties, and adults with early comprehension problems show higher rates of unemployment and social isolation.</p><p>Early identification therefore matters, but it requires careful judgement about each child. Many late talkers catch up without help, whereas others face lasting difficulties, so support is most effective when therapists, teachers, and families work together and monitor progress over time.</p>"
+          },
+          "suggestion": "<p><b>Để phân tích và hoàn thành tốt bài đọc này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và các đoạn văn để nắm mạch nội dung: đoạn 1 giới thiệu định nghĩa và tính tinh vi của khó khăn ngôn ngữ; đoạn 2 nêu đặc điểm của chứng rối loạn ngôn ngữ phát triển; đoạn 3 chỉ ra các trường hợp chậm nói tự hồi phục; đoạn 4 bàn về yếu tố di truyền và môi trường; đoạn 5 đề cập đến quy trình đánh giá và phương pháp trị liệu; đoạn 6 cảnh báo hậu quả lâu dài; và đoạn cuối nhấn mạnh tầm quan trọng của việc phát hiện sớm và phối hợp đa bên. Do đó, phương án đúng phải bao quát toàn diện các khía cạnh nhận diện, nguyên nhân và hỗ trợ (hoặc khẳng định tính phổ biến, di truyền và vai trò của hỗ trợ sớm).</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R2Q2</b>, tìm từ khóa \"per cent\" hoặc \"seven per cent\" ở đoạn 2 để xác định tỷ lệ trẻ mắc chứng rối loạn ngôn ngữ phát triển (khoảng 1 trên 15 trẻ).</li><li>Với <b>R2Q4</b>, định vị cụm từ \"risk factors\" hoặc \"four-year-olds\" ở đoạn 3 để biết tỷ lệ lớn trẻ chậm nói không có yếu tố rủi ro khác đã tự bắt kịp vào năm 5 tuổi.</li><li>Với <b>R2Q7</b>, quét từ khóa \"randomised controlled trials\" ở đoạn 5 để nhận diện hạn chế của nghiên cứu can thiệp (các thử nghiệm đối chứng ngẫu nhiên còn rất hiếm).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <strong>\"subtle\"</strong> ở đoạn 1 được bổ nghĩa bởi vế sau: dễ bị bỏ qua hoặc nhầm lẫn với sự rụt rè, tức là mang nghĩa khó phát hiện (hard to detect).</li><li>Với <b>R2Q5</b>, từ <strong>\"explicit\"</strong> ở đoạn 5 đứng ở vế đối lập với \"milieu methods embedded in natural communication\" dành cho trẻ nhỏ, thể hiện phương pháp giảng dạy rõ ràng, trực diện cho trẻ lớn (clear and direct).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung vào đại từ chỉ định <strong>\"those\"</strong> trong cụm \"Outcomes for children whose comprehension is affected are generally poorer than those for children...\" ở đoạn 6. Áp dụng quy tắc đối chiếu danh từ tương đương trong cấu trúc so sánh song song để xác định từ này thay thế cho kết quả/hệ quả (outcomes) của trẻ gặp khó khăn về mặt hiểu ngôn ngữ.</li><li><b>Dạng câu hỏi Phủ định / Không được đề cập (R2Q8):</b> Đối soát kỹ các phương án với thông tin liệt kê trong đoạn 5 (gồm phỏng vấn người chăm sóc, quan sát, kiểm tra thính lực, bảng hỏi phụ huynh, đánh giá trẻ đa ngôn ngữ) để loại trừ các chi tiết không xuất hiện hoặc sai lệch (như dùng thuốc bắt buộc).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Kết hợp thông tin từ các đoạn 3, 4 và 5 về tính đa dạng của các dấu hiệu cảnh báo, nguyên nhân di truyền phức tạp, sự khác biệt giữa các trẻ tự khỏi và trẻ gặp khó khăn kéo dài, qua đó suy ra nhu cầu cần phải đánh giá cẩn trọng vì nguyên nhân và kết quả ở mỗi trẻ có sự biến thiên lớn.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị trực tiếp như thông số tỷ lệ (<b>R2Q2</b>), từ vựng (<b>R2Q3, R2Q5</b>) và quy chiếu (<b>R2Q6</b>). Tiếp theo, xử lý các câu chi tiết có mốc rõ ràng (<b>R2Q4, R2Q7, R2Q8</b>) và hoàn thành các câu hỏi tổng hợp, suy luận, ý chính ở cuối bài (<b>R2Q1, R2Q9, R2Q10</b>).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Late talking always becomes a lasting disorder in later adulthood",
+                "Language disorder is common and largely genetic, so early support matters",
+                "Speech and language problems affect only boys from poorer families",
+                "Therapy has been proved to cure every young child quickly"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how common is developmental language disorder?</span>",
+              "options": [
+                "Fewer than one child in a thousand",
+                "Almost every child in a typical class",
+                "About one child in every fifteen",
+                "Only a handful of children each decade"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"subtle\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "easy to measure",
+                "quick to heal",
+                "slow to spread",
+                "hard to detect"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is true of late talkers with no other risk factors?</span>",
+              "options": [
+                "Many have largely recovered by their fifth birthday",
+                "Most develop lasting disorders before they turn four",
+                "All of them require therapy for several years",
+                "Nearly all lose language skills in early school years"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"explicit\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "hidden and indirect",
+                "clear and direct",
+                "playful and informal",
+                "brief and casual"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"those\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "adults",
+                "studies",
+                "children",
+                "outcomes"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is a limitation of the research on interventions?</span>",
+              "options": [
+                "Few randomised controlled trials have been carried out",
+                "Teachers refuse to work with speech and language therapists",
+                "Therapy has never improved vocabulary in any child tested",
+                "Standardised tests cannot be used with any younger children"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Parent questionnaires used to flag children for evaluation",
+                "Multilingual children assessed in every language they speak",
+                "Compulsory medication for children with severe delays",
+                "Standardised language tests used with a hearing test"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 3, 4, and 5 about language difficulties?</span>",
+              "options": [
+                "Parents who read more books always prevent every language disorder entirely",
+                "Careful assessment is needed because causes and outcomes vary widely between children",
+                "Hearing problems are the only cause of delayed speech among children",
+                "Therapists should avoid treating children until they finally reach school age"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To warn parents that speech therapy is unnecessary for most children",
+                "To compare the language skills of bilingual and monolingual children in schools",
+                "To argue that boys should receive far more language support than girls",
+                "To explain how children's language difficulties are identified, caused, and treated"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Evolution of Social Media: Platforms, Power, and the Transformation of Public Life",
+            "text": "<p>Social media refers to internet-based platforms that allow users to create profiles, share content, and interact with others, and it has become part of daily life for billions of people worldwide. Reportedly, about 4.7 billion people used such services by 2023, roughly 59 per cent of the global population. This passage traces how the platforms developed, how the industry earns money, and why its influence remains controversial.</p><p>The roots of social networking lie in the 1960s and 1970s, when university systems such as PLATO offered <strong>rudimentary</strong> messaging and forums, and bulletin board systems later spread across American cities. The World Wide Web, introduced in 1991, encouraged blogs and online communities, and SixDegrees.com is often described as the first true social networking site. Friendster, MySpace, Facebook, and YouTube then widened participation during the early 2000s.</p><p>Most platforms are free to join, but their business model depends on selling advertising space and using personal data to target advertisements at specific audiences. This arrangement rewards designs that keep users watching, scrolling, and reacting for as long as possible. Marketing has shifted accordingly, with brands paying influencers to promote products to loyal followers. Paid subscriptions, such as those offered by X, may reduce this dependence on advertising, although the effect remains limited.</p><p>Engagement-driven algorithms tend to favour content that provokes strong emotions, and researchers have argued that anger and outrage often spread faster than calm or balanced material. A 2018 study reportedly found that false news spread almost 70 per cent faster than true news on X. Facebook reportedly gave emoji reactions five times the weight of a simple like in 2017. Such findings have made many observers doubt that platforms can police their own content.</p><p>Activists used the platforms to organise large protests within days during the 2011 Arab Spring, although historians still debate how much influence the technology actually had. <strong>[1]</strong> That weakness led critics to question whether online enthusiasm can produce lasting political change. <strong>[2]</strong> Critics also link the platforms to rising political polarisation, arguing that personalised feeds expose people mainly to opinions that resemble their own. <strong>[3]</strong> Governments have responded unevenly, and the European Union's Digital Services Act, which took effect in 2024, reportedly allows fines of up to 6 per cent of global turnover. <strong>[4]</strong> Australia has also passed a law that bars children under 16 from most major platforms.</p><p>The platforms have also created a generation of professional influencers, <strong>whose</strong> income depends on sponsorship and the goodwill of audiences. Disclosure rules, such as the British advertising regulator's advice to label paid posts, aim to protect audiences from hidden promotion, although enforcement across borders remains difficult. Young users face further risks, including disrupted sleep, exposure to unsuitable content, and online bullying.</p><p>Overall, social media has widened access to information and given ordinary people a public voice, yet its most <strong>pernicious</strong> effects, such as falsehoods and eroding trust, may be hard to reverse. Its record so far suggests that technological convenience and social cost often arrive together. Whether the technology strengthens or weakens public life depends largely on how societies choose to regulate it.</p>"
+          },
+          "suggestion": "<p><b>Để phân tích và hoàn thành tốt bài đọc này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu các đoạn để nắm mạch nội dung: đoạn 1 giới thiệu tổng quan và tầm ảnh hưởng của mạng xã hội; đoạn 2 điểm lại lịch sử phát triển từ thập niên 1960 đến nay; đoạn 3 bàn về mô hình kinh doanh dựa vào quảng cáo và dữ liệu; đoạn 4 nói về thuật toán ưu tiên cảm xúc và tin giả; đoạn 5 đề cập đến biểu tình chính trị, phân cực và chính sách quản lý của chính phủ; đoạn 6 nhắc đến giới influencer và rủi ro cho người trẻ; đoạn cuối kết luận về sự đánh đổi giữa tiện ích công nghệ và chi phí xã hội. Do đó, đáp án cho ý chính và mục đích phải bao quát toàn diện sự tăng trưởng, lợi ích đi kèm rủi ro cùng nhu cầu quản lý của nền tảng này.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R3Q2</b>, tìm từ khóa \"business model\" hoặc \"advertising\" ở đoạn 3 để biết nguồn thu chính của nền tảng.</li><li>Với <b>R3Q5</b>, quét mốc thời gian \"2017\" ở đoạn 4 để xác định cách Facebook đối xử với lượt tương tác cảm xúc (emoji reactions so với likes).</li><li>Với <b>R3Q8</b>, đối soát kỹ các phương án với thông tin được liệt kê tại đoạn 5 (mức phạt doanh thu toàn cầu, biểu tình Mùa xuân Ả Rập, thuật toán cá nhân hóa gây phân cực) để loại trừ chi tiết \"lệnh cấm toàn diện ở châu Âu\" hoàn toàn không đúng thực tế bài viết.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <strong>\"rudimentary\"</strong> ở đoạn 2 mô tả hệ thống nhắn tin và diễn đàn thủa sơ khai trên hệ thống PLATO, mang nghĩa rất cơ bản (very basic).</li><li>Với <b>R3Q7</b>, từ <strong>\"pernicious\"</strong> ở đoạn 7 đi kèm với các hệ lụy như tin giả và sự xói mòn lòng tin, mang sắc thái tác hại sâu sắc (deeply harmful).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào chỗ trống (R3Q4):</b> Đọc các vị trí đánh dấu [1], [2], [3], [4] ở đoạn 5. Câu cần điền bàn về việc \"sự huy động nhanh chóng này hóa ra dễ bắt đầu hơn là duy trì khi chính phủ phản ứng\" (Such rapid mobilisation, however, proved far easier to begin than to sustain once governments responded). Vị trí [1] nằm ngay sau câu nói về việc nhà hoạt động dùng nền tảng tổ chức biểu tình nhưng nhà sử học tranh luận về tầm ảnh hưởng thực tế và sự suy yếu dẫn đến câu hỏi liệu sự nhiệt tình trực tuyến có tạo ra thay đổi chính trị lâu dài hay không, rất phù hợp để tiếp nối logic này.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Xác định đại từ sở hữu <strong>\"whose\"</strong> ở câu đầu đoạn 6 (\"...professional influencers, whose income depends on...\"). Áp dụng quy tắc đối chiếu danh từ đứng ngay trước đó để thấy đây là từ chỉ thu nhập phụ thuộc vào tài trợ của các nhà sáng tạo nội dung chuyên nghiệp (professional influencers).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 về việc mạng xã hội vừa tạo giá trị biểu đạt, vừa gây ra các rủi ro chính trị, tâm lý, đòi hỏi các xã hội cần phải xem xét cách thức quản lý và điều tiết cho phù hợp.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu với các câu hỏi tra cứu thông tin trực tiếp (<b>R3Q2, R3Q5, R3Q8</b>) và từ vựng (<b>R3Q3, R3Q6, R3Q7</b>). Tiếp theo, giải quyết câu hỏi điền vị trí đoạn văn đòi hỏi tư duy logic mạch lạc (<b>R3Q4</b>). Cuối cùng, hoàn thành các câu hỏi tổng hợp, suy luận và ý chính (<b>R3Q1, R3Q9, R3Q10</b>) để đảm bảo độ chính xác cao nhất.</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Platforms earn most of their money from paid subscriptions, not from advertising",
+                "Social media has grown rapidly, bringing political and personal benefits alongside serious risks",
+                "Government regulation has completely solved the problems linked to online platforms",
+                "Online communities began with Facebook and have changed little since that time"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do most platforms earn money?</span>",
+              "options": [
+                "By charging every user a monthly fee for basic access",
+                "Through sales of hardware devices designed for social networking",
+                "By receiving regular funding from governments to run public services",
+                "By selling advertising and targeting users with data"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"rudimentary\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "highly advanced",
+                "strictly private",
+                "very basic",
+                "freely available"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such rapid mobilisation, however, proved far easier to begin than to sustain once governments responded.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Facebook reportedly do in 2017?</span>",
+              "options": [
+                "The firm limited posts from friends in user feeds",
+                "It charged advertisers extra for every angry reaction",
+                "It hired editors to remove false stories",
+                "It gave emoji reactions more weight than likes"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whose\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "British regulators",
+                "professional influencers",
+                "young audiences",
+                "platform engineers"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"pernicious\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "deeply harmful",
+                "mildly irritating",
+                "widely welcomed",
+                "easily avoided"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Fines of up to 6 per cent of global turnover",
+                "Protests organised within days during the 2011 Arab Spring",
+                "A complete ban on all platforms in Europe",
+                "Personalised feeds that mainly expose users to similar opinions"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about social media?</span>",
+              "options": [
+                "Social media has proved useless for organising political protests in any country",
+                "Its benefits are real, yet regulation and awareness are needed to limit harm",
+                "Influencers earn far more money than traditional journalists and television presenters",
+                "Young people are the only group harmed by online platforms today"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To promote a particular platform to readers who want an online audience",
+                "To warn parents that children should never use any online services",
+                "To compare the technical features of several competing smartphone applications",
+                "To examine how social media developed and why it is contested"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Incarceration, Crime, and the Limits of Punitive Justice",
+            "text": "<p>Prison is meant to protect society, punish wrongdoing, and prepare offenders for a return to ordinary life, yet whether modern systems achieve these aims remains one of the most contested questions in public policy. The United States offers the clearest case, since it holds about five per cent of the world's people but, reportedly, around twenty per cent of its prisoners. Its rate in 2023 was 531 per 100,000, against 73 in Norway and 48 in Japan. This passage examines why imprisonment expanded, whom it affects, and whether it works.</p><p>The modern expansion of imprisonment began in the early 1970s, when President Nixon declared drug abuse the nation's public enemy number one and launched what became known as the war on drugs. Federal laws passed in 1984 and 1986 expanded mandatory minimum sentences, and the prison population rose sharply throughout the 1980s. These measures were <strong>ostensibly</strong> aimed at violent offenders, yet nonviolent crime drove much of the growth. Life sentences rose by roughly 83 per cent between 1992 and 2003, a period in which violent crime was falling.</p><p>The financial burden is considerable: prison, parole, and probation reportedly cost about 81 billion dollars a year, while court costs, bail fees, and charges for prison telephone calls may add a further 38 billion. Local jails add to this pressure, since reportedly over 80 per cent of the roughly 619,000 people held in them have not been convicted of any offence. Many detainees stay in custody simply because bail is unaffordable, which critics call a form of wealth-based punishment.</p><p>Racial disparities are among the most troubling features of the system, since Black Americans are imprisoned at roughly five times the rate of white Americans, and Hispanic Americans at about twice that rate. Black and Hispanic people make up about a third of the population but over half of the incarcerated population. Researchers suggest that small differences at each stage, from arrest to sentencing, accumulate into large gaps.</p><p>Supporters argue that prison deters crime and incapacitates dangerous offenders, yet the evidence on reoffending is discouraging. <strong>[1]</strong> A study of prisoners released in 1994 found that about 67.5 per cent were rearrested within three years. <strong>[2]</strong> A later study of releases in 2005 reached almost identical figures, reporting rearrest rates of 67.8 per cent after three years and 76.6 per cent after five. <strong>[3]</strong> These high rates of reoffending suggest that custody alone rarely changes behaviour, although rearrest is not the same as reconviction. <strong>[4]</strong> That cost has encouraged researchers to look for programmes that actually reduce reoffending.</p><p>Programmes that offer education and vocational training appear considerably more promising than custody alone. A 2013 RAND study reportedly found that prison education was associated with 43 per cent lower odds of reoffending, and training with higher employment after release. However, a 1994 federal law barred prisoners from receiving Pell Grants, and many college programmes closed because <strong>they</strong> depended on that funding. Support was restored only after many courses had already ended.</p><p>Reform is under way in several places. The First Step Act of 2018 aimed to shrink the federal prison population, which reportedly fell by 27 per cent from its 2011 peak, while three states cut theirs by over half. Such cases show that smaller prison populations are politically achievable in practice, although outcomes still vary. Yet critics warn that policies driven mainly by fear can <strong>exacerbate</strong> the very problems that imprisonment was meant to solve, including crime, poverty, and social exclusion.</p>"
+          },
+          "suggestion": "<p><b>Để phân tích và hoàn thành tốt bài đọc này, bạn nên áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc phần mở đầu và các đoạn văn để nắm bắt mạch nội dung: đoạn 1 giới thiệu vấn đề tranh cãi về mục đích và hiệu quả của nhà tù; đoạn 2 điểm lại sự bùng nổ dân số tù nhân từ thập niên 1970 (chiến tranh chống ma túy); đoạn 3 phân tích gánh nặng tài chính và hệ thống tạm giam; đoạn 4 nói về sự chênh lệch chủng tộc; đoạn 5 trình bày các số liệu thống kê về tỷ lệ tái phạm cao; đoạn 6 đề cập đến vai trò của giáo dục và đào tạo nghề; đoạn cuối bàn về các cải cách hiện nay và cảnh báo về các chính sách dựa trên nỗi sợ. Do đó, đáp án cho ý chính và mục đích phải phản ánh đầy đủ việc kiểm tra nguyên nhân gia tăng hệ thống giam giữ đại trà, chi phí, tính bất bình đẳng cũng như hiệu quả thực tế và cải cách.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R4Q2</b>, tìm từ khóa \"Nixon\" ở đoạn 2 để xác định tuyên bố về lạm dụng ma túy là kẻ thù số một của quốc gia.</li><li>Với <b>R4Q5</b>, quét mốc thời gian \"2005 releases\" ở đoạn 5 để ghi nhận tỷ lệ tái phạm 76.6% sau 5 năm.</li><li>Với <b>R4Q8</b>, đối soát kỹ các phương án với thông tin chi tiết tại đoạn 3 (chi phí 81 tỷ đô, phí điện thoại, tiền bảo lãnh mà nhiều người không trả nổi) để loại trừ chi tiết sai lệch về việc phần lớn người bị giam giữ đã bị kết án (trong bài nêu rõ hơn 80% chưa bị kết án tội danh nào).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>With <b>R4Q3</b>, từ <strong>\"ostensibly\"</strong> ở đoạn 2 đi kèm với vế đối lập \"yet nonviolent crime drove much of the growth\", mang sắc thái biểu thị bề ngoài là như vậy nhưng thực tế khác (apparently).</li><li>With <b>R4Q7</b>, từ <strong>\"exacerbate\"</strong> ở đoạn 7 đi kèm với các vấn đề tiêu cực như tội phạm, nghèo đói và sự cô lập xã hội, mang nghĩa làm trầm trọng thêm (worsen).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào chỗ trống (R4Q4):</b> Đọc các vị trí [1], [2], [3], [4] ở đoạn 5. Câu cần điền là: 'Such failure to rehabilitate is costly for former prisoners, their families, and the communities that receive them.' (Sự thất bại trong việc cải tạo này gây tốn kém...). Vị trí [4] nằm ngay trước câu 'That cost has encouraged researchers to look for programmes that actually reduce reoffending.' Rất logic khi cụm \"Such failure to rehabilitate is costly...\" dẫn trực tiếp đến từ \"That cost\" ở câu tiếp theo.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Xác định đại từ <strong>\"they\"</strong> ở đoạn 6 (\"...many college programmes closed because *they* depended on that funding\"). Đọc ngược lại để thấy chủ thể phụ thuộc vào nguồn vốn Pell Grants chính là các chương trình đại học trong tù (college programmes).</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 về việc giam giữ đơn thuần không thay đổi được hành vi và có tỷ lệ tái phạm cao, trong khi các chương trình giáo dục mang lại triển vọng tích cực hơn trong việc giảm tỷ lệ tái phạm.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bằng cách xử lý nhanh các câu hỏi tra cứu thông tin chi tiết (<b>R4Q2, R4Q5, R4Q8</b>) và từ vựng, quy chiếu (<b>R4Q3, R4Q6, R4Q7</b>). Sau đó, giải quyết câu hỏi điền vị trí đoạn văn đòi hỏi tư duy liên kết ngữ nghĩa (<b>R4Q4</b>). Cuối cùng, hoàn thành các câu hỏi suy luận, tóm tắt ý chính và mục đích tác giả (<b>R4Q1, R4Q9, R4Q10</b>).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Prison sentences have fallen everywhere because crime has disappeared from modern societies",
+                "The United States imprisons fewer people than Norway or Japan today",
+                "Mass imprisonment is costly, unequal, and often ineffective, though reform is under way",
+                "Harsher punishment is clearly the most effective way to reduce reoffending"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Nixon declare in the early 1970s?</span>",
+              "options": [
+                "That drug abuse was public enemy number one",
+                "That violent crime required a new national police force",
+                "A pardon for every offender convicted of minor drug offences",
+                "Mandatory treatment for people who use any illegal drugs"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"ostensibly\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "secretly",
+                "apparently",
+                "eventually",
+                "exclusively"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such failure to rehabilitate is costly for former prisoners, their families, and the communities that receive them.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the study of 2005 releases report?</span>",
+              "options": [
+                "Rearrest rates of 76.6 per cent after five years",
+                "Sharply falling reoffending rates compared with prisoners released in 1994",
+                "Almost all former prisoners avoiding any new arrest afterwards",
+                "No reliable data on reoffending after any release"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"they\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "federal judges",
+                "Pell Grants",
+                "college programmes",
+                "former prisoners"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"exacerbate\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "excuse",
+                "worsen",
+                "measure",
+                "predict"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Charges for prison telephone calls adding to the overall expense",
+                "Annual operating costs of about 81 billion dollars for corrections",
+                "Bail that many detainees simply cannot afford to pay",
+                "Most jail detainees having been convicted of crimes"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about punitive justice?</span>",
+              "options": [
+                "Policies relying on custody alone may fail, while education offers a better prospect",
+                "Prison education programmes are too expensive for any government to consider",
+                "Reform is impossible because voters always support the harshest available sentences",
+                "Reoffending has fallen sharply among released prisoners since the early 1990s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade readers that every prison in the world should close",
+                "To describe daily routines inside American prisons for new staff",
+                "To examine why mass imprisonment grew and whether it works",
+                "To compare crime rates in Norway, Japan, and Canada"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your friend, Tom.</p> He wants to learn a musical instrument but is not sure which option would be best for him.",
+          "content": "<p class='mb-1'>I have decided to learn a musical instrument in my free time. However, I cannot decide whether I should learn the piano or the guitar. I am also wondering if I should take lessons in a music class or learn together with some friends.</p><ul><li>Give your opinion on whether he should learn the piano or the guitar.</li><li>Advise him on learning in a class or learning with friends.</li><li>Give some suggestions on how he can become better at playing a musical instrument.</li></ul>",
+          "description": "Write an email responding to Tom. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng Informal Email đưa ra lời khuyên cho một người bạn.</li><li>Giọng văn cần thân thiện, tích cực và mang tính tư vấn.</li><li>Bạn phải trả lời đủ ba yêu cầu: chọn piano hay guitar, học ở lớp hay học cùng bạn bè và cách cải thiện kỹ năng.</li><li>Nên giải thích lý do cho mỗi lời khuyên thay vì chỉ đưa ra lựa chọn.</li><li>Yêu cầu tối thiểu 120 từ, nên viết khoảng 140–180 từ.</li><li>Cần thể hiện rõ quan điểm cá nhân và đưa ra gợi ý thực tế.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li>Greeting: Dear Tom,</li><li>Opening: Cảm ơn thư và giới thiệu ý kiến của bạn. Ví dụ: Thanks for your email. I am happy to give you some advice.</li><li>Body đoạn 1: Đưa ra lựa chọn giữa piano và guitar kèm lý do.</li><li>Body đoạn 2: So sánh việc học ở lớp và học với bạn bè rồi đưa ra khuyến nghị.</li><li>Body đoạn 3: Chia sẻ các cách luyện tập để tiến bộ nhanh hơn.</li><li>Closing: Ví dụ: I hope my advice will help you make the right decision.</li><li>Sign-off: Best wishes hoặc Take care.</li><li>Mỗi đoạn nên tập trung vào một yêu cầu của đề bài.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng các cấu trúc đưa lời khuyên như should, ought to, had better.</li><li>Kết hợp câu so sánh khi nói về piano và guitar.</li><li>Dùng từ nối để liên kết các lời khuyên.</li><li>Giải thích lợi ích của từng lựa chọn bằng ví dụ cụ thể.</li><li>Tránh lặp lại các từ advice hoặc learn quá nhiều lần.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Musical instrument – nhạc cụ</li><li>Piano lesson – bài học piano</li><li>Guitar player – người chơi guitar</li><li>Practice regularly – luyện tập thường xuyên</li><li>Music teacher – giáo viên âm nhạc</li><li>Learning environment – môi trường học tập</li><li>Performance skill – kỹ năng biểu diễn</li><li>Self-confidence – sự tự tin</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>First of all – trước hết</li><li>In addition – ngoài ra</li><li>Moreover – hơn nữa</li><li>However – tuy nhiên</li><li>For example – ví dụ</li><li>Finally – cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li>I think you would really enjoy... – Tôi nghĩ bạn sẽ rất thích...</li><li>I am sure you can do well if... – Tôi chắc rằng bạn có thể làm tốt nếu...</li><li>It would be a great choice for you. – Đó sẽ là lựa chọn tuyệt vời cho bạn.</li><li>I am excited to hear about your progress. – Tôi rất mong được nghe về sự tiến bộ của bạn.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không đưa ra lý do cho lời khuyên.</li><li>Chỉ trả lời một hoặc hai yêu cầu của đề bài.</li><li>Dùng văn phong quá trang trọng.</li><li>Thiếu phần mở đầu hoặc kết thúc thư.</li><li>Lạm dụng câu đơn và thiếu từ nối.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Đảm bảo đã trả lời đủ ba yêu cầu.</li><li>Kiểm tra số lượng từ trên 120 từ.</li><li>Kiểm tra lỗi chính tả và ngữ pháp.</li><li>Đảm bảo thư có lời chào và lời kết.</li><li>Đọc lại để xem các ý đã được giải thích rõ ràng chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy viết như đang tư vấn cho một người bạn thân.</li><li>Tập trung vào tính thực tế của lời khuyên.</li><li>Mỗi ý nên được hỗ trợ bằng một lý do hoặc ví dụ.</li><li>Sự rõ ràng và đầy đủ nội dung quan trọng hơn việc dùng từ quá khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "discussion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Smoking remains a common habit in many countries despite growing awareness of its health risks.</p><p class='mb-1'>Some people believe that smoking is a personal choice and adults should be free to decide whether they smoke. Others argue that smoking has harmful effects on both smokers and society and should be strictly controlled.</p><p class='mb-1'><strong>Discuss both views and give your own opinion.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss both views and give your own opinion about smoking. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng Discussion Essay.</li><li>Bạn cần phân tích cả hai quan điểm trước khi nêu ý kiến cá nhân.</li><li>Quan điểm thứ nhất nhấn mạnh quyền tự do lựa chọn của mỗi cá nhân.</li><li>Quan điểm thứ hai tập trung vào tác hại của thuốc lá đối với sức khỏe và xã hội.</li><li>Cần đưa ra quan điểm rõ ràng ở phần mở bài hoặc kết luận.</li><li>Bài viết tối thiểu 250 từ, nên viết khoảng 280–350 từ.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li>Introduction: Giới thiệu chủ đề hút thuốc lá trong xã hội hiện đại. Ví dụ: Smoking has been a controversial issue for many years.</li><li>Body 1: Trình bày quan điểm cho rằng hút thuốc là quyền cá nhân.</li><li>Body 2: Trình bày tác hại của thuốc lá đối với sức khỏe và cộng đồng.</li><li>Body 3: Nêu ý kiến cá nhân và giải thích lý do.</li><li>Conclusion: Tóm tắt hai quan điểm và khẳng định lập trường.</li><li>Mỗi đoạn thân bài nên có Topic sentence rõ ràng.</li><li>Phát triển ý bằng cấu trúc: Ý chính → Giải thích → Ví dụ → Kết luận nhỏ.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng hiện tại đơn cho các nhận định chung.</li><li>Dùng câu nguyên nhân – kết quả để giải thích tác động của việc hút thuốc.</li><li>Kết hợp từ vựng liên quan đến sức khỏe cộng đồng.</li><li>Tránh lặp lại từ smoking bằng các cách diễn đạt tương đương.</li><li>Thể hiện sự cân bằng khi trình bày hai quan điểm.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Tobacco products – sản phẩm thuốc lá</li><li>Public health – sức khỏe cộng đồng</li><li>Personal freedom – quyền tự do cá nhân</li><li>Passive smoking – hút thuốc thụ động</li><li>Health risk – nguy cơ sức khỏe</li><li>Respiratory disease – bệnh về đường hô hấp</li><li>Medical expenses – chi phí y tế</li><li>Smoking addiction – nghiện thuốc lá</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>On the one hand – một mặt</li><li>On the other hand – mặt khác</li><li>Furthermore – hơn nữa</li><li>However – tuy nhiên</li><li>As a result – kết quả là</li><li>For instance – chẳng hạn</li><li>Therefore – do đó</li><li>In conclusion – kết luận lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li>Tobacco consumption thay cho smoking.</li><li>The use of cigarettes thay cho smoking.</li><li>Smoking habit thay cho cigarette use.</li><li>Tobacco use thay cho smoking behavior.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li>In my opinion, public health should be given greater priority.</li><li>Supporters argue that adults have the right to make their own choices.</li><li>Critics believe that smoking affects not only smokers but also those around them.</li><li>I believe the disadvantages of smoking outweigh any arguments in its favor.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trình bày một quan điểm.</li><li>Không nêu ý kiến cá nhân.</li><li>Đưa ra ví dụ không liên quan đến chủ đề.</li><li>Lặp từ vựng quá nhiều.</li><li>Kết luận không thể hiện lập trường rõ ràng.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Đảm bảo đã thảo luận cả hai quan điểm.</li><li>Kiểm tra xem quan điểm cá nhân có rõ ràng không.</li><li>Đảm bảo bài viết trên 250 từ.</li><li>Kiểm tra lỗi chính tả và ngữ pháp.</li><li>Xem lại các từ nối và tính liên kết giữa các đoạn.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Không nên chỉ đưa ra cảm xúc cá nhân mà cần có lập luận hợp lý.</li><li>Tập trung vào việc phân tích cả hai mặt của vấn đề.</li><li>Sử dụng ví dụ gần gũi và dễ hiểu.</li><li>Ưu tiên sự rõ ràng và logic hơn các cấu trúc quá phức tạp.</li><li>Hoàn thành đầy đủ yêu cầu đề bài là yếu tố quan trọng nhất để đạt điểm cao.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "your hometown",
+            "friendship"
+          ],
+          "questions": [
+            "Where are you from?",
+            "What are the people in your hometown like?",
+            "Is there anything you do not like about your hometown?",
+            "Do you find it easy to make new friends? Why or why not?",
+            "Do you think your friends are good friends? Why?",
+            "What is something that you and your friends would never do?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 gồm 6 câu hỏi trong khoảng 3 phút nhằm đánh giá khả năng giao tiếp tự nhiên về các chủ đề quen thuộc.</li><li><strong>Topic A (Hometown):</strong> Câu 1–3 tập trung vào nơi bạn sinh sống, con người địa phương và cảm nhận cá nhân về quê hương.</li><li><strong>Topic B (Friendship):</strong> Câu 4–6 tập trung vào khả năng kết bạn, chất lượng tình bạn và các giá trị đạo đức trong tình bạn.</li><li>Giám khảo đánh giá độ trôi chảy, từ vựng, ngữ pháp và phát âm.</li><li>Nên trả lời khoảng 25–35 giây mỗi câu và phân bổ thời gian đều cho hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc ARE: Answer → Reason → Example.</li><li><strong>Ví dụ Topic A:</strong> I come from Binh Duong, which is a fast-growing province in southern Vietnam. The people there are friendly and hardworking. For example, my neighbors often help each other when needed.</li><li><strong>Ví dụ Topic B:</strong> I find it quite easy to make new friends because I am an outgoing person. For instance, I usually start conversations with classmates or colleagues.</li><li>Luôn tự hỏi Why? hoặc Can you give an example? để mở rộng ý.</li><li>Có thể chuyển ý bằng câu: Besides my hometown, friendship is another important part of my life.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói tự nhiên và tránh dừng quá lâu.</li><li>Dùng hiện tại đơn để mô tả quê hương hoặc bạn bè, hiện tại hoàn thành khi nói về trải nghiệm.</li><li>Nếu quên từ, hãy mô tả ý bằng các từ đơn giản hơn.</li><li>Từ vựng Topic A: hometown (quê hương), local residents (người dân địa phương), peaceful environment (môi trường yên bình), public facilities (cơ sở hạ tầng công cộng).</li><li>Từ vựng Topic B: close friend (bạn thân), trustworthy (đáng tin cậy), social skills (kỹ năng xã hội), friendship bond (mối liên kết tình bạn).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>be proud of my hometown – tự hào về quê hương</li><li>have a strong sense of community – có tinh thần cộng đồng cao</li><li>a peaceful place to live – nơi đáng sống và yên bình</li><li>make friends easily – dễ dàng kết bạn</li><li>rely on each other – dựa vào nhau</li><li>share common interests – có chung sở thích</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước hết</li><li>Besides that – bên cạnh đó</li><li>For example – ví dụ</li><li>As a result – kết quả là</li><li>However – tuy nhiên</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>In my opinion, my hometown is a great place to live. – Theo tôi, quê tôi là nơi đáng sống.</li><li>I personally think the people there are very welcoming. – Cá nhân tôi nghĩ người dân ở đó rất thân thiện.</li><li>From my perspective, every hometown has both strengths and weaknesses. – Theo tôi, quê hương nào cũng có ưu và nhược điểm.</li><li>I believe friendship plays an important role in life. – Tôi tin rằng tình bạn rất quan trọng.</li><li>As far as I am concerned, a good friend should be trustworthy. – Theo tôi, một người bạn tốt cần đáng tin cậy.</li><li>Personally, I value honesty in friendship. – Cá nhân tôi coi trọng sự trung thực trong tình bạn.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời quá ngắn chỉ bằng một câu.</li><li>Chỉ mô tả quê hương mà không nêu cảm nhận cá nhân.</li><li>Nói bạn tốt nhưng không giải thích lý do.</li><li>Dùng sai thì khi kể trải nghiệm kết bạn.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: That is an interesting question, let me think for a second.</li><li>Mô tả từ thay vì cố nhớ chính xác từ vựng.</li><li>Nếu bí ý ở Topic A, hãy nói về con người, đồ ăn hoặc môi trường sống.</li><li>Nếu bí ý ở Topic B, hãy kể về một người bạn thân hoặc một trải nghiệm đáng nhớ.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy xem đây là một cuộc trò chuyện thân thiện với giám khảo.</li><li>Tập trung trả lời trực tiếp câu hỏi trước rồi mới mở rộng.</li><li>Sự tự nhiên và mạch lạc quan trọng hơn việc dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your friend is planning a trip to Hanoi and wants to have the best travel experience possible.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Contact a travel agency and join a group tour</li><li>Option 2: Contact a travel agency and book a private tour</li><li>Option 3: Travel independently using your recommendations and guidance</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống yêu cầu lựa chọn phương án du lịch phù hợp nhất cho một người bạn đến Hà Nội.</li><li>Cần phân tích cả ba lựa chọn trước khi đưa ra quyết định cuối cùng.</li><li>Tiêu chí chấm điểm gồm khả năng lập luận, từ vựng, ngữ pháp và độ trôi chảy.</li><li>Thời gian khoảng 4 phút, nên dành khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc Introduction → Compare Options → Conclusion.</li><li>Option 1: Tour theo nhóm có chi phí thấp hơn và tạo cơ hội giao lưu.</li><li>Option 2: Private tour linh hoạt hơn và được cá nhân hóa theo nhu cầu.</li><li>Option 3: Du lịch tự túc giúp tự do khám phá và tiết kiệm một số chi phí.</li><li>Liên hệ đến kinh nghiệm của khách du lịch nước ngoài tại Việt Nam.</li><li>Sử dụng từ nối đối lập để so sánh ưu và nhược điểm.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các phương án với nhau thay vì đánh giá riêng lẻ.</li><li>Dùng hiện tại đơn khi mô tả lợi ích chung của từng phương án.</li><li>Nếu quên từ chuyên môn, hãy diễn đạt bằng từ đơn giản như organized trip hoặc travel alone.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>guided tour – chuyến tham quan có hướng dẫn</li><li>travel itinerary – lịch trình du lịch</li><li>personalized experience – trải nghiệm cá nhân hóa</li><li>travel independently – du lịch tự túc</li><li>local attractions – điểm tham quan địa phương</li><li>convenient and flexible – tiện lợi và linh hoạt</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>On the one hand – một mặt</li><li>On the other hand – mặt khác</li><li>However – tuy nhiên</li><li>In contrast – trái lại</li><li>Therefore – vì vậy</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I would recommend a private tour because it offers greater flexibility. – Tôi sẽ chọn tour riêng vì linh hoạt hơn.</li><li>Compared to a group tour, a private tour can better suit individual preferences. – So với tour nhóm, tour riêng phù hợp hơn với nhu cầu cá nhân.</li><li>In my view, this option provides the most comfortable experience. – Theo tôi, đây là lựa chọn thoải mái nhất.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen phương án được chọn mà không đánh giá hai phương án còn lại.</li><li>Lặp lại các từ good hoặc convenient quá nhiều lần.</li><li>Không đưa ra kết luận rõ ràng ở cuối bài.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng, hãy chuyển sang nói về chi phí, thời gian hoặc sự tiện lợi.</li><li>Dùng câu: Let's evaluate this option from a different perspective.</li><li>Nếu bí ở một phương án, chuyển sang phương án khác rồi quay lại.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một người tư vấn du lịch đang giúp bạn mình đưa ra quyết định.</li><li>Đưa thêm đề xuất cải thiện cho lựa chọn được chọn để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "Ways to change a bad habit",
+          "mindmap": {
+            "title": "Changing Bad Habits",
+            "ideas": [
+              "Reading self-improvement books",
+              "Practising other positive habits",
+              "Asking others for advice and support",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "How can bad habits affect people's lives?",
+            "How does self-discipline help people change their habits?",
+            "Why do some people find it difficult to break bad habits?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề tập trung vào các cách thay đổi một thói quen xấu và xây dựng lối sống tích cực hơn.</li><li>Ba nhánh chính gồm đọc sách phát triển bản thân, xây dựng thói quen tốt khác và tìm kiếm sự hỗ trợ từ người khác.</li><li>Ý tưởng thứ tư có thể là đặt mục tiêu nhỏ và theo dõi tiến trình hằng ngày.</li><li>Tiêu chí chấm điểm gồm phát triển ý, tính mạch lạc, từ vựng và ngữ pháp.</li><li>Thời gian khoảng 5 phút, trong đó khoảng 3–3,5 phút dành cho bài nói chính.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc IDEA: Introduction → Detail → Example → Add/Wrap up.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about some effective ways to change a bad habit.</li><li><strong>Ví dụ 2:</strong> Another useful strategy is setting small goals and rewarding yourself when you make progress.</li><li>Đưa ví dụ từ bản thân hoặc những người xung quanh.</li><li>Bám sát sơ đồ tư duy để đảm bảo bài nói có cấu trúc rõ ràng.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Sử dụng câu chuyển ý mượt mà giữa các nhánh.</li><li>Dùng hiện tại đơn cho sự thật chung và hiện tại hoàn thành khi nói về trải nghiệm hoặc kết quả lâu dài.</li><li>Có thể thay thế bad habit bằng negative behaviour, unhealthy habit hoặc harmful routine.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>break a bad habit – từ bỏ thói quen xấu</li><li>develop self-discipline – phát triển tính kỷ luật</li><li>positive lifestyle changes – thay đổi tích cực trong lối sống</li><li>stay motivated – duy trì động lực</li><li>seek support from others – tìm kiếm sự hỗ trợ từ người khác</li><li>build healthy routines – xây dựng các thói quen lành mạnh</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>To begin with – trước tiên</li><li>Furthermore – hơn nữa</li><li>Another important point is – một điểm quan trọng khác là</li><li>For instance – chẳng hạn</li><li>In conclusion – tóm lại</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I strongly believe that changing bad habits requires patience and determination. – Tôi tin rằng thay đổi thói quen xấu cần sự kiên nhẫn và quyết tâm.</li><li>From my perspective, self-discipline is the key to long-term success. – Theo tôi, tính kỷ luật là chìa khóa của thành công lâu dài.</li><li>In my opinion, support from family and friends can make the process easier. – Theo tôi, sự hỗ trợ từ gia đình và bạn bè giúp quá trình này dễ dàng hơn.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>How can bad habits affect people's lives? → They can reduce productivity, damage health and create negative consequences in daily life.</li><li>How does self-discipline help people change their habits? → It helps people stay consistent and avoid giving up when challenges arise.</li><li>Why do some people find it difficult to break bad habits? → Because habits are often deeply rooted and require time and effort to change.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê các giải pháp nhưng không giải thích vì sao chúng hiệu quả.</li><li>Quên phát triển ý tưởng cá nhân ở nhánh thứ tư.</li><li>Dành quá nhiều thời gian cho một ý và không đủ thời gian cho phần follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ đến một thói quen xấu phổ biến như thức khuya hoặc trì hoãn.</li><li>Dùng câu: That is a complex issue. If we look at it from a psychological perspective...</li><li>Nếu quên từ chuyên ngành, hãy mô tả ý bằng từ đơn giản hơn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn chủ đề từ góc độ cá nhân, tâm lý và xã hội.</li><li>Tính logic và sự liên kết giữa các ý quan trọng hơn việc dùng từ vựng phức tạp.</li><li>Luôn nhấn mạnh rằng thay đổi thói quen là một quá trình lâu dài chứ không phải kết quả tức thì.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

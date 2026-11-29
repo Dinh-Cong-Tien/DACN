@@ -1,0 +1,622 @@
+{
+  "id": "exam-72",
+  "title": "Đề thi VLU 72",
+  "duration": 172,
+  "date": "2026-06-27",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Online Learning in Vietnam",
+            "text": "<p>In early 2020 the COVID-19 pandemic changed how students in Vietnam went to school. By 8 April 2020, all 63 provinces and cities had allowed students to stay at home, and on 1 April the country had begun nationwide social distancing. On the same date, UNESCO reported that nearly 1.6 billion students worldwide were affected, so Vietnam faced a problem that many countries shared. Learning did not stop, however, because schools and teachers moved many lessons to online platforms and to television. The text below explains what the government did, how families and companies helped, and which problems remained.</p><p>On 26 March 2020, the Ministry of Education and Training advised all schools in Vietnam to use online and television-based teaching. The ministry wanted students to catch up with their lessons, wanted to reduce the risk of the virus spreading among students, and hoped that schools and teachers would become more familiar with internet teaching. Television timetables were announced especially for students in Year 9 and Year 12. The plan combined two methods so that students with and without internet access could both keep studying. On the same day, four mobile companies, Viettel, VNPT, MobiFone and Vietnamobile, <strong>pledged</strong> free mobile data for students, teachers and parents who used the ministry's online lessons.</p><p>Online learning worked better in some parts of the country than in others. In big cities it became the main way to study, but many students in remote mountain areas did not have <strong>stable</strong> access to the internet. For students without a good connection, a television lesson may have been the only realistic choice, which is why broadcasts mattered so much. Teachers and schools therefore had to learn quickly how to deliver lessons on a screen.</p><p>Schools and families also faced money problems. Many parents had to take time off work to care for their children, and <strong>this</strong> was hard for families with little spare money. Parents who worked from home while watching their children also found it hard to be productive. Some private schools risked closing for good, because many families might delay tuition payments, and at public schools late payments could make it difficult to pay teachers and staff. To help students in difficulty, some schools and universities reduced their fees or offered scholarships.</p><p>Online learning in Vietnam therefore showed both clear strengths and clear weaknesses. It allowed lessons to continue while schools were closed, and it gave teachers and students useful experience with internet teaching. At the same time, unequal internet access and money problems meant that not every student benefited in the same way. The school year was due to end before 15 July 2020, and the National High School Exam was set for 8 to 11 August 2020, one and a half months later than usual.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận của đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết tường thuật việc các trường học ở Việt Nam chuyển sang hình thức học trực tuyến và qua truyền hình trong đại dịch, đồng thời chỉ ra những điểm mạnh lẫn các vấn đề còn tồn đọng (như chênh lệch kết nối Internet và khó khăn tài chính). Do đó, phương án đúng phải phản ánh đúng việc chuyển đổi học trực tuyến nhưng gặp nhiều vấn đề (cho R1Q1) và mô tả cách Việt Nam sử dụng học trực tuyến trong thời gian đóng cửa trường học (cho R1Q10), tránh các nhận định sai lệch hoặc cực đoan.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7, R1Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R1Q2</b>, tìm từ khóa \"advised schools to use online and television teaching\" ở đoạn 2 để xác định Bộ Giáo dục và Đào tạo (The Ministry of Education and Training) là cơ quan đưa ra lời khuyên này.</li><li>Với <b>R1Q4</b>, quét từ khóa \"aim of the ministry's advice\" ở đoạn 2 để thấy mục đích là giúp học sinh bắt kịp bài học (catch up with their lessons).</li><li>Với <b>R1Q7</b>, quét từ khóa \"stable internet\" ở đoạn 3 để xác định học sinh sống ở các vùng núi hẻo lánh (remote mountain areas) là những em không có kết nối internet ổn định.</li><li>Với <b>R1Q8</b>, đối soát thông tin ở đoạn 4 để loại trừ các ý có thật (cha mẹ nghỉ làm để chăm sóc con cái, giảm học phí hoặc cấp học bổng, học phí nộp muộn ảnh hưởng đến giáo viên trường công), từ đó chọn ý về việc phát miễn phí máy tính xách tay cho mọi học sinh trung học (không hề được nhắc đến trong bài).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R1Q3</b>, từ <strong>\"pledged\"</strong> ở đoạn 2 đi kèm với hành động cam kết cung cấp dữ liệu di động miễn phí cho học sinh và giáo viên từ các nhà mạng, mang nghĩa hứa hẹn, cam kết trao tặng (promised to give).</li><li>Với <b>R1Q5</b>, từ <strong>\"stable\"</strong> ở đoạn 3 đối lập với tình trạng thiếu kết nối tốt ở các vùng núi, mang nghĩa ổn định, an toàn và đều đặn (safe and steady).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Tập trung vào đại từ nhân xưng <strong>\"this\"</strong> ở đoạn 4 trong câu miêu tả việc nhiều phụ huynh phải nghỉ làm để chăm sóc con cái, điều này gây khó khăn lớn cho các gia đình ít tiền tiết kiệm. Lần ngược lại cụm hành động vừa được nhắc đến ngay trước đó trong câu văn (\"Many parents had to take time off work to care for their children, and this was hard...\"), cho thấy từ này quy chiếu về việc nghỉ làm (taking time off).</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp dữ liệu từ đoạn 3 và 4 về việc thiếu internet ổn định ở vùng núi và những khó khăn tài chính cho các gia đình ít tiền, qua đó suy ra các gia đình nghèo hoặc ở vùng sâu vùng xa có lẽ thấy việc học trực tuyến khó khăn hơn so với các gia đình giàu có ở thành phố (Poorer or remote families probably found online learning harder than wealthy city families).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R1Q2, R1Q4, R1Q7, R1Q8) và từ vựng (R1Q3, R1Q5) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi quy chiếu đại từ (R1Q6). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R1Q9), ý chính (R1Q1) và mục đích tác giả (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Television lessons were stopped in Vietnam because students preferred the internet",
+                "Schools in Vietnam moved lessons online during the pandemic but faced problems",
+                "All Vietnamese students had fast internet and enjoyed studying at home",
+                "Mobile companies in Vietnam closed their networks to protect young children"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, who advised schools to use online and television teaching?</span>",
+              "options": [
+                "The four mobile companies Viettel and VNPT",
+                "The head teachers of every private school",
+                "A group of university lecturers in Hanoi",
+                "The Ministry of Education and Training"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"pledged\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "asked politely",
+                "stopped giving",
+                "promised to give",
+                "demanded money"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what was one aim of the ministry's advice?</span>",
+              "options": [
+                "To help students catch up with their lessons",
+                "To close all private schools until the exams ended",
+                "To teach every child to write computer programs",
+                "To move national exams to the next year"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"stable\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "very expensive",
+                "safe and steady",
+                "often crowded",
+                "rather noisy"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "paying school fees",
+                "using the internet",
+                "watching television",
+                "taking time off"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, which students may not have stable internet?</span>",
+              "options": [
+                "Students in the biggest cities and towns",
+                "Students who attend expensive private city schools",
+                "Students living in remote mountain areas",
+                "Students taking the national exam in August"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Free laptops given to every secondary student",
+                "Parents taking time off to care for children",
+                "Some fees being reduced or scholarships being offered",
+                "Late tuition fees affecting teachers at public schools"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3 and 4?</span>",
+              "options": [
+                "Television lessons were less popular than online lessons in remote mountain areas",
+                "Private schools in Vietnam earned more money during the pandemic than before",
+                "Every parent in Vietnam kept working full time while children studied online",
+                "Poorer or remote families probably found online learning harder than wealthy city families"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To compare online schools in Vietnam with schools in Europe",
+                "To describe how Vietnam used online learning during school closures",
+                "To persuade families to buy faster computers for their young children",
+                "To explain why television is better than the internet for teaching"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Motorbike: A Defining Feature of Vietnamese Life",
+            "text": "<p>For many visitors, the first impression of a Vietnamese city is the sight and sound of motorbikes. Streams of riders fill the roads of Hanoi and Ho Chi Minh City, carrying commuters, schoolchildren and goods, and the vehicle has become so familiar that it is often treated as a national symbol. This passage examines how widespread motorbikes are, why people choose the vehicle, and what it means for traffic and policy.</p><p>Few countries rely on two wheels as heavily as Vietnam does, and the figures are striking. A 1995 estimate reported that over 90 per cent of trips in Hanoi and Saigon were made by motorcycle. A 2017 survey reportedly found that about 79 per cent of Vietnamese used a motorbike for commuting, against a global average of about 10 per cent. At the end of 2016 the Ministry of Transport counted 45 million registered motorbikes for more than 92 million people, an ownership level so <strong>prevalent</strong> that it ranks among the highest worldwide.</p><p>Several forces explain this dependence. High taxes on cars and limits in road infrastructure keep cars out of reach for many households, while the lack of investment in public transport leaves few alternatives. Motorbikes, by contrast, are cheap to buy, easy to park and quick to move through narrow streets. The market remains large: Honda held a 75.9 per cent share in 2018, when sales averaged 282,174 bikes a month, and the industry association forecast 3 to 3.5 million sales a year. Four other brands, Piaggio, Suzuki, SYM and Yamaha, also belong to the group of leading sellers.</p><p>Beyond statistics, the motorbike shapes daily routines. Families of four, sometimes including two babies, are photographed on a single bike, and riders carry loads such as fragile glass windows, stacks of boxes about ten high and long metal beams. Women commute to work on bikes in office clothes, while at night the same vehicles signal status and identity as young people ride to fashionable bars. Some women even choose dress shirts and skirts that match the colour of their bikes. One writer recalled that Hondas were rare in Saigon three decades before 2016. They were owned mainly by the privileged few and stood out among the bicycles.</p><p>The same popularity creates problems. National roads reportedly average only about 50 kilometres per hour because of congestion and a lack of safety, and no type of motorcycle is allowed on expressways. The government has said it wants to reduce the number of motorbikes to <strong>curb</strong> congestion, yet success depends on public transport good enough to replace <strong>them</strong>. Ho Chi Minh City has also discussed priority bus lanes, though the details remain unclear.</p><p>The motorbike therefore sits at the centre of a difficult trade-off for the country. It gives millions of people affordable and flexible mobility and supports a large industry, but it also contributes to crowded streets and pressure on public policy. Much of the available evidence comes from surveys of differing dates, so exact figures should be treated with caution, and any plan for change must respect why the motorbike became so important.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận của đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết xem xét sự thống trị của xe máy trên đường phố và trong đời sống hàng ngày ở Việt Nam, đồng thời đặt ra những câu hỏi hóc búa cho chính sách giao thông. Do đó, phương án đúng phải phản ánh đúng việc xe máy thống trị nhưng đặt ra câu hỏi cho chính sách (cho R2Q1) và mục đích kiểm tra lý do xe máy thống trị và ý nghĩa chính sách của nó (cho R2Q10), tránh các nhận định cực đoan hay sai lệch.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7, R2Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R2Q2</b>, tìm từ khóa \"end of 2016\" ở đoạn 2 để xác định Bộ Giao thông Vận tải ghi nhận có khoảng 45 triệu xe máy đăng ký cho hơn 92 triệu dân (About 45 million for more than 92 million people).</li><li>Với <b>R2Q4</b>, quét từ khóa \"why do many households not buy cars\" ở đoạn 3 để thấy thuế cao và cơ sở hạ tầng hạn chế khiến ô tô vượt quá tầm với (High taxes and limited infrastructure keep cars out of reach).</li><li>Với <b>R2Q7</b>, quét từ khóa \"Hondas in Saigon\" ở đoạn 4 để xác định những chiếc Honda ba thập kỷ trước đó chủ yếu thuộc về một số ít người có đặc quyền (Owners were mostly a privileged few).</li><li>Với <b>R2Q8</b>, đối soát thông tin ở đoạn 3 để loại trừ các ý có thật (thị phần Honda đạt 75.9%, thuế cao đẩy ô tô ra xa tầm với, dự báo doanh số hơn ba triệu xe hàng năm), từ đó chọn ý về lệnh cấm toàn quốc đối với việc mua xe máy mới (không hề được nhắc đến trong bài).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R2Q3</b>, từ <strong>\"prevalent\"</strong> ở đoạn 2 đi kèm với tỷ lệ sở hữu thuộc hàng cao nhất thế giới, mang nghĩa phổ biến, được sử dụng rộng rãi (in wide use).</li><li>Với <b>R2Q5</b>, từ <strong>\"curb\"</strong> ở đoạn 5 đi kèm với mong muốn của chính phủ trong việc giảm số lượng xe máy để kìm hãm tình trạng tắc nghẽn, mang nghĩa kiểm soát, kiềm chế (keep under control).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung vào đại từ nhân xưng <strong>\"them\"</strong> ở đoạn 5 trong câu nói về việc chính phủ muốn giảm số lượng xe máy, nhưng sự thành công phụ thuộc vào hệ thống giao thông công cộng đủ tốt để thay thế chúng. Lần ngược lại danh từ chỉ đối tượng vừa được nhắc đến ngay trước đó trong chủ ngữ (\"...reduce the number of motorbikes to curb congestion...\"), cho thấy từ này quy chiếu về xe máy (motorbikes).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp dữ liệu từ đoạn 2, 3 và 5 về giá xe máy rẻ, thiếu đầu tư giao thông công cộng và thuế ô tô cao, qua đó suy ra xe máy giá rẻ và giao thông công cộng yếu kém khiến việc giảm nhanh quyền sở hữu xe là vô cùng khó khăn (Cheap motorbikes and weak public transport make quick reductions in ownership very difficult).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R2Q2, R2Q4, R2Q7, R2Q8) và từ vựng (R2Q3, R2Q5) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi quy chiếu đại từ (R2Q6). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R2Q9), ý chính (R2Q1) và mục đích tác giả (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Motorbikes rule Vietnamese roads and daily life yet pose hard questions for policy",
+                "Automobiles have replaced motorbikes in Hanoi because of taxes and new expressways",
+                "Honda dominates motorbike sales in Vietnam so the industry faces no competition",
+                "Vietnamese families prefer motorbikes mainly because public buses are free of charge"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how many motorbikes were registered at the end of 2016?</span>",
+              "options": [
+                "Almost 3.4 million matching one bike for each family there",
+                "Roughly 282,000 sold each month across the whole of Vietnam",
+                "About 45 million for more than 92 million people",
+                "Over 90 per cent of all trips across northern Vietnam"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"prevalent\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "barely used",
+                "newly banned",
+                "often disliked",
+                "in wide use"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do many households not buy cars?</span>",
+              "options": [
+                "Car dealers refuse to sell vehicles to families with small children",
+                "High taxes and limited infrastructure keep cars out of reach",
+                "Motorbikes are required by law for every journey inside cities",
+                "Public buses run so frequently that cars are unnecessary there"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"curb\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "greatly expand",
+                "actively promote",
+                "keep under control",
+                "deliberately ignore"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "motorbikes",
+                "commuters",
+                "expressways",
+                "households"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did one writer remember about Hondas in Saigon?</span>",
+              "options": [
+                "Most households already owned two or more",
+                "Owners were mostly a privileged few",
+                "Bicycles were banned from the main roads",
+                "Riders needed an army permit to buy"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Honda's share of sales reaching 75.9 per cent",
+                "High taxes putting cars beyond reach for households",
+                "Forecast sales of over three million bikes yearly",
+                "A nationwide prohibition on new motorbike purchases"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 2, 3, and 5?</span>",
+              "options": [
+                "Expressway bans prove that motorbikes are the main cause of road accidents",
+                "Honda dominance shows that foreign firms control all national transport policy decisions",
+                "Cheap motorbikes and weak public transport make quick reductions in ownership very difficult",
+                "Rising car sales mean that motorbikes will disappear from Hanoi within years"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To examine why motorbikes dominate Vietnam and what that means for policy",
+                "To promote motorbike tourism by describing the best scenic routes through Vietnam",
+                "To criticise Honda for dominating the Vietnamese market and ignoring road safety rules",
+                "To prove that cars would cut congestion in cities if taxes were lower"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Bicycle Era: Transport in Vietnam during the 1940s",
+            "text": "<p>Photographs of 1940s Saigon and Hanoi frequently show streets crowded with riders on upright black bicycles. Yet written evidence about that decade is thin, because war, occupation and political upheaval disrupted record keeping. This passage therefore combines a few published accounts with careful inference to ask what the bicycle meant to ordinary Vietnamese, and where the evidence ends.</p><p>The bicycle reportedly followed the French into Vietnam in the nineteenth century. One resident later recalled that it became common only in the late 1940s, when a <strong>nascent</strong> bicycle culture began to take shape in the cities. Meanwhile, the cyclo, a pedal-powered passenger tricycle developed by a French industrialist in Phnom Penh, had largely replaced the human-pulled rickshaw in Saigon by the early 1940s.</p><p>Owning a bicycle demanded real savings. One account reportedly describes a father paying nearly 300 piastres for a man's bicycle, and many families bought a used machine before they could afford a new one. Imported French models, including Peugeot, were prized by wealthy city dwellers, while cheaper local frames appeared later. Cyclists, even poor students, were also taxed, so the machine was a possession and a recurring expense at once.</p><p>Counts from the period are sparse, but one account reportedly gives a figure of about 200 cyclos in Saigon by 1939, after the mayor had authorised the first twenty in 1936. <strong>[1]</strong> That omission matters because many households may have relied on their own machines rather than hiring a cyclo. <strong>[2]</strong> Historians therefore lean on indirect evidence, including memoirs, photographs and scattered official notices. <strong>[3]</strong> Each source carries its own bias, since memoirs are written decades afterwards and photographs favour busy streets over quiet ones. <strong>[4]</strong> Cross-checking them against one another is slow, yet it is the only way to separate genuine patterns from nostalgia.</p><p>Once the Second World War reached Indochina, petrol was probably scarce, so pedal-powered transport gained ground. The cyclo, <strong>which</strong> could carry cargo and groups more easily than a bicycle, served as a kind of urban taxi, while bicycles suited riders who could not afford to hire one. Together they gave the cities a flexible, low-cost transport network without any need for imported fuel.</p><p>The late 1940s look, in hindsight, like the start of something larger. Later accounts describe a golden age between 1954 and 1960, when almost every household owned at least one bicycle, and schoolgirls fitted coloured nets over the rear wheel to protect their dresses. Soldiers also used bicycles at Dien Bien Phu in 1954, a reminder that the same machine could serve commerce, school and war.</p><p>Seen together, these fragments suggest that the 1940s were a hinge decade, when the bicycle moved from a costly import towards an <strong>indispensable</strong> tool of daily life. The evidence remains thin, however, and much of it rests on recollection rather than on documents. Imported motorbikes would later reduce cycling, yet the bicycle left a lasting mark on how Vietnamese cities moved. Any firm claim about the 1940s should therefore be read as provisional until more archives are opened and compared.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận của đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết kết hợp các tài liệu công bố và suy luận cẩn trọng để khám phá vai trò của chiếc xe đạp như một phương tiện giao thông hàng ngày trong thời kỳ chiến tranh tại các đô thị Việt Nam, đồng thời lưu ý rằng các bằng chứng hiện có vẫn còn rất hạn chế. Do đó, phương án đúng phải phản ánh đúng việc xe đạp trở thành phương tiện phổ biến trong thời chiến nhưng bằng chứng còn mỏng (cho R3Q1) và việc khám phá những gì bằng chứng hạn chế có thể tiết lộ về việc di chuyển bằng xe đạp hàng ngày (cho R3Q10), tránh các nhận định cực đoan hay sai lệch.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R3Q2</b>, tìm từ khóa \"prized possession and an ongoing expense\" ở đoạn 3 để xác định việc người đi xe đạp (kể cả học sinh nghèo) phải đóng thuế, khiến chiếc xe vừa là tài sản vừa là khoản chi phí định kỳ (Cyclists were required to pay tax).</li><li>Với <b>R3Q5</b>, quét từ khóa \"schoolgirls fit coloured nets over the rear wheel\" ở đoạn 6 để thấy các nữ sinh làm điều này để tránh việc váy bị vướng vào bánh xe (To stop their dresses catching in the wheel).</li><li>Với <b>R3Q8</b>, đối soát thông tin ở đoạn 4 để loại trừ các ý có thật (hồi ký viết sau nhiều thập kỷ, ảnh chụp đường phố đông đúc, thông báo chính thức rải rác), từ đó chọn ý về hồ sơ cảnh sát về tai nạn giao thông chết người (không hề được nhắc đến trong bài).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R3Q3</b>, từ <strong>\"nascent\"</strong> ở đoạn 2 đi kèm với sự hình thành văn hóa xe đạp ở các thành phố trong những năm 1940, mang nghĩa mới chớm nở, vừa mới hình thành (just emerging).</li><li>Với <b>R3Q7</b>, từ <strong>\"indispensable\"</strong> ở đoạn 7 đi kèm với việc xe đạp chuyển từ món hàng nhập khẩu đắt đỏ thành công cụ thiết yếu trong đời sống hàng ngày, mang nghĩa tuyệt đối cần thiết (absolutely necessary).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào vị trí trống (R3Q4):</b> Đọc câu cần chèn nói về việc con số thống kê chỉ bao gồm xe chở khách thuê chứ không phải xe đạp do các gia đình sở hữu tư nhân. Vị trí <b>[1]</b> ngay sau câu dẫn số liệu thống kê khoảng 200 chiếc xích lô ở Sài Gòn năm 1939 và ngay trước câu bắt đầu bằng \"That omission matters...\" (Sự bỏ sót đó rất quan trọng) là điểm khớp nối logic hoàn hảo nhất để giải thích cho từ \"omission\" (sự bỏ sót) ở câu sau.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Tập trung vào đại từ quan hệ <strong>\"which\"</strong> ở đoạn 5 trong mệnh đề miêu tả chiếc xích lô có thể chở hàng hóa và nhiều người dễ dàng hơn xe đạp. Lần ngược lại danh từ chỉ phương tiện được nhắc đến ngay trước đó trong câu văn (\"The cyclo, which could carry cargo...\"), cho thấy từ này quy chiếu về chiếc xích lô (the cyclo).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp dữ liệu từ đoạn 2, 4 và 5 về số liệu xích lô thuê hạn chế trong khi các hộ gia đình chủ yếu dựa vào xe đạp cá nhân, qua đó suy ra số liệu đếm xích lô cho thuê có thể che giấu mức độ phổ biến của việc đi lại hàng ngày dựa vào xe đạp cá nhân (Hired cyclo counts may hide how far ordinary travel relied on private bicycles).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R3Q2, R3Q5, R3Q8) và từ vựng (R3Q3, R3Q7) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi vị trí câu (R3Q4) và quy chiếu đại từ (R3Q6). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R3Q9), ý chính (R3Q1) và mục đích tác giả (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Motorbikes replaced bicycles in Vietnamese cities soon after French rule ended",
+                "Cyclos never won acceptance because authorities banned them across the colony",
+                "Bicycles became everyday transport in wartime Vietnamese cities but the evidence remains thin",
+                "Only wealthy households could afford bicycles before the French finally left"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what made a bicycle both a prized possession and an ongoing expense?</span>",
+              "options": [
+                "Cheap local frames wore out within months",
+                "Cyclists were required to pay tax",
+                "Repair shops charged fees set by the government",
+                "Imported tyres had to be replaced every season"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"nascent\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "long established",
+                "widely mocked",
+                "heavily taxed",
+                "just emerging"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a figure covers only hired passenger vehicles, not the bicycles that families owned privately.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, why did schoolgirls fit coloured nets over the rear wheel?</span>",
+              "options": [
+                "To keep dust from the road off their uniforms",
+                "To signal membership of a particular school club",
+                "To stop their dresses catching in the wheel",
+                "To reduce drag when racing other girls"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"which\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "the rickshaw",
+                "the cyclo",
+                "petrol",
+                "the bicycle"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"indispensable\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "absolutely necessary",
+                "easily replaced",
+                "rarely noticed",
+                "freely given"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following sources is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Memoirs that were written decades after the events",
+                "Photographs showing crowded streets in major cities",
+                "Scattered official notices issued during the period",
+                "Police records of fatal road accidents"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 2, 4, and 5 about transport in wartime Vietnamese cities?</span>",
+              "options": [
+                "Cyclos disappeared once bicycles became common because riders preferred to pedal themselves",
+                "Hired cyclo counts may hide how far ordinary travel relied on private bicycles",
+                "Fuel shortages ended cyclo services before the first bicycles had arrived",
+                "Wealthy families abandoned bicycles for cyclos as soon as the war began"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To argue that cyclos deserve more credit than bicycles for moving people around",
+                "To warn cyclists about the taxes imposed on them under colonial rule",
+                "To explore what the thin evidence can reveal about everyday bicycle transport",
+                "To explain why motorbikes eventually replaced bicycles in all Vietnamese cities"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Artificial Intelligence and the Reconfiguration of Fiction Writing",
+            "text": "<p>Writers have always absorbed new machines, from the typewriter to the word processor, without surrendering authorship to them. Generative language models seem different because they supply the prose itself rather than merely recording or formatting it. This passage argues that the key consequence is not replacement but reconfiguration: the technology reshapes who submits fiction, who judges it, and what counts as a writer's own work.</p><p>The first visible strain appeared at a well-known science fiction magazine in early 2023. Clarkesworld announced that it was closing submissions, and its editor Neil Clarke tweeted that the reason should not be hard to guess. The magazine had reportedly faced a <strong>deluge</strong> of stories produced with ChatGPT, many sent by people hoping to earn easy money rather than by members of the genre community. Clarke said that spam had been rising since the pandemic began and then climbed sharply after ChatGPT launched at the end of 2022.</p><p>Closing the door is a blunt remedy, and Clarke acknowledged that he had no complete solution. Detection software was reportedly unreliable, and he judged that asking authors to pay a fee would deter too many legitimate writers. Each rejected fix reveals a deeper asymmetry: producing a plausible story now costs almost nothing, whereas reading and judging it still costs an editor's time. The burden of verification therefore shifts to the people least able to bear it, and open-submission models built on trust become harder to sustain.</p><p>At the opposite end of the literary world, the Japanese author Rie Kudan won the Akutagawa Prize, which honours emerging writers, for the novel Tokyo-to Dojo-to. The book imagines a near future that depends heavily on AI, and Kudan reportedly told the audience that about five per cent of its text came directly from ChatGPT. Kudan said the tool helped her phrase ideas about justice, and the prize committee reportedly called the novel practically flawless. It is also reported that Kudan plans to keep using AI in future novels.</p><p>These cases expose a question that authorship has rarely had to answer with precision. <strong>[1]</strong> Kudan disclosed the proportion of machine-written text in her book, yet no rule requires other novelists to report a comparable amount. <strong>[2]</strong> That distinction between wording and design is what readers and prize committees are now asked to weigh. <strong>[3]</strong> Publishers, for their part, must decide whether to ask for disclosure, and on what terms, without any reliable detector to check the answers. <strong>[4]</strong> Prize rules, contest terms and magazine guidelines are therefore likely to be rewritten piecemeal, and the resulting patchwork may leave honest writers unsure about what they can safely admit.</p><p>Kudan's own account suggests a third model, in which the writer becomes a curator of machine suggestions. When the chatbot gave unexpected answers, <strong>she</strong> sometimes drew on the exchanges to shape the feelings of the main character, so the software acted less as a ghostwriter than as a sparring partner. Used in that way, it extends a long tradition of writers borrowing prompts from conversation, chance and constraint. The skill being rewarded is selection and judgement, and those skills are harder to measure than sentence-level polish.</p><p>For now, the balance between creative opportunity and large-scale abuse remains <strong>tenuous</strong> at best. Magazines may keep submission windows short or invite writers by name, prizes may ask for disclosure, and readers may come to value visible human process as a mark of quality. The reconfiguration of fiction writing is therefore as much a social negotiation as a technical change, and its outcome will be settled by editors, judges and readers as well as by engineers.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận của đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết thảo luận về việc AI tạo sinh đang định hình lại lĩnh vực viết truyện thông qua việc thay đổi cách gửi bài, cách chấm giải và cách ghi nhận quyền tác giả, thay vì chỉ đơn thuần thay thế con người. Do đó, phương án đúng phải phản ánh đúng việc AI đang định hình lại cách gửi truyện và ghi nhận công trạng (cho R4Q1) và việc kiểm tra cách AI thay đổi công việc của nhà văn và biên tập viên (cho R4Q10), tránh các nhận định cực đoan như AI đã thay thế toàn bộ tiểu thuyết gia.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R4Q2</b>, tìm từ khóa \"pay a fee\" ở đoạn 3 để xác định lý do Neil Clarke từ chối yêu cầu tác giả trả phí vì điều này sẽ làm nản lòng quá nhiều nhà văn chân chính (Many legitimate writers would be discouraged).</li><li>Với <b>R4Q5</b>, quét từ khóa \"Kudan say ChatGPT helped her do\" ở đoạn 4 để thấy công cụ này giúp bà tìm từ ngữ diễn đạt các ý tưởng về công lý (Find suitable wording for ideas about justice).</li><li>Với <b>R4Q8</b>, đối soát thông tin ở đoạn 2 để loại trừ các ý có thật (spam tăng từ đại dịch, dòng tweet thông báo đóng cửa nhận bài, truyện tạo ra bằng chatbot phổ biến), từ đó chọn ý về lệnh cấm tất cả các tác giả bên ngoài (không hề được nhắc đến trong bài).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R4Q3</b>, từ <strong>\"deluge\"</strong> ở đoạn 2 đi kèm với tình trạng hàng loạt truyện do ChatGPT tạo ra tràn ngập sau khi ra mắt, mang nghĩa một trận lụt áp đảo, số lượng lớn tràn ngập (overwhelming flood).</li><li>Với <b>R4Q7</b>, từ <strong>\"tenuous\"</strong> ở đoạn 7 đi kèm với sự bấp bênh giữa cơ hội sáng tạo và lạm dụng quy mô lớn, mang nghĩa mong manh và chưa chắc chắn (weak and uncertain).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào vị trí trống (R4Q4):</b> Đọc câu cần chèn nói về việc tỷ lệ phần trăm văn bản do máy viết rất dễ nêu ra nhưng khó diễn giải vì việc trau chuốt câu chữ không giống như việc lên cốt truyện. Vị trí <b>[2]</b> ngay sau câu đề cập đến việc Kudan công bố tỷ lệ nhưng không có quy định bắt buộc các tiểu thuyết gia khác làm theo, và trước câu bắt đầu bằng \"That distinction between wording and design...\" là điểm khớp nối logic hoàn hảo nhất để giải thích cho từ \"distinction\" (sự phân biệt giữa câu chữ và thiết kế cốt truyện) ở câu sau.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Tập trung vào đại từ nhân xưng <strong>\"she\"</strong> ở đoạn 6 trong câu nói về việc nhà văn tận dụng các câu trả lời bất ngờ từ chatbot để nhào nặn cảm xúc cho nhân vật chính. Lần ngược lại danh từ chỉ nhân vật nữ được nhắc đến trong đoạn trước đó (Rie Kudan), cho thấy từ này quy chiếu về Kudan.</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp dữ liệu từ đoạn 3, 5 và 6 về sự không đáng tin cậy của phần mềm phát hiện, sự thiếu vắng các quy tắc công bố thống nhất và việc quản lý dựa trên sự tự giác, qua đó suy ra việc kiểm soát quyền tác giả sẽ phần lớn phụ thuộc vào niềm tin do các công cụ phát hiện vẫn chưa đáng tin cậy (Policing authorship will likely depend mostly on trust since detection tools remain unreliable).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R4Q2, R4Q5, R4Q8) và từ vựng (R4Q3, R4Q7) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi vị trí câu (R4Q4) và quy chiếu đại từ (R4Q6). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R4Q9), ý chính (R4Q1) và mục đích tác giả (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "AI has already replaced human novelists in every major literary competition",
+                "Detection software now stops most machine-written stories from reaching magazine editors",
+                "Clarkesworld closed for good after prizes encouraged writers to hide chatbot use",
+                "AI is reconfiguring fiction by changing how stories are submitted and properly credited"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why did Clarke reject asking authors to pay a fee?</span>",
+              "options": [
+                "Many legitimate writers would be discouraged",
+                "Payment systems cannot identify machine-generated text reliably",
+                "Magazines would lose money handling small transactions",
+                "Fees would push spammers towards other magazines"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"deluge\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "rare sample",
+                "careful selection",
+                "overwhelming flood",
+                "steady decline"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a proportion is easy to state but hard to interpret, since phrasing a sentence is not the same as plotting a story.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Kudan say ChatGPT helped her do?</span>",
+              "options": [
+                "Invent the near-future setting of the entire book",
+                "Draft the opening chapters before editing them",
+                "Translate the finished text into English",
+                "Find suitable wording for ideas about justice"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"she\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "Kudan",
+                "the chatbot",
+                "a prize judge",
+                "Neil Clarke"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"tenuous\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "completely stable",
+                "weak and uncertain",
+                "carefully measured",
+                "publicly admired"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Spam that began rising during the pandemic",
+                "A tweet announcing that submissions were closed",
+                "A ban on all outside authors",
+                "Stories produced with a very popular chatbot"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3, 5, and 6 about the future of fiction submissions?</span>",
+              "options": [
+                "Policing authorship will likely depend mostly on trust since detection tools remain unreliable",
+                "Disclosure rules will soon become identical across every magazine and prize committee",
+                "Writers who use chatbots are always judged less skilled by prize committees",
+                "Editors caused the flood of submissions by refusing to ask for disclosure"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade magazines to abandon open submissions and rely entirely on commissioned fiction",
+                "To celebrate a Japanese novelist for winning a prize with chatbot help",
+                "To prove that detection software can now reliably identify machine-written stories",
+                "To examine how generative AI is changing work for writers and editors"
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your foreign friend who is planning to visit your home.</p> Your friend wants to know more about your place and your plan for welcoming them.",
+          "content": "<p class='mb-1'>Your foreign friend is going to visit your house and asks you for some information to prepare for the trip.</p><ul><li>Describe your house or the place where your friend will stay.</li><li>Suggest some activities you can do together during the visit.</li><li>Give advice about what your friend should prepare before coming.</li></ul>",
+          "description": "Write an email responding to your friend. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><p>Đây là dạng <strong>Informal Email</strong> (thư thân mật) viết cho bạn nước ngoài. Bạn cần sử dụng giọng văn thân thiện và trả lời đủ 3 yêu cầu: giới thiệu nơi ở, đề xuất hoạt động và đưa lời khuyên chuẩn bị. Bài viết cần tối thiểu 120 từ.</p><ul><li>Xác định người nhận là bạn bè để dùng cách diễn đạt tự nhiên.</li><li>Mỗi ý chính nên có lý do hoặc ví dụ cụ thể.</li><li>Không bỏ sót bất kỳ yêu cầu nào trong đề bài.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật, ví dụ: Dear Anna,</li><li><strong>Opening:</strong> Cảm ơn thư và thể hiện sự vui mừng, ví dụ: I am happy to hear that you will visit me.</li><li><strong>Body:</strong> Mô tả nhà, kế hoạch tham quan và lời khuyên chuẩn bị.</li><li><strong>Closing:</strong> Kết thúc bằng lời mời hoặc mong chờ gặp bạn, ví dụ: I am looking forward to seeing you.</li><li><strong>Sign-off:</strong> Dùng Best wishes hoặc Take care.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Nên dùng thì hiện tại đơn để mô tả nơi ở và tương lai đơn để nói về kế hoạch. Hạn chế lặp từ house, nice, good bằng cách dùng từ thay thế.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Comfortable:</strong> Thoải mái</li><li><strong>Neighborhood:</strong> Khu phố</li><li><strong>Accommodation:</strong> Chỗ ở</li><li><strong>Local attractions:</strong> Địa điểm tham quan địa phương</li><li><strong>Prepare luggage:</strong> Chuẩn bị hành lý</li><li><strong>Spend time together:</strong> Dành thời gian cùng nhau</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>Besides:</strong> Bên cạnh đó</li><li><strong>Moreover:</strong> Hơn nữa</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>Finally:</strong> Cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I am delighted that:</strong> Tôi rất vui vì</li><li><strong>I am excited about:</strong> Tôi hào hứng về</li><li><strong>I hope you will enjoy:</strong> Tôi hy vọng bạn sẽ thích</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Viết quá trang trọng như thư công việc.</li><li>Chỉ mô tả nhà nhưng quên đề cập hoạt động và lời khuyên.</li><li>Sử dụng sai thì khi nói về kế hoạch tương lai.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đủ 3 ý trong đề bài.</li><li>Đảm bảo có lời chào và kết thúc thư.</li><li>Kiểm tra số từ và lỗi ngữ pháp cơ bản.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy viết như đang trò chuyện với một người bạn thật sự. Ưu tiên sự rõ ràng, đầy đủ thông tin và cách diễn đạt tự nhiên thay vì cố dùng cấu trúc quá khó.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>In recent years, urbanization has become a common trend in many countries around the world.</p><p class='mb-1'>Some people believe that the growth of cities brings many benefits, while others argue that urbanization creates several problems for society.</p><p class='mb-1'><strong>Discuss the advantages and disadvantages of urbanization.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages and disadvantages of urbanization. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><p>Đây là dạng bài <strong>Advantages and Disadvantages Essay</strong>. Bạn cần phân tích cả lợi ích và tác động tiêu cực của đô thị hóa. Không nên chỉ nêu quan điểm cá nhân mà cần trình bày hai mặt của vấn đề. Bài viết yêu cầu ít nhất 250 từ.</p><ul><li>Xác định từ khóa chính là urbanization.</li><li>Triển khai ý theo hai hướng: advantages và disadvantages.</li><li>Mỗi luận điểm cần có giải thích và ví dụ.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu xu hướng đô thị hóa. Ví dụ: Urbanization has become an important development trend in modern society.</li><li><strong>Body 1:</strong> Trình bày lợi ích như cơ hội việc làm, phát triển kinh tế.</li><li><strong>Body 2:</strong> Trình bày hạn chế như ô nhiễm, quá tải dân số.</li><li><strong>Conclusion:</strong> Tóm tắt hai mặt của đô thị hóa.</li><li>Mỗi đoạn thân bài nên có cấu trúc Topic sentence → Explanation → Example → Mini conclusion.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng hiện tại đơn để nói về xu hướng và tác động chung. Cần có câu chủ đề rõ ràng và phát triển ý bằng Why, How, Example.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Urbanization:</strong> Đô thị hóa</li><li><strong>Population growth:</strong> Gia tăng dân số</li><li><strong>Employment opportunities:</strong> Cơ hội việc làm</li><li><strong>Infrastructure development:</strong> Phát triển cơ sở hạ tầng</li><li><strong>Traffic congestion:</strong> Tắc nghẽn giao thông</li><li><strong>Environmental pollution:</strong> Ô nhiễm môi trường</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly:</strong> Thứ nhất</li><li><strong>Furthermore:</strong> Hơn nữa</li><li><strong>On the other hand:</strong> Mặt khác</li><li><strong>For example:</strong> Ví dụ</li><li><strong>In conclusion:</strong> Kết luận</li><li><strong>As a result:</strong> Kết quả là</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Urbanization → Urban development:</strong> Sự phát triển đô thị.</li><li><strong>Big cities → Metropolitan areas:</strong> Các khu vực đô thị lớn.</li><li><strong>Problems → Challenges:</strong> Những thách thức.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>One major advantage is that:</strong> Một lợi ích lớn là.</li><li><strong>A significant drawback is:</strong> Một hạn chế đáng kể là.</li><li><strong>This issue can be addressed by:</strong> Vấn đề này có thể được giải quyết bằng.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ viết ưu điểm hoặc nhược điểm mà không cân bằng hai mặt.</li><li>Nêu ý tưởng chung chung, thiếu ví dụ.</li><li>Lặp lại từ urbanization quá nhiều lần.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra đã có đủ introduction, body và conclusion.</li><li>Đảm bảo có cả advantages và disadvantages.</li><li>Sửa lỗi chia động từ, chính tả và từ nối.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Với dạng bài này, sự cân bằng và logic quan trọng hơn việc sử dụng từ vựng quá khó. Hãy tập trung vào việc phát triển ý rõ ràng và trả lời đúng yêu cầu đề bài.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "AI tools",
+            "languages"
+          ],
+          "questions": [
+            "Do you often use AI tools in your daily life?",
+            "What do you usually use AI tools for?",
+            "What are the advantages and disadvantages of using AI tools?",
+            "What languages can you speak?",
+            "Why do you think learning a foreign language is important?",
+            "What do you usually do to improve your language skills?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này có <strong>2 chủ đề nhỏ</strong>: <strong>Topic A (Using AI Tools)</strong> và <strong>Topic B (Languages)</strong>.</li><li><strong>Topic A (Using AI Tools):</strong> Các câu hỏi 1–3 tập trung vào thói quen sử dụng công nghệ, mục đích sử dụng AI, cũng như khả năng đánh giá lợi ích và hạn chế của công cụ này.</li><li><strong>Topic B (Languages):</strong> Các câu hỏi 4–6 yêu cầu bạn nói về khả năng ngôn ngữ, lý do học ngoại ngữ và phương pháp cải thiện kỹ năng ngôn ngữ.</li><li>Tiêu chí đánh giá gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>. Bạn cần thể hiện khả năng trả lời tự nhiên thay vì chỉ đưa ra câu trả lời ngắn.</li><li>Thời gian toàn bộ Part 1 là <strong>3 phút</strong>, nên dành khoảng 25–35 giây cho mỗi câu hỏi và phân bổ thời gian đều cho hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong>: trả lời trực tiếp, giải thích lý do và đưa ví dụ cá nhân.</li><li><strong>Ví dụ Topic A:</strong> I often use AI tools because they help me save time and work more effectively. For example, I use AI to search for information and improve my writing skills.</li><li><strong>Ví dụ Topic B:</strong> I think learning a foreign language is important because it allows people to communicate with others and access more information.</li><li>Luôn tự hỏi thêm <strong>Why?</strong> hoặc <strong>How?</strong> để mở rộng câu trả lời thay vì dừng lại sau một câu.</li><li>Khi chuyển chủ đề, có thể dùng câu nối: Besides technology, language learning is also an important part of personal development.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định, sử dụng từ đệm như Well, Actually, In my opinion để tránh khoảng dừng.</li><li>Dùng hiện tại đơn cho thói quen sử dụng AI và học ngôn ngữ, hiện tại hoàn thành khi nói về quá trình phát triển kỹ năng.</li><li>Nếu quên từ, hãy mô tả ý nghĩa bằng cách khác thay vì dừng lại.</li><li><strong>Topic A:</strong> artificial intelligence, improve productivity, save time, digital tools.</li><li><strong>Topic B:</strong> language skills, communication ability, cultural knowledge, learning methods.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>AI Tools:</strong> make my life easier (làm cuộc sống dễ dàng hơn)</li><li><strong>AI Tools:</strong> improve my efficiency (cải thiện hiệu quả)</li><li><strong>AI Tools:</strong> get instant support (nhận hỗ trợ nhanh chóng)</li><li><strong>Languages:</strong> communicate with foreigners (giao tiếp với người nước ngoài)</li><li><strong>Languages:</strong> broaden my horizons (mở rộng hiểu biết)</li><li><strong>Languages:</strong> develop my language skills (phát triển kỹ năng ngôn ngữ)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên, dùng để bắt đầu ý.</li><li><strong>Moreover:</strong> hơn nữa, dùng để bổ sung thông tin.</li><li><strong>Because:</strong> bởi vì, dùng để giải thích lý do.</li><li><strong>For example:</strong> ví dụ như, dùng để minh họa.</li><li><strong>However:</strong> tuy nhiên, dùng để đưa ra mặt đối lập.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I think that...</strong> Ví dụ: I think AI tools are useful because they save time. (Tôi nghĩ rằng...)</li><li><strong>In my opinion...</strong> Ví dụ: In my opinion, learning languages helps people connect with others. (Theo ý kiến của tôi...)</li><li><strong>From my experience...</strong> Ví dụ: From my experience, practicing every day is the best way to improve. (Theo kinh nghiệm của tôi...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời Yes/No rồi dừng lại mà không phát triển ý.</li><li>Với Topic A, tránh chỉ nói AI is good mà không giải thích lợi ích cụ thể.</li><li>Với Topic B, tránh chỉ nói learning English is important mà không đưa lý do.</li><li>Dùng sai thì khi nói về thói quen hoặc kinh nghiệm học tập.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu: That is an interesting question, let me think for a second.</li><li>Nếu quên từ AI, hãy mô tả bằng technology that helps people work better.</li><li>Nếu bí ý về ngôn ngữ, hãy nói về lợi ích giao tiếp, học tập hoặc cơ hội nghề nghiệp.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây là cuộc trò chuyện với giám khảo.</li><li>Chuyển chủ đề tự nhiên thay vì cảm giác như bắt đầu một bài mới.</li><li>Sự trôi chảy và logic quan trọng hơn việc cố dùng từ quá khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your university wants to organize a festival to welcome new students at the beginning of the academic year.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Organize a music and performance festival</li><li>Option 2: Organize a food and cultural exchange festival</li><li>Option 3: Organize a sports and outdoor activity festival</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>, yêu cầu bạn phân tích 3 lựa chọn và chọn phương án phù hợp nhất.</li><li>Bối cảnh là trường đại học muốn tổ chức lễ hội chào mừng tân sinh viên, vì vậy cần đánh giá dựa trên khả năng kết nối, sự hấp dẫn và tính thực tế.</li><li>Tiêu chí đánh giá gồm khả năng so sánh, lập luận và đưa ra quyết định.</li><li>Thời gian là <strong>4 phút</strong>, khoảng 1 phút chuẩn bị và 3 phút nói.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E (Introduction - Comparison/Body - End)</strong>: giới thiệu vấn đề, phân tích từng lựa chọn, kết luận.</li><li><strong>Option 1:</strong> Music festival có thể tạo không khí vui vẻ và thu hút nhiều sinh viên, nhưng có thể hạn chế sự tương tác giữa các nhóm nhỏ.</li><li><strong>Option 2:</strong> Food and cultural festival giúp sinh viên tìm hiểu văn hóa và dễ dàng giao lưu với nhau.</li><li><strong>Option 3:</strong> Sports activities giúp nâng cao sức khỏe nhưng có thể không phù hợp với tất cả mọi người.</li><li>Hãy liên hệ với thực tế sinh viên như chi phí, số lượng người tham gia và khả năng tạo kết nối.</li><li>Dùng từ nối đối lập để chuyển ý giữa ưu và nhược điểm.</li></ul><p><strong>3. Chiến lược đạt điểm cao:</strong></p><ul><li>Không chỉ nói lựa chọn mình thích mà cần so sánh cả ba phương án.</li><li>Dùng hiện tại đơn để mô tả đặc điểm của từng hoạt động.</li><li>Nếu quên từ vựng về festival, hãy chuyển sang các yếu tố chung như cost, enjoyment, interaction, safety.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>create a welcoming atmosphere (tạo không khí chào đón)</li><li>encourage interaction (khuyến khích tương tác)</li><li>student participation (sự tham gia của sinh viên)</li><li>cultural exchange (trao đổi văn hóa)</li><li>build friendships (xây dựng tình bạn)</li><li>meaningful experience (trải nghiệm ý nghĩa)</li></ul><p><strong>Từ nối khi nói:</strong></p><ul><li>Compared with: so sánh với</li><li>On the one hand: một mặt</li><li>On the other hand: mặt khác</li><li>Therefore: vì vậy</li><li>In conclusion: kết luận</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I would choose...</strong> Ví dụ: I would choose a cultural festival because it encourages communication.</li><li><strong>I believe this option is better because...</strong> Ví dụ: I believe this option is better because more students can participate.</li><li><strong>The most important factor is...</strong> Ví dụ: The most important factor is creating opportunities for students to connect.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ mô tả lựa chọn yêu thích mà không phân tích hai lựa chọn còn lại.</li><li>Dùng quá nhiều từ đơn giản như good, nice, interesting.</li><li>Không đưa ra quyết định cuối cùng.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Có thể quay về các tiêu chí chung như cost, time, popularity và safety.</li><li>Dùng câu: Let's evaluate this option from a different perspective.</li><li>Nếu bí một lựa chọn, chuyển sang phương án tiếp theo và quay lại kết luận sau.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như người tổ chức sự kiện.</li><li>Chọn phương án có tác động tích cực nhất cho đa số sinh viên.</li><li>Có thể đề xuất cách cải thiện phương án được chọn để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "Factors to consider when choosing a job",
+          "mindmap": {
+            "title": "Choosing a Job",
+            "ideas": [
+              "Salary and financial benefits",
+              "Working environment and company culture",
+              "Career development opportunities",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Why do young people have different expectations when choosing jobs today?",
+            "Do you think salary is more important than job satisfaction? Why?",
+            "What can companies do to attract young employees?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Topic Development</strong>. Bạn cần phát triển chủ đề về những yếu tố quan trọng khi lựa chọn công việc.</li><li>Ba ý chính trong sơ đồ tư duy gồm: <strong>lương và phúc lợi, môi trường làm việc, cơ hội phát triển</strong>, cùng một ý tưởng cá nhân.</li><li>Ý tưởng cá nhân có thể phát triển theo hướng <strong>work-life balance (cân bằng công việc và cuộc sống)</strong>, <strong>job stability (sự ổn định)</strong> hoặc <strong>company reputation (danh tiếng công ty)</strong>.</li><li>Thời gian 5 phút gồm khoảng 3–3.5 phút trình bày và thời gian còn lại trả lời câu hỏi mở rộng.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>IDEA (Introduction - Detail - Example - Add)</strong>: giới thiệu chủ đề, giải thích từng ý, đưa ví dụ và mở rộng.</li><li><strong>Ví dụ mở đầu:</strong> Today, I would like to talk about the factors people should consider when choosing a job. I think a good job should provide both financial benefits and opportunities for personal growth.</li><li><strong>Idea 1 - Salary:</strong> Bạn có thể nói rằng mức lương quan trọng vì nó giúp con người đáp ứng nhu cầu cuộc sống. Ví dụ: Young people often look for competitive salaries because they want financial independence.</li><li><strong>Idea 2 - Working environment:</strong> Môi trường tích cực giúp nhân viên cảm thấy thoải mái và làm việc hiệu quả hơn. Ví dụ: A supportive workplace can improve motivation and teamwork.</li><li><strong>Idea 3 - Career development:</strong> Nhiều người trẻ quan tâm đến cơ hội học hỏi và thăng tiến. Ví dụ: A job with training programs can help employees develop their skills.</li><li><strong>Idea 4 - Your own ideas:</strong> Bạn có thể thêm <strong>work-life balance</strong>. Ví dụ: Another important factor is work-life balance because people want enough time for their family and personal interests.</li><li>Luôn đi theo sơ đồ tư duy để tránh lặp ý và nói lan man.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng câu chuyển ý như Another important factor is... để chuyển giữa các nhánh.</li><li>Dùng hiện tại đơn cho xu hướng chung và hiện tại hoàn thành khi nói về sự thay đổi trong suy nghĩ của giới trẻ.</li><li>Có thể thay thế choosing a job bằng selecting a career path hoặc making a career decision.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>competitive salary (mức lương cạnh tranh)</li><li>financial security (sự đảm bảo tài chính)</li><li>positive working environment (môi trường làm việc tích cực)</li><li>career advancement opportunities (cơ hội thăng tiến)</li><li>personal development (phát triển cá nhân)</li><li>work-life balance (cân bằng công việc và cuộc sống)</li></ul><p><strong>Từ nối khi nói:</strong></p><ul><li>First of all: đầu tiên</li><li>Moreover: hơn nữa</li><li>For example: ví dụ</li><li>Besides that: bên cạnh đó</li><li>Finally: cuối cùng</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I believe that...</strong> Ví dụ: I believe that career development is important for young employees.</li><li><strong>From my perspective...</strong> Ví dụ: From my perspective, a good environment can affect job satisfaction.</li><li><strong>It is clear that...</strong> Ví dụ: It is clear that young people want more than just a high salary.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>Why do young people have different expectations?</strong> – Because they want not only money but also personal growth, flexibility and meaningful work.</li><li><strong>Is salary more important than satisfaction?</strong> – Salary is necessary, but job satisfaction helps people stay motivated in the long term.</li><li><strong>How can companies attract young employees?</strong> – Companies can offer good salaries, training opportunities and a supportive working environment.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê ba yếu tố mà không giải thích.</li><li>Quên phát triển ý tưởng cá nhân trong sơ đồ tư duy.</li><li>Dành quá nhiều thời gian cho một ý và không đủ thời gian cho follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ với trải nghiệm học tập, thực tập hoặc mục tiêu tương lai.</li><li>Dùng câu: That is a complex issue. If we evaluate it from a societal viewpoint...</li><li>Nếu quên từ chuyên môn, hãy dùng cách mô tả đơn giản hơn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ từ góc nhìn của người lao động và xã hội hiện đại.</li><li>Sự logic giữa các ý quan trọng hơn việc dùng nhiều từ khó.</li><li>Luôn kết nối chủ đề với xu hướng của giới trẻ để bài nói tự nhiên và có chiều sâu hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

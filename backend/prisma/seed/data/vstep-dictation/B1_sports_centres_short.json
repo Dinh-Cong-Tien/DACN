@@ -1,0 +1,444 @@
+{
+  "id": "B1_sports_centres_short",
+  "title": "B1 Sports Centres",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b1/B1_sports_centres_short.mp3"
+  },
+  "duration": 340.67,
+  "total": 54,
+  "segments": [
+    {
+      "id": 1,
+      "start": 2.16,
+      "end": 7.9,
+      "en": "Hi, Come in. I'm Maya. Hello, everybody. Hello.",
+      "vi": "Chào các bạn, mời vào. Tôi là Maya. Chào mọi người. Chào chị.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 8.24,
+      "end": 11.4,
+      "en": "Welcome to the Grange Park Sports Centre.",
+      "vi": "Chào mừng các bạn đến với Trung tâm thể thao Grange Park.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 11.68,
+      "end": 18.8,
+      "en": "I'll just show you around the centre and explain what we offer here and then you can ask me questions.",
+      "vi": "Tôi sẽ dẫn các bạn đi một vòng quanh trung tâm và giới thiệu các dịch vụ ở đây, sau đó các bạn có thể hỏi tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 20.08,
+      "end": 29.84,
+      "en": "Well, as you can see, this is quite a small centre, but we offer a lot of different activities at different times of the day.",
+      "vi": "Như các bạn thấy, trung tâm khá nhỏ, nhưng chúng tôi có rất nhiều hoạt động vào nhiều khung giờ khác nhau trong ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 30.81,
+      "end": 35.37,
+      "en": "If you'd just like to come through here, you can see the main rooms.",
+      "vi": "Mời các bạn đi lối này để xem các phòng chính.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 38.73,
+      "end": 44.73,
+      "en": "These are nice and light and airy and we have a very good air conditioning system.",
+      "vi": "Các phòng này đẹp, sáng sủa và thoáng mát, hệ thống điều hòa cũng rất tốt.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 45.37,
+      "end": 49.21,
+      "en": "So they are warm in the winter and cool in the summer.",
+      "vi": "Nên mùa đông thì ấm, mùa hè thì mát.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 51.13,
+      "end": 59.17,
+      "en": "Here we have classes of yoga, Tai chi, Pilates and Zumba at different levels.",
+      "vi": "Ở đây có các lớp yoga, thái cực quyền, Pilates và Zumba ở nhiều trình độ khác nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 60.29,
+      "end": 69.49,
+      "en": "We also have different types of dance class, Jazz dancing, Indian dancing and Latin dancing.",
+      "vi": "Chúng tôi còn có nhiều lớp nhảy khác nhau: nhảy jazz, múa Ấn Độ và nhảy Latin.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 69.81,
+      "end": 73.39,
+      "en": "Oh, and we've just started offering flamenco.",
+      "vi": "À, chúng tôi cũng vừa mở thêm lớp flamenco.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 75.4,
+      "end": 79.73,
+      "en": "All our teachers are fully qualified and experienced.",
+      "vi": "Tất cả giáo viên đều có bằng cấp đầy đủ và giàu kinh nghiệm.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 80.69,
+      "end": 84.13,
+      "en": "We have beginners classes up to advanced.",
+      "vi": "Có lớp từ cơ bản đến nâng cao.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 84.93,
+      "end": 89.53,
+      "en": "Some of our students have been coming since we opened 10 years ago.",
+      "vi": "Có học viên đã tập ở đây từ ngày trung tâm mới mở, cách đây 10 năm.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 91.89,
+      "end": 95.41,
+      "en": "So if you could follow me through here. Oh, mind the steps.",
+      "vi": "Mời các bạn theo tôi qua lối này. À, cẩn thận bậc thềm nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 95.5,
+      "end": 100.29,
+      "en": "Here we've got the sauna and massage rooms.",
+      "vi": "Ở đây có phòng xông hơi và phòng mát-xa.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 100.85,
+      "end": 104.53,
+      "en": "We have very reasonable prices for massages.",
+      "vi": "Giá mát-xa ở đây rất phải chăng.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 105.73,
+      "end": 110.61,
+      "en": "And over here we have the gym with exercise machines.",
+      "vi": "Còn bên này là phòng gym với các máy tập.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 111.58,
+      "end": 119.74,
+      "en": "It's quite a small gym, but usually there's plenty of room for people to move around without any problems.",
+      "vi": "Phòng gym khá nhỏ, nhưng thường vẫn đủ rộng để mọi người đi lại thoải mái.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 120.3,
+      "end": 127.28,
+      "en": "Okay, that's about it. Over there we have the changing rooms with showers.",
+      "vi": "Được rồi, đại khái là vậy. Đằng kia là phòng thay đồ có vòi sen.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 127.9,
+      "end": 136.38,
+      "en": "You do need to bring your own towel if you want to shower, but you don't need to bring a mat for the yoga and Pilates classes.",
+      "vi": "Nếu muốn tắm thì các bạn phải tự mang khăn, nhưng không cần mang thảm cho lớp yoga và Pilates.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 137.14,
+      "end": 143.62,
+      "en": "Oh, and I must mention the cafe. It's just off the main entrance.",
+      "vi": "À, phải nhắc đến quán cà phê nữa. Ngay cạnh lối vào chính.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 144.1,
+      "end": 146.74,
+      "en": "That's very popular with our clients.",
+      "vi": "Quán rất được khách yêu thích.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 147.3,
+      "end": 154.9,
+      "en": "We have a great selection of teas, fresh juices, sandwiches and cakes.",
+      "vi": "Ở đó có đủ loại trà, nước ép tươi, sandwich và bánh ngọt.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 155.38,
+      "end": 165.31,
+      "en": "Very nice. Right, the prices. You can join for three months, six months or a year.",
+      "vi": "Tuyệt quá. Rồi, về giá. Các bạn có thể đăng ký gói ba tháng, sáu tháng hoặc một năm.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 165.63,
+      "end": 170.43,
+      "en": "And that gives you the right to use the gym and go to two classes a week.",
+      "vi": "Gói này cho phép các bạn dùng phòng gym và học hai lớp mỗi tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 170.99,
+      "end": 179.95,
+      "en": "If you want to go to more classes or use the sauna, there's a small extra charge for three months.",
+      "vi": "Nếu muốn học thêm lớp hoặc dùng phòng xông hơi thì phụ thu thêm chút ít. Gói ba tháng,",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 180.19,
+      "end": 182.83,
+      "en": "The fee is 86 pounds.",
+      "vi": "phí là 86 bảng.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 187.51,
+      "end": 194.11,
+      "en": "OK, let me show you the gym. My name's Bill and I'm the main sports trainer here.",
+      "vi": "Được rồi, để tôi dẫn các bạn xem phòng gym. Tôi là Bill, huấn luyện viên trưởng ở đây.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 194.55,
+      "end": 203.35,
+      "en": "But we have a team of four specialists who are always around to help you with exercise programs and give advice about lifestyle and diet.",
+      "vi": "Ngoài ra chúng tôi còn có một đội bốn chuyên gia luôn sẵn sàng hỗ trợ các bạn về giáo án tập luyện và tư vấn về lối sống, chế độ ăn.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 204.71,
+      "end": 212.79,
+      "en": "We strongly recommend that you talk to one of us as soon as you sign up and set up your personalised training program.",
+      "vi": "Chúng tôi rất khuyến khích các bạn trao đổi với một người trong đội ngay khi đăng ký, để lên giáo án tập riêng cho mình.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 214.23,
+      "end": 217.03,
+      "en": "So through here we have the main gym.",
+      "vi": "Qua lối này là phòng gym chính.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 217.67,
+      "end": 220.23,
+      "en": "As you can see, it's enormous.",
+      "vi": "Như các bạn thấy, phòng rất rộng.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 221.03,
+      "end": 223.11,
+      "en": "We have lots of brand new machines.",
+      "vi": "Chúng tôi có rất nhiều máy mới toanh.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 225.03,
+      "end": 230.95,
+      "en": "You can do everything here, running, cycling, rowing, weights, you name it.",
+      "vi": "Ở đây tập gì cũng được: chạy bộ, đạp xe, chèo thuyền, tạ, đủ cả.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 231.75,
+      "end": 237.11,
+      "en": "Although we have a lot of clients, it's very unusual to have to wait for a machine.",
+      "vi": "Dù có rất đông hội viên, nhưng hầu như chẳng bao giờ phải chờ máy.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 238.39,
+      "end": 241.19,
+      "en": "Over there is the area for weight training.",
+      "vi": "Đằng kia là khu tập tạ.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 241.91,
+      "end": 245.43,
+      "en": "If you want a closer look at the machines, you can come back later.",
+      "vi": "Nếu muốn xem kỹ máy móc hơn thì lát nữa các bạn có thể quay lại.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 246.56,
+      "end": 250.16,
+      "en": "Oh, by the way, you can only come in here with trainers on.",
+      "vi": "À nhân tiện, vào đây chỉ được đi giày thể thao.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 250.4,
+      "end": 251.92,
+      "en": "No outdoor shoes, please.",
+      "vi": "Không mang giày đi ngoài đường vào nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 252.24,
+      "end": 257.04,
+      "en": "Okay, then. Okay, through here we have the swimming pool.",
+      "vi": "Rồi. Vâng, qua lối này là hồ bơi.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 258.64,
+      "end": 261.28,
+      "en": "It's great, isn't it? We're very proud of it.",
+      "vi": "Tuyệt đúng không? Chúng tôi rất tự hào về nó.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 261.68,
+      "end": 264.64,
+      "en": "You can use it most of the time without booking,",
+      "vi": "Phần lớn thời gian các bạn có thể bơi mà không cần đặt trước,",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 264.68,
+      "end": 270.64,
+      "en": "but there are certain times of the day when we have swimming classes and water aerobics.",
+      "vi": "nhưng có một số khung giờ trong ngày có lớp bơi và thể dục nhịp điệu dưới nước.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 271.69,
+      "end": 276.89,
+      "en": "There is always a lifeguard in attendance who will also offer informal swimming tips.",
+      "vi": "Luôn có nhân viên cứu hộ túc trực, họ cũng sẽ mách các bạn vài mẹo bơi.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 278.01,
+      "end": 285.77,
+      "en": "Ok, Just over there you have the changing rooms and lockers and on the right are the bathrooms and showers.",
+      "vi": "Rồi, ngay đằng kia là phòng thay đồ và tủ đồ, bên phải là nhà vệ sinh và phòng tắm.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 286.41,
+      "end": 293.45,
+      "en": "We have our own shop here where you can buy our own brand of sportswear and sports drinks and supplements.",
+      "vi": "Ở đây còn có cửa hàng riêng, bán đồ thể thao, đồ uống thể thao và thực phẩm bổ sung mang thương hiệu của trung tâm.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 294.57,
+      "end": 299.53,
+      "en": "Right. I can see you're impressed. And as I said, we're very proud of our centre.",
+      "vi": "Rồi. Tôi thấy các bạn có vẻ ấn tượng lắm. Như tôi đã nói, chúng tôi rất tự hào về trung tâm của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 300.65,
+      "end": 306.25,
+      "en": "However, I should warn you that we are slightly more expensive than other gyms in the area,",
+      "vi": "Tuy nhiên, tôi cũng phải nói trước là giá ở đây hơi cao hơn các phòng gym khác trong khu vực,",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 306.3,
+      "end": 312.25,
+      "en": "but then we offer a much higher level of services and a very wide range of activities.",
+      "vi": "nhưng bù lại dịch vụ của chúng tôi tốt hơn nhiều và có rất nhiều hoạt động đa dạng.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 314.09,
+      "end": 319.19,
+      "en": "Here's a brochure with the timetables of the extra classes that we offer,",
+      "vi": "Đây là tờ giới thiệu có lịch các lớp bổ sung,",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 319.25,
+      "end": 328.19,
+      "en": "such as boxing, taekwondo and capoeira and quite a few others besides swimming activities.",
+      "vi": "như quyền anh, taekwondo, capoeira và khá nhiều lớp khác, ngoài các hoạt động dưới nước.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 328.51,
+      "end": 333.95,
+      "en": "Swimming classes, diving classes, water aerobics and water polo.",
+      "vi": "Lớp bơi, lớp lặn, thể dục dưới nước và bóng nước.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 334.35,
+      "end": 340,
+      "en": "Okay, so have a look at the brochure, then you can speak to one of the secretaries in reception",
+      "vi": "Rồi, các bạn xem qua tờ giới thiệu, sau đó có thể trao đổi với nhân viên lễ tân",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 340.1,
+      "end": 342.83,
+      "en": "about the best combination of activities for you.",
+      "vi": "để chọn các hoạt động phù hợp nhất với mình.",
+      "canSkip": false
+    }
+  ]
+}

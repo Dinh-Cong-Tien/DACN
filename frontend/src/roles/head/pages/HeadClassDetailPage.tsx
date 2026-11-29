@@ -9,7 +9,7 @@ import { errorMessage } from '@/shared/api/client';
 import { ASSIGNMENT_TYPE_LABEL, partLabel } from '@/shared/constants/staff';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { HBarChart, LineChart } from '@/shared/components/charts/Charts';
-import { cn, formatDate, sessionState, timeAgo, staffPath, formatNumber, roomText } from '@/shared/utils';
+import { assignmentKindLabel, cn, formatDate, sessionState, timeAgo, staffPath, formatNumber, roomText } from '@/shared/utils';
 import { Avatar, Input, Modal, Textarea, OnlineRoom } from '@/shared/components/ui';
 import { Figures, Meter, Panel, Status, TBtn, TTabs, tbl, type StatusTone, CompletionMeter } from '@/roles/teacher/components/TeacherKit';
 import { classIssue } from './HeadClassesPage';
@@ -447,7 +447,7 @@ export const HeadClassDetailPage: React.FC = () => {
                     <tr key={a.id} className={tbl.tr}>
                       <td className={cn(tbl.td, 'min-w-[240px]')}>
                         <p className="font-medium text-slate-900">{a.title}</p>
-                        <p className="text-[12px] text-slate-500">{ASSIGNMENT_TYPE_LABEL[a.type] ?? a.type}</p>
+                        <p className="text-[12px] text-slate-500">{assignmentKindLabel(a.type, (a as { target?: { kind?: string } }).target, ASSIGNMENT_TYPE_LABEL)}</p>
                       </td>
                       <td className={cn(tbl.td, 'whitespace-nowrap tabular-nums text-slate-700')}>{a.dueAt ? formatDate(a.dueAt) : '—'}</td>
                       <td className={tbl.td}>

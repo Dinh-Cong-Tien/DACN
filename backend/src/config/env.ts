@@ -19,4 +19,9 @@ export const env = {
   GOOGLE_CLIENT_ID: process.env.GOOGLE_CLIENT_ID ?? '',
   FACEBOOK_APP_ID: process.env.FACEBOOK_APP_ID ?? '',
   FACEBOOK_APP_SECRET: process.env.FACEBOOK_APP_SECRET ?? '',
+  // Chấm sơ bộ Viết / Nói bằng Gemini — để trống key thì tính năng tự ẩn
+  GEMINI_API_KEY: process.env.GEMINI_API_KEY ?? '',
+  GEMINI_MODEL: process.env.GEMINI_MODEL || 'gemini-2.5-flash',
+  /** số lần chấm AI tối đa mỗi học viên mỗi ngày (kiểm soát chi phí) */
+  AI_DAILY_LIMIT: Number(process.env.AI_DAILY_LIMIT ?? 20),
 };

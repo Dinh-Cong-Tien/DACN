@@ -117,6 +117,10 @@ export function examSetupQuery(s: ExamSetup): string {
 }
 
 /** Link học viên bấm để làm bài được giao: phòng thi (đúng Part + thời gian giáo viên đặt), bài giảng, đề Viết / Nói */
+/** Nhãn loại bài theo nội dung (Luyện dịch / Flashcard buổi lưu bằng loại GRAMMAR / VOCAB) */
+export const assignmentKindLabel = (type: string, target: { kind?: string } | null | undefined, labels: Record<string, string>) =>
+  target?.kind === 'TRANSLATION' ? 'Luyện dịch' : target?.kind === 'FLASHCARD' ? 'Flashcard buổi học' : labels[type] ?? type;
+
 export function assignmentHref(t: AssignmentTarget): string {
   switch (t.kind) {
     case 'EXAM':
@@ -133,6 +137,10 @@ export function assignmentHref(t: AssignmentTarget): string {
       return `/app/speaking?part=${t.partId}`;
     case 'DICTATION':
       return `/app/dictation?passage=${t.passageId}`;
+    case 'TRANSLATION':
+      return `/app/translation/${t.lessonId}`;
+    case 'FLASHCARD':
+      return `/app/courses/${t.courseId}/buoi/${t.sessionNo}/flashcard`;
   }
 }
 

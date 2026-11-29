@@ -271,6 +271,8 @@ classesRouter.post(
     if ((a.type === 'ESSAY' || a.type === 'SPEAKING') && !body.content && !body.audioUrl) throw badRequest('Bài nộp trống');
     if (a.type === 'MOCK_TEST' || a.type === 'PRACTICE') throw badRequest('Bài trắc nghiệm được nộp qua phòng thi', 'USE_EXAM');
     if (a.type === 'DICTATION') throw badRequest('Bài chép chính tả được nộp ở trang Chép chính tả', 'USE_DICTATION');
+    const kind = (a.targetConfig as { kind?: string } | null)?.kind;
+    if (kind === 'TRANSLATION' || kind === 'FLASHCARD') throw badRequest('Bài này tự chấm khi bạn luyện đạt 80% — không cần nộp tay', 'AUTO_GRADED');
     const updated = await prisma.$transaction(async (tx) => {
       const s = await tx.assignmentSubmission.update({
         where: { id: sub.id },

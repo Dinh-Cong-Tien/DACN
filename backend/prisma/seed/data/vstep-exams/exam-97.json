@@ -1,0 +1,622 @@
+{
+  "id": "exam-97",
+  "title": "Đề thi VLU 97",
+  "duration": 172,
+  "date": "2026-07-11",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "One Meal, Two Cities: Dining Customs in Mainland China and Hong Kong",
+            "text": "<p>Visitors expecting a single, uniform \"Chinese dining culture\" across mainland China and Hong Kong are often surprised by how many small but consistent differences separate the two, differences that trace back not merely to regional cuisine but to divergent social histories that shaped how meals themselves came to be structured and shared. Both regions share a foundational emphasis on communal eating, in which dishes are placed at the center of the table for everyone to share rather than portioned individually, yet the specific etiquette surrounding that shared table has developed along noticeably different paths.</p><p>In many mainland Chinese households and restaurants, meal etiquette places considerable emphasis on the host actively serving guests, sometimes placing food directly onto a guest's plate as a gesture of hospitality that a guest is expected to accept graciously rather than decline, even when already full. Hong Kong dining customs, shaped partly by decades of dense urban restaurant culture and faster-paced communal dining in crowded dim sum halls, tend to place somewhat less emphasis on <b>this active-serving gesture</b>, with etiquette instead centering more heavily on turn-taking with shared serving utensils and prompt tea-pouring for others at the table before oneself.</p><p>Tea service itself illustrates this divergence clearly. While tea accompanies meals throughout both regions, Hong Kong's dim sum tradition has developed an elaborate, semi-<b>codified</b> etiquette around tea specifically: tapping two fingers lightly on the table to silently thank someone who has just refilled one's cup, a gesture with origins disputed among food historians but widely practiced today regardless of its precise historical origin, and turning the teapot lid upside down or propping it open to silently signal to serving staff that a refill of hot water is needed. Such conventions, while not entirely absent on the mainland, are considerably less standardized and vary far more by region and restaurant type.</p><p>The concept of the shared meal as an occasion for building or reinforcing business and social relationships is prominent in both cultures, but the specific negotiating role that a meal plays differs: in mainland business contexts, a formal banquet frequently precedes serious negotiation, functioning as a relationship-building ritual that must generally be completed before substantive discussion of terms feels appropriate. Hong Kong's faster commercial rhythm, several business etiquette researchers note, more frequently allows a working lunch to double as the venue for both relationship-building and negotiation simultaneously, a pattern some attribute to the city's dense concentration of finance-sector professionals operating under considerably tighter daily schedules.</p><p>Seating arrangements at a shared meal likewise carry more procedural weight than casual diners from outside either culture might initially assume. The seat facing the entrance directly, or otherwise designated as the position of highest honor, is customarily reserved for the most senior guest or host, a convention rooted in older ideas about a host's obligation to face potential threats first, and violating this seating order, even unintentionally, can register as a subtle social misstep in more formal settings, though younger diners in both regions report the convention loosening considerably in casual, peer-group dining.</p><p>What emerges from these accumulated small differences is not a picture of two entirely separate dining cultures but of a single underlying tradition of <b>commensality</b> that has been locally adapted — accelerated, formalized in some respects, loosened in others — by each region's distinct urban rhythm, political history, and social structure, producing customs recognizable to both sides yet subtly, sometimes confusingly, out of step with one another in specific etiquette.</p>"
+          },
+          "suggestion": "<p><b>Do mình không có thời gian nên gợi ý sẽ thêm sau, bạn có thể sử dụng Gemini để hỏi chi tiết nhé.</b></p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what gesture of hospitality is common in many mainland Chinese households?</span>",
+              "options": [
+                "Hosts requiring guests to finish every dish served at the table",
+                "Guests seating themselves facing the entrance regardless of seniority",
+                "Hosts placing food directly onto a guest's plate as a gesture of hospitality",
+                "Guests pouring tea for the host before serving themselves"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Hong Kong's dining customs are historically older and more authentic than those of the mainland.",
+                "Business negotiation in Chinese culture never occurs during shared meals in either region.",
+                "Both regions share an underlying tradition of communal dining that has been locally adapted into distinct, sometimes mismatched etiquette.",
+                "Mainland China and Hong Kong have entirely separate dining cultures with no shared foundation."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"commensality\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "a type of individually portioned meal service",
+                "a formal legal agreement between business partners",
+                "the practice of eating together as a shared social activity",
+                "a strict religious dietary restriction"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a Hong Kong dim sum tea custom?</span>",
+              "options": [
+                "Turn-taking with shared serving utensils",
+                "Pouring tea only for the most senior guest at the table",
+                "Turning the teapot lid upside down to signal a need for hot water",
+                "Tapping two fingers on the table to silently thank someone for a refill"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"this active-serving gesture\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "the practice of reserving a seat for the most senior guest",
+                "the practice of combining negotiation with a working lunch",
+                "the practice of tapping two fingers to thank someone for tea",
+                "the practice of a host placing food directly onto a guest's plate"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>Based on the passage, what does tapping two fingers on the table signify in Hong Kong dim sum tradition?</span>",
+              "options": [
+                "A silent thank-you to someone who has just refilled one's tea cup",
+                "A formal request for the bill at the end of a meal",
+                "A gesture reserved exclusively for business negotiations",
+                "A signal that a guest wishes to leave the table"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"codified\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "financially regulated by the government",
+                "entirely eliminated from practice",
+                "formally systematized into recognized rules",
+                "kept secret from outsiders"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about why Hong Kong business meals more often combine negotiation with relationship-building?</span>",
+              "options": [
+                "It has no connection to the pace of business life in the city",
+                "It is attributed partly to the city's dense concentration of finance professionals under tighter daily schedules",
+                "It is because Hong Kong etiquette forbids formal banquets entirely",
+                "It is because mainland Chinese business culture has abandoned banquets altogether"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, why is the seat facing the entrance customarily reserved for the most senior guest or host?</span>",
+              "options": [
+                "It is required by law in formal restaurant settings",
+                "It allows the most senior guest the best view of the restaurant's decor",
+                "It is rooted in older ideas about a host's obligation to face potential threats first",
+                "It is a modern convention with no historical basis"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the dining differences between mainland China and Hong Kong?</span>",
+              "options": [
+                "Dismissive, treating the differences as trivial and not worth noting",
+                "Strongly critical of Hong Kong's dining customs as inferior to mainland traditions",
+                "Strongly critical of mainland dining customs as outdated compared to Hong Kong",
+                "Analytical and balanced, treating the differences as meaningful local adaptations of a shared underlying tradition"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Body as a Layered System: Rethinking Anatomical Organization",
+            "text": "<p>Introductory descriptions of human anatomy tend to present the body as a collection of separate systems — skeletal, muscular, circulatory, nervous — each illustrated in its own textbook diagram, a pedagogical convenience that, while useful for initial learning, has increasingly been questioned by anatomists who argue that this system-by-system framing obscures how thoroughly these structures are functionally interdependent rather than merely co-located within the same body.</p><p>Consider the relationship between the skeletal and muscular systems, often introduced as though bones provide passive structural support while muscles do the active work of movement. This framing understates the skeleton's own active physiological role: bone tissue is continuously <b>remodeled</b> throughout life, with specialized cells simultaneously breaking down and rebuilding bone matrix in response to mechanical stress, meaning that a bone subjected to regular load-bearing activity develops measurably different density and internal architecture than one that is not — a dynamic, ongoing process rather than the static scaffold implied by most introductory diagrams.</p><p>Connective tissue further complicates the neat separation between systems, since tendons, ligaments, and fascia do not belong cleanly to any single system in the conventional teaching framework yet play a role in nearly every movement the body performs. Fascia in particular, a fibrous connective tissue once considered primarily a passive wrapping around muscles, is now understood by some researchers to form a continuous, body-wide network that transmits mechanical force across considerable distances, meaning that tension or restriction in one region can plausibly influence movement patterns in a seemingly unrelated region far from the original site.</p><p>The nervous system's relationship to movement likewise resists the simple command-and-response model often presented to beginning students, in which the brain issues a movement instruction that muscles then execute. Considerable movement regulation instead occurs through feedback loops involving specialized sensory receptors embedded within muscles and tendons themselves, which continuously relay information about muscle length, tension, and joint position back to the nervous system, allowing rapid, largely unconscious postural adjustments that occur well before any deliberate, consciously initiated movement correction could take effect.</p><p>Circulatory and respiratory function, too, are frequently taught as though blood oxygenation and nutrient delivery were entirely separable processes from the musculoskeletal activity they support, when in practice, sustained physical activity triggers cascading physiological adjustments — increased heart rate, redistributed blood flow toward active muscle tissue, altered breathing depth and rate — that occur through continuous, real-time coordination across systems rather than through any one system operating independently of the others.</p><p>What <b>this more integrated view</b> suggests, several anatomists now argue, is not that traditional system-based teaching is wrong so much as that it risks leaving students with a durable but misleading mental model — one in which the body's systems are imagined as more <b>modular</b> and independently functioning than the underlying physiology actually supports, an impression that becomes increasingly consequential in clinical and rehabilitative contexts, where treating a single system in isolation can overlook compensatory patterns originating elsewhere in this densely interconnected structure.</p>"
+          },
+          "suggestion": "<p><b>Do mình không có thời gian nên gợi ý sẽ thêm sau, bạn có thể sử dụng Gemini để hỏi chi tiết nhé.</b></p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happens to bone tissue in response to mechanical stress from load-bearing activity?</span>",
+              "options": [
+                "It permanently loses density once initial skeletal growth is complete",
+                "It remains structurally static regardless of activity level",
+                "It becomes entirely dependent on muscular tissue for structural support",
+                "It is continuously remodeled, with cells breaking down and rebuilding bone matrix, resulting in measurable density differences"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"remodeled\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "artificially replaced",
+                "continuously restructured or rebuilt",
+                "surgically removed",
+                "permanently fixed in form"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Circulatory and respiratory functions have no connection to musculoskeletal activity.",
+                "Traditional system-based anatomy teaching is entirely incorrect and should be abandoned.",
+                "The body's anatomical systems are functionally interdependent in ways that traditional system-by-system teaching tends to obscure.",
+                "The skeletal system operates independently of the muscular and nervous systems."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"this more integrated view\"</strong> in the final paragraph refers to _______.</span>",
+              "options": [
+                "the specific process of bone remodeling described in paragraph 2",
+                "the command-and-response model of nervous system function",
+                "the understanding that the body's systems function interdependently rather than as separate, modular units",
+                "the traditional system-by-system approach to teaching anatomy"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as an example of interdependence between bodily systems?</span>",
+              "options": [
+                "Digestive enzyme production increasing in response to skeletal muscle growth",
+                "Fascia transmitting mechanical force across distant regions of the body",
+                "Bone density changing in response to mechanical stress from muscular activity",
+                "Heart rate and breathing adjusting in coordination with sustained physical activity"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>Based on the passage, what role does fascia play according to some researchers?</span>",
+              "options": [
+                "It is entirely separate from the muscular system and unrelated to movement",
+                "It functions solely as a passive wrapping with no mechanical function",
+                "It forms a continuous, body-wide network that transmits mechanical force across considerable distances",
+                "It exists only in the limbs and has no presence elsewhere in the body"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about postural adjustments during movement?</span>",
+              "options": [
+                "They occur through feedback loops and happen before any deliberate, consciously initiated correction could take effect",
+                "They depend entirely on visual feedback rather than sensory receptors in muscles and tendons",
+                "They are unrelated to the nervous system's regulation of movement",
+                "They occur only after a person consciously decides to correct their posture"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"modular\"</strong> in the final paragraph is closest in meaning to _______.</span>",
+              "options": [
+                "fully integrated and interconnected",
+                "biologically impossible",
+                "composed of separate, independently functioning parts",
+                "medically outdated"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what function do specialized sensory receptors in muscles and tendons serve?</span>",
+              "options": [
+                "They regulate blood flow to active muscle tissue exclusively",
+                "They control the rate of bone remodeling directly",
+                "They relay information about muscle length, tension, and joint position back to the nervous system",
+                "They generate the force required for voluntary muscle contraction"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward traditional system-based anatomy teaching?</span>",
+              "options": [
+                "Indifferent, treating the teaching method as irrelevant to clinical practice",
+                "Fully supportive, with no reservations about its clinical implications",
+                "Constructively critical, acknowledging its pedagogical usefulness while highlighting the misleading mental model it can create",
+                "Entirely dismissive, arguing it should be replaced immediately"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Living Alongside Giants: Reassessing Human Coexistence with Large Animals",
+            "text": "<p>Popular narratives of human history often frame the relationship between people and large animals — elephants, bears, big cats, whales — as a story of straightforward conflict gradually resolved through either extermination or, more recently, conservation-driven protection, a framing that obscures a far messier and more regionally specific historical record than this two-stage story suggests. Long before industrial-scale hunting or modern conservation movements existed, numerous human societies developed sustained, functional coexistence arrangements with large animals that involved neither wholesale removal nor simple protection, but rather intricate, culturally embedded systems of mutual <b>accommodation</b>.</p><p>Several agricultural communities living near elephant populations, for instance, developed elaborate crop-timing and land-use strategies specifically designed to minimize competition for the same resources during particular seasons, arrangements that required detailed, transmitted ecological knowledge about elephant movement patterns rather than any attempt to exclude the animals from shared territory entirely. Such arrangements were rarely perfectly harmonious — crop damage and occasional serious injury to livestock or people did occur — but researchers studying these historical patterns note that the arrangements persisted for generations precisely because the accommodation, however imperfect, proved more sustainable than the alternative of open, sustained conflict.</p><p>What complicates any tidy narrative of harmonious traditional coexistence, however, is that the same historical record shows considerable variation in how differently local communities have valued the large animals sharing their territory, depending heavily on the specific animal's perceived economic threat, symbolic or religious significance, and the community's own subsistence strategy. Communities relying heavily on livestock, for example, developed markedly less tolerant relationships with large predators than communities whose subsistence depended less directly on animals vulnerable to predation, a divergence that undercuts any single generalization about how humans have traditionally regarded large fauna.</p><p>Modern conservation efforts attempting to draw on this historical record face a further complication: population densities, land-use patterns, and the economic pressures facing rural communities today differ substantially from the conditions under which many traditional accommodation strategies originally developed, meaning that historical coexistence arrangements cannot simply be reintroduced wholesale as contemporary conservation solutions without accounting for how drastically the surrounding circumstances have since changed. Several conservation researchers caution against romanticizing historical arrangements as a ready-made template, noting that the communities that once practiced them frequently did so under population pressures and land-availability conditions no longer present in the same regions today.</p><p>Compensation programs, introduced in several regions as a modern substitute for older accommodation strategies, illustrate <b>this complication</b> directly: programs that reimburse farmers for crop damage or livestock loss attributed to large animals have shown considerably variable success, with effectiveness depending heavily on how promptly and reliably compensation is actually paid rather than on the compensation scheme's stated terms alone, since delayed or inconsistently administered payouts have, in several documented cases, <b>eroded</b> local tolerance for large animals even where the underlying compensation policy appeared, on paper, generous.</p><p>What emerges from this more granulated historical and contemporary picture is that sustainable coexistence between humans and large animals has never depended on any single, transferable formula, but rather on a locally specific balance among ecological knowledge, economic incentive, and cultural valuation — a balance that must be actively renegotiated as surrounding conditions shift, rather than treated as something a historical precedent alone can permanently secure.</p>"
+          },
+          "suggestion": "<p><b>Do mình không có thời gian nên gợi ý sẽ thêm sau, bạn có thể sử dụng Gemini để hỏi chi tiết nhé.</b></p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did agricultural communities living near elephant populations develop to reduce competition for resources?</span>",
+              "options": [
+                "Formal legal agreements enforced by regional governments",
+                "A complete abandonment of farming in regions where elephants were present",
+                "Permanent physical barriers designed to fully exclude elephants from shared territory",
+                "Elaborate crop-timing and land-use strategies based on transmitted ecological knowledge of elephant movement"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Sustainable coexistence between humans and large animals depends on a locally specific, continually renegotiated balance rather than any single formula or historical template.",
+                "Human coexistence with large animals has always followed a single, universally transferable formula.",
+                "Modern compensation programs have completely solved the problem of human-wildlife conflict.",
+                "Traditional accommodation strategies can be reintroduced today without any modification."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"accommodation\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "a formal legal contract",
+                "a mutual adjustment allowing coexistence",
+                "a physical shelter or dwelling",
+                "a complete removal of conflict"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor influencing how a community valued large animals sharing its territory?</span>",
+              "options": [
+                "The community's own subsistence strategy",
+                "The animal's perceived economic threat",
+                "The animal's symbolic or religious significance",
+                "The animal's average lifespan in captivity"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"this complication\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "the symbolic significance certain animals hold in different cultures",
+                "the difficulty of transmitting ecological knowledge across generations",
+                "the difference in tolerance between livestock-dependent and non-livestock-dependent communities",
+                "the fact that compensation effectiveness depends on prompt, reliable payment rather than the scheme's stated terms alone"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>Based on the passage, why did communities relying heavily on livestock develop less tolerant relationships with large predators?</span>",
+              "options": [
+                "Because government policies required them to eliminate predators entirely",
+                "Because they lacked any transmitted ecological knowledge about predator behavior",
+                "Because they had no religious or symbolic beliefs regarding large animals",
+                "Because their subsistence depended directly on animals vulnerable to predation"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about applying historical coexistence arrangements to modern conservation efforts?</span>",
+              "options": [
+                "They have been proven scientifically ineffective in every documented case",
+                "They are relevant only to communities that no longer practice agriculture",
+                "They cannot simply be reapplied without accounting for how population density, land-use, and economic pressures have changed",
+                "They can be reintroduced wholesale without any need for modification"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"eroded\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "gradually weakened or diminished",
+                "formally documented",
+                "significantly strengthened",
+                "immediately restored"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what factor most directly determines the success of compensation programs for crop or livestock loss?</span>",
+              "options": [
+                "The total monetary value offered per claim, regardless of payment speed",
+                "Whether the affected community has prior experience farming near large animals",
+                "How promptly and reliably compensation is actually paid, rather than the scheme's stated terms alone",
+                "Whether the compensation scheme is administered by a national or local government"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward romanticizing historical human-animal coexistence arrangements as ready-made conservation templates?</span>",
+              "options": [
+                "Fully supportive of reviving historical arrangements exactly as they once existed",
+                "Dismissive of all traditional ecological knowledge as scientifically unfounded",
+                "Cautionary, arguing that changed circumstances make historical arrangements an unreliable direct template for today",
+                "Indifferent, treating historical arrangements as irrelevant to modern conservation"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Fine Print of Politeness: Etiquette Variation Across Europe",
+            "text": "<p>Visitors who assume that a single, generalized notion of \"European etiquette\" can guide them reliably across the continent frequently discover, often through minor but memorable missteps, that etiquette norms considered basic good manners in one country can register as either excessively formal or, conversely, oddly casual in another — a variation that reflects deeper, historically rooted differences in how each culture conceptualizes hierarchy, personal space, and appropriate directness. <strong>[1]</strong> These differences persist despite decades of increased regional travel and economic integration, suggesting that etiquette norms prove considerably more resistant to <b>homogenization</b> than many other aspects of daily life.</p><p>Forms of address illustrate <b>this variation</b> clearly. Several Northern and Western European cultures have, over recent decades, moved toward increasingly informal address even in professional contexts, with first names and the informal second-person pronoun used comfortably between colleagues of markedly different seniority levels shortly after an initial introduction. <strong>[2]</strong> By contrast, several Central and Southern European business cultures retain a more formalized address system considerably longer into a professional relationship, in which switching to informal address is treated as a meaningful social step typically initiated by the more senior party rather than assumed automatically, and doing so prematurely can register as <b>presumptuous</b> rather than merely friendly.</p><p>Punctuality carries a comparably wide range of cultural weight. In several Northern European business contexts, arriving even a few minutes late to a scheduled meeting is interpreted as a meaningful signal of disrespect toward the other party's time, prompting an explicit apology regardless of the delay's brevity. <strong>[3]</strong> In several Southern and Mediterranean business cultures, by contrast, a modest degree of flexibility around scheduled start times is widely tolerated and rarely requires explicit acknowledgment, a difference that has occasionally produced friction in cross-border business dealings when one party interprets the other's relaxed timing as disrespect rather than as an unremarkable local norm.</p><p>Gift-giving customs surrounding hospitality likewise vary in ways that can produce unintentional offense despite good intentions. Certain European cultures attach specific symbolic meaning to particular flowers or numbers of flowers presented as a hosting gift, meanings entirely unrelated to the aesthetic qualities of the gift itself, such that an otherwise generous gesture can inadvertently carry an unintended connotation the giver never intended to convey. <strong>[4]</strong> Similarly, gift-wrapping conventions and the appropriate moment to open a gift — immediately in front of the giver versus privately afterward — differ enough across the continent that guidance appropriate in one country can constitute a minor faux pas in another.</p><p>Table manners present a further, frequently underestimated source of cross-cultural friction, since seemingly small habits — which hand is conventionally used for particular utensils, whether hands are expected to remain visible above the table throughout a meal, how directly a host's cooking should be praised or critiqued — vary enough across European dining cultures that etiquette guidance genuinely useful in one country can prove subtly inappropriate, or at minimum conspicuously foreign, in a neighboring one.</p><p>What this accumulated variation suggests, more broadly, is that no single etiquette framework travels reliably across the entire European continent, and that the practical skill most valuable to a traveler or business visitor is not the memorization of any universal rulebook but rather an attentiveness to local cues and a willingness to adjust behavior region by region, since even neighboring countries sharing considerable historical and economic connection can diverge substantially in precisely the everyday social conventions that visitors most often assume to be shared.</p>"
+          },
+          "suggestion": "<p><b>Do mình không có thời gian nên gợi ý sẽ thêm sau, bạn có thể sử dụng Gemini để hỏi chi tiết nhé.</b></p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do several Central and Southern European business cultures typically handle the shift to informal address?</span>",
+              "options": [
+                "It is initiated exclusively by the more junior party as a sign of respect",
+                "It is treated as a meaningful step typically initiated by the more senior party, not assumed automatically",
+                "It occurs automatically and immediately after any first professional introduction",
+                "It is entirely absent, with formal address maintained permanently regardless of seniority"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Gift-giving customs are the only significant source of cross-cultural etiquette friction in Europe.",
+                "Etiquette norms vary considerably across Europe, and adapting to local cues matters more than memorizing any universal rulebook.",
+                "Punctuality is valued identically across all European business cultures.",
+                "A single, universal European etiquette framework can reliably guide behavior across the entire continent."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"homogenization\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "an economic recession affecting multiple countries",
+                "a formal legal standardization process",
+                "the process of becoming more diverse and distinct",
+                "the process of becoming more uniform or similar"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a source of unintentional offense in European gift-giving customs?</span>",
+              "options": [
+                "Specific symbolic meaning attached to certain flowers or numbers of flowers",
+                "Differing expectations about when a gift should be opened",
+                "Differing conventions around gift-wrapping",
+                "Differing expectations about the monetary value of an appropriate gift"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"this variation\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "the increase in regional travel and economic integration across Europe",
+                "the differences in etiquette norms across European cultures regarding hierarchy, personal space, and directness",
+                "the difference in punctuality norms between business cultures",
+                "the specific symbolic meaning of flowers in certain cultures"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>Based on the passage, how is a few minutes' lateness to a meeting typically interpreted in several Northern European business contexts?</span>",
+              "options": [
+                "As an unremarkable and rarely acknowledged local norm",
+                "As a meaningful signal of disrespect toward the other party's time, warranting an apology",
+                "As a sign of the visitor's high professional status",
+                "As entirely irrelevant to the meeting's outcome"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about cross-border business dealings involving differing attitudes toward punctuality?</span>",
+              "options": [
+                "They are entirely unaffected by differing cultural attitudes toward time",
+                "They always favor the party with stricter punctuality norms",
+                "They have occasionally produced friction when one party misinterprets relaxed timing as disrespect rather than local norm",
+                "They have led most European businesses to adopt identical scheduling practices"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"presumptuous\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "financially motivated",
+                "appropriately respectful and cautious",
+                "overly forward or bold without proper standing",
+                "legally prohibited"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? \"A visitor unaware of this distinction may unintentionally seem overly formal in one setting and oddly familiar in another, despite intending equal courtesy in both.\"</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward navigating etiquette differences across Europe?</span>",
+              "options": [
+                "Strongly critical of Northern European etiquette norms as overly rigid",
+                "Strongly critical of Southern European etiquette norms as less professional",
+                "Dismissive, treating etiquette differences as unimportant for practical purposes",
+                "Practical and instructive, emphasizing attentiveness to local cues over reliance on any single universal rulebook"
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your friend Claire, who is planning a trip to Bali and would like some advice from you.</p> Read part of her email below.",
+          "content": "<p class='mb-1'>I'm so excited about my upcoming trip to Bali, but I still have a few things I'd like to ask you about before I finalize my plans.</p><ul><li>What can you tell me about the prices and facilities of the hotel you stayed at?</li><li>Could you suggest some places worth visiting in the area?</li><li>What activities would you recommend I try while I'm there?</li></ul>",
+          "description": "Write an email responding to Claire. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (Thư thân mật) đưa ra lời khuyên cho bạn thân đang chuẩn bị cho chuyến du lịch đến Bali.</li><li>Đề bài có <strong>3 yêu cầu chính</strong> cần trả lời đầy đủ: (1) giá cả và tiện ích của khách sạn, (2) gợi ý địa điểm tham quan, (3) gợi ý hoạt động nên trải nghiệm.</li><li>Bài viết cần đạt tối thiểu <strong>120 từ</strong>, giọng văn thân mật, nhiệt tình vì đây là thư gửi bạn bè.</li><li>Cần đưa ra thông tin và gợi ý cụ thể cho từng yêu cầu, tránh trả lời chung chung.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Claire,</li><li><strong>Opening:</strong> Thể hiện sự hào hứng và sẵn lòng giúp đỡ. Ví dụ: I'm so thrilled that you're going to Bali! I'd love to share what I know from my own trip there.</li><li><strong>Body 1 (Khách sạn):</strong> Cung cấp thông tin giá cả và tiện ích. Ví dụ: The hotel I stayed at was reasonably priced, at around 900,000 VND per night, and it had great facilities such as a swimming pool and a free breakfast buffet.</li><li><strong>Body 2 (Địa điểm tham quan):</strong> Gợi ý địa điểm cụ thể. Ví dụ: As for places to visit, I'd highly recommend Tanah Lot Temple and the rice terraces in Ubud, as they are both stunning and culturally rich.</li><li><strong>Body 3 (Hoạt động):</strong> Gợi ý hoạt động nên trải nghiệm. Ví dụ: In terms of activities, you shouldn't miss trying surfing at Kuta Beach or taking a traditional cooking class.</li><li><strong>Closing & Sign-off:</strong> Kết thúc và chúc chuyến đi vui vẻ. Ví dụ: I hope you have an amazing time, and I can't wait to hear all about it! Best wishes, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì <strong>quá khứ đơn</strong> khi kể lại trải nghiệm của bản thân và thì <strong>hiện tại đơn</strong> khi đưa ra lời khuyên chung.</li><li>Dùng các cấu trúc như \"I'd recommend...\", \"You shouldn't miss...\", \"I'd highly suggest...\" để lời khuyên tự nhiên và thuyết phục hơn.</li><li>Tránh lặp từ \"Bali\" hoặc \"trip\" quá nhiều, hãy thay bằng các cách diễn đạt khác.</li><li>Mỗi câu trả lời nên có ít nhất một chi tiết cụ thể (giá cả, tên địa điểm) để bài viết chân thực hơn.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Facilities:</strong> Tiện ích, cơ sở vật chất</li><li><strong>Reasonably priced:</strong> Có giá cả hợp lý</li><li><strong>Breakfast buffet:</strong> Bữa sáng tự chọn</li><li><strong>Rice terrace:</strong> Ruộng bậc thang</li><li><strong>Culturally rich:</strong> Giàu bản sắc văn hóa</li><li><strong>Local cuisine:</strong> Ẩm thực địa phương</li><li><strong>Worth visiting:</strong> Đáng để ghé thăm</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>As for...:</strong> Còn về...</li><li><strong>In terms of...:</strong> Về mặt...</li><li><strong>Also / In addition:</strong> Ngoài ra</li><li><strong>Such as:</strong> Chẳng hạn như</li><li><strong>So:</strong> Vì vậy</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I'm so thrilled that...:</strong> Tôi rất phấn khích khi...</li><li><strong>I'd love to share what I know:</strong> Tôi rất muốn chia sẻ những gì tôi biết</li><li><strong>I can't wait to hear all about it:</strong> Tôi rất mong được nghe kể về chuyến đi</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Bỏ sót một trong ba yêu cầu mà Claire đặt ra.</li><li>Chỉ nêu gợi ý chung chung mà không có tên địa điểm hoặc chi tiết cụ thể.</li><li>Sử dụng giọng văn quá trang trọng, không phù hợp với thư gửi bạn thân.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã trả lời đủ cả 3 yêu cầu: giá cả/tiện ích khách sạn, địa điểm tham quan, hoạt động.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 120 từ.</li><li>Kiểm tra giọng văn đã đủ thân mật, nhiệt tình như đang tư vấn cho bạn bè thật sự.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tưởng tượng bạn đang thật sự chia sẻ kinh nghiệm du lịch của mình với một người bạn thân sắp đi chơi xa. Sự cụ thể, nhiệt tình trong từng gợi ý sẽ giúp bài viết tự nhiên và ghi điểm cao hơn.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Advertising has become an integral part of modern life, appearing everywhere from television and social media to public spaces and websites.</p><p class='mb-1'>While advertising provides valuable information and supports economic growth, it also has certain negative effects on consumers and society as a whole.</p><p class='mb-1'><strong>Discuss both the advantages and disadvantages of advertising.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss both the advantages and disadvantages of advertising. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Advantages & Disadvantages Essay</strong>, yêu cầu trình bày cả lợi ích và bất lợi của quảng cáo trong đời sống hiện đại.</li><li>Bạn cần đảm bảo cân bằng giữa hai khía cạnh: lợi ích về thông tin, kinh tế và những bất lợi về tâm lý, hành vi tiêu dùng của quảng cáo.</li><li>Yêu cầu tối thiểu là <strong>250 từ</strong>, cần trình bày rõ ràng cả ưu điểm và nhược điểm, tránh chỉ tập trung vào một phía.</li><li>Lưu ý đây là dạng bài liệt kê và phân tích lợi ích/bất lợi cụ thể, không phải dạng bài đưa ra ý kiến cá nhân riêng.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu vai trò của quảng cáo trong đời sống hiện đại. Ví dụ: In today's society, advertising has become an unavoidable part of daily life, offering both notable benefits and certain drawbacks.</li><li><strong>Body 1 (Lợi ích):</strong> Topic sentence, giải thích, ví dụ. Ví dụ: One major advantage of advertising is that it provides consumers with useful information about new products and services, helping them make more informed purchasing decisions.</li><li><strong>Body 2 (Bất lợi):</strong> Topic sentence, giải thích, ví dụ. Ví dụ: However, a significant drawback is that advertising can encourage unnecessary consumption, as companies often use persuasive techniques to convince people to buy products they do not actually need.</li><li><strong>Conclusion:</strong> Tóm tắt và đưa ra nhận định chung. Ví dụ: In conclusion, while advertising plays a useful role in informing consumers and driving economic activity, its potential to encourage excessive spending should not be overlooked.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì <strong>hiện tại đơn</strong> để nêu sự thật chung về vai trò của quảng cáo trong xã hội.</li><li>Phát triển ý theo cấu trúc: câu chủ đề - giải thích - ví dụ - mini kết luận cho mỗi đoạn thân bài.</li><li>Cần có <strong>thesis statement</strong> rõ ràng ở mở bài nêu rằng bài sẽ thảo luận cả lợi ích và bất lợi.</li><li>Tránh lặp từ \"advertising\" liên tục, hãy thay bằng các cách diễn đạt khác.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Informed decision:</strong> Quyết định có cân nhắc, dựa trên thông tin</li><li><strong>Persuasive technique:</strong> Kỹ thuật thuyết phục</li><li><strong>Unnecessary consumption:</strong> Tiêu dùng không cần thiết</li><li><strong>Economic growth:</strong> Tăng trưởng kinh tế</li><li><strong>Consumer behavior:</strong> Hành vi tiêu dùng</li><li><strong>Brand awareness:</strong> Nhận diện thương hiệu</li><li><strong>Misleading claim:</strong> Tuyên bố gây hiểu lầm</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Adding - In addition/Moreover:</strong> Thêm vào đó</li><li><strong>Contrast - However/Nevertheless:</strong> Tuy nhiên</li><li><strong>Cause-effect - As a result/Consequently:</strong> Kết quả là, do đó</li><li><strong>Example - For instance/Such as:</strong> Ví dụ như</li><li><strong>Conclusion - In conclusion/Overall:</strong> Tóm lại, nhìn chung</li><li><strong>Balance - On the positive side/On the negative side:</strong> Về mặt tích cực/Về mặt tiêu cực</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Promotional content:</strong> Thay cho \"advertising\".</li><li><strong>Marketing messages:</strong> Cách diễn đạt khác cho \"advertisements\".</li><li><strong>Impulse buying:</strong> Thay cho \"buying things people don't need\".</li></ul><p><strong>Cách diễn đạt so sánh:</strong></p><ul><li><strong>On the one hand..., on the other hand...:</strong> Một mặt..., mặt khác...</li><li><strong>Despite the benefits, ...:</strong> Mặc dù có những lợi ích, ...</li><li><strong>While..., it is also true that...:</strong> Trong khi..., cũng đúng là...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ tập trung vào lợi ích hoặc bất lợi mà bỏ qua khía cạnh còn lại.</li><li>Không đưa ra ví dụ cụ thể để minh họa cho mỗi lợi ích/bất lợi.</li><li>Nhầm lẫn sang dạng bài đưa ra ý kiến cá nhân thay vì phân tích khách quan.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã trình bày đủ cả lợi ích và bất lợi chưa.</li><li>Đảm bảo có Thesis Statement rõ ràng ở mở bài.</li><li>Đếm số từ để chắc chắn đạt tối thiểu 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tư duy theo trình tự logic: trước tiên trình bày lợi ích của quảng cáo đối với người tiêu dùng và nền kinh tế, sau đó trình bày những bất lợi về hành vi tiêu dùng, và kết luận bằng một nhận định cân bằng, khách quan.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "farms",
+            "bags"
+          ],
+          "questions": [
+            "Do you often visit farms?",
+            "What can usually be found on a farm?",
+            "Do you think farms play an important role in your country?",
+            "Do you often carry a bag with you when you go out?",
+            "What do you usually carry in your bag?",
+            "Do you prefer using canvas bags or plastic bags? Why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này có <strong>2 chủ đề nhỏ</strong>: <strong>Topic A (Farms)</strong> và <strong>Topic B (Bags)</strong>.</li><li><strong>Topic A (Farms):</strong> Ba câu hỏi đầu kiểm tra khả năng mô tả trải nghiệm ghé thăm nông trại, những gì có ở đó, và quan điểm về tầm quan trọng của nông trại đối với quốc gia.</li><li><strong>Topic B (Bags):</strong> Ba câu hỏi sau kiểm tra khả năng nói về thói quen mang túi khi ra ngoài, những vật dụng thường mang theo, và quan điểm về việc lựa chọn giữa túi vải và túi nilong.</li><li>Tiêu chí đánh giá gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>.</li><li>Thời gian Part 1 là <strong>3 phút</strong>, nên dành khoảng 25–35 giây cho mỗi câu hỏi, cân bằng đều giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong> để trả lời đầy đủ và có chiều sâu.</li><li><strong>Ví dụ Topic A:</strong> \"Yes, I sometimes visit farms in the countryside with my family, where I can see crops being grown and animals being raised.\"</li><li><strong>Ví dụ Topic B:</strong> \"Yes, I usually carry a small bag with essentials like my wallet, phone, and a bottle of water.\"</li><li>Luôn tự hỏi Why?/How? để mở rộng câu trả lời, tránh nói quá ngắn.</li><li>Khi chuyển từ Topic A sang Topic B, dùng câu chuyển ý tự nhiên như \"Besides visiting farms, I'd also like to talk a bit about the bags I usually carry.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng <strong>hiện tại đơn</strong> khi mô tả thói quen chung, dùng <strong>tính từ so sánh</strong> khi so sánh túi vải và túi nilong.</li><li>Nếu bí từ, hãy diễn đạt bằng từ đơn giản hơn thay vì im lặng.</li><li>Từ vựng cho Topic A: agricultural production, livestock, a vital source of income, rural areas.</li><li>Từ vựng cho Topic B: eco-friendly, biodegradable, everyday essentials, reduce plastic waste.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>agricultural production</strong> (hoạt động sản xuất nông nghiệp)</li><li><strong>a vital source of income</strong> (một nguồn thu nhập quan trọng)</li><li><strong>rural areas</strong> (khu vực nông thôn)</li><li><strong>eco-friendly</strong> (thân thiện với môi trường)</li><li><strong>reduce plastic waste</strong> (giảm rác thải nhựa)</li><li><strong>everyday essentials</strong> (những vật dụng thiết yếu hằng ngày)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly</strong> - trước hết, dùng để mở đầu ý.</li><li><strong>Besides</strong> - bên cạnh đó, dùng để bổ sung ý.</li><li><strong>For example</strong> - ví dụ như, dùng khi minh họa.</li><li><strong>However</strong> - tuy nhiên, dùng khi đối chiếu ý kiến.</li><li><strong>Overall</strong> - nhìn chung, dùng để tổng kết ý.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>Personally, I think...</strong> Ví dụ: \"Personally, I think farms are essential for ensuring food security in any country.\"</li><li><strong>In my opinion...</strong> Ví dụ: \"In my opinion, canvas bags are a better choice because they can be reused many times.\"</li><li><strong>I would say that...</strong> Ví dụ: \"I would say that reducing plastic bag usage is one small step towards protecting the environment.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes\"/\"No\" rồi im lặng mà không giải thích thêm - lỗi nghiêm trọng nhất.</li><li>Ở Topic A, chỉ nói \"there are animals and crops\" mà không mở rộng về vai trò của nông trại.</li><li>Ở Topic B, chỉ liệt kê vật dụng trong túi mà không giải thích lý do mang theo.</li><li>Dùng sai thì khi so sánh giữa hai loại túi.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: \"That's an interesting question, let me think for a second.\"</li><li>Nếu quên từ, hãy mô tả khái niệm bằng từ đơn giản hơn.</li><li>Với Topic A, nếu bí ý, hãy kể về một lần ghé thăm nông trại cụ thể.</li><li>Với Topic B, nếu bí ý, hãy mô tả chiếc túi bạn đang dùng hằng ngày.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Coi đây như một cuộc trò chuyện thân mật với giám khảo, không phải bài kiểm tra căng thẳng.</li><li>Khi chuyển từ Topic A sang Topic B, hãy \"reset\" tâm lý để bắt đầu câu chuyện mới.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your friend is feeling sick and you want to cheer them up with a gift.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A pot of flowers</li><li>Option 2: Some colored pencils and a drawing book</li><li>Option 3: Some healthy snacks</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>. Bạn cần chọn món quà phù hợp nhất để thăm một người bạn đang bị ốm, trong ba lựa chọn: một chậu hoa, bút chì màu cùng sổ vẽ, hoặc đồ ăn vặt lành mạnh.</li><li>Ba lựa chọn khác biệt về mục đích: làm đẹp không gian, giải trí tinh thần, hay hỗ trợ sức khỏe thể chất.</li><li>Thời gian là <strong>4 phút</strong>; cần phân tích cả ba phương án trước khi đưa ra kết luận.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Introduction – Comparison – Conclusion</strong> để trình bày mạch lạc.</li><li><strong>Option 1 (chậu hoa):</strong> \"A pot of flowers can brighten up the room and lift someone's mood, but it doesn't offer any practical benefit for recovery.\"</li><li><strong>Option 2 (bút chì màu và sổ vẽ):</strong> \"Colored pencils and a drawing book can help your friend pass the time creatively while resting, which is great for mental relaxation during recovery.\"</li><li><strong>Option 3 (đồ ăn vặt lành mạnh):</strong> \"Healthy snacks directly support physical recovery by providing nutrients, though they might be less exciting as a gift compared to the other options.\"</li><li>Nên neo lập luận vào nhu cầu thực tế của người bị ốm: cả về thể chất lẫn tinh thần.</li><li>Dùng từ nối tương phản như \"however\", \"whereas\" để chuyển giữa ưu và nhược điểm của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách rời, ví dụ: \"Unlike flowers, healthy snacks provide a more practical benefit by supporting physical recovery.\"</li><li>Dùng modal verbs (would, could, should) khi giả định và đề xuất giải pháp.</li><li>Paraphrase \"nice\" bằng \"thoughtful\"; paraphrase \"healthy\" bằng \"nutritious\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>lift someone's spirits</strong> (làm ai đó vui lên)</li><li><strong>a thoughtful gift</strong> (một món quà chu đáo)</li><li><strong>support the recovery process</strong> (hỗ trợ quá trình hồi phục)</li><li><strong>a creative outlet</strong> (một kênh thể hiện sự sáng tạo)</li><li><strong>nutritious food</strong> (thực phẩm giàu dinh dưỡng)</li><li><strong>a comforting gesture</strong> (một cử chỉ an ủi)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Compared with</strong> - so với, dùng khi so sánh hai lựa chọn.</li><li><strong>Whereas</strong> - trong khi đó, dùng để đối lập.</li><li><strong>Nevertheless</strong> - tuy nhiên, dùng để chuyển ý ngược lại.</li><li><strong>Taking everything into account</strong> - xét tất cả các yếu tố, dùng trước kết luận.</li><li><strong>In terms of</strong> - xét về mặt, dùng khi so sánh theo tiêu chí cụ thể.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>If I had to choose, I would go with...</strong> Ví dụ: \"If I had to choose, I would go with healthy snacks since they directly help my friend recover faster.\"</li><li><strong>I'm more inclined towards...</strong> Ví dụ: \"I'm more inclined towards the drawing book because it gives my friend something enjoyable to do while resting.\"</li><li><strong>All things considered...</strong> Ví dụ: \"All things considered, healthy snacks seem like the most practical and caring choice.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"nice\"/\"good\" quá nhiều thay vì dùng tính từ đa dạng hơn.</li><li>Không có kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng liên quan đến một lựa chọn, chuyển hướng sang nói về cảm xúc của người nhận quà.</li><li>Dùng câu chờ ý: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một lựa chọn, hãy bình tĩnh chuyển sang phân tích lựa chọn tiếp theo.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Đặt mình vào vị trí người đang chăm sóc bạn bị ốm - món quà nào vừa thiết thực vừa thể hiện sự quan tâm?</li><li>Dù chọn phương án nào, hãy đưa thêm một gợi ý bổ sung, ví dụ kết hợp một tấm thiệp viết tay cùng món quà, để thể hiện sự chu đáo.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The importance of leadership",
+          "mindmap": {
+            "title": "The Importance of Leadership",
+            "ideas": [
+              "Guiding and motivating team members towards common goals",
+              "Making effective decisions in difficult situations",
+              "Building trust and maintaining team cohesion",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Do you think leadership skills can be learned, or are they innate?",
+            "What qualities make a good leader?",
+            "Can you think of a leader you admire and explain why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển bài nói về tầm quan trọng của khả năng lãnh đạo, dựa trên ba nhánh chính và một nhánh ý kiến cá nhân.</li><li>Ba nhánh chính gồm: dẫn dắt và tạo động lực cho các thành viên hướng tới mục tiêu chung, đưa ra quyết định hiệu quả trong tình huống khó khăn, và xây dựng lòng tin cùng sự gắn kết trong đội nhóm.</li><li><strong>Gợi ý cho nhánh thứ 4 (ý kiến cá nhân):</strong> có thể phát triển theo hướng lãnh đạo tốt còn giúp truyền cảm hứng và phát triển tiềm năng của từng thành viên trong nhóm.</li><li>Thời gian là <strong>5 phút</strong>: khoảng 3–3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>IDEA (Introduction – Detail – Example – Add/wrap up)</strong> để trình bày từng nhánh của sơ đồ tư duy.</li><li><strong>Ví dụ mở bài:</strong> \"Today, I'd like to talk about why leadership is so important, both in the workplace and in everyday life.\"</li><li><strong>Ví dụ cho nhánh ý kiến cá nhân:</strong> \"In my opinion, a great leader also inspires team members to reach their full potential, not just complete tasks.\"</li><li>Nên đưa ví dụ thực tế như một người quản lý dẫn dắt đội ngũ vượt qua giai đoạn khó khăn của công ty.</li><li>Bám sát sơ đồ tư duy để tránh lặp ý hoặc lạc đề sang chủ đề khác.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm từ chuyển ý mượt mà khi chuyển từ nhánh này sang nhánh khác của sơ đồ tư duy.</li><li>Về thì: dùng <strong>hiện tại đơn</strong> cho sự thật chung, dùng <strong>hiện tại hoàn thành</strong> khi nói về những thành tựu mà một người lãnh đạo đã đạt được.</li><li>Paraphrase \"leadership\" bằng \"the ability to lead\" hoặc \"leading skills\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>motivate team members</strong> (tạo động lực cho các thành viên trong đội)</li><li><strong>effective decision-making</strong> (khả năng ra quyết định hiệu quả)</li><li><strong>build trust</strong> (xây dựng lòng tin)</li><li><strong>team cohesion</strong> (sự gắn kết trong đội nhóm)</li><li><strong>inspire others</strong> (truyền cảm hứng cho người khác)</li><li><strong>reach one's full potential</strong> (đạt được tiềm năng tối đa của bản thân)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>To begin with</strong> - trước hết, dùng để mở đầu nhánh đầu tiên.</li><li><strong>Moving on to</strong> - chuyển sang, dùng khi chuyển nhánh ý.</li><li><strong>Furthermore</strong> - hơn nữa, dùng để bổ sung ý.</li><li><strong>In addition to that</strong> - thêm vào đó, dùng để mở rộng ý.</li><li><strong>To sum up</strong> - tóm lại, dùng khi kết luận.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I firmly believe that...</strong> Ví dụ: \"I firmly believe that strong leadership can determine the success or failure of an organization.\"</li><li><strong>It seems to me that...</strong> Ví dụ: \"It seems to me that good leaders are those who listen to their team members carefully.\"</li><li><strong>What strikes me most is...</strong> Ví dụ: \"What strikes me most is how a good leader can turn a group of individuals into a united team.\"</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"Do you think leadership skills can be learned, or are they innate?\"</strong> - Tôi nghĩ khả năng lãnh đạo vừa có thể là bẩm sinh vừa có thể rèn luyện được, vì nhiều kỹ năng như giao tiếp hay ra quyết định đều có thể học hỏi qua thời gian.</li><li><strong>\"What qualities make a good leader?\"</strong> - Một người lãnh đạo giỏi cần có sự công bằng, khả năng lắng nghe, tầm nhìn rõ ràng, và sự quyết đoán trong những tình huống khó khăn.</li><li><strong>\"Can you think of a leader you admire and explain why?\"</strong> - Tôi ngưỡng mộ những nhà lãnh đạo biết truyền cảm hứng cho người khác và luôn đặt lợi ích của tập thể lên hàng đầu, thay vì chỉ tập trung vào thành tích cá nhân.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê phẩm chất lãnh đạo mà không giải thích cụ thể - luôn cần đưa ví dụ minh họa.</li><li>Quên nhánh ý kiến cá nhân - nên chuẩn bị trước nhánh thứ tư này.</li><li>Nói quá dài ở phần mở đầu khiến không còn thời gian trả lời câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Neo vào ví dụ thực tế về một người lãnh đạo bạn từng biết hoặc từng làm việc cùng khi bí ý.</li><li>Câu chờ ý học thuật: \"That is an interesting point. If we look at it from an organizational perspective...\"</li><li>Dùng từ đồng nghĩa hoặc mô tả đơn giản nếu quên từ vựng chuyên môn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ từ góc độ thực tế của môi trường làm việc hoặc học tập, nơi lãnh đạo đóng vai trò quan trọng.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố quyết định điểm số.</li><li>Luôn giữ giọng điệu tự nhiên, tránh đọc thuộc lòng như một bài văn mẫu.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

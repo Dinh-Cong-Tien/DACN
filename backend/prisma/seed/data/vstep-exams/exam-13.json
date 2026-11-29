@@ -1,0 +1,622 @@
+{
+  "id": "exam-13",
+  "title": "Đề thi VLU 13",
+  "duration": 172,
+  "date": "2026-01-24",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Growing Challenge of Obesity",
+            "text": "<p>Obesity has become one of the most serious health problems in the world today. A person is described as obese when excess body fat is so high that it begins to harm their health, and the number of people affected has risen sharply over the past fifty years. Experts often measure obesity using body mass index, a number calculated from a person's height and weight. Because the problem develops slowly, many families do not notice it until a doctor mentions it. Both adults and children are now at risk, even in countries that once struggled with hunger.</p><p>Experts believe that several connected causes explain this worrying trend around the world. Modern diets contain far more sugar, fat, and salt than they did in the past, and fast food is cheap, tasty, and available almost everywhere. At the same time, many people sit for most of the day, whether at a desk, in a car, or in front of a screen. Sleep also matters, because tired people tend to choose sugary snacks to gain quick energy. Doctors point out that people who <strong>consume</strong> more energy than the body uses will gain weight.</p><p>Obesity is dangerous because it increases the risk of many other illnesses. People who carry too much weight are more likely to suffer from diabetes, heart disease, and high blood pressure, and <strong>they</strong> may also have difficulty breathing or moving comfortably. Mental health can be affected as well, since some children are teased at school and feel ashamed of their bodies. Overweight teenagers frequently become overweight adults, which makes early action especially important. In addition, treating these conditions costs governments large amounts of money every year.</p><p>Fortunately, obesity can often be <strong>prevented</strong> if families, schools, and governments act together. Parents can offer more fruit and vegetables at home and limit sugary drinks, while schools can provide healthier lunches and more time for sport and play. Some governments have introduced taxes on sweet drinks and clearer labels on food, so that shoppers can see how much sugar a product contains. Cooking at home more often is another useful habit, because home meals usually contain less salt and oil than restaurant food. Small changes such as walking to work or taking the stairs also help people stay active without spending any money.</p><p>In conclusion, obesity is a complex problem that has no quick or simple solution. However, every person can make healthier choices, and communities can make those choices easier. By eating sensibly, staying active, and supporting good policies, societies can protect the health of future generations and reduce the pressure on hospitals and on family budgets in every country. Every small improvement counts, and even modest weight loss can bring real benefits to the heart and joints.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu này, bạn có thể áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích tác giả (R1Q1, R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc phần mở đầu và kết bài để nắm bắt luận điểm trung tâm: béo phì là một vấn đề sức khỏe nghiêm trọng toàn cầu xuất phát từ nhiều nguyên nhân (chế độ ăn, lối sống tĩnh tại), mang lại nhiều hệ lụy nguy hiểm, và cần sự chung tay giải quyết từ gia đình, nhà trường cùng chính phủ. Do đó, phương án đúng phải bao quát trọn vẹn ba khía cạnh nguyên nhân, tác hại và giải pháp phòng ngừa.</li><li><b>Dạng câu hỏi Chi tiết & Thông tin theo đoạn (R1Q2, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R1Q2</b>, tìm từ khóa \"gain weight\" ở đoạn 2 để xác định nguyên nhân do ăn đồ ngọt, béo và ngồi nhiều giờ.</li><li>Với <b>R1Q4</b>, quét từ khóa \"ashamed\" ở đoạn 4 để nhận diện lý do trẻ em cảm thấy tự ti do bị bạn bè trêu chọc về ngoại hình.</li><li>Với <b>R1Q7</b>, tìm kiếm từ khóa \"tax sweet drinks\" hoặc \"governments\" ở đoạn 4 để thấy cách chính phủ đánh thuế đồ uống có đường và cải thiện nhãn mác thực phẩm.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"consume\"</strong> ở đoạn 2 đặt trong vế so sánh năng lượng cơ thể dung nạp và tiêu hao, dùng để chỉ hành động ăn hoặc uống (eat or drink).</li><li>Với <b>R1Q5</b>, từ <strong>\"prevented\"</strong> ở đoạn 4 đi kèm với hành động chung tay của gia đình, nhà trường và chính phủ để ngăn chặn tình trạng béo phì (stopped).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Tập trung vào đại từ nhân xưng <strong>\"they\"</strong> ở câu thứ hai của đoạn 3. Đọc lùi lại câu trước để tìm đối tượng đang mang trọng lượng cơ thể quá mức và có nguy cơ cao mắc bệnh tiểu đường, tim mạch (những người thừa cân - overweight people).</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q8):</b> Đối chiếu từng lựa chọn với các giải pháp phòng ngừa được đề cập tại đoạn 4 (tăng cường rau củ quả, bữa trưa lành mạnh ở trường, đi bộ thay vì đi xe), từ đó loại bỏ phương án cực đoan không có trong bài (cấm mọi thực phẩm chứa chất béo).</li><li><b>Dạng câu hỏi Suy luận thái độ (R1Q9):</b> Tổng hợp toàn bộ văn bản để thấy tác giả nhấn mạnh vào việc cần có sự phối hợp hành động từ nhiều phía (gia đình, nhà trường, chính phủ) nhằm đối phó với một vấn đề nghiêm trọng toàn cầu.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi từ vựng (R1Q3, R1Q5) và quy chiếu (R1Q6). Tiếp theo, sử dụng kỹ thuật đọc quét để xử lý nhanh các câu hỏi chi tiết (R1Q2, R1Q4, R1Q7, R1Q8) trước khi hoàn thành các câu hỏi tổng hợp ý chính, thái độ và mục đích (R1Q1, R1Q9, R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "How hospitals train doctors to treat heart disease",
+                "Why governments should close all fast food shops",
+                "How schools in Asia teach students about sport",
+                "The causes, dangers, and prevention of obesity"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do many people gain weight?</span>",
+              "options": [
+                "Their jobs force them to lift heavy objects daily",
+                "They eat sugary food and sit for long hours",
+                "They drink too little water during the hot season",
+                "Most doctors advise them to avoid regular exercise"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"consume\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "eat or drink",
+                "buy or sell",
+                "cook or store",
+                "waste or throw"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why may some children feel ashamed?</span>",
+              "options": [
+                "Teachers refuse to let them join sports",
+                "Parents cannot afford new school uniforms",
+                "Classmates tease them about their bodies",
+                "They struggle to understand lessons in class"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"prevented\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "increased",
+                "stopped",
+                "measured",
+                "ignored"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"they\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "Young children",
+                "Family doctors",
+                "Local governments",
+                "Overweight people"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do some governments try to reduce sugar intake?</span>",
+              "options": [
+                "They tax sweet drinks and improve labelling",
+                "They ban all restaurants from selling any dessert",
+                "They close schools during the hottest summer months",
+                "They give free sports shoes to every family"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> suggested to help prevent obesity?</span>",
+              "options": [
+                "Offering more fruit and vegetables at home",
+                "Providing healthier lunches in schools daily",
+                "Banning every food that contains some fat",
+                "Choosing to walk instead of taking taxis"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the writer's attitude to obesity?</span>",
+              "options": [
+                "It is only a problem for rich countries",
+                "It is a serious problem that needs shared action",
+                "It cannot be solved by changing daily habits",
+                "It is mostly caused by genetic bad luck"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To explain the causes and prevention of obesity",
+                "To persuade people to open new fast food restaurants",
+                "To describe how doctors perform surgery on young patients",
+                "To compare obesity rates in several Asian countries today"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Literary World of Nguyen Nhat Anh",
+            "text": "<p>Few contemporary Vietnamese writers command the loyalty that Nguyen Nhat Anh inspires among readers of several generations. Born in 1955 in the central province of Quang Nam, he worked as a teacher and journalist before <strong>devoting</strong> himself to fiction, and his books, which are described as bestsellers, have been reprinted repeatedly. His simple, warm style has made him one of the best-selling authors in the country. His name is now familiar to schoolchildren and grandparents alike.</p><p>His fiction concentrates on childhood and adolescence, the period when friendships, rivalries, and first loves seem to shape a person's entire future. Rather than preach, he writes in a gentle, humorous voice that treats young characters as thinking individuals, and this approach explains why parents and children often read his novels together. Nostalgia is therefore central to the emotional appeal of his best known stories.</p><p>Several of his best known titles illustrate the range of his imagination. Dreamy Eyes, first published in 1990, follows a boy's lifelong and largely unspoken love for a neighbour. Give Me a Ticket to Childhood, published in 2008, invites adult readers to revisit their own early years, while the long-running Kaleidoscope series offers episodic adventures of schoolchildren. Although the stories differ in setting, they share a conviction that childhood experiences leave a permanent mark on adult life.</p><p>Critics have not always agreed about the literary value of his simple, sentimental stories. Some academics argue that his plots are predictable and that his adult characters are sketched too lightly, whereas admirers reply that simplicity is a deliberate choice that makes serious emotions accessible. Teachers, too, have occasionally debated whether his novels belong on school reading lists. Whatever position one takes, his consistent popularity is <strong>undeniable</strong>.</p><p>His influence, however, extends well beyond the shelves of bookshops and libraries. Film and television adaptations, among them Yellow Flowers on the Green Grass and Dreamy Eyes, have introduced his stories to cinema audiences, many of <strong>whom</strong> then sought out the original books. Publishers have therefore kept many of his older titles in print for decades. Some commentators believe this cycle between page and screen has strengthened the habit of reading among young people, although evidence for such a claim is difficult to measure.</p><p>Language is another important source of his appeal to readers across the country. His prose uses everyday vocabulary and regional expressions, which gives dialogue a natural rhythm and conveys the atmosphere of small towns and village streets that many urban readers remember only from their own childhoods. Readers often mention that his sentences sound like ordinary conversation rather than literary writing. Translations have also begun to reach readers abroad, although translating humour and local references remains a considerable challenge.</p><p>Nguyen Nhat Anh's achievement therefore lies less in formal innovation than in sustained emotional honesty. By taking young people's experiences seriously, and by inviting adults to remember their own, he has built a readership that crosses age, region, and social class. Whether future critics rank him among the great Vietnamese novelists or simply among its most beloved storytellers, his work already occupies a lasting place in the country's cultural memory.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu này, bạn có thể áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích tác giả (R2Q1, R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn mở đầu và đoạn kết để nắm bắt luận điểm trung tâm: bài viết giới thiệu sự nghiệp, phong cách sáng tác viết về tuổi thơ đầy cảm xúc và sức hút bền bỉ qua nhiều thế hệ độc giả của nhà văn Nguyễn Nhật Ánh. Do đó, phương án đúng phải phản ánh được mức độ nổi tiếng trường tồn cùng sức hút của các tác phẩm thiếu nhi.</li><li><b>Dạng câu hỏi Chi tiết & Thông tin theo đoạn (R2Q2, R2Q4, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R2Q2</b>, tìm từ khóa \"parents and children\" ở đoạn 2 để xác định lý do phụ huynh và trẻ em cùng đọc truyện nhờ giọng văn nhẹ nhàng, hài hước và xem nhân vật trẻ thơ như những cá thể có suy nghĩ độc lập.</li><li>Với <b>R2Q4</b>, quét từ khóa \"Kaleidoscope\" ở đoạn 3 để nhận diện nội dung xoay quanh những cuộc phiêu lưu ngẫu hứng, rời rạc của một nhóm học sinh.</li><li>Với <b>R2Q7</b>, tìm kiếm từ khóa \"translating his work\" ở đoạn 6 để thấy khó khăn lớn nhất nằm ở việc truyền tải sự hài hước và các yếu tố mang tính tham chiếu địa phương, văn hóa vùng miền.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <strong>\"devoting\"</strong> ở đoạn 1 đi kèm với hành trình gác lại công việc dạy học, làm báo để cống hiến trọn vẹn cho tiểu thuyết (dedicating).</li><li>Với <b>R2Q5</b>, từ <strong>\"undeniable\"</strong> ở đoạn 4 đứng trong ngữ cảnh dù giới hàn lâm tranh cãi nhưng độ phủ sóng và sự đón nhận của công chúng là không thể chối cãi (impossible to dispute).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung vào đại từ nhân xưng <strong>\"whom\"</strong> ở đoạn 5. Hãy đọc lùi lại danh từ chỉ người đứng trước giới từ để tìm đối tượng khán giả đến rạp xem phim chuyển thể (khán giả điện ảnh - cinema audiences).</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q8):</b> Đối chiếu từng lựa chọn với đoạn 5 về các bộ phim chuyển thể (giới thiệu câu chuyện đến khán giả, nhiều người tìm đọc nguyên tác, một số nhà bình luận liên kết chúng với thói quen đọc sách), từ đó loại bỏ phương án khẳng định ảnh hưởng đến việc đọc đã được chứng minh một cách thuyết phục (trong bài nêu rõ bằng chứng này rất khó đo lường).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp thông tin từ các đoạn 2, 4 và 6 về việc sử dụng ngôn từ đời thường gần gũi, cảm xúc hoài niệm chân thực giúp tác phẩm chinh phục mọi lứa tuổi, tầng lớp xã hội.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi từ vựng (R2Q3, R2Q5) và quy chiếu (R2Q6) vì xác định vị trí rất nhanh. Sau đó, dùng kỹ thuật đọc quét để làm các câu hỏi chi tiết (R2Q2, R2Q4, R2Q7, R2Q8) trước khi hoàn thành các câu hỏi tổng hợp ý chính, suy luận và mục đích (R2Q1, R2Q9, R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "His novels are mostly translated for readers living abroad",
+                "Critics unanimously agree that his writing lacks emotional depth",
+                "Film adaptations have replaced printed books as his main audience",
+                "Nguyen Nhat Anh's childhood stories have earned enduring popularity"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do parents and children often read his novels together?</span>",
+              "options": [
+                "His books contain detailed lessons about school examinations",
+                "He writes gently and treats young characters as individuals",
+                "Teachers require families to discuss each chapter at home",
+                "The novels are cheaper than other books for children"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"devoting\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "forgetting",
+                "borrowing",
+                "dedicating",
+                "painting"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is the Kaleidoscope series mainly about?</span>",
+              "options": [
+                "Separate adventures of a group of schoolchildren",
+                "A boy's lifelong devotion to a neighbour",
+                "Adults who return to villages of their youth",
+                "Teachers who travel to several remote provinces"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"undeniable\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "difficult to explain",
+                "quick to disappear",
+                "hard to predict",
+                "impossible to dispute"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whom\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Original authors",
+                "Cinema audiences",
+                "Film directors",
+                "Bookshop owners"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what makes translating his work difficult?</span>",
+              "options": [
+                "Foreign publishers refuse to print long novels",
+                "His vocabulary is too advanced for most translators",
+                "Humour and local references are hard to convey",
+                "Few readers abroad are interested in childhood"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> stated about adaptations?</span>",
+              "options": [
+                "Their influence on reading is proven conclusively",
+                "They introduced his stories to cinema audiences",
+                "Many viewers then sought out the original books",
+                "Some commentators link them to young people's reading"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 2, 4, and 6 about the reasons for his popularity?</span>",
+              "options": [
+                "Readers prefer writers who criticise their own parents",
+                "Popularity depends mainly on translation into foreign languages",
+                "Academic approval drives most readers to choose novels",
+                "Plain language and familiar feelings win readers across generations"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To argue that all children should read fewer novels",
+                "To introduce an author and explain his appeal",
+                "To compare Vietnamese novels with European fiction today",
+                "To advertise a new film adaptation of a novel"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Global Loneliness Epidemic",
+            "text": "<p>Loneliness, once regarded as a private misfortune, is now treated by many governments as a public health problem. Surveys conducted in dozens of countries suggest that a <strong>substantial</strong> minority of adults feel isolated, and the World Health Organization has estimated that roughly one in six people worldwide is affected. The phenomenon is frequently described as an epidemic, although some researchers caution that the term can obscure how varied the experience of loneliness actually is.</p><p>Researchers distinguish loneliness from social isolation, though the two often overlap in everyday life. Isolation describes an objective shortage of contacts, whereas loneliness is the distressing perception that one's relationships are inadequate in number or quality. A person surrounded by colleagues and relatives may therefore feel profoundly lonely, while a hermit may feel content. This distinction matters because remedies that merely increase contact do not automatically relieve the sensation of disconnection that many people describe, especially when social expectations make admitting it feel embarrassing.</p><p>Several social changes help to explain why loneliness has become so widespread. <strong>[1]</strong> Urbanisation has drawn millions of people into cities where neighbours rarely know one another. <strong>[2]</strong> Smaller households and delayed marriage mean that fewer people live with relatives who might provide daily companionship. <strong>[3]</strong> Digital technology, meanwhile, has replaced many face-to-face encounters with messages and videos, which can sustain contact but often lack the intimacy of shared physical presence. <strong>[4]</strong> Workplace changes, including remote employment and insecure contracts, further weaken the bonds that once formed naturally among colleagues.</p><p>The consequences of persistent loneliness extend well beyond mere emotional discomfort and affect physical health. Long-term loneliness has been associated with higher rates of depression, cardiovascular disease, and cognitive decline, and some analyses suggest that its effect on mortality is comparable to that of well-known risks such as smoking. Causation is difficult to establish, since illness can itself make people withdraw from social life. Nevertheless, the pattern is consistent enough that health authorities now treat connection as a determinant of wellbeing.</p><p>Governments and health services have begun to respond to the problem more systematically. The United Kingdom appointed a minister for loneliness in 2018, and Japan created a similar post in 2021, reflecting a recognition that the issue cuts across health, housing, and employment policy. Some local authorities also fund social prescribing schemes, under <strong>which</strong> doctors refer patients to community activities such as gardening clubs, choirs, and walking groups.</p><p>Such initiatives can <strong>mitigate</strong> loneliness, but critics warn against relying exclusively on formal programmes. Friendships are formed through repeated, unplanned interaction, and communities that provide shared spaces, safe streets, and affordable activities make that interaction far more likely to occur. Employers and schools can also contribute by designing routines that allow genuine conversation instead of continuous productivity. Individuals, for their part, can take small steps, such as greeting neighbours or joining a local group, even when initiating contact feels uncomfortable.</p><p>The loneliness epidemic therefore reflects structural change as much as personal circumstance. Treating it solely as an individual failing risks blaming those who suffer, whereas acknowledging its social roots opens the way to collective solutions. If societies value connection as highly as they value efficiency, they will need to design cities, workplaces, and technologies that make belonging an ordinary, expected part of everyday life.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu này, bạn có thể áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích tác giả (R3Q1, R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn mở đầu và đoạn kết để nắm bắt luận điểm trung tâm: sự cô đơn không chỉ là vấn đề cá nhân mà đã trở thành vấn đề y tế công cộng bắt nguồn từ các thay đổi xã hội (đô thị hóa, công nghệ, cấu trúc gia đình, công việc), đòi hỏi các giải pháp mang tính tập thể và toàn diện. Do đó, phương án đúng phải bao quát được nguyên nhân xã hội, hệ lụy và các phương án giải quyết vấn đề này.</li><li><b>Dạng câu hỏi Chi tiết & Thông tin theo đoạn (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R3Q2</b>, tìm thông tin định nghĩa ở đoạn 2 để phân biệt giữa sự cô lập (thiếu hụt mối quan hệ khách quan) và sự cô đơn (cảm nhận chủ quan về việc thiếu thốn các mối quan hệ đủ về lượng hoặc chất).</li><li>Với <b>R3Q5</b>, quét từ khóa \"prove that loneliness causes illness\" ở đoạn 4 để thấy nguyên nhân khó chứng minh là do bản thân bệnh tật cũng có thể khiến con người tự thu mình khỏi xã hội (mối quan hệ nhân quả hai chiều).</li><li>Với <b>R3Q8</b>, đối chiếu các giải pháp làm giảm sự cô đơn được đề cập ở đoạn 6 (cung cấp không gian chung, thiết kế thói quen trò chuyện ở nơi làm việc, tham gia nhóm địa phương), từ đó loại bỏ phương án không xuất hiện trong bài (ép buộc nhân viên tham gia sự kiện xã hội hàng tuần).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>With <b>R3Q3</b>, từ <strong>\"substantial\"</strong> ở đoạn 1 đi kèm với việc hàng loạt khảo sát cho thấy một tỉ lệ đáng kể người trưởng thành cảm thấy cô lập (considerable).</li><li>Với <b>R3Q7</b>, từ <strong>\"mitigate\"</strong> ở đoạn 6 chỉ việc các sáng kiến cộng đồng giúp làm dịu bớt, giảm nhẹ tình trạng cô đơn (ease).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào đoạn văn (R3Q4):</b> Đọc vị trí <b>[3]</b> trong đoạn 3. Câu điền thêm <i>'Such substitution is convenient, yet convenience can quietly erode the habit of meeting in person.'</i> (Sự thay thế đó rất thuận tiện, nhưng sự tiện lợi lại âm thầm xói mòn thói quen gặp mặt trực tiếp) khớp hoàn hảo ngay sau câu nói về việc công nghệ số thay thế các cuộc gặp mặt trực tiếp bằng tin nhắn và video.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Tập trung vào đại từ quan hệ <strong>\"which\"</strong> ở đầu mệnh đề chứa cụm giới từ trong đoạn 5. Đọc lùi lại danh từ chỉ sự việc đứng ngay trước dấu phẩy để tìm đối tượng được các bác sĩ giới thiệu cho bệnh nhân tham gia (các chương trình kê đơn xã hội - social prescribing schemes).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 3, 5 và 6 về việc giải quyết sự cô đơn cần cả sự thay đổi từ cộng đồng, không gian sống lẫn các chương trình chính thức từ chính phủ thay vì chỉ dựa vào một yếu tố đơn lẻ.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi từ vựng (R3Q3, R3Q7), quy chiếu (R3Q6) và điền câu (R3Q4) vì có thể xác định đáp án rất nhanh. Tiếp theo, sử dụng kỹ thuật đọc quét để xử lý các câu hỏi chi tiết (R3Q2, R3Q5, R3Q8) trước khi hoàn thành các câu hỏi tổng hợp ý chính, suy luận và mục đích (R3Q1, R3Q9, R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Digital technology is the only cause of modern social isolation",
+                "Loneliness is a widespread problem with social causes and collective solutions",
+                "Governments should prohibit people from working in remote locations",
+                "Older adults experience loneliness far less often than the young"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how does loneliness differ from social isolation?</span>",
+              "options": [
+                "Isolation always produces loneliness, but loneliness never produces isolation",
+                "Loneliness affects only elderly people who live far from relatives",
+                "The two terms are interchangeable according to most researchers",
+                "Loneliness is a perceived shortage, whereas isolation is objective"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"substantial\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "considerable",
+                "rare",
+                "temporary",
+                "hidden"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such substitution is convenient, yet convenience can quietly erode the habit of meeting in person.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, why is it hard to prove that loneliness causes illness?</span>",
+              "options": [
+                "Studies of loneliness have never included older participants",
+                "Illness can itself cause people to withdraw from social life",
+                "Researchers cannot find people willing to answer questions",
+                "Health authorities refuse to publish data about mortality"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"which\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Local authorities",
+                "Community activities",
+                "Health services",
+                "Social prescribing schemes"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"mitigate\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "multiply",
+                "conceal",
+                "ease",
+                "predict"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> suggested as a way to reduce loneliness?</span>",
+              "options": [
+                "Compelling employees to attend weekly social events",
+                "Providing shared spaces and safe streets in communities",
+                "Designing routines that allow genuine conversation at work",
+                "Joining a local group or greeting neighbours"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 3, 5, and 6 about solutions to loneliness?</span>",
+              "options": [
+                "Technology companies alone can eliminate loneliness by redesigning their messaging applications",
+                "Medical treatment is the only effective response to the problem",
+                "Younger generations will outgrow loneliness as their cities become larger",
+                "Lasting progress needs community change as well as formal programmes"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To prove that technology has made friendships completely meaningless",
+                "To examine the causes, consequences, and possible remedies of loneliness",
+                "To compare loneliness statistics across countries in detail",
+                "To argue that governments should abandon social prescribing schemes"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Socio-Economic Impact of Taxation on Individuals",
+            "text": "<p>Taxation is the most direct way in which the state touches the daily lives of citizens. Every wage packet, purchase, and property transaction may carry a levy, and the <strong>cumulative</strong> effect shapes what individuals can save, spend, and aspire to. Yet public discussion of taxes often concentrates on rates alone, neglecting the broader question of who ultimately bears the burden and what the revenue makes possible.</p><p>Economists classify taxes according to how their burden changes as income rises. A progressive tax takes a larger share from those with higher earnings, whereas a regressive tax weighs more heavily on the poor because lower-income households spend most of what they earn. Most systems combine both types, so that the overall effect depends on the balance between income-based and consumption-based levies. Understanding this classification is essential for judging whether a reform helps or harms ordinary households.</p><p>Taxes also alter behaviour, sometimes in ways policymakers intend and sometimes not. <strong>[1]</strong> Levies on tobacco and sugary drinks, for example, raise prices in order to discourage consumption that imposes costs on health systems. <strong>[2]</strong> Evidence suggests that such measures reduce purchases, particularly among younger and lower-income consumers, although manufacturers sometimes adjust by reformulating products or shrinking portions. <strong>[3]</strong> High marginal rates on additional earnings may weaken the incentive to work longer hours or seek promotion. <strong>[4]</strong> The size of this effect is disputed, however, since many workers cannot easily vary their hours, and non-financial motives such as status and security also influence career decisions.</p><p>Beyond behaviour, taxation determines how resources are redistributed and public services financed. Countries that collect a large share of national income, as several Northern European states do, typically fund healthcare, education, and unemployment benefits, and they tend to record lower income inequality after taxes and transfers. Critics respond that high rates can discourage investment and encourage avoidance, but the experience of these economies suggests that the relationship between tax levels and prosperity is far from straightforward. Public attitudes toward taxation therefore reflect not only self-interest but also differing views of what the state should provide.</p><p>Compliance is shaped by perceptions of fairness as much as by enforcement. Individuals who believe that revenue is wasted, or that wealthy taxpayers exploit loopholes while ordinary workers pay in full, are more inclined to underreport income or work in the informal economy. Governments that publish how funds are spent and simplify convoluted rules generally record higher voluntary compliance, a pattern that suggests transparency is not merely a moral ideal but a practical strategy.</p><p>The distribution of the tax burden is not always what legislation intends. Economists distinguish between statutory incidence, which identifies who must pay a tax, and economic incidence, which reveals who actually bears its cost after prices and wages adjust. A levy on employers, for instance, may be passed on to workers and consumers, many of <strong>whom</strong> have little awareness of the mechanism. Policy debates that ignore this distinction can therefore misjudge the real effects of reform on household finances.</p><p>Taxation therefore shapes individual lives through several overlapping channels, many of them invisible. Well-designed systems can <strong>ameliorate</strong> inequality and fund services that households could never afford alone, yet poorly designed ones may distort incentives, encourage evasion, and erode trust in public institutions. Citizens who understand how taxes work are better equipped to judge reforms, and governments that explain their choices honestly are more likely to earn the consent on which fiscal stability ultimately depends.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu này, bạn có thể áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính & Mục đích tác giả (R4Q1, R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn mở đầu và đoạn kết để nắm bắt luận điểm trung tâm: thuế tác động sâu sắc đến đời sống thông qua các kênh như ưu đãi hành vi, phân phối lại thu nhập, mức độ tuân thủ và sự điều chỉnh giá ẩn. Do đó, phương án đúng phải bao quát trọn vẹn các khía cạnh tác động đa chiều này thay vì chỉ tập trung vào việc bãi bỏ thuế hay trừng phạt.</li><li><b>Dạng câu hỏi Chi tiết & Thông tin theo đoạn (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R4Q2</b>, tìm từ khóa \"consumption taxes\" ở đoạn 2 để xác định lý do loại thuế này đè nặng lên người nghèo vì họ phải dùng phần lớn thu nhập cho việc mua sắm hàng hóa thiết yếu.</li><li>Với <b>R4Q5</b>, quét từ khóa \"large tax share\" ở đoạn 4 để thấy các quốc gia thu thuế lớn thường đạt được hệ thống dịch vụ công phong phú và mức độ bất bình đẳng thấp hơn sau phân phối lại.</li><li>Với <b>R4Q8</b>, đối chiếu các lý do khiến mọi người khai gian thu nhập được đề cập ở đoạn 5 (nghi ngờ công quỹ bị lãng phí, người giàu lách luật còn người lao động trả đủ, luật thuế rắc rối), từ đó loại bỏ phương án không xuất hiện trong bài (niềm tin rằng hình phạt trốn thuế quá nghiêm khắc).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <strong>\"cumulative\"</strong> ở đoạn 1 đi kèm với hiệu ứng tích lũy qua từng giao dịch mua bán và tiền lương, mang nghĩa tích tụ, gia tăng dần (building up).</li><li>Với <b>R4Q7</b>, từ <strong>\"ameliorate\"</strong> ở đoạn 7 nằm trong ngữ cảnh hệ thống thuế được thiết kế tốt có thể giúp cải thiện, làm giảm bớt tình trạng bất bình đẳng (improve).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào đoạn văn (R4Q4):</b> Đọc vị trí <b>[3]</b> trong đoạn 3. Câu cần điền <i>'This logic becomes more contentious when applied to taxes on work.'</i> (Lập luận này trở nên gây tranh cãi hơn khi áp dụng vào thuế đánh vào thu nhập lao động) đóng vai trò bản lề chuyển ý hoàn hảo ngay trước câu nói về việc thuế suất biên cao đối với thu nhập bổ sung làm suy yếu động lực làm việc thêm giờ hoặc tìm kiếm thăng tiến.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Tập trung vào đại từ quan hệ <strong>\"whom\"</strong> ở đoạn 6. Hãy đọc lùi lại danh từ chỉ người đứng trước giới từ để tìm đối tượng gánh chịu chi phí thuế thực tế sau khi giá cả và tiền lương điều chỉnh (người lao động và người tiêu dùng - workers and consumers).</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 3, 5 và 6 về việc cải cách thuế hiệu quả phải lường trước các phản ứng về hành vi của người dân cũng như xác định chính xác ai là người thực sự gánh chịu chi phí kinh tế.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi từ vựng (R4Q3, R4Q7), quy chiếu đại từ (R4Q6) và điền câu (R4Q4) vì có thể xác định đáp án rất nhanh. Tiếp theo, sử dụng kỹ thuật đọc quét để xử lý các câu chi tiết (R4Q2, R4Q5, R4Q8) trước khi hoàn thành các câu hỏi tổng hợp ý chính, suy luận và mục đích (R4Q1, R4Q9, R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Taxes shape individual lives through incentives, redistribution, compliance, and hidden price adjustments",
+                "High taxes inevitably destroy prosperity and should therefore be abolished everywhere",
+                "Governments collect taxes mainly to punish wealthy citizens for their success",
+                "Only consumption taxes affect household budgets in most modern economies"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do consumption taxes often weigh heavily on the poor?</span>",
+              "options": [
+                "Rich households avoid paying because of generous exemptions in law",
+                "Consumption taxes are always set higher for basic foods",
+                "Governments apply these taxes only to essential medicines",
+                "Poorer households spend nearly all income on purchases"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"cumulative\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "wearing off",
+                "building up",
+                "dying out",
+                "showing off"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'This logic becomes more contentious when applied to taxes on work.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do countries with a large tax share typically achieve?</span>",
+              "options": [
+                "Faster investment growth than countries with lower tax rates",
+                "Complete elimination of avoidance by wealthy households",
+                "Lower spending on healthcare and unemployment benefits",
+                "Extensive public services and lower inequality after redistribution"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whom\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "Workers and consumers",
+                "Statutory taxpayers",
+                "Employers",
+                "Policy makers"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"ameliorate\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "disguise",
+                "predict",
+                "improve",
+                "inflate"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a reason people underreport income?</span>",
+              "options": [
+                "Suspicion that public revenue is being wasted",
+                "A belief that evasion penalties are unfairly severe",
+                "Wealthy taxpayers exploiting loopholes while others pay in full",
+                "Rules that are convoluted and difficult to follow"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 3, 5, and 6 about tax reform?</span>",
+              "options": [
+                "Raising rates is the simplest way to guarantee higher revenue",
+                "Reform succeeds whenever legislation clearly names who must pay",
+                "Public opinion has no influence on whether people pay tax",
+                "Effective reform must anticipate behavioural responses and who truly bears costs"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To analyse how taxation shapes individual behaviour and wellbeing",
+                "To compare tax rates in specific countries using recent statistics",
+                "To explain step by step how to complete a tax return",
+                "To persuade readers that all taxes should be abolished"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your English friend, Sarah.</p> She is doing a small project on modern communication and asked for your input. Read part of her email below.",
+          "content": "<p class='mb-1'>I hope you are doing well! I'm curious about how people in different countries use the internet.</p><ul><li>Do you use social media often?</li><li>What do you usually use it for?</li><li>Do you think it has any impact on our lives?</li></ul>",
+          "description": "Write an email responding to Sarah. You should write at least 120 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng thư thân mật (Informal Email) gửi cho bạn bè.</li><li>Yêu cầu: Trả lời 3 câu hỏi của Sarah về tần suất sử dụng mạng xã hội, mục đích sử dụng và quan điểm về ảnh hưởng của nó.</li><li>Độ dài: Tối thiểu 120 từ. Ngôn ngữ nên tự nhiên, cởi mở.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li>Greeting: Chào Sarah (e.g., Hi Sarah, / Dear Sarah,).</li><li>Opening: Hỏi thăm sức khỏe hoặc phản hồi lại tin tức trong thư của cô ấy.</li><li>Body: Trả lời lần lượt 3 câu hỏi. Nên gộp câu hỏi 1 và 2 vào một đoạn, câu hỏi 3 thành một đoạn riêng để phát triển ý tốt hơn.</li><li>Closing & Sign-off: Kết thúc thư và ký tên (e.g., Best wishes, / Love,).</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng các trạng từ chỉ tần suất (frequently, occasionally, on a daily basis).</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Social networking sites: Các trang mạng xã hội</li><li>Keep in touch with: Giữ liên lạc với</li><li>Update news: Cập nhật tin tức</li><li>Addictive: Gây nghiện</li><li>Distraction: Sự xao nhãng</li><li>Broaden one's knowledge: Mở mang kiến thức</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>Actually: Thực ra thì</li><li>Besides: Ngoài ra</li><li>In my opinion: Theo quan điểm của mình</li><li>For instance: Ví dụ như</li><li>As a result: Kết quả là</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li>To be honest: Thú thật là</li><li>I'm quite keen on...: Mình khá là thích...</li><li>I'm a bit concerned about...: Mình hơi lo lắng về...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời quá ngắn gọn (chỉ nói 'Yes' hoặc 'No') mà không mở rộng ý.</li><li>Dùng nhầm các từ nối quá trang trọng như 'Furthermore' hay 'Moreover' trong thư cho bạn bè.</li><li>Quên chia thì hiện tại đơn khi nói về thói quen.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Đảm bảo đã trả lời đủ cả 3 câu hỏi (đặc biệt là phần 'tác động').</li><li>Kiểm tra lỗi chính tả các từ phổ biến như 'social', 'media', 'believe'.</li><li>Kiểm tra xem đã đạt đủ số từ yêu cầu chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy coi đây là một cuộc trò chuyện thật. Khi nói về tác động, bạn có thể nêu cả mặt tốt (kết nối bạn bè) và mặt xấu (tốn thời gian) để bài viết sâu sắc hơn.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "discussion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>In many parts of the world, it is becoming common for high school graduates to take a gap year before entering university.</p><p class='mb-1'>Some people believe that this provides valuable life experience, while others argue that it is a waste of time and may delay a student's academic progress.</p><p class='mb-1'><strong>Discuss both views and give your own opinion.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss both views and give your own opinion about high school students taking a gap year. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Dạng bài: Discussion Essay (Thảo luận 2 mặt và đưa ra ý kiến).</li><li>Chủ đề: Việc nghỉ 1 năm (gap year) sau khi tốt nghiệp cấp 3.</li><li>Yêu cầu: Phân tích lợi ích (kinh nghiệm thực tế, định hướng nghề nghiệp) và bất lợi (mất đà học tập, lãng phí thời gian) của gap year.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li>Introduction: Paraphrase đề bài và nêu rõ quan điểm cá nhân (Thesis Statement).</li><li>Body 1: Thảo luận về lợi ích của gap year. Ví dụ: It allows students to gain practical experience and discover their true interests.</li><li>Body 2: Thảo luận về những rủi ro. Ví dụ: Students may lose their academic momentum or find it difficult to return to a formal study environment.</li><li>Conclusion: Tóm tắt lại hai phía và khẳng định lại lựa chọn của bạn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng cấu trúc so sánh và các câu điều kiện loại 1 để nói về kết quả.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Gap year: Năm nghỉ giữa các cấp học</li><li>High school graduates: Học sinh vừa tốt nghiệp cấp 3</li><li>Academic momentum: Đà học tập</li><li>Practical skills: Kỹ năng thực tế</li><li>Financial burden: Gánh nặng tài chính</li><li>Self-discovery: Khám phá bản thân</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>On the one hand / On the other hand: Một mặt / Mặt khác</li><li>Nevertheless: Tuy nhiên</li><li>In addition: Thêm vào đó</li><li>Consequently: Kết quả là</li><li>From my perspective: Theo quan điểm của tôi</li><li>To sum up: Tóm lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li>Taking a year break: Nghỉ một năm</li><li>Post-secondary education: Giáo dục sau trung học</li><li>Delayed entry into university: Việc nhập học đại học muộn hơn</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li>It is often argued that...: Người ta thường cho rằng...</li><li>The merits of a gap year are undeniable: Lợi ích của gap year là không thể phủ nhận.</li><li>It is a double-edged sword: Đó là một con dao hai lưỡi.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói về một phía (chỉ khen hoặc chỉ chê) khiến bài viết không cân bằng.</li><li>Thiếu ví dụ cụ thể để minh họa cho các luận điểm (ví dụ: đi tình nguyện, làm thêm).</li><li>Viết quá ngắn hoặc không có câu chủ đề cho mỗi đoạn.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Đảm bảo quan điểm cá nhân xuất hiện ở cả mở bài và kết bài.</li><li>Kiểm tra sự thống nhất về thì (thường dùng hiện tại đơn).</li><li>Rà soát lỗi chính tả các từ học thuật.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy cố gắng giữ thái độ trung lập khi thảo luận hai mặt. Chỉ nên thể hiện sự ưu tiên rõ ràng ở phần kết luận hoặc khi đưa ra ý kiến cá nhân.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "traveling",
+            "good habits"
+          ],
+          "questions": [
+            "Do you like traveling? Why or why not?",
+            "What was the most memorable trip you have ever taken?",
+            "Do you prefer traveling alone or in a group? Why?",
+            "What is one good habit that you have?",
+            "Do you think it is difficult to break a bad habit?",
+            "How can parents help their children form healthy habits from a young age?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi gồm 6 câu hỏi ngắn trong khoảng 3 phút, tập trung vào khả năng giao tiếp tự nhiên và phản xạ tiếng Anh hằng ngày.</li><li><strong>Topic A (Traveling):</strong> Các câu hỏi 1–3 nói về sở thích du lịch, trải nghiệm đáng nhớ và phong cách du lịch. Chủ đề này kiểm tra khả năng kể chuyện, diễn tả cảm xúc và nêu quan điểm cá nhân.</li><li><strong>Topic B (Habits):</strong> Các câu hỏi 4–6 liên quan đến thói quen tốt, thói quen xấu và vai trò của gia đình trong việc hình thành thói quen. Chủ đề này kiểm tra khả năng phân tích và đưa ra lời khuyên.</li><li>Giám khảo đánh giá độ trôi chảy, từ vựng, ngữ pháp, phát âm và khả năng phát triển ý.</li><li>Bạn nên dành khoảng 25–35 giây cho mỗi câu để đảm bảo trả lời đủ ý và cân bằng thời gian giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc ARE: Answer → Reason → Example để trả lời rõ ràng và tự nhiên.</li><li><strong>Ví dụ Topic A:</strong> Yes, I really enjoy traveling because it allows me to relax and explore new places. For example, last summer I visited Da Nang with my friends and had an unforgettable experience.</li><li><strong>Ví dụ Topic B:</strong> One good habit that I have is reading before going to bed because it helps me improve my knowledge and reduce stress.</li><li>Luôn tự hỏi “Why?”, “How?” hoặc “What happened next?” để mở rộng câu trả lời.</li><li>Khi chuyển chủ đề, bạn có thể dùng câu như: Speaking of habits, I think daily routines play an important role in our lives.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Hãy duy trì tốc độ nói đều và sử dụng filler như “Well”, “Actually”, “To be honest” để tránh khoảng lặng.</li><li>Với Topic A, sử dụng quá khứ đơn để kể chuyến đi đáng nhớ và hiện tại đơn để nói về sở thích du lịch.</li><li>Với Topic B, hiện tại đơn rất quan trọng vì bạn đang nói về thói quen và lời khuyên chung.</li><li>Nếu quên từ, hãy diễn đạt bằng mô tả đơn giản thay vì dừng quá lâu.</li><li>Từ vựng cho Topic A: sightseeing (tham quan), unforgettable experience (trải nghiệm khó quên), travel destination (điểm du lịch), local culture (văn hóa địa phương).</li><li>Từ vựng cho Topic B: healthy lifestyle (lối sống lành mạnh), break a habit (bỏ một thói quen), self-discipline (tính kỷ luật), daily routine (thói quen hằng ngày).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Travel broadens my horizons – Du lịch mở mang tầm nhìn.</li><li>Get away from daily stress – Thoát khỏi căng thẳng hằng ngày.</li><li>Travel with a group of friends – Đi du lịch cùng nhóm bạn.</li><li>Develop healthy habits – Hình thành thói quen tốt.</li><li>Maintain a balanced lifestyle – Duy trì lối sống cân bằng.</li><li>Set a good example for children – Làm gương tốt cho trẻ em.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – Trước hết.</li><li>Besides that – Bên cạnh đó.</li><li>For example – Ví dụ như.</li><li>As a result – Kết quả là.</li><li>In conclusion – Tóm lại.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I personally think traveling is one of the best ways to learn about the world. – Tôi cá nhân cho rằng du lịch là cách tuyệt vời để hiểu thế giới.</li><li>From my point of view, group travel is more enjoyable because people can share experiences together. – Theo quan điểm của tôi, du lịch theo nhóm vui hơn.</li><li>As far as I am concerned, memorable trips often teach us valuable life lessons. – Theo tôi, những chuyến đi đáng nhớ thường dạy cho chúng ta bài học cuộc sống.</li><li>I believe good habits are important for both physical and mental health. – Tôi tin rằng thói quen tốt quan trọng cho cả sức khỏe thể chất và tinh thần.</li><li>In my opinion, parents should guide children gently instead of forcing them. – Theo tôi, cha mẹ nên hướng dẫn con nhẹ nhàng thay vì ép buộc.</li><li>I would say breaking bad habits takes time and determination. – Tôi cho rằng bỏ thói quen xấu cần thời gian và quyết tâm.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời quá ngắn chỉ với Yes hoặc No mà không giải thích thêm.</li><li>Ở Topic A, nhiều bạn chỉ kể địa điểm du lịch mà quên nói cảm xúc hoặc lý do chuyến đi đáng nhớ.</li><li>Ở Topic B, nhiều bạn đưa lời khuyên quá chung chung mà không có ví dụ thực tế.</li><li>Dùng sai thì khi kể trải nghiệm trong quá khứ.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Bạn có thể dùng câu: That is an interesting question, let me think for a second.</li><li>Nếu quên tên địa điểm hoặc hoạt động, hãy mô tả bằng từ đơn giản hơn.</li><li>Ở Topic A, nếu ít đi du lịch, bạn có thể nói về chuyến đi cùng gia đình hoặc trường học.</li><li>Ở Topic B, nếu không nghĩ ra thói quen tốt, hãy nói về những việc đơn giản như tập thể dục hoặc dậy sớm.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy xem đây là cuộc trò chuyện tự nhiên với giám khảo thay vì bài phát biểu học thuộc.</li><li>Khi chuyển từ chủ đề du lịch sang thói quen, hãy thay đổi tư duy từ kể chuyện sang phân tích và đưa lời khuyên.</li><li>Sự rõ ràng và tự nhiên quan trọng hơn việc dùng quá nhiều từ khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your team is planning to create a presentation about Vietnam's identity to show to international students.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A significant historical event in Vietnam</li><li>Option 2: A traditional cultural festival</li><li>Option 3: A significant economic achievement of the country</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống yêu cầu nhóm của bạn chọn nội dung phù hợp nhất để giới thiệu bản sắc Việt Nam cho sinh viên quốc tế.</li><li>Ba lựa chọn gồm sự kiện lịch sử, lễ hội truyền thống và thành tựu kinh tế của đất nước.</li><li>Giám khảo đánh giá khả năng so sánh, lập luận logic và đưa ra quyết định rõ ràng.</li><li>Thời gian khoảng 4 phút, nên dành 1 phút để lập dàn ý và 3 phút để trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc State opinion → Give reasons → Compare → Conclude để bài nói rõ ràng và dễ theo dõi.</li><li>Option 1: Sự kiện lịch sử giúp sinh viên hiểu tinh thần dân tộc nhưng có thể hơi khó hiểu với người chưa biết nhiều về Việt Nam.</li><li>Option 2: Lễ hội truyền thống sinh động, dễ gây hứng thú và thể hiện rõ văn hóa Việt Nam.</li><li>Option 3: Thành tựu kinh tế cho thấy sự phát triển hiện đại nhưng có thể ít hấp dẫn về mặt hình ảnh và cảm xúc.</li><li>Hãy liên hệ với trải nghiệm thực tế như Tết hoặc Festival Huế để bài nói thuyết phục hơn.</li><li>Sử dụng từ nối đối lập như however hoặc in contrast để chuyển giữa ưu và nhược điểm.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì phân tích riêng biệt hoàn toàn.</li><li>Dùng hiện tại đơn để mô tả sự thật chung và hiện tại hoàn thành khi nói về sự phát triển của đất nước.</li><li>Nếu quên từ “economic achievement”, bạn có thể diễn đạt là successful development of the country.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>National identity – Bản sắc dân tộc.</li><li>Traditional customs – Phong tục truyền thống.</li><li>Cultural heritage – Di sản văn hóa.</li><li>Historical significance – Ý nghĩa lịch sử.</li><li>Economic development – Sự phát triển kinh tế.</li><li>Promote Vietnamese culture – Quảng bá văn hóa Việt Nam.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – Trước tiên.</li><li>On the other hand – Mặt khác.</li><li>In contrast – Trái lại.</li><li>Moreover – Hơn nữa.</li><li>In conclusion – Kết luận lại.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I strongly believe a traditional festival is the best way to introduce Vietnam's identity. – Tôi tin mạnh mẽ rằng lễ hội truyền thống là cách tốt nhất để giới thiệu bản sắc Việt Nam.</li><li>Compared to economic achievements, cultural festivals are more visually attractive and memorable. – So với thành tựu kinh tế, lễ hội văn hóa hấp dẫn hơn về mặt hình ảnh.</li><li>From my perspective, historical events are meaningful because they help international students understand Vietnam's past. – Theo quan điểm của tôi, các sự kiện lịch sử rất ý nghĩa.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói về lựa chọn yêu thích mà không phân tích hai lựa chọn còn lại.</li><li>Lặp từ đơn giản như good hoặc important quá nhiều.</li><li>Kết luận không rõ ràng hoặc thay đổi lựa chọn ở cuối bài.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ chuyên ngành, hãy chuyển sang nói về lợi ích hoặc tác động xã hội.</li><li>Bạn có thể dùng câu: Let's evaluate this option from another perspective.</li><li>Nếu bí ý ở một lựa chọn, hãy nhanh chóng chuyển sang lựa chọn tiếp theo.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như người làm bài thuyết trình cho sinh viên quốc tế nên cần ưu tiên nội dung dễ hiểu và hấp dẫn.</li><li>Ngay cả với lựa chọn tốt nhất, bạn vẫn nên nhắc đến một vài hạn chế nhỏ để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The negative effects of exam pressure on students",
+          "mindmap": {
+            "title": "Exam Pressure Effects",
+            "ideas": [
+              "Mental health issues (stress, anxiety)",
+              "Physical health problems (lack of sleep, fatigue)",
+              "Loss of interest in learning",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": "https://cdn.thanhnamnguyen.dev/vstep/speaking/vlu-13.webp"
+          },
+          "followUp": [
+            "Why do you think students today face more pressure than in the past?",
+            "How can teachers and parents reduce the stress on students?",
+            "Do you think exams are the best way to evaluate a student's ability?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn nói về những ảnh hưởng tiêu cực của áp lực thi cử đối với học sinh và sinh viên.</li><li>Ba nhánh chính gồm vấn đề sức khỏe tinh thần, sức khỏe thể chất và việc mất động lực học tập.</li><li>Nhánh cá nhân có thể phát triển thành reduced social interaction hoặc lower self-confidence.</li><li>Giám khảo đánh giá khả năng phát triển ý, tính logic và khả năng trả lời câu hỏi follow-up.</li><li>Thời gian khoảng 5 phút, nên dành khoảng 3–3.5 phút cho bài nói chính và phần còn lại cho follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc FEEL: Point → Explanation → Example → Link để phát triển từng ý trong mindmap.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about the negative effects of exam pressure on students.</li><li><strong>Ví dụ 2:</strong> Another important issue is that too much pressure can reduce students' confidence and motivation.</li><li>Khi nói về stress, hãy đưa ví dụ gần gũi như học khuya hoặc lo lắng trước kỳ thi.</li><li>Hãy đi theo từng nhánh trong sơ đồ để tránh lặp ý hoặc nói lan man.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Sử dụng cụm chuyển ý như Another negative effect is hoặc Moving on to the next point.</li><li>Dùng hiện tại đơn để nói sự thật chung và hiện tại hoàn thành khi nói về xu hướng áp lực ngày càng tăng.</li><li>Có thể paraphrase “exam pressure” bằng academic stress hoặc pressure from studying.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Suffer from anxiety – Bị lo âu.</li><li>Lack of sleep – Thiếu ngủ.</li><li>Academic pressure – Áp lực học tập.</li><li>Lose motivation – Mất động lực.</li><li>Mental well-being – Sức khỏe tinh thần.</li><li>Maintain a healthy balance – Duy trì sự cân bằng lành mạnh.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – Trước tiên.</li><li>In addition – Ngoài ra.</li><li>As a result – Kết quả là.</li><li>For instance – Ví dụ như.</li><li>Finally – Cuối cùng.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>In my opinion, excessive exam pressure can seriously affect students' mental health. – Theo tôi, áp lực thi cử quá mức ảnh hưởng nghiêm trọng đến sức khỏe tinh thần.</li><li>I believe students need more emotional support from teachers and parents. – Tôi tin rằng học sinh cần nhiều sự hỗ trợ tinh thần hơn.</li><li>From my perspective, exams are important but they should not be the only way to evaluate students. – Theo quan điểm của tôi, kỳ thi quan trọng nhưng không nên là cách đánh giá duy nhất.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>Why do students face more pressure today?</strong> – Because competition for good schools and jobs is becoming more intense than before.</li><li><strong>How can teachers and parents reduce stress?</strong> – They should encourage students gently and avoid putting too many expectations on them.</li><li><strong>Are exams the best way to evaluate students?</strong> – I think exams are useful, but projects and presentations should also be included.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê tác hại mà không giải thích hoặc đưa ví dụ cụ thể.</li><li>Quên phát triển ý cá nhân ở nhánh thứ tư.</li><li>Nói quá dài ở phần main speech và không còn thời gian cho follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu bí ý, hãy liên hệ với trải nghiệm học tập hoặc áp lực thi cử thực tế.</li><li>Bạn có thể dùng câu: That is a complex issue. If we evaluate it from an educational perspective, exam pressure has many consequences.</li><li>Nếu quên từ vựng học thuật, hãy dùng mô tả đơn giản hơn thay thế.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn chủ đề từ góc độ giáo dục và sức khỏe tinh thần của học sinh.</li><li>Tính logic và sự liên kết giữa các ý quan trọng hơn việc sử dụng quá nhiều từ khó.</li><li>Luôn cố gắng đưa ví dụ thực tế để bài nói tự nhiên và thuyết phục hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "id": "B1_my_favourite_film_short",
+  "title": "B1 My Favourite Film",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b1/B1_my_favourite_film_short.mp3"
+  },
+  "duration": 312.46,
+  "total": 50,
+  "segments": [
+    {
+      "id": 1,
+      "start": 2.16,
+      "end": 6.4,
+      "en": "I really like the Notebook. It's a romantic classic.",
+      "vi": "Mình rất thích phim The Notebook. Đó là một phim lãng mạn kinh điển.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 7.12,
+      "end": 16.399,
+      "en": "The story is about a poor boy called Noah who meets a rich girl called Ali and they fall in love over one summer.",
+      "vi": "Phim kể về một chàng trai nghèo tên Noah gặp một cô gái nhà giàu tên Allie, và hai người yêu nhau trong một mùa hè.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 17.28,
+      "end": 19.28,
+      "en": "But of course there are problems.",
+      "vi": "Nhưng tất nhiên là có trắc trở.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 20.16,
+      "end": 26.4,
+      "en": "Ali's parents don't approve of Noah because he is poor and they get separated.",
+      "vi": "Bố mẹ Allie không chấp nhận Noah vì anh nghèo, và họ bị chia cắt.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 28.24,
+      "end": 31.68,
+      "en": "Then a lot of time passes before they can get together again.",
+      "vi": "Rồi phải rất lâu sau họ mới đến được với nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 32.8,
+      "end": 39.6,
+      "en": "She goes away to college and he writes to her every day, but she doesn't get the letters.",
+      "vi": "Cô đi học đại học, anh viết thư cho cô mỗi ngày, nhưng cô không nhận được lá nào.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 40.8,
+      "end": 47.36,
+      "en": "Then, after quite a long time, Noah buys an old house which he promised to restore for Ali.",
+      "vi": "Rồi sau một thời gian khá dài, Noah mua lại một căn nhà cũ mà anh từng hứa sẽ sửa lại cho Allie.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 48.08,
+      "end": 53.92,
+      "en": "He does it up and she sees a newspaper article about it and goes to find him again.",
+      "vi": "Anh sửa sang căn nhà, cô thấy bài báo viết về nó và tìm đến anh.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 55.7,
+      "end": 62.1,
+      "en": "You can probably guess the rest, but it's a bit complicated because she is engaged to another man.",
+      "vi": "Phần còn lại chắc bạn cũng đoán được, nhưng hơi rắc rối vì cô đã đính hôn với người khác.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 63.54,
+      "end": 73.06,
+      "en": "Noah is played by Ryan Gosling, who is my favourite actor, and he stops the film from being too soppy.",
+      "vi": "Vai Noah do Ryan Gosling đóng, diễn viên mình thích nhất, và anh ấy giúp phim không bị sến quá.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 74.26,
+      "end": 76.58,
+      "en": "But you still cry a lot at the end.",
+      "vi": "Nhưng đến cuối phim bạn vẫn khóc như mưa.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 77.3,
+      "end": 80.18,
+      "en": "Rachel McAdams is really good too, as Ally.",
+      "vi": "Rachel McAdams trong vai Allie cũng diễn rất hay.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 84.9,
+      "end": 89.89,
+      "en": "I think my favourite film is Skyfall, the last James Bond movie.",
+      "vi": "Chắc phim mình thích nhất là Skyfall, phần James Bond mới nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 90.13,
+      "end": 95.49,
+      "en": "It stars Daniel Craig again and Javier Bardem is this really evil baddie.",
+      "vi": "Daniel Craig lại đóng chính, còn Javier Bardem vào vai một tên phản diện cực kỳ nham hiểm.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 95.89,
+      "end": 100.53,
+      "en": "They're both great and so is Judi Dench as M. Bond's boss.",
+      "vi": "Cả hai đều diễn xuất sắc, và Judi Dench trong vai M, sếp của Bond, cũng vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 101.09,
+      "end": 103.33,
+      "en": "It's a bit different to other Bond films.",
+      "vi": "Phim hơi khác các phần Bond khác.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 103.57,
+      "end": 107.41,
+      "en": "The story is more important, although there is still a lot of action.",
+      "vi": "Cốt truyện được chú trọng hơn, dù vẫn có rất nhiều cảnh hành động.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 108.33,
+      "end": 115.17,
+      "en": "It's really well filmed, especially in the scenes which are shot in Shanghai and Scotland, and it's really exciting.",
+      "vi": "Phim quay rất đẹp, nhất là những cảnh ở Thượng Hải và Scotland, và xem rất cuốn.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 115.17,
+      "end": 118.33,
+      "en": "Of course, Bond is also a bit different.",
+      "vi": "Tất nhiên, Bond cũng hơi khác.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 118.97,
+      "end": 125.61,
+      "en": "Although he does amazing things, he seems older and that makes him more human and the story more realistic.",
+      "vi": "Dù vẫn làm những việc phi thường, anh ta trông già dặn hơn, nên nhân vật đời hơn và câu chuyện chân thực hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 126.25,
+      "end": 130.73,
+      "en": "Oh, the song by Adele is great too, you know. It won an Oscar.",
+      "vi": "À, bài hát của Adele cũng hay lắm đấy. Nó còn đoạt giải Oscar.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 135.3,
+      "end": 141,
+      "en": "It's not a very recent film, but I love Pride and Prejudice,",
+      "vi": "Phim không mới lắm, nhưng mình rất thích Kiêu hãnh và Định kiến,",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 141.1,
+      "end": 147.14,
+      "en": "the version with Keira Knightley as Elizabeth Bennett and Matthew McFadden as Mr. Darcy.",
+      "vi": "bản có Keira Knightley vai Elizabeth Bennet và Matthew Macfadyen vai anh Darcy.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 148.1,
+      "end": 150.739,
+      "en": "The story is really clever and interesting.",
+      "vi": "Câu chuyện rất thông minh và thú vị.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 151.3,
+      "end": 162.02,
+      "en": "Besides being romantic, it's all about how we tend to jump to conclusions about people and we're often completely wrong.",
+      "vi": "Ngoài chuyện tình lãng mạn, phim còn nói về việc ta hay vội đánh giá người khác, mà thường là sai bét.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 163.28,
+      "end": 168.6,
+      "en": "Elizabeth thinks Mr. Darcy is stuck up and snobbish at the beginning of the film,",
+      "vi": "Đầu phim, Elizabeth nghĩ anh Darcy kiêu căng, hợm hĩnh,",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 168.7,
+      "end": 176,
+      "en": "but at the end she realises she's been completely wrong and he isn't like that at all.",
+      "vi": "nhưng đến cuối cô nhận ra mình đã hoàn toàn sai, và anh ấy chẳng hề như vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 177.28,
+      "end": 185.2,
+      "en": "She also realises he has an enormous house and that maybe helps her fall in love with him too.",
+      "vi": "Cô cũng nhận ra anh ấy có một tòa dinh thự đồ sộ, và chắc điều đó cũng giúp cô phải lòng anh hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 186.88,
+      "end": 193.64,
+      "en": "After I saw the film, I read the book by Jane Austen and I really recommend that too.",
+      "vi": "Xem phim xong mình đã đọc cuốn tiểu thuyết của Jane Austen, và rất khuyên mọi người đọc.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 194.6,
+      "end": 201.8,
+      "en": "Although it was published 200 years ago, it's still a great read and really funny in parts.",
+      "vi": "Dù được xuất bản cách đây 200 năm, nó vẫn rất đáng đọc và có nhiều đoạn rất hài hước.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 207.32,
+      "end": 209.96,
+      "en": "My favourite film has to be the Matrix.",
+      "vi": "Phim mình thích nhất chắc chắn là Ma trận.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 210.76,
+      "end": 215.96,
+      "en": "Even though it was made back in 1999, it still feels really modern.",
+      "vi": "Dù được làm từ năm 1999, xem vẫn thấy rất hiện đại.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 216.98,
+      "end": 221.3,
+      "en": "It's about this ordinary man, Neo, played by Keanu Reeves,",
+      "vi": "Phim kể về một người đàn ông bình thường tên Neo, do Keanu Reeves đóng,",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 221.4,
+      "end": 225.62,
+      "en": "who works with computers during the day and is a hacker at night.",
+      "vi": "ban ngày làm việc với máy tính, ban đêm làm hacker.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 227.3,
+      "end": 233.78,
+      "en": "One day he is contacted by a woman who introduces him to a very strange man, Morpheus.",
+      "vi": "Một hôm, có một người phụ nữ liên lạc với anh và giới thiệu anh với một người đàn ông rất kỳ lạ tên Morpheus.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 234.82,
+      "end": 240.2,
+      "en": "Morpheus explains to Neo that what he thinks of as real is actually fiction",
+      "vi": "Morpheus giải thích với Neo rằng những gì anh tưởng là thật thực ra chỉ là ảo,",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 240.3,
+      "end": 245.62,
+      "en": "and the world is run by evil machines who who have imprisoned and tricked the human race.",
+      "vi": "và thế giới đang bị cai trị bởi những cỗ máy độc ác đã giam cầm và lừa dối loài người.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 246.34,
+      "end": 251.94,
+      "en": "Laurence Fishburne is terrific as Morpheus and Keanu Reeves is excellent.",
+      "vi": "Laurence Fishburne đóng Morpheus cực đỉnh, Keanu Reeves cũng xuất sắc.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 252.58,
+      "end": 256.1,
+      "en": "But the best thing about the film is the special effects.",
+      "vi": "Nhưng hay nhất ở phim là kỹ xảo.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 256.58,
+      "end": 258.66,
+      "en": "I can watch it again and again.",
+      "vi": "Mình có thể xem đi xem lại mãi không chán.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 264.26,
+      "end": 269.14,
+      "en": "Let the Right One in is my favourite film. There are two versions.",
+      "vi": "Phim mình thích nhất là Let the Right One In. Phim có hai phiên bản.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 269.54,
+      "end": 276.08,
+      "en": "The first is Swedish and the second American. I prefer the original Swedish version.",
+      "vi": "Bản đầu là của Thụy Điển, bản sau của Mỹ. Mình thích bản gốc Thụy Điển hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 276.96,
+      "end": 281.64,
+      "en": "It's a modern vampire film and also a kind of love story.",
+      "vi": "Đó là một phim ma cà rồng hiện đại, cũng là một kiểu chuyện tình.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 282.08,
+      "end": 286.16,
+      "en": "But it's really unsentimental and a bit scary in places.",
+      "vi": "Nhưng phim không hề sướt mướt, có đoạn còn hơi rợn.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 286.96,
+      "end": 290.16,
+      "en": "Oscar is a young boy with a lot of problems.",
+      "vi": "Oskar là một cậu bé gặp rất nhiều chuyện.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 290.72,
+      "end": 294.24,
+      "en": "He is being bullied at school and wants revenge on the bullies.",
+      "vi": "Cậu bị bắt nạt ở trường và muốn trả thù bọn bắt nạt.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 294.96,
+      "end": 301.82,
+      "en": "Then some new neighbors move in next door and he becomes friends with Ellie, a beautiful but strange, strange girl.",
+      "vi": "Rồi có hàng xóm mới chuyển đến sát vách, và cậu kết bạn với Eli, một cô bé xinh đẹp nhưng rất, rất kỳ lạ.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 302.38,
+      "end": 305.9,
+      "en": "I won't tell you any more because it will spoil the story.",
+      "vi": "Mình không kể nữa đâu, kẻo lộ hết nội dung.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 306.38,
+      "end": 311.5,
+      "en": "But expect a serial killer, a lot of violence and blood drinking.",
+      "vi": "Nhưng cứ chuẩn bị tinh thần là có một kẻ giết người hàng loạt, rất nhiều cảnh bạo lực và uống máu.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 311.98,
+      "end": 314.62,
+      "en": "If you like that kind of thing, you'll love this.",
+      "vi": "Nếu bạn thích thể loại đó thì chắc chắn sẽ mê phim này.",
+      "canSkip": false
+    }
+  ]
+}

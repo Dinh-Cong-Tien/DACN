@@ -1,0 +1,404 @@
+{
+  "id": "A1_Finding_the_library",
+  "title": "A1 Finding The Library",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_Finding_the_library.mp3"
+  },
+  "duration": 103,
+  "total": 49,
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.68,
+      "end": 2,
+      "en": "Hi.",
+      "vi": "Chào bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 2.32,
+      "end": 3.2,
+      "en": "Excuse me.",
+      "vi": "Cho mình hỏi chút.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 3.44,
+      "end": 3.92,
+      "en": "Yes?",
+      "vi": "Sao vậy?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 4.4,
+      "end": 5.68,
+      "en": "Where's the library?",
+      "vi": "Thư viện ở đâu vậy?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 6,
+      "end": 7.2,
+      "en": "The library?",
+      "vi": "Thư viện hả?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 7.68,
+      "end": 10.16,
+      "en": "It's next to the registration office.",
+      "vi": "Ở cạnh phòng đăng ký đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 11.44,
+      "end": 12.72,
+      "en": "Sorry, I'm new.",
+      "vi": "Xin lỗi, mình mới đến.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 12.96,
+      "end": 14.56,
+      "en": "Where's the registration office?",
+      "vi": "Phòng đăng ký ở đâu vậy?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 15.28,
+      "end": 15.92,
+      "en": "No problem.",
+      "vi": "Không sao.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 16.64,
+      "end": 18.6,
+      "en": "See the big building over there?",
+      "vi": "Bạn thấy tòa nhà lớn đằng kia không?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 18.8,
+      "end": 19.28,
+      "en": "Yes.",
+      "vi": "Thấy.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 20.32,
+      "end": 27.46,
+      "en": "Ok, so that's the lecture theatre next to that on the right is the registration office.",
+      "vi": "Rồi, đó là giảng đường, bên phải cạnh đó là phòng đăng ký.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 27.94,
+      "end": 30.34,
+      "en": "And next to that is the library.",
+      "vi": "Cạnh phòng đăng ký là thư viện.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 30.74,
+      "end": 31.38,
+      "en": "I see.",
+      "vi": "À, mình hiểu rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 31.7,
+      "end": 32.18,
+      "en": "Thanks.",
+      "vi": "Cảm ơn nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 37.06,
+      "end": 37.62,
+      "en": "Hello.",
+      "vi": "Chào chị.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 38.02,
+      "end": 38.58,
+      "en": "Hello.",
+      "vi": "Chào em.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 39.06,
+      "end": 40.34,
+      "en": "Is this the library?",
+      "vi": "Đây có phải thư viện không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 40.66,
+      "end": 41.94,
+      "en": "Yes, it is.",
+      "vi": "Đúng rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 42.66,
+      "end": 43.62,
+      "en": "Quiet, please.",
+      "vi": "Giữ trật tự nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 43.94,
+      "end": 44.98,
+      "en": "Oh, sorry.",
+      "vi": "Ôi, em xin lỗi.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 45.14,
+      "end": 45.78,
+      "en": "Thank you.",
+      "vi": "Cảm ơn em.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 46.26,
+      "end": 47.22,
+      "en": "Can I help you?",
+      "vi": "Chị giúp gì được cho em?",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 47.94,
+      "end": 48.64,
+      "en": "Yes, please.",
+      "vi": "Dạ vâng.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 48.74,
+      "end": 50.74,
+      "en": "I want to borrow some books.",
+      "vi": "Em muốn mượn vài cuốn sách.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 50.82,
+      "end": 51.78,
+      "en": "What do I need?",
+      "vi": "Em cần những gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 52.24,
+      "end": 54,
+      "en": "You need a library card.",
+      "vi": "Em cần có thẻ thư viện.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 54.56,
+      "end": 56.24,
+      "en": "Here's the application form.",
+      "vi": "Đây là mẫu đơn đăng ký.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 56.64,
+      "end": 59.76,
+      "en": "You can take up to six books maximum today.",
+      "vi": "Hôm nay em được mượn tối đa sáu cuốn.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 60.32,
+      "end": 60.8,
+      "en": "Ok?",
+      "vi": "Nhé?",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 61.12,
+      "end": 61.8,
+      "en": "Six books?",
+      "vi": "Sáu cuốn ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 62,
+      "end": 62.48,
+      "en": "Yes.",
+      "vi": "Ừ.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 62.96,
+      "end": 65.44,
+      "en": "You have two weeks to read the books.",
+      "vi": "Em có hai tuần để đọc.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 65.68,
+      "end": 66.88,
+      "en": "Then you bring them back.",
+      "vi": "Sau đó thì mang trả lại.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 67.36,
+      "end": 68.88,
+      "en": "And if I'm late?",
+      "vi": "Nếu em trả muộn thì sao ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 69.68,
+      "end": 71.05,
+      "en": "Every day you are late.",
+      "vi": "Cứ mỗi ngày trả muộn,",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 71.28,
+      "end": 73.04,
+      "en": "There is a fee of 50 pence.",
+      "vi": "em sẽ bị phạt 50 xu.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 73.76,
+      "end": 75.68,
+      "en": "OK, 50p a day.",
+      "vi": "Vâng, 50 xu một ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 76.56,
+      "end": 77.44,
+      "en": "Anything else?",
+      "vi": "Còn gì nữa không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 77.96,
+      "end": 81.32,
+      "en": "Mobile phones must be switched off in the library.",
+      "vi": "Trong thư viện phải tắt điện thoại di động.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 81.88,
+      "end": 87.96,
+      "en": "You can bring your laptop, but please use headphones to watch videos or listen to music.",
+      "vi": "Em có thể mang laptop, nhưng nhớ dùng tai nghe khi xem video hay nghe nhạc.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 88.44,
+      "end": 89.48,
+      "en": "Ok, Great.",
+      "vi": "Vâng, được ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 89.64,
+      "end": 92.44,
+      "en": "And you can't bring food or drink.",
+      "vi": "Và không được mang đồ ăn hay đồ uống vào.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 92.76,
+      "end": 94.3,
+      "en": "No food, no drink.",
+      "vi": "Không đồ ăn, không đồ uống.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 94.52,
+      "end": 94.92,
+      "en": "And.",
+      "vi": "Và...",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 95.96,
+      "end": 98.92,
+      "en": "And please speak quietly.",
+      "vi": "Và nhớ nói nhỏ thôi nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 99,
+      "end": 100.52,
+      "en": "People are working here.",
+      "vi": "Mọi người đang làm việc ở đây.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 100.68,
+      "end": 103.24,
+      "en": "Oh. Oh, okay. Thank you.",
+      "vi": "Ồ. Ồ, vâng ạ. Em cảm ơn chị.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 103.56,
+      "end": 104.68,
+      "en": "You're welcome.",
+      "vi": "Không có gì.",
+      "canSkip": false
+    }
+  ]
+}

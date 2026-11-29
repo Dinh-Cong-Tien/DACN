@@ -1,0 +1,728 @@
+{
+ "topic": "Sports & Fitness",
+ "slug": "sports-and-fitness",
+ "isHot": true,
+ "image": "/img/words/sports-and-fitness.webp",
+ "words": [
+  {
+   "vocabulary": "Stadium",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsteɪ.di.əm/",
+   "viWord": "sân vận động",
+   "sentenceSample": "Thousands of fans gathered at the stadium for the final.",
+   "viSentenceSample": "Hàng ngàn người hâm mộ đã tập trung tại sân vận động cho trận chung kết."
+  },
+  {
+   "vocabulary": "Hydrated",
+   "typeOfWord": "adj",
+   "transcribed": "/haɪˈdreɪ.tɪd/",
+   "viWord": "đủ nước",
+   "sentenceSample": "It is crucial to stay hydrated during intense exercise.",
+   "viSentenceSample": "Điều quan trọng là phải giữ cho cơ thể đủ nước trong khi tập luyện cường độ cao."
+  },
+  {
+   "vocabulary": "Flexibility",
+   "typeOfWord": "n",
+   "transcribed": "/ˌflek.səˈbɪl.ə.ti/",
+   "viWord": "sự dẻo dai",
+   "sentenceSample": "Yoga is excellent for improving your flexibility.",
+   "viSentenceSample": "Yoga rất tuyệt vời để cải thiện sự dẻo dai của bạn."
+  },
+  {
+   "vocabulary": "Compete",
+   "typeOfWord": "v",
+   "transcribed": "/kəmˈpiːt/",
+   "viWord": "cạnh tranh",
+   "sentenceSample": "Many countries compete in the Olympic Games.",
+   "viSentenceSample": "Nhiều quốc gia cạnh tranh tại Thế vận hội Olympic."
+  },
+  {
+   "vocabulary": "Equestrian",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈkwes.tri.ən/",
+   "viWord": "thuộc về cưỡi ngựa",
+   "sentenceSample": "The city hosted a major equestrian competition last summer.",
+   "viSentenceSample": "Thành phố đã tổ chức một cuộc thi thuộc về cưỡi ngựa lớn vào mùa hè năm ngoái."
+  },
+  {
+   "vocabulary": "Yoga",
+   "typeOfWord": "n",
+   "transcribed": "/ˈjəʊ.ɡə/",
+   "viWord": "môn yoga",
+   "sentenceSample": "Yoga helps to improve both physical and mental health.",
+   "viSentenceSample": "Môn yoga giúp cải thiện cả sức khỏe thể chất và tinh thần."
+  },
+  {
+   "vocabulary": "Individual",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪn.dɪˈvɪdʒ.u.əl/",
+   "viWord": "cá nhân",
+   "sentenceSample": "Swimming can be an individual sport or a team sport.",
+   "viSentenceSample": "Bơi lội có thể là một môn thể thao cá nhân hoặc một môn thể thao đồng đội."
+  },
+  {
+   "vocabulary": "Aerobics",
+   "typeOfWord": "n",
+   "transcribed": "/erˈoʊ.bɪks/",
+   "viWord": "thể dục nhịp điệu",
+   "sentenceSample": "She goes to an aerobics class every Wednesday evening.",
+   "viSentenceSample": "Cô ấy đến lớp thể dục nhịp điệu vào mỗi tối thứ Tư."
+  },
+  {
+   "vocabulary": "Gridiron",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡrɪd.aɪ.ən/",
+   "viWord": "sân bóng đá Mỹ",
+   "sentenceSample": "The teams faced each other on the gridiron for the title.",
+   "viSentenceSample": "Các đội đối đầu với nhau trên sân bóng đá Mỹ để tranh chức vô địch."
+  },
+  {
+   "vocabulary": "Strength",
+   "typeOfWord": "n",
+   "transcribed": "/streŋθ/",
+   "viWord": "sức mạnh",
+   "sentenceSample": "Weightlifting helps to build physical strength and endurance.",
+   "viSentenceSample": "Cử tạ giúp xây dựng sức mạnh thể chất và khả năng chịu đựng."
+  },
+  {
+   "vocabulary": "Leisure",
+   "typeOfWord": "n",
+   "transcribed": "/ˈleʒ.ər/",
+   "viWord": "thời gian rảnh rỗi",
+   "sentenceSample": "Most people enjoy playing sports in their leisure time.",
+   "viSentenceSample": "Hầu hết mọi người thích chơi thể thao trong thời gian rảnh rỗi của họ."
+  },
+  {
+   "vocabulary": "Record",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrek.ɔːd/",
+   "viWord": "kỷ lục",
+   "sentenceSample": "He broke the world record for the 100-meter sprint.",
+   "viSentenceSample": "Anh ấy đã phá kỷ lục thế giới ở nội dung chạy nước rút 100 mét."
+  },
+  {
+   "vocabulary": "Amateur",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈæm.ə.tər/",
+   "viWord": "nghiệp dư",
+   "sentenceSample": "He is an amateur golfer who plays just for fun on weekends.",
+   "viSentenceSample": "Anh ấy là một người chơi golf nghiệp dư, người chỉ chơi để giải trí vào cuối tuần."
+  },
+  {
+   "vocabulary": "Goalkeeper",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡəʊlˌkiː.pər/",
+   "viWord": "thủ môn",
+   "sentenceSample": "The goalkeeper made a great save to prevent a goal.",
+   "viSentenceSample": "Thủ môn đã có một pha cứu thua tuyệt vời để ngăn chặn một bàn thắng."
+  },
+  {
+   "vocabulary": "Fitness",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfɪt.nəs/",
+   "viWord": "sự sung sức",
+   "sentenceSample": "The program aims to improve the overall fitness of the students.",
+   "viSentenceSample": "Chương trình nhằm cải thiện sự sung sức tổng thể của học sinh."
+  },
+  {
+   "vocabulary": "League",
+   "typeOfWord": "n",
+   "transcribed": "/liːɡ/",
+   "viWord": "liên đoàn",
+   "sentenceSample": "The premier league is the top football division in England.",
+   "viSentenceSample": "Ngoại hạng Anh là giải đấu bóng đá hàng đầu ở Anh."
+  },
+  {
+   "vocabulary": "Trophy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtrəʊ.fi/",
+   "viWord": "cúp vô địch",
+   "sentenceSample": "The winner held the trophy high above his head.",
+   "viSentenceSample": "Người chiến thắng đã giơ cao chiếc cúp vô địch lên trên đầu."
+  },
+  {
+   "vocabulary": "Indoor",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɪn.dɔːr/",
+   "viWord": "trong nhà",
+   "sentenceSample": "Badminton is a popular indoor sport in our country.",
+   "viSentenceSample": "Cầu lông là một môn thể thao trong nhà phổ biến ở nước ta."
+  },
+  {
+   "vocabulary": "Substitute",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsʌb.stɪ.tʃuːt/",
+   "viWord": "người dự bị",
+   "sentenceSample": "The coach sent on a substitute in the second half.",
+   "viSentenceSample": "Huấn luyện viên đã đưa một người dự bị vào sân trong hiệp hai."
+  },
+  {
+   "vocabulary": "Fencing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfen.sɪŋ/",
+   "viWord": "môn đấu kiếm",
+   "sentenceSample": "Fencing requires great concentration and fast reflexes.",
+   "viSentenceSample": "Môn đấu kiếm đòi hỏi sự tập trung cao độ và phản xạ nhanh."
+  },
+  {
+   "vocabulary": "Cardio",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɑː.di.əʊ/",
+   "viWord": "bài tập tim mạch",
+   "sentenceSample": "Running and cycling are popular forms of cardio exercise.",
+   "viSentenceSample": "Chạy bộ và đạp xe là những hình thức phổ biến của bài tập tim mạch."
+  },
+  {
+   "vocabulary": "Workout",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɜːk.aʊt/",
+   "viWord": "buổi tập luyện",
+   "sentenceSample": "I felt very tired after a 2-hour workout at the gym.",
+   "viSentenceSample": "Tôi cảm thấy rất mệt sau buổi tập luyện 2 tiếng ở phòng gym."
+  },
+  {
+   "vocabulary": "Defender",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈfen.dər/",
+   "viWord": "hậu vệ",
+   "sentenceSample": "The defender blocked the striker's shot at the last second.",
+   "viSentenceSample": "Hậu vệ đã chặn cú sút của tiền đạo vào giây cuối cùng."
+  },
+  {
+   "vocabulary": "Match",
+   "typeOfWord": "n",
+   "transcribed": "/mætʃ/",
+   "viWord": "trận đấu",
+   "sentenceSample": "We watched an exciting football match on TV last night.",
+   "viSentenceSample": "Chúng tôi đã xem một trận đấu bóng đá thú vị trên TV tối qua."
+  },
+  {
+   "vocabulary": "Sportsmanship",
+   "typeOfWord": "n",
+   "transcribed": "/ˈspɔːts.mən.ʃɪp/",
+   "viWord": "tinh thần thể thao",
+   "sentenceSample": "Shaking hands after a loss is a sign of good sportsmanship.",
+   "viSentenceSample": "Bắt tay sau một trận thua là biểu hiện của tinh thần thể thao tốt."
+  },
+  {
+   "vocabulary": "Spectator",
+   "typeOfWord": "n",
+   "transcribed": "/spekˈteɪ.tər/",
+   "viWord": "khán giả",
+   "sentenceSample": "The spectator cheered loudly when the goal was scored.",
+   "viSentenceSample": "Khán giả đã reo hò lớn khi bàn thắng được ghi."
+  },
+  {
+   "vocabulary": "Exercise",
+   "typeOfWord": "v",
+   "transcribed": "/ˈek.sə.saɪz/",
+   "viWord": "tập thể dục",
+   "sentenceSample": "It is important to exercise regularly for good health.",
+   "viSentenceSample": "Việc tập thể dục thường xuyên là rất quan trọng cho sức khỏe tốt."
+  },
+  {
+   "vocabulary": "Captain",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkæp.tɪn/",
+   "viWord": "đội trưởng",
+   "sentenceSample": "The team captain leads the players onto the field.",
+   "viSentenceSample": "Đội trưởng dẫn dắt các cầu thủ ra sân."
+  },
+  {
+   "vocabulary": "Equipment",
+   "typeOfWord": "n",
+   "transcribed": "/ɪˈkwɪp.mənt/",
+   "viWord": "thiết bị",
+   "sentenceSample": "You need the right equipment to go mountain climbing.",
+   "viSentenceSample": "Bạn cần những thiết bị phù hợp để đi leo núi."
+  },
+  {
+   "vocabulary": "Competition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒm.pəˈtɪʃ.ən/",
+   "viWord": "cuộc thi",
+   "sentenceSample": "There is a lot of competition for the starting positions in the team.",
+   "viSentenceSample": "Có rất nhiều sự cạnh tranh cho các vị trí đá chính trong đội."
+  },
+  {
+   "vocabulary": "Opponent",
+   "typeOfWord": "n",
+   "transcribed": "/əˈpəʊ.nənt/",
+   "viWord": "đối thủ",
+   "sentenceSample": "She shook hands with her opponent after the tennis match.",
+   "viSentenceSample": "Cô ấy đã bắt tay với đối thủ của mình sau trận tennis."
+  },
+  {
+   "vocabulary": "Venue",
+   "typeOfWord": "n",
+   "transcribed": "/ˈven.juː/",
+   "viWord": "địa điểm tổ chức",
+   "sentenceSample": "The venue for the final match has not been decided yet.",
+   "viSentenceSample": "Địa điểm tổ chức trận chung kết vẫn chưa được quyết định."
+  },
+  {
+   "vocabulary": "Participate",
+   "typeOfWord": "v",
+   "transcribed": "/pɑːˈtɪs.ɪ.peɪt/",
+   "viWord": "tham gia",
+   "sentenceSample": "Students are encouraged to participate in school sports.",
+   "viSentenceSample": "Học sinh được khuyến khích tham gia vào các môn thể thao của trường."
+  },
+  {
+   "vocabulary": "Quarterback",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkwɔː.tə.bæk/",
+   "viWord": "tiền vệ",
+   "sentenceSample": "The quarterback threw a long pass to the wide receiver.",
+   "viSentenceSample": "Tiền vệ đã thực hiện một đường chuyền dài cho cầu thủ bắt bóng."
+  },
+  {
+   "vocabulary": "Court",
+   "typeOfWord": "n",
+   "transcribed": "/kɔːt/",
+   "viWord": "sân thi đấu",
+   "sentenceSample": "The basketball court was crowded with teenagers yesterday.",
+   "viSentenceSample": "Sân thi đấu bóng rổ đã rất đông đúc thanh thiếu niên vào ngày hôm qua."
+  },
+  {
+   "vocabulary": "Handball",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhænd.bɔːl/",
+   "viWord": "môn bóng ném",
+   "sentenceSample": "Handball is a fast-paced team sport played with hands.",
+   "viSentenceSample": "Môn bóng ném là một môn thể thao đồng đội tốc độ nhanh chơi bằng tay."
+  },
+  {
+   "vocabulary": "Qualify",
+   "typeOfWord": "v",
+   "transcribed": "/ˈkwɒl.ɪ.faɪ/",
+   "viWord": "đủ điều kiện",
+   "sentenceSample": "The national team hopes to qualify for the World Cup.",
+   "viSentenceSample": "Đội tuyển quốc gia hy vọng đủ điều kiện tham dự World Cup."
+  },
+  {
+   "vocabulary": "Conditioning",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈdɪʃ.ən.ɪŋ/",
+   "viWord": "rèn luyện thể lực",
+   "sentenceSample": "Proper conditioning is essential for avoiding muscle injuries.",
+   "viSentenceSample": "Rèn luyện thể lực đúng cách là điều cần thiết để tránh chấn thương cơ bắp."
+  },
+  {
+   "vocabulary": "Marathon",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmær.ə.θən/",
+   "viWord": "cuộc đua đường dài",
+   "sentenceSample": "Training for a marathon requires months of preparation.",
+   "viSentenceSample": "Tập luyện cho một cuộc đua đường dài đòi hỏi nhiều tháng chuẩn bị."
+  },
+  {
+   "vocabulary": "Muscle",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmʌs.əl/",
+   "viWord": "cơ bắp",
+   "sentenceSample": "Lifting weights helps to build muscle strength.",
+   "viSentenceSample": "Nâng tạ giúp xây dựng sức mạnh cơ bắp."
+  },
+  {
+   "vocabulary": "Stamina",
+   "typeOfWord": "n",
+   "transcribed": "/ˈstæm.ɪ.nə/",
+   "viWord": "sức chịu đựng",
+   "sentenceSample": "Long-distance runners need a lot of stamina to finish the race.",
+   "viSentenceSample": "Những người chạy đường dài cần rất nhiều sức chịu đựng để hoàn thành cuộc đua."
+  },
+  {
+   "vocabulary": "Goal",
+   "typeOfWord": "n",
+   "transcribed": "/ɡəʊl/",
+   "viWord": "bàn thắng",
+   "sentenceSample": "The striker scored a spectacular goal in the last minute.",
+   "viSentenceSample": "Tiền đạo đã ghi một bàn thắng đẹp mắt vào phút cuối."
+  },
+  {
+   "vocabulary": "Overcome",
+   "typeOfWord": "v",
+   "transcribed": "/ˌəʊ.vəˈkʌm/",
+   "viWord": "vượt qua",
+   "sentenceSample": "He had to overcome many obstacles to win the gold medal.",
+   "viSentenceSample": "Anh ấy đã phải vượt qua nhiều trở ngại để giành huy chương vàng."
+  },
+  {
+   "vocabulary": "Endurance",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈdʒʊə.rəns/",
+   "viWord": "sức chịu đựng",
+   "sentenceSample": "Cycling long distances requires great physical endurance.",
+   "viSentenceSample": "Đạp xe đường dài đòi hỏi sức chịu đựng thể chất lớn."
+  },
+  {
+   "vocabulary": "Racket",
+   "typeOfWord": "n",
+   "transcribed": "/ˈræk.ɪt/",
+   "viWord": "cây vợt",
+   "sentenceSample": "He bought a new tennis racket for the tournament.",
+   "viSentenceSample": "Anh ấy đã mua một cây vợt tennis mới cho giải đấu."
+  },
+  {
+   "vocabulary": "Gymnast",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdʒɪm.næst/",
+   "viWord": "vận động viên thể dục dụng cụ",
+   "sentenceSample": "The gymnast performed a perfect routine on the balance beam.",
+   "viSentenceSample": "Vận động viên thể dục dụng cụ đã thực hiện một bài thi hoàn hảo trên xà thăng bằng."
+  },
+  {
+   "vocabulary": "Defeat",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈfiːt/",
+   "viWord": "đánh bại",
+   "sentenceSample": "The home team managed to defeat their rivals 2-1.",
+   "viSentenceSample": "Đội chủ nhà đã xoay xở để đánh bại đối thủ của họ với tỉ số 2-1."
+  },
+  {
+   "vocabulary": "Recovery",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈkʌv.ər.i/",
+   "viWord": "sự phục hồi",
+   "sentenceSample": "The doctor says the player's recovery will take six weeks.",
+   "viSentenceSample": "Bác sĩ nói rằng sự phục hồi của cầu thủ sẽ mất sáu tuần."
+  },
+  {
+   "vocabulary": "Referee",
+   "typeOfWord": "n",
+   "transcribed": "/ˌref.əˈriː/",
+   "viWord": "trọng tài",
+   "sentenceSample": "The referee blew the whistle to end the game.",
+   "viSentenceSample": "Trọng tài đã thổi còi để kết thúc trận đấu."
+  },
+  {
+   "vocabulary": "Athlete",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæθ.liːt/",
+   "viWord": "vận động viên",
+   "sentenceSample": "The professional athlete trains for at least six hours every day.",
+   "viSentenceSample": "Vận động viên chuyên nghiệp tập luyện ít nhất sáu tiếng mỗi ngày."
+  },
+  {
+   "vocabulary": "Tactics",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtæk.tɪks/",
+   "viWord": "chiến thuật",
+   "sentenceSample": "The coach discussed the tactics before the big match.",
+   "viSentenceSample": "Huấn luyện viên đã thảo luận về chiến thuật trước trận đấu lớn."
+  },
+  {
+   "vocabulary": "Join",
+   "typeOfWord": "v",
+   "transcribed": "/dʒɔɪn/",
+   "viWord": "tham gia",
+   "sentenceSample": "I decided to join a local yoga club this summer.",
+   "viSentenceSample": "Tôi quyết định tham gia một câu lạc bộ yoga địa phương vào mùa hè này."
+  },
+  {
+   "vocabulary": "Recover",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈkʌv.ər/",
+   "viWord": "hồi phục",
+   "sentenceSample": "It took him several months to recover from the surgery.",
+   "viSentenceSample": "Anh ấy mất vài tháng để hồi phục sau ca phẫu thuật."
+  },
+  {
+   "vocabulary": "Nutrition",
+   "typeOfWord": "n",
+   "transcribed": "/njuːˈtrɪʃ.ən/",
+   "viWord": "dinh dưỡng",
+   "sentenceSample": "Good nutrition is as important as training for athletes.",
+   "viSentenceSample": "Dinh dưỡng tốt cũng quan trọng như việc tập luyện đối với các vận động viên."
+  },
+  {
+   "vocabulary": "Active",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈæk.tɪv/",
+   "viWord": "năng động",
+   "sentenceSample": "Playing sports helps children stay active and healthy.",
+   "viSentenceSample": "Chơi thể thao giúp trẻ em luôn năng động và khỏe mạnh."
+  },
+  {
+   "vocabulary": "Victory",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvɪk.tər.i/",
+   "viWord": "chiến thắng",
+   "sentenceSample": "The team celebrated their victory with a big party.",
+   "viSentenceSample": "Đội bóng đã ăn mừng chiến thắng của họ bằng một bữa tiệc lớn."
+  },
+  {
+   "vocabulary": "Championship",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtʃæm.pi.ən.ʃɪp/",
+   "viWord": "chức vô địch",
+   "sentenceSample": "Their team won the national championship three years in a row.",
+   "viSentenceSample": "Đội của họ đã giành chức vô địch quốc gia ba năm liên tiếp."
+  },
+  {
+   "vocabulary": "Teammate",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtiːm.meɪt/",
+   "viWord": "đồng đội",
+   "sentenceSample": "She passed the ball to her teammate who was near the goal.",
+   "viSentenceSample": "Cô ấy đã chuyền bóng cho đồng đội của mình người đang ở gần khung thành."
+  },
+  {
+   "vocabulary": "Spectators",
+   "typeOfWord": "n",
+   "transcribed": "/spekˈteɪ.tərz/",
+   "viWord": "khán giả",
+   "sentenceSample": "The stadium was packed with thousands of excited spectators.",
+   "viSentenceSample": "Sân vận động chật kín hàng ngàn khán giả hào hứng."
+  },
+  {
+   "vocabulary": "Defend",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈfend/",
+   "viWord": "phòng thủ",
+   "sentenceSample": "The team must defend their goal carefully to win the game.",
+   "viSentenceSample": "Đội bóng phải phòng thủ khung thành cẩn thận để giành chiến thắng trận đấu."
+  },
+  {
+   "vocabulary": "Dribble",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdrɪb.əl/",
+   "viWord": "rê bóng",
+   "sentenceSample": "In basketball, you must dribble the ball while moving.",
+   "viSentenceSample": "Trong bóng rổ, bạn phải rê bóng khi đang di chuyển."
+  },
+  {
+   "vocabulary": "Kettlebell",
+   "typeOfWord": "n",
+   "transcribed": "/ˈket.əl.bel/",
+   "viWord": "tạ ấm",
+   "sentenceSample": "You can do many different exercises with a kettlebell.",
+   "viSentenceSample": "Bạn có thể thực hiện nhiều bài tập khác nhau với một quả tạ ấm."
+  },
+  {
+   "vocabulary": "Motivation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌməʊ.tɪˈveɪ.ʃən/",
+   "viWord": "động lực",
+   "sentenceSample": "Watching the Olympics gave him the motivation to start training.",
+   "viSentenceSample": "Xem Thế vận hội đã cho anh ấy động lực để bắt đầu tập luyện."
+  },
+  {
+   "vocabulary": "Cooperation",
+   "typeOfWord": "n",
+   "transcribed": "/kəʊˌɒp.əˈreɪ.ʃən/",
+   "viWord": "sự hợp tác",
+   "sentenceSample": "Team sports like volleyball require close cooperation between players.",
+   "viSentenceSample": "Các môn thể thao đồng đội như bóng chuyền đòi hỏi sự hợp tác chặt chẽ giữa các cầu thủ."
+  },
+  {
+   "vocabulary": "Healthy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈhel.θi/",
+   "viWord": "lành mạnh",
+   "sentenceSample": "Eating a healthy diet is part of a fitness routine.",
+   "viSentenceSample": "Ăn một chế độ ăn lành mạnh là một phần của thói quen rèn luyện sức khỏe."
+  },
+  {
+   "vocabulary": "Pitch",
+   "typeOfWord": "n",
+   "transcribed": "/pɪtʃ/",
+   "viWord": "sân cỏ",
+   "sentenceSample": "The football pitch was wet after the heavy rain.",
+   "viSentenceSample": "Sân cỏ bóng đá bị ướt sau cơn mưa lớn."
+  },
+  {
+   "vocabulary": "Warm up",
+   "typeOfWord": "phrase",
+   "transcribed": "/wɔːm ʌp/",
+   "viWord": "khởi động",
+   "sentenceSample": "Don't forget to warm up before you start running.",
+   "viSentenceSample": "Đừng quên khởi động trước khi bạn bắt đầu chạy."
+  },
+  {
+   "vocabulary": "Zumba",
+   "typeOfWord": "n",
+   "transcribed": "/ˈzʊm.bə/",
+   "viWord": "điệu nhảy zumba",
+   "sentenceSample": "Zumba is a fun way to burn calories while dancing.",
+   "viSentenceSample": "Điệu nhảy zumba là một cách thú vị để đốt calo khi đang nhảy."
+  },
+  {
+   "vocabulary": "Coach",
+   "typeOfWord": "n",
+   "transcribed": "/kəʊtʃ/",
+   "viWord": "huấn luyện viên",
+   "sentenceSample": "The coach gave the players some advice before the match.",
+   "viSentenceSample": "Huấn luyện viên đã đưa ra lời khuyên cho các cầu thủ trước trận đấu."
+  },
+  {
+   "vocabulary": "Outdoor",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈaʊt.dɔːr/",
+   "viWord": "ngoài trời",
+   "sentenceSample": "They prefer outdoor activities like hiking and cycling.",
+   "viSentenceSample": "Họ thích các hoạt động ngoài trời như đi bộ đường dài và đạp xe."
+  },
+  {
+   "vocabulary": "Foul",
+   "typeOfWord": "n",
+   "transcribed": "/faʊl/",
+   "viWord": "phạm lỗi",
+   "sentenceSample": "The player committed a foul and was given a yellow card.",
+   "viSentenceSample": "Cầu thủ đã phạm lỗi và bị nhận một thẻ vàng."
+  },
+  {
+   "vocabulary": "Interval",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪn.tə.vəl/",
+   "viWord": "khoảng nghỉ",
+   "sentenceSample": "The athletes rested during the 15-minute interval.",
+   "viSentenceSample": "Các vận động viên đã nghỉ ngơi trong khoảng nghỉ 15 phút."
+  },
+  {
+   "vocabulary": "Injury",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪn.dʒər.i/",
+   "viWord": "chấn thương",
+   "sentenceSample": "A serious knee injury forced him to stop playing football.",
+   "viSentenceSample": "Một chấn thương đầu gối nghiêm trọng đã buộc anh ấy phải ngừng chơi bóng đá."
+  },
+  {
+   "vocabulary": "Medal",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmed.əl/",
+   "viWord": "huy chương",
+   "sentenceSample": "He won a gold medal in the swimming competition.",
+   "viSentenceSample": "Anh ấy đã giành huy chương vàng trong cuộc thi bơi lội."
+  },
+  {
+   "vocabulary": "Practice",
+   "typeOfWord": "v",
+   "transcribed": "/ˈpræk.tɪs/",
+   "viWord": "luyện tập",
+   "sentenceSample": "You should practice your shooting skills if you want to play basketball.",
+   "viSentenceSample": "Bạn nên luyện tập kỹ năng ném bóng nếu muốn chơi bóng rổ."
+  },
+  {
+   "vocabulary": "Score",
+   "typeOfWord": "v",
+   "transcribed": "/skɔːr/",
+   "viWord": "ghi điểm",
+   "sentenceSample": "He managed to score ten points for his team.",
+   "viSentenceSample": "Anh ấy đã cố gắng ghi được mười điểm cho đội của mình."
+  },
+  {
+   "vocabulary": "Javelin",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdʒæv.lɪn/",
+   "viWord": "môn phóng lao",
+   "sentenceSample": "He has been practicing the javelin throw for three years.",
+   "viSentenceSample": "Anh ấy đã tập luyện môn phóng lao được ba năm."
+  },
+  {
+   "vocabulary": "Stretches",
+   "typeOfWord": "v",
+   "transcribed": "/stretʃɪz/",
+   "viWord": "căng cơ",
+   "sentenceSample": "The athlete always stretches her muscles before a race.",
+   "viSentenceSample": "Vận động viên luôn căng cơ trước mỗi cuộc đua."
+  },
+  {
+   "vocabulary": "Uniform",
+   "typeOfWord": "n",
+   "transcribed": "/ˈjuː.nɪ.fɔːm/",
+   "viWord": "đồng phục",
+   "sentenceSample": "All players must wear their team uniform during the game.",
+   "viSentenceSample": "Tất cả các cầu thủ phải mặc đồng phục đội của mình trong suốt trận đấu."
+  },
+  {
+   "vocabulary": "Agility",
+   "typeOfWord": "n",
+   "transcribed": "/əˈdʒɪl.ə.ti/",
+   "viWord": "sự nhanh nhẹn",
+   "sentenceSample": "Basketball players must have great agility to move quickly on the court.",
+   "viSentenceSample": "Cầu thủ bóng rổ phải có sự nhanh nhẹn lớn để di chuyển nhanh chóng trên sân."
+  },
+  {
+   "vocabulary": "Professional",
+   "typeOfWord": "adj",
+   "transcribed": "/prəˈfeʃ.ən.əl/",
+   "viWord": "chuyên nghiệp",
+   "sentenceSample": "She dreams of becoming a professional tennis player one day.",
+   "viSentenceSample": "Cô ấy mơ ước trở thành một tay vợt tennis chuyên nghiệp vào một ngày nào đó."
+  },
+  {
+   "vocabulary": "Warm-up",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɔːm.ʌp/",
+   "viWord": "bài tập khởi động",
+   "sentenceSample": "A ten-minute warm-up helps prepare the body for exercise.",
+   "viSentenceSample": "Bài tập khởi động mười phút giúp chuẩn bị cơ thể cho việc tập luyện."
+  },
+  {
+   "vocabulary": "Tournament",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtʊə.nə.mənt/",
+   "viWord": "giải đấu",
+   "sentenceSample": "Our local football team won the annual tournament.",
+   "viSentenceSample": "Đội bóng đá địa phương của chúng tôi đã giành chiến thắng trong giải đấu hàng năm."
+  },
+  {
+   "vocabulary": "Gear",
+   "typeOfWord": "n",
+   "transcribed": "/ɡɪər/",
+   "viWord": "dụng cụ",
+   "sentenceSample": "Make sure you have all the necessary hiking gear before leaving.",
+   "viSentenceSample": "Hãy chắc chắn rằng bạn có tất cả các dụng cụ đi bộ đường dài cần thiết trước khi đi."
+  },
+  {
+   "vocabulary": "Draft",
+   "typeOfWord": "v",
+   "transcribed": "/drɑːft/",
+   "viWord": "tuyển chọn",
+   "sentenceSample": "The team decided to draft a young talented player from the university.",
+   "viSentenceSample": "Đội bóng quyết định tuyển chọn một cầu thủ trẻ tài năng từ trường đại học."
+  },
+  {
+   "vocabulary": "Scoreboard",
+   "typeOfWord": "n",
+   "transcribed": "/ˈskɔː.bɔːd/",
+   "viWord": "bảng điểm",
+   "sentenceSample": "I looked at the scoreboard to see how much time was left.",
+   "viSentenceSample": "Tôi nhìn lên bảng điểm để xem còn lại bao nhiêu thời gian."
+  },
+  {
+   "vocabulary": "Gym",
+   "typeOfWord": "n",
+   "transcribed": "/dʒɪm/",
+   "viWord": "phòng tập thể dục",
+   "sentenceSample": "I go to the gym three times a week to stay fit.",
+   "viSentenceSample": "Tôi đến phòng tập thể dục ba lần một tuần để giữ dáng."
+  },
+  {
+   "vocabulary": "Flexible",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈflek.sə.bəl/",
+   "viWord": "linh hoạt",
+   "sentenceSample": "Gymnasts need to be extremely flexible to perform well.",
+   "viSentenceSample": "Các vận động viên thể dục dụng cụ cần cực kỳ linh hoạt để biểu diễn tốt."
+  },
+  {
+   "vocabulary": "Wellness",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwel.nəs/",
+   "viWord": "sức khỏe toàn diện",
+   "sentenceSample": "The company offers a wellness program for all its employees.",
+   "viSentenceSample": "Công ty cung cấp một chương trình sức khỏe toàn diện cho tất cả nhân viên."
+  },
+  {
+   "vocabulary": "Backstroke",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbæk.strəʊk/",
+   "viWord": "kiểu bơi ngửa",
+   "sentenceSample": "He won the gold medal in the 100m backstroke event.",
+   "viSentenceSample": "Anh ấy đã giành huy chương vàng ở nội dung kiểu bơi ngửa 100m."
+  }
+ ]
+}

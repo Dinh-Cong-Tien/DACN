@@ -1,0 +1,420 @@
+{
+  "id": "B2_A_digital_detox_podcast",
+  "title": "B2 A Digital Detox Podcast",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b2/B2_A_digital_detox_podcast.mp3"
+  },
+  "duration": 276.48,
+  "total": 51,
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.5,
+      "end": 8.4,
+      "en": "So we're back in the studio. Welcome back, everyone. My name's Rick Walker.",
+      "vi": "Chúng ta đã trở lại trường quay. Chào mừng quý vị quay lại. Tôi là Rick Walker.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 8.8,
+      "end": 17.84,
+      "en": "From our laptops to our televisions, from the displays on our smartphones to those on our sat navs, we are in front of screens all the time.",
+      "vi": "Từ laptop đến tivi, từ màn hình điện thoại đến màn hình thiết bị định vị, lúc nào chúng ta cũng dán mắt vào màn hình.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 18.32,
+      "end": 24.72,
+      "en": "Have you ever wondered what it would be like to disconnect completely, to choose not to have access to the Internet?",
+      "vi": "Bạn đã bao giờ tự hỏi nếu ngắt kết nối hoàn toàn, chủ động không lên mạng nữa thì sẽ thế nào chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 24.88,
+      "end": 31.39,
+      "en": "If you have, you may be in need of a digital detox, a total switch off from all things digital.",
+      "vi": "Nếu có, có lẽ bạn đang cần \"cai nghiện số\", tức là tắt hẳn mọi thứ liên quan đến công nghệ số.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 32.11,
+      "end": 39.39,
+      "en": "The idea of people taking a digital detox is becoming more and more popular, especially amongst young people.",
+      "vi": "Xu hướng \"cai nghiện số\" đang ngày càng phổ biến, nhất là trong giới trẻ.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 39.87,
+      "end": 48.51,
+      "en": "And today we're joined by someone who's tried a number of digital detox activities and is here to give us some advice about it.",
+      "vi": "Và hôm nay chúng ta có khách mời đã thử nhiều cách cai nghiện số và sẽ chia sẻ vài lời khuyên.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 48.75,
+      "end": 51.31,
+      "en": "Amanda, Vince, welcome to the studio.",
+      "vi": "Amanda, Vince, chào mừng hai bạn đến với trường quay.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 51.7,
+      "end": 52.66,
+      "en": "Thank you very much.",
+      "vi": "Cảm ơn anh rất nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 53.22,
+      "end": 57.38,
+      "en": "So, Amanda, you work for a fashion magazine in London, right?",
+      "vi": "Amanda, chị làm cho một tạp chí thời trang ở London đúng không?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 57.7,
+      "end": 60.66,
+      "en": "I guess your work means you need to be online a lot.",
+      "vi": "Tôi đoán vì công việc mà chị phải lên mạng rất nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 61.54,
+      "end": 71.46,
+      "en": "Oh, yes. Apart from the hundreds of emails I get every day, I'm always browsing fashion websites as well as online videos.",
+      "vi": "Ồ, đúng vậy. Ngoài hàng trăm email mỗi ngày, tôi còn liên tục lướt các trang web thời trang và xem video trên mạng.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 71.78,
+      "end": 84.32,
+      "en": "I also need to be very active online, especially on Twitter and Instagram, sharing what we're doing in the magazine, interacting with designers, photographers, influencers.",
+      "vi": "Tôi cũng phải hoạt động rất tích cực trên mạng, nhất là Twitter và Instagram, chia sẻ những gì tạp chí đang làm, tương tác với nhà thiết kế, nhiếp ảnh gia, người có ảnh hưởng.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 85.04,
+      "end": 87.84,
+      "en": "It never stops, literally.",
+      "vi": "Nó chẳng bao giờ dừng lại, theo đúng nghĩa đen.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 88.4,
+      "end": 92.66,
+      "en": "Then of course, there's my friends and family to keep in touch with online too.",
+      "vi": "Rồi tất nhiên còn phải giữ liên lạc với bạn bè và gia đình trên mạng nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 92.8,
+      "end": 96.96,
+      "en": "And for me, my work grew out of my passion.",
+      "vi": "Mà với tôi, công việc bắt nguồn từ đam mê.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 97.28,
+      "end": 102.24,
+      "en": "So friends and work colleagues aren't two totally separate groups of people.",
+      "vi": "Nên bạn bè và đồng nghiệp không hẳn là hai nhóm tách biệt.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 102.72,
+      "end": 105.3,
+      "en": "And it all gets a bit messy online.",
+      "vi": "Thế là trên mạng mọi thứ cứ lẫn lộn hết cả.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 105.44,
+      "end": 110.24,
+      "en": "Sometimes I think I'm online for at least 12 hours a day.",
+      "vi": "Có lúc tôi nghĩ mỗi ngày mình online ít nhất 12 tiếng.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 111.15,
+      "end": 114.35,
+      "en": "So how did you get the idea for a digital detox?",
+      "vi": "Vậy sao chị lại nảy ra ý định cai nghiện số?",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 114.99,
+      "end": 122.59,
+      "en": "I read a book about it called Log off how to Stay Connected After Disconnecting.",
+      "vi": "Tôi đọc một cuốn sách về chủ đề này, tên là Log Off: How to Stay Connected After Disconnecting.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 123.15,
+      "end": 125.63,
+      "en": "The author's name is Blake Snow.",
+      "vi": "Tên tác giả là Blake Snow.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 126.27,
+      "end": 133.47,
+      "en": "That book gave me some really good advice and made me think about trying to change some of my digital habits.",
+      "vi": "Cuốn sách cho tôi nhiều lời khuyên rất hay, và khiến tôi muốn thử thay đổi một vài thói quen dùng công nghệ của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 134.03,
+      "end": 136.83,
+      "en": "I started with removing distraction.",
+      "vi": "Tôi bắt đầu bằng việc loại bỏ những thứ gây xao nhãng.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 137.56,
+      "end": 138.68,
+      "en": "What do you mean by that?",
+      "vi": "Nghĩa là sao ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 139,
+      "end": 145.4,
+      "en": "That means turning off alerts, buzzes, alarms, or notifications of any kind.",
+      "vi": "Tức là tắt hết cảnh báo, rung, chuông hay thông báo các loại.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 145.88,
+      "end": 152.68,
+      "en": "I had notifications set up for everything and it meant I was always being forced to look at my phone.",
+      "vi": "Trước đây cái gì tôi cũng bật thông báo, nên lúc nào cũng bị buộc phải nhìn điện thoại.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 153.24,
+      "end": 159.4,
+      "en": "Removing all of them, except for important contacts, helped me focus immediately.",
+      "vi": "Tắt hết, trừ những liên lạc quan trọng, giúp tôi tập trung được ngay.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 160.04,
+      "end": 168.32,
+      "en": "The book also made a really good point that we should ask ourselves why every time we take out our phone.",
+      "vi": "Cuốn sách cũng nêu một ý rất hay: mỗi lần rút điện thoại ra, ta nên tự hỏi vì sao mình lại làm vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 168.88,
+      "end": 177.52,
+      "en": "I realized that most of the times I looked at my phone were because I was trying to avoid or ignore something else happening right in front of me.",
+      "vi": "Tôi nhận ra phần lớn những lần cầm điện thoại là vì tôi đang muốn né tránh hoặc lờ đi điều gì đó đang diễn ra ngay trước mắt.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 178,
+      "end": 179.759,
+      "en": "It was an automatic habit.",
+      "vi": "Nó thành một thói quen vô thức.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 180.08,
+      "end": 182.72,
+      "en": "I have to confess, that happens to me too.",
+      "vi": "Phải thú thật là tôi cũng vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 183.12,
+      "end": 188.24,
+      "en": "But what else are you going to do when you're standing in line in the bank or waiting for your train?",
+      "vi": "Nhưng những lúc xếp hàng ở ngân hàng hay chờ tàu thì còn biết làm gì khác?",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 189.69,
+      "end": 195.85,
+      "en": "Okay, yes. I'm the first to admit that it's great for helping time go by.",
+      "vi": "Vâng, đúng. Tôi là người đầu tiên thừa nhận nó rất tiện để giết thời gian.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 196.41,
+      "end": 202.57,
+      "en": "But speaking personally, I found I wasn't just checking my phone to kill time when I was alone.",
+      "vi": "Nhưng riêng tôi thì thấy mình không chỉ xem điện thoại để giết thời gian khi ở một mình.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 203.05,
+      "end": 206.09,
+      "en": "I was also doing it with friends or family around.",
+      "vi": "Tôi còn làm thế cả khi đang ở cạnh bạn bè hay gia đình.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 207.45,
+      "end": 211.53,
+      "en": "Right. Well, so far this doesn't sound too drastic.",
+      "vi": "Ra vậy. Nghe đến giờ thì cũng không quá khắc nghiệt.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 211.61,
+      "end": 217.16,
+      "en": "Turning off notifications and becoming aware of when we use our devices. That sounds easy.",
+      "vi": "Tắt thông báo và để ý xem khi nào mình dùng thiết bị. Nghe có vẻ dễ.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 217.48,
+      "end": 219.48,
+      "en": "Yes, it's the first step.",
+      "vi": "Vâng, đó mới là bước đầu.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 220.2,
+      "end": 228.52,
+      "en": "Once we begin to realize just how much of a grip our devices have on us, then we're ready to really take the next step.",
+      "vi": "Khi đã bắt đầu nhận ra các thiết bị chi phối mình nhiều đến mức nào, ta mới thực sự sẵn sàng cho bước tiếp theo.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 229.4,
+      "end": 233.48,
+      "en": "First, my partner and I did a weekend with absolutely no screens.",
+      "vi": "Đầu tiên, tôi và bạn gái đã thử một cuối tuần hoàn toàn không dùng màn hình.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 234.04,
+      "end": 235.72,
+      "en": "She found it easier than I did.",
+      "vi": "Cô ấy thấy dễ hơn tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 236.2,
+      "end": 243.56,
+      "en": "For me, it was a little bit scary at first, but it turned out to be a pretty rewarding experience.",
+      "vi": "Với tôi, lúc đầu hơi sợ, nhưng hóa ra đó lại là một trải nghiệm khá đáng giá.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 244.12,
+      "end": 247.31,
+      "en": "A whole weekend, huh? I don't know if I could.",
+      "vi": "Cả một cuối tuần cơ à? Không biết tôi có làm nổi không.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 247.63,
+      "end": 251.47,
+      "en": "I think everyone has to do this at their own pace.",
+      "vi": "Tôi nghĩ mỗi người nên làm theo nhịp độ của riêng mình.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 251.95,
+      "end": 258.43,
+      "en": "If a weekend feels too much, maybe just try for an evening, then work your way up to more.",
+      "vi": "Nếu cả cuối tuần thấy khó quá, thì thử một buổi tối trước, rồi tăng dần lên.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 258.91,
+      "end": 262.59,
+      "en": "I guarantee once you've tried it, you'll want to try it again.",
+      "vi": "Tôi đảm bảo thử một lần rồi là bạn sẽ muốn thử tiếp.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 262.99,
+      "end": 265.55,
+      "en": "We're going to try for a whole week in the summer.",
+      "vi": "Mùa hè này chúng tôi sẽ thử cả một tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 265.87,
+      "end": 270.51,
+      "en": "Okay, let's pause there then and see what our listeners have to say.",
+      "vi": "Được rồi, chúng ta tạm dừng ở đây để nghe ý kiến thính giả nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 270.67,
+      "end": 275.65,
+      "en": "You can call us here directly or send us a message on any of our social media channel",
+      "vi": "Quý vị có thể gọi trực tiếp đến chương trình, hoặc nhắn tin qua bất kỳ kênh mạng xã hội nào của chúng tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 275.9,
+      "end": 277.66,
+      "en": "Oh, should I be saying that?",
+      "vi": "Ơ, tôi có nên nói thế không nhỉ?",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 278.06,
+      "end": 279.98,
+      "en": "Anyway, more after the break.",
+      "vi": "Thôi, hẹn quý vị sau giờ nghỉ.",
+      "canSkip": false
+    }
+  ]
+}

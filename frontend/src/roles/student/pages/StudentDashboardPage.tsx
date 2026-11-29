@@ -1,7 +1,7 @@
 import { AchievementMedal } from '@/shared/components/ui/achievement-medal';
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Flame, ArrowRight, Play, Clock, BookOpen, AlertTriangle, RotateCcw, Trophy, ChevronRight, CalendarDays, Target } from 'lucide-react';
+import { Flame, ArrowRight, Play, Clock, BookOpen, AlertTriangle, RotateCcw, Trophy, ChevronRight, CalendarDays, Target, Layers } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { Badge, Button, Card, ProgressBar, MiniBars, Sparkline, Heatmap, Avatar, AvatarGroup } from '@/shared/components/ui';
@@ -97,7 +97,7 @@ export const StudentDashboardPage: React.FC = () => {
           {[
             { label: 'Chuỗi ngày học', value: user?.streak ?? 0, suffix: 'ngày', icon: <Flame className="w-4 h-4 text-violet-500 fill-violet-500" />, sub: `Dài nhất ${progress?.totals.longestStreak ?? 0} ngày` },
             { label: 'Điểm gần nhất', value: lastFull?.score ?? null, suffix: goalExam === 'VSTEP' ? '/10' : '/990', icon: <Trophy className="w-4 h-4 text-amber-500" />, sub: lastFull?.testTitle ?? 'Chưa làm đề full' },
-            { label: 'Cần ôn hôm nay', value: dueTotal, suffix: 'mục', icon: <RotateCcw className="w-4 h-4 text-indigo-600" />, sub: 'theo lịch SM-2' },
+            { label: 'Cần ôn hôm nay', value: dueTotal, suffix: 'mục', icon: <RotateCcw className="w-4 h-4 text-indigo-600" />, sub: 'theo lịch FSRS' },
           ].map((s) => (
             <div key={s.label} className="px-4 py-4">
               <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500">
@@ -243,14 +243,29 @@ export const StudentDashboardPage: React.FC = () => {
             <div className="flex items-start justify-between mb-5">
               <div>
                 <h3 className="font-display font-bold text-slate-900 text-lg">Cần ôn hôm nay</h3>
-                <p className="text-sm text-slate-500">Lịch ôn ngắt quãng SM-2</p>
+                <p className="text-sm text-slate-500">Lịch ôn ngắt quãng FSRS</p>
               </div>
               <Button size="xs" variant="soft" to="/app/review">
                 Ôn ngay
               </Button>
             </div>
             <ul className="divide-y divide-slate-900/10">
-              {dueMistakes.length + dueVocab.length === 0 && <li className="py-3 text-sm text-slate-500">Không có mục nào cần ôn hôm nay.</li>}
+              {dueMistakes.length + dueVocab.length + (due?.courses?.length ?? 0) === 0 && <li className="py-3 text-sm text-slate-500">Không có mục nào cần ôn hôm nay.</li>}
+              {(due?.courses ?? []).filter((c) => c.due > 0).slice(0, 2).map((c) => (
+                <li key={c.courseId}>
+                  <Link to={`/app/courses/${c.courseId}/buoi/${c.sessions[0].no}/flashcard`} className="py-3 flex items-start gap-3 group">
+                    <span className="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+                      <Layers className="w-3.5 h-3.5" />
+                    </span>
+                    <span className="min-w-0">
+                      <span className="block text-sm font-semibold text-slate-800 truncate group-hover:text-indigo-700">Flashcard khoá học · {c.due} từ đến hạn</span>
+                      <span className="block text-[11px] text-slate-500 mt-0.5 truncate">
+                        {c.title} · Buổi {c.sessions.map((x) => x.no).join(', ')}
+                      </span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
               {dueMistakes.slice(0, 3).map((m) => (
                 <li key={m.id} className="py-3 flex items-start gap-3">
                   <span className="w-7 h-7 rounded-lg bg-rose-50 text-rose-600 flex items-center justify-center shrink-0">

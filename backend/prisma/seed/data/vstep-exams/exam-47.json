@@ -1,0 +1,622 @@
+{
+  "id": "exam-47",
+  "title": "Đề thi VLU 47",
+  "duration": 172,
+  "date": "2026-06-07",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Similarity, Difference, and the Making of Happy Partnerships",
+            "text": "<p>Many people believe that opposites attract, but others say that birds of a feather flock together. Both sayings sound wise, and scientists have studied the question for many years to find out which one is closer to the truth. In general, research suggests that similarity matters more than difference when two people first meet and decide whether they want to spend more time together and continue the relationship. This passage looks at both ideas and explains what helps two people build a happy partnership.</p><p>People usually feel comfortable with others who share their interests, values, and ideas about life. For example, two people who both love music or want to have children are likely to find talking easy. Studies of married couples show that partners are often similar in age, education, religion, and attitudes, although researchers do not agree about how much each factor matters. Shared habits also help, because partners who like the same activities spend more time together and enjoy it. Partners who are <strong>compatible</strong> in this way usually have fewer arguments about money, family, and daily habits.</p><p>Difference, however, can also be useful. Some researchers have found that couples are happy when they are different in certain ways, such as one partner being more talkative and the other being a better listener. A calm person may balance a worried person, and a planner may help a partner who forgets things. In these cases, the differences are not a problem because each person brings a skill that the other lacks. It is <strong>essential</strong>, though, that both partners respect these differences and do not try to change each other.</p><p>Experts also say that the way partners treat each other matters more than whether they are alike. Happy couples listen to each other, show thanks, and solve problems together instead of blaming one another. When a disagreement begins, they try to stay calm and speak kindly, and they often use humour to make the situation lighter. Many couples say that they were surprised by how much small daily actions, such as saying thank you or sharing housework, helped them to feel close. Partners who learn to see <strong>themselves</strong> as a team, and not as rivals, usually find it easier to face difficult times.</p><p>In conclusion, neither similarity nor difference alone makes a relationship happy. Similar interests and values give two people a strong start, while useful differences can make a partnership more balanced and interesting. What counts most is respect, honest communication, and the willingness to grow together over time. Young people who are looking for a partner should therefore think about both shared values and the ways in which they can support each other. Because every couple is different, there is no single formula, but understanding these ideas can help people choose partners wisely and build relationships that last for many years.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần đọc hiểu này, bạn nên áp dụng các chiến thuật chi tiết theo từng dạng câu hỏi:</b></p><ul><li><b>Dạng câu hỏi Ý chính / Mục đích tác giả (R1Q1, R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của các đoạn để nắm mạch nội dung: đoạn 1 giới thiệu vấn đề liệu sự tương đồng hay khác biệt thu hút các cặp đôi; đoạn 2 chỉ ra vai trò của sự tương đồng trong sở thích, giá trị và lối sống; đoạn 3 phân tích sự hữu ích của những điểm khác biệt khi các bên bù đắp cho nhau; đoạn 4 nhấn mạnh tầm quan trọng của cách cư xử và sự tôn trọng lẫn nhau; đoạn 5 kết luận rằng cả sự tương đồng lẫn khác biệt đều quan trọng, kết hợp cùng sự tôn trọng và giao tiếp chân thành. Do đó, phương án đúng phải bao quát trọn vẹn cả sự tương đồng lẫn khác biệt giúp xây dựng mối quan hệ hạnh phúc.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện có sẵn trong bài đọc:<ul><li>Với <b>R1Q2</b>, quét thông tin ở đoạn 2 về điểm chung của các cặp vợ chồng: họ thường tương đồng về độ tuổi, học vấn, tôn giáo và thái độ (They are often alike in age and education).</li><li>Với <b>R1Q4</b>, định vị thông tin ở đoạn 3 về lý do sự khác biệt hữu ích: mỗi người mang đến một kỹ năng mà người kia còn thiếu (Each person can bring a skill the other lacks).</li><li>Với <b>R1Q7</b>, quét thông tin ở đoạn 4 về hành động của các cặp đôi hạnh phúc: họ lắng nghe nhau và cùng nhau giải quyết vấn đề thay vì đổ lỗi (They listen to each other and solve problems).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"compatible\"</strong> ở đoạn 2 mô tả những đối tác có sự hòa hợp, tương thích về thói quen sinh hoạt và ít tranh cãi, đồng nghĩa với việc phù hợp, ăn ý với nhau (well matched).</li><li>Với <b>R1Q5</b>, từ <strong>\"essential\"</strong> ở đoạn 3 mô tả việc cả hai đối tác phải tôn trọng sự khác biệt và không cố gắng thay đổi nhau là điều cực kỳ cốt yếu, sát nghĩa với việc rất quan trọng (very important).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Tập trung vào đại từ phản thân <strong>\"themselves\"</strong> trong câu của đoạn 4. Áp dụng quy tắc đọc ngược lại câu trước để tìm danh từ chỉ chủ ngữ: đoạn văn nhắc đến các đối tác học cách nhìn nhận chính họ như một đội thay vì đối thủ (\"Partners who learn to see themselves as a team...\"). Do đó, \"themselves\" quy chiếu thẳng đến các đối tác trong mối quan hệ (The partners).</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q8):</b> Đối soát kỹ danh sách các thông tin được nhắc đến ở đoạn 3: người bình tĩnh cân bằng người lo lắng, người lên kế hoạch giúp người hay quên, sự khác biệt không phải là vấn đề nếu tôn trọng nhau; do đó khẳng định các cặp đôi khác biệt nên luôn luôn thay đổi lẫn nhau là thông tin hoàn toàn sai lệch và trái ngược với nội dung bài viết.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Kết hợp logic thông tin từ đoạn 4 và đoạn 5. Tác giả chỉ ra rằng những hành động nhỏ nhạy cảm hàng ngày như cảm ơn, chia sẻ việc nhà và sự tôn trọng có giá trị to lớn giúp gắn kết tình cảm tương đương với các sở thích chung ban đầu. Từ đó suy luận ra sự tử tế và tôn trọng hàng ngày có thể quan trọng không kém các sở thích chung.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị từ khóa trực diện như <b>Chi tiết</b>, <b>Quy chiếu</b> và <b>Từ vựng</b>. Tiếp theo, xử lý các câu hỏi <b>Loại trừ</b> bằng phương pháp đối chiếu loại bỏ. Cuối cùng, tổng hợp toàn bộ bài đọc để trả lời chính xác các câu hỏi mang tính tổng quan như <b>Ý chính</b> và <b>Mục đích tác giả</b>.</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "People who are exactly alike always have the happiest marriages",
+                "Opposites attract, so partners should never share any common interests",
+                "Both similarity and difference can help partners build a happy relationship",
+                "Scientists cannot explain why some couples stay together for years"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, in what ways are married couples often alike?</span>",
+              "options": [
+                "They are often alike in age and education",
+                "Most of them earn the same pay each year",
+                "Their families always pick the one they will marry",
+                "Each partner enjoys a different sport and a hobby"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"compatible\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "badly behaved",
+                "easily bored",
+                "fully grown",
+                "well matched"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why can differences be useful?</span>",
+              "options": [
+                "Partners can spend less time together every single week",
+                "Each person can bring a skill the other lacks",
+                "Different partners never argue about money or chores again",
+                "One person can make all of the important decisions alone"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"essential\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "very important",
+                "quite unusual",
+                "rather costly",
+                "fairly easy"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"themselves\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "The experts",
+                "The rivals",
+                "The children",
+                "The partners"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do happy couples do?</span>",
+              "options": [
+                "They avoid every disagreement by staying away from home",
+                "Each partner keeps a record of the other's mistakes",
+                "They listen to each other and solve problems",
+                "Most of them let one person always decide everything"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "A calm person may balance a worried partner",
+                "Different partners should always change each other",
+                "One partner may talk more than the other",
+                "A planner may help a partner who forgets"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4 and 5 about happy relationships?</span>",
+              "options": [
+                "Couples who argue even once should end the relationship immediately",
+                "People with similar jobs are certain to stay together forever",
+                "Honest talk is harmful because it makes both partners angry",
+                "Daily kindness and respect may matter as much as shared hobbies"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To explain how similarity and difference affect relationships",
+                "To describe how weddings are traditionally organised abroad",
+                "To warn young people about the dangers of marriage",
+                "To compare famous couples from history and modern films"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Left-Handedness: From Stigma to Recognition",
+            "text": "<p>About ten per cent of people in the world are left-handed, a proportion that has remained fairly steady across cultures and centuries, according to most estimates. Men are somewhat more likely than women to be left-handed, although the difference is small. Yet for much of history this small minority has been treated with suspicion, and the language we use still reflects an old bias in favour of the right hand.</p><p>In many languages the word for right also means correct or proper, while the word for left often carries negative associations. The English word sinister, for example, comes from the Latin word for left, and the French word gauche means both left and awkward. Superstition added to the problem: in some societies left-handed people were suspected of being unlucky or even dangerous, and the left hand was thought unclean for eating or greeting. These ideas were so <strong>widespread</strong> that left-handedness was seen as a fault to correct.</p><p>Schools played a major part in this story. In several countries, including the Soviet Union, left-handed children were made to write with their right hands, and in some places punishment was used to enforce the rule. Even royalty was not exempt, since King George VI, who was naturally left-handed, was reportedly forced to switch as a boy. Some later described the experience as stressful, although researchers remain cautious about its lasting effects.</p><p>Scientists have gradually replaced superstition with evidence. Handedness appears to be influenced partly by genes, but twin studies suggest that heredity explains only about a quarter of the difference between individuals, so environment and chance must also matter. Most left-handers, like most right-handers, process language mainly in the left hemisphere of the brain, which suggests that the preference is not linked to any unusual mental pattern. Left-handers also appear more often among elite players of tennis, fencing, and baseball. Opponents rarely meet such players in practice, which may give the minority a small tactical advantage.</p><p>Everyday life has also been designed mainly for the right-handed majority. Scissors, knives, can openers, and desks can be awkward or unsafe for left-handers. Many left-handers learn to adapt quietly, and some say they only notice the problem when they use an unfamiliar tool. Specialist shops now sell left-handed versions, and some manufacturers try to <strong>accommodate</strong> both groups by creating symmetrical tools that can be used comfortably in either hand.</p><p>Attitudes have changed considerably in recent decades. Left-Handers Day, founded in 1992 and held every year on 13 August, aims to raise awareness of the daily challenges that this minority faces and to celebrate its achievements. Many schools now encourage teachers to support left-handed pupils and allow <strong>them</strong> to choose their hand. Famous left-handers such as Paul McCartney and Jimi Hendrix, who played a right-handed guitar upside down, have also helped to make the trait seem ordinary and even admirable.</p><p>Left-handedness, in short, has moved from being treated as a defect to being understood as a normal part of human variety. Progress has not been complete, however, because forced switching still occurs in some places and many products are still designed with right-handers in mind, which shows that recognition is a continuing process. The story of the left hand is therefore a lesson in tolerance.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần đọc hiểu này, bạn nên áp dụng các chiến thuật chi tiết theo từng dạng câu hỏi:</b></p><ul><li><b>Dạng câu hỏi Ý chính / Mục đích tác giả (R2Q1, R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của các đoạn để nắm mạch nội dung: đoạn 1 giới thiệu về tỷ lệ người thuận tay trái; đoạn 2 nói về sự kỳ thị trong quá khứ; đoạn 3 mô tả việc ép đổi tay ở trẻ em; đoạn 4 bàn về di truyền và nghiên cứu sinh học; đoạn 5 đề cập đến các thiết kế sản phẩm hỗ trợ người thuận tay trái; đoạn 6 kết luận về sự thay đổi tích cực trong thái độ xã hội. Do đó, phương án đúng phải khái quát được việc người thuận tay trái từ chỗ bị kỳ thị nay đã được xã hội chấp nhận như một biến thể tự nhiên hoặc mục đích theo dõi sự thay đổi thái độ đối với người thuận tay trái qua thời gian.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện có sẵn trong bài đọc:<ul><li>Với <b>R2Q2</b>, quét thông tin ở đoạn 1 về tỷ lệ thuận tay trái: nam giới có tỷ lệ thuận tay trái cao hơn một chút (Men are slightly more likely to be left-handed).</li><li>Với <b>R2Q4</b>, định vị thông tin ở đoạn 3 về cách đối xử với trẻ em thuận tay trái: trẻ em bị bắt phải viết bằng tay phải ở một số quốc gia (They were made to write with their right hands).</li><li>Với <b>R2Q7</b>, quét thông tin ở đoạn 4 về nghiên cứu sinh sinh đôi (twin studies): yếu tố di truyền chỉ giải thích khoảng 1/4 sự khác biệt (Heredity explains only about a quarter of the difference).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <strong>\"widespread\"</strong> ở đoạn 2 mô tả sự kỳ thị đối với người thuận tay trái lan rộng khắp nhiều nền văn hóa trong lịch sử, đồng nghĩa với rất phổ biến (very common).</li><li>Với <b>R2Q5</b>, từ <strong>\"accommodate\"</strong> ở đoạn 5 mô tả việc thiết kế các công cụ, đồ dùng để phục vụ và tạo sự thuận tiện cho người thuận tay trái, sát nghĩa với việc tạo không gian/tiện ích cho (make room for).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung vào đại từ <strong>\"them\"</strong> trong câu của đoạn 6. Áp dụng quy tắc đọc ngược lại để tìm danh từ chỉ người ở số nhiều: đoạn văn nhắc đến những học sinh từng bị ép đổi tay trong quá khứ nay đã được đối xử thấu hiểu hơn (\"The pupils...\"). Do đó, \"them\" quy chiếu thẳng đến các học sinh (The pupils).</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q8):</b> Đối soát kỹ danh sách các thông tin được nhắc đến ở đoạn 4: người thuận tay trái xử lý ngôn ngữ ở bán cầu trái, các môn thể thao như quần vợt, đấu kiếm thu hút nhiều người thuận tay trái, đối thủ hiếm khi gặp những người chơi như vậy trong tập luyện thông thường; do đó khẳng định người thuận tay trái thường làm bài kiểm tra ngôn ngữ kém hơn là thông tin hoàn toàn sai lệch và không hề được đề cập.</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Kết hợp logic thông tin từ các đoạn 3, 5, và 6. Tác giả chỉ ra rằng mặc dù thái độ xã hội đối với người thuận tay trái đã được cải thiện đáng kể, nhưng những rào cản thực tế và xã hội vẫn chưa biến mất hoàn toàn. Từ đó suy luận ra thái độ đã tốt hơn nhưng các rào cản thực tế và xã hội vẫn chưa hoàn toàn biến mất.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị từ khóa trực diện như <b>Chi tiết</b>, <b>Quy chiếu</b> và <b>Từ vựng</b>. Tiếp theo, xử lý các câu hỏi <b>Loại trừ</b> bằng phương pháp đối chiếu loại bỏ. Cuối cùng, tổng hợp toàn bộ bài đọc để trả lời chính xác các câu hỏi mang tính tổng quan như <b>Ý chính</b> và <b>Suy luận</b>.</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Left-handedness has moved from being stigmatised to being accepted as normal variation",
+                "Genetic research proves that left-handers are generally more intelligent than right-handers",
+                "Product designers have solved every practical problem faced by left-handed people",
+                "Forced switching was abandoned once teachers learned that handedness is inherited"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, which statement about left-handedness is true?</span>",
+              "options": [
+                "Women outnumber men among left-handers by a wide margin",
+                "About half the population use the left hand regularly",
+                "The proportion differs greatly from one culture to another",
+                "Men are slightly more likely to be left-handed"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"widespread\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "quite rare",
+                "fully hidden",
+                "very common",
+                "long forgotten"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, how were left-handed children treated in some countries?</span>",
+              "options": [
+                "Teachers praised pupils for using both hands equally well",
+                "They were made to write with their right hands",
+                "Parents were asked to pay extra fees for such classes",
+                "Children were free to choose either hand without rules"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"accommodate\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "get rid of",
+                "keep away from",
+                "look down on",
+                "make room for"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "The pupils",
+                "The teachers",
+                "The schools",
+                "The players"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do twin studies suggest?</span>",
+              "options": [
+                "Handedness is decided entirely by genes inherited from both parents",
+                "Heredity explains only about a quarter of the difference",
+                "Environment has no role in whether a person prefers left",
+                "Identical twins always develop exactly the same natural hand preference"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Most left-handers process language in the left hemisphere",
+                "Tennis, fencing, and baseball attract many left-handed players",
+                "Left-handers usually perform worse on language tests",
+                "Opponents seldom meet such players in ordinary practice"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 3, 5, and 6 about attitudes toward left-handedness?</span>",
+              "options": [
+                "Attitudes have improved, but practical and social barriers have not disappeared completely",
+                "Society has fully accepted left-handers, so awareness days are now unnecessary",
+                "Forced switching damaged most pupils permanently and lowered their later grades",
+                "Manufacturers have ignored left-handers because the market is considered too small"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To argue that schools should abolish handwriting lessons for all pupils",
+                "To explain why scientists have rejected genetic studies of hand preference",
+                "To describe the best tools that left-handed people can buy",
+                "To trace how attitudes toward left-handedness have changed over time"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Opening Doors: The Era of Economic Liberalization in Historical Perspective",
+            "text": "<p>Economic liberalisation refers to the reduction of government control over markets, usually through privatisation, deregulation, and lower barriers to trade and investment. Although the term is often linked with the 1980s, similar ideas appeared in earlier periods of history. From the late twentieth century onwards, a wave of <strong>sweeping</strong> reforms changed how dozens of countries organised their economies, and the debate about its consequences has not ended.</p><p>For roughly three decades after the Second World War, many governments took a leading role in their economies. They nationalised key industries, protected domestic firms with tariffs, and planned investment, partly because the Great Depression had damaged faith in unregulated markets. This approach delivered rapid recovery in several countries, yet the oil shocks of the 1970s brought high inflation together with slow growth, and confidence in state-managed economies began to weaken.</p><p>The shift towards markets accelerated in the 1980s. In Britain, the government of Margaret Thatcher sold state-owned firms such as British Telecom to private investors, while the United States under Ronald Reagan cut taxes and removed regulations in several industries. Earlier, Chile had adopted free-market policies in the 1970s on the advice of US-trained economists. By 1989, the economist John Williamson had coined the phrase 'Washington Consensus' to describe a package of reforms that international lenders often urged on developing countries.</p><p>Asia provided some of the most influential and closely studied examples of reform. China began its 'reform and opening up' policy from 1978 under Deng Xiaoping, allowing farmers and private enterprises greater freedom while keeping tight political control. Vietnam launched a similar programme called Doi Moi in 1986. In India, a severe balance-of-payments crisis in 1991 led the government to cut licensing controls, lower tariffs, and invite foreign investment, ending much of the system that critics had nicknamed the 'licence raj'.</p><p>The collapse of communist governments in Eastern Europe after 1989 opened another chapter. Countries such as Poland adopted rapid price liberalisation and privatisation, an approach often called 'shock therapy', and many suffered painful recessions before growth returned. In Russia, the sale of state assets during the 1990s created a small group of extremely wealthy owners, and many citizens associated reform with hardship. Experiences across the region varied widely, which suggests that local institutions mattered as much as the speed of change.</p><p>The results of these reforms have been difficult to summarise. <strong>[1]</strong> In China and India, growth accelerated and many millions of people escaped extreme poverty, although economists disagree about how much of this progress liberalisation alone explains. <strong>[2]</strong> Elsewhere, rapid opening to foreign capital exposed economies to sudden outflows, as the Asian financial crisis of 1997 showed. <strong>[3]</strong> Inequality also widened in many countries, and workers in declining industries often found it hard to adapt. <strong>[4]</strong> Many governments responded by reviving industrial policy and reconsidering how far markets should be trusted.</p><p>Most economists now draw cautious lessons. Liberalisation appears to have worked best when it was gradual, supported by strong institutions, and accompanied by help for workers. Workers in the countries where reform moved fastest were often left to cope with change alone, whereas governments that supported <strong>them</strong> with retraining and social protection generally managed the transition more smoothly. Without that support, employment in newly exposed industries became <strong>precarious</strong>, and discontent grew. The era of liberalisation has therefore left a lasting question: how can societies gain the benefits of open markets while protecting those who bear the costs?</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần đọc hiểu này, bạn nên áp dụng các chiến thuật chi tiết theo từng dạng câu hỏi:</b></p><ul><li><b>Dạng câu hỏi Ý chính / Mục đích tác giả (R3Q1, R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của các đoạn để nắm mạch nội dung: đoạn 1 giới thiệu làn sóng tự do hóa kinh tế từ sau thập niên 1970; đoạn 2 nói về sự suy giảm niềm tin vào nền kinh tế do nhà nước quản lý sau các cú sốc dầu mỏ; đoạn 3 điểm qua các chính sách cải cách của Thatcher, Reagan và tư vấn của Williamson; đoạn 4 bàn về các chính sách mở cửa tại Ấn Độ và Đông Âu; đoạn 5, 6, 7 phân tích những thành tựu, thách thức về bất bình đẳng và sự phản ứng chính trị sau cuộc khủng hoảng 2008. Do đó, phương án đúng phải khái quát được việc tự do hóa lan rộng toàn cầu mang lại kết quả đa chiều gây nhiều tranh cãi hoặc mục đích khảo sát sự lan rộng và thành tựu của tự do hóa trên toàn thế giới.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện có sẵn trong bài đọc:<ul><li>Với <b>R3Q2</b>, quét thông tin ở đoạn 2 về lý do suy giảm niềm tin vào kinh tế nhà nước quản lý: các cú sốc dầu mỏ mang lại lạm phát cao và tăng trưởng chậm (Oil shocks brought high inflation and slow growth).</li><li>Với <b>R3Q5</b>, định vị thông tin ở đoạn 4 về hành động của Ấn Độ năm 1991: cắt giảm kiểm soát cấp phép và mở cửa sau khủng hoảng thanh toán (It cut licensing controls and opened up after a payments crisis).</li><li>Với <b>R3Q8</b>, đối soát thông tin ở đoạn 3: tác giả nhắc đến việc chính phủ Thatcher bán British Telecom, Reagan giảm thuế và nới lỏng quy định, Williamson mô tả các cải cách được các chủ nợ thúc giục; do đó khẳng định Chile bác bỏ các chính sách thị trường tự do vào những năm 1970 là thông tin hoàn toàn sai lệch và trái ngược với nội dung bài viết.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <strong>\"sweeping\"</strong> ở đoạn 1 mô tả quy mô các cải cách tự do hóa rộng lớn và sâu rộng thay đổi toàn cầu, sát nghĩa với việc có tầm ảnh hưởng xa rộng (far-reaching).</li><li>Với <b>R3Q7</b>, từ <strong>\"precarious\"</strong> ở đoạn 7 miêu tả tình trạng việc làm không ổn định và bấp bênh của người lao động trong bối cảnh thay đổi kinh tế, đồng nghĩa với việc không an toàn và bất ổn (insecure and unstable).</li></ul></li><li><b>Dạng câu hỏi Điền câu / Chèn vị trí (R3Q4):</b> Tập trung phân tích ngữ cảnh tại các vị trí đánh dấu `[1]`, `[2]`, `[3]`, `[4]` trong đoạn văn bàn về sự gia tăng bất bình đẳng và sự phản ứng chính trị tiêu cực (như sau khủng hoảng tài chính 2008). Vị trí `[4]` nằm ở đoạn cuối ngay sau phần thảo luận về tác động phân hóa giàu nghèo và sự mất mát việc làm an toàn của người lao động, tạo sự tiếp nối logic hoàn hảo cho phong trào phản ứng chính trị. Do đó, vị trí `[4]` là điểm chèn chính xác.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Tập trung vào đại từ <strong>\"them\"</strong> trong câu của đoạn 7. Áp dụng quy tắc đọc ngược lại câu trước để tìm danh từ chỉ người số nhiều: đoạn văn thảo luận về những người lao động mất đi công việc an toàn (\"workers\"). Do đó, \"them\" quy chiếu thẳng đến người lao động (Workers).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Kết hợp logic thông tin từ các đoạn 5, 6, và 7. Tác giả chỉ ra rằng sự thành công của tự do hóa phụ thuộc rất nhiều vào các thể chế vững mạnh và sự quan tâm hỗ trợ đối với người lao động chứ không chỉ nằm ở tốc độ tư nhân hóa. Từ đó suy luận ra thành công phụ thuộc vào các thể chế vững mạnh và sự hỗ trợ cho người lao động bên cạnh tốc độ cải cách.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị từ khóa trực diện như <b>Chi tiết</b>, <b>Chèn câu</b> và <b>Quy chiếu</b>. Tiếp theo, xử lý các câu hỏi <b>Từ vựng</b> và <b>Loại trừ</b> bằng phương pháp đối chiếu loại bỏ. Cuối cùng, tổng hợp toàn bộ bài đọc để trả lời chính xác các câu hỏi mang tính tổng quan như <b>Ý chính</b> và <b>Suy luận</b>.</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Liberalisation spread worldwide after the 1970s and brought mixed results that provoke debate",
+                "State control of industry produced faster growth than any free-market experiment",
+                "Developing countries refused all reform and returned to strict central planning instead",
+                "Privatisation succeeded everywhere because it always reduced inequality and protected every worker"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why did confidence in state-managed economies weaken?</span>",
+              "options": [
+                "Governments suddenly gave up every industry they had nationalised",
+                "Consumers began demanding goods that only foreign companies produced",
+                "Oil shocks brought high inflation and slow growth",
+                "Tariffs were abolished by international agreement before any growth slowed"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"sweeping\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "minor and temporary",
+                "far-reaching",
+                "carefully limited",
+                "secret and illegal"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such inequality, together with the loss of secure jobs, fuelled a political backlash against free-market policies, particularly after the 2008 financial crisis.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did India do in 1991?</span>",
+              "options": [
+                "It cut licensing controls and opened up after a payments crisis",
+                "It nationalised its largest banks and banned foreign firms from trading there",
+                "Its government sold every state enterprise to a single foreign owner",
+                "Workers voted to end all trade with neighbouring countries entirely"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 7 refers to _______.</span>",
+              "options": [
+                "Governments",
+                "Economists",
+                "Workers",
+                "Institutions"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"precarious\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "highly profitable",
+                "well protected",
+                "fully permanent",
+                "insecure and unstable"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Thatcher's government sold British Telecom to private investors",
+                "Chile rejected free-market policies in the 1970s",
+                "Reagan reduced taxes and removed some industry regulations",
+                "Williamson described reforms that lenders urged on poorer countries"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about the outcomes of liberalisation?</span>",
+              "options": [
+                "Success depended on strong institutions and support for workers as well as speed",
+                "Rapid privatisation guaranteed lasting prosperity wherever governments removed controls without any delay",
+                "Poor countries should never open their markets because inequality always follows reform",
+                "Eastern European economies recovered quickly because citizens welcomed every privatisation programme"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To defend the privatisation of state enterprises in Britain and Chile",
+                "To compare the careers of two influential Asian political leaders",
+                "To examine how liberalisation spread and what it achieved worldwide",
+                "To warn investors about financial crises in emerging markets"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Art and Economics of Hotel Room Service",
+            "text": "<p>For many travellers, few small luxuries match the pleasure of ordering a meal and having it arrive at the door of a hotel room. Room service is usually seen as a simple convenience, yet it is also a complicated performance that depends on kitchens, timing, and careful coordination between staff. Hotels treat it as a <strong>hallmark</strong> of quality, although the economics are less glamorous than the image.</p><p>The Waldorf Astoria in New York is often credited as the first modern hotel to offer room service, and the idea soon spread to other luxury hotels. <strong>[1]</strong> Keeping that promise required kitchens to prepare food for rooms scattered across many floors, often in the middle of the night. <strong>[2]</strong> Trays are laid with linen, cutlery, and a covered plate designed to keep food warm on the journey from the kitchen. <strong>[3]</strong> Even the knock on the door follows a routine, with a short announcement meant to be polite. <strong>[4]</strong> Such details turn an ordinary meal into a small piece of theatre, which is why many hotels still regard room service as an art.</p><p>Behind the scenes, however, the logistics of delivering meals to rooms are demanding. A hotel must keep a kitchen staffed during hours when <strong>its</strong> restaurant may be almost empty, because guests can order at midnight or at dawn. Menus are therefore short, since dishes must travel well and be prepared by staff working different shifts, and hot food can still cool before it reaches the room. Staff must also carry trays through corridors, wait for lifts, and return later to collect the empty plates, all of which add labour costs.</p><p>Prices are normally much higher than in the hotel restaurant, because each order is customised and must be delivered to the door. Many guests find the charges <strong>exorbitant</strong>, particularly when a service charge appears on the bill. One survey reported by Hotels.com in 2024 suggested that about three-quarters of orders cost $50 or less, which implies that most guests order modestly rather than lavishly. Because labour and waste are costly, many analysts believe that margins are slim, and hotels often treat room service as an amenity rather than a major source of profit.</p><p>The pandemic exposed these weaknesses. In 2020 many hotels suspended traditional room service, and some turned to outside food delivery. In June 2021, Resorts World Las Vegas opened as the first resort to partner with a food delivery app, Grubhub, and other operators soon followed with Uber Eats, DoorDash, and similar companies. Meanwhile, some hotels reportedly reduced their hours or replaced full menus with simple grab-and-go options, although the practice differs from city to city.</p><p>Technology and creativity are now reshaping the service. Some hotels use robots to carry orders, although a 2025 Hotels.com report suggested that roughly 70 per cent of guests still prefer to speak to a human. Others compete through imagination, such as a Nashville hotel that offers songwriters performing with cocktails and a New York hotel that delivers vinyl records to guest rooms. Hospitals have also adopted the idea, allowing patients to order meals that suit their dietary needs and schedules.</p><p>Room service therefore sits somewhere between art and arithmetic for most hotels today. For guests, it offers privacy, convenience, and a touch of theatre, while for hoteliers it remains a costly service that must justify a place among the amenities. The hotels that succeed will probably be those that combine reliable logistics with the personal touch that guests remember, whether the meal is delivered by a person, a robot, or a delivery app.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần đọc hiểu này, bạn nên áp dụng các chiến thuật chi tiết theo từng dạng câu hỏi:</b></p><ul><li><b>Dạng câu hỏi Ý chính / Mục đích tác giả (R4Q1, R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của các đoạn để nắm mạch nội dung: đoạn 1 giới thiệu dịch vụ phòng (room service) như một nét đặc trưng của khách sạn cao cấp; đoạn 2 nói về sự kỳ vọng của khách hàng; đoạn 3 phân tích những thách thức về nhân sự và vận hành; đoạn 4 bàn về chi phí đắt đỏ và các khó khăn tài chính; đoạn 5 đề cập đến áp lực từ các ứng dụng giao đồ ăn bên ngoài; đoạn 6 kể về các xu hướng đổi mới sáng tạo (robot giao hàng, nghệ sĩ biểu diễn); đoạn 7 tổng kết tương lai của dịch vụ. Do đó, phương án đúng phải khái quát được việc dịch vụ phòng kết hợp giữa sự tỉ mỉ và bài toán kinh tế khó khăn, buộc các khách sạn không ngừng thích ứng.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện có sẵn trong bài đọc:<ul><li>Với <b>R4Q2</b>, quét thông tin ở đoạn 3 về lý do khách sạn phải duy trì nhân viên bếp vào những giờ bất thường: khách có thể gọi đồ ăn vào nửa đêm hoặc sáng sớm (Guests may order at midnight or at dawn).</li><li>Với <b>R4Q5</b>, định vị thông tin ở đoạn 4 về lý do giá dịch vụ phòng thường cao hơn: mỗi đơn hàng được tùy chỉnh riêng và phải vận chuyển trực tiếp đến từng phòng (Each order is customised and has to be delivered to rooms).</li><li>Với <b>R4Q8</b>, đối soát thông tin ở đoạn 6: tác giả nhắc đến việc khách sạn dùng robot giao đơn hàng, khách sạn ở Nashville có nhạc sĩ biểu diễn cùng cocktail, khách sạn New York giao đĩa than đến phòng; do đó khẳng định các bệnh viện cấm bệnh nhân đặt đồ ăn là thông tin hoàn toàn sai lệch và không hề được đề cập.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <strong>\"hallmark\"</strong> ở đoạn 1 miêu tả dịch vụ phòng là một đặc điểm nổi bật và biểu tượng xác định của các khách sạn hạng sang, đồng nghĩa với tính chất đặc trưng định hình (defining feature).</li><li>Với <b>R4Q7</b>, từ <strong>\"exorbitant\"</strong> ở đoạn 4 mô tả mức giá dịch vụ phòng quá đắt đỏ và cao ngất ngưởng, sát nghĩa với mức giá quá cao (far too high).</li></ul></li><li><b>Dạng câu hỏi Điền câu / Chèn vị trí (R4Q4):</b> Tập trung phân tích ngữ cảnh tại các vị trí đánh dấu `[1]`, `[2]`, `[3]`, `[4]` trong đoạn văn bàn về sự thành công ban đầu của dịch vụ phòng gắn liền với sự riêng tư và linh hoạt thời gian. Vị trí `[1]` nằm ngay ở đầu đoạn mở màn lịch sử hình thành dịch vụ, làm tiền đề hoàn hảo cho sự phát triển của các câu tiếp theo. Do đó, vị trí `[1]` là điểm chèn chính xác hoàn toàn.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Tập trung vào đại từ sở hữu <strong>\"its\"</strong> trong câu của đoạn 3. Áp dụng quy tắc đọc ngược lại câu trước để tìm danh từ chỉ vật số ít: đoạn văn đang bàn về thách thức vận hành của chính khách sạn (\"the hotel...\"). Do đó, \"its\" quy chiếu thẳng đến khách sạn (The hotel).</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Kết hợp logic thông tin từ các đoạn 3, 4, và 5. Tác giả phân tích những chi phí tốn kém, sự cồng kềnh trong logistics và sự cạnh tranh từ các dịch vụ giao đồ ăn bên ngoài khiến dịch vụ phòng dễ bị tổn thương và chịu nhiều áp lực. Từ đó suy luận ra chi phí cao và hậu cần bất tiện khiến dịch vụ phòng gặp nhiều rủi ro, buộc các khách sạn phải tìm kiếm các giải pháp thay thế.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị từ khóa trực diện như <b>Chi tiết</b>, <b>Chèn câu</b> và <b>Quy chiếu</b>. Tiếp theo, xử lý các câu hỏi <b>Từ vựng</b> và <b>Loại trừ</b> bằng phương pháp đối chiếu loại bỏ. Cuối cùng, tổng hợp toàn bộ bài đọc để trả lời chính xác các câu hỏi mang tính tổng quan như <b>Ý chính</b> và <b>Suy luận</b>.</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Delivery apps have replaced hotel kitchens, ending the tradition of room service",
+                "Room service is highly profitable because guests happily pay for extras",
+                "Room service combines careful craft with difficult economics, and hotels keep adapting it",
+                "Hotels abandoned room service in 2020 and have never offered it again"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why must hotels keep kitchens staffed at unusual hours?</span>",
+              "options": [
+                "Health regulations require hotels to cook every meal exactly twice",
+                "The restaurant is always busiest between midnight and early morning",
+                "Local laws forbid kitchens from closing before every guest sleeps",
+                "Guests may order at midnight or at dawn"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"hallmark\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "hidden cost",
+                "defining feature",
+                "minor flaw",
+                "temporary trend"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'This early success rested on a simple promise that guests could dine in privacy at any hour.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, why are room service prices usually higher?</span>",
+              "options": [
+                "Hotels must pay licence fees to delivery apps for every single order",
+                "Guests insist on rare ingredients that restaurants cannot easily buy locally",
+                "Government taxes on hotel meals are far higher at night",
+                "Each order is customised and has to be delivered to rooms"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"its\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "The kitchen",
+                "The guest",
+                "The hotel",
+                "The menu"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"exorbitant\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "very reasonable",
+                "far too high",
+                "quite modest",
+                "barely noticeable"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Hospitals have banned patients from ordering meals",
+                "Some hotels now use robots to carry orders",
+                "A Nashville hotel offers songwriters performing alongside cocktails",
+                "A New York hotel delivers vinyl records to rooms"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 3, 4, and 5 about room service?</span>",
+              "options": [
+                "Most guests refuse delivery apps because outside food always arrives cold",
+                "Hotels earn their largest profits from room service because wages are low",
+                "The pandemic permanently closed every hotel restaurant, forcing guests to cook themselves",
+                "High costs and awkward logistics leave room service vulnerable, so hotels seek alternatives"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade hoteliers to ban delivery apps from every luxury hotel worldwide",
+                "To explain the craft, costs, and changing future of room service",
+                "To compare the menus of famous hotels in two different cities",
+                "To warn travellers that hotel meals are never worth buying"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your friend, Tom.</p> He has recently changed his exam schedule and would like to rearrange a planned outing with you.",
+          "content": "<p class='mb-1'>Tom's exam date has been changed, so he cannot meet you on the original day.</p><ul><li>Tell him whether the new date is convenient for you.</li><li>Suggest a restaurant or café on a quiet street where you can have a good conversation.</li><li>Tell him what you would like to do together in the evening after the meal.</li></ul>",
+          "description": "Write an email responding to Tom. You should write at least 120 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng Informal Email vì người nhận là bạn thân của bạn, Tom.</li><li>Giọng văn nên thân thiện, gần gũi và mang tính trò chuyện tự nhiên.</li><li>Bạn phải trả lời rõ ràng xem ngày mới Tom đề xuất có phù hợp với mình hay không.</li><li>Bạn cần gợi ý một nhà hàng hoặc quán cà phê nằm trên con đường yên tĩnh để hai người có thể trò chuyện thoải mái.</li><li>Bạn phải đề xuất một hoạt động cho buổi tối sau khi ăn uống xong.</li><li>Bài viết nên dài khoảng 140–180 từ để đảm bảo phát triển đầy đủ các ý.</li><li>Không nên chỉ trả lời ngắn gọn từng ý mà cần giải thích thêm lý do hoặc chi tiết cụ thể.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li>Greeting: Mở đầu bằng lời chào thân mật như Dear Tom,</li><li>Opening: Cảm ơn email và đề cập đến việc thay đổi lịch. Ví dụ: Thanks for your email. I understand that your exam schedule has changed.</li><li>Body đoạn 1: Trả lời về ngày gặp mặt mới. Ví dụ: The new date works perfectly for me.</li><li>Body đoạn 2: Giới thiệu địa điểm ăn uống phù hợp. Ví dụ: I know a small café on a quiet street near the city center.</li><li>Body đoạn 3: Đề xuất hoạt động buổi tối. Ví dụ: After dinner, we could watch a movie or take a walk by the river.</li><li>Closing: Kết thúc tích cực. Ví dụ: I can't wait to see you again.</li><li>Sign-off: Best wishes, hoặc Take care,</li><li>Mỗi đoạn nên tập trung vào một nội dung chính để tăng tính mạch lạc.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại đơn và Tương lai đơn để nói về kế hoạch.</li><li>Đưa ra lý do cho các đề xuất để bài viết tự nhiên hơn.</li><li>Sử dụng các cụm từ chỉ sự đồng ý hoặc sắp xếp lịch hẹn.</li><li>Tránh lặp lại quá nhiều từ meet hoặc restaurant.</li><li>Kết hợp câu đơn và câu phức để thể hiện khả năng ngôn ngữ tốt hơn.</li><li>Luôn liên kết các ý bằng từ nối phù hợp.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Reschedule: sắp xếp lại lịch</li><li>Convenient: thuận tiện</li><li>Quiet street: con đường yên tĩnh</li><li>Catch up: gặp gỡ và trò chuyện sau một thời gian</li><li>Reservation: đặt bàn trước</li><li>Have a meal together: ăn cùng nhau</li><li>Spend time together: dành thời gian cùng nhau</li><li>Evening activity: hoạt động buổi tối</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>First of all: trước hết</li><li>Besides: bên cạnh đó</li><li>Moreover: hơn nữa</li><li>However: tuy nhiên</li><li>After that: sau đó</li><li>Finally: cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li>I'm happy to hear from you: Mình rất vui khi nhận được thư của bạn.</li><li>I'd love to meet you: Mình rất muốn gặp bạn.</li><li>That sounds great: Điều đó nghe thật tuyệt.</li><li>I'm looking forward to seeing you: Mình mong được gặp bạn.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không trả lời trực tiếp việc ngày mới có phù hợp hay không.</li><li>Quên đề cập địa điểm cụ thể để gặp mặt.</li><li>Không đưa ra hoạt động buổi tối như đề yêu cầu.</li><li>Dùng văn phong quá trang trọng.</li><li>Viết quá ngắn và thiếu chi tiết.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Đảm bảo đã trả lời đầy đủ cả ba gạch đầu dòng.</li><li>Kiểm tra số từ vượt quá 120 từ.</li><li>Kiểm tra lỗi chính tả và chia động từ.</li><li>Đảm bảo có mở đầu và kết thúc thư.</li><li>Kiểm tra tính liên kết giữa các đoạn.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy hình dung bạn thực sự đang trả lời email của một người bạn.</li><li>Ưu tiên trả lời đầy đủ yêu cầu hơn việc dùng từ vựng quá khó.</li><li>Thêm các chi tiết thực tế để tăng tính tự nhiên.</li><li>Viết rõ ràng, ngắn gọn nhưng đủ thông tin.</li><li>Mỗi yêu cầu của đề nên được phát triển bằng ít nhất hai câu.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "problem_solution",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>The rapid development of technology has significantly changed the way people access information and entertainment.</p><p class='mb-1'>As a result, many people are reading fewer books and spending more time on digital devices.</p><p class='mb-1'><strong>What are the positive effects of the decline in reading habits? What can librarians do to encourage people to read more?</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the positive effects of the decline in reading habits and suggest possible solutions that librarians can use to encourage reading. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng Problem–Solution Essay đặc biệt, yêu cầu phân tích các tác động tích cực của việc suy giảm thói quen đọc sách và đề xuất giải pháp từ phía thủ thư.</li><li>Nhiều thí sinh dễ nhầm rằng đề yêu cầu nói về tác động tiêu cực của việc ít đọc sách, tuy nhiên đề nhấn mạnh positive effects.</li><li>Bạn cần trình bày ít nhất hai hoặc ba lợi ích mà công nghệ và nội dung số mang lại.</li><li>Sau đó cần nêu những biện pháp mà thủ thư có thể thực hiện để khuyến khích mọi người đọc nhiều hơn.</li><li>Không nên chỉ tập trung vào một phần của đề.</li><li>Bài viết cần tối thiểu 250 từ, lý tưởng khoảng 280–330 từ.</li><li>Cần thể hiện rõ mối liên hệ giữa công nghệ, thói quen đọc và vai trò của thư viện.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li>Introduction: Giới thiệu sự thay đổi trong cách tiếp cận thông tin do công nghệ phát triển. Ví dụ: Technology has transformed the way people obtain information and entertainment.</li><li>Body 1: Trình bày các tác động tích cực của việc giảm đọc sách truyền thống, chẳng hạn tiếp cận thông tin nhanh hơn hoặc đa dạng hơn.</li><li>Body 2: Phân tích thêm lợi ích như học tập trực tuyến, nội dung đa phương tiện hoặc tiết kiệm thời gian.</li><li>Body 3: Đề xuất các biện pháp mà thủ thư có thể thực hiện để khuyến khích đọc sách.</li><li>Conclusion: Tóm tắt các lợi ích và nhấn mạnh vai trò của thư viện trong việc duy trì văn hóa đọc.</li><li>Mỗi đoạn thân bài nên theo cấu trúc Topic sentence → Explanation → Example → Mini-conclusion.</li><li>Ví dụ Topic sentence: One positive effect is that people can access information more quickly through digital platforms.</li><li>Ví dụ giải pháp: Librarians can organize reading clubs and community events.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại đơn để mô tả xu hướng và thực tế xã hội.</li><li>Phát triển ý bằng cách giải thích nguyên nhân và đưa ví dụ cụ thể.</li><li>Sử dụng từ nối để liên kết giữa lợi ích và giải pháp.</li><li>Tránh lặp lại quá nhiều các từ technology hoặc reading habits.</li><li>Đảm bảo mỗi giải pháp đều được giải thích rõ tác dụng.</li><li>Sử dụng các cụm từ học thuật ở mức B1–B2.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Digital device: thiết bị kỹ thuật số</li><li>Online resources: tài nguyên trực tuyến</li><li>Instant access: truy cập tức thời</li><li>Multimedia content: nội dung đa phương tiện</li><li>Reading culture: văn hóa đọc</li><li>Information literacy: năng lực thông tin</li><li>Reading club: câu lạc bộ đọc sách</li><li>Community engagement: sự tham gia của cộng đồng</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>Firstly: thứ nhất</li><li>In addition: ngoài ra</li><li>Furthermore: hơn nữa</li><li>However: tuy nhiên</li><li>For example: ví dụ</li><li>As a result: kết quả là</li><li>Therefore: vì vậy</li><li>In conclusion: kết luận lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li>Reading habits = reading practices: thói quen đọc</li><li>Digital technology = modern technology: công nghệ hiện đại</li><li>Access information = obtain knowledge: tiếp cận kiến thức</li><li>Printed books = physical books: sách giấy truyền thống</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li>One positive consequence is that...: Một hệ quả tích cực là...</li><li>Librarians can encourage reading by...: Thủ thư có thể khuyến khích đọc sách bằng cách...</li><li>This approach would help attract more readers: Cách tiếp cận này sẽ thu hút nhiều độc giả hơn.</li><li>Compared with traditional methods, digital platforms...: So với phương pháp truyền thống...</li><li>It is essential to balance technology and reading: Điều quan trọng là cân bằng giữa công nghệ và việc đọc.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Hiểu sai đề và chỉ viết về tác động tiêu cực của việc ít đọc sách.</li><li>Không đề xuất giải pháp cụ thể cho thủ thư.</li><li>Liệt kê ý mà không giải thích hoặc cho ví dụ.</li><li>Thiếu kết luận rõ ràng.</li><li>Lặp lại cùng một lợi ích nhiều lần.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Đảm bảo đã trả lời cả hai câu hỏi của đề.</li><li>Kiểm tra xem mỗi đoạn thân bài có ví dụ minh họa hay không.</li><li>Kiểm tra số từ đạt tối thiểu 250 từ.</li><li>Rà soát lỗi ngữ pháp và chính tả.</li><li>Đảm bảo kết luận phản ánh nội dung đã trình bày.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Không nên phản bác đề bài chỉ vì bạn cho rằng việc ít đọc sách là tiêu cực.</li><li>Hãy tập trung trả lời đúng yêu cầu của đề thi.</li><li>Mỗi luận điểm nên được giải thích rõ ràng và logic.</li><li>Sử dụng ví dụ gần gũi với cuộc sống hiện đại.</li><li>Sự mạch lạc và hoàn thành nhiệm vụ quan trọng hơn việc sử dụng từ vựng quá phức tạp.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "your free time",
+            "noise"
+          ],
+          "questions": [
+            "What do you usually do in your free time?",
+            "Which part of the day do you like the most? Why?",
+            "What do you do to manage your time effectively?",
+            "Do you prefer living in a quiet place or a noisy place? Why?",
+            "What type of noise do you dislike the most?",
+            "How does noise affect people's health?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 kéo dài khoảng 3 phút và gồm 6 câu hỏi ngắn mang tính cá nhân.</li><li><strong>Topic A (Time):</strong> Câu 1–3 tập trung vào hoạt động thời gian rảnh, thời điểm yêu thích trong ngày và kỹ năng quản lý thời gian.</li><li><strong>Topic B (Living Environment and Noise):</strong> Câu 4–6 tập trung vào môi trường sống, sở thích về không gian yên tĩnh hay ồn ào và tác động của tiếng ồn đến sức khỏe.</li><li>Giám khảo đánh giá độ trôi chảy, vốn từ vựng, ngữ pháp và phát âm.</li><li>Nên dành khoảng 25–35 giây cho mỗi câu hỏi và phân bổ thời gian đều cho cả hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc ARE: Answer → Reason → Example để phát triển câu trả lời.</li><li><strong>Ví dụ Topic A:</strong> I usually read books in my free time because it helps me relax after a busy day. For example, I often read for about thirty minutes before going to bed.</li><li><strong>Ví dụ Topic B:</strong> I prefer living in a quiet place because it allows me to focus better on my studies and get enough sleep.</li><li>Luôn tự hỏi Why? hoặc How? để mở rộng ý tưởng.</li><li>Khi chuyển ý, có thể dùng câu: Speaking of that, another thing I would like to mention is...</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định và tránh ngắt quãng quá lâu.</li><li>Topic A chủ yếu sử dụng hiện tại đơn để mô tả thói quen hằng ngày.</li><li>Topic B sử dụng hiện tại đơn để nói về sở thích và sự thật phổ biến.</li><li>Nếu quên từ, hãy giải thích bằng các từ đơn giản hơn thay vì dừng lại.</li><li>Từ vựng Topic A: leisure time (thời gian rảnh), daily routine (thói quen hằng ngày), time management (quản lý thời gian), stay organized (sắp xếp khoa học).</li><li>Từ vựng Topic B: peaceful environment (môi trường yên bình), noise pollution (ô nhiễm tiếng ồn), disturb concentration (làm mất tập trung), quality of life (chất lượng cuộc sống).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>make the most of my free time – tận dụng tối đa thời gian rảnh.</li><li>maintain a balanced lifestyle – duy trì lối sống cân bằng.</li><li>follow a daily schedule – theo lịch trình hằng ngày.</li><li>live in a peaceful neighborhood – sống trong khu vực yên tĩnh.</li><li>suffer from noise pollution – chịu ảnh hưởng của ô nhiễm tiếng ồn.</li><li>have a negative impact on health – ảnh hưởng tiêu cực đến sức khỏe.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>Firstly – trước hết.</li><li>Besides that – bên cạnh đó.</li><li>For example – ví dụ.</li><li>As a result – kết quả là.</li><li>In addition – ngoài ra.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>Personally, I think... – Cá nhân tôi nghĩ rằng... Ví dụ: Personally, I think reading is one of the best ways to relax.</li><li>From my perspective... – Theo quan điểm của tôi... Ví dụ: From my perspective, good time management reduces stress.</li><li>I would say that... – Tôi cho rằng... Ví dụ: I would say that a quiet environment is better for studying.</li><li>As far as I am concerned... – Theo tôi... Ví dụ: As far as I am concerned, noise pollution is becoming a serious problem.</li><li>In my experience... – Theo trải nghiệm của tôi... Ví dụ: In my experience, planning ahead helps me avoid deadlines.</li><li>I tend to believe that... – Tôi có xu hướng tin rằng... Ví dụ: I tend to believe that living in a peaceful area improves well-being.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trả lời Yes hoặc No mà không giải thích thêm.</li><li>Liệt kê các hoạt động thời gian rảnh nhưng không nêu lý do yêu thích.</li><li>Nói về tiếng ồn nhưng không giải thích ảnh hưởng cụ thể đến sức khỏe.</li><li>Dùng sai thì khi mô tả thói quen hằng ngày.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: That is an interesting question, let me think for a second.</li><li>Mô tả chức năng hoặc đặc điểm của từ thay vì cố nhớ chính xác.</li><li>Nếu bí ý ở Topic A, hãy nói về lịch học hoặc các hoạt động cuối tuần.</li><li>Nếu bí ý ở Topic B, hãy liên hệ đến tiếng xe cộ, công trường hoặc khu dân cư đông đúc.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy xem đây là một cuộc trò chuyện tự nhiên với giám khảo.</li><li>Khi chuyển từ Topic A sang Topic B, hãy thay đổi góc nhìn từ cá nhân sang môi trường sống.</li><li>Sự tự nhiên và mạch lạc quan trọng hơn việc cố sử dụng từ vựng quá khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your friend has been feeling stressed recently and wants to improve their mental well-being.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Learn a new skill</li><li>Option 2: Take up a new sport</li><li>Option 3: Participate in volunteer activities</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống yêu cầu bạn đưa ra giải pháp giúp một người bạn giảm căng thẳng và cải thiện sức khỏe tinh thần.</li><li>Có 3 lựa chọn: học kỹ năng mới, chơi một môn thể thao mới hoặc tham gia hoạt động tình nguyện.</li><li>Bạn cần phân tích cả 3 phương án trước khi đưa ra quyết định cuối cùng.</li><li>Tiêu chí chấm điểm gồm khả năng lập luận, độ trôi chảy, từ vựng và ngữ pháp.</li><li>Thời gian khoảng 4 phút, nên dành khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E: Introduction → Comparison → End.</li><li>Option 1: Học kỹ năng mới giúp tạo cảm giác thành tựu và tăng sự tự tin.</li><li>Option 2: Chơi thể thao giúp giải tỏa căng thẳng nhanh chóng và cải thiện sức khỏe thể chất.</li><li>Option 3: Hoạt động tình nguyện giúp mở rộng các mối quan hệ và mang lại cảm giác ý nghĩa.</li><li>Liên hệ các phương án với cuộc sống thực tế của sinh viên hoặc người trẻ.</li><li>Sử dụng từ nối tương phản khi so sánh ưu và nhược điểm.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì phân tích riêng biệt hoàn toàn.</li><li>Dùng hiện tại đơn để mô tả lợi ích chung và tương lai đơn để nói về kết quả mong đợi.</li><li>Nếu quên từ chuyên môn, hãy mô tả tác động hoặc lợi ích của hoạt động đó.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>reduce stress levels – giảm mức độ căng thẳng.</li><li>improve mental well-being – cải thiện sức khỏe tinh thần.</li><li>develop new abilities – phát triển kỹ năng mới.</li><li>stay physically active – duy trì vận động thể chất.</li><li>build meaningful relationships – xây dựng các mối quan hệ ý nghĩa.</li><li>gain a sense of achievement – có cảm giác thành tựu.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>On the one hand – một mặt.</li><li>On the other hand – mặt khác.</li><li>In contrast – trái lại.</li><li>Furthermore – hơn nữa.</li><li>Therefore – vì vậy.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I would choose Option 2 because it improves both physical and mental health. – Tôi chọn phương án 2 vì cải thiện cả sức khỏe thể chất và tinh thần.</li><li>Compared to Option 1, Option 2 brings more immediate benefits. – So với phương án 1, phương án 2 mang lại lợi ích nhanh hơn.</li><li>In my opinion, volunteering is meaningful, but it may not suit everyone. – Theo tôi, hoạt động tình nguyện rất ý nghĩa nhưng không phù hợp với tất cả mọi người.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ tập trung vào phương án được chọn mà bỏ qua hai phương án còn lại.</li><li>Lặp lại các từ như good hoặc bad quá nhiều lần.</li><li>Không đưa ra quyết định cuối cùng rõ ràng.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ, hãy chuyển sang nói về chi phí, thời gian hoặc hiệu quả.</li><li>Dùng câu đệm: Let's evaluate this option from a different perspective.</li><li>Nếu bí ý ở một phương án, chuyển sang phương án khác rồi quay lại.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một người đang đưa ra lời khuyên thực tế cho bạn mình.</li><li>Ngay cả với phương án được chọn, hãy đề cập một nhược điểm nhỏ để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "Benefits of Owning a Private Car",
+          "mindmap": {
+            "title": "Private Car Ownership",
+            "ideas": [
+              "A symbol of social status",
+              "Convenience for long-distance travel",
+              "Protection from bad weather",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What are the disadvantages of owning a private car?",
+            "How did the number of private cars increase in Vietnam during the twentieth century?",
+            "How do you think car ownership will change in the future, and will people continue to use cars?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu thảo luận về những lợi ích của việc sở hữu ô tô cá nhân.</li><li>Ba nhánh chính gồm biểu tượng địa vị xã hội, sự tiện lợi khi đi xa và khả năng tránh thời tiết xấu.</li><li>Nhánh ý tưởng cá nhân có thể là sự thoải mái cho gia đình hoặc tính riêng tư khi di chuyển.</li><li>Giám khảo đánh giá khả năng phát triển ý, từ vựng, ngữ pháp và trả lời câu hỏi phụ.</li><li>Thời gian khoảng 5 phút; nên dành 3–3,5 phút cho bài nói chính và phần còn lại cho follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc IDEA: Introduction → Detail → Example → Add/Wrap up.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about the benefits of owning a private car.</li><li><strong>Ví dụ 2:</strong> Another advantage is that a private car offers more comfort and privacy for families.</li><li>Đưa ví dụ thực tế về các chuyến đi xa hoặc thời tiết xấu.</li><li>Bám sát sơ đồ tư duy để tránh lặp ý hoặc nói lan man.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Sử dụng các câu chuyển ý mượt mà giữa các nhánh trong sơ đồ.</li><li>Dùng hiện tại đơn để mô tả lợi ích và hiện tại hoàn thành khi nói về xu hướng phát triển.</li><li>Có thể thay thế private car bằng personal vehicle, family car hoặc privately owned vehicle.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>a symbol of success – biểu tượng của thành công.</li><li>long-distance travel – di chuyển đường dài.</li><li>weather protection – bảo vệ khỏi thời tiết xấu.</li><li>greater convenience – sự tiện lợi cao hơn.</li><li>personal mobility – khả năng di chuyển cá nhân.</li><li>improve travel comfort – nâng cao sự thoải mái khi đi lại.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>To begin with – trước hết.</li><li>Another important point is – một điểm quan trọng khác.</li><li>Moreover – hơn nữa.</li><li>As a result – kết quả là.</li><li>Finally – cuối cùng.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>In my opinion, owning a car provides greater flexibility in daily life. – Theo tôi, sở hữu ô tô mang lại sự linh hoạt hơn trong cuộc sống.</li><li>I believe that cars will continue to play an important role in transportation. – Tôi tin rằng ô tô vẫn sẽ đóng vai trò quan trọng trong giao thông.</li><li>From my perspective, convenience is the greatest advantage of private cars. – Theo quan điểm của tôi, sự tiện lợi là lợi ích lớn nhất.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>What are the disadvantages of owning a private car? – Chi phí cao, tắc đường, ô nhiễm môi trường và chi phí bảo dưỡng.</li><li>How did the number of private cars increase in Vietnam during the twentieth century? – Sự phát triển kinh tế và mức sống cao hơn giúp nhiều gia đình mua được ô tô.</li><li>How do you think car ownership will change in the future? – Số lượng ô tô có thể tiếp tục tăng nhưng xe điện và giao thông công cộng sẽ phát triển mạnh hơn.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê lợi ích mà không giải thích hoặc đưa ví dụ.</li><li>Quên chuẩn bị nhánh ý tưởng cá nhân.</li><li>Dành quá nhiều thời gian cho bài nói chính và không còn thời gian cho phần hỏi đáp.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Liên hệ đến trải nghiệm cá nhân hoặc gia đình khi đi du lịch.</li><li>Dùng câu đệm: That is a complex issue. If we evaluate it from a societal viewpoint...</li><li>Nếu quên từ chuyên môn, hãy mô tả chức năng hoặc lợi ích bằng từ đơn giản hơn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn chủ đề từ góc độ cá nhân, gia đình và xã hội.</li><li>Duy trì sự liên kết logic giữa các ý để tăng tính mạch lạc.</li><li>Không cần quá nhiều từ vựng khó; điều quan trọng là phát triển ý đầy đủ và rõ ràng.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

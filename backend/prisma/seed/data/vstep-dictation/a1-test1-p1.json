@@ -1,0 +1,300 @@
+{
+  "id": "a1-test1-p1",
+  "title": "A1 Supper, Gifts And Weekends",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/a1-test1-p1.mp3"
+  },
+  "duration": 150.36,
+  "total": 36,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 3.5,
+      "en": "1. What does Daisy want for supper?",
+      "vi": "1. Daisy muốn ăn gì vào bữa tối?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 6.72,
+      "end": 8.62,
+      "en": "I'm hungry, Mum.",
+      "vi": "Mẹ ơi, con đói quá.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 8.8,
+      "end": 12.14,
+      "en": "What would you like for supper, Daisy? A burger?",
+      "vi": "Tối nay con muốn ăn gì, Daisy? Bánh mì kẹp thịt nhé?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 12.56,
+      "end": 15.5,
+      "en": "No, I had a burger at school today.",
+      "vi": "Không ạ, hôm nay con ăn bánh mì kẹp thịt ở trường rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 16.079,
+      "end": 17.82,
+      "en": "Can I have some pasta?",
+      "vi": "Con ăn mì Ý được không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 17.92,
+      "end": 21.02,
+      "en": "Yes, with some juice and bread.",
+      "vi": "Được, ăn kèm nước ép và bánh mì nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 21.36,
+      "end": 25.02,
+      "en": "I'm thirsty, but I don't want any bread.",
+      "vi": "Con khát nước, nhưng con không muốn ăn bánh mì đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 28.73,
+      "end": 32.15,
+      "en": "2. What did Sally get for her birthday?",
+      "vi": "2. Sally được tặng gì vào ngày sinh nhật?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 35.53,
+      "end": 37.91,
+      "en": "It was Sally's birthday last week.",
+      "vi": "Tuần trước là sinh nhật của Sally đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 37.93,
+      "end": 40.87,
+      "en": "Oh. What did her parents give her?",
+      "vi": "Ồ. Bố mẹ bạn ấy tặng gì thế?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 41.05,
+      "end": 46.55,
+      "en": "I don't know. She wanted a guitar or a computer.",
+      "vi": "Tớ không biết. Bạn ấy muốn có một cây đàn ghi-ta hoặc một chiếc máy tính.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 47.13,
+      "end": 49.03,
+      "en": "Well, they didn't give her those.",
+      "vi": "À, bố mẹ bạn ấy không tặng mấy thứ đó đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 49.53,
+      "end": 53.83,
+      "en": "Oh, yes, I know. They gave her a new camera.",
+      "vi": "À đúng rồi, tớ biết rồi. Họ tặng bạn ấy một chiếc máy ảnh mới.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 53.85,
+      "end": 57.59,
+      "en": "She'll like that. She loves taking photos.",
+      "vi": "Chắc bạn ấy thích lắm. Bạn ấy mê chụp ảnh mà.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 61.29,
+      "end": 65.11,
+      "en": "3. Where did Peter go at the weekend?",
+      "vi": "3. Cuối tuần Peter đã đi đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 68.73,
+      "end": 71.67,
+      "en": "Where did your friend Peter go at the weekend?",
+      "vi": "Cuối tuần rồi bạn Peter của cậu đi đâu thế?",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 72.01,
+      "end": 75.67,
+      "en": "Well, he wanted to go and watch a basketball game.",
+      "vi": "À, cậu ấy muốn đi xem một trận bóng rổ.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 76.09,
+      "end": 80.26,
+      "en": "So did he go? No, he couldn't.",
+      "vi": "Thế cậu ấy có đi không? Không, cậu ấy không đi được.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 80.36,
+      "end": 86.02,
+      "en": "His mum wanted to go to the mountains for the weekend and his dad wanted to go to the sea.",
+      "vi": "Mẹ cậu ấy muốn lên núi chơi cuối tuần, còn bố cậu ấy lại muốn đi biển.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 86.28,
+      "end": 88.18,
+      "en": "Did he go to the sea then?",
+      "vi": "Vậy là cậu ấy đi biển à?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 88.44,
+      "end": 90.66,
+      "en": "No, his dad had to work.",
+      "vi": "Không, bố cậu ấy phải đi làm.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 90.7,
+      "end": 93.3,
+      "en": "But he went with his mum to the mountains.",
+      "vi": "Nhưng cậu ấy đã cùng mẹ lên núi.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 96.92,
+      "end": 100.26,
+      "en": "4. What was the matter with Mary?",
+      "vi": "4. Mary bị làm sao?",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 103.89,
+      "end": 105.95,
+      "en": "Mary couldn't come to school today.",
+      "vi": "Hôm nay Mary không đến trường được.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 106.21,
+      "end": 107.95,
+      "en": "What was the matter with her?",
+      "vi": "Bạn ấy bị làm sao thế?",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 108.13,
+      "end": 110.03,
+      "en": "Did she have a stomach ache?",
+      "vi": "Bạn ấy bị đau bụng à?",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 110.29,
+      "end": 112.43,
+      "en": "No, she had a temperature.",
+      "vi": "Không, bạn ấy bị sốt.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 112.77,
+      "end": 114.19,
+      "en": "Was she in bed?",
+      "vi": "Bạn ấy có nằm trên giường không?",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 114.45,
+      "end": 117.79,
+      "en": "No, she sat on the sofa in the living room.",
+      "vi": "Không, bạn ấy ngồi trên ghế sofa trong phòng khách.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 121.33,
+      "end": 125.47,
+      "en": "5. What fruit has Fred got in his garden?",
+      "vi": "5. Trong vườn nhà Fred có loại trái cây nào?",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 128.939,
+      "end": 132.679,
+      "en": "Mum, Fred's parents have got a new house in the country.",
+      "vi": "Mẹ ơi, bố mẹ Fred vừa mua nhà mới ở quê đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 132.939,
+      "end": 135.639,
+      "en": "It's very big. That's good.",
+      "vi": "Nhà to lắm ạ. Tốt quá nhỉ.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 135.899,
+      "end": 137.639,
+      "en": "Has it got a garden?",
+      "vi": "Nhà có vườn không con?",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 138.459,
+      "end": 142.599,
+      "en": "Yes, it has. And there's a lot of fruit.",
+      "vi": "Có ạ. Lại còn nhiều trái cây lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 142.699,
+      "end": 146.919,
+      "en": "Oh. Does it have coconuts or bananas?",
+      "vi": "Ồ. Có dừa hay chuối không?",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 147.179,
+      "end": 150.599,
+      "en": "No, but it's got a lot of pineapples.",
+      "vi": "Không ạ, nhưng có rất nhiều dứa.",
+      "canSkip": false
+    }
+  ]
+}

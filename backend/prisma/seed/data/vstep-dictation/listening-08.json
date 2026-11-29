@@ -1,0 +1,532 @@
+{
+  "id": "listening-08",
+  "title": "Listening 08",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-08/part1-2.mp3"
+  },
+  "duration": 335.28,
+  "total": 65,
+  "segments": [
+    {
+      "id": 1,
+      "start": 15.66,
+      "end": 19.74,
+      "en": "Now open your question paper and look at the Conversation 1.",
+      "vi": "Bây giờ hãy mở đề và xem Đoạn hội thoại 1.",
+      "canSkip": true
+    },
+    {
+      "id": 2,
+      "start": 29.91,
+      "end": 35.75,
+      "en": "Dave, I'm going to the supermarket to pick up food and drink for Saturday's picnic later. Any suggestions?",
+      "vi": "Dave, lát nữa mình đi siêu thị mua đồ ăn thức uống cho buổi picnic thứ Bảy. Cậu có gợi ý gì không?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 35.83,
+      "end": 41.59,
+      "en": "Well, everyone's been talking about having a barbecue down by the river, so why don't you pick up some hamburger and hot dogs?",
+      "vi": "À, mọi người đang bàn nhau nướng thịt bên bờ sông, sao cậu không mua ít thịt bò xay với xúc xích?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 41.67,
+      "end": 45.83,
+      "en": "Okay, but how much hamburger meat are we going to need? And hot dogs too.",
+      "vi": "Được, nhưng cần bao nhiêu thịt xay? Cả xúc xích nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 46.71,
+      "end": 51.19,
+      "en": "I don't know. How about three pounds of hamburger and a couple packages of hot dogs?",
+      "vi": "Mình không biết. Ba pound thịt xay và vài gói xúc xích nhé?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 52.08,
+      "end": 56.08,
+      "en": "Oh, that's not going to be enough. Do you remember the last picnic we went on?",
+      "vi": "Ôi, thế không đủ đâu. Cậu nhớ buổi picnic lần trước không?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 56.4,
+      "end": 59.68,
+      "en": "Your roommate Jim ate about 10 hamburgers by himself.",
+      "vi": "Một mình Jim, bạn cùng phòng cậu, đã chén khoảng 10 cái hamburger.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 59.92,
+      "end": 62.64,
+      "en": "You're right. Let's see, I better write this down.",
+      "vi": "Cậu nói đúng. Để xem, mình phải ghi lại mới được.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 63.6,
+      "end": 68.02,
+      "en": "About nine pounds of hamburger meat and seven packages of hot dogs.",
+      "vi": "Khoảng chín pound thịt xay và bảy gói xúc xích.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 68.12,
+      "end": 71.84,
+      "en": "And you better pick up some chicken for those who don't like hamburger hot dogs.",
+      "vi": "Cậu nên mua thêm ít thịt gà cho những ai không thích hamburger và xúc xích.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 72,
+      "end": 77.36,
+      "en": "Okay, how about five or six bags of potato chips? Better make that eight or so.",
+      "vi": "Được, thế năm, sáu gói khoai tây chiên nhé? Lấy khoảng tám gói thì hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 77.97,
+      "end": 81.73,
+      "en": "Alright. Oh, and we're going to need some hamburger and hot dog buns.",
+      "vi": "Rồi. À, còn phải mua vỏ bánh mì kẹp hamburger và bánh mì kẹp xúc xích nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 81.81,
+      "end": 85.09,
+      "en": "How about five packages apiece? I think that sounds about right.",
+      "vi": "Mỗi loại năm gói nhé? Mình thấy thế là vừa.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 85.49,
+      "end": 88.69,
+      "en": "Yeah, you better pick up some mustard, ketchup and mayonnaise too.",
+      "vi": "Ừ, cậu mua thêm cả mù tạt, tương cà và sốt mayonnaise nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 88.93,
+      "end": 93.25,
+      "en": "Okay, what else? We're going to need some soft drinks.",
+      "vi": "Được, còn gì nữa? Cần ít nước ngọt.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 93.33,
+      "end": 96.13,
+      "en": "How about 10 of those big 2 liter bottles?",
+      "vi": "Thế 10 chai to loại 2 lít nhé?",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 96.37,
+      "end": 99.41,
+      "en": "Sounds fine, but be sure to buy a variety of drinks.",
+      "vi": "Được, nhưng nhớ mua nhiều loại khác nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 99.57,
+      "end": 101.41,
+      "en": "Okay. And what about dessert?",
+      "vi": "Được. Còn món tráng miệng thì sao?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 101.65,
+      "end": 105.65,
+      "en": "Well, maybe we could ask Kathy to make a few cherry pies like she did last time.",
+      "vi": "À, có lẽ nhờ Kathy làm vài cái bánh anh đào như lần trước.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 106.48,
+      "end": 111.68,
+      "en": "Well, I wouldn't mind that, but you know, she's been very busy working two jobs so I'd hate to ask her.",
+      "vi": "Ừ thì mình cũng muốn, nhưng cậu biết đấy, dạo này cô ấy bận làm hai việc nên mình ngại nhờ lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 112.16,
+      "end": 115.68,
+      "en": "And hey, why don't you whip up some of your oatmeal cookies.",
+      "vi": "À này, sao cậu không làm ít bánh quy yến mạch của cậu?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 115.84,
+      "end": 118.52,
+      "en": "Well, hey, you could even ask what's her name.",
+      "vi": "À này, cậu còn có thể nhờ cô gì ấy nhỉ.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 118.52,
+      "end": 121.76,
+      "en": "Yeah, the new girl, Susan, the one that moved across the street.",
+      "vi": "Ừ, cô gái mới chuyển đến bên kia đường, Susan ấy.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 122,
+      "end": 125.92,
+      "en": "I bet she'd be willing to help you. I don't know, she's a real knockout.",
+      "vi": "Mình cá là cô ấy sẽ sẵn lòng giúp cậu. Mình không biết nữa, cô ấy xinh hết chỗ chê.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 125.92,
+      "end": 129.28,
+      "en": "Nah, I don't think I could ask her. I don't know her phone number.",
+      "vi": "Thôi, mình không dám nhờ đâu. Mình còn chẳng có số điện thoại của cô ấy.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 129.44,
+      "end": 135.1,
+      "en": "Plus hey, you don't need to, she's at the door. What do you mean?",
+      "vi": "Mà này, cậu khỏi cần, cô ấy đang ở ngoài cửa kìa. Ý cậu là sao?",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 135.26,
+      "end": 140.7,
+      "en": "Well, I thought you two would hit it off so I called her up saying I was you and I invited her over to watch a movie.",
+      "vi": "À, mình nghĩ hai người sẽ hợp nhau, nên đã gọi cho cô ấy, giả làm cậu, rồi mời cô ấy qua xem phim.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 140.7,
+      "end": 142.7,
+      "en": "You did what? Wait, wait, wait, wait.",
+      "vi": "Cậu làm cái gì cơ? Khoan, khoan, khoan đã.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 144.3,
+      "end": 148.14,
+      "en": "Now open your questions paper and look at Conversation 2.",
+      "vi": "Bây giờ hãy mở đề và xem Đoạn hội thoại 2.",
+      "canSkip": true
+    },
+    {
+      "id": 30,
+      "start": 157.9,
+      "end": 159.58,
+      "en": "Can I go outside to play?",
+      "vi": "Con ra ngoài chơi được không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 159.98,
+      "end": 162.06,
+      "en": "Well, did you get your Saturday's work done?",
+      "vi": "Thế con làm xong việc nhà thứ Bảy chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 162.06,
+      "end": 164.06,
+      "en": "Ah, dad, do I have to?",
+      "vi": "Ôi bố, con có phải làm không?",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 164.14,
+      "end": 165.44,
+      "en": "Well, you know the rules.",
+      "vi": "Con biết quy định rồi đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 165.44,
+      "end": 167.08,
+      "en": "No playing until the work is done.",
+      "vi": "Làm xong việc mới được chơi.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 167.24,
+      "end": 168.44,
+      "en": "So where is my work?",
+      "vi": "Vậy việc của con là gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 168.84,
+      "end": 171.92,
+      "en": "Well, first you have to clean the bathroom, including the toilet.",
+      "vi": "Trước tiên con phải dọn nhà tắm, cả bồn cầu nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 171.92,
+      "end": 173.96,
+      "en": "And don't forget to scrub the bathtub.",
+      "vi": "Nhớ cọ cả bồn tắm đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 174.36,
+      "end": 176.52,
+      "en": "No, I want to do the family room.",
+      "vi": "Không, con muốn dọn phòng khách cơ.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 177.08,
+      "end": 182.84,
+      "en": "Well, okay, but you have to vacuum in the family room and the hall and be sure to dust everything.",
+      "vi": "Ừ thì được, nhưng con phải hút bụi phòng khách và hành lang, và nhớ lau bụi mọi thứ.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 183.16,
+      "end": 187,
+      "en": "Oh, and don't forget to wipe the walls and clean the baseboards. Okay.",
+      "vi": "À, và đừng quên lau tường và lau cả chân tường. Vâng.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 187.24,
+      "end": 192.12,
+      "en": "And after that. Oh, no. Next, sweep and mop the kitchen floor.",
+      "vi": "Sau đó... Ôi không. Tiếp theo là quét và lau sàn bếp.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 192.13,
+      "end": 195.8,
+      "en": "And be sure to polish the table in the living room. Okay. Okay.",
+      "vi": "Và nhớ đánh bóng cái bàn trong phòng khách. Vâng. Vâng.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 195.96,
+      "end": 200.68,
+      "en": "And make your bed and pick up all your toys and put them away and more.",
+      "vi": "Rồi dọn giường, nhặt hết đồ chơi cất đi, rồi còn nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 201.16,
+      "end": 205.8,
+      "en": "Yeah. And then how about going out for lunch and getting a big milkshake?",
+      "vi": "Vâng. Thế sau đó đi ăn trưa ở ngoài và uống một cốc sữa lắc to thì sao?",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 206.04,
+      "end": 209,
+      "en": "But yeah, you probably don't want to do that.",
+      "vi": "Nhưng chắc con không muốn đi đâu nhỉ.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 209.24,
+      "end": 211.08,
+      "en": "No, no, I want to. Okay.",
+      "vi": "Không, không, con muốn. Được rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 211.28,
+      "end": 215,
+      "en": "While you're doing your work, I'll be out in the yard raking leaves and pulling weeds.",
+      "vi": "Trong lúc con làm, bố sẽ ra vườn cào lá và nhổ cỏ.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 215.8,
+      "end": 219.72,
+      "en": "Now open your questions paper and look at Conversation 3.",
+      "vi": "Bây giờ hãy mở đề và xem Đoạn hội thoại 3.",
+      "canSkip": true
+    },
+    {
+      "id": 49,
+      "start": 232.32,
+      "end": 238,
+      "en": "Okay, everyone, I want to review the first two days of our travel itinerary for the trip.",
+      "vi": "Được rồi các em, tôi muốn điểm lại lịch trình hai ngày đầu của chuyến đi.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 238.08,
+      "end": 242.64,
+      "en": "Okay? Yep. Please take out the paper that I handed out earlier. Okay.",
+      "vi": "Được chứ? Vâng. Các em lấy tờ giấy tôi phát lúc nãy ra nhé. Rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 243.2,
+      "end": 252.49,
+      "en": "First of all, we have been very fortunate to have been able to purchase discount tickets to cover most of the transportation costs and scheduling activities.",
+      "vi": "Trước hết, chúng ta rất may mắn mua được vé giảm giá, đủ chi trả gần hết chi phí đi lại và các hoạt động trong lịch trình.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 252.49,
+      "end": 262.05,
+      "en": "And I want to also thank the group of parents who worked very hard in order to raise funding through different businesses in the community.",
+      "vi": "Tôi cũng muốn cảm ơn nhóm phụ huynh đã rất vất vả kêu gọi tài trợ từ các doanh nghiệp trong cộng đồng.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 262.13,
+      "end": 265.1,
+      "en": "I really appreciate that. Let's see.",
+      "vi": "Tôi thực sự rất cảm kích. Để xem nào.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 265.25,
+      "end": 272.37,
+      "en": "Okay, everyone should meet at the airport at 6am this will give you time to check in and get through security.",
+      "vi": "Rồi, mọi người tập trung ở sân bay lúc 6 giờ sáng, như vậy sẽ có thời gian làm thủ tục và qua cửa an ninh.",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 272.85,
+      "end": 282.22,
+      "en": "Our plane departs at 9. Our plane arrives in New York at 3pm and we will take a bus from the airport to the hotel.",
+      "vi": "Máy bay cất cánh lúc 9 giờ. 3 giờ chiều máy bay hạ cánh ở New York, rồi chúng ta đi xe buýt từ sân bay về khách sạn.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 282.46,
+      "end": 289.1,
+      "en": "We've been able to get great rates on this hotel because we're staying on a weekday instead of the weekend.",
+      "vi": "Chúng ta đặt được giá rất tốt ở khách sạn này vì ở vào ngày thường chứ không phải cuối tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 289.34,
+      "end": 298.86,
+      "en": "In the morning, for any of you who like to get exercise, we will be meeting in the lobby around 6am to go jogging around Central park for about 45 minutes.",
+      "vi": "Buổi sáng, em nào thích tập thể dục thì tập trung ở sảnh khoảng 6 giờ sáng để chạy bộ quanh Công viên Trung tâm khoảng 45 phút.",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "start": 299.1,
+      "end": 308.5,
+      "en": "And we'll get back to the hotel about the time when the restaurant opens so you'll have enough time to grab a quick breakfast before we leave the hotel at 8.",
+      "vi": "Và chúng ta sẽ về đến khách sạn đúng lúc nhà hàng mở cửa, nên các em có đủ thời gian ăn sáng nhanh trước khi rời khách sạn lúc 8 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "start": 308.56,
+      "end": 314.84,
+      "en": "We'll be taking a ferry ride to Ellis island and then to Liberty island to visit the Statue of Liberty.",
+      "vi": "Chúng ta sẽ đi phà ra đảo Ellis, rồi sang đảo Liberty thăm Tượng Nữ thần Tự do.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "start": 314.94,
+      "end": 317.5,
+      "en": "I mean, this is something that you really can't miss.",
+      "vi": "Phải nói là đây là nơi các em tuyệt đối không nên bỏ lỡ.",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "start": 317.74,
+      "end": 324.06,
+      "en": "And later we will go to Times Square where you can have lunch on your own for about an hour from about 1 to 2.",
+      "vi": "Sau đó chúng ta sẽ đến Quảng trường Thời đại, các em tự ăn trưa trong khoảng một tiếng, từ 1 đến 2 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "start": 324.459,
+      "end": 330.94,
+      "en": "Later in the afternoon, you have the choice of visiting the Empire State Building or the Metropolitan Museum of Art.",
+      "vi": "Chiều muộn, các em có thể chọn đi tòa nhà Empire State hoặc Bảo tàng Nghệ thuật Metropolitan.",
+      "canSkip": false
+    },
+    {
+      "id": 63,
+      "start": 331.42,
+      "end": 336.94,
+      "en": "Either one of these are great and we have some great group discounts.",
+      "vi": "Chỗ nào cũng hay, và chúng ta được giảm giá theo đoàn rất tốt.",
+      "canSkip": false
+    },
+    {
+      "id": 64,
+      "start": 337.34,
+      "end": 344.36,
+      "en": "We will meet back at the hotel at 6pm and we'll have dinner at a very nice Italian restaurant downtown.",
+      "vi": "6 giờ chiều chúng ta tập trung lại ở khách sạn và đi ăn tối ở một nhà hàng Ý rất đẹp ở trung tâm.",
+      "canSkip": false
+    },
+    {
+      "id": 65,
+      "start": 344.44,
+      "end": 350.94,
+      "en": "And then we'll catch an exciting Broadway musical around 8:30pm. Any questions?",
+      "vi": "Sau đó chúng ta sẽ đi xem một vở nhạc kịch Broadway hấp dẫn vào khoảng 8 rưỡi tối. Có ai hỏi gì không?",
+      "canSkip": false
+    }
+  ]
+}

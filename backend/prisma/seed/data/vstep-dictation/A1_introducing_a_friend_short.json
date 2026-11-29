@@ -1,0 +1,124 @@
+{
+  "id": "A1_introducing_a_friend_short",
+  "title": "A1 Introducing A Friend",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_introducing_a_friend_short.mp3"
+  },
+  "duration": 30.64,
+  "total": 14,
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.74,
+      "end": 2.7,
+      "en": "Hi, Pablo.",
+      "vi": "Chào Pablo.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 3.58,
+      "end": 4.38,
+      "en": "How are you?",
+      "vi": "Bạn khỏe không?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 5.5,
+      "end": 6.54,
+      "en": "Hi, Sumi.",
+      "vi": "Chào Sumi.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 6.86,
+      "end": 8.06,
+      "en": "I'm fine, thanks.",
+      "vi": "Mình khỏe, cảm ơn bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 9.74,
+      "end": 12.54,
+      "en": "Pablo, this is Greta.",
+      "vi": "Pablo, đây là Greta.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 13.42,
+      "end": 15.9,
+      "en": "Hi, Greta. I'm Pablo.",
+      "vi": "Chào Greta. Mình là Pablo.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 16.46,
+      "end": 18.22,
+      "en": "Hi, how are you?",
+      "vi": "Chào bạn, bạn khỏe không?",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 18.94,
+      "end": 20.22,
+      "en": "I'm fine, thanks.",
+      "vi": "Mình khỏe, cảm ơn bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 21.26,
+      "end": 23.02,
+      "en": "Where are you from, Greta?",
+      "vi": "Greta, bạn đến từ đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 23.26,
+      "end": 24.86,
+      "en": "I'm from Germany.",
+      "vi": "Mình đến từ Đức.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 25.42,
+      "end": 26.54,
+      "en": "Where are you from?",
+      "vi": "Còn bạn?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 27.18,
+      "end": 28.54,
+      "en": "I'm from Argentina.",
+      "vi": "Mình đến từ Argentina.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 29.5,
+      "end": 30.62,
+      "en": "Nice to meet you.",
+      "vi": "Rất vui được gặp bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 31.02,
+      "end": 32.38,
+      "en": "Nice to meet you too.",
+      "vi": "Mình cũng rất vui được gặp bạn.",
+      "canSkip": false
+    }
+  ]
+}

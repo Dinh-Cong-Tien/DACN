@@ -1,0 +1,420 @@
+{
+  "id": "b1-test1-p1",
+  "title": "B1 Everyday Conversations 1",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b1/b1-test1-p1.mp3"
+  },
+  "duration": 485.66,
+  "total": 51,
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.2,
+      "end": 6.46,
+      "en": "1. Which dish did Mark cook in the competition?",
+      "vi": "1. Mark đã nấu món gì trong cuộc thi?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 8.34,
+      "end": 13.34,
+      "en": "So you've won the Teenage Chef competition, Mark. Congratulations.",
+      "vi": "Vậy là cậu đã thắng cuộc thi Đầu bếp Tuổi teen rồi, Mark. Chúc mừng nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 13.38,
+      "end": 19.82,
+      "en": "Thanks. In the competition you choose whether to cook a meat, fish or vegetarian dish.",
+      "vi": "Cảm ơn cậu. Trong cuộc thi, mình được chọn nấu món thịt, món cá hoặc món chay.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 20.1,
+      "end": 23.98,
+      "en": "Then you're judged on the taste and how attractive it looks.",
+      "vi": "Sau đó giám khảo sẽ chấm điểm hương vị và độ hấp dẫn khi trình bày.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 24.34,
+      "end": 27.66,
+      "en": "I couldn't decide between fish and vegetables.",
+      "vi": "Tớ cứ phân vân mãi giữa món cá và món rau.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 27.96,
+      "end": 30.24,
+      "en": "I've never been brilliant at meat dishes.",
+      "vi": "Tớ chưa bao giờ giỏi nấu món thịt cả.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 30.68,
+      "end": 35.68,
+      "en": "Then I found the judge was an expert in cooking fish, which worried me.",
+      "vi": "Rồi tớ biết giám khảo là chuyên gia nấu món cá, thế là tớ lo lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 36.04,
+      "end": 38.8,
+      "en": "So I went for my other choice and won.",
+      "vi": "Nên tớ chọn phương án còn lại và giành chiến thắng.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 82.17,
+      "end": 86.22,
+      "en": "2. Where is the girl's book now?",
+      "vi": "2. Cuốn sách của cô gái giờ đang ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 88.02,
+      "end": 92.9,
+      "en": "Excuse me, I think I left my book on this table. Have you seen it?",
+      "vi": "Xin lỗi, hình như em để quên cuốn sách trên bàn này. Anh có thấy không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 93,
+      "end": 96.3,
+      "en": "Oh yes. I took it inside with the empty glass.",
+      "vi": "À có. Anh mang nó vào trong cùng với cái cốc rỗng rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 96.34,
+      "end": 101.34,
+      "en": "When I cleared the table I gave it to the manager who put it with the other lost property.",
+      "vi": "Lúc dọn bàn anh đã đưa cho quản lý, anh ấy để chung với mấy đồ thất lạc khác.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 101.46,
+      "end": 103.65,
+      "en": "He keeps it all in the drawer of his desk.",
+      "vi": "Anh ấy cất hết trong ngăn kéo bàn làm việc.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 103.7,
+      "end": 106.06,
+      "en": "I see. Where is he now?",
+      "vi": "Em hiểu rồi. Giờ anh ấy đang ở đâu ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 106.02,
+      "end": 109.74,
+      "en": "He's on the phone inside the cafe. Why don't you go inside?",
+      "vi": "Anh ấy đang nghe điện thoại trong quán. Em vào trong đi.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 109.98,
+      "end": 111.46,
+      "en": "He'll be finished in a minute.",
+      "vi": "Một lát nữa là anh ấy xong thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 147.43,
+      "end": 151.87,
+      "en": "3. Who lives with Josh in his house?",
+      "vi": "3. Ai sống cùng nhà với Josh?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 153.51,
+      "end": 157.31,
+      "en": "Does your house seem empty now your sister's left home, Josh?",
+      "vi": "Chị gái cậu dọn đi rồi, nhà có thấy trống trải không, Josh?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 157.67,
+      "end": 163.39,
+      "en": "Not really. My grandmother's moved into her room and she doesn't go out much.",
+      "vi": "Cũng không hẳn. Bà tớ đã chuyển vào phòng chị ấy, mà bà cũng ít ra ngoài.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 163.43,
+      "end": 168.89,
+      "en": "Its really nice having her there because my dad never comes home until later",
+      "vi": "Có bà ở nhà vui lắm vì bố tớ lúc nào cũng về muộn",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 169,
+      "end": 173.8,
+      "en": "And if my mum's out for the evening, grandma cooks supper for me.",
+      "vi": "Mà nếu tối nào mẹ tớ đi vắng thì bà nấu bữa tối cho tớ.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 206.66,
+      "end": 211.34,
+      "en": "4. What will the girl take with her on holiday?",
+      "vi": "4. Cô gái sẽ mang gì theo khi đi nghỉ?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 213.06,
+      "end": 215.02,
+      "en": "Have you packed for your holiday?",
+      "vi": "Cậu soạn đồ đi nghỉ xong chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 215.38,
+      "end": 218.7,
+      "en": "No, I need to go shopping before I Can do that.",
+      "vi": "Chưa, tớ phải đi mua sắm trước đã mới soạn được.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 219.18,
+      "end": 225.38,
+      "en": "Last holiday my suitcase handle got broken, so I need something new to put all my stuff in.",
+      "vi": "Kỳ nghỉ trước tay cầm vali của tớ bị gãy, nên tớ cần cái gì mới để đựng hết đồ.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 225.42,
+      "end": 228.34,
+      "en": "But suitcases are so heavy to carry.",
+      "vi": "Nhưng vali nặng lắm, xách mệt.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 228.46,
+      "end": 232.34,
+      "en": "I always take a backpack. You can carry more that way.",
+      "vi": "Tớ thì lúc nào cũng mang ba lô. Như thế đựng được nhiều hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 232.38,
+      "end": 237.06,
+      "en": "Yes, I thought about one of those. But good quality ones are expensive.",
+      "vi": "Ừ, tớ cũng nghĩ đến ba lô rồi. Nhưng loại tốt thì đắt lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 237.58,
+      "end": 242.02,
+      "en": "I'll get one of those big sports bags, you know, one you can pull along.",
+      "vi": "Tớ sẽ mua một cái túi thể thao to ấy, loại có thể kéo đi được.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 242.22,
+      "end": 245.94,
+      "en": "They don't cost much, so it doesn't matter if it gets torn.",
+      "vi": "Loại đó không đắt lắm, nên có rách cũng chẳng sao.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 291.88,
+      "end": 296.88,
+      "en": "5. What time will the train to Manchester leave?",
+      "vi": "5. Chuyến tàu đi Manchester sẽ khởi hành lúc mấy giờ?",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 298.44,
+      "end": 303.68,
+      "en": "The train arriving at platform 6 is the 11:45 from Manchester.",
+      "vi": "Chuyến tàu đang vào sân ga số 6 là chuyến 11 giờ 45 từ Manchester.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 304.35,
+      "end": 312.47,
+      "en": "The train due to arrive at platform 4 in approximately 5 minutes is the delayed 11:30 train to Manchester.",
+      "vi": "Chuyến tàu dự kiến vào sân ga số 4 trong khoảng 5 phút nữa là chuyến 11 giờ 30 đi Manchester bị hoãn.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 312.99,
+      "end": 317.75,
+      "en": "The train will now depart at 11:50 and travel non stop.",
+      "vi": "Chuyến tàu này sẽ khởi hành lúc 11 giờ 50 và chạy thẳng không dừng.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 318.27,
+      "end": 321.27,
+      "en": "We apologise to passengers for the delay.",
+      "vi": "Chúng tôi xin lỗi quý hành khách vì sự chậm trễ này.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 321.39,
+      "end": 324.79,
+      "en": "Refreshments will not be available on this train.",
+      "vi": "Trên chuyến tàu này sẽ không phục vụ đồ ăn nhẹ và đồ uống.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 364.54,
+      "end": 368.1,
+      "en": "6. Where will the friends meet?",
+      "vi": "6. Hai người bạn sẽ gặp nhau ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 369.74,
+      "end": 375.78,
+      "en": "Hi, it's Kimberly. I got your message and I'd love to go to the movies.",
+      "vi": "Chào cậu, Kimberly đây. Tớ nhận được tin nhắn rồi, tớ rất muốn đi xem phim.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 376.14,
+      "end": 381.78,
+      "en": "There's a film called Spy Game or Comedy, I don't mind which.",
+      "vi": "Có phim Spy Game hoặc phim hài, phim nào tớ cũng được.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 382.22,
+      "end": 387.78,
+      "en": "Shall we meet outside the cinema or I know, at the burger bar on the corner?",
+      "vi": "Mình gặp nhau trước rạp nhé, hay là, à, ở quán bánh mì kẹp thịt ở góc phố?",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 388.1,
+      "end": 392.22,
+      "en": "We could have a snack before we go in. Or we could meet at the bus station.",
+      "vi": "Mình có thể ăn nhẹ trước khi vào rạp. Hoặc gặp nhau ở bến xe buýt cũng được.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 392.66,
+      "end": 399.26,
+      "en": "Mum's driving me into town this afternoon to buy some trainers, so I won't be near the station.",
+      "vi": "Chiều nay mẹ chở tớ vào thị trấn mua giày thể thao, nên tớ sẽ không ở gần bến xe đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 399.62,
+      "end": 402.38,
+      "en": "But something to eat first is a good idea.",
+      "vi": "Nhưng ăn chút gì trước thì hay đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 402.58,
+      "end": 405.94,
+      "en": "Shall we say six o'clock? Ok.",
+      "vi": "Mình hẹn sáu giờ nhé? Được.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 454.64,
+      "end": 459.8,
+      "en": "7. Which sport will the boy do soon at the centre?",
+      "vi": "7. Cậu bé sắp học môn thể thao nào ở trung tâm?",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 461.52,
+      "end": 464.44,
+      "en": "Have you been to the new water sports centre yet?",
+      "vi": "Cậu đến trung tâm thể thao dưới nước mới mở chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 464.48,
+      "end": 467,
+      "en": "Oh, yes, it's brilliant.",
+      "vi": "Ồ, rồi, tuyệt lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 467.2,
+      "end": 473.08,
+      "en": "There are two indoor pools, one for underwater diving and one for swimming.",
+      "vi": "Có hai bể bơi trong nhà, một bể để lặn và một bể để bơi.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 472.88,
+      "end": 476.38,
+      "en": "And you can also have sailing lessons on the lake.",
+      "vi": "Cậu còn có thể học chèo thuyền buồm trên hồ nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 476.5,
+      "end": 479,
+      "en": "That's what I'm doing there next weekend.",
+      "vi": "Cuối tuần sau tớ sẽ học môn đó ở đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 479.1,
+      "end": 486.86,
+      "en": "Actually, I was hoping to take water skiing lessons, but the leaflet says they're not starting those until next year.",
+      "vi": "Thật ra tớ định học lướt ván nước, nhưng tờ rơi ghi là đến năm sau họ mới mở lớp.",
+      "canSkip": false
+    }
+  ]
+}

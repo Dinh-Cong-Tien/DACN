@@ -1,0 +1,388 @@
+{
+  "id": "C1_Innovation_in_business",
+  "title": "C1 Innovation In Business",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/C1_Innovation_in_business.mp3"
+  },
+  "duration": 282.93,
+  "total": 47,
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.84,
+      "end": 6.88,
+      "en": "Welcome to Today's Business for you Podcast.",
+      "vi": "Chào mừng quý vị đến với podcast Today's Business for You.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 7.44,
+      "end": 12.96,
+      "en": "The focus of this podcast is to think about innovation and why it's important,",
+      "vi": "Số này sẽ bàn về đổi mới sáng tạo và vì sao nó lại quan trọng,",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 13,
+      "end": 16.96,
+      "en": "and also to look at different types and stages of innovation.",
+      "vi": "đồng thời điểm qua các loại hình và các giai đoạn của đổi mới.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 17.84,
+      "end": 22.28,
+      "en": "By the end of it, you will hopefully have a better grasp of the topic of innovation",
+      "vi": "Hy vọng nghe xong, quý vị sẽ nắm rõ hơn về chủ đề đổi mới sáng tạo,",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 22.4,
+      "end": 28.88,
+      "en": "and be able to better understand and drive innovation in both your working and personal lives.",
+      "vi": "hiểu rõ hơn và có thể thúc đẩy đổi mới cả trong công việc lẫn cuộc sống.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 31.5,
+      "end": 34.2,
+      "en": "So why is innovation important?",
+      "vi": "Vậy vì sao đổi mới lại quan trọng?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 34.85,
+      "end": 39.17,
+      "en": "Well, simply put, without innovation it would be difficult to make progress.",
+      "vi": "Nói đơn giản, không có đổi mới thì khó mà tiến bộ được.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 40.29,
+      "end": 43.33,
+      "en": "Organizations and societies would stagnate.",
+      "vi": "Các tổ chức và xã hội sẽ dậm chân tại chỗ.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 44.05,
+      "end": 46.21,
+      "en": "Innovation is what drives us forward.",
+      "vi": "Đổi mới là động lực đưa chúng ta tiến lên.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 46.69,
+      "end": 49.57,
+      "en": "It's what forces us to compete in the business world.",
+      "vi": "Nó buộc chúng ta phải cạnh tranh trong thế giới kinh doanh.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 50.05,
+      "end": 56.05,
+      "en": "It's what leads to better products and services and solutions to new and existing problems.",
+      "vi": "Nó mang lại sản phẩm, dịch vụ tốt hơn, và lời giải cho cả vấn đề mới lẫn vấn đề cũ.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 57.11,
+      "end": 61.51,
+      "en": "From a business point of view, it's also something which is necessary for survival.",
+      "vi": "Về mặt kinh doanh, đổi mới còn là điều kiện sống còn.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 62.95,
+      "end": 69.59,
+      "en": "Four key types of innovation are incremental, disruptive, architectural, and radical.",
+      "vi": "Bốn loại hình đổi mới chính là: đổi mới từng bước, đổi mới phá vỡ, đổi mới cấu trúc và đổi mới triệt để.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 71.03,
+      "end": 78.39,
+      "en": "Incremental innovation involves innovating in increments or small stages, step by step.",
+      "vi": "Đổi mới từng bước là đổi mới theo từng bước nhỏ, từng chút một.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 79.35,
+      "end": 87.43,
+      "en": "It focuses on existing markets and technologies and aims to make improvements and design changes to existing products and services.",
+      "vi": "Nó tập trung vào thị trường và công nghệ sẵn có, nhằm cải tiến và thay đổi thiết kế cho sản phẩm, dịch vụ hiện tại.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 89.02,
+      "end": 95.82,
+      "en": "Disruptive innovation aims to bring new ideas like technology or processes to existing markets.",
+      "vi": "Đổi mới phá vỡ nhằm đưa những ý tưởng mới, như công nghệ hay quy trình, vào thị trường hiện có.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 96.54,
+      "end": 102.78,
+      "en": "In that sense, the innovations will disrupt the market and the companies currently serving that market.",
+      "vi": "Theo nghĩa đó, những đổi mới này sẽ làm xáo trộn thị trường và các công ty đang phục vụ thị trường đó.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 104.86,
+      "end": 113.26,
+      "en": "The first touchscreen smartphones disrupted the mobile phone industry because up to then, mobile phones had buttons and keypads.",
+      "vi": "Những chiếc điện thoại thông minh cảm ứng đầu tiên đã làm đảo lộn ngành điện thoại di động, vì trước đó điện thoại đều có nút bấm và bàn phím.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 114.71,
+      "end": 123.27,
+      "en": "Architectural innovation involves taking successful ideas from one market or industry and applying them to a new or different market.",
+      "vi": "Đổi mới cấu trúc là lấy ý tưởng thành công từ một thị trường hay ngành này và áp dụng sang một thị trường mới hoặc khác.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 124.39,
+      "end": 129.3,
+      "en": "This often happens when people think of other unconventional uses of existing technology.",
+      "vi": "Điều này thường xảy ra khi người ta nghĩ ra những cách dùng khác lạ cho công nghệ sẵn có.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 130.31,
+      "end": 137.11,
+      "en": "A good example of this can be seen in vacuum company Dyson's entry into the hand dryer and hair dryer market.",
+      "vi": "Một ví dụ điển hình là hãng máy hút bụi Dyson tham gia thị trường máy sấy tay và máy sấy tóc.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 138.31,
+      "end": 145.88,
+      "en": "Their advanced airflow technology from their vacuum cleaners was applied in reverse to machines that blow out air.",
+      "vi": "Công nghệ luồng khí tiên tiến trong máy hút bụi được họ áp dụng theo chiều ngược lại cho những chiếc máy thổi khí ra.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 146.84,
+      "end": 152.44,
+      "en": "In the case of these examples, it's personal hair dryers and hand dryers in public toilets.",
+      "vi": "Trong các ví dụ này, đó là máy sấy tóc cá nhân và máy sấy tay ở nhà vệ sinh công cộng.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 153.48,
+      "end": 156.8,
+      "en": "And finally, we come to radical innovation.",
+      "vi": "Và cuối cùng là đổi mới triệt để.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 157.4,
+      "end": 162.76,
+      "en": "This is where a completely new idea is created for a market that doesn't exist yet.",
+      "vi": "Đó là khi một ý tưởng hoàn toàn mới được tạo ra cho một thị trường chưa hề tồn tại.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 163.56,
+      "end": 169.16,
+      "en": "It's often what we think of when we think of innovation, and it often swallows up existing markets.",
+      "vi": "Đây thường là điều ta nghĩ đến khi nói về đổi mới, và nó thường nuốt chửng các thị trường hiện có.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 170.34,
+      "end": 179.94,
+      "en": "For example, the birth and growth of digital and downloadable music has practically led to the death of music, CDs and even DVDs.",
+      "vi": "Ví dụ, sự ra đời và phát triển của nhạc số, nhạc tải về gần như đã khai tử băng đĩa nhạc, CD, thậm chí cả DVD.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 180.9,
+      "end": 188.02,
+      "en": "Similarly, film and TV streaming services may lead to the demise of traditional TV within a few short years.",
+      "vi": "Tương tự, các dịch vụ xem phim và truyền hình trực tuyến có thể khiến truyền hình truyền thống biến mất chỉ trong vài năm tới.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 189.3,
+      "end": 195.2,
+      "en": "Moving on from types of innovation, let's have a quick look at five key stages of innovation.",
+      "vi": "Từ các loại hình đổi mới, giờ hãy cùng điểm nhanh năm giai đoạn chính của quá trình đổi mới.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 195.97,
+      "end": 198.53,
+      "en": "The first stage is idea generation.",
+      "vi": "Giai đoạn đầu tiên là nảy sinh ý tưởng.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 199.25,
+      "end": 205.41,
+      "en": "This is where you think of the initial idea and develop it into a more detailed proposal or plan.",
+      "vi": "Đó là lúc bạn nghĩ ra ý tưởng ban đầu và phát triển nó thành một đề xuất hay kế hoạch chi tiết hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 206.53,
+      "end": 208.45,
+      "en": "The next stage is support.",
+      "vi": "Giai đoạn tiếp theo là tìm sự ủng hộ.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 209.17,
+      "end": 215.41,
+      "en": "You need to check if you can get support for it, for example, from senior leaders or stakeholders in your company.",
+      "vi": "Bạn cần xem liệu có nhận được sự ủng hộ không, chẳng hạn từ lãnh đạo cấp cao hay các bên liên quan trong công ty.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 216.45,
+      "end": 222.29,
+      "en": "If you're innovating in your personal life, then the support you might need could be from friends or family.",
+      "vi": "Nếu là đổi mới trong cuộc sống cá nhân, thì sự ủng hộ bạn cần có thể đến từ bạn bè hay gia đình.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 223.3,
+      "end": 226.66,
+      "en": "Do they think it's a good idea and do they think it would work?",
+      "vi": "Họ có thấy đó là ý hay và có thấy nó khả thi không?",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 227.7,
+      "end": 231.78,
+      "en": "The third step is to experiment and test out the idea.",
+      "vi": "Bước thứ ba là thử nghiệm ý tưởng.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 232.5,
+      "end": 235.78,
+      "en": "This could mean creating a sample or a prototype of it.",
+      "vi": "Có thể là làm ra một mẫu thử hoặc nguyên mẫu.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 235.78,
+      "end": 241.3,
+      "en": "If it's a product or if it's a service, you could test out a basic version of it.",
+      "vi": "Nếu là sản phẩm hay dịch vụ, bạn có thể thử nghiệm một phiên bản cơ bản.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 242.42,
+      "end": 244.5,
+      "en": "The fourth step is evaluation.",
+      "vi": "Bước thứ tư là đánh giá.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 245.46,
+      "end": 252.96,
+      "en": "You need to assess how successful your experiments were and what chances of larger success your idea will have.",
+      "vi": "Bạn cần đánh giá xem thử nghiệm thành công đến đâu và ý tưởng có bao nhiêu cơ hội thành công rộng hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 253.92,
+      "end": 258.08,
+      "en": "And finally, you then need to actually implement your idea.",
+      "vi": "Và cuối cùng, bạn cần thực sự triển khai ý tưởng.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 258.64,
+      "end": 262.98,
+      "en": "That's the fifth stage. So there you have it.",
+      "vi": "Đó là giai đoạn thứ năm. Vậy là xong.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 263.12,
+      "end": 270,
+      "en": "We've looked at four key types of incremental, disruptive, architectural and radical.",
+      "vi": "Chúng ta đã tìm hiểu bốn loại hình chính: đổi mới từng bước, phá vỡ, cấu trúc và triệt để.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 270.48,
+      "end": 273.44,
+      "en": "And also five stages of successful innovation.",
+      "vi": "Cùng năm giai đoạn của một quá trình đổi mới thành công.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 273.92,
+      "end": 277.41,
+      "en": "Firstly, idea generation, then get support.",
+      "vi": "Thứ nhất là nảy sinh ý tưởng, rồi tìm sự ủng hộ.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 278.45,
+      "end": 281.33,
+      "en": "Next, experiment and test out the idea.",
+      "vi": "Tiếp theo là thử nghiệm ý tưởng.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 282.05,
+      "end": 286.77,
+      "en": "The fourth stage is evaluation. And finally, implementation.",
+      "vi": "Giai đoạn thứ tư là đánh giá. Và cuối cùng, triển khai.",
+      "canSkip": false
+    }
+  ]
+}

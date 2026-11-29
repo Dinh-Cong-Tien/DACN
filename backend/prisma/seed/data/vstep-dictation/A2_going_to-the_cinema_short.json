@@ -1,0 +1,196 @@
+{
+  "id": "A2_going_to-the_cinema_short",
+  "title": "A2 Going To The Cinema",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_going_to-the_cinema_short.mp3"
+  },
+  "duration": 82.84,
+  "total": 23,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.26,
+      "end": 3.62,
+      "en": "Hi, Mario. Do you want to go and watch a film?",
+      "vi": "Chào Mario. Cậu có muốn đi xem phim không?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 3.94,
+      "end": 6.82,
+      "en": "Hi, Tamara. Sure. What's on?",
+      "vi": "Chào Tamara. Có chứ. Đang chiếu phim gì thế?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 7.38,
+      "end": 16.26,
+      "en": "Well, there are two action films, Mr. And Mrs. Jones and War Games, and they are both in 3D.",
+      "vi": "À, có hai phim hành động là Mr. and Mrs. Jones và War Games, cả hai đều chiếu 3D.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 16.74,
+      "end": 19.86,
+      "en": "I've already seen Mr. And Mrs. Jones.",
+      "vi": "Mình xem Mr. and Mrs. Jones rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 20.5,
+      "end": 26.1,
+      "en": "I haven't seen War Games, but I don't really want to see an action film.",
+      "vi": "Mình chưa xem War Games, nhưng mình không thích xem phim hành động lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 26.99,
+      "end": 27.79,
+      "en": "What else is on?",
+      "vi": "Còn phim gì nữa không?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 28.59,
+      "end": 33.31,
+      "en": "There's that science fiction film, Robot 2075.",
+      "vi": "Có phim khoa học viễn tưởng Robot 2075 đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 33.87,
+      "end": 35.95,
+      "en": "But I've already seen it.",
+      "vi": "Nhưng mình xem rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 36.03,
+      "end": 37.39,
+      "en": "Oh. Is it good?",
+      "vi": "Ồ. Phim có hay không?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 37.95,
+      "end": 41.87,
+      "en": "Yes, it is, but I don't want to see it again.",
+      "vi": "Hay, nhưng mình không muốn xem lại.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 42.909,
+      "end": 45.79,
+      "en": "There's a romantic comedy called Forever.",
+      "vi": "Có phim hài lãng mạn tên là Forever.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 46.27,
+      "end": 51.07,
+      "en": "Mmm, I'm not sure. Are there any horror films on?",
+      "vi": "Ừm, mình không chắc lắm. Có phim kinh dị nào không?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 51.55,
+      "end": 54.67,
+      "en": "Yes, there's a Midnight Moon.",
+      "vi": "Có, phim Midnight Moon.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 55.26,
+      "end": 56.7,
+      "en": "It's got vampires in it.",
+      "vi": "Phim có ma cà rồng đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 56.94,
+      "end": 58.46,
+      "en": "Ok, sounds good.",
+      "vi": "Ừ, nghe được đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 58.94,
+      "end": 61.42,
+      "en": "Let's go and watch Midnight Moon.",
+      "vi": "Đi xem Midnight Moon đi.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 61.82,
+      "end": 62.94,
+      "en": "What time is it on?",
+      "vi": "Phim chiếu lúc mấy giờ?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 63.42,
+      "end": 67.42,
+      "en": "It's on at 12 o'clock or at half past two.",
+      "vi": "Có suất 12 giờ hoặc 2 rưỡi.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 68.62,
+      "end": 70.22,
+      "en": "Is it on this evening?",
+      "vi": "Tối nay có suất nào không?",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 70.62,
+      "end": 72.54,
+      "en": "Yes, at seven thirty.",
+      "vi": "Có, lúc 7 rưỡi.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 73.1,
+      "end": 75.66,
+      "en": "Perfect. Let's go at seven thirty.",
+      "vi": "Tuyệt. Mình đi suất 7 rưỡi nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 76.14,
+      "end": 80.22,
+      "en": "OK. Shall we meet at the cinema at seven o'clock?",
+      "vi": "Ừ. Mình gặp nhau ở rạp lúc bảy giờ nhé?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 80.46,
+      "end": 83.1,
+      "en": "Great. See you later. Bye.",
+      "vi": "Tuyệt. Lát gặp nhé. Tạm biệt.",
+      "canSkip": false
+    }
+  ]
+}

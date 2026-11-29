@@ -16,6 +16,9 @@ import { allow, auth, liveUser } from '../../core/auth';
 import { badRequest, forbidden, handler, me, notFound, parse, unauthorized } from '../../core/http';
 import { iso, num, ymd } from '../../core/dto';
 import { pushTestAttempts, recomputeVstep } from '../learner/attempts';
+import { fromStored as aiFromStored } from '../learner/ai-grading';
+import { translationLessonById, translationLessonList } from '../learner/translation';
+import { classInsightsRouter } from './class-insights';
 import {
   DONE_STATUSES,
   activeStudentIds,
@@ -746,9 +749,13 @@ const targetSchema = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('WRITING'), taskId: z.string().min(1) }),
   z.object({ kind: z.literal('SPEAKING'), partId: z.string().min(1) }),
   z.object({ kind: z.literal('DICTATION'), passageId: z.string().min(1) }),
+  // Luyện dịch Việt – Anh (lưu với type GRAMMAR) · Flashcard một buổi của khoá học (lưu với type VOCAB)
+  z.object({ kind: z.literal('TRANSLATION'), lessonId: z.string().min(1).max(120) }),
+  z.object({ kind: z.literal('FLASHCARD'), courseId: z.string().min(1), sessionNo: z.number().int().min(1).max(500) }),
 ]);
 type Target = z.infer<typeof targetSchema>;
-const KIND_OF: Record<string, Target['kind']> = { MOCK_TEST: 'EXAM', PRACTICE: 'EXAM', LESSON: 'LESSON', GRAMMAR: 'GRAMMAR', VOCAB: 'VOCAB', ESSAY: 'WRITING', SPEAKING: 'SPEAKING', DICTATION: 'DICTATION' };
+/** Loại bài (enum có sẵn trong DB) → các nội dung được phép; TRANSLATION / FLASHCARD dùng lại GRAMMAR / VOCAB để không thêm giá trị enum */
+const KINDS_OF: Record<string, Target['kind'][]> = { MOCK_TEST: ['EXAM'], PRACTICE: ['EXAM'], LESSON: ['LESSON'], GRAMMAR: ['GRAMMAR', 'TRANSLATION'], VOCAB: ['VOCAB', 'FLASHCARD'], ESSAY: ['WRITING'], SPEAKING: ['SPEAKING'], DICTATION: ['DICTATION'] };
 
 /** Kiểm tra nội dung bài giao có thật trong DB; trả target_id (uuid) và điểm tối đa mặc định. */
 /**
@@ -756,7 +763,7 @@ const KIND_OF: Record<string, Target['kind']> = { MOCK_TEST: 'EXAM', PRACTICE: '
  * phải cùng kỳ thi với lớp — lớp VSTEP không giao đề / từ vựng TOEIC và ngược lại.
  */
 async function resolveTarget(type: string, t: Target, examType: 'TOEIC' | 'VSTEP' | null): Promise<{ targetId: string; maxScore: number; target: Target }> {
-  if (KIND_OF[type] !== t.kind) throw badRequest(`Loại bài ${type} không khớp nội dung ${t.kind}`);
+  if (!KINDS_OF[type]?.includes(t.kind)) throw badRequest(`Loại bài ${type} không khớp nội dung ${t.kind}`);
   const sameExam = (ex: string | null | undefined, what: string) => {
     if (examType && ex && ex !== examType) throw badRequest(`${what} thuộc ${ex}, không giao được cho lớp ${examType}`, 'EXAM_MISMATCH');
   };
@@ -803,6 +810,19 @@ async function resolveTarget(type: string, t: Target, examType: 'TOEIC' | 'VSTEP
       sameExam(p.examType, 'Bài chép chính tả');
       // Điểm = % chép đúng (0–100), chấm tự động khi học viên nộp ở trang Chép chính tả
       return { targetId: p.id, maxScore: 100, target: t };
+    }
+    case 'TRANSLATION': {
+      const l = translationLessonById(t.lessonId);
+      if (!l) throw badRequest('Bài luyện dịch không tồn tại');
+      sameExam('VSTEP', 'Bài luyện dịch');
+      // Điểm = % câu đạt (≥ 70 điểm), tự chấm khi học viên đạt ≥ 80% số câu
+      return { targetId: null as unknown as string, maxScore: 100, target: t };
+    }
+    case 'FLASHCARD': {
+      const course = await prisma.course.findFirst({ where: { ...byIdOrSlug(t.courseId), deletedAt: null, status: 'PUBLISHED' } });
+      if (!course) throw badRequest('Khoá học không tồn tại hoặc chưa xuất bản');
+      // Điểm = % từ của buổi đã nhớ, tự chấm khi học viên nhớ ≥ 80% từ
+      return { targetId: course.id, maxScore: 100, target: { ...t, courseId: course.id } };
     }
     case 'WRITING':
     case 'SPEAKING': {
@@ -864,6 +884,7 @@ teacherRouter.post(
     const r = await resolveTarget(b.type, b.target, c.track === 'THPT' ? null : c.examType);
     // bài giảng nằm trong khoá của lớp: chỉ giao bài của chính khoá đó (học viên đã được ghi danh khoá khi vào lớp)
     if (r.target.kind === 'LESSON' && c.courseId && r.targetId !== c.courseId) throw badRequest('Chỉ giao được bài giảng thuộc khoá học của lớp', 'COURSE_MISMATCH');
+    if (r.target.kind === 'FLASHCARD' && c.courseId && r.targetId !== c.courseId) throw badRequest('Chỉ giao được flashcard thuộc khoá học của lớp', 'COURSE_MISMATCH');
     const students = await activeStudentIds(c.id);
     const a = await prisma.$transaction(async (tx) => {
       const created = await tx.assignment.create({
@@ -872,7 +893,7 @@ teacherRouter.post(
           createdById: u.id,
           title: b.title,
           type: b.type,
-          targetId: r.targetId,
+          targetId: r.targetId || null,
           targetConfig: r.target as Prisma.InputJsonObject,
           note: b.note,
           openAt: b.openAt ? new Date(b.openAt) : b.status === 'OPEN' ? new Date() : null,
@@ -1037,6 +1058,16 @@ async function enrichGrading<T extends GradingItem>(items: T[]) {
   const qIds = [...new Set([...asgs.map((a) => a.targetId), ...answers.map((a) => a.questionId)].filter((x): x is string => !!x))];
   const questions = qIds.length ? await prisma.question.findMany({ where: { id: { in: qIds } }, select: { id: true, stem: true, taskConfig: true, rubricId: true, examType: true, imageUrl: true } }) : [];
   const rubricCache = new Map<string, Awaited<ReturnType<typeof rubricFor>>>();
+  // Bản chấm sơ bộ của AI (Gemini) gần nhất cho từng bài — chỉ để tham khảo, không phải điểm chính thức
+  const subIds = items.filter((i) => !i.id.startsWith('ans:')).map((i) => i.id);
+  const aiRows = await prisma.grading.findMany({
+    where: { graderType: 'AI', OR: [...(answerIds.length ? [{ answerId: { in: answerIds } }] : []), ...(subIds.length ? [{ submissionId: { in: subIds } }] : [])] },
+    orderBy: { gradedAt: 'desc' },
+  });
+  const aiOf = (it: GradingItem) => {
+    const g = it.id.startsWith('ans:') ? aiRows.find((r) => r.answerId === it.id.slice(4)) : aiRows.find((r) => r.submissionId === it.id);
+    return g ? aiFromStored(g) : undefined;
+  };
   const out = [];
   for (const it of items) {
     const cls = classes.find((c) => c.id === it.classId);
@@ -1054,6 +1085,7 @@ async function enrichGrading<T extends GradingItem>(items: T[]) {
       prompt: qn ? qn.stem.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() : undefined,
       promptImageUrl: qn?.imageUrl ?? undefined,
       minWords: cfg.minWords,
+      ai: aiOf(it),
       rubric: rubric
         ? { id: rubric.id, name: rubric.name, criteria: ((rubric.criteria as { key: string; label: string; description?: string; desc?: string; weight?: number }[]) ?? []).map((c) => ({ key: c.key, label: c.label, desc: c.description ?? c.desc ?? '', weight: c.weight })) }
         : undefined,
@@ -1699,6 +1731,14 @@ teacherRouter.put(
     await prisma.lesson.update({ where: { id: l.id }, data: { transcript: (cues as Prisma.InputJsonValue | null) ?? Prisma.DbNull } });
     return { id: l.id, cues: cues?.length ?? 0 };
   })
+);
+
+/** Bài luyện dịch Việt – Anh (VSTEP) để giao: 276 bài theo nhóm ngữ pháp / thư Task 1 / bài luận Task 2 */
+teacherRouter.use(classInsightsRouter);
+
+teacherRouter.get(
+  '/library/translation',
+  handler(async () => translationLessonList())
 );
 
 teacherRouter.get(

@@ -1,0 +1,252 @@
+{
+  "id": "A1_Organising_a_group_project",
+  "title": "A1 Organising A Group Project",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_Organising_a_group_project.mp3"
+  },
+  "duration": 78.5,
+  "total": 30,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 3.44,
+      "en": "So, for our group project, do you want to start this week?",
+      "vi": "Vậy dự án nhóm của tụi mình, các bạn có muốn bắt đầu ngay tuần này không?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 4.08,
+      "end": 7.84,
+      "en": "Yeah, I want to start early, so we have enough time.",
+      "vi": "Ừ, mình muốn bắt đầu sớm để có đủ thời gian.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 8.32,
+      "end": 11.68,
+      "en": "Me too. But I've got a big maths project too.",
+      "vi": "Mình cũng thế. Nhưng mình còn một dự án Toán lớn nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 12,
+      "end": 15.2,
+      "en": "How about we meet first to plan what we're going to do?",
+      "vi": "Hay là mình gặp nhau trước để lên kế hoạch xem sẽ làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 15.6,
+      "end": 16.56,
+      "en": "Just for an hour.",
+      "vi": "Chỉ một tiếng thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 16.96,
+      "end": 18.42,
+      "en": "Good idea, Cara.",
+      "vi": "Ý hay đấy, Cara.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 18.64,
+      "end": 19.52,
+      "en": "When are you free?",
+      "vi": "Khi nào các bạn rảnh?",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 19.84,
+      "end": 22.4,
+      "en": "I can always do mornings before 10.",
+      "vi": "Sáng nào trước 10 giờ mình cũng rảnh.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 23.12,
+      "end": 23.6,
+      "en": "Robert,.",
+      "vi": "Robert thì sao?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 25.36,
+      "end": 27.52,
+      "en": "I'm sleeping before 10.",
+      "vi": "Trước 10 giờ là mình còn đang ngủ.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 28.93,
+      "end": 31.89,
+      "en": "Okay, okay. So when are you two free?",
+      "vi": "Rồi, rồi. Vậy hai bạn rảnh lúc nào?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 32.21,
+      "end": 33.73,
+      "en": "Wednesdays are good for me.",
+      "vi": "Thứ Tư thì mình được.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 34.21,
+      "end": 35.89,
+      "en": "But not very early, please.",
+      "vi": "Nhưng đừng sớm quá nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 36.53,
+      "end": 38.85,
+      "en": "I can't do the mornings on Wednesdays.",
+      "vi": "Sáng thứ Tư mình bận rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 39.01,
+      "end": 41.81,
+      "en": "But I have three till five free.",
+      "vi": "Nhưng từ ba đến năm giờ thì mình rảnh.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 42.05,
+      "end": 43.73,
+      "en": "I can do four o'clock.",
+      "vi": "Bốn giờ thì mình được.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 44.05,
+      "end": 45.49,
+      "en": "Just before my maths class.",
+      "vi": "Ngay trước giờ học Toán của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 45.89,
+      "end": 48.45,
+      "en": "Gate four. Then where shall we meet?",
+      "vi": "Tốt, bốn giờ nhé. Vậy mình gặp nhau ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 48.77,
+      "end": 49.65,
+      "en": "The library?",
+      "vi": "Thư viện nhé?",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 50.13,
+      "end": 51.01,
+      "en": "I don't know.",
+      "vi": "Mình không chắc lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 51.49,
+      "end": 56.45,
+      "en": "The library isn't a good place for a planning meeting as we can't talk in there.",
+      "vi": "Thư viện không hợp để họp lên kế hoạch đâu, vì trong đó đâu được nói chuyện.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 57.26,
+      "end": 59.34,
+      "en": "How about the university cafe?",
+      "vi": "Hay là quán cà phê của trường?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 59.5,
+      "end": 60.86,
+      "en": "It's near the library.",
+      "vi": "Nó ở gần thư viện.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 61.18,
+      "end": 63.42,
+      "en": "We can talk in there and eat cake.",
+      "vi": "Ở đó mình vừa nói chuyện được vừa ăn bánh.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 63.74,
+      "end": 64.62,
+      "en": "Cake is good.",
+      "vi": "Có bánh là được.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 64.94,
+      "end": 68.38,
+      "en": "Okay, so Wednesday at the cafe.",
+      "vi": "Rồi, vậy thứ Tư ở quán cà phê nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 68.7,
+      "end": 71.9,
+      "en": "I need to leave at 10 to 5 to go to my maths class.",
+      "vi": "Mình phải đi lúc năm giờ kém mười để kịp giờ học Toán.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 72.22,
+      "end": 72.78,
+      "en": "No problem.",
+      "vi": "Không sao đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 73.34,
+      "end": 75.26,
+      "en": "Planning will take less than an hour.",
+      "vi": "Lên kế hoạch thì chưa tới một tiếng đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 75.66,
+      "end": 78.5,
+      "en": "Okay. See you Wednesday for cake.",
+      "vi": "Được rồi. Thứ Tư gặp nhau ăn bánh nhé.",
+      "canSkip": false
+    }
+  ]
+}

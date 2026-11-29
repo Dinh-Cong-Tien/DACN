@@ -1,0 +1,672 @@
+{
+ "topic": "Art & Culture",
+ "slug": "art-and-culture",
+ "isHot": false,
+ "image": "/img/words/art-and-culture.webp",
+ "words": [
+  {
+   "vocabulary": "Photography",
+   "typeOfWord": "n",
+   "transcribed": "/fəˈtɒɡrəfi/",
+   "viWord": "nhiếp ảnh",
+   "sentenceSample": "Photography is one of my favorite hobbies.",
+   "viSentenceSample": "Nhiếp ảnh là một trong những sở thích yêu thích của tôi."
+  },
+  {
+   "vocabulary": "Poetry",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpəʊətri/",
+   "viWord": "thơ ca",
+   "sentenceSample": "She has a great passion for reading and writing poetry.",
+   "viSentenceSample": "Cô ấy có niềm đam mê lớn với việc đọc và viết thơ ca."
+  },
+  {
+   "vocabulary": "Instrument",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪnstrəmənt/",
+   "viWord": "nhạc cụ",
+   "sentenceSample": "Can you play any musical instrument?",
+   "viSentenceSample": "Bạn có biết chơi nhạc cụ nào không?"
+  },
+  {
+   "vocabulary": "Masterpiece",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɑːstəpiːs/",
+   "viWord": "kiệt tác",
+   "sentenceSample": "The Mona Lisa is considered a masterpiece of the Renaissance.",
+   "viSentenceSample": "Bức Mona Lisa được coi là một kiệt tác của thời kỳ Phục hưng."
+  },
+  {
+   "vocabulary": "Literary",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈlɪtərəri/",
+   "viWord": "thuộc văn chương",
+   "sentenceSample": "He is a famous literary critic in our country.",
+   "viSentenceSample": "Ông ấy là một nhà phê bình văn chương nổi tiếng ở nước ta."
+  },
+  {
+   "vocabulary": "Collect",
+   "typeOfWord": "v",
+   "transcribed": "/kəˈlekt/",
+   "viWord": "sưu tầm",
+   "sentenceSample": "My father likes to collect coins and old stamps.",
+   "viSentenceSample": "Bố tôi thích sưu tầm tiền xu và tem cũ."
+  },
+  {
+   "vocabulary": "Exhibit",
+   "typeOfWord": "v",
+   "transcribed": "/ɪɡˈzɪbɪt/",
+   "viWord": "trưng bày",
+   "sentenceSample": "The gallery will exhibit new paintings by local artists next month.",
+   "viSentenceSample": "Phòng trưng bày sẽ trưng bày những bức tranh mới của các nghệ sĩ địa phương vào tháng tới."
+  },
+  {
+   "vocabulary": "Appreciate",
+   "typeOfWord": "v",
+   "transcribed": "/əˈpriːʃieɪt/",
+   "viWord": "thưởng thức",
+   "sentenceSample": "You need to slow down to appreciate the beauty of art.",
+   "viSentenceSample": "Bạn cần sống chậm lại để thưởng thức vẻ đẹp của nghệ thuật."
+  },
+  {
+   "vocabulary": "Civilization",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsɪvəlaɪˈzeɪʃn/",
+   "viWord": "nền văn minh",
+   "sentenceSample": "Archaeologists study the remains of ancient civilizations.",
+   "viSentenceSample": "Các nhà khảo cổ học nghiên cứu tàn tích của các nền văn minh cổ đại."
+  },
+  {
+   "vocabulary": "Folk music",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfəʊk mjuːzɪk/",
+   "viWord": "nhạc dân gian",
+   "sentenceSample": "Many young people are becoming interested in Vietnamese folk music.",
+   "viSentenceSample": "Nhiều người trẻ đang trở nên quan tâm đến nhạc dân gian Việt Nam."
+  },
+  {
+   "vocabulary": "Unique",
+   "typeOfWord": "adj",
+   "transcribed": "/juˈniːk/",
+   "viWord": "độc đáo",
+   "sentenceSample": "Each ethnic group in Vietnam has its own unique customs.",
+   "viSentenceSample": "Mỗi dân tộc ở Việt Nam đều có những phong tục độc đáo riêng."
+  },
+  {
+   "vocabulary": "Handicraft",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhændikrɑːft/",
+   "viWord": "đồ thủ công",
+   "sentenceSample": "Tourists love buying local handicrafts as souvenirs.",
+   "viSentenceSample": "Khách du lịch rất thích mua đồ thủ công địa phương làm quà lưu niệm."
+  },
+  {
+   "vocabulary": "Craft",
+   "typeOfWord": "n",
+   "transcribed": "/krɑːft/",
+   "viWord": "nghề thủ công",
+   "sentenceSample": "Weaving is a traditional craft in many mountainous regions.",
+   "viSentenceSample": "Dệt vải là một nghề thủ công truyền thống ở nhiều vùng miền núi."
+  },
+  {
+   "vocabulary": "Ancient",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈeɪnʃənt/",
+   "viWord": "cổ đại",
+   "sentenceSample": "The museum displays many ancient objects from the Dong Son culture.",
+   "viSentenceSample": "Bảo tàng trưng bày nhiều đồ vật cổ đại từ nền văn hóa Đông Sơn."
+  },
+  {
+   "vocabulary": "Sculpture",
+   "typeOfWord": "n",
+   "transcribed": "/ˈskʌlptʃə(r)/",
+   "viWord": "tác phẩm điêu khắc",
+   "sentenceSample": "There is a large bronze sculpture in the middle of the square.",
+   "viSentenceSample": "Có một tác phẩm điêu khắc bằng đồng lớn ở giữa quảng trường."
+  },
+  {
+   "vocabulary": "Talented",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtæləntɪd/",
+   "viWord": "có tài năng",
+   "sentenceSample": "He is a talented musician who can play four different instruments.",
+   "viSentenceSample": "Anh ấy là một nhạc sĩ có tài năng, người có thể chơi bốn loại nhạc cụ khác nhau."
+  },
+  {
+   "vocabulary": "Venue",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvenjuː/",
+   "viWord": "địa điểm tổ chức",
+   "sentenceSample": "The opera house is a popular venue for jazz concerts.",
+   "viSentenceSample": "Nhà hát opera là một địa điểm tổ chức phổ biến cho các buổi hòa nhạc jazz."
+  },
+  {
+   "vocabulary": "Admire",
+   "typeOfWord": "v",
+   "transcribed": "/ədˈmaɪə(r)/",
+   "viWord": "ngưỡng mộ",
+   "sentenceSample": "I really admire the skill of these local artisans.",
+   "viSentenceSample": "Tôi thực sự ngưỡng mộ kỹ năng của những nghệ nhân địa phương này."
+  },
+  {
+   "vocabulary": "Take part in",
+   "typeOfWord": "phrase",
+   "transcribed": "/teɪk pɑːt ɪn/",
+   "viWord": "tham gia",
+   "sentenceSample": "Many people take part in the village festival every year.",
+   "viSentenceSample": "Nhiều người tham gia vào lễ hội làng hàng năm."
+  },
+  {
+   "vocabulary": "Artisan",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɑːtɪˈzæn/",
+   "viWord": "nghệ nhân",
+   "sentenceSample": "The local artisan made this vase entirely by hand.",
+   "viSentenceSample": "Nghệ nhân địa phương đã làm chiếc bình này hoàn toàn bằng tay."
+  },
+  {
+   "vocabulary": "Heritage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈherɪtɪdʒ/",
+   "viWord": "di sản",
+   "sentenceSample": "Hoi An is a famous world cultural heritage site.",
+   "viSentenceSample": "Hội An là một địa danh di sản văn hóa thế giới nổi tiếng."
+  },
+  {
+   "vocabulary": "Ritual",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrɪtʃuəl/",
+   "viWord": "nghi lễ",
+   "sentenceSample": "The tea ceremony is an important cultural ritual in Japan.",
+   "viSentenceSample": "Trà đạo là một nghi lễ văn hóa quan trọng ở Nhật Bản."
+  },
+  {
+   "vocabulary": "Legacy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈleɡəsi/",
+   "viWord": "di sản",
+   "sentenceSample": "The famous painter left a lasting legacy to the world of art.",
+   "viSentenceSample": "Họa sĩ nổi tiếng đã để lại một di sản lâu dài cho thế giới nghệ thuật."
+  },
+  {
+   "vocabulary": "Audience",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɔːdiəns/",
+   "viWord": "khán giả",
+   "sentenceSample": "The audience cheered loudly at the end of the show.",
+   "viSentenceSample": "Khán giả đã reo hò cuồng nhiệt khi buổi diễn kết thúc."
+  },
+  {
+   "vocabulary": "Composer",
+   "typeOfWord": "n",
+   "transcribed": "/kəmˈpəʊzə(r)/",
+   "viWord": "nhà soạn nhạc",
+   "sentenceSample": "Beethoven is one of the world's most famous composers.",
+   "viSentenceSample": "Beethoven là một trong những nhà soạn nhạc nổi tiếng nhất thế giới."
+  },
+  {
+   "vocabulary": "Value",
+   "typeOfWord": "v",
+   "transcribed": "/ˈvæljuː/",
+   "viWord": "trân trọng",
+   "sentenceSample": "We should learn to value the cultural diversity of our world.",
+   "viSentenceSample": "Chúng ta nên học cách trân trọng sự đa dạng văn hóa của thế giới."
+  },
+  {
+   "vocabulary": "Pottery",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɒtəri/",
+   "viWord": "đồ gốm",
+   "sentenceSample": "Bat Trang is well-known for its high-quality pottery.",
+   "viSentenceSample": "Bát Tràng nổi tiếng với đồ gốm chất lượng cao."
+  },
+  {
+   "vocabulary": "Artifact",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɑːtɪfækt/",
+   "viWord": "hiện vật",
+   "sentenceSample": "The museum has a collection of ancient artifacts.",
+   "viSentenceSample": "Bảo tàng có một bộ sưu tập các hiện vật cổ xưa."
+  },
+  {
+   "vocabulary": "Cuisine",
+   "typeOfWord": "n",
+   "transcribed": "/kwiˈziːn/",
+   "viWord": "ẩm thực",
+   "sentenceSample": "Vietnamese cuisine is famous for its fresh ingredients and health benefits.",
+   "viSentenceSample": "Ẩm thực Việt Nam nổi tiếng với nguyên liệu tươi ngon và lợi ích cho sức khỏe."
+  },
+  {
+   "vocabulary": "Review",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈvjuː/",
+   "viWord": "bài đánh giá",
+   "sentenceSample": "I read a positive review of the new movie in the newspaper.",
+   "viSentenceSample": "Tôi đã đọc một bài đánh giá tích cực về bộ phim mới trên báo."
+  },
+  {
+   "vocabulary": "Influence",
+   "typeOfWord": "v",
+   "transcribed": "/ˈɪnfluəns/",
+   "viWord": "ảnh hưởng",
+   "sentenceSample": "Western music has begun to influence traditional Vietnamese songs.",
+   "viSentenceSample": "Âm nhạc phương Tây đã bắt đầu ảnh hưởng đến các bài hát truyền thống Việt Nam."
+  },
+  {
+   "vocabulary": "Iconic",
+   "typeOfWord": "adj",
+   "transcribed": "/aɪˈkɒnɪk/",
+   "viWord": "mang tính biểu tượng",
+   "sentenceSample": "The Opera House is an iconic building in Sydney.",
+   "viSentenceSample": "Nhà hát Opera là một tòa nhà mang tính biểu tượng ở Sydney."
+  },
+  {
+   "vocabulary": "Curator",
+   "typeOfWord": "n",
+   "transcribed": "/kjʊəˈreɪtə(r)/",
+   "viWord": "người quản lý bảo tàng",
+   "sentenceSample": "The curator explained the history of the ancient statues to us.",
+   "viSentenceSample": "Người quản lý bảo tàng đã giải thích lịch sử của các bức tượng cổ cho chúng tôi."
+  },
+  {
+   "vocabulary": "Rehearse",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈhɜːs/",
+   "viWord": "tập dượt",
+   "sentenceSample": "The actors need to rehearse the scene many times before filming.",
+   "viSentenceSample": "Các diễn viên cần tập dượt cảnh quay nhiều lần trước khi quay hình."
+  },
+  {
+   "vocabulary": "Sketch",
+   "typeOfWord": "v",
+   "transcribed": "/sketʃ/",
+   "viWord": "phác thảo",
+   "sentenceSample": "He sat on the bench to sketch the people passing by.",
+   "viSentenceSample": "Anh ấy ngồi trên ghế băng để phác thảo những người đi ngang qua."
+  },
+  {
+   "vocabulary": "Emerge",
+   "typeOfWord": "v",
+   "transcribed": "/iˈmɜːdʒ/",
+   "viWord": "xuất hiện",
+   "sentenceSample": "New forms of digital art have begun to emerge in recent years.",
+   "viSentenceSample": "Các loại hình nghệ thuật kỹ thuật số mới đã bắt đầu xuất hiện trong những năm gần đây."
+  },
+  {
+   "vocabulary": "Orchestra",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɔːkɪstrə/",
+   "viWord": "dàn nhạc",
+   "sentenceSample": "She plays the violin in the city's symphony orchestra.",
+   "viSentenceSample": "Cô ấy chơi violin trong dàn nhạc giao hưởng của thành phố."
+  },
+  {
+   "vocabulary": "Preserve",
+   "typeOfWord": "v",
+   "transcribed": "/prɪˈzɜːv/",
+   "viWord": "bảo tồn",
+   "sentenceSample": "We should do more to preserve our national identity.",
+   "viSentenceSample": "Chúng ta nên làm nhiều hơn để bảo tồn bản sắc dân tộc."
+  },
+  {
+   "vocabulary": "Custom",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌstəm/",
+   "viWord": "phong tục",
+   "sentenceSample": "It is a local custom to give gifts during the festival.",
+   "viSentenceSample": "Tặng quà trong dịp lễ hội là một phong tục địa phương."
+  },
+  {
+   "vocabulary": "Identity",
+   "typeOfWord": "n",
+   "transcribed": "/aɪˈdentəti/",
+   "viWord": "bản sắc",
+   "sentenceSample": "Language is an important part of a nation's cultural identity.",
+   "viSentenceSample": "Ngôn ngữ là một phần quan trọng trong bản sắc văn hóa của một quốc gia."
+  },
+  {
+   "vocabulary": "Inspire",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈspaɪə(r)/",
+   "viWord": "truyền cảm hứng",
+   "sentenceSample": "The beautiful scenery helped to inspire the poet.",
+   "viSentenceSample": "Phong cảnh đẹp đã giúp truyền cảm hứng cho nhà thơ."
+  },
+  {
+   "vocabulary": "Collection",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈlekʃn/",
+   "viWord": "bộ sưu tập",
+   "sentenceSample": "The museum has an impressive collection of modern art.",
+   "viSentenceSample": "Bảo tàng có một bộ sưu tập nghệ thuật hiện đại ấn tượng."
+  },
+  {
+   "vocabulary": "Landscape",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlændskeɪp/",
+   "viWord": "phong cảnh",
+   "sentenceSample": "The artist is famous for his beautiful oil paintings of landscapes.",
+   "viSentenceSample": "Họa sĩ này nổi tiếng với những bức tranh sơn dầu tuyệt đẹp về phong cảnh."
+  },
+  {
+   "vocabulary": "Values",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvæljuːz/",
+   "viWord": "giá trị",
+   "sentenceSample": "Respect for the elderly is one of the core cultural values in Vietnam.",
+   "viSentenceSample": "Kính trọng người già là một trong những giá trị văn hóa cốt lõi ở Việt Nam."
+  },
+  {
+   "vocabulary": "Diverse",
+   "typeOfWord": "adj",
+   "transcribed": "/daɪˈvɜːs/",
+   "viWord": "đa dạng",
+   "sentenceSample": "Vietnam is a country with a very diverse culture.",
+   "viSentenceSample": "Việt Nam là một quốc gia với nền văn hóa rất đa dạng."
+  },
+  {
+   "vocabulary": "Original",
+   "typeOfWord": "adj",
+   "transcribed": "/əˈrɪdʒənl/",
+   "viWord": "nguyên bản",
+   "sentenceSample": "The original painting is kept in a safe vault.",
+   "viSentenceSample": "Bức tranh nguyên bản được giữ trong một hầm an toàn."
+  },
+  {
+   "vocabulary": "Calligraphy",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈlɪɡrəfi/",
+   "viWord": "thư pháp",
+   "sentenceSample": "Many people go to the Temple of Literature to ask for calligraphy at Tet.",
+   "viSentenceSample": "Nhiều người đến Văn Miếu để xin chữ thư pháp vào dịp Tết."
+  },
+  {
+   "vocabulary": "Contemporary",
+   "typeOfWord": "adj",
+   "transcribed": "/kənˈtemprəri/",
+   "viWord": "đương đại",
+   "sentenceSample": "I prefer contemporary dance to classical ballet.",
+   "viSentenceSample": "Tôi thích múa đương đại hơn múa ba lê cổ điển."
+  },
+  {
+   "vocabulary": "Folk tale",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfəʊk teɪl/",
+   "viWord": "truyện dân gian",
+   "sentenceSample": "My grandmother used to tell me a folk tale every night before bed.",
+   "viSentenceSample": "Bà tôi thường kể cho tôi nghe một câu chuyện dân gian mỗi đêm trước khi đi ngủ."
+  },
+  {
+   "vocabulary": "Abstract",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈæbstrækt/",
+   "viWord": "trừu tượng",
+   "sentenceSample": "I find it difficult to understand abstract paintings.",
+   "viSentenceSample": "Tôi thấy khó để hiểu được những bức tranh trừu tượng."
+  },
+  {
+   "vocabulary": "Visual",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvɪʒuəl/",
+   "viWord": "trực quan",
+   "sentenceSample": "Painting and photography are types of visual arts.",
+   "viSentenceSample": "Hội họa và nhiếp ảnh là các loại hình nghệ thuật trực quan."
+  },
+  {
+   "vocabulary": "Aesthetic",
+   "typeOfWord": "adj",
+   "transcribed": "/esˈθetɪk/",
+   "viWord": "có tính thẩm mỹ",
+   "sentenceSample": "The new building was designed for both functional and aesthetic reasons.",
+   "viSentenceSample": "Tòa nhà mới được thiết kế vì cả lý do công năng và tính thẩm mỹ."
+  },
+  {
+   "vocabulary": "Portrait",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɔːtreɪt/",
+   "viWord": "chân dung",
+   "sentenceSample": "He painted a beautiful portrait of his mother.",
+   "viSentenceSample": "Ông ấy đã vẽ một bức chân dung tuyệt đẹp về mẹ mình."
+  },
+  {
+   "vocabulary": "Audition",
+   "typeOfWord": "n",
+   "transcribed": "/ɔːˈdɪʃn/",
+   "viWord": "buổi thử giọng",
+   "sentenceSample": "She was very nervous before her audition for the leading role.",
+   "viSentenceSample": "Cô ấy đã rất lo lắng trước buổi thử giọng cho vai chính."
+  },
+  {
+   "vocabulary": "Monument",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɒnjumənt/",
+   "viWord": "đài tưởng niệm",
+   "sentenceSample": "They built a monument to honor the national heroes.",
+   "viSentenceSample": "Họ đã xây dựng một đài tưởng niệm để vinh danh các vị anh hùng dân tộc."
+  },
+  {
+   "vocabulary": "Creative",
+   "typeOfWord": "adj",
+   "transcribed": "/kriˈeɪtɪv/",
+   "viWord": "sáng tạo",
+   "sentenceSample": "The children are very creative and enjoy making things.",
+   "viSentenceSample": "Trẻ em rất sáng tạo và thích chế tạo đồ vật."
+  },
+  {
+   "vocabulary": "Modern",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmɒdn/",
+   "viWord": "hiện đại",
+   "sentenceSample": "The museum displays both ancient and modern art.",
+   "viSentenceSample": "Bảo tàng trưng bày cả nghệ thuật cổ đại và hiện đại."
+  },
+  {
+   "vocabulary": "Traditional",
+   "typeOfWord": "adj",
+   "transcribed": "/trəˈdɪʃənl/",
+   "viWord": "truyền thống",
+   "sentenceSample": "Ao Dai is a traditional dress of Vietnamese women.",
+   "viSentenceSample": "Áo dài là trang phục truyền thống của phụ nữ Việt Nam."
+  },
+  {
+   "vocabulary": "Literature",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɪtrətʃə(r)/",
+   "viWord": "văn học",
+   "sentenceSample": "He is a professor who specializes in English literature.",
+   "viSentenceSample": "Ông ấy là một giáo sư chuyên về văn học Anh."
+  },
+  {
+   "vocabulary": "Atmosphere",
+   "typeOfWord": "n",
+   "transcribed": "/ˈætməsfɪə(r)/",
+   "viWord": "bầu không khí",
+   "sentenceSample": "The gallery has a very relaxing and peaceful atmosphere.",
+   "viSentenceSample": "Phòng trưng bày có một bầu không khí rất thư giãn và yên bình."
+  },
+  {
+   "vocabulary": "Narrative",
+   "typeOfWord": "n",
+   "transcribed": "/ˈnærətɪv/",
+   "viWord": "lời kể",
+   "sentenceSample": "The movie has a very strong and engaging narrative.",
+   "viSentenceSample": "Bộ phim có lời kể rất mạnh mẽ và lôi cuốn."
+  },
+  {
+   "vocabulary": "Broaden",
+   "typeOfWord": "v",
+   "transcribed": "/ˈbrɔːdn/",
+   "viWord": "mở rộng",
+   "sentenceSample": "Learning about art can help broaden your mind.",
+   "viSentenceSample": "Tìm hiểu về nghệ thuật có thể giúp mở rộng tâm trí của bạn."
+  },
+  {
+   "vocabulary": "Costume",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒstjuːm/",
+   "viWord": "trang phục",
+   "sentenceSample": "The actors wore colorful costumes during the play.",
+   "viSentenceSample": "Các diễn viên đã mặc những bộ trang phục đầy màu sắc trong suốt vở kịch."
+  },
+  {
+   "vocabulary": "Patron",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpeɪtrən/",
+   "viWord": "người bảo trợ",
+   "sentenceSample": "The wealthy businessman is a patron of the arts.",
+   "viSentenceSample": "Vị doanh nhân giàu có là một người bảo trợ của nghệ thuật."
+  },
+  {
+   "vocabulary": "Classic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈklæsɪk/",
+   "viWord": "kinh điển",
+   "sentenceSample": "I enjoy listening to classic music when I'm studying.",
+   "viSentenceSample": "Tôi thích nghe nhạc kinh điển khi đang học."
+  },
+  {
+   "vocabulary": "Gallery",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡæləri/",
+   "viWord": "phòng trưng bày",
+   "sentenceSample": "The art gallery displays works by local artists.",
+   "viSentenceSample": "Phòng trưng bày nghệ thuật hiển thị các tác phẩm của các nghệ sĩ địa phương."
+  },
+  {
+   "vocabulary": "Authentic",
+   "typeOfWord": "adj",
+   "transcribed": "/ɔːˈθentɪk/",
+   "viWord": "đích thực",
+   "sentenceSample": "We went to an authentic Italian restaurant for dinner.",
+   "viSentenceSample": "Chúng tôi đã đến một nhà hàng Ý đích thực để ăn tối."
+  },
+  {
+   "vocabulary": "Architecture",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɑːkɪtektʃə(r)/",
+   "viWord": "kiến trúc",
+   "sentenceSample": "The city is famous for its ancient French architecture.",
+   "viSentenceSample": "Thành phố này nổi tiếng với kiến trúc Pháp cổ kính."
+  },
+  {
+   "vocabulary": "Background",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbækɡraʊnd/",
+   "viWord": "nền tảng",
+   "sentenceSample": "People from different cultural backgrounds can learn a lot from each other.",
+   "viSentenceSample": "Những người có nền tảng văn hóa khác nhau có thể học hỏi được nhiều điều từ nhau."
+  },
+  {
+   "vocabulary": "Performance",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈfɔːməns/",
+   "viWord": "buổi biểu diễn",
+   "sentenceSample": "The dancers gave a wonderful performance on the opening night.",
+   "viSentenceSample": "Các vũ công đã có một buổi biểu diễn tuyệt vời trong đêm khai mạc."
+  },
+  {
+   "vocabulary": "Inspiration",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪnspəˈreɪʃn/",
+   "viWord": "nguồn cảm hứng",
+   "sentenceSample": "Nature is a great source of inspiration for many painters.",
+   "viSentenceSample": "Thiên nhiên là nguồn cảm hứng lớn đối với nhiều họa sĩ."
+  },
+  {
+   "vocabulary": "Exotic",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪɡˈzɒtɪk/",
+   "viWord": "ngoại lai",
+   "sentenceSample": "The festival features many exotic dances from around the world.",
+   "viSentenceSample": "Lễ hội có nhiều điệu nhảy ngoại lai từ khắp nơi trên thế giới."
+  },
+  {
+   "vocabulary": "Canvas",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkænvəs/",
+   "viWord": "vải vẽ",
+   "sentenceSample": "The artist painted a colorful landscape on a large canvas.",
+   "viSentenceSample": "Họa sĩ đã vẽ một bức tranh phong cảnh đầy màu sắc trên một tấm vải vẽ lớn."
+  },
+  {
+   "vocabulary": "Artistic",
+   "typeOfWord": "adj",
+   "transcribed": "/ɑːˈtɪstɪk/",
+   "viWord": "thuộc về nghệ thuật",
+   "sentenceSample": "The boy showed great artistic ability from a young age.",
+   "viSentenceSample": "Cậu bé đã thể hiện khả năng thuộc về nghệ thuật tuyệt vời từ khi còn nhỏ."
+  },
+  {
+   "vocabulary": "Contribution",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒntrɪˈbjuːʃn/",
+   "viWord": "sự đóng góp",
+   "sentenceSample": "The artist made a significant contribution to modern photography.",
+   "viSentenceSample": "Nghệ sĩ này đã có một sự đóng góp đáng kể cho nhiếp ảnh hiện đại."
+  },
+  {
+   "vocabulary": "Abstract art",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæbstrækt ɑːt/",
+   "viWord": "nghệ thuật trừu tượng",
+   "sentenceSample": "Abstract art uses shapes and colors rather than realistic images.",
+   "viSentenceSample": "Nghệ thuật trừu tượng sử dụng hình khối và màu sắc thay vì hình ảnh thực tế."
+  },
+  {
+   "vocabulary": "Culture",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌltʃə(r)/",
+   "viWord": "văn hóa",
+   "sentenceSample": "Traveling helps us learn about different cultures.",
+   "viSentenceSample": "Đi du lịch giúp chúng ta tìm hiểu về các nền văn hóa khác nhau."
+  },
+  {
+   "vocabulary": "Stage",
+   "typeOfWord": "n",
+   "transcribed": "/steɪdʒ/",
+   "viWord": "sân khấu",
+   "sentenceSample": "The singer walked onto the stage and began to sing.",
+   "viSentenceSample": "Ca sĩ bước lên sân khấu và bắt đầu hát."
+  },
+  {
+   "vocabulary": "Symbolize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsɪmbəlaɪz/",
+   "viWord": "tượng trưng cho",
+   "sentenceSample": "The lotus flower is used to symbolize purity in Vietnamese culture.",
+   "viSentenceSample": "Hoa sen được dùng để tượng trưng cho sự tinh khiết trong văn hóa Việt Nam."
+  },
+  {
+   "vocabulary": "Melody",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmelədi/",
+   "viWord": "giai điệu",
+   "sentenceSample": "The song has a very catchy and memorable melody.",
+   "viSentenceSample": "Bài hát có một giai điệu rất bắt tai và dễ nhớ."
+  },
+  {
+   "vocabulary": "Festival",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfestɪvl/",
+   "viWord": "lễ hội",
+   "sentenceSample": "The Mid-Autumn Festival is a special time for children.",
+   "viSentenceSample": "Tết Trung thu là khoảng thời gian đặc biệt đối với trẻ em."
+  },
+  {
+   "vocabulary": "Exhibition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌeksɪˈbɪʃn/",
+   "viWord": "cuộc triển lãm",
+   "sentenceSample": "We went to a modern art exhibition at the national gallery yesterday.",
+   "viSentenceSample": "Chúng tôi đã đi xem một cuộc triển lãm nghệ thuật hiện đại tại bảo tàng quốc gia ngày hôm qua."
+  },
+  {
+   "vocabulary": "Master",
+   "typeOfWord": "v",
+   "transcribed": "/ˈmɑːstə(r)/",
+   "viWord": "thành thạo",
+   "sentenceSample": "It takes many years to master the art of traditional embroidery.",
+   "viSentenceSample": "Phải mất nhiều năm để thành thạo nghệ thuật thêu thùa truyền thống."
+  }
+ ]
+}

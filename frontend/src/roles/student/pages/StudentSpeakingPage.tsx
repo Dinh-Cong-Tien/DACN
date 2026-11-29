@@ -1,5 +1,9 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Mic, Square, Play, Send, Clock, CheckCircle2, RotateCcw, MessageSquare } from 'lucide-react';
+import { Mic, Square, Play, Send, Clock, CheckCircle2, RotateCcw, MessageSquare, Bot, FileText } from 'lucide-react';
+import { gradeAssignmentAi, gradeAttemptAi, previewAi, useAiStatus, useRefreshAiStatus, type AiFeedback } from '@/shared/api/aiGrading';
+import { AiFeedbackPanel } from '@/shared/components/ai/AiFeedbackPanel';
+import { useSpeechTranscript } from '@/shared/hooks/useSpeechTranscript';
+import { Textarea } from '@/shared/components/ui';
 import { useSearchParams } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { api, errorMessage, http } from '@/shared/api/client';
@@ -33,7 +37,7 @@ export const StudentSpeakingPage: React.FC = () => {
   const assignmentId = params.get('assignment');
   const wanted = params.get('part');
   const qc = useQueryClient();
-  const { data: tasks = [] } = usePracticeTasks('speaking', { examType: 'VSTEP' });
+  const { data: tasks = [] } = usePracticeTasks('speaking', { examType: 'VSTEP', limit: 500 });
   // Đề được giao không thuộc 3 phần VSTEP (vd. đề Nói TOEIC "Mô tả tranh") → tải thêm để tìm, như trang Viết
   const needExtra = !!wanted && tasks.length > 0 && !tasks.some((q) => q.id === wanted);
   const { data: allSpeaking = [] } = usePracticeTasks('speaking', { limit: 500 }, needExtra);
@@ -63,6 +67,26 @@ export const StudentSpeakingPage: React.FC = () => {
   const recRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
   const streamRef = useRef<MediaStream | null>(null);
+  // Chép lời tự động khi ghi âm (trình duyệt) → học viên sửa lại → AI chấm sơ bộ trên bản chép lời
+  const speech = useSpeechTranscript('en-US');
+  const { data: ai } = useAiStatus();
+  const refreshAi = useRefreshAiStatus();
+  const [aiResult, setAiResult] = useState<AiFeedback | null>(null);
+  const [aiBusy, setAiBusy] = useState(false);
+  const runAi = async (fn: () => Promise<AiFeedback>, label: string) => {
+    setAiBusy(true);
+    try {
+      const data = await fn();
+      setAiResult(data);
+      toast.success(label, `Điểm tham khảo ${data.total}/10`);
+    } catch (e) {
+      toast.error('AI chưa chấm được', errorMessage(e));
+    } finally {
+      setAiBusy(false);
+      refreshAi();
+    }
+  };
+  const transcriptWords = speech.transcript.trim().split(/\s+/).filter(Boolean).length;
 
   useEffect(() => {
     setPhase('IDLE');
@@ -70,6 +94,9 @@ export const StudentSpeakingPage: React.FC = () => {
     setElapsed(0);
     setAudioUrl(null);
     setMicError(null);
+    setAiResult(null);
+    speech.setTranscript('');
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [partId]);
 
   useEffect(() => {
@@ -110,6 +137,8 @@ export const StudentSpeakingPage: React.FC = () => {
       };
       rec.start();
       recRef.current = rec;
+      speech.start();
+      setAiResult(null);
       setElapsed(0);
       setPhase('RECORDING');
     } catch {
@@ -120,6 +149,7 @@ export const StudentSpeakingPage: React.FC = () => {
 
   const stopRecording = () => {
     recRef.current?.stop();
+    speech.stop();
     setPhase('DONE');
   };
 
@@ -128,6 +158,8 @@ export const StudentSpeakingPage: React.FC = () => {
     setPrep(60);
     setElapsed(0);
     setAudioUrl(null);
+    setAiResult(null);
+    speech.setTranscript('');
   };
 
   const submit = async () => {
@@ -137,14 +169,24 @@ export const StudentSpeakingPage: React.FC = () => {
       // 1. Tải file ghi âm lên máy chủ  2. Nộp bài kèm đường dẫn file
       const up = await http.post<{ data: { url: string } }>('/learner/uploads/recording', blobRef.current, { headers: { 'Content-Type': 'audio/webm' } });
       const audio = up.data.data.url;
-      if (assignmentId) await submitAssignment.mutateAsync({ id: assignmentId, audioUrl: audio });
-      else {
+      const transcript = speech.transcript.trim();
+      let grade: (() => Promise<AiFeedback>) | null = null;
+      if (assignmentId) {
+        // bản chép lời gửi kèm (nội dung bài nộp) để giáo viên đọc cùng file ghi âm
+        await submitAssignment.mutateAsync({ id: assignmentId, audioUrl: audio, content: transcript || undefined });
+        grade = () => gradeAssignmentAi(assignmentId, transcript);
+      } else {
         const r = await startAttempt({ questionIds: [part.id] });
-        await submitAttempt(r.attempt.id, [{ questionId: part.id, audioUrl: audio, timeSpentMs: elapsed * 1000 }], elapsed);
+        await submitAttempt(r.attempt.id, [{ questionId: part.id, audioUrl: audio, textAnswer: transcript || undefined, timeSpentMs: elapsed * 1000 }], elapsed);
+        grade = () => gradeAttemptAi(r.attempt.id, part.id, transcript);
       }
       qc.invalidateQueries({ queryKey: ['learner', 'speaking-history'] });
       toast.success('Đã nộp bài nói', 'Giáo viên sẽ nhận xét theo 4 tiêu chí: Pronunciation, Fluency, Vocabulary, Grammar.');
-      setPartId(null);
+      // AI chấm sơ bộ trên bản chép lời (lưu cho giáo viên tham khảo); ở lại trang để xem kết quả
+      if (ai?.enabled && ai.left > 0 && transcriptWords >= 10 && grade) {
+        setPhase('IDLE');
+        void runAi(grade, 'AI đã chấm sơ bộ bài nói');
+      } else setPartId(null);
     } catch (e) {
       toast.error('Chưa nộp được bài nói', errorMessage(e));
     } finally {
@@ -172,6 +214,7 @@ export const StudentSpeakingPage: React.FC = () => {
   return (
     <div className="space-y-6">
       <PageHeader
+        crumbs={exam === 'VSTEP' ? [{ label: 'Luyện Viết & Nói', to: '/app/writing-speaking' }, { label: 'Luyện Nói' }] : undefined}
         title={
           <>
             Luyện <span className="mark-coral mark">Nói</span> {exam}
@@ -262,6 +305,11 @@ export const StudentSpeakingPage: React.FC = () => {
                       <span key={i} className={cn('w-2 rounded-full border border-slate-900 animate-bounce-soft', i % 3 === 0 ? 'bg-violet-500' : i % 3 === 1 ? 'bg-amber-300' : 'bg-indigo-500')} style={{ height: `${20 + ((i * 37) % 60)}%`, animationDelay: `${(i % 7) * 90}ms`, animationDuration: `${0.6 + (i % 4) * 0.15}s` }} />
                     ))}
                   </div>
+                  {speech.supported && (
+                    <p className="mx-auto max-w-lg min-h-[2.5rem] text-sm text-slate-600">
+                      {speech.transcript.split(' ').slice(-24).join(' ')} <span className="text-slate-400">{speech.interim}</span>
+                    </p>
+                  )}
                   <Button variant="danger" size="lg" leftIcon={<Square className="w-4 h-4 fill-current" />} onClick={stopRecording}>
                     Dừng ghi âm
                   </Button>
@@ -280,10 +328,33 @@ export const StudentSpeakingPage: React.FC = () => {
                       <Play className="w-3 h-3" /> Đang xử lý bản ghi...
                     </p>
                   )}
-                  <div className="flex items-center justify-center gap-2">
+                  {/* Bản chép lời: tự động (Chrome / Edge) hoặc tự gõ — dùng cho AI chấm và giáo viên đọc kèm */}
+                  <div className="mx-auto max-w-xl text-left">
+                    <p className="mb-1 flex items-center justify-between gap-2 text-xs font-semibold text-slate-700">
+                      <span className="inline-flex items-center gap-1.5">
+                        <FileText className="h-3.5 w-3.5" /> Bản chép lời {speech.supported ? '(tự động — sửa lại chỗ nhận sai)' : '(trình duyệt không tự chép lời — hãy gõ lại nội dung đã nói)'}
+                      </span>
+                      <span className="tabular-nums text-slate-500">{transcriptWords} từ</span>
+                    </p>
+                    <Textarea value={speech.transcript} onChange={(e) => speech.setTranscript(e.target.value)} placeholder="Nội dung bạn đã nói…" className="min-h-[110px] text-[14px]" />
+                    {speech.error && <p className="mt-1 text-[11px] text-amber-700">{speech.error}</p>}
+                  </div>
+                  <div className="flex flex-wrap items-center justify-center gap-2">
                     <Button variant="outline" leftIcon={<RotateCcw className="w-4 h-4" />} onClick={reset}>
                       Ghi lại
                     </Button>
+                    {ai?.enabled && (
+                      <Button
+                        variant="outline"
+                        leftIcon={<Bot className="w-4 h-4" />}
+                        loading={aiBusy}
+                        disabled={transcriptWords < 10 || ai.left === 0}
+                        title={ai.left === 0 ? 'Đã hết lượt chấm AI hôm nay' : transcriptWords < 10 ? 'Cần bản chép lời ít nhất 10 từ' : `Còn ${ai.left} lượt hôm nay`}
+                        onClick={() => part && void runAi(() => previewAi(part.id, speech.transcript), 'AI đã chấm thử')}
+                      >
+                        Chấm thử bằng AI
+                      </Button>
+                    )}
                     <Button variant="success" leftIcon={<Send className="w-4 h-4" />} onClick={() => void submit()} loading={sending}>
                       Nộp bài nói
                     </Button>
@@ -291,6 +362,8 @@ export const StudentSpeakingPage: React.FC = () => {
                 </div>
               )}
             </div>
+            {aiBusy && <p className="rounded-xl border border-indigo-500/30 bg-indigo-500/[0.05] px-4 py-3 text-sm text-indigo-800">AI đang chấm bản chép lời theo 4 tiêu chí VSTEP… (khoảng 10–20 giây)</p>}
+            {aiResult && <AiFeedbackPanel data={aiResult} title={aiResult.stored ? 'AI chấm sơ bộ bài đã nộp' : 'AI chấm thử bài nói'} />}
           </div>
           <aside className="space-y-4">
             <Card hard padding="sm" className="animate-slide-in-right">

@@ -1,0 +1,548 @@
+{
+  "id": "C1_help_others_help_yourself_short",
+  "title": "C1 Help Others Help Yourself",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/C1_help_others_help_yourself_short.mp3"
+  },
+  "duration": 290.58,
+  "total": 67,
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.8,
+      "end": 10.36,
+      "en": "Today I'm going to talk to two young people who are both doing voluntary work in the sports sector.",
+      "vi": "Hôm nay tôi sẽ trò chuyện với hai bạn trẻ đang làm tình nguyện trong lĩnh vực thể thao.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 11,
+      "end": 15.8,
+      "en": "First, there's Liam Parker, who is a keen BMX biker and does a lot of work at a sports centre.",
+      "vi": "Đầu tiên là Liam Parker, một người mê xe đạp BMX và làm rất nhiều việc ở một trung tâm thể thao.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 16.36,
+      "end": 22.76,
+      "en": "And then there's Debbie Sanford, who has volunteered to help with many different sports and who now has a paid job with a sports organisation.",
+      "vi": "Tiếp theo là Debbie Sanford, người đã tình nguyện cho rất nhiều môn thể thao, và giờ đã có việc làm hưởng lương ở một tổ chức thể thao.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 23.48,
+      "end": 26.2,
+      "en": "So, Liam, tell us a bit about the place you work.",
+      "vi": "Liam, em kể cho chúng tôi nghe một chút về nơi em làm việc nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 26.2,
+      "end": 29.56,
+      "en": "It sounds really interesting. Yes, it's really cool.",
+      "vi": "Nghe có vẻ thú vị lắm. Vâng, ở đó ngầu lắm ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 29.88,
+      "end": 35.16,
+      "en": "Basically, it's a huge space where lots of sports and cultural events take place.",
+      "vi": "Đại khái đó là một không gian cực lớn, nơi diễn ra rất nhiều sự kiện thể thao và văn hóa.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 35.72,
+      "end": 40.36,
+      "en": "It used to be a shipbuilding hangar, but the company went bust years ago.",
+      "vi": "Trước đây nó là xưởng đóng tàu, nhưng công ty đã phá sản từ nhiều năm trước.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 41,
+      "end": 47,
+      "en": "The building was taken over and completely renovated and repurposed about five years ago.",
+      "vi": "Khoảng năm năm trước, tòa nhà được tiếp quản, cải tạo toàn bộ và chuyển sang mục đích khác.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 47.88,
+      "end": 55.26,
+      "en": "Now we have facilities for all kinds of urban sports like skateboarding, breakdancing, parkour, kick scooter.",
+      "vi": "Giờ ở đó có cơ sở cho đủ môn thể thao đường phố như trượt ván, breakdance, parkour, xe trượt scooter.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 55.34,
+      "end": 57.66,
+      "en": "Hang on a moment, can you explain the last 2?",
+      "vi": "Khoan đã, em giải thích hai môn cuối được không?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 58.06,
+      "end": 63.8,
+      "en": "A kick scooter is just a normal scooter with a handlebar, deck and wheels,",
+      "vi": "Kick scooter chỉ là chiếc xe trượt bình thường có tay lái, ván đứng và bánh xe,",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 63.9,
+      "end": 68.3,
+      "en": "but now we have stunt scooters and special ones for racing.",
+      "vi": "nhưng giờ có cả loại scooter để biểu diễn và loại chuyên đua.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 68.54,
+      "end": 71.5,
+      "en": "And parkour has been around for a while now.",
+      "vi": "Còn parkour thì đã có từ khá lâu rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 71.98,
+      "end": 74.46,
+      "en": "It's a way of moving around an urban environment.",
+      "vi": "Đó là cách di chuyển trong môi trường thành phố.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 75.18,
+      "end": 77.74,
+      "en": "It developed from military training.",
+      "vi": "Nó phát triển từ bài huấn luyện quân sự.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 77.9,
+      "end": 83.93,
+      "en": "It involves climbing, running, vaulting, jumping, swinging and stuff like that.",
+      "vi": "Gồm leo trèo, chạy, bật nhảy qua chướng ngại, nhảy, đu người, đại loại thế.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 84.49,
+      "end": 87.29,
+      "en": "Everyone's seen it on TV and videos.",
+      "vi": "Ai cũng từng thấy trên tivi và video rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 87.29,
+      "end": 91.21,
+      "en": "People jumping off incredibly high buildings between roofs and things.",
+      "vi": "Người ta nhảy qua lại giữa các mái nhà cao chót vót các kiểu.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 91.69,
+      "end": 93.29,
+      "en": "So what are you involved with?",
+      "vi": "Vậy em làm những việc gì?",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 93.53,
+      "end": 98.49,
+      "en": "My passion is for BMX and I want to get other people involved in the sport.",
+      "vi": "Em đam mê BMX và muốn lôi kéo thêm nhiều người đến với môn này.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 98.89,
+      "end": 101.21,
+      "en": "But I do all kinds of things at the centre.",
+      "vi": "Nhưng ở trung tâm em làm đủ thứ việc.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 101.69,
+      "end": 105.13,
+      "en": "I make sure the bikes and scooters meet safety standards.",
+      "vi": "Em kiểm tra để đảm bảo xe đạp và scooter đạt tiêu chuẩn an toàn.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 105.45,
+      "end": 110.57,
+      "en": "I check the tracks and ramps so that they are clean and no one can slip and hurt themselves.",
+      "vi": "Em kiểm tra đường đua và dốc nhảy, để chúng sạch sẽ và không ai bị trượt ngã.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 111.24,
+      "end": 114.92,
+      "en": "I teach kids the basics of BMX and do demonstrations.",
+      "vi": "Em dạy bọn trẻ những kỹ thuật BMX cơ bản và biểu diễn mẫu.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 115.32,
+      "end": 117.48,
+      "en": "I sometimes cook in the burger van too.",
+      "vi": "Thỉnh thoảng em còn đứng bếp ở xe bán burger nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 117.8,
+      "end": 120.12,
+      "en": "Right, so you've learnt a lot of skills?",
+      "vi": "Vậy là em đã học được rất nhiều kỹ năng?",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 120.36,
+      "end": 127.96,
+      "en": "Yeah. At first I was a bit nervous about speaking to groups, but now I have no problem giving safety inductions to people.",
+      "vi": "Vâng. Lúc đầu em hơi run khi nói trước đám đông, nhưng giờ thì hướng dẫn an toàn cho mọi người chẳng có vấn đề gì.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 128.36,
+      "end": 132.6,
+      "en": "I had to learn sports specific first aid in case anyone hurts themselves.",
+      "vi": "Em phải học sơ cứu chuyên biệt cho thể thao, phòng khi có ai bị thương.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 133.24,
+      "end": 137.64,
+      "en": "Cooking hygiene for the burger van, maths for taking money at the till.",
+      "vi": "Vệ sinh an toàn thực phẩm cho xe burger, tính toán khi thu tiền ở quầy.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 138.38,
+      "end": 142.7,
+      "en": "I've had a lot of training in different areas and gained useful certificates.",
+      "vi": "Em được đào tạo nhiều mảng khác nhau và có được nhiều chứng chỉ hữu ích.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 143.1,
+      "end": 146.46,
+      "en": "So all that training will be valuable when you come to look for paid work.",
+      "vi": "Vậy tất cả những khóa đào tạo đó sẽ rất có giá trị khi em đi tìm việc có lương.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 146.78,
+      "end": 151.58,
+      "en": "Absolutely. I'm still only 18 and I've been volunteering for two years.",
+      "vi": "Chắc chắn rồi ạ. Em mới 18 tuổi mà đã làm tình nguyện được hai năm.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 152.3,
+      "end": 156.06,
+      "en": "I'd like to stay in this sector and find full time paid work.",
+      "vi": "Em muốn tiếp tục gắn bó với lĩnh vực này và tìm một công việc toàn thời gian có lương.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 156.3,
+      "end": 159.9,
+      "en": "So obviously all my experience and skills will help a lot.",
+      "vi": "Nên rõ ràng mọi kinh nghiệm và kỹ năng của em sẽ giúp ích rất nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 160.46,
+      "end": 165.58,
+      "en": "Thank you, Liam. And now our other guest has made that jump from voluntary work to paid work.",
+      "vi": "Cảm ơn em, Liam. Còn vị khách thứ hai của chúng ta thì đã chuyển từ làm tình nguyện sang làm việc có lương.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 166.29,
+      "end": 170.15,
+      "en": "Debbie, you've been involved in many different sports in your 22 years, haven't you?",
+      "vi": "Debbie, trong 22 năm qua em đã tham gia rất nhiều môn thể thao khác nhau, phải không?",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 170.37,
+      "end": 175.89,
+      "en": "Yes, quite a few. I started off playing football at county level and then got into coaching.",
+      "vi": "Vâng, khá nhiều ạ. Em bắt đầu bằng việc chơi bóng đá cấp hạt, rồi chuyển sang làm huấn luyện viên.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 176.05,
+      "end": 179.97,
+      "en": "I reckoned that I wouldn't have been able to play football without the help of volunteers.",
+      "vi": "Em nghĩ nếu không có các tình nguyện viên thì em đã không thể chơi bóng đá.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 180.05,
+      "end": 182.69,
+      "en": "So when I had the chance to help other people, I did.",
+      "vi": "Nên khi có cơ hội giúp người khác, em đã làm ngay.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 183.09,
+      "end": 187.4,
+      "en": "Then I started a degree in sport development and I realised that lots of people like me",
+      "vi": "Rồi em bắt đầu học đại học ngành phát triển thể thao, và nhận ra rằng rất nhiều người như em",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 187.5,
+      "end": 192.99,
+      "en": "would soon have a degree and be looking for a job and I'd need more experience to compete with them all.",
+      "vi": "sẽ sớm tốt nghiệp và đi tìm việc, và em cần thêm kinh nghiệm để cạnh tranh với họ.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 193.22,
+      "end": 194.26,
+      "en": "So you volunteered again?",
+      "vi": "Vậy là em lại đi tình nguyện?",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 194.5,
+      "end": 200.5,
+      "en": "Yes. I spent a year helping with an online sports volunteering bureau and volunteered at various events",
+      "vi": "Vâng. Em dành một năm giúp việc cho một trung tâm điều phối tình nguyện viên thể thao trực tuyến, và làm tình nguyện ở nhiều sự kiện,",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 200.6,
+      "end": 204.9,
+      "en": "including a cricket tournament, a table tennis championship and a half marathon.",
+      "vi": "như một giải cricket, một giải vô địch bóng bàn và một cuộc chạy bán marathon.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 204.98,
+      "end": 206.26,
+      "en": "Wow, that's a lot of experience.",
+      "vi": "Chà, nhiều kinh nghiệm thật đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 206.66,
+      "end": 211.86,
+      "en": "Yes. I must add that I don't actually play cricket or table tennis myself, though I do run.",
+      "vi": "Vâng. Phải nói thêm là thật ra em không chơi cricket hay bóng bàn, nhưng em có chạy bộ.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 212.18,
+      "end": 214.98,
+      "en": "You don't have to be an expert in a sport to volunteer.",
+      "vi": "Không cần phải giỏi một môn thể thao mới làm tình nguyện được.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 215.06,
+      "end": 216.74,
+      "en": "There are lots of jobs that need doing.",
+      "vi": "Có rất nhiều việc cần người làm.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 217.22,
+      "end": 220.29,
+      "en": "And now you've finished your degree and you're working. That's right.",
+      "vi": "Và giờ em đã tốt nghiệp và đi làm. Đúng vậy ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 220.53,
+      "end": 227.81,
+      "en": "I wrote my dissertation on the retention and recruitment of volunteers and now I manage volunteers for an organisation promoting swimming.",
+      "vi": "Em viết luận văn về việc tuyển và giữ chân tình nguyện viên, và giờ em quản lý tình nguyện viên cho một tổ chức phát triển môn bơi lội.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 228.05,
+      "end": 230.45,
+      "en": "I also organise events at a national level.",
+      "vi": "Em còn tổ chức các sự kiện cấp quốc gia nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 231.17,
+      "end": 236.13,
+      "en": "I would never have got the job without all my volunteering experience. It helped me loads.",
+      "vi": "Nếu không có bao nhiêu kinh nghiệm tình nguyện thì em đã chẳng bao giờ có được công việc này. Nó giúp em nhiều lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 236.69,
+      "end": 238.69,
+      "en": "And finally, a question for you both.",
+      "vi": "Và cuối cùng, một câu hỏi cho cả hai em.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 238.93,
+      "end": 241.97,
+      "en": "Do you think we sometimes exploit volunteers in this country?",
+      "vi": "Các em có nghĩ đôi khi ở nước mình, tình nguyện viên bị lợi dụng không?",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 242.45,
+      "end": 245.41,
+      "en": "Are they doing things for free when they ought to be getting paid?",
+      "vi": "Liệu họ có đang làm không công những việc lẽ ra phải được trả lương không?",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 246.34,
+      "end": 249.86,
+      "en": "Liam, I believe that you volunteer for about 10 or 20 hours a week.",
+      "vi": "Liam, tôi nghe nói em làm tình nguyện khoảng 10 đến 20 tiếng một tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 250.1,
+      "end": 252.5,
+      "en": "Do you ever feel that you should be paid for what you do?",
+      "vi": "Em có bao giờ thấy lẽ ra mình phải được trả lương cho công việc đó không?",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "start": 253.54,
+      "end": 262.5,
+      "en": "Well, of course it would be nice, but the organization I help is non profit making and it couldn't really afford to pay all the volunteers.",
+      "vi": "Dạ, tất nhiên được trả lương thì tốt, nhưng tổ chức em giúp là phi lợi nhuận, không thể trả lương cho tất cả tình nguyện viên được.",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "start": 263.06,
+      "end": 268.26,
+      "en": "At the moment. I'm happy to do what I love and gain experience of dealing with the public.",
+      "vi": "Hiện tại thì em vui vì được làm điều mình thích và có kinh nghiệm làm việc với công chúng.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "start": 268.9,
+      "end": 272.3,
+      "en": "I'm living with my parents and they are paying my keeper.",
+      "vi": "Em đang sống với bố mẹ và bố mẹ lo tiền ăn ở cho em.",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "start": 272.62,
+      "end": 275.26,
+      "en": "In the future I'll have to look for paid work.",
+      "vi": "Sau này em sẽ phải đi tìm việc có lương.",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "start": 276.38,
+      "end": 280.14,
+      "en": "I think many volunteers feel they want to give something back to their sport.",
+      "vi": "Em nghĩ nhiều tình nguyện viên muốn đóng góp lại cho môn thể thao của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 63,
+      "start": 280.54,
+      "end": 282.06,
+      "en": "It was like that for me with football.",
+      "vi": "Với em, bóng đá là như vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 64,
+      "start": 282.7,
+      "end": 287.42,
+      "en": "Ideally, it would be good to have more paid positions, but we also need volunteers.",
+      "vi": "Lý tưởng nhất là có thêm nhiều vị trí được trả lương, nhưng chúng ta vẫn cần tình nguyện viên.",
+      "canSkip": false
+    },
+    {
+      "id": 65,
+      "start": 287.74,
+      "end": 289.82,
+      "en": "Sport just couldn't function without them.",
+      "vi": "Thiếu họ thì thể thao không thể vận hành được.",
+      "canSkip": false
+    },
+    {
+      "id": 66,
+      "start": 290.06,
+      "end": 293.9,
+      "en": "It is really important to give people recognition for what they do, though.",
+      "vi": "Tuy nhiên, việc ghi nhận đóng góp của họ thực sự rất quan trọng.",
+      "canSkip": false
+    },
+    {
+      "id": 67,
+      "start": 294.3,
+      "end": 296.38,
+      "en": "Thanks very much for sharing your experiences.",
+      "vi": "Cảm ơn hai em rất nhiều vì đã chia sẻ.",
+      "canSkip": false
+    }
+  ]
+}

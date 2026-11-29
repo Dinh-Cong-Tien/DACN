@@ -1,0 +1,77 @@
+/* Hiệu ứng thẻ từ vựng: lật 3D có nhấc thẻ, nghiêng theo chuột, trượt-xoay khi chuyển thẻ */
+
+/* Lật: xoay quanh trục Y, hơi vượt rồi dừng (spring nhẹ) */
+.fc-inner {
+  transform-style: preserve-3d;
+  transition: transform 0.75s cubic-bezier(0.3, 1.2, 0.45, 1);
+  will-change: transform;
+}
+.fc-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+/* Nhấc thẻ lên giữa lúc lật (2 tên keyframe luân phiên để chạy lại mỗi lần lật) */
+.fc-lift {
+  perspective: 1400px;
+}
+.fc-lift-a {
+  animation: fc-lift-a 0.75s cubic-bezier(0.3, 0.7, 0.3, 1);
+}
+.fc-lift-b {
+  animation: fc-lift-b 0.75s cubic-bezier(0.3, 0.7, 0.3, 1);
+}
+@keyframes fc-lift-a {
+  0%, 100% { transform: scale(1); }
+  45% { transform: scale(1.05) translateY(-8px); }
+}
+@keyframes fc-lift-b {
+  0%, 100% { transform: scale(1); }
+  45% { transform: scale(1.05) translateY(-8px); }
+}
+/* Bóng dưới thẻ co lại khi thẻ "bay" lên */
+.fc-lift-a .flip-face,
+.fc-lift-b .flip-face {
+  transition: box-shadow 0.4s;
+}
+
+/* Nghiêng nhẹ theo vị trí chuột */
+.fc-tilt {
+  transform: perspective(1200px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.25s ease-out;
+}
+
+/* Chuyển thẻ: thẻ cũ trượt + xoay ra, thẻ mới trượt + xoay vào từ phía ngược lại */
+.fc-out-left {
+  animation: fc-out-left 0.26s cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+.fc-out-right {
+  animation: fc-out-right 0.26s cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+.fc-in-right {
+  animation: fc-in-right 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.fc-in-left {
+  animation: fc-in-left 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes fc-out-left {
+  to { transform: perspective(1200px) translateX(-35%) rotateY(22deg) rotateZ(-3deg); opacity: 0; }
+}
+@keyframes fc-out-right {
+  to { transform: perspective(1200px) translateX(35%) rotateY(-22deg) rotateZ(3deg); opacity: 0; }
+}
+@keyframes fc-in-right {
+  from { transform: perspective(1200px) translateX(35%) rotateY(-22deg) rotateZ(3deg); opacity: 0; }
+}
+@keyframes fc-in-left {
+  from { transform: perspective(1200px) translateX(-35%) rotateY(22deg) rotateZ(-3deg); opacity: 0; }
+}
+
+/* Lật/chuyển thẻ là phản hồi do người dùng chủ động bấm → giữ lại kể cả khi hệ điều hành bật "giảm chuyển động"
+   (ghi đè luật chung trong styles/reduced-motion.css); chỉ tắt hiệu ứng nghiêng theo chuột */
+@media (prefers-reduced-motion: reduce) {
+  .fc-inner { transition-duration: 0.75s !important; }
+  .fc-lift-a, .fc-lift-b { animation-duration: 0.75s !important; }
+  .fc-out-left, .fc-out-right { animation-duration: 0.26s !important; }
+  .fc-in-left, .fc-in-right { animation-duration: 0.45s !important; }
+  .fc-tilt { transform: none; }
+}

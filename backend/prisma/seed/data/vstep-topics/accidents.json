@@ -1,0 +1,672 @@
+{
+ "topic": "Accidents",
+ "slug": "accidents",
+ "isHot": false,
+ "image": "/img/words/accidents.webp",
+ "words": [
+  {
+   "vocabulary": "Dislocate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdɪsləkeɪt/",
+   "viWord": "Trật khớp",
+   "sentenceSample": "He managed to dislocate his shoulder during the fall.",
+   "viSentenceSample": "Anh ấy đã bị trật khớp vai khi bị ngã."
+  },
+  {
+   "vocabulary": "Identification",
+   "typeOfWord": "n",
+   "transcribed": "/aɪˌdentɪfɪˈkeɪʃən/",
+   "viWord": "Sự nhận dạng",
+   "sentenceSample": "Identification took time.",
+   "viSentenceSample": "Việc nhận dạng mất thời gian."
+  },
+  {
+   "vocabulary": "Minimal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmɪnɪməl/",
+   "viWord": "Tối thiểu",
+   "sentenceSample": "Damage was minimal.",
+   "viSentenceSample": "Thiệt hại là tối thiểu."
+  },
+  {
+   "vocabulary": "Plummet",
+   "typeOfWord": "v",
+   "transcribed": "/ˈplʌmɪt/",
+   "viWord": "Rơi thẳng xuống",
+   "sentenceSample": "The plane plummeted towards the sea.",
+   "viSentenceSample": "Chiếc máy bay rơi thẳng xuống biển."
+  },
+  {
+   "vocabulary": "Wrist",
+   "typeOfWord": "n",
+   "transcribed": "/rɪst/",
+   "viWord": "Cổ tay",
+   "sentenceSample": "She hurt her wrist.",
+   "viSentenceSample": "Cô ấy bị đau cổ tay."
+  },
+  {
+   "vocabulary": "Crush",
+   "typeOfWord": "v",
+   "transcribed": "/krʌʃ/",
+   "viWord": "Nghiền nát",
+   "sentenceSample": "The truck crushed the car.",
+   "viSentenceSample": "Xe tải nghiền nát chiếc xe hơi."
+  },
+  {
+   "vocabulary": "Investigation",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˌvestɪˈɡeɪʃn/",
+   "viWord": "Cuộc điều tra",
+   "sentenceSample": "An investigation into the cause of the fire is underway.",
+   "viSentenceSample": "Một cuộc điều tra về nguyên nhân vụ hỏa hoạn đang được tiến hành."
+  },
+  {
+   "vocabulary": "Victim",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvɪktɪm/",
+   "viWord": "Nạn nhân",
+   "sentenceSample": "The victim was rushed to the emergency room.",
+   "viSentenceSample": "Nạn nhân đã được đưa đi cấp cứu ngay lập tức."
+  },
+  {
+   "vocabulary": "Pile-up",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpaɪl ʌp/",
+   "viWord": "Tai nạn liên hoàn",
+   "sentenceSample": "Fog caused a massive pile-up on the motorway.",
+   "viSentenceSample": "Sương mù đã gây ra một vụ tai nạn liên hoàn lớn trên đường cao tốc."
+  },
+  {
+   "vocabulary": "Slash",
+   "typeOfWord": "v",
+   "transcribed": "/slæʃ/",
+   "viWord": "Chém",
+   "sentenceSample": "He slashed the rope.",
+   "viSentenceSample": "Anh ấy chém đứt sợi dây."
+  },
+  {
+   "vocabulary": "Insurer",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈʃʊərə(r)/",
+   "viWord": "Công ty bảo hiểm",
+   "sentenceSample": "The insurer refused to pay for the damages.",
+   "viSentenceSample": "Công ty bảo hiểm đã từ chối trả tiền bồi thường."
+  },
+  {
+   "vocabulary": "Slippery",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈslɪpəri/",
+   "viWord": "Trơn trượt",
+   "sentenceSample": "Be careful, the road is very slippery after the rain.",
+   "viSentenceSample": "Cẩn thận, con đường rất trơn sau cơn mưa."
+  },
+  {
+   "vocabulary": "Precautionary",
+   "typeOfWord": "adj",
+   "transcribed": "/prɪˈkɔːʃənəri/",
+   "viWord": "Phòng ngừa",
+   "sentenceSample": "The plane made a precautionary landing.",
+   "viSentenceSample": "Máy bay đã thực hiện một chuyến hạ cánh phòng ngừa."
+  },
+  {
+   "vocabulary": "Explosion",
+   "typeOfWord": "n",
+   "transcribed": "/ɪkˈspləʊʒn/",
+   "viWord": "Vụ nổ",
+   "sentenceSample": "The gas leak caused a massive explosion.",
+   "viSentenceSample": "Sự rò rỉ khí gas đã gây ra một vụ nổ lớn."
+  },
+  {
+   "vocabulary": "Rescue",
+   "typeOfWord": "v",
+   "transcribed": "/ˈreskjuː/",
+   "viWord": "Cứu hộ",
+   "sentenceSample": "Helicopters were used to rescue people from the roof.",
+   "viSentenceSample": "Trực thăng được sử dụng để cứu người từ mái nhà."
+  },
+  {
+   "vocabulary": "Fragment",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfræɡmənt/",
+   "viWord": "Mảnh vỡ",
+   "sentenceSample": "The plate broke into fragments.",
+   "viSentenceSample": "Cái đĩa vỡ thành nhiều mảnh."
+  },
+  {
+   "vocabulary": "Pedestrian",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈdestriən/",
+   "viWord": "Người đi bộ",
+   "sentenceSample": "The driver failed to see the pedestrian crossing the street.",
+   "viSentenceSample": "Tài xế đã không nhìn thấy người đi bộ đang băng qua đường."
+  },
+  {
+   "vocabulary": "Motorist",
+   "typeOfWord": "n",
+   "transcribed": "/ˈməʊtərɪst/",
+   "viWord": "Người lái xe",
+   "sentenceSample": "A motorist called the police.",
+   "viSentenceSample": "Một người lái xe đã gọi cảnh sát."
+  },
+  {
+   "vocabulary": "Spin",
+   "typeOfWord": "v",
+   "transcribed": "/spɪn/",
+   "viWord": "Quay tròn",
+   "sentenceSample": "The wheel spins fast.",
+   "viSentenceSample": "Bánh xe quay rất nhanh."
+  },
+  {
+   "vocabulary": "Bystander",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbaɪstændə(r)/",
+   "viWord": "Người đứng xem",
+   "sentenceSample": "Three innocent bystanders were hurt in the blast.",
+   "viSentenceSample": "Ba người đứng xem vô tội đã bị thương trong vụ nổ."
+  },
+  {
+   "vocabulary": "Catastrophe",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈtæstrəfi/",
+   "viWord": "Thảm họa",
+   "sentenceSample": "The oil spill was an environmental catastrophe.",
+   "viSentenceSample": "Vụ tràn dầu là một thảm họa môi trường."
+  },
+  {
+   "vocabulary": "Spill",
+   "typeOfWord": "v",
+   "transcribed": "/spɪl/",
+   "viWord": "Làm đổ",
+   "sentenceSample": "She spilled water on the floor.",
+   "viSentenceSample": "Cô ấy làm đổ nước ra sàn."
+  },
+  {
+   "vocabulary": "Lifeboat",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlaɪfbəʊt/",
+   "viWord": "Thuyền cứu hộ",
+   "sentenceSample": "The ship carried enough lifeboats for everyone.",
+   "viSentenceSample": "Con tàu chở đủ thuyền cứu hộ cho tất cả mọi người."
+  },
+  {
+   "vocabulary": "Notification",
+   "typeOfWord": "n",
+   "transcribed": "/ˌnəʊtɪfɪˈkeɪʃn/",
+   "viWord": "Thông báo",
+   "sentenceSample": "Next of kin received notification of the accident.",
+   "viSentenceSample": "Thân nhân đã nhận được thông báo về vụ tai nạn."
+  },
+  {
+   "vocabulary": "Witness",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɪtnəs/",
+   "viWord": "Nhân chứng",
+   "sentenceSample": "The police are looking for a witness to the accident.",
+   "viSentenceSample": "Cảnh sát đang tìm kiếm nhân chứng cho vụ tai nạn."
+  },
+  {
+   "vocabulary": "Destruction",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈstrʌkʃn/",
+   "viWord": "Sự phá hủy",
+   "sentenceSample": "The storm left a trail of destruction across the city.",
+   "viSentenceSample": "Cơn bão để lại một vệt phá hủy khắp thành phố."
+  },
+  {
+   "vocabulary": "Ambulance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæmbjələns/",
+   "viWord": "Xe cứu thương",
+   "sentenceSample": "The ambulance arrived at the scene within minutes.",
+   "viSentenceSample": "Xe cứu thương đã đến hiện trường trong vòng vài phút."
+  },
+  {
+   "vocabulary": "Collision",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈlɪʒən/",
+   "viWord": "Sự va chạm",
+   "sentenceSample": "The collision damaged both cars.",
+   "viSentenceSample": "Vụ va chạm làm hỏng cả hai xe."
+  },
+  {
+   "vocabulary": "Fragile",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfrædʒaɪl/",
+   "viWord": "Dễ vỡ",
+   "sentenceSample": "The glass is fragile.",
+   "viSentenceSample": "Cái ly rất dễ vỡ."
+  },
+  {
+   "vocabulary": "Tragedy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtrædʒədi/",
+   "viWord": "Bi kịch",
+   "sentenceSample": "It was a tragedy.",
+   "viSentenceSample": "Đó là một bi kịch."
+  },
+  {
+   "vocabulary": "Tragic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtrædʒɪk/",
+   "viWord": "Bi thảm",
+   "sentenceSample": "It was a tragic accident.",
+   "viSentenceSample": "Đó là một tai nạn bi thảm."
+  },
+  {
+   "vocabulary": "Injury",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪndʒəri/",
+   "viWord": "Chấn thương",
+   "sentenceSample": "He suffered minor injuries in the fall.",
+   "viSentenceSample": "Anh ấy bị những chấn thương nhẹ khi bị ngã."
+  },
+  {
+   "vocabulary": "Trapped",
+   "typeOfWord": "adj",
+   "transcribed": "/træpt/",
+   "viWord": "Bị kẹt",
+   "sentenceSample": "Firefighters rescued the people trapped in the lift.",
+   "viSentenceSample": "Lính cứu hỏa đã giải cứu những người bị kẹt trong thang máy."
+  },
+  {
+   "vocabulary": "Shatter",
+   "typeOfWord": "v",
+   "transcribed": "/ˈʃætə(r)/",
+   "viWord": "Vỡ vụn",
+   "sentenceSample": "The window shattered into thousands of pieces.",
+   "viSentenceSample": "Cửa sổ vỡ vụn thành hàng ngàn mảnh."
+  },
+  {
+   "vocabulary": "Unpredictable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʌnprɪˈdɪktəbl/",
+   "viWord": "Không dự đoán được",
+   "sentenceSample": "The weather at sea is completely unpredictable.",
+   "viSentenceSample": "Thời tiết trên biển hoàn toàn không thể dự đoán được."
+  },
+  {
+   "vocabulary": "Plunge",
+   "typeOfWord": "v",
+   "transcribed": "/plʌndʒ/",
+   "viWord": "Lao xuống",
+   "sentenceSample": "He plunged into the river.",
+   "viSentenceSample": "Anh ấy lao xuống sông."
+  },
+  {
+   "vocabulary": "Dehydrate",
+   "typeOfWord": "v",
+   "transcribed": "/ˌdiːhaɪˈdreɪt/",
+   "viWord": "Mất nước",
+   "sentenceSample": "Hikers can quickly dehydrate in the summer heat.",
+   "viSentenceSample": "Người đi bộ đường dài có thể nhanh chóng bị mất nước trong cái nóng mùa hè."
+  },
+  {
+   "vocabulary": "Prompt",
+   "typeOfWord": "adj",
+   "transcribed": "/prɒmpt/",
+   "viWord": "Nhanh chóng",
+   "sentenceSample": "Prompt action saved the building from burning down.",
+   "viSentenceSample": "Hành động nhanh chóng đã cứu tòa nhà khỏi bị thiêu rụi."
+  },
+  {
+   "vocabulary": "Debris",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdeɪbriː/",
+   "viWord": "Mảnh vỡ",
+   "sentenceSample": "Debris covered the street.",
+   "viSentenceSample": "Mảnh vỡ phủ kín con phố."
+  },
+  {
+   "vocabulary": "First aid",
+   "typeOfWord": "n",
+   "transcribed": "/ˌfɜːst ˈeɪd/",
+   "viWord": "Sơ cứu",
+   "sentenceSample": "Knowing first aid can save lives during an accident.",
+   "viSentenceSample": "Biết sơ cứu có thể cứu sống người khác trong tai nạn."
+  },
+  {
+   "vocabulary": "Outcome",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaʊtkʌm/",
+   "viWord": "Kết quả",
+   "sentenceSample": "We are waiting for the outcome of the investigation.",
+   "viSentenceSample": "Chúng tôi đang chờ đợi kết quả của cuộc điều tra."
+  },
+  {
+   "vocabulary": "Blaze",
+   "typeOfWord": "n",
+   "transcribed": "/bleɪz/",
+   "viWord": "Đám cháy lớn",
+   "sentenceSample": "Firefighters fought the blaze for six hours.",
+   "viSentenceSample": "Lính cứu hỏa đã chiến đấu với đám cháy lớn trong sáu giờ."
+  },
+  {
+   "vocabulary": "Negligence",
+   "typeOfWord": "n",
+   "transcribed": "/ˈneɡlɪdʒəns/",
+   "viWord": "Sự cẩu thả",
+   "sentenceSample": "The crash was caused by the driver's negligence.",
+   "viSentenceSample": "Vụ va chạm là do sự cẩu thả của tài xế."
+  },
+  {
+   "vocabulary": "Oversee",
+   "typeOfWord": "v",
+   "transcribed": "/ˌəʊvəˈsiː/",
+   "viWord": "Giám sát",
+   "sentenceSample": "A special committee will oversee the safety checks.",
+   "viSentenceSample": "Một ủy ban đặc biệt sẽ giám sát việc kiểm tra an toàn."
+  },
+  {
+   "vocabulary": "Spine",
+   "typeOfWord": "n",
+   "transcribed": "/spaɪn/",
+   "viWord": "Xương sống",
+   "sentenceSample": "He injured his spine.",
+   "viSentenceSample": "Anh ấy bị thương cột sống."
+  },
+  {
+   "vocabulary": "Fatal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfeɪtl/",
+   "viWord": "Chết người",
+   "sentenceSample": "There was a fatal car accident on the highway.",
+   "viSentenceSample": "Có một vụ tai nạn xe hơi chết người trên xa lộ."
+  },
+  {
+   "vocabulary": "Evacuate",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈvækjueɪt/",
+   "viWord": "Sơ tán",
+   "sentenceSample": "They evacuated the building.",
+   "viSentenceSample": "Họ đã sơ tán tòa nhà."
+  },
+  {
+   "vocabulary": "Vulnerability",
+   "typeOfWord": "n",
+   "transcribed": "/ˌvʌlnərəˈbɪləti/",
+   "viWord": "Sự dễ bị tổn thương",
+   "sentenceSample": "The accident highlighted the vulnerability of the old bridge.",
+   "viSentenceSample": "Vụ tai nạn đã làm nổi bật sự yếu kém của cây cầu cũ."
+  },
+  {
+   "vocabulary": "Stumble",
+   "typeOfWord": "v",
+   "transcribed": "/ˈstʌmbl/",
+   "viWord": "Vấp ngã",
+   "sentenceSample": "She stumbled and fell.",
+   "viSentenceSample": "Cô ấy vấp và ngã."
+  },
+  {
+   "vocabulary": "Evident",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈevɪdənt/",
+   "viWord": "Rõ ràng",
+   "sentenceSample": "The damage was evident.",
+   "viSentenceSample": "Thiệt hại rất rõ ràng."
+  },
+  {
+   "vocabulary": "Hinder",
+   "typeOfWord": "v",
+   "transcribed": "/ˈhɪndə(r)/",
+   "viWord": "Cản trở",
+   "sentenceSample": "Heavy rain hindered the rescue efforts.",
+   "viSentenceSample": "Mưa lớn đã cản trở các nỗ lực cứu hộ."
+  },
+  {
+   "vocabulary": "Absorb",
+   "typeOfWord": "v",
+   "transcribed": "/əbˈzɔːb/",
+   "viWord": "Hấp thụ",
+   "sentenceSample": "The barrier is designed to absorb the impact.",
+   "viSentenceSample": "Rào chắn được thiết kế để hấp thụ lực va chạm."
+  },
+  {
+   "vocabulary": "Complications",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒmplɪˈkeɪʃnz/",
+   "viWord": "Biến chứng",
+   "sentenceSample": "He died from complications following the surgery.",
+   "viSentenceSample": "Ông ấy qua đời vì những biến chứng sau phẫu thuật."
+  },
+  {
+   "vocabulary": "Inevitably",
+   "typeOfWord": "adv",
+   "transcribed": "/ɪnˈevɪtəbli/",
+   "viWord": "Chắc chắn xảy ra",
+   "sentenceSample": "Problems inevitably happen.",
+   "viSentenceSample": "Vấn đề chắc chắn sẽ xảy ra."
+  },
+  {
+   "vocabulary": "Underestimate",
+   "typeOfWord": "v",
+   "transcribed": "/ˌʌndərˈestɪmeɪt/",
+   "viWord": "Đánh giá thấp",
+   "sentenceSample": "Never underestimate the danger of strong currents.",
+   "viSentenceSample": "Đừng bao giờ đánh giá thấp sự nguy hiểm của các dòng chảy mạnh."
+  },
+  {
+   "vocabulary": "Inevitable",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪnˈevɪtəbl/",
+   "viWord": "Không thể tránh khỏi",
+   "sentenceSample": "Mistakes are inevitable.",
+   "viSentenceSample": "Sai lầm là không thể tránh khỏi."
+  },
+  {
+   "vocabulary": "Ignite",
+   "typeOfWord": "v",
+   "transcribed": "/ɪɡˈnaɪt/",
+   "viWord": "Bốc cháy",
+   "sentenceSample": "The leaking gas could ignite at any moment.",
+   "viSentenceSample": "Khí gas rò rỉ có thể bốc cháy bất cứ lúc nào."
+  },
+  {
+   "vocabulary": "Insurance",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈʃʊərəns/",
+   "viWord": "Bảo hiểm",
+   "sentenceSample": "Does your car insurance cover theft?",
+   "viSentenceSample": "Bảo hiểm xe của bạn có bao gồm mất trộm không?"
+  },
+  {
+   "vocabulary": "Unscathed",
+   "typeOfWord": "adj",
+   "transcribed": "/ʌnˈskeɪðd/",
+   "viWord": "Không bị thương",
+   "sentenceSample": "Miraculously, she emerged from the wreck unscathed.",
+   "viSentenceSample": "Thật kỳ diệu, cô ấy bước ra khỏi xác xe mà không bị thương."
+  },
+  {
+   "vocabulary": "Urgent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɜːdʒənt/",
+   "viWord": "Khẩn cấp",
+   "sentenceSample": "The patient is in urgent need of a transplant.",
+   "viSentenceSample": "Bệnh nhân đang cần được cấy ghép khẩn cấp."
+  },
+  {
+   "vocabulary": "Flammable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈflæməbl/",
+   "viWord": "Dễ cháy",
+   "sentenceSample": "Keep these liquids away from fire; they are highly flammable.",
+   "viSentenceSample": "Giữ những chất lỏng này xa lửa; chúng rất dễ cháy."
+  },
+  {
+   "vocabulary": "Derail",
+   "typeOfWord": "v",
+   "transcribed": "/ˌdiːˈreɪl/",
+   "viWord": "Trật đường ray",
+   "sentenceSample": "The train derailed after hitting a rock.",
+   "viSentenceSample": "Đoàn tàu bị trật bánh sau khi đâm vào một hòn đá."
+  },
+  {
+   "vocabulary": "Disaster",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈzɑːstə(r)/",
+   "viWord": "Thảm họa",
+   "sentenceSample": "The earthquake was the worst disaster in years.",
+   "viSentenceSample": "Trận động đất là thảm họa tồi tệ nhất trong nhiều năm."
+  },
+  {
+   "vocabulary": "Slap",
+   "typeOfWord": "v",
+   "transcribed": "/slæp/",
+   "viWord": "Tát",
+   "sentenceSample": "He slapped the table.",
+   "viSentenceSample": "Anh ấy đập tay xuống bàn."
+  },
+  {
+   "vocabulary": "Bruise",
+   "typeOfWord": "n",
+   "transcribed": "/bruːz/",
+   "viWord": "Vết bầm",
+   "sentenceSample": "He had a few bruises but no broken bones.",
+   "viSentenceSample": "Anh ấy có vài vết bầm nhưng không bị gãy xương."
+  },
+  {
+   "vocabulary": "Enforce",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈfɔːs/",
+   "viWord": "Bắt thi hành",
+   "sentenceSample": "The police need to enforce speed limits.",
+   "viSentenceSample": "Cảnh sát cần bắt thi hành các giới hạn tốc độ."
+  },
+  {
+   "vocabulary": "Analyze",
+   "typeOfWord": "v",
+   "transcribed": "/ˈænəlaɪz/",
+   "viWord": "Phân tích",
+   "sentenceSample": "Data from the black box will be analyzed.",
+   "viSentenceSample": "Dữ liệu từ hộp đen sẽ được phân tích."
+  },
+  {
+   "vocabulary": "Skid",
+   "typeOfWord": "v",
+   "transcribed": "/skɪd/",
+   "viWord": "Trượt bánh",
+   "sentenceSample": "The car skidded on the ice and hit a tree.",
+   "viSentenceSample": "Chiếc xe bị trượt bánh trên băng và đâm vào một cái cây."
+  },
+  {
+   "vocabulary": "Concussion",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈkʌʃn/",
+   "viWord": "Chấn động não",
+   "sentenceSample": "The athlete was taken to hospital with a concussion.",
+   "viSentenceSample": "Vận động viên đã được đưa đến bệnh viện vì bị chấn động não."
+  },
+  {
+   "vocabulary": "Yell",
+   "typeOfWord": "v",
+   "transcribed": "/jel/",
+   "viWord": "La hét",
+   "sentenceSample": "He yelled loudly.",
+   "viSentenceSample": "Anh ấy la hét lớn."
+  },
+  {
+   "vocabulary": "Accidentally",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌæksɪˈdentəli/",
+   "viWord": "Một cách tình cờ/vô tình",
+   "sentenceSample": "I accidentally hit him.",
+   "viSentenceSample": "Tôi vô tình va vào anh ấy."
+  },
+  {
+   "vocabulary": "Survivors",
+   "typeOfWord": "n",
+   "transcribed": "/səˈvaɪvəz/",
+   "viWord": "Người sống sót",
+   "sentenceSample": "Rescue teams are still searching for survivors.",
+   "viSentenceSample": "Các đội cứu hộ vẫn đang tìm kiếm những người sống sót."
+  },
+  {
+   "vocabulary": "Suffocate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsʌfəkeɪt/",
+   "viWord": "Ngạt thở",
+   "sentenceSample": "The victims died because they suffocated from smoke.",
+   "viSentenceSample": "Các nạn nhân tử vong vì bị ngạt khói."
+  },
+  {
+   "vocabulary": "Paralyze",
+   "typeOfWord": "v",
+   "transcribed": "/ˈpærəlaɪz/",
+   "viWord": "Làm tê liệt",
+   "sentenceSample": "The heavy snow paralyzed the city's transport system.",
+   "viSentenceSample": "Tuyết rơi dày đặc đã làm tê liệt hệ thống giao thông thành phố."
+  },
+  {
+   "vocabulary": "Snap",
+   "typeOfWord": "v",
+   "transcribed": "/snæp/",
+   "viWord": "Bẻ gãy",
+   "sentenceSample": "The wind snapped the tree.",
+   "viSentenceSample": "Gió bẻ gãy cái cây."
+  },
+  {
+   "vocabulary": "Extinguish",
+   "typeOfWord": "v",
+   "transcribed": "/ɪkˈstɪŋɡwɪʃ/",
+   "viWord": "Dập tắt",
+   "sentenceSample": "It took firefighters hours to extinguish the blaze.",
+   "viSentenceSample": "Phải mất hàng giờ lính cứu hỏa mới dập tắt được ngọn lửa."
+  },
+  {
+   "vocabulary": "Gash",
+   "typeOfWord": "n",
+   "transcribed": "/ɡæʃ/",
+   "viWord": "Vết cắt sâu",
+   "sentenceSample": "She had a deep gash on her forehead.",
+   "viSentenceSample": "Cô ấy có một vết cắt sâu trên trán."
+  },
+  {
+   "vocabulary": "Slam",
+   "typeOfWord": "v",
+   "transcribed": "/slæm/",
+   "viWord": "Đóng sầm",
+   "sentenceSample": "She slammed the door.",
+   "viSentenceSample": "Cô ấy đóng sầm cửa."
+  },
+  {
+   "vocabulary": "Notify",
+   "typeOfWord": "v",
+   "transcribed": "/ˈnəʊtɪfaɪ/",
+   "viWord": "Thông báo",
+   "sentenceSample": "We need to notify the authorities immediately.",
+   "viSentenceSample": "Chúng ta cần thông báo cho chính quyền ngay lập tức."
+  },
+  {
+   "vocabulary": "Casualty",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkæʒuəlti/",
+   "viWord": "Thương vong",
+   "sentenceSample": "There were dozens of casualties in the train crash.",
+   "viSentenceSample": "Có hàng chục ca thương vong trong vụ đâm tàu."
+  },
+  {
+   "vocabulary": "Smash",
+   "typeOfWord": "v",
+   "transcribed": "/smæʃ/",
+   "viWord": "Đập vỡ",
+   "sentenceSample": "They smashed the window.",
+   "viSentenceSample": "Họ đập vỡ cửa sổ."
+  },
+  {
+   "vocabulary": "Combustible",
+   "typeOfWord": "adj",
+   "transcribed": "/kəmˈbʌstəbl/",
+   "viWord": "Dễ cháy",
+   "sentenceSample": "Gasoline is a highly combustible substance.",
+   "viSentenceSample": "Xăng là một chất cực kỳ dễ cháy."
+  },
+  {
+   "vocabulary": "Drown",
+   "typeOfWord": "v",
+   "transcribed": "/draʊn/",
+   "viWord": "Chết đuối",
+   "sentenceSample": "He drowned in the river.",
+   "viSentenceSample": "Anh ấy chết đuối ở sông."
+  }
+ ]
+}

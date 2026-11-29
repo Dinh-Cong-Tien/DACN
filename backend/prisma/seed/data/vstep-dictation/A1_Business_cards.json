@@ -1,0 +1,164 @@
+{
+  "id": "A1_Business_cards",
+  "title": "A1 Business Cards",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_Business_cards.mp3"
+  },
+  "duration": 76.51,
+  "total": 19,
+  "segments": [
+    {
+      "id": 1,
+      "start": 2.4,
+      "end": 3.92,
+      "en": "Hello, Dr. Miller.",
+      "vi": "Xin chào, tiến sĩ Miller.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 4.16,
+      "end": 5.68,
+      "en": "It's nice to meet you.",
+      "vi": "Rất vui được gặp ông.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 6.24,
+      "end": 8.24,
+      "en": "Please, call me Peter.",
+      "vi": "Cứ gọi tôi là Peter được rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 8.72,
+      "end": 11.92,
+      "en": "Ok. Are you a medical doctor?",
+      "vi": "Vâng. Ông là bác sĩ y khoa ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 12.56,
+      "end": 15.68,
+      "en": "It must be helpful when you sell medical equipment.",
+      "vi": "Chắc điều đó giúp ích nhiều khi ông bán thiết bị y tế nhỉ.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 16.4,
+      "end": 17.44,
+      "en": "Actually, no.",
+      "vi": "Thật ra là không.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 18,
+      "end": 20.96,
+      "en": "My doctorate was in electronic engineering.",
+      "vi": "Bằng tiến sĩ của tôi là về kỹ thuật điện tử.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 21.2,
+      "end": 24.72,
+      "en": "But it's still helpful for me when I sell our equipment.",
+      "vi": "Nhưng nó vẫn giúp ích cho tôi khi bán thiết bị của công ty.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 29.21,
+      "end": 30.41,
+      "en": "Good morning, everyone.",
+      "vi": "Chào buổi sáng mọi người.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 30.73,
+      "end": 34.25,
+      "en": "I'm happy to be here today to tell you about our new project.",
+      "vi": "Hôm nay tôi rất vui được có mặt ở đây để giới thiệu với mọi người về dự án mới của chúng tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 34.73,
+      "end": 36.97,
+      "en": "My name is Alessandro Rossi.",
+      "vi": "Tôi tên là Alessandro Rossi.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 36.97,
+      "end": 40.17,
+      "en": "I'm the project leader on the Starlight programming project.",
+      "vi": "Tôi là trưởng dự án lập trình Starlight.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 45.05,
+      "end": 46.41,
+      "en": "Pleased to meet you.",
+      "vi": "Rất vui được gặp anh.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 47.05,
+      "end": 48.33,
+      "en": "Here's my card.",
+      "vi": "Đây là danh thiếp của tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 49.05,
+      "end": 57.55,
+      "en": "My real name is Megumi Tanaka, but people who are not from my country think it's difficult to say my name.",
+      "vi": "Tên thật của tôi là Megumi Tanaka, nhưng người nước ngoài thường thấy tên tôi khó đọc.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 57.95,
+      "end": 62.75,
+      "en": "So I use another name, Meg, when I'm working internationally.",
+      "vi": "Vì vậy khi làm việc với người nước ngoài, tôi dùng một cái tên khác là Meg.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 66.59,
+      "end": 68.2,
+      "en": "Hello everyone.",
+      "vi": "Xin chào mọi người.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 68.59,
+      "end": 70.67,
+      "en": "My name's Andre Mulligan.",
+      "vi": "Tôi là Andre Mulligan.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 70.99,
+      "end": 78.91,
+      "en": "I'm very happy to be joining this team for the next few months and learning more about research and development.",
+      "vi": "Tôi rất vui được tham gia nhóm trong vài tháng tới và học hỏi thêm về nghiên cứu và phát triển.",
+      "canSkip": false
+    }
+  ]
+}

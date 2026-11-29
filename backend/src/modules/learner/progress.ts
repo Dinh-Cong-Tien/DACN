@@ -4,6 +4,7 @@ import { z } from 'zod';
 import { prisma } from '../../lib/prisma';
 import { handler, me, parse } from '../../core/http';
 import { addDays, initials, isListeningPart, partToFe, vnDate, vnWeekStart } from './learner.shared';
+import { buildInsights } from './insights';
 
 export const progressRouter = Router();
 
@@ -252,7 +253,18 @@ progressRouter.get(
     const toeicHistory = fullAttempts.filter((a) => a.test?.examType === 'TOEIC').map((a) => Number(a.scoreTotal ?? 0));
     const vstepHistory = fullAttempts.filter((a) => a.test?.examType === 'VSTEP').map((a) => Number(a.scoreTotal ?? 0));
     const totalMinutes = await prisma.dailyActivity.aggregate({ where: { userId }, _sum: { minutes: true, questionsAnswered: true } });
+    const dailyGoalMinutes = Number((user.settings as { dailyGoalMinutes?: number } | null)?.dailyGoalMinutes ?? 20);
+    const goal = await prisma.learningGoal.findFirst({ where: { userId, isActive: true }, select: { examType: true, targetScore: true, targetLevel: true } });
+    // Điểm dự đoán + gợi ý tuần này
+    const insights = await buildInsights(userId, {
+      cardsDue,
+      mistakesOpen,
+      weekMinutes: dailyActivity.reduce((a, d) => a + d.minutes, 0),
+      dailyGoal: dailyGoalMinutes,
+      target: goal ? { examType: goal.examType, score: String(goal.targetScore ?? goal.targetLevel ?? '') } : null,
+    });
     return {
+      insights,
       dailyActivity,
       heatmap,
       scoreHistory: toeicHistory.slice(-7),

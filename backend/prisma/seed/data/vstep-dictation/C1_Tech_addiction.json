@@ -1,0 +1,444 @@
+{
+  "id": "C1_Tech_addiction",
+  "title": "C1 Tech Addiction",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/C1_Tech_addiction.mp3"
+  },
+  "duration": 307.73,
+  "total": 54,
+  "segments": [
+    {
+      "id": 1,
+      "start": 9.84,
+      "end": 15.92,
+      "en": "The sound of kids hanging out together. Or at least how it sounded a few years ago.",
+      "vi": "Đó là âm thanh khi lũ trẻ tụ tập chơi với nhau. Hay ít nhất là vài năm trước nghe như thế.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 17.04,
+      "end": 27.2,
+      "en": "Nowadays, a group of, well, just about anyone, kids, teens, tweens, their parents might sound a lot more like this.",
+      "vi": "Còn ngày nay, một nhóm người, mà gần như là bất kỳ ai, trẻ con, tuổi teen, tiền teen hay cả bố mẹ chúng, có lẽ sẽ nghe giống thế này hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 32.46,
+      "end": 36.54,
+      "en": "Most of us spend hours a day with our heads bent over our smartphones.",
+      "vi": "Hầu hết chúng ta dành hàng giờ mỗi ngày cắm mặt vào điện thoại.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 37.58,
+      "end": 44.62,
+      "en": "Research suggests teenagers spend as many as nine hours a day, while preteens spend up to six.",
+      "vi": "Nghiên cứu cho thấy thanh thiếu niên dùng điện thoại tới chín tiếng mỗi ngày, còn trẻ tiền teen thì tới sáu tiếng.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 45.26,
+      "end": 52.46,
+      "en": "I don't know, it's like the first thing I do in the morning, check in and see who's posted anything overnight.",
+      "vi": "Không biết nữa, kiểu như việc đầu tiên tôi làm mỗi sáng là vào xem đêm qua có ai đăng gì không.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 52.94,
+      "end": 59.42,
+      "en": "It's my alarm clock. So kind of have to look at it and then, you know, it's pretty hard not to scroll through.",
+      "vi": "Nó là đồng hồ báo thức của tôi. Nên kiểu gì cũng phải nhìn, rồi thì, bạn biết đấy, khó mà không lướt tiếp.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 60.59,
+      "end": 63.31,
+      "en": "And it's not just teenagers and millennials.",
+      "vi": "Và không chỉ tuổi teen hay thế hệ 8x, 9x.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 63.63,
+      "end": 67.71,
+      "en": "Generation X and even the baby boomers are almost as bad.",
+      "vi": "Thế hệ X, thậm chí cả thế hệ bùng nổ dân số cũng chẳng kém là bao.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 68.51,
+      "end": 74.35,
+      "en": "I'm online most of the day for work and you'd think I'd be sick of screens by the time I get home.",
+      "vi": "Vì công việc mà tôi phải online gần như cả ngày, bạn sẽ nghĩ về đến nhà là tôi phát ngán màn hình.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 74.51,
+      "end": 79.21,
+      "en": "But most of my news comes through Facebook and I'm really into food,",
+      "vi": "Nhưng tôi đọc tin tức chủ yếu qua Facebook, mà tôi lại rất mê ẩm thực,",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 79.3,
+      "end": 84.91,
+      "en": "so I'll hold my hands up to being one of those people who post photos of their meals.",
+      "vi": "nên phải thú nhận tôi là một trong những người hay đăng ảnh đồ ăn.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 85.2,
+      "end": 89.72,
+      "en": "But are we addicted to our phones and apps? And does it matter?",
+      "vi": "Nhưng liệu chúng ta có nghiện điện thoại và ứng dụng không? Và điều đó có đáng lo không?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 90.68,
+      "end": 94.28,
+      "en": "Former Google and Facebook employees certainly think so.",
+      "vi": "Các cựu nhân viên Google và Facebook chắc chắn cho là có.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 94.92,
+      "end": 99.96,
+      "en": "So they've set up a non profit organization, the Centre for Humane Technology,",
+      "vi": "Vì vậy họ đã lập ra một tổ chức phi lợi nhuận, Trung tâm Công nghệ Nhân văn,",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 100,
+      "end": 105.56,
+      "en": "to reverse the digital attention crisis and promote safe technology for children.",
+      "vi": "để đẩy lùi khủng hoảng sự chú ý trong thời đại số và thúc đẩy công nghệ an toàn cho trẻ em.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 106.12,
+      "end": 112.44,
+      "en": "Anyone who's seen queues round the block for the latest iPhone has to wonder what these people are thinking.",
+      "vi": "Ai từng thấy cảnh người xếp hàng dài vòng quanh dãy phố để mua iPhone mới hẳn phải tự hỏi họ đang nghĩ gì.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 112.84,
+      "end": 117.03,
+      "en": "You've literally got people sleeping in the street to get the newest",
+      "vi": "Có người còn ngủ luôn ngoài đường để mua bằng được món mới nhất,",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 117.03,
+      "end": 120,
+      "en": "probably not even talking to anyone else in the queue",
+      "vi": "có khi chẳng nói chuyện với ai trong hàng,",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 120.1,
+      "end": 125.14,
+      "en": "because they're on social media taking selfies in the queue to post to Instagram.",
+      "vi": "vì đang bận lên mạng xã hội, chụp selfie lúc xếp hàng để đăng Instagram.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 125.54,
+      "end": 128.74,
+      "en": "If that's not addiction, it's certainly obsession.",
+      "vi": "Nếu đó không phải nghiện thì chắc chắn cũng là ám ảnh.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 129.22,
+      "end": 137.7,
+      "en": "A more formal definition of addiction describes it as a repeated involvement with an activity despite the harm it causes.",
+      "vi": "Theo một định nghĩa chính thức hơn, nghiện là liên tục lặp lại một hoạt động dù nó gây hại.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 138.74,
+      "end": 144.52,
+      "en": "Someone with an addiction has cravings, that feeling that you haven't checked your phone for two minutes",
+      "vi": "Người nghiện thường có cảm giác thèm, như cảm giác hai phút rồi chưa xem điện thoại",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 144.5,
+      "end": 147.46,
+      "en": "and can't relax until you get your hands on it again.",
+      "vi": "và không thể yên tâm cho đến khi cầm lại được nó.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 148.71,
+      "end": 154.13,
+      "en": "They may have a lack of self control and not realise their behaviour is causing problems",
+      "vi": "Họ có thể thiếu khả năng tự chủ và không nhận ra hành vi của mình đang gây hại,",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 154.13,
+      "end": 159.43,
+      "en": "like texting while cycling or falling off a cliff taking a selfie.",
+      "vi": "như vừa đạp xe vừa nhắn tin, hay rơi khỏi vách đá khi đang chụp selfie.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 160.23,
+      "end": 165.59,
+      "en": "And in case you're wondering, I read about both of those via the news app on my phone",
+      "vi": "Và nếu bạn thắc mắc thì tôi đọc được cả hai chuyện đó qua ứng dụng tin tức trên điện thoại,",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 165.7,
+      "end": 172.55,
+      "en": "which updates every couple of minutes with the latest stories. Definitely addicted.",
+      "vi": "cứ vài phút lại cập nhật tin mới. Nghiện chắc rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 173.28,
+      "end": 177.51,
+      "en": "So the Truth About Tech campaign by Common Sense Media",
+      "vi": "Vì vậy chiến dịch Sự thật về Công nghệ của Common Sense Media",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 177.6,
+      "end": 182.24,
+      "en": "and the Centre for Humane Technology couldn't come fast enough for most of us.",
+      "vi": "và Trung tâm Công nghệ Nhân văn ra đời có lẽ là chưa đủ sớm với hầu hết chúng ta.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 182.88,
+      "end": 186,
+      "en": "But it's children who are probably most at risk",
+      "vi": "Nhưng có lẽ trẻ em mới là đối tượng chịu nhiều rủi ro nhất,",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 186.05,
+      "end": 189.76,
+      "en": "because of the effect tech addiction might be having on their brain development.",
+      "vi": "vì những tác động mà chứng nghiện công nghệ có thể gây ra cho sự phát triển não bộ của các em.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 191.04,
+      "end": 197.2,
+      "en": "Professor Mary Michaels of the Atlanta Future Tech Institute has been working with very young children.",
+      "vi": "Giáo sư Mary Michaels của Viện Công nghệ Tương lai Atlanta đã nghiên cứu với trẻ rất nhỏ.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 198,
+      "end": 202.57,
+      "en": "Mary, thanks for dropping by. What is your research telling us?",
+      "vi": "Mary, cảm ơn chị đã ghé qua. Nghiên cứu của chị cho thấy điều gì?",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 203.05,
+      "end": 208.4,
+      "en": "Well, we know that screen time is affecting key aspects of healthy child development",
+      "vi": "Chúng tôi biết thời gian dùng màn hình đang ảnh hưởng đến những khía cạnh then chốt trong sự phát triển lành mạnh của trẻ,",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 208.42,
+      "end": 214,
+      "en": "like sleep, healthy eating, and what psychologists call serve and return moments",
+      "vi": "như giấc ngủ, ăn uống lành mạnh, và cái mà các nhà tâm lý học gọi là những khoảnh khắc \"cho và nhận\",",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 214.1,
+      "end": 222.49,
+      "en": "which are when parents respond to babies seeking assurance and connection by making eye contact, smiling or talking.",
+      "vi": "tức là khi em bé tìm kiếm sự an tâm và gắn kết, bố mẹ đáp lại bằng ánh mắt, nụ cười hay lời nói.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 223.21,
+      "end": 228.49,
+      "en": "All perfectly normal things we do and which help lay the foundations of babies brains.",
+      "vi": "Đó đều là những điều hết sức bình thường, giúp đặt nền móng cho bộ não của trẻ.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 228.91,
+      "end": 233.5,
+      "en": "And it's much harder to engage with a baby normally if you're looking at your phone",
+      "vi": "Và nếu bạn đang nhìn điện thoại thì tương tác bình thường với em bé khó hơn nhiều,",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 233.6,
+      "end": 240.58,
+      "en": "or even worse if parents give a crying child a phone to distract them instead of talking to them or hugging them.",
+      "vi": "hoặc tệ hơn nữa là khi bố mẹ đưa điện thoại cho đứa trẻ đang khóc để dỗ, thay vì nói chuyện hay ôm con.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 240.66,
+      "end": 245.86,
+      "en": "And that might lead to them failing to develop their ability to regulate their own emotions.",
+      "vi": "Như thế có thể khiến trẻ không phát triển được khả năng tự điều chỉnh cảm xúc.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 246.42,
+      "end": 248.34,
+      "en": "And what about older children?",
+      "vi": "Thế còn trẻ lớn hơn thì sao?",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 248.74,
+      "end": 256.54,
+      "en": "Again, we know that teenagers who spend a lot of time on social media are 56% more likely to report being unhappy",
+      "vi": "Một lần nữa, chúng ta biết rằng thanh thiếu niên dành nhiều thời gian trên mạng xã hội có nguy cơ cảm thấy không hạnh phúc cao hơn 56%,",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 256.6,
+      "end": 260.339,
+      "en": "and 27% more likely to suffer depression.",
+      "vi": "và nguy cơ trầm cảm cao hơn 27%.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 260.819,
+      "end": 266.579,
+      "en": "Teenagers are especially vulnerable because they're more sensitive to highs and lows anyway.",
+      "vi": "Tuổi teen đặc biệt dễ tổn thương vì vốn đã nhạy cảm hơn với những thăng trầm cảm xúc.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 266.739,
+      "end": 274.9,
+      "en": "So we are looking at potentially higher instances of suicide, schizophrenia, anxiety and addiction in teens",
+      "vi": "Nên chúng ta có nguy cơ thấy tỷ lệ tự tử, tâm thần phân liệt, lo âu và nghiện ngập ở tuổi teen cao hơn,",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 275,
+      "end": 278.099,
+      "en": "which is exacerbated by dependence on technology.",
+      "vi": "và tình trạng phụ thuộc vào công nghệ còn khiến chúng trầm trọng thêm.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 278.739,
+      "end": 280.739,
+      "en": "It sounds like a vicious circle.",
+      "vi": "Nghe như một vòng luẩn quẩn.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 281.219,
+      "end": 285.799,
+      "en": "They're more likely to get addicted to smartphones and social media and.",
+      "vi": "Các em dễ nghiện điện thoại và mạng xã hội hơn, và...",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 285.87,
+      "end": 289.63,
+      "en": "And that addiction itself makes them candidates for other addictions.",
+      "vi": "Và chính chứng nghiện đó lại khiến các em dễ mắc những chứng nghiện khác.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 289.79,
+      "end": 293.15,
+      "en": "Yes, that's right. Time to stage an intervention.",
+      "vi": "Vâng, đúng vậy. Đã đến lúc phải can thiệp.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 293.79,
+      "end": 297.39,
+      "en": "Is there anything we can do to make tech less addictive?",
+      "vi": "Chúng ta có thể làm gì để công nghệ bớt gây nghiện không?",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 298.03,
+      "end": 304.43,
+      "en": "Setting devices to grayscale, which is basically black and white, might make them less appealing.",
+      "vi": "Chuyển thiết bị sang chế độ thang xám, về cơ bản là đen trắng, có thể khiến chúng bớt hấp dẫn.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 304.83,
+      "end": 312.11,
+      "en": "Scrolling through a newsfeed of boring washed out photos just doesn't create the same rush as bright colors. Perhaps.",
+      "vi": "Lướt một bảng tin toàn ảnh nhợt nhạt, buồn tẻ thì không mang lại cảm giác phấn khích như màu sắc rực rỡ. Có lẽ vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 312.69,
+      "end": 317.57,
+      "en": "And you can turn off the notifications that are constantly pulling you back in to check your phone.",
+      "vi": "Bạn cũng có thể tắt các thông báo cứ liên tục kéo bạn quay lại với chiếc điện thoại.",
+      "canSkip": false
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+ "topic": "Health & Well-being",
+ "slug": "health-and-well-being",
+ "isHot": true,
+ "image": "/img/words/health.webp",
+ "words": [
+  {
+   "vocabulary": "countless",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkaʊntləs/",
+   "viWord": "Vô số",
+   "sentenceSample": "The new treatment could save Emma's life and the lives of countless others.",
+   "viSentenceSample": "Phương pháp điều trị mới có thể cứu sống Emma và vô số người khác."
+  },
+  {
+   "vocabulary": "Epidemic",
+   "typeOfWord": "n",
+   "transcribed": "/ˌepɪˈdemɪk/",
+   "viWord": "Bệnh dịch",
+   "sentenceSample": "A flu epidemic broke out, and over 200 children died.",
+   "viSentenceSample": "Một dịch cúm bùng phát và hơn 200 trẻ em đã tử vong."
+  },
+  {
+   "vocabulary": "Instruct",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈstrʌkt/",
+   "viWord": "Chỉ dẫn",
+   "sentenceSample": "I took the pills as instructed.",
+   "viSentenceSample": "Tôi uống thuốc theo chỉ dẫn."
+  },
+  {
+   "vocabulary": "Discourage",
+   "typeOfWord": "v",
+   "transcribed": "/dɪsˈkʌrɪdʒ/",
+   "viWord": "Làm nản lòng",
+   "sentenceSample": "Smoking is actively discouraged in the university.",
+   "viSentenceSample": "Hút thuốc bị tích cực ngăn cản trong trường đại học."
+  },
+  {
+   "vocabulary": "crack",
+   "typeOfWord": "v., n.",
+   "transcribed": "/kræk/",
+   "viWord": "Làm nứt/Vết nứt",
+   "sentenceSample": "He has cracked a bone in his arm.",
+   "viSentenceSample": "Anh ấy đã bị nứt xương ở cánh tay."
+  },
+  {
+   "vocabulary": "deteriorate",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈtɪəriəreɪt/",
+   "viWord": "Xấu đi/Hư hỏng",
+   "sentenceSample": "Her health deteriorated rapidly, and she died shortly afterwards.",
+   "viSentenceSample": "Sức khỏe của cô ấy xấu đi nhanh chóng và cô qua đời không lâu sau đó."
+  },
+  {
+   "vocabulary": "Fatal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfeɪtl/",
+   "viWord": "Gây chết người",
+   "sentenceSample": "If she gets ill again it could prove fatal.",
+   "viSentenceSample": "Nếu cô ấy bị bệnh lại, điều đó có thể gây tử vong."
+  },
+  {
+   "vocabulary": "Hazard",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhæzəd/",
+   "viWord": "Mối nguy",
+   "sentenceSample": "Smoking is a serious health hazard.",
+   "viSentenceSample": "Hút thuốc là một mối nguy nghiêm trọng cho sức khỏe."
+  },
+  {
+   "vocabulary": "Bleed",
+   "typeOfWord": "v",
+   "transcribed": "/bliːd/",
+   "viWord": "Chảy máu",
+   "sentenceSample": "My finger's bleeding.",
+   "viSentenceSample": "Ngón tay tôi đang chảy máu."
+  },
+  {
+   "vocabulary": "Intensify",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈtensɪfaɪ/",
+   "viWord": "Tăng cường",
+   "sentenceSample": "He intensified his training, running 45 miles a week.",
+   "viSentenceSample": "Anh ấy tăng cường luyện tập, chạy 45 dặm mỗi tuần."
+  },
+  {
+   "vocabulary": "Clinic",
+   "typeOfWord": "n",
+   "transcribed": "/ˈklɪnɪk/",
+   "viWord": "Phòng khám",
+   "sentenceSample": "Your local family planning clinic can give you advice about birth control.",
+   "viSentenceSample": "Phòng khám kế hoạch hóa gia đình địa phương có thể tư vấn cho bạn về tránh thai."
+  },
+  {
+   "vocabulary": "Beneficiary",
+   "typeOfWord": "n",
+   "transcribed": "/ˌbenɪˈfɪʃəri/",
+   "viWord": "Người hưởng lợi",
+   "sentenceSample": "The biggest beneficiary of exercising is none other than yourself.",
+   "viSentenceSample": "Người hưởng lợi nhiều nhất từ việc tập thể dục chính là bạn."
+  },
+  {
+   "vocabulary": "Diagnosis",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdaɪəɡˈnəʊsɪs/",
+   "viWord": "Sự chẩn đoán",
+   "sentenceSample": "They are waiting for the doctor's diagnosis.",
+   "viSentenceSample": "Họ đang chờ kết quả chẩn đoán của bác sĩ."
+  },
+  {
+   "vocabulary": "Injection",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈdʒekʃn/",
+   "viWord": "Mũi tiêm",
+   "sentenceSample": "He was treated with penicillin injections.",
+   "viSentenceSample": "Anh ấy được điều trị bằng các mũi tiêm penicillin."
+  },
+  {
+   "vocabulary": "Endure",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈdjʊə(r)/",
+   "viWord": "Chịu đựng",
+   "sentenceSample": "The pain was almost too great to endure.",
+   "viSentenceSample": "Cơn đau gần như quá lớn để chịu đựng."
+  },
+  {
+   "vocabulary": "damaging",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdæmɪdʒɪŋ/",
+   "viWord": "Tổn hại",
+   "sentenceSample": "Lead is potentially damaging to children's health.",
+   "viSentenceSample": "Chì có khả năng gây hại cho sức khỏe trẻ em."
+  },
+  {
+   "vocabulary": "deficiency",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈfɪʃənsi/",
+   "viWord": "Sự thiếu hụt",
+   "sentenceSample": "Vitamin deficiency in the diet can cause illness.",
+   "viSentenceSample": "Thiếu vitamin trong chế độ ăn có thể gây bệnh."
+  },
+  {
+   "vocabulary": "considerably",
+   "typeOfWord": "adv",
+   "transcribed": "/kənˈsɪdərəbli/",
+   "viWord": "Một cách đáng kể",
+   "sentenceSample": "The need for sleep varies considerably from person to person.",
+   "viSentenceSample": "Nhu cầu ngủ khác nhau đáng kể giữa mỗi người."
+  },
+  {
+   "vocabulary": "Anxiety",
+   "typeOfWord": "n",
+   "transcribed": "/æŋˈzaɪəti/",
+   "viWord": "Lo âu",
+   "sentenceSample": "Some hospital patients experience high levels of anxiety.",
+   "viSentenceSample": "Một số bệnh nhân trải qua mức độ lo âu cao."
+  },
+  {
+   "vocabulary": "Intake",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪnteɪk/",
+   "viWord": "Lượng hấp thụ",
+   "sentenceSample": "You should maintain a low intake of fat.",
+   "viSentenceSample": "Bạn nên duy trì lượng chất béo hấp thụ thấp."
+  },
+  {
+   "vocabulary": "depression",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈpreʃən/",
+   "viWord": "Sự trầm cảm",
+   "sentenceSample": "She suffered from severe depression after losing her job.",
+   "viSentenceSample": "Cô ấy bị trầm cảm nặng sau khi mất việc."
+  },
+  {
+   "vocabulary": "Adverse",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈædvɜːrs/",
+   "viWord": "Bất lợi",
+   "sentenceSample": "This drug is known to have adverse side effects.",
+   "viSentenceSample": "Thuốc này được biết là có tác dụng phụ bất lợi."
+  },
+  {
+   "vocabulary": "Indicator",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪndɪkeɪtə(r)/",
+   "viWord": "Chỉ báo/Dấu hiệu",
+   "sentenceSample": "Nightly snoring can be an indicator of underlying health problems.",
+   "viSentenceSample": "Ngáy ban đêm có thể là dấu hiệu của vấn đề sức khỏe tiềm ẩn."
+  },
+  {
+   "vocabulary": "Infect",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈfekt/",
+   "viWord": "Lây nhiễm",
+   "sentenceSample": "It is not possible to infect another person with HIV through kissing.",
+   "viSentenceSample": "Không thể lây HIV cho người khác qua việc hôn."
+  },
+  {
+   "vocabulary": "complication",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒmplɪˈkeɪʃən/",
+   "viWord": "Biến chứng",
+   "sentenceSample": "She developed complications after the surgery.",
+   "viSentenceSample": "Cô ấy đã gặp biến chứng sau ca phẫu thuật."
+  },
+  {
+   "vocabulary": "considerable",
+   "typeOfWord": "adj",
+   "transcribed": "/kənˈsɪdərəbl/",
+   "viWord": "Rất lớn/To tát",
+   "sentenceSample": "Considerable progress has been made in finding a cure for the disease.",
+   "viSentenceSample": "Đã có tiến bộ đáng kể trong việc tìm ra phương pháp chữa trị căn bệnh."
+  },
+  {
+   "vocabulary": "Heal",
+   "typeOfWord": "v",
+   "transcribed": "/hiːl/",
+   "viWord": "Chữa lành",
+   "sentenceSample": "It took a long time for the wounds to heal.",
+   "viSentenceSample": "Các vết thương mất rất lâu để lành."
+  },
+  {
+   "vocabulary": "Fever",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfiːvə(r)/",
+   "viWord": "Cơn sốt",
+   "sentenceSample": "He has a high fever.",
+   "viSentenceSample": "Anh ấy bị sốt cao."
+  },
+  {
+   "vocabulary": "correlate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈkɒrɪleɪt/",
+   "viWord": "Có tương quan",
+   "sentenceSample": "A high-fat diet correlates with a greater risk of heart disease.",
+   "viSentenceSample": "Chế độ ăn nhiều chất béo có tương quan với nguy cơ mắc bệnh tim cao hơn."
+  },
+  {
+   "vocabulary": "Abortion",
+   "typeOfWord": "n",
+   "transcribed": "/əˈbɔːrʃən/",
+   "viWord": "Nạo phá thai",
+   "sentenceSample": "She decided to have an abortion.",
+   "viSentenceSample": "Cô ấy quyết định nạo phá thai."
+  },
+  {
+   "vocabulary": "AIDS",
+   "typeOfWord": "n",
+   "transcribed": "/eɪdz/",
+   "viWord": "Hội chứng suy giảm miễn dịch",
+   "sentenceSample": "He developed AIDS five years after contracting HIV.",
+   "viSentenceSample": "Anh ấy phát triển thành AIDS sau 5 năm nhiễm HIV."
+  },
+  {
+   "vocabulary": "Addiction",
+   "typeOfWord": "n",
+   "transcribed": "/əˈdɪkʃən/",
+   "viWord": "Sự nghiện",
+   "sentenceSample": "He's now fighting this alcohol addiction.",
+   "viSentenceSample": "Anh ấy hiện đang chống lại chứng nghiện rượu."
+  },
+  {
+   "vocabulary": "Accelerate",
+   "typeOfWord": "v",
+   "transcribed": "/əkˈseləreɪt/",
+   "viWord": "Tăng tốc",
+   "sentenceSample": "Exposure to the sun can accelerate the aging process.",
+   "viSentenceSample": "Tiếp xúc với ánh nắng có thể làm tăng tốc quá trình lão hóa."
+  },
+  {
+   "vocabulary": "Elbow",
+   "typeOfWord": "n",
+   "transcribed": "/ˈelbəʊ/",
+   "viWord": "Khuỷu tay",
+   "sentenceSample": "He rested his elbows on his knees.",
+   "viSentenceSample": "Anh ấy chống khuỷu tay lên đầu gối."
+  },
+  {
+   "vocabulary": "Disorder",
+   "typeOfWord": "n",
+   "transcribed": "/dɪsˈɔːdə(r)/",
+   "viWord": "Sự rối loạn",
+   "sentenceSample": "She suffers from a rare blood disorder.",
+   "viSentenceSample": "Cô ấy mắc một chứng rối loạn máu hiếm gặp."
+  },
+  {
+   "vocabulary": "Excess",
+   "typeOfWord": "n., adj.",
+   "transcribed": "/ɪkˈses/",
+   "viWord": "Sự quá mức",
+   "sentenceSample": "The drug can be harmful if taken in excess.",
+   "viSentenceSample": "Thuốc có thể gây hại nếu dùng quá mức."
+  },
+  {
+   "vocabulary": "cluster",
+   "typeOfWord": "n",
+   "transcribed": "/ˈklʌstər/",
+   "viWord": "Cụm",
+   "sentenceSample": "Doctors are worried about what appear to be cancer clusters occurring in these areas.",
+   "viSentenceSample": "Các bác sĩ lo ngại về những cụm ung thư dường như đang xuất hiện ở những khu vực này."
+  },
+  {
+   "vocabulary": "Beneficial",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌbenɪˈfɪʃl/",
+   "viWord": "Có lợi",
+   "sentenceSample": "A good diet is beneficial to health.",
+   "viSentenceSample": "Chế độ ăn tốt có lợi cho sức khỏe."
+  },
+  {
+   "vocabulary": "confine",
+   "typeOfWord": "v",
+   "transcribed": "/kənˈfaɪn/",
+   "viWord": "Bị hạn chế",
+   "sentenceSample": "She was confined to bed with the flu.",
+   "viSentenceSample": "Cô ấy phải nằm liệt giường vì cúm."
+  },
+  {
+   "vocabulary": "Discharge",
+   "typeOfWord": "v",
+   "transcribed": "/dɪsˈtʃɑːdʒ/",
+   "viWord": "Cho xuất viện",
+   "sentenceSample": "Patients were being discharged from the hospital too early.",
+   "viSentenceSample": "Bệnh nhân bị cho xuất viện quá sớm."
+  },
+  {
+   "vocabulary": "Insertion",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈsɜːʃn/",
+   "viWord": "Sự cài vào",
+   "sentenceSample": "An examination is carried out before the insertion of the tube.",
+   "viSentenceSample": "Việc kiểm tra được thực hiện trước khi đưa ống vào."
+  },
+  {
+   "vocabulary": "Dose",
+   "typeOfWord": "n",
+   "transcribed": "/dəʊs/",
+   "viWord": "Liều thuốc",
+   "sentenceSample": "I always take my daily dose of vitamin C.",
+   "viSentenceSample": "Tôi luôn uống liều vitamin C hằng ngày."
+  },
+  {
+   "vocabulary": "defect",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdiːfekt/",
+   "viWord": "Khuyết tật/Thiếu sót",
+   "sentenceSample": "The child had a mild heart defect.",
+   "viSentenceSample": "Đứa trẻ bị khuyết tật tim nhẹ."
+  },
+  {
+   "vocabulary": "consciousness",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒnʃəsnəs/",
+   "viWord": "Ý thức",
+   "sentenceSample": "She did not regain consciousness and died the next day.",
+   "viSentenceSample": "Cô ấy không lấy lại được ý thức và qua đời vào ngày hôm sau."
+  },
+  {
+   "vocabulary": "Exposure",
+   "typeOfWord": "n",
+   "transcribed": "/ɪkˈspəʊʒə(r)/",
+   "viWord": "Sự phơi nhiễm",
+   "sentenceSample": "At high exposures, the chemical can affect the liver and kidneys.",
+   "viSentenceSample": "Ở mức phơi nhiễm cao, hóa chất có thể ảnh hưởng gan và thận."
+  },
+  {
+   "vocabulary": "Inject",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈdʒekt/",
+   "viWord": "Tiêm",
+   "sentenceSample": "She has been injecting herself with insulin since the age of 16.",
+   "viSentenceSample": "Cô ấy đã tự tiêm insulin từ năm 16 tuổi."
+  },
+  {
+   "vocabulary": "delicate",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdelɪkət/",
+   "viWord": "Mong manh",
+   "sentenceSample": "The eye is one of the most delicate organs of the body.",
+   "viSentenceSample": "Mắt là một trong những cơ quan mong manh nhất của cơ thể."
+  },
+  {
+   "vocabulary": "Disability",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdɪsəˈbɪləti/",
+   "viWord": "Sự tàn tật",
+   "sentenceSample": "No one knows what causes learning disabilities.",
+   "viSentenceSample": "Không ai biết nguyên nhân gây ra khuyết tật học tập."
+  },
+  {
+   "vocabulary": "Healthcare",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhelθkeə(r)/",
+   "viWord": "Dịch vụ chăm sóc sức khỏe",
+   "sentenceSample": "Many people in the country cannot afford health care.",
+   "viSentenceSample": "Nhiều người trong nước không đủ khả năng chi trả dịch vụ y tế."
+  },
+  {
+   "vocabulary": "Indication",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪndɪˈkeɪʃn/",
+   "viWord": "Dấu hiệu",
+   "sentenceSample": "All the indications are that she will make a full recovery.",
+   "viSentenceSample": "Mọi dấu hiệu cho thấy cô ấy sẽ hồi phục hoàn toàn."
+  },
+  {
+   "vocabulary": "Clinical",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈklɪnɪkl/",
+   "viWord": "Lâm sàng",
+   "sentenceSample": "Clinical trials of a COVID drug are starting soon.",
+   "viSentenceSample": "Các thử nghiệm lâm sàng của thuốc COVID sẽ sớm bắt đầu."
+  },
+  {
+   "vocabulary": "Chronic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkrɒnɪk/",
+   "viWord": "Mãn tính",
+   "sentenceSample": "He's a chronic alcoholic.",
+   "viSentenceSample": "Anh ấy là người nghiện rượu mãn tính."
+  },
+  {
+   "vocabulary": "Flesh",
+   "typeOfWord": "n",
+   "transcribed": "/fleʃ/",
+   "viWord": "Thịt",
+   "sentenceSample": "The knife cut through flesh and bone.",
+   "viSentenceSample": "Con dao cắt qua thịt và xương."
+  },
+  {
+   "vocabulary": "deprive",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈpraɪv/",
+   "viWord": "Tước đi",
+   "sentenceSample": "You can't function properly when you're deprived of sleep.",
+   "viSentenceSample": "Bạn không thể hoạt động bình thường khi bị thiếu ngủ."
+  },
+  {
+   "vocabulary": "Fit",
+   "typeOfWord": "n",
+   "transcribed": "/fɪt/",
+   "viWord": "Cơn/Trận",
+   "sentenceSample": "He suffered from headaches and fainting fits.",
+   "viSentenceSample": "Anh ấy bị các cơn đau đầu và ngất xỉu."
+  },
+  {
+   "vocabulary": "Forbid",
+   "typeOfWord": "v",
+   "transcribed": "/fəˈbɪd/",
+   "viWord": "Cấm",
+   "sentenceSample": "Smoking is strictly forbidden.",
+   "viSentenceSample": "Hút thuốc bị nghiêm cấm."
+  },
+  {
+   "vocabulary": "Donor",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdəʊnə(r)/",
+   "viWord": "Người hiến tặng",
+   "sentenceSample": "The heart transplant will take place as soon as a suitable donor can be found.",
+   "viSentenceSample": "Ca ghép tim sẽ diễn ra ngay khi tìm được người hiến phù hợp."
+  },
+  {
+   "vocabulary": "Acute",
+   "typeOfWord": "adj",
+   "transcribed": "/əˈkjuːt/",
+   "viWord": "Cấp tính",
+   "sentenceSample": "He was suffering from acute chest pains.",
+   "viSentenceSample": "Anh ấy đang bị đau ngực cấp tính."
+  },
+  {
+   "vocabulary": "Excessive",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪkˈsesɪv/",
+   "viWord": "Quá mức",
+   "sentenceSample": "Excessive drinking can lead to stomach disorders.",
+   "viSentenceSample": "Uống rượu quá mức có thể dẫn đến rối loạn dạ dày."
+  },
+  {
+   "vocabulary": "Ambulance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæmbjələns/",
+   "viWord": "Xe cứu thương",
+   "sentenceSample": "The ambulance crew rushed her to the hospital.",
+   "viSentenceSample": "Nhân viên xe cứu thương đưa cô ấy đến bệnh viện khẩn cấp."
+  },
+  {
+   "vocabulary": "confirmation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒnfəˈmeɪʃən/",
+   "viWord": "Sự xác nhận",
+   "sentenceSample": "I'm still waiting for confirmation of the test results.",
+   "viSentenceSample": "Tôi vẫn đang chờ sự xác nhận kết quả xét nghiệm."
+  },
+  {
+   "vocabulary": "Diagnose",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdaɪəɡnəʊz/",
+   "viWord": "Chẩn đoán",
+   "sentenceSample": "Her condition was wrongly diagnosed by the doctor.",
+   "viSentenceSample": "Tình trạng của cô ấy đã bị bác sĩ chẩn đoán sai."
+  },
+  {
+   "vocabulary": "Insert",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈsɜːt/",
+   "viWord": "Cài vào/Đưa vào",
+   "sentenceSample": "They inserted a tube in his mouth to help him breathe.",
+   "viSentenceSample": "Họ đưa một ống vào miệng anh ấy để giúp anh ấy thở."
+  },
+  {
+   "vocabulary": "Fluid",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfluːɪd/",
+   "viWord": "Chất lỏng",
+   "sentenceSample": "The doctor told him to drink plenty of fluids.",
+   "viSentenceSample": "Bác sĩ bảo anh ấy uống nhiều chất lỏng."
+  },
+  {
+   "vocabulary": "Allowance",
+   "typeOfWord": "n",
+   "transcribed": "/əˈlaʊəns/",
+   "viWord": "Liều lượng cho phép",
+   "sentenceSample": "The recommended daily allowance of Vitamin C is 60-90 milligrams.",
+   "viSentenceSample": "Liều vitamin C khuyến nghị mỗi ngày là 60-90mg."
+  },
+  {
+   "vocabulary": "Circulate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsɜːrkjəleɪt/",
+   "viWord": "Lưu thông",
+   "sentenceSample": "The condition prevents the blood from circulating freely.",
+   "viSentenceSample": "Tình trạng này ngăn máu lưu thông tự do."
+  },
+  {
+   "vocabulary": "Adhere",
+   "typeOfWord": "v",
+   "transcribed": "/ədˈhɪr/",
+   "viWord": "Tuân thủ",
+   "sentenceSample": "The diet will work if it is adhered to.",
+   "viSentenceSample": "Chế độ ăn sẽ hiệu quả nếu được tuân thủ."
+  },
+  {
+   "vocabulary": "Disabled",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪsˈeɪbld/",
+   "viWord": "Bị tàn tật",
+   "sentenceSample": "The museum has special facilities for disabled people.",
+   "viSentenceSample": "Bảo tàng có các cơ sở đặc biệt cho người khuyết tật."
+  },
+  {
+   "vocabulary": "deficit",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdefɪsɪt/",
+   "viWord": "Sự thiếu hụt",
+   "sentenceSample": "In order to lose weight, you should aim for a calorie deficit.",
+   "viSentenceSample": "Để giảm cân, bạn nên hướng tới mức thâm hụt calo."
+  },
+  {
+   "vocabulary": "Donation",
+   "typeOfWord": "n",
+   "transcribed": "/dəʊˈneɪʃn/",
+   "viWord": "Sự quyên góp",
+   "sentenceSample": "Organ donation has not kept pace with the demand for transplants.",
+   "viSentenceSample": "Việc hiến tạng chưa theo kịp nhu cầu cấy ghép."
+  },
+  {
+   "vocabulary": "cope",
+   "typeOfWord": "v",
+   "transcribed": "/kəʊp/",
+   "viWord": "Đối phó",
+   "sentenceSample": "He wasn't able to cope with the stresses and strains of the job.",
+   "viSentenceSample": "Anh ấy không thể đối phó với áp lực của công việc."
+  },
+  {
+   "vocabulary": "Fiber",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfaɪbə(r)/",
+   "viWord": "Chất xơ",
+   "sentenceSample": "Dried fruits are especially high in fiber.",
+   "viSentenceSample": "Trái cây sấy đặc biệt giàu chất xơ."
+  },
+  {
+   "vocabulary": "Circulation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsɜːrkjəˈleɪʃən/",
+   "viWord": "Sự lưu thông",
+   "sentenceSample": "Regular exercise will improve blood circulation.",
+   "viSentenceSample": "Tập thể dục thường xuyên sẽ cải thiện tuần hoàn máu."
+  },
+  {
+   "vocabulary": "Inhibit",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈhɪbɪt/",
+   "viWord": "Ngăn chặn/Ức chế",
+   "sentenceSample": "A lack of oxygen may inhibit brain development in the unborn child.",
+   "viSentenceSample": "Thiếu oxy có thể ức chế sự phát triển não ở thai nhi."
+  },
+  {
+   "vocabulary": "Fine",
+   "typeOfWord": "v., n.",
+   "transcribed": "/faɪn/",
+   "viWord": "Khỏe khoắn",
+   "sentenceSample": "I was feeling fine when I got up this morning.",
+   "viSentenceSample": "Tôi cảm thấy khỏe khi thức dậy sáng nay."
+  },
+  {
+   "vocabulary": "Embed",
+   "typeOfWord": "v",
+   "transcribed": "/ɪmˈbed/",
+   "viWord": "Cắm sâu",
+   "sentenceSample": "There was an operation to remove glass embedded in his leg.",
+   "viSentenceSample": "Có một ca phẫu thuật để lấy mảnh kính cắm sâu trong chân anh ấy."
+  },
+  {
+   "vocabulary": "correlation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒrəˈleɪʃən/",
+   "viWord": "Sự tương quan",
+   "sentenceSample": "There is a direct correlation between exposure to sun and skin cancer.",
+   "viSentenceSample": "Có mối tương quan trực tiếp giữa việc tiếp xúc với ánh nắng và ung thư da."
+  },
+  {
+   "vocabulary": "Immune",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈmjuːn/",
+   "viWord": "Miễn dịch",
+   "sentenceSample": "Many people are immune to this disease.",
+   "viSentenceSample": "Nhiều người có miễn dịch với căn bệnh này."
+  }
+ ]
+}

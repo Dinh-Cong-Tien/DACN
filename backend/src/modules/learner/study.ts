@@ -5,8 +5,9 @@ import { z } from 'zod';
 import type { MistakeCause, Prisma, SrsCard, Word } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { badRequest, forbidden, handler, me, notFound, parse } from '../../core/http';
-import { correctKeyOf, feToParts, recordActivity, reviewStatusOf, selectedKeyOf, sm2, toIQuestion } from './learner.shared';
+import { correctKeyOf, feToParts, fsrsSchedule, recordActivity, reviewStatusOf, selectedKeyOf, toIQuestion } from './learner.shared';
 import { evaluateAchievements } from './progress';
+import { dueCourseCards } from './course-cards';
 
 export const studyRouter = Router();
 
@@ -237,16 +238,21 @@ studyRouter.get(
     });
     const dueWhere = { userId, status: { not: 'SUSPENDED' as const }, nextReviewAt: { lte: now } };
     // Đếm đủ số thẻ đến hạn (danh sách chỉ trả `limit` thẻ) — các trang hiện tổng phải dùng số này
-    const [totalDue, dueMistakes, upcoming] = await Promise.all([
+    const [srsDue, dueMistakes, upcoming, courses] = await Promise.all([
       prisma.srsCard.count({ where: dueWhere }),
       prisma.srsCard.count({ where: { ...dueWhere, mistakeId: { not: null } } }),
       prisma.srsCard.count({ where: { userId, status: { not: 'SUSPENDED' }, nextReviewAt: { gt: now, lte: new Date(now.getTime() + 7 * 86400_000) } } }),
+      dueCourseCards(userId, now.getTime()),
     ]);
+    // Một hàng "Hôm nay cần ôn": câu sai + sổ từ (SRS) + flashcard khoá học (theo buổi)
+    const dueCourseWords = courses.reduce((a, c) => a + c.due, 0);
     return {
-      totalDue,
+      totalDue: srsDue + dueCourseWords,
       dueMistakes,
-      dueWords: totalDue - dueMistakes,
-      upcoming7d: upcoming,
+      dueWords: srsDue - dueMistakes,
+      dueCourseWords,
+      courses,
+      upcoming7d: upcoming + courses.reduce((a, c) => a + c.upcoming7d, 0),
       words: cards.filter((c) => c.word).map((c) => toVocabWord(c.word!, c)),
       mistakes: cards.filter((c) => c.mistake).map((c) => toMistake(c.mistake!)),
     };
@@ -279,11 +285,26 @@ studyRouter.post(
     if (!card) throw notFound('Thẻ ôn tập');
     if (card.userId !== userId) throw forbidden();
 
-    const next = sm2({ easeFactor: Number(card.easeFactor), intervalDays: card.intervalDays, repetitions: card.repetitions, lapses: card.lapses }, body.quality);
+    // FSRS-5: thẻ cũ (chưa có stability) được chuyển từ SM-2 ở lần ôn này
+    const next = fsrsSchedule(
+      { stability: card.fsrsStability, difficulty: card.fsrsDifficulty, state: card.fsrsState, easeFactor: Number(card.easeFactor), intervalDays: card.intervalDays, repetitions: card.repetitions, lapses: card.lapses, lastReviewAt: card.lastReviewedAt },
+      body.quality
+    );
     const updated = await prisma.$transaction(async (tx) => {
       const c = await tx.srsCard.update({
         where: { id: card!.id },
-        data: { easeFactor: next.easeFactor, intervalDays: next.intervalDays, repetitions: next.repetitions, lapses: next.lapses, status: next.status, nextReviewAt: next.nextReviewAt, lastReviewedAt: new Date() },
+        data: {
+          easeFactor: next.easeFactor,
+          intervalDays: next.intervalDays,
+          repetitions: next.repetitions,
+          lapses: next.lapses,
+          status: next.status,
+          nextReviewAt: next.nextReviewAt,
+          lastReviewedAt: new Date(),
+          fsrsStability: next.stability,
+          fsrsDifficulty: next.difficulty,
+          fsrsState: next.state,
+        },
       });
       await tx.srsReviewLog.create({
         data: { cardId: c.id, userId, quality: body.quality, prevInterval: card!.intervalDays, newInterval: next.intervalDays, newEase: next.easeFactor, responseMs: body.responseMs },

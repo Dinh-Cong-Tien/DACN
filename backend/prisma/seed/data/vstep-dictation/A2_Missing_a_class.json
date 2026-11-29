@@ -1,0 +1,220 @@
+{
+  "id": "A2_Missing_a_class",
+  "title": "A2 Missing A Class",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_Missing_a_class.mp3"
+  },
+  "duration": 85.99,
+  "total": 26,
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.88,
+      "end": 3.4,
+      "en": "Excuse me, Ms. Henderson?",
+      "vi": "Cô Henderson ơi, em hỏi chút được không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 3.64,
+      "end": 6.04,
+      "en": "Yes, Diana, how can I help you?",
+      "vi": "Ừ, Diana, có chuyện gì thế em?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 6.36,
+      "end": 9.16,
+      "en": "I'm sorry, but I can't come to class next Wednesday.",
+      "vi": "Em xin lỗi, nhưng thứ Tư tuần sau em không đi học được ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 9.32,
+      "end": 10.92,
+      "en": "I have a doctor's appointment.",
+      "vi": "Em có lịch hẹn khám bác sĩ.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 11.32,
+      "end": 13.4,
+      "en": "Ok, thanks for letting me know.",
+      "vi": "Ừ, cảm ơn em đã báo cô.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 13.56,
+      "end": 15.32,
+      "en": "Is there anything to do at home?",
+      "vi": "Em có phải làm bài gì ở nhà không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 16.6,
+      "end": 18.6,
+      "en": "Let me just check my notebook.",
+      "vi": "Để cô xem sổ đã.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 19.8,
+      "end": 27.92,
+      "en": "Okay, first of all, you need to read chapters 17, 19 and 20 in the book.",
+      "vi": "Rồi, trước hết em cần đọc các chương 17, 19 và 20 trong sách.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 28.48,
+      "end": 32.4,
+      "en": "There are also some articles and a video to watch.",
+      "vi": "Ngoài ra còn mấy bài báo và một video cần xem.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 32.8,
+      "end": 34.08,
+      "en": "Those are online.",
+      "vi": "Mấy cái đó đều có trên mạng.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 34.56,
+      "end": 37.44,
+      "en": "I'll post the links online in the usual place.",
+      "vi": "Cô sẽ đăng đường link lên chỗ quen thuộc.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 37.84,
+      "end": 40.4,
+      "en": "Chapter 17 to 20.",
+      "vi": "Chương 17 đến 20 ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 41.2,
+      "end": 47.92,
+      "en": "Yes, except chapter 18, chapters 17, 19 and 20.",
+      "vi": "Không, trừ chương 18 ra, là các chương 17, 19 và 20.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 48.16,
+      "end": 50.96,
+      "en": "Ah, OK. Is there a deadline?",
+      "vi": "À, vâng ạ. Có hạn nộp không cô?",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 51.36,
+      "end": 52.48,
+      "en": "Yes, this Friday.",
+      "vi": "Có, thứ Sáu này.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 53.34,
+      "end": 54.78,
+      "en": "But there's something else.",
+      "vi": "Nhưng còn một việc nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 55.02,
+      "end": 57.98,
+      "en": "I was going to give you all a practice test.",
+      "vi": "Cô định cho cả lớp làm một bài kiểm tra thử.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 58.86,
+      "end": 60.38,
+      "en": "A practice test?",
+      "vi": "Bài kiểm tra thử ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 60.62,
+      "end": 64.38,
+      "en": "Yes, to help people prepare for the midterm exam.",
+      "vi": "Ừ, để giúp các em ôn thi giữa kỳ.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 64.78,
+      "end": 66.94,
+      "en": "Ah, alright.",
+      "vi": "À, vâng ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 67.18,
+      "end": 72.14,
+      "en": "Don't worry. I can send you the practice test by email on Wednesday.",
+      "vi": "Đừng lo. Thứ Tư cô gửi em bài kiểm tra thử qua email.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 72.86,
+      "end": 74.94,
+      "en": "Can you send it to me before Friday?",
+      "vi": "Cô gửi cho em trước thứ Sáu được không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 75.5,
+      "end": 77.42,
+      "en": "Sure, no problem.",
+      "vi": "Được, không vấn đề gì.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 77.9,
+      "end": 82.59,
+      "en": "And don't forget to bring a certificate from the doctor to the office.",
+      "vi": "Nhớ nộp giấy xác nhận của bác sĩ cho văn phòng nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 83.23,
+      "end": 85.55,
+      "en": "Thanks, Ms. Henderson. I'll do that.",
+      "vi": "Em cảm ơn cô Henderson. Em sẽ nộp ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 85.71,
+      "end": 87.87,
+      "en": "You're welcome, Diana. Take care.",
+      "vi": "Không có gì, Diana. Em giữ gìn sức khỏe nhé.",
+      "canSkip": false
+    }
+  ]
+}

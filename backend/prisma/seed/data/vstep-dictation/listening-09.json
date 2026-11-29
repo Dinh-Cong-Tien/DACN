@@ -1,0 +1,508 @@
+{
+  "id": "listening-09",
+  "title": "Listening 09",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-09/part1-3.mp3"
+  },
+  "duration": 439.27,
+  "total": 62,
+  "segments": [
+    {
+      "id": 1,
+      "start": 15.7,
+      "end": 19.62,
+      "en": "Now open your questions paper and look at Talk or Lecture 1.",
+      "vi": "Bây giờ hãy mở đề và xem Bài nói 1.",
+      "canSkip": true
+    },
+    {
+      "id": 2,
+      "start": 31.07,
+      "end": 39.55,
+      "en": "Dolls have always fascinated me and that's why five years ago, I was delighted to be offered the job of running a doll museum.",
+      "vi": "Tôi luôn mê búp bê, vì thế năm năm trước tôi rất vui khi được mời quản lý một bảo tàng búp bê.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 40.67,
+      "end": 49.23,
+      "en": "Dolls have existed for thousands of years and the earliest dolls we know about were found in graves in ancient Egypt.",
+      "vi": "Búp bê đã tồn tại hàng nghìn năm và những con búp bê sớm nhất mà chúng ta biết được tìm thấy trong các ngôi mộ ở Ai Cập cổ đại.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 50.19,
+      "end": 57.8,
+      "en": "I only wish we could get one or two for our museum, but we haven't unfortunately got anything as old as that in the museum.",
+      "vi": "Tôi chỉ ước bảo tàng có được một, hai con như thế, nhưng tiếc là ở đây không có món nào cổ đến vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 57.99,
+      "end": 63.29,
+      "en": "In all the same, we have got examples from Europe from the 12th century.",
+      "vi": "Tuy vậy, chúng tôi có những con búp bê châu Âu từ thế kỷ 12.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 64.01,
+      "end": 68.65,
+      "en": "But my favourite early dolls are actually from the 17th century.",
+      "vi": "Nhưng những con búp bê cổ mà tôi thích nhất thực ra là từ thế kỷ 17.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 69.69,
+      "end": 77.05,
+      "en": "They interest me not just because they are early or fairly early, but also because of the clothes they're wearing.",
+      "vi": "Tôi thích chúng không chỉ vì chúng cổ, hay khá cổ, mà còn vì bộ quần áo chúng mặc.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 77.93,
+      "end": 83.77,
+      "en": "They have their original clothes and from them we know what the owners wore.",
+      "vi": "Chúng vẫn còn nguyên quần áo gốc, và nhờ đó ta biết chủ nhân của chúng mặc gì,",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 84.29,
+      "end": 88.53,
+      "en": "Since dolls in those days were always dressed like their owners,",
+      "vi": "vì búp bê thời đó luôn được mặc giống chủ nhân.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 89.9,
+      "end": 96.53,
+      "en": "they were made of the only material readily available for things like this at the time, solid wood.",
+      "vi": "Chúng được làm từ chất liệu duy nhất sẵn có cho những món đồ như thế này vào thời đó: gỗ nguyên khối.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 96.93,
+      "end": 99.29,
+      "en": "And they were painted in great detail.",
+      "vi": "Và được sơn vẽ rất tỉ mỉ.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 100.05,
+      "end": 107.49,
+      "en": "In fact, on the best examples like the ones in the museum, the detail includes the 17th century makeup.",
+      "vi": "Thật ra, ở những con đẹp nhất như những con trong bảo tàng, các chi tiết còn thể hiện cả kiểu trang điểm thế kỷ 17.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 108.85,
+      "end": 114.26,
+      "en": "Dolls like these were very expensive then and only the very rich could afford them.",
+      "vi": "Hồi đó búp bê như thế này rất đắt, chỉ người giàu mới mua nổi.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 114.9,
+      "end": 119.42,
+      "en": "These days they're popular with collectors and if you want one today,",
+      "vi": "Ngày nay chúng được giới sưu tầm săn đón, và nếu giờ muốn mua một con,",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 119.5,
+      "end": 126.42,
+      "en": "you have to pay anything up to 10,000 pounds for a doll in perfect condition from this time.",
+      "vi": "bạn có thể phải trả tới 10.000 bảng cho một con búp bê thời kỳ này còn nguyên vẹn.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 127.06,
+      "end": 132.6,
+      "en": "By the way, what makes them so valuable is that as far as a collector is concerned,",
+      "vi": "Nhân tiện, điều làm chúng quý là vì với giới sưu tầm,",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 132.8,
+      "end": 140.35,
+      "en": "a doll is only worth collecting if it is in perfect condition, and that means having the original clothes.",
+      "vi": "một con búp bê chỉ đáng sưu tầm khi còn nguyên vẹn, tức là còn nguyên bộ quần áo gốc.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 141.63,
+      "end": 151.07,
+      "en": "Doll collecting has become very fashionable since the museum opened with people interested in dolls from every period, including later dolls.",
+      "vi": "Từ khi bảo tàng mở cửa, sưu tầm búp bê đã thành trào lưu, người ta quan tâm đến búp bê của mọi thời kỳ, kể cả những thời kỳ sau này.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 151.87,
+      "end": 161.79,
+      "en": "There's great interest in 19th century examples when dolls were no longer made of wood, but began to have soft bodies and real hair.",
+      "vi": "Búp bê thế kỷ 19 rất được quan tâm, khi búp bê không còn làm bằng gỗ nữa mà có thân mềm và tóc thật.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 163.48,
+      "end": 173.4,
+      "en": "They were very delicate and few have survived, meaning such a doll would be worth about 2,000 pounds, perhaps a bit more.",
+      "vi": "Chúng rất mỏng manh nên còn lại rất ít, vì vậy một con như thế có thể trị giá khoảng 2.000 bảng, có khi hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 173.5,
+      "end": 179.48,
+      "en": "Later in the 19th century, you could often take off the doll's hair if you can.",
+      "vi": "Cuối thế kỷ 19, nếu được thì bạn thường có thể gỡ tóc búp bê ra.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 179.8,
+      "end": 186.28,
+      "en": "You can often see the maker's name underneath and of course, the right one increases a doll's value.",
+      "vi": "Bên dưới thường có tên nhà sản xuất, và tất nhiên, đúng thương hiệu nổi tiếng thì búp bê càng có giá.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 187.88,
+      "end": 192.04,
+      "en": "There was a really big change in dolls at the beginning of the 20th century.",
+      "vi": "Đầu thế kỷ 20, búp bê có một bước thay đổi rất lớn.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 192.98,
+      "end": 201.06,
+      "en": "In the museum we have one of the earliest examples from about 1909 of a doll that's a model of a baby.",
+      "vi": "Trong bảo tàng có một trong những con búp bê hình em bé đầu tiên, từ khoảng năm 1909.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 202.1,
+      "end": 206.5,
+      "en": "Previously all dolls, the earlier ones were Little adults.",
+      "vi": "Trước đó, tất cả búp bê, những con đời đầu, đều là người lớn thu nhỏ.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 206.98,
+      "end": 210.82,
+      "en": "Now open your question paper and look at Talk or Lecture 2.",
+      "vi": "Bây giờ hãy mở đề và xem Bài nói 2.",
+      "canSkip": true
+    },
+    {
+      "id": 27,
+      "start": 220.69,
+      "end": 229.01,
+      "en": "Hello, I'm Stephen Mills. I will travel with you on the tiger tour to India, but I'm not your tour guide.",
+      "vi": "Xin chào, tôi là Stephen Mills. Tôi sẽ đi cùng các bạn trong tour xem hổ ở Ấn Độ, nhưng tôi không phải hướng dẫn viên.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 229.81,
+      "end": 237.41,
+      "en": "I work as an artist and I'm going to take some photographs of tigers so that I can use them when I paint some pictures later.",
+      "vi": "Tôi là họa sĩ, và tôi sẽ chụp ảnh hổ để sau này vẽ tranh.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 238.13,
+      "end": 243.89,
+      "en": "An expert guide will join the group when we arrive in India, but I'm leading the group until then.",
+      "vi": "Khi đến Ấn Độ, một hướng dẫn viên chuyên nghiệp sẽ đi cùng đoàn, nhưng cho đến lúc đó tôi sẽ dẫn đoàn.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 245.25,
+      "end": 250.16,
+      "en": "We leave London on 6 November, arriving in India the following day.",
+      "vi": "Chúng ta rời London ngày 6 tháng Mười một và đến Ấn Độ vào hôm sau.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 250.72,
+      "end": 254.88,
+      "en": "It's a good time of year to visit the wildlife park where the tigers live.",
+      "vi": "Đây là thời điểm đẹp trong năm để đến khu bảo tồn nơi loài hổ sinh sống.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 255.6,
+      "end": 262.8,
+      "en": "The rainy season finishes in October and later in the year the park gets more crowded and the tigers become shy.",
+      "vi": "Mùa mưa kết thúc vào tháng Mười, còn cuối năm thì khu bảo tồn đông khách hơn và hổ cũng nhút nhát hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 264,
+      "end": 266.8,
+      "en": "We'll spend 10 days in the wildlife park.",
+      "vi": "Chúng ta sẽ ở khu bảo tồn 10 ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 267.44,
+      "end": 273.76,
+      "en": "There are 20 other types of animal and 300 types of bird to see, as well as tigers.",
+      "vi": "Ngoài hổ, còn có 20 loài động vật khác và 300 loài chim để ngắm.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 274.37,
+      "end": 279.97,
+      "en": "There are 18 of us all together and everything is organised for our comfort by the tour company.",
+      "vi": "Cả đoàn có 18 người, mọi thứ đều được công ty du lịch sắp xếp chu đáo để chúng ta thoải mái.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 280.69,
+      "end": 285.41,
+      "en": "For example, although we're in the jungle, we won't have to sleep in tents.",
+      "vi": "Ví dụ, dù ở giữa rừng nhưng chúng ta không phải ngủ lều.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 285.81,
+      "end": 288.85,
+      "en": "The hotels where we'll stay are all very comfortable.",
+      "vi": "Các khách sạn chúng ta ở đều rất tiện nghi.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 289.89,
+      "end": 295.17,
+      "en": "To be sure of seeing tigers, we'll stay in two different parts of the wildlife park.",
+      "vi": "Để chắc chắn được thấy hổ, chúng ta sẽ ở hai khu khác nhau của khu bảo tồn.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 295.73,
+      "end": 300.4,
+      "en": "We'll spend three days in the north where we'll travel around in an open truck,",
+      "vi": "Ba ngày đầu ở phía bắc, chúng ta sẽ đi lại bằng xe tải mui trần,",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 300.45,
+      "end": 306.57,
+      "en": "and the rest of the time in the south where we'll travel around on elephants. That should be fun.",
+      "vi": "thời gian còn lại ở phía nam, chúng ta sẽ cưỡi voi đi tham quan. Chắc sẽ vui lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 307.77,
+      "end": 314.25,
+      "en": "On the way back to London, we have dinner and one night's bed and breakfast in the Indian capital, Delhi.",
+      "vi": "Trên đường về London, chúng ta sẽ ăn tối và nghỉ một đêm, có bữa sáng, ở thủ đô Delhi của Ấn Độ.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 314.73,
+      "end": 319.13,
+      "en": "There you can either go sightseeing or go shopping, whichever you prefer.",
+      "vi": "Ở đó bạn có thể đi tham quan hoặc mua sắm, tùy thích.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 319.85,
+      "end": 326.81,
+      "en": "But please note that lunch is not provided on our day of departure as the plane leaves at 2 in the afternoon.",
+      "vi": "Nhưng xin lưu ý là ngày về không có bữa trưa, vì 2 giờ chiều máy bay đã cất cánh.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 330.77,
+      "end": 334.37,
+      "en": "Now open your question paper and look at Talk or Lecture 3.",
+      "vi": "Bây giờ hãy mở đề và xem Bài nói 3.",
+      "canSkip": true
+    },
+    {
+      "id": 45,
+      "start": 345.17,
+      "end": 350.5,
+      "en": "For the second in our series about locally run businesses, we meet Simon Wynridge,",
+      "vi": "Trong số thứ hai của chuyên mục về các doanh nghiệp địa phương, chúng ta gặp Simon Windridge,",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 350.6,
+      "end": 356.54,
+      "en": "co founder of the hugely successful Winridge Forest Railway Park. Welcome Simon.",
+      "vi": "đồng sáng lập Công viên Đường sắt Rừng Windridge vô cùng thành công. Chào anh, Simon.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 357.26,
+      "end": 361.26,
+      "en": "Now, perhaps you can begin by telling us a little bit about how it all started.",
+      "vi": "Có lẽ anh bắt đầu bằng việc kể qua về cơ duyên ra đời của công viên nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 361.9,
+      "end": 372.62,
+      "en": "Well, during the 1970s, my wife Liz and I had just acquired 80 acres of sheep farming land and we decided to settle down and have children.",
+      "vi": "Vâng, những năm 1970, vợ chồng tôi, Liz và tôi, vừa mua được 80 mẫu đất chăn cừu và quyết định ổn định cuộc sống, sinh con.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 373.26,
+      "end": 376.94,
+      "en": "Pretty soon we had a daughter, Sarah, and a son, Duncan.",
+      "vi": "Chẳng bao lâu sau chúng tôi có con gái Sarah và con trai Duncan.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 377.5,
+      "end": 379.5,
+      "en": "The place was wonderful for the kids.",
+      "vi": "Nơi này là thiên đường cho bọn trẻ.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 379.74,
+      "end": 386.94,
+      "en": "They particularly loved trains and gradually built up an enormous network of miniature railway track.",
+      "vi": "Chúng đặc biệt mê tàu hỏa, và dần dần dựng nên cả một mạng lưới đường ray mô hình khổng lồ.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 388,
+      "end": 391.26,
+      "en": "I began to develop larger scale models of locomotives.",
+      "vi": "Tôi bắt đầu làm những mô hình đầu máy cỡ lớn hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 391.3,
+      "end": 399.36,
+      "en": "But we didn't think anything more of it until I went on a trip to a theme park near Birmingham and decided we could do a much better job.",
+      "vi": "Nhưng chúng tôi chẳng nghĩ gì thêm, cho đến khi tôi đi một công viên giải trí gần Birmingham và thấy mình có thể làm tốt hơn nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 400.24,
+      "end": 407.82,
+      "en": "So we set up a small one ourselves based on the miniature railway and we opened to the public for just a month that year,",
+      "vi": "Thế là chúng tôi tự lập một công viên nhỏ dựa trên đường ray mô hình, và năm đó chỉ mở cửa đón khách đúng một tháng,",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 407.9,
+      "end": 416.32,
+      "en": "1984 in July, our driest month because our children said they didn't want our guests to have a miserable wet visit.",
+      "vi": "tháng Bảy năm 1984, tháng khô ráo nhất, vì các con tôi bảo không muốn khách đến chơi mà bị ướt sũng, khổ sở.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 417.63,
+      "end": 421.87,
+      "en": "I dealt with park business and Liz carried on with the farm work.",
+      "vi": "Tôi lo việc của công viên, còn Liz tiếp tục lo trang trại.",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 423.15,
+      "end": 426.67,
+      "en": "It soon became clear that we were onto a winner.",
+      "vi": "Chẳng mấy chốc đã thấy rõ là chúng tôi đã chọn đúng hướng.",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "start": 426.83,
+      "end": 433.15,
+      "en": "We began to extend the railway track and lay it among more interesting landscape by planting trees",
+      "vi": "Chúng tôi bắt đầu kéo dài đường ray và cho nó chạy qua những khung cảnh thú vị hơn, bằng cách trồng thêm cây,",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "start": 433.33,
+      "end": 439.15,
+      "en": "which in turn attracted more wildlife and by making cuttings through the rock.",
+      "vi": "nhờ vậy lại thu hút thêm động vật hoang dã, và bằng cách đục những đường xẻ xuyên qua đá.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "start": 440.67,
+      "end": 444.2,
+      "en": "Nowadays we're open all year round and we're pleased to say that",
+      "vi": "Giờ chúng tôi mở cửa quanh năm, và rất vui được nói rằng",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "start": 444.3,
+      "end": 450.97,
+      "en": "Wim Ridge is is one of the most popular visitor attractions in the area with 50,000 visitors a year.",
+      "vi": "Windridge là một trong những điểm tham quan nổi tiếng nhất trong vùng, với 50.000 lượt khách mỗi năm.",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "start": 451.53,
+      "end": 454.97,
+      "en": "A million and a half people have been through our doors since we opened.",
+      "vi": "Từ khi mở cửa đến nay, đã có một triệu rưỡi lượt khách ghé thăm.",
+      "canSkip": false
+    }
+  ]
+}

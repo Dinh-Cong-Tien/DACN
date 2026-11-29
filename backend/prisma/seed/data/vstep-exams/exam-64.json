@@ -1,0 +1,622 @@
+{
+  "id": "exam-64",
+  "title": "Đề thi VLU 64",
+  "duration": 172,
+  "date": "2026-06-19",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Science and Importance of Sunscreen",
+            "text": "<p>Many people enjoy sunny days at the beach, in the park or on the football field, but the same sunlight that lifts our mood can also damage our skin. Too much ultraviolet light, or UV, can cause painful burns and may lead to skin cancer over many years. For this reason, sunscreen is a <strong>vital</strong> part of staying safe outdoors. Millions of people use it every summer, yet many still make simple mistakes. This passage explains how it works and how to use it well.</p><p>Sunlight contains two main types of UV that reach the ground, called UVA and UVB. UVB is the main cause of sunburn, while UVA goes deeper into the skin and is reportedly linked to ageing and to DNA damage that may increase the risk of melanoma. The number on a bottle, called the sun protection factor or SPF, mainly measures protection against UVB. As a rough guide, SPF 15 blocks about 93 per cent of burning rays, SPF 30 about 97 per cent and SPF 50 about 98 per cent. A higher number therefore gives only a small extra benefit, and it does not last longer. The SPF rating itself was reportedly introduced by Franz Greiter in 1974.</p><p>There are two main kinds of sunscreen, and they work in different ways. Mineral sunscreens contain zinc oxide or titanium dioxide, which sit on top of the skin and mainly absorb UV, although they also <strong>reflect</strong> and scatter some of it. Chemical sunscreens absorb UV and release the energy as heat, and many people find these products lighter and easier to rub in. Mineral products are often preferred by people with sensitive skin, although they can leave a pale film. Some chemicals have caused concern for the oceans, and Hawaii banned sunscreens containing oxybenzone and octinoxate in 2018 to protect its coral reefs.</p><p>Using sunscreen correctly matters as much as choosing a good one in the first place. An average adult needs about 35 millilitres, or roughly six teaspoons, to cover the whole body, but studies suggest that people usually apply only a quarter to a half of that amount. Look for a broad-spectrum product, which protects against both UVA and UVB, and reapply it every two hours. Parents should take extra care with their children, and it is wise to protect <strong>them</strong> with shade, hats and sunscreen.</p><p>Sunscreen is not magic, and it works best together with other habits. Staying in the shade at midday, wearing a hat and light clothing, and avoiding long periods in strong sun all reduce the amount of UV reaching the skin. Some people worry that sunscreen reduces vitamin D, but typical use usually does not cause a deficiency, and fatty fish and supplements are other sources. In short, a few minutes of care before going outside can protect the skin for life.</p>"
+          },
+          "suggestion": "<p><b>Để làm tốt bài đọc về này, bạn có thể áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 đặt vấn đề về việc ánh nắng có thể gây hại cho da và khẳng định kem chống nắng đóng vai trò quan trọng, nhưng nhiều người vẫn mắc sai lầm; các đoạn tiếp theo lần lượt giải thích cơ chế tia UV, loại kem chống nắng, cách sử dụng chuẩn và các biện pháp bổ trợ. Do đó, phương án đúng phải bao quát được việc kem chống nắng bảo vệ da khỏi tia cực độc hại nhưng chỉ thực sự hiệu quả khi được sử dụng đúng cách.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R1Q2</b>, tìm từ khóa \"SPF\" ở đoạn 2 để thấy nó chủ yếu đo lường khả năng bảo vệ chống lại các tia UVB gây cháy nắng (Protection against the UVB rays that cause sunburn).</li><li>Với <b>R1Q4</b>, định vị đoạn 4 về lượng kem chống nắng cần thiết cho người lớn (Around 35 millilitres, or roughly six teaspoons in total).</li><li>Với <b>R1Q7</b>, quét đoạn 5 để xác định thông tin về vitamin D, khẳng định việc sử dụng kem chống nắng thông thường thường không gây ra sự thiếu hụt (Typical sunscreen use usually does not cause a deficiency).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b><ul><li>Với <b>R1Q3</b>, từ <strong>\"vital\"</strong> ở đoạn 1 dùng để chỉ một phần cực kỳ cần thiết, quan trọng trong việc giữ an toàn ngoài trời (very important).</li><li>Với <b>R1Q5</b>, từ <strong>\"reflect\"</strong> ở đoạn 3 nằm trong ngữ cảnh miêu tả khoáng chất trong kem chống nắng phản xạ và tán xạ một phần tia UV (send back).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Tập trung vào đại từ <strong>\"them\"</strong> ở đoạn 4 trong câu \"Parents should take extra care with their children, and it is wise to protect them with shade...\". Chiếu ngược lại danh từ chỉ đối tượng vừa được nhắc đến ngay trước đó, xác định \"them\" thay thế cho trẻ em (children).</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q8):</b> Đối chiếu từng phương án với đoạn 5: việc ở trong bóng râm (đoạn 5), đội mũ và mặc quần áo sáng màu (đoạn 5), tránh tiếp xúc lâu dưới nắng gắt (đoạn 5) đều được đề cập; trong khi việc sử dụng giường tắm nắng (sunbed) trước kỳ nghỉ hoàn toàn không xuất hiện trong bài.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ các đoạn 4 và 5 – nơi tác giả nhấn mạnh việc dùng đủ lượng kem, thoa lại mỗi hai giờ kết hợp cùng mũ, bóng râm và các thói quen tránh nắng – từ đó suy luận rằng kem chống nắng hoạt động hiệu quả nhất khi được sử dụng rộng rãi, thoa lại thường xuyên kèm theo các biện pháp che chắn phụ trợ.</li><li><b>Dạng câu hỏi Mục đích tác giả (R1Q10):</b> Đánh giá toàn mạch văn bản từ đoạn mở đầu đến kết luận, tác giả giải thích các loại tia UV, phân loại kem chống nắng, hướng dẫn liều lượng bôi và các cách bảo vệ da bổ sung. Do đó, mục đích chính là giải thích cách hoạt động của kem chống nắng và cách mọi người nên sử dụng chúng (To explain how sunscreen works and how people should use it).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết nhanh các câu hỏi tra cứu thông tin trực tiếp (R1Q2, R1Q4, R1Q7, R1Q8) và các câu hỏi từ vựng - quy chiếu (R1Q3, R1Q5, R1Q6). Sau đó, dựa trên cơ sở dữ liệu đó để hoàn thành các câu hỏi suy luận, tìm ý chính và mục đích tác giả (R1Q1, R1Q9, R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Time in the sun is dangerous and should always be avoided",
+                "Mineral sunscreens are much safer for the ocean than chemical ones",
+                "Sunscreen protects the skin from harmful UV but only when used correctly",
+                "A higher SPF number lets most people stay outdoors far longer"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does SPF mainly measure?</span>",
+              "options": [
+                "Protection against the UVB rays that cause sunburn",
+                "How long the sunscreen stays on skin in water",
+                "The amount of UVA that reaches deeper skin layers",
+                "Whether the product contains zinc oxide or other minerals"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"vital\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "rather boring",
+                "very important",
+                "slightly useful",
+                "fairly expensive"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, how much sunscreen does an average adult need for the whole body?</span>",
+              "options": [
+                "Only one teaspoon, as more would feel sticky and heavy",
+                "Two full bottles, since the skin absorbs it quickly",
+                "Approximately one drop comparable in size to a coin",
+                "Around 35 millilitres, or roughly six teaspoons in total"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"reflect\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "send back",
+                "pull inside",
+                "let through",
+                "break apart"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "parents",
+                "adults",
+                "children",
+                "studies"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is said about vitamin D?</span>",
+              "options": [
+                "Sunscreen blocks all vitamin D, so everyone then needs supplements",
+                "Fatty fish contains none, so people should avoid eating it",
+                "Only mineral products reduce it, while chemical ones change nothing",
+                "Typical sunscreen use usually does not cause a deficiency"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a way to reduce UV exposure?</span>",
+              "options": [
+                "Staying in shaded areas during the midday hours",
+                "Using a sunbed before going on holiday",
+                "Wearing a hat and some loose light clothing",
+                "Avoiding very long periods in the strong sun"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 4 and 5?</span>",
+              "options": [
+                "Sunscreen works best when used freely and reapplied often with extra shade",
+                "Anyone wearing SPF 50 never needs to reapply throughout the day",
+                "Children should stay indoors whenever the sun is shining very strongly",
+                "Hats and shade make sunscreen completely unnecessary for most adults today"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To advertise a particular brand of sunscreen to beach holiday customers",
+                "To argue that governments should ban every chemical sunscreen in the world",
+                "To compare the long history of tanning fashions in Europe and America",
+                "To explain how sunscreen works and how people should use it"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Electronic Waste and Its Toxic Legacy in Tiger Shark Populations",
+            "text": "<p>The world now produces a <strong>staggering</strong> quantity of electronic waste, with an estimated 62 million tonnes generated in 2022, reportedly 82 per cent more than in 2010. Forecasts suggest that the figure could reach 82 million tonnes by 2030. Only about 22 per cent of the total was formally collected and recycled, so much of the rest may end up in landfill, in storage or in informal recycling. This growing pile is more than an inconvenience, because many of its components are poisonous.</p><p>Electronic devices contain lead, mercury, cadmium and brominated flame retardants, substances that are harmless while sealed inside a working phone but dangerous once casings are crushed or burned. E-waste reportedly makes up about three per cent of landfill waste but around 70 per cent of its toxic material. When rain washes leaked metals and chemicals from dumps into rivers, they can eventually travel to the sea. Once there, persistent compounds can enter the food chain, where concentrations tend to increase at each step.</p><p>Few animals illustrate this problem better than the tiger shark, a large tropical predator. Adults typically measure between three and a half and almost five metres, and the species has the widest diet of any shark, eating fish, seabirds, turtles, rays and even other sharks. Its habit of swallowing almost anything has earned it the nickname garbage can of the sea, and licence plates and tyres have reportedly been found in stomachs. As an apex predator, it sits at the top of the food chain and may collect contaminants carried by everything beneath it.</p><p>Researchers have reportedly detected flame retardants and heavy metals in several shark species, although direct evidence linking tiger shark decline to electronic waste remains limited. Their biology nevertheless makes the problem plausible, since tiger sharks reportedly live beyond twelve years, mature slowly and carry pups for up to sixteen months. Females mate only about once every three years, so any harm to reproduction could leave a population in a <strong>precarious</strong> position for decades. The species is already listed as near threatened, mainly because of fishing and finning.</p><p>The same dumps that may threaten marine life also endanger the people who work in them. Informal recycling sites rely on workers, many of <strong>whom</strong> handle toxic materials with little protective equipment. At Agbogbloshie in Ghana, soil samples reportedly contained lead at up to 18,125 parts per million, far above the 400 considered acceptable for play areas by the United States environmental agency. In Guiyu in China, a study found that children's average blood lead level was 15.3 micrograms per decilitre, compared with 9.9 at a control site.</p><p>Solving the problem requires action at several levels, beginning with the design of devices that last longer, contain fewer hazardous substances and can be repaired or recycled easily. The Basel Convention of 1989 regulates the movement of hazardous waste between countries, and the European Union has reportedly restricted lead, mercury and cadmium in new products since 2003. Consumers can help by keeping devices longer and returning old ones to certified collectors. Whether such measures arrive in time to protect long-lived predators such as the tiger shark remains uncertain, but the evidence for action is already strong.</p>"
+          },
+          "suggestion": "<p><b>Để làm tốt bài đọc về này, bạn có thể áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 nêu lên sự gia tăng chóng mặt của rác thải điện tử và nguy cơ độc hại; các đoạn tiếp theo lần lượt phân tích độc tố ảnh hưởng đến sinh vật biển (như cá mập hổ) và những người lao động tại các bãi tái chế thủ công; đoạn cuối đưa ra các giải pháp quản lý. Do đó, phương án đúng phải khái quát được việc các thiết bị điện tử bị vứt bỏ giải phóng chất độc gây hại cho động vật ăn thịt biển và người lao động thủ công.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7, R2Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R2Q2</b>, tìm dữ liệu ở đoạn 1 về tỷ lệ thu gom và tái chế chính thức chỉ khoảng 22% (Just over one fifth of the global total).</li><li>Với <b>R2Q4</b>, quét từ đoạn 2 để xác định lý do chất độc hại bùng phát khi lớp vỏ bị nghiền nát hoặc đốt cháy (They become hazardous when casings are crushed or burned).</li><li>Với <b>R2Q7</b>, quét từ khóa \"diet\" hoặc \"tiger shark\" ở đoạn 3 để thấy khẩu phần cực kỳ đa dạng, bao gồm cả rùa và các loài cá mập khác.</li><li>Với <b>R2Q8</b>, đối chiếu thông tin ở đoạn 4: việc di cư đến vùng sinh sản Bắc Cực hoàn toàn không được đề cập (Regular migration towards remote Arctic breeding grounds).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b><ul><li>Với <b>R2Q3</b>, từ <strong>\"staggering\"</strong> ở đoạn 1 diễn tả khối lượng rác thải điện tử khổng lồ, cực kỳ lớn (extremely large).</li><li>Với <b>R2Q5</b>, từ <strong>\"precarious\"</strong> ở đoạn 4 mô tả tình trạng dễ bị tổn thương, không ổn định và rủi ro của quần thể cá mập (unstable and risky).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung vào đại từ <strong>\"whom\"</strong> trong mệnh đề \"...workers, many of whom handle toxic materials...\". Chiếu ngược lại danh từ chỉ người đứng ngay trước đó, xác định \"whom\" thay thế cho những công nhân (workers).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Kết hợp thông tin từ các đoạn 4, 5 và 6 – nơi chỉ ra vòng đời sinh sản chậm, thời gian mang thai dài của cá mập hổ cũng như việc tiếp xúc với chất độc từ rác thải – từ đó suy luận rằng tốc độ sinh sản chậm và tuổi thọ kéo dài khiến loài cá mập này vô cùng dễ bị tổn thương trước ô nhiễm độc hại.</li><li><b>Dạng câu hỏi Mục đích tác giả (R2Q10):</b> Đánh giá toàn mạch văn bản từ việc bóc tách số liệu rác thải, độc tố ngấm vào chuỗi thức ăn, ảnh hưởng đến cá mập hổ cho đến nguy hiểm đối với công nhân bãi rác và hướng giải quyết, mục đích chính của tác giả là xem xét rác thải điện tử đe dọa động vật hoang dã lẫn con người như thế nào (To examine how electronic waste may threaten both wildlife and people).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi tra cứu thông tin trực tiếp (R2Q2, R2Q4, R2Q7, R2Q8) và các câu hỏi từ vựng - quy chiếu (R2Q3, R2Q5, R2Q6). Sau đó, dựa trên cơ sở dữ liệu đó để hoàn thành các câu hỏi suy luận, tìm ý chính và mục đích tác giả (R2Q1, R2Q9, R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Recycling programmes have already solved the problem of electronic waste disposal",
+                "Discarded electronics release toxins that may harm marine predators and informal workers",
+                "Tiger sharks have become extinct because of fishing and finning worldwide",
+                "Wealthy countries have stopped exporting electronic waste to developing nations entirely"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how much of the e-waste was formally collected and recycled?</span>",
+              "options": [
+                "Over half, thanks to strict new laws in Europe",
+                "Hardly any, because most devices are still in use",
+                "About half, though most of it was then exported",
+                "Just over one fifth of the global total"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"staggering\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "extremely large",
+                "rather modest",
+                "slowly rising",
+                "carefully planned"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why are the substances in electronic devices dangerous?</span>",
+              "options": [
+                "Plastic casings react badly with water inside landfill sites",
+                "Rare metals explode whenever old batteries touch household rubbish",
+                "They become hazardous when casings are crushed or burned",
+                "Manufacturers add extra poisons so that devices cannot be copied"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"precarious\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "secure and stable",
+                "unstable and risky",
+                "famous and admired",
+                "large and growing"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whom\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "materials",
+                "devices",
+                "countries",
+                "workers"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is the diet of the tiger shark like?</span>",
+              "options": [
+                "Mostly small fish caught near coastal coral reefs every single day",
+                "Seabirds and sea snakes only, because larger prey avoids warm water",
+                "It is unusually wide, including turtles and even other sharks",
+                "Almost entirely marine mammals, which it hunts in large cooperative groups"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned about tiger sharks?</span>",
+              "options": [
+                "Regular migration towards remote Arctic breeding grounds",
+                "Slow maturity that limits how quickly numbers recover",
+                "Pregnancies that can last up to sixteen months",
+                "A near threatened conservation status linked to fishing"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 4, 5, and 6?</span>",
+              "options": [
+                "Recycling plants across Europe are the main cause of shark deaths",
+                "Slow breeding and long lives leave sharks very exposed to toxic pollution",
+                "Informal workers earn enough to buy protective equipment without outside help",
+                "Fishing bans alone would fully protect every large shark population worldwide"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To promote the sale of long lasting electronic devices to consumers",
+                "To prove that tiger sharks are dying mainly because of electronic waste",
+                "To describe how scientists catch and tag large sharks in tropical waters",
+                "To examine how electronic waste may threaten both wildlife and people"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Hanoi Cuisine: Identity, Heritage, and the Pressures of Modernity",
+            "text": "<p>Few cities define themselves through food as completely as Hanoi, where a bowl of noodles can carry as much meaning as a monument. Dishes such as phở, bún chả and chả cá Lã Vọng are celebrated far beyond Vietnam, yet their northern roots and careful rules are often overlooked by international diners. This passage examines how the cuisine expresses identity and how it is changing. The story is one of heritage, adaptation and anxiety about what may be lost.</p><p>Northern cooking is often described as the most <strong>austere</strong> of Vietnam's three regional traditions, because it relies on subtle combinations of ingredients rather than strong sweet, sour or spicy notes. Colder weather reportedly limited the use of spices, so black pepper rather than chilli became the main source of heat. Freshwater fish, crabs and shellfish feature prominently, and dill may garnish fish dishes. The result is a cuisine that rewards attention rather than demanding it.</p><p>Behind this restraint lies a philosophy of balance, in which the five tastes of spicy, sour, bitter, salty and sweet are each linked to an element and an organ. Dishes also aim to combine several colours, and ingredients are judged as warming or cooling according to yin and yang. Duck, regarded as a cooling meat, is traditionally paired with warming ginger fish sauce. Fish sauce itself, made from fermented raw fish, appears on almost every table.</p><p>Colonial history added another layer, because French rule reportedly made beef more widely eaten, introduced produce such as potatoes, tomatoes and carrots, and inspired dishes like bò sốt vang. The baguette became bánh mì, which is now one of the country's most popular fast foods. Such borrowings were absorbed on local terms, with Vietnamese cooks adapting foreign ingredients to existing principles of balance instead of copying French recipes.</p><p>Phở, perhaps the best known export of northern cooking, is said to have originated in Van Cu in Nam Định province, and it later developed distinct northern, Huế and Saigon styles. Other northern dishes, including bún riêu and bánh cuốn, spread southwards with migration. Recognition abroad has followed, and CNN reportedly included phở in a 2024 list of the world's best soups, while Vietnam has held an annual Phở Day since 2017.</p><p>Modernity brings opportunity to the kitchens of the capital, but it also brings pressure. <strong>[1]</strong> Tourism has widened the audience, and visitors now queue at stalls that once served mainly neighbours and office workers. <strong>[2]</strong> Authorities in several Asian cities have reportedly tried to move street vendors off the pavements, a policy that many residents regard as a threat to everyday food culture. <strong>[3]</strong> In some kitchens, artificial food dyes are reportedly replacing traditional natural colourings, a quiet substitution that few diners notice. <strong>[4]</strong> That erosion would be hard to reverse, because flavour memory passes from household to household through meals rather than through books.</p><p>Preserving a food culture is therefore not simply a matter of freezing recipes in time, because dishes live through the daily choices of cooks and customers. Some younger chefs reportedly reinterpret classic dishes rather than abandon <strong>them</strong>, adjusting portions and presentation while keeping the underlying balance. Efforts to <strong>codify</strong> authentic recipes may help to protect heritage, yet they risk turning a living tradition into a museum piece. In Hanoi, as elsewhere, identity is kept alive by eating, not merely by remembering.</p>"
+          },
+          "suggestion": "<p><b>Để làm tốt bài đọc về này, bạn có thể áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 đặt vấn đề ẩm thực Hà Nội phản ánh bản sắc văn hóa sâu sắc và đang đứng trước những lo âu về nguy cơ bị mai một; các đoạn tiếp theo lần lượt phân tích tính tiết chế, triết lý âm dương, sự giao thoa thuộc địa, sự lan tỏa của phở và những sức ép từ hiện đại hóa. Do đó, phương án đúng phải khái quát được việc ẩm thực Hà Nội thể hiện một bản sắc được cân nhắc kỹ lưỡng nhưng quá trình hiện đại hóa nay đang đe dọa làm xói mòn.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R3Q2</b>, tìm từ khóa \"spicy\" hoặc \"colder weather\" ở đoạn 2 để thấy thời tiết lạnh hạn chế việc dùng gia vị mạnh, tiêu đen thay thế ớt (Colder weather reportedly limited the use of spices).</li><li>Với <b>R3Q5</b>, định vị đoạn 3 về cách phục vụ thịt vịt truyền thống kết hợp với nước mắm gừng có tính ấm để tạo sự cân bằng (It is paired with warming ginger fish sauce to restore balance).</li><li>Với <b>R3Q8</b>, đối chiếu đoạn 6: việc du khách xếp hàng (ý [1]), phẩm màu nhân tạo thay thế màu tự nhiên (ý [3]) và việc dẹp hàng quán vỉa hè (ý [2]) đều được đề cập; trong khi chi tiết siêu thị mua đứt các tiệm mì gia đình hoàn toàn không xuất hiện.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b><ul><li>Với <b>R3Q3</b>, từ <strong>\"austere\"</strong> ở đoạn 2 dùng để miêu tả sự thanh đạm, mộc mạc và đơn giản của ẩm thực miền Bắc, thiên về sự kết hợp tinh tế thay vì vị đậm nồng (plain and simple).</li><li>Với <b>R3Q7</b>, từ <strong>\"codify\"</strong> ở đoạn 7 nằm trong ngữ cảnh hệ thống hóa, quy chuẩn hóa công thức truyền thống thành văn bản (set down formally).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào đoạn văn (R3Q4):</b> Đọc các vị trí đánh dấu trong đoạn 6. Vị trí [4] nằm ngay sau câu nói về việc phẩm màu nhân tạo đang dần thay thế màu sắc tự nhiên vốn có trong một số nhà bếp. Câu cần điền bắt đầu bằng cụm \"Such a substitution risks eroding the colour balance...\" tạo sự liên kết ngữ nghĩa hoàn hảo nhất với sự thay thế phẩm màu này.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Tập trung vào đại từ <strong>\"them\"</strong> ở đoạn 7 trong câu nói về việc các đầu bếp trẻ diễn giải lại các món ăn cổ điển thay vì từ bỏ chúng (\"...rather than abandon them\"). Áp dụng quy tắc quy chiếu ngược lại danh từ chỉ đối tượng vừa nhắc đến ngay trước đó, xác định \"them\" thay thế cho các món ăn kinh điển (classic dishes).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 4, 5 và 6 – nơi đề cập đến việc ẩm thực miền Bắc tiếp thu các yếu tố ngoại lai (như ảnh hưởng Pháp), đạt được sự công nhận quốc tế rộng rãi nhưng đồng thời cũng đối mặt với các áp lực từ hiện đại hóa, thương mại hóa và vỉa hè – từ đó suy luận rằng ẩm thực miền Bắc đã tiếp thu các ảnh hưởng bên ngoài và đạt được sự công nhận trong khi vẫn phải đối mặt với những áp lực mới.</li><li><b>Dạng câu hỏi Mục đích tác giả (R3Q10):</b> Đánh giá toàn mạch văn bản từ đoạn mở đầu đến kết luận, tác giả đi từ nét đặc trưng, triết lý, lịch sử hình thành cho đến những thách thức của nhịp sống hiện đại đối với các món ăn Hà Nội. Do đó, mục đích chính là khám phá cách thức ẩm thực Hà Nội phản ánh bản sắc và đối mặt với các áp lực hiện đại (To explore how Hanoi's food reflects identity and faces modern pressures).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi tra cứu thông tin trực tiếp (R3Q2, R3Q4, R3Q5, R3Q8) và các câu hỏi từ vựng - quy chiếu (R3Q3, R3Q6, R3Q7). Sau đó, dựa trên nền tảng dữ liệu đó để hoàn thành các câu hỏi suy luận, tìm ý chính và mục đích tác giả (R3Q1, R3Q9, R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "French colonial rule created northern Vietnamese cooking out of imported ingredients alone",
+                "Street vendors have successfully protected traditional recipes from every outside influence",
+                "Hanoi's cuisine expresses a carefully balanced identity that modernisation now threatens to erode",
+                "Spicy southern dishes have replaced milder northern recipes in most restaurants"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why is northern food less spicy than southern food?</span>",
+              "options": [
+                "Colder weather reportedly limited the use of spices",
+                "Northern farmers refused to grow chilli plants for religious reasons",
+                "French colonial cooks banned strong spices from every government kitchen",
+                "Fish sauce already supplies all of the heat required"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"austere\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "rich and heavy",
+                "plain and simple",
+                "hot and spicy",
+                "sweet and sticky"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a substitution risks eroding the colour balance that the cuisine has long prized.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, how is duck traditionally served?</span>",
+              "options": [
+                "Cooks boil it with cooling cucumber and then serve it alone",
+                "It is paired with warming ginger fish sauce to restore balance",
+                "It is avoided in winter because the meat is considered too warming",
+                "Charcoal grilling and fresh herbs are the usual northern treatment"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 7 refers to _______.</span>",
+              "options": [
+                "younger chefs",
+                "local customers",
+                "classic dishes",
+                "original recipes"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"codify\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "set down formally",
+                "change quickly",
+                "export widely",
+                "forget slowly"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Visitors now queueing at stalls that once served neighbours",
+                "Artificial food dyes appearing in place of natural colourings",
+                "Attempts to move street vendors off the pavements",
+                "Supermarket chains buying family noodle shops outright"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4, 5, and 6 about northern Vietnamese cuisine?</span>",
+              "options": [
+                "Foreign visitors have little interest in northern dishes outside the capital today",
+                "French cooks invented phở shortly after rejecting every Vietnamese noodle tradition",
+                "Northern cooking has absorbed outside influences and gained recognition while facing new pressures",
+                "Artificial colourings have been banned in all restaurants across the northern provinces"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To explore how Hanoi's food reflects identity and faces modern pressures",
+                "To persuade tourists to avoid street food and eat in hotel restaurants",
+                "To compare Vietnamese cooking with French cuisine in three major cities",
+                "To teach readers exactly how to cook phở at home"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Agarwood and Aquilaria crassna: Biology, Trade, and the Limits of Conservation",
+            "text": "<p>Few natural products are as <strong>coveted</strong> as agarwood, the dark, fragrant resinous heartwood that forms inside certain trees and is burned as incense or distilled into the perfume ingredient known as oud. Its value is so high that it is counted among the world's most expensive woods. One of its commonly harvested sources, Aquilaria crassna, is native to Southeast Asia. This passage examines how the resin forms, why trade in it is so lucrative, and whether conservation can keep pace.</p><p>Agarwood is not a normal part of a healthy tree, but a response to injury, because an ambrosia beetle bores into the trunk or roots and a mould, Phaeoacremonium parasitica, then infects the wound. The tree defends itself by producing resin, and the heartwood darkens and becomes denser, shifting from pale beige to red, brown or even black. In natural forests, only about seven in a hundred trees reportedly become infected. Rarity at the source therefore sets the scarcity that drives the market.</p><p>The genus Aquilaria contains about seventeen species, of which nine are known to produce agarwood, and Aquilaria malaccensis has long been regarded as the primary source. Aquilaria crassna and Aquilaria sinensis are also commonly harvested, and several species occur in Vietnam, Cambodia and Laos. Because only a small share of wild trees contains resin, harvesters may fell many in the hope of finding it, a practice that quickly thins the forest.</p><p>Superior pure agarwood has reportedly sold for as much as US$290,000 per kilogram, while adulterated or plantation material can fetch as little as US$100, a disparity of almost three thousand times. <strong>[1]</strong> That incentive is far from new, since Indian texts reportedly describe agarwood as a fragrant product as early as 1400 BCE. <strong>[2]</strong> Egyptian funeral rites reportedly used it more than three thousand years ago. <strong>[3]</strong> Modern demand centres on perfumery, where oud is a common base note, often paired with rose, and on incense used in religious and domestic settings. <strong>[4]</strong> The oil is chemically complex, and about 70 kilograms of wood yield no more than 20 millilitres.</p><p>International regulation has tried to slow this exploitation, and CITES listed Aquilaria malaccensis in Appendix II in 1995 before extending the listing to every Aquilaria species in 2004. Aquilaria crassna, <strong>whose</strong> wild populations have shrunk under harvesting pressure, is assessed as critically endangered by the IUCN. Listing in Appendix II does not ban trade, however, but requires exports to be licensed and shown not to damage wild populations, which depends on honest monitoring by exporting countries.</p><p>Plantations offer an apparent solution, since trees can be inoculated with fungus to induce resin, and commercial plantations reportedly exist in India, Bangladesh and Bhutan. Yet inoculation techniques have varied in effectiveness, and some buyers dismiss the plantation product as fake. The profits at stake have long been large, since a pound of Calambac bought in Hội An for 15 taels could reportedly be sold in Nagasaki for 600 taels. Meanwhile, the premium paid for wild resin sustains a <strong>clandestine</strong> trade that may keep drawing harvesters into protected forests.</p><p>Conservation of agarwood therefore faces a structural problem, because the very scarcity that protects the resin's value also pays for its destruction in remote forests. Licensing, plantations and monitoring each help, yet none removes the incentive to harvest wild trees while prices remain so high. A more durable answer may lie in making cultivated resin trusted and affordable enough to compete with the wild product. Until that happens, the trees themselves will continue to pay the price.</p>"
+          },
+          "suggestion": "<p><b>Để làm tốt bài đọc về này, bạn có thể áp dụng các chiến thuật sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 giới thiệu giá trị đắt đỏ của trầm hương và các nguồn gốc; các đoạn tiếp theo lần lượt phân tích cơ chế hình thành nhựa do tổn thương, sự khan hiếm trong tự nhiên, khoảng cách giá bán khổng lồ, các nỗ lực quản lý quốc tế (CITES), đồn điền trồng nhân tạo và những thách thức bảo tồn. Do đó, phương án đúng phải khái quát được việc giá trị cao bắt nguồn từ nhựa quý hiếm đang làm suy yếu công tác bảo tồn bất chấp các quy định và đồn điền.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R4Q2</b>, tìm từ khóa \"formed\" hoặc \"injury\" ở đoạn 2 để thấy rõ cơ chế cây sinh nhựa sau khi bị bọ cánh cứng đục khoét và nấm xâm nhập (A tree produces resin after a fungal infection).</li><li>Với <b>R4Q5</b>, định vị đoạn 3 để thấy vì chỉ một lượng nhỏ cây hoang dã chứa nhựa, thợ săn có thể phải đốn hạ nhiều cây với hy vọng tìm thấy trầm (They may fell many wild trees hoping to find resin).</li><li>Với <b>R4Q8</b>, đối chiếu đoạn 6: việc người mua từ chối trầm đồn điền là hàng giả (ý [2]), kỹ thuật tiêm chủng khác nhau về hiệu quả (ý [3]), và lợi nhuận lớn từ Calambac bán ở Nagasaki (ý [4]) đều được đề cập; trong khi các đồn điền thương mại ở Brazil và Peru hoàn toàn không xuất hiện.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b><ul><li>With <b>R4Q3</b>, từ <strong>\"coveted\"</strong> ở đoạn 1 diễn tả sự thèm khát, khao khát và được săn lùng, mong ước rất lớn (greatly desired).</li><li>Với <b>R4Q7</b>, từ <strong>\"clandestine\"</strong> ở đoạn 6 nằm trong ngữ cảnh miêu tả hoạt động buôn bán lén lút, bí mật và trái phép (done in secret).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào đoạn văn (R4Q4):</b> Đọc các vị trí đánh dấu [1], [2], [3], [4] ở đoạn 4. Vị trí [1] nằm ngay sau câu nói về chênh lệch giá khổng lồ giữa trầm tự nhiên và trầm nhân tạo/pha tạp (lên đến gần 3.000 lần). Câu cần điền bắt đầu bằng cụm \"Such a disparity rewards deception...\" tạo sự liên kết ngữ nghĩa hoàn hảo nhất với khoảng cách chênh lệch về giá (disparity) đó.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Tập trung vào đại từ quan hệ <strong>\"whose\"</strong> ở đoạn 5 trong mệnh đề \"...Aquilaria crassna, whose wild populations have shrunk...\". Chiếu ngược lại danh từ chỉ đối tượng sở hữu đứng ngay trước đó, xác định \"whose\" thay thế cho loài *Aquilaria crassna*.</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 4, 5 và 7 – nơi phân tích khoảng cách giá cả, các hạn chế của quy định CITES và việc các đồn điền chưa triệt tiêu được động lực khai thác – từ đó suy luận rằng giá trị cao tiếp tục kích thích nạn khai thác bất hợp pháp mà các quy định đơn thuần vẫn chưa ngăn chặn được.</li><li><b>Dạng câu hỏi Mục đích tác giả (R4Q10):</b> Đánh giá toàn mạch văn bản từ việc mô tả bản chất trầm hương, cơ chế tạo nhựa, sự chênh lệch giá, nỗ lực CITES cho đến bài toán bảo tồn chưa có lời giải triệt để, mục đích chính là giải thích lý do tại sao hoạt động buôn bán trầm hương vẫn duy trì bất chấp các nỗ lực bảo vệ (To explain why agarwood trade persists despite attempts at protection).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên xử lý nhanh các câu hỏi tra cứu thông tin trực tiếp (R4Q2, R4Q4, R4Q5, R4Q8) và các câu hỏi từ vựng - quy chiếu (R4Q3, R4Q6, R4Q7). Sau đó, dựa trên bức tranh dữ liệu đó để hoàn thành các câu hỏi suy luận, tìm ý chính và mục đích tác giả (R4Q1, R4Q9, R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Plantation inoculation has completely solved the problem of illegal harvesting everywhere",
+                "Aquilaria crassna is common and safe from extinction because trees regrow quickly",
+                "CITES has banned all international trade in agarwood and ended illegal markets",
+                "Agarwood's high value driven by rare resin undermines conservation despite regulation and plantations"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how is agarwood formed?</span>",
+              "options": [
+                "Heartwood gradually turns black as healthy trees age naturally",
+                "Lightning strikes crack the trunk and release sap into roots",
+                "A tree produces resin after a fungal infection",
+                "Beetles deposit the resin directly inside the roots of trees"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"coveted\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "widely feared",
+                "greatly desired",
+                "rarely used",
+                "easily found"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a disparity rewards deception and encourages harvesters to cut trees long before any resin has formed.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what may harvesters do because only a few wild trees contain resin?</span>",
+              "options": [
+                "They plant new seedlings beside every tree that they cut down",
+                "Most simply abandon the forest after a single unsuccessful season",
+                "They may fell many wild trees hoping to find resin",
+                "Local villagers inoculate every young tree with imported fungus"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whose\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Aquilaria malaccensis",
+                "the IUCN",
+                "wild populations",
+                "Aquilaria crassna"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"clandestine\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "openly regulated",
+                "done in secret",
+                "widely advertised",
+                "officially taxed"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Commercial plantations established across Brazil and Peru",
+                "Some buyers dismissing plantation agarwood as an inferior fake",
+                "Inoculation techniques that have varied widely in their effectiveness",
+                "A large profit on Calambac sold in Nagasaki"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4, 5, and 7 about agarwood conservation?</span>",
+              "options": [
+                "Plantation agarwood has already replaced wild resin in all major markets worldwide",
+                "CITES listing guarantees that exporting countries will protect every wild tree",
+                "High prices keep encouraging illegal harvesting that regulation alone has not yet stopped",
+                "Perfume makers no longer depend on oud because synthetic alternatives are cheaper"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade perfume companies to replace oud with cheaper synthetic ingredients",
+                "To describe how beetles and fungi damage healthy tropical forests",
+                "To report the latest agarwood auction prices in Asia",
+                "To explain why agarwood trade persists despite attempts at protection"
+              ],
+              "answer": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your childhood friend, Tom.</p> He is going on a business trip to the city where you are currently working and would like to meet you for dinner.",
+          "content": "<p class='mb-1'>I will be in your city next week for a business meeting. It has been a long time since we last met, so I would love to have dinner with you.</p><ul><li>Suggest a suitable place for the dinner.</li><li>Explain why you chose that location.</li><li>Provide details about the time and any arrangements for the meeting.</li></ul>",
+          "description": "Write an email responding to Tom. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng Informal Email vì người nhận là bạn thân từ thời thơ ấu.</li><li>Giọng văn nên thân thiện, tự nhiên và gần gũi thay vì quá trang trọng.</li><li>Bạn cần trả lời đầy đủ ba yêu cầu: đề xuất địa điểm gặp mặt, giải thích lý do lựa chọn và cung cấp thông tin sắp xếp cuộc gặp.</li><li>Cần viết tối thiểu 120 từ nhưng nên viết khoảng 140–170 từ để phát triển ý đầy đủ.</li><li>Không được bỏ sót bất kỳ gạch đầu dòng nào vì sẽ ảnh hưởng trực tiếp đến điểm Task Fulfillment.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li>Greeting: Chào hỏi thân mật. Ví dụ: Dear Tom,</li><li>Opening: Bày tỏ niềm vui khi nhận được thư. Ví dụ: It was great to hear from you after such a long time.</li><li>Body đoạn 1: Giới thiệu địa điểm gặp mặt và mô tả ngắn gọn.</li><li>Body đoạn 2: Giải thích lý do lựa chọn địa điểm và lợi ích của nó.</li><li>Body đoạn 3: Thống nhất thời gian, địa điểm chính xác và cách liên lạc.</li><li>Closing: Kết thúc tích cực. Ví dụ: I am really looking forward to seeing you again.</li><li>Sign-off: Best wishes, hoặc Take care,</li><li>Mỗi đoạn nên có từ 2–4 câu để bài viết rõ ràng và dễ đọc.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì tương lai khi nói về kế hoạch gặp mặt.</li><li>Kết hợp thì hiện tại đơn để mô tả địa điểm hoặc đặc điểm của nhà hàng.</li><li>Dùng các cụm diễn đạt lý do như because, since hoặc as.</li><li>Tránh lặp lại từ restaurant hoặc place quá nhiều lần.</li><li>Sử dụng các cụm từ thân mật nhưng chính xác về ngữ pháp.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Business trip – chuyến công tác</li><li>Catch up – gặp lại và trò chuyện sau thời gian dài</li><li>Reservation – đặt chỗ trước</li><li>Convenient location – địa điểm thuận tiện</li><li>Local specialty – đặc sản địa phương</li><li>City center – trung tâm thành phố</li><li>Memorable evening – buổi tối đáng nhớ</li><li>Transportation – phương tiện đi lại</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>First of all – trước hết</li><li>Besides – bên cạnh đó</li><li>Moreover – hơn nữa</li><li>Therefore – vì vậy</li><li>As a result – kết quả là</li><li>Finally – cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li>I am delighted to hear that... – Tôi rất vui khi biết rằng...</li><li>I cannot wait to see you again. – Tôi rất mong được gặp lại bạn.</li><li>It will be wonderful to catch up. – Thật tuyệt khi có cơ hội gặp lại nhau.</li><li>I am looking forward to our dinner. – Tôi rất mong chờ bữa tối của chúng ta.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không giải thích lý do lựa chọn địa điểm.</li><li>Quên cung cấp thời gian hoặc cách thức gặp mặt.</li><li>Sử dụng văn phong quá trang trọng như thư thương mại.</li><li>Viết một đoạn quá dài khiến bài thiếu mạch lạc.</li><li>Sai thì khi nói về kế hoạch tương lai.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã trả lời đủ ba yêu cầu chưa.</li><li>Kiểm tra lỗi chia động từ và giới từ thời gian.</li><li>Đảm bảo bài vượt 120 từ.</li><li>Kiểm tra mở đầu và kết thúc thư đầy đủ.</li><li>Đọc lại để loại bỏ các câu quá dài hoặc khó hiểu.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy coi đây là cuộc trò chuyện thực tế với một người bạn cũ.</li><li>Tập trung vào việc truyền đạt thông tin rõ ràng thay vì dùng từ quá khó.</li><li>Đảm bảo mọi ý trong đề đều được phát triển bằng giải thích hoặc ví dụ.</li><li>Sự tự nhiên và mạch lạc thường quan trọng hơn việc cố gắng sử dụng cấu trúc phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "problem_solution",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Nowadays, many parents share school-related issues on social media from only one side of a story before obtaining complete information.</p><p class='mb-1'>This trend may negatively affect teachers, schools and the overall educational environment.</p><p class='mb-1'><strong>Discuss the impacts of this phenomenon and suggest possible solutions.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the problems caused by parents sharing one-sided school-related information on social media and suggest possible solutions. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng Problem–Solution Essay.</li><li>Đề yêu cầu phân tích các ảnh hưởng tiêu cực của hiện tượng phụ huynh đăng tải thông tin một chiều về nhà trường lên mạng xã hội.</li><li>Bạn phải đề xuất các giải pháp khả thi để giảm thiểu vấn đề.</li><li>Cần trình bày cả phần vấn đề và phần giải pháp một cách cân đối.</li><li>Bài viết tối thiểu 250 từ, nên hướng tới khoảng 280–320 từ.</li><li>Cần xác định rõ từ khóa: parents, social media, one-sided information, teachers, schools, solutions.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li>Introduction: Giới thiệu hiện tượng và nêu hướng triển khai bài viết. Ví dụ: The widespread use of social media has made it easier for parents to express concerns about schools.</li><li>Body 1: Phân tích ảnh hưởng đối với giáo viên như áp lực tâm lý hoặc tổn hại danh tiếng.</li><li>Body 2: Phân tích ảnh hưởng đối với nhà trường và môi trường giáo dục.</li><li>Body 3: Đưa ra các giải pháp từ phía phụ huynh, nhà trường và cơ quan quản lý.</li><li>Conclusion: Tóm tắt vấn đề và khẳng định tầm quan trọng của các giải pháp.</li><li>Mỗi đoạn thân bài nên theo cấu trúc: Topic sentence → Explanation → Example → Mini-conclusion.</li><li>Ví dụ câu mở đoạn: One major consequence of this trend is the damage to teachers' reputation.</li><li>Ví dụ câu kết luận: In conclusion, responsible online behavior is essential for maintaining a healthy educational environment.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì hiện tại đơn để mô tả thực trạng và các giải pháp chung.</li><li>Phát triển ý bằng giải thích nguyên nhân, hậu quả và ví dụ thực tế.</li><li>Sử dụng câu phức với because, although, while và if để tăng điểm ngữ pháp.</li><li>Tránh lặp lại social media bằng các cách diễn đạt khác.</li><li>Nêu rõ luận điểm ở đầu mỗi đoạn để tăng tính mạch lạc.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Educational environment – môi trường giáo dục</li><li>Public criticism – sự chỉ trích công khai</li><li>Reputation – danh tiếng</li><li>Misleading information – thông tin gây hiểu lầm</li><li>Online platform – nền tảng trực tuyến</li><li>Constructive communication – giao tiếp mang tính xây dựng</li><li>Media literacy – hiểu biết về truyền thông</li><li>Mutual understanding – sự thấu hiểu lẫn nhau</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>Furthermore – hơn nữa</li><li>In addition – ngoài ra</li><li>However – tuy nhiên</li><li>As a result – kết quả là</li><li>For example – ví dụ</li><li>Therefore – do đó</li><li>Consequently – vì thế</li><li>In conclusion – kết luận lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li>Social networking sites thay cho social media.</li><li>Educational institutions thay cho schools.</li><li>Incomplete or biased information thay cho one-sided information.</li><li>Teaching staff thay cho teachers.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li>One effective solution is to... – Một giải pháp hiệu quả là...</li><li>Schools should establish clear communication channels. – Nhà trường nên thiết lập kênh liên lạc rõ ràng.</li><li>It is essential for parents to verify information before posting online. – Phụ huynh cần xác minh thông tin trước khi đăng tải.</li><li>A cooperative approach can help address this issue. – Cách tiếp cận hợp tác có thể giải quyết vấn đề.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói về ảnh hưởng mà quên phần giải pháp.</li><li>Đưa ra giải pháp quá chung chung, không thực tế.</li><li>Không có ví dụ minh họa cho các luận điểm.</li><li>Lặp từ social media hoặc parents quá nhiều.</li><li>Viết kết luận quá ngắn hoặc chỉ lặp lại nguyên văn mở bài.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã có cả phần impacts và solutions chưa.</li><li>Đảm bảo mỗi đoạn có ý chính rõ ràng.</li><li>Kiểm tra lỗi chính tả và chia động từ.</li><li>Đảm bảo bài vượt 250 từ.</li><li>Kiểm tra tính liên kết giữa các đoạn bằng từ nối.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Tập trung vào việc giải thích nguyên nhân và hậu quả một cách logic.</li><li>Ưu tiên các giải pháp thực tế có thể áp dụng trong môi trường giáo dục.</li><li>Không cần sử dụng từ vựng quá học thuật nếu chưa chắc chắn.</li><li>Sự rõ ràng, đầy đủ yêu cầu đề bài và mạch lạc luôn quan trọng hơn các cấu trúc phức tạp.</li><li>Hãy chứng minh rằng bạn hiểu vấn đề từ nhiều góc độ khác nhau.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "daily habits",
+            "restaurants"
+          ],
+          "questions": [
+            "What is one habit that you do every day?",
+            "Why do you think having good habits is important?",
+            "Have any of your daily habits changed in recent years? Why?",
+            "How often do you eat at restaurants?",
+            "What kind of restaurant do you usually prefer and why?",
+            "Do you think eating at restaurants is better than eating at home? Why or why not?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này gồm 2 chủ đề nhỏ là Habit và Restaurant với tổng cộng 6 câu hỏi trong khoảng 3 phút.</li><li><strong>Topic A (Habit):</strong> Tập trung vào thói quen hằng ngày, sự thay đổi hành vi và tầm quan trọng của việc duy trì thói quen tốt.</li><li><strong>Topic B (Restaurant):</strong> Tập trung vào trải nghiệm ăn uống, sở thích cá nhân và việc so sánh ăn ngoài với ăn ở nhà.</li><li>Giám khảo đánh giá độ trôi chảy, vốn từ vựng, ngữ pháp và phát âm.</li><li>Nên dành khoảng 25–35 giây cho mỗi câu hỏi và phát triển ý bằng lý do hoặc ví dụ.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng công thức ARE: Answer → Reason → Example.</li><li><strong>Ví dụ Topic A:</strong> I usually exercise every morning because it helps me stay healthy and energetic throughout the day.</li><li><strong>Ví dụ Topic B:</strong> I prefer local restaurants because they offer delicious food at reasonable prices.</li><li>Luôn tự hỏi Why hoặc How để kéo dài câu trả lời.</li><li>Có thể chuyển ý tự nhiên bằng câu: Speaking of that, I also want to mention...</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định và sử dụng filler tự nhiên khi cần suy nghĩ.</li><li>Dùng hiện tại đơn cho thói quen và hiện tại hoàn thành khi nói về sự thay đổi theo thời gian.</li><li>Nếu quên từ vựng, hãy diễn đạt bằng từ đơn giản hơn.</li><li>Vocabulary Habit: daily routine, healthy lifestyle, productive habit, self-discipline.</li><li>Vocabulary Restaurant: dine out, menu variety, affordable price, customer service.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>develop good habits – hình thành thói quen tốt</li><li>stick to a routine – duy trì nề nếp</li><li>manage my time effectively – quản lý thời gian hiệu quả</li><li>eat out with friends – ăn ngoài cùng bạn bè</li><li>wide range of dishes – nhiều món ăn đa dạng</li><li>pleasant dining experience – trải nghiệm ăn uống dễ chịu</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>Firstly – đầu tiên</li><li>Besides that – bên cạnh đó</li><li>For example – ví dụ</li><li>As a result – kết quả là</li><li>In my opinion – theo ý kiến của tôi</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I personally think that... – Tôi nghĩ rằng...</li><li>From my perspective... – Theo góc nhìn của tôi...</li><li>If you ask me... – Nếu bạn hỏi tôi...</li><li>I really enjoy... because... – Tôi rất thích... vì...</li><li>One reason is that... – Một lý do là...</li><li>I would say that... – Tôi sẽ nói rằng...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời Yes hoặc No rồi dừng lại.</li><li>Chỉ kể tên thói quen mà không giải thích lợi ích.</li><li>Chỉ nói thích nhà hàng nào mà không nêu lý do.</li><li>Dùng sai thì khi nói về thay đổi trong quá khứ.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu mở đầu: That is an interesting question, let me think for a second.</li><li>Mô tả chức năng hoặc đặc điểm của từ bị quên.</li><li>Nếu bí ý về Habit, hãy liên hệ đến học tập hoặc sức khỏe.</li><li>Nếu bí ý về Restaurant, hãy nói về đồ ăn, giá cả hoặc dịch vụ.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây là một cuộc trò chuyện tự nhiên.</li><li>Chuyển đổi linh hoạt giữa hai chủ đề.</li><li>Độ trôi chảy và sự tự nhiên quan trọng hơn từ vựng quá khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your friend wants to buy a birthday gift for his mother. She enjoys going sightseeing and traveling to interesting places.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A book about famous tourist destinations</li><li>Option 2: A beautiful dress</li><li>Option 3: A holiday trip</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống yêu cầu lựa chọn món quà phù hợp nhất cho mẹ của bạn.</li><li>Ba phương án đều hợp lý nhưng có mức độ phù hợp khác nhau.</li><li>Giám khảo đánh giá khả năng so sánh, lập luận và bảo vệ quan điểm.</li><li>Thời gian khoảng 4 phút, nên phân tích cả 3 lựa chọn trước khi kết luận.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E: Introduction – Comparison – End.</li><li>Option 1: Hữu ích, chi phí thấp nhưng ít tạo trải nghiệm thực tế.</li><li>Option 2: Thiết thực nhưng không liên quan trực tiếp đến sở thích du lịch.</li><li>Option 3: Phù hợp nhất vì đáp ứng sở thích tham quan của người mẹ.</li><li>Liên hệ đến hoàn cảnh thực tế của gia đình để tăng tính thuyết phục.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Luôn so sánh các phương án thay vì phân tích riêng lẻ.</li><li>Dùng hiện tại đơn để mô tả sở thích và điều kiện giả định khi đánh giá lựa chọn.</li><li>Có thể paraphrase gift bằng present hoặc special surprise.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>match her interests – phù hợp sở thích</li><li>create memorable experiences – tạo trải nghiệm đáng nhớ</li><li>practical gift – món quà thiết thực</li><li>thoughtful present – món quà ý nghĩa</li><li>travel enthusiast – người yêu thích du lịch</li><li>worth the money – đáng giá số tiền bỏ ra</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>On the one hand – một mặt</li><li>However – tuy nhiên</li><li>Compared to – so với</li><li>Moreover – hơn nữa</li><li>Therefore – vì vậy</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I would definitely choose the holiday because it directly relates to her hobby.</li><li>Compared with the other options, this one seems more meaningful.</li><li>In my opinion, experiences are often more valuable than physical gifts.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói về phương án được chọn mà không đánh giá hai phương án còn lại.</li><li>Lặp lại từ good hoặc nice quá nhiều.</li><li>Không đưa ra quyết định rõ ràng ở phần kết luận.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng, hãy nói về chi phí, lợi ích hoặc trải nghiệm.</li><li>Dùng câu: Let's evaluate this option from a different perspective.</li><li>Nếu bí ý ở một phương án, chuyển sang phương án tiếp theo rồi quay lại.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như người đưa ra quyết định thực tế.</li><li>Giải thích vì sao lựa chọn của bạn mang lại giá trị lâu dài nhất.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The Importance of Soft Skills in Modern Life",
+          "mindmap": {
+            "title": "Soft Skills",
+            "ideas": [
+              "Common soft skills such as time management and problem-solving",
+              "Where people can learn soft skills",
+              "Benefits of soft skills in study and work",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Where can people learn and develop soft skills?",
+            "Do young people have better soft skills than previous generations?",
+            "Which soft skill is the most important for success nowadays?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề tập trung vào vai trò của kỹ năng mềm trong học tập, công việc và cuộc sống.</li><li>Ba nhánh chính gồm các loại kỹ năng mềm, nơi học kỹ năng mềm và lợi ích của chúng.</li><li>Ý tưởng thứ tư có thể là vai trò của công nghệ trong việc phát triển kỹ năng mềm.</li><li>Giám khảo đánh giá khả năng phát triển ý và trả lời câu hỏi mở rộng.</li><li>Thời gian khoảng 5 phút, gồm phần trình bày và câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc IDEA: Introduction – Detail – Example – Add.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about the importance of soft skills in modern life.</li><li><strong>Ví dụ 2:</strong> In addition, technology can help people improve their communication and teamwork skills.</li><li>Giải thích từng kỹ năng bằng ví dụ thực tế.</li><li>Bám sát sơ đồ tư duy để tránh lạc đề.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các câu chuyển ý mượt mà giữa các nhánh.</li><li>Sử dụng hiện tại đơn cho sự thật chung và hiện tại hoàn thành cho trải nghiệm tích lũy.</li><li>Có thể thay soft skills bằng interpersonal skills hoặc transferable skills.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>time management – quản lý thời gian</li><li>problem-solving ability – khả năng giải quyết vấn đề</li><li>effective communication – giao tiếp hiệu quả</li><li>teamwork skills – kỹ năng làm việc nhóm</li><li>career success – thành công nghề nghiệp</li><li>adapt to changes – thích nghi với thay đổi</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước hết</li><li>Another important point is – một điểm quan trọng khác là</li><li>For instance – chẳng hạn</li><li>Furthermore – hơn nữa</li><li>In conclusion – kết luận</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I strongly believe that soft skills are essential for success.</li><li>From my perspective, communication skills are among the most important skills.</li><li>In my experience, people with good soft skills often work more effectively.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>People can learn soft skills at school, at work and through extracurricular activities.</li><li>Young people may be better at communication technology, but older generations often have stronger interpersonal skills.</li><li>I think communication is the most important because it supports many other skills.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê kỹ năng mà không giải thích lợi ích.</li><li>Quên phát triển ý tưởng cá nhân thứ tư.</li><li>Dành quá nhiều thời gian cho bài nói chính.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Liên hệ đến trải nghiệm học tập hoặc công việc hằng ngày.</li><li>Dùng câu: That is a complex issue. If we evaluate it from a broader perspective...</li><li>Mô tả khái niệm bằng ngôn ngữ đơn giản hơn nếu quên từ chuyên môn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn vấn đề từ góc độ cá nhân và xã hội.</li><li>Sự logic và liên kết ý quan trọng hơn việc dùng từ quá khó.</li><li>Luôn đưa ra ví dụ thực tế để tăng tính thuyết phục.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

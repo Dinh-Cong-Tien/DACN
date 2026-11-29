@@ -1,0 +1,116 @@
+{
+  "id": "A2_weather_forecast_short",
+  "title": "A2 Weather Forecast",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_weather_forecast_short.mp3"
+  },
+  "duration": 74.99,
+  "total": 13,
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.08,
+      "end": 9.88,
+      "en": "Here is the weather. Welcome to the weather forecast.",
+      "vi": "Sau đây là bản tin thời tiết. Chào mừng quý vị đến với chương trình dự báo thời tiết.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 10.84,
+      "end": 14.04,
+      "en": "Now let's see what the weather is like today.",
+      "vi": "Bây giờ chúng ta cùng xem thời tiết hôm nay thế nào.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 15.4,
+      "end": 19.8,
+      "en": "In the north of the country, it's very windy and cold.",
+      "vi": "Ở phía bắc, trời có gió to và lạnh.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 20.52,
+      "end": 27.08,
+      "en": "There is a chance of some rain too, so don't leave home without your umbrella.",
+      "vi": "Cũng có khả năng có mưa, nên ra khỏi nhà đừng quên mang ô.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 28.07,
+      "end": 32.07,
+      "en": "The temperature is around 10 degrees centigrade.",
+      "vi": "Nhiệt độ khoảng 10 độ C.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 33.19,
+      "end": 36.55,
+      "en": "In the east, it's rainy all day today.",
+      "vi": "Ở phía đông, hôm nay trời mưa cả ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 36.87,
+      "end": 41.75,
+      "en": "I'm afraid there may be a thunderstorm in the afternoon.",
+      "vi": "Rất tiếc là chiều nay có thể có giông.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 42.71,
+      "end": 48.15,
+      "en": "The temperature is a bit higher at around 13 degrees.",
+      "vi": "Nhiệt độ cao hơn một chút, khoảng 13 độ.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 49.67,
+      "end": 56.47,
+      "en": "In the west and middle of the country, the weather is dry but cloudy though.",
+      "vi": "Ở phía tây và vùng trung tâm, trời khô ráo nhưng nhiều mây.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 56.87,
+      "end": 64.79,
+      "en": "No rain for you, but it is quite windy and the temperature is just 10 degrees.",
+      "vi": "Bạn sẽ không gặp mưa, nhưng trời khá nhiều gió và nhiệt độ chỉ 10 độ.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 65.99,
+      "end": 69.99,
+      "en": "The south of the country has the best weather today.",
+      "vi": "Hôm nay phía nam có thời tiết đẹp nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 70.95,
+      "end": 75.91,
+      "en": "It's cloudy most of the time, but sunny this afternoon.",
+      "vi": "Trời nhiều mây gần như cả ngày, nhưng chiều nay sẽ có nắng.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 76.55,
+      "end": 80.07,
+      "en": "The temperature is around 15 degrees.",
+      "vi": "Nhiệt độ khoảng 15 độ.",
+      "canSkip": false
+    }
+  ]
+}

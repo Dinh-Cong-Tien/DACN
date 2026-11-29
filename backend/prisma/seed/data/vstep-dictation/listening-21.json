@@ -1,0 +1,340 @@
+{
+  "id": "listening-21",
+  "title": "Listening 21",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-21/part1-1.mp3"
+  },
+  "duration": 280.06,
+  "total": 41,
+  "segments": [
+    {
+      "id": 1,
+      "start": 42.5,
+      "end": 48.58,
+      "en": "Question 1. Hi there, it's Paul.",
+      "vi": "Câu 1. Chào cậu, Paul đây.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 48.9,
+      "end": 55.46,
+      "en": "I've been to the gallery to get some ideas for my latest project and I got some good ones, you know, for shapes and so on.",
+      "vi": "Mình vừa đến phòng trưng bày để tìm ý tưởng cho dự án mới, và có được vài ý hay, về hình khối các thứ.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 55.94,
+      "end": 58.9,
+      "en": "Now I need to think about using colours and patterns.",
+      "vi": "Giờ mình phải nghĩ đến chuyện màu sắc và họa tiết.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 59.14,
+      "end": 61.7,
+      "en": "I might go back another day and look at paintings.",
+      "vi": "Có lẽ hôm khác mình sẽ quay lại xem tranh.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 62.02,
+      "end": 67.94,
+      "en": "There are some on the first floor of Indoor Scenes with vases and bowls in them, like the ones I looked at on display today.",
+      "vi": "Ở tầng một có mấy bức tranh vẽ cảnh trong nhà, có bình và bát, giống mấy món mình xem hôm nay.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 68.42,
+      "end": 72.66,
+      "en": "Oh, and there's a new sculpture exhibition on, but I didn't get a chance to see it.",
+      "vi": "À, còn có một triển lãm điêu khắc mới, nhưng mình chưa kịp xem.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 75.38,
+      "end": 82.1,
+      "en": "Question 2. There's a new service available at Jeff Dean's Gym from today.",
+      "vi": "Câu 2. Từ hôm nay, phòng tập Jeff Dean có thêm một dịch vụ mới.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 83.03,
+      "end": 88.07,
+      "en": "Consultant Jenny Law will offer gym members complete dietary analysis and fitness assessments.",
+      "vi": "Chuyên gia tư vấn Jenny Law sẽ phân tích chế độ ăn và đánh giá thể lực toàn diện cho hội viên.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 88.39,
+      "end": 96.15,
+      "en": "If you book before the 5th of November, you will get a 33% discount and pay only 20 instead of the usual 30 pounds.",
+      "vi": "Nếu đăng ký trước ngày 5 tháng Mười một, bạn sẽ được giảm 33%, chỉ phải trả 20 thay vì 30 bảng như thường lệ.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 96.31,
+      "end": 98.55,
+      "en": "Make sure you're fit enough for the next century.",
+      "vi": "Hãy đảm bảo bạn đủ khỏe để bước vào thế kỷ mới.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 99.03,
+      "end": 103.11,
+      "en": "Consult the experts at Jeff Dean's Gym. Join today.",
+      "vi": "Hãy hỏi ý kiến các chuyên gia ở phòng tập Jeff Dean. Đăng ký ngay hôm nay.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 106.47,
+      "end": 113.1,
+      "en": "Question 3. You have reached the Gas hotline.",
+      "vi": "Câu 3. Bạn đã gọi đến đường dây nóng của công ty gas.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 113.68,
+      "end": 122.56,
+      "en": "If you have a complaint concerning our service, you may speak to our customer care line by dialing three after the tone.",
+      "vi": "Nếu bạn muốn khiếu nại về dịch vụ, bạn có thể gặp bộ phận chăm sóc khách hàng bằng cách bấm phím ba sau tiếng bíp.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 122.88,
+      "end": 133.6,
+      "en": "If you would like to arrange for regular servicing to any of your gas appliances, you may speak to our service engineers by dialing 4 after the tone.",
+      "vi": "Nếu bạn muốn đặt lịch bảo dưỡng định kỳ cho thiết bị dùng gas, bạn có thể gặp kỹ thuật viên của chúng tôi bằng cách bấm phím 4 sau tiếng bíp.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 134.26,
+      "end": 140.18,
+      "en": "Our emergency service can be contacted by dialing 5 after the tone.",
+      "vi": "Để liên hệ dịch vụ khẩn cấp, bấm phím 5 sau tiếng bíp.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 144.34,
+      "end": 158.34,
+      "en": "Question 4. Just one last word, ladies and gentlemen.",
+      "vi": "Câu 4. Một lời cuối nữa thôi, thưa quý vị.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 158.42,
+      "end": 161.38,
+      "en": "You probably know how dangerous rabies can be.",
+      "vi": "Có lẽ quý vị đã biết bệnh dại nguy hiểm thế nào.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 161.93,
+      "end": 167.77,
+      "en": "Just one bite from an affected animal can kill if medical help is not available immediately.",
+      "vi": "Chỉ một vết cắn từ con vật bị nhiễm bệnh cũng có thể gây tử vong nếu không được chữa trị kịp thời.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 168.17,
+      "end": 173.69,
+      "en": "We've been free from rabies in Britain for over 75 years, but it is still quite common here.",
+      "vi": "Nước Anh đã sạch bệnh dại hơn 75 năm nay, nhưng ở đây thì bệnh này vẫn khá phổ biến.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 174.33,
+      "end": 177.05,
+      "en": "So don't be tempted to take animals home with you.",
+      "vi": "Vì vậy đừng mang động vật về nước.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 177.29,
+      "end": 182.33,
+      "en": "They may be infected and you can be sent to prison for illegally importing animals.",
+      "vi": "Chúng có thể nhiễm bệnh, và quý vị có thể bị phạt tù vì nhập khẩu động vật trái phép.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 182.81,
+      "end": 185.45,
+      "en": "Ok, now I need to tell you about the procedure.",
+      "vi": "Được rồi, giờ tôi sẽ nói về thủ tục.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 188.18,
+      "end": 193.7,
+      "en": "Question 5. And now for the week's weather.",
+      "vi": "Câu 5. Và bây giờ là thời tiết trong tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 194.1,
+      "end": 198.58,
+      "en": "The week will start out very wet indeed, with thunder and lightning in some areas.",
+      "vi": "Tuần sẽ bắt đầu rất ẩm ướt, với sấm chớp ở một số khu vực.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 199.14,
+      "end": 200.82,
+      "en": "This will last through to Wednesday.",
+      "vi": "Tình trạng này sẽ kéo dài đến thứ Tư.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 201.54,
+      "end": 207.86,
+      "en": "Thursday will be dry but dull, but the clouds will clear during the night, bringing us a bright end to the week.",
+      "vi": "Thứ Năm trời khô ráo nhưng âm u, nhưng mây sẽ tan trong đêm, mang lại những ngày cuối tuần nắng đẹp.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 208.26,
+      "end": 210.58,
+      "en": "Something to make up for all that bad weather.",
+      "vi": "Coi như bù lại cho mấy ngày thời tiết xấu.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 214.91,
+      "end": 225.63,
+      "en": "Question 6. There's been a lot of discussion on this question, and yes, I would agree that computers have made a dramatic difference in the workplace.",
+      "vi": "Câu 6. Câu hỏi này đã được bàn luận nhiều, và vâng, tôi đồng ý rằng máy tính đã tạo ra thay đổi lớn ở nơi làm việc.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 226.27,
+      "end": 231.8,
+      "en": "However, computers in the home have their disadvantages, especially for children in a school setting.",
+      "vi": "Tuy nhiên, máy tính ở nhà có những mặt hạn chế, nhất là với trẻ em đang đi học.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 231.83,
+      "end": 238.43,
+      "en": "They're fine, I think, but letting them spend too much time with computer games certainly doesn't help children learn to communicate.",
+      "vi": "Tôi nghĩ máy tính cũng ổn, nhưng để trẻ chơi điện tử quá nhiều chắc chắn không giúp trẻ học cách giao tiếp.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 239.42,
+      "end": 243.9,
+      "en": "As to whether children have to think while they're playing on the computer, I'd say they do.",
+      "vi": "Còn về chuyện trẻ có phải động não khi chơi máy tính không, tôi nghĩ là có.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 247.26,
+      "end": 258.62,
+      "en": "Question 7. And finally, on a lighter note, when college lecturer Chris Pearce told Jamie, his pet bloodhound, to fetch his slippers,",
+      "vi": "Câu 7. Và cuối cùng là một tin vui, khi giảng viên đại học Chris Pearce bảo chú chó săn Jamie đi lấy dép cho mình,",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 258.65,
+      "end": 262.62,
+      "en": "he expected the dog to go upstairs for the new pair he had got for Christmas.",
+      "vi": "ông tưởng con chó sẽ lên lầu lấy đôi dép mới ông được tặng dịp Giáng sinh.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 263.18,
+      "end": 266.14,
+      "en": "In fact, the dog disappeared for two hours.",
+      "vi": "Nhưng thực tế, con chó biến mất suốt hai tiếng.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 266.83,
+      "end": 271.35,
+      "en": "The legendary nose of the bloodhound had led it four miles across town to the council tip,",
+      "vi": "Chiếc mũi thính huyền thoại của giống chó bloodhound đã dẫn nó đi bốn dặm qua thị trấn đến bãi rác,",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 271.4,
+      "end": 277.39,
+      "en": "where Jamie retrieved his master's old slippers, which had been thrown away, and brought them home.",
+      "vi": "nơi Jamie tìm lại đôi dép cũ đã bị vứt đi của chủ và mang về nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 277.79,
+      "end": 283.87,
+      "en": "Mr. Pierce said, I didn't expect it, but I can't complain when he's only done exactly what I asked.",
+      "vi": "Ông Pearce nói: \"Tôi không ngờ, nhưng cũng chẳng trách được, vì nó chỉ làm đúng những gì tôi bảo.\"",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 284.91,
+      "end": 303.84,
+      "en": "Question 8. We are sorry to announce that both the 9:15 from Crewe and the 10:30 to London Euston have been cancelled due to staff shortages.",
+      "vi": "Câu 8. Chúng tôi rất tiếc phải thông báo rằng cả chuyến 9 giờ 15 từ Crewe và chuyến 10 rưỡi đi London Euston đều bị hủy do thiếu nhân viên.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 304.4,
+      "end": 310.88,
+      "en": "Passengers for Birmingham International and Oxford should cross the bridge to platform four, where a relief train will shortly arrive.",
+      "vi": "Hành khách đi Birmingham International và Oxford vui lòng đi qua cầu sang sân ga số bốn, sẽ có tàu thay thế đến ngay.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 311.6,
+      "end": 315.44,
+      "en": "Passengers for Reading can also take this train, but must change at Oxford.",
+      "vi": "Hành khách đi Reading cũng có thể đi chuyến tàu này, nhưng phải đổi tàu ở Oxford.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 316,
+      "end": 322.56,
+      "en": "Passengers for London and Heathrow Airport should go immediately to the booking hall on platform one, where a coach has been arranged.",
+      "vi": "Hành khách đi London và sân bay Heathrow vui lòng đến ngay sảnh bán vé ở sân ga số một, nơi đã bố trí xe khách.",
+      "canSkip": false
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "id": "c1-test-01-part-3",
+  "title": "C1 Smartphones At School",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/c1-test-01-part-3.mp3"
+  },
+  "duration": 249.64,
+  "total": 49,
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.36,
+      "end": 13,
+      "en": "I'd like to hear your views on students using smartphones at school, a topic that's been in the press a great deal recently.",
+      "vi": "Tôi muốn nghe quan điểm của hai bạn về việc học sinh dùng điện thoại thông minh ở trường, một chủ đề gần đây được báo chí nhắc đến rất nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 13.64,
+      "end": 15.16,
+      "en": "Amy, what's your opinion?",
+      "vi": "Amy, ý kiến của bạn thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 15.72,
+      "end": 19.16,
+      "en": "Yes, there's a really interesting debate going on about it.",
+      "vi": "Vâng, hiện đang có một cuộc tranh luận rất thú vị về vấn đề này.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 19.4,
+      "end": 26.4,
+      "en": "In one school where I worked as a trainee teacher, teachers were concerned that students weren't paying enough attention to the lessons",
+      "vi": "Ở một trường tôi từng thực tập giảng dạy, giáo viên lo ngại học sinh không chú ý đủ vào bài giảng",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 26.8,
+      "end": 30.28,
+      "en": "as they were thinking about when they could next take a look at their phones.",
+      "vi": "vì các em cứ mải nghĩ khi nào mới được xem điện thoại tiếp.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 30.68,
+      "end": 35.95,
+      "en": "In my view, the role of education should be to enable students to assess a situation",
+      "vi": "Theo tôi, vai trò của giáo dục là giúp học sinh biết đánh giá tình huống",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 36,
+      "end": 41.86,
+      "en": "and then decide if using a smartphone is appropriate, polite, and how long to use it for.",
+      "vi": "rồi tự quyết định việc dùng điện thoại có phù hợp, có lịch sự không, và nên dùng trong bao lâu.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 42.42,
+      "end": 50.1,
+      "en": "In another school I saw a lesson where students had to actually look for pop up messages selling products aimed at young people on their phones.",
+      "vi": "Ở một trường khác, tôi được xem một tiết học mà học sinh phải tìm trên điện thoại những tin nhắn quảng cáo bật lên nhắm vào giới trẻ.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 50.42,
+      "end": 53.62,
+      "en": "And then there was a class discussion about the ethics of that.",
+      "vi": "Sau đó cả lớp thảo luận về khía cạnh đạo đức của việc đó.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 53.86,
+      "end": 55.46,
+      "en": "And John, what do you think?",
+      "vi": "Còn John, bạn nghĩ sao?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 56.18,
+      "end": 58.66,
+      "en": "But what about the role of parents in this?",
+      "vi": "Nhưng còn vai trò của phụ huynh thì sao?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 59.3,
+      "end": 66.01,
+      "en": "Don't you think most parents talk about how, where and when to use phones a lot with their children before they allow them to have one?",
+      "vi": "Bạn không nghĩ là hầu hết phụ huynh đều nói chuyện rất nhiều với con về cách dùng, nơi dùng và lúc dùng điện thoại trước khi cho con sở hữu một chiếc à?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 66.72,
+      "end": 68.32,
+      "en": "Especially if the child's still young?",
+      "vi": "Nhất là khi con còn nhỏ?",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 69.2,
+      "end": 76.72,
+      "en": "You mean they say you can only use it to talk to friends for one hour a day and not after 7pm that sort of thing?",
+      "vi": "Ý bạn là họ bảo con chỉ được dùng để nói chuyện với bạn bè một tiếng mỗi ngày và không được dùng sau 7 giờ tối, kiểu như vậy?",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 76.96,
+      "end": 80.32,
+      "en": "Exactly. Or, but how do they monitor that?",
+      "vi": "Chính xác. Nhưng họ kiểm soát việc đó bằng cách nào?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 80.48,
+      "end": 87.36,
+      "en": "And anyway, lots of parents say things like don't use your phone during dinner and then they actually do that themselves.",
+      "vi": "Mà nhiều phụ huynh còn nói kiểu như đừng dùng điện thoại trong bữa ăn, rồi chính họ lại làm thế.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 87.52,
+      "end": 89.68,
+      "en": "Or they're always doing Internet shopping.",
+      "vi": "Hoặc họ suốt ngày mua sắm trên mạng.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 90.16,
+      "end": 94.4,
+      "en": "They can't expect their child not to do what they themselves are doing, I guess.",
+      "vi": "Tôi đoán họ không thể mong con không làm những việc mà chính họ đang làm.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 94.89,
+      "end": 99.05,
+      "en": "But in my experience, parents do monitor their kids use of smartphones.",
+      "vi": "Nhưng theo kinh nghiệm của tôi, phụ huynh có giám sát việc con dùng điện thoại.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 99.53,
+      "end": 106.41,
+      "en": "Coming back to smartphone use at school, John, do you think students should be able to use phones in class time?",
+      "vi": "Quay lại chuyện dùng điện thoại ở trường, John, bạn có nghĩ học sinh nên được dùng điện thoại trong giờ học không?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 106.81,
+      "end": 109.69,
+      "en": "For some things, yes, but with limits.",
+      "vi": "Với một số việc thì có, nhưng phải có giới hạn.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 110.569,
+      "end": 113.05,
+      "en": "I think using the camera should be a no-no.",
+      "vi": "Tôi nghĩ dùng camera là điều tuyệt đối không được.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 113.21,
+      "end": 117.98,
+      "en": "Even if students say they want to show a painting they've done or something to their parents,",
+      "vi": "Dù học sinh nói muốn chụp bức tranh mình vẽ hay gì đó để cho bố mẹ xem,",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 118,
+      "end": 123.98,
+      "en": "that'd lead to inappropriate use of phones, I'm sure, like the record function.",
+      "vi": "tôi chắc chắn điều đó sẽ dẫn đến việc dùng điện thoại không đúng mục đích, như chức năng ghi âm ghi hình chẳng hạn.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 124.46,
+      "end": 127.82,
+      "en": "As a teacher, I wouldn't like students recording me in class.",
+      "vi": "Là giáo viên, tôi không muốn học sinh quay phim mình trong lớp.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 128.54,
+      "end": 134.2,
+      "en": "But if they wanted to check a spelling or find out what the capital of Norway is, for instance, that's fine.",
+      "vi": "Nhưng nếu các em muốn kiểm tra chính tả hay tra xem thủ đô của Na Uy là gì chẳng hạn, thì không sao.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 134.24,
+      "end": 144.86,
+      "en": "In my book, some teachers let students use phones in maths lessons for difficult calculations and things, but I'd rather students understood how to work it out for themselves.",
+      "vi": "Theo tôi thấy, một số giáo viên cho học sinh dùng điện thoại trong giờ toán để làm các phép tính khó, nhưng tôi muốn học sinh tự hiểu cách giải hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 145.34,
+      "end": 149.5,
+      "en": "And Amy, didn't you work in a school where smartphones were banned?",
+      "vi": "Còn Amy, chẳng phải bạn từng làm ở một trường cấm điện thoại thông minh sao?",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 149.74,
+      "end": 155.16,
+      "en": "Yes, when I was doing teaching practice last term as part of my course to become a teacher.",
+      "vi": "Đúng vậy, hồi kỳ trước khi tôi đi thực tập giảng dạy trong khóa học làm giáo viên.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 155.24,
+      "end": 157.48,
+      "en": "The school had just introduced the ban.",
+      "vi": "Trường đó vừa mới áp dụng lệnh cấm.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 157.72,
+      "end": 163.72,
+      "en": "It didn't go down well with some mums and dads who wanted their child to have a phone in case there was an emergency.",
+      "vi": "Một số phụ huynh không đồng tình vì họ muốn con có điện thoại phòng khi có chuyện khẩn cấp.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 164.2,
+      "end": 168.76,
+      "en": "There'd just been a police report in the local newspaper about crime near the school,",
+      "vi": "Khi đó báo địa phương vừa đăng tin cảnh sát báo cáo về tội phạm gần trường,",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 168.8,
+      "end": 173.56,
+      "en": "and parents felt young people might need to contact them or the police at any time.",
+      "vi": "và phụ huynh cảm thấy con em có thể cần liên lạc với họ hoặc cảnh sát bất cứ lúc nào.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 173.96,
+      "end": 176.76,
+      "en": "I bet the students weren't very happy about the ban either.",
+      "vi": "Tôi cá là học sinh cũng chẳng vui vẻ gì với lệnh cấm đó.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 177.32,
+      "end": 181.64,
+      "en": "Strangely enough, after the first week, they seemed almost to forget about it.",
+      "vi": "Lạ thay, sau tuần đầu tiên, các em dường như gần như quên hẳn chuyện đó.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 181.88,
+      "end": 185.2,
+      "en": "And some even said they enjoyed their teachers lessons more.",
+      "vi": "Thậm chí có em còn nói thấy thích các tiết học của thầy cô hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 185.3,
+      "end": 192.5,
+      "en": "Interesting. And actually, in most workplaces, you can only use your smartphone during your official breaks.",
+      "vi": "Thú vị đấy. Mà thực ra, ở hầu hết nơi làm việc, bạn chỉ được dùng điện thoại trong giờ nghỉ chính thức.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 192.82,
+      "end": 195.78,
+      "en": "It's part of your terms and conditions when you accept the job.",
+      "vi": "Đó là một phần trong điều khoản và điều kiện khi bạn nhận việc.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 196.1,
+      "end": 201.1,
+      "en": "So perhaps it'd be a good idea if more schools looked again at their policy regarding smartphones",
+      "vi": "Vậy có lẽ sẽ là ý hay nếu nhiều trường xem xét lại chính sách về điện thoại thông minh,",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 201.2,
+      "end": 208.42,
+      "en": "so that children get used to the fact that restriction is the norm and not a rule that they think can be easily broken.",
+      "vi": "để học sinh quen với việc hạn chế là chuẩn mực, chứ không phải một quy định mà các em nghĩ có thể dễ dàng phá vỡ.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 209.22,
+      "end": 215.8,
+      "en": "Of course, there are offices where smartphones are totally forbidden, like where they deal with confidential information.",
+      "vi": "Tất nhiên, có những văn phòng cấm hoàn toàn điện thoại thông minh, như những nơi xử lý thông tin mật.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 215.9,
+      "end": 222.02,
+      "en": "Or they're banned when a worker's operating machinery because being distracted by their phone might result in an accident.",
+      "vi": "Hoặc bị cấm khi người lao động đang vận hành máy móc, vì mất tập trung do điện thoại có thể gây tai nạn.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 222.66,
+      "end": 225.62,
+      "en": "So, Amy, any final words on this topic?",
+      "vi": "Vậy Amy, bạn có lời kết nào cho chủ đề này không?",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 226.02,
+      "end": 233.42,
+      "en": "Well, there'll always be heated discussions about this sort of thing in education and sometimes the debate may seem trivial,",
+      "vi": "À, trong giáo dục sẽ luôn có những cuộc tranh luận sôi nổi về những chuyện như thế này, và đôi khi cuộc tranh luận có vẻ vụn vặt,",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 233.5,
+      "end": 237.22,
+      "en": "but schools have to always make sure they're doing the best for students.",
+      "vi": "nhưng nhà trường luôn phải đảm bảo mình đang làm điều tốt nhất cho học sinh.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 237.7,
+      "end": 244.4,
+      "en": "With new gadgets coming out at such a rate, schools are just keeping pace with what's going on in the wider community.",
+      "vi": "Với tốc độ ra đời chóng mặt của các thiết bị mới, nhà trường chỉ đang bắt kịp những gì diễn ra trong xã hội rộng lớn hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 244.66,
+      "end": 248.88,
+      "en": "And let's face it, new technology has a huge effect on our lives.",
+      "vi": "Và phải thừa nhận rằng công nghệ mới có tác động rất lớn đến cuộc sống của chúng ta.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 249.2,
+      "end": 254.88,
+      "en": "And soon we'll all have forgotten about smartphones because some other piece of technology will be all the rage.",
+      "vi": "Rồi chẳng bao lâu nữa chúng ta sẽ quên hết điện thoại thông minh vì một món công nghệ khác sẽ trở thành cơn sốt.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 255.12,
+      "end": 256,
+      "en": "Thank you both.",
+      "vi": "Cảm ơn cả hai bạn.",
+      "canSkip": false
+    }
+  ]
+}

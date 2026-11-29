@@ -14,6 +14,7 @@ import type {
   ExamType,
   GrammarTopic,
   LeaderboardEntry,
+  LessonExercise,
   Material,
   Milestone,
   Mistake,
@@ -26,6 +27,7 @@ import type {
 } from '@/shared/types';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { api, http, tokenStore } from './client';
+import { toast } from '@/shared/stores/uiStore';
 
 // ---------- Kiểu DTO ----------
 export interface Goal {
@@ -129,6 +131,17 @@ export interface ReviewDue {
   upcoming7d: number;
   words: VocabWordDto[];
   mistakes: MistakeDto[];
+  /** flashcard khoá học đến hạn (từ vựng theo buổi) — đã cộng vào totalDue */
+  dueCourseWords?: number;
+  courses?: DueCourseCards[];
+}
+export interface DueCourseCards {
+  courseId: string;
+  slug: string;
+  title: string;
+  due: number;
+  upcoming7d: number;
+  sessions: { no: number; due: number }[];
 }
 export interface ReviewResult {
   cardId: string;
@@ -139,7 +152,16 @@ export interface ReviewResult {
   nextReviewAt: string;
 }
 
+export type Confidence = 'LOW' | 'MEDIUM' | 'HIGH';
+/** Điểm dự đoán + gợi ý tuần này (trang Tiến độ) */
+export interface ProgressInsights {
+  toeic: { listening: number | null; reading: number | null; total: number | null; confidence: Confidence; range: number; basis: { questions: number; fullTest: boolean } } | null;
+  vstep: { listening: number | null; reading: number | null; writing: number | null; speaking: number | null; total: number | null; cefr: string | null; complete: boolean; confidence: Confidence; range: number; basis: { questions: number; fullTest: boolean } } | null;
+  tips: { kind: 'WEAK' | 'REVIEW' | 'TEST' | 'TIME' | 'START'; title: string; detail: string; to: string }[];
+  target: { examType: string; score: string | null } | null;
+}
 export interface ProgressDto {
+  insights?: ProgressInsights;
   dailyActivity: { date: string; minutes: number; questions: number }[];
   heatmap: Record<string, number>;
   scoreHistory: number[];
@@ -223,8 +245,14 @@ export interface DictationPassage {
   /** kỳ thi của bài (giao bài: chỉ hiện bài cùng kỳ thi với lớp) */
   examType?: 'TOEIC' | 'VSTEP';
   transcript: string;
-  segments?: { text: string; startMs?: number; endMs?: number }[];
+  /** startMs/endMs có giá trị → phát đúng đoạn audio thật của câu; không có → đọc bằng giọng máy */
+  segments?: { text: string; textVi?: string; startMs?: number | null; endMs?: number | null }[];
   audioUrl?: string | null;
+  /** phần thi VSTEP (VSTEP_L1..L3) của bài cắt từ đề; trống = bài theo cấp độ */
+  part?: string;
+  description?: string;
+  /** số câu (chỉ có ở danh sách) */
+  sentences?: number;
   [k: string]: unknown;
 }
 
@@ -536,6 +564,27 @@ export type StudySession = {
   total: number;
   completedAt: string | null;
   state: StudySessionState;
+  /** Flashcard của buổi (null = buổi không có thẻ) */
+  flashcards?: SessionFlashcardSummary | null;
+};
+/** Số liệu bộ thẻ của một buổi trên bảng lộ trình */
+export type SessionFlashcardSummary = {
+  /** tổng số thẻ (kể cả thẻ của bài chưa mở) */
+  total: number;
+  /** số thẻ đã mở để luyện */
+  available: number;
+  /** đã nhớ (đang ôn ngắt quãng hoặc đã thuộc) */
+  learned: number;
+  /** đã thuộc (khoảng ôn ≥ 21 ngày) */
+  mastered: number;
+  /** đến hạn ôn hôm nay */
+  due: number;
+  /** chưa học lần nào */
+  fresh: number;
+  /** buổi ôn tập: thẻ lấy từ các buổi liền trước */
+  review: boolean;
+  /** chưa luyện được: chưa đăng nhập / chưa học khoá / bài của buổi còn khoá */
+  locked: boolean;
 };
 export type StudyPlan = {
   course: { id: string; slug: string; title: string; track: string | null; level: string | null };
@@ -574,4 +623,119 @@ export function useReschedulePlan() {
     mutationFn: (courseId: string) => api.post<StudyPlan>(`/learner/study-plan/${courseId}/reschedule`),
     onSuccess: (plan) => qc.invalidateQueries({ queryKey: ['learner', 'study-plan', plan.course.id] }),
   });
+}
+
+// ---------------- Flashcard theo buổi học (trang /app/courses/:courseId/buoi/:no/flashcard) ----------------
+export type CourseCardKind = 'WORD' | 'PHRASE' | 'GRAMMAR' | 'SOUND';
+export type CourseCardStatus = 'NEW' | 'LEARNING' | 'REVIEWING' | 'MASTERED';
+export interface CourseCard {
+  key: string;
+  kind: CourseCardKind;
+  lessonId: string;
+  lessonTitle: string;
+  /** buổi chứa thẻ */
+  sessionNo: number;
+  /** mặt trước: từ (WORD) hoặc tên tình huống / điểm ngữ pháp / quy tắc phát âm (tiếng Việt) */
+  front: string;
+  ipa?: string;
+  pos?: string;
+  /** mặt sau: nghĩa (WORD) hoặc mẫu câu / công thức / cách đọc */
+  back: string;
+  note?: string;
+  example?: string;
+  /** câu / từ để đọc to; null = không đọc */
+  speak: string | null;
+  status: CourseCardStatus;
+  dueAt: string | null;
+  intervalDays: number;
+  repetitions: number;
+  easeFactor: number;
+  /** FSRS */
+  stability: number;
+  difficulty: number;
+  fsrsState: number;
+  lastReviewAt: string | null;
+  lapses: number;
+}
+export interface SessionDeck {
+  course: { id: string; slug: string; title: string };
+  enrolled: boolean;
+  session: { no: number; date: string; state: StudySessionState; sectionTitle: string; partTitle: string | null; total: number };
+  /** SESSION = thẻ của chính buổi; REVIEW = buổi ôn tập, thẻ lấy từ các buổi liền trước */
+  source: 'SESSION' | 'REVIEW';
+  reviewFrom: { from: number; to: number } | null;
+  lessons: { id: string; title: string; completed: boolean; cards: number }[];
+  cards: CourseCard[];
+  /** số thẻ thuộc bài chưa mở */
+  lockedCards: number;
+  /** thẻ của các buổi trước đã đến hạn ôn */
+  dueEarlier: CourseCard[];
+  summary: SessionFlashcardSummary | null;
+}
+export const useSessionDeck = (courseId?: string, no?: number) =>
+  useQuery({ queryKey: ['learner', 'course-cards', courseId, no], queryFn: () => api.get<SessionDeck>(`/learner/courses/${courseId}/sessions/${no}/cards`), enabled: !!courseId && !!no });
+// ---------------- Mức thành thạo + kiểm tra nhanh cuối buổi ----------------
+export interface LessonMastery {
+  completed: boolean;
+  /** điểm bài tập cao nhất (%) */
+  score: number | null;
+  hasExercises: boolean;
+  /** số từ vựng của bài / đã nhớ (flashcard Đã nhớ / Đã thuộc) */
+  words: number;
+  learned: number;
+  /** "Nắm chắc": hoàn thành + bài tập ≥ 80% + nhớ ≥ 80% từ vựng */
+  mastered: boolean;
+}
+export interface CourseMastery {
+  masteryPct: number;
+  lessons: Record<string, LessonMastery>;
+  sessions: { no: number; lessons: number; completed: number; mastered: number; quizAvailable: boolean; quiz: { best: number; attempts: number; passed: boolean } | null }[];
+}
+export const useCourseMastery = (courseId?: string) =>
+  useQuery({ queryKey: ['learner', 'course-mastery', courseId], queryFn: () => api.get<CourseMastery>(`/learner/courses/${courseId}/mastery`), enabled: useAuthed() && !!courseId, staleTime: 30_000 });
+export interface SessionQuiz {
+  course: { id: string; slug: string; title: string };
+  session: { no: number; sectionTitle: string; partTitle: string | null; total: number };
+  lessons: { id: string; title: string; completed: boolean }[];
+  exercises: (LessonExercise & { lessonTitle: string })[];
+  passPct: number;
+  best: { best: number; attempts: number } | null;
+}
+export const useSessionQuiz = (courseId?: string, no?: number) =>
+  useQuery({ queryKey: ['learner', 'session-quiz', courseId, no], queryFn: () => api.get<SessionQuiz>(`/learner/courses/${courseId}/sessions/${no}/quiz`), enabled: !!courseId && !!no, staleTime: Infinity, refetchOnWindowFocus: false });
+export const submitSessionQuiz = (courseId: string, no: number, scorePct: number) => api.post<{ best: number; attempts: number; passed: boolean }>(`/learner/courses/${courseId}/sessions/${no}/quiz`, { scorePct });
+
+/** Bộ thẻ của một bài — bước Flashcard trong trang bài học */
+export interface LessonDeck {
+  enrolled: boolean;
+  sessionNo: number;
+  /** LESSON = từ vựng của chính bài; SESSION = bài không có từ mới → từ vựng của buổi chứa bài */
+  scope: 'LESSON' | 'SESSION';
+  cards: CourseCard[];
+  lockedCards: number;
+}
+export const useLessonDeck = (courseId?: string, lessonId?: string, enabled = true) =>
+  useQuery({ queryKey: ['learner', 'course-cards', courseId, 'lesson', lessonId], queryFn: () => api.get<LessonDeck>(`/learner/courses/${courseId}/lessons/${lessonId}/cards`), enabled: enabled && !!courseId && !!lessonId });
+export function useCourseCardReview(courseId: string) {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (v: { key: string; quality: number }) => api.post<CourseCard & { savedToNotes?: boolean; forgot?: number }>(`/learner/courses/${courseId}/cards/review`, v),
+    // làm mới số liệu khi xong phiên (trang gọi invalidate) — không làm mới sau từng thẻ để bộ thẻ đang học không bị xáo
+    onSuccess: (r) => {
+      qc.invalidateQueries({ queryKey: ['learner', 'progress'] });
+      // quên từ 2 lần trở lên → máy chủ đã thêm vào "Từ cần nhớ"
+      if (r.savedToNotes) {
+        qc.invalidateQueries({ queryKey: ['learner', 'reading', 'words'] });
+        toast.info(`Đã thêm "${r.front}" vào Từ cần nhớ`, `Bạn đã quên từ này ${r.forgot ?? 2} lần — từ được đưa vào sổ từ để ôn thêm.`);
+      }
+    },
+  });
+}
+export function useInvalidateCourseCards() {
+  const qc = useQueryClient();
+  return (courseId: string) => {
+    qc.invalidateQueries({ queryKey: ['learner', 'course-cards', courseId] });
+    qc.invalidateQueries({ queryKey: ['learner', 'study-plan', courseId] });
+    qc.invalidateQueries({ queryKey: ['learner', 'course-mastery', courseId] });
+  };
 }

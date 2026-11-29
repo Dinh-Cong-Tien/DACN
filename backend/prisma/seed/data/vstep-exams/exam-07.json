@@ -1,0 +1,622 @@
+{
+  "id": "exam-07",
+  "title": "Đề thi HUB 07",
+  "duration": 172,
+  "date": "2026-04-28",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "A Day at the City Zoo",
+            "text": "<p>Early on a Saturday morning, families begin arriving at the city zoo well before the gates officially open, hoping to avoid both the midday heat and the largest crowds. Many visitors head straight for a paper map handed out at the entrance, since the zoo covers a wide area divided into several themed sections. A ticket booth near the front sells tickets for both the zoo itself and a smaller train ride that circles the outer path, a popular first stop for younger children eager to see the whole park before choosing where to spend the rest of the day.</p><p>The elephant enclosure remains one of the most popular stops, partly because keepers there hold a public feeding session twice each day at set times posted near the entrance. Visitors gather along a low fence to watch as keepers place fruit and vegetables in different spots, encouraging the elephants to walk and search rather than simply eat from one pile. Nearby, the big cat area draws a steady crowd as well, though the tigers and lions spend much of the afternoon resting in shaded corners, which sometimes disappoints visitors expecting constant movement and activity from such large, powerful animals.</p><p>A short walk from the big cats leads to the children's zoo, where younger visitors can gently touch goats, rabbits, and a few calm sheep under close staff <strong>supervision</strong>. Workers stationed at each pen remind children to wash their hands afterward and explain simple rules about moving slowly around the animals. Signs posted at the entrance list clear guidelines, such as not feeding animals anything brought from home, since even a small piece of bread can upset an animal's stomach in ways that surprise visitors. Staff say <strong>this</strong> is one of the most commonly broken rules, despite the clearly posted signs at every pen.</p><p>Beyond entertainment, the zoo also uses its space to teach visitors about conservation. Signs near several enclosures explain which animals are considered endangered in the wild and what specific threats, such as habitat loss, they currently face. Staff members give short talks throughout the day, often timed to coincide with feeding sessions so that a crowd has already gathered. Running a zoo of this size costs a <strong>considerable</strong> amount of money each year, and officials note that ticket sales alone rarely cover expenses, which is why membership programs and donation boxes appear near several of the more popular exhibits.</p><p>By late afternoon, many families begin making their way toward the exit, often stopping first at a gift shop stocked with stuffed animals and picture books. Tired children sometimes fall asleep in strollers before their parents even reach the parking area. For most visitors, a single day is enough to see the major exhibits, though few manage to visit every section, leaving at least one corner of the zoo to explore during a future trip.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R1Q1, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để định vị thông tin trực tiếp trong bài đọc.<ul><li>Với <b>R1Q1</b>, quét cụm từ \"place fruit and vegetables in different spots\" ở đoạn 2 để tìm lý do nhân viên làm vậy (khuyến khích voi di chuyển và tìm kiếm thức ăn thay vì ăn một chỗ).</li><li>Với <b>R1Q4</b>, định vị đoạn 3 về quy định \"not feeding animals anything brought from home\" để xác định tác hại (ngay cả một mẩu bánh mì nhỏ cũng có thể làm đau bụng động vật).</li><li>Với <b>R1Q7</b>, quét từ khóa \"membership programs and donation boxes\" ở đoạn 4 để tìm nguyên nhân (tiền bán vé đơn thuần hiếm khi trang trải đủ chi phí hoạt động hàng năm của sở thú).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"supervision\"</strong> ở đoạn 3 mô tả việc các nhân viên quan sát, giám sát chặt chẽ khi trẻ em tiếp xúc với động vật, mang nghĩa trông nom, giám sát (watching over).</li><li>Với <b>R1Q8</b>, từ <strong>\"considerable\"</strong> ở đoạn 4 đi cùng cụm \"amount of money\" để nói về ngân sách duy trì sở thú, thể hiện một khoản chi phí to lớn, đáng kể (a significant).</li></ul></li><li><b>Dạng câu hỏi Ý chính toàn bài (R1Q2):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu của các đoạn để nắm bức tranh toàn cảnh: các khu vui chơi giải trí, trải nghiệm tiếp xúc động vật ở children's zoo, và các chương trình giáo dục bảo tồn. Phương án đúng phải bao quát cả ba yếu tố: giải trí, học hỏi kiến thức và tiếp xúc gần gũi với động vật.</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q5):</b> Đối soát các chi tiết ở khu children's zoo được liệt kê ở đoạn 3: khu vuốt ve dê, thỏ, cừu; nhân viên túc trực giám sát; và biển báo quy tắc không cho ăn. Tìm phương án đưa ra thông tin hoàn toàn không được nhắc tới (như khu vực riêng dành riêng cho trẻ dưới 5 tuổi).</li><li><b>Dạng câu hỏi Quy chiếu (R1Q6):</b> Tập trung vào đại từ <strong>\"this\"</strong> ở cuối đoạn 3. Áp dụng quy tắc đọc ngược lại câu phía trước: câu trước đề cập đến quy tắc \"không cho động vật ăn thức ăn mang từ nhà\", do đó \"this\" quy chiếu đến quy định cấm mang thức ăn từ nhà này.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tập trung phân tích câu cuối cùng của bài đọc. Tác giả nêu rằng ít ai có thể đi tham quan hết tất cả các khu vực trong một ngày, từ đó suy luận rằng phần lớn du khách rời đi mà chưa xem hết toàn bộ sở thú.</li><li><b>Dạng câu hỏi Mục đích tác giả (R1Q10):</b> Phân tích sắc thái ngôn từ vĩ mô toàn bài. Tác giả tường thuật lại trình tự một chuyến tham quan sở thú từ sáng đến chiều muộn một cách tự nhiên, khách quan và chi tiết, thể hiện mục đích phác họa một bức tranh thực tế, đầy đủ thông tin về một ngày đi chơi sở thú điển hình.</li></ul><p><b>Lời khuyên:</b> Ưu tiên giải quyết trước các câu hỏi định vị thông tin nhanh như <b>Quy chiếu</b> (R1Q6) và <b>Từ vựng</b> (R1Q3, R1Q8). Kế tiếp, áp dụng kỹ thuật đọc quét để hoàn thành các câu <b>Chi tiết</b> (R1Q1, R1Q4, R1Q7) và <b>Loại trừ</b> (R1Q5). Cuối cùng, tổng hợp mạch logic toàn bài để chọn đáp án chính xác nhất cho <b>Suy luận</b> (R1Q9), <b>Mục đích tác giả</b> (R1Q10) và <b>Ý chính toàn bài</b> (R1Q2).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do keepers place food in different spots during elephant feeding sessions?</span>",
+              "options": [
+                "To make the public feeding time last much longer overall.",
+                "To encourage the elephants to walk and search for their food.",
+                "To keep the elephants calm throughout each public feeding session.",
+                "To reduce the total amount of food that gets wasted daily."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>Which of the following best expresses the main idea of the passage?</span>",
+              "options": [
+                "The elephant feeding session is the zoo's single most popular event.",
+                "The zoo exists mainly to generate money through ticket and gift sales.",
+                "Every zoo in the country teaches visitors primarily about endangered species.",
+                "A zoo visit offers entertainment, learning, and close animal encounters."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"supervision\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "watching over",
+                "training",
+                "grooming",
+                "supervisor"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why are visitors asked not to feed the animals food from home?</span>",
+              "options": [
+                "Workers remind children to wash their hands after touching animals.",
+                "Staff say this is one of the most commonly broken rules.",
+                "Even small amounts of human food can upset an animal's stomach.",
+                "Feeding animals home food helps them grow bigger and stronger."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as part of the children's zoo area?</span>",
+              "options": [
+                "Goats, rabbits, and calm sheep available for gentle touching.",
+                "A separate area reserved exclusively for visitors under age five.",
+                "Staff stationed at each pen to supervise interactions closely.",
+                "Clear signs posted listing guidelines such as not feeding animals."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "an animal's stomach",
+                "zoo visitors generally",
+                "the posted signs",
+                "the no-home-food rule"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do membership programs and donation boxes appear at the zoo?</span>",
+              "options": [
+                "Ticket sales alone rarely cover the zoo's full yearly expenses.",
+                "Staff give talks timed to coincide with feeding sessions.",
+                "The zoo receives generous annual funding directly from the national government.",
+                "Endangered species signs are posted near several popular enclosures."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"considerable\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "a small",
+                "a fixed",
+                "a significant",
+                "a considerate"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about visitors' zoo experience, based on the passage?</span>",
+              "options": [
+                "Every visitor always manages to see every exhibit in one day.",
+                "Most visitors leave without seeing every part of the zoo.",
+                "Ticket sales alone fully cover all of the zoo's expenses.",
+                "Children always fall asleep before reaching the parking area."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in describing a day at the city zoo?</span>",
+              "options": [
+                "To give an informative, everyday picture of a typical zoo visit.",
+                "To warn visitors about the dangers of feeding zoo animals.",
+                "To argue that zoos should charge much higher ticket prices.",
+                "To criticize the zoo for not offering enough animal exhibits."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Importance of Urban Reforestation",
+            "text": "<p>For much of the twentieth century, cities expanding outward treated mature trees as an obstacle to construction rather than an asset worth preserving, clearing them to make way for roads, parking lots, and dense housing. Urban reforestation reverses that instinct, treating the deliberate planting and maintenance of trees within city limits as core infrastructure rather than decoration. What began in a handful of pilot programs two decades ago has since expanded into a policy priority for municipal governments confronting a combination of rising temperatures, declining air quality, and residents increasingly vocal about the absence of visible greenery in their neighborhoods.</p><p>It is primarily the shading and evaporative cooling that trees provide, rather than any single design intervention available to planners, that appears to offer the most reliable defense against the urban heat island effect. Dense concrete and asphalt absorb solar radiation throughout the day and release it slowly after sunset, keeping city centers measurably warmer than surrounding rural areas well into the night. A well-placed canopy of mature trees can lower surface temperatures by several degrees in the areas it shades, a difference that becomes especially significant during the extended heat waves that many cities now experience with increasing frequency.</p><p>Beyond temperature, trees appear to filter a measurable, though <strong>modest</strong>, amount of airborne particulate matter, absorbing pollutants through leaf surfaces before they reach ground level where residents breathe. Researchers caution that trees alone cannot resolve air quality problems rooted in traffic volume or industrial emissions, and that claims of dramatic pollution reduction from planting alone tend to overstate what the evidence, considered cautiously, actually supports. Even a modest improvement, however, may matter disproportionately in dense neighborhoods where other pollution-reduction measures have proven politically or financially difficult to implement.</p><p>Municipal budgets rarely treat tree planting as costless, since young trees require years of watering, pruning, and pest management before they mature enough to provide meaningful shade or filtering capacity. Cities weighing this upfront expense against long-term returns must contend with a genuine accounting difficulty: the cooling and health benefits accrue gradually over decades, while planting and early maintenance costs arrive immediately and require sustained budget commitment across multiple political administrations that may not share the same priorities. Some economists argue that treating mature urban forests as long-term infrastructure investments, rather than annual <strong>discretionary</strong> spending, would better reflect how their benefits actually accumulate.</p><p>Residents surveyed near newly planted urban forests report improved mood and a greater sense of neighborhood pride. Some researchers suggest that regular exposure to green space may reduce measured stress hormones. <strong>This effect</strong> appears to vary considerably depending on a neighborhood's existing conditions, and can be difficult to isolate from other simultaneous neighborhood improvements. It would be an overstatement to claim that tree planting alone resolves the deeper social or economic pressures affecting a struggling neighborhood, but several studies do report that residents near new tree cover describe their surroundings in more positive terms than before planting began.</p><p>Selecting appropriate species complicates reforestation efforts considerably, since a tree well suited to a rural forest may struggle against compacted urban soil, restricted root space, and pollution levels far higher than its natural habitat. Poor species selection has, in several documented cases, produced root systems that crack sidewalks and interfere with underground utility lines, generating maintenance costs that partly offset the benefits the planting was meant to provide. Ongoing maintenance funding poses a further obstacle, since public enthusiasm and political attention generated by a high-profile planting event rarely translates into the sustained budget line needed to keep young trees alive through their first difficult years.</p><p>Taken together, urban reforestation appears to offer real, measurable benefits without functioning as a complete solution to the environmental and social pressures it is sometimes credited with solving. Whether cities will sustain the funding and species-selection discipline needed to realize those benefits over the coming decades, rather than treating a planting ceremony as an endpoint in itself, remains a question current policy commitments do not yet answer with confidence.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R2Q1, R2Q5, R2Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để định vị thông tin trực tiếp trong bài đọc.<ul><li>Với <b>R2Q1</b>, quét cụm từ \"concrete and asphalt\" ở đoạn 2 để tìm diễn biến nhiệt lượng hấp thụ vào ban ngày (bê tông và nhựa đường tỏa ra lượng nhiệt đã hấp thụ một cách từ từ sau khi mặt trời lặn).</li><li>Với <b>R2Q5</b>, định vị cụm từ \"accounting difficulty\" ở đoạn 4 để tìm khó khăn hạch toán (lợi ích giảm nhiệt và sức khỏe tích lũy dần qua nhiều thập kỷ trong khi chi phí trồng và bảo dưỡng phát sinh ngay lập tức).</li><li>Với <b>R2Q8</b>, quét cụm từ \"Poor species selection\" ở đoạn 6 để tìm hậu quả (rễ cây có thể làm nứt vỉa hè và ảnh hưởng đến hệ thống công trình ngầm dưới đất).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q2, R2Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q2</b>, từ <strong>\"modest\"</strong> ở đoạn 3 mô tả lượng bụi mịn mà cây lọc được (nói rõ cây chỉ hỗ trợ một phần chứ không thể giải quyết triệt để ô nhiễm từ xe cộ), mang nghĩa khiêm tốn, nhỏ nhưng có thực (small but real).</li><li>Với <b>R2Q7</b>, từ <strong>\"discretionary\"</strong> ở đoạn 4 tương phản với đầu tư hạ tầng dài hạn (long-term infrastructure investments), chỉ các khoản chi tiêu không bắt buộc, tùy nghi phân bổ hàng năm (optional).</li></ul></li><li><b>Dạng câu hỏi Ý chính toàn bài (R2Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và kết thúc của các đoạn văn để bao quát tổng thể: cơ chế giảm hiệu ứng đảo nhiệt đô thị, khả năng lọc không khí có giới hạn, tác động tâm lý - xã hội, thách thức về ngân sách và lựa chọn giống cây. Phương án chính xác phải nêu bật thực tế rằng phủ xanh đô thị mang lại lợi ích môi trường và xã hội có thực nhưng vẫn mang tính giới hạn.</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q4):</b> Đối soát kỹ danh sách các thách thức được đề cập trong bài: chọn sai giống cây gây hỏng hạ tầng (đoạn 6), khó duy trì nguồn kinh phí bảo dưỡng sau lễ trồng cây (đoạn 6), và cây non cần nhiều năm chăm sóc trước khi phát huy tác dụng (đoạn 4). Tìm phương án chứa thông tin không được đề cập (như tình trạng thiếu hụt vườn ươm trên toàn quốc).</li><li><b>Dạng câu hỏi Quy chiếu (R2Q6):</b> Tập trung vào cụm từ <strong>\"This effect\"</strong> ở đoạn 5. Áp dụng quy tắc đọc ngược lại câu trước đó để xác định đối tượng được quy chiếu: câu liền trước đề cập đến việc tiếp xúc thường xuyên với không gian xanh giúp giảm hormone căng thẳng (reduce measured stress hormones).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp logic thông tin ở đoạn 4, đoạn 6 và đoạn kết. Bài đọc nhấn mạnh cây non cần sự chăm sóc duy trì nhiều năm và liệu các thành phố có duy trì được cam kết ngân sách hay không vẫn là câu hỏi chưa chắc chắn, từ đó suy luận thành công tương lai phụ thuộc lớn vào cam kết tài chính bền vững.</li><li><b>Dạng câu hỏi Thái độ tác giả (R2Q10):</b> Phân tích sắc thái ngôn từ vĩ mô toàn bài. Tác giả đánh giá cao lợi ích giảm nhiệt và tâm lý của cây xanh nhưng đồng thời phân tích rõ ràng các hạn chế về lọc ô nhiễm và gánh nặng ngân sách duy trì, thể hiện thái độ khách quan, cân bằng và chừng mực (Balanced and measured).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị thông tin nhanh như <b>Quy chiếu</b> (R2Q6) và <b>Từ vựng</b> (R2Q2, R2Q7). Tiếp theo, áp dụng kỹ thuật đọc quét để hoàn thành các câu hỏi <b>Chi tiết</b> (R2Q1, R2Q5, R2Q8) và <b>Loại trừ</b> (R2Q4). Cuối cùng, tổng hợp logic toàn bài để chọn đáp án chính xác nhất cho <b>Suy luận</b> (R2Q9), <b>Thái độ tác giả</b> (R2Q10) và <b>Ý chính toàn bài</b> (R2Q3).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happens to heat absorbed by concrete and asphalt during the day?</span>",
+              "options": [
+                "A well-placed canopy can lower surface temperatures by several degrees.",
+                "Trees absorb solar radiation more effectively than concrete surfaces do.",
+                "Concrete and asphalt release absorbed heat slowly after sunset.",
+                "Rural areas stay measurably warmer than city centers at night."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"modest\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "small but real",
+                "enormous",
+                "industrial",
+                "modish"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>Which of the following best expresses the main idea of the passage?</span>",
+              "options": [
+                "Trees mainly help cities reduce the urban heat island effect.",
+                "Urban reforestation brings real but limited environmental and social benefits.",
+                "Planting trees alone fully solves a city's pollution and social problems.",
+                "Every city that plants trees eliminates its urban heat problem entirely."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a challenge facing urban reforestation programs?</span>",
+              "options": [
+                "Poor species selection cracking sidewalks and damaging utility lines.",
+                "Difficulty sustaining maintenance funding after the initial planting event.",
+                "Young trees requiring years of watering and pruning before maturing.",
+                "A nationwide shortage of nurseries able to grow young trees."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what accounting difficulty do cities face when funding tree planting?</span>",
+              "options": [
+                "Benefits build slowly while costs arrive immediately and repeatedly.",
+                "Young trees require years of watering, pruning, and pest management.",
+                "Mature urban forests cost governments nothing once fully established.",
+                "Political administrations always share identical budget priorities over decades."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"This effect\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "neighborhood pride itself",
+                "green space exposure",
+                "reduced stress hormones",
+                "researchers' survey methods"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"discretionary\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "mandatory",
+                "infrastructural",
+                "discrete",
+                "optional"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, what problem can poor species selection create?</span>",
+              "options": [
+                "Public enthusiasm after planting rarely funds long-term tree maintenance.",
+                "Poor species choices can crack sidewalks and damage buried utility lines.",
+                "Urban soil is generally better suited to trees than rural soil.",
+                "All tree species perform equally well in every urban environment."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the future success of urban reforestation programs, based on the passage?</span>",
+              "options": [
+                "Cities will definitely maintain full funding for decades without exception.",
+                "Improved neighborhood mood will directly cause governments to fund more trees.",
+                "Urban reforestation's success will likely depend on sustained funding commitment.",
+                "Residents surveyed near new tree cover report improved mood generally."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward urban reforestation, as conveyed in the passage?</span>",
+              "options": [
+                "Balanced and measured, weighing real benefits against real limitations.",
+                "Strongly enthusiastic that tree planting alone solves urban environmental problems.",
+                "Deeply skeptical that trees provide any real benefit to cities.",
+                "Mildly critical of city governments for underfunding all green programs."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Addressing Loneliness Among the Elderly",
+            "text": "<p>Loneliness among older adults has moved, over the past decade, from a topic confined to social work journals into a matter several national health agencies now treat as a public health priority in its own right. Distinguishing the phenomenon from mere social isolation matters more than casual usage suggests: isolation describes an objectively measurable lack of contact, whereas loneliness refers to the subjective gap between the social connection a person wants and what they actually experience, meaning a person surrounded by family can, in principle, feel profoundly lonely while someone living alone may not.</p><p>Several converging life transitions make later life a period of heightened vulnerability to this gap. Retirement removes a daily structure and a network of colleagues that many people had, often without realizing it, come to rely on for casual social contact. Bereavement, whether of a spouse or of a close friend, can eliminate a person's primary confidant almost overnight, while declining mobility or the loss of a driver's license can quietly shrink the radius within which continued social contact remains practically feasible. Changing family structures, with adult children frequently living at considerable distance, compound rather than replace <strong>these losses</strong>.</p><p>It is the cumulative physiological toll of chronic loneliness, more than any single acute event, that appears to concern researchers most. Sustained loneliness has been associated with elevated markers of inflammation, disrupted sleep patterns, and a measurably increased risk of cognitive decline, though researchers are careful to note that the causal direction remains genuinely unresolved: early cognitive impairment may itself reduce a person's capacity to sustain relationships, meaning loneliness could in some cases be a consequence of decline rather than, or in addition to, a cause of it.</p><p>Community-based interventions such as structured befriending programs, in which a volunteer visits an isolated older adult on a regular schedule, have <strong>proliferated</strong> in response to this concern. Evaluations of such programs report mixed results: participants frequently describe subjective improvements in mood and a renewed sense of purpose, yet more rigorous trials measuring loneliness on standardized scales have not always found statistically significant reductions, particularly once a program's novelty fades after the first several months. Some researchers suggest that matching quality, more than contact frequency alone, may determine whether a given pairing actually reduces felt loneliness.</p><p>Technology-based solutions have generated considerable enthusiasm, though the evidence supporting them remains, at best, preliminary. Video calls can partially substitute for in-person visits, particularly for older adults with family living far away, but researchers caution that video-mediated contact does not consistently replicate the physiological and emotional benefits of physical presence. <strong>[1]</strong> Companion robots, designed to simulate conversational engagement, have shown some promise in small pilot studies. <strong>[2]</strong> Larger, more rigorously controlled trials of these devices remain scarce, and some ethicists have raised concerns about substituting artificial interaction for genuine human contact rather than supplementing it. <strong>[3]</strong> Whether these tools ultimately function as a bridge toward more human contact or as a lower-cost substitute that reduces pressure to provide it may depend heavily on how they are deployed. <strong>[4]</strong></p><p>Underlying all of these interventions is a structural question that individual programs rarely resolve on their own: whether addressing loneliness is primarily a family responsibility, a community obligation, or a matter for state-funded policy, and different countries have arrived at markedly different answers shaped by cultural expectations around <strong>filial</strong> duty and the scope of public welfare systems. Funding for befriending and community programs tends to be modest and vulnerable to budget cuts precisely because loneliness, unlike a diagnosable disease, rarely appears as a distinct line item competing for scarce public health resources.</p><p>No single intervention currently available appears sufficient on its own to resolve the loneliness reported by a meaningful share of older adults, and researchers increasingly argue that combining approaches, tailored to individual circumstances rather than applied uniformly, offers a more realistic path forward than searching for one universally effective program. Whether funding and policy attention will keep pace with this more individualized approach remains, for now, an open question.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q5, R3Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để định vị thông tin trực tiếp trong bài đọc.<ul><li>Với <b>R3Q1</b>, quét cụm từ \"causal direction\" ở đoạn 3 để tìm khả năng mà các nhà nghiên cứu nêu ra: sự suy giảm nhận thức sớm có thể làm giảm khả năng duy trì các mối quan hệ xã hội.</li><li>Với <b>R3Q5</b>, định vị cụm từ \"rigorous trials\" ở đoạn 4 để tìm kết quả của các thử nghiệm chặt chẽ đối với chương trình kết bạn (không phải lúc nào cũng thấy sự giảm sút cô đơn có ý nghĩa thống kê).</li><li>Với <b>R3Q9</b>, quét cụm từ \"vulnerable to budget cuts\" ở đoạn 6 để tìm lý do tài trợ bị cắt giảm (sự cô đơn hiếm khi xuất hiện như một mục ngân sách riêng biệt trong y tế công cộng).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <strong>\"proliferated\"</strong> ở đoạn 4 mô tả sự bùng nổ, gia tăng nhanh chóng về số lượng của các chương trình kết bạn dựa vào cộng đồng để ứng phó với tình trạng cô đơn ở người già, mang nghĩa lan rộng, phát triển mạnh (spread widely).</li><li>Với <b>R3Q8</b>, từ <strong>\"filial\"</strong> ở đoạn 6 đi kèm với từ \"duty\" (filial duty) trong ngữ cảnh văn hóa ứng xử gia đình, mang nghĩa trách nhiệm/đạo hiếu của con cái đối với cha mẹ (family-duty related).</li></ul></li><li><b>Dạng câu hỏi Ý chính toàn bài (R3Q2):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu của các đoạn để nắm bức tranh toàn cảnh: sự cô đơn ở người lớn tuổi xuất phát từ nhiều nguyên nhân chuyển giao cuộc sống, tác động đến sức khỏe, các giải pháp cộng đồng và công nghệ đều có giới hạn riêng. Phương án chính xác phải phản ánh được tình trạng này có nhiều nguyên nhân và không có một giải pháp đơn lẻ, dễ dàng nào.</li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q4):</b> Đối soát kỹ các sự kiện chuyển giao cuộc sống được liệt kê ở đoạn 2: nghỉ hưu (retirement), mất người thân/bạn đời (bereavement), và suy giảm khả năng đi lại (declining mobility). Tìm phương án đưa ra yếu tố không hề được đề cập trong bài (như sự suy giảm số lượng viện dưỡng lão/cộng đồng nghỉ hưu).</li><li><b>Dạng câu hỏi Quy chiếu (R3Q6):</b> Tập trung vào cụm từ chỉ định <strong>\"these losses\"</strong> ở cuối đoạn 2. Áp dụng quy tắc đọc ngược lại câu trước đó để tìm các tổn thất được nhắc đến: việc mất đi cấu trúc công việc khi nghỉ hưu, mất người bạn đời và sự thu hẹp bán kính giao tiếp do giảm khả năng di chuyển (earlier life-transition losses).</li><li><b>Dạng câu hỏi Chèn câu (R3Q7):</b> Phân tích logic tại đoạn 5. Câu cần chèn bổ sung thông tin giải thích vì sao bằng chứng về robot companion còn hạn chế (do quy mô mẫu nhỏ và thời gian theo dõi ngắn). Vị trí <b>[2]</b> là phù hợp nhất vì đứng ngay sau câu đề cập đến các nghiên cứu thử nghiệm nhỏ (small pilot studies) và đứng trước câu đề cập đến việc thiếu các thử nghiệm lâm sàng lớn hơn.</li><li><b>Dạng câu hỏi Suy luận (R3Q10):</b> Kết hợp thông tin ở đoạn văn cuối cùng về hướng đi thực tế. Tác giả nhấn mạnh việc kết hợp nhiều giải pháp được điều chỉnh theo hoàn cảnh cá nhân sẽ mang lại hiệu quả cao hơn là tìm kiếm một chương trình đơn lẻ áp dụng cho tất cả.</li></ul><p><b>Lời khuyên:</b> Ưu tiên giải quyết trước các câu hỏi định vị thông tin nhanh như <b>Chèn câu</b> (R3Q7), <b>Quy chiếu</b> (R3Q6) và <b>Từ vựng</b> (R3Q3, R3Q8). Tiếp theo, áp dụng kỹ thuật đọc quét thông tin để hoàn thành các câu <b>Chi tiết</b> (R3Q1, R3Q5, R3Q9) và <b>Loại trừ</b> (R3Q4). Cuối cùng, tổng hợp logic toàn bài để chọn chính xác đáp án cho <b>Suy luận</b> (R3Q10) và <b>Ý chính toàn bài</b> (R3Q2).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what possibility do researchers raise about the causal direction between loneliness and cognitive decline?</span>",
+              "options": [
+                "Sustained loneliness has been associated with elevated markers of inflammation.",
+                "Cognitive decline has been fully proven to never affect loneliness.",
+                "Early cognitive decline might itself reduce a person's ability to maintain relationships.",
+                "Chronic loneliness always causes cognitive decline within a few months."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>Which of the following best expresses the main idea of the passage?</span>",
+              "options": [
+                "Elderly loneliness has many causes and no easy fix.",
+                "Befriending programs are the most effective solution to elderly loneliness.",
+                "Modern technology has now fully solved the problem of elderly loneliness.",
+                "Every older adult living alone experiences the same degree of loneliness."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"proliferated\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "shrunk",
+                "spread widely",
+                "specialized",
+                "proliferous"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a life transition contributing to elderly loneliness?</span>",
+              "options": [
+                "Retirement removing a daily structure and regular colleague contact.",
+                "Bereavement eliminating a person's primary confidant almost overnight.",
+                "Declining mobility shrinking the radius of feasible social contact.",
+                "A general decline in the number of retirement communities available."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did more rigorous trials find regarding befriending programs?</span>",
+              "options": [
+                "Rigorous trials have not always found statistically significant improvement.",
+                "Participants often report feeling improved mood and renewed purpose.",
+                "Every rigorous trial has confirmed large, statistically significant reductions.",
+                "Matching quality has been proven irrelevant to program success."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"these losses\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "adult children themselves",
+                "family structures generally",
+                "earlier life-transition losses",
+                "considerable geographic distance"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Early trials, however, involved small samples and short observation periods, limiting how much can be concluded.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"filial\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "financial",
+                "administrative",
+                "generational",
+                "family-duty related"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, why does loneliness funding remain vulnerable to budget cuts?</span>",
+              "options": [
+                "Loneliness rarely appears as a distinct line item in health budgets.",
+                "Funding for these programs is generally abundant and heavily protected.",
+                "Different countries have identical policies on loneliness funding.",
+                "Family responsibility has been legally mandated in every country studied."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the most realistic path forward for addressing elderly loneliness, based on the passage?</span>",
+              "options": [
+                "A single national program will definitely eliminate elderly loneliness completely.",
+                "Reduced loneliness among seniors will directly increase government program funding.",
+                "Combining tailored approaches may work better than one universal program.",
+                "Companion robots have shown some promise in small pilot studies."
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Economic Impact of Gold: A Historical and Modern Perspective",
+            "text": "<p>Long before paper currency existed in any recognizable form, gold had already acquired a peculiar dual identity: valued simultaneously as a tangible commodity prized for its scarcity and physical properties, and as an abstract store of value whose worth depended less on direct use than on near-universal agreement that others would continue to want it. This second property, more than any inherent industrial utility, is what eventually allowed gold to underpin formal monetary systems across civilizations that otherwise shared little in the way of language, geography, or governance structure.</p><p>It was less a single crisis than an accumulation of structural pressures that ultimately rendered the classical gold standard <strong>untenable</strong> for most major economies during the twentieth century. Fixing a currency's value to a finite metal supply constrained governments precisely when flexibility mattered most, during wartime financing needs and the deflationary spirals of major economic downturns, when the inability to expand the money supply beyond available gold reserves turned ordinary policy responses into politically difficult choices. Successive abandonments, first temporary and later permanent, reflected less an ideological rejection of the gold standard than a series of pragmatic responses to acute fiscal emergencies.</p><p>Even after formal monetary ties were severed, gold retained a distinctive institutional role that current evidence suggests has not meaningfully diminished. Central banks continue to hold substantial gold reserves, a practice some economists attribute to <strong>inertia</strong> and others to a genuine, if difficult to quantify, hedging function against currency devaluation and geopolitical instability. Whether this reserve-holding behavior reflects a considered strategic judgment or a path-dependent habit inherited from an earlier monetary era remains a matter some researchers argue cannot be fully disentangled using publicly available central-bank disclosures alone.</p><p>Extraction economics complicate any simple account of gold's supply. Because easily accessible deposits have been progressively depleted over more than a century of mining, average extraction costs have risen considerably, even as technological improvements in ore processing have partially offset this trend. Production remains geographically concentrated in a relatively small number of countries, a concentration that introduces supply-side vulnerabilities distinct from those affecting more geographically dispersed commodities, since political instability or regulatory change in any single major producing country can measurably affect global supply in ways that would be far less likely for a more widely distributed resource.</p><p>Price volatility in gold markets stems from a combination that is not always easy to disentangle in practice: industrial and jewelry demand, which responds relatively predictably to income growth and cultural preference, and speculative or hedging demand, which can shift abruptly in response to macroeconomic uncertainty, currency movements, or shifts in real interest rates that alter the opportunity cost of holding a non-yielding asset. Because these two demand sources can move in opposite directions simultaneously, aggregate price movements sometimes obscure rather than clarify what is actually driving a given period of appreciation or decline.</p><p>Jewelry demand exhibits pronounced regional and cultural variation that purely economic models frequently understate. <strong>[1]</strong> In several South and Southeast Asian economies, gold purchases carry ceremonial and dowry-related significance that persists even during periods of high prices that would, in a purely price-sensitive market, be expected to suppress demand. <strong>[2]</strong> This cultural inelasticity means that seasonal purchasing patterns tied to festivals or wedding calendars can meaningfully influence short-term global prices, a dynamic that purely macroeconomic forecasting models sometimes fail to anticipate. <strong>[3]</strong> Analysts who ignore this cultural dimension risk systematically mispredicting demand during specific calendar windows each year. <strong>[4]</strong></p><p>Critics of gold as a long-term investment note that, unlike equities or interest-bearing instruments, it generates no yield, meaning its return depends entirely on price appreciation rather than any underlying productive activity. Some analysts argue this makes gold an inefficient long-term holding compared to productive assets; others counter that gold's low correlation with equity markets may justify a modest allocation specifically for diversification rather than growth. Whether an investor's stated objective is portfolio protection or return maximization determines which side of this debate applies. <strong>This distinction</strong> is, some advisors argue, too rarely made explicit when gold is recommended to retail investors.</p><p>Whether gold's institutional and cultural role will persist, strengthen, or gradually erode as digital and alternative stores of value proliferate is a question on which current evidence permits no confident forecast. What seems clearer is that gold's economic significance has always depended on a blend of tangible scarcity and collective belief that resists reduction to any single explanatory factor, historical or contemporary.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R4Q1, R4Q5, R4Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để định vị thông tin trực tiếp trong bài đọc.<ul><li>Với <b>R4Q1</b>, quét cụm từ \"untenable\" hoặc \"classical gold standard\" ở đoạn 2 để tìm nguyên nhân (việc cố định giá trị tiền tệ vào nguồn cung kim loại có hạn đã hạn chế sự linh hoạt của chính phủ đúng vào lúc cần thiết nhất).</li><li>Với <b>R4Q5</b>, định vị đoạn 5 nói về cầu công nghiệp và cầu đầu cơ để thấy lý do biến động giá khó dự đoán (cầu công nghiệp và cầu đầu cơ có thể chuyển động theo hai hướng ngược nhau).</li><li>Với <b>R4Q9</b>, quét từ khóa \"holding gold reserves\" ở đoạn 3 để tìm nguyên nhân các ngân hàng trung ương tiếp tục nắm giữ vàng (có thể phản ánh chiến lược phòng ngừa rủi ro thực sự, dù điều này khó xác nhận chắc chắn).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q2, R4Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q2</b>, từ <strong>\"untenable\"</strong> ở đoạn 2 mô tả hệ thống bản vị vàng không thể duy trì được nữa trong thế kỷ 20, đồng nghĩa với không thể tồn tại/không bền vững (unsustainable).</li><li>Với <b>R4Q8</b>, từ <strong>\"inertia\"</strong> ở đoạn 3 xuất hiện trong ngữ cảnh giải thích lý do các ngân hàng trung ương tiếp tục giữ vàng do thói quen/quán tính thể chế, đồng nghĩa với sự trì trệ/kháng cự lại sự thay đổi (resistance to change).</li></ul></li><li><b>Dạng câu hỏi Ý chính toàn bài (R4Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và câu kết thúc của các đoạn văn để bao quát tổng thể: bản chất kép của vàng (hàng hóa vật chất và tài sản lưu trữ giá trị), lịch sử bản vị vàng, dự trữ của ngân hàng trung ương, chi phí khai thác và vị thế của vàng trước các tài sản kỹ thuật số. Phương án chính xác phải nêu bật bản chất giá trị của vàng dựa trên cả tính khan hiếm vật chất lẫn niềm tin chung của xã hội.</li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q4):</b> Đối soát các yếu tố ảnh hưởng đến nguồn cung vàng được đề cập ở đoạn 4: chi phí khai thác trung bình tăng do mỏ dễ tiếp cận bị cạn kiệt, sản lượng tập trung ở một số ít quốc gia, và tiến bộ công nghệ bù đắp một phần chi phí. Tìm phương án chứa thông tin không được nhắc tới (như một hiệp định quốc tế gần đây ấn định giá vàng toàn cầu).</li><li><b>Dạng câu hỏi Quy chiếu (R4Q6):</b> Tập trung vào cụm từ <strong>\"This distinction\"</strong> ở đoạn 7. Áp dụng quy tắc đọc ngược lại câu trước đó để xác định đối tượng quy chiếu: câu liền trước đề cập đến sự khác biệt giữa mục tiêu bảo vệ danh mục đầu tư và mục tiêu tối đa hóa lợi nhuận (protection-versus-growth debate).</li><li><b>Dạng câu hỏi Chèn câu (R4Q7):</b> Phân tích logic ngữ cảnh. Câu cần chèn giải thích hậu quả của các mô hình kinh tế chỉ dựa trên thu nhập và độ nhạy cảm giá sẽ đánh giá thấp nhu cầu vàng trong các giai đoạn khủng hoảng. Đặt tại vị trí <b>[2]</b> là phù hợp nhất để nối tiếp ý về nhu cầu trú ẩn an toàn bùng nổ khi tâm lý thị trường hoảng loạn.</li><li><b>Dạng câu hỏi Suy luận (R4Q10):</b> Phân tích lập luận ở đoạn cuối bài đọc. Mặc dù các tài sản kỹ thuật số mới xuất hiện, vai trò lâu đời của vàng như một tài sản trú ẩn và lưu trữ giá trị cho thấy vàng vẫn có thể giữ vững vai trò kép của mình trong tương lai.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị thông tin nhanh như <b>Quy chiếu</b> (R4Q6), <b>Chèn câu</b> (R4Q7) và <b>Từ vựng</b> (R4Q2, R4Q8). Tiếp theo, áp dụng kỹ thuật đọc quét để hoàn thành các câu hỏi <b>Chi tiết</b> (R4Q1, R4Q5, R4Q9) và <b>Loại trừ</b> (R4Q4). Cuối cùng, tổng hợp logic toàn bài để chọn đáp án chính xác nhất cho <b>Suy luận</b> (R4Q10) và <b>Ý chính toàn bài</b> (R4Q3).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, why did the classical gold standard ultimately become unsustainable for most major economies?</span>",
+              "options": [
+                "Successive abandonments were first temporary and later permanent.",
+                "The gold standard was abandoned due to a single sudden military crisis.",
+                "Fixed gold backing limited governments' flexibility exactly when it mattered most.",
+                "Every country abandoned the gold standard on the exact same date."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"untenable\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "unsustainable",
+                "unpopular",
+                "untested",
+                "monetary"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>Which of the following best expresses the main idea of the passage?</span>",
+              "options": [
+                "Central banks mainly hold gold out of simple institutional habit.",
+                "Gold's value today depends entirely on jewelry and cultural demand alone.",
+                "Every economy still formally backs its currency with gold reserves.",
+                "Gold's value rests on both scarcity and shared belief."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor affecting gold's supply?</span>",
+              "options": [
+                "Rising average extraction costs as easily accessible deposits deplete.",
+                "A recent international treaty fixing a single global gold price.",
+                "Production remaining geographically concentrated in few major countries.",
+                "Technological improvements partly offsetting rising extraction costs."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what makes gold's price movements difficult to interpret?</span>",
+              "options": [
+                "Industrial demand and speculative demand can move in opposite directions.",
+                "Jewelry demand responds relatively predictably to income growth.",
+                "Speculative demand never responds to changes in real interest rates.",
+                "Industrial and speculative demand always move in the identical direction."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"This distinction\"</strong> in paragraph 7 refers to _______.</span>",
+              "options": [
+                "portfolio protection itself",
+                "return maximization goals",
+                "protection-versus-growth debate",
+                "retail investor advice"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Economic models built purely on income and price sensitivity therefore routinely underestimate demand during these periods.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"inertia\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "energy",
+                "instability",
+                "interest",
+                "resistance to change"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the passage suggest about why central banks continue holding gold reserves?</span>",
+              "options": [
+                "It may reflect a genuine hedging strategy, though this is difficult to confirm.",
+                "It definitely reflects a well-considered, deliberate hedging strategy by every bank.",
+                "It is entirely just an old habit with absolutely no strategic basis.",
+                "Currency devaluation alone fully explains all central-bank gold buying today."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What can be inferred about gold's future role, based on the passage as a whole?</span>",
+              "options": [
+                "Digital assets will certainly and completely replace gold within a decade.",
+                "Wider gold adoption will directly cause fewer digital assets to be created.",
+                "Gold may keep its dual role even as newer digital assets emerge.",
+                "Central banks continue to hold substantial gold reserves currently."
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your British friend, George, who is planning to visit Vietnam soon.</p> Read part of his email below.",
+          "content": "<p class='mb-1'>I am so excited about my upcoming trip to Vietnam! Since you live there, I was wondering if you could give me some advice.</p><ul><li>When is the best time of year to visit your country?</li><li>Could you give me some information about choosing a good hotel?</li><li>Where should I go for shopping and what should I do if I want to spend an afternoon doing sports?</li></ul>",
+          "description": "Write an email responding to George. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li><strong>Dạng đề:</strong> Thư thân mật (Informal Email) gửi cho bạn bè.</li><li><strong>Đối tượng:</strong> George, một người bạn đến từ Anh.</li><li><strong>Yêu cầu:</strong> Trả lời đầy đủ 4 ý: Thời điểm du lịch tốt nhất, tư vấn khách sạn, địa điểm mua sắm và hoạt động thể thao buổi chiều.</li><li><strong>Độ dài:</strong> Tối thiểu 120 từ.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật (e.g., Dear George, / Hi George,).</li><li><strong>Opening:</strong> Bày tỏ sự hào hứng về chuyến thăm của bạn (e.g., I was thrilled to hear that you are visiting Vietnam!).</li><li><strong>Body 1:</strong> Tư vấn thời điểm (Best dates) và khách sạn (Hotel info).</li><li><strong>Body 2:</strong> Gợi ý chỗ mua sắm (Shopping) và hoạt động thể thao (Sports).</li><li><strong>Closing:</strong> Chúc bạn có chuyến đi vui vẻ và mong sớm gặp lại.</li><li><strong>Sign-off:</strong> Best wishes, / Take care,.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng cấu trúc đưa ra lời khuyên: I suggest that..., You should..., If I were you...</li><li>Sử dụng các tính từ miêu tả tích cực để làm bài viết sinh động hơn.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Peak season:</strong> Mùa cao điểm du lịch</li><li><strong>Reasonable price:</strong> Giá cả hợp lý</li><li><strong>Local specialty:</strong> Đặc sản địa phương</li><li><strong>Bargain:</strong> Mặc cả / Trả giá</li><li><strong>Sport complex:</strong> Khu liên hợp thể thao</li><li><strong>Accommodation:</strong> Chỗ ở / Nơi lưu trú</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Regarding your question about:</strong> Liên quan đến câu hỏi của bạn về</li><li><strong>In terms of:</strong> Xét về mặt</li><li><strong>Additionally:</strong> Thêm vào đó</li><li><strong>Besides:</strong> Ngoài ra</li><li><strong>Anyway:</strong> Dù sao thì</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I am so glad to hear that...:</strong> Mình rất vui khi nghe rằng...</li><li><strong>You will definitely love it:</strong> Bạn chắc chắn sẽ thích nó thôi.</li><li><strong>I can't wait to see you:</strong> Mình nôn nóng được gặp bạn quá.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Quên không trả lời một trong các câu hỏi gợi ý (đặc biệt là phần sports).</li><li>Sử dụng văn phong quá trang trọng (Formal) không phù hợp với bạn bè.</li><li>Lỗi chia thì không nhất quán giữa hiện tại và tương lai.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Đếm số lượng từ để đảm bảo không dưới 120 từ.</li><li>Kiểm tra lại tên riêng (Vietnam, George) phải viết hoa.</li><li>Rà soát lỗi chính tả các từ vựng chủ chốt.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tưởng tượng bạn đang thực sự hướng dẫn một người bạn nước ngoài để đưa ra những lời khuyên chân thực và gần gũi nhất.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Nowadays, with the support of social media and television, it is becoming easier for people to become famous at a young age.</p><p class='mb-1'>While being a celebrity brings many benefits, it also involves several significant drawbacks.</p><p class='mb-1'><strong>Discuss the advantages and disadvantages of becoming famous.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages and disadvantages of becoming famous. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li><strong>Dạng bài:</strong> Advantages and Disadvantages (Phân tích lợi ích và tác hại).</li><li><strong>Chủ đề:</strong> Sự nổi tiếng (Becoming famous).</li><li><strong>Yêu cầu:</strong> Phân tích cân bằng cả hai mặt lợi và hại, có ví dụ minh họa rõ ràng.</li><li><strong>Độ dài:</strong> Tối thiểu 250 từ.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Dẫn dắt về xu hướng nổi tiếng hiện nay và nêu khái quát có cả lợi lẫn hại (e.g., While fame offers wealth and influence, it also comes with a loss of privacy).</li><li><strong>Body 1:</strong> Phân tích lợi ích (Thu nhập cao, cơ hội nghề nghiệp, tầm ảnh hưởng xã hội).</li><li><strong>Body 2:</strong> Phân tích tác hại (Áp lực dư luận, thiếu sự riêng tư, ảnh hưởng đến sức khỏe tâm thần).</li><li><strong>Conclusion:</strong> Tóm tắt lại các ý chính và đưa ra nhận định cá nhân về việc đối mặt với sự nổi tiếng.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng các cấu trúc câu phức (Complex sentences) và câu bị động để tăng tính học thuật.</li><li>Phát triển ý bằng phương pháp: Nêu ý chính -> Giải thích -> Ví dụ cụ thể.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Celebrity status:</strong> Vị thế người nổi tiếng</li><li><strong>Financial prosperity:</strong> Sự thịnh vượng về tài chính</li><li><strong>Public scrutiny:</strong> Sự soi xét của công chúng</li><li><strong>Privacy invasion:</strong> Sự xâm phạm quyền riêng tư</li><li><strong>Role model:</strong> Hình mẫu lý tưởng</li><li><strong>Mental health issues:</strong> Các vấn đề sức khỏe tâm thần</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>On the one hand:</strong> Một mặt là</li><li><strong>On the other hand:</strong> Mặt khác là</li><li><strong>Furthermore:</strong> Hơn thế nữa</li><li><strong>For instance:</strong> Ví dụ như</li><li><strong>In contrast:</strong> Ngược lại</li><li><strong>To sum up:</strong> Tóm lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Being in the limelight:</strong> Được dư luận chú ý (thay cho \"being famous\")</li><li><strong>Prominent individuals:</strong> Những cá nhân kiệt xuất/nổi tiếng</li><li><strong>Drawbacks / Downsides:</strong> Những mặt hạn chế (thay cho \"disadvantages\")</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>It is widely believed that...:</strong> Nhiều người tin rằng...</li><li><strong>The most notable advantage is...:</strong> Lợi ích đáng chú ý nhất là...</li><li><strong>One of the primary concerns is...:</strong> Một trong những lo ngại chính là...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ tập trung viết về lợi ích mà quên mất mặt hại (hoặc ngược lại).</li><li>Sử dụng từ vựng quá đơn giản như \"good\" hay \"bad\".</li><li>Thiếu ví dụ thực tế về các ngôi sao hoặc người nổi tiếng trên mạng xã hội.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra tính nhất quán của luận điểm (Thesis statement) ở mở bài và kết bài.</li><li>Rà soát lỗi hòa hợp giữa chủ ngữ và động từ.</li><li>Đảm bảo các đoạn văn có độ dài tương đối bằng nhau để tạo sự cân bằng.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy nhìn nhận sự nổi tiếng như một con dao hai lưỡi (double-edged sword) để có cái nhìn khách quan và đa chiều nhất.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "your neighborhood",
+            "teamwork"
+          ],
+          "questions": [
+            "Do you like the neighborhood where you are living?",
+            "What are some of the things you dislike about your neighborhood?",
+            "How has your neighborhood changed over the last few years?",
+            "Do you prefer working alone or in a team? Why?",
+            "What are some qualities of a good team member in your opinion?",
+            "Have you ever had any problems when working in a group? How did you solve them?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 của bài thi nói gồm 6 câu hỏi cá nhân quen thuộc và thời gian trả lời khoảng 3 phút.</li><li><strong>Topic A (Neighborhood):</strong> Ba câu đầu tập trung vào nơi bạn đang sống, những thay đổi của khu phố và cảm nhận cá nhân về môi trường xung quanh. Chủ đề này kiểm tra khả năng mô tả và so sánh hiện tại – quá khứ.</li><li><strong>Topic B (Teamwork):</strong> Ba câu sau xoay quanh sở thích làm việc cá nhân hay nhóm, kỹ năng hợp tác và kinh nghiệm làm việc nhóm. Chủ đề này đánh giá khả năng trình bày quan điểm và giải quyết vấn đề.</li><li>Giám khảo sẽ chấm điểm dựa trên độ trôi chảy, từ vựng, ngữ pháp và phát âm.</li><li>Bạn nên trả lời khoảng 25–35 giây cho mỗi câu để đảm bảo cân bằng thời gian giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Hãy dùng cấu trúc ARE: Answer → Reason → Example để phát triển câu trả lời logic.</li><li><strong>Ví dụ Topic A:</strong> Yes, I really like my neighborhood because it is peaceful and convenient. There are many supermarkets and coffee shops nearby, so daily life is quite comfortable.</li><li><strong>Ví dụ Topic B:</strong> I prefer working in a team because I can learn from other people and share ideas more effectively.</li><li>Luôn tự hỏi “Why?”, “How?” hoặc “Can you give an example?” để kéo dài câu trả lời tự nhiên.</li><li>Khi muốn chuyển ý mượt mà, bạn có thể nói: “Besides talking about where I live, I also want to mention my experience working with other people.”</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định và dùng filler tự nhiên như “Well”, “Actually”, “To be honest”.</li><li>Với chủ đề khu phố, nên dùng hiện tại đơn để mô tả hiện tại và hiện tại hoàn thành hoặc quá khứ đơn để nói về sự thay đổi.</li><li>Với chủ đề teamwork, có thể dùng quá khứ đơn khi kể trải nghiệm làm việc nhóm.</li><li>Nếu quên từ vựng, hãy diễn đạt bằng mô tả đơn giản thay vì im lặng.</li><li>Vocabulary for Topic A: residential area (khu dân cư), heavy traffic (giao thông đông đúc), public facilities (cơ sở công cộng), peaceful environment (môi trường yên bình).</li><li>Vocabulary for Topic B: collaborate effectively (hợp tác hiệu quả), conflict resolution (giải quyết xung đột), share responsibilities (chia sẻ trách nhiệm), leadership skills (kỹ năng lãnh đạo).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Live in a convenient area – sống ở khu vực thuận tiện.</li><li>Improve public infrastructure – cải thiện cơ sở hạ tầng công cộng.</li><li>Face traffic congestion – đối mặt với tắc đường.</li><li>Work toward a common goal – làm việc hướng tới mục tiêu chung.</li><li>Support each other – hỗ trợ lẫn nhau.</li><li>Handle disagreements calmly – xử lý bất đồng một cách bình tĩnh.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước tiên.</li><li>Besides that – bên cạnh đó.</li><li>For example – ví dụ.</li><li>However – tuy nhiên.</li><li>As a result – kết quả là.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>Personally, I enjoy living in my neighborhood because people are friendly and helpful. – Cá nhân tôi thích nơi mình sống vì mọi người thân thiện.</li><li>From my perspective, modern neighborhoods should have more green spaces. – Theo tôi, khu dân cư hiện đại nên có nhiều không gian xanh hơn.</li><li>I believe my neighborhood has become more developed in recent years. – Tôi tin rằng khu phố của tôi đã phát triển hơn trong vài năm gần đây.</li><li>In my opinion, teamwork is more effective than working alone in most situations. – Theo tôi, làm việc nhóm hiệu quả hơn làm việc một mình.</li><li>As far as I am concerned, a good team member should be responsible and cooperative. – Theo tôi, một thành viên tốt cần có trách nhiệm và biết hợp tác.</li><li>I think communication is the key to solving group problems. – Tôi nghĩ giao tiếp là chìa khóa để giải quyết vấn đề nhóm.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời quá ngắn mà không giải thích lý do hoặc đưa ví dụ.</li><li>Chỉ nói mặt tích cực của khu phố mà không đề cập bất kỳ hạn chế nào.</li><li>Kể quá chi tiết về mâu thuẫn nhóm khiến mất thời gian.</li><li>Dùng sai thì khi nói về sự thay đổi trong quá khứ.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu câu giờ như: “That is an interesting question. Let me think for a second.”</li><li>Nếu quên từ, hãy mô tả chức năng hoặc đặc điểm của sự vật đó.</li><li>Với chủ đề khu phố, nếu bí ý hãy nói về giao thông, môi trường hoặc hàng xóm.</li><li>Với chủ đề teamwork, nếu không nhớ ví dụ hãy kể về bài tập nhóm ở trường hoặc công việc bán thời gian.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây là cuộc trò chuyện tự nhiên với giám khảo thay vì bài phát biểu học thuật.</li><li>Khi chuyển từ chủ đề khu phố sang teamwork, hãy thay đổi từ vựng và ví dụ phù hợp.</li><li>Sự tự nhiên và mạch lạc quan trọng hơn việc dùng từ quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>A group of friends is planning a trip to a city and needs to choose a hotel to stay in.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A hotel in a central location with a high price</li><li>Option 2: A hotel with high comfort and modern facilities but far from the center</li><li>Option 3: A hotel with a very low price but basic and old facilities</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống yêu cầu bạn và nhóm bạn lựa chọn khách sạn phù hợp cho chuyến du lịch thành phố.</li><li>Ba lựa chọn khác nhau về vị trí, mức giá và chất lượng cơ sở vật chất.</li><li>Bạn cần phân tích ưu – nhược điểm của từng lựa chọn trước khi đưa ra quyết định cuối cùng.</li><li>Giám khảo đánh giá khả năng so sánh, lập luận logic và vốn từ theo chủ đề du lịch.</li><li>Thời gian làm bài khoảng 4 phút, nên dành khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Nên dùng cấu trúc I-C-E: Introduction – Comparison – Ending.</li><li>Option 1 thuận tiện cho việc tham quan vì ở trung tâm nhưng khá đắt.</li><li>Option 2 mang lại trải nghiệm thoải mái với tiện nghi hiện đại nhưng mất thời gian di chuyển.</li><li>Option 3 giúp tiết kiệm chi phí nhưng chất lượng dịch vụ có thể không tốt.</li><li>Hãy liên hệ với nhu cầu thực tế của sinh viên hoặc nhóm bạn trẻ để lập luận thuyết phục hơn.</li><li>Sử dụng từ nối đối lập như “however”, “on the other hand”, “in contrast” để bài nói mạch lạc hơn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên tục so sánh giữa các lựa chọn thay vì mô tả riêng lẻ từng option.</li><li>Dùng hiện tại đơn để phân tích ưu và nhược điểm của từng khách sạn.</li><li>Có thể dùng câu điều kiện như: “If the group has a limited budget, Option 3 could be considered.”</li><li>Nếu quên từ “facilities”, bạn có thể nói “services and equipment in the hotel”.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Convenient location – vị trí thuận tiện.</li><li>Modern amenities – tiện nghi hiện đại.</li><li>Budget-friendly accommodation – nơi ở phù hợp ngân sách.</li><li>Save transportation costs – tiết kiệm chi phí đi lại.</li><li>Comfortable travel experience – trải nghiệm du lịch thoải mái.</li><li>Accessible tourist attractions – dễ tiếp cận điểm du lịch.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>Firstly – đầu tiên.</li><li>In addition – thêm vào đó.</li><li>On the other hand – mặt khác.</li><li>As a result – kết quả là.</li><li>In conclusion – kết luận lại.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>Personally, I would choose the central hotel because it is more convenient for sightseeing. – Cá nhân tôi sẽ chọn khách sạn ở trung tâm vì thuận tiện tham quan.</li><li>Compared to Option 3, Option 2 offers a much more comfortable experience. – So với lựa chọn 3, lựa chọn 2 thoải mái hơn nhiều.</li><li>From my perspective, balancing comfort and budget is the most important factor when choosing accommodation. – Theo tôi, cân bằng giữa sự thoải mái và ngân sách là quan trọng nhất.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ tập trung nói về giá tiền mà bỏ qua vị trí hoặc chất lượng dịch vụ.</li><li>Lặp lại từ “cheap” hoặc “expensive” quá nhiều.</li><li>Kết luận không rõ ràng hoặc thay đổi ý kiến giữa chừng.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng khách sạn, hãy chuyển sang nói về thời gian di chuyển hoặc mức độ tiện lợi.</li><li>Có thể dùng câu: “Let’s look at this option from another point of view.” để kéo dài thời gian suy nghĩ.</li><li>Nếu bí ở một lựa chọn, hãy chuyển sang option khác rồi quay lại sau.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như người thật sự lên kế hoạch du lịch và cân nhắc tính thực tế.</li><li>Ngay cả khi đã chọn một phương án, bạn vẫn nên đề cập nhược điểm nhỏ để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The benefits of maintaining a healthy lifestyle",
+          "mindmap": {
+            "title": "Healthy Lifestyle Benefits",
+            "ideas": [
+              "Physical health (prevention of diseases)",
+              "Mental well-being (reduced stress)",
+              "Increased productivity and energy",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": "https://cdn.thanhnamnguyen.dev/vstep/speaking/hub-07.webp"
+          },
+          "followUp": [
+            "Why do many people find it difficult to maintain a healthy lifestyle nowadays?",
+            "Do you think schools should have a mandatory subject on nutrition and health?",
+            "How has the definition of a healthy lifestyle changed compared to the past?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn trình bày lợi ích của việc duy trì lối sống lành mạnh.</li><li>Ba nhánh chính gồm sức khỏe thể chất, tinh thần và năng suất làm việc.</li><li>Nhánh ý tưởng cá nhân có thể nói về tuổi thọ, sự tự tin hoặc xây dựng thói quen tích cực.</li><li>Giám khảo đánh giá khả năng phát triển ý tưởng, tính logic và độ trôi chảy.</li><li>Thời gian khoảng 5 phút, nên dành khoảng 3–3.5 phút cho bài nói chính và phần còn lại cho follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Nên dùng cấu trúc IDEA: Introduction – Detail – Example – Add/wrap up.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about why maintaining a healthy lifestyle is extremely important in modern society.</li><li><strong>Ví dụ 2:</strong> Another important benefit is that healthy habits can increase people’s confidence and quality of life.</li><li>Hãy đưa ví dụ thực tế như tập thể dục, ăn uống khoa học hoặc ngủ đủ giấc.</li><li>Bám sát mindmap để tránh lặp ý hoặc nói lan man.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng cụm chuyển ý như “Another significant benefit is...” để nối các ý mượt mà.</li><li>Dùng hiện tại đơn để nói sự thật chung và hiện tại hoàn thành để nói thay đổi trong lối sống.</li><li>Có thể paraphrase “healthy lifestyle” bằng “healthy living habits” hoặc “a balanced lifestyle”.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Maintain a balanced diet – duy trì chế độ ăn cân bằng.</li><li>Do regular exercise – tập thể dục thường xuyên.</li><li>Reduce stress levels – giảm mức độ căng thẳng.</li><li>Boost physical fitness – tăng cường thể lực.</li><li>Improve overall well-being – cải thiện sức khỏe tổng thể.</li><li>Develop healthy habits – hình thành thói quen lành mạnh.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>Firstly – đầu tiên.</li><li>Moreover – hơn nữa.</li><li>For example – ví dụ.</li><li>As a consequence – kết quả là.</li><li>Finally – cuối cùng.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>In my opinion, maintaining a healthy lifestyle is one of the best ways to prevent diseases. – Theo tôi, lối sống lành mạnh giúp phòng bệnh hiệu quả.</li><li>I strongly believe that healthy habits can improve both physical and mental health. – Tôi tin rằng thói quen lành mạnh cải thiện cả thể chất lẫn tinh thần.</li><li>From my perspective, people should pay more attention to their eating and sleeping habits. – Theo tôi, mọi người nên chú ý hơn đến ăn uống và giấc ngủ.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>Why do many people find it difficult to maintain a healthy lifestyle nowadays? – Because modern life is busy and many people do not have enough time for exercise or healthy cooking.</li><li>Do you think schools should have a mandatory subject on nutrition and health? – Yes, because students should learn healthy habits from an early age.</li><li>How has the definition of a healthy lifestyle changed compared to the past? – Nowadays people focus more on mental health and work-life balance, not only physical fitness.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê hoạt động lành mạnh mà không giải thích lợi ích cụ thể.</li><li>Quên phát triển nhánh ý tưởng cá nhân trong mindmap.</li><li>Dành quá nhiều thời gian cho bài nói chính và không còn thời gian trả lời follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu bí ý, hãy liên hệ với thói quen hằng ngày của bản thân như tập gym hoặc chơi thể thao.</li><li>Có thể dùng câu: “That is a complex issue. If we consider modern lifestyles...” để kéo dài thời gian suy nghĩ.</li><li>Nếu quên từ chuyên môn, hãy dùng từ đơn giản hoặc mô tả chức năng của nó.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn chủ đề từ góc độ sức khỏe cá nhân và lợi ích lâu dài cho xã hội.</li><li>Sự logic và liên kết giữa các ý quan trọng hơn việc dùng quá nhiều từ khó.</li><li>Luôn đưa ví dụ thực tế để bài nói tự nhiên và thuyết phục hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

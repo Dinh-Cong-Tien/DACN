@@ -1,0 +1,1079 @@
+{
+  "id": "exam-24",
+  "title": "Đề thi 24",
+  "duration": 172,
+  "sections": [
+    {
+      "type": "listening",
+      "label": "Listening",
+      "timeLimit": 40,
+      "totalQuestions": 35,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> In this part, you will hear EIGHT short announcements or instructions. There is one question for each announcement or instruction. For each question, choose the right answer A, B, C or D. Then, on the answer sheet, find the number of the question and fill in the space that corresponds to the letter of the answer that you have chosen.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-24/part1-1.mp3"
+          },
+          "tapescript": "<p><b>Question 1.</b></p><ul><li>Good morning, this is Maria Gray calling from Dilbert Furniture. This message is for Rebecca Rhodes. I need to speak with her about the number of desks she requested, and want to confirm her order before we ship her purchases.</li></ul><p><b>Question 2.</b></p><ul><li>Our technician has discovered some problems with our computer system and will be doing upgrades. This means there will be no internet access tomorrow. If you need access to the Internet, you can use the wireless computers in the conference room.</li></ul><p><b>Question 3.</b></p><ul><li>Good evening, ladies and gentlemen. The Royal Gallery will be closing in just 10 minutes, so we ask that you make your way to the nearest exit. For those of you taking the audio tour, please return the audio equipment to the front desk in our lobby. Thank you for visiting us today, and we hope you enjoyed your visit to the gallery.</li></ul><p><b>Question 4.</b></p><ul><li>You’re listening to Gym Fitness. I’m your host, Sylvia Brasher. After this long winter, many of us want to lose some weight. We’ll be speaking with Julio Barbosa, a physical fitness expert. He is going to provide us with some suggestions for losing weight and how to maintain your ideal weight by starting a simple exercise routine. He will also tell us about his plans to open a new fitness center in Grassoville. Thanks for joining us today, Julio.</li></ul><p><b>Question 5.</b></p><ul><li>You’re listening to the morning traffic report. Traffic is moving steadily this morning with only minor problems on Washington Avenue due to some roadwork. Those headed north may want to take Stewart Road instead. Stay tuned for the financial report coming up right after the commercial break.</li></ul><p><b>Question 6.</b></p><ul><li>My name is David Ford, and I’m one of the programmers at Jade Software. Today I’m going to show you how our new accounting program works and go over some of its interesting features. The program was designed to make accounting a lot easier by organizing figures automatically. Now I will show you a short video about the development of this software.</li></ul><p><b>Question 7.</b></p><ul><li>Welcome to the Niagara Falls tour. We will take a boat tour of Horseshoe Falls on the Canadian side. You will have incredible views of this one great natural wonder. During the tour, please be sure to put on your raincoat to avoid getting wet. At the end of our tour, we will visit the Niagara Falls museum, where you can read about the history of the falls and see some local Indian artifacts. Now follow me.</li></ul><p><b>Question 8.</b></p><ul><li>This is Julie calling from the Stylista Hair Salon. I’m trying to reach Mr. Andrews concerning the interview we scheduled for this afternoon. I’m not feeling well today, so I’m afraid I’ll have to cancel our meeting. However, we are very interested in your application for our hairstylist position. I hope to be back in the office tomorrow, so please call my secretary and let her know if you are available to meet with me tomorrow.</li></ul>",
+          "questions": [
+            {
+              "id": "L1Q1",
+              "type": "mcq",
+              "question": "What should Rebecca do?",
+              "options": [
+                "Confirm an order",
+                "Request some furniture",
+                "Ship some furniture",
+                "Cancel the order"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L1Q2",
+              "type": "mcq",
+              "question": "What can employees do if they need to use the internet?",
+              "options": [
+                "Phone the technical personnel",
+                "Use the computers in the conference room",
+                "Go to the wireless coffee shop in the building",
+                "Use the computers at home"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q3",
+              "type": "mcq",
+              "question": "What is the purpose of the announcement?",
+              "options": [
+                "To provide information about a tour",
+                "To introduce a new exhibit",
+                "To offer a new audio service",
+                "To announce the closing of the facility"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L1Q4",
+              "type": "mcq",
+              "question": "What is mentioned about Julio Barbosa?",
+              "options": [
+                "He wrote a book on weight loss.",
+                "He works in a hospital.",
+                "He is starting a new business.",
+                "He operates a restaurant."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L1Q5",
+              "type": "mcq",
+              "question": "What will the listeners probably hear next?",
+              "options": [
+                "A business news report",
+                "A weather report",
+                "A traffic report",
+                "A commercial"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L1Q6",
+              "type": "mcq",
+              "question": "What is the purpose of the talk?",
+              "options": [
+                "To request account statements",
+                "To introduce new software",
+                "To announce a schedule change",
+                "To explain some office policies"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L1Q7",
+              "type": "mcq",
+              "question": "What is the audience told to do?",
+              "options": [
+                "Read a brochure",
+                "Board the bus",
+                "Wear raincoats",
+                "Stay seated"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L1Q8",
+              "type": "mcq",
+              "question": "What is the main purpose of the call?",
+              "options": [
+                "To reschedule an interview",
+                "To arrange a class",
+                "To postpone an exhibition",
+                "To request an application"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> In this part, you will hear THREE conversations. There are four questions for each conversation. For each question, choose the correct answer A, B, C or D. You will hear the conversations only ONCE",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-01/part1-2.mp3"
+          },
+          "tapescript": "<div><p><b>Conversation 1</b></p><ul><li><b>Interviewer:</b> Simon, tell us about yourself.</li><li><b>Simon:</b> Well, like lots of other kids my age, I’ve grown up taking my boat onto the rivers in this area. One of my favourite rivers is the River Stanton, which is fast with excellent white water – so things can get pretty dangerous but it’s exciting and I’m experienced.</li><li><b>Interviewer:</b> Now, it was while you were on the River Stanton that you noticed something was wrong.</li><li><b>Simon:</b> Yeah, I always wondered why the water made my eyes burn if it got on my face...and why it was a strange, orange colour, especially when the water was running low.</li><li><b>Interviewer:</b> So you decided to find out more.</li><li><b>Simon:</b> Yeah, I asked other people using the river and I visited a few websites and found out that the river was orange because of pollution from the old mines in the area. There was a lot of mining for coal done in this part of the country. I knew that from my history class at school, but what I didn’t know was that pollution was coming from those old mine works and escaping into the rivers.</li><li><b>Interviewer:</b> then you did a qualification, didn’t you?</li><li><b>Simon:</b> Yes, I found out about an organization called: “The Friends of the River Stanton”. They told me they did a special course where I could learn how to test the river water to see if it was healthy or not. So that’s what I did and I got really interested in the subject.</li><li><b>Interviewer:</b> In fact, you got so interested that you actually started to look for an answer to the pollution problem!</li><li><b>Simon:</b> I learned as much as I could about the chemistry behind the pollution. I can’t really explain all the detail, but basically if you add something called limestone to the river, it can improve the chemistry. That means that the plants and fish which had died because of all the mining companies that used to be in the area... could live in the river again. So that made me really happy.</li></ul><p><b>Conversation 2</b></p><ul><li><b>Officer:</b> Yes, what can I do for you?</li><li><b>Student:</b> My friend is in homestay... and she really enjoys it... so I’d like to join a family as well.</li><li><b>Officer:</b> Okay, so let me get some details. What’s your name?</li><li><b>Student:</b> My name is Keiko Yuichini.</li><li><b>Officer:</b> And you’re female. And your nationality?</li><li><b>Student:</b> I’m Japanese.</li><li><b>Officer:</b> And you’re how old?</li><li><b>Student:</b> I’m twenty-eight years old.</li><li><b>Officer:</b> Now you live at one of the colleges... which one?</li><li><b>Student:</b> Willow College, umm Room 21C.</li><li><b>Officer:</b> And how long are you planning on staying with homestay?</li><li><b>Student:</b> About four months</li><li><b>Officer:</b> And what course are you enrolled in?</li><li><b>Student:</b> Well, I’ve enrolled for twenty weeks in the Advanced English Studies.</li><li><b>Officer:</b> Okay. Do you have any preference for a family with children or without children?</li><li><b>Student:</b> I prefer I mean I like young children, but I’d like to be with older people.</li><li><b>Officer:</b> All right. Now what about you? Are you a vegetarian or do you have any special food requirements?</li><li><b>Student:</b> No, I am not a vegetarian but I don’t eat a lot of meat. I really like seafood.</li><li><b>Officer:</b> Are you familiar with the public transport system?</li><li><b>Student:</b> No.</li><li><b>Officer:</b> What about the trains?</li><li><b>Student:</b> I like catching the train. They are much faster.</li><li><b>Officer:</b> Now let me go check on the computer and see who I’ve got. I’ll check my records and I’ll give you details this afternoon.</li><li><b>Student:</b> Thank you for helping me.</li><li><b>Officer:</b> It’s pleasure. Bye.</li></ul><p><b>Conversation 3</b></p><ul><li><b>Interviewer:</b> Sophie, you’re a native English speaker and you’re been working as a translator for some time now.</li><li><b>Sophie:</b> I’m currently doing a lot of legal texts – the details of court cases can be interesting and the language quite challenging.</li><li><b>Interviewer:</b> And what kind of language gives you the most problems? The kind of expressions used in technology, perhaps, or science?</li><li><b>Sophie:</b> Actually, I don’t have much trouble with those. What’s still quite tricky, though, is when someone mentions a person or an event, perhaps in their country’s history.</li><li><b>Interviewer:</b> So, do you normally deal with big private firms or with state institutions like local government?</li><li><b>Sophie:</b> Well, I was once contacted by an insurance company and I did a job for them, but nearly always it’s a case of an agency asking if I’d be willing to do a particular text.</li><li><b>Interviewer:</b> That mush speed things up a lot.</li><li><b>Sophie:</b> Yes, but it can still be a very long working day. I don’t mind which part of the day I’m working though – that’s one of the advantages of working from home.</li><li><b>Interviewer:</b> How do you see the long – term future of translating? Will it continue to be a good area to work in?</li><li><b>Sophie:</b> Oh, I think so. Professional standards are higher than they’ve ever been, and the increasingly wide range of languages used internationally means that the demand for high-quality translation will keep growing for many years to come.</li></ul></div>",
+          "questions": [
+            {
+              "id": "L2Q9",
+              "type": "mcq",
+              "question": "What primary appeal does the River Stanton hold for Simon?",
+              "options": [
+                "The demanding water flow that provides an exciting challenge.",
+                "The tranquil environment suitable for less experienced rowers.",
+                "The picturesque natural scenery surrounding the fast river banks.",
+                "The high safety standards guaranteed by local boating clubs."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q10",
+              "type": "mcq",
+              "question": "What initial symptom led Simon to suspect the water was polluted?",
+              "options": [
+                "A sudden drop in the water level during the summer period.",
+                "An eye discomfort accompanied by an unusual water discoloration.",
+                "A strong metallic odor emerging from the river surface constantly.",
+                "An unexpected disappearance of aquatic plants along the riverbed."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q11",
+              "type": "mcq",
+              "question": "How did Simon discover the true origin of the river’s contamination?",
+              "options": [
+                "He remembered details taught during his high school history lessons.",
+                "He consulted water testing experts at a local university laboratory.",
+                "He combined online research with feedback from fellow river users.",
+                "He conducted independent scientific experiments on river samples."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q12",
+              "type": "mcq",
+              "question": "Simon was particularly pleased because his proposed chemical solution could",
+              "options": [
+                "force former mining firms to take legal responsibility for damages.",
+                "allow local marine life and vegetation to thrive in the river again.",
+                "completely replace the traditional water treatment plant operations.",
+                "prevent future industrial contaminants from entering local streams."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q13",
+              "type": "mcq",
+              "question": "What prompted the student to apply for the homestay program?",
+              "options": [
+                "Her wish to reduce accommodation expenses while studying.",
+                "Her dissatisfaction with the living facilities at Willow College.",
+                "Her intention to immerse herself in an English-speaking setting.",
+                "Her friend's positive personal experience with a host family."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L2Q14",
+              "type": "mcq",
+              "question": "Regarding her living preferences, the applicant states that she",
+              "options": [
+                "would prefer residing with mature hosts rather than young children.",
+                "refuses to live in any household that keeps domestic pets indoors.",
+                "insists on staying with a family located near a main train station.",
+                "requires a host family willing to prepare strict vegetarian meals."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q15",
+              "type": "mcq",
+              "question": "What are the student's dietary preferences?",
+              "options": [
+                "She follows a strict vegetarian diet excluding all animal products.",
+                "She consumes meat regularly but tries to avoid fish and shellfish.",
+                "She eats limited amounts of meat and shows a preference for fish.",
+                "She requires specialized gluten-free meals prepared by host families."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q16",
+              "type": "mcq",
+              "question": "When is the officer expected to inform the student of her placement?",
+              "options": [
+                "Immediately after entering her details into the database.",
+                "Later during the course of the current afternoon session.",
+                "First thing the following morning via institutional email.",
+                "Within four months before her language course commences."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q17",
+              "type": "mcq",
+              "question": "Which aspect of translation work presents the greatest difficulty for Sophie?",
+              "options": [
+                "Understanding complex technical jargon used in specialized fields.",
+                "Translating intricate scientific concepts accurately into English.",
+                "Decoding specialized legal terminology employed in courtroom cases.",
+                "Handling contextual references to historical figures or local events."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L2Q18",
+              "type": "mcq",
+              "question": "How does Sophie secure most of her current translation assignments?",
+              "options": [
+                "Through direct long-term contracts with private insurance firms.",
+                "Via requests mediated by professional translation agencies.",
+                "By submitting competitive bids to government institutions.",
+                "Through personal recommendations from former legal clients."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q19",
+              "type": "mcq",
+              "question": "What does Sophie consider the main advantage of working remotely?",
+              "options": [
+                "The freedom to organize her working schedule around her preference.",
+                "The significant reduction in daily commuting time to corporate offices.",
+                "The ability to limit her total working hours to brief daily shifts.",
+                "The opportunity to negotiate higher payment rates with clients."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q20",
+              "type": "mcq",
+              "question": "What is Sophie’s outlook on the future of the translation industry?",
+              "options": [
+                "Automated tools will eventually reduce the need for human experts.",
+                "Demand for skilled translators will rise due to global language diversity.",
+                "Job opportunities will decline as professional standards become too high.",
+                "Freelance translators will find it harder to compete with large firms."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> You will hear three different talks or lectures. In each talk or lecture there are five questions. For each question, choose the correct answer A, B, C or D. You will hear the talks or lectures only once.",
+          "media": {
+            "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-09/part1-3.mp3"
+          },
+          "tapescript": "<p><b>Talk/Lecture 1:</b></p><p>Dolls have always fascinated me, and that’s why, five years ago, I was delighted to be offered the job of running a doll museum.</p><p>Dolls have existed for thousands of years, and the earliest dolls we know about we found in graves in ancient Egypt. I only wish we could get one or two for our museum. But we haven’t unfortunately got anything as old as that in the museum. All the same, we have got examples from Europe from the twelfth century, but my favorite early dolls are actually from the seventeenth century. They interest me not just because they are early, or fairly early, but also because of the clothes they are wearing. They have their original clothes, and from them we know what the owners wore, since dolls in those days were always dressed like their owners. They were made of the only material readily available for things like this at the time: solid wood and they were painted in great detail. In fact, on the best examples, like the ones in the museum, the detail includes the seventeenth-century make-up.</p><p>Dolls like these were very expensive then, and only the very rich could afford them. These days, they’re popular with collectors and if you want one today, you have to pay anything up to ten thousand pounds for a doll in perfect condition from this time! By the way, what makes them so valuable is that, as far as a collector is concerned, a doll is only worth collecting if it is in perfect condition, and that means having the original clothes.</p><p>Doll collecting has become very fashionable since the museum opened, with people interested in dolls from every period, including later dolls. There’s great interest in nineteenth-century examples, when dolls were no longer made of wood, but began to have soft bodies and real hair. They were very delicate and few have survived, meaning such a doll would be worth about two thousand pounds, perhaps a bit more. Later, in the nineteenth century, you could often take off the doll’s hair. If you can, you can often see the maker’s name underneath, and of course the right one increases a doll’s value.</p><p>There was a really big change in dolls at the beginning of the twentieth century. In the museum we have one of the earliest examples, from about 1909, of a doll that’s a model of a baby. Previously all dolls, the earliest ones, were little adults.</p><p><b>Talk/Lecture 2</b></p><p>Hello. I’m Stephen Mills. I will travel with you to the Tiger Tour in India, but I’m not your guide. I work as an artist and I’m going to take some photographs of tigers so that I can use them when I paint some pictures later. An expert guide will join the group when we arrive in India, but I’m leading the group until then.</p><p>We leave London on the 6th of November, arriving in India the following day. It’s a good time of year to visit the wildlife park where the tigers live. The rainy season finishes in October. And later in the year, the park gets more crowded and the tigers become shy.</p><p>We’ll spend ten days in the wildlife park. There are twenty other types of animals and three hundred types of bird to see as well as tigers. There are eighteen of us altogether and everything is organized for your comfort by the tour company. For example, although we’re in the jungle, we won’t have to sleep in tents! The hotels where we’ll stay are all very comfortable.</p><p>To be sure of seeing tigers, we’ll stay in two different parts of the wildlife park. We’ll spend three days in the north, where we’ll travel around in an open truck, and the rest of the time in the south, where we’ll travel around on elephants. That should be fun!</p><p>On the way back to London, we have dinner and one night’s bed and breakfast in the Indian capital, Delhi. There you can either go sightseeing or go shopping, whichever you prefer. But please note that lunch is not provided on our day of departure, as the plane leaves at two in the afternoon.</p><p>Now, if there are any questions ....</p><p><b>Talk/Lecture 3:</b></p><p>Announcer: For the second in our series about locally-run businesses, we meet Simon Winridge, co-founder of the hugely-successfully Winridge Forest Railway Park. Welcome, Simon. Now, perhaps you can begin by telling us a little bit about how it all started.</p><p>Man: Well, during the 1970s, my wife, Liz and I had just acquired 80 acres of sheep-farming land, and we decided to settle down and have children. Pretty soon we had a daughter, Sarah, and a son, Duncan. The place was wonderful for the kids: they particularly loved trains and gradually built up an enormous network of miniature railway track. I began to develop larger-scale models of locomotives but we didn’t think anything more of it until I went on a trip to a theme park near Birmingham and decided we could do a much better job! So we set up a small one ourselves based on the miniature railway and we opened to the public for just a month that year, 1984- in July- our driest month- because our children said they didn’t want our guests to have a miserable, wet visit. I dealt with Park business and Liz carried on with the farm work.</p><p>It soon became clear that we were onto a winner. We began to extend the railway track and lay it among more interesting landscape by planting trees, which in turn attracted more wildlife, and by making cuttings through the rock.</p><p>Nowadays, we’re open all year round and we’re pleased to say that Winridge is one of the most popular visitor attractions in the area- with 50.000 visitors a year- a million and a half people have been through our doors since we opened.</p>",
+          "questions": [
+            {
+              "id": "L2Q21",
+              "type": "mcq",
+              "question": "How is the history of dolls mainly presented in the talk?",
+              "options": [
+                "By tracing major changes in dolls across different periods.",
+                "By focusing mainly on the most expensive dolls in the museum.",
+                "By explaining why the speaker prefers European dolls to others.",
+                "By describing how the museum obtained its oldest exhibits."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q22",
+              "type": "mcq",
+              "question": "Why does the speaker particularly value the seventeenth-century dolls?",
+              "options": [
+                "They are the oldest examples in the museum.",
+                "Their clothing provides evidence about contemporary dress.",
+                "They were affordable enough for ordinary families.",
+                "Their designs were copied from ancient Egyptian dolls."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L2Q23",
+              "type": "mcq",
+              "question": "What makes a seventeenth-century doll especially desirable to collectors?",
+              "options": [
+                "Its age compared with other surviving dolls.",
+                "The material used to make its body.",
+                "Its survival with its original clothing intact.",
+                "The amount of detail in its painted face."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L2Q24",
+              "type": "mcq",
+              "question": "What may be discovered by removing the hair of some nineteenth-century dolls?",
+              "options": [
+                "The maker's name, which may increase their value.",
+                "The name of the person who originally owned them.",
+                "Evidence of the material used for their bodies.",
+                "The date when the doll was first sold."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L2Q25",
+              "type": "mcq",
+              "question": "What does the museum's 1909 doll indicate about earlier dolls?",
+              "options": [
+                "They were mainly produced as toys for babies.",
+                "They had already begun to resemble real infants.",
+                "They changed very little after the seventeenth century.",
+                "They were generally designed as miniature adults."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q26",
+              "type": "mcq",
+              "question": "What is Stephen's main contribution to the tour?",
+              "options": [
+                "He provides artistic material for paintings he plans to create.",
+                "He gives expert advice about the behaviour of tigers.",
+                "He organizes the group's accommodation in India.",
+                "He provides professional guidance throughout the safari."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q27",
+              "type": "mcq",
+              "question": "Why is the timing of the trip particularly suitable for seeing tigers?",
+              "options": [
+                "The animals become more active during the colder months.",
+                "The park is quieter after the rainy season but before crowds increase.",
+                "The rainy season provides ideal conditions for wildlife photography.",
+                "Most other visitors leave the park at the end of October."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "L3Q28",
+              "type": "mcq",
+              "question": "What does Stephen emphasize about the accommodation?",
+              "options": [
+                "It offers relatively comfortable conditions despite the jungle setting.",
+                "It allows visitors to experience traditional jungle camping.",
+                "It is located outside the wildlife park for greater convenience.",
+                "It changes location whenever the group moves between areas."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q29",
+              "type": "mcq",
+              "question": "Why will the group stay in two different parts of the park?",
+              "options": [
+                "To experience different types of accommodation.",
+                "To avoid travelling during the busiest period.",
+                "To improve their chances of finding tigers.",
+                "To see more animals outside the main wildlife area."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q30",
+              "type": "mcq",
+              "question": "Why should travellers make their own lunch arrangements on the final day?",
+              "options": [
+                "The group's flight leaves in the early afternoon.",
+                "The hotel will have closed before lunchtime.",
+                "Breakfast will be served later than usual that morning.",
+                "The tour company only provides food in Delhi at night."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q31",
+              "type": "mcq",
+              "question": "What role did the children play in the development of the business?",
+              "options": [
+                "Their interest in wildlife encouraged the family to leave farming.",
+                "Their dislike of outdoor activities led to more indoor facilities.",
+                "Their interest in theme parks persuaded the family to move to Birmingham.",
+                "Their interest in trains provided the idea for its main attraction."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q32",
+              "type": "mcq",
+              "question": "What finally convinced Simon that the railway could become a public attraction?",
+              "options": [
+                "The railway had already become popular with local visitors.",
+                "The family needed an alternative source of income.",
+                "His children suggested turning the farm into a theme park.",
+                "A visit to another theme park made him believe they could do better."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "L3Q33",
+              "type": "mcq",
+              "question": "Why was July chosen for the park's first opening?",
+              "options": [
+                "It normally offered the best weather for visitors.",
+                "It was the quietest period for the family farm.",
+                "It attracted the largest number of schoolchildren.",
+                "It was when other theme parks were usually closed."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "L3Q34",
+              "type": "mcq",
+              "question": "What does the park's history show about its development?",
+              "options": [
+                "It remained mainly a family activity despite becoming more popular.",
+                "It moved away from railways as other attractions became more important.",
+                "It gradually grew from a short seasonal project into a permanent attraction.",
+                "It reduced its opening period after attracting too many visitors."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "L3Q35",
+              "type": "mcq",
+              "question": "Which statement best summarizes the park's visitor figures?",
+              "options": [
+                "It has received about 1.5 million visitors annually since opening.",
+                "It receives about 50,000 visitors annually and 1.5 million overall.",
+                "It currently receives 1.5 million visitors, up from 50,000 originally.",
+                "It received 50,000 visitors in total during its first few years."
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Rise of Self-Care",
+            "text": "<p>In recent years, the term self-care has become one of the most commonly used phrases in conversations about health and wellbeing. In simple terms, self-care means taking deliberate steps to protect your own physical and mental health, rather than waiting until you become sick or exhausted to make a change. Although the idea itself is not new, the word has spread quickly through social media, magazines, and daily conversation, especially among young adults balancing work, study, and personal life.</p><p>Self-care can take many different forms, and there is no single correct way to practice it. For some people, it means getting enough sleep every night, eating regular meals, or going for a walk outside instead of staying indoors all day. For others, it involves quieter mental habits, such as writing in a journal, spending time alone, or simply learning to say no to requests that feel overwhelming. Doctors and psychologists generally agree that these small, everyday habits, when practiced consistently, can play an <strong>essential</strong> role in preventing stress from building up over time.</p><p>The growing popularity of self-care is closely connected to modern life itself. Many people today report feeling more pressure than in the past, whether from demanding jobs, constant phone notifications, or the need to always appear busy and successful online. During difficult periods, such as the years affected by the global pandemic, interest in self-care increased sharply, as people spent more time at home and began paying closer attention to their own emotional needs. Social media influencers also helped spread the idea, often sharing their personal routines with millions of followers.</p><p>However, not everyone views this trend positively. Some critics argue that self-care has become heavily <strong>commercialized</strong>, with companies selling expensive candles, skincare products, and retreats under the label of self-care, even though these products are not necessary for good mental health. <b>This</b> has led to confusion, since many people now believe that self-care must involve spending money, when in fact some of the most effective habits, like sleeping well or talking to a friend, cost nothing at all. Critics worry that this focus on shopping distracts from the deeper, more difficult work of managing stress.</p><p>Despite this criticism, most experts still believe self-care remains a valuable idea when practiced simply and honestly. Rather than buying expensive products, they recommend starting with small, free habits that fit naturally into daily life, such as resting when tired or spending time with supportive friends and family. In the end, real self-care is less about what a person buys and more about the small choices they make every day to protect their own wellbeing.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết / Định nghĩa (R1Q1):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét). Tìm cụm từ <i>\"self-care\"</i> ngay ở đoạn 1. Bài đọc định nghĩa trực tiếp self-care nghĩa là thực hiện các bước chủ động để bảo vệ sức khỏe thể chất và tinh thần thay vì đợi đến khi bị bệnh hay kiệt sức. Do đó, cần chú ý đến các cụm từ thể hiện sự chủ động bảo vệ bản thân.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q2, R1Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q2</b>, từ <strong>\"essential\"</strong> ở đoạn 2 mô tả vai trò của các thói quen nhỏ hàng ngày trong việc ngăn ngừa căng thẳng tích tụ. Trong ngữ cảnh này, từ mang ý nghĩa vô cùng quan trọng, không thể thiếu cho sức khỏe tâm trí.</li><li>Với <b>R1Q8</b>, từ <strong>\"commercialized\"</strong> ở đoạn 4 gắn liền với việc các công ty bán nến đắt tiền, sản phẩm chăm sóc da và các chuyến nghỉ dưỡng dưới nhãn dán self-care. Ngữ cảnh này chỉ ra xu hướng biến một khái niệm thành hàng hóa để tiếp thị và kinh doanh kiếm lời.</li></ul></li><li><b>Dạng câu hỏi Ý chính (R1Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của các đoạn: đoạn 1 & 2 giới thiệu định nghĩa và vai trò tích cực của self-care; đoạn 3 lý giải sự phổ biến trong đời sống hiện đại và đại dịch; đoạn 4 đưa ra các góc nhìn phản bác về sự thương mại hóa; đoạn 5 tổng kết khẳng định giá trị cốt lõi của nó nếu được thực hành đúng cách. Ý chính toàn bài phải bao quát được cả khía cạnh phổ biến, lợi ích lẫn những lời phê bình về mặt thương mại hóa.</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q4):</b> Đọc quét danh sách các hình thức self-care được liệt kê trong bài: ngủ đủ giấc, ăn uống điều độ, đi dạo ngoài trời, viết nhật ký, dành thời gian một mình, biết từ chối yêu cầu quá tải (đoạn 2), nghỉ ngơi khi mệt, trò chuyện với bạn bè/gia đình (đoạn 5). Hãy đối soát từng phương án để tìm ra hoạt động <i>không hề được đề cập</i> trong danh sách này.</li><li><b>Dạng câu hỏi Chi tiết theo sự kiện (R1Q5, R1Q7):</b> Quét các từ khóa cụ thể trong bài đọc:<ul><li>Với <b>R1Q5</b>, định vị từ khóa <i>\"global pandemic\"</i> ở đoạn 3. Bài đọc nêu rõ trong thời gian đại dịch, mức độ quan tâm đến self-care đã tăng vọt do mọi người ở nhà nhiều hơn và chú ý hơn đến nhu cầu cảm xúc của mình.</li><li>Với <b>R1Q7</b>, tìm từ khóa <i>\"critics\"</i> hoặc <i>\"distracts\"</i> ở đoạn 4. Tác giả nêu rõ các nhà phê bình lo ngại việc quá tập trung vào mua sắm đồ đạc sẽ làm xao nhãng khỏi công việc gốc rễ, khó khăn hơn là việc kiểm soát và quản lý căng thẳng.</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R1Q6):</b> Tập trung vào đại từ chỉ định <strong>\"This\"</strong> ở đầu câu thứ hai của đoạn 4. Áp dụng quy tắc đọc ngược lại câu phía trước: câu thứ nhất đề cập đến việc các công ty bán những sản phẩm xa xỉ gắn nhãn self-care (sự thương mại hóa/bán hàng của các doanh nghiệp). Từ \"This\" đóng vai trò quy chiếu cho toàn bộ hành động thương mại hóa sản phẩm này.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Kết hợp thông tin ở đoạn 4 và đoạn 5. Tác giả nhấn mạnh những thói quen hiệu quả nhất như ngủ tốt hay nói chuyện với bạn bè hoàn toàn miễn phí, và khuyên nên bắt đầu bằng các thói quen nhỏ không tốn tiền. Từ đó suy luận được quan điểm của tác giả về mối quan hệ giữa chi phí tài chính và hiệu quả thực sự của chăm sóc bản thân.</li><li><b>Dạng câu hỏi Thái độ tác giả (R1Q10):</b> Phân tích giọng văn toàn bài. Tác giả vừa nêu bật lợi ích sức khỏe đã được bác sĩ/chuyên gia thừa nhận, vừa phân tích mặt trái của việc thương mại hóa, cuối cùng kết luận bằng lời khuyên chân thành và hợp lý. Cách tiếp cận này thể hiện quan điểm nhìn nhận hai chiều, công bằng và khách quan.</li></ul><p><b>Lời khuyên:</b> Ưu tiên xử lý nhanh các câu hỏi định vị rõ ràng như <b>Từ vựng</b> (R1Q2, R1Q8) và <b>Quy chiếu</b> (R1Q6). Tiếp theo, dùng kỹ năng đọc quét dữ kiện để giải quyết các câu <b>Chi tiết</b> (R1Q1, R1Q5, R1Q7) và <b>Loại trừ</b> (R1Q4). Sau khi đã nắm vững bố cục và chi tiết nội dung, bạn sẽ dễ dàng chinh phục các câu đòi hỏi tư duy tổng hợp như <b>Ý chính</b> (R1Q3), <b>Suy luận</b> (R1Q9) và <b>Thái độ tác giả</b> (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the term self-care generally mean?</span>",
+              "options": [
+                "taking deliberate steps to protect physical and mental health",
+                "waiting until a person becomes seriously sick to change",
+                "spending money on relaxing products and various services",
+                "following daily routines shared by popular social media influencers"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"essential\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "temporary",
+                "confusing",
+                "necessary",
+                "optional"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Self-care became popular during the pandemic as people paid more attention to mental health.",
+                "Self-care is a popular practice for health, though criticized for its commercialization.",
+                "Self-care mainly involves small everyday habits that help prevent long-term daily stress.",
+                "Self-care has lost its real meaning because companies use it to promote expensive goods."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a form of self-care?</span>",
+              "options": [
+                "attending a weekly therapy session",
+                "writing in a personal journal",
+                "going for a walk outdoors",
+                "getting enough sleep every night"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happened to interest in self-care during the global pandemic?</span>",
+              "options": [
+                "it decreased sharply as people focused on work instead",
+                "it disappeared completely once people returned to offices",
+                "it increased sharply as people paid more attention to emotions",
+                "it remained exactly the same as in previous years"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"This\"</strong> at the start of paragraph 4's second sentence refers to _______.</span>",
+              "options": [
+                "companies selling products under the self-care label",
+                "social media influencers sharing routines",
+                "doctors' agreement about daily habits",
+                "the pandemic's effect on emotional needs"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do critics say self-care spending distracts from?</span>",
+              "options": [
+                "the pandemic's long-term effect on the economy",
+                "the deeper, more difficult work of managing stress",
+                "the importance of following influencers' daily routines",
+                "the need to buy more effective skincare products"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"commercialized\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "confirmed",
+                "marketed",
+                "forgotten",
+                "simplified"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>It can be inferred from the passage that the author most likely believes _______.</span>",
+              "options": [
+                "meaningful self-care does not require spending money to be genuinely effective",
+                "buying expensive products is the only reliable way to reduce daily stress effectively",
+                "self-care lost all its value once companies began selling related products for profit",
+                "social media influencers give the most accurate advice available on self-care today"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the self-care trend?</span>",
+              "options": [
+                "Objective and balanced, recognizing its real benefits despite existing criticism.",
+                "Strongly negative, treating it as an effective commercial marketing scheme.",
+                "Purely promotional, actively encouraging readers to buy wellness items online.",
+                "Completely indifferent, presenting basic facts without showing any clear opinion."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "How Artificial Intelligence Is Reshaping Travel Planning",
+            "text": "<p>Although travel planning has traditionally relied on human expertise — travel agents, guidebooks, word-of-mouth recommendations — a growing share of that responsibility is quietly shifting toward artificial intelligence, even before most travelers have consciously registered the change. AI-powered tools now generate itineraries, compare flight prices, and answer detailed questions about destinations in seconds, a capability that would have required hours of independent research only a few years ago. Whether this shift genuinely improves the quality of travel experiences, however, remains a question travel researchers are only beginning to investigate carefully.</p><p>The most visible application of this technology lies in itinerary generation, where AI chatbots can produce a detailed, day-by-day travel plan based on a handful of preferences typed into a simple text box. Users need only specify a destination, budget, and general interests — history, food, outdoor activity — and the system will assemble a schedule that, at first glance, often appears remarkably thorough. Some early adopters report that these tools save considerable planning time, particularly for destinations they know little about, though the accuracy of specific recommendations, especially regarding opening hours or seasonal closures, still varies depending on how recently the underlying data was updated.</p><p>A more subtle, and arguably more <strong>consequential</strong>, application involves personalization at scale. Rather than simply generating a static itinerary, some platforms now continuously adjust recommendations based on a traveler's real-time behavior — which suggestions they click, how long they linger on a particular listing, which nearby attractions they search for next. Proponents argue that this responsiveness allows for a genuinely tailored experience, one that adapts as a traveler's interests become clearer over the course of planning. Critics, however, note that this same responsiveness can create a subtle narrowing effect, in which travelers are steered increasingly toward options the algorithm has already determined they will engage with, potentially limiting exposure to destinations outside their established preferences.</p><p>Pricing represents another area where AI's influence, while less visible to travelers, may prove significant. Airlines and booking platforms increasingly rely on machine learning models to adjust prices dynamically, taking into account demand patterns, competitor pricing, and, according to some industry analysts, individual browsing behavior. Whether <strong>this last factor</strong> — pricing tailored to an individual user rather than to general market conditions — is actually widespread remains disputed, since companies rarely disclose the specifics of their pricing algorithms, and the practice, if confirmed, would raise clear questions about fairness that regulators in several countries have only recently begun to examine.</p><p>Concerns about accuracy extend beyond pricing. Because many AI travel tools generate responses by drawing on patterns in existing text rather than verified, continuously updated databases, they can occasionally produce recommendations that sound <strong>authoritative</strong> but are, in fact, outdated or entirely fabricated — a restaurant that closed years ago, a museum requiring reservations the tool fails to mention, a border procedure that no longer applies. Experienced travelers increasingly describe treating AI-generated itineraries as a useful starting draft rather than a finished plan, cross-checking specific, time-sensitive details against official sources before relying on them.</p><p>None of this suggests the technology is without genuine value. For travelers navigating unfamiliar languages, translating menus, signage, and conversations in real time through AI tools has removed a barrier that once required either fluency or a printed phrasebook. Similarly, AI-assisted customer service, when implemented well, can resolve routine booking issues far faster than traditional call centers, freeing human staff to handle more complex problems that genuinely require judgment and empathy.</p><p>Taken together, the picture that emerges is neither the effortless travel utopia promised in some marketing material nor the wholesale replacement of human expertise that skeptics sometimes fear. What seems more likely, based on current evidence, is a gradual redistribution of tasks — AI handling the repetitive, data-heavy aspects of planning, while judgment, verification, and the more unpredictable elements of travel continue to depend, for now, on human attention.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 2 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R2Q1, R2Q5, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm vị trí thông tin chính xác trong bài đọc.<ul><li>Với <b>R2Q1</b>, quét từ khóa <i>\"specify\"</i> hoặc <i>\"itinerary\"</i> ở đoạn 2 để tìm các thông tin người dùng cần nhập vào hệ thống: điểm đến, ngân sách và sở thích chung (destination, budget, and general interests).</li><li>Với <b>R2Q5</b>, định vị cụm từ <i>\"pricing models\"</i> hoặc <i>\"industry analysts\"</i> ở đoạn 4 để tìm 3 yếu tố được tính đến: mô hình nhu cầu, giá đối thủ và hành vi duyệt web cá nhân (demand patterns, competitor pricing, and individual browsing behavior).</li><li>Với <b>R2Q7</b>, quét cụm từ <i>\"experienced travelers\"</i> ở đoạn 5 để tìm cách họ đối xử với lịch trình do AI tạo ra: xem như bản thảo ban đầu hữu ích và cần kiểm tra lại các chi tiết với nguồn chính thống.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q2, R2Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q2</b>, từ <strong>\"consequential\"</strong> ở đoạn 3 mô tả một ứng dụng tinh vi và mang tính chất quan trọng, có ảnh hưởng lớn (đó là tính năng cá nhân hóa quy mô lớn). Do đó, từ này đồng nghĩa với quan trọng, có ý nghĩa lớn (significant).</li><li>Với <b>R2Q8</b>, từ <strong>\"authoritative\"</strong> ở đoạn 5 mô tả những gợi ý từ AI nghe rất đáng tin cậy, có căn cứ và thuyết phục nhưng thực chất có thể đã cũ hoặc do AI tự bịa ra. Do đó, từ này mang nghĩa thuyết phục, đáng tin (convincing).</li></ul></li><li><b>Dạng câu hỏi Ý chính (R2Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Kết hợp câu mở đầu đoạn 1 và đoạn cuối cùng: bài đọc xoay quanh việc AI đang tái định hình việc lập kế hoạch du lịch thông qua các tiện ích (lên lịch trình, dịch thuật, định giá) song song với những lo ngại về độ chính xác và tính công bằng. Ý chính toàn bài phải thể hiện được bức tranh hai chiều này.</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q4):</b> Đọc quét các lợi ích của AI được nêu ở các đoạn: lập lịch trình theo ngày (đoạn 2), dịch thuật thực đơn/biển hiệu theo thời gian thực và hỗ trợ chăm sóc khách hàng nhanh hơn (đoạn 6). Hãy đối soát các lựa chọn để tìm ra lợi ích <i>không được đề cập</i> trong bài.</li><li><b>Dạng câu hỏi Quy chiếu (R2Q6):</b> Tập trung vào cụm từ <strong>\"this last factor\"</strong> ở câu thứ hai của đoạn 4. Áp dụng quy tắc đọc câu trước đó: đoạn trước liệt kê 3 yếu tố (1. demand patterns, 2. competitor pricing, và 3. individual browsing behavior). Yếu tố cuối cùng được nhắc đến chính là việc định giá dựa trên hành vi duyệt web của từng cá nhân.</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp thông tin từ cảnh báo ở đoạn 3 (hiệu ứng thu hẹp lựa chọn khiến người dùng bị giới hạn sở thích) và kết luận ở đoạn cuối (AI xử lý công việc lặp đi lặp lại còn con người cần sự đánh giá). Từ đó suy luận được rằng tính năng gợi ý của AI vừa có thể thu hẹp lựa chọn vừa đảm nhận các tác vụ mang tính dữ liệu lặp lại.</li><li><b>Dạng câu hỏi Thái độ tác giả (R2Q10):</b> Phân tích giọng văn toàn bài. Tác giả không hoàn toàn tâng bốc AI (promotional/enthusiastic) cũng không bác bỏ (dismissive), mà phân tích phân minh giữa lợi ích thực tế và các rủi ro/lo ngại đi kèm. Đây là thái độ cân bằng, khách quan (Balanced).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị rõ ràng như <b>Từ vựng</b> (R2Q2, R2Q8) và <b>Quy chiếu</b> (R2Q6). Sau đó, dùng kỹ thuật đọc quét nhanh để giải quyết nhóm câu hỏi <b>Chi tiết</b> (R2Q1, R2Q5, R2Q7) và câu hỏi <b>Loại trừ</b> (R2Q4). Cuối cùng, tổng hợp mạch logic toàn bài để trả lời các câu hỏi cấp độ cao hơn như <b>Suy luận</b> (R2Q9), <b>Thái độ tác giả</b> (R2Q10) và <b>Ý chính toàn bài</b> (R2Q3).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what must users typically specify to generate an AI itinerary?</span>",
+              "options": [
+                "their destination, budget, and general interests",
+                "their exact daily schedule down to the minute",
+                "their passport number and travel insurance details",
+                "their preferred airline and seat class"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"consequential\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "temporary",
+                "significant",
+                "confusing",
+                "affordable"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "AI travel tools mainly assist travelers with translating foreign languages.",
+                "AI is reshaping travel planning despite concerns about accuracy and fairness.",
+                "AI pricing algorithms unfairly increase travel costs for individual users.",
+                "AI travel services have entirely replaced human experts in tourism."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a benefit of AI in travel?</span>",
+              "options": [
+                "guaranteed lower prices on all flight bookings",
+                "generating a detailed day-by-day itinerary quickly",
+                "faster resolution of routine customer service issues",
+                "real-time translation of menus and signage"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do machine learning pricing models reportedly take into account, according to some industry analysts?</span>",
+              "options": [
+                "only the traveler's chosen destination and length of stay",
+                "demand patterns, competitor pricing, and individual browsing behavior",
+                "exclusively the airline's overall annual profit targets",
+                "government-set price limits established for each travel season"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"this last factor\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "pricing tailored to an individual user's browsing behavior",
+                "regulators examining fairness in several countries",
+                "competitor pricing strategies used across the industry",
+                "demand patterns affecting airline ticket prices generally"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do experienced travelers increasingly treat AI-generated itineraries?</span>",
+              "options": [
+                "as entertainment rather than a genuinely useful planning tool",
+                "as fully reliable plans that require no further verification",
+                "as a useful starting draft that requires further verification",
+                "as a replacement for consulting any official government sources"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"authoritative\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "outdated",
+                "playful",
+                "uncertain",
+                "convincing"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>Based on the passage, it can be inferred that the personalization described in paragraph 3, combined with the overall conclusion in the final paragraph, suggests that _______.</span>",
+              "options": [
+                "AI suggestions may limit options while handling repetitive tasks.",
+                "AI tools consistently help travelers discover more diverse locations.",
+                "AI personalization features will soon be removed completely.",
+                "AI algorithms have already replaced human judgment in planning."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward AI's role in travel planning?</span>",
+              "options": [
+                "Promotional, focusing on selling specific new travel tools.",
+                "Balanced, recognizing clear advantages alongside ongoing concerns.",
+                "Dismissive, claiming artificial intelligence offers no practical value.",
+                "Overly enthusiastic, viewing technology as a perfect solution."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Rethinking Volcanic Risk",
+            "text": "<p>Public perception of volcanic hazards tends to fixate on the most cinematic scenario — a sudden, explosive eruption burying a city in ash within hours — yet volcanologists increasingly argue that this focus, while understandable, obscures a more complicated and in some respects more consequential picture of how volcanoes actually endanger the populations living near them. The catastrophic eruption remains, statistically, a relatively rare event; the slower, less visually dramatic processes surrounding it, researchers now contend, may account for a comparable or even greater share of long-term harm.</p><p>Consider, for instance, the phenomenon of volcanic unrest that never culminates in eruption at all. Many volcanoes display measurable signs of activity — ground deformation, elevated gas emissions, shifts in seismic pattern — that persist for months or years without ever producing the eruption such signals would, under older monitoring frameworks, have been assumed to predict. <strong>[1]</strong> This uncertainty carries its own cost: evacuations, when ordered as a precaution, disrupt agriculture, displace residents, and impose economic strain that can persist regardless of whether an eruption ultimately occurs. <strong>[2]</strong> Whether a given signal of unrest warrants evacuation is consequently not a purely scientific judgment but one that weighs the cost of a false alarm against the cost of an unwarned catastrophe, a calculation that varies considerably depending on local infrastructure and population density. <strong>[3]</strong></p><p>A related complication concerns the timescale over which volcanic hazard is typically assessed. <strong>[4]</strong> Standard hazard maps, constructed largely from the geological record of past eruptions, implicitly assume that a volcano's future behavior will resemble its documented past, an assumption that, while reasonable as a starting point, has proven inadequate for volcanoes whose eruptive style shifts over centuries in ways the available record does not fully capture. Some volcanoes long classified as low-risk based on centuries of relative quiet have, on renewed geological investigation, revealed evidence of far larger prehistoric eruptions than any recorded in living memory, raising uncomfortable questions about how much confidence such maps genuinely deserve.</p><p>Ashfall, though rarely lethal in the direct sense that pyroclastic flows or lava can be, illustrates the danger of underestimating <strong>diffuse</strong> hazards. A moderate eruption can distribute a thin layer of ash across an area vastly larger than any zone typically evacuated, disrupting aviation, contaminating water supplies, and collapsing roofs under accumulated weight in ways that, individually, rarely make headlines but that, in aggregate, can impose costs rivaling those of a more concentrated, dramatic disaster. Insurers and disaster-planning agencies, historically slower to model diffuse hazards than acute ones, have only recently begun incorporating ashfall dispersal modeling into standard risk assessments with the seriousness the phenomenon appears to warrant.</p><p>Volcanic gases present a further category of underappreciated risk, one that operates on a timescale distinct from both sudden eruption and gradual ashfall. Communities situated near volcanoes with persistent low-level gas emissions face elevated rates of respiratory illness that develop over years rather than during any single dramatic event, a pattern of harm that resists easy attribution and, consequently, rarely factors into the acute-emergency framing that dominates most public discussion of volcanic risk. Epidemiological studies attempting to isolate this effect from other contributing factors — smoking rates, industrial pollution, general air quality — face considerable methodological difficulty, which may partly explain why the issue receives comparatively little sustained research attention relative to its potential scale.</p><p>None of this is to suggest that the dramatic, sudden-onset eruption deserves less scientific or public attention than it currently receives; such events remain capable of causing catastrophic, concentrated loss of life within a matter of hours, and monitoring systems designed to provide early warning of exactly this scenario have, by most accounts, saved a considerable number of lives over the past several decades. The more defensible claim is a narrower one: that a hazard framework calibrated almost entirely around the sudden, cinematic eruption risks systematically undercounting the slower, more diffuse forms of harm that volcanic activity, even absent a major eruption, continues to impose on nearby populations.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 3 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q5, R3Q7, R3Q10):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để tìm đoạn văn chứa dữ kiện tương ứng:<ul><li>Với <b>R3Q1</b>, quét từ khóa <i>\"hazard maps\"</i> ở đoạn 3 để thấy hạn chế của bản đồ nguy cơ: dựa vào hồ sơ địa chất quá khứ và có thể bỏ sót các chuyển biến về kiểu phun trào qua hàng thế kỷ (rely on geological record and miss shifts in eruptive style over centuries).</li><li>Với <b>R3Q5</b>, tìm từ khóa <i>\"evacuations\"</i> ở đoạn 2 để thấy hệ quả của sơ tán phòng ngừa: gây gián đoạn nông nghiệp và áp lực kinh tế bất kể có phun trào hay không (disrupt agriculture and impose economic strain).</li><li>Với <b>R3Q7</b>, quét cụm từ <i>\"epidemiological studies\"</i> ở đoạn 5 để tìm nguyên nhân gây khó khăn cho nghiên cứu: do các yếu tố nhiễu khác như tỷ lệ hút thuốc, ô nhiễm công nghiệp hay chất lượng không khí chung (smoking rates, industrial pollution, air quality).</li><li>Với <b>R3Q10</b>, định vị cụm từ <i>\"insurers and disaster-planning agencies\"</i> ở cuối đoạn 4: họ lịch sử chậm chân hơn trong việc mô hình hóa nguy cơ lan tỏa so với nguy cơ cấp tính, gần đây mới bắt đầu đưa vào đánh giá rủi ro chính thức (less thoroughly than acute hazards, only recently modeling them seriously).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q2):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh). Từ <strong>\"diffuse\"</strong> ở đoạn 4 được dùng để đối lập với các thảm họa tập trung, mô tả tác động của tro bụi phân bố trên một diện tích vô cùng rộng lớn. Do đó, từ này mang nghĩa phân tán, lan rộng (spread out).</li><li><b>Dạng câu hỏi Ý chính (R3Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và câu kết thúc bài: tác giả luận giải rằng việc quá tập trung vào các đợt phun trào bùng nổ, đột ngột đang làm lu mờ các mối nguy hiểm chậm hơn, lan tỏa hơn (slower, diffuse harms). Ý chính toàn bài cần phản ánh được lập luận mở rộng khung đánh giá nguy cơ núi lửa này.</li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q4):</b> Đọc quét các dạng nguy cơ núi lửa được đề cập trong bài: tro bụi gây sập mái nhà và ô nhiễm nước (đoạn 4), khí thải cấp độ thấp gây bệnh hô hấp (đoạn 5), và bất ổn địa chất không dẫn đến phun trào (đoạn 2). Hãy đối soát các đáp án để chọn ra chi tiết <i>không xuất hiện</i> trong bài.</li><li><b>Dạng câu hỏi Chèn câu vào vị trí [1], [2], [3], [4] (R3Q6):</b> Phân tích mối quan hệ ngữ nghĩa của câu cần chèn. Câu chèn thảo luận về việc \"phân biệt các dấu hiệu cảnh báo phun trào thực sự với các bất ổn tự dịu đi là một thách thức dự báo lớn\". Đặt vào vị trí <strong>[1]</strong> ở đoạn 2 là hợp lý nhất, vì câu ngay trước đó vừa nêu các dấu hiệu bất ổn kéo dài nhiều tháng mà không sinh ra phun trào, và câu nối sau đề cập đến \"sự không chắc chắn này\" (This uncertainty).</li><li><b>Dạng câu hỏi Mục đích của tác giả (R3Q8):</b> Phân tích logic toàn bộ văn bản. Bài viết không nhằm phủ nhận hoàn toàn các hệ thống hiện có mà hướng tới việc mở rộng khung đánh giá rủi ro núi lửa (broaden the framework of volcanic risk) vượt ra ngoài các vụ phun trào kịch tính, đột ngột.</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Đọc đoạn 6 (đoạn cuối). Tác giả khẳng định việc chú ý đến các đợt phun trào đột ngột là hoàn toàn cần thiết và các hệ thống cảnh báo sớm đã cứu sống rất nhiều người. Từ đó suy luận rằng hệ thống cảnh báo sớm vẫn có giá trị quan trọng và đã cứu sống nhiều mạng người dù khung đánh giá chung cần cập nhật thêm.</li></ul><p><b>Lời khuyên:</b> Ưu tiên làm trước các câu hỏi có vị trí định vị rõ ràng như <b>Từ vựng</b> (R3Q2) và <b>Chèn câu</b> (R3Q6). Tiếp theo, sử dụng kỹ thuật đọc quét nhanh để giải quyết nhóm câu hỏi <b>Chi tiết</b> (R3Q1, R3Q5, R3Q7, R3Q10) và <b>Loại trừ</b> (R3Q4). Sau khi đã nắm vững các mạch ý chính, hãy hoàn thành các câu đòi hỏi tư duy tổng hợp gồm <b>Mục đích/Ý chính</b> (R3Q3, R3Q8) và <b>Suy luận</b> (R3Q9).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do standard volcanic hazard maps sometimes prove inadequate?</span>",
+              "options": [
+                "they focus exclusively on gas emissions while ignoring seismic activity entirely",
+                "they rely on the geological record and may miss shifts in eruptive style over centuries",
+                "they are created only after a major eruption has already occurred nearby",
+                "they are updated too frequently, causing confusion among local emergency planners"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"diffuse\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "temporary",
+                "concentrated",
+                "predictable",
+                "spread out"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Hazard maps built from geological records are always completely reliable regardless of a volcano's eruptive history.",
+                "Sudden, explosive eruptions no longer pose any serious threat because early warning systems have made them entirely preventable.",
+                "Volcanic gas emissions are now considered the single greatest cause of death among populations living near active volcanoes.",
+                "Volcanic hazard frameworks focused mainly on sudden eruptions may undercount the slower, more diffuse harms volcanoes also cause."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a volcanic hazard?</span>",
+              "options": [
+                "ashfall damaging roofs and contaminating water supplies",
+                "persistent low-level gas emissions affecting respiratory health",
+                "unrest that persists without ever producing an eruption",
+                "an earthquake triggering a large tsunami wave"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what cost is associated with ordering a precautionary evacuation during volcanic unrest?</span>",
+              "options": [
+                "the automatic loss of government funding for future monitoring programs",
+                "permanent damage to volcanic monitoring equipment near the site",
+                "a guaranteed increase in respiratory illness among evacuated residents",
+                "disruption to agriculture and economic strain regardless of eruption outcome"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Distinguishing genuine eruption precursors from unrest that will ultimately subside remains one of volcanology's most persistent forecasting challenges.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, why is it difficult for epidemiological studies to isolate the health effects of volcanic gas emissions?</span>",
+              "options": [
+                "governments refuse to release any data related to volcanic gas monitoring",
+                "communities near volcanoes with gas emissions are always too small to study",
+                "other factors like smoking and industrial pollution complicate the analysis",
+                "volcanic gas emissions have only recently been discovered by scientists"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in writing this passage?</span>",
+              "options": [
+                "to argue that current volcanic monitoring systems should be defunded entirely",
+                "to broaden the framework of volcanic risk beyond sudden, dramatic eruptions alone",
+                "to criticize insurance companies for ignoring volcanic risk assessments completely",
+                "to prove that ashfall is more dangerous than any other volcanic hazard"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>It can be inferred from the passage that the author believes early-warning systems for sudden eruptions _______.</span>",
+              "options": [
+                "Are no longer necessary given new diffuse hazard risks.",
+                "Have saved lives and remain valuable despite needed framework updates.",
+                "Have consistently failed to provide any measurable benefit over time.",
+                "Should be replaced entirely by systems monitoring gas emissions."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, disaster-planning agencies and insurers have historically treated diffuse hazards like ashfall _______.</span>",
+              "options": [
+                "less thoroughly than acute hazards, only recently modeling them seriously",
+                "identically to acute hazards, with no measurable difference in approach",
+                "with more urgency than acute hazards, prioritizing them in every risk model",
+                "as entirely irrelevant, excluding them from all disaster planning frameworks"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Helmet Laws and the Limits of Behavioral Regulation",
+            "text": "<p>Few public-health interventions boast an evidence base as consistent as that supporting motorcycle helmet use: across dozens of studies conducted in vastly different regulatory and cultural contexts, helmet-wearing reduces the risk of fatal head injury by a substantial margin, and jurisdictions that repeal or weaken universal helmet laws reliably observe a subsequent rise in rider fatalities. Given this near-consensus at the level of individual risk reduction, the persistent gap between what the evidence recommends and what riders in many countries actually do warrants closer scrutiny than a simple appeal to further public-awareness campaigns typically receives.</p><p>Compliance with helmet laws, where such laws exist, varies dramatically not merely by country but within regions of the same country, a pattern that resists explanation by legal stringency alone. Enforcement <strong>intensity</strong> — how consistently police actually cite or fine non-compliant riders, as opposed to how strict the underlying statute reads on paper — appears to correlate with observed compliance more reliably than the letter of the law itself, suggesting that a law's practical effect depends substantially on resources and institutional will that legislative text cannot, by itself, guarantee.</p><p>Economic factors complicate the picture further, particularly in regions where motorcycles function less as recreational vehicles than as essential, low-cost transportation for delivery work, commuting, and small-scale commerce. In such contexts, a rider's decision to forgo a helmet is not always well captured by a straightforward risk-versus-benefit calculation weighing injury probability against inconvenience; heat discomfort in tropical climates, the added cost of a certified helmet relative to household income, and the practical demands of a job requiring frequent, rapid stops all factor into a decision that public-health messaging focused narrowly on injury statistics tends to address only partially, if at all.</p><p>Certain critics of blanket universal-helmet legislation argue, from a position grounded in personal autonomy rather than skepticism about the underlying safety evidence, that adult riders should retain the right to accept elevated personal risk, provided the resulting costs — medical care, long-term disability support — do not fall disproportionately on the broader public. Proponents of mandatory laws counter that this framing understates the extent to which severe head injuries, even among adults who might genuinely accept personal risk in the moment, generate costs that public health systems and, in many cases, taxpayers ultimately absorb regardless of the rider's prior consent, a rebuttal that has proven considerably more persuasive to policymakers than to committed autonomy advocates.</p><p>A further complication, less frequently discussed than either enforcement or economics, concerns helmet quality itself. In markets where certified helmets carry a meaningful price premium over uncertified alternatives, a substantial share of riders who do wear helmets wear ones that fail to meet minimum safety standards, offering psychological reassurance without commensurate protective benefit. <b>This distinction</b>, invisible to casual observation and largely absent from helmet-wearing statistics that simply count riders wearing something on their heads, suggests that compliance rates alone may meaningfully overstate the degree of actual protection a given population enjoys, a gap that few public awareness campaigns are designed to address.</p><p>Some jurisdictions have experimented with approaches that move beyond either stricter enforcement or public-awareness messaging alone, including subsidized helmet-distribution programs targeting delivery and gig-economy workers specifically, alongside partnerships with employers who require certified helmets as a condition of employment for riders. Early evaluations of these targeted programs suggest, though not yet with the volume of evidence available for enforcement-based approaches, that addressing the specific economic and occupational barriers riders face may achieve compliance gains that generic awareness campaigns, however well-funded, have struggled to replicate.</p><p>Taken together, the persistent gap between helmet-safety evidence and real-world compliance appears to reflect not any genuine uncertainty about whether helmets save lives, but rather a mismatch between the assumptions built into typical policy interventions and the economic, occupational, and institutional realities riders actually navigate. Closing that gap, the accumulating evidence suggests, will likely require interventions calibrated to those specific realities rather than a continued reliance on messaging that assumes awareness alone is the binding constraint.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 4 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R4Q1, R4Q3, R4Q6, R4Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để định vị thông tin trong bài đọc:<ul><li>Với <b>R4Q1</b>, quét từ khóa <i>\"correlate\"</i> ở đoạn 2 để tìm yếu tố liên quan chặt chẽ hơn tính nghiêm ngặt của luật: mức độ thực thi thực tế của cảnh sát địa phương (enforcement intensity).</li><li>Với <b>R4Q3</b>, quét từ khóa <i>\"autonomy\"</i> ở đoạn 4 để xem mức độ thuyết phục của lập luận phản bác: phản bác của bên ủng hộ luật thuyết phục các nhà lập pháp hơn là thuyết phục những người ủng hộ quyền tự do cá nhân, do đó lập luận tự do cá nhân vẫn chưa đủ sức thuyết phục đối với nhóm mục tiêu này (remains largely unpersuasive to the autonomy advocates it targets).</li><li>Với <b>R4Q6</b>, định vị cụm từ <i>\"wear helmets\"</i> hoặc <i>\"safety standards\"</i> ở đoạn 5 để thấy vấn đề tồn tại: nhiều người đội mũ không đáp ứng các tiêu chuẩn an toàn tối thiểu (fail to meet minimum safety standards).</li><li>Với <b>R4Q9</b>, quét từ khóa <i>\"targeted programs\"</i> ở đoạn 6 để tìm kết quả đánh giá ban đầu: các chương trình này có thể đạt hiệu quả mà các chiến dịch tuyên truyền chung khó lặp lại được.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q2):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh). Từ <strong>\"intensity\"</strong> ở đoạn 2 đi kèm với giải thích về mức độ thường xuyên cảnh sát phạt người vi phạm. Trong ngữ cảnh này, từ thể hiện sự quyết liệt, mức độ mạnh mẽ của công tác thực thi (vigor).</li><li><b>Dạng câu hỏi Ý chính (R4Q4):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề ở đoạn 1 và đoạn cuối cùng: bài đọc tập trung phân tích khoảng cách giữa bằng chứng an toàn và thực tế tuân thủ luật đội mũ bảo hiểm, xuất phát từ các rào cản kinh tế và thể chế. Ý chính toàn bài phải thể hiện được góc nhìn tổng quan này.</li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q5):</b> Đọc quét các yếu tố ảnh hưởng được liệt kê ở đoạn 3: chi phí mũ bảo hiểm so với thu nhập, sự khó chịu vì nắng nóng ở vùng nhiệt đới, và đặc thù công việc phải dừng/đỗ liên tục. Hãy đối soát các phương án để tìm ra chi tiết <i>không hề được đề cập</i> trong bài.</li><li><b>Dạng câu hỏi Quy chiếu (R4Q7):</b> Tập trung vào cụm từ <strong>\"This distinction\"</strong> ở đoạn 5. Đọc câu ngay trước đó: tác giả phân biệt giữa việc người đi xe đội bất kỳ cái gì trên đầu với việc đội một chiếc mũ bảo hiểm đạt chuẩn an toàn. Cụm từ quy chiếu trực tiếp đến sự khác biệt giữa chỉ đơn thuần đội mũ và đội mũ đã qua chứng nhận chất lượng.</li><li><b>Dạng câu hỏi Mục đích của tác giả (R4Q8):</b> Phân tích cấu trúc toàn bài. Tác giả nêu ra thực trạng khoảng cách tuân thủ, phân tích các nguyên nhân (luật pháp, kinh tế, chất lượng mũ) và đề xuất hướng giải quyết mang tính thực tế. Mục đích chính là giải thích khoảng cách tuân thủ và gợi ý các giải pháp tiềm năng.</li><li><b>Dạng câu hỏi Kết luận / Suy luận (R4Q10):</b> Đọc đoạn văn cuối cùng (đoạn 7). Tác giả kết luận rằng để thu hẹp khoảng cách giữa lý thuyết và thực tế, các chính sách cần được điều chỉnh theo đúng thực tế kinh tế và nghề nghiệp của người lái xe (interventions calibrated to economic and occupational realities).</li></ul><p><b>Lời khuyên:</b> Ưu tiên làm trước các câu hỏi có vị trí định vị rõ ràng như <b>Từ vựng</b> (R4Q2) và <b>Quy chiếu</b> (R4Q7). Tiếp theo, sử dụng kỹ thuật đọc quét nhanh để hoàn thành các câu <b>Chi tiết</b> (R4Q1, R4Q3, R4Q6, R4Q9) và câu hỏi <b>Loại trừ</b> (R4Q5). Sau khi đã nắm chắc mạch lập luận, bạn sẽ dễ dàng xử lý các câu đòi hỏi tư duy tổng hợp gồm <b>Ý chính</b> (R4Q4), <b>Mục đích</b> (R4Q8) và <b>Kết luận</b> (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what correlates more reliably with observed helmet-law compliance than the strictness of the law as written?</span>",
+              "options": [
+                "The actual enforcement intensity by local police officers.",
+                "The average income level of riders across countries.",
+                "The total number of registered motorcycles in regions.",
+                "The average temperature of the local regional climate."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"intensity\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "legality",
+                "fairness",
+                "vigor",
+                "cost"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>Regarding the autonomy-based argument against universal helmet laws described in paragraph 4, the passage suggests that _______.</span>",
+              "options": [
+                "it stems from doubts about whether helmets truly reduce injury risk",
+                "it has been abandoned by riders who once held such views",
+                "it remains largely unpersuasive to the autonomy advocates it targets",
+                "it has fully convinced policymakers, who are now repealing helmet laws"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Low helmet compliance stems from doubts about safety benefits.",
+                "The compliance gap reflects economic and institutional barriers.",
+                "Universal helmet laws should be replaced by awareness campaigns.",
+                "Gig-economy workers are the sole non-compliant motorcycle group."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor influencing a rider's decision to wear a helmet?</span>",
+              "options": [
+                "the cost of a certified helmet relative to income",
+                "heat discomfort in tropical climates",
+                "the practical demands of frequent, rapid work stops",
+                "the preferred color or design of available helmets"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, what problem exists even among riders who do wear helmets?</span>",
+              "options": [
+                "most riders remove their helmets immediately after passing police checkpoints",
+                "certified helmets have been found to offer no real protective benefit",
+                "many wear helmets that fail to meet minimum certified safety standards",
+                "helmet-wearing riders are statistically more likely to speed than others"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"This distinction\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "the distinction between recreational and occupational motorcycle use",
+                "the difference between enforcement intensity and legal stringency",
+                "the gap between simply wearing a helmet and wearing a certified one",
+                "the difference between adult riders and underage riders"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>What is the author's primary purpose in writing this passage?</span>",
+              "options": [
+                "To explain compliance gaps and potential solutions.",
+                "To argue that helmet laws should be abolished.",
+                "To prove enforcement alone solves all compliance problems.",
+                "To promote a specific brand of certified helmets."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do early evaluations suggest about targeted programs like subsidized helmet distribution for gig workers?</span>",
+              "options": [
+                "They are too expensive for governments to scale.",
+                "They have proven completely ineffective in practice.",
+                "They may achieve gains generic campaigns struggle with.",
+                "They work only in countries with strict enforcement."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>Based on the passage as a whole, what does the author conclude is most likely needed to close the gap between helmet-safety evidence and real-world compliance?</span>",
+              "options": [
+                "Universal international laws mandating identical helmet designs.",
+                "Increased funding exclusively for awareness advertising campaigns.",
+                "Interventions calibrated to riders' economic and occupational realities.",
+                "Complete removal of helmet laws favoring individual responsibility."
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You have just started a new job that you really enjoy.</p> Write an email to an English-speaking friend to tell them about your new work.",
+          "content": "<p class='mb-1'>In your email, you should tell your friend:</p><ul><li>What your new job is and what your daily responsibilities are.</li><li>What you like most about the workplace or your colleagues.</li><li>Why you think this job is a good fit for your future career.</li></ul>",
+          "description": "Write an email responding to your friend. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là thư thân mật (Informal Email) kể về trải nghiệm cá nhân.</li><li>Yêu cầu: Mô tả công việc, trách nhiệm, điểm yêu thích và định hướng tương lai.</li><li>Độ dài tối thiểu: 120 từ.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li>Greeting: Hi [Name], hoặc Dear [Name],</li><li>Opening: Hỏi thăm sức khỏe và thông báo tin vui về công việc mới. Ví dụ: I'm writing to share some exciting news about my new job!</li><li>Body 1: Giới thiệu vị trí công việc và các nhiệm vụ hàng ngày. Ví dụ: Currently, I am working as a marketing executive. My main tasks include...</li><li>Body 2: Kể về môi trường làm việc hoặc đồng nghiệp. Ví dụ: What I love most is the supportive atmosphere and my friendly colleagues.</li><li>Body 3: Nói về lợi ích cho tương lai. Ví dụ: I believe this role will help me develop essential skills for my career path.</li><li>Closing & Sign-off: Chúc sức khỏe và ký tên.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại đơn cho các hoạt động lặp lại và Hiện tại tiếp diễn cho trạng thái hiện tại.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Daily responsibilities: Trách nhiệm hàng ngày</li><li>To be in charge of: Chịu trách nhiệm về</li><li>Supportive environment: Môi trường hỗ trợ</li><li>Professional growth: Sự phát triển chuyên nghiệp</li><li>Collaborate with: Cộng tác với</li><li>Challenging yet rewarding: Thử thách nhưng xứng đáng</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>First of all: Trước hết</li><li>Besides: Bên cạnh đó</li><li>In terms of: Về mặt</li><li>Regarding: Liên quan đến</li><li>Honestly: Thành thật mà nói</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li>I'm really into my new role. (Tôi thực sự rất thích vị trí mới)</li><li>It feels like a dream come true. (Cảm giác như giấc mơ thành hiện thực)</li><li>I'm so lucky to have such nice coworkers. (Tôi thật may mắn khi có đồng nghiệp tốt như vậy)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Sử dụng từ vựng quá cứng nhắc (như \"Formal report\").</li><li>Viết quá ngắn, không mô tả rõ các nhiệm vụ (tasks).</li><li>Nhầm lẫn giữa job (danh từ) và work (danh từ không đếm được/động từ).</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra dấu câu và viết hoa tên riêng.</li><li>Đảm bảo đã trả lời đủ 3 ý hỏi trong phần content.</li><li>Kiểm tra sự hòa hợp giữa chủ ngữ và động từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy chọn một công việc mà bạn am hiểu từ vựng để viết dễ dàng hơn, không nhất thiết phải là công việc thật của bạn.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>In the modern era, computer technology has become an essential tool for students who want to master a foreign language.</p><p class='mb-1'>While many people advocate for the use of technology in education, others are concerned about its potential drawbacks.</p><p class='mb-1'><strong>Discuss the advantages and disadvantages of using computer technology in learning English.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages and disadvantages of using computer technology in learning English. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Dạng bài: Advantages and Disadvantages (Lợi ích và Bất lợi).</li><li>Chủ đề: Ứng dụng công nghệ máy tính trong việc học tiếng Anh.</li><li>Yêu cầu: Phân tích hai mặt của vấn đề và đưa ra kết luận.</li><li>Độ dài: Tối thiểu 250 từ.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li>Introduction: Paraphrase lại đề bài và nêu mục đích bài viết. Ví dụ: This essay will examine how computer technology aids English learners and the potential challenges it presents.</li><li>Body 1 (Advantages): Tập trung vào sự tiện lợi, kho tài liệu khổng lồ và tính tương tác (apps, websites). Ví dụ: Firstly, technology provides learners with instant access to a wealth of online resources.</li><li>Body 2 (Disadvantages): Đề cập đến sự xao nhãng, thông tin không chính xác hoặc thiếu tương tác trực tiếp. Ví dụ: However, reliance on computers can lead to distractions from social media or gaming.</li><li>Conclusion: Tóm tắt lại hai mặt và đưa ra lời khuyên (nên dùng công nghệ một cách thông minh).</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng câu bị động và các cấu trúc nhượng bộ (Although, Despite).</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Interactive platforms: Các nền tảng tương tác</li><li>Self-paced learning: Học theo tốc độ cá nhân</li><li>Digital resources: Nguồn tài liệu kỹ thuật số</li><li>Technological distractions: Sự xao nhãng do công nghệ</li><li>Face-to-face interaction: Tương tác trực tiếp</li><li>Language proficiency: Sự thành thạo ngôn ngữ</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>On the one hand: Một mặt là</li><li>On the other hand: Mặt khác là</li><li>Furthermore: Hơn thế nữa</li><li>In contrast: Ngược lại</li><li>Consequently: Do đó</li><li>For instance: Ví dụ là</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li>Technological integration in education: Tích hợp công nghệ vào giáo dục.</li><li>Electronic devices: Thiết bị điện tử.</li><li>Virtual learning environment: Môi trường học tập ảo.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li>It is undeniable that... (Không thể phủ nhận rằng...)</li><li>One major drawback of... is... (Một nhược điểm lớn của... là...)</li><li>Striking a balance between... (Tạo ra sự cân bằng giữa...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ viết về lợi ích mà quên viết về bất lợi.</li><li>Lấy ví dụ quá chung chung, không liên quan trực tiếp đến việc học tiếng Anh.</li><li>Lỗi lặp từ \"Computer\" hoặc \"Technology\" quá nhiều lần.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem các ý ở thân bài đã được triển khai (extend) bằng giải thích hoặc ví dụ chưa.</li><li>Đảm bảo bài viết có đủ mở bài và kết bài rõ ràng.</li><li>Check lỗi chính tả các từ nối.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy nghĩ về các ứng dụng thực tế bạn hay dùng (như từ điển online, Youtube, Elsa) để lấy ý tưởng cho phần lợi ích.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "school subjects",
+            "banks"
+          ],
+          "questions": [
+            "What is your favorite subject at school?",
+            "Do you prefer studying alone or in a group? Why?",
+            "Do you prefer studying online or in a classroom? Why?",
+            "Do you often go to the bank?",
+            "Are the banking services in your area good?",
+            "What do you think about e-banking services in your area?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này gồm 6 câu hỏi trong 3 phút, đánh giá khả năng giao tiếp tự nhiên và phản xạ ngôn ngữ của bạn.</li><li><strong>Topic A (Việc học):</strong> Câu 1–3 hỏi về môn học yêu thích, sở thích học một mình hay học nhóm, và hình thức học online hay tại lớp.</li><li><strong>Topic B (Ngân hàng):</strong> Câu 4–6 hỏi về tần suất đến ngân hàng, chất lượng dịch vụ ngân hàng và trải nghiệm với e-banking.</li><li>Giám khảo đánh giá dựa trên độ trôi chảy, vốn từ vựng, ngữ pháp và phát âm.</li><li>Nên dành khoảng 25–35 giây cho mỗi câu và cân bằng thời gian giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc ARE: Answer → Reason → Example để trả lời đầy đủ và tự nhiên.</li><li><strong>Ví dụ Topic A:</strong> My favorite subject is English because it allows me to communicate with people from different cultures. For example, I enjoy watching English movies to practice listening.</li><li><strong>Ví dụ Topic B:</strong> I rarely go to the bank in person because most transactions can now be done through e-banking. For instance, I transfer money and pay bills using my banking app.</li><li>Luôn tự hỏi Why? hoặc Can you tell me more? để kéo dài câu trả lời một cách tự nhiên.</li><li>Dùng câu chuyển ý: Besides my studies, I would also like to share my experience with banking services.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định, dùng từ đệm khi cần thời gian suy nghĩ thay vì im lặng kéo dài.</li><li>Dùng hiện tại đơn để nói về thói quen học tập và tần suất sử dụng dịch vụ ngân hàng.</li><li>Nếu quên từ vựng, hãy mô tả khái niệm bằng từ đơn giản hơn thay vì dừng lại.</li><li>Từ vựng Topic A: work independently (làm việc độc lập), exchange ideas (trao đổi ý tưởng), a flexible schedule (lịch trình linh hoạt).</li><li>Từ vựng Topic B: a bank teller (nhân viên giao dịch ngân hàng), transfer money (chuyển tiền), a secure transaction (giao dịch an toàn).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>broaden my understanding – mở rộng hiểu biết</li><li>collaborate effectively – hợp tác hiệu quả</li><li>a self-paced learning method – phương pháp học theo tốc độ riêng</li><li>convenient banking services – dịch vụ ngân hàng thuận tiện</li><li>save time and effort – tiết kiệm thời gian và công sức</li><li>a user-friendly app – ứng dụng thân thiện với người dùng</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước hết</li><li>In addition – ngoài ra</li><li>For example – ví dụ</li><li>On top of that – hơn thế nữa</li><li>Therefore – vì vậy</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>In my opinion, group study helps students learn from each other's perspectives. – Theo tôi, học nhóm giúp sinh viên học hỏi từ góc nhìn của nhau.</li><li>I personally think studying in a classroom provides better focus than online learning. – Cá nhân tôi nghĩ học tại lớp giúp tập trung tốt hơn học online.</li><li>From my perspective, a good subject should be both interesting and useful for the future. – Theo tôi, một môn học hay nên vừa thú vị vừa hữu ích cho tương lai.</li><li>I believe that e-banking has made financial transactions much more convenient. – Tôi tin rằng e-banking đã giúp các giao dịch tài chính thuận tiện hơn nhiều.</li><li>As far as I am concerned, good banking services should be fast and reliable. – Theo tôi, dịch vụ ngân hàng tốt cần nhanh chóng và đáng tin cậy.</li><li>Personally, I would rather use online banking than visit a branch in person. – Cá nhân tôi thích dùng ngân hàng trực tuyến hơn là đến chi nhánh trực tiếp.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời Yes hoặc No mà không giải thích thêm lý do – lỗi nghiêm trọng nhất.</li><li>Chỉ nêu tên môn học mà không giải thích vì sao yêu thích.</li><li>Nhầm lẫn giữa việc mô tả dịch vụ ngân hàng truyền thống và e-banking.</li><li>Dùng sai thì khi mô tả tần suất, nên dùng hiện tại đơn với trạng từ tần suất (usually, rarely, often).</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: That is an interesting question, let me think for a moment.</li><li>Mô tả khái niệm thay vì cố nhớ từ chính xác.</li><li>Nếu bí ý ở Topic A, hãy nói về một giáo viên hoặc một buổi học đáng nhớ.</li><li>Nếu bí ý ở Topic B, hãy chuyển sang nói về việc dùng ví điện tử hoặc thanh toán không tiền mặt.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây là cuộc trò chuyện tự nhiên với giám khảo, không phải bài kiểm tra căng thẳng.</li><li>Khi chuyển từ Topic A sang Topic B, hãy làm mới tư duy để tránh nhầm lẫn chủ đề.</li><li>Sự tự nhiên và mạch lạc quan trọng hơn việc cố dùng từ vựng khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>You need to look after your sister's two children while she is at work and want to keep them occupied in a beneficial way.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Let them go outside and do whatever they want</li><li>Option 2: Take them to a place to play video games</li><li>Option 3: Organize educational activities for them</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống yêu cầu bạn lựa chọn cách trông cháu tốt nhất trong khi chị của bạn đi làm.</li><li>Cần đánh giá đầy đủ cả ba phương án trước khi đưa ra lựa chọn cuối cùng.</li><li>Tiêu chí chấm điểm gồm lập luận, vốn từ vựng, ngữ pháp và độ trôi chảy.</li><li>Thời gian khoảng 4 phút, nên dành khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E: Introduction → Comparison → End để trình bày mạch lạc.</li><li>Option 1: Để các cháu tự do ra ngoài chơi giúp chúng thoải mái nhưng tiềm ẩn rủi ro về an toàn.</li><li>Option 2: Dẫn đến chỗ chơi game giúp các cháu vui vẻ nhưng không mang lại giá trị lâu dài và có thể gây nghiện.</li><li>Option 3: Bày trò liên quan đến giáo dục vừa giúp trông chừng các cháu vừa phát triển tư duy của chúng.</li><li>Liên hệ đến trách nhiệm của người lớn khi trông trẻ nhỏ trong nhà.</li><li>Dùng từ nối đối lập để so sánh ưu và nhược điểm giữa các lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các phương án với nhau thay vì phân tích tách biệt từng lựa chọn.</li><li>Dùng hiện tại đơn để mô tả lợi ích chung và câu điều kiện loại 1 khi dự đoán kết quả từng lựa chọn.</li><li>Nếu quên từ chuyên biệt, hãy mô tả hành động hoặc lợi ích thay vì từ chính xác.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>ensure their safety – đảm bảo an toàn cho các cháu</li><li>develop critical thinking – phát triển tư duy phản biện</li><li>excessive screen time – thời gian dùng màn hình quá nhiều</li><li>a productive activity – một hoạt động hữu ích</li><li>keep them engaged – giữ cho các cháu luôn bận rộn, hứng thú</li><li>a responsible adult – một người lớn có trách nhiệm</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>On the one hand – một mặt</li><li>On the other hand – mặt khác</li><li>However – tuy nhiên</li><li>Moreover – hơn nữa</li><li>As a result – kết quả là</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I would choose to organize educational activities because they combine fun with learning value. – Tôi sẽ chọn bày trò giáo dục vì vừa vui vừa mang lại giá trị học tập.</li><li>Compared to letting them play freely outside, video games are less physically active but easier to supervise. – So với để chúng tự do chơi ngoài trời, chơi game ít vận động hơn nhưng dễ trông chừng hơn.</li><li>In my view, letting children roam freely without supervision could be risky. – Theo tôi, để trẻ tự do đi lại mà không giám sát có thể tiềm ẩn rủi ro.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói về lựa chọn yêu thích mà bỏ qua phân tích hai phương án còn lại.</li><li>Lặp lại từ good hoặc bad quá nhiều thay vì dùng tính từ đa dạng hơn.</li><li>Không đưa ra quyết định rõ ràng ở phần kết luận.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng, hãy chuyển sang nói về sự an toàn hoặc niềm vui của các cháu.</li><li>Dùng câu: Let's look at this option from a different angle.</li><li>Nếu bí ở một lựa chọn, hãy tạm chuyển sang lựa chọn khác rồi quay lại sau.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một người thân đang thực sự lo lắng cho sự an toàn và phát triển của các cháu.</li><li>Đưa ra đề xuất kết hợp, ví dụ dành một phần thời gian cho hoạt động giáo dục và một phần cho vui chơi tự do, để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The benefits of hiring domestic helpers",
+          "mindmap": {
+            "title": "Hiring Domestic Helpers",
+            "ideas": [
+              "Time-saving for busy families",
+              "Jobs and gender roles",
+              "Financial costs and benefits",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What do you think about hiring domestic helpers?",
+            "Are there more men or women working as domestic helpers nowadays? Why?",
+            "If you were unemployed, would you want to work as a domestic helper to earn a living? Why or why not?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề tập trung vào lợi ích của việc thuê người giúp việc trong cuộc sống hiện đại.</li><li>Ba nhánh chính gồm lợi ích tiết kiệm thời gian, cơ hội việc làm và vai trò giới trong công việc này, cùng yếu tố tài chính.</li><li>Ý tưởng thứ tư có thể là ảnh hưởng đến chất lượng cuộc sống gia đình hoặc góc nhìn xã hội về nghề giúp việc.</li><li>Tiêu chí chấm điểm gồm phát triển ý, tính mạch lạc, từ vựng và ngữ pháp.</li><li>Thời gian khoảng 5 phút, trong đó khoảng 3–3,5 phút cho bài nói chính và phần còn lại cho câu hỏi phụ.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc FEEL: Point → Explanation → Example → Link để phát triển từng nhánh ý.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about the benefits of hiring domestic helpers for busy households.</li><li><strong>Ví dụ 2:</strong> Another point worth mentioning is that this work provides job opportunities for many people, especially women.</li><li>Đưa ví dụ thực tế về các gia đình bận rộn thuê người giúp việc để chăm sóc nhà cửa và con cái.</li><li>Bám sát sơ đồ tư duy để tránh lan man và lặp ý.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng câu chuyển ý mượt mà giữa các nhánh để bài nói mạch lạc hơn.</li><li>Dùng hiện tại đơn cho sự thật chung và hiện tại hoàn thành khi nói về xu hướng thay đổi trong xã hội.</li><li>Có thể paraphrase domestic helper bằng housekeeper, household assistant hoặc domestic worker.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>ease the burden of housework – giảm bớt gánh nặng việc nhà</li><li>a reliable source of income – nguồn thu nhập ổn định</li><li>balance work and family life – cân bằng công việc và gia đình</li><li>a stable job opportunity – cơ hội việc làm ổn định</li><li>financial constraints – hạn chế về tài chính</li><li>a demanding but rewarding job – công việc vất vả nhưng xứng đáng</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>To begin with – trước tiên</li><li>Furthermore – hơn nữa</li><li>Another important aspect is – một khía cạnh quan trọng khác là</li><li>For instance – chẳng hạn</li><li>In conclusion – tóm lại</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I strongly believe that hiring a domestic helper can greatly reduce stress for working parents. – Tôi tin rằng thuê người giúp việc có thể giảm đáng kể căng thẳng cho các bậc cha mẹ đi làm.</li><li>From my perspective, this job should not be judged based on gender since both men and women can do it well. – Theo tôi, công việc này không nên bị đánh giá dựa trên giới tính vì cả nam và nữ đều có thể làm tốt.</li><li>In my opinion, working as a domestic helper is a respectable job like any other. – Theo tôi, làm giúp việc là một công việc đáng được tôn trọng như bao nghề khác.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>What do you think about hiring domestic helpers? → It can be very helpful for busy families, though it requires trust and fair treatment of the helper.</li><li>Are there more men or women working as domestic helpers nowadays? → Traditionally more women, since the job is often associated with household and childcare duties, though this is gradually changing.</li><li>If you were unemployed, would you want to work as a domestic helper to earn a living? → Yes, because it is honest work, and any job that supports my family would be worth considering.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê lợi ích mà không đưa ví dụ cụ thể minh họa.</li><li>Quên phát triển ý tưởng cá nhân ở nhánh thứ tư.</li><li>Dành quá nhiều thời gian cho bài nói chính, không còn thời gian trả lời follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ đến trải nghiệm của gia đình hoặc người quen đã từng thuê người giúp việc.</li><li>Dùng câu: That is a complex issue. If we evaluate it from a social and economic viewpoint...</li><li>Nếu quên từ chuyên ngành, hãy dùng từ đơn giản hoặc mô tả khái niệm.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn chủ đề từ góc độ gia đình, người lao động và xã hội để có cái nhìn toàn diện.</li><li>Tính logic và sự liên kết giữa các ý là yếu tố quan trọng nhất để đạt điểm cao.</li><li>Giữ giọng điệu khách quan, tôn trọng khi nói về nghề nghiệp này, tránh định kiến giới.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

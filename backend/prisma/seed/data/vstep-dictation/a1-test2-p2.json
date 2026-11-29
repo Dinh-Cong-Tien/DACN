@@ -1,0 +1,172 @@
+{
+  "id": "a1-test2-p2",
+  "title": "A1 Pets, Zoo And Breakfast",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/a1-test2-p2.mp3"
+  },
+  "duration": 114.46,
+  "total": 20,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.4,
+      "end": 3.66,
+      "en": "1. What did Ben do yesterday?",
+      "vi": "1. Hôm qua Ben đã làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 6.9,
+      "end": 10.94,
+      "en": "What did you do yesterday, Ben? I played basketball.",
+      "vi": "Hôm qua cậu làm gì thế, Ben? Tớ chơi bóng rổ.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 11.06,
+      "end": 14.38,
+      "en": "With some friends? No, with my brothers.",
+      "vi": "Với bạn bè à? Không, với mấy anh em tớ.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 15.14,
+      "end": 20.86,
+      "en": "How many brothers have you got? Four. Four brothers. Great.",
+      "vi": "Cậu có mấy anh em trai? Bốn. Bốn anh em trai. Tuyệt thật.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 24.66,
+      "end": 27.98,
+      "en": "2. What did Fred see yesterday?",
+      "vi": "2. Hôm qua Fred đã nhìn thấy gì?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 31.56,
+      "end": 35.6,
+      "en": "Where did you go yesterday, Fred? I went to the zoo.",
+      "vi": "Hôm qua cậu đi đâu thế, Fred? Tớ đi sở thú.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 35.96,
+      "end": 40.8,
+      "en": "Did you see any lions? No, but I saw some pandas.",
+      "vi": "Cậu có thấy sư tử không? Không, nhưng tớ thấy mấy con gấu trúc.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 41,
+      "end": 46.64,
+      "en": "Pandas? Yes, and a lot of monkeys. Oh, I love monkeys.",
+      "vi": "Gấu trúc á? Ừ, còn có rất nhiều khỉ nữa. Ôi, tớ mê khỉ lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 50.36,
+      "end": 53.68,
+      "en": "3. What does Jim have for breakfast?",
+      "vi": "3. Jim ăn gì vào bữa sáng?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 57.31,
+      "end": 60.55,
+      "en": "What do you have for breakfast, Jim? Bread and milk.",
+      "vi": "Bữa sáng cậu ăn gì, Jim? Bánh mì và sữa.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 60.75,
+      "end": 64.39,
+      "en": "Only bread and milk? No. I have fruit too.",
+      "vi": "Chỉ có bánh mì với sữa thôi à? Không. Tớ ăn cả trái cây nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 64.59,
+      "end": 69.19,
+      "en": "What kind of fruit? Bananas. No, apples and pears.",
+      "vi": "Trái cây gì thế? Chuối. À không, táo và lê.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 73.15,
+      "end": 76.39,
+      "en": "4. What pets has Peter got?",
+      "vi": "4. Peter nuôi những con vật cưng nào?",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 79.96,
+      "end": 82.08,
+      "en": "Peter bought a new pet yesterday.",
+      "vi": "Hôm qua Peter mua một con vật cưng mới.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 82.28,
+      "end": 86.88,
+      "en": "What is it? A rabbit. He's got lots of pets.",
+      "vi": "Con gì thế? Một con thỏ. Cậu ấy nuôi nhiều thú cưng lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 87.08,
+      "end": 94.4,
+      "en": "Yes, he's got a cat, a dog and now a rabbit, and a parrot. Oh, yes.",
+      "vi": "Ừ, cậu ấy có một con mèo, một con chó, giờ thêm một con thỏ, và một con vẹt nữa. À, đúng rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 98.28,
+      "end": 100.8,
+      "en": "5. Where does Jill live?",
+      "vi": "5. Jill sống ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 104.12,
+      "end": 106.16,
+      "en": "Do you live in the countryside? Jill?",
+      "vi": "Cậu sống ở nông thôn à, Jill?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 106.66,
+      "end": 110.86,
+      "en": "Yes, I do. In a small house next to a lake.",
+      "vi": "Ừ, đúng rồi. Trong một ngôi nhà nhỏ cạnh hồ.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 111.06,
+      "end": 114.86,
+      "en": "In the mountains? No, not in the mountains.",
+      "vi": "Ở trên núi à? Không, không phải trên núi.",
+      "canSkip": false
+    }
+  ]
+}

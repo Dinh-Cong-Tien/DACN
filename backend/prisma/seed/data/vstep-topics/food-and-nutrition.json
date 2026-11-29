@@ -1,0 +1,728 @@
+{
+ "topic": "Food & Nutrition",
+ "slug": "food-and-nutrition",
+ "isHot": true,
+ "image": "/img/words/food-and-nutrition.webp",
+ "words": [
+  {
+   "vocabulary": "Vegetarian",
+   "typeOfWord": "n",
+   "transcribed": "/ˌvedʒəˈteəriən/",
+   "viWord": "người ăn chay",
+   "sentenceSample": "Being a vegetarian means you do not eat meat or fish.",
+   "viSentenceSample": "Trở thành một người ăn chay có nghĩa là bạn không ăn thịt hoặc cá."
+  },
+  {
+   "vocabulary": "Balanced diet",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈbælənst ˈdaɪət/",
+   "viWord": "chế độ ăn cân bằng",
+   "sentenceSample": "Eating a balanced diet is essential for maintaining good health.",
+   "viSentenceSample": "Ăn một chế độ ăn cân bằng là điều thiết yếu để duy trì sức khỏe tốt."
+  },
+  {
+   "vocabulary": "Protein",
+   "typeOfWord": "n",
+   "transcribed": "/ˈprəʊtiːn/",
+   "viWord": "đạm",
+   "sentenceSample": "Chicken breast is a great source of lean protein for athletes.",
+   "viSentenceSample": "Ức gà là nguồn cung cấp đạm nạc tuyệt vời cho các vận động viên."
+  },
+  {
+   "vocabulary": "Yeasty",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈjiːsti/",
+   "viWord": "có mùi men",
+   "sentenceSample": "The kitchen was filled with the yeasty smell of baking bread.",
+   "viSentenceSample": "Căn bếp tràn ngập mùi men của bánh mì đang nướng."
+  },
+  {
+   "vocabulary": "Roast",
+   "typeOfWord": "v",
+   "transcribed": "/rəʊst/",
+   "viWord": "quay",
+   "sentenceSample": "We usually roast a chicken for Sunday lunch with the family.",
+   "viSentenceSample": "Chúng tôi thường quay một con gà cho bữa trưa Chủ nhật với gia đình."
+  },
+  {
+   "vocabulary": "Malnutrition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌmælnjuˈtrɪʃn/",
+   "viWord": "suy dinh dưỡng",
+   "sentenceSample": "Many children in poor regions suffer from malnutrition due to lack of food.",
+   "viSentenceSample": "Nhiều trẻ em ở các vùng nghèo bị suy dinh dưỡng do thiếu thức ăn."
+  },
+  {
+   "vocabulary": "Digest",
+   "typeOfWord": "v",
+   "transcribed": "/daɪˈdʒest/",
+   "viWord": "tiêu hóa",
+   "sentenceSample": "It takes some time for the body to digest a heavy meal.",
+   "viSentenceSample": "Cơ thể mất một thời gian để tiêu hóa một bữa ăn nặng."
+  },
+  {
+   "vocabulary": "Zesty",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈzesti/",
+   "viWord": "hương vị nồng nàn",
+   "sentenceSample": "This lemon tart has a zesty flavor that is very refreshing.",
+   "viSentenceSample": "Món tart chanh này có hương vị nồng nàn rất sảng khoái."
+  },
+  {
+   "vocabulary": "Fiber",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfaɪbə(r)/",
+   "viWord": "chất xơ",
+   "sentenceSample": "Fruits and vegetables are excellent sources of dietary fiber.",
+   "viSentenceSample": "Trái cây và rau quả là nguồn cung cấp chất xơ thực phẩm tuyệt vời."
+  },
+  {
+   "vocabulary": "Fry",
+   "typeOfWord": "v",
+   "transcribed": "/fraɪ/",
+   "viWord": "chiên",
+   "sentenceSample": "He decided to fry some eggs for breakfast.",
+   "viSentenceSample": "Anh ấy quyết định chiên vài quả trứng cho bữa sáng."
+  },
+  {
+   "vocabulary": "Grill",
+   "typeOfWord": "v",
+   "transcribed": "/ɡrɪl/",
+   "viWord": "nướng",
+   "sentenceSample": "We usually grill meat on the barbecue during the summer.",
+   "viSentenceSample": "Chúng tôi thường nướng thịt trên vỉ nướng trong suốt mùa hè."
+  },
+  {
+   "vocabulary": "Raw",
+   "typeOfWord": "adj",
+   "transcribed": "/rɔː/",
+   "viWord": "sống",
+   "sentenceSample": "Some people enjoy eating raw fish in Japanese sushi.",
+   "viSentenceSample": "Một số người thích ăn cá sống trong món sushi của Nhật Bản."
+  },
+  {
+   "vocabulary": "Low-fat",
+   "typeOfWord": "adj",
+   "transcribed": "/ləʊ fæt/",
+   "viWord": "ít béo",
+   "sentenceSample": "Switching to low-fat milk can help reduce your overall calorie intake.",
+   "viSentenceSample": "Chuyển sang sữa ít béo có thể giúp giảm tổng lượng calo nạp vào."
+  },
+  {
+   "vocabulary": "Crunchy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkrʌntʃi/",
+   "viWord": "giòn",
+   "sentenceSample": "I love the crunchy texture of fresh carrots.",
+   "viSentenceSample": "Tôi yêu cấu trúc giòn của cà rốt tươi."
+  },
+  {
+   "vocabulary": "Preservative",
+   "typeOfWord": "n",
+   "transcribed": "/prɪˈzɜːvətɪv/",
+   "viWord": "chất bảo quản",
+   "sentenceSample": "This bread is made without any artificial preservative to ensure freshness.",
+   "viSentenceSample": "Loại bánh mì này được làm mà không có bất kỳ chất bảo quản nhân tạo nào để đảm bảo độ tươi."
+  },
+  {
+   "vocabulary": "Allergy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈælədʒi/",
+   "viWord": "dị ứng",
+   "sentenceSample": "He has a severe allergy to peanuts and must be very careful.",
+   "viSentenceSample": "Anh ấy bị dị ứng nghiêm trọng với đậu phộng và phải rất cẩn thận."
+  },
+  {
+   "vocabulary": "Overeat",
+   "typeOfWord": "v",
+   "transcribed": "/ˌəʊvərˈiːt/",
+   "viWord": "ăn quá nhiều",
+   "sentenceSample": "It is easy to overeat when you are distracted by the television.",
+   "viSentenceSample": "Rất dễ ăn quá nhiều khi bạn bị phân tâm bởi tivi."
+  },
+  {
+   "vocabulary": "Watering",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈwɔːtərɪŋ/",
+   "viWord": "chảy nước miếng",
+   "sentenceSample": "The smell of fresh pizza made my mouth watering.",
+   "viSentenceSample": "Mùi pizza tươi làm tôi chảy nước miếng."
+  },
+  {
+   "vocabulary": "Tableware",
+   "typeOfWord": "n",
+   "transcribed": "/ˈteɪblweə(r)/",
+   "viWord": "bộ đồ ăn",
+   "sentenceSample": "She bought some elegant ceramic tableware for the dinner party.",
+   "viSentenceSample": "Cô ấy đã mua một bộ đồ ăn bằng gốm thanh lịch cho bữa tiệc tối."
+  },
+  {
+   "vocabulary": "Peel",
+   "typeOfWord": "v",
+   "transcribed": "/piːl/",
+   "viWord": "gọt vỏ",
+   "sentenceSample": "First, you need to peel the potatoes before boiling them.",
+   "viSentenceSample": "Đầu tiên, bạn cần gọt vỏ khoai tây trước khi luộc chúng."
+  },
+  {
+   "vocabulary": "Fast food",
+   "typeOfWord": "n",
+   "transcribed": "/ˌfɑːst ˈfuːd/",
+   "viWord": "thức ăn nhanh",
+   "sentenceSample": "Eating too much fast food can lead to obesity and heart problems.",
+   "viSentenceSample": "Ăn quá nhiều thức ăn nhanh có thể dẫn đến béo phì và các vấn đề về tim mạch."
+  },
+  {
+   "vocabulary": "Saturated fat",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈsætʃəreɪtɪd fæt/",
+   "viWord": "chất béo bão hòa",
+   "sentenceSample": "Butter and coconut oil are high in saturated fat, which should be eaten in moderation.",
+   "viSentenceSample": "Bơ và dầu dừa chứa nhiều chất béo bão hòa, loại chất nên được ăn có chừng mực."
+  },
+  {
+   "vocabulary": "Canned",
+   "typeOfWord": "adj",
+   "transcribed": "/kænd/",
+   "viWord": "đóng hộp",
+   "sentenceSample": "Canned beans are a convenient option when you are in a hurry.",
+   "viSentenceSample": "Đậu đóng hộp là một lựa chọn tiện lợi khi bạn đang vội."
+  },
+  {
+   "vocabulary": "Carbohydrate",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɑːbəʊˈhaɪdreɪt/",
+   "viWord": "tinh bột",
+   "sentenceSample": "Rice and potatoes are high in carbohydrate, providing energy for the body.",
+   "viSentenceSample": "Gạo và khoai tây chứa nhiều tinh bột, cung cấp năng lượng cho cơ thể."
+  },
+  {
+   "vocabulary": "Delicious",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪˈlɪʃəs/",
+   "viWord": "ngon miệng",
+   "sentenceSample": "My mother cooked a delicious meal for my birthday party.",
+   "viSentenceSample": "Mẹ tôi đã nấu một bữa ăn ngon miệng cho tiệc sinh nhật của tôi."
+  },
+  {
+   "vocabulary": "Gluten-free",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡluːtn friː/",
+   "viWord": "không chứa gluten",
+   "sentenceSample": "The cafe offers a wide range of gluten-free cakes and bread.",
+   "viSentenceSample": "Quán cà phê cung cấp nhiều loại bánh và bánh mì không chứa gluten."
+  },
+  {
+   "vocabulary": "Food poisoning",
+   "typeOfWord": "phrase",
+   "transcribed": "/fuːd ˈpɔɪzənɪŋ/",
+   "viWord": "ngộ độc thực phẩm",
+   "sentenceSample": "Several people suffered from food poisoning after eating at the street stall.",
+   "viSentenceSample": "Nhiều người bị ngộ độc thực phẩm sau khi ăn tại quầy hàng lề đường."
+  },
+  {
+   "vocabulary": "Chop",
+   "typeOfWord": "v",
+   "transcribed": "/tʃɒp/",
+   "viWord": "băm nhỏ",
+   "sentenceSample": "Please chop the onions into small pieces for the soup.",
+   "viSentenceSample": "Làm ơn băm nhỏ hành tây thành từng miếng nhỏ cho món súp."
+  },
+  {
+   "vocabulary": "Deficiency",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈfɪʃnsi/",
+   "viWord": "sự thiếu hụt",
+   "sentenceSample": "Iron deficiency can cause tiredness and a lack of energy.",
+   "viSentenceSample": "Sự thiếu hụt sắt có thể gây ra mệt mỏi và thiếu năng lượng."
+  },
+  {
+   "vocabulary": "Ingredient",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈɡriːdiənt/",
+   "viWord": "nguyên liệu",
+   "sentenceSample": "Fresh vegetables are the most important ingredient in this salad.",
+   "viSentenceSample": "Rau tươi là nguyên liệu quan trọng nhất trong món salad này."
+  },
+  {
+   "vocabulary": "Sweetener",
+   "typeOfWord": "n",
+   "transcribed": "/ˈswiːtnə(r)/",
+   "viWord": "chất tạo ngọt",
+   "sentenceSample": "Honey is a natural sweetener that is healthier than white sugar.",
+   "viSentenceSample": "Mật ong là một chất tạo ngọt tự nhiên lành mạnh hơn đường trắng."
+  },
+  {
+   "vocabulary": "Recipe",
+   "typeOfWord": "n",
+   "transcribed": "/ˈresəpi/",
+   "viWord": "công thức nấu ăn",
+   "sentenceSample": "Can you share the recipe for this traditional soup?",
+   "viSentenceSample": "Bạn có thể chia sẻ công thức nấu ăn cho món súp truyền thống này không?"
+  },
+  {
+   "vocabulary": "Takeaway",
+   "typeOfWord": "n",
+   "transcribed": "/ˈteɪkəweɪ/",
+   "viWord": "đồ ăn mang đi",
+   "sentenceSample": "We decided to get a pizza takeaway for dinner tonight.",
+   "viSentenceSample": "Chúng tôi quyết định mua pizza mang đi cho bữa tối nay."
+  },
+  {
+   "vocabulary": "Marinate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈmærɪneɪt/",
+   "viWord": "tẩm ướp",
+   "sentenceSample": "You should marinate the beef for at least an hour to make it flavorful.",
+   "viSentenceSample": "Bạn nên tẩm ướp thịt bò ít nhất một tiếng để nó đậm đà hương vị."
+  },
+  {
+   "vocabulary": "Mineral",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɪnərəl/",
+   "viWord": "khoáng chất",
+   "sentenceSample": "Calcium is a vital mineral for building strong bones and teeth.",
+   "viSentenceSample": "Canxi là một khoáng chất quan trọng để xây dựng xương và răng chắc khỏe."
+  },
+  {
+   "vocabulary": "Simmer",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsɪmə(r)/",
+   "viWord": "ninh nhỏ lửa",
+   "sentenceSample": "Let the sauce simmer for 20 minutes to develop a deeper flavor.",
+   "viSentenceSample": "Để nước sốt ninh nhỏ lửa trong 20 phút để tạo ra hương vị đậm đà hơn."
+  },
+  {
+   "vocabulary": "Homemade",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌhəʊmˈmeɪd/",
+   "viWord": "tự làm tại nhà",
+   "sentenceSample": "Nothing beats the taste of a homemade apple pie.",
+   "viSentenceSample": "Không gì đánh bại được hương vị của một chiếc bánh táo tự làm tại nhà."
+  },
+  {
+   "vocabulary": "Processed food",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈprəʊsest fuːd/",
+   "viWord": "thực phẩm chế biến sẵn",
+   "sentenceSample": "You should limit the amount of processed food in your diet.",
+   "viSentenceSample": "Bạn nên hạn chế lượng thực phẩm chế biến sẵn trong chế độ ăn uống của mình."
+  },
+  {
+   "vocabulary": "Unprocessed",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʌnˈprəʊsest/",
+   "viWord": "chưa qua chế biến",
+   "sentenceSample": "Eating unprocessed foods like fresh fruit is better for your digestion.",
+   "viSentenceSample": "Ăn các loại thực phẩm chưa qua chế biến như trái cây tươi sẽ tốt hơn cho tiêu hóa của bạn."
+  },
+  {
+   "vocabulary": "Spicy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈspaɪsi/",
+   "viWord": "cay",
+   "sentenceSample": "Thai food is famous for being spicy and full of herbs.",
+   "viSentenceSample": "Đồ ăn Thái nổi tiếng là cay và có nhiều loại thảo mộc."
+  },
+  {
+   "vocabulary": "Savor",
+   "typeOfWord": "v",
+   "transcribed": "/ˈseɪvə(r)/",
+   "viWord": "thưởng thức",
+   "sentenceSample": "Take your time to savor the rich flavors of this chocolate cake.",
+   "viSentenceSample": "Hãy dành thời gian để thưởng thức hương vị đậm đà của chiếc bánh sô-cô-la này."
+  },
+  {
+   "vocabulary": "Pastry",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpeɪstri/",
+   "viWord": "bánh ngọt",
+   "sentenceSample": "She bought a fresh pastry from the bakery for her breakfast.",
+   "viSentenceSample": "Cô ấy đã mua một chiếc bánh ngọt tươi từ tiệm bánh cho bữa sáng của mình."
+  },
+  {
+   "vocabulary": "Starch",
+   "typeOfWord": "n",
+   "transcribed": "/stɑːtʃ/",
+   "viWord": "tinh bột",
+   "sentenceSample": "Foods high in starch, like potatoes, provide long-lasting energy.",
+   "viSentenceSample": "Thực phẩm giàu tinh bột, như khoai tây, cung cấp năng lượng lâu dài."
+  },
+  {
+   "vocabulary": "Eatable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈiːtəbl/",
+   "viWord": "có thể ăn được",
+   "sentenceSample": "Although the bread was dry, it was still eatable with some butter.",
+   "viSentenceSample": "Mặc dù bánh mì bị khô, nó vẫn có thể ăn được với một ít bơ."
+  },
+  {
+   "vocabulary": "Preserve",
+   "typeOfWord": "v",
+   "transcribed": "/prɪˈzɜːv/",
+   "viWord": "bảo quản",
+   "sentenceSample": "Canning is a popular method to preserve fruits for a long time.",
+   "viSentenceSample": "Đóng hộp là một phương pháp phổ biến để bảo quản trái cây trong thời gian dài."
+  },
+  {
+   "vocabulary": "Refreshment",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈfreʃmənt/",
+   "viWord": "món ăn giải khát",
+   "sentenceSample": "Light refreshments were served during the break at the seminar.",
+   "viSentenceSample": "Các món ăn giải khát nhẹ đã được phục vụ trong giờ nghỉ tại buổi hội thảo."
+  },
+  {
+   "vocabulary": "Nutritionist",
+   "typeOfWord": "n",
+   "transcribed": "/njuˈtrɪʃənɪst/",
+   "viWord": "chuyên gia dinh dưỡng",
+   "sentenceSample": "The nutritionist advised me to eat more green vegetables.",
+   "viSentenceSample": "Chuyên gia dinh dưỡng khuyên tôi nên ăn nhiều rau xanh hơn."
+  },
+  {
+   "vocabulary": "Vitamin",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvɪtəmɪn/",
+   "viWord": "vitamin",
+   "sentenceSample": "Oranges are a great source of Vitamin C, which boosts your immunity.",
+   "viSentenceSample": "Cam là nguồn cung cấp Vitamin C tuyệt vời, giúp tăng cường khả năng miễn dịch của bạn."
+  },
+  {
+   "vocabulary": "Steam",
+   "typeOfWord": "v",
+   "transcribed": "/stiːm/",
+   "viWord": "hấp",
+   "sentenceSample": "Steaming vegetables is a healthy way to keep their nutrients.",
+   "viSentenceSample": "Hấp rau củ là một cách lành mạnh để giữ lại chất dinh dưỡng của chúng."
+  },
+  {
+   "vocabulary": "Sour",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsaʊə(r)/",
+   "viWord": "chua",
+   "sentenceSample": "Lemons have a very sour taste that makes your mouth pucker.",
+   "viSentenceSample": "Chanh có vị rất chua khiến miệng bạn nhăn lại."
+  },
+  {
+   "vocabulary": "Dessert",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈzɜːt/",
+   "viWord": "món tráng miệng",
+   "sentenceSample": "We had chocolate cake for dessert after the main course.",
+   "viSentenceSample": "Chúng tôi đã ăn bánh sô-cô-la làm món tráng miệng sau món chính."
+  },
+  {
+   "vocabulary": "Appetizer",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæpɪtaɪzə(r)/",
+   "viWord": "món khai vị",
+   "sentenceSample": "We ordered spring rolls as an appetizer before the main course.",
+   "viSentenceSample": "Chúng tôi đã gọi chả giò làm món khai vị trước món chính."
+  },
+  {
+   "vocabulary": "Calorie",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkæləri/",
+   "viWord": "calo",
+   "sentenceSample": "People who want to lose weight should watch their daily calorie intake.",
+   "viSentenceSample": "Những người muốn giảm cân nên theo dõi lượng calo nạp vào hàng ngày."
+  },
+  {
+   "vocabulary": "Fiber-rich",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfaɪbə(r) rɪtʃ/",
+   "viWord": "giàu chất xơ",
+   "sentenceSample": "A fiber-rich diet can help lower cholesterol levels.",
+   "viSentenceSample": "Chế độ ăn giàu chất xơ có thể giúp giảm mức cholesterol."
+  },
+  {
+   "vocabulary": "Thirsty",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈθɜːsti/",
+   "viWord": "khát nước",
+   "sentenceSample": "After running for five kilometers, I felt very thirsty.",
+   "viSentenceSample": "Sau khi chạy năm cây số, tôi cảm thấy rất khát nước."
+  },
+  {
+   "vocabulary": "Wholesome",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈhəʊlsəm/",
+   "viWord": "lành mạnh",
+   "sentenceSample": "The restaurant is famous for serving wholesome meals made from local produce.",
+   "viSentenceSample": "Nhà hàng này nổi tiếng với việc phục vụ những bữa ăn lành mạnh làm từ nông sản địa phương."
+  },
+  {
+   "vocabulary": "Seasoning",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsiːznɪŋ/",
+   "viWord": "gia vị",
+   "sentenceSample": "Check the seasoning before serving the soup to your guests.",
+   "viSentenceSample": "Kiểm tra gia vị trước khi phục vụ món súp cho khách của bạn."
+  },
+  {
+   "vocabulary": "Refreshing",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈfreʃɪŋ/",
+   "viWord": "sảng khoái",
+   "sentenceSample": "A cold glass of lemonade is very refreshing on a hot summer day.",
+   "viSentenceSample": "Một ly nước chanh lạnh rất sảng khoái vào một ngày hè nóng nực."
+  },
+  {
+   "vocabulary": "Superfood",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsuːpəfuːd/",
+   "viWord": "siêu thực phẩm",
+   "sentenceSample": "Blueberries are often called a superfood because they are full of antioxidants.",
+   "viSentenceSample": "Việt quất thường được gọi là siêu thực phẩm vì chúng chứa đầy chất chống oxy hóa."
+  },
+  {
+   "vocabulary": "Nutritious",
+   "typeOfWord": "adj",
+   "transcribed": "/njuˈtrɪʃəs/",
+   "viWord": "bổ dưỡng",
+   "sentenceSample": "A nutritious breakfast helps you stay energetic throughout the day.",
+   "viSentenceSample": "Một bữa sáng bổ dưỡng giúp bạn duy trì năng lượng suốt cả ngày."
+  },
+  {
+   "vocabulary": "Whole grain",
+   "typeOfWord": "n",
+   "transcribed": "/həʊl ɡreɪn/",
+   "viWord": "ngũ cốc nguyên hạt",
+   "sentenceSample": "Replacing white bread with whole grain options is a simple healthy change.",
+   "viSentenceSample": "Thay thế bánh mì trắng bằng các lựa chọn ngũ cốc nguyên hạt là một thay đổi lành mạnh đơn giản."
+  },
+  {
+   "vocabulary": "Sweeten",
+   "typeOfWord": "v",
+   "transcribed": "/ˈswiːtn/",
+   "viWord": "làm ngọt",
+   "sentenceSample": "You can use honey to sweeten your tea instead of sugar.",
+   "viSentenceSample": "Bạn có thể dùng mật ong để làm ngọt trà thay vì dùng đường."
+  },
+  {
+   "vocabulary": "Vegan",
+   "typeOfWord": "n",
+   "transcribed": "/ˈviːɡən/",
+   "viWord": "người ăn chay trường",
+   "sentenceSample": "As a vegan, she avoids all animal products, including eggs and milk.",
+   "viSentenceSample": "Là một người ăn chay trường, cô ấy tránh tất cả các sản phẩm từ động vật, bao gồm cả trứng và sữa."
+  },
+  {
+   "vocabulary": "Garnish",
+   "typeOfWord": "v",
+   "transcribed": "/ˈɡɑːnɪʃ/",
+   "viWord": "trang trí món ăn",
+   "sentenceSample": "The chef decided to garnish the dish with fresh parsley.",
+   "viSentenceSample": "Đầu bếp quyết định trang trí món ăn với rau mùi tây tươi."
+  },
+  {
+   "vocabulary": "Obesity",
+   "typeOfWord": "n",
+   "transcribed": "/əʊˈbiːsəti/",
+   "viWord": "bệnh béo phì",
+   "sentenceSample": "Obesity is a growing health concern in many developed countries.",
+   "viSentenceSample": "Bệnh béo phì là một mối lo ngại về sức khỏe ngày càng tăng ở nhiều quốc gia phát triển."
+  },
+  {
+   "vocabulary": "Beverage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbevərɪdʒ/",
+   "viWord": "đồ uống",
+   "sentenceSample": "Water is the healthiest beverage to consume throughout the day.",
+   "viSentenceSample": "Nước là đồ uống lành mạnh nhất để tiêu thụ trong suốt cả ngày."
+  },
+  {
+   "vocabulary": "Appetite",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæpətaɪt/",
+   "viWord": "sự thèm ăn",
+   "sentenceSample": "Exercise can help increase your appetite for healthy food.",
+   "viSentenceSample": "Tập thể dục có thể giúp tăng sự thèm ăn đối với thực phẩm lành mạnh."
+  },
+  {
+   "vocabulary": "Organic",
+   "typeOfWord": "adj",
+   "transcribed": "/ɔːˈɡænɪk/",
+   "viWord": "hữu cơ",
+   "sentenceSample": "Many people prefer organic food because it is grown without chemicals.",
+   "viSentenceSample": "Nhiều người thích thực phẩm hữu cơ vì nó được trồng không có hóa chất."
+  },
+  {
+   "vocabulary": "Starve",
+   "typeOfWord": "v",
+   "transcribed": "/stɑːv/",
+   "viWord": "đói lả",
+   "sentenceSample": "If you skip lunch, you will probably starve by dinner time.",
+   "viSentenceSample": "Nếu bạn bỏ bữa trưa, bạn có lẽ sẽ đói lả vào thời điểm ăn tối."
+  },
+  {
+   "vocabulary": "Flavor",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfleɪvə(r)/",
+   "viWord": "hương vị",
+   "sentenceSample": "Adding herbs and spices can enhance the flavor of the dish.",
+   "viSentenceSample": "Thêm thảo mộc và gia vị có thể làm tăng hương vị của món ăn."
+  },
+  {
+   "vocabulary": "Vinegar",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvɪnɪɡə(r)/",
+   "viWord": "giấm",
+   "sentenceSample": "You can mix oil and vinegar to make a simple salad dressing.",
+   "viSentenceSample": "Bạn có thể trộn dầu và giấm để làm nước sốt salad đơn giản."
+  },
+  {
+   "vocabulary": "Supplement",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsʌplɪmənt/",
+   "viWord": "thực phẩm bổ sung",
+   "sentenceSample": "Some people take a vitamin supplement to improve their immune system.",
+   "viSentenceSample": "Một số người uống thực phẩm bổ sung vitamin để cải thiện hệ thống miễn dịch."
+  },
+  {
+   "vocabulary": "Hydrate",
+   "typeOfWord": "v",
+   "transcribed": "/haɪˈdreɪt/",
+   "viWord": "cấp nước",
+   "sentenceSample": "It is important to hydrate your body by drinking water after a workout.",
+   "viSentenceSample": "Việc cấp nước cho cơ thể bằng cách uống nước sau khi tập thể dục là rất quan trọng."
+  },
+  {
+   "vocabulary": "Bland",
+   "typeOfWord": "adj",
+   "transcribed": "/blænd/",
+   "viWord": "nhạt nhẽo",
+   "sentenceSample": "This soup is a bit bland; it needs more salt and pepper.",
+   "viSentenceSample": "Món súp này hơi nhạt nhẽo; nó cần thêm muối và tiêu."
+  },
+  {
+   "vocabulary": "Metabolism",
+   "typeOfWord": "n",
+   "transcribed": "/məˈtæbəlɪzəm/",
+   "viWord": "sự trao đổi chất",
+   "sentenceSample": "Regular exercise can help speed up your metabolism and burn more calories.",
+   "viSentenceSample": "Tập thể dục thường xuyên có thể giúp đẩy nhanh quá trình trao đổi chất và đốt cháy nhiều calo hơn."
+  },
+  {
+   "vocabulary": "Salty",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsɔːlti/",
+   "viWord": "mặn",
+   "sentenceSample": "Avoid eating salty snacks as they can make you feel very thirsty.",
+   "viSentenceSample": "Tránh ăn các món ăn nhẹ mặn vì chúng có thể khiến bạn cảm thấy rất khát nước."
+  },
+  {
+   "vocabulary": "Overweight",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌəʊvəˈweɪt/",
+   "viWord": "thừa cân",
+   "sentenceSample": "Eating too much fast food can make children become overweight.",
+   "viSentenceSample": "Ăn quá nhiều thức ăn nhanh có thể khiến trẻ em trở nên thừa cân."
+  },
+  {
+   "vocabulary": "Consume",
+   "typeOfWord": "v",
+   "transcribed": "/kənˈsjuːm/",
+   "viWord": "tiêu thụ",
+   "sentenceSample": "It is recommended to consume at least two liters of water daily.",
+   "viSentenceSample": "Nên tiêu thụ ít nhất hai lít nước mỗi ngày."
+  },
+  {
+   "vocabulary": "Fatty",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfæti/",
+   "viWord": "béo",
+   "sentenceSample": "You should avoid eating too many fatty foods to protect your heart.",
+   "viSentenceSample": "Bạn nên tránh ăn quá nhiều thực phẩm béo để bảo vệ tim mạch."
+  },
+  {
+   "vocabulary": "Dairy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdeəri/",
+   "viWord": "sản phẩm từ sữa",
+   "sentenceSample": "Milk, cheese, and yogurt are common dairy products.",
+   "viSentenceSample": "Sữa, phô mai và sữa chua là những sản phẩm từ sữa phổ biến."
+  },
+  {
+   "vocabulary": "Cuisine",
+   "typeOfWord": "n",
+   "transcribed": "/kwɪˈziːn/",
+   "viWord": "ẩm thực",
+   "sentenceSample": "I really enjoy exploring Italian cuisine because of its rich flavors.",
+   "viSentenceSample": "Tôi rất thích khám phá ẩm thực Ý vì hương vị đậm đà của nó."
+  },
+  {
+   "vocabulary": "Artificial",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɑːtɪˈfɪʃl/",
+   "viWord": "nhân tạo",
+   "sentenceSample": "Try to avoid drinks that contain artificial colors and sweeteners.",
+   "viSentenceSample": "Hãy cố gắng tránh các loại đồ uống có chứa màu sắc và chất làm ngọt nhân tạo."
+  },
+  {
+   "vocabulary": "Deliciousness",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈlɪʃəsnəs/",
+   "viWord": "sự ngon miệng",
+   "sentenceSample": "The deliciousness of the cake surprised everyone at the party.",
+   "viSentenceSample": "Sự ngon miệng của chiếc bánh làm mọi người trong bữa tiệc ngạc nhiên."
+  },
+  {
+   "vocabulary": "Greasy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡriːsi/",
+   "viWord": "nhiều dầu mỡ",
+   "sentenceSample": "I felt a bit sick after eating that greasy fried chicken.",
+   "viSentenceSample": "Tôi cảm thấy hơi khó chịu sau khi ăn món gà rán nhiều dầu mỡ đó."
+  },
+  {
+   "vocabulary": "Snack",
+   "typeOfWord": "n",
+   "transcribed": "/snæk/",
+   "viWord": "đồ ăn nhẹ",
+   "sentenceSample": "I usually have a healthy snack like an apple in the afternoon.",
+   "viSentenceSample": "Tôi thường ăn một món đồ ăn nhẹ lành mạnh như một quả táo vào buổi chiều."
+  },
+  {
+   "vocabulary": "Stale",
+   "typeOfWord": "adj",
+   "transcribed": "/steɪl/",
+   "viWord": "ôi thiu",
+   "sentenceSample": "Don't eat that bread; it has gone stale and hard.",
+   "viSentenceSample": "Đừng ăn chiếc bánh mì đó; nó đã bị ôi thiu và cứng rồi."
+  },
+  {
+   "vocabulary": "Takeout",
+   "typeOfWord": "n",
+   "transcribed": "/ˈteɪkaʊt/",
+   "viWord": "đồ ăn mang về",
+   "sentenceSample": "We were too tired to cook, so we ordered some Chinese takeout.",
+   "viSentenceSample": "Chúng tôi quá mệt để nấu ăn, vì vậy chúng tôi đã gọi một ít đồ ăn Trung Quốc mang về."
+  },
+  {
+   "vocabulary": "Sweet tooth",
+   "typeOfWord": "phrase",
+   "transcribed": "/swiːt tuːθ/",
+   "viWord": "người thích ăn đồ ngọt",
+   "sentenceSample": "I have a sweet tooth, so I can never say no to chocolate.",
+   "viSentenceSample": "Tôi là người thích ăn đồ ngọt, nên tôi không bao giờ có thể từ chối sô-cô-la."
+  },
+  {
+   "vocabulary": "Bitter",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈbɪtə(r)/",
+   "viWord": "đắng",
+   "sentenceSample": "Dark chocolate often has a slightly bitter taste.",
+   "viSentenceSample": "Sô-cô-la đen thường có vị hơi đắng."
+  },
+  {
+   "vocabulary": "Caloric",
+   "typeOfWord": "adj",
+   "transcribed": "/kəˈlɒrɪk/",
+   "viWord": "thuộc về calo",
+   "sentenceSample": "A caloric deficit is necessary if you want to lose weight effectively.",
+   "viSentenceSample": "Sự thiếu hụt calo là cần thiết nếu bạn muốn giảm cân hiệu quả."
+  }
+ ]
+}

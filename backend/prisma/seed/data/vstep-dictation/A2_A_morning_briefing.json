@@ -1,0 +1,180 @@
+{
+  "id": "A2_A_morning_briefing",
+  "title": "A2 A Morning Briefing",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_A_morning_briefing.mp3"
+  },
+  "duration": 116.42,
+  "total": 21,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.96,
+      "end": 1.68,
+      "en": "Hi everyone.",
+      "vi": "Chào mọi người.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 2.4,
+      "end": 6.48,
+      "en": "I know you're all busy, so I'll keep this briefing quick.",
+      "vi": "Tôi biết mọi người đều bận, nên buổi họp nhanh này tôi sẽ nói ngắn gọn thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 7.04,
+      "end": 11.6,
+      "en": "I have some important information about a change in the management team.",
+      "vi": "Tôi có một thông tin quan trọng về việc thay đổi trong ban quản lý.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 12.24,
+      "end": 20.48,
+      "en": "As you already know, our head of department, James Watson is leaving his position at the end of this week.",
+      "vi": "Như mọi người đã biết, trưởng phòng của chúng ta, anh James Watson, sẽ thôi giữ chức vụ vào cuối tuần này.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 20.88,
+      "end": 24.88,
+      "en": "His replacement is starting at the end of the next month.",
+      "vi": "Người thay anh ấy sẽ bắt đầu làm việc vào cuối tháng sau.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 25.69,
+      "end": 29.85,
+      "en": "In the meantime, we'll continue with our projects as usual.",
+      "vi": "Trong lúc chờ đợi, chúng ta vẫn tiếp tục các dự án như bình thường.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 30.49,
+      "end": 32.41,
+      "en": "I have two more quick points.",
+      "vi": "Tôi còn hai việc nữa, nói nhanh thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 32.97,
+      "end": 40.09,
+      "en": "Firstly, there will be some improvements made to the staff car park next month for a few weeks.",
+      "vi": "Thứ nhất, tháng sau bãi đỗ xe của nhân viên sẽ được sửa sang trong vài tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 40.81,
+      "end": 43.53,
+      "en": "It will be closed during that time.",
+      "vi": "Trong thời gian đó bãi xe sẽ đóng cửa.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 44.65,
+      "end": 47.93,
+      "en": "Don't worry. We've found a solution.",
+      "vi": "Mọi người đừng lo. Chúng tôi đã có cách giải quyết.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 48.49,
+      "end": 53.59,
+      "en": "We can use the local church car park until our own one is ready.",
+      "vi": "Chúng ta có thể gửi xe ở bãi đỗ của nhà thờ gần đây cho đến khi bãi xe của mình sửa xong.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 54.07,
+      "end": 61.59,
+      "en": "If you arrive before 8:30am, please use our small car park on Brown Street.",
+      "vi": "Nếu bạn đến trước 8 rưỡi sáng, hãy đỗ ở bãi xe nhỏ của công ty trên phố Brown.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 61.99,
+      "end": 67.59,
+      "en": "And if you arrive after that, you should go directly to the church car park.",
+      "vi": "Còn nếu đến sau giờ đó, hãy đi thẳng tới bãi xe của nhà thờ.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 68.15,
+      "end": 70.55,
+      "en": "It's only a five minute walk away.",
+      "vi": "Từ đó đi bộ đến đây chỉ mất năm phút.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 70.87,
+      "end": 78.61,
+      "en": "But they need it in the evenings so you have to leave before 6pm. Sorry about that.",
+      "vi": "Nhưng buổi tối nhà thờ cần dùng bãi xe, nên mọi người phải lấy xe trước 6 giờ chiều. Mong mọi người thông cảm.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 78.85,
+      "end": 82.13,
+      "en": "I know how much you all love working late.",
+      "vi": "Tôi biết mọi người mê làm thêm giờ lắm mà.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 83.73,
+      "end": 92.29,
+      "en": "The other thing I wanted to tell you about is that the canteen has now introduced a cashless payment system.",
+      "vi": "Việc thứ hai tôi muốn thông báo là căng tin giờ đã chuyển sang thanh toán không dùng tiền mặt.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 92.93,
+      "end": 97.17,
+      "en": "So you can't use cash for payments anymore.",
+      "vi": "Nên mọi người không trả bằng tiền mặt được nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 97.65,
+      "end": 105.09,
+      "en": "You can pay directly with your smartphone or you can pay using your company ID card.",
+      "vi": "Bạn có thể trả thẳng bằng điện thoại, hoặc quẹt thẻ nhân viên.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 105.78,
+      "end": 112.58,
+      "en": "The total amount put on your company ID card comes off your salary at the end of each month.",
+      "vi": "Tổng số tiền quẹt bằng thẻ nhân viên sẽ được trừ vào lương cuối mỗi tháng.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 113.38,
+      "end": 117.38,
+      "en": "Ok, that's it. Are there any questions?",
+      "vi": "Được rồi, vậy thôi. Mọi người có câu hỏi gì không?",
+      "canSkip": false
+    }
+  ]
+}

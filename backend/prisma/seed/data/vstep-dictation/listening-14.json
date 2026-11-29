@@ -1,0 +1,196 @@
+{
+  "id": "listening-14",
+  "title": "Listening 14",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-14/part1-2.mp3"
+  },
+  "duration": 103.56,
+  "total": 23,
+  "segments": [
+    {
+      "id": 1,
+      "start": 24.78,
+      "end": 27.9,
+      "en": "Take some time to read the questions 9 to 12.",
+      "vi": "Hãy dành chút thời gian đọc câu 9 đến 12.",
+      "canSkip": true
+    },
+    {
+      "id": 2,
+      "start": 29.57,
+      "end": 33.25,
+      "en": "Did you find out when the plumber is going to be here to fix the broken pipe?",
+      "vi": "Chị đã hỏi xem bao giờ thợ ống nước đến sửa đường ống bị vỡ chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 33.49,
+      "end": 38.77,
+      "en": "Yes, I called at 1 o'clock and he said he was tied up in another building and would be here by 2.",
+      "vi": "Rồi, tôi gọi lúc 1 giờ và anh ấy bảo đang bận ở một tòa nhà khác, 2 giờ sẽ đến.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 39.01,
+      "end": 41.81,
+      "en": "Okay, it's 10 minutes to 2 right now.",
+      "vi": "Được rồi, bây giờ là 2 giờ kém 10.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 42.13,
+      "end": 45.97,
+      "en": "Could you do me a favor and make sure the work goes smoothly when he gets here?",
+      "vi": "Chị giúp tôi trông chừng để việc sửa chữa suôn sẻ khi anh ấy đến được không?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 46.21,
+      "end": 50.61,
+      "en": "I have to step out of the office to meet a client, but should be back by 4 o'clock.",
+      "vi": "Tôi phải ra ngoài gặp khách, nhưng trước 4 giờ sẽ về.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 50.85,
+      "end": 52.69,
+      "en": "Okay, I will see you later.",
+      "vi": "Vâng, lát gặp anh.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 59.51,
+      "end": 63.03,
+      "en": "Take some time to read the questions 13 to 16.",
+      "vi": "Hãy dành chút thời gian đọc câu 13 đến 16.",
+      "canSkip": true
+    },
+    {
+      "id": 9,
+      "start": 65.11,
+      "end": 69.91,
+      "en": "John, are you planning to go to Chicago to attend the big conference tomorrow?",
+      "vi": "John, mai cậu có định đi Chicago dự hội nghị lớn không?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 70.15,
+      "end": 71.67,
+      "en": "I heard it's going to be great.",
+      "vi": "Nghe nói sẽ hay lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 72.39,
+      "end": 74.7,
+      "en": "Well, I really want to, but I can't.",
+      "vi": "À, mình cũng muốn đi lắm, nhưng không được.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 74.91,
+      "end": 80.39,
+      "en": "I just came back from a business trip in Europe, so I have so much work piled up on my desk.",
+      "vi": "Mình vừa đi công tác châu Âu về, việc chất đống trên bàn rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 80.74,
+      "end": 82.02,
+      "en": "I'm sorry to hear that.",
+      "vi": "Tiếc thật đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 82.34,
+      "end": 88.18,
+      "en": "Tell you what, I'll take my video camera with me and I will film the speeches you'd like to see.",
+      "vi": "Thế này nhé, mình sẽ mang máy quay đi và quay lại những bài phát biểu cậu muốn xem.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 88.5,
+      "end": 90.9,
+      "en": "Oh, that would be great. Thanks, Susan.",
+      "vi": "Ồ, thế thì tuyệt quá. Cảm ơn Susan.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 97.54,
+      "end": 101.22,
+      "en": "Take some time to read the questions 17 to 20.",
+      "vi": "Hãy dành chút thời gian đọc câu 17 đến 20.",
+      "canSkip": true
+    },
+    {
+      "id": 17,
+      "start": 102.9,
+      "end": 106.58,
+      "en": "Have you sent out the shipment of computers to the electronics shop yet?",
+      "vi": "Chị đã giao lô máy tính cho cửa hàng điện tử chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 106.98,
+      "end": 109.78,
+      "en": "The owner just called and said he needs them within the hour.",
+      "vi": "Chủ cửa hàng vừa gọi bảo cần hàng trong vòng một tiếng.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 110.34,
+      "end": 114.9,
+      "en": "The truck left 10 minutes ago, so it should arrive at the store in the next 15 minutes.",
+      "vi": "Xe tải đi được 10 phút rồi, khoảng 15 phút nữa sẽ đến cửa hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 115.14,
+      "end": 117.78,
+      "en": "Do you want me to check to see where the driver is now?",
+      "vi": "Anh có muốn tôi kiểm tra xem tài xế đang ở đâu không?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 118.1,
+      "end": 121.14,
+      "en": "That's ok. So long as it has left, it'll be fine.",
+      "vi": "Không cần đâu. Miễn là xe đã đi là được.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 121.54,
+      "end": 125.86,
+      "en": "Now, could you do me a favor and get those boxes loaded onto the truck parked over there?",
+      "vi": "Giờ chị giúp tôi chất mấy thùng kia lên chiếc xe tải đỗ đằng kia nhé?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 126.02,
+      "end": 128.34,
+      "en": "Ok, I will take care of that right away.",
+      "vi": "Vâng, tôi làm ngay.",
+      "canSkip": false
+    }
+  ]
+}

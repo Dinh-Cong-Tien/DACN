@@ -1,0 +1,622 @@
+{
+  "id": "exam-69",
+  "title": "Đề thi VLU 69",
+  "duration": 172,
+  "date": "2026-06-27",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Flavors of Vietnamese Local Food",
+            "text": "<p>Vietnamese food is popular all over the world, and many visitors say that it is both fresh and full of taste. A bowl of noodle soup, a crispy pancake or a plate of rice with grilled pork can be cheap, quick and delicious, yet each dish is made with great care. This text looks at the main tastes, the regions and the cooking habits behind the food.</p><p>Most meals try to combine five tastes, which are sweet, sour, salty, bitter and spicy. Cooks believe that a good meal needs a balance of these tastes, so a spicy dish is often served with something sour, such as lime juice. Fish sauce, which is made from fermented fish, is the most common sauce, and it is <strong>essential</strong> in many soups and dips. Other common flavours come from lemongrass, ginger, mint, lime and Thai basil, while rice, rice noodles and rice paper form the base of many meals. Most dishes are also naturally free of gluten because rice, not wheat, is the main grain.</p><p>In the north, the weather is cold and fewer spices grow, so dishes are usually <strong>mild</strong>, and black pepper gives heat instead of chillies. Hanoi is known for bun cha, a dish of rice noodles with grilled pork. Pho, a noodle soup with a clear broth made by boiling meat and spices for many hours, is also linked to the north. The centre is the spiciest region, and the royal city of Hue is famous for bun bo Hue, a hot beef noodle soup. The south has warm weather and rich soil, so cooks use more garlic, fresh herbs, sugar and coconut milk than in other regions, and seafood is also very common.</p><p>Vietnamese cooks use simple methods such as boiling, steaming, grilling and stir-frying. Meat is usually cooked for a short time, and vegetables are eaten fresh or boiled quickly, so <strong>they</strong> keep a fresh taste. Fresh herbs are often served on a side plate, and diners add more or less according to personal taste. Typical dishes include banh xeo, a crispy rice pancake with shrimp and pork, and goi cuon, which are fresh rice-paper rolls filled with shrimp, herbs, pork and noodles. Southern cooks serve com tam, or broken rice, with grilled pork, egg and a sweet-and-sour fish sauce.</p><p>Many cooks also think about whether foods are heating or cooling, and choose dishes to match the season. For example, duck is seen as a cool meat and is served in summer with a warm ginger fish sauce. Vietnamese food has also won praise abroad, and in 2024 the American news channel CNN listed pho among the twenty best soups in the world. Whether a meal is simple or grand, the idea is the same: a balance of tastes, fresh ingredients and local habits.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận của đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết giới thiệu về sự kết hợp giữa các nguyên liệu tươi ngon, sự cân bằng năm vị giác (ngọt, chua, mặn, đắng, cay) và đặc trưng phong cách ẩm thực của từng vùng miền (Bắc, Trung, Nam). Do đó, phương án đúng phải bao quát được sự pha trộn nguyên liệu tươi và cân bằng hương vị qua các phong cách vùng miền (cho R1Q1) và mô tả hương vị, phong cách vùng miền (cho R1Q10), tránh các nhận định cực đoan hay sai lệch.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R1Q2</b>, tìm từ khóa \"most common sauce\" ở đoạn 2 để xác định loại nước chấm phổ biến nhất là nước mắm làm từ cá lên men (Fish sauce made from fermented fish).</li><li>Với <b>R1Q4</b>, quét từ khóa \"southern cooks use more\" ở đoạn 3 để thấy các đầu bếp miền Nam dùng nhiều tỏi, rau thơm, đường và nước cốt dừa hơn (Garlic and herbs plus sugar and coconut milk).</li><li>Với <b>R1Q7</b>, quét từ khóa \"vegetables are usually prepared\" ở đoạn 4 để xác định rau được ăn tươi hoặc luộc chín nhanh (Fresh or boiled for a short time).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R1Q3</b>, từ <strong>\"essential\"</strong> ở đoạn 2 miêu tả vai trò của nước mắm trong nhiều món súp và nước chấm, mang nghĩa thiết yếu, cần thiết và quan trọng (necessary and important).</li><li>Với <b>R1Q5</b>, từ <strong>\"mild\"</strong> ở đoạn 3 đối lập với tính cay nồng của miền Trung, dùng để mô tả các món ăn miền Bắc có vị thanh nhẹ, không quá nồng cay (not too strong).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Tập trung vào đại từ nhân xưng số nhiều <strong>\"they\"</strong> ở đoạn 4 trong câu miêu tả việc rau củ được ăn tươi hoặc luộc nhanh để giữ vị tươi ngon. Lần ngược lại danh từ chỉ đối tượng vừa được nhắc đến ngay trước đó trong chủ ngữ (vegetables).</li><li><b>Dạng câu hỏi Phủ định / Không được nhắc đến (R1Q8):</b> Đối soát kỹ từng phương án với nội dung đoạn 5. Kiểm tra các thông tin về món thịt vịt ăn vào mùa hè với nước sốt gừng, phở xuất hiện trong danh sách các món súp ngon nhất, và việc các đầu bếp chọn món ăn phù hợp theo mùa để loại trừ các ý có thật, từ đó chọn ý về cuộc thi nấu ăn do một đầu bếp nổi tiếng giành chiến thắng (không hề được nhắc đến trong bài).</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp dữ liệu từ đoạn 2 và 3 về điều kiện thời tiết lạnh ít gia vị ở miền Bắc, sự cay nồng ở miền Trung hay khí hậu ấm áp phong phú ở miền Nam, qua đó suy ra nguyên liệu địa phương và thời tiết giúp giải thích hương vị khác nhau của từng vùng.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R1Q2, R1Q4, R1Q7) và từ vựng (R1Q3, R1Q5) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi quy chiếu (R1Q6) và loại trừ (R1Q8). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R1Q9), ý chính (R1Q1) và mục đích tác giả (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Cheap street food has replaced home cooking in most Vietnamese cities",
+                "Vietnamese food mixes fresh ingredients and balanced tastes in different regional styles",
+                "Fish sauce is the only ingredient that matters in Vietnamese cooking",
+                "Foreign chefs have changed Vietnamese recipes to suit modern world tastes"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, which sauce is the most common in Vietnamese cooking?</span>",
+              "options": [
+                "Soy sauce brought by early Chinese traders",
+                "Peanut sauce served with every rice roll",
+                "Fish sauce made from fermented fish",
+                "Sweet sauce made with sugar and coconut"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"essential\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "necessary and important",
+                "completely unknown",
+                "unusually expensive",
+                "recently invented"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do southern cooks use more than cooks in other regions?</span>",
+              "options": [
+                "Black pepper and chillies from the northern hills",
+                "Dried shrimp paste and mountain spices from Hue",
+                "Wheat flour and fresh butter from local city markets",
+                "Garlic and herbs plus sugar and coconut milk"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"mild\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "extremely hot",
+                "not too strong",
+                "freshly cooked",
+                "heavily salted"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"they\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "the meat",
+                "the methods",
+                "vegetables",
+                "the cooks"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, how are vegetables usually prepared?</span>",
+              "options": [
+                "Dried in the sun and kept for winter",
+                "Fried in oil until it is golden brown",
+                "Stewed for hours in a heavy clay pot",
+                "Fresh or boiled for a short time"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "A cooking contest won by a famous chef",
+                "Duck being served in summer with a ginger sauce",
+                "Pho appearing on a list of the best soups",
+                "Cooks who match dishes to the season each year"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 2 and 3?</span>",
+              "options": [
+                "Northern cooks avoid fish sauce because cold weather spoils all fermented foods",
+                "Southern food is the same as northern food in all important ways",
+                "Local ingredients and weather help to explain the different tastes of each region",
+                "Visitors from abroad must eat spicy food to understand each regional dish"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To warn tourists about dangerous street food in Vietnamese cities",
+                "To describe the tastes and regional styles of Vietnamese food",
+                "To advertise a new restaurant that sells noodle soup in Hanoi",
+                "To teach readers how to cook rice noodles at home quickly"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Promise and Limits of Motorcycle Helmet Laws",
+            "text": "<p>Few safety measures are supported by evidence as <strong>compelling</strong> as the motorcycle helmet. A 2008 Cochrane review reportedly found that helmets reduce the risk of head injury by about 69 per cent and the risk of death by about 42 per cent. Yet a law requiring helmets does not automatically save lives, because wearing, enforcing and manufacturing them all matter, and this passage uses Vietnam's experience to examine both the promise and the limits.</p><p>Helmets became compulsory for riders in the Isle of Man TT races in 1914, and the British Army required them for motorcycle riders in November 1941. The army acted after research by Hugh Cairns that followed the fatal 1935 crash of Lawrence of Arabia. In the Soviet Union, helmets became mandatory for motorcyclists in November 1967 and for passengers too in January 1973. An old objection, that helmets increase neck injuries, rested on a flawed study from the mid-1980s, and later evidence suggests that helmets actually protect the neck.</p><p>A helmet only protects when it is of good quality and properly fastened. A loose chin strap greatly reduces or even removes the benefit, and so-called novelty helmets, which lack energy-absorbing foam, offer no real protection to the skull or brain. Standards also differ: the American DOT standard does not test chin bars, whereas the Snell and European standards do, so two legal helmets may protect riders differently. The World Health Organization reportedly said in 2016 that only 10.4 per cent of motorcyclists wear helmets.</p><p>Vietnam offers a useful case, because its law was strict and its early results were striking. Before December 2007, about 30 per cent of riders reportedly wore helmets, but on 15 December the government made helmets compulsory for all riders and passengers on all roads. The fines rose to between 100,000 and 200,000 dong, more than 30 per cent of average monthly income per person, and police issued over 680,000 penalties in 2008. In Da Nang, helmet use among riders reportedly climbed from 27 per cent in November 2007 to 99 per cent in June 2008.</p><p>Yet the rules contained <strong>loopholes</strong> that weakened the protection, and several were still being closed afterwards. A survey in April 2008 found that up to 80 per cent of helmets on sale failed national standards, and fastening the strap was not penalised until revised standards arrived in November 2008. Children under 16 could not be fined, adults faced no penalty for unhelmeted children, and roadside surveys found helmet use of only 39 per cent among children against over 97 per cent among adults.</p><p>A study of 49,782 patients at 20 hospitals found that in the first three months head-injury risk fell by 16 per cent and the risk of death by 18 per cent. Police reported 1,557 lives saved by December 2008, but that figure only compares one year with another. The paper's authors admit that <strong>their</strong> data are limited, since no national surveys of helmet use were done and helmet-use figures came from only three of 63 provinces. The sensible conclusion is that helmet laws can save lives, but only when helmets are good, straps are fastened and the rules are enforced for riders of every age.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận của đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết xem xét kinh nghiệm thực tế từ Việt Nam để chỉ ra rằng luật đội mũ bảo hiểm chỉ cứu sống con người khi đi kèm với chất lượng mũ đảm bảo, dây quai được cài chặt và quy định được thực thi nghiêm ngặt cho mọi lứa tuổi. Do đó, phương án đúng phải phản ánh đúng việc luật chỉ thành công khi có chất lượng và thực thi (cho R2Q1) và việc kiểm tra thành tựu cũng như hạn chế của luật mũ bảo hiểm (cho R2Q10), tránh các nhận định cực đoan hay sai lệch.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7, R2Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R2Q2</b>, tìm từ khóa \"British Army\" ở đoạn 2 để xác định quân đội Anh đã quy định bắt buộc đội mũ bảo hiểm cho người lái mô tô vào tháng 11 năm 1941 (It made helmets compulsory for motorcycle riders).</li><li>Với <b>R2Q4</b>, quét từ khóa \"two legal helmets protect riders differently\" ở đoạn 3 để thấy tiêu chuẩn DOT của Mỹ không kiểm tra phần cằm (chin bars) trong khi tiêu chuẩn Snell và châu Âu thì có (Some standards test chin bars while others skip that check).</li><li>Với <b>R2Q7</b>, quét từ khóa \"study of 49,782 patients\" ở đoạn 6 để xác định tỷ lệ chấn thương vùng đầu giảm 16% trong ba tháng đầu tiên (Head-injury risk fell by 16 per cent).</li><li>Với <b>R2Q8</b>, đối soát thông tin ở đoạn 4 để loại trừ các ý có thật (mức phạt tiền từ 100.000 đến 200.000 đồng, tỷ lệ đội mũ ở Đà Nẵng đạt 99%, công an xử phạt hơn 680.000 trường hợp), từ đó chọn ý về lệnh cấm tạm thời xe ôm trên toàn quốc (không hề được nhắc đến).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>With <b>R2Q3</b>, từ <strong>\"compelling\"</strong> ở đoạn 1 đi kèm với các số liệu chứng minh từ nghiên cứu Cochrane về hiệu quả giảm chấn thương, mang nghĩa mạnh mẽ và có sức thuyết phục cao (strong and convincing).</li><li>Với <b>R2Q5</b>, từ <strong>\"loopholes\"</strong> ở đoạn 5 được miêu tả qua các ngoại lệ như trẻ em dưới 16 tuổi không bị phạt hay việc chưa xử phạt lỗi cài quai mũ, mang nghĩa lỗ hổng hoặc kẽ hở trong quy định (gaps in rules).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung vào tính từ sở hữu <strong>\"their\"</strong> ở đoạn 6 trong câu nhắc đến dữ liệu bị giới hạn của bài báo nghiên cứu. Lần ngược lại danh từ chỉ tác giả của bài nghiên cứu được nhắc đến ngay trước đó trong câu văn (\"The paper's authors admit...\"), cho thấy từ này quy chiếu về các tác giả (the authors).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp dữ liệu từ đoạn 3, 5 và 6 về việc luật đưa ra ban đầu còn nhiều lỗ hổng, chất lượng mũ trôi nổi và các vấn đề thực thi, qua đó suy ra việc thông qua luật mũ bảo hiểm chỉ là bước đầu tiên hướng tới mục tiêu giảm số ca tử vong trên đường (Passing a helmet law is only the first step toward fewer road deaths).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R2Q2, R2Q4, R2Q7, R2Q8) và từ vựng (R2Q3, R2Q5) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi quy chiếu đại từ (R2Q6). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R2Q9), ý chính (R2Q1) và mục đích tác giả (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Helmet laws save lives only when quality and enforcement are secured as well",
+                "Vietnam proved that fines alone make every rider wear a good helmet",
+                "Helmets are unnecessary because modern roads in Asia are already extremely safe",
+                "Safety standards for helmets are identical in every country that has laws"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the British Army do in November 1941?</span>",
+              "options": [
+                "It banned motorcycles from Isle of Man races",
+                "Doctors copied a rule used in Soviet factories",
+                "Helmets were limited to officers riding in training",
+                "It made helmets compulsory for motorcycle riders"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"compelling\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "slightly outdated",
+                "rarely published",
+                "strong and convincing",
+                "carefully hidden"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why may two legal helmets protect riders differently?</span>",
+              "options": [
+                "Colours and sizes are mostly tested in different laboratories worldwide",
+                "Some standards test chin bars while others skip that check",
+                "Novelty helmets always contain more foam than approved models do",
+                "Only European riders are required to fasten the chin strap properly"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"loopholes\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "gaps in rules",
+                "heavy penalties",
+                "clear definitions",
+                "extra funding"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"their\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "the police",
+                "the patients",
+                "the hospitals",
+                "the authors"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the study of 49,782 patients find in the first three months?</span>",
+              "options": [
+                "Deaths among riders rose by 18 per cent",
+                "Head-injury risk fell by 16 per cent",
+                "Most riders wore helmets in all 63 provinces",
+                "Hospital admissions dropped by half in a year"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Fines rising to between 100,000 and 200,000 dong",
+                "Da Nang helmet use reaching 99 per cent",
+                "A temporary ban on motorbike taxis nationwide",
+                "Police issuing more than 680,000 penalties in 2008"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3, 5, and 6?</span>",
+              "options": [
+                "Passing a helmet law is only the first step toward fewer road deaths",
+                "Every helmet sold under a legal standard gives riders equal protection anyway",
+                "Vietnam's law failed because adults refused to wear helmets after December 2007",
+                "Evidence from three provinces proves that helmet laws work in every country"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade motorcyclists to switch to cars on busy and dangerous roads",
+                "To compare the safety standards used for helmets in several different countries now",
+                "To tell the history of motorcycle racing from the Isle of Man onwards",
+                "To examine what helmet laws can achieve and where they fall short"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Artificial Intelligence in the Classroom: Promise and Peril",
+            "text": "<p>ChatGPT was released in November 2022, and within months schools and universities around the world were debating whether generative artificial intelligence belonged in the classroom at all. The technology builds on a longer history, since intelligent tutoring systems have existed since the 1970s, but its new fluency has made both its benefits and its dangers far more visible. This passage weighs the promise against the peril and asks what the evidence can currently support.</p><p>Supporters point first to personalisation. Adaptive exercises and AI tutors built into digital textbooks can adjust the pace of work to each learner. A 2024 mixed-methods study reportedly found that chatbot feedback helped students of English as a second language to improve grammar and vocabulary, and chatbots may also help students with dyslexia with spelling. The tools have become almost <strong>ubiquitous</strong> in study, and a global study in 2025 found about 58 per cent of higher-education students finding ChatGPT useful in daily life.</p><p>The dangers begin with academic integrity. A survey in March and April 2023 found that 58 per cent of American students had used ChatGPT, and 38 per cent had done so without a teacher's consent. Detection software offers little reassurance, because Turnitin's tool reportedly flagged an innocent student, and OpenAI withdrew its own classifier in August 2023 over accuracy concerns. Detectors are also easy to fool, so a tool meant to protect fairness can punish the innocent.</p><p>Other risks are less visible, but they are no less serious for learners and teachers. Models trained on biased data can reproduce social bias, including in automated grading, and chatbots can produce plausible falsehoods that a trusting learner may accept without checking. Heavy reliance has been linked to lower academic self-esteem and performance, and Naomi Baron warned in 2023 that outsourcing writing reduces opportunities to think independently. Privacy and access raise further questions, since students' data may be used to train future models and underserved schools may lack both devices and trained teachers.</p><p>Institutions have responded inconsistently. <strong>[1]</strong> Los Angeles blocked ChatGPT within a month of its release, and New York City banned it in January 2023 before repealing the ban in May. <strong>[2]</strong> UNESCO's 2024 guidance instead emphasises ethical use, teacher training and data protection. <strong>[3]</strong> Where policy is left to individual schools and teachers, the outcome is a patchwork of local rules that are applied unevenly. <strong>[4]</strong> That uncertainty has pushed some institutions towards handwritten essays and oral examinations, which are harder to outsource.</p><p>Meanwhile, the evidence base for these claims is thinner than the debate suggests. A 2019 review found that most research prioritised technological design over pedagogical integration, and many studies are small or narrow, so <strong>their</strong> findings may not travel far. Teachers carry what has been called invisible labour, because they must interpret unclear policies, redesign assessments and handle suspected cheating.</p><p>The promise of AI in the classroom is real, but it is conditional on <strong>judicious</strong> decisions about what students should learn, how they are assessed and who bears the cost. Teaching with the technology, rather than simply banning it, remains the more defensible course until better evidence arrives.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu kết luận của đoạn 1 và đoạn cuối để nắm mạch thông tin chủ đạo: bài viết cân nhắc giữa lợi ích học tập thực sự của AI tạo sinh và các rủi ro đi kèm, từ đó chỉ ra rằng công nghệ này đòi hỏi các quy định cẩn trọng và bằng chứng vững chắc hơn thay vì chỉ đơn thuần cấm đoán. Do đó, phương án đúng phải phản ánh đúng sự cân bằng giữa lợi ích học tập và nhu cầu quy định/bằng chứng (cho R3Q1) và mục đích cân nhắc lợi ích - rủi ro (cho R3Q10), tránh các nhận định cực đoan.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R3Q2</b>, tìm từ khóa \"2023 survey of American students\" ở đoạn 3 để xác định khảo sát cho thấy 58% học sinh Mỹ đã sử dụng ChatGPT (A majority of American students had used ChatGPT).</li><li>Với <b>R3Q5</b>, quét từ khóa \"Naomi Baron\" ở đoạn 4 để thấy cảnh báo về việc thuê ngoài việc viết lách làm giảm cơ hội tự suy nghĩ độc lập (Outsourcing writing reduces chances to think independently).</li><li>Với <b>R3Q8</b>, đối soát thông tin ở đoạn 5 để loại trừ các ý có thật (New York City bãi bỏ lệnh cấm vào tháng 5, hướng dẫn của UNESCO, việc quay lại bài luận viết tay và thi vấn đáp), từ đó chọn ý về lệnh cấm quốc gia đối với tất cả máy tính trường học (không hề được nhắc đến).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R3Q3</b>, từ <strong>\"ubiquitous\"</strong> ở đoạn 2 đi kèm với số liệu 58% sinh viên bậc đại học thấy hữu ích trong đời sống hàng ngày, mang nghĩa có mặt ở khắp mọi nơi, rất phổ biến (found almost everywhere).</li><li>Với <b>R3Q7</b>, từ <strong>\"judicious\"</strong> ở đoạn 7 đi kèm với việc đưa ra các quyết định sáng suốt về nội dung học và cách đánh giá, mang nghĩa khôn ngoan và cẩn trọng (wise and careful).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào vị trí trống (R3Q4):</b> Đọc câu cần chèn nói về việc sự chắp vá các quy định khiến học sinh không biết cách dùng AI nào là được phép. Vị trí <b>[4]</b> ngay sau câu mô tả tình trạng quy định địa phương rời rạc (patchwork of local rules) và trước câu nói về việc sự bất định hướng tới bài luận viết tay là điểm khớp nối logic hoàn hảo nhất.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Tập trung vào tính từ sở hữu <strong>\"their\"</strong> ở đoạn 6 trong câu nhắc đến việc các nghiên cứu có quy mô nhỏ nên kết luận của chúng có thể không áp dụng rộng rãi. Lần ngược lại danh từ chỉ đối tượng nghiên cứu được nhắc đến ngay trước đó trong câu văn (\"...many studies are small or narrow, so their findings...\"), cho thấy từ này quy chiếu về các nghiên cứu (studies).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp dữ liệu từ đoạn 3, 5 và 6 về sự kém tin cậy của phần mềm phát hiện đạo văn (detector) và việc các trường chuyển sang bài luận viết tay hoặc thi vấn đáp, qua đó suy ra việc thiết kế lại hình thức đánh giá có vẻ công bằng hơn là dựa vào các công cụ phát hiện không đáng tin cậy.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R3Q2, R3Q5, R3Q8), từ vựng (R3Q3, R3Q7) và vị trí câu (R3Q4) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi quy chiếu (R3Q6). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R3Q9), ý chính (R3Q1) và mục đích tác giả (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Universities have proved that banning chatbots is the only workable response",
+                "Intelligent tutoring failed completely because students preferred human teachers in every subject",
+                "Generative AI offers real learning benefits but demands careful rules and better evidence",
+                "Detection software now catches every case of cheating and protects honest students"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the 2023 survey of American students find?</span>",
+              "options": [
+                "A majority of American students had used ChatGPT",
+                "Most teachers had banned the tool before the survey began",
+                "Nearly all students had used it without teacher permission",
+                "Teachers could identify AI essays with ninety per cent accuracy"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"ubiquitous\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "rarely affordable",
+                "found almost everywhere",
+                "strictly regulated",
+                "newly invented"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a patchwork leaves students unsure which uses of AI are acceptable.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did Naomi Baron warn about in 2023?</span>",
+              "options": [
+                "Chatbots reveal private essays to unauthorised school staff",
+                "Students lose interest once lessons become easy",
+                "Outsourcing writing reduces chances to think independently",
+                "Teachers dislike learning new software tools"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"their\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "studies",
+                "designs",
+                "reviews",
+                "teachers"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"judicious\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "rather hasty",
+                "widely mocked",
+                "strictly secret",
+                "wise and careful"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "New York City repealing its ban in May",
+                "A national ban on all school computers",
+                "UNESCO guidance stressing ethical use and data protection",
+                "Handwritten essays and oral examinations returning at some institutions"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3, 5, and 6 about AI in the classroom?</span>",
+              "options": [
+                "Banning every chatbot guarantees honest students and removes any need for training",
+                "Teachers will soon be replaced because tutoring systems always outperform them",
+                "Redesigning assessment is likely fairer than relying on unreliable detectors to catch misuse",
+                "Strong rules from UNESCO have ended confusion about acceptable use in schools"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To weigh the benefits and risks of artificial intelligence in schools",
+                "To persuade schools to ban every chatbot before the next school year",
+                "To explain how intelligent tutoring programs were first written in LISP",
+                "To review the long history of computers in American universities"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Turbulent Life of Princess Matilda of England",
+            "text": "<p>Matilda, born around 1102, was the eldest child and only surviving daughter of Henry I of England, yet she is remembered not as a queen but as the Lady of the English. This passage follows her turbulent career and asks what it finally achieved.</p><p>At about eight years old she was betrothed to Henry V, then aged 24, and in July 1110 she was crowned German queen at Mainz. They married at Worms in January 1114, and she accompanied her husband to Italy in 1116, claiming the title of empress after disputed ceremonies at St Peter's Basilica. She acted as regent of Italy in 1118 and 1119 while Henry returned north. When Henry died in 1125 she had no children and returned to Normandy with the imperial regalia and the Hand of St James.</p><p>Her return mattered because her brother William Adelin had died in the sinking of the White Ship off Barfleur in November 1120, along with nearly all of about 300 passengers. In January 1127 the barons at Westminster swore to accept her as Henry I's heir, and in May she was betrothed to Geoffrey of Anjou, who was only 13. The marriage, held at Le Mans on 17 June 1128, was <strong>fraught</strong> from the start, and she left her husband soon afterwards, although the couple reconciled in 1131. Their sons Henry, Geoffrey and William were born in 1133, 1134 and 1136.</p><p>When Henry I died in 1135, Stephen of Blois carried out a swift seizure of the throne and was crowned at Westminster on 22 December. <strong>[1]</strong> That contest began in 1139, when Matilda landed at Arundel on 30 September with about 140 knights, supported by Robert of Gloucester and David I of Scotland. <strong>[2]</strong> At the Battle of Lincoln on 2 February 1141, her forces captured Stephen, and in April she was declared Lady of the English, a title short of queen. <strong>[3]</strong> Her triumph was brief, because Londoners rose against her on 24 June 1141 and she fled to Oxford, so the coronation that would have confirmed her claim never took place. <strong>[4]</strong> After the Rout of Winchester, Robert of Gloucester was captured and later exchanged for Stephen in November.</p><p>A dramatic escape followed at Christmas 1142, when, besieged in Oxford Castle, she crossed the frozen River Isis to reach Wallingford. The war then settled into stalemate, and Robert of Gloucester, her leading supporter, died in 1147. In Normandy, Geoffrey of Anjou, <strong>whom</strong> she had married in 1128, entered Rouen in January 1144 and conquered the duchy, and Louis VII of France recognised him as duke. Matilda left England for Normandy in 1148 and settled near Rouen, leaving the campaign in England to her son Henry.</p><p>Geoffrey died in 1151, and their son Henry claimed the Angevin lands. In 1153 the Treaty of Wallingford made Henry the heir of Stephen, and when Stephen died in 1154, Henry became king as Henry II, founding the Angevin Empire. In this sense Matilda's cause was eventually <strong>vindicated</strong>, even though she never wore the crown herself. She spent her last years near Rouen, advising Henry, trying to mediate in the quarrel with Thomas Becket and founding Cistercian monasteries, and she died on 10 September 1167.</p><p>She was buried at Bec Abbey, and her remains were moved to Rouen Cathedral in 1846. Her life shows that legitimacy in the twelfth century depended on armies, alliances and timing as well as on blood and oaths, and that a claimant who was never crowned could shape her son's throne.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật và phân tích chi tiết cho từng nhóm câu hỏi sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc phần mở đầu và câu kết luận của bài để nắm mạch thông tin chủ đạo: bài viết tường thuật lại sự nghiệp đầy biến động của Matilda (từ vương hậu Đức, cuộc chiến giành ngôi vua với Stephen, cho đến việc củng cố quyền lực cho con trai Henry II) và đánh giá những gì mà cuộc đấu tranh ấy đã đạt được. Do đó, phương án đúng phải phản ánh đúng việc Matilda chưa từng đăng quang nhưng cuộc chiến của bà đã giúp bảo đảm ngai vàng cho con trai Henry (cho R4Q1) và mục đích theo dõi hành trình hoàng gia đầy biến động cùng những thành tựu đạt được (cho R4Q10), tránh các nhận định sai lệch hoặc cực đoan.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) trực tiếp trên văn bản:<ul><li>Với <b>R4Q2</b>, tìm từ khóa \"July 1110\" ở đoạn 2 để xác định thời điểm bà được phong làm vương hậu Đức tại Mainz (She was crowned German queen at Mainz).</li><li>Với <b>R4Q5</b>, quét từ khóa \"Battle of Lincoln\" ở đoạn 4 để thấy lực lượng của bà đã bắt sống vua Stephen làm tù binh (Her forces took Stephen as a prisoner).</li><li>With <b>R4Q8</b>, đối soát thông tin ở đoạn 5 để loại trừ các ý có thật (cuộc tẩu thoát qua sông băng Isis đến Wallingford, Geoffrey tiến vào Rouen tháng 1/1144 và chinh phục Normandy, Henry tiếp quản chiến dịch ở Anh sau năm 1948), từ đó chọn ý về trận hải chiến ngoài khơi bờ biển Norman (không hề được nhắc đến trong bài).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng <b>Context Clues</b> (Manh mối ngữ cảnh xung quanh):<ul><li>Với <b>R4Q3</b>, từ <strong>\"fraught\"</strong> ở đoạn 3 mô tả cuộc hôn nhân của Matilda với Geoffrey xứ Anjou vốn gặp nhiều căng thẳng và rạn nứt ngay từ đầu, mang nghĩa đầy căng thẳng (full of tension).</li><li>Với <b>R4Q7</b>, từ <strong>\"vindicated\"</strong> ở đoạn 6 đi kèm với việc con trai bà là Henry trở thành vua Henry II thành lập Đế chế Angevin, mang nghĩa được chứng minh là đúng đắn, được minh oan/khẳng định giá trị (proved to be right).</li></ul></li><li><b>Dạng câu hỏi Điền câu vào vị trí trống (R4Q4):</b> Đọc câu cần chèn nói về việc hành động tiếm ngôi của Stephen đã phớt lờ lời thề năm 1127 và khiến cuộc tranh chấp quân sự trở nên không thể tránh khỏi. Vị trí <b>[1]</b> ngay sau câu kể về việc Stephen cướp ngôi và được phong vương ngày 22 tháng 12, đồng thời đứng trước câu mở đầu bằng \"That contest began in 1139...\" là điểm khớp nối logic hoàn hảo nhất.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Tập trung vào đại từ quan hệ <strong>\"whom\"</strong> ở đoạn 5 trong mệnh đề nhắc đến người chồng mà bà đã kết hôn năm 1128. Lần ngược lại danh từ chỉ người chồng được nhắc đến ngay trước đó trong câu văn (\"Geoffrey of Anjou, whom she had married in 1128...\"), cho thấy từ này quy chiếu về Geoffrey xứ Anjou (Geoffrey of Anjou).</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp dữ liệu từ đoạn 3, 5 và 6 về cuộc hôn nhân với Geoffrey, việc sinh ra những người con nối dõi và việc con trai bà là Henry nắm giữ vùng đất Angevin rồi trở thành Vua Anh, qua đó suy ra cuộc hôn nhân với Geoffrey và con trai Henry cuối cùng đã thúc đẩy sự nghiệp triều đại của bà (Her marriage to Geoffrey and her son Henry ultimately advanced her dynastic cause).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị chi tiết (R4Q2, R4Q5, R4Q8), từ vựng (R4Q3, R4Q7) và vị trí câu (R4Q4) để tích lũy điểm chắc chắn. Sau đó, xử lý câu hỏi quy chiếu (R4Q6). Cuối cùng, tổng hợp toàn văn để giải quyết các câu hỏi suy luận (R4Q9), ý chính (R4Q1) và mục đích tác giả (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Stephen won the civil war quickly and ruled England unchallenged until 1154",
+                "Matilda was crowned at Westminster in 1141 and reigned peacefully afterwards",
+                "Geoffrey of Anjou conquered England and crowned himself king in 1135",
+                "Matilda was never crowned but her struggle helped secure the throne for Henry"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happened in July 1110?</span>",
+              "options": [
+                "She married Henry V in a ceremony at Worms",
+                "She was crowned German queen at Mainz",
+                "Henry V died at Utrecht leaving her childless",
+                "Barons at Westminster swore to accept her as heir"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"fraught\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "perfectly happy",
+                "carefully planned",
+                "full of tension",
+                "widely celebrated"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a seizure ignored the oath of 1127 and made a military contest almost inevitable.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happened at the Battle of Lincoln in February 1141?</span>",
+              "options": [
+                "Stephen defeated her army near the River Isis",
+                "Londoners drove her out of the city",
+                "The barons crowned her at Westminster",
+                "Her forces took Stephen as a prisoner"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whom\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Robert of Gloucester",
+                "Geoffrey of Anjou",
+                "Louis VII of France",
+                "David I of Scotland"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"vindicated\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "proved to be right",
+                "openly ignored",
+                "quickly forgotten",
+                "firmly rejected"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "An escape across the frozen River Isis to Wallingford",
+                "Geoffrey entering Rouen in January 1144 and conquering Normandy",
+                "A naval battle off the Norman coast",
+                "Henry taking over the English campaign after 1148"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3, 5, and 6 about Matilda's career?</span>",
+              "options": [
+                "Geoffrey's conquest of Normandy guaranteed that Stephen would lose his throne",
+                "Every English baron supported her claim once she reached London in 1141",
+                "The White Ship disaster alone caused the civil war and Angevin rule",
+                "Her marriage to Geoffrey and her son Henry ultimately advanced her dynastic cause"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To argue that Stephen was a better king than any Angevin ruler",
+                "To trace a turbulent royal career and assess what it finally achieved",
+                "To describe the architecture of the monasteries that Matilda founded across northern Normandy",
+                "To compare German and English politics in the early twelfth century"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "formal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from John, who reminded you about your plan to organize a workshop together.</p> John would like to know your ideas about the workshop, how you want to organize it and whether you have any suggestions for guest speakers.",
+          "content": "<p class='mb-1'>Write a formal email to John to discuss your ideas and plans for organizing the workshop.</p><ul><li>Share your ideas about the workshop content and activities.</li><li>Explain whether you prefer working alone or discussing and organizing the workshop as a team.</li><li>Suggest possible guest speakers or other ideas to make the workshop successful.</li></ul>",
+          "description": "Write an email responding to John. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Formal Email</strong> (email trang trọng). Mặc dù người nhận là John, đề bài yêu cầu trao đổi về kế hoạch workshop nên cần giữ cách diễn đạt lịch sự và chuyên nghiệp.</li><li>Bạn cần trả lời 3 yêu cầu chính: đưa ra ý tưởng cho workshop, nêu cách tổ chức (tự làm hay làm nhóm) và đề xuất khách mời diễn giả.</li><li>Bài viết cần tối thiểu <strong>120 từ</strong>. Cần phát triển ý bằng lý do, ví dụ và giải thích để đạt điểm Task Fulfillment.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Bắt đầu bằng lời chào phù hợp. Ví dụ: Dear John,</li><li><strong>Opening:</strong> Nêu lý do viết thư. Ví dụ: I am writing to discuss our upcoming workshop plan.</li><li><strong>Body:</strong> Đoạn đầu trình bày ý tưởng workshop, đoạn hai nói về cách hợp tác và đề xuất diễn giả.</li><li><strong>Closing:</strong> Kết thúc bằng lời cảm ơn và mong nhận được phản hồi. Ví dụ: I look forward to hearing your ideas.</li><li><strong>Sign-off:</strong> Dùng cách kết thúc lịch sự như Best regards hoặc Yours sincerely.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng hiện tại đơn để mô tả ý tưởng chung và tương lai đơn hoặc be going to để nói về kế hoạch workshop.</li><li>Dùng các cấu trúc đề xuất lịch sự như I would suggest, I think we should, It would be a good idea to.</li><li>Khi đưa ra lựa chọn làm việc cá nhân hay nhóm, cần giải thích ưu điểm của phương án đó.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Workshop organization:</strong> Tổ chức hội thảo</li><li><strong>Event planning:</strong> Lập kế hoạch sự kiện</li><li><strong>Guest speaker:</strong> Diễn giả khách mời</li><li><strong>Presentation skills:</strong> Kỹ năng thuyết trình</li><li><strong>Team collaboration:</strong> Sự hợp tác nhóm</li><li><strong>Workshop participants:</strong> Người tham gia hội thảo</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly:</strong> Thứ nhất</li><li><strong>In addition:</strong> Ngoài ra</li><li><strong>Moreover:</strong> Hơn nữa</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>Therefore:</strong> Vì vậy</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I am excited about:</strong> Tôi hào hứng về</li><li><strong>I appreciate your idea:</strong> Tôi đánh giá cao ý tưởng của bạn</li><li><strong>I believe this will be successful:</strong> Tôi tin điều này sẽ thành công</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Viết quá thân mật như đang trò chuyện với bạn bè thay vì trao đổi công việc.</li><li>Chỉ nói ý tưởng mà không giải thích cách thực hiện.</li><li>Quên trả lời phần đề xuất khách mời hoặc cách làm việc nhóm.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã trả lời đủ ba yêu cầu trong đề bài chưa.</li><li>Đảm bảo email có mở đầu và kết thúc phù hợp.</li><li>Kiểm tra lỗi ngữ pháp, chính tả và số lượng từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy xem đây là một email trao đổi kế hoạch chuyên nghiệp. Tập trung vào việc thể hiện ý tưởng rõ ràng, đưa ra lý do hợp lý và thể hiện tinh thần hợp tác.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "problem_solution",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Fast food has become increasingly popular in modern society because it is convenient and affordable.</p><p class='mb-1'>However, many people believe that consuming too much fast food can negatively affect people's health, and some argue that fast food should be completely banned.</p><p class='mb-1'><strong>Discuss the effects of fast food on health and suggest possible solutions.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the problems caused by fast food and suggest possible solutions. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Problem–Solution Essay</strong>. Bạn cần phân tích tác động tiêu cực của fast food đến sức khỏe và đưa ra giải pháp phù hợp.</li><li>Từ khóa quan trọng là <strong>fast food</strong>, <strong>health effects</strong> và <strong>solutions</strong>. Ý kiến về việc cấm hoàn toàn fast food có thể được đề cập nhưng không nên biến bài thành bài tranh luận nếu đề không yêu cầu.</li><li>Bài viết cần tối thiểu <strong>250 từ</strong>, cần có giải thích và ví dụ để làm rõ vấn đề.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu sự phổ biến của fast food và vấn đề sức khỏe. Ví dụ: Fast food has become a common choice for many people due to its convenience.</li><li><strong>Body 1:</strong> Phân tích ảnh hưởng đến sức khỏe như béo phì, bệnh tim mạch, thiếu dinh dưỡng. Ví dụ: Regular consumption of fast food can lead to serious health problems.</li><li><strong>Body 2:</strong> Đưa ra giải pháp như kiểm soát quảng cáo, giáo dục dinh dưỡng, khuyến khích ăn uống lành mạnh. Ví dụ: People should develop healthier eating habits instead of relying on fast food.</li><li><strong>Body 3 (nếu cần):</strong> Có thể thảo luận thêm về việc cấm hoàn toàn fast food và đưa ra quan điểm cân bằng.</li><li><strong>Conclusion:</strong> Tóm tắt vấn đề và giải pháp. Ví dụ: In conclusion, reducing fast food consumption is more practical than completely banning it.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng hiện tại đơn để phân tích các vấn đề sức khỏe phổ biến.</li><li>Phát triển ý theo cấu trúc Problem → Explanation → Example → Solution.</li><li>Sử dụng câu bị động khi nói về tác động hoặc chính sách để tăng tính học thuật.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Unhealthy diet:</strong> Chế độ ăn không lành mạnh</li><li><strong>Obesity:</strong> Béo phì</li><li><strong>Heart disease:</strong> Bệnh tim</li><li><strong>Nutritional value:</strong> Giá trị dinh dưỡng</li><li><strong>Healthy lifestyle:</strong> Lối sống lành mạnh</li><li><strong>Food consumption:</strong> Việc tiêu thụ thực phẩm</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>One major problem is:</strong> Một vấn đề lớn là</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>For example:</strong> Ví dụ</li><li><strong>In addition:</strong> Ngoài ra</li><li><strong>To address this issue:</strong> Để giải quyết vấn đề này</li><li><strong>In conclusion:</strong> Tóm lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Processed food:</strong> Thực phẩm chế biến, thay cho fast food.</li><li><strong>Health problems:</strong> Vấn đề sức khỏe, thay cho bad effects on health.</li><li><strong>Balanced diet:</strong> Chế độ ăn cân bằng, thay cho healthy eating habits.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>It is often argued that:</strong> Người ta thường cho rằng, dùng để giới thiệu quan điểm.</li><li><strong>A possible solution is to:</strong> Một giải pháp khả thi là, dùng để đưa ra giải pháp.</li><li><strong>Rather than completely banning:</strong> Thay vì cấm hoàn toàn, dùng để thể hiện quan điểm cân bằng.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói fast food có hại mà không đưa ra giải pháp.</li><li>Đề cập quá nhiều đến việc cấm fast food nhưng không phân tích ảnh hưởng sức khỏe.</li><li>Viết giải pháp quá chung chung như people should be careful.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra đã có phần effects và solutions chưa.</li><li>Đảm bảo các đoạn văn có câu chủ đề rõ ràng.</li><li>Kiểm tra lỗi ngữ pháp, chính tả và số lượng từ tối thiểu 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy xây dựng bài viết theo hướng phân tích vấn đề và giải pháp thực tế. Không cần cực đoan, hãy đưa ra quan điểm cân bằng và có lập luận rõ ràng.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "colors and decoration",
+            "advertisements"
+          ],
+          "questions": [
+            "What is your favorite color when decorating your room or house?",
+            "Why do you like that color for decoration?",
+            "What things do you usually consider when decorating a place?",
+            "Do you often pay attention to advertisements?",
+            "What types of advertisements do you like or dislike?",
+            "How do advertisements influence people's buying decisions?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 là phần tương tác cá nhân trong khoảng <strong>3 phút</strong> với 6 câu hỏi thuộc 2 chủ đề quen thuộc.</li><li><strong>Topic A (Decoration and Colors):</strong> Các câu hỏi 1–3 tập trung vào sở thích về màu sắc, cách trang trí không gian sống và khả năng mô tả sở thích cá nhân.</li><li><strong>Topic B (Advertising):</strong> Các câu hỏi 4–6 tập trung vào thói quen xem quảng cáo, loại quảng cáo yêu thích và ảnh hưởng của quảng cáo đến hành vi mua sắm.</li><li>Tiêu chí chấm điểm gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>. Bạn cần trả lời có mở rộng bằng lý do và ví dụ.</li><li>Nên dành khoảng <strong>25–35 giây cho mỗi câu hỏi</strong> để cân bằng giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong>: trả lời trực tiếp → giải thích → đưa ví dụ.</li><li><strong>Ví dụ Topic A:</strong> My favorite color for decoration is blue because it creates a relaxing atmosphere. For example, I use blue items in my room to make it more comfortable.</li><li><strong>Ví dụ Topic B:</strong> I think advertisements are useful because they help people know about new products. For instance, I often find interesting products through online ads.</li><li>Luôn tự hỏi thêm <strong>Why?</strong> hoặc <strong>How?</strong> để phát triển câu trả lời.</li><li>Khi chuyển chủ đề, có thể dùng câu nối: Besides decorating, I would like to talk about advertising.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định và sử dụng từ đệm như actually, well, I think.</li><li>Dùng hiện tại đơn khi nói về sở thích và thói quen: I usually choose... / I often watch...</li><li>Dùng because, so, which helps me để giải thích nguyên nhân và kết quả.</li><li><strong>Vocabulary Topic A:</strong> interior design (thiết kế nội thất), color combination (sự kết hợp màu sắc), relaxing atmosphere (không khí thư giãn).</li><li><strong>Vocabulary Topic B:</strong> advertisement campaign (chiến dịch quảng cáo), attract customers (thu hút khách hàng), buying decision (quyết định mua hàng).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>My favorite color:</strong> màu sắc yêu thích của tôi.</li><li><strong>Create a comfortable space:</strong> tạo không gian thoải mái.</li><li><strong>Match well with:</strong> phù hợp với.</li><li><strong>Catch people's attention:</strong> thu hút sự chú ý.</li><li><strong>Influence consumer behavior:</strong> ảnh hưởng đến hành vi người tiêu dùng.</li><li><strong>Provide useful information:</strong> cung cấp thông tin hữu ích.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên.</li><li><strong>Because:</strong> bởi vì, dùng để giải thích.</li><li><strong>For example:</strong> ví dụ như.</li><li><strong>However:</strong> tuy nhiên.</li><li><strong>In my opinion:</strong> theo quan điểm của tôi.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I personally prefer...</strong> Ví dụ: I personally prefer simple colors because they make my room look better.</li><li><strong>I believe that...</strong> Ví dụ: I believe advertisements can be helpful if they provide accurate information.</li><li><strong>From my point of view...</strong> Ví dụ: From my point of view, good design can improve people's mood.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời quá ngắn chỉ bằng một từ hoặc một câu đơn.</li><li>Với Topic A, tránh chỉ nói tên màu sắc mà không giải thích cảm xúc hoặc lý do.</li><li>Với Topic B, tránh chỉ nói quảng cáo tốt hoặc xấu mà không đưa ví dụ.</li><li>Dùng sai thì khi nói về thói quen thường xuyên.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: That is an interesting question, let me think for a second.</li><li>Nếu quên từ, hãy mô tả đặc điểm hoặc ý nghĩa của từ đó.</li><li>Với Topic A, có thể chuyển sang nói về cảm xúc, sự thoải mái hoặc phong cách.</li><li>Với Topic B, có thể chuyển sang nói về sản phẩm, khách hàng hoặc lợi ích.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Coi Part 1 như một cuộc trò chuyện tự nhiên với giám khảo.</li><li>Luôn thêm lý do và ví dụ để thể hiện khả năng phát triển ý.</li><li>Sự trôi chảy và rõ ràng quan trọng hơn việc dùng từ quá khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your family is planning a day trip together and you need to choose the best place to visit.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Go to a water park</li><li>Option 2: Visit an amusement park</li><li>Option 3: Visit a museum</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>. Bạn cần lựa chọn địa điểm phù hợp nhất cho chuyến đi gia đình.</li><li>Cần phân tích 3 lựa chọn dựa trên mức độ vui vẻ, phù hợp với nhiều thành viên và trải nghiệm mang lại.</li><li>Tiêu chí chấm điểm gồm khả năng so sánh, lập luận, từ vựng và kết luận rõ ràng.</li><li>Thời gian khoảng <strong>4 phút</strong>, cần trình bày có cấu trúc thay vì chỉ mô tả địa điểm.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E (Introduction - Comparison/Body - End)</strong>: giới thiệu → phân tích lựa chọn → kết luận.</li><li>Với Option 1: Water park phù hợp cho gia đình thích hoạt động ngoài trời nhưng có thể không phù hợp với người lớn tuổi.</li><li>Với Option 2: Amusement park có nhiều trò chơi và phù hợp với nhiều độ tuổi nhưng có thể đông người.</li><li>Với Option 3: Museum giúp học hỏi kiến thức nhưng có thể không quá hấp dẫn với trẻ em.</li><li>Liên hệ với mục tiêu chuyến đi gia đình là tạo kỷ niệm và có thời gian bên nhau.</li><li>Dùng từ nối so sánh để chuyển đổi giữa các lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Không chỉ nói địa điểm nào tốt mà cần giải thích vì sao phù hợp hơn.</li><li>Dùng hiện tại đơn để mô tả địa điểm và tương lai gần khi nói kế hoạch.</li><li>Dùng cấu trúc so sánh: Compared with other options, this place is more suitable because...</li><li>Nếu quên từ, hãy mô tả bằng trải nghiệm hoặc hoạt động ở địa điểm đó.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Family bonding:</strong> sự gắn kết gia đình.</li><li><strong>Spend quality time:</strong> dành thời gian chất lượng.</li><li><strong>Outdoor activities:</strong> hoạt động ngoài trời.</li><li><strong>Entertainment facilities:</strong> cơ sở giải trí.</li><li><strong>Educational experience:</strong> trải nghiệm giáo dục.</li><li><strong>Create memorable moments:</strong> tạo khoảnh khắc đáng nhớ.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>On the one hand:</strong> một mặt.</li><li><strong>On the other hand:</strong> mặt khác.</li><li><strong>Moreover:</strong> hơn nữa.</li><li><strong>Compared to:</strong> so với.</li><li><strong>Therefore:</strong> vì vậy.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I would choose...</strong> Ví dụ: I would choose the amusement park because everyone can enjoy different activities.</li><li><strong>The main reason is that...</strong> Ví dụ: The main reason is that it is suitable for all family members.</li><li><strong>I think this option is better because...</strong> Ví dụ: I think this option is better because it creates more shared experiences.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói ưu điểm của lựa chọn mình thích mà không đánh giá lựa chọn khác.</li><li>Lặp lại các từ như fun, good, interesting quá nhiều.</li><li>Không đưa ra quyết định cuối cùng.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Phân tích theo các yếu tố quen thuộc như chi phí, thời gian, sự tiện lợi và sở thích gia đình.</li><li>Dùng câu chuyển ý: Let's evaluate this option from a different perspective.</li><li>Nếu bí một lựa chọn, hãy chuyển sang phương án khác để duy trì sự trôi chảy.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như người đang lên kế hoạch cho một chuyến đi thực tế.</li><li>Một lựa chọn tốt cần phù hợp với nhiều người chứ không chỉ cá nhân bạn.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The disadvantages of living in an apartment",
+          "mindmap": {
+            "title": "Apartment Living Problems",
+            "ideas": [
+              "Limited living space in apartments",
+              "Problems related to neighbors",
+              "Difficulties of keeping pets in apartments",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Do people in your country prefer living in houses or apartments?",
+            "What are the advantages of living in an apartment?",
+            "How can people live in places they want 50 years from now?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Topic Development</strong>. Bạn cần trình bày về những bất lợi của việc sống trong căn hộ dựa trên các ý trong mindmap.</li><li>Các ý chính gồm không gian hạn chế, vấn đề với hàng xóm và khó khăn khi nuôi thú cưng.</li><li>Bạn cần thêm một ý tưởng cá nhân để bài nói đầy đủ hơn.</li><li>Thời gian khoảng <strong>5 phút</strong>, nên dành 3–3.5 phút cho bài nói chính và thời gian còn lại cho follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>FEEL (Point - Explanation - Example - Link)</strong>: nêu ý → giải thích → ví dụ → liên kết.</li><li><strong>Ví dụ 1:</strong> One major disadvantage of apartment living is limited space because people may not have enough room for their belongings.</li><li><strong>Ví dụ 2:</strong> For my own idea, I think apartments can reduce privacy because residents share many common areas.</li><li>Phát triển từng ý thay vì chỉ đọc các gạch đầu dòng trong mindmap.</li><li>Với follow-up, hãy chuẩn bị cả ưu điểm và nhược điểm để trả lời linh hoạt.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng cụm chuyển ý để kết nối các vấn đề khác nhau khi nói.</li><li>Dùng hiện tại đơn để nói về các vấn đề chung của việc sống trong căn hộ.</li><li>Có thể thay thế apartment living bằng living in high-rise buildings hoặc urban living.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Limited space:</strong> không gian hạn chế.</li><li><strong>Lack of privacy:</strong> thiếu sự riêng tư.</li><li><strong>Noisy neighbors:</strong> hàng xóm ồn ào.</li><li><strong>Living conditions:</strong> điều kiện sống.</li><li><strong>High population density:</strong> mật độ dân số cao.</li><li><strong>Pet-friendly environment:</strong> môi trường phù hợp cho thú cưng.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên.</li><li><strong>In addition:</strong> thêm vào đó.</li><li><strong>For example:</strong> ví dụ như.</li><li><strong>However:</strong> tuy nhiên.</li><li><strong>In conclusion:</strong> kết luận lại.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I strongly believe that...</strong> Ví dụ: I strongly believe that apartment living has some limitations.</li><li><strong>From my perspective...</strong> Ví dụ: From my perspective, privacy is an important issue.</li><li><strong>I would say that...</strong> Ví dụ: I would say that apartments are convenient but not perfect.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>Do people prefer houses or apartments?</strong> → It depends on lifestyle. Some people prefer houses for privacy, while others choose apartments for convenience.</li><li><strong>What are the advantages of apartments?</strong> → Apartments are often more affordable, safer and located near many facilities.</li><li><strong>How can people live where they want in the future?</strong> → People can use smart technology, develop better transportation and create more flexible living spaces.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê nhược điểm mà không giải thích tác động.</li><li>Quên phát triển ý tưởng cá nhân.</li><li>Dành quá nhiều thời gian cho phần chính và không đủ thời gian cho follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Liên hệ với trải nghiệm sống hàng ngày hoặc quan sát môi trường xung quanh.</li><li>Dùng câu trì hoãn: That is a complex issue. If we evaluate it from a societal viewpoint...</li><li>Nếu quên từ chuyên môn, hãy dùng mô tả đơn giản hơn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Nhìn vấn đề từ nhiều góc độ: sự tiện lợi và những hạn chế.</li><li>Sự logic và cách phát triển ý quan trọng hơn việc dùng từ quá khó.</li><li>Luôn đưa ví dụ thực tế để bài nói thuyết phục hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

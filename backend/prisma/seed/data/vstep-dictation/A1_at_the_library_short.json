@@ -1,0 +1,204 @@
+{
+  "id": "A1_at_the_library_short",
+  "title": "A1 At The Library",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a1/A1_at_the_library_short.mp3"
+  },
+  "duration": 46.81,
+  "total": 24,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.16,
+      "end": 0.56,
+      "en": "Hello.",
+      "vi": "Chào em.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 1.04,
+      "end": 1.6,
+      "en": "Hello.",
+      "vi": "Em chào thầy ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 2.08,
+      "end": 3.12,
+      "en": "What's your name?",
+      "vi": "Em tên gì?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 3.52,
+      "end": 4.96,
+      "en": "My name's lucy.",
+      "vi": "Em tên Lucy ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 5.68,
+      "end": 7.92,
+      "en": "And what's your surname? Lucy.",
+      "vi": "Còn họ của em là gì, Lucy?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 8.4,
+      "end": 8.96,
+      "en": "Moore.",
+      "vi": "Moore ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 9.76,
+      "end": 11.04,
+      "en": "Can you spell that?",
+      "vi": "Em đánh vần giúp thầy được không?",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 11.92,
+      "end": 16.64,
+      "en": "M o o r e.",
+      "vi": "M-o-o-r-e ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 17.52,
+      "end": 18.24,
+      "en": "Thank you.",
+      "vi": "Cảm ơn em.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 18.96,
+      "end": 20.32,
+      "en": "What class are you in?",
+      "vi": "Em học lớp nào?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 20.96,
+      "end": 22.56,
+      "en": "Class 1b.",
+      "vi": "Lớp 1B ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 23.36,
+      "end": 26.01,
+      "en": "Class 1b.",
+      "vi": "Lớp 1B.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 27.13,
+      "end": 29.13,
+      "en": "And how old are you, lucy?",
+      "vi": "Thế em bao nhiêu tuổi, Lucy?",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 29.53,
+      "end": 30.33,
+      "en": "I'm 13.",
+      "vi": "Em 13 tuổi ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 31.37,
+      "end": 32.41,
+      "en": "Have you got a photo?",
+      "vi": "Em có ảnh không?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 33.13,
+      "end": 33.61,
+      "en": "Yes.",
+      "vi": "Có ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 34.01,
+      "end": 34.81,
+      "en": "Here you are.",
+      "vi": "Đây ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 35.13,
+      "end": 35.77,
+      "en": "Thank you.",
+      "vi": "Cảm ơn em.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 39.13,
+      "end": 39.69,
+      "en": "Ok.",
+      "vi": "Được rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 40.57,
+      "end": 41.69,
+      "en": "Thank you, lucy.",
+      "vi": "Cảm ơn em, Lucy.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 42.01,
+      "end": 44.25,
+      "en": "Here's your school library card.",
+      "vi": "Đây là thẻ thư viện trường của em.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 44.49,
+      "end": 44.97,
+      "en": "Thanks.",
+      "vi": "Em cảm ơn ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 45.45,
+      "end": 45.93,
+      "en": "Bye.",
+      "vi": "Em chào thầy ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 46.25,
+      "end": 46.97,
+      "en": "Goodbye.",
+      "vi": "Tạm biệt em.",
+      "canSkip": false
+    }
+  ]
+}

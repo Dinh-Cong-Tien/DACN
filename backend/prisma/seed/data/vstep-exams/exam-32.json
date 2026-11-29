@@ -1,0 +1,642 @@
+{
+  "id": "exam-32",
+  "title": "Đề thi HANU 32",
+  "duration": 172,
+  "date": "2026-05-19",
+  "sections": [
+    {
+      "type": "listening",
+      "label": "Listening",
+      "timeLimit": 40,
+      "totalQuestions": 35,
+      "tasks": [
+        {
+          "id": "part1",
+          "descriptions": "<b>Mô tả:</b> đáp án nghe khá rõ chỉ khoảng 1 2 câu em hơi mất tập trung không chắc lắm."
+        },
+        {
+          "id": "part2",
+          "descriptions": "<b>Mô tả:</b> Bài đầu là hội thoại của 2 người kể về một người thầy giáo. Bài 2 em không nhớ ạ sorry. Bài 3 đại khái là về pressure, có nhắc chủ yếu đến athletes"
+        },
+        {
+          "id": "part3",
+          "descriptions": "<b>Mô tả:</b> Bài 1 là về loại bệnh nào đó hình như là depression em không nhớ rõ ạ. Bài 2 là về conical hat. Bài 3 là nói về thành tích bóng đá đội tuyển Việt Nam"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Surprising Beginnings of Famous People",
+            "text": "<p>Many people think that famous and successful people were born with special talents or lucky families. In fact, a lot of them had very ordinary or even difficult starts in life. It is easy to forget this when we see only their success. This article looks at four well-known people whose early years were different from their later fame, and their stories show that a hard beginning does not have to stop anyone from reaching big goals.</p><p>The author Joanne Rowling wrote the first Harry Potter book while she was a single mother living on government support. Her life at that time was <strong>humble</strong>, with very little money and no secure job, but she kept writing whenever her baby daughter slept in a quiet café in Edinburgh. Even so, she believed in her story and sent it to many publishers. Reports say that about twelve publishers refused the book before a small company accepted it. Her stories have now sold hundreds of millions of copies worldwide.</p><p>Oprah Winfrey, who became one of the most famous television hosts in the world, was born into poverty in rural Mississippi in 1954. As a child, she lived with her grandmother, who taught her to read before she started school. Life was often hard for the young girl, but she was <strong>persistent</strong> at school, won a place at a university, and began working as a radio reporter while still a teenager. After working for local television stations, she launched her own talk show in Chicago in the 1980s. It later became one of the most popular programmes on American television.</p><p>Albert Einstein is now remembered as one of the greatest scientists in history, but <strong>his</strong> early career was not easy. After university, he could not find a job as a teacher, so he took a position at the Swiss patent office in Bern. Checking other people's inventions was his daily work, yet he developed some of his most important ideas in his free time and discussed them with a small group of friends. Many people at the time did not know his name. In 1905, when he was in his twenties, he published several papers that changed physics.</p><p>Steve Jobs was adopted as a baby and left university after about six months because he felt that the fees were too high for his parents. He started Apple with a friend in 1976, and the early work was done in his family's garage. Later, his company produced products such as the iPhone, which changed how people use phones and the internet. These four people had very different lives, but each of them faced problems at the start and did not give up. Their stories remind us that a person's first steps in life do not decide the whole journey.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và phần kết luận của bài để nắm mạch thông tin: đoạn 1 giới thiệu việc nhiều người nổi tiếng có xuất phát điểm bình thường hoặc khó khăn; các đoạn thân bài kể câu chuyện của Joanne Rowling, Oprah Winfrey, Albert Einstein và Steve Jobs; đoạn cuối đúc kết rằng khởi đầu khó khăn không ngăn cản họ đạt được những mục tiêu lớn. Do đó, phương án đúng phải bao quát trọn vẹn việc nhiều người nổi tiếng bắt đầu cuộc đời trong hoàn cảnh khó khăn hoặc bình thường.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7, R1Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện:<ul><li>Với <b>R1Q2</b>, quét từ khóa \"where did Joanne Rowling often write\" ở đoạn 2 để xác định cô thường viết trong một quán cà phê yên tĩnh ở Edinburgh (In a peaceful café in Edinburgh).</li><li>Với <b>R1Q4</b>, quét từ khóa \"Oprah Winfrey's early life\" ở đoạn 3 để xác định cô sinh ra trong cảnh nghèo khó ở vùng nông thôn Mississippi (She was born into poverty in rural Mississippi).</li><li>Với <b>R1Q7</b>, quét từ khóa \"Einstein take a job at the patent office\" ở đoạn 4 để tìm lý do vì anh không thể tìm được vị trí giảng dạy (He could not obtain a teaching position).</li><li>Với <b>R1Q8</b>, quét từ khóa \"NOT stated\" ở đoạn 5 đối soát các chi tiết thực tế về Steve Jobs (được nhận nuôi, rời đại học sau 6 tháng, thành lập Apple năm 1976) với phương án hoàn toàn sai lệch là chưa từng học đại học ở bất kỳ đâu.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"humble\"</strong> ở đoạn 2 đi kèm với việc có rất ít tiền và không có công việc ổn định của Joanne Rowling, đồng nghĩa với giản dị và nghèo khó (simple and poor).</li><li>Với <b>R1Q5</b>, từ <strong>\"persistent\"</strong> ở đoạn 3 miêu tả thái độ kiên trì của Oprah Winfrey ở trường dù cuộc sống khó khăn, sát nghĩa với không bao giờ bỏ cuộc (never giving up).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Tập trung vào đại từ sở hữu <strong>\"his\"</strong> ở đoạn 4. Áp dụng quy tắc đọc ngược lại: câu này nhắc đến Albert Einstein và sự nghiệp ban đầu của ông không hề dễ dàng. Do đó, \"his\" quy chiếu thẳng đến Albert Einstein.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ các đoạn 4 và 5 về hành trình của Einstein và Steve Jobs vượt qua những chướng ngại ban đầu để đạt được thành tựu vĩ đại. Từ đó suy luận hợp lý rằng thành công quan trọng có thể đến sau một khởi đầu chậm chạp hoặc không chắc chắn.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi tra cứu thông tin trực tiếp (Chi tiết, Từ vựng, Quy chiếu) bằng cách quét từ khóa nhanh. Sau đó, kết hợp toàn bộ bức tranh nội dung bài đọc để hoàn thành chính xác các câu hỏi suy luận, ý chính và mục đích tác giả.</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Successful people are usually born into very rich families",
+                "Education is less important than luck for becoming famous",
+                "Many famous people began life in difficult or ordinary situations",
+                "Most celebrities prefer to conceal their private childhood stories"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, where did Joanne Rowling often write?</span>",
+              "options": [
+                "In a peaceful café in Edinburgh",
+                "At a table in her mother's kitchen",
+                "Inside a classroom at her old school",
+                "Beside a window in the city library"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"humble\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "busy and noisy",
+                "young and happy",
+                "quick and easy",
+                "simple and poor"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, how did Oprah Winfrey's early life begin?</span>",
+              "options": [
+                "She grew up in a rich family in Chicago",
+                "She was born into poverty in rural Mississippi",
+                "Her parents ran a large school in Tennessee",
+                "She was raised by a famous radio reporter"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"persistent\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "easily bored",
+                "always late",
+                "never giving up",
+                "quite nervous"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"his\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "A Swiss inventor",
+                "Albert Einstein",
+                "A newspaper writer",
+                "A university teacher"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, why did Einstein take a job at the patent office?</span>",
+              "options": [
+                "He could not obtain a teaching position",
+                "He wanted to learn how to build machines",
+                "His family owned the large office in Bern",
+                "A famous scientist asked him to work there"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> stated about Steve Jobs?</span>",
+              "options": [
+                "He was adopted soon after he was born",
+                "He left university after about six months there",
+                "He started Apple with a friend in 1976",
+                "He never studied at any university anywhere"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4 and 5 about famous people?</span>",
+              "options": [
+                "Most famous people lose their money after becoming successful",
+                "Important success can come after a slow or uncertain start",
+                "Only university graduates can become famous in modern society",
+                "Large publishers always welcome new writers with open arms"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To explain how to become a successful scientist in Switzerland",
+                "To advise young readers to leave university as early as possible",
+                "To show that famous people often began life with difficulties",
+                "To compare the salaries of television hosts and technology company owners"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Vietnam's Achievements in Disease Prevention",
+            "text": "<p>Vietnam is not a wealthy country by international standards, yet its public health record has repeatedly attracted praise from global health organisations. Over several decades it has reduced the burden of diseases that once caused widespread suffering, often with modest budgets, limited technology, and a heavy reliance on community health workers. This essay outlines some of its most notable achievements and considers what other countries might learn from them.</p><p>The scale of the challenge facing the country in the late twentieth century should not be underestimated. After decades of conflict and economic hardship, many diseases were <strong>endemic</strong> across large parts of the country, including malaria, trachoma, and polio. In 1981 the government launched a national immunisation programme, which gradually extended vaccines to remote rural communes through networks of health volunteers and local clinics. According to international estimates, the Western Pacific Region, which includes Vietnam, was certified free of polio in 2000, and maternal and neonatal tetanus is generally reported to have been eliminated in Vietnam by the mid-2000s.</p><p>The most recent milestone concerns trachoma, the world's leading infectious cause of blindness. In October 2024 the World Health Organization validated that Vietnam had eliminated the disease as a public health problem, after roughly seventy years of effort. Three decades earlier, about 1.7 per cent of people in four high-risk provinces needed surgery to prevent blindness. By 2023, the proportion of adults with the blinding form had fallen below 0.2 per cent, which is the threshold that the World Health Organization uses for validation.</p><p>Vietnam's approach to trachoma combined medical treatment with prevention at the community level. From 1999 it adopted the WHO's SAFE strategy, which stands for surgery, antibiotics, facial cleanliness, and environmental improvement, and it received donated azithromycin through an international trachoma initiative. Lymphatic filariasis, a mosquito-borne disease that can cause severe swelling of the limbs, was eliminated in 2018, while malaria is now confined to a few remote pockets and is approaching elimination.</p><p>Several factors help to explain these results. A dense network of commune health stations, staffed by local workers who know their communities, allows cases to be found early and treated promptly. Equally important is <strong>rigorous</strong> monitoring, because elimination can only be validated when surveys show that the disease has remained below agreed thresholds for a sustained period. Cooperation between ministries, local governments, and international partners also helped to keep programmes funded and coordinated.</p><p>Nevertheless, elimination is not the end of the story, because gains of this kind can be lost. Trachoma could return if surveillance weakens, and new threats, including dengue fever, drug-resistant malaria in neighbouring countries, and diseases linked to ageing and urban lifestyles, are placing fresh demands on the health system. Officials must therefore keep investing in monitoring, training, and clean water, even as public attention moves on to other priorities.</p><p>Tedros Adhanom Ghebreyesus, the WHO Director-General, called the trachoma result a monumental achievement for the country, and <strong>his</strong> assessment is hard to dispute given the figures above. The experience suggests that sustained political commitment, community participation, and patient, carefully monitored programmes can produce striking results even where resources are limited. For other countries confronting similar diseases, Vietnam's record is both an encouragement and a practical guide.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc phần mở đầu và kết bài để nắm mạch thông tin: đoạn 1 giới thiệu thành tựu y tế của Việt Nam với nguồn lực khiêm tốn; các đoạn thân bài phân tích chi tiết việc triển khai tiêm chủng mở rộng nhờ y tế tuyến cơ sở, chương trình loại bỏ bệnh mắt hột (trachoma) với sự hỗ trợ của thuốc quyên góp, các thách thức trong tương lai (sốt xuất huyết, bệnh mãn tính, giám sát dịch tễ); đoạn cuối đúc kết lời khen ngợi từ WHO về sự cảnh giác và duy trì thành quả. Do đó, phương án đúng phải bao quát trọn vẹn việc Việt Nam đạt kết quả y tế đáng chú ý với nguồn lực khiêm tốn, dù sự cảnh giác vẫn là điều thiết yếu.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7, R2Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện:<ul><li>Với <b>R2Q2</b>, quét từ khóa \"remote communes\" ở đoạn 2 để xác định cách chính phủ mở rộng tiêm chủng đến các xã vùng sâu thông qua tình nguyện viên y tế và các phòng khám địa phương (Through health volunteers and local clinics).</li><li>Với <b>R2Q4</b>, quét từ khóa \"by 2023 compared with three decades earlier\" ở đoạn 4 để tìm thay đổi là thể gây mù lòa của bệnh đã trở nên ít phổ biến ở người lớn (The blinding form had become uncommon among adults).</li><li>Với <b>R2Q7</b>, quét từ khóa \"azithromycin for trachoma treatment\" ở đoạn 4 để xác định nguồn thuốc được cung cấp thông qua một sáng kiến quốc tế (It was donated through an international initiative).</li><li>Với <b>R2Q8</b>, quét từ khóa \"NOT mentioned\" ở đoạn 6 đối soát các thách thức thực tế (sự trở lại của mắt hột nếu lơ là giám sát, bệnh liên quan đến lão hóa/lối sống đô thị, áp lực từ sốt xuất huyết) với phương án hoàn toàn không xuất hiện là sự sụt giảm đột ngột về độ bao phủ tiêm chủng toàn quốc.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <strong>\"endemic\"</strong> ở đoạn 2 mô tả những căn bệnh lưu hành thường xuyên tại một địa phương, đồng nghĩa với thường xuyên được tìm thấy ở địa phương (regularly found locally).</li><li>Với <b>R2Q5</b>, từ <strong>\"rigorous\"</strong> ở đoạn 5 mô tả quy trình giám sát, kiểm tra chặt chẽ và kỹ lưỡng, sát nghĩa với nghiêm ngặt và kỹ lưỡng (strict and thorough).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung vào đại từ nhân xưng <strong>\"his\"</strong> ở đoạn 7. Áp dụng quy tắc đọc ngược lại: câu này nhắc đến phát biểu hoặc tuyên bố của Tổng Giám đốc WHO (The WHO Director-General) ca ngợi nỗ lực của Việt Nam. Do đó, \"his\" quy chiếu thẳng đến Tổng Giám đốc WHO.</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 về sự cần thiết phải duy trì giám sát liên tục, đầu tư lâu dài và không được chủ quan trước các mối đe dọa dịch bệnh mới nổi. Từ đó suy luận logic rằng những thành tựu đó phụ thuộc vào việc tiếp tục giám sát và đầu tư chứ không chỉ dựa vào thành công trong quá khứ.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi tra cứu thông tin trực tiếp (Chi tiết, Từ vựng, Quy chiếu) để ghi điểm nhanh. Sau đó, kết hợp toàn bộ bức tranh nội dung bài đọc để hoàn thành chính xác các câu hỏi suy luận, ý chính và mục đích tác giả.</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Vietnam achieved notable health results with modest resources, though vigilance remains essential",
+                "Vietnam eliminated every infectious disease nationwide largely through generous foreign donations",
+                "Trachoma is the only infectious disease that Vietnam has controlled successfully",
+                "International organisations have criticised Vietnam for relying on volunteers, not doctors"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how did the government extend vaccines to remote communes?</span>",
+              "options": [
+                "By building hospitals in every provincial capital",
+                "By closing schools during every disease outbreak",
+                "Through health volunteers and local clinics",
+                "Families were asked to travel to cities"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"endemic\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "newly discovered here",
+                "regularly found locally",
+                "rapidly spreading abroad",
+                "carefully recorded yearly"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what had changed by 2023 compared with three decades earlier?</span>",
+              "options": [
+                "Most patients had stopped needing surgery in four provinces",
+                "Four new hospitals had opened in high-risk provinces",
+                "The disease had spread to additional foreign countries",
+                "The blinding form had become uncommon among adults"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"rigorous\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "casual and informal",
+                "strict and thorough",
+                "expensive and slow",
+                "local and temporary"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"his\"</strong> in paragraph 7 refers to _______.</span>",
+              "options": [
+                "The WHO Director-General",
+                "A government minister",
+                "A health volunteer",
+                "A foreign researcher"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, how did Vietnam obtain azithromycin for trachoma treatment?</span>",
+              "options": [
+                "The government manufactured it in several state factories",
+                "Local farmers sold it at weekly village markets",
+                "Foreign tourists brought it into the country voluntarily",
+                "It was donated through an international initiative"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a future challenge?</span>",
+              "options": [
+                "The possible return of trachoma if surveillance weakens",
+                "Illnesses linked to ageing and modern urban lifestyles",
+                "A sudden decline in nationwide vaccination coverage",
+                "Fresh demands placed on hospitals by dengue fever"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about Vietnam's health achievements?</span>",
+              "options": [
+                "They were achieved entirely by foreign experts working alone in remote villages",
+                "They depend on continued monitoring and investment rather than on past success alone",
+                "They prove that wealthy countries no longer need to prevent any disease",
+                "They will stay permanent whatever happens to health spending in future years"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To describe Vietnam's disease-prevention successes and the challenges that remain",
+                "To criticise international organisations for ignoring Vietnam's smaller health programmes",
+                "To persuade readers that vaccines are unnecessary in modern developing countries",
+                "To compare Vietnamese hospitals with those found in several wealthy countries"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Choosing the Right Seeds for Successful Farming",
+            "text": "<p>Few decisions in agriculture are as consequential as the choice of seed. Long before a field is ploughed or irrigated, the seed determines the potential yield, the crop's resistance to pests and drought, and the quality of what finally reaches the market. This essay examines the factors growers should weigh, and it argues that the best seed is the one that matches a particular farm.</p><p>The first requirement is that seed should be <strong>viable</strong>, because a seed that cannot germinate is worthless however good its genetics. Seed that is old, damp, or poorly stored may fail to sprout, and even when it does, weak seedlings can leave gaps that reduce the final harvest. For this reason, many countries run certification schemes that test seed for germination, purity, and disease before sale. Farmers who buy uncertified seed save money in the short term but accept a risk that is difficult to measure.</p><p>Hybrid varieties are produced by crossing two carefully selected parent lines, and they often deliver more uniform plants and higher yields than traditional types. <strong>[1]</strong> Uniformity also brings a practical convenience, since machines can harvest evenly ripening crops far more easily. <strong>[2]</strong> Farmers must therefore buy fresh seed every season, which increases their dependence on commercial suppliers. <strong>[3]</strong> Open-pollinated varieties, by contrast, can be saved and replanted from one year to the next, which is why many smallholders value them for their low cost and local adaptation. <strong>[4]</strong> Neither system is superior in every circumstance, and the sensible choice depends on a farmer's capital, market, and access to suppliers.</p><p>Adaptation to local conditions is the second consideration, and it is often neglected. In regions where rainfall is erratic, drought-tolerant varieties of maize, sorghum, and millet can stabilise harvests, and breeders have also developed rice that survives several days of flooding. In the semi-arid highlands, for instance, farmers often prefer short-season varieties that ripen before the dry months, and yields <strong>there</strong> have been reported to rise noticeably when such seed is introduced.</p><p>Resistance to pests and disease is equally important, particularly on farms that cannot afford chemicals. A variety that is highly <strong>susceptible</strong> to a common fungus may need repeated spraying, which raises costs and can harm the environment, whereas resistant varieties allow farmers to reduce chemical use. Genetically modified seed has attracted fierce debate: supporters point to higher yields and lower pesticide use in some crops, while critics worry about corporate control, the spread of resistance in weeds, and effects on biodiversity.</p><p>A final concern is diversity, which is easily overlooked when attention is focused on yield. As farmers around the world have adopted a small number of high-yielding varieties, many traditional landraces, which carry useful traits such as tolerance of salty soils, have disappeared from fields. Seed banks, including the Svalbard Global Seed Vault in Norway, store samples as insurance, but conservation is most effective when farmers continue to grow and exchange diverse seed in practice.</p><p>In practice, choosing the right seed means balancing yield against cost, adaptation, resistance, and diversity. Extension officers, cooperatives, and local trials can help farmers test varieties on small plots before committing a whole season's income to an unfamiliar one. The most successful growers are rarely those who chase the newest variety but those who observe their own fields carefully and adjust their choices year by year.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và phần kết luận để nắm mạch thông tin: đoạn 1 giới thiệu tầm quan trọng của việc chọn hạt giống; các đoạn thân bài phân tích các yếu tố kiểm định chất lượng, hạt giống lai, điều kiện thích nghi ở vùng cao nguyên, rủi ro liên quan đến biến đổi gen và độc quyền công ty, cùng với vai trò của ngân hàng hạt giống; đoạn cuối đúc kết rằng lựa chọn giống cần cân nhắc nhiều yếu tố cạnh tranh và thử nghiệm thực tế. Do đó, phương án đúng phải bao quát trọn vẹn việc lựa chọn hạt giống cần cân bằng giữa sức sống, tính thích nghi, khả năng kháng bệnh và sự đa dạng cho từng trang trại cụ thể.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện:<ul><li>Với <b>R3Q2</b>, quét từ khóa \"certification schemes test seed\" ở đoạn 2 để xác định các chương trình chứng nhận kiểm tra hạt giống về tỷ lệ nảy mầm, độ tinh khiết và không có dịch bệnh (Germination rates, purity, and absence of disease).</li><li>Với <b>R3Q5</b>, quét từ khóa \"semi-arid highlands\" ở đoạn 4 để tìm lý do nông dân vùng cao nguyên bán khô hạn thích các giống ngắn ngày vì cây trồng chín trước khi các tháng khô hạn đến (The crops ripen before the dry months arrive).</li><li>Với <b>R3Q8</b>, quét từ khóa \"NOT mentioned\" ở đoạn 5 đối soát các chi tiết thực tế (chi phí cao do phun thuốc nấm, mối lo về kiểm soát công ty đối với nguồn cung hạt giống, cỏ dại kháng thuốc) với phương án hoàn toàn không xuất hiện là lệnh cấm hạt giống biến đổi gen ở mọi quốc gia.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <strong>\"viable\"</strong> ở đoạn 2 đi kèm với việc hạt giống có khả năng nảy mầm và phát triển thành cây khỏe mạnh, đồng nghĩa với có thể sinh trưởng thành công (able to grow successfully).</li><li>Với <b>R3Q7</b>, từ <strong>\"susceptible\"</strong> ở đoạn 5 miêu tả các giống cây trồng dễ bị tổn thương trước dịch bệnh hoặc thuốc diệt cỏ, sát nghĩa với dễ bị tổn thương (vulnerable).</li></ul></li><li><b>Dạng câu hỏi Chèn câu (Sentence Insertion - R3Q4):</b> Đọc kỹ câu cần chèn đề cập đến việc \"sự tiện lợi đó đi kèm với một cái giá phải trả, bởi vì hạt giống được giữ lại từ vụ mùa lai không tái tạo lại các cây giống y hệt một cách đáng tin cậy\". Cần tìm vị trí ngay sau khi tác giả bàn về sự tiện lợi của hạt giống lai (tức vị trí <b>[1]</b> hoặc <b>[2]</b> tùy theo cấu trúc đoạn văn bản gốc khi nhắc tới hạt giống lai - cụ thể là vị trí <b>[2]</b> ngay sau câu giới thiệu về giống lai).</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Tập trung vào trạng từ chỉ địa điểm <strong>\"there\"</strong> ở đoạn 4. Áp dụng quy tắc đọc ngược lại: câu này nhắc đến việc nông dân canh tác tại các vùng cao nguyên bán khô hạn (the highlands). Do đó, \"there\" quy chiếu thẳng đến vùng cao nguyên (In the highlands).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 về việc cân nhắc nhiều yếu tố cạnh tranh khi chọn giống và tầm quan trọng của việc thử nghiệm trên từng trang trại. Từ đó suy luận hợp lý rằng các lựa chọn khôn ngoan đòi hỏi phải cân nhắc nhiều yếu tố cạnh tranh và kiểm chứng chúng trên từng trang trại.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi tra cứu thông tin trực tiếp (Chi tiết, Từ vựng, Quy chiếu) bằng cách quét từ khóa nhanh. Sau đó, kết hợp toàn bộ bức tranh nội dung bài đọc để hoàn thành chính xác các câu hỏi chèn câu, suy luận và ý chính tổng quan.</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Hybrid seed is always superior to traditional varieties on every farm",
+                "Genetically modified crops should be banned because they harm biodiversity everywhere",
+                "Farmers should save their own seed because certification schemes are pointless",
+                "Seed choice should balance viability, adaptation, resistance, and diversity for each particular farm"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do certification schemes test seed for?</span>",
+              "options": [
+                "Resistance to drought in the semi-arid highland regions",
+                "Suitability for harvesting by machine on large farms",
+                "Germination rates, purity, and absence of disease",
+                "Whether the plants can be replanted in following years"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"viable\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "able to grow successfully",
+                "too expensive to buy",
+                "easy to transport",
+                "free from all chemicals"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'That convenience has a cost, however, because seed saved from a hybrid crop does not reliably reproduce the same plants.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do farmers in the semi-arid highlands prefer short-season varieties?</span>",
+              "options": [
+                "Flooding damages crops that mature in the wet season",
+                "Local markets pay higher prices for early harvests",
+                "Government schemes supply them without any charge",
+                "The crops ripen before the dry months arrive"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"there\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "In the highlands",
+                "In flooded paddies",
+                "In seed banks",
+                "In city markets"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"susceptible\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "immune",
+                "grateful",
+                "vulnerable",
+                "indifferent"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Higher costs caused by repeated spraying against common fungus",
+                "Bans on modified seed imposed in every country",
+                "Concerns about corporate control over the global seed supply",
+                "Weeds developing resistance to the chemicals used on crops"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about seed selection?</span>",
+              "options": [
+                "Sound choices require weighing several competing factors and testing them on each farm",
+                "Farmers who choose traditional landraces always earn more than commercial growers",
+                "Seed banks make the planting of diverse seed in fields unnecessary",
+                "Newer varieties are certain to outperform every older variety in yield"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade governments to ban hybrid seed from commercial farms",
+                "To advertise certified seed to small farmers abroad",
+                "To explain how growers can choose suitable seed carefully",
+                "To describe the history of the Svalbard seed vault"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Rise of Individualism in Modern Society",
+            "text": "<p>Few ideas have shaped the modern world as profoundly as individualism, the belief that the person rather than the group is the basic unit of moral and social life. In societies shaped by this belief, people make their own decisions about work, marriage, and religion. Whether the result is liberation or isolation has been debated for nearly two centuries, and this essay examines the historical roots of individualism, the forces that sustain it, and its social costs.</p><p>The roots of individualism lie in several earlier movements of European thought and religion. The Renaissance celebrated human potential, the Reformation encouraged believers to interpret scripture personally, and Enlightenment thinkers argued that individuals possess natural rights that governments must respect. The French writer Alexis de Tocqueville, writing in the 1830s, used the word individualism to describe a feeling that leads citizens to withdraw into a small circle of family and friends. Today the idea is so <strong>ubiquitous</strong> that it often passes unnoticed.</p><p>The Industrial Revolution accelerated this shift by drawing millions of people from villages into growing cities. <strong>[1]</strong> In villages, livelihood, marriage, and reputation had largely depended on family and neighbours. <strong>[2]</strong> Factory work, by contrast, offered wages paid to individuals, which made it possible for workers to rent a room, choose a trade, and marry without seeking the approval of elders. <strong>[3]</strong> Independence of this kind was liberating, yet it loosened the ties that had once offered help in sickness, unemployment, and old age. <strong>[4]</strong> This reliance on institutions rather than relatives encouraged people to see their lives as personal projects.</p><p>Consumer culture and digital technology have since extended the reach of individualism. Advertising addresses buyers as unique persons with distinctive tastes, and social media invite users to curate public profiles through which individuals present <strong>themselves</strong> to an audience of acquaintances and strangers. Algorithms then tailor news, music, and shopping suggestions to each user, so that two neighbours may inhabit very different information worlds. Critics note that this personalisation can narrow shared experience even as it widens personal choice.</p><p>Individualism is not equally strong in every part of the world today. The Dutch social psychologist Geert Hofstede, whose surveys of employees became influential in the 1970s, ranked the United States, Australia, and the United Kingdom as highly individualist. Many East Asian and Latin American societies, by contrast, scored as more collectivist. Such rankings have been criticised as oversimplified, however, and researchers have observed that younger people in rapidly urbanising countries increasingly emphasise personal choice in education, careers, and marriage.</p><p>Critics argue that unchecked individualism can be <strong>corrosive</strong> to the social bonds on which communities depend. The American political scientist Robert Putnam claimed in Bowling Alone that membership of clubs, unions, and congregations in the United States fell sharply in the late twentieth century. Rising reports of loneliness in many wealthy countries have led some governments to treat it as a public health concern, although researchers still debate how far individualism, rather than ageing or housing patterns, is responsible.</p><p>Individualism has nonetheless delivered real benefits that few people would willingly surrender. It underpins modern protections for freedom of speech and conscience, has widened opportunities for women and minorities to pursue careers of their choosing, and has encouraged the creativity and entrepreneurship associated with economic growth. The challenge for contemporary societies is therefore not to reject personal freedom but to pair it with institutions, communities, and habits of mutual obligation that give that freedom a shared purpose.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi đọc hiểu này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu và phần kết luận để nắm mạch thông tin: đoạn 1 giới thiệu sự gia tăng của chủ nghĩa cá nhân; các đoạn thân bài thảo luận về góc nhìn lịch sử (Tocqueville), các yếu tố thúc đẩy kinh tế-xã hội, vai trò của công nghệ và thuật toán, các khảo sát quốc tế (Hofstede), cũng như những hệ lụy đối với sự cô lập và trách nhiệm chung; đoạn cuối đúc kết sự cần thiết phải cân bằng giữa tự do cá nhân và nghĩa vụ cộng đồng. Do đó, phương án đúng phải bao quát trọn vẹn việc chủ nghĩa cá nhân mở rộng tự do cá nhân nhưng đồng thời làm dấy lên những lo ngại về các mối liên kết xã hội suy yếu.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực diện:<ul><li>Với <b>R4Q2</b>, quét từ khóa \"Tocqueville\" ở đoạn 2 để xác định ông dùng từ này để mô tả những người công dân rút lui vào các vòng tròn riêng tư nhỏ hẹp (To describe citizens withdrawing into small private circles).</li><li>Với <b>R4Q5</b>, quét từ khóa \"algorithms affect two neighbours\" ở đoạn 4 để tìm tác động của thuật toán khiến mỗi người có thể sống trong một thế giới thông tin rất khác nhau (Each may inhabit a very different information world).</li><li>Với <b>R4Q8</b>, quét từ khóa \"NOT mentioned\" ở đoạn 5 đối soát các thông tin thực tế (khảo sát của Hofstede thập niên 1970, các xã hội Mỹ Latinh mang tính tập thể hơn, giới trẻ đô thị hóa chuộng quyền lựa chọn) với phương án hoàn toàn sai lệch là Hofstede xếp hạng Australia là quốc gia ít mang tính cá nhân nhất.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>With <b>R4Q3</b>, từ <strong>\"ubiquitous\"</strong> ở đoạn 2 mô tả sự xuất hiện phổ biến của chủ nghĩa cá nhân trong thế giới hiện đại, đồng nghĩa với có mặt ở khắp mọi nơi (found everywhere).</li><li>Với <b>R4Q7</b>, từ <strong>\"corrosive\"</strong> ở đoạn 6 miêu tả tác động ăn mòn, gây tổn hại đến các mối quan hệ xã hội truyền thống, sát nghĩa với gây tổn hại, hủy hoại (damaging).</li></ul></li><li><b>Dạng câu hỏi Chèn câu (Sentence Insertion - R4Q4):</b> Đọc kỹ câu cần chèn đề cập đến việc \"những mất mát đó dần được bù đắp bởi các chương trình bảo hiểm và lương hưu công cộng, chuyển một phần gánh nặng từ gia đình sang nhà nước\". Cần tìm vị trí ngay sau khi tác giả bàn về việc gia đình mở rộng thu hẹp và suy giảm vai trò hỗ trợ truyền thống (tức vị trí <b>[4]</b> ở cuối đoạn văn thảo luận về sự chuyển dịch an sinh xã hội).</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Tập trung vào đại từ phản thân <strong>\"themselves\"</strong> ở đoạn 4. Áp dụng quy tắc đọc ngược lại: câu này nhắc đến những cá nhân tự cô lập mình trong các nhóm sở thích riêng biệt trên không gian mạng. Do đó, \"themselves\" quy chiếu thẳng đến các cá nhân (Individuals).</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 5, 6 và 7 về tác động đa chiều của chủ nghĩa cá nhân (cả mặt tích cực về tự do lẫn mặt tiêu cực về sự cô lập), từ đó nhận thấy xã hội cần tìm điểm cân bằng. Từ đó suy luận hợp lý rằng tác động của chủ nghĩa cá nhân mang tính đa chiều, vì vậy các xã hội phải cân bằng giữa tự do và nghĩa vụ chia sẻ.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi tra cứu thông tin trực tiếp (Chi tiết, Từ vựng, Quy chiếu) bằng cách quét từ khóa nhanh. Sau đó, kết hợp toàn bộ bức tranh nội dung bài đọc để hoàn thành chính xác các câu hỏi chèn câu, suy luận và ý chính tổng quan.</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Collectivist societies have disappeared completely since the nineteenth century began",
+                "Individualism has expanded personal freedom while raising concerns about weaker social bonds",
+                "Social media alone created the modern preference for personal independence",
+                "Economic growth requires people to abandon every form of community life"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how did Tocqueville use the word individualism?</span>",
+              "options": [
+                "To praise the economic benefits of open competitive markets",
+                "To criticise religious leaders who opposed new scientific ideas",
+                "To describe citizens withdrawing into small private circles",
+                "To argue that governments must always protect natural rights"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"ubiquitous\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "found everywhere",
+                "strongly disputed",
+                "recently invented",
+                "deeply admired"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such losses were gradually offset by insurance schemes and public pensions, which transferred part of the burden from the family to the state.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, how may algorithms affect two neighbours?</span>",
+              "options": [
+                "Both receive identical news but different shopping suggestions daily",
+                "Each may inhabit a very different information world",
+                "Neither can access public profiles from the other",
+                "They inevitably start sharing identical music tastes"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"themselves\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "Individuals",
+                "Advertisers",
+                "Acquaintances",
+                "Algorithms"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"corrosive\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "supportive",
+                "irrelevant",
+                "damaging",
+                "acceptable"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> stated?</span>",
+              "options": [
+                "Hofstede's surveys became influential among scholars in the 1970s",
+                "Hofstede ranked Australia as the least individualist country",
+                "Many Latin American societies were scored as more collectivist",
+                "Younger people in urbanising countries increasingly value personal choice"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 5, 6, and 7 about individualism?</span>",
+              "options": [
+                "It has become equally strong in every country on earth today",
+                "It has been proved to cause loneliness without any doubt",
+                "It should be abolished in favour of strict collectivist rules",
+                "Its effects are mixed, so societies must balance freedom with shared obligations"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade readers that collectivist societies are always much happier",
+                "To recommend stricter limits on social media use",
+                "To examine the origins, spread, and consequences of individualism",
+                "To report new survey results from several European countries"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your English friend, Mark.</p> He is planning to move to your area and wants some advice about finding a suitable place to live.",
+          "content": "<p class='mb-1'>I am thinking about moving to your city for work next month, but I do not know much about the housing situation there.</p><ul><li>What should I pay attention to when choosing a house in your area?</li><li>Can you recommend a good neighborhood or street to live in?</li><li>Do you know any housing services or have any other advice for me?</li></ul>",
+          "description": "Write an email responding to Mark. You should write at least 120 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (thư thân mật) gửi cho bạn bè để đưa lời khuyên về chỗ ở.</li><li>Đề bài yêu cầu bạn trả lời 3 nội dung chính: những lưu ý khi chọn nhà, gợi ý khu vực phù hợp và lời khuyên hoặc dịch vụ nhà ở.</li><li>Bạn cần viết với giọng văn thân thiện, tự nhiên nhưng vẫn rõ ràng và logic.</li><li>Độ dài tối thiểu là 120 từ, tuy nhiên nên viết khoảng 140–180 từ để phát triển ý đầy đủ hơn.</li><li>Đây là dạng bài mang tính tư vấn nên nên sử dụng nhiều cấu trúc đưa lời khuyên.</li><li>Hãy cố gắng đưa ví dụ thực tế hoặc lý do cụ thể để bài viết thuyết phục hơn.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Bắt đầu bằng lời chào thân mật như: Dear Mark,</li><li><strong>Opening:</strong> Cảm ơn thư và dẫn vào chủ đề. Ví dụ: I was glad to hear that you are planning to move to my city.</li><li><strong>Body paragraph 1:</strong> Đưa ra những điều cần chú ý khi chọn nhà như an ninh, giá thuê và giao thông. Ví dụ: You should choose a safe area with convenient public transportation.</li><li><strong>Body paragraph 2:</strong> Gợi ý khu vực hoặc con đường phù hợp để sinh sống và giải thích lý do.</li><li><strong>Body paragraph 3:</strong> Đề xuất dịch vụ nhà ở hoặc đưa thêm lời khuyên thực tế. Ví dụ: You can search for apartments on reliable housing websites or ask local agents for help.</li><li><strong>Closing:</strong> Kết thúc bằng lời chúc hoặc lời đề nghị hỗ trợ thêm. Ví dụ: Let me know if you need more information. I would be happy to help you.</li><li><strong>Sign-off:</strong> Dùng cách kết thúc thân mật như: Best wishes, Take care, hoặc Yours.</li><li>Mỗi đoạn nên có 2–3 câu để bài viết rõ ràng và dễ đọc.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại đơn để mô tả khu vực và đưa ra lời khuyên.</li><li>Dùng các cấu trúc khuyên nhủ như should, should not, had better, it is important to.</li><li>Kết hợp câu đơn và câu phức để tăng điểm Grammar.</li><li>Tránh lặp từ “house” bằng cách dùng apartment, accommodation hoặc place to live.</li><li>Sử dụng các từ nối để liên kết ý logic hơn.</li><li>Hãy đưa ra ít nhất một ví dụ cụ thể để bài viết tự nhiên hơn.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Residential area:</strong> Khu dân cư</li><li><strong>Cost of living:</strong> Chi phí sinh hoạt</li><li><strong>Public transportation:</strong> Giao thông công cộng</li><li><strong>Housing service:</strong> Dịch vụ nhà ở</li><li><strong>Rental price:</strong> Giá thuê nhà</li><li><strong>Safe neighborhood:</strong> Khu vực an toàn</li><li><strong>Convenient location:</strong> Vị trí thuận tiện</li><li><strong>Real estate agent:</strong> Môi giới bất động sản</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>In addition:</strong> Ngoài ra</li><li><strong>Besides:</strong> Bên cạnh đó</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>For example:</strong> Ví dụ</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I think you would really enjoy living here.</strong> Tôi nghĩ bạn sẽ thực sự thích sống ở đây.</li><li><strong>I am sure this area would suit your lifestyle.</strong> Tôi chắc rằng khu vực này sẽ phù hợp với lối sống của bạn.</li><li><strong>I hope my advice will help you make a good decision.</strong> Tôi hy vọng lời khuyên của tôi sẽ giúp bạn đưa ra quyết định tốt.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không trả lời đầy đủ cả 3 câu hỏi trong đề bài.</li><li>Dùng văn phong quá trang trọng thay vì thân mật.</li><li>Viết quá ngắn và thiếu giải thích.</li><li>Lặp lại từ “house” hoặc “good” quá nhiều.</li><li>Không chia đoạn rõ ràng.</li><li>Thiếu phần kết thúc thư hoặc lời chào cuối thư.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra xem bài đã vượt 120 từ chưa.</li><li>Đảm bảo đã trả lời đầy đủ tất cả bullet points.</li><li>Kiểm tra lỗi chia động từ và chính tả.</li><li>Đọc lại để kiểm tra tính logic giữa các câu.</li><li>Đảm bảo bài có mở đầu và kết thúc phù hợp.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tưởng tượng bạn đang thực sự giúp đỡ một người bạn chuyển đến nơi ở mới.</li><li>Ưu tiên sự rõ ràng và tự nhiên hơn việc cố dùng cấu trúc quá khó.</li><li>Đưa ra lời khuyên thực tế và dễ hiểu sẽ giúp bài viết thuyết phục hơn.</li><li>Một bài viết logic, đủ ý và ít lỗi ngữ pháp sẽ giúp bạn đạt điểm cao.</li><li>Đừng cố học thuộc văn mẫu vì đề có thể thay đổi chi tiết nhỏ.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Urbanization has become a major trend in many countries around the world. More and more people are moving from rural areas to cities in search of better opportunities and living conditions.</p><p class='mb-1'>While urbanization can bring economic growth and modern facilities, it may also create several social and environmental problems.</p><p class='mb-1'><strong>Discuss the advantages and disadvantages of urbanization.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages and disadvantages of urbanization. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Advantages and Disadvantages Essay</strong>. Bạn cần phân tích cả mặt tích cực và tiêu cực của quá trình đô thị hóa.</li><li>Từ khóa quan trọng là “urbanization”, “advantages”, và “disadvantages”.</li><li>Bạn phải trình bày cân bằng giữa hai phía để đạt điểm cao ở tiêu chí Task Fulfilment.</li><li>Đề bài liên quan đến xã hội và môi trường nên cần dùng từ vựng học thuật ở mức B1/B2.</li><li>Bài viết nên dài khoảng 270–320 từ để có đủ không gian phát triển ý.</li><li>Không nên viết quá chung chung; hãy đưa ra ví dụ cụ thể như giao thông, việc làm hoặc ô nhiễm.</li><li>Hãy xác định rõ từng luận điểm trước khi bắt đầu viết.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu xu hướng đô thị hóa và nêu rõ bài viết sẽ phân tích cả lợi ích và tác hại. Ví dụ: Urbanization has changed the way people live and work in modern society.</li><li><strong>Body paragraph 1:</strong> Trình bày lợi ích của đô thị hóa như tạo việc làm, phát triển kinh tế và cải thiện cơ sở hạ tầng.</li><li><strong>Topic sentence mẫu:</strong> One major advantage of urbanization is that it creates more employment opportunities.</li><li><strong>Explanation:</strong> Giải thích vì sao thành phố có nhiều công ty và dịch vụ hơn.</li><li><strong>Example:</strong> Ví dụ về người trẻ chuyển lên thành phố để tìm việc tốt hơn.</li><li><strong>Body paragraph 2:</strong> Trình bày nhược điểm như ô nhiễm, kẹt xe và quá tải dân số.</li><li><strong>Topic sentence mẫu:</strong> However, rapid urbanization can also cause serious environmental and social problems.</li><li><strong>Explanation:</strong> Phân tích áp lực lên giao thông, nhà ở và môi trường.</li><li><strong>Example:</strong> Ví dụ về tình trạng tắc đường hoặc ô nhiễm không khí ở các thành phố lớn.</li><li><strong>Conclusion:</strong> Tóm tắt cả hai mặt và đưa ra nhận định chung. Ví dụ: In conclusion, urbanization offers many benefits, but governments should manage it carefully to reduce its negative impacts.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại đơn để mô tả xu hướng và sự thật chung.</li><li>Dùng câu phức với although, because, while để tăng điểm Grammar.</li><li>Phát triển ý theo cấu trúc: ý chính → giải thích → ví dụ.</li><li>Tránh lặp từ “city” hoặc “urbanization” bằng cách dùng “urban development” hoặc “modern cities”.</li><li>Sử dụng từ nối hợp lý để bài viết mạch lạc hơn.</li><li>Hãy cố gắng sử dụng từ vựng liên quan đến xã hội, môi trường và kinh tế.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Economic growth:</strong> Tăng trưởng kinh tế</li><li><strong>Job opportunities:</strong> Cơ hội việc làm</li><li><strong>Public infrastructure:</strong> Cơ sở hạ tầng công cộng</li><li><strong>Traffic congestion:</strong> Tắc nghẽn giao thông</li><li><strong>Air pollution:</strong> Ô nhiễm không khí</li><li><strong>Overpopulation:</strong> Quá tải dân số</li><li><strong>Living standards:</strong> Mức sống</li><li><strong>Urban development:</strong> Phát triển đô thị</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly:</strong> Thứ nhất</li><li><strong>Furthermore:</strong> Hơn nữa</li><li><strong>In addition:</strong> Ngoài ra</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>For example:</strong> Ví dụ</li><li><strong>On the other hand:</strong> Mặt khác</li><li><strong>In conclusion:</strong> Kết luận lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Urban development:</strong> Cách diễn đạt khác của urbanization</li><li><strong>Modern metropolitan areas:</strong> Các khu đô thị hiện đại</li><li><strong>Migration from rural areas:</strong> Sự di chuyển từ nông thôn lên thành phố</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>One obvious benefit is that...</strong> Một lợi ích rõ ràng là...</li><li><strong>A serious drawback is...</strong> Một bất lợi nghiêm trọng là...</li><li><strong>This can lead to...</strong> Điều này có thể dẫn đến...</li><li><strong>Compared with rural areas...</strong> So với khu vực nông thôn...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ viết về ưu điểm hoặc chỉ viết về nhược điểm.</li><li>Không có ví dụ minh họa cho luận điểm.</li><li>Viết đoạn quá ngắn và thiếu giải thích.</li><li>Lặp từ “city”, “good”, hoặc “bad” quá nhiều.</li><li>Dùng từ nối không phù hợp khiến bài viết thiếu logic.</li><li>Kết luận quá ngắn hoặc không tóm tắt đúng nội dung.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem bài đã đủ ít nhất 250 từ chưa.</li><li>Đảm bảo đã trình bày cả advantages và disadvantages.</li><li>Kiểm tra lỗi chia động từ và chính tả.</li><li>Xem lại Topic sentence của từng đoạn.</li><li>Đảm bảo các ý được liên kết bằng từ nối phù hợp.</li><li>Kiểm tra phần kết luận có rõ ràng và đầy đủ không.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy ưu tiên tính logic và rõ ràng thay vì cố viết quá học thuật.</li><li>Mỗi đoạn chỉ nên tập trung vào một ý chính.</li><li>Đưa ví dụ thực tế sẽ giúp bài viết thuyết phục hơn.</li><li>Không cần dùng quá nhiều từ khó nếu bạn không chắc cách sử dụng.</li><li>Một bài viết mạch lạc, đầy đủ ý và ít lỗi sẽ giúp bạn đạt điểm B2 tốt.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "clothes",
+            "video calls and text messages"
+          ],
+          "questions": [
+            "What kind of clothes do you usually like to wear?",
+            "Do you think clothes are important for making a good impression? Why?",
+            "Have your clothing styles changed compared to the past?",
+            "Do you prefer making video calls or sending text messages? Why?",
+            "How often do you use video calls to communicate with other people?",
+            "Do you think communication technology has changed the way people interact with each other?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 gồm 6 câu hỏi ngắn trong khoảng 3 phút nhằm kiểm tra khả năng phản xạ và giao tiếp tự nhiên của bạn.</li><li><strong>Topic A (Wearing Clothes):</strong> Các câu hỏi xoay quanh phong cách ăn mặc, tầm quan trọng của quần áo và sự thay đổi trong sở thích thời trang. Chủ đề này kiểm tra vốn từ mô tả ngoại hình và khả năng giải thích sở thích cá nhân.</li><li><strong>Topic B (Video Calls and Text Messages):</strong> Các câu hỏi liên quan đến việc sử dụng cuộc gọi video và tin nhắn trong giao tiếp hằng ngày. Giám khảo muốn đánh giá khả năng nêu quan điểm và nói về công nghệ trong cuộc sống.</li><li>Tiêu chí chấm điểm gồm độ trôi chảy, vốn từ, ngữ pháp và phát âm.</li><li>Bạn nên trả lời khoảng 25–35 giây cho mỗi câu hỏi và đảm bảo phân chia thời gian đều giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc ARE: Answer → Reason → Example để trả lời mạch lạc.</li><li><strong>Ví dụ Topic A:</strong> I usually wear casual clothes because they are comfortable and suitable for my daily activities. For example, I often wear jeans and T-shirts when going to university.</li><li><strong>Ví dụ Topic B:</strong> I prefer video calls because I can see facial expressions and communicate more naturally with my friends.</li><li>Luôn tự hỏi Why? hoặc How? để mở rộng câu trả lời thay vì nói quá ngắn.</li><li>Khi chuyển ý, bạn có thể dùng câu như: Another point worth mentioning is that...</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định và dùng filler như actually, well hoặc to be honest để tránh im lặng.</li><li>Topic A thường dùng hiện tại đơn để mô tả thói quen ăn mặc và quá khứ đơn khi nói về sự thay đổi trong quá khứ.</li><li>Topic B thường dùng hiện tại đơn và hiện tại hoàn thành để nói về công nghệ giao tiếp.</li><li>Nếu quên từ vựng, hãy diễn đạt bằng từ đơn giản hơn thay vì dừng lại quá lâu.</li><li>Vocabulary for Topic A: casual clothes (quần áo thường ngày), fashion style (phong cách thời trang), comfortable outfit (trang phục thoải mái), make a good impression (tạo ấn tượng tốt).</li><li>Vocabulary for Topic B: video conference (cuộc gọi video), instant messaging (nhắn tin tức thời), stay connected (giữ liên lạc), digital communication (giao tiếp kỹ thuật số).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>I prefer wearing comfortable clothes. – Tôi thích mặc quần áo thoải mái.</li><li>Clothing styles can reflect personality. – Phong cách ăn mặc có thể phản ánh tính cách.</li><li>First impressions are very important in daily life. – Ấn tượng đầu tiên rất quan trọng trong cuộc sống.</li><li>Video calls make communication more personal. – Cuộc gọi video làm giao tiếp mang tính cá nhân hơn.</li><li>Text messages are convenient and quick. – Tin nhắn tiện lợi và nhanh chóng.</li><li>Technology helps people stay connected easily. – Công nghệ giúp mọi người giữ liên lạc dễ dàng.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước hết.</li><li>Besides that – bên cạnh đó.</li><li>For example – ví dụ như.</li><li>However – tuy nhiên.</li><li>As a result – kết quả là.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>Personally, I prefer simple and comfortable clothes. – Cá nhân tôi thích quần áo đơn giản và thoải mái.</li><li>From my point of view, appearance can affect other people's opinions. – Theo quan điểm của tôi, ngoại hình có thể ảnh hưởng đến đánh giá của người khác.</li><li>I think fashion is a way to express individuality. – Tôi nghĩ thời trang là cách thể hiện cá tính.</li><li>In my opinion, video calls are more effective than text messages. – Theo tôi, gọi video hiệu quả hơn nhắn tin.</li><li>I believe communication technology saves a lot of time. – Tôi tin rằng công nghệ giao tiếp giúp tiết kiệm thời gian.</li><li>As far as I am concerned, text messages are suitable for short conversations. – Theo quan điểm của tôi, tin nhắn phù hợp với các cuộc trò chuyện ngắn.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trả lời Yes hoặc No mà không giải thích thêm.</li><li>Topic A: Chỉ mô tả quần áo mà không nói lý do yêu thích.</li><li>Topic B: Chỉ nói công nghệ tiện lợi mà không đưa ví dụ thực tế.</li><li>Dùng sai thì khi nói về sự thay đổi trong quá khứ.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Bạn có thể dùng câu: That is an interesting question, let me think for a second.</li><li>Nếu quên từ fashionable, bạn có thể nói clothes that look modern and attractive.</li><li>Topic A: Nếu bí ý, hãy nói về sự thoải mái hoặc giá cả của quần áo.</li><li>Topic B: Nếu không biết nói gì thêm, hãy nói về lợi ích của việc giữ liên lạc với gia đình và bạn bè.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây là một cuộc trò chuyện thân mật thay vì một bài phát biểu.</li><li>Khi chuyển từ Topic A sang Topic B, hãy thay đổi vốn từ phù hợp với công nghệ giao tiếp.</li><li>Độ trôi chảy và sự tự nhiên quan trọng hơn việc cố dùng quá nhiều từ khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>You are planning to go to the cinema with your friends this weekend.</p><p class='mb-1'>You are considering the following movie genres:</p><ul><li>Option 1: Watch an action movie</li><li>Option 2: Watch a romantic movie</li><li>Option 3: Watch a comedy movie</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống yêu cầu bạn lựa chọn thể loại phim phù hợp để đi xem cùng bạn bè.</li><li>Ba lựa chọn gồm phim hành động, phim tình cảm và phim hài.</li><li>Giám khảo muốn đánh giá khả năng so sánh, lập luận và bảo vệ ý kiến của bạn.</li><li>Thời gian khoảng 4 phút nên bạn cần phân chia hợp lý cho cả ba lựa chọn.</li><li>Bạn nên phân tích ưu và nhược điểm của từng thể loại phim trước khi kết luận.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E: Introduction → Comparison/Body → Ending.</li><li>Option 1: Phim hành động hấp dẫn và kịch tính nhưng đôi khi quá ồn ào hoặc căng thẳng.</li><li>Option 2: Phim tình cảm phù hợp với những người thích cảm xúc nhưng có thể hơi chậm với một số người.</li><li>Option 3: Phim hài giúp mọi người thư giãn và tạo không khí vui vẻ khi đi cùng bạn bè.</li><li>Hãy liên hệ với trải nghiệm xem phim thực tế để bài nói tự nhiên hơn.</li><li>Dùng các từ nối đối lập như however hoặc on the other hand để chuyển ý mượt mà.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì phân tích hoàn toàn tách biệt.</li><li>Dùng hiện tại đơn để nêu quan điểm chung và would để nói sở thích cá nhân.</li><li>Nếu quên từ comedy, bạn có thể nói a movie that makes people laugh.</li><li>Đưa ví dụ về bộ phim hoặc trải nghiệm cá nhân để tăng tính thuyết phục.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Exciting movie scenes – các cảnh phim hấp dẫn.</li><li>Create a relaxing atmosphere – tạo bầu không khí thư giãn.</li><li>Enjoy quality time with friends – tận hưởng thời gian vui vẻ với bạn bè.</li><li>Emotional storyline – cốt truyện giàu cảm xúc.</li><li>Keep the audience entertained – giữ khán giả cảm thấy thích thú.</li><li>Have a good sense of humor – có khiếu hài hước.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước hết.</li><li>In addition – thêm vào đó.</li><li>For instance – ví dụ như.</li><li>On the other hand – mặt khác.</li><li>In conclusion – kết luận lại.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I strongly believe that comedy movies are the best choice for a group of friends. – Tôi thật sự tin rằng phim hài là lựa chọn tốt nhất cho một nhóm bạn.</li><li>Compared to romantic movies, action movies are more exciting. – So với phim tình cảm, phim hành động thú vị hơn.</li><li>If I had to choose, I would definitely watch a comedy because it helps everyone relax. – Nếu phải chọn, tôi chắc chắn sẽ xem phim hài vì nó giúp mọi người thư giãn.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ tập trung nói về lựa chọn yêu thích mà không phân tích các lựa chọn còn lại.</li><li>Lặp đi lặp lại từ good hoặc interesting thay vì dùng exciting, entertaining hoặc emotional.</li><li>Không đưa ra quyết định cuối cùng rõ ràng.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ chuyên môn, hãy mô tả cảm giác khi xem phim như funny, exciting hoặc relaxing.</li><li>Bạn có thể dùng câu: Let's consider this option from another perspective.</li><li>Nếu bí ở một lựa chọn, hãy chuyển sang lựa chọn khác thay vì dừng quá lâu.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như đang thảo luận thật với bạn bè để chọn bộ phim phù hợp nhất.</li><li>Ngay cả khi chọn một lựa chọn, bạn vẫn nên công nhận ưu điểm của các lựa chọn khác để thể hiện tư duy cân bằng.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The Negative Effects of Communication Technology",
+          "mindmap": {
+            "title": "Communication Technology",
+            "ideas": [
+              "Reduced face-to-face interaction",
+              "Dependence on smartphones and social media",
+              "Privacy and cybersecurity problems",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Do you think communication technology makes people less social in real life?",
+            "How can people use communication technology in a healthier way?",
+            "Should parents control children's use of smartphones and social media?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn nói về những tác hại của công nghệ giao tiếp trong xã hội hiện đại.</li><li>Ba nhánh chính gồm giảm giao tiếp trực tiếp, phụ thuộc vào điện thoại và các vấn đề bảo mật.</li><li>Nhánh thứ tư có thể phát triển theo hướng ảnh hưởng đến sức khỏe tinh thần hoặc học tập.</li><li>Giám khảo đánh giá khả năng phát triển ý tưởng, lập luận logic và sử dụng ví dụ phù hợp.</li><li>Thời gian khoảng 5 phút, trong đó khoảng 3–3.5 phút dành cho bài nói chính và phần còn lại cho follow-up questions.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc FEEL: Point → Explanation → Example → Link.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about the negative effects of communication technology on modern life.</li><li><strong>Ví dụ 2:</strong> In my opinion, spending too much time on smartphones can reduce real-life interaction.</li><li>Ở nhánh đầu tiên, hãy nói về việc mọi người ít trò chuyện trực tiếp hơn.</li><li>Ở nhánh thứ hai, hãy đề cập đến việc nghiện điện thoại và mạng xã hội.</li><li>Đi theo mindmap để tránh lặp ý và giữ bài nói mạch lạc.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Sử dụng cụm chuyển ý như moving on to another problem để nối các nhánh mindmap.</li><li>Dùng hiện tại đơn để nói vấn đề chung và hiện tại hoàn thành để nói sự thay đổi trong xã hội.</li><li>Thay vì lặp communication technology, bạn có thể dùng digital communication hoặc online communication tools.</li><li>Kết hợp ví dụ thực tế để tăng tính thuyết phục.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Reduce face-to-face interaction – giảm giao tiếp trực tiếp.</li><li>Become addicted to smartphones – trở nên nghiện điện thoại thông minh.</li><li>Spend excessive time online – dành quá nhiều thời gian trực tuyến.</li><li>Cybersecurity issues – các vấn đề an ninh mạng.</li><li>Lose personal privacy – mất quyền riêng tư cá nhân.</li><li>Negatively affect mental health – ảnh hưởng tiêu cực đến sức khỏe tinh thần.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>To begin with – để bắt đầu.</li><li>Furthermore – hơn nữa.</li><li>For example – ví dụ như.</li><li>However – tuy nhiên.</li><li>Finally – cuối cùng.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>In my opinion, communication technology has both advantages and disadvantages. – Theo tôi, công nghệ giao tiếp có cả ưu và nhược điểm.</li><li>I believe people are becoming too dependent on smartphones. – Tôi tin rằng mọi người đang trở nên quá phụ thuộc vào điện thoại thông minh.</li><li>From my perspective, face-to-face communication is still very important. – Theo quan điểm của tôi, giao tiếp trực tiếp vẫn rất quan trọng.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>Do you think communication technology makes people less social in real life?</strong> – Yes, because many people spend more time online than talking to others directly.</li><li><strong>How can people use communication technology in a healthier way?</strong> – They should limit screen time and spend more time with family and friends.</li><li><strong>Should parents control children's use of smartphones and social media?</strong> – Yes, because children may become addicted or exposed to harmful online content.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê tác hại mà không giải thích hoặc đưa ví dụ.</li><li>Quên phát triển nhánh ý tưởng cá nhân trong mindmap.</li><li>Nói quá dài ở phần main speech khiến không còn thời gian cho follow-up questions.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu bí ý, hãy liên hệ với trải nghiệm thực tế như dùng điện thoại quá nhiều hoặc nhắn tin liên tục.</li><li>Bạn có thể dùng câu: That is a complex issue. If we look at it from a social perspective...</li><li>Nếu quên từ technical, hãy dùng mô tả đơn giản như online problems or internet dangers.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn chủ đề từ góc độ xã hội, gia đình và sức khỏe tinh thần.</li><li>Sự logic và liên kết ý tưởng quan trọng hơn việc cố sử dụng quá nhiều từ vựng khó.</li><li>Hãy nói tự nhiên như đang chia sẻ quan điểm cá nhân với giám khảo.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

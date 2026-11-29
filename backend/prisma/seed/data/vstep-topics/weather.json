@@ -1,0 +1,656 @@
+{
+ "topic": "Weather",
+ "slug": "weather",
+ "isHot": false,
+ "image": "/img/words/weather.webp",
+ "words": [
+  {
+   "vocabulary": "Meteorology",
+   "typeOfWord": "n",
+   "transcribed": "/ˌmiːtiəˈrɒlədʒi/",
+   "viWord": "Khí tượng học",
+   "sentenceSample": "Advances in meteorology have significantly improved the accuracy of long-range weather forecasting.",
+   "viSentenceSample": "Những tiến bộ trong khí tượng học đã cải thiện đáng kể độ chính xác của dự báo thời tiết dài hạn."
+  },
+  {
+   "vocabulary": "Atmospheric pressure",
+   "typeOfWord": "phrase",
+   "transcribed": "/ætməsˈferɪk ˈpreʃər/",
+   "viWord": "Áp suất khí quyển",
+   "sentenceSample": "A sudden drop in atmospheric pressure often signals the approach of a severe storm system.",
+   "viSentenceSample": "Sự sụt giảm đột ngột của áp suất khí quyển thường báo hiệu sự tiếp cận của một hệ thống bão nghiêm trọng."
+  },
+  {
+   "vocabulary": "Precipitation",
+   "typeOfWord": "n",
+   "transcribed": "/prɪˌsɪpɪˈteɪʃən/",
+   "viWord": "Lượng giáng thủy",
+   "sentenceSample": "Annual precipitation in tropical rainforests can exceed 3,000 millimeters, sustaining extraordinary biodiversity.",
+   "viSentenceSample": "Lượng giáng thủy hàng năm ở rừng nhiệt đới có thể vượt quá 3.000 mm, duy trì sự đa dạng sinh học phi thường."
+  },
+  {
+   "vocabulary": "Cyclone",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsaɪkləʊn/",
+   "viWord": "Xoáy thuận nhiệt đới",
+   "sentenceSample": "The cyclone made landfall at dawn, devastating coastal communities and disrupting infrastructure for weeks.",
+   "viSentenceSample": "Xoáy thuận nhiệt đới đổ bộ vào lúc bình minh, tàn phá các cộng đồng ven biển và làm gián đoạn cơ sở hạ tầng trong nhiều tuần."
+  },
+  {
+   "vocabulary": "Anticyclone",
+   "typeOfWord": "n",
+   "transcribed": "/ˌæntiˈsaɪkləʊn/",
+   "viWord": "Áp cao",
+   "sentenceSample": "A persistent anticyclone settled over the country, bringing weeks of clear skies and dry conditions.",
+   "viSentenceSample": "Một vùng áp cao ổn định bao phủ đất nước, mang lại nhiều tuần bầu trời quang đãng và điều kiện khô ráo."
+  },
+  {
+   "vocabulary": "Permafrost",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɜːməfrɒst/",
+   "viWord": "Lớp đất đóng băng vĩnh cửu",
+   "sentenceSample": "The thawing of permafrost in the Arctic is releasing vast quantities of methane, accelerating climate change.",
+   "viSentenceSample": "Sự tan băng của lớp đất đóng băng vĩnh cửu ở Bắc Cực đang giải phóng lượng lớn khí metan, đẩy nhanh biến đổi khí hậu."
+  },
+  {
+   "vocabulary": "Turbulence",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtɜːbjʊləns/",
+   "viWord": "Nhiễu động khí quyển",
+   "sentenceSample": "Severe clear-air turbulence at high altitude poses a significant risk to aircraft even under otherwise calm conditions.",
+   "viSentenceSample": "Nhiễu động khí quyển nghiêm trọng ở độ cao lớn gây ra rủi ro đáng kể cho máy bay ngay cả trong điều kiện bình tĩnh khác."
+  },
+  {
+   "vocabulary": "Condensation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒndənˈseɪʃən/",
+   "viWord": "Sự ngưng tụ",
+   "sentenceSample": "Condensation on cold windows occurs when warm, moist indoor air comes into contact with a cool surface.",
+   "viSentenceSample": "Sự ngưng tụ trên cửa sổ lạnh xảy ra khi không khí trong nhà ấm và ẩm tiếp xúc với bề mặt mát."
+  },
+  {
+   "vocabulary": "Jet stream",
+   "typeOfWord": "phrase",
+   "transcribed": "/dʒet striːm/",
+   "viWord": "Dòng tia phản lực",
+   "sentenceSample": "Disruptions to the jet stream are increasingly linked to the prolonged extreme weather events observed across the Northern Hemisphere.",
+   "viSentenceSample": "Sự gián đoạn của dòng tia phản lực ngày càng có liên quan đến các hiện tượng thời tiết cực đoan kéo dài được quan sát ở Bắc bán cầu."
+  },
+  {
+   "vocabulary": "Squall",
+   "typeOfWord": "n",
+   "transcribed": "/skwɔːl/",
+   "viWord": "Cơn gió giật mạnh đột ngột",
+   "sentenceSample": "A sudden squall capsized several small fishing boats before sailors had time to seek shelter.",
+   "viSentenceSample": "Một cơn gió giật mạnh đột ngột đã lật úp nhiều thuyền đánh cá nhỏ trước khi các thủy thủ kịp tìm nơi trú ẩn."
+  },
+  {
+   "vocabulary": "Dew point",
+   "typeOfWord": "phrase",
+   "transcribed": "/djuː pɔɪnt/",
+   "viWord": "Điểm sương",
+   "sentenceSample": "When the air temperature falls to the dew point, water vapour condenses and forms fog or dew on surfaces.",
+   "viSentenceSample": "Khi nhiệt độ không khí giảm xuống điểm sương, hơi nước ngưng tụ và tạo thành sương mù hoặc sương trên các bề mặt."
+  },
+  {
+   "vocabulary": "Thermal inversion",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈθɜːməl ɪnˈvɜːʃən/",
+   "viWord": "Nghịch nhiệt",
+   "sentenceSample": "Thermal inversion traps pollutants near the ground, dramatically worsening air quality in urban areas.",
+   "viSentenceSample": "Nghịch nhiệt giữ các chất ô nhiễm gần mặt đất, làm giảm chất lượng không khí một cách nghiêm trọng ở các khu vực đô thị."
+  },
+  {
+   "vocabulary": "Convection",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈvekʃən/",
+   "viWord": "Đối lưu khí quyển",
+   "sentenceSample": "Intense convection over heated land surfaces drives the development of towering cumulonimbus clouds.",
+   "viSentenceSample": "Đối lưu khí quyển mãnh liệt trên các bề mặt đất bị nung nóng thúc đẩy sự hình thành các đám mây vũ tích sừng sững."
+  },
+  {
+   "vocabulary": "Windchill",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɪndtʃɪl/",
+   "viWord": "Chỉ số cảm giác lạnh do gió",
+   "sentenceSample": "Despite an air temperature of minus five degrees, the windchill made conditions feel closer to minus twenty.",
+   "viSentenceSample": "Dù nhiệt độ không khí là âm năm độ, chỉ số cảm giác lạnh do gió khiến điều kiện thời tiết cảm giác gần như âm hai mươi độ."
+  },
+  {
+   "vocabulary": "Smog",
+   "typeOfWord": "n",
+   "transcribed": "/smɒɡ/",
+   "viWord": "Khói mù",
+   "sentenceSample": "Photochemical smog, formed when sunlight reacts with vehicle emissions, blankets many major cities on hot, still days.",
+   "viSentenceSample": "Khói mù quang hóa, hình thành khi ánh sáng mặt trời phản ứng với khí thải phương tiện, bao phủ nhiều thành phố lớn vào những ngày nóng, gió lặng."
+  },
+  {
+   "vocabulary": "Isobar",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaɪsəbɑːr/",
+   "viWord": "Đường đẳng áp",
+   "sentenceSample": "Closely spaced isobars on a weather map indicate a steep pressure gradient and therefore strong winds.",
+   "viSentenceSample": "Các đường đẳng áp nằm sát nhau trên bản đồ thời tiết cho thấy gradient áp suất dốc và do đó có gió mạnh."
+  },
+  {
+   "vocabulary": "Cumulonimbus",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkjuːmjʊləʊˈnɪmbəs/",
+   "viWord": "Mây vũ tích",
+   "sentenceSample": "The towering cumulonimbus cloud stretched from near the surface to the tropopause, heralding violent thunderstorms.",
+   "viSentenceSample": "Đám mây vũ tích sừng sững trải dài từ gần bề mặt đến tầng đối lưu, báo trước những cơn giông dữ dội."
+  },
+  {
+   "vocabulary": "Prevailing wind",
+   "typeOfWord": "phrase",
+   "transcribed": "/prɪˈveɪlɪŋ wɪnd/",
+   "viWord": "Gió thịnh hành",
+   "sentenceSample": "The prevailing wind from the southwest carries moist Atlantic air deep into the European continent.",
+   "viSentenceSample": "Gió thịnh hành từ phía tây nam mang không khí ẩm Đại Tây Dương sâu vào lục địa châu Âu."
+  },
+  {
+   "vocabulary": "Temperate",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtempərət/",
+   "viWord": "Ôn hòa",
+   "sentenceSample": "The temperate climate of the Pacific Northwest supports dense coniferous forests and high annual rainfall.",
+   "viSentenceSample": "Khí hậu ôn hòa của vùng Tây Bắc Thái Bình Dương nuôi dưỡng các khu rừng lá kim dày đặc và lượng mưa hàng năm cao."
+  },
+  {
+   "vocabulary": "Flash flood",
+   "typeOfWord": "phrase",
+   "transcribed": "/flæʃ flʌd/",
+   "viWord": "Lũ quét",
+   "sentenceSample": "A flash flood swept through the narrow valley within minutes of the intense rainfall upstream, leaving no time for evacuation.",
+   "viSentenceSample": "Lũ quét đã tràn qua thung lũng hẹp chỉ trong vài phút sau cơn mưa lớn ở thượng lưu, không để lại thời gian sơ tán."
+  },
+  {
+   "vocabulary": "Stratosphere",
+   "typeOfWord": "n",
+   "transcribed": "/ˈstrætəsfɪər/",
+   "viWord": "Tầng bình lưu",
+   "sentenceSample": "Volcanic eruptions that inject sulfur dioxide into the stratosphere can suppress global temperatures for years.",
+   "viSentenceSample": "Các vụ phun trào núi lửa đưa lưu huỳnh dioxide vào tầng bình lưu có thể làm giảm nhiệt độ toàn cầu trong nhiều năm."
+  },
+  {
+   "vocabulary": "Sea breeze",
+   "typeOfWord": "phrase",
+   "transcribed": "/siː briːz/",
+   "viWord": "Gió biển",
+   "sentenceSample": "The afternoon sea breeze brings welcome relief from the intense heat experienced along the coast during summer.",
+   "viSentenceSample": "Gió biển buổi chiều mang lại sự dịu mát đáng mong đợi sau cái nóng gay gắt dọc theo bờ biển trong mùa hè."
+  },
+  {
+   "vocabulary": "Sleet",
+   "typeOfWord": "n",
+   "transcribed": "/sliːt/",
+   "viWord": "Mưa tuyết hỗn hợp",
+   "sentenceSample": "Driving through sleet on icy roads required extreme caution and significantly reduced visibility.",
+   "viSentenceSample": "Lái xe qua mưa tuyết hỗn hợp trên đường băng đòi hỏi sự thận trọng tột độ và làm giảm tầm nhìn đáng kể."
+  },
+  {
+   "vocabulary": "Polar vortex",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈpəʊlər ˈvɔːteks/",
+   "viWord": "Xoáy cực",
+   "sentenceSample": "A weakened polar vortex allowed bitter Arctic air to plunge southward, causing record-cold temperatures across the Midwest.",
+   "viSentenceSample": "Xoáy cực suy yếu đã cho phép không khí Bắc Cực lạnh cắt da cắt thịt tràn xuống phía nam, gây ra nhiệt độ lạnh kỷ lục trên khắp vùng Trung Tây."
+  },
+  {
+   "vocabulary": "Orographic rainfall",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɒrəˈɡræfɪk ˈreɪnfɔːl/",
+   "viWord": "Mưa địa hình",
+   "sentenceSample": "Orographic rainfall occurs when moist air is forced upward by a mountain range, cooling and releasing precipitation on the windward slope.",
+   "viSentenceSample": "Mưa địa hình xảy ra khi không khí ẩm bị đẩy lên cao bởi dãy núi, nguội đi và giải phóng lượng giáng thủy ở sườn đón gió."
+  },
+  {
+   "vocabulary": "Tropopause",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtrɒpəpɔːz/",
+   "viWord": "Đỉnh tầng đối lưu",
+   "sentenceSample": "The tropopause marks the boundary between the turbulent troposphere and the calmer stratosphere above.",
+   "viSentenceSample": "Đỉnh tầng đối lưu đánh dấu ranh giới giữa tầng đối lưu nhiễu động và tầng bình lưu yên tĩnh hơn ở phía trên."
+  },
+  {
+   "vocabulary": "Inundation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪnʌnˈdeɪʃən/",
+   "viWord": "Sự ngập lụt diện rộng",
+   "sentenceSample": "Coastal inundation caused by the storm surge submerged entire neighbourhoods under several metres of seawater.",
+   "viSentenceSample": "Sự ngập lụt diện rộng ven biển do sóng triều từ bão đã nhấn chìm toàn bộ các khu dân cư dưới nhiều mét nước biển."
+  },
+  {
+   "vocabulary": "Albedo",
+   "typeOfWord": "n",
+   "transcribed": "/ælˈbiːdəʊ/",
+   "viWord": "Suất phản chiếu",
+   "sentenceSample": "Snow and ice have a high albedo, reflecting most incoming solar radiation back into space rather than absorbing it.",
+   "viSentenceSample": "Tuyết và băng có suất phản chiếu cao, phản xạ phần lớn bức xạ mặt trời chiếu vào trở lại vũ trụ thay vì hấp thụ."
+  },
+  {
+   "vocabulary": "Storm surge",
+   "typeOfWord": "phrase",
+   "transcribed": "/stɔːm sɜːdʒ/",
+   "viWord": "Nước dâng do bão",
+   "sentenceSample": "The storm surge accompanying the hurricane pushed a wall of seawater several metres high onto low-lying coastal areas.",
+   "viSentenceSample": "Nước dâng do bão kèm theo cơn bão đã đẩy một bức tường nước biển cao vài mét vào các vùng ven biển thấp."
+  },
+  {
+   "vocabulary": "Microclimate",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmaɪkrəʊˌklaɪmɪt/",
+   "viWord": "Vi khí hậu",
+   "sentenceSample": "The dense tree canopy in the forest creates a microclimate that is several degrees cooler than the surrounding open land.",
+   "viSentenceSample": "Tán cây dày đặc trong rừng tạo ra một vi khí hậu mát hơn vài độ so với vùng đất trống xung quanh."
+  },
+  {
+   "vocabulary": "Waterspout",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɔːtəspaʊt/",
+   "viWord": "Vòi rồng trên biển",
+   "sentenceSample": "A waterspout was observed spinning off the coast, drawing a column of rotating water high into the cloud base above.",
+   "viSentenceSample": "Một vòi rồng trên biển được quan sát thấy đang quay ngoài khơi, kéo một cột nước xoay tít lên cao đến đáy mây phía trên."
+  },
+  {
+   "vocabulary": "Occluded front",
+   "typeOfWord": "phrase",
+   "transcribed": "/əˈkluːdɪd frʌnt/",
+   "viWord": "Mặt trận khí tượng bị tắc",
+   "sentenceSample": "An occluded front forms when a fast-moving cold front overtakes a warm front, lifting the warm air entirely off the ground.",
+   "viSentenceSample": "Mặt trận khí tượng bị tắc hình thành khi một front lạnh di chuyển nhanh đuổi kịp front ấm, đẩy toàn bộ không khí ấm lên khỏi mặt đất."
+  },
+  {
+   "vocabulary": "Sublimation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsʌblɪˈmeɪʃən/",
+   "viWord": "Sự thăng hoa",
+   "sentenceSample": "Sublimation allows snow to transform directly into water vapour without passing through a liquid phase, especially in dry, cold air.",
+   "viSentenceSample": "Sự thăng hoa cho phép tuyết chuyển trực tiếp thành hơi nước mà không qua giai đoạn lỏng, đặc biệt trong không khí khô và lạnh."
+  },
+  {
+   "vocabulary": "Urban heat island",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɜːrbən hiːt ˈaɪlənd/",
+   "viWord": "Đảo nhiệt đô thị",
+   "sentenceSample": "The urban heat island effect means that city centres can be up to five degrees warmer than surrounding rural areas at night.",
+   "viSentenceSample": "Hiệu ứng đảo nhiệt đô thị có nghĩa là trung tâm thành phố có thể ấm hơn các khu vực nông thôn xung quanh tới năm độ vào ban đêm."
+  },
+  {
+   "vocabulary": "Trough",
+   "typeOfWord": "n",
+   "transcribed": "/trɒf/",
+   "viWord": "Rãnh áp thấp",
+   "sentenceSample": "A deep atmospheric trough extending from the Arctic brought prolonged wet and windy weather to the whole country.",
+   "viSentenceSample": "Một rãnh áp thấp sâu kéo dài từ Bắc Cực đã mang thời tiết ẩm ướt và gió mạnh kéo dài đến cả nước."
+  },
+  {
+   "vocabulary": "Climate anomaly",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈklaɪmɪt əˈnɒməli/",
+   "viWord": "Dị thường khí hậu",
+   "sentenceSample": "Scientists recorded an unprecedented climate anomaly in sea surface temperatures that could not be explained by natural variability alone.",
+   "viSentenceSample": "Các nhà khoa học đã ghi nhận một dị thường khí hậu chưa từng có trong nhiệt độ bề mặt biển mà không thể giải thích chỉ bằng sự biến động tự nhiên."
+  },
+  {
+   "vocabulary": "Troposphere",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtrɒpəsfɪər/",
+   "viWord": "Tầng đối lưu",
+   "sentenceSample": "Almost all weather phenomena occur within the troposphere, the lowest layer of Earth's atmosphere.",
+   "viSentenceSample": "Hầu hết các hiện tượng thời tiết xảy ra trong tầng đối lưu, lớp thấp nhất của khí quyển Trái Đất."
+  },
+  {
+   "vocabulary": "Gust",
+   "typeOfWord": "n",
+   "transcribed": "/ɡʌst/",
+   "viWord": "Cơn gió giật",
+   "sentenceSample": "Sudden gusts of wind exceeding 100 kilometres per hour caused widespread structural damage across the region.",
+   "viSentenceSample": "Những cơn gió giật đột ngột vượt quá 100 km/h đã gây thiệt hại cơ sở hạ tầng trên diện rộng trong khu vực."
+  },
+  {
+   "vocabulary": "Barometric pressure",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌbærəˈmetrɪk ˈpreʃər/",
+   "viWord": "Áp suất khí áp kế",
+   "sentenceSample": "Falling barometric pressure over the course of several hours is a reliable indicator of deteriorating weather ahead.",
+   "viSentenceSample": "Áp suất khí áp kế giảm liên tục trong vài giờ là dấu hiệu đáng tin cậy về thời tiết xấu sắp đến."
+  },
+  {
+   "vocabulary": "Solstice",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɒlstɪs/",
+   "viWord": "Điểm chí",
+   "sentenceSample": "The summer solstice marks the longest day of the year in the Northern Hemisphere, after which days progressively shorten.",
+   "viSentenceSample": "Hạ chí đánh dấu ngày dài nhất trong năm ở Bắc bán cầu, sau đó các ngày dần dần ngắn lại."
+  },
+  {
+   "vocabulary": "Equinox",
+   "typeOfWord": "n",
+   "transcribed": "/ˈiːkwɪnɒks/",
+   "viWord": "Điểm phân",
+   "sentenceSample": "At the spring equinox, day and night are of approximately equal length across the entire globe.",
+   "viSentenceSample": "Tại điểm phân mùa xuân, ngày và đêm có độ dài xấp xỉ bằng nhau trên toàn cầu."
+  },
+  {
+   "vocabulary": "Radiative cooling",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈreɪdiətɪv ˈkuːlɪŋ/",
+   "viWord": "Làm lạnh bức xạ",
+   "sentenceSample": "Radiative cooling on clear, calm nights causes surface temperatures to plummet, often leading to ground frost by dawn.",
+   "viSentenceSample": "Làm lạnh bức xạ vào những đêm quang đãng và yên tĩnh khiến nhiệt độ bề mặt giảm mạnh, thường dẫn đến sương giá mặt đất vào lúc bình minh."
+  },
+  {
+   "vocabulary": "Anemometer",
+   "typeOfWord": "n",
+   "transcribed": "/ˌænɪˈmɒmɪtər/",
+   "viWord": "Máy đo tốc độ gió",
+   "sentenceSample": "The anemometer at the weather station recorded wind speeds of over 150 kilometres per hour during the storm.",
+   "viSentenceSample": "Máy đo tốc độ gió tại trạm thời tiết ghi nhận tốc độ gió hơn 150 km/h trong cơn bão."
+  },
+  {
+   "vocabulary": "Hygrometer",
+   "typeOfWord": "n",
+   "transcribed": "/haɪˈɡrɒmɪtər/",
+   "viWord": "Máy đo độ ẩm",
+   "sentenceSample": "A hygrometer installed in the greenhouse allows farmers to monitor humidity levels and prevent fungal disease.",
+   "viSentenceSample": "Máy đo độ ẩm được lắp đặt trong nhà kính giúp nông dân theo dõi mức độ ẩm và ngăn ngừa bệnh nấm."
+  },
+  {
+   "vocabulary": "Radiosonde",
+   "typeOfWord": "n",
+   "transcribed": "/ˈreɪdiəsɒnd/",
+   "viWord": "Bóng thám không",
+   "sentenceSample": "Meteorologists launch a radiosonde twice daily to collect temperature, humidity, and wind data from the upper atmosphere.",
+   "viSentenceSample": "Các nhà khí tượng học phóng bóng thám không hai lần mỗi ngày để thu thập dữ liệu nhiệt độ, độ ẩm và gió từ khí quyển tầng cao."
+  },
+  {
+   "vocabulary": "Latent heat",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈleɪtənt hiːt/",
+   "viWord": "Nhiệt ẩn",
+   "sentenceSample": "The release of latent heat during condensation fuels the intensification of tropical cyclones over warm ocean waters.",
+   "viSentenceSample": "Sự giải phóng nhiệt ẩn trong quá trình ngưng tụ thúc đẩy sự tăng cường của các xoáy thuận nhiệt đới trên vùng biển ấm."
+  },
+  {
+   "vocabulary": "Advection",
+   "typeOfWord": "n",
+   "transcribed": "/ədˈvekʃən/",
+   "viWord": "Bình lưu",
+   "sentenceSample": "Cold air advection from the north rapidly replaced the warm air mass that had dominated the region for days.",
+   "viSentenceSample": "Bình lưu không khí lạnh từ phía bắc đã nhanh chóng thay thế khối không khí ấm đã chiếm ưu thế trong khu vực suốt nhiều ngày."
+  },
+  {
+   "vocabulary": "Vortex",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvɔːteks/",
+   "viWord": "Xoáy khí quyển",
+   "sentenceSample": "A rotating vortex of air at the centre of the low-pressure system generated the most destructive winds of the storm.",
+   "viSentenceSample": "Xoáy khí quyển quay tròn ở trung tâm của hệ thống áp thấp đã tạo ra những cơn gió phá hoại nhất của cơn bão."
+  },
+  {
+   "vocabulary": "Mesoscale",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmezəskeɪl/",
+   "viWord": "Quy mô trung bình",
+   "sentenceSample": "Mesoscale convective systems can produce severe weather over hundreds of kilometres despite lasting only a few hours.",
+   "viSentenceSample": "Các hệ thống đối lưu quy mô trung bình có thể tạo ra thời tiết dữ dội trên hàng trăm km dù chỉ kéo dài vài giờ."
+  },
+  {
+   "vocabulary": "Intertropical convergence zone",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɪntəˈtrɒpɪkəl kənˈvɜːdʒəns zəʊn/",
+   "viWord": "Dải hội tụ nội chí tuyến",
+   "sentenceSample": "The intertropical convergence zone migrates seasonally, dictating the onset and retreat of the monsoon across Asia and Africa.",
+   "viSentenceSample": "Dải hội tụ nội chí tuyến di chuyển theo mùa, quyết định sự khởi đầu và rút lui của gió mùa trên khắp châu Á và châu Phi."
+  },
+  {
+   "vocabulary": "Isotherm",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaɪsəθɜːm/",
+   "viWord": "Đường đẳng nhiệt",
+   "sentenceSample": "Isotherms on the weather map revealed a sharp temperature gradient along the boundary between the two air masses.",
+   "viSentenceSample": "Các đường đẳng nhiệt trên bản đồ thời tiết cho thấy độ dốc nhiệt độ rõ rệt dọc theo ranh giới giữa hai khối không khí."
+  },
+  {
+   "vocabulary": "Supercell",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsuːpəsel/",
+   "viWord": "Siêu ô bão",
+   "sentenceSample": "A supercell thunderstorm with a persistent rotating updraught spawned multiple tornadoes across the Great Plains.",
+   "viSentenceSample": "Một siêu ô bão sấm sét với luồng không khí đi lên xoay tròn dai dẳng đã tạo ra nhiều lốc xoáy trên khắp vùng Great Plains."
+  },
+  {
+   "vocabulary": "Updraught",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʌpdrɑːft/",
+   "viWord": "Luồng khí đi lên",
+   "sentenceSample": "Powerful updraughts within the storm cell lifted hailstones repeatedly until they grew large enough to fall.",
+   "viSentenceSample": "Các luồng khí đi lên mạnh mẽ bên trong ô bão đã nâng các hạt mưa đá liên tục cho đến khi chúng lớn đủ để rơi xuống."
+  },
+  {
+   "vocabulary": "Downdraught",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdaʊndrɑːft/",
+   "viWord": "Luồng khí đi xuống",
+   "sentenceSample": "The cold downdraught from the collapsing thunderstorm brought a sudden gust front and a sharp temperature drop.",
+   "viSentenceSample": "Luồng khí đi xuống lạnh từ cơn giông sụp đổ mang đến một mặt gió giật đột ngột và sự giảm nhiệt độ nhanh chóng."
+  },
+  {
+   "vocabulary": "Fog bank",
+   "typeOfWord": "phrase",
+   "transcribed": "/fɒɡ bæŋk/",
+   "viWord": "Dải sương mù dày đặc",
+   "sentenceSample": "A dense fog bank rolled in from the sea overnight, reducing visibility on the coastal highway to near zero.",
+   "viSentenceSample": "Một dải sương mù dày đặc tràn vào từ biển qua đêm, làm giảm tầm nhìn trên đường cao tốc ven biển xuống gần bằng không."
+  },
+  {
+   "vocabulary": "Sunspot",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsʌnspɒt/",
+   "viWord": "Vết đen mặt trời",
+   "sentenceSample": "Increased sunspot activity is associated with slightly elevated solar output, which can influence global temperatures.",
+   "viSentenceSample": "Hoạt động vết đen mặt trời gia tăng có liên quan đến lượng bức xạ mặt trời tăng nhẹ, điều này có thể ảnh hưởng đến nhiệt độ toàn cầu."
+  },
+  {
+   "vocabulary": "Trade winds",
+   "typeOfWord": "phrase",
+   "transcribed": "/treɪd wɪndz/",
+   "viWord": "Gió mậu dịch",
+   "sentenceSample": "The trade winds blow steadily westward across the tropical oceans, driving surface currents and influencing global climate.",
+   "viSentenceSample": "Gió mậu dịch thổi đều đặn về phía tây qua các đại dương nhiệt đới, dẫn động các dòng hải lưu bề mặt và ảnh hưởng đến khí hậu toàn cầu."
+  },
+  {
+   "vocabulary": "Dewfall",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdjuːfɔːl/",
+   "viWord": "Sự hình thành sương mai",
+   "sentenceSample": "Heavy dewfall overnight left the grass glistening and provided essential moisture for vegetation during the dry season.",
+   "viSentenceSample": "Sự hình thành sương mai dày đặc qua đêm khiến cỏ lấp lánh và cung cấp độ ẩm thiết yếu cho thảm thực vật trong mùa khô."
+  },
+  {
+   "vocabulary": "Haboob",
+   "typeOfWord": "n",
+   "transcribed": "/həˈbuːb/",
+   "viWord": "Bão cát",
+   "sentenceSample": "A towering haboob swept across the desert city, burying streets under metres of sand and cutting power to thousands.",
+   "viSentenceSample": "Một bão cát sừng sững quét qua thành phố sa mạc, vùi lấp đường phố dưới nhiều mét cát và cắt điện của hàng nghìn hộ dân."
+  },
+  {
+   "vocabulary": "Virga",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvɜːɡə/",
+   "viWord": "Mưa bốc hơi trước khi chạm đất",
+   "sentenceSample": "Virga streaks beneath the cloud base are a common sight in arid regions where rain evaporates in the hot dry air below.",
+   "viSentenceSample": "Những vệt mưa bốc hơi trước khi chạm đất bên dưới đáy mây là cảnh thường thấy ở các vùng khô hạn nơi mưa bốc hơi trong không khí nóng khô bên dưới."
+  },
+  {
+   "vocabulary": "Lenticular cloud",
+   "typeOfWord": "phrase",
+   "transcribed": "/lenˈtɪkjʊlər klaʊd/",
+   "viWord": "Mây thấu kính",
+   "sentenceSample": "A spectacular lenticular cloud hovered motionless above the mountain peak, often mistaken for a hovering UFO.",
+   "viSentenceSample": "Một đám mây thấu kính ngoạn mục đứng yên bên trên đỉnh núi, thường bị nhầm lẫn với đĩa bay đang lơ lửng."
+  },
+  {
+   "vocabulary": "Saharan dust",
+   "typeOfWord": "phrase",
+   "transcribed": "/səˈhɑːrən dʌst/",
+   "viWord": "Bụi sa mạc Sahara",
+   "sentenceSample": "Saharan dust carried by upper-level winds can cross the Atlantic and reduce air quality as far away as the Caribbean.",
+   "viSentenceSample": "Bụi sa mạc Sahara được gió tầng cao mang đi có thể vượt qua Đại Tây Dương và làm giảm chất lượng không khí xa tận vùng Caribe."
+  },
+  {
+   "vocabulary": "Solar radiation",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈsəʊlər ˌreɪdiˈeɪʃən/",
+   "viWord": "Bức xạ mặt trời",
+   "sentenceSample": "Variations in solar radiation reaching Earth's surface drive long-term climate cycles spanning thousands of years.",
+   "viSentenceSample": "Sự biến đổi của bức xạ mặt trời chiếu đến bề mặt Trái Đất thúc đẩy các chu kỳ khí hậu dài hạn kéo dài hàng nghìn năm."
+  },
+  {
+   "vocabulary": "Nimbostratus",
+   "typeOfWord": "n",
+   "transcribed": "/ˌnɪmbəʊˈstreɪtəs/",
+   "viWord": "Mây vũ tầng",
+   "sentenceSample": "A thick nimbostratus layer covered the sky and delivered steady, prolonged rainfall throughout the entire day.",
+   "viSentenceSample": "Một lớp mây vũ tầng dày bao phủ bầu trời và mang đến mưa liên tục, kéo dài suốt cả ngày."
+  },
+  {
+   "vocabulary": "Cirrus cloud",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈsɪrəs klaʊd/",
+   "viWord": "Mây ti",
+   "sentenceSample": "High-altitude cirrus clouds composed of ice crystals often signal a change in weather approaching from the west.",
+   "viSentenceSample": "Mây ti ở độ cao lớn được cấu tạo từ các tinh thể băng thường báo hiệu sự thay đổi thời tiết đang đến từ phía tây."
+  },
+  {
+   "vocabulary": "Stratus cloud",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈstreɪtəs klaʊd/",
+   "viWord": "Mây tầng",
+   "sentenceSample": "Low stratus clouds blanketed the valley all morning, producing light drizzle and a grey, featureless sky.",
+   "viSentenceSample": "Mây tầng thấp bao phủ thung lũng suốt buổi sáng, tạo ra mưa phùn nhẹ và bầu trời xám xịt không có gì đặc biệt."
+  },
+  {
+   "vocabulary": "Cumulus cloud",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkjuːmjʊləs klaʊd/",
+   "viWord": "Mây tích",
+   "sentenceSample": "Towering cumulus clouds developing rapidly during the afternoon are a warning sign of imminent thunderstorm activity.",
+   "viSentenceSample": "Mây tích sừng sững phát triển nhanh chóng trong buổi chiều là dấu hiệu cảnh báo về hoạt động giông sắp xảy ra."
+  },
+  {
+   "vocabulary": "Rainband",
+   "typeOfWord": "n",
+   "transcribed": "/ˈreɪnbænd/",
+   "viWord": "Dải mưa",
+   "sentenceSample": "Spiral rainbands extending hundreds of kilometres from the hurricane's eye produced torrential rainfall over coastal areas.",
+   "viSentenceSample": "Các dải mưa xoắn ốc kéo dài hàng trăm km từ mắt bão đã tạo ra lượng mưa xối xả trên các khu vực ven biển."
+  },
+  {
+   "vocabulary": "Thermohaline circulation",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌθɜːməʊˈheɪlaɪn ˌsɜːkjʊˈleɪʃən/",
+   "viWord": "Tuần hoàn nhiệt muối đại dương",
+   "sentenceSample": "Thermohaline circulation, often called the ocean conveyor belt, redistributes heat globally and profoundly influences regional climates.",
+   "viSentenceSample": "Tuần hoàn nhiệt muối đại dương, thường được gọi là băng chuyền đại dương, phân phối lại nhiệt trên toàn cầu và ảnh hưởng sâu sắc đến khí hậu khu vực."
+  },
+  {
+   "vocabulary": "Acid rain",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈæsɪd reɪn/",
+   "viWord": "Mưa axit",
+   "sentenceSample": "Acid rain resulting from industrial sulphur emissions has devastated forests and acidified lakes across large areas of Europe.",
+   "viSentenceSample": "Mưa axit do khí thải lưu huỳnh từ công nghiệp đã tàn phá rừng và axit hóa các hồ nước trên diện tích lớn ở châu Âu."
+  },
+  {
+   "vocabulary": "Pollen season",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈpɒlən ˈsiːzən/",
+   "viWord": "Mùa phấn hoa",
+   "sentenceSample": "Warmer springs linked to climate change are extending the pollen season, worsening symptoms for allergy sufferers.",
+   "viSentenceSample": "Mùa xuân ấm hơn liên quan đến biến đổi khí hậu đang kéo dài mùa phấn hoa, làm nặng thêm các triệu chứng cho những người bị dị ứng."
+  },
+  {
+   "vocabulary": "Glacial retreat",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɡleɪʃəl rɪˈtriːt/",
+   "viWord": "Sự rút lui của sông băng",
+   "sentenceSample": "Accelerating glacial retreat in the Himalayas threatens the long-term water supply of hundreds of millions of people downstream.",
+   "viSentenceSample": "Sự rút lui ngày càng nhanh của sông băng ở dãy Himalaya đe dọa nguồn cung nước lâu dài của hàng trăm triệu người ở hạ lưu."
+  },
+  {
+   "vocabulary": "Thermal expansion",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈθɜːməl ɪkˈspænʃən/",
+   "viWord": "Sự giãn nở nhiệt",
+   "sentenceSample": "Thermal expansion of warming ocean waters accounts for a significant portion of observed global sea level rise.",
+   "viSentenceSample": "Sự giãn nở nhiệt của nước biển ấm lên chiếm một phần đáng kể trong mực nước biển dâng toàn cầu được quan sát."
+  },
+  {
+   "vocabulary": "Weather pattern",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈweðər ˈpætərn/",
+   "viWord": "Mô hình thời tiết",
+   "sentenceSample": "Scientists are detecting shifts in established weather patterns that are being attributed to long-term climate change.",
+   "viSentenceSample": "Các nhà khoa học đang phát hiện những thay đổi trong các mô hình thời tiết đã được thiết lập, được quy cho biến đổi khí hậu lâu dài."
+  },
+  {
+   "vocabulary": "Hydrological cycle",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌhaɪdrəˈlɒdʒɪkəl ˈsaɪkəl/",
+   "viWord": "Vòng tuần hoàn nước",
+   "sentenceSample": "The hydrological cycle continuously moves water through evaporation, condensation, precipitation, and surface runoff.",
+   "viSentenceSample": "Vòng tuần hoàn nước liên tục di chuyển nước qua các quá trình bốc hơi, ngưng tụ, giáng thủy và dòng chảy bề mặt."
+  },
+  {
+   "vocabulary": "Greenhouse effect",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɡriːnhaʊs ɪˈfekt/",
+   "viWord": "Hiệu ứng nhà kính",
+   "sentenceSample": "The natural greenhouse effect keeps Earth habitable, but its enhancement through human emissions is driving global warming.",
+   "viSentenceSample": "Hiệu ứng nhà kính tự nhiên giữ cho Trái Đất có thể ở được, nhưng sự tăng cường của nó do khí thải con người đang thúc đẩy sự nóng lên toàn cầu."
+  },
+  {
+   "vocabulary": "Carbon footprint",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkɑːrbən ˈfʊtprɪnt/",
+   "viWord": "Dấu chân carbon",
+   "sentenceSample": "Reducing one's carbon footprint through lifestyle changes is increasingly seen as a civic responsibility in tackling climate change.",
+   "viSentenceSample": "Giảm dấu chân carbon thông qua thay đổi lối sống ngày càng được xem là trách nhiệm công dân trong việc giải quyết biến đổi khí hậu."
+  },
+  {
+   "vocabulary": "Sea level rise",
+   "typeOfWord": "phrase",
+   "transcribed": "/siː ˈlevəl raɪz/",
+   "viWord": "Nước biển dâng",
+   "sentenceSample": "Projections suggest that unchecked sea level rise could submerge low-lying coastal cities by the end of the century.",
+   "viSentenceSample": "Các dự báo cho thấy nước biển dâng không được kiểm soát có thể nhấn chìm các thành phố ven biển thấp vào cuối thế kỷ này."
+  },
+  {
+   "vocabulary": "Extreme weather event",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪkˈstriːm ˈweðər ɪˈvent/",
+   "viWord": "Hiện tượng thời tiết cực đoan",
+   "sentenceSample": "The frequency and intensity of extreme weather events have increased markedly over the past few decades.",
+   "viSentenceSample": "Tần suất và cường độ của các hiện tượng thời tiết cực đoan đã tăng đáng kể trong vài thập kỷ qua."
+  },
+  {
+   "vocabulary": "Climate resilience",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈklaɪmɪt rɪˈzɪliəns/",
+   "viWord": "Khả năng chống chịu khí hậu",
+   "sentenceSample": "Building climate resilience in vulnerable communities requires investment in infrastructure, early warning systems, and adaptive agriculture.",
+   "viSentenceSample": "Xây dựng khả năng chống chịu khí hậu trong các cộng đồng dễ bị tổn thương đòi hỏi đầu tư vào cơ sở hạ tầng, hệ thống cảnh báo sớm và nông nghiệp thích ứng."
+  },
+  {
+   "vocabulary": "Weather forecast",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈweðər ˈfɔːkɑːst/",
+   "viWord": "Dự báo thời tiết",
+   "sentenceSample": "Advances in supercomputing have made the seven-day weather forecast nearly as reliable as the two-day forecast was a generation ago.",
+   "viSentenceSample": "Những tiến bộ trong siêu máy tính đã khiến dự báo thời tiết bảy ngày gần như đáng tin cậy như dự báo hai ngày của một thế hệ trước."
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": "A2_trains_and_travel_short",
+  "title": "A2 Trains And Travel",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_trains_and_travel_short.mp3"
+  },
+  "duration": 129.9,
+  "total": 26,
+  "segments": [
+    {
+      "id": 1,
+      "start": 2.76,
+      "end": 6.68,
+      "en": "Excuse me. Which platform does the train to Cambridge leave from?",
+      "vi": "Xin lỗi. Tàu đi Cambridge chạy từ sân ga nào vậy?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 7.24,
+      "end": 11.56,
+      "en": "The 10:15 train or the 10:40? The 10:15.",
+      "vi": "Chuyến 10 giờ 15 hay 10 giờ 40 ạ? Chuyến 10 giờ 15.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 12.2,
+      "end": 15.96,
+      "en": "The 10:15 train leaves from platform three. Thanks.",
+      "vi": "Chuyến 10 giờ 15 chạy từ sân ga số ba. Cảm ơn anh.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 22.12,
+      "end": 26.6,
+      "en": "Hi. Could I have a ticket for the next train to Manchester, please?",
+      "vi": "Chào anh. Cho tôi một vé chuyến tàu tiếp theo đi Manchester nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 27,
+      "end": 31.97,
+      "en": "A single or return? Single. Please.",
+      "vi": "Vé một chiều hay khứ hồi ạ? Một chiều nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 32.45,
+      "end": 37.89,
+      "en": "The next train is at 12:30pm leaving from platform two.",
+      "vi": "Chuyến tiếp theo lúc 12 rưỡi trưa, chạy từ sân ga số hai.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 38.69,
+      "end": 42.37,
+      "en": "And how much is it? 13 pounds 50.",
+      "vi": "Bao nhiêu tiền vậy? 13 bảng 50 ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 48.9,
+      "end": 52.13,
+      "en": "Tickets, please. Can I see a ticket, please?",
+      "vi": "Soát vé đây. Cho tôi xem vé của anh được không?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 52.69,
+      "end": 54.13,
+      "en": "Yes. Here you are.",
+      "vi": "Vâng. Đây ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 55.3,
+      "end": 56.98,
+      "en": "This ticket is for Oxford?",
+      "vi": "Vé này đi Oxford à?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 57.46,
+      "end": 58.74,
+      "en": "Yes, that's right.",
+      "vi": "Vâng, đúng rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 59.38,
+      "end": 61.42,
+      "en": "But this train doesn't go to Oxford.",
+      "vi": "Nhưng chuyến tàu này không đi Oxford.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 61.42,
+      "end": 62.66,
+      "en": "It goes to Liverpool.",
+      "vi": "Tàu này đi Liverpool.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 63.14,
+      "end": 66.5,
+      "en": "What? Liverpool? Oh. No.",
+      "vi": "Gì cơ? Liverpool á? Ôi. Không.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 74.82,
+      "end": 89.41,
+      "en": "The next train arriving at platform one is the 15:45 train to Exeter, stopping at Bristol Temple Meads and arriving at Exeter St. David's at 18:30.",
+      "vi": "Chuyến tàu tiếp theo vào sân ga số một là chuyến 15 giờ 45 đi Exeter, dừng ở Bristol Temple Meads và đến ga Exeter St. David's lúc 18 giờ 30.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 94.2,
+      "end": 100.57,
+      "en": "What time is our train back to London?",
+      "vi": "Tàu mình về London lúc mấy giờ nhỉ?",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 101.93,
+      "end": 103.73,
+      "en": "It leaves at 4:30.",
+      "vi": "4 rưỡi chạy.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 104.33,
+      "end": 105.93,
+      "en": "We've only got five minutes.",
+      "vi": "Mình chỉ còn năm phút thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 107.7,
+      "end": 109.14,
+      "en": "What platform does it leave from?",
+      "vi": "Tàu chạy từ sân ga nào?",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 109.78,
+      "end": 112.34,
+      "en": "Platform two. Look over there.",
+      "vi": "Sân ga số hai. Đằng kia kìa.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 114.58,
+      "end": 116.66,
+      "en": "I can't see our train anywhere.",
+      "vi": "Mình chẳng thấy tàu của mình đâu cả.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 116.98,
+      "end": 118.26,
+      "en": "Let me see the ticket.",
+      "vi": "Đưa mình xem vé nào.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 119.46,
+      "end": 122.58,
+      "en": "Look, it says 4:20, not 4:30.",
+      "vi": "Nhìn này, ghi là 4 giờ 20, chứ không phải 4 rưỡi.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 122.9,
+      "end": 125.14,
+      "en": "Oh, no, we've missed it.",
+      "vi": "Ôi không, mình lỡ tàu rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 125.94,
+      "end": 128.1,
+      "en": "No, we haven't. It's late.",
+      "vi": "Không, chưa đâu. Tàu bị trễ.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 128.66,
+      "end": 132.66,
+      "en": "Look, here it is now. Phew That was lucky.",
+      "vi": "Nhìn kìa, tàu vào rồi đấy. Phù, may thật.",
+      "canSkip": false
+    }
+  ]
+}

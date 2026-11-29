@@ -1,0 +1,680 @@
+{
+ "topic": "Health",
+ "slug": "health",
+ "isHot": true,
+ "image": "/img/words/health.webp",
+ "words": [
+  {
+   "vocabulary": "Epidemiology",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɛpɪˌdiːmiˈɒlədʒi/",
+   "viWord": "Dịch tễ học",
+   "sentenceSample": "Epidemiology plays a crucial role in tracking the spread of infectious diseases across populations.",
+   "viSentenceSample": "Dịch tễ học đóng vai trò quan trọng trong việc theo dõi sự lây lan của các bệnh truyền nhiễm trong cộng đồng."
+  },
+  {
+   "vocabulary": "Immune system",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪˈmjuːn ˈsɪstəm/",
+   "viWord": "Hệ miễn dịch",
+   "sentenceSample": "A weakened immune system makes individuals more susceptible to opportunistic infections.",
+   "viSentenceSample": "Hệ miễn dịch suy yếu khiến cá nhân dễ mắc các bệnh nhiễm trùng cơ hội hơn."
+  },
+  {
+   "vocabulary": "Sedentary",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsɛdəntəri/",
+   "viWord": "Ít vận động",
+   "sentenceSample": "A sedentary lifestyle is closely linked to an increased risk of obesity and heart disease.",
+   "viSentenceSample": "Lối sống ít vận động có liên quan chặt chẽ đến việc tăng nguy cơ béo phì và bệnh tim."
+  },
+  {
+   "vocabulary": "Malnutrition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌmælnjuːˈtrɪʃən/",
+   "viWord": "Suy dinh dưỡng",
+   "sentenceSample": "Malnutrition remains a major cause of preventable deaths among children in developing countries.",
+   "viSentenceSample": "Suy dinh dưỡng vẫn là một nguyên nhân chính gây ra các ca tử vong có thể phòng tránh ở trẻ em tại các nước đang phát triển."
+  },
+  {
+   "vocabulary": "Outbreak",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaʊtbreɪk/",
+   "viWord": "Sự bùng phát dịch bệnh",
+   "sentenceSample": "Health authorities responded swiftly to contain the outbreak before it could spread further.",
+   "viSentenceSample": "Cơ quan y tế đã phản ứng nhanh chóng để ngăn chặn sự bùng phát dịch bệnh trước khi nó lan rộng hơn."
+  },
+  {
+   "vocabulary": "Rehabilitation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌriːəˌbɪlɪˈteɪʃən/",
+   "viWord": "Phục hồi chức năng",
+   "sentenceSample": "After major surgery, patients often undergo months of rehabilitation to regain full mobility.",
+   "viSentenceSample": "Sau phẫu thuật lớn, bệnh nhân thường phải trải qua nhiều tháng phục hồi chức năng để khôi phục khả năng vận động hoàn toàn."
+  },
+  {
+   "vocabulary": "Pathogen",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpæθədʒən/",
+   "viWord": "Tác nhân gây bệnh",
+   "sentenceSample": "Hospitals implement strict hygiene protocols to prevent the transmission of harmful pathogens.",
+   "viSentenceSample": "Các bệnh viện áp dụng quy trình vệ sinh nghiêm ngặt để ngăn chặn sự lây truyền của các tác nhân gây bệnh nguy hiểm."
+  },
+  {
+   "vocabulary": "Mental wellbeing",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈmɛntəl wɛlˈbiːɪŋ/",
+   "viWord": "Sức khỏe tinh thần",
+   "sentenceSample": "Employers are increasingly recognizing the importance of supporting staff mental wellbeing in the workplace.",
+   "viSentenceSample": "Các nhà tuyển dụng ngày càng nhận thức được tầm quan trọng của việc hỗ trợ sức khỏe tinh thần cho nhân viên tại nơi làm việc."
+  },
+  {
+   "vocabulary": "Contagious",
+   "typeOfWord": "adj",
+   "transcribed": "/kənˈteɪdʒəs/",
+   "viWord": "Dễ lây nhiễm",
+   "sentenceSample": "The virus proved to be far more contagious than initial estimates had suggested.",
+   "viSentenceSample": "Loại vi-rút này được chứng minh là dễ lây nhiễm hơn nhiều so với những ước tính ban đầu."
+  },
+  {
+   "vocabulary": "Side effect",
+   "typeOfWord": "phrase",
+   "transcribed": "/saɪd ɪˈfɛkt/",
+   "viWord": "Tác dụng phụ",
+   "sentenceSample": "Common side effects of the medication include drowsiness and mild nausea.",
+   "viSentenceSample": "Các tác dụng phụ thường gặp của loại thuốc này bao gồm buồn ngủ và buồn nôn nhẹ."
+  },
+  {
+   "vocabulary": "Hereditary",
+   "typeOfWord": "adj",
+   "transcribed": "/hɪˈrɛdɪtəri/",
+   "viWord": "Di truyền",
+   "sentenceSample": "Some forms of heart disease are hereditary and tend to run in families.",
+   "viSentenceSample": "Một số dạng bệnh tim mang tính di truyền và thường xuất hiện trong các gia đình."
+  },
+  {
+   "vocabulary": "Allergic reaction",
+   "typeOfWord": "phrase",
+   "transcribed": "/əˈlɜːrdʒɪk riˈækʃən/",
+   "viWord": "Phản ứng dị ứng",
+   "sentenceSample": "She experienced a severe allergic reaction shortly after eating shellfish at the restaurant.",
+   "viSentenceSample": "Cô ấy đã gặp một phản ứng dị ứng nghiêm trọng ngay sau khi ăn hải sản có vỏ tại nhà hàng."
+  },
+  {
+   "vocabulary": "Therapeutic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌθɛrəˈpjuːtɪk/",
+   "viWord": "Có tính chữa bệnh",
+   "sentenceSample": "Gardening has been shown to have a therapeutic effect on patients recovering from depression.",
+   "viSentenceSample": "Làm vườn đã được chứng minh có tác dụng chữa bệnh đối với bệnh nhân đang phục hồi sau trầm cảm."
+  },
+  {
+   "vocabulary": "Inflammation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪnfləˈmeɪʃən/",
+   "viWord": "Tình trạng viêm",
+   "sentenceSample": "Chronic inflammation has been linked to a range of serious illnesses, including heart disease.",
+   "viSentenceSample": "Tình trạng viêm mãn tính có liên quan đến một loạt các bệnh nghiêm trọng, bao gồm bệnh tim."
+  },
+  {
+   "vocabulary": "Cardiovascular",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌkɑːrdioʊˈvæskjʊlər/",
+   "viWord": "Thuộc tim mạch",
+   "sentenceSample": "Regular aerobic exercise greatly reduces the risk of cardiovascular disease.",
+   "viSentenceSample": "Tập thể dục nhịp điệu thường xuyên làm giảm đáng kể nguy cơ mắc bệnh thuộc tim mạch."
+  },
+  {
+   "vocabulary": "Quarantine",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkwɒrəntiːn/",
+   "viWord": "Cách ly",
+   "sentenceSample": "Travellers arriving from affected regions were required to undergo a two-week quarantine.",
+   "viSentenceSample": "Du khách đến từ các khu vực bị ảnh hưởng phải trải qua hai tuần cách ly."
+  },
+  {
+   "vocabulary": "Mental disorder",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈmɛntəl dɪsˈɔːrdər/",
+   "viWord": "Rối loạn tâm thần",
+   "sentenceSample": "Stigma surrounding mental disorders often prevents people from seeking the help they need.",
+   "viSentenceSample": "Sự kỳ thị xung quanh các rối loạn tâm thần thường ngăn cản mọi người tìm kiếm sự giúp đỡ mà họ cần."
+  },
+  {
+   "vocabulary": "Recuperate",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈkuːpəreɪt/",
+   "viWord": "Hồi phục sức khỏe",
+   "sentenceSample": "The patient was advised to rest at home for two weeks to fully recuperate from surgery.",
+   "viSentenceSample": "Bệnh nhân được khuyên nghỉ ngơi tại nhà trong hai tuần để hồi phục sức khỏe hoàn toàn sau phẫu thuật."
+  },
+  {
+   "vocabulary": "Debilitating",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪˈbɪlɪteɪtɪŋ/",
+   "viWord": "Suy nhược nghiêm trọng",
+   "sentenceSample": "The debilitating effects of the illness left her unable to work for several months.",
+   "viSentenceSample": "Những tác động suy nhược nghiêm trọng của bệnh khiến cô không thể làm việc trong nhiều tháng."
+  },
+  {
+   "vocabulary": "Healthcare provider",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈhɛlθkeər prəˈvaɪdər/",
+   "viWord": "Cơ sở/người cung cấp dịch vụ y tế",
+   "sentenceSample": "Patients should consult their healthcare provider before starting any new medication regimen.",
+   "viSentenceSample": "Bệnh nhân nên tham khảo ý kiến của cơ sở cung cấp dịch vụ y tế trước khi bắt đầu bất kỳ phác đồ thuốc mới nào."
+  },
+  {
+   "vocabulary": "Remission",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈmɪʃən/",
+   "viWord": "Tình trạng thuyên giảm bệnh",
+   "sentenceSample": "After months of treatment, the patient's cancer finally went into remission.",
+   "viSentenceSample": "Sau nhiều tháng điều trị, bệnh ung thư của bệnh nhân cuối cùng đã chuyển sang tình trạng thuyên giảm."
+  },
+  {
+   "vocabulary": "Sanitary",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsænɪtəri/",
+   "viWord": "Hợp vệ sinh",
+   "sentenceSample": "Maintaining sanitary conditions in hospitals is essential for preventing the spread of infections.",
+   "viSentenceSample": "Duy trì điều kiện hợp vệ sinh trong các bệnh viện là điều cần thiết để ngăn ngừa sự lây lan của các bệnh nhiễm trùng."
+  },
+  {
+   "vocabulary": "Underlying condition",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌʌndərˈlaɪɪŋ kənˈdɪʃən/",
+   "viWord": "Bệnh lý nền",
+   "sentenceSample": "People with an underlying condition such as asthma are advised to take extra precautions during flu season.",
+   "viSentenceSample": "Những người có bệnh lý nền như hen suyễn được khuyến cáo nên thực hiện các biện pháp phòng ngừa bổ sung trong mùa cúm."
+  },
+  {
+   "vocabulary": "Detrimental",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌdɛtrɪˈmɛntəl/",
+   "viWord": "Có hại",
+   "sentenceSample": "Excessive screen time can have a detrimental effect on children's eyesight and sleep patterns.",
+   "viSentenceSample": "Việc sử dụng màn hình quá nhiều có thể gây tác động có hại đến thị lực và giấc ngủ của trẻ em."
+  },
+  {
+   "vocabulary": "Resilience",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈzɪliəns/",
+   "viWord": "Khả năng phục hồi",
+   "sentenceSample": "Building emotional resilience can help individuals cope better with stress and adversity.",
+   "viSentenceSample": "Xây dựng khả năng phục hồi về cảm xúc có thể giúp con người đối phó tốt hơn với căng thẳng và khó khăn."
+  },
+  {
+   "vocabulary": "Public health campaign",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈpʌblɪk hɛlθ kæmˈpeɪn/",
+   "viWord": "Chiến dịch y tế công cộng",
+   "sentenceSample": "The government launched a public health campaign to raise awareness about the dangers of smoking.",
+   "viSentenceSample": "Chính phủ đã triển khai một chiến dịch y tế công cộng để nâng cao nhận thức về tác hại của hút thuốc."
+  },
+  {
+   "vocabulary": "Holistic",
+   "typeOfWord": "adj",
+   "transcribed": "/hoʊˈlɪstɪk/",
+   "viWord": "Toàn diện",
+   "sentenceSample": "A holistic approach to healthcare considers a patient's physical, mental, and social wellbeing together.",
+   "viSentenceSample": "Một cách tiếp cận toàn diện trong chăm sóc sức khỏe xem xét đồng thời sức khỏe thể chất, tinh thần và xã hội của bệnh nhân."
+  },
+  {
+   "vocabulary": "Withdrawal symptom",
+   "typeOfWord": "phrase",
+   "transcribed": "/wɪðˈdrɔːəl ˈsɪmptəm/",
+   "viWord": "Triệu chứng cai",
+   "sentenceSample": "Quitting caffeine abruptly can trigger withdrawal symptoms such as headaches and irritability.",
+   "viSentenceSample": "Việc ngừng dùng caffeine một cách đột ngột có thể gây ra triệu chứng cai như đau đầu và dễ cáu kỉnh."
+  },
+  {
+   "vocabulary": "Terminal illness",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈtɜːrmɪnəl ˈɪlnəs/",
+   "viWord": "Bệnh giai đoạn cuối",
+   "sentenceSample": "Hospices provide compassionate care for patients suffering from a terminal illness.",
+   "viSentenceSample": "Các trung tâm chăm sóc cuối đời cung cấp sự chăm sóc đầy lòng nhân ái cho bệnh nhân mắc bệnh giai đoạn cuối."
+  },
+  {
+   "vocabulary": "Pandemic",
+   "typeOfWord": "n",
+   "transcribed": "/pænˈdɛmɪk/",
+   "viWord": "Đại dịch",
+   "sentenceSample": "The pandemic forced governments worldwide to implement unprecedented public health measures.",
+   "viSentenceSample": "Đại dịch đã buộc các chính phủ trên toàn thế giới thực hiện các biện pháp y tế công cộng chưa từng có."
+  },
+  {
+   "vocabulary": "Nutrient",
+   "typeOfWord": "n",
+   "transcribed": "/ˈnjuːtriənt/",
+   "viWord": "Chất dinh dưỡng",
+   "sentenceSample": "A balanced diet should provide all the essential nutrients the body needs to function properly.",
+   "viSentenceSample": "Một chế độ ăn cân bằng nên cung cấp tất cả các chất dinh dưỡng thiết yếu mà cơ thể cần để hoạt động bình thường."
+  },
+  {
+   "vocabulary": "Sedative",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɛdətɪv/",
+   "viWord": "Thuốc an thần",
+   "sentenceSample": "The doctor prescribed a mild sedative to help the patient relax before the procedure.",
+   "viSentenceSample": "Bác sĩ đã kê một loại thuốc an thần nhẹ để giúp bệnh nhân thư giãn trước khi thực hiện thủ thuật."
+  },
+  {
+   "vocabulary": "Long-term effects",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌlɒŋ tɜːrm ɪˈfɛkts/",
+   "viWord": "Tác động lâu dài",
+   "sentenceSample": "Researchers are still studying the long-term effects of prolonged exposure to air pollution.",
+   "viSentenceSample": "Các nhà nghiên cứu vẫn đang nghiên cứu các tác động lâu dài của việc phơi nhiễm kéo dài với ô nhiễm không khí."
+  },
+  {
+   "vocabulary": "Practitioner",
+   "typeOfWord": "n",
+   "transcribed": "/prækˈtɪʃənər/",
+   "viWord": "Bác sĩ hành nghề",
+   "sentenceSample": "Patients with mild symptoms are usually referred to a general practitioner before seeing a specialist.",
+   "viSentenceSample": "Bệnh nhân có triệu chứng nhẹ thường được giới thiệu đến bác sĩ hành nghề tổng quát trước khi gặp bác sĩ chuyên khoa."
+  },
+  {
+   "vocabulary": "Preventive care",
+   "typeOfWord": "phrase",
+   "transcribed": "/prɪˈvɛntɪv keər/",
+   "viWord": "Chăm sóc dự phòng",
+   "sentenceSample": "Investing in preventive care can reduce healthcare costs by catching diseases early.",
+   "viSentenceSample": "Đầu tư vào chăm sóc dự phòng có thể giảm chi phí y tế bằng cách phát hiện bệnh sớm."
+  },
+  {
+   "vocabulary": "Strain",
+   "typeOfWord": "n",
+   "transcribed": "/streɪn/",
+   "viWord": "Chủng vi-rút",
+   "sentenceSample": "Scientists identified a new strain of the virus that spreads more easily between people.",
+   "viSentenceSample": "Các nhà khoa học đã xác định một chủng vi-rút mới lây lan dễ dàng hơn giữa con người."
+  },
+  {
+   "vocabulary": "Anaesthetic",
+   "typeOfWord": "n",
+   "transcribed": "/ˌænəsˈθɛtɪk/",
+   "viWord": "Thuốc gây mê/tê",
+   "sentenceSample": "A local anaesthetic was administered before the dentist began the procedure.",
+   "viSentenceSample": "Một loại thuốc gây tê tại chỗ đã được tiêm trước khi nha sĩ bắt đầu thực hiện thủ thuật."
+  },
+  {
+   "vocabulary": "Susceptible",
+   "typeOfWord": "adj",
+   "transcribed": "/səˈsɛptəbəl/",
+   "viWord": "Dễ mắc bệnh",
+   "sentenceSample": "Elderly people are particularly susceptible to complications from respiratory infections.",
+   "viSentenceSample": "Người cao tuổi đặc biệt dễ mắc các biến chứng từ các bệnh nhiễm trùng đường hô hấp."
+  },
+  {
+   "vocabulary": "Burnout",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbɜːrnaʊt/",
+   "viWord": "Kiệt sức",
+   "sentenceSample": "Many healthcare workers reported symptoms of burnout after months of overwhelming workloads.",
+   "viSentenceSample": "Nhiều nhân viên y tế đã báo cáo các triệu chứng kiệt sức sau nhiều tháng làm việc quá tải."
+  },
+  {
+   "vocabulary": "Alleviate",
+   "typeOfWord": "v",
+   "transcribed": "/əˈliːvieɪt/",
+   "viWord": "Làm giảm",
+   "sentenceSample": "Regular stretching exercises can help alleviate chronic back pain over time.",
+   "viSentenceSample": "Các bài tập kéo giãn thường xuyên có thể giúp làm giảm đau lưng mãn tính theo thời gian."
+  },
+  {
+   "vocabulary": "Prognosis",
+   "typeOfWord": "n",
+   "transcribed": "/prɒɡˈnoʊsɪs/",
+   "viWord": "Tiên lượng bệnh",
+   "sentenceSample": "The doctor explained that the prognosis was favourable if treatment began immediately.",
+   "viSentenceSample": "Bác sĩ giải thích rằng tiên lượng bệnh sẽ thuận lợi nếu việc điều trị bắt đầu ngay lập tức."
+  },
+  {
+   "vocabulary": "Anatomy",
+   "typeOfWord": "n",
+   "transcribed": "/əˈnætəmi/",
+   "viWord": "Giải phẫu học",
+   "sentenceSample": "Medical students spend their first year studying human anatomy in great detail.",
+   "viSentenceSample": "Sinh viên y khoa dành năm đầu tiên để học giải phẫu học cơ thể người một cách chi tiết."
+  },
+  {
+   "vocabulary": "Physiology",
+   "typeOfWord": "n",
+   "transcribed": "/ˌfɪziˈɒlədʒi/",
+   "viWord": "Sinh lý học",
+   "sentenceSample": "Understanding physiology helps doctors interpret how organs function under different conditions.",
+   "viSentenceSample": "Hiểu về sinh lý học giúp bác sĩ giải thích cách các cơ quan hoạt động trong các điều kiện khác nhau."
+  },
+  {
+   "vocabulary": "Vital signs",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈvaɪtəl saɪnz/",
+   "viWord": "Các chỉ số sinh tồn",
+   "sentenceSample": "Nurses checked the patient's vital signs every hour throughout the night.",
+   "viSentenceSample": "Các y tá kiểm tra các chỉ số sinh tồn của bệnh nhân mỗi giờ suốt đêm."
+  },
+  {
+   "vocabulary": "Cholesterol",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈlɛstərɒl/",
+   "viWord": "Mỡ máu",
+   "sentenceSample": "Eating too much saturated fat can raise cholesterol levels and increase the risk of heart disease.",
+   "viSentenceSample": "Ăn quá nhiều chất béo bão hòa có thể làm tăng mức cholesterol và nguy cơ mắc bệnh tim."
+  },
+  {
+   "vocabulary": "Dehydration",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdiːhaɪˈdreɪʃən/",
+   "viWord": "Tình trạng mất nước",
+   "sentenceSample": "Severe dehydration can lead to dizziness, confusion, and in extreme cases, organ failure.",
+   "viSentenceSample": "Tình trạng mất nước nghiêm trọng có thể dẫn đến chóng mặt, lú lẫn và trong trường hợp cực đoan là suy nội tạng."
+  },
+  {
+   "vocabulary": "Surgical",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsɜːrdʒɪkəl/",
+   "viWord": "Thuộc phẫu thuật",
+   "sentenceSample": "The surgical team worked for nearly six hours to complete the complex operation.",
+   "viSentenceSample": "Nhóm phẫu thuật đã làm việc gần sáu giờ để hoàn thành ca mổ phức tạp."
+  },
+  {
+   "vocabulary": "Transplant",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtrænsplænt/",
+   "viWord": "Cấy ghép",
+   "sentenceSample": "Thousands of patients are currently waiting for a kidney transplant.",
+   "viSentenceSample": "Hàng nghìn bệnh nhân hiện đang chờ đợi để được cấy ghép thận."
+  },
+  {
+   "vocabulary": "Biopsy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbaɪɒpsi/",
+   "viWord": "Sinh thiết",
+   "sentenceSample": "The doctor recommended a biopsy to determine whether the lump was cancerous.",
+   "viSentenceSample": "Bác sĩ đề nghị làm sinh thiết để xác định khối u có phải là ung thư hay không."
+  },
+  {
+   "vocabulary": "Malignant",
+   "typeOfWord": "adj",
+   "transcribed": "/məˈlɪɡnənt/",
+   "viWord": "Ác tính",
+   "sentenceSample": "Further tests confirmed that the tumour was malignant and required immediate treatment.",
+   "viSentenceSample": "Các xét nghiệm tiếp theo xác nhận khối u là ác tính và cần được điều trị ngay lập tức."
+  },
+  {
+   "vocabulary": "Benign",
+   "typeOfWord": "adj",
+   "transcribed": "/bɪˈnaɪn/",
+   "viWord": "Lành tính",
+   "sentenceSample": "Fortunately, the growth turned out to be benign and did not need surgical removal.",
+   "viSentenceSample": "May mắn là khối u được xác định là lành tính và không cần phải phẫu thuật cắt bỏ."
+  },
+  {
+   "vocabulary": "Metastasis",
+   "typeOfWord": "n",
+   "transcribed": "/məˈtæstəsɪs/",
+   "viWord": "Sự di căn",
+   "sentenceSample": "Early detection is crucial to prevent metastasis to other organs.",
+   "viSentenceSample": "Việc phát hiện sớm rất quan trọng để ngăn ngừa sự di căn đến các cơ quan khác."
+  },
+  {
+   "vocabulary": "Stroke",
+   "typeOfWord": "n",
+   "transcribed": "/stroʊk/",
+   "viWord": "Đột quỵ",
+   "sentenceSample": "Recognizing the early warning signs of a stroke can save a person's life.",
+   "viSentenceSample": "Nhận biết các dấu hiệu cảnh báo sớm của đột quỵ có thể cứu sống một người."
+  },
+  {
+   "vocabulary": "Seizure",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsiːʒər/",
+   "viWord": "Cơn co giật",
+   "sentenceSample": "The medication was adjusted after he experienced a seizure during the night.",
+   "viSentenceSample": "Liều thuốc đã được điều chỉnh sau khi anh ấy bị một cơn co giật vào ban đêm."
+  },
+  {
+   "vocabulary": "Paralysis",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈrælɪsɪs/",
+   "viWord": "Tình trạng liệt",
+   "sentenceSample": "The accident left him with partial paralysis of his right leg.",
+   "viSentenceSample": "Vụ tai nạn đã khiến anh ấy bị liệt một phần ở chân phải."
+  },
+  {
+   "vocabulary": "Physiotherapy",
+   "typeOfWord": "n",
+   "transcribed": "/ˌfɪzioʊˈθɛrəpi/",
+   "viWord": "Vật lý trị liệu",
+   "sentenceSample": "Weekly physiotherapy sessions helped him regain strength in his injured shoulder.",
+   "viSentenceSample": "Các buổi vật lý trị liệu hàng tuần đã giúp anh ấy phục hồi sức mạnh ở vai bị thương."
+  },
+  {
+   "vocabulary": "Outpatient",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaʊtˌpeɪʃənt/",
+   "viWord": "Bệnh nhân ngoại trú",
+   "sentenceSample": "Most minor procedures are now performed on an outpatient basis to reduce hospital costs.",
+   "viSentenceSample": "Hầu hết các thủ thuật nhỏ hiện nay được thực hiện theo hình thức bệnh nhân ngoại trú để giảm chi phí bệnh viện."
+  },
+  {
+   "vocabulary": "Inpatient",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪnˌpeɪʃənt/",
+   "viWord": "Bệnh nhân nội trú",
+   "sentenceSample": "After the surgery, she remained an inpatient for nearly a week to recover.",
+   "viSentenceSample": "Sau ca phẫu thuật, cô ấy vẫn là bệnh nhân nội trú trong gần một tuần để hồi phục."
+  },
+  {
+   "vocabulary": "Intensive care unit",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪnˈtɛnsɪv keər ˈjuːnɪt/",
+   "viWord": "Khoa chăm sóc đặc biệt",
+   "sentenceSample": "He was transferred to the intensive care unit after his condition suddenly worsened.",
+   "viSentenceSample": "Anh ấy được chuyển đến khoa chăm sóc đặc biệt sau khi tình trạng đột ngột trở nặng."
+  },
+  {
+   "vocabulary": "Resuscitation",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˌsʌsɪˈteɪʃən/",
+   "viWord": "Hồi sức cấp cứu",
+   "sentenceSample": "Cardiopulmonary resuscitation was performed immediately after the patient's heart stopped beating.",
+   "viSentenceSample": "Hồi sức cấp cứu tim phổi đã được thực hiện ngay sau khi tim bệnh nhân ngừng đập."
+  },
+  {
+   "vocabulary": "Antiseptic",
+   "typeOfWord": "n",
+   "transcribed": "/ˌæntiˈsɛptɪk/",
+   "viWord": "Chất sát khuẩn",
+   "sentenceSample": "Apply an antiseptic to the wound before covering it with a clean bandage.",
+   "viSentenceSample": "Bôi chất sát khuẩn lên vết thương trước khi băng lại bằng băng sạch."
+  },
+  {
+   "vocabulary": "Sterilize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈstɛrɪlaɪz/",
+   "viWord": "Khử trùng",
+   "sentenceSample": "All surgical instruments must be sterilized thoroughly before each operation.",
+   "viSentenceSample": "Tất cả các thiết bị phẫu thuật phải được khử trùng kỹ lưỡng trước mỗi ca mổ."
+  },
+  {
+   "vocabulary": "Hygiene",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhaɪdʒiːn/",
+   "viWord": "Sự vệ sinh",
+   "sentenceSample": "Good personal hygiene plays a key role in preventing the spread of infectious diseases.",
+   "viSentenceSample": "Sự vệ sinh cá nhân tốt đóng vai trò quan trọng trong việc ngăn ngừa sự lây lan của các bệnh truyền nhiễm."
+  },
+  {
+   "vocabulary": "Endemic",
+   "typeOfWord": "adj",
+   "transcribed": "/ɛnˈdɛmɪk/",
+   "viWord": "Có tính lưu hành",
+   "sentenceSample": "Malaria remains endemic in many tropical regions despite decades of control efforts.",
+   "viSentenceSample": "Bệnh sốt rét vẫn có tính lưu hành ở nhiều vùng nhiệt đới dù đã có nhiều thập kỷ nỗ lực kiểm soát."
+  },
+  {
+   "vocabulary": "Incubation period",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɪŋkjʊˈbeɪʃən ˈpɪəriəd/",
+   "viWord": "Thời gian ủ bệnh",
+   "sentenceSample": "The virus has an incubation period of up to fourteen days before symptoms appear.",
+   "viSentenceSample": "Loại vi-rút này có thời gian ủ bệnh lên đến mười bốn ngày trước khi các triệu chứng xuất hiện."
+  },
+  {
+   "vocabulary": "Asymptomatic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌeɪsɪmptəˈmætɪk/",
+   "viWord": "Không có triệu chứng",
+   "sentenceSample": "Many people who are asymptomatic can still unknowingly spread the infection to others.",
+   "viSentenceSample": "Nhiều người không có triệu chứng vẫn có thể vô tình lây lan bệnh nhiễm trùng cho người khác."
+  },
+  {
+   "vocabulary": "Antibody",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæntɪbɒdi/",
+   "viWord": "Kháng thể",
+   "sentenceSample": "The vaccine triggers the immune system to produce antibodies against the virus.",
+   "viSentenceSample": "Vắc-xin kích thích hệ miễn dịch sản sinh ra kháng thể chống lại vi-rút."
+  },
+  {
+   "vocabulary": "Genetic predisposition",
+   "typeOfWord": "phrase",
+   "transcribed": "/dʒəˈnɛtɪk ˌpriːdɪspəˈzɪʃən/",
+   "viWord": "Khuynh hướng di truyền mắc bệnh",
+   "sentenceSample": "A genetic predisposition to certain cancers can be identified through specialized screening tests.",
+   "viSentenceSample": "Khuynh hướng di truyền mắc một số bệnh ung thư có thể được xác định thông qua các xét nghiệm sàng lọc chuyên biệt."
+  },
+  {
+   "vocabulary": "Risk factor",
+   "typeOfWord": "phrase",
+   "transcribed": "/rɪsk ˈfæktər/",
+   "viWord": "Yếu tố nguy cơ",
+   "sentenceSample": "Smoking is considered one of the most significant risk factors for lung disease.",
+   "viSentenceSample": "Hút thuốc được coi là một trong những yếu tố nguy cơ quan trọng nhất đối với bệnh phổi."
+  },
+  {
+   "vocabulary": "Substance abuse",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈsʌbstəns əˈbjuːs/",
+   "viWord": "Lạm dụng chất gây nghiện",
+   "sentenceSample": "The clinic offers counselling for individuals struggling with substance abuse.",
+   "viSentenceSample": "Phòng khám cung cấp dịch vụ tư vấn cho những người đang gặp khó khăn với việc lạm dụng chất gây nghiện."
+  },
+  {
+   "vocabulary": "Counseling",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkaʊnsəlɪŋ/",
+   "viWord": "Tư vấn tâm lý",
+   "sentenceSample": "Many schools now provide free counseling services to support students' mental health.",
+   "viSentenceSample": "Nhiều trường học hiện nay cung cấp dịch vụ tư vấn tâm lý miễn phí để hỗ trợ sức khỏe tinh thần của học sinh."
+  },
+  {
+   "vocabulary": "Metabolism",
+   "typeOfWord": "n",
+   "transcribed": "/məˈtæbəlɪzəm/",
+   "viWord": "Sự trao đổi chất",
+   "sentenceSample": "As people age, their metabolism naturally slows down, which can lead to weight gain.",
+   "viSentenceSample": "Khi con người già đi, sự trao đổi chất của họ tự nhiên chậm lại, điều này có thể dẫn đến tăng cân."
+  },
+  {
+   "vocabulary": "Hormone",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhɔːrmoʊn/",
+   "viWord": "Nội tiết tố",
+   "sentenceSample": "Stress causes the body to release a hormone called cortisol, which can affect sleep.",
+   "viSentenceSample": "Căng thẳng khiến cơ thể giải phóng một loại nội tiết tố gọi là cortisol, có thể ảnh hưởng đến giấc ngủ."
+  },
+  {
+   "vocabulary": "Hypertension",
+   "typeOfWord": "n",
+   "transcribed": "/ˌhaɪpərˈtɛnʃən/",
+   "viWord": "Bệnh cao huyết áp",
+   "sentenceSample": "Untreated hypertension significantly increases the likelihood of stroke and heart failure.",
+   "viSentenceSample": "Bệnh cao huyết áp không được điều trị làm tăng đáng kể khả năng đột quỵ và suy tim."
+  },
+  {
+   "vocabulary": "Anemia",
+   "typeOfWord": "n",
+   "transcribed": "/əˈniːmiə/",
+   "viWord": "Bệnh thiếu máu",
+   "sentenceSample": "Persistent fatigue and pale skin are common signs of anemia caused by iron deficiency.",
+   "viSentenceSample": "Mệt mỏi kéo dài và da nhạt màu là những dấu hiệu thường gặp của bệnh thiếu máu do thiếu sắt."
+  },
+  {
+   "vocabulary": "Arthritis",
+   "typeOfWord": "n",
+   "transcribed": "/ɑːrˈθraɪtɪs/",
+   "viWord": "Bệnh viêm khớp",
+   "sentenceSample": "Arthritis in her knees made it increasingly difficult for her to climb stairs.",
+   "viSentenceSample": "Bệnh viêm khớp ở đầu gối khiến cô ấy ngày càng khó khăn khi leo cầu thang."
+  },
+  {
+   "vocabulary": "Dementia",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈmɛnʃə/",
+   "viWord": "Bệnh sa sút trí tuệ",
+   "sentenceSample": "As dementia progresses, patients often struggle to recognize close family members.",
+   "viSentenceSample": "Khi bệnh sa sút trí tuệ tiến triển, bệnh nhân thường gặp khó khăn trong việc nhận ra các thành viên gia đình thân thiết."
+  },
+  {
+   "vocabulary": "Palliative care",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈpælɪətɪv keər/",
+   "viWord": "Chăm sóc giảm nhẹ",
+   "sentenceSample": "Palliative care focuses on relieving pain and improving comfort rather than curing the disease.",
+   "viSentenceSample": "Chăm sóc giảm nhẹ tập trung vào việc giảm đau và cải thiện sự thoải mái hơn là chữa khỏi bệnh."
+  },
+  {
+   "vocabulary": "Convalescence",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒnvəˈlɛsəns/",
+   "viWord": "Thời gian dưỡng bệnh",
+   "sentenceSample": "During his convalescence, he was advised to avoid strenuous physical activity.",
+   "viSentenceSample": "Trong thời gian dưỡng bệnh, anh ấy được khuyên tránh các hoạt động thể chất nặng."
+  },
+  {
+   "vocabulary": "Relapse",
+   "typeOfWord": "n",
+   "transcribed": "/ˈriːlæps/",
+   "viWord": "Sự tái phát",
+   "sentenceSample": "Stopping the medication too early increases the risk of a relapse.",
+   "viSentenceSample": "Việc ngừng thuốc quá sớm làm tăng nguy cơ tái phát bệnh."
+  },
+  {
+   "vocabulary": "Overdose",
+   "typeOfWord": "n",
+   "transcribed": "/ˈoʊvərdoʊs/",
+   "viWord": "Sự quá liều",
+   "sentenceSample": "Taking more than the recommended amount can result in a dangerous overdose.",
+   "viSentenceSample": "Dùng nhiều hơn liều lượng được khuyến nghị có thể dẫn đến tình trạng quá liều nguy hiểm."
+  },
+  {
+   "vocabulary": "Intravenous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪntrəˈviːnəs/",
+   "viWord": "Qua đường tĩnh mạch",
+   "sentenceSample": "The patient was given intravenous fluids to treat severe dehydration.",
+   "viSentenceSample": "Bệnh nhân được truyền dịch qua đường tĩnh mạch để điều trị tình trạng mất nước nghiêm trọng."
+  },
+  {
+   "vocabulary": "Clinical trial",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈklɪnɪkəl ˈtraɪəl/",
+   "viWord": "Thử nghiệm lâm sàng",
+   "sentenceSample": "The new drug must pass several stages of clinical trials before it can be approved.",
+   "viSentenceSample": "Loại thuốc mới phải trải qua nhiều giai đoạn thử nghiệm lâm sàng trước khi được phê duyệt."
+  },
+  {
+   "vocabulary": "Herd immunity",
+   "typeOfWord": "phrase",
+   "transcribed": "/hɜːrd ɪˈmjuːnɪti/",
+   "viWord": "Miễn dịch cộng đồng",
+   "sentenceSample": "Herd immunity is achieved when a large enough proportion of the population becomes immune to a disease.",
+   "viSentenceSample": "Miễn dịch cộng đồng đạt được khi một tỷ lệ đủ lớn dân số trở nên miễn dịch với một bệnh nào đó."
+  }
+ ]
+}

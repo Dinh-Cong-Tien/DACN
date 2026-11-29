@@ -1,0 +1,532 @@
+{
+  "id": "listening-06",
+  "title": "Listening 06",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-06/part1-2.mp3"
+  },
+  "duration": 294.76,
+  "total": 65,
+  "segments": [
+    {
+      "id": 1,
+      "start": 15.76,
+      "end": 19.92,
+      "en": "Now open your question paper and look at the Conversation 1.",
+      "vi": "Bây giờ hãy mở đề và xem Đoạn hội thoại 1.",
+      "canSkip": true
+    },
+    {
+      "id": 2,
+      "start": 30.73,
+      "end": 31.69,
+      "en": "Good evening, Geoff.",
+      "vi": "Chào anh, Geoff.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 31.69,
+      "end": 34.41,
+      "en": "Hi. Perhaps you could tell me a bit about your background.",
+      "vi": "Chào chị. Anh có thể kể một chút về xuất thân của mình không?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 34.41,
+      "end": 35.85,
+      "en": "Where are you from exactly?",
+      "vi": "Cụ thể anh quê ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 36.25,
+      "end": 40.49,
+      "en": "Well, I was actually born in 1958, up in the north of England.",
+      "vi": "À, thật ra tôi sinh năm 1958, ở miền bắc nước Anh.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 40.89,
+      "end": 43.13,
+      "en": "My parents came to live in Britain after the war.",
+      "vi": "Bố mẹ tôi đến Anh sinh sống sau chiến tranh.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 43.37,
+      "end": 47.01,
+      "en": "Sounds great. We moved south to London.",
+      "vi": "Nghe hay đấy. Cả nhà chuyển xuống phía nam, đến London.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 47.01,
+      "end": 52.81,
+      "en": "After that, we were completely broke and I did all sorts of odd jobs to try and make money.",
+      "vi": "Sau đó, chúng tôi nghèo rớt mồng tơi, tôi làm đủ thứ việc lặt vặt để kiếm tiền.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 53.69,
+      "end": 58.65,
+      "en": "Goodness, how dramatic. But I was lucky. I discovered karate.",
+      "vi": "Trời, kịch tính thật. Nhưng tôi may mắn. Tôi biết đến karate.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 58.81,
+      "end": 62.33,
+      "en": "Ah. How exactly? There was a school trip.",
+      "vi": "À. Cụ thể là thế nào? Có một chuyến đi do trường tổ chức.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 62.89,
+      "end": 69.05,
+      "en": "Nothing special really, but we went to this sports centre and I just thought, that's for me.",
+      "vi": "Thật ra chẳng có gì đặc biệt, nhưng chúng tôi đến một trung tâm thể thao, và tôi nghĩ ngay: đây chính là thứ dành cho mình.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 69.29,
+      "end": 73.53,
+      "en": "Just like that? Yep. Anyway, I started training.",
+      "vi": "Đơn giản vậy thôi sao? Vâng. Thế là tôi bắt đầu tập luyện.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 73.93,
+      "end": 77.71,
+      "en": "I found myself a Japanese coach and things just happened.",
+      "vi": "Tôi tìm được một huấn luyện viên người Nhật, và mọi chuyện cứ thế diễn ra.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 77.85,
+      "end": 83.93,
+      "en": "I found it came naturally to me and I worked my way up till I found myself in Taiwan for the World Championships.",
+      "vi": "Tôi thấy mình có năng khiếu, rồi cứ thế tiến dần lên cho đến khi được sang Đài Loan dự Giải vô địch thế giới.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 84.44,
+      "end": 87.08,
+      "en": "That was in 1982. And you won?",
+      "vi": "Đó là năm 1982. Và anh đã vô địch?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 87.56,
+      "end": 92.36,
+      "en": "Yeah. Suddenly I was World Heavyweight Champion. It was great.",
+      "vi": "Vâng. Bỗng chốc tôi thành nhà vô địch thế giới hạng nặng. Tuyệt lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 93.08,
+      "end": 96.12,
+      "en": "And you were world champion at that weight five times in all?",
+      "vi": "Và anh đã năm lần vô địch thế giới ở hạng cân đó?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 96.28,
+      "end": 98.36,
+      "en": "Yep, that's right. And then you retired?",
+      "vi": "Vâng, đúng vậy. Rồi sau đó anh giải nghệ?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 99.16,
+      "end": 101.08,
+      "en": "Well, I didn't have much choice.",
+      "vi": "À, tôi không có nhiều lựa chọn.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 102.04,
+      "end": 105.8,
+      "en": "And now you've got other projects on the go, all around the country and even abroad?",
+      "vi": "Và giờ anh đang có nhiều dự án khác ở khắp cả nước, thậm chí ở nước ngoài?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 105.8,
+      "end": 108.68,
+      "en": "Mmm. Yeah. We're going from strength to strength.",
+      "vi": "Ừm. Vâng. Mọi thứ đang ngày càng phát triển.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 109.4,
+      "end": 113.24,
+      "en": "Now, open your questions paper and look at Conversation 2.",
+      "vi": "Bây giờ hãy mở đề và xem Đoạn hội thoại 2.",
+      "canSkip": true
+    },
+    {
+      "id": 23,
+      "start": 125.54,
+      "end": 128.34,
+      "en": "Hello, West Bay Hotel, can I help you?",
+      "vi": "Khách sạn West Bay xin nghe, tôi có thể giúp gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 128.66,
+      "end": 133.06,
+      "en": "Oh, good morning. I'm ringing about your advertisement in the Evening Gazette.",
+      "vi": "À, chào anh. Tôi gọi về mẩu quảng cáo của khách sạn trên báo Evening Gazette.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 133.22,
+      "end": 135.3,
+      "en": "Is that the one for temporary staff?",
+      "vi": "Quảng cáo tuyển nhân viên thời vụ phải không ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 135.54,
+      "end": 139.38,
+      "en": "That's right. Could you tell me what kind of staff you're looking for?",
+      "vi": "Đúng vậy. Anh cho tôi biết khách sạn đang tuyển vị trí gì được không?",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 139.78,
+      "end": 141.78,
+      "en": "We're looking for waiters at the moment.",
+      "vi": "Hiện chúng tôi đang tuyển nhân viên phục vụ bàn.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 141.94,
+      "end": 144.93,
+      "en": "Right. What are the hours of work?",
+      "vi": "Vâng. Giờ làm việc thế nào ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 145.49,
+      "end": 147.25,
+      "en": "There are two different shifts.",
+      "vi": "Có hai ca.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 147.33,
+      "end": 153.17,
+      "en": "There is a day shift from 7 to 2 and a late shift from 4 till 11.",
+      "vi": "Ca ngày từ 7 giờ đến 2 giờ, và ca tối từ 4 giờ đến 11 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 154.13,
+      "end": 157.25,
+      "en": "What about time off? You get one day off.",
+      "vi": "Còn ngày nghỉ thì sao? Mỗi tuần được nghỉ một ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 158.05,
+      "end": 160.05,
+      "en": "Do you know what the rates of pay are?",
+      "vi": "Anh có biết mức lương bao nhiêu không?",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 160.61,
+      "end": 167.89,
+      "en": "Yes, I've got them here. You get 5 pounds 50 an hour and that includes a break.",
+      "vi": "Có, tôi có ngay đây. 5 bảng 50 một giờ, đã tính cả giờ nghỉ.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 168.13,
+      "end": 175.5,
+      "en": "Oh, good. Yes. So let's see. I get 221. No, 231 pounds a week.",
+      "vi": "Ồ, tốt quá. Vâng. Để xem nào. Vậy tôi được 221... À không, 231 bảng một tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 175.79,
+      "end": 179.47,
+      "en": "You'd also get tips. Our guests tend to be quite generous.",
+      "vi": "Ngoài ra còn có tiền boa. Khách ở đây thường khá hào phóng.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 180.19,
+      "end": 183.31,
+      "en": "Erm, is there a uniform? What about clothes?",
+      "vi": "Ừm, có đồng phục không? Mặc gì ạ?",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 183.71,
+      "end": 187.5,
+      "en": "Yes, I forgot to mention that you need to wear a white Shirt.",
+      "vi": "À, tôi quên nói là phải mặc áo sơ mi trắng.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 187.57,
+      "end": 189.87,
+      "en": "Just a plain one. And dark trousers.",
+      "vi": "Loại trơn thôi. Và quần sẫm màu.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 190.43,
+      "end": 193.87,
+      "en": "One last thing. I don't know what the starting date is.",
+      "vi": "Còn một điều nữa. Tôi chưa biết ngày bắt đầu làm là khi nào.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 194.59,
+      "end": 198.67,
+      "en": "Just a minute. I think it's sometime around the end of June.",
+      "vi": "Đợi tôi một chút. Tôi nghĩ là khoảng cuối tháng Sáu.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 199.39,
+      "end": 202.11,
+      "en": "Yes, the 28th. In time for the summer.",
+      "vi": "Vâng, ngày 28. Kịp mùa hè.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 202.66,
+      "end": 204.5,
+      "en": "That's great. I'm available from the 10th.",
+      "vi": "Tốt quá. Tôi có thể làm từ ngày 10.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 204.66,
+      "end": 206.18,
+      "en": "Well, thanks very much for your help.",
+      "vi": "Vâng, cảm ơn anh nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 206.18,
+      "end": 208.34,
+      "en": "You're welcome. Bye. Bye.",
+      "vi": "Không có gì. Chào chị. Chào anh.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 209.14,
+      "end": 213.06,
+      "en": "Now open your questions paper and look at Conversation 3.",
+      "vi": "Bây giờ hãy mở đề và xem Đoạn hội thoại 3.",
+      "canSkip": true
+    },
+    {
+      "id": 46,
+      "start": 224.66,
+      "end": 229.38,
+      "en": "Hi. May I speak to the archives librarian?",
+      "vi": "Xin chào. Cho tôi gặp thủ thư phụ trách kho lưu trữ được không?",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 229.46,
+      "end": 232.34,
+      "en": "I'm the archives librarian. What can I help you with?",
+      "vi": "Tôi là thủ thư phụ trách kho lưu trữ. Tôi giúp gì được cho anh?",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 232.76,
+      "end": 235.16,
+      "en": "Well, actually, I'm not a student here.",
+      "vi": "À, thật ra tôi không phải sinh viên trường này.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 235.32,
+      "end": 244.1,
+      "en": "Are you the? Sorry, I don't remember your name, but the librarian over there asked me about giving someone access to the Jacobson collection. Is that you?",
+      "vi": "Có phải anh là... Xin lỗi, tôi không nhớ tên anh, nhưng chị thủ thư bên kia có hỏi tôi về việc cho một người xem bộ sưu tập Jacobson. Là anh phải không?",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 244.2,
+      "end": 249.2,
+      "en": "Yes, that's right. See, my paper is on the development of the coal mining industry.",
+      "vi": "Vâng, đúng vậy. Chẳng là bài nghiên cứu của tôi về sự phát triển của ngành khai thác than.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 249.56,
+      "end": 252.52,
+      "en": "Did your librarian explain what our system is here?",
+      "vi": "Chị thủ thư bên trường anh có giải thích quy định ở đây chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 252.76,
+      "end": 256.74,
+      "en": "A little. She told me to make sure I brought my college ID so I could get in the door.",
+      "vi": "Có nói qua. Chị ấy dặn tôi nhớ mang thẻ sinh viên để được vào.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 256.8,
+      "end": 259.16,
+      "en": "Yes, well, I'll need to take a copy of it, too.",
+      "vi": "Vâng, tôi cũng cần photo lại thẻ của anh.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 259.76,
+      "end": 265.6,
+      "en": "Even our own students who look at items from our archive collections have to leave a copy of their ID with us.",
+      "vi": "Ngay cả sinh viên trường này khi xem tài liệu lưu trữ cũng phải để lại bản sao thẻ.",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 266.08,
+      "end": 271.84,
+      "en": "You'll also have to sign into the archives room whenever you enter and sign out whenever you leave.",
+      "vi": "Mỗi lần vào và ra khỏi phòng lưu trữ, anh cũng phải ký tên.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 272,
+      "end": 273.92,
+      "en": "There's a desk, you know, for security.",
+      "vi": "Có một bàn ở đó, để đảm bảo an ninh.",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 274.24,
+      "end": 275.839,
+      "en": "I'll be careful. Thank you.",
+      "vi": "Tôi sẽ cẩn thận. Cảm ơn chị.",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "start": 276.24,
+      "end": 281.92,
+      "en": "The other thing is, the things in the Jacobson collection are over a hundred years old,",
+      "vi": "Một điều nữa là tài liệu trong bộ sưu tập Jacobson đã hơn một trăm năm tuổi,",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "start": 281.93,
+      "end": 285.92,
+      "en": "so I'll have to ask you to wear special gloves while handling the books.",
+      "vi": "nên anh phải đeo găng tay chuyên dụng khi cầm sách.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "start": 286.44,
+      "end": 289.72,
+      "en": "Also, I'm afraid you won't be able to photocopy anything.",
+      "vi": "Ngoài ra, rất tiếc là anh không được photo tài liệu nào cả.",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "start": 289.88,
+      "end": 294.2,
+      "en": "I figured that. Can I, I don't know, take a picture or something?",
+      "vi": "Tôi cũng đoán vậy. Thế tôi có thể, kiểu như, chụp ảnh được không?",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "start": 294.44,
+      "end": 296.52,
+      "en": "Well, I can't let you take a picture.",
+      "vi": "À, tôi không thể cho anh chụp ảnh.",
+      "canSkip": false
+    },
+    {
+      "id": 63,
+      "start": 296.76,
+      "end": 300.52,
+      "en": "But we have scans, images of all the pages in the collection.",
+      "vi": "Nhưng chúng tôi có bản scan, ảnh chụp tất cả các trang trong bộ sưu tập.",
+      "canSkip": false
+    },
+    {
+      "id": 64,
+      "start": 301.32,
+      "end": 304.12,
+      "en": "Well, I guess given how rare these things are.",
+      "vi": "Vâng, tôi hiểu, vì tài liệu quý hiếm như vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 65,
+      "start": 304.52,
+      "end": 310.52,
+      "en": "Okay, so you want a copy of my id, and then can you tell me how to get to the archives room so I can get started?",
+      "vi": "Vâng, vậy chị cần bản sao thẻ của tôi, rồi chị chỉ giúp tôi đường đến phòng lưu trữ để tôi bắt đầu được không?",
+      "canSkip": false
+    }
+  ]
+}

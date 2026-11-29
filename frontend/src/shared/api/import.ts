@@ -1,4 +1,4 @@
-import { api, http } from './client';
+import { api, apiUrl, http } from './client';
 
 /** Nhập đề TOEIC từ file Word — khớp backend `/api/v1/import` */
 export type PartNo = 1 | 2 | 3 | 4 | 5 | 6 | 7;
@@ -58,7 +58,7 @@ export interface ImportResult {
 
 const I = '/import';
 export const importApi = {
-  templateUrl: `/api/v1${I}/template.docx`,
+  templateUrl: apiUrl(`/api/v1${I}/template.docx`),
   preview: (file: File) =>
     http
       .post<{ data: ImportPreview }>(`${I}/word/preview`, file, {

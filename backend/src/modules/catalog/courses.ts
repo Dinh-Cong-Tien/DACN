@@ -15,6 +15,7 @@ import { toExercises } from './lesson-exercises';
 import { gradeLessonAssignments } from './lesson-assignments';
 import { ratingOf } from './counts';
 import { buildPlan } from '../learner/study-plan';
+import { withFlashcards } from '../learner/course-cards';
 
 export const coursesRouter = Router();
 
@@ -244,7 +245,8 @@ coursesRouter.get(
   handler(async (req) => {
     if (!isUuid(String(req.params.id))) throw notFound('Khoá học');
     await assertCourseAccess(req.user, String(req.params.id));
-    return buildPlan(req.user?.id ?? null, String(req.params.id));
+    const plan = await buildPlan(req.user?.id ?? null, String(req.params.id));
+    return withFlashcards(plan, req.user?.id ?? null);
   })
 );
 

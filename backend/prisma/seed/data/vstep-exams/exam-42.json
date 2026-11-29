@@ -1,0 +1,622 @@
+{
+  "id": "exam-42",
+  "title": "Đề thi HANU 42",
+  "duration": 172,
+  "date": "2026-07-12",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "When Recognition Changes the Work Itself",
+            "text": "<p>For fifteen years, a small bakery on the corner of Elm Street sold bread to the same few hundred families in the neighborhood. The owner, a quiet man named Martin, opened at five every morning and closed once the shelves were empty, usually by early afternoon. He tried new recipes whenever he felt like it, sometimes adding a strange grain or an unusual shape just to see how regular customers would react to it. Nobody outside the neighborhood had ever heard of the place, and Martin rather liked it that way.</p><p>That changed last spring when a national food magazine named Martin's sourdough the best in the entire country. The article itself was short, but it spread quickly online, and within a week lines were forming outside the shop before it even opened for the day. Customers began driving in from other towns, some waiting an hour just to buy a single loaf of bread. Martin, who had never dealt with crowds like this before, found himself running out of bread by mid-morning instead of early afternoon.</p><p>To keep up with the sudden demand, Martin had to change how he worked. He hired two assistants, wrote down exact recipes for the very first time, and began baking the same few loaves every single day instead of experimenting. The unusual grains and odd shapes mostly disappeared from the shelves, since customers now expected the exact loaf that had won the award, not something new or unfamiliar. Production doubled within a month, but the freedom to try new things quietly <strong>shrank</strong> at the same time.</p><p>Martin says the award brought good things, including steady income and enough staff that he no longer works from five in the morning until the shelves are completely bare. Yet he also admits that he misses the quieter version of his job. Back then, a failed experiment simply meant one loaf tasted a little odd, rather than dozens of unhappy customers demanding their money back the same afternoon. These days he spends more time training staff and answering emails than mixing dough with his own hands, and he sometimes wonders where all the extra hours actually went.</p><p>Martin's story is not unusual among small producers who suddenly become famous for one particular product. Recognition brings customers and money, but it can also quietly narrow what a person is allowed to make, since everyone now expects exactly the thing that earned the praise in the first place. A chef who once served a rotating menu may end up cooking the same signature dish night after night, simply because that is what reviewers and diners now come for. <strong>This pattern rarely</strong> gets discussed when people celebrate someone's sudden success. The bread that made Martin famous is still delicious, and business has never been better, but the process behind it, and Martin's daily life, look almost nothing like they did before that magazine article appeared.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R1Q1, R1Q5, R1Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để tìm kiếm dữ kiện trực tiếp trong bài đọc.<ul><li>Với <b>R1Q1</b>, quét các từ khóa <i>\"last spring\"</i> ở đầu đoạn 2 để xác định sự kiện làm thay đổi tiệm bánh (tạp chí ẩm thực quốc gia vinh danh ổ bánh mì men tự nhiên của Martin là ngon nhất cả nước).</li><li>Với <b>R1Q5</b>, quét cụm từ <i>\"running out of bread\"</i> ở cuối đoạn 2 để tìm nguyên nhân Martin hết bánh sớm hơn (dòng người và đám đông khách hàng kéo đến xếp hàng đông đúc từ trước khi mở cửa).</li><li>Với <b>R1Q9</b>, quét từ khóa <i>\"these days\"</i> hoặc <i>\"spends more time\"</i> ở giữa đoạn 4 để tìm công việc hiện tại của Martin (dành nhiều thời gian đào tạo nhân viên và quản lý công việc thay vì tự tay nhào bột).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q2, R1Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q2</b>, từ <strong>\"shrank\"</strong> ở đoạn 3 nằm trong cấu trúc đối lập <i>\"Production doubled... but the freedom to try new things quietly shrank\"</i> (Sản lượng tăng gấp đôi nhưng sự tự do thử nghiệm lại lặng lẽ thu hẹp/giảm đi). Ngữ cảnh này thể hiện sự thu nhỏ, giảm sút hoặc biến mất dần.</li><li>Với <b>R1Q8</b>, từ <strong>\"rarely\"</strong> ở đoạn 5 mô tả tần suất đề cập đến mặt trái của sự nổi tiếng (<i>\"This pattern rarely gets discussed\"</i> - Mẫu hình này hiếm khi được thảo luận). Từ này đồng nghĩa với hiếm khi, ít khi (seldom).</li></ul></li><li><b>Dạng câu hỏi Ý chính toàn bài (R1Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Xâu chuỗi chủ đề chính qua các đoạn: từ tiệm bánh nhỏ yên bình (đoạn 1), sự nổi tiếng đột ngột (đoạn 2), những thay đổi về sản xuất và công việc hàng ngày (đoạn 3-4), đến bài học tổng quát về mặt trái của thành công (đoạn 5). Phương án đúng phải bao quát cả hai khía cạnh: sự nổi tiếng đã làm thay đổi sản phẩm bánh mì lẫn thói quen sinh hoạt hàng ngày của chủ tiệm.</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q4):</b> Đọc lướt đoạn 3 để đối soát danh sách các việc Martin đã làm để đáp ứng nhu cầu: thuê hai trợ lý, bắt đầu viết công thức chính xác, và nướng cùng một loại bánh cố định mỗi ngày. Phương án đưa ra việc mở tiệm bánh thứ hai ở thị trấn lân cận hoàn toàn không xuất hiện trong bài đọc.</li><li><b>Dạng câu hỏi Quy chiếu (R1Q6):</b> Định vị cụm từ chỉ định <strong>\"This pattern\"</strong> ở giữa đoạn 5. Đọc ngược các câu trước đó trong đoạn: tác giả mô tả hiện tượng sự công nhận mang lại khách hàng nhưng cũng thu hẹp sự sáng tạo, khiến người thợ hay đầu bếp phải lặp đi lặp lại một món ăn duy nhất. Cụm từ này quy chiếu thẳng đến quy luật/mẫu hình sự công nhận làm hẹp đi sự tự do sáng tạo.</li><li><b>Dạng câu hỏi Suy luận (R1Q7):</b> Kết hợp thông tin ở đoạn 3 (sự tự do thử nghiệm giảm đi) và đoạn 4 (Martin thừa nhận nhớ phiên bản công việc yên bình trước đây). Từ đó suy luận được rằng Martin cảm thấy sự nổi tiếng đã vô tình làm mất đi một phần sự tự do sáng tạo trong nghề nghiệp của mình.</li><li><b>Dạng câu hỏi Thái độ của tác giả (R1Q10):</b> Phân tích sắc thái ngôn từ xuyên suốt bài viết, đặc biệt là đoạn 5. Tác giả không chỉ trích hay tức giận, cũng không giễu cợt, mà đưa ra một góc nhìn trầm lắng, sâu sắc (thoughtful) về việc thành công có thể lặng lẽ thay đổi bản chất công việc thực sự của một người như thế nào.</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bài làm bằng việc xử lý nhanh các câu hỏi <b>Từ vựng</b> (R1Q2, R1Q8) và câu <b>Quy chiếu</b> (R1Q6). Tiếp theo, tận dụng kỹ thuật đọc quét từ khóa để hoàn thành các câu hỏi <b>Chi tiết</b> (R1Q1, R1Q5, R1Q9) và câu <b>Loại trừ</b> (R1Q4). Cuối cùng, tổng hợp mạch lập luận của toàn bài để tự tin đưa ra đáp án chính xác cho các câu tư duy tổng hợp gồm <b>Ý chính</b> (R1Q3), <b>Suy luận</b> (R1Q7) và <b>Thái độ tác giả</b> (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happened last spring that changed Martin's bakery?</span>",
+              "options": [
+                "A television crew filmed a documentary about his bakery",
+                "A local newspaper interviewed him about his baking career",
+                "A national magazine praised his sourdough as the best in the country",
+                "A cooking competition invited him to serve as a judge"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"shrank\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "spoil",
+                "disappear",
+                "multiply",
+                "shrink"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "A small bakery's fame changed both its bread and its owner's daily routine",
+                "A national magazine regularly reviews small bakeries across the country",
+                "Martin's bakery now sells more bread than any other shop in town",
+                "Customers always prefer bread that has recently won a national award"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as something Martin did to keep up with demand?</span>",
+              "options": [
+                "Hiring two assistants to handle the extra work",
+                "Opening a second bakery in a nearby town",
+                "Baking the same few loaves every day",
+                "Writing down exact recipes for the first time"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what caused Martin to start running out of bread earlier in the day?</span>",
+              "options": [
+                "Local health inspectors began visiting the bakery much more often",
+                "Crowds of customers began arriving faster than he could bake",
+                "Other small bakeries in town started copying his exact recipes",
+                "Flour and sugar prices increased sharply across the entire region"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"This pattern\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "the signature dish itself",
+                "reviewers and regular diners",
+                "recognition narrowing creative freedom",
+                "steady income and staff"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about how Martin feels about his bakery's new fame?</span>",
+              "options": [
+                "Martin may feel that fame cost him some creative freedom",
+                "Martin will likely close the bakery within the next few years",
+                "Because customers left, Martin was forced to lower his prices",
+                "The magazine has already named a new best bakery this year"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"rarely\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "never",
+                "eventually",
+                "barely",
+                "seldom"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, how does Martin now spend most of his time at the bakery?</span>",
+              "options": [
+                "He now spends more time inventing brand-new bread recipes",
+                "He now spends more time serving customers behind the counter",
+                "He now spends more time training staff and managing the business",
+                "He now spends more time teaching baking classes to beginners"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward Martin's story?</span>",
+              "options": [
+                "Thoughtful, showing that success can quietly change what someone actually does",
+                "Angry, blaming customers for ruining his once-peaceful small business entirely",
+                "Amused, treating Martin's sudden fame as just a lighthearted joke",
+                "Alarmed, warning readers to never seek recognition for their own work"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "What Musical Training Actually Teaches",
+            "text": "<p>For decades, parents have been told, in one form or another, that enrolling a child in violin or piano lessons will improve their math skills and sharpen their focus at school. Some versions of the claim go even further, suggesting that formal music training makes children more intelligent overall. The claim has a seductive simplicity to it, and it has sold a great many instruments over the years. What the research actually shows, once the more breathless headlines are set aside, turns out to be considerably narrower than the popular version of the story.</p><p>The idea traces back partly to a small, widely misreported study from the 1990s. That study found that college students <strong>briefly</strong> performed better on one narrow spatial-reasoning task after listening to a short Mozart sonata. The effect lasted barely fifteen minutes and never appeared in any general intelligence score. Even so, it was repackaged in the media as proof that classical music makes children smarter, and toy companies were soon selling infant CDs on the strength of that misreading.</p><p>More careful studies conducted since then paint a considerably narrower picture than the popular version. Years of formal instrument training are reliably associated with improvements in auditory discrimination, meaning the ability to notice small differences in pitch and timing. Training is also linked to measurable gains in fine motor control and sustained attention during long, repetitive practice sessions. These particular effects are genuine and have been replicated across multiple research groups using different instruments and different age groups.</p><p>What has not held up nearly as well is the broader claim that music training improves general intelligence or produces much transfer to unrelated academic subjects such as mathematics or reading comprehension. Several large studies carefully matched musically trained children against untrained peers of similar family income and parental education. <strong>These matched comparisons</strong> found only small, inconsistent academic differences between the two groups, differences far too small to explain the dramatic claims still made in parenting magazines. A few studies even found no measurable difference at all once family background was properly accounted for.</p><p>Some researchers argue that the correlation seen in earlier, less careful studies mostly reflects who tends to take music lessons in the first place. Children from wealthier, more educated families are considerably more likely to receive years of formal training. Those same family circumstances, quite separately, are already strongly linked to better academic outcomes, through access to books, tutors, and stable, well-resourced schools. <strong>Untangling</strong> the two influences has proven far harder than early enthusiasts of the Mozart effect ever expected.</p><p>None of this means music lessons are not worth the time and expense parents put into them. The attention, discipline, and fine motor control that formal training reliably builds are valuable in their own right, whatever their relationship to a mathematics test score turns out to be. A child who practices scales for an hour a day is learning something real about patience and precision, even if that skill never shows up on a standardized test. What the evidence resists is the sweeping claim, still repeated in casual conversation, that music quietly rewires a child's brain to be smarter across the board.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R2Q1, R2Q5, R2Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để tìm kiếm dữ kiện trực tiếp trong bài đọc.<ul><li>Với <b>R2Q1</b>, quét từ khóa <i>\"repackaged in the media\"</i> hoặc <i>\"misreported study\"</i> ở đoạn 2 để tìm nguyên nhân chính khiến dư luận tin rằng nhạc cổ điển giúp trẻ thông minh hơn (do sự truyền thông và thổi phồng của báo chí vượt xa dữ liệu nghiên cứu thực tế).</li><li>Với <b>R2Q5</b>, định vị đoạn 5 và quét các cụm từ <i>\"earlier, less careful studies\"</i> hoặc <i>\"family circumstances\"</i> để xác định yếu tố giải thích cho mối tương quan trong các nghiên cứu cũ (thu nhập gia đình và trình độ học vấn của cha mẹ).</li><li>Với <b>R2Q9</b>, quét đoạn 6 với các từ khóa <i>\"worth the time and expense\"</i> để tìm các giá trị thực sự của việc học nhạc được tác giả công nhận (kỷ luật, sự tập trung và khả năng vận động tinh).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q2, R2Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q2</b>, từ <strong>\"briefly\"</strong> ở đoạn 2 đi kèm chi tiết <i>\"The effect lasted barely fifteen minutes\"</i> (Hiệu ứng chỉ kéo dài chưa đầy 15 phút). Ngữ cảnh này chỉ tính chất tạm thời, ngắn hạn (temporary).</li><li>Với <b>R2Q8</b>, từ <strong>\"Untangling\"</strong> ở đoạn 5 mô tả việc gỡ rối/tách biệt hai yếu tố ảnh hưởng đến kết quả học tập là học nhạc và điều kiện gia đình (<i>\"Untangling the two influences\"</i>). Từ này mang nghĩa phân tách, gỡ rối (separating).</li></ul></li><li><b>Dạng câu hỏi Ý chính toàn bài (R2Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Xâu chuỗi chủ đề từ đoạn 1 đến đoạn 6: từ những lời thổi phồng về hiệu ứng Mozart (đoạn 1-2), các nghiên cứu thực tế về lợi ích hạn chế của việc học nhạc (đoạn 3-4), yếu tố hoàn cảnh gia đình (đoạn 5), đến kết luận về lợi ích thực sự của học nhạc (đoạn 6). Phương án đúng phải thể hiện rõ việc các tuyên bố phổ biến đã vượt quá những gì nghiên cứu cẩn trọng hỗ trợ.</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q4):</b> Đọc lướt đoạn 3 và 4 để đối soát các lợi ích thực sự đã được kiểm chứng của học nhạc: phân biệt âm thanh (auditory discrimination), kiểm soát vận động tinh (fine motor control), và sự tập trung (sustained attention). Phương án khẳng định học nhạc mang lại sự tăng vọt lâu dài về điểm thông minh tổng quát (boost to general intelligence scores) là điều đã bị bài viết bác bỏ.</li><li><b>Dạng câu hỏi Quy chiếu (R2Q6):</b> Định vị cụm từ chỉ định <strong>\"These matched comparisons\"</strong> ở đoạn 4. Áp dụng quy tắc đọc ngược câu trước đó: đoạn văn đề cập đến các nghiên cứu so sánh giữa nhóm trẻ em được đào tạo âm nhạc và nhóm không được đào tạo (<i>\"matched musically trained children against untrained peers\"</i>). Do đó, cụm từ này quy chiếu trực tiếp đến các nghiên cứu so sánh giữa hai nhóm này.</li><li><b>Dạng câu hỏi Suy luận (R2Q7):</b> Phân tích lập luận ở đoạn 5 về việc trẻ em từ các gia đình giàu có và có học vấn cao có nhiều khả năng được học nhạc, đồng thời điều kiện gia đình tốt cũng mang lại kết quả học tập tốt hơn. Từ đó suy luận được rằng thu nhập gia đình có thể giải thích một phần khoảng cách học tập từng được gán cho việc học nhạc.</li><li><b>Dạng câu hỏi Thái độ của tác giả (R2Q10):</b> Phân tích sắc thái toàn bài. Tác giả một mặt chỉ ra những lời thổi phồng thiếu căn cứ về mặt trí thông minh, nhưng mặt khác vẫn khẳng định giá trị thực sự của kỷ luật và sự kiên nhẫn khi luyện tập nhạc cụ. Thái độ này thể hiện sự cân bằng (balanced) — ghi nhận lợi ích thực tế trong khi hoài nghi các tuyên bố phóng đại.</li></ul><p><b>Lời khuyên:</b> Ưu tiên xử lý nhanh nhóm câu hỏi định vị chính xác như <b>Từ vựng</b> (R2Q2, R28) và <b>Quy chiếu</b> (R2Q6). Kế tiếp, áp dụng kỹ thuật đọc quét từ khóa để giải quyết các câu hỏi <b>Chi tiết</b> (R2Q1, R2Q5, R2Q9) và câu <b>Loại trừ</b> (R2Q4). Cuối cùng, kết nối bức tranh thông tin toàn cảnh để tự tin hoàn thành các câu đòi hỏi tư duy phân tích sâu như <b>Ý chính</b> (R2Q3), <b>Suy luận</b> (R2Q7) và <b>Thái độ tác giả</b> (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what mainly caused the popular belief that classical music makes children smarter?</span>",
+              "options": [
+                "a burst of media attention that outran what the data actually showed",
+                "a large, carefully controlled national study of very many thousands of schoolchildren",
+                "a thorough government-funded review of several major national music programs",
+                "a very long series of experiments directly comparing several classical composers"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"briefly\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "harmful",
+                "musical",
+                "temporary",
+                "measurable"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Music lessons are proven to raise children's general intelligence scores",
+                "Popular claims about music making children smarter outrun what careful research supports",
+                "Every parenting magazine now agrees that music training has no real benefits",
+                "College students who hear Mozart permanently improve their spatial reasoning"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> a genuine, well-supported effect of music training?</span>",
+              "options": [
+                "Measurable gains in fine motor control during practice",
+                "A significant, lasting boost to general intelligence scores",
+                "Longer sustained attention during repetitive practice sessions",
+                "Better auditory discrimination for small differences in pitch and timing"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do some researchers argue explains the correlation found in earlier, less careful studies?</span>",
+              "options": [
+                "Family income and parental education may explain much of the earlier correlation",
+                "Musical instruments have become far more affordable for most families",
+                "Music teachers now receive better training than in previous decades",
+                "Children today spend less time practicing than in earlier generations"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"These matched comparisons\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "the popular version",
+                "the trained-versus-untrained studies",
+                "unrelated academic subjects",
+                "reading comprehension scores"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about why musically trained children once appeared to do better academically, based on the passage?</span>",
+              "options": [
+                "Every wealthy family will eventually enroll its children in music lessons",
+                "Because children practiced more, their families became wealthier over time",
+                "Formal instrument training reliably improves basic auditory discrimination skills overall",
+                "A family's income may explain part of the earlier academic gap."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"Untangling\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "ignoring",
+                "simplifying",
+                "separating",
+                "avoiding"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what benefits does the author affirm are genuinely worth the cost of music lessons?</span>",
+              "options": [
+                "A guaranteed rise in mathematics grades within the first year of lessons",
+                "Discipline and motor control gained through practice, whatever their link to test scores",
+                "A clearly documented and lasting increase in general intelligence among musicians",
+                "A full transfer of musical skill directly into reading comprehension ability"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward music training and its effects?</span>",
+              "options": [
+                "Dismissive, arguing that music lessons offer children no benefit at all",
+                "Alarmed, warning parents to stop enrolling children in music lessons",
+                "Uncritical, fully endorsing every claim made about music and intelligence",
+                "Balanced, crediting real benefits while questioning the exaggerated popular claim"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Surprisingly Blurry Boundaries of What Counts as a Star",
+            "text": "<p>Ask a child to point at a star and they will do it without hesitation, but ask an astronomer where the category actually begins and the answer gets considerably less tidy. The working definition hinges not on brightness or size but on a single physical event happening in an object's core. Fusion of ordinary hydrogen into helium must be sustained there, under enough pressure, for billions of years. Objects that clear that threshold count as stars, full stop. Objects that fall just short of it are something else entirely, and it is that narrow gap where the tidy picture starts to dissolve.</p><p>The threshold itself is a matter of mass, and a fairly precise one at that. An object needs roughly eight percent of the sun's mass, or about eighty times the mass of Jupiter, before gravitational pressure at its core grows strong enough to fuse ordinary hydrogen. Below that line sits a category of objects called brown dwarfs. They form the same way stars do, out of collapsing clouds of gas, but never quite accumulate enough mass to light the main fusion furnace that defines true stellar life.</p><p>Brown dwarfs are not simply failed stars sitting inertly in the dark, however. Objects above roughly thirteen Jupiter masses can fuse deuterium, a heavier isotope of hydrogen that ignites at a far lower temperature than ordinary hydrogen does. <strong>That secondary threshold</strong> means a brown dwarf can glow faintly from its own internal fusion for a period, behaving in miniature like a star. Once that limited fuel supply runs out, the object slowly cools into darkness over the following billions of years.</p><p>Theorists proposed the existence of brown dwarfs decades before anyone actually found one. Their extreme <strong>faintness</strong>, dimmer than the coolest stars and easily lost in the glare of any nearby companion, made them almost impossible to detect with the instruments available before the 1990s. The first confirmed brown dwarf was not announced until 1995, and only after astronomers had spent nearly two decades chasing candidates that, on closer inspection, mostly turned out to be something else.</p><p>Mass alone, it turns out, does not settle every case cleanly. <strong>[1]</strong> Where the count of Jupiter masses is genuinely ambiguous, astronomers increasingly look at how an object actually formed. <strong>[2]</strong> An object that condensed directly out of a collapsing cloud, the way a star does, is generally classified as a brown dwarf even at planetary mass. <strong>[3]</strong> An object of similar mass that instead grew gradually inside a disc of debris orbiting a young star, by contrast, is more often called a planet. <strong>[4]</strong> Two objects can therefore share a mass yet end up in different categories, simply because their birth stories diverged.</p><p>Astronomers freely admit that no single number will ever settle every borderline case on its own, and committees still <strong>argue</strong> over individual objects one at a time. What looked, only a generation ago, like a clean and self-evident category has turned out to rest on a threshold defined with real mathematical precision. Yet that same threshold remains stubbornly contested at its messy edges once actual borderline objects are examined one by one. The child pointing at a bright point of light in the sky, it turns out, was asking a harder question than either of them realized.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q5):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để tìm kiếm trực diện thông tin trong bài đọc.<ul><li>Với <b>R3Q1</b>, quét các từ khóa <i>\"classified as stars\"</i> hoặc <i>\"single physical event\"</i> ở đoạn 1. Chú ý điều kiện cốt lõi là phản ứng hạt nhân tổng hợp hydro thông thường (ordinary hydrogen fusion) diễn ra liên tục ở lõi trong hàng tỷ năm.</li><li>Với <b>R3Q5</b>, quét từ khóa <i>\"1995\"</i> hoặc <i>\"confirmed brown dwarf\"</i> ở đoạn 4 để tìm lý do phát hiện muộn (độ mờ nhạt cực độ / extreme faintness khiến các thiết bị trước thập niên 1990 không thể phát hiện).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q2, R3Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q2</b>, từ <strong>\"faintness\"</strong> ở đoạn 4 đi kèm vế giải thích <i>\"dimmer than the coolest stars\"</i> (mờ hơn cả những ngôi sao lạnh nhất). Ngữ cảnh này chỉ độ mờ nhạt, thiếu ánh sáng (dimness).</li><li>Với <b>R3Q8</b>, từ <strong>\"argue\"</strong> ở đoạn 6 nằm trong ngữ cảnh các nhà thiên văn tranh luận, bất đồng ý kiến về việc phân loại từng thiên thể ranh giới cụ thể. Sắc thái này tương đương với tranh luận/bất đồng (disagree).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q4):</b> Đọc lướt đoạn 2, 3 và 5 để đối soát các đặc điểm của sao lùn nâu (brown dwarf): hình thành từ mây khí sụp đổ (đoạn 2), phản ứng tổng hợp đơteri ngắn hạn (đoạn 3), và có thể mang khối lượng hành tinh (đoạn 5). Chi tiết \"phản ứng tổng hợp hydro thông thường duy trì liên tục hàng tỷ năm\" là đặc điểm định nghĩa ngôi sao thực sự chứ không phải sao lùn nâu.</li><li><b>Dạng câu hỏi Quy chiếu (R3Q6):</b> Định vị cụm từ chỉ định <strong>\"That secondary threshold\"</strong> ở đầu đoạn 3. Áp dụng quy tắc đọc ngược câu phía trước: đoạn văn nhắc đến ngưỡng khối lượng (khoảng 13 lần khối lượng Sao Mộc) cho phép xảy ra phản ứng tổng hợp đơteri (deuterium fusion). Do đó, cụm từ này quy chiếu trực tiếp đến ngưỡng phản ứng tổng hợp đơteri đó.</li><li><b>Dạng câu hỏi Ý chính toàn bài (R3Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Xâu chuỗi chủ đề từ đoạn 1 đến đoạn 6: khái niệm sao tưởng chừng đơn giản nhưng dựa trên ngưỡng khối lượng phức tạp (đoạn 1-2), sự ra đời của sao lùn nâu và cách phân loại dựa trên nguồn gốc hình thành (đoạn 3-5), và sự thiếu thống nhất ở các trường hợp ranh giới (đoạn 6). Ý chính bao trùm là một khái niệm tưởng đơn giản lại dựa trên một ngưỡng khối lượng đầy tranh cãi và phức tạp.</li><li><b>Dạng câu hỏi Chèn câu vào văn bản (R3Q9):</b> Phân tích câu cần chèn: <i>\"Consider two objects of identical mass but different origins, and the difference in labeling becomes clear.\"</i> (Hãy xét hai thiên thể có cùng khối lượng nhưng nguồn gốc khác nhau, sự khác biệt trong cách gọi tên sẽ trở nên rõ ràng). Câu này làm cầu nối hoàn hảo ở vị trí <b>[2]</b> để giới thiệu cho hai ví dụ so sánh kế tiếp ở <b>[2]</b> và <b>[3]</b> (một thiên thể ngưng tụ trực tiếp từ mây khí vs một thiên thể phát triển trong đĩa bụi quanh sao trẻ).</li><li><b>Dạng câu hỏi Suy luận (R3Q7):</b> Phân tích lập luận ở đoạn 5: hai thiên thể có cùng khối lượng nhưng nếu hình thành khác nhau (một từ mây khí, một từ đĩa bụi) thì một bên được gọi là sao lùn nâu, một bên được gọi là hành tinh. Từ đó suy luận được rằng hai thiên thể có khối lượng bằng nhau vẫn có thể được phân loại hoàn toàn khác nhau ngày nay dựa vào lịch sử hình thành.</li><li><b>Dạng câu hỏi Thái độ của tác giả (R3Q10):</b> Phân tích sắc thái ngôn từ ở đoạn mở đầu và kết bài (hình ảnh đứa trẻ chỉ tay lên bầu trời). Tác giả nhìn nhận chủ đề phân loại này như một câu đố khoa học thú vị, bất ngờ và khơi gợi sự tò mò (curious/genuinely interesting puzzle) thay vì chỉ trích hay bác bỏ.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành trước các câu hỏi định vị chính xác như <b>Từ vựng</b> (R3Q2, R3Q8) và <b>Quy chiếu</b> (R3Q6). Tiếp theo, sử dụng kỹ thuật đọc quét nhanh để làm gọn câu hỏi <b>Chi tiết</b> (R3Q1, R3Q5), câu <b>Chèn câu</b> (R3Q9) và câu <b>Loại trừ</b> (R3Q4). Cuối cùng, tổng hợp góc nhìn logic toàn bài để hoàn thành các câu đòi hỏi tư duy phân tích sâu như <b>Ý chính</b> (R3Q3), <b>Suy luận</b> (R3Q7) và <b>Thái độ tác giả</b> (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what must an object do to be classified as a true star?</span>",
+              "options": [
+                "An object must simply be brighter than every planet orbiting nearby",
+                "An object must sustain hydrogen fusion in its core for billions of years",
+                "An object must be larger in physical diameter than any known planet",
+                "An object must orbit no other body and shine with visible light"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"faintness\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "distance",
+                "coldness",
+                "density",
+                "dimness"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "What looks like a simple category actually rests on a contested, mass-based threshold",
+                "Astronomers have finally agreed on one number that defines every star precisely",
+                "Brown dwarfs are simply small, dim stars that formed earlier than most",
+                "Children are usually wrong when they identify stars in the night sky"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a defining feature of brown dwarfs?</span>",
+              "options": [
+                "Forming out of a collapsing cloud of gas like stars do",
+                "Orbiting a young star inside a disc of leftover debris",
+                "Fusing ordinary hydrogen into helium continuously for billions of years",
+                "Fusing only deuterium briefly before slowly cooling into total darkness"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, why was the first brown dwarf not confirmed until 1995?</span>",
+              "options": [
+                "Its unusual color made it easy to confuse with nearby planets",
+                "Its extreme faintness made it very difficult to detect with older instruments",
+                "Its rapid motion across the sky made it hard to track precisely",
+                "Its strong magnetic field interfered with early telescope measurements"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"That secondary threshold\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "the deuterium fusion threshold",
+                "the coolest known stars",
+                "true stellar life itself",
+                "the sun's total mass"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred about classifying borderline objects, based on the passage?</span>",
+              "options": [
+                "Every object above eighty Jupiter masses will always be called a planet",
+                "Because objects formed differently, their masses gradually became unequal over time",
+                "The first confirmed brown dwarf was announced in the year 1995",
+                "Two objects of equal mass might still be classified differently today"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"argue\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "agree",
+                "guess",
+                "disagree",
+                "wonder"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Consider two objects of identical mass but different origins, and the difference in labeling becomes clear.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the classification of stars and brown dwarfs?</span>",
+              "options": [
+                "Dismissive, suggesting the entire debate over classification is a waste of time",
+                "Alarmed, warning that astronomers cannot be trusted to classify objects correctly",
+                "Certain, insisting that mass alone will eventually settle every borderline case",
+                "Curious, treating a seemingly simple category as a genuinely interesting puzzle"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Where a Plastic Bottle Actually Goes After the Recycling Bin",
+            "text": "<p>Drop an empty bottle into a blue bin, and a small, reassuring story tends to follow it in the mind of whoever just let go of it. The bottle, that story goes, will be melted down, reborn as another bottle, and the cycle will simply repeat indefinitely. The actual journey, traced honestly from curb to whatever comes next, turns out to be longer, leakier, and considerably more dependent on distant commodity markets than that tidy mental picture ever suggests.</p><p>The first stop is rarely a recycling plant at all but a sorting facility. There, a single truckload of mixed paper, glass, metal, and plastic gets sorted at speed by machines and human workers standing beside a fast-moving conveyor belt. Optical scanners identify plastic types by the way each one reflects infrared light. This lets the system sort bottles from tubs and clamshells that, despite carrying a similar-looking recycling symbol, are made from different polymers entirely and cannot be melted down together.</p><p>Contamination is the quiet variable that determines far more than most people assume. A bottle still holding a mouthful of soda, or one crushed flat and jammed inside a greasy pizza box, can <strong>contaminate</strong> an entire bale of otherwise sortable material. Facilities operating on thin margins often find it cheaper to landfill a contaminated batch outright than to spend the labor separating it back out by hand.</p><p>Bottles that do survive sorting are baled and sold, not distributed by any central authority. The buyer is simply whoever currently offers the best price on a global commodity exchange for that particular grade of plastic. For much of the last three decades, that buyer was frequently a processing plant overseas. The bales were shipped abroad rather than reprocessed anywhere near the city that had collected them in the first place.</p><p>That export market narrowed sharply in 2018, when the largest importing country abruptly restricted the plastic waste it would accept. <strong>It</strong> cited contamination levels that had made much of the incoming material unusable for its own domestic recycling. <strong>[1]</strong> Bales that had previously found a ready buyer overseas suddenly had nowhere obvious to go. <strong>[2]</strong> Some municipalities scrambled to find new markets, while others quietly began landfilling material they had spent years telling residents was being recycled. <strong>[3]</strong> Reported recycling rates in several countries measurably declined the following year, not because collection habits changed but because a hidden step further down the chain had simply broken. <strong>[4]</strong></p><p>Even bales that do find a buyer and get reprocessed rarely become bottles again. Most recovered plastic is downcycled instead, meaning it is melted into a lower-grade material such as carpet fiber, synthetic decking, or plastic lumber. That downcycled material cannot itself be recycled a second time once its own useful life ends. Turning a used bottle back into a new bottle of comparable quality is technically possible but considerably more expensive, and only a minority of collected material ever completes that particular, more circular loop.</p><p>None of this means the blue bin is pointless, only that its promise is narrower and more <strong>conditional</strong> than the simple picture suggests. A bottle that is clean, correctly sorted, and lucky enough to be baled at a moment when a buyer exists still stands a real chance of becoming something useful. Whether it becomes another bottle, however, or a doormat destined for one additional lifetime before the landfill depends on a chain of market conditions the person at the bin can neither see nor control.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q1, R4Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q1</b>, từ <strong>\"contaminate\"</strong> ở đoạn 3 nằm trong ngữ cảnh một chai còn dở nước ngọt hoặc dính mỡ bánh pizza làm bẩn/vỡ kế hoạch của cả một kiện hàng có thể tái chế. Sắc thái này tương đương với làm ô nhiễm, làm bẩn (pollute).</li><li>Với <b>R4Q9</b>, từ <strong>\"conditional\"</strong> ở đoạn 7 đi cùng câu khẳng định lời hứa của thùng rác tái chế mang tính hẹp hơn và phụ thuộc vào nhiều yếu tố (thị trường, độ sạch, người mua). Do đó, từ này đồng nghĩa với phụ thuộc/có điều kiện (dependent).</li></ul></li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để tìm kiếm dữ kiện trực tiếp trong bài đọc.<ul><li>Với <b>R4Q2</b>, quét các từ khóa <i>\"buyer\"</i> hoặc <i>\"global commodity exchange\"</i> ở đoạn 4 để tìm yếu tố quyết định đơn vị mua nhựa (người đưa ra mức giá tốt nhất trên sàn giao dịch hàng hóa toàn cầu).</li><li>Với <b>R4Q7</b>, quét từ khóa <i>\"downcycled\"</i> hoặc <i>\"instead\"</i> ở đoạn 6 để xác định số phận thực sự của nhựa tái chế (thường được tái chế thành các sản phẩm cấp thấp hơn như sợi thảm hay ván nhựa / downcycled into lower-grade products).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R4Q3):</b> Định vị đại từ <strong>\"It\"</strong> ở đầu câu hai đoạn 5. Áp dụng quy tắc đọc ngược lại câu trước đó: <i>\"the largest importing country abruptly restricted the plastic waste it would accept\"</i>. Đại từ \"It\" quy chiếu thẳng đến quốc gia nhập khẩu (the importing country) đưa ra lý do hạn chế rác thải.</li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q4):</b> Đọc lướt để đối soát các nguyên nhân khiến rác tái chế bị đưa ra bãi rác: kiện hàng quá bẩn/ô nhiễm (đoạn 3), thị trường xuất khẩu bị thu hẹp không tìm được người mua (đoạn 5). Chi tiết \"các nhà máy tái chế địa phương từ chối xử lý nhựa thu gom ngoài thành phố của họ\" là chi tiết không hề được đề cập.</li><li><b>Dạng câu hỏi Chèn câu vào văn bản (R4Q5):</b> Phân tích câu cần chèn: <i>\"Prices for that grade of plastic collapsed almost overnight.\"</i> (Giá của loại nhựa đó đã sụt giảm gần như chỉ sau một đêm). Đặt câu này vào vị trí <b>[1]</b> ngay sau khi quốc gia nhập khẩu lớn nhất đột ngột thắt chặt quy định nhập khẩu rác nhựa, tạo nên tính logic chặt chẽ trước khi dẫn đến hệ quả các kiện hàng không còn nơi tiếp nhận ở <b>[2]</b>.</li><li><b>Dạng câu hỏi Ý chính toàn bài (R4Q6):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Xâu chuỗi chủ đề từ đoạn 1 đến đoạn 7: từ câu chuyện tái chế tưởng chừng đơn giản (đoạn 1), thực tế phân loại và nguy cơ ô nhiễm (đoạn 2-3), sự phụ thuộc vào thị trường xuất khẩu toàn cầu (đoạn 4-5), hiện tượng tái chế cấp thấp (đoạn 6), đến kết luận (đoạn 7). Ý chính bao trùm là số phận tái chế của một chiếc chai phụ thuộc vào chuỗi thị trường mong mảnh mà người tiêu dùng không thể thấy hay kiểm soát.</li><li><b>Dạng câu hỏi Suy luận (R4Q8):</b> Phân tích dữ kiện ở đoạn 5 về việc tỷ lệ tái chế báo cáo giảm vào năm 2019 không phải do thói quen phân loại của người dân thay đổi mà do mắt xích thị trường xuất khẩu bị gãy. Từ đó suy luận được rằng sự sụt giảm tỷ lệ tái chế phản ánh một thị trường đang gặp trục trặc chứ không phải do người dân giảm nỗ lực.</li><li><b>Dạng câu hỏi Thái độ của tác giả (R4Q10):</b> Phân tích sắc thái ngôn từ ở đoạn cuối (đoạn 7). Tác giả không phủ nhận hoàn toàn giá trị của thùng rác tái chế nhưng thẳng thắn chỉ ra những góc khuất và giới hạn của quy trình này. Thái độ này thể hiện sự thực tế (realistic) — đính chính quan niệm ngây thơ của công chúng nhưng không bác bỏ giá trị thực sự của việc tái chế.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành trước nhóm câu hỏi định vị chính xác như <b>Từ vựng</b> (R4Q1, R4Q9) và <b>Quy chiếu</b> (R4Q3). Tiếp theo, tận dụng kỹ thuật đọc quét từ khóa để giải quyết các câu hỏi <b>Chi tiết</b> (R4Q2, R4Q7), câu <b>Chèn câu</b> (R4Q5) và câu <b>Loại trừ</b> (R4Q4). Cuối cùng, tổng hợp góc nhìn logic toàn bài để hoàn thành các câu hỏi tư duy phân tích sâu như <b>Ý chính</b> (R4Q6), <b>Suy luận</b> (R4Q8) và <b>Thái độ tác giả</b> (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"contaminate\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "destroy",
+                "pollute",
+                "sort",
+                "contain"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what determines which buyer receives a bale of sorted plastic?</span>",
+              "options": [
+                "Whoever currently offers the best price on a global commodity exchange",
+                "A central government authority that assigns each bale to a buyer",
+                "The city that originally collected the bottles keeps first right of refusal",
+                "Whichever processing plant is physically closest to the sorting facility"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"It\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "the plastic waste",
+                "the importing country",
+                "the export market",
+                "domestic recycling programs"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a reason recyclable plastic might end up in a landfill?</span>",
+              "options": [
+                "The bale was too contaminated to be worth sorting by hand",
+                "Every country stopped accepting any plastic waste imports whatsoever after 2018",
+                "Local recycling plants refused to process plastic collected from outside their own city",
+                "A municipality could not find a buyer after the export market narrowed"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Prices for that grade of plastic collapsed almost overnight.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Sorting facilities use optical scanners to separate several different plastic types",
+                "Recycling programs reliably turn every collected bottle into a brand-new bottle",
+                "Recycling programs worldwide have now completely collapsed and permanently stopped operating",
+                "A bottle's recycling fate depends on a fragile market chain unseen by most"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what usually happens to recovered plastic instead of it being turned back into new bottles?</span>",
+              "options": [
+                "It is exported overseas indefinitely without ever being fully reprocessed at all",
+                "It is stored indefinitely at sorting facilities until prices eventually improve",
+                "It is downcycled into lower-grade products such as carpet fiber or decking",
+                "It is reprocessed into new bottles of the same original quality"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred about reported recycling rates after 2018, based on the passage?</span>",
+              "options": [
+                "A decline in reported rates may reflect a broken market, not less effort",
+                "Every country's reported recycling rate fell permanently and will never recover",
+                "Because fewer people recycled, the export market for plastic narrowed in 2018",
+                "Optical scanners sort various plastic types using reflected infrared light signals"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"conditional\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "impossible",
+                "affordable",
+                "traditional",
+                "dependent"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward recycling and the popular story surrounding it?</span>",
+              "options": [
+                "Realistic, correcting a comforting myth without dismissing recycling's real value",
+                "Cynical, arguing that recycling programs are a deliberate scam on the public",
+                "Reassuring, confirming that nearly every recycled bottle becomes a new bottle",
+                "Detached, presenting the facts with no real interest in how readers respond"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. Your friend, Lacy, has just finished an important exam, and her family has rewarded her with a trip to your country. She has emailed you for advice.</p> Read part of her email below.",
+          "content": "<p class='mb-1'>I just finished my exams and my family is treating me to a trip to your country! I'm so excited, but I have no idea where to start planning.</p><ul><li>Have you ever been to any of the places I might visit here?</li><li>Could you suggest a plan for my trip?</li><li>Do you have any advice for me before I come?</li></ul>",
+          "description": "Write an email responding to Lacy. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (thư thân mật) gửi cho bạn thân để tư vấn về chuyến du lịch sắp tới của bạn ấy đến đất nước của mình.</li><li>Đề bài có <strong>3 yêu cầu chính</strong> cần trả lời đầy đủ: (1) đã từng đến những nơi bạn ấy dự định ghé thăm chưa, (2) lên kế hoạch chuyến đi cho bạn ấy, (3) đưa ra lời khuyên trước chuyến đi.</li><li>Bài viết cần đạt tối thiểu <strong>120 từ</strong>, giọng văn vui vẻ, nhiệt tình như đang chia sẻ với bạn thân.</li><li>Cần đưa ra kế hoạch cụ thể (địa điểm, thứ tự tham quan) thay vì chỉ liệt kê chung chung.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Lacy,</li><li><strong>Opening:</strong> Thể hiện sự vui mừng. Ví dụ: Congratulations on finishing your exams! I'm so thrilled that you'll finally get to visit my country.</li><li><strong>Body 1 (Đã từng đến chưa):</strong> Ví dụ: I've actually visited most of the places you're likely to see, since I grew up exploring them with my family.</li><li><strong>Body 2 (Kế hoạch chuyến đi):</strong> Ví dụ: For your itinerary, I'd suggest spending the first two days in the capital visiting historical sites, then heading to the coast to relax on the beach for a few days.</li><li><strong>Body 3 (Lời khuyên):</strong> Ví dụ: One piece of advice: pack light clothing since the weather can be quite humid, and always carry some cash for local markets.</li><li><strong>Closing & Sign-off:</strong> Kết thúc thân mật. Ví dụ: I can't wait to show you around! Best wishes, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì <strong>hiện tại hoàn thành</strong> khi nói về trải nghiệm đã từng có, và <strong>tương lai đơn/would</strong> khi đề xuất kế hoạch.</li><li>Tránh lặp từ \"trip/visit\" liên tục, hãy đa dạng hóa cách diễn đạt (journey, tour, itinerary).</li><li>Đưa ra lý do hoặc giải thích ngắn gọn cho mỗi gợi ý để bài viết tự nhiên và thuyết phục hơn.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Itinerary:</strong> Lịch trình du lịch</li><li><strong>Historical site:</strong> Địa điểm lịch sử</li><li><strong>Pack light:</strong> Đóng gói hành lý gọn nhẹ</li><li><strong>Local market:</strong> Chợ địa phương</li><li><strong>Humid weather:</strong> Thời tiết ẩm ướt</li><li><strong>Tourist attraction:</strong> Điểm thu hút khách du lịch</li><li><strong>Get around:</strong> Di chuyển, đi lại (ở một nơi)</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>For your itinerary:</strong> Về lịch trình của bạn</li><li><strong>Then / After that:</strong> Sau đó</li><li><strong>One piece of advice:</strong> Một lời khuyên là</li><li><strong>Since:</strong> Bởi vì</li><li><strong>Also:</strong> Thêm vào đó</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>Congratulations on...:</strong> Chúc mừng bạn vì...</li><li><strong>I'm so thrilled that...:</strong> Tôi vô cùng phấn khích khi...</li><li><strong>I can't wait to show you around:</strong> Tôi rất mong được dẫn bạn đi tham quan</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trả lời một hoặc hai yêu cầu mà bỏ sót câu hỏi còn lại trong đề bài.</li><li>Lên kế hoạch quá chung chung, không có địa điểm hay thứ tự cụ thể.</li><li>Quên đưa ra lời khuyên thực tế trước chuyến đi.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã trả lời đủ 3 nội dung: kinh nghiệm đã đến, kế hoạch chuyến đi, lời khuyên.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 120 từ.</li><li>Kiểm tra giọng văn vui vẻ, nhiệt tình, phù hợp với thư gửi bạn thân.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tưởng tượng bạn đang thực sự háo hức chia sẻ những địa điểm yêu thích và lời khuyên hữu ích với một người bạn sắp đến thăm đất nước mình.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "discussion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Social media has made it easier than ever for people to share details of their daily lives with others online.</p><p class='mb-1'>Some people believe that sharing their lives online makes them feel happier and more confident, while others argue that this habit can lead to negative consequences such as anxiety and a constant need for validation.</p><p class='mb-1'><strong>Discuss both views and give your own opinion.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss both views and give your own opinion about sharing one's life on social media. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Discussion Essay</strong>, yêu cầu thảo luận cả hai quan điểm trái ngược về việc chia sẻ cuộc sống lên mạng xã hội trước khi đưa ra ý kiến cá nhân.</li><li>Bạn cần trình bày rõ quan điểm cho rằng việc chia sẻ giúp con người hạnh phúc và tự tin hơn, đồng thời trình bày quan điểm cho rằng nó gây ra hậu quả tiêu cực như lo âu.</li><li>Yêu cầu tối thiểu <strong>250 từ</strong>, cần có sự cân bằng giữa hai quan điểm trước khi đưa ra ý kiến riêng ở phần kết luận.</li><li>Tránh chỉ trình bày một phía hoặc nghiêng hẳn về một quan điểm ngay từ đầu bài, vì đây là lỗi nghiêm trọng trong dạng bài Discussion.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu hai quan điểm trái ngược về việc chia sẻ cuộc sống trực tuyến. Ví dụ: While some people believe that sharing their daily lives online boosts their happiness and confidence, others argue that this habit can be genuinely harmful.</li><li><strong>Body 1 (Tác động tích cực):</strong> Topic sentence, giải thích, ví dụ. Ví dụ: On the one hand, sharing personal experiences online allows individuals to receive support and encouragement from friends and followers, which can significantly boost their self-esteem.</li><li><strong>Body 2 (Tác động tiêu cực):</strong> Topic sentence, giải thích, ví dụ. Ví dụ: On the other hand, constantly posting about one's life can create a harmful cycle of seeking validation, leading to anxiety when posts fail to receive the expected attention.</li><li><strong>Conclusion:</strong> Đưa ra quan điểm cá nhân, tóm tắt. Ví dụ: In conclusion, while sharing online can bring temporary joy, I believe that true confidence should come from within rather than from others' approval.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì <strong>hiện tại đơn</strong> cho sự thật chung và quan điểm phổ biến của mọi người.</li><li>Phát triển ý theo cấu trúc: câu chủ đề - giải thích - ví dụ - mini kết luận cho mỗi đoạn thân bài.</li><li>Cần có <strong>thesis statement</strong> rõ ràng ở mở bài nêu rằng bài sẽ thảo luận cả hai quan điểm.</li><li>Tránh lặp từ \"share/sharing\" liên tục, hãy thay bằng các cách diễn đạt khác.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Self-esteem:</strong> Lòng tự trọng, sự tự tin</li><li><strong>Seek validation:</strong> Tìm kiếm sự công nhận/thừa nhận</li><li><strong>Constant comparison:</strong> Sự so sánh liên tục</li><li><strong>Mental well-being:</strong> Sức khỏe tinh thần</li><li><strong>Online presence:</strong> Sự hiện diện trên mạng</li><li><strong>Anxiety:</strong> Sự lo âu</li><li><strong>Genuine connection:</strong> Kết nối chân thật</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Contrast - On the one hand/On the other hand:</strong> Một mặt/Mặt khác</li><li><strong>Contrast - However/Nevertheless:</strong> Tuy nhiên</li><li><strong>Adding - Moreover/In addition:</strong> Hơn nữa/Thêm vào đó</li><li><strong>Cause-effect - As a result/Consequently:</strong> Do đó</li><li><strong>Example - For instance/Such as:</strong> Ví dụ như</li><li><strong>Conclusion - In conclusion/Overall:</strong> Tóm lại/Nhìn chung</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Posting about one's daily life:</strong> Thay cho \"sharing lives online\".</li><li><strong>Feeling more self-assured:</strong> Thay cho \"feeling more confident\".</li><li><strong>Craving external approval:</strong> Thay cho \"needing validation from others\".</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh:</strong></p><ul><li><strong>While I acknowledge that..., I believe...:</strong> Mặc dù tôi thừa nhận rằng..., tôi tin rằng...</li><li><strong>Unlike those who..., I feel that...:</strong> Không giống như những người..., tôi cảm thấy rằng...</li><li><strong>From my perspective, ...:</strong> Theo quan điểm của tôi, ...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trình bày một quan điểm mà bỏ qua quan điểm còn lại.</li><li>Đưa ra ý kiến cá nhân ngay từ đầu bài thay vì thảo luận khách quan trước.</li><li>Thiếu ví dụ cụ thể để minh họa cho mỗi quan điểm.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã có Thesis Statement rõ ràng ở mở bài chưa.</li><li>Đảm bảo đã thảo luận đầy đủ cả hai quan điểm trước khi nêu ý kiến cá nhân.</li><li>Đếm số từ để chắc chắn đạt tối thiểu 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tư duy theo trình tự logic: trước tiên trình bày mặt tích cực của việc chia sẻ cuộc sống trực tuyến, sau đó trình bày mặt tiêu cực, và cuối cùng đưa ra ý kiến cá nhân có lý lẽ rõ ràng.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "celebrations",
+            "shopping"
+          ],
+          "questions": [
+            "Do you celebrate any special occasions every year?",
+            "Do you usually celebrate with a few close friends or a large group of people?",
+            "Can you share a memorable celebration you have experienced?",
+            "How often do you go shopping? Why or why not?",
+            "What do you usually pay with when you go shopping?",
+            "Do you prefer shopping online or in physical stores?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này có <strong>2 chủ đề nhỏ</strong>: <strong>Topic A (Celebration)</strong> và <strong>Topic B (Shopping)</strong>.</li><li><strong>Topic A (Celebration):</strong> Ba câu hỏi đầu kiểm tra khả năng nói về thói quen tổ chức lễ kỷ niệm, quy mô người tham gia, và khả năng kể lại một kỷ niệm đáng nhớ.</li><li><strong>Topic B (Shopping):</strong> Ba câu hỏi sau kiểm tra khả năng nói về tần suất mua sắm, phương thức thanh toán, và so sánh giữa mua sắm online với mua sắm tại cửa hàng.</li><li>Tiêu chí đánh giá gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>.</li><li>Thời gian Part 1 là <strong>3 phút</strong>, nên dành khoảng 25–35 giây cho mỗi câu hỏi, cân bằng đều giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong> để trả lời đầy đủ, đặc biệt với câu hỏi kể kỷ niệm cần có yếu tố tường thuật (narrative).</li><li><strong>Ví dụ Topic A:</strong> \"Yes, I celebrate my birthday every year with a small group of close friends, because I prefer intimate gatherings over big parties. One memory that stands out is my 18th birthday, when my friends surprised me with a homemade cake.\"</li><li><strong>Ví dụ Topic B:</strong> \"I go shopping about once a week, mainly for groceries and daily necessities, because I like to plan my meals in advance.\"</li><li>Với câu hỏi kể kỷ niệm, dùng thì <strong>quá khứ đơn</strong> để thuật lại sự việc theo trình tự thời gian.</li><li>Khi chuyển từ Topic A sang Topic B, dùng câu chuyển ý tự nhiên như \"Speaking of special occasions, that actually reminds me of my shopping habits when preparing for celebrations.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng <strong>hiện tại đơn</strong> khi nói về thói quen mua sắm, dùng <strong>quá khứ đơn</strong> khi kể về một kỷ niệm cụ thể trong quá khứ.</li><li>Nếu bí từ, hãy diễn đạt bằng từ đơn giản hơn thay vì im lặng.</li><li>Từ vựng cho Topic A: a memorable occasion, gather with loved ones, a heartwarming surprise, cherish the moment.</li><li>Từ vựng cho Topic B: make a purchase, pay by card, compare prices, a convenient shopping experience.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>a memorable occasion</strong> (một dịp đáng nhớ)</li><li><strong>gather with loved ones</strong> (tụ họp cùng người thân yêu)</li><li><strong>cherish the moment</strong> (trân trọng khoảnh khắc)</li><li><strong>pay by card</strong> (thanh toán bằng thẻ)</li><li><strong>compare prices</strong> (so sánh giá cả)</li><li><strong>a convenient shopping experience</strong> (trải nghiệm mua sắm tiện lợi)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly</strong> - trước hết, dùng để mở đầu ý.</li><li><strong>Actually</strong> - thực ra, dùng để dẫn vào một kỷ niệm cụ thể.</li><li><strong>For example</strong> - ví dụ như, dùng khi minh họa cụ thể.</li><li><strong>Whereas</strong> - trong khi đó, dùng khi so sánh online và offline.</li><li><strong>Overall</strong> - nhìn chung, dùng khi tổng kết ý.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>Personally, I think...</strong> Ví dụ: \"Personally, I think celebrating with close friends feels more meaningful than a big party.\"</li><li><strong>In my opinion...</strong> Ví dụ: \"In my opinion, online shopping is more convenient, but I still enjoy the experience of shopping in stores.\"</li><li><strong>I would say that...</strong> Ví dụ: \"I would say that the best celebrations are the ones spent with people who truly matter to you.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes\"/\"No\" rồi im lặng mà không giải thích thêm - lỗi nghiêm trọng nhất.</li><li>Ở Topic A, dùng sai thì khi kể kỷ niệm (dùng hiện tại đơn thay vì quá khứ đơn).</li><li>Ở Topic B, chỉ nói \"I like online shopping\" mà không giải thích lý do hay đưa ví dụ cụ thể.</li><li>Phát âm sai trọng âm của từ \"celebration\" (ce-le-'BRA-tion).</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: \"That's an interesting question, let me think for a moment.\"</li><li>Nếu quên từ, hãy mô tả khái niệm bằng từ đơn giản hơn thay vì dừng lại.</li><li>Với Topic A, nếu bí ý, hãy kể về một buổi tiệc sinh nhật hoặc Tết gần đây nhất của bạn.</li><li>Với Topic B, nếu bí ý, hãy liên hệ đến một món đồ cụ thể bạn từng mua gần đây.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Coi đây như một cuộc trò chuyện thân mật với giám khảo, không phải bài kiểm tra căng thẳng.</li><li>Khi chuyển từ Topic A sang Topic B, hãy \"reset\" tâm lý để bắt đầu câu chuyện mới một cách tự nhiên.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your school wants to organize an event to help students improve their English skills.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A sports competition conducted in English</li><li>Option 2: An English talk show with guest speakers</li><li>Option 3: An English music show</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>. Bạn cần chọn hoạt động phù hợp nhất để giúp học sinh cải thiện tiếng Anh, trong ba lựa chọn: thi đấu thể thao bằng tiếng Anh, talk show tiếng Anh, hoặc chương trình âm nhạc tiếng Anh.</li><li>Ba lựa chọn khác biệt về mức độ luyện tập ngôn ngữ thực tế, khả năng thu hút học sinh, và chi phí tổ chức.</li><li>Thời gian là <strong>4 phút</strong>; cần phân tích cả ba phương án trước khi đưa ra kết luận cuối cùng.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Introduction – Comparison – Conclusion</strong> để trình bày mạch lạc từng lựa chọn.</li><li><strong>Option 1 (thi đấu thể thao):</strong> \"A sports competition conducted in English can be fun and engaging, but the actual English practice may be limited since students focus mainly on the physical activity.\"</li><li><strong>Option 2 (talk show):</strong> \"An English talk show with guest speakers gives students the chance to listen to and interact with fluent speakers, which directly improves their listening and speaking skills.\"</li><li><strong>Option 3 (music show):</strong> \"An English music show is entertaining and can help students pick up vocabulary through song lyrics, but it may not encourage active speaking practice.\"</li><li>Nên neo lập luận vào mục tiêu chính là cải thiện kỹ năng tiếng Anh thực sự, không chỉ là giải trí.</li><li>Dùng từ nối tương phản như \"however\", \"whereas\" để chuyển giữa ưu và nhược điểm của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách rời, ví dụ: \"Unlike the music show, a talk show requires students to actively engage in conversation, which builds more practical language skills.\"</li><li>Dùng modal verbs (would, could, should) khi giả định và đề xuất hoạt động phù hợp.</li><li>Paraphrase \"improve English\" bằng \"enhance language proficiency\"; paraphrase \"fun\" bằng \"engaging\" hoặc \"entertaining\".</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>enhance language proficiency</strong> (nâng cao trình độ ngôn ngữ)</li><li><strong>practical speaking practice</strong> (luyện tập nói thực tế)</li><li><strong>pick up new vocabulary</strong> (học thêm từ vựng mới một cách tự nhiên)</li><li><strong>an interactive environment</strong> (một môi trường tương tác)</li><li><strong>boost students' confidence</strong> (tăng sự tự tin cho học sinh)</li><li><strong>a passive learning activity</strong> (một hoạt động học tập thụ động)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Compared with</strong> - so với, dùng khi so sánh hai lựa chọn.</li><li><strong>Whereas</strong> - trong khi đó, dùng để đối lập hai ý.</li><li><strong>Nevertheless</strong> - tuy nhiên, dùng để chuyển ý ngược lại.</li><li><strong>Taking everything into account</strong> - xét tất cả các yếu tố, dùng trước kết luận.</li><li><strong>In terms of</strong> - xét về mặt, dùng khi so sánh theo tiêu chí cụ thể (hiệu quả học tập, chi phí...).</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>If I had to choose, I would go with...</strong> Ví dụ: \"If I had to choose, I would go with the talk show because it offers the most direct language practice.\"</li><li><strong>I'm more inclined towards...</strong> Ví dụ: \"I'm more inclined towards the talk show since it combines learning with real interaction.\"</li><li><strong>All things considered...</strong> Ví dụ: \"All things considered, a talk show seems like the most effective option for genuinely improving students' English.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"good\"/\"fun\" quá nhiều thay vì dùng tính từ đa dạng hơn.</li><li>Không có kết luận rõ ràng ở cuối bài nói, khiến giám khảo không biết lựa chọn cuối cùng là gì.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng liên quan đến một hoạt động, chuyển hướng sang nói về mức độ hiệu quả học tập hoặc chi phí tổ chức.</li><li>Dùng câu chờ ý: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một lựa chọn, hãy bình tĩnh chuyển sang phân tích lựa chọn tiếp theo thay vì dừng lại.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Đặt mình vào vị trí ban tổ chức nhà trường - hoạt động nào vừa thu hút học sinh vừa thực sự cải thiện được tiếng Anh?</li><li>Dù chọn phương án nào, hãy đưa thêm một gợi ý bổ sung, ví dụ có thể kết hợp âm nhạc vào phần khởi động của talk show để tăng sự hấp dẫn, thể hiện tư duy sáng tạo và thực tế.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "Effective ways to learn history",
+          "mindmap": {
+            "title": "Ways to Learn History",
+            "ideas": [
+              "Reading history books",
+              "Watching history documentaries or films",
+              "Listening to stories from the elderly",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Do you think learning history is important?",
+            "Why do many people find studying history uninteresting?",
+            "How can schools make history lessons more engaging for students?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển bài nói về các cách học lịch sử hiệu quả, dựa trên ba nhánh chính và một nhánh ý kiến cá nhân.</li><li>Ba nhánh chính gồm: đọc sách lịch sử, xem phim tài liệu lịch sử, và nghe kể chuyện từ người lớn tuổi.</li><li><strong>Gợi ý cho nhánh thứ 4 (ý kiến cá nhân):</strong> có thể phát triển theo hướng tham quan bảo tàng hoặc di tích lịch sử để có trải nghiệm trực quan.</li><li>Thời gian là <strong>5 phút</strong>: khoảng 3–3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>IDEA (Introduction – Detail – Example – Add/wrap up)</strong> để trình bày từng nhánh của sơ đồ tư duy.</li><li><strong>Ví dụ mở bài:</strong> \"Today, I'd like to talk about effective ways to learn history.\"</li><li><strong>Ví dụ cho nhánh ý kiến cá nhân:</strong> \"In my opinion, visiting museums or historical sites gives learners a much more vivid and memorable understanding of the past than textbooks alone.\"</li><li>Nên đưa ví dụ thực tế như một cuốn sách lịch sử hoặc bộ phim tài liệu cụ thể mà bạn từng xem.</li><li>Bám sát sơ đồ tư duy để tránh lặp ý hoặc lạc đề sang chủ đề khác.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm từ chuyển ý mượt mà khi chuyển từ nhánh đọc sách sang nhánh xem phim tài liệu.</li><li>Về thì: dùng <strong>hiện tại đơn</strong> cho sự thật chung, dùng <strong>hiện tại hoàn thành</strong> khi nói về những trải nghiệm học lịch sử đã tích lũy được.</li><li>Paraphrase \"learn history\" bằng \"study the past\" hoặc \"gain historical knowledge\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>gain historical knowledge</strong> (thu nhận kiến thức lịch sử)</li><li><strong>a vivid account of the past</strong> (một câu chuyện sống động về quá khứ)</li><li><strong>firsthand experience</strong> (trải nghiệm trực tiếp, từ người trong cuộc)</li><li><strong>historical documentaries</strong> (phim tài liệu lịch sử)</li><li><strong>pass down traditions</strong> (truyền lại truyền thống)</li><li><strong>bring history to life</strong> (làm cho lịch sử trở nên sống động)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>To begin with</strong> - trước hết, dùng để mở đầu nhánh đầu tiên.</li><li><strong>Moving on to</strong> - chuyển sang, dùng khi chuyển nhánh ý.</li><li><strong>In addition to that</strong> - thêm vào đó, dùng để mở rộng ý.</li><li><strong>Similarly</strong> - tương tự, dùng khi so sánh giữa các phương pháp học.</li><li><strong>To sum up</strong> - tóm lại, dùng khi kết luận.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I firmly believe that...</strong> Ví dụ: \"I firmly believe that listening to stories from the elderly makes history feel more personal and relatable.\"</li><li><strong>It seems to me that...</strong> Ví dụ: \"It seems to me that documentaries are more engaging than textbooks for many students.\"</li><li><strong>What strikes me most is...</strong> Ví dụ: \"What strikes me most is how differently each generation experienced the same historical events.\"</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"Do you think learning history is important?\"</strong> - Có, vì hiểu biết lịch sử giúp con người rút ra bài học từ quá khứ và hiểu rõ hơn về bản sắc văn hóa, dân tộc của mình.</li><li><strong>\"Why do many people find studying history uninteresting?\"</strong> - Nhiều người cảm thấy nhàm chán vì cách dạy truyền thống thường chỉ yêu cầu ghi nhớ ngày tháng và sự kiện một cách khô khan, thiếu tính tương tác.</li><li><strong>\"How can schools make history lessons more engaging for students?\"</strong> - Trường học có thể kết hợp phim tài liệu, hoạt động đóng vai, hoặc các chuyến tham quan bảo tàng để giúp bài học trở nên sinh động và dễ tiếp thu hơn.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê các cách học lịch sử mà không giải thích cụ thể - luôn cần đưa ví dụ minh họa.</li><li>Quên nhánh ý kiến cá nhân - nên chuẩn bị trước nhánh thứ tư này.</li><li>Nói quá dài ở phần mở đầu khiến không còn thời gian trả lời câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Neo vào ví dụ thực tế từ một môn học lịch sử ở trường hoặc một câu chuyện gia đình khi bí ý.</li><li>Câu chờ ý học thuật: \"That is a thought-provoking question. If we look at it from an educational perspective...\"</li><li>Dùng từ đồng nghĩa hoặc mô tả đơn giản nếu quên từ vựng chuyên môn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ về giá trị thực tiễn của việc học lịch sử đối với nhận thức và bản sắc cá nhân.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố quyết định điểm số.</li><li>Luôn giữ giọng điệu tự nhiên, tránh đọc thuộc lòng như một bài văn mẫu.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

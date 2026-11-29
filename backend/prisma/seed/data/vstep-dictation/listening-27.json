@@ -1,0 +1,388 @@
+{
+  "id": "listening-27",
+  "title": "Listening 27",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-27/part1-1.mp3"
+  },
+  "duration": 249.57,
+  "total": 47,
+  "segments": [
+    {
+      "id": 1,
+      "start": 137.83,
+      "end": 138.71,
+      "en": "Question 1.",
+      "vi": "Câu 1.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 145.99,
+      "end": 151.91,
+      "en": "Next on this evening's news is the rising price of gas and what consumers can do to save money.",
+      "vi": "Tiếp theo trong bản tin tối nay là giá xăng đang tăng và những gì người tiêu dùng có thể làm để tiết kiệm tiền.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 152.47,
+      "end": 156.63,
+      "en": "Experts say it is important that your vehicles are in good running condition.",
+      "vi": "Các chuyên gia cho rằng điều quan trọng là xe của bạn phải luôn vận hành tốt.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 156.74,
+      "end": 162.36,
+      "en": "So if you're serious about saving money on gas, regularly check your engine oil and filter.",
+      "vi": "Vì vậy nếu thực sự muốn tiết kiệm tiền xăng, hãy thường xuyên kiểm tra dầu máy và bộ lọc.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 164.68,
+      "end": 165.64,
+      "en": "Question 2.",
+      "vi": "Câu 2.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 171.64,
+      "end": 174.44,
+      "en": "On your right you will see the old train station.",
+      "vi": "Bên phải quý vị sẽ thấy nhà ga xe lửa cũ.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 174.76,
+      "end": 177.64,
+      "en": "The building will be turned into a museum this year.",
+      "vi": "Tòa nhà sẽ được chuyển đổi thành bảo tàng trong năm nay.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 177.88,
+      "end": 181.08,
+      "en": "The station is famous for its beautiful views of the river.",
+      "vi": "Nhà ga nổi tiếng với tầm nhìn đẹp ra dòng sông.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 181.64,
+      "end": 186.04,
+      "en": "Next we will go to City hall where you will have 20 minutes to take photographs.",
+      "vi": "Tiếp theo chúng ta sẽ đến Tòa thị chính, nơi quý vị sẽ có 20 phút để chụp ảnh.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 187.97,
+      "end": 195.89,
+      "en": "Question 3. Hello, Mr. Ali, this is Matthew Boyd calling from Isla Bella restaurant.",
+      "vi": "Câu 3. Xin chào ông Ali, tôi là Matthew Boyd gọi từ nhà hàng Isla Bella.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 196.21,
+      "end": 201.33,
+      "en": "I just wanted to know if you will be attending our grand opening at 8 o'clock on August 2nd.",
+      "vi": "Tôi gọi để hỏi xem ông có đến dự lễ khai trương của chúng tôi lúc 8 giờ ngày 2 tháng Tám không.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 201.81,
+      "end": 205.25,
+      "en": "I called earlier and your wife mentioned that you might not be coming.",
+      "vi": "Lúc trước tôi gọi thì vợ ông có nói là ông có thể không đến.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 205.65,
+      "end": 210.69,
+      "en": "I do hope you can make it as we will be serving a full dinner cooked by our new chef.",
+      "vi": "Tôi rất mong ông thu xếp đến được, vì chúng tôi sẽ phục vụ bữa tối đầy đủ do bếp trưởng mới chế biến.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 211.17,
+      "end": 215.01,
+      "en": "Please call me as soon as possible to let me know whether or not you are coming.",
+      "vi": "Xin ông gọi cho tôi sớm nhất có thể để cho tôi biết ông có đến hay không.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 215.25,
+      "end": 217.17,
+      "en": "So that we can arrange a table for you.",
+      "vi": "để chúng tôi sắp xếp bàn cho ông.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 219.88,
+      "end": 220.76,
+      "en": "Question 4.",
+      "vi": "Câu 4.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 228.92,
+      "end": 233.96,
+      "en": "Good afternoon. Thanks for coming to the meeting this morning. I have a few announcements.",
+      "vi": "Chào mọi người. Cảm ơn mọi người đã đến họp. Tôi có vài thông báo.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 234.44,
+      "end": 239.9,
+      "en": "First, the director will be leaving tomorrow for Berlin and won't be back until next Tuesday.",
+      "vi": "Thứ nhất, giám đốc sẽ đi Berlin vào ngày mai và sẽ không về cho đến thứ Ba tuần sau.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 240.6,
+      "end": 244.44,
+      "en": "Also, our project is nearly two weeks ahead of schedule.",
+      "vi": "Ngoài ra, dự án của chúng ta đang vượt tiến độ gần hai tuần,",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 244.86,
+      "end": 246.22,
+      "en": "Thanks to your hard work.",
+      "vi": "nhờ sự chăm chỉ của mọi người.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 246.46,
+      "end": 249.82,
+      "en": "We still have a lot to do, but I am pleased with our progress.",
+      "vi": "Chúng ta vẫn còn nhiều việc, nhưng tôi rất hài lòng với tiến độ.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 250.22,
+      "end": 254.74,
+      "en": "One last thing. Please think of some ideas for our presentation next month.",
+      "vi": "Một việc cuối cùng. Mọi người hãy nghĩ ý tưởng cho buổi thuyết trình tháng sau.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 254.78,
+      "end": 256.94,
+      "en": "We will meet next week to discuss them.",
+      "vi": "Tuần sau chúng ta sẽ họp để bàn.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 259.5,
+      "end": 268.22,
+      "en": "Question 5. Are you tired of drinking the same coffee at the office every day?",
+      "vi": "Câu 5. Bạn đã chán ngày nào cũng uống một loại cà phê ở văn phòng?",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 268.62,
+      "end": 271.34,
+      "en": "Then try Javacup's new instant coffees.",
+      "vi": "Vậy hãy thử các loại cà phê hòa tan mới của Javacup.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 271.89,
+      "end": 277.48,
+      "en": "Javacup has various flavours, from vanilla to chocolate and is ready in seconds.",
+      "vi": "Javacup có nhiều hương vị, từ vani đến sô-cô-la, và pha xong trong vài giây.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 277.51,
+      "end": 282.45,
+      "en": "Just by adding hot water, you can find Javacup at your local supermarket.",
+      "vi": "Chỉ cần thêm nước nóng. Bạn có thể tìm mua Javacup ở siêu thị gần nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 284.61,
+      "end": 285.65,
+      "en": "Question 6.",
+      "vi": "Câu 6.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 289.33,
+      "end": 290.45,
+      "en": "Good evening everyone.",
+      "vi": "Chào buổi tối mọi người.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 290.93,
+      "end": 298.57,
+      "en": "We have all gathered to honor Antonia Grimaldi, who will be retiring after 30 years of service at our company.",
+      "vi": "Chúng ta có mặt ở đây để tôn vinh bà Antonia Grimaldi, người sắp nghỉ hưu sau 30 năm gắn bó với công ty.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 299.3,
+      "end": 308.02,
+      "en": "Ms. Grimaldi started out at the Grand Imperial Hotel as a receptionist and rose to become our director for the past 10 years.",
+      "vi": "Bà Grimaldi bắt đầu ở Khách sạn Grand Imperial từ vị trí lễ tân và đã trở thành giám đốc của chúng ta suốt 10 năm qua.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 308.26,
+      "end": 312.18,
+      "en": "Ms. Grimaldi will be remembered for her kindness and hard work.",
+      "vi": "Chúng ta sẽ luôn nhớ đến sự tốt bụng và chăm chỉ của bà Grimaldi.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 312.5,
+      "end": 318.26,
+      "en": "We will miss working with her and are thankful for her 30 years of dedication to the company.",
+      "vi": "Chúng tôi sẽ rất nhớ những ngày làm việc cùng bà và xin cảm ơn 30 năm cống hiến của bà cho công ty.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 318.58,
+      "end": 322.42,
+      "en": "Ms. Grimaldi will now say a few words before dinner is served.",
+      "vi": "Giờ xin mời bà Grimaldi phát biểu đôi lời trước khi bữa tối bắt đầu.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 325.23,
+      "end": 330.03,
+      "en": "Question 7. Now for a look at the weather.",
+      "vi": "Câu 7. Giờ hãy cùng xem thời tiết.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 330.35,
+      "end": 334.91,
+      "en": "We expect excessive wind starting Thursday morning and continuing until Friday.",
+      "vi": "Dự báo gió rất to bắt đầu từ sáng thứ Năm và kéo dài đến thứ Sáu.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 335.55,
+      "end": 338.75,
+      "en": "Temperatures will remain lower than usual until the weekend.",
+      "vi": "Nhiệt độ sẽ vẫn thấp hơn bình thường cho đến cuối tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 339.31,
+      "end": 344.19,
+      "en": "Local weather experts say there is a slight chance that the winds could develop into a hurricane.",
+      "vi": "Các chuyên gia khí tượng địa phương cho biết có khả năng nhỏ gió sẽ mạnh lên thành bão.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 344.59,
+      "end": 349.23,
+      "en": "They are asking all local residents to stay up to date on the status of the storm.",
+      "vi": "Họ đề nghị toàn bộ người dân theo dõi sát tình hình cơn bão.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 349.55,
+      "end": 351.71,
+      "en": "But there is good news for the weekend.",
+      "vi": "Nhưng có tin tốt cho cuối tuần.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 351.95,
+      "end": 357.8,
+      "en": "Clear skies and temperatures reaching up to 24 degrees Celsius are forecasted for Saturday and Sunday.",
+      "vi": "Thứ Bảy và Chủ nhật dự báo trời quang, nhiệt độ lên tới 24 độ C.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 358.25,
+      "end": 360.97,
+      "en": "Stay tuned for sports coming up after this break.",
+      "vi": "Hãy đón xem tin thể thao ngay sau quảng cáo.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 364.57,
+      "end": 365.53,
+      "en": "Question 8.",
+      "vi": "Câu 8.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 369.93,
+      "end": 372.3,
+      "en": "Welcome to the Reginald Museum of History.",
+      "vi": "Chào mừng đến với Bảo tàng Lịch sử Reginald.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 372.73,
+      "end": 376.57,
+      "en": "Our tour today will focus on artifacts from the 14th century.",
+      "vi": "Chuyến tham quan hôm nay của chúng ta sẽ tập trung vào các hiện vật từ thế kỷ 14.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 377.13,
+      "end": 380.17,
+      "en": "These objects were collected from sites in Northern England.",
+      "vi": "Những vật này được thu thập từ các địa điểm ở miền Bắc nước Anh.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 380.89,
+      "end": 387.4,
+      "en": "Following our tour, please feel free to visit our gift shop located next to the museum's main entrance.",
+      "vi": "Sau chuyến tham quan, mời quý vị ghé cửa hàng lưu niệm ngay cạnh lối vào chính của bảo tàng.",
+      "canSkip": false
+    }
+  ]
+}

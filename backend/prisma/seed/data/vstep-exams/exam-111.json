@@ -1,0 +1,622 @@
+{
+  "id": "exam-111",
+  "title": "Đề thi VLU 111",
+  "duration": 172,
+  "date": "2026-07-18",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "What Will English Look Like in the Future?",
+            "text": "<p>English is currently used by more people around the world than any other language, whether as a first language, a second language, or a foreign language learned in school. Business meetings, scientific papers, airline announcements, and even song lyrics from many different countries are often written or spoken in English. Because so many people already depend on it for daily communication, many experts have started asking an interesting question: what will English actually look like in fifty or a hundred years from now?</p><p>One clear trend is that non-native speakers of English already outnumber native speakers by a wide <strong>margin</strong>, and this gap is expected to grow even larger in the coming decades. As more people in Asia, Africa, and South America learn English mainly to communicate with each other, rather than with speakers from Britain or the United States, a simpler, more practical version of the language is slowly emerging. Some linguists call this version 'Global English,' a form that borrows fewer complicated idioms and instead focuses on clear, direct sentences that almost anyone can understand quickly.</p><p>Technology is also expected to shape the future of English in ways that were hard to imagine only twenty years ago. Powerful translation tools built into phones and computers already allow people to communicate across languages almost instantly, which raises the question of whether fewer people will feel the need to study English carefully in the future. At the same time, social media platforms continue to spread new English words and expressions around the world at <strong>remarkable</strong> speed, meaning the language keeps changing and growing even as translation technology becomes more common.</p><p>Many linguists predict that English grammar itself will likely become somewhat simpler over time, following a pattern seen in other widely used languages throughout history. Irregular verb forms, for example, are gradually being replaced by regular ones in casual speech, and complicated tenses are increasingly avoided in international business communication. New vocabulary, meanwhile, continues to enter English from many other languages, reflecting the mixed cultural backgrounds of everyone now using it. This constant borrowing and simplifying is not new, but the pace at which <strong>it</strong> is happening today appears unusually fast.</p><p>Not everyone agrees, however, that English will keep its current position forever. A number of researchers point out that languages such as Mandarin Chinese and Spanish are also growing quickly in influence, particularly as the economic power of the countries that speak them continues to rise. Whether English remains the world's leading language, gradually shares that position with others, or eventually gives way to a different global language altogether, most experts agree on one thing: the English spoken decades from now will almost certainly sound noticeably different from the English spoken today.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 1 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q5, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm kiếm dữ kiện trực tiếp có sẵn trong bài đọc:<ul><li>Với <b>R1Q2</b>, quét cụm từ <i>\"non-native speakers\"</i> ở đoạn 2 để thấy người nói tiếng Anh không phải bản ngữ hiện đã áp đảo số lượng người bản ngữ với khoảng cách lớn (outnumber native speakers by a wide margin).</li><li>Với <b>R1Q5</b>, quét từ khóa <i>\"translation tools\"</i> ở đoạn 3 để định vị tác động: công cụ dịch thuật đặt ra câu hỏi liệu trong tương lai có ít người thấy cần thiết phải học tiếng Anh cẩn thận hay không.</li><li>Với <b>R1Q7</b>, quét từ khóa <i>\"irregular verb forms\"</i> ở đoạn 4 để tìm xu hướng trong giao tiếp thông thường: các dạng động từ bất quy tắc đang dần bị thay thế bởi các dạng có quy tắc (gradually being replaced by regular ones).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"margin\"</strong> ở đoạn 2 nằm trong cụm \"by a wide margin\" dùng để miêu tả sự chênh lệch lớn về số lượng giữa người nói tiếng Anh phi bản ngữ và bản ngữ. Do đó, từ này đồng nghĩa với sự chênh lệch, khoảng cách (difference).</li><li>Với <b>R1Q8</b>, từ <strong>\"remarkable\"</strong> ở đoạn 3 mô tả tốc độ lan truyền từ mới trên mạng xã hội vô cùng nhanh chóng và đáng chú ý. Ngữ cảnh này chỉ ra sắc thái nghĩa của từ sát nhất với sự ấn tượng, đáng chú ý (impressive).</li></ul></li><li><b>Dạng câu hỏi Loại trừ EXCEPT (R1Q4):</b> Định vị đoạn 1 nơi tác giả liệt kê các lĩnh vực sử dụng tiếng Anh: cuộc họp kinh doanh (business meetings), bài báo khoa học (scientific papers), thông báo hàng không và lời bài hát (song lyrics). Hãy đối soát các phương án để tìm ra lĩnh vực <i>không được nhắc tới</i>.</li><li><b>Dạng câu hỏi Quy chiếu (R1Q6):</b> Tập trung vào đại từ <strong>\"it\"</strong> ở câu cuối đoạn 4. Áp dụng quy tắc đọc câu trước đó: câu trước đề cập đến việc vay mượn từ vựng và đơn giản hóa ngữ pháp liên tục (\"This constant borrowing and simplifying...\"). Đại từ \"it\" quy chiếu thẳng đến quá trình vay mượn và đơn giản hóa ngôn ngữ này.</li><li><b>Dạng câu hỏi Ý chính (R1Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Kết hợp câu hỏi ở đoạn 1 và các luận điểm ở đoạn 2, 3, 4: bài đọc tập trung vào việc tiếng Anh đang tiếp tục biến đổi và đơn giản hóa do sự gia tăng của người sử dụng phi bản ngữ cùng sự tác động của công nghệ. Phương án đúng phải khái quát được xu hướng biến đổi và đơn giản hóa này.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ đoạn cuối (đoạn 5). Tác giả đưa ra các kịch bản khác nhau (tiếng Anh giữ vị thế, chia sẻ vị thế với Tiếng Trung/Tây Ban Nha, hoặc bị thay thế) và kết luận rằng tương lai chính xác của tiếng Anh chưa hoàn toàn chắc chắn nhưng sự thay đổi là điều tất yếu.</li><li><b>Dạng câu hỏi Mục đích của tác giả (R1Q10):</b> Phân tích cấu trúc toàn bài. Tác giả không nhằm chỉ trích hay quảng cáo sản phẩm mà đưa ra các góc nhìn, xu hướng phát triển khác nhau của tiếng Anh trong tương lai. Mục đích chính là khám phá các khả năng biến đổi và ảnh hưởng của ngôn ngữ này.</li></ul><p><b>Lời khuyên:</b> Ưu tiên làm trước các câu hỏi có vị trí định vị rõ ràng như <b>Từ vựng</b> (R1Q3, R1Q8) và <b>Quy chiếu</b> (R1Q6). Tiếp theo, sử dụng kỹ thuật đọc quét nhanh để hoàn thành các câu <b>Chi tiết</b> (R1Q2, R1Q5, R1Q7) và câu hỏi <b>Loại trừ</b> (R1Q4). Cuối cùng, tổng hợp logic toàn bài để trả lời chính xác nhóm câu hỏi tư duy cao gồm <b>Ý chính</b> (R1Q1), <b>Suy luận</b> (R1Q9) và <b>Mục đích của tác giả</b> (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "English grammar will remain exactly the same forever because most speakers refuse to accept new changes",
+                "English will completely disappear as a global language once translation tools become fully advanced everywhere",
+                "English is likely to keep changing and simplifying as more non-native speakers use it worldwide",
+                "English will soon be replaced entirely by Mandarin Chinese as the single most important business language"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, non-native English speakers currently _______.</span>",
+              "options": [
+                "speak English less fluently than native speakers on average",
+                "are expected to stop using English within the next decade",
+                "mainly learn English to communicate with British or American speakers",
+                "already outnumber native English speakers by a wide margin"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"margin\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "difference",
+                "opinion",
+                "agreement",
+                "mistake"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, English is mentioned as being used in all of the following <b class='uppercase'>EXCEPT</b> _______.</span>",
+              "options": [
+                "scientific papers",
+                "song lyrics",
+                "political election campaigns",
+                "business meetings"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what effect might advanced translation technology have, according to some experts?</span>",
+              "options": [
+                "It will make English grammar permanently fixed and unchangeable forever",
+                "It will completely stop the spread of new English words online",
+                "It will force all countries to adopt a single shared language soon",
+                "It raises the question of whether fewer people will study English"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "irregular verb forms",
+                "complicated tenses",
+                "borrowing and simplifying",
+                "business communication"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what change is happening to irregular verb forms in casual speech?</span>",
+              "options": [
+                "They are gradually being replaced by regular verb forms",
+                "They are being taught more intensively in English classrooms",
+                "They are becoming more common in formal business writing",
+                "They have completely disappeared from spoken English already"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"remarkable\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "impressive",
+                "predictable",
+                "accidental",
+                "confusing"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>It can be inferred from the passage that the author believes _______.</span>",
+              "options": [
+                "Mandarin Chinese will definitely replace English as the leading global language within a decade",
+                "technology will soon make learning any language completely unnecessary for everyone",
+                "the exact future of English is uncertain, even though some form of change seems inevitable",
+                "English's dominant global position is guaranteed to remain unchanged for the next century"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's primary purpose in writing this passage?</span>",
+              "options": [
+                "to argue strongly that English should be replaced by a simpler constructed language",
+                "to criticize non-native speakers for changing English grammar and vocabulary too quickly",
+                "to promote a specific translation technology product to international business readers",
+                "to explore several possible ways English might change and remain influential in the future"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Ornamental Plant Boom of the Early 1990s",
+            "text": "<p>Although the cultivation of ornamental plants might, at first glance, appear to be a purely aesthetic pursuit largely disconnected from broader economic or social forces, the sudden surge of interest in this hobby during the early 1990s suggests a more complicated picture. Within a remarkably short span of years, what had previously been a relatively modest, largely rural pastime transformed into a widespread urban phenomenon, one that touched households across a broad range of income levels and, in doing so, revealed something about the period itself that garden history alone cannot fully explain.</p><p>The timing of this shift was, in all likelihood, not coincidental. Following a period of significant economic reform, many households found themselves, often for the first time in over a decade, with a measure of <strong>discretionary</strong> income that extended beyond the strict necessities of daily life. Ornamental plants, being relatively inexpensive compared to other optional purchases yet visually striking enough to signal a certain level of comfort, occupied a peculiar middle ground: accessible enough for widespread adoption, yet distinctive enough to function as a quiet marker of newfound prosperity, particularly among households eager to display that recovery without appearing overtly extravagant.</p><p>This dimension of quiet display should not be underestimated. Certain species, particularly slow-growing bonsai specimens shaped <strong>meticulously</strong> over several years, came to function almost as a form of social currency, <strong>their</strong> value derived not merely from rarity but from the patience and cultivation skill their appearance implied. Neighbors would frequently compare collections, and informal competitions, sometimes formalized into small local exhibitions, encouraged enthusiasts to invest considerable time refining a single specimen's shape. What began as a private hobby, in other words, gradually acquired a distinctly public, even competitive dimension that its earlier, more solitary practitioners might scarcely have recognized.</p><p>Urban space itself was reshaped, in smaller but still meaningful ways, by this trend. Balconies, once used mainly for drying laundry or storing household items, were increasingly cleared to accommodate rows of potted plants, while courtyards in older housing developments filled with arrangements that residents tended daily, often before work. Architects and urban planners writing at the time occasionally noted, with a mixture of approval and mild concern, that this informal greening of dense residential areas had emerged almost entirely from residents' own initiative, without any coordinated municipal planning behind it.</p><p>Institutional structures soon followed this grassroots enthusiasm rather than preceding it. Local gardening clubs, many organized informally at first around a handful of enthusiastic neighbors, gradually formalized into associations with regular meetings, shared resources, and occasional competitions judged by more experienced members. Specialized magazines and pamphlets, offering guidance on pruning techniques, soil composition, and seasonal care, began appearing with increasing frequency, feeding a demand for expertise that had, until then, been passed along mostly through informal conversation between neighbors rather than through any published source.</p><p>Not every observer viewed the trend favorably, however. Some critics, writing somewhat later in the decade, argued that the rapid rise in demand for particular rare or slow-growing species had encouraged unsustainable collection practices, with certain wild specimens removed from their natural habitats to satisfy collectors willing to pay a premium for authenticity over commercially propagated alternatives. Whether this criticism reflected a genuine ecological concern or simply a broader unease about consumerism dressed in a more traditional, seemingly wholesome form remains, even now, a matter of some historical debate.</p><p>Regardless of how one evaluates it in retrospect, the ornamental plant boom of the early 1990s left a lasting imprint on urban domestic space that persists, in altered form, today. Many of the gardening associations founded during that decade continue to operate, and the balconies transformed then remain, for many households, spaces defined as much by cultivation as by any of their original practical functions.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 2 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R2Q1, R2Q5, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm vị trí dữ kiện chính xác trong bài đọc:<ul><li>Với <b>R2Q1</b>, quét từ khóa <i>\"economic reform\"</i> hoặc <i>\"early 1990s\"</i> ở đoạn 2 để thấy nguyên nhân kinh tế: nhiều hộ gia đình có thu nhập khả dụng (discretionary/disposable income) sau cải cách kinh tế.</li><li>Với <b>R2Q5</b>, định vị cụm từ <i>\"social currency\"</i> hoặc <i>\"bonsai\"</i> ở đoạn 3 để giải thích lý do: giá trị của cây phản ánh sự kiên nhẫn và kỹ năng chăm sóc mà vẻ ngoài của cây thể hiện (patience and skill their appearance implied).</li><li>Với <b>R2Q7</b>, quét cụm từ <i>\"architects and urban planners\"</i> ở đoạn 4 để tìm nhận xét của họ: việc phủ xanh không gian xuất phát từ chính sự chủ động của người dân mà không có kế hoạch điều phối từ chính quyền (residents' own initiative without coordination).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q2, R2Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q2</b>, từ <strong>\"discretionary\"</strong> ở đoạn 2 đi kèm với giải thích \"beyond the strict necessities of daily life\" (vượt ra ngoài các nhu cầu thiết yếu hàng ngày). Ngữ cảnh này chỉ khoản thu nhập không bắt buộc/không thiết yếu (non-essential).</li><li>Với <b>R2Q8</b>, từ <strong>\"meticulously\"</strong> ở đoạn 3 mô tả quá trình uốn nắn bonsai qua nhiều năm với sự tỉ mỉ, cẩn thận cao độ. Do đó, từ này đồng nghĩa với cẩn thận, kỹ lưỡng (carefully).</li></ul></li><li><b>Dạng câu hỏi Ý chính (R2Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của các đoạn: đoạn 1 & 2 nêu bối cảnh kinh tế và xu hướng đô thị; đoạn 3 & 4 miêu tả việc thể hiện vị thế xã hội và tái định hình không gian sống; đoạn 5 & 6 đề cập đến sự phát triển của các hội nhóm lẫn những lời phê bình. Phương án đúng phải khái quát toàn bộ sự phản ánh về thịnh vượng kinh tế, địa vị xã hội, đô thị hóa và các chỉ trích.</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q4):</b> Đọc quét các sự kiện phát triển được nhắc đến trong bài: các CLB cây cảnh chính thức hóa thành hội nhóm (đoạn 5), tạp chí hướng dẫn cắt tỉa/đất trồng (đoạn 5), và ban công được dọn dẹp để đặt cây (đoạn 4). Phương án về \"công viên do nhà nước trợ cấp\" là chi tiết không hề xuất hiện.</li><li><b>Dạng câu hỏi Quy chiếu (R2Q6):</b> Tập trung vào tính từ sở hữu <strong>\"their\"</strong> trong cụm \"their value derived\" ở đoạn 3. Áp dụng quy tắc đọc ngược lại đầu câu: câu trước đề cập đến \"Certain species, particularly slow-growing bonsai specimens...\" (Một số loài, đặc biệt là các mẫu cây bonsai). Từ \"their\" quy chiếu trực tiếp đến các mẫu cây bonsai này (bonsai specimens).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Đọc đoạn 6 về các chỉ trích liên quan đến chủ nghĩa tiêu dùng. Tác giả đối lập giữa sở thích tao nhã ban đầu với việc người mua sẵn sàng trả giá cao cho cây quý hiếm. Từ đó suy luận rằng các nhà chỉ trích đang phản ứng lại sự mâu thuẫn giữa nguồn gốc giản dị của thú chơi với biểu hiện phô trương địa vị sau này.</li><li><b>Dạng câu hỏi Mục đích của tác giả (R2Q10):</b> Phân tích thái độ và mục tiêu toàn bài. Tác giả không viết hướng dẫn trồng cây (guide), không chỉ trích gay gắt (argue severe damage) cũng không ca ngợi mù quáng (celebrate uncritically). Mục đích chính là phân tích, xem xét tác động kinh tế - xã hội của xu hướng này (examine social and economic impact).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi có vị trí định vị rõ ràng như <b>Từ vựng</b> (R2Q2, R2Q8) và <b>Quy chiếu</b> (R2Q6). Kế tiếp, sử dụng kỹ thuật đọc quét nhanh để hoàn thành các câu <b>Chi tiết</b> (R2Q1, R2Q5, R2Q7) và câu hỏi <b>Loại trừ</b> (R2Q4). Cuối cùng, tổng hợp bức tranh toàn cảnh của bài đọc để chọn đáp án chính xác cho các câu tư duy tổng hợp gồm <b>Suy luận</b> (R2Q9), <b>Mục đích của tác giả</b> (R2Q10) và <b>Ý chính toàn bài</b> (R2Q3).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what economic development is most closely linked to the early-1990s rise in ornamental plant cultivation?</span>",
+              "options": [
+                "a sharp increase in wages paid specifically to agricultural workers",
+                "many households gaining disposable income following economic reform",
+                "a nationwide decrease in the price of imported luxury goods",
+                "the introduction of new government subsidies for gardening equipment"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"discretionary\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "essential",
+                "borrowed",
+                "non-essential",
+                "taxed"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "The plant trend focused primarily on protecting rare environmental species.",
+                "The plant trend reflected economic prosperity, social status, and urbanization.",
+                "The plant trend was caused entirely by nationwide government gardening campaigns.",
+                "The plant trend declined rapidly without leaving any lasting urban impact."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as part of the ornamental plant trend's development?</span>",
+              "options": [
+                "local gardening clubs formalizing into associations",
+                "magazines offering guidance on pruning and soil care",
+                "government-funded municipal parks built for public gardening",
+                "balconies being cleared of laundry and storage items"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, why did certain bonsai specimens function as a form of social currency?</span>",
+              "options": [
+                "because government officials personally awarded prizes for the best specimens",
+                "because their value reflected the patience and skill their appearance implied",
+                "because they could easily be exchanged for other household goods",
+                "because they were the least expensive plants available at local markets"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"their\"</strong> in paragraph 3 (in the phrase \"their value derived\") refers to _______.</span>",
+              "options": [
+                "local exhibitions",
+                "informal competitions",
+                "bonsai specimens",
+                "neighboring households"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did architects and urban planners note about the greening of residential balconies and courtyards?</span>",
+              "options": [
+                "that it required government approval before residents could participate",
+                "that it emerged largely from residents' own initiative without coordination",
+                "that it decreased significantly the overall value of urban housing",
+                "that it was organized entirely through official municipal planning programs"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"meticulously\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "accidentally",
+                "cheaply",
+                "quickly",
+                "carefully"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>Based on the passage, it can be inferred that critics who linked the plant trend to consumerism were most likely responding to _______.</span>",
+              "options": [
+                "evidence that municipal governments had funded excessive advertising campaigns for gardening products",
+                "the fact that ornamental plants had become entirely too expensive for most households to afford",
+                "research proving definitively that all rare plant species had been permanently destroyed",
+                "a tension between the trend's modest origins and its later resemblance to status-driven spending"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's primary purpose in writing this passage?</span>",
+              "options": [
+                "To examine the social and economic impact of the trend.",
+                "To argue that plant collecting caused severe ecological damage.",
+                "To provide a practical guide for growing bonsai plants.",
+                "To celebrate the trend uncritically as a positive development."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Earth Hour and Its Unintended Consequences",
+            "text": "<p>Each year in late March, hundreds of millions of people in more than a hundred countries switch off their lights for a single hour, an act that has, over the better part of two decades, become one of the most recognizable public gestures in the environmental calendar. Yet for all the goodwill it generates, mounting evidence suggests that Earth Hour's actual contribution to reducing global carbon emissions is, at best, <strong>negligible</strong> — a conclusion that sits uneasily alongside the event's continued popularity and the considerable media attention it receives each spring.</p><p>The event originated in Sydney in 2007, when the World Wildlife Fund organized a single-city lights-off campaign intended less as a serious emissions-reduction strategy than as a visible, easily replicable symbol capable of drawing public attention to climate change. Within a few years, the campaign had spread to cities on every inhabited continent, with landmark buildings — the Eiffel Tower, the Sydney Opera House, the Empire State Building — routinely darkened in coordinated fashion, generating photographs that circulate widely on social media and, arguably, do more to promote the event's brand than to shift any underlying pattern of energy consumption.</p><p>For years, the assumption underlying Earth Hour's design was that visible, low-effort participation could meaningfully shift broader public engagement with climate policy. <strong>[1]</strong> Supporters argue that critiques of the event's negligible emissions impact miss the point entirely, insisting Earth Hour was never intended as a serious reduction strategy but rather as an accessible entry point capable of drawing newcomers into environmental engagement they might not otherwise pursue. <strong>[2]</strong> There is some evidence to support <strong>this framing</strong>: several national surveys conducted around participating cities have found modest increases in reported environmental concern in the weeks following the event, though whether this shift in attitude translates into lasting behavioral change remains considerably less certain. <strong>[3]</strong></p><p>Less widely discussed, however, is the possibility that Earth Hour may, in certain circumstances, produce a net increase in emissions rather than a decrease. Candles, frequently used to create atmosphere during the hour of darkness, release particulate matter and, per unit of light produced, are considerably less efficient than the electric lighting they temporarily replace. More significantly, in regions where backup power sources are activated during sudden drops in grid demand, the resulting fluctuation can force fossil-fuel plants to ramp output up and down inefficiently, a pattern that some energy analysts contend may, in specific grid configurations, offset a meaningful share of whatever emissions the hour itself avoids. <strong>[4]</strong></p><p>A separate line of criticism concerns what psychologists term moral licensing: the tendency of a small, symbolic act of virtue to reduce, rather than reinforce, a person's motivation to pursue more demanding but genuinely consequential behavior afterward. If participating in Earth Hour leaves an individual with the impression that they have adequately discharged their environmental obligations for the year, the event may, paradoxically, dampen enthusiasm for the sustained lifestyle adjustments — reduced air travel, dietary change, home insulation — that carry far greater emissions impact than a single dark hour ever could.</p><p>Corporate participation adds a further complication. Many companies now publicize their involvement in Earth Hour as part of broader sustainability communications, even when their year-round emissions profile remains largely unchanged. Critics have characterized this pattern as a form of greenwashing, in which a highly visible but practically inconsequential gesture is used to project an image of environmental responsibility that a firm's actual operations do not <strong>substantiate</strong>, potentially misleading consumers who might otherwise scrutinize a company's broader practices more closely.</p><p>None of this necessarily means Earth Hour should be abandoned; its defenders reasonably note that few climate initiatives operate entirely free of symbolic elements, and that dismissing visibility as valueless risks underestimating how public attention shapes policy priorities over time. What seems more defensible is a more modest assessment: that Earth Hour, whatever its merits as an awareness campaign, should not be mistaken for, nor allowed to substitute for, the structural and behavioral changes that any serious reduction in emissions ultimately requires.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 3 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q5):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để tìm thông tin chính xác trong bài đọc:<ul><li>Với <b>R3Q1</b>, quét từ khóa <i>\"originally intended\"</i> ở đoạn 2 để thấy mục đích ban đầu của Giờ Trái Đất: được tổ chức như một biểu tượng dễ quan sát nhằm thu hút sự chú ý của công chúng đối với biến đổi khí hậu (visible symbol to draw attention to climate change).</li><li>Với <b>R3Q5</b>, định vị cụm từ <i>\"moral licensing\"</i> ở đoạn 5 để tìm giải thích của các nhà tâm lý học: hiện tượng một hành động tượng trưng nhỏ có thể làm giảm động lực thực hiện các thay đổi đòi hỏi nhiều nỗ lực và có tác động lớn hơn sau đó (small symbolic act may reduce motivation for more impactful changes).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q2, R3Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q2</b>, từ <strong>\"negligible\"</strong> ở đoạn 1 được dùng để mô tả đóng góp thực tế của Giờ Trái Đất trong việc giảm lượng khí thải carbon. Trong ngữ cảnh này, đóng góp đó rất nhỏ, không đáng kể (insignificant).</li><li>Với <b>R3Q8</b>, từ <strong>\"substantiate\"</strong> ở đoạn 6 mô tả việc các hoạt động thực tế của doanh nghiệp không chứng minh hay xác minh được hình ảnh trách nhiệm môi trường mà họ quảng bá. Do đó, từ này đồng nghĩa với xác minh, chứng minh (verify).</li></ul></li><li><b>Dạng câu hỏi Ý chính (R3Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu mở đầu đoạn 1 và đoạn kết bài: bài viết thảo luận về việc Giờ Trái Đất giúp nâng cao nhận thức cộng đồng nhưng tác động thực tế đến giảm khí thải là rất nhỏ và đi kèm một số tác động phụ tiềm ẩn. Phương án đúng phải phản ánh đúng bức tranh hai chiều này (Earth Hour raises awareness despite minimal emissions impact and potential side effects). *(Lưu ý: Cần chọn phương án thể hiện cả khía cạnh nâng cao nhận thức lẫn tác động thực tế hạn chế).*</li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q4):</b> Đọc quét danh sách các nhược điểm/mặt trái của Giờ Trái Đất được đề cập trong bài: nến xả hạt mịn (đoạn 4), nhà máy điện dự phòng vận hành không hiệu quả (đoạn 4), và doanh nghiệp lợi dụng để greenwashing (đoạn 6). Phương án về \"sự gia tăng tỷ lệ tội phạm ban đêm\" là chi tiết <i>không hề xuất hiện</i> trong bài.</li><li><b>Dạng câu hỏi Quy chiếu (R3Q6):</b> Tập trung vào cụm từ <strong>\"this framing\"</strong> ở đoạn 3. Áp dụng quy tắc đọc câu ngay phía trước: câu trước nêu rõ góc nhìn của những người ủng hộ rằng Giờ Trái Đất đóng vai trò như một điểm bắt đầu/cổng vào (accessible entry point) để thu hút người mới tham gia. Cụm \"this framing\" quy chiếu thẳng đến góc nhìn/แนว tư duy này.</li><li><b>Dạng câu hỏi Chèn câu vào vị trí [1], [2], [3], [4] (R3Q10):</b> Phân tích mối quan hệ logic của câu cần chèn: câu chèn đề cập đến việc \"Giả định này (This assumption), tuy nhiên, đang bị xem xét kỹ lưỡng bởi các nhà nghiên cứu...\". Đặt vào vị trí <strong>[1]</strong> ngay sau câu đầu tiên của đoạn 3 (vốn vừa nêu rõ \"For years, the assumption underlying Earth Hour's design was...\") là hoàn toàn hợp lý và mạch lạc.</li><li><b>Dạng câu hỏi Mục đích của tác giả (R3Q7) và Suy luận (R3Q9):</b> Phân tích thái độ và kết luận toàn bài ở đoạn cuối: tác giả không kêu gọi hủy bỏ Giờ Trái Đất nhưng khẳng định các hành động tượng trưng chỉ có giá trị nhất định và không thể thay thế cho những thay đổi cấu trúc mang tính thiết thực. Từ đó chọn đáp án đánh giá cân bằng (evaluate Earth Hour's symbolic value alongside its practical limitations) và quan điểm về vai trò của hành động tượng trưng.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi có vị trí định vị rõ ràng như <b>Từ vựng</b> (R3Q2, R3Q8), <b>Quy chiếu</b> (R3Q6) và <b>Chèn câu</b> (R3Q10). Tiếp theo, dùng kỹ thuật đọc quét để giải quyết nhanh nhóm câu hỏi <b>Chi tiết</b> (R3Q1, R3Q5) và <b>Loại trừ</b> (R3Q4). Cuối cùng, tổng hợp mạch lập luận toàn bài để hoàn thành các câu đòi hỏi tư duy cao gồm <b>Ý chính</b> (R3Q3), <b>Mục đích</b> (R3Q7) và <b>Suy luận</b> (R3Q9).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, Earth Hour was originally intended as _______.</span>",
+              "options": [
+                "A serious strategy to rapidly reduce city emissions.",
+                "A visible symbol to draw attention to climate change.",
+                "A mandatory policy for major global business sectors.",
+                "A permanent transition toward renewable energy grids."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"negligible\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "enormous",
+                "uncertain",
+                "insignificant",
+                "temporary"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Earth Hour consistently produces measurable, significant carbon emissions reductions.",
+                "Earth Hour raises awareness despite minimal emissions impact and potential side effects.",
+                "Earth Hour succeeds mainly because power plants shut down entirely during the hour.",
+                "Earth Hour should be cancelled because corporate greenwashing ruined its purpose."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a downside of Earth Hour?</span>",
+              "options": [
+                "a documented rise in nighttime crime rates",
+                "candles releasing particulate matter into the air",
+                "companies using participation for sustainability messaging",
+                "backup power plants ramping output inefficiently"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is the concern psychologists describe as \"moral licensing\" in relation to Earth Hour?</span>",
+              "options": [
+                "that psychologists have proven Earth Hour causes measurable anxiety in participants",
+                "that moral licensing only affects corporations, never individual participants directly",
+                "that a small symbolic act may reduce motivation for more impactful changes",
+                "that participants often forget to turn their lights back on afterward"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"this framing\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "The spread of the campaign across every continent.",
+                "The idea that Earth Hour serves as an entry point.",
+                "The modest increases found in recent national surveys.",
+                "The annual media attention Earth Hour regularly receives."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in writing this passage?</span>",
+              "options": [
+                "To argue that all symbolic environmental campaigns should be banned immediately.",
+                "To evaluate Earth Hour's symbolic value alongside its practical limitations.",
+                "To promote corporate sponsorship of Earth Hour as the best climate path.",
+                "To prove scientifically that Earth Hour causes more harm than good."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"substantiate\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "advertise",
+                "verify",
+                "exaggerate",
+                "disguise"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>It can be inferred from the passage that the author would most likely agree that _______.</span>",
+              "options": [
+                "Earth Hour's symbolic value makes any further discussion of its emissions impact unnecessary",
+                "Earth Hour should be replaced immediately by a mandatory national energy-rationing program",
+                "visibility and public attention play no meaningful role in shaping climate policy over time",
+                "symbolic climate gestures can hold some value but should not replace substantive structural change"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'This assumption, however, has come under increasing scrutiny from researchers who study environmental behavior more broadly.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Uncertain Timeline of Humanoid Robotics",
+            "text": "<p>Barely a year now passes without a major technology company unveiling a new humanoid robot prototype, each presented with confident claims about how soon such machines might perform general household or warehouse labor at scale. Yet a closer reading of these announcements reveals a curious <strong>asymmetry</strong>: the demonstrations are frequently striking, while the accompanying claims about near-term deployment timelines tend to rest on considerably thinner evidence than the polish of the footage might suggest. This gap between demonstrated capability and promised capability is not new to robotics, but it has arguably widened as investment in the field has accelerated over the past several years.</p><p>The engineering challenges underlying general-purpose humanoid robots remain, by most technical accounts, substantial. Replicating human-level dexterity — the ability to manipulate irregularly shaped objects, adjust grip force in real time, and recover gracefully from unexpected obstacles — continues to outpace what current actuator and sensor technology can reliably deliver outside carefully controlled settings. Battery life presents a further constraint: many prototypes capable of impressive short demonstrations can sustain only a fraction of a standard working shift before requiring a lengthy recharge, a limitation rarely mentioned in promotional material. Whether <strong>these constraints</strong> represent temporary engineering hurdles likely to be resolved within a few product cycles, or more fundamental limits requiring entirely new approaches, remains a question on which even specialists within the field are far from unanimous.</p><p>Proponents of rapid adoption typically ground their optimism in economic reasoning rather than purely technical projections. Persistent labor shortages in sectors such as warehousing, elder care, and manufacturing, they argue, create powerful financial incentive for continued investment, and falling component costs — echoing the trajectory once seen in industrial robotic arms — could plausibly compress the timeline between prototype and commercially viable product. This argument is not without merit, but it arguably assumes that cost reduction alone can substitute for capability gains that remain, at present, considerably more difficult to solve than component pricing.</p><p>Skeptics, for their part, frequently invoke the field's own history as a caution against overconfident timelines. Robotics has experienced at least two prior periods — often labeled 'AI winters' by researchers — during which bold predictions about near-term general-purpose automation failed to materialize, followed by extended periods of reduced investment and diminished public interest. Whether the current wave of humanoid robotics represents a genuine technical inflection point, distinct from these earlier cycles because of advances in machine learning unavailable during previous booms, or simply another iteration of a familiar hype pattern, is precisely the question on which reasonable observers continue to disagree.</p><p>A distinction worth drawing more carefully than most coverage manages is that between narrow, task-specific robots and genuinely general-purpose humanoid systems. Robots performing repetitive, tightly defined tasks in structured warehouse environments have already demonstrated reliable commercial value for over a decade, a track record rarely disputed. General-purpose humanoids capable of adapting fluidly to unpredictable human environments — a cluttered kitchen, an unfamiliar hospital room — represent a substantially harder engineering problem, and <strong>conflating</strong> the two categories, as promotional material often does, risks overstating how close the more ambitious version of this technology actually is.</p><p>Economists studying the potential labor-market impact of humanoid robots remain similarly divided, though not always for the reasons popular discourse assumes. Some argue that even partial success in specific sectors could displace workers faster than retraining programs can accommodate, while others contend that historical patterns of automation have consistently created new categories of employment even as they eliminated old ones, suggesting net effects may prove less disruptive than headline predictions imply. Both camps, notably, tend to hedge their forecasts considerably once pressed on specific timelines, a caution that stands in sharp contrast to the confidence projected in corporate product announcements.</p><p>Taken together, the available evidence supports neither the most enthusiastic corporate timelines nor the most dismissive skepticism. What it supports, more modestly, is a picture in which meaningful progress continues alongside genuine, unresolved technical constraints — a combination that resists the kind of confident, singular narrative that both technology companies and their critics tend to prefer. Evaluating claims about humanoid robotics, in other words, requires distinguishing carefully between what has been demonstrated, what has been promised, and what remains, for now, still genuinely uncertain.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi Part 4 này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R4Q1, R4Q7, R4Q10):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu) để xác định vị trí dữ kiện chính xác trong bài đọc:<ul><li>Với <b>R4Q1</b>, quét cụm từ <i>\"promotional material\"</i> hoặc <i>\"limitation\"</i> ở đoạn 2 để thấy hạn chế hiếm khi được đề cập: thời lượng pin ngắn so with ca làm việc tiêu chuẩn (limited battery life relative to a standard work shift).</li><li>Với <b>R4Q7</b>, quét cụm từ <i>\"narrow, task-specific robots\"</i> ở đoạn 5 để tìm thành tích thương mại: chúng đã chứng minh được giá trị thương mại đáng tin cậy trong hơn một thập kỷ (demonstrated reliable commercial value for over a decade).</li><li>Với <b>R4Q10</b>, quét từ khóa <i>\"economists\"</i> ở đoạn 6 để tìm điểm chung giữa các nhà kinh tế học: họ đều có xu hướng dè dặt, ngập ngừng khi bị ép đưa ra mốc thời gian cụ thể (tend to hedge considerably when pressed on specific timelines).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q2, R4Q9):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q2</b>, từ <strong>\"asymmetry\"</strong> ở đoạn 1 miêu tả sự mất cân đối giữa tính ấn tượng của video trình diễn và sự thiếu hụt bằng chứng về mốc thời gian triển khai. Do đó, từ này đồng nghĩa với sự không tương thích, lệch nhau (mismatch).</li><li>Với <b>R4Q9</b>, từ <strong>\"conflating\"</strong> ở đoạn 5 nằm trong ngữ cảnh tác giả cảnh báo việc đánh đồng/gộp chung robot chuyên dụng hẹp với robot hình người đa năng. Ngữ cảnh này chỉ hành động nhầm lẫn, gộp chung làm một (confusing together).</li></ul></li><li><b>Dạng câu hỏi Ý chính (R4Q4):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Kết hợp đoạn 1 và đoạn cuối cùng: bài viết phân tích khoảng cách giữa năng lực thực tế và lời hứa hẹn của robot hình người, khẳng định rằng các tuyên bố về khả năng thực sự của chúng vẫn còn là câu hỏi đầy nghi vấn và chưa thể khẳng định.</li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q5):</b> Đọc quét các nội dung được nhắc đến: sự phân biệt giữa robot hẹp và robot đa năng (đoạn 5), chi phí linh kiện giảm (đoạn 3), và lịch sử các đợt \"mùa đông AI\" (đoạn 4). Phương án về \"quy định cụ thể của chính phủ về chứng nhận an toàn\" là chi tiết <i>không được đề cập</i> trong bài.</li><li><b>Dạng câu hỏi Quy chiếu (R4Q6):</b> Tập trung vào cụm từ <strong>\"these constraints\"</strong> ở cuối đoạn 2. Áp dụng quy tắc đọc ngược lại câu trước: các hạn chế vừa được đề cập trực tiếp là khả năng khéo léo (dexterity) và thời lượng pin giới hạn (battery life). Cụm này quy chiếu thẳng đến hai hạn chế này.</li><li><b>Dạng câu hỏi Suy luận (R4Q3):</b> Đọc đoạn 3 về luận điểm kinh tế. Tác giả nhận xét luận điểm này \"không phải không có lý\" (not without merit) nhưng lại giả định quá đà rằng giảm chi phí có thể thay thế cho các rào cản năng lực kỹ thuật vốn khó giải quyết hơn nhiều. Từ đó suy luận tác giả đánh giá luận điểm này là hợp lý nhưng chưa đầy đủ (reasonable but incomplete).</li><li><b>Dạng câu hỏi Mục đích của tác giả (R4Q8):</b> Phân tích lập luận toàn bài. Tác giả chỉ ra sự khác biệt giữa thực tế trình diễn và lời hứa tiếp thị, từ đó khuyến khích người đọc nên tỉnh táo đánh giá bằng cách phân biệt rõ giữa thực tế đã chứng minh và lời hứa hẹn quảng cáo (distinguishing fact from promise).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành trước các câu hỏi định vị rõ ràng như <b>Từ vựng</b> (R4Q2, R4Q9) và <b>Quy chiếu</b> (R4Q6). Tiếp theo, sử dụng kỹ thuật đọc quét nhanh để giải quyết nhóm câu hỏi <b>Chi tiết</b> (R4Q1, R4Q7, R4Q10) và câu hỏi <b>Loại trừ</b> (R4Q5). Cuối cùng, tổng hợp mạch logic toàn bài để trả lời chính xác các câu đòi hỏi tư duy cao gồm <b>Suy luận</b> (R3Q3), <b>Mục đích của tác giả</b> (R4Q8) và <b>Ý chính toàn bài</b> (R4Q4).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what limitation of current humanoid robot prototypes is rarely mentioned in promotional material?</span>",
+              "options": [
+                "their limited battery life relative to a standard work shift",
+                "their inability to be manufactured outside specialized factories",
+                "their inability to lift objects heavier than a few kilograms",
+                "their high cost compared to industrial robotic arms"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"asymmetry\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "mismatch",
+                "improvement",
+                "balance",
+                "agreement"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>Based on the passage, it can be inferred that the author views the economic argument for rapid adoption in paragraph 3 as _______.</span>",
+              "options": [
+                "reasonable but incomplete, since it may understate remaining capability challenges",
+                "identical in strength to the skeptics' historical argument in paragraph 4",
+                "fully sufficient on its own to guarantee near-term commercial success",
+                "completely without merit and contradicted directly by all available evidence"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Claims about humanoid robot capabilities remain genuinely uncertain and debated.",
+                "Humanoid robots have already replaced most human workers in warehouses globally.",
+                "Economists unanimously agree humanoid robots will eliminate millions of jobs soon.",
+                "Humanoid robots will definitely fail commercially due to permanent battery limits."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned in relation to humanoid robotics?</span>",
+              "options": [
+                "the distinction between narrow task-specific robots and general-purpose humanoids",
+                "a specific government regulation requiring safety certification for humanoid robots",
+                "declining costs of robotic components over time",
+                "a historical pattern of \"AI winters\" following overconfident predictions"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"these constraints\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "falling component costs in the robotics industry",
+                "promotional demonstrations released by technology companies",
+                "labor shortages in warehousing and elder care",
+                "the dexterity and battery-life limitations described earlier"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what commercial track record do narrow, task-specific robots already have?</span>",
+              "options": [
+                "they have only recently been tested in a small number of pilot programs",
+                "they remain more expensive to operate than general-purpose humanoid robots",
+                "they have demonstrated reliable commercial value for over a decade",
+                "they have consistently failed to prove reliable in warehouse settings"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>What is the author's primary purpose in writing this passage?</span>",
+              "options": [
+                "To argue that government regulation of robotics research must increase.",
+                "To encourage evaluating robotics claims by distinguishing fact from promise.",
+                "To convince readers that humanoid robots pose no threat to employment.",
+                "To promote a specific company's humanoid robot over its competitors."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"conflating\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "advertising",
+                "confusing together",
+                "improving",
+                "separating"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do economists divided on the labor-market impact of humanoid robots have in common?</span>",
+              "options": [
+                "they all reject the possibility that new job categories could emerge",
+                "they tend to hedge considerably when pressed on specific timelines",
+                "they all agree corporate product announcements are entirely accurate",
+                "they all predict identical timelines for large-scale job displacement"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You are organizing an event in your hometown and you want to invite your friend Sam to come and help.</p> Write an email to Sam about your plan.",
+          "content": "<p class='mb-1'>You have decided to organize a community event in your hometown and you would like your friend to know about it and get involved.</p><ul><li>What is the event and why did you decide to organize it?</li><li>When and where will it take place?</li><li>What would you like your friend to help you with?</li></ul>",
+          "description": "Write an email to your friend about the event you are planning in your hometown. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (Thư thân mật) chia sẻ kế hoạch cá nhân với bạn bè, giọng văn cần tự nhiên, nhiệt tình.</li><li>Đề bài có <strong>3 nội dung chính</strong> cần trả lời: sự kiện là gì và lý do tổ chức, thời gian/địa điểm, và bạn cần bạn mình giúp gì.</li><li>Yêu cầu tối thiểu <strong>120 từ</strong>, không cần ghi tên hay địa chỉ.</li><li>Cần thể hiện sự hào hứng vì đây là dự án do chính bạn lên kế hoạch.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Sam,</li><li><strong>Opening:</strong> Dẫn vào chủ đề với sự háo hức. Ví dụ: I've got some exciting news to share — I'm organizing an event in my hometown next month!</li><li><strong>Body 1 (sự kiện & lý do):</strong> Mô tả sự kiện và lý do tổ chức. Ví dụ: It's a small food and music festival aimed at bringing the local community together.</li><li><strong>Body 2 (thời gian & địa điểm):</strong> Nêu cụ thể thời gian và địa điểm. Ví dụ: It will take place on the last Saturday of this month at the town square.</li><li><strong>Body 3 (nhờ giúp đỡ):</strong> Nói rõ bạn cần sự hỗ trợ gì. Ví dụ: I was wondering if you could help me design the posters and set up the sound system.</li><li><strong>Closing:</strong> Kết thúc thư, mời bạn tham gia. Ví dụ: I really hope you can make it and lend a hand — it would mean a lot to me!</li><li><strong>Sign-off:</strong> Best wishes, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng <strong>thì tương lai (will/be going to)</strong> khi nói về kế hoạch sự kiện, và <strong>hiện tại tiếp diễn</strong> khi nói về những việc đã sắp xếp. Tránh lặp từ \"event\" nhiều lần bằng cách dùng các từ đồng nghĩa. Nên có câu văn thể hiện cảm xúc cá nhân để thư trở nên tự nhiên hơn.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Hometown:</strong> Quê nhà</li><li><strong>Community event:</strong> Sự kiện cộng đồng</li><li><strong>Volunteer:</strong> Tình nguyện viên</li><li><strong>Local residents:</strong> Cư dân địa phương</li><li><strong>Organize / Set up:</strong> Tổ chức / Dựng, chuẩn bị</li><li><strong>Sponsor:</strong> Nhà tài trợ</li><li><strong>Turnout:</strong> Số lượng người tham dự</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>As you know:</strong> Như bạn đã biết</li><li><strong>Besides / Also:</strong> Bên cạnh đó</li><li><strong>That's why:</strong> Đó là lý do vì sao</li><li><strong>In particular:</strong> Đặc biệt là</li><li><strong>Once everything is ready:</strong> Một khi mọi thứ đã sẵn sàng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I'm really excited about...:</strong> Tôi thực sự hào hứng về...</li><li><strong>It would mean a lot to me if...:</strong> Sẽ rất ý nghĩa với tôi nếu...</li><li><strong>I can't wait to see...:</strong> Tôi không thể chờ để thấy...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không nêu rõ lý do tổ chức sự kiện, chỉ mô tả chung chung.</li><li>Quên đề cập cụ thể bạn cần bạn mình giúp việc gì.</li><li>Viết thư quá trang trọng, dùng ngôn ngữ như một thông báo chính thức.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Đếm lại số từ, đảm bảo trên 120 từ.</li><li>Kiểm tra đã trả lời đủ 3 nội dung: sự kiện/lý do, thời gian/địa điểm, và nhờ giúp đỡ.</li><li>Xem lại thì động từ có nhất quán không.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy viết như đang thực sự chia sẻ một dự án bạn tâm huyết với người bạn thân, giữ giọng văn tự nhiên và cụ thể hóa các chi tiết để bài viết chân thực hơn.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "mixed",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Social media platforms have grown rapidly over the past decade and have become an essential part of daily life for people of all ages.</p><p class='mb-1'>This growth has significantly changed the way people communicate with one another, both positively and negatively.</p><p class='mb-1'><strong>Discuss the effects of the growth of social media on communication habits.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the effects of the growth of social media on communication habits. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Discussion Essay</strong> kết hợp yếu tố <strong>Cause–Effect</strong>, yêu cầu thảo luận các ảnh hưởng (tích cực và tiêu cực) của sự phát triển mạng xã hội lên thói quen giao tiếp.</li><li>Từ khóa quan trọng: \"growth of social media\", \"communication habits\" — cần tập trung vào tác động, không lạc sang chủ đề khác như quảng cáo hay công việc.</li><li>Yêu cầu tối thiểu <strong>250 từ</strong>, cần trình bày rõ ràng cả ảnh hưởng tích cực lẫn tiêu cực trước khi đưa ra quan điểm cá nhân.</li><li>Tránh chỉ liệt kê chung chung, cần có ví dụ hoặc giải thích cụ thể cho từng ý.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu sự phát triển của mạng xã hội và tác động của nó. Ví dụ: Over the past decade, the rapid growth of social media has fundamentally transformed the way people interact with one another.</li><li><strong>Body 1 (ảnh hưởng tích cực):</strong> Topic sentence nêu lợi ích, giải thích và ví dụ. Ví dụ: On the one hand, social media has made communication faster and more convenient, allowing people to stay in touch regardless of distance.</li><li><strong>Body 2 (ảnh hưởng tiêu cực):</strong> Topic sentence nêu tác hại, giải thích và ví dụ. Ví dụ: On the other hand, the rise of online communication has led to a decline in face-to-face interaction and, in some cases, weaker interpersonal skills.</li><li><strong>Body 3 (mở rộng, tùy chọn):</strong> Có thể phân tích thêm về sự thay đổi trong cách thể hiện cảm xúc. Ví dụ: Furthermore, many people now rely on emojis and short messages instead of expressing themselves in depth, which can lead to misunderstandings.</li><li><strong>Conclusion:</strong> Khẳng định lại quan điểm cân bằng. Ví dụ: In conclusion, while social media has undoubtedly made communication more convenient, it is important for people to maintain genuine, face-to-face relationships.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng <strong>hiện tại hoàn thành</strong> khi nói về xu hướng đã và đang diễn ra (has transformed, has led to), kết hợp <strong>hiện tại đơn</strong> cho sự thật chung. Mỗi đoạn thân bài cần có câu chủ đề rõ ràng và ví dụ minh họa cụ thể để tránh lan man.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Interpersonal skills:</strong> Kỹ năng giao tiếp giữa các cá nhân</li><li><strong>Face-to-face interaction:</strong> Tương tác trực tiếp</li><li><strong>Instant messaging:</strong> Nhắn tin tức thời</li><li><strong>Superficial connection:</strong> Mối liên kết hời hợt</li><li><strong>Emotional expression:</strong> Sự biểu đạt cảm xúc</li><li><strong>Digital dependency:</strong> Sự phụ thuộc vào thiết bị số</li><li><strong>Bridge the distance:</strong> Rút ngắn khoảng cách</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>On the one hand / On the other hand:</strong> Một mặt / Mặt khác</li><li><strong>In addition / Furthermore:</strong> Hơn nữa (Thêm ý)</li><li><strong>However / Nevertheless:</strong> Tuy nhiên (Đối lập)</li><li><strong>As a result / Consequently:</strong> Kết quả là (Nguyên nhân - kết quả)</li><li><strong>For example / For instance:</strong> Ví dụ như (Đưa ra ví dụ)</li><li><strong>In conclusion / Overall:</strong> Tóm lại (Kết luận)</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>The rise of social networking platforms:</strong> Thay cho \"the growth of social media\".</li><li><strong>The way people interact:</strong> Thay cho \"communication habits\".</li><li><strong>Digital communication tools:</strong> Thay cho \"social media\".</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>While X has brought benefit A, it has also caused drawback B:</strong> Dùng để cân bằng hai mặt tác động.</li><li><strong>This trend has both positive and negative implications for...:</strong> Dùng để mở đầu phần thảo luận tác động.</li><li><strong>To strike a balance, people should...:</strong> Dùng để đề xuất giải pháp ở phần kết.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ tập trung viết về một mặt (chỉ tích cực hoặc chỉ tiêu cực) thay vì cả hai.</li><li>Lạc đề sang các khía cạnh khác của mạng xã hội như quảng cáo, kinh doanh thay vì tập trung vào giao tiếp.</li><li>Đưa ra ví dụ chung chung, thiếu tính thuyết phục.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã trình bày đầy đủ cả ảnh hưởng tích cực lẫn tiêu cực chưa.</li><li>Đảm bảo mỗi đoạn thân bài có ví dụ hoặc giải thích cụ thể.</li><li>Rà soát lỗi ngữ pháp và sự nhất quán giữa các thì.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Giữ thái độ khách quan, phân tích cân bằng cả hai mặt của vấn đề, và sử dụng ví dụ thực tế về thói quen giao tiếp hiện đại để bài viết thuyết phục và mạch lạc hơn.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "traveling",
+            "food"
+          ],
+          "questions": [
+            "Do you enjoy traveling to new places?",
+            "What kind of places do you usually like to visit when you travel?",
+            "How do you usually prepare before going on a trip?",
+            "What is your favorite type of food?",
+            "Do you prefer eating at home or eating out at restaurants?",
+            "Has your eating habit changed compared to when you were a child?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần 1 kéo dài 3 phút và gồm 6 câu hỏi chia làm 2 chủ đề nhỏ, mỗi chủ đề 3 câu.</li><li><strong>Topic A (Du lịch):</strong> câu 1-3 hỏi về sở thích du lịch, loại địa điểm yêu thích và cách chuẩn bị trước chuyến đi.</li><li><strong>Topic B (Ăn uống):</strong> câu 4-6 hỏi về món ăn yêu thích, thói quen ăn ở nhà hay ngoài quán và sự thay đổi thói quen ăn uống theo thời gian.</li><li>Tiêu chí chấm điểm gồm Độ trôi chảy, Từ vựng, Ngữ pháp và Phát âm.</li><li>Phân bổ khoảng 25-30 giây cho mỗi câu, cân bằng thời gian giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc Answer-Reason-Example (ARE) cho mỗi câu trả lời.</li><li><strong>Ví dụ Topic A:</strong> \"I love traveling to coastal areas because the fresh air and beautiful scenery help me relax after a stressful week.\"</li><li><strong>Ví dụ Topic B:</strong> \"My favorite food is Vietnamese pho because it reminds me of family meals during my childhood.\"</li><li>Luôn tự hỏi Why?/How? để mở rộng câu trả lời thay vì dừng lại quá sớm.</li><li>Dùng một câu chuyển tiếp ngắn khi đổi từ Topic A sang Topic B, ví dụ: \"Speaking of enjoyable experiences, let me also share my thoughts on food.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định, dùng filler words tự nhiên khi cần thời gian suy nghĩ thay vì im lặng.</li><li>Thì: dùng Hiện tại đơn cho thói quen (I usually travel during summer vacation), dùng Quá khứ đơn khi kể lại một chuyến đi cụ thể.</li><li>Áp dụng kỹ thuật diễn giải (paraphrase) khi quên từ, ví dụ thay 'trip' bằng 'journey' hoặc 'getaway'.</li><li>Từ vựng Topic A nên dùng: go sightseeing, off the beaten track, pack my luggage, explore new cultures.</li><li>Từ vựng Topic B nên dùng: home-cooked meals, dine out, street food, a balanced diet.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>go sightseeing (đi tham quan)</li><li>explore new cultures (khám phá nền văn hóa mới)</li><li>plan an itinerary (lên kế hoạch lịch trình)</li><li>dine out (ăn ngoài quán)</li><li>home-cooked meals (bữa ăn tự nấu tại nhà)</li><li>a balanced diet (chế độ ăn cân bằng)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all (trước hết) - dùng để mở đầu ý đầu tiên</li><li>In addition (thêm vào đó) - dùng để bổ sung ý</li><li>However (tuy nhiên) - dùng để nêu điểm trái ngược</li><li>Besides (bên cạnh đó) - dùng để thêm chi tiết</li><li>Overall (nhìn chung) - dùng khi tổng kết ý</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>Topic A:</strong> \"Personally, I think traveling broadens my perspective on life.\" (Cá nhân tôi nghĩ du lịch giúp mở rộng góc nhìn về cuộc sống)</li><li><strong>Topic A:</strong> \"In my view, planning ahead makes a trip much more enjoyable.\" (Theo tôi, việc lên kế hoạch trước giúp chuyến đi thú vị hơn nhiều)</li><li><strong>Topic B:</strong> \"I would say that home-cooked food is healthier than restaurant meals.\" (Tôi cho rằng đồ ăn tự nấu lành mạnh hơn đồ ăn nhà hàng)</li><li><strong>Topic B:</strong> \"From my point of view, my taste in food has become more diverse over time.\" (Theo quan điểm của tôi, khẩu vị của tôi đã trở nên đa dạng hơn theo thời gian)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời Yes/No rồi im lặng mà không giải thích thêm - đây là lỗi nghiêm trọng nhất.</li><li>Topic A: chỉ liệt kê tên địa điểm mà không nêu lý do vì sao thích nơi đó.</li><li>Topic B: nhầm lẫn giữa 'taste' (khẩu vị) và 'test' khi phát âm.</li><li>Sai thì động từ khi kể lại một chuyến đi cụ thể trong quá khứ.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng filler phrase: \"That is an interesting question, let me think for a second.\"</li><li>Mô tả vòng vo (circumlocution) nếu quên từ chính xác, ví dụ thay vì 'itinerary' có thể nói 'the plan for the trip'.</li><li><strong>Topic A fallback:</strong> nếu bí ý, chuyển sang kể về một chuyến đi đáng nhớ trong quá khứ.</li><li><strong>Topic B fallback:</strong> nếu bí ý, chuyển sang nói về món ăn đặc trưng của quê hương mình.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Coi đây như một cuộc trò chuyện tự nhiên với giám khảo, không phải một bài kiểm tra căng thẳng.</li><li>Reset tư duy rõ ràng khi chuyển từ chủ đề du lịch sang chủ đề ăn uống.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố gắng dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Many parents are worried that their children spend too much time playing video games.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Set strict daily time limits for playing video games</li><li>Option 2: Completely ban video games at home</li><li>Option 3: Encourage children to take part in alternative activities such as sports or reading</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống: nhiều phụ huynh lo lắng vì con cái dành quá nhiều thời gian chơi video game và cần tìm giải pháp phù hợp.</li><li>Ba lựa chọn cần phân tích: giới hạn thời gian chơi, cấm hoàn toàn, hoặc khuyến khích các hoạt động thay thế như thể thao và đọc sách.</li><li>Tiêu chí chấm điểm gồm Độ trôi chảy, Từ vựng, Ngữ pháp và khả năng lập luận logic.</li><li>Thời gian làm bài là 4 phút, khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E: Introduction (giới thiệu vấn đề) - Comparison/Body (so sánh 3 lựa chọn) - End (kết luận và chọn phương án tốt nhất).</li><li><strong>Option 1:</strong> giúp trẻ vẫn được giải trí nhưng có kiểm soát, tuy nhiên đòi hỏi sự giám sát chặt chẽ từ cha mẹ.</li><li><strong>Option 2:</strong> loại bỏ hoàn toàn tác hại nhưng có thể gây phản ứng tiêu cực và khiến trẻ tìm cách chơi lén.</li><li><strong>Option 3:</strong> giúp trẻ phát triển toàn diện hơn nhưng cần thời gian và sự kiên nhẫn để hình thành thói quen mới.</li><li>Tip: luôn gắn lập luận vào bối cảnh thực tế của gia đình có con nhỏ để bài nói thuyết phục hơn.</li><li>Tip: dùng từ nối tương phản như 'however', 'whereas' khi chuyển giữa ưu và nhược điểm của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết ba lựa chọn với nhau thay vì trình bày tách biệt, ví dụ so sánh Option 1 với Option 2 trước khi chuyển sang Option 3.</li><li>Thì: dùng câu điều kiện loại 1 khi dự đoán hệ quả, ví dụ \"If parents ban video games completely, children might feel resentful.\"</li><li>Kỹ thuật diễn giải cho chủ đề này, ví dụ thay 'video games' bằng 'digital entertainment' hoặc 'gaming activities'.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>screen time (thời gian sử dụng thiết bị điện tử)</li><li>gaming addiction (nghiện chơi game)</li><li>parental supervision (sự giám sát của cha mẹ)</li><li>alternative activities (các hoạt động thay thế)</li><li>develop self-discipline (rèn luyện tính tự giác)</li><li>negative impact on academic performance (ảnh hưởng tiêu cực đến kết quả học tập)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>On the one hand (một mặt) - mở đầu điểm đầu tiên khi so sánh</li><li>On the other hand (mặt khác) - dùng khi nêu điểm đối lập</li><li>In contrast (ngược lại) - nhấn mạnh sự khác biệt</li><li>Nevertheless (tuy nhiên) - dùng để bổ sung ý trái ngược</li><li>Taking everything into account (xét tổng thể) - dùng khi kết luận</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I would recommend Option 1 because it strikes a balance between entertainment and discipline.\"</li><li>\"Compared to a complete ban, setting time limits seems more practical and easier to maintain.\"</li><li>\"If I were a parent, I would combine time limits with encouraging outdoor activities for the best results.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen một lựa chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ 'good'/'bad' thay vì dùng tính từ học thuật hơn như 'effective', 'restrictive'.</li><li>Không đưa ra kết luận rõ ràng ở cuối bài, khiến bài nói thiếu tính thuyết phục.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng chuyên ngành, chuyển hướng sang yếu tố tâm lý hoặc sức khỏe của trẻ để tiếp tục lập luận.</li><li>Dùng câu chuyển hướng: \"Let's evaluate this option from a different perspective.\"</li><li>Giữ bình tĩnh, nếu bí ý ở một lựa chọn thì chuyển sang lựa chọn tiếp theo và quay lại sau nếu còn thời gian.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ từ góc độ của cả phụ huynh lẫn trẻ em để đưa ra giải pháp cân bằng và thực tế.</li><li>Đưa ra gợi ý cải thiện ngay cả cho lựa chọn đã chọn, ví dụ đề xuất cách cha mẹ có thể đồng hành cùng con khi áp dụng giới hạn thời gian, để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "If a club invited you to introduce your city, would you choose a famous event or a well-known place",
+          "mindmap": {
+            "title": "Introducing Your City",
+            "ideas": [
+              "Famous landmarks and attractions",
+              "Local events and festivals",
+              "Cultural and culinary experiences",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Why do you think events attract more visitors than famous places, or vice versa?",
+            "How can cities better promote their culture to visitors?",
+            "Do you think local festivals can help boost tourism in your city?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề và 3 nhánh mindmap được cho sẵn: famous landmarks, local events/festivals, cultural and culinary experiences, cộng thêm ý cá nhân (gợi ý nhánh thứ 4: personal recommendation based on visitor's interest).</li><li>Tiêu chí chấm điểm gồm Độ trôi chảy, Từ vựng, Ngữ pháp và tính mạch lạc trong lập luận.</li><li>Thời gian là 5 phút, nên dành khoảng 3-3.5 phút cho phần nói chính, phần còn lại cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc IDEA: Introduction - Detail - Example - Add/wrap up cho từng nhánh mindmap.</li><li><strong>Ví dụ 1 (mở bài):</strong> \"Today, I would like to talk about whether I would introduce my city through a famous event or a well-known place.\"</li><li><strong>Ví dụ 2 (ý cá nhân):</strong> \"In addition to the three factors mentioned, I would also consider the visitor's personal interests before deciding what to show them.\"</li><li>Tip: với chủ đề này nên đưa ra ví dụ thực tế từ thành phố bạn đang sống để bài nói thuyết phục hơn.</li><li>Tip: bám sát mindmap theo thứ tự để tránh lặp ý hoặc lạc đề.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng cụm từ chuyển tiếp mượt mà giữa các nhánh mindmap, ví dụ \"Another aspect worth mentioning is...\"</li><li>Thì: dùng Hiện tại đơn cho các sự thật chung (My city hosts a famous festival every year) và Hiện tại hoàn thành cho kinh nghiệm tích lũy (I have visited this place many times).</li><li>Paraphrase: có thể thay 'famous place' bằng 'well-known landmark' hoặc 'iconic destination' để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>iconic landmark (địa danh mang tính biểu tượng)</li><li>cultural heritage (di sản văn hóa)</li><li>local specialty (đặc sản địa phương)</li><li>immersive experience (trải nghiệm hòa mình vào văn hóa)</li><li>tourist attraction (điểm thu hút khách du lịch)</li><li>vibrant atmosphere (không khí sôi động)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>Firstly (trước hết) - mở đầu nhánh đầu tiên</li><li>Moreover (hơn nữa) - bổ sung ý</li><li>In addition to that (thêm vào đó) - dùng khi thêm ý cá nhân</li><li>As a result (kết quả là) - nêu hệ quả</li><li>To sum up (tóm lại) - dùng khi kết luận</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"Personally, I would choose a famous event because it gives visitors a chance to experience local culture in a lively way.\"</li><li>\"In my opinion, well-known landmarks offer a more lasting impression of a city's history and identity.\"</li><li>\"From my perspective, combining both an event and a landmark would give visitors the most complete experience.\"</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"Why do you think events attract more visitors than famous places, or vice versa?\"</strong> - Sự kiện thường mang tính thời điểm và tạo cảm giác trải nghiệm sống động, trong khi địa điểm nổi tiếng có giá trị lâu dài và mang tính biểu tượng.</li><li><strong>\"How can cities better promote their culture to visitors?\"</strong> - Thành phố có thể quảng bá qua mạng xã hội, tổ chức tour du lịch văn hóa, và đầu tư vào cơ sở hạ tầng du lịch.</li><li><strong>\"Do you think local festivals can help boost tourism in your city?\"</strong> - Có, các lễ hội địa phương giúp thu hút du khách, quảng bá văn hóa và tạo nguồn thu cho kinh tế địa phương.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê các địa điểm hoặc sự kiện mà không giải thích lý do lựa chọn cụ thể.</li><li>Quên chuẩn bị ý cá nhân cho nhánh thứ 4, khiến bài nói thiếu chiều sâu.</li><li>Nói quá lâu ở phần chính, không còn đủ thời gian trả lời tốt các câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Gắn vấn đề vào trải nghiệm cá nhân khi đi tham quan thành phố mình để dễ triển khai ý.</li><li>Dùng câu học thuật để câu giờ: \"That is a complex issue. If we evaluate it from a tourism perspective...\"</li><li>Nếu quên từ vựng chuyên môn, dùng từ đồng nghĩa đơn giản hơn hoặc mô tả ngắn gọn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ thực tế từ góc độ một người chủ nhà đang giới thiệu thành phố của mình cho khách.</li><li>Sự mạch lạc và logic trong cách triển khai ý quan trọng hơn việc dùng từ vựng phức tạp.</li><li>Luôn kết nối các nhánh mindmap với nhau để bài nói có tính thống nhất thay vì rời rạc.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "id": "listening-05",
+  "title": "Listening 05",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-05/part1-3.mp3"
+  },
+  "duration": 349.74,
+  "total": 56,
+  "segments": [
+    {
+      "id": 1,
+      "start": 16.3,
+      "end": 21.6,
+      "en": "Questions 21 to 25, you will hear a talk about commercial whalings.",
+      "vi": "Câu 21 đến 25. Bạn sẽ nghe một bài nói về hoạt động săn bắt cá voi thương mại.",
+      "canSkip": true
+    },
+    {
+      "id": 2,
+      "start": 21.7,
+      "end": 25,
+      "en": "Japan begins commercial whaling after 30 years.",
+      "vi": "Nhật Bản nối lại săn bắt cá voi thương mại sau 30 năm.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 28.4,
+      "end": 32.98,
+      "en": "Japan has resumed commercial whaling after a hiatus of over three decades.",
+      "vi": "Nhật Bản đã nối lại việc săn bắt cá voi thương mại sau hơn ba thập kỷ gián đoạn.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 33.62,
+      "end": 39.86,
+      "en": "Commercial whaling was banned in 1986 by an international Whaling Commission IWC moratorium.",
+      "vi": "Săn bắt cá voi thương mại bị cấm từ năm 1986 theo lệnh tạm ngừng của Ủy ban Săn bắt Cá voi Quốc tế (IWC).",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 40.42,
+      "end": 43.86,
+      "en": "However, Japan withdrew from the IWC in December.",
+      "vi": "Tuy nhiên, Nhật Bản đã rút khỏi IWC vào tháng Mười hai.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 44.74,
+      "end": 50.66,
+      "en": "Japan's government has promised all whalers will stay within 320km from its coast.",
+      "vi": "Chính phủ Nhật Bản cam kết tất cả các tàu săn cá voi sẽ chỉ hoạt động trong phạm vi 320 km tính từ bờ biển.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 51.38,
+      "end": 57.8,
+      "en": "The Japanese Fisheries Agency set a quota for killing 227 whales every six months.",
+      "vi": "Cơ quan Thủy sản Nhật Bản đặt hạn ngạch giết 227 con cá voi mỗi sáu tháng.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 58.52,
+      "end": 65.32,
+      "en": "In the first days of resumed whaling, whalers caught two minky whales which were taken to the northern port of Kishido.",
+      "vi": "Trong những ngày đầu nối lại việc săn bắt, các thợ săn đã bắt được hai con cá voi minke và đưa về cảng Kushiro ở phía bắc.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 65.72,
+      "end": 69.96,
+      "en": "The whale meat was auctioned in Tokyo and sold for record prices.",
+      "vi": "Thịt cá voi được bán đấu giá ở Tokyo và đạt mức giá kỷ lục.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 70.52,
+      "end": 76.68,
+      "en": "Eager restaurant owners snapped up the meat at prices of up to 140 dollars per kilo.",
+      "vi": "Các chủ nhà hàng háo hức mua sạch số thịt với giá lên tới 140 đô la một ký.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 78.92,
+      "end": 82.28,
+      "en": "Japan has engaged in the practice of whaling for centuries.",
+      "vi": "Nhật Bản đã săn bắt cá voi hàng thế kỷ.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 82.97,
+      "end": 88.57,
+      "en": "Whale restaurant chef Mitsuo Tani summed up why he thought the return of commercial whaling was important.",
+      "vi": "Đầu bếp nhà hàng chuyên món cá voi Mitsuo Tani tóm lại lý do ông cho rằng việc nối lại săn cá voi thương mại là quan trọng.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 89.29,
+      "end": 93.61,
+      "en": "He said a country that does not preserve its food culture has no future.",
+      "vi": "Ông nói một quốc gia không gìn giữ văn hóa ẩm thực của mình thì không có tương lai.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 94.25,
+      "end": 96.97,
+      "en": "He also promoted the health benefits of whale meat.",
+      "vi": "Ông còn quảng bá lợi ích sức khỏe của thịt cá voi.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 97.13,
+      "end": 105.77,
+      "en": "He said it is five times lower in calories than beef, 10 times lower in cholesterol, two times less fat than chicken, and it's packed with iron.",
+      "vi": "Ông nói thịt cá voi ít calo hơn thịt bò năm lần, ít cholesterol hơn 10 lần, ít chất béo hơn thịt gà hai lần, lại giàu sắt.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 106.09,
+      "end": 108.01,
+      "en": "But abroad people do not know this.",
+      "vi": "Nhưng người nước ngoài không biết điều này.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 109.1,
+      "end": 113.02,
+      "en": "However, Japan's return to whaling has brought international outcry.",
+      "vi": "Tuy nhiên, việc Nhật Bản quay lại săn cá voi đã vấp phải làn sóng phản đối quốc tế.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 113.5,
+      "end": 119.9,
+      "en": "The Humane Society accused Japan of starting a new and shocking era of pirate whaling.",
+      "vi": "Hiệp hội Nhân đạo cáo buộc Nhật Bản mở ra một kỷ nguyên mới đáng kinh hoàng của nạn săn cá voi kiểu cướp biển.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 120.22,
+      "end": 124.14,
+      "en": "It added, this is a sad day for whale protection globally.",
+      "vi": "Hiệp hội nói thêm: \"Đây là một ngày buồn với công cuộc bảo vệ cá voi trên toàn cầu.\"",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 125.02,
+      "end": 128.62,
+      "en": "This is Eric Carroll reporting from Yokohama, Japan.",
+      "vi": "Eric Carroll đưa tin từ Yokohama, Nhật Bản.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 128.86,
+      "end": 134.6,
+      "en": "Questions 26 to 30, you will hear a talk about zero cabin fuel.",
+      "vi": "Câu 26 đến 30. Bạn sẽ nghe một bài nói về nhiên liệu không phát thải carbon.",
+      "canSkip": true
+    },
+    {
+      "id": 22,
+      "start": 135,
+      "end": 139.6,
+      "en": "Zero carbon power. Bigger than fossil fuels in UK.",
+      "vi": "Năng lượng không carbon vượt nhiên liệu hóa thạch ở Anh.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 144.45,
+      "end": 150.7,
+      "en": "The United Kingdom has said it is playing its part in striving for a cleaner and greener planet.",
+      "vi": "Vương quốc Anh cho biết nước này đang góp phần vào nỗ lực hướng tới một hành tinh sạch hơn và xanh hơn.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 151.49,
+      "end": 161.66,
+      "en": "For the first time since the Industrial revolution in the 18th and 19th centuries, the UK is being powered more by zero carbon fuels than fossil fuels.",
+      "vi": "Lần đầu tiên kể từ Cách mạng Công nghiệp thế kỷ 18 và 19, nước Anh sử dụng điện từ nguồn không carbon nhiều hơn từ nhiên liệu hóa thạch.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 162.7,
+      "end": 169.58,
+      "en": "In each of the first five months of 2019, fossil fuels have produced less than half of the UK's electricity.",
+      "vi": "Trong cả năm tháng đầu năm 2019, mỗi tháng nhiên liệu hóa thạch chỉ tạo ra chưa đến một nửa lượng điện của nước Anh.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 170.78,
+      "end": 180.35,
+      "en": "Analysts say a tipping point has been reached and the trend of zero carbon energy sources providing more power than fossil fuels will continue.",
+      "vi": "Các nhà phân tích cho rằng đã đến một bước ngoặt, và xu hướng các nguồn năng lượng không carbon cung cấp nhiều điện hơn nhiên liệu hóa thạch sẽ còn tiếp tục.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 181.66,
+      "end": 187.74,
+      "en": "Power from wind, solar, nuclear and hydro sources outstripped coal and gas fired generation.",
+      "vi": "Điện từ gió, mặt trời, hạt nhân và thủy điện đã vượt sản lượng điện từ than và khí đốt.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 189.08,
+      "end": 199.96,
+      "en": "A decade ago, three quarters of the UK's electricity came from coal and gas, and only 22.3% was zero carbon.",
+      "vi": "Một thập kỷ trước, ba phần tư lượng điện của Anh đến từ than và khí đốt, và chỉ có 22,3% là không carbon.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 201.8,
+      "end": 210.76,
+      "en": "The switch to more zero carbon power was described by the UK's Energy Chief Executive as a key milestone on the journey towards net zero.",
+      "vi": "Giám đốc điều hành tập đoàn năng lượng của Anh gọi việc chuyển sang điện không carbon là một cột mốc then chốt trên hành trình tiến tới phát thải ròng bằng không.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 211.96,
+      "end": 218.68,
+      "en": "CEO John Pettigrew said the zero carbon share should increase to 90% by the 2030.",
+      "vi": "CEO John Pettigrew cho biết tỷ trọng điện không carbon sẽ tăng lên 90% vào những năm 2030.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 219.8,
+      "end": 226.68,
+      "en": "The UK's Prime Minister Theresa May has made a commitment to reach net zero carbon emissions by 2050.",
+      "vi": "Thủ tướng Anh Theresa May đã cam kết đạt mức phát thải carbon ròng bằng không vào năm 2050.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 227.48,
+      "end": 231.24,
+      "en": "This would make the UK the first major economy to do so.",
+      "vi": "Điều này sẽ khiến Anh trở thành nền kinh tế lớn đầu tiên làm được như vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 232.2,
+      "end": 239.24,
+      "en": "Energy analyst Tom Burke told the BBC. Today's landmark is a real tribute to technologists.",
+      "vi": "Nhà phân tích năng lượng Tom Burke nói với BBC: \"Cột mốc hôm nay thực sự là sự ghi nhận dành cho các nhà công nghệ.\"",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 239.92,
+      "end": 244.72,
+      "en": "We have cracked technical problems of dealing with climate change, he added.",
+      "vi": "Ông nói thêm: \"Chúng ta đã giải quyết được các vấn đề kỹ thuật trong việc ứng phó với biến đổi khí hậu.\"",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 245.04,
+      "end": 252.72,
+      "en": "As we move towards net zero, jobs will be lost in fossil fuel industries and created in low carbon industries.",
+      "vi": "Khi tiến tới phát thải ròng bằng không, việc làm sẽ mất đi trong ngành nhiên liệu hóa thạch và được tạo ra trong các ngành ít phát thải carbon.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 254.64,
+      "end": 258.08,
+      "en": "This is Jack Rigg reporting from Richmond, British Columbia.",
+      "vi": "Jack Rigg đưa tin từ Richmond, British Columbia.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 258.48,
+      "end": 262.96,
+      "en": "Questions 31 to 35. You will hear a talk about Saturn.",
+      "vi": "Câu hỏi 31 đến 35. Bạn sẽ nghe một bài nói về Sao Thổ.",
+      "canSkip": true
+    },
+    {
+      "id": 38,
+      "start": 263.52,
+      "end": 266.42,
+      "en": "Saturn now the planet with the most moons.",
+      "vi": "Sao Thổ giờ là hành tinh có nhiều mặt trăng nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 269.72,
+      "end": 273.42,
+      "en": "Astronomers have promoted Saturn as the planet with the most moons.",
+      "vi": "Các nhà thiên văn đã xếp Sao Thổ lên vị trí hành tinh có nhiều mặt trăng nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 273.9,
+      "end": 279.42,
+      "en": "Saturn has overtaken the solar system's largest planet, Jupiter, as king of the moons.",
+      "vi": "Sao Thổ đã vượt qua hành tinh lớn nhất trong hệ Mặt Trời là Sao Mộc để trở thành vua của các mặt trăng.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 280.14,
+      "end": 287.42,
+      "en": "The astronomers recently discovered 20 new moons orbiting Saturn, which brings the planet's total number to 82.",
+      "vi": "Các nhà thiên văn gần đây phát hiện thêm 20 mặt trăng mới quay quanh Sao Thổ, nâng tổng số của hành tinh này lên 82.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 288.54,
+      "end": 293.5,
+      "en": "This edges out Jupiter, with 79 celestial bodies, into second place.",
+      "vi": "Con số này đẩy Sao Mộc, với 79 vệ tinh, xuống vị trí thứ hai.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 294.82,
+      "end": 299.06,
+      "en": "Each of the newly discovered moons are at least five kilometers in diameter.",
+      "vi": "Mỗi mặt trăng mới được phát hiện đều có đường kính ít nhất năm ki-lô-mét.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 299.78,
+      "end": 305.46,
+      "en": "Seventeen of them orbit Saturn backwards and take more than three years to complete one orbit of Saturn.",
+      "vi": "Mười bảy trong số đó quay quanh Sao Thổ theo chiều ngược và mất hơn ba năm để hoàn thành một vòng quay.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 306.18,
+      "end": 311.7,
+      "en": "The astronomers found the moons using the powerful Subaru telescope located on Hawaii.",
+      "vi": "Các nhà thiên văn tìm thấy các mặt trăng nhờ kính viễn vọng Subaru mạnh mẽ đặt ở Hawaii.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 312.34,
+      "end": 316.74,
+      "en": "The research team will now look for moons that are around a kilometer in diameter.",
+      "vi": "Nhóm nghiên cứu giờ sẽ tìm những mặt trăng có đường kính khoảng một ki-lô-mét.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 317.78,
+      "end": 322.98,
+      "en": "Lead astronomer Dr. Scott Sheppard commented on the perceived origins of the new moons.",
+      "vi": "Trưởng nhóm, nhà thiên văn học Scott Sheppard, đã nói về nguồn gốc giả định của các mặt trăng mới.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 323.61,
+      "end": 326.57,
+      "en": "He said, we don't think they formed with the planet.",
+      "vi": "Ông nói: \"Chúng tôi không nghĩ chúng hình thành cùng với hành tinh.\"",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 326.73,
+      "end": 329.45,
+      "en": "We think they were captured by the planet in the past.",
+      "vi": "\"Chúng tôi nghĩ chúng đã bị hành tinh hút giữ lại trong quá khứ.\"",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 330.33,
+      "end": 335.61,
+      "en": "He posited that Saturn sucked in a swirling mixture of gas and dust to form the moons.",
+      "vi": "Ông cho rằng Sao Thổ từng hút một hỗn hợp khí và bụi xoáy tròn, tạo nên các mặt trăng.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 336.33,
+      "end": 340.89,
+      "en": "Dr. Shepard added, we think these moons interacted with that gas and dust.",
+      "vi": "Tiến sĩ Sheppard nói thêm: \"Chúng tôi nghĩ những mặt trăng này đã tương tác với lớp khí và bụi đó.\"",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 341.53,
+      "end": 345.05,
+      "en": "These were comets or asteroids that happened to be passing by.",
+      "vi": "\"Đó là những sao chổi hay tiểu hành tinh tình cờ bay ngang qua.\"",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 345.93,
+      "end": 350.65,
+      "en": "They were captured into orbits around the planet rather than falling into the planet.",
+      "vi": "\"Chúng bị hút vào quỹ đạo quanh hành tinh thay vì rơi xuống hành tinh.\"",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 351.4,
+      "end": 355.4,
+      "en": "We think these are the last remnants of what formed Saturn.",
+      "vi": "\"Chúng tôi nghĩ đây là những tàn dư cuối cùng của vật chất đã tạo nên Sao Thổ.\"",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 356.2,
+      "end": 361.96,
+      "en": "The moons will be named in a competition after giants from Gaelic, Inuit and Norse mythology.",
+      "vi": "Các mặt trăng sẽ được đặt tên qua một cuộc thi, theo tên những người khổng lồ trong thần thoại Gael, Inuit và Bắc Âu.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 363.16,
+      "end": 366.04,
+      "en": "This is Cynthia Jones reporting from Vancouver, Canada.",
+      "vi": "Cynthia Jones đưa tin từ Vancouver, Canada.",
+      "canSkip": false
+    }
+  ]
+}

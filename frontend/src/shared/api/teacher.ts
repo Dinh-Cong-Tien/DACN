@@ -3,8 +3,9 @@
  * Type mở rộng từ hợp đồng `shared/types` (thêm field backend trả về); hook TanStack Query cho từng màn hình.
  */
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import type { AiFeedback } from './aiGrading';
 import type { Assignment, AssignmentTarget, AssignmentType, AttendanceMark, ClassAnnouncement, ClassRoom, ClassSession, ClassStudent, CourseCategory, ExamType, StudentNote, Submission, CourseTrack, ClassCourseProgress } from '@/shared/types';
-import { api, http, tokenStore } from './client';
+import { api, apiUrl, http, tokenStore } from './client';
 import type { QuestionPage, QuestionQuery, QuestionRow } from './head';
 
 // ======================= Types =======================
@@ -76,6 +77,8 @@ export interface GradingItem extends TSubmission {
   promptImageUrl?: string;
   minWords?: number;
   rubric?: { id: string; name: string; criteria: GradingCriterion[] };
+  /** Bản chấm sơ bộ của AI (Gemini) — chỉ tham khảo */
+  ai?: AiFeedback;
 }
 
 export interface TeacherDashboard {
@@ -446,6 +449,43 @@ export const useLibGrammar = () => useQuery({ queryKey: tKeys.lib('grammar'), qu
 export const useLibVocab = () => useQuery({ queryKey: tKeys.lib('vocab'), queryFn: teacherApi.libVocab, staleTime: LIB_STALE });
 export const useLibWriting = () => useQuery({ queryKey: tKeys.lib('writing'), queryFn: teacherApi.libWriting, staleTime: LIB_STALE });
 export const useLibSpeaking = () => useQuery({ queryKey: tKeys.lib('speaking'), queryFn: teacherApi.libSpeaking, staleTime: LIB_STALE });
+/** Bài luyện dịch Việt – Anh để giao */
+export interface LibTranslation {
+  id: string;
+  group: 'GRAMMAR' | 'LETTER' | 'ESSAY';
+  type: string | null;
+  level: string | null;
+  title: string;
+  sentences: number;
+}
+export const useLibTranslation = (enabled = true) => useQuery({ queryKey: tKeys.lib('translation'), queryFn: () => api.get<LibTranslation[]>('/teacher/library/translation'), staleTime: LIB_STALE, enabled });
+
+// ---------------- Báo cáo học tập của lớp ----------------
+export interface ClassInsights {
+  courseId: string | null;
+  students: {
+    id: string;
+    name: string;
+    avatarUrl?: string;
+    streak: number;
+    lessonsDone: number;
+    lessonsTotal: number;
+    wordsLearned: number;
+    wordsStudied: number;
+    dueCards: number;
+    translationPassed: number;
+    assignmentsDone: number;
+    assignmentsTotal: number;
+    assignmentAvgPct: number | null;
+    latestTest: { examType: string | null; score: number; date: string | null } | null;
+    weekMinutes: number;
+    lastActive: string | null;
+    flags: string[];
+  }[];
+  hardWords: { word: string; meaning?: string; students: number; forgot: number; sources: string[] }[];
+  weakParts: { part: string; correct: number; total: number; pct: number }[];
+}
+export const useClassInsights = (classId?: string) => useQuery({ queryKey: ['teacher', 'class', classId, 'insights'], queryFn: () => api.get<ClassInsights>(`/teacher/classes/${classId}/insights`), enabled: !!classId });
 
 /** Toàn bộ thư viện (để mô tả nội dung bài giao) */
 export function useTeacherLibrary() {
@@ -477,8 +517,9 @@ export function useTeacherMutation<TVars, TRes>(fn: (v: TVars) => Promise<TRes>)
 export function fileHref(url?: string | null) {
   if (!url) return undefined;
   if (!url.startsWith('/api/')) return url;
+  const full = apiUrl(url);
   const t = tokenStore.get()?.accessToken;
-  return t ? `${url}${url.includes('?') ? '&' : '?'}token=${encodeURIComponent(t)}` : url;
+  return t ? `${full}${full.includes('?') ? '&' : '?'}token=${encodeURIComponent(t)}` : full;
 }
 
 // ======================= Học liệu giáo viên soạn (gửi trưởng bộ môn duyệt) =======================

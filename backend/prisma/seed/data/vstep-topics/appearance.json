@@ -1,0 +1,1056 @@
+{
+ "topic": "Appearance",
+ "slug": "appearance",
+ "isHot": false,
+ "image": "/img/words/appearance.webp",
+ "words": [
+  {
+   "vocabulary": "Plump",
+   "typeOfWord": "adj",
+   "transcribed": "/plʌmp/",
+   "viWord": "Đầy đặn/Phúng phính",
+   "sentenceSample": "The baby has plump little legs.",
+   "viSentenceSample": "Đứa bé có đôi chân nhỏ đầy đặn."
+  },
+  {
+   "vocabulary": "Middle-aged",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌmɪdl ˈeɪdʒd/",
+   "viWord": "Trung niên",
+   "sentenceSample": "The shop is popular with middle-aged women.",
+   "viSentenceSample": "Cửa hàng này phổ biến với phụ nữ trung niên."
+  },
+  {
+   "vocabulary": "Dumpy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdʌmpi/",
+   "viWord": "Lùn và mập",
+   "sentenceSample": "She felt dumpy in the long skirt.",
+   "viSentenceSample": "Cô ấy cảm thấy mình lùn và mập trong chiếc váy dài."
+  },
+  {
+   "vocabulary": "Stature",
+   "typeOfWord": "n",
+   "transcribed": "/ˈstætʃə(r)/",
+   "viWord": "Vóc người/Dáng người",
+   "sentenceSample": "He was a man of small stature but great courage.",
+   "viSentenceSample": "Ông ấy là một người có vóc dáng nhỏ bé nhưng lòng dũng cảm lớn lao."
+  },
+  {
+   "vocabulary": "Double-chin",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdʌbl ˈtʃɪn/",
+   "viWord": "Hai cằm",
+   "sentenceSample": "Being overweight gave him a double-chin.",
+   "viSentenceSample": "Việc thừa cân khiến ông ấy có hai cằm."
+  },
+  {
+   "vocabulary": "Complexion",
+   "typeOfWord": "n",
+   "transcribed": "/kəmˈplekʃn/",
+   "viWord": "Nước da",
+   "sentenceSample": "She has a pale complexion because she stays indoors all day.",
+   "viSentenceSample": "Cô ấy có nước da nhợt nhạt vì ở trong nhà cả ngày."
+  },
+  {
+   "vocabulary": "Sallow",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsæləʊ/",
+   "viWord": "Vàng vọt",
+   "sentenceSample": "His face looked sallow after the illness.",
+   "viSentenceSample": "Khuôn mặt anh ấy trông vàng vọt sau trận ốm."
+  },
+  {
+   "vocabulary": "Grace",
+   "typeOfWord": "n",
+   "transcribed": "/ɡreɪs/",
+   "viWord": "Vẻ duyên dáng",
+   "sentenceSample": "She moves with grace.",
+   "viSentenceSample": "Cô ấy di chuyển rất duyên dáng."
+  },
+  {
+   "vocabulary": "Crooked",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkrʊkɪd/",
+   "viWord": "Lệch/Không thẳng",
+   "sentenceSample": "He has a crooked smile.",
+   "viSentenceSample": "Anh ấy có nụ cười hơi lệch."
+  },
+  {
+   "vocabulary": "Fit",
+   "typeOfWord": "adj",
+   "transcribed": "/fɪt/",
+   "viWord": "Cân đối/Khỏe mạnh",
+   "sentenceSample": "He plays football twice a week to stay fit.",
+   "viSentenceSample": "Anh ấy chơi bóng đá hai lần một tuần để giữ cơ thể cân đối."
+  },
+  {
+   "vocabulary": "Skinny",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈskɪni/",
+   "viWord": "Gầy trơ xương",
+   "sentenceSample": "He’s so skinny that his clothes don't fit him.",
+   "viSentenceSample": "Anh ta gầy đến mức quần áo không mặc vừa."
+  },
+  {
+   "vocabulary": "Identical",
+   "typeOfWord": "adj",
+   "transcribed": "/aɪˈdentɪkl/",
+   "viWord": "Giống hệt",
+   "sentenceSample": "The twins look identical.",
+   "viSentenceSample": "Hai anh em sinh đôi trông giống hệt nhau."
+  },
+  {
+   "vocabulary": "Petite",
+   "typeOfWord": "adj",
+   "transcribed": "/pəˈtiːt/",
+   "viWord": "Nhỏ nhắn/Xinh xắn",
+   "sentenceSample": "She is a petite woman, barely five feet tall.",
+   "viSentenceSample": "Cô ấy là một người phụ nữ nhỏ nhắn, cao chưa đầy 5 feet."
+  },
+  {
+   "vocabulary": "Gorgeous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡɔːrdʒəs/",
+   "viWord": "Lộng lẫy",
+   "sentenceSample": "She looked gorgeous.",
+   "viSentenceSample": "Cô ấy trông thật lộng lẫy."
+  },
+  {
+   "vocabulary": "Appearance",
+   "typeOfWord": "n",
+   "transcribed": "/əˈpɪərəns/",
+   "viWord": "Diện mạo/Ngoại hình",
+   "sentenceSample": "You shouldn't judge a person by their appearance.",
+   "viSentenceSample": "Bạn không nên đánh giá một người qua diện mạo của họ."
+  },
+  {
+   "vocabulary": "Golden",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡoʊldən/",
+   "viWord": "Màu vàng",
+   "sentenceSample": "She has golden hair.",
+   "viSentenceSample": "Cô ấy có mái tóc vàng."
+  },
+  {
+   "vocabulary": "Shaped",
+   "typeOfWord": "adj",
+   "transcribed": "/ʃeɪpt/",
+   "viWord": "Có hình dạng",
+   "sentenceSample": "It is heart shaped.",
+   "viSentenceSample": "Nó có hình trái tim."
+  },
+  {
+   "vocabulary": "Slight",
+   "typeOfWord": "adj",
+   "transcribed": "/slaɪt/",
+   "viWord": "Thanh mảnh/Nhẹ cân",
+   "sentenceSample": "She has a slight frame and is very light.",
+   "viSentenceSample": "Cô ấy có khung người thanh mảnh và rất nhẹ."
+  },
+  {
+   "vocabulary": "Lanky",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈlæŋki/",
+   "viWord": "Gầy cao lênh khênh",
+   "sentenceSample": "The teenager was lanky and awkward.",
+   "viSentenceSample": "Cậu thiếu niên gầy cao lênh khênh và vụng về."
+  },
+  {
+   "vocabulary": "Broad-shouldered",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌbrɔːd ˈʃəʊldəd/",
+   "viWord": "Vai rộng",
+   "sentenceSample": "The swimmer was tall and broad-shouldered.",
+   "viSentenceSample": "Vận động viên bơi lội cao và có đôi vai rộng."
+  },
+  {
+   "vocabulary": "Gaze",
+   "typeOfWord": "n",
+   "transcribed": "/ɡeɪz/",
+   "viWord": "Ánh nhìn chăm chú",
+   "sentenceSample": "She fixed her gaze on him.",
+   "viSentenceSample": "Cô ấy nhìn chằm chằm vào anh ấy."
+  },
+  {
+   "vocabulary": "Unblemished",
+   "typeOfWord": "adj",
+   "transcribed": "/ʌnˈblemɪʃt/",
+   "viWord": "Không tì vết",
+   "sentenceSample": "She has an unblemished complexion.",
+   "viSentenceSample": "Cô ấy có một nước da không tì vết."
+  },
+  {
+   "vocabulary": "Patch",
+   "typeOfWord": "n",
+   "transcribed": "/pætʃ/",
+   "viWord": "Miếng vá",
+   "sentenceSample": "He sewed a patch on his jeans.",
+   "viSentenceSample": "Anh ấy khâu miếng vá vào quần jean."
+  },
+  {
+   "vocabulary": "Beard",
+   "typeOfWord": "n",
+   "transcribed": "/bɪəd/",
+   "viWord": "Râu quai nón",
+   "sentenceSample": "He decided to grow a beard during the winter.",
+   "viSentenceSample": "Anh ấy quyết định để râu quai nón trong suốt mùa đông."
+  },
+  {
+   "vocabulary": "Differ",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdɪfər/",
+   "viWord": "Khác",
+   "sentenceSample": "They differ in size.",
+   "viSentenceSample": "Chúng khác nhau về kích thước."
+  },
+  {
+   "vocabulary": "Shabby",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈʃæbi/",
+   "viWord": "Tồi tàn/Sờn bạc",
+   "sentenceSample": "He wore a shabby old coat that was too big for him.",
+   "viSentenceSample": "Anh ta mặc một chiếc áo khoác cũ sờn bạc quá rộng so với mình."
+  },
+  {
+   "vocabulary": "Average",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈævərɪdʒ/",
+   "viWord": "Trung bình",
+   "sentenceSample": "He is of average height and weight.",
+   "viSentenceSample": "Anh ấy có chiều cao và cân nặng trung bình."
+  },
+  {
+   "vocabulary": "Fade",
+   "typeOfWord": "v",
+   "transcribed": "/feɪd/",
+   "viWord": "Phai màu",
+   "sentenceSample": "The color faded over time.",
+   "viSentenceSample": "Màu sắc phai dần theo thời gian."
+  },
+  {
+   "vocabulary": "Vibrant",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvaɪbrənt/",
+   "viWord": "Đầy sức sống",
+   "sentenceSample": "She has a vibrant personality that shows in her face.",
+   "viSentenceSample": "Cô ấy có một nhân cách đầy sức sống hiện rõ trên khuôn mặt."
+  },
+  {
+   "vocabulary": "Wrinkled",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈrɪŋkld/",
+   "viWord": "Nhăn nheo",
+   "sentenceSample": "The old man had a wrinkled face.",
+   "viSentenceSample": "Ông lão có khuôn mặt nhăn nheo."
+  },
+  {
+   "vocabulary": "Pudgy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpʌdʒi/",
+   "viWord": "Mũm mĩm/Ngắn ngủn",
+   "sentenceSample": "The child has pudgy fingers.",
+   "viSentenceSample": "Đứa trẻ có những ngón tay mũm mĩm."
+  },
+  {
+   "vocabulary": "Clean-shaven",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌkliːn ˈʃeɪvn/",
+   "viWord": "Mày râu nhẵn nhụi",
+   "sentenceSample": "He prefers to be clean-shaven for work.",
+   "viSentenceSample": "Anh ấy muốn mày râu nhẵn nhụi khi đi làm."
+  },
+  {
+   "vocabulary": "Overweight",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌəʊvəˈweɪt/",
+   "viWord": "Thừa cân",
+   "sentenceSample": "The doctor advised him to exercise more as he is slightly overweight.",
+   "viSentenceSample": "Bác sĩ khuyên anh ấy nên tập thể dục nhiều hơn vì anh ấy hơi thừa cân."
+  },
+  {
+   "vocabulary": "Muscular",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmʌskjələ(r)/",
+   "viWord": "Cơ bắp",
+   "sentenceSample": "Athletes usually have very muscular bodies.",
+   "viSentenceSample": "Các vận động viên thường có cơ thể rất cơ bắp."
+  },
+  {
+   "vocabulary": "Distinct",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪˈstɪŋkt/",
+   "viWord": "Khác biệt rõ ràng",
+   "sentenceSample": "She has a distinct style.",
+   "viSentenceSample": "Cô ấy có phong cách rất khác biệt."
+  },
+  {
+   "vocabulary": "Zit",
+   "typeOfWord": "n",
+   "transcribed": "/zɪt/",
+   "viWord": "Mụn",
+   "sentenceSample": "She was upset about a zit on her nose.",
+   "viSentenceSample": "Cô ấy buồn vì một cái mụn trên mũi."
+  },
+  {
+   "vocabulary": "Differentiate",
+   "typeOfWord": "v",
+   "transcribed": "/ˌdɪfəˈrenʃieɪt/",
+   "viWord": "Phân biệt",
+   "sentenceSample": "Color helps differentiate them.",
+   "viSentenceSample": "Màu sắc giúp phân biệt chúng."
+  },
+  {
+   "vocabulary": "Trim",
+   "typeOfWord": "adj",
+   "transcribed": "/trɪm/",
+   "viWord": "Gọn gàng/Thon gọn",
+   "sentenceSample": "He looks very trim since he started dieting.",
+   "viSentenceSample": "Anh ấy trông rất thon gọn kể từ khi bắt đầu ăn kiêng."
+  },
+  {
+   "vocabulary": "Glow",
+   "typeOfWord": "v",
+   "transcribed": "/ɡləʊ/",
+   "viWord": "Rạng rỡ",
+   "sentenceSample": "Her skin seemed to glow with health.",
+   "viSentenceSample": "Làn da cô ấy dường như rạng rỡ đầy sức sống."
+  },
+  {
+   "vocabulary": "Rugged",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈrʌɡɪd/",
+   "viWord": "Khỏe khoắn/Phong trần",
+   "sentenceSample": "He has the rugged good looks of an explorer.",
+   "viSentenceSample": "Anh ấy có vẻ ngoài khỏe khoắn của một nhà thám hiểm."
+  },
+  {
+   "vocabulary": "Casual",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkæʒuəl/",
+   "viWord": "Bình thường/Giản dị",
+   "sentenceSample": "She prefers casual clothes.",
+   "viSentenceSample": "Cô ấy thích quần áo giản dị."
+  },
+  {
+   "vocabulary": "Wiry",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈwaɪəri/",
+   "viWord": "Gầy nhưng khỏe",
+   "sentenceSample": "He is a small, wiry man who can run for miles.",
+   "viSentenceSample": "Ông ấy là một người đàn ông nhỏ, gầy nhưng khỏe, có thể chạy hàng dặm."
+  },
+  {
+   "vocabulary": "Stout",
+   "typeOfWord": "adj",
+   "transcribed": "/staʊt/",
+   "viWord": "Mập mạp/Chắc nịch",
+   "sentenceSample": "The baker was a short, stout man.",
+   "viSentenceSample": "Người thợ làm bánh là một người đàn ông thấp, mập mạp."
+  },
+  {
+   "vocabulary": "Obeisance",
+   "typeOfWord": "n",
+   "transcribed": "/əʊˈbeɪsns/",
+   "viWord": "Sự cúi chào",
+   "sentenceSample": "He made a low obeisance to the king.",
+   "viSentenceSample": "Anh ta cúi chào thấp trước nhà vua."
+  },
+  {
+   "vocabulary": "Ordinary",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɔːdnri/",
+   "viWord": "Bình thường",
+   "sentenceSample": "He was a man of ordinary appearance.",
+   "viSentenceSample": "Anh ta là một người có ngoại hình bình thường."
+  },
+  {
+   "vocabulary": "Thread",
+   "typeOfWord": "n",
+   "transcribed": "/θred/",
+   "viWord": "Chỉ",
+   "sentenceSample": "She used gold thread.",
+   "viSentenceSample": "Cô ấy dùng chỉ vàng."
+  },
+  {
+   "vocabulary": "Youthful",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈjuːθfl/",
+   "viWord": "Trẻ trung",
+   "sentenceSample": "My grandmother still has a very youthful appearance.",
+   "viSentenceSample": "Bà tôi vẫn có một diện mạo rất trẻ trung."
+  },
+  {
+   "vocabulary": "Ample",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈæmpl/",
+   "viWord": "Đầy đặn",
+   "sentenceSample": "The woman had an ample figure.",
+   "viSentenceSample": "Người phụ nữ có vóc dáng đầy đặn."
+  },
+  {
+   "vocabulary": "Vivacious",
+   "typeOfWord": "adj",
+   "transcribed": "/vɪˈveɪʃəs/",
+   "viWord": "Hoạt bát/Tràn đầy sức sống",
+   "sentenceSample": "She is a vivacious person with a sparkling smile.",
+   "viSentenceSample": "Cô ấy là một người hoạt bát với nụ cười lấp lánh."
+  },
+  {
+   "vocabulary": "Distinctive",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪˈstɪŋktɪv/",
+   "viWord": "Đặc trưng",
+   "sentenceSample": "The building has a distinctive look.",
+   "viSentenceSample": "Tòa nhà có vẻ ngoài rất đặc trưng."
+  },
+  {
+   "vocabulary": "Scruffy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈskrʌfi/",
+   "viWord": "Luộm thuộm/Nhếch nhác",
+   "sentenceSample": "He looked a bit scruffy in his old jeans and torn T-shirt.",
+   "viSentenceSample": "Anh ấy trông hơi luộm thuộm trong chiếc quần jean cũ và áo thun rách."
+  },
+  {
+   "vocabulary": "Full-figured",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌfʊl ˈfɪɡəd/",
+   "viWord": "Dáng người đầy đặn",
+   "sentenceSample": "The dress is designed for full-figured women.",
+   "viSentenceSample": "Chiếc váy được thiết kế cho những phụ nữ có dáng người đầy đặn."
+  },
+  {
+   "vocabulary": "Wavy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈweɪvi/",
+   "viWord": "Gợn sóng",
+   "sentenceSample": "She has long, wavy hair.",
+   "viSentenceSample": "Cô ấy có mái tóc dài gợn sóng."
+  },
+  {
+   "vocabulary": "Brawny",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈbrɔːni/",
+   "viWord": "Cơ bắp/Vạm vỡ",
+   "sentenceSample": "He has brawny arms from lifting heavy boxes.",
+   "viSentenceSample": "Anh ta có cánh tay vạm vỡ do nhấc các hộp nặng."
+  },
+  {
+   "vocabulary": "Fake",
+   "typeOfWord": "adj",
+   "transcribed": "/feɪk/",
+   "viWord": "Giả",
+   "sentenceSample": "He bought fake shoes.",
+   "viSentenceSample": "Anh ấy mua giày giả."
+  },
+  {
+   "vocabulary": "Pointed",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈpɔɪntɪd/",
+   "viWord": "Nhọn",
+   "sentenceSample": "He has a pointed chin.",
+   "viSentenceSample": "Anh ta có một cái cằm nhọn."
+  },
+  {
+   "vocabulary": "Willowy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈwɪləʊi/",
+   "viWord": "Mảnh khảnh và cao",
+   "sentenceSample": "The dancer was tall and willowy.",
+   "viSentenceSample": "Vũ công đó cao và mảnh khảnh."
+  },
+  {
+   "vocabulary": "Freckle",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfrekl/",
+   "viWord": "Tàn nhang",
+   "sentenceSample": "The sunlight makes the freckles on her nose more visible.",
+   "viSentenceSample": "Ánh nắng làm cho những vết tàn nhang trên mũi cô ấy rõ hơn."
+  },
+  {
+   "vocabulary": "Untidy",
+   "typeOfWord": "adj",
+   "transcribed": "/ʌnˈtaɪdi/",
+   "viWord": "Cẩu thả",
+   "sentenceSample": "His appearance was untidy, with his shirt untucked.",
+   "viSentenceSample": "Diện mạo của anh ta thật cẩu thả, với chiếc áo sơ mi không bỏ vào quần."
+  },
+  {
+   "vocabulary": "Dimple",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɪmpl/",
+   "viWord": "Lúm đồng tiền",
+   "sentenceSample": "She has a dimple in her right cheek when she laughs.",
+   "viSentenceSample": "Cô ấy có một cái lúm đồng tiền bên má phải khi cười."
+  },
+  {
+   "vocabulary": "Strand",
+   "typeOfWord": "n",
+   "transcribed": "/strænd/",
+   "viWord": "Sợi",
+   "sentenceSample": "She wore a strand of pearls.",
+   "viSentenceSample": "Cô ấy đeo một chuỗi ngọc trai."
+  },
+  {
+   "vocabulary": "Handsome",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈhænsəm/",
+   "viWord": "Đẹp trai",
+   "sentenceSample": "He is a tall, handsome man.",
+   "viSentenceSample": "Anh ấy là một người đàn ông cao ráo, đẹp trai."
+  },
+  {
+   "vocabulary": "Well-dressed",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌwel ˈdrest/",
+   "viWord": "Mặc đẹp/Sang trọng",
+   "sentenceSample": "The businessman was always well-dressed.",
+   "viSentenceSample": "Vị doanh nhân luôn ăn mặc đẹp."
+  },
+  {
+   "vocabulary": "Mid-length",
+   "typeOfWord": "adj",
+   "transcribed": "/mɪd leŋθ/",
+   "viWord": "Độ dài trung bình",
+   "sentenceSample": "She decided to cut her long hair to mid-length.",
+   "viSentenceSample": "Cô ấy quyết định cắt mái tóc dài của mình thành độ dài trung bình."
+  },
+  {
+   "vocabulary": "Texture",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtekstʃər/",
+   "viWord": "Kết cấu",
+   "sentenceSample": "The fabric has a rough texture.",
+   "viSentenceSample": "Vải có kết cấu thô."
+  },
+  {
+   "vocabulary": "Svelte",
+   "typeOfWord": "adj",
+   "transcribed": "/svelt/",
+   "viWord": "Mảnh mai/Duyên dáng",
+   "sentenceSample": "She maintained a svelte figure through yoga.",
+   "viSentenceSample": "Cô ấy duy trì vóc dáng mảnh mai thông qua yoga."
+  },
+  {
+   "vocabulary": "Absurd",
+   "typeOfWord": "adj",
+   "transcribed": "/əbˈsɜːrd/",
+   "viWord": "Ngớ ngẩn",
+   "sentenceSample": "That uniform makes you look absurd.",
+   "viSentenceSample": "Bộ đồng phục đó làm bạn trông rất ngớ ngẩn."
+  },
+  {
+   "vocabulary": "Sturdy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstɜːdi/",
+   "viWord": "Vững chãi/Khỏe mạnh",
+   "sentenceSample": "He has a sturdy build from years of working on the farm.",
+   "viSentenceSample": "Anh ấy có vóc dáng khỏe mạnh sau nhiều năm làm việc ở trang trại."
+  },
+  {
+   "vocabulary": "Elaborate",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈlæbərət/",
+   "viWord": "Cầu kỳ/Tỉ mỉ",
+   "sentenceSample": "She wore an elaborate dress.",
+   "viSentenceSample": "Cô ấy mặc một chiếc váy rất cầu kỳ."
+  },
+  {
+   "vocabulary": "Distinguish",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈstɪŋɡwɪʃ/",
+   "viWord": "Phân biệt",
+   "sentenceSample": "It's hard to distinguish them.",
+   "viSentenceSample": "Rất khó để phân biệt họ."
+  },
+  {
+   "vocabulary": "Athletic",
+   "typeOfWord": "adj",
+   "transcribed": "/æθˈletɪk/",
+   "viWord": "Khỏe khoắn/Dáng thể thao",
+   "sentenceSample": "She has an athletic build because she swims every day.",
+   "viSentenceSample": "Cô ấy có vóc dáng thể thao vì đi bơi mỗi ngày."
+  },
+  {
+   "vocabulary": "Outfit",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaʊtfɪt/",
+   "viWord": "Trang phục",
+   "sentenceSample": "She wore a new outfit.",
+   "viSentenceSample": "Cô ấy mặc bộ trang phục mới."
+  },
+  {
+   "vocabulary": "Wrinkle",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrɪŋkl/",
+   "viWord": "Nếp nhăn",
+   "sentenceSample": "She has tiny wrinkles around her eyes when she smiles.",
+   "viSentenceSample": "Cô ấy có những nếp nhăn nhỏ quanh mắt khi cười."
+  },
+  {
+   "vocabulary": "Graceful",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡreɪsfl/",
+   "viWord": "Duyên dáng",
+   "sentenceSample": "She is a graceful dancer with a slim body.",
+   "viSentenceSample": "Cô ấy là một vũ công duyên dáng với cơ thể mảnh mai."
+  },
+  {
+   "vocabulary": "Vain",
+   "typeOfWord": "adj",
+   "transcribed": "/veɪn/",
+   "viWord": "Kiêu ngạo",
+   "sentenceSample": "He is very vain about his hair.",
+   "viSentenceSample": "Anh ta rất kiêu ngạo về mái tóc của mình."
+  },
+  {
+   "vocabulary": "Bald",
+   "typeOfWord": "adj",
+   "transcribed": "/bɔːld/",
+   "viWord": "Hói đầu",
+   "sentenceSample": "My father started going bald in his early thirties.",
+   "viSentenceSample": "Bố tôi bắt đầu bị hói đầu từ đầu những năm ba mươi tuổi."
+  },
+  {
+   "vocabulary": "Well-built",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌwel ˈbɪlt/",
+   "viWord": "Hình thể đẹp/Vạm vỡ",
+   "sentenceSample": "The trainer is well-built and very strong.",
+   "viSentenceSample": "Huấn luyện viên có hình thể đẹp và rất khỏe."
+  },
+  {
+   "vocabulary": "Physique",
+   "typeOfWord": "n",
+   "transcribed": "/fɪˈziːk/",
+   "viWord": "Thể chất/Vóc dáng",
+   "sentenceSample": "He has the physique of a professional athlete.",
+   "viSentenceSample": "Anh ấy có thể chất của một vận động viên chuyên nghiệp."
+  },
+  {
+   "vocabulary": "Attractive",
+   "typeOfWord": "adj",
+   "transcribed": "/əˈtræktɪv/",
+   "viWord": "Hấp dẫn/Lôi cuốn",
+   "sentenceSample": "The new marketing manager is a very attractive woman.",
+   "viSentenceSample": "Nữ quản lý tiếp thị mới là một người phụ nữ rất lôi cuốn."
+  },
+  {
+   "vocabulary": "Braid",
+   "typeOfWord": "n",
+   "transcribed": "/breɪd/",
+   "viWord": "Bím tóc",
+   "sentenceSample": "She wore her hair in a long braid.",
+   "viSentenceSample": "Cô ấy tết tóc thành một bím tóc dài."
+  },
+  {
+   "vocabulary": "Tattoo",
+   "typeOfWord": "n",
+   "transcribed": "/təˈtuː/",
+   "viWord": "Hình xăm",
+   "sentenceSample": "He has a tattoo of a dragon on his arm.",
+   "viSentenceSample": "Anh ấy có một hình xăm con rồng trên cánh tay."
+  },
+  {
+   "vocabulary": "Pony-tail",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpəʊniteɪl/",
+   "viWord": "Tóc đuôi ngựa",
+   "sentenceSample": "She tied her hair back in a pony-tail.",
+   "viSentenceSample": "Cô ấy buộc tóc ra sau thành kiểu đuôi ngựa."
+  },
+  {
+   "vocabulary": "Dishevelled",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪˈʃevld/",
+   "viWord": "Đầu tóc rối bù",
+   "sentenceSample": "He arrived at the office looking dishevelled.",
+   "viSentenceSample": "Anh ta đến văn phòng với vẻ ngoài đầu tóc rối bù."
+  },
+  {
+   "vocabulary": "Stocky",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstɒki/",
+   "viWord": "Vạm vỡ/Chắc nịch",
+   "sentenceSample": "The rugby player was short and stocky.",
+   "viSentenceSample": "Cầu thủ bóng bầu dục đó thấp và vạm vỡ."
+  },
+  {
+   "vocabulary": "Wasted",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈweɪstɪd/",
+   "viWord": "Héo mòn/Gầy mòn",
+   "sentenceSample": "His body looked wasted by the disease.",
+   "viSentenceSample": "Cơ thể ông ấy trông gầy mòn vì bệnh tật."
+  },
+  {
+   "vocabulary": "Twist",
+   "typeOfWord": "v",
+   "transcribed": "/twɪst/",
+   "viWord": "Xoắn",
+   "sentenceSample": "She twisted her hair.",
+   "viSentenceSample": "Cô ấy xoắn tóc lại."
+  },
+  {
+   "vocabulary": "Groomed",
+   "typeOfWord": "adj",
+   "transcribed": "/ɡruːmd/",
+   "viWord": "Chải chuốt/Gọn gàng",
+   "sentenceSample": "He is always well groomed for his business meetings.",
+   "viSentenceSample": "Anh ấy luôn được chải chuốt gọn gàng cho các cuộc họp kinh doanh."
+  },
+  {
+   "vocabulary": "Fair",
+   "typeOfWord": "adj",
+   "transcribed": "/feə(r)/",
+   "viWord": "Trắng/Sáng",
+   "sentenceSample": "She has fair hair and blue eyes.",
+   "viSentenceSample": "Cô ấy có mái tóc sáng màu và đôi mắt xanh."
+  },
+  {
+   "vocabulary": "Unkempt",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʌnˈkempt/",
+   "viWord": "Bù xù",
+   "sentenceSample": "His hair was unkempt and his clothes were dirty.",
+   "viSentenceSample": "Tóc anh ta bù xù và quần áo thì bẩn thỉu."
+  },
+  {
+   "vocabulary": "Distinguishable",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪˈstɪŋɡwɪʃəbl/",
+   "viWord": "Có thể phân biệt được",
+   "sentenceSample": "He has no distinguishable physical features.",
+   "viSentenceSample": "Anh ta không có đặc điểm ngoại hình nào dễ phân biệt."
+  },
+  {
+   "vocabulary": "Stubble",
+   "typeOfWord": "n",
+   "transcribed": "/ˈstʌbl/",
+   "viWord": "Râu lởm chởm",
+   "sentenceSample": "He had a two-day growth of stubble on his chin.",
+   "viSentenceSample": "Anh ta có lớp râu lởm chởm mọc được hai ngày trên cằm."
+  },
+  {
+   "vocabulary": "Messy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈmesi/",
+   "viWord": "Bừa bộn/Rối",
+   "sentenceSample": "He has messy hair when he wakes up.",
+   "viSentenceSample": "Anh ấy có mái tóc rối khi thức dậy."
+  },
+  {
+   "vocabulary": "Unshaven",
+   "typeOfWord": "adj",
+   "transcribed": "/ʌnˈʃeɪvn/",
+   "viWord": "Chưa cạo râu",
+   "sentenceSample": "He looked tired and unshaven.",
+   "viSentenceSample": "Anh ta trông mệt mỏi và chưa cạo râu."
+  },
+  {
+   "vocabulary": "Transformation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌtrænsfərˈmeɪʃən/",
+   "viWord": "Sự biến đổi",
+   "sentenceSample": "It was a big transformation.",
+   "viSentenceSample": "Đó là sự thay đổi lớn."
+  },
+  {
+   "vocabulary": "Curly",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkɜːli/",
+   "viWord": "Xoăn",
+   "sentenceSample": "She has beautiful curly hair that is hard to brush.",
+   "viSentenceSample": "Cô ấy có mái tóc xoăn đẹp nhưng rất khó chải."
+  },
+  {
+   "vocabulary": "Frail",
+   "typeOfWord": "adj",
+   "transcribed": "/freɪl/",
+   "viWord": "Yếu đuối",
+   "sentenceSample": "His grandmother is becoming increasingly frail.",
+   "viSentenceSample": "Bà của anh ấy ngày càng trở nên yếu đuối."
+  },
+  {
+   "vocabulary": "Naked",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈneɪkɪd/",
+   "viWord": "Trần truồng",
+   "sentenceSample": "The baby was naked.",
+   "viSentenceSample": "Em bé đang trần truồng."
+  },
+  {
+   "vocabulary": "Ridiculous",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈdɪkjələs/",
+   "viWord": "Lố bịch",
+   "sentenceSample": "That hat looks ridiculous.",
+   "viSentenceSample": "Cái mũ đó trông rất lố bịch."
+  },
+  {
+   "vocabulary": "Straight",
+   "typeOfWord": "adj",
+   "transcribed": "/streɪt/",
+   "viWord": "Thẳng",
+   "sentenceSample": "She spent an hour making her curly hair straight.",
+   "viSentenceSample": "Cô ấy dành một tiếng đồng hồ để làm thẳng mái tóc xoăn của mình."
+  },
+  {
+   "vocabulary": "Chubby",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtʃʌbi/",
+   "viWord": "Mũm mĩm",
+   "sentenceSample": "The baby has lovely chubby cheeks.",
+   "viSentenceSample": "Đứa bé có đôi má mũm mĩm đáng yêu."
+  },
+  {
+   "vocabulary": "Robust",
+   "typeOfWord": "adj",
+   "transcribed": "/roʊˈbʌst/",
+   "viWord": "Khỏe mạnh",
+   "sentenceSample": "He is strong and robust.",
+   "viSentenceSample": "Anh ấy khỏe mạnh và cường tráng."
+  },
+  {
+   "vocabulary": "Scrawny",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈskrɔːni/",
+   "viWord": "Gầy gò",
+   "sentenceSample": "The cat was scrawny and hungry.",
+   "viSentenceSample": "Con mèo gầy gò và đói khát."
+  },
+  {
+   "vocabulary": "Teeth",
+   "typeOfWord": "n",
+   "transcribed": "/tiːθ/",
+   "viWord": "Răng",
+   "sentenceSample": "He has very white, straight teeth.",
+   "viSentenceSample": "Anh ấy có hàm răng trắng và thẳng."
+  },
+  {
+   "vocabulary": "Sexy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈseksi/",
+   "viWord": "Gợi cảm",
+   "sentenceSample": "She looked very sexy.",
+   "viSentenceSample": "Cô ấy trông rất gợi cảm."
+  },
+  {
+   "vocabulary": "Mustache",
+   "typeOfWord": "n",
+   "transcribed": "/məˈstɑːʃ/",
+   "viWord": "Râu mép",
+   "sentenceSample": "He trimmed his mustache carefully with a pair of scissors.",
+   "viSentenceSample": "Anh ấy tỉa râu mép cẩn thận bằng một cây kéo."
+  },
+  {
+   "vocabulary": "Slim",
+   "typeOfWord": "adj",
+   "transcribed": "/slɪm/",
+   "viWord": "Mảnh mai",
+   "sentenceSample": "She stayed slim by exercising regularly.",
+   "viSentenceSample": "Cô ấy giữ dáng mảnh mai bằng cách tập thể dục thường xuyên."
+  },
+  {
+   "vocabulary": "Sinewy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsɪnjuːi/",
+   "viWord": "Nhiều gân/Săn chắc",
+   "sentenceSample": "The runner has sinewy legs.",
+   "viSentenceSample": "Vận động viên chạy bộ có đôi chân săn chắc."
+  },
+  {
+   "vocabulary": "Feature",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfiːtʃə(r)/",
+   "viWord": "Nét mặt",
+   "sentenceSample": "Her best feature is her bright blue eyes.",
+   "viSentenceSample": "Nét mặt đẹp nhất của cô ấy là đôi mắt xanh sáng."
+  },
+  {
+   "vocabulary": "Tan",
+   "typeOfWord": "n",
+   "transcribed": "/tæn/",
+   "viWord": "Làn da rám nắng",
+   "sentenceSample": "She came back from holiday with a deep tan.",
+   "viSentenceSample": "Cô ấy trở về sau kỳ nghỉ với làn da rám nắng đậm."
+  },
+  {
+   "vocabulary": "Crystal",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkrɪstl/",
+   "viWord": "Pha lê",
+   "sentenceSample": "She wore a crystal pendant.",
+   "viSentenceSample": "Cô ấy đeo mặt dây chuyền pha lê."
+  },
+  {
+   "vocabulary": "Striking",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstraɪkɪŋ/",
+   "viWord": "Nổi bật",
+   "sentenceSample": "She has striking eyes.",
+   "viSentenceSample": "Cô ấy có đôi mắt rất nổi bật."
+  },
+  {
+   "vocabulary": "Scar",
+   "typeOfWord": "n",
+   "transcribed": "/skɑː(r)/",
+   "viWord": "Vết sẹo",
+   "sentenceSample": "He has a small scar on his forehead from an accident.",
+   "viSentenceSample": "Anh ấy có một vết sẹo nhỏ trên trán do một tai nạn."
+  },
+  {
+   "vocabulary": "Smart",
+   "typeOfWord": "adj",
+   "transcribed": "/smɑːt/",
+   "viWord": "Chỉnh tề/Lịch sự",
+   "sentenceSample": "You need to look smart for your job interview.",
+   "viSentenceSample": "Bạn cần trông thật chỉnh tề cho buổi phỏng vấn xin việc."
+  },
+  {
+   "vocabulary": "Haggard",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈhæɡəd/",
+   "viWord": "Hốc hác/Phờ phạc",
+   "sentenceSample": "She looked haggard after staying up all night.",
+   "viSentenceSample": "Cô ấy trông hốc hác sau khi thức cả đêm."
+  },
+  {
+   "vocabulary": "Limp",
+   "typeOfWord": "v",
+   "transcribed": "/lɪmp/",
+   "viWord": "Đi khập khiễng",
+   "sentenceSample": "He started to limp after hurting his leg.",
+   "viSentenceSample": "Anh ấy bắt đầu đi khập khiễng sau khi bị đau chân."
+  },
+  {
+   "vocabulary": "Fabric",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfæbrɪk/",
+   "viWord": "Vải",
+   "sentenceSample": "This fabric feels soft.",
+   "viSentenceSample": "Loại vải này rất mềm."
+  },
+  {
+   "vocabulary": "Flabby",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈflæbi/",
+   "viWord": "Mềm nhão/Chảy xệ",
+   "sentenceSample": "He needs to exercise to get rid of his flabby stomach.",
+   "viSentenceSample": "Anh ấy cần tập thể dục để loại bỏ cái bụng mỡ chảy xệ."
+  },
+  {
+   "vocabulary": "Colorful",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkʌlərfəl/",
+   "viWord": "Sặc sỡ",
+   "sentenceSample": "Her dress is colorful.",
+   "viSentenceSample": "Chiếc váy của cô ấy rất sặc sỡ."
+  },
+  {
+   "vocabulary": "Radiant",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈreɪdiənt/",
+   "viWord": "Rạng ngời",
+   "sentenceSample": "The bride looked radiant on her wedding day.",
+   "viSentenceSample": "Cô dâu trông thật rạng ngời trong ngày cưới."
+  },
+  {
+   "vocabulary": "Lithe",
+   "typeOfWord": "adj",
+   "transcribed": "/laɪð/",
+   "viWord": "Mềm mại/Uyển chuyển",
+   "sentenceSample": "The gymnast has a lithe and flexible body.",
+   "viSentenceSample": "Vận động viên thể dục dụng cụ có cơ thể mềm mại và linh hoạt."
+  },
+  {
+   "vocabulary": "Pale",
+   "typeOfWord": "adj",
+   "transcribed": "/peɪl/",
+   "viWord": "Nhợt nhạt/Tái",
+   "sentenceSample": "You look a bit pale; are you feeling alright?",
+   "viSentenceSample": "Trông bạn hơi nhợt nhạt; bạn thấy ổn chứ?"
+  },
+  {
+   "vocabulary": "Resemble",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈzembl/",
+   "viWord": "Giống với",
+   "sentenceSample": "You resemble your mother very closely.",
+   "viSentenceSample": "Bạn trông rất giống mẹ của bạn."
+  },
+  {
+   "vocabulary": "Lopsided",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌlɒpˈsaɪdɪd/",
+   "viWord": "Không cân xứng",
+   "sentenceSample": "He gave a lopsided grin.",
+   "viSentenceSample": "Anh ấy nở một nụ cười không cân xứng."
+  },
+  {
+   "vocabulary": "Dazzling",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdæzlɪŋ/",
+   "viWord": "Lộng lẫy/Chói sáng",
+   "sentenceSample": "She gave him a dazzling smile.",
+   "viSentenceSample": "Cô ấy nở một nụ cười lộng lẫy với anh ấy."
+  },
+  {
+   "vocabulary": "Obese",
+   "typeOfWord": "adj",
+   "transcribed": "/əʊˈbiːs/",
+   "viWord": "Béo phì",
+   "sentenceSample": "The public health campaign aims to help obese children lose weight.",
+   "viSentenceSample": "Chiến dịch y tế công cộng nhằm giúp trẻ em béo phì giảm cân."
+  },
+  {
+   "vocabulary": "Slender",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈslendə(r)/",
+   "viWord": "Mảnh khảnh/Thon thả",
+   "sentenceSample": "The model has a slender figure and long legs.",
+   "viSentenceSample": "Người mẫu có vóc dáng mảnh khảnh và đôi chân dài."
+  },
+  {
+   "vocabulary": "Distinction",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈstɪŋkʃən/",
+   "viWord": "Sự phân biệt",
+   "sentenceSample": "There is a clear distinction.",
+   "viSentenceSample": "Có sự phân biệt rõ ràng."
+  },
+  {
+   "vocabulary": "Chiseled",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtʃɪzld/",
+   "viWord": "Góc cạnh/Sắc nét",
+   "sentenceSample": "He has chiseled facial features.",
+   "viSentenceSample": "Anh ấy có những đường nét khuôn mặt góc cạnh."
+  },
+  {
+   "vocabulary": "Fabulous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfæbjələs/",
+   "viWord": "Tuyệt vời",
+   "sentenceSample": "She looked fabulous.",
+   "viSentenceSample": "Cô ấy trông thật tuyệt vời."
+  },
+  {
+   "vocabulary": "Magnificent",
+   "typeOfWord": "adj",
+   "transcribed": "/mæɡˈnɪfɪsənt/",
+   "viWord": "Lộng lẫy/Tráng lệ",
+   "sentenceSample": "She looked magnificent.",
+   "viSentenceSample": "Cô ấy trông thật tráng lệ."
+  },
+  {
+   "vocabulary": "Elegant",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈelɪɡənt/",
+   "viWord": "Thanh lịch/Tao nhã",
+   "sentenceSample": "She looked elegant in her long black silk dress.",
+   "viSentenceSample": "Cô ấy trông thật thanh lịch trong chiếc váy lụa đen dài."
+  }
+ ]
+}

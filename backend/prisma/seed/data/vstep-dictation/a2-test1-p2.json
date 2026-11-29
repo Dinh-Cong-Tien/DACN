@@ -1,0 +1,228 @@
+{
+  "id": "a2-test1-p2",
+  "title": "A2 Shopping Day And A Fire",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/a2-test1-p2.mp3"
+  },
+  "duration": 131.54,
+  "total": 27,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.4,
+      "end": 3.02,
+      "en": "1. Where did she go first?",
+      "vi": "1. Cô ấy đã đến đâu đầu tiên?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 6.66,
+      "end": 8.78,
+      "en": "Which shop did you look at first?",
+      "vi": "Cậu xem cửa hàng nào đầu tiên?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 9.14,
+      "end": 11.74,
+      "en": "Well, I wanted some new shoes.",
+      "vi": "À, tớ muốn mua giày mới.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 12.02,
+      "end": 15.02,
+      "en": "Oh, so you went into the shoe shop first?",
+      "vi": "Ồ, vậy là cậu vào cửa hàng giày trước à?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 15.3,
+      "end": 22.62,
+      "en": "No, Mum wanted a new dress, so we went to that expensive clothes shop next to the bookshop.",
+      "vi": "Không, mẹ tớ muốn mua váy mới, nên bọn tớ vào cửa hàng quần áo đắt tiền cạnh hiệu sách.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 26.27,
+      "end": 29.27,
+      "en": "2. What was she doing when the fire started?",
+      "vi": "2. Cô ấy đang làm gì khi đám cháy bắt đầu?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 32.99,
+      "end": 34.71,
+      "en": "Did you shop all morning?",
+      "vi": "Cậu đi mua sắm cả buổi sáng à?",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 35.07,
+      "end": 40.23,
+      "en": "No, because there was a big fire in the supermarket in the high street.",
+      "vi": "Không, vì có một đám cháy lớn ở siêu thị trên phố chính.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 40.83,
+      "end": 43.27,
+      "en": "Were you in the supermarket when it started?",
+      "vi": "Lúc cháy cậu có ở trong siêu thị không?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 43.95,
+      "end": 49.67,
+      "en": "No, we were looking in the chemist's window across the street when we heard the noise.",
+      "vi": "Không, lúc nghe thấy tiếng ồn thì bọn tớ đang ngắm tủ kính hiệu thuốc bên kia đường.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 50.03,
+      "end": 53.19,
+      "en": "It was a very big fire. I was afraid.",
+      "vi": "Đám cháy to lắm. Tớ sợ lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 57.15,
+      "end": 59.67,
+      "en": "3. Where did she have lunch?",
+      "vi": "3. Cô ấy đã ăn trưa ở đâu?",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 63.31,
+      "end": 66.71,
+      "en": "What did you do next? Did you come home?",
+      "vi": "Sau đó cậu làm gì? Cậu về nhà à?",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 67.15,
+      "end": 69.75,
+      "en": "No, we went to have some lunch.",
+      "vi": "Không, bọn tớ đi ăn trưa.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 70.43,
+      "end": 74.47,
+      "en": "But weren't the restaurants and cafes closed because of the fire?",
+      "vi": "Nhưng không phải nhà hàng với quán cà phê đều đóng cửa vì đám cháy à?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 74.75,
+      "end": 78.31,
+      "en": "Yes, they were, so we had a sandwich in the park.",
+      "vi": "Đúng thế, nên bọn tớ ăn bánh sandwich trong công viên.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 82.28,
+      "end": 85.28,
+      "en": "4. What has she bought for Katie?",
+      "vi": "4. Cô ấy đã mua gì cho Katie?",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 88.6,
+      "end": 91.92,
+      "en": "Katie's going to university soon, isn't she?",
+      "vi": "Katie sắp vào đại học rồi phải không?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 92.04,
+      "end": 94.96,
+      "en": "Yes, so we wanted to buy her something.",
+      "vi": "Ừ, nên bọn tớ muốn mua quà cho chị ấy.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 95.48,
+      "end": 99.84,
+      "en": "And have you bought her something to help her study, like a computer?",
+      "vi": "Cậu có mua gì giúp chị ấy học tập, như máy tính chẳng hạn, không?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 100.04,
+      "end": 105.6,
+      "en": "She's got a computer and a radio, so we've bought her a very good camera.",
+      "vi": "Chị ấy có máy tính và đài rồi, nên bọn tớ mua cho chị ấy một chiếc máy ảnh rất tốt.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 109.42,
+      "end": 112.74,
+      "en": "5. When is she going to give it to Katie?",
+      "vi": "5. Khi nào cô ấy sẽ tặng quà cho Katie?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 116.42,
+      "end": 118.74,
+      "en": "And when are you going to give it to Katie?",
+      "vi": "Thế khi nào cậu định tặng cho Katie?",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 119.1,
+      "end": 122.179,
+      "en": "Well, she's going to leave tomorrow evening.",
+      "vi": "À, tối mai chị ấy đi rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 122.46,
+      "end": 124.82,
+      "en": "Are you going to give it to her in the morning?",
+      "vi": "Cậu định tặng vào buổi sáng à?",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 125.1,
+      "end": 130.74,
+      "en": "No, Mum's going to cook her favourite food for lunch and we'll give it to her then.",
+      "vi": "Không, trưa mai mẹ sẽ nấu món chị ấy thích nhất, và bọn tớ sẽ tặng quà lúc đó.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 131.02,
+      "end": 131.94,
+      "en": "That's nice.",
+      "vi": "Hay quá.",
+      "canSkip": false
+    }
+  ]
+}

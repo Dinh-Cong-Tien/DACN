@@ -1,0 +1,744 @@
+{
+ "topic": "Holiday",
+ "slug": "holiday",
+ "isHot": true,
+ "image": "/img/words/holiday.webp",
+ "words": [
+  {
+   "vocabulary": "Retreat",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈtriːt/",
+   "viWord": "Kỳ nghỉ tĩnh tâm",
+   "sentenceSample": "She spent a week at a wellness retreat in the mountains to recover from burnout.",
+   "viSentenceSample": "Cô ấy dành một tuần tại một kỳ nghỉ tĩnh tâm sức khỏe trên núi để phục hồi sau kiệt sức."
+  },
+  {
+   "vocabulary": "Wanderlust",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɒndərlʌst/",
+   "viWord": "Khát khao được du lịch",
+   "sentenceSample": "Her wanderlust led her to quit her job and travel across Southeast Asia for a year.",
+   "viSentenceSample": "Khát khao được du lịch khiến cô ấy bỏ việc và đi khắp Đông Nam Á trong một năm."
+  },
+  {
+   "vocabulary": "Accommodate",
+   "typeOfWord": "v",
+   "transcribed": "/əˈkɒmədeɪt/",
+   "viWord": "Cung cấp chỗ ở",
+   "sentenceSample": "The resort can accommodate up to five hundred guests during peak season.",
+   "viSentenceSample": "Khu nghỉ dưỡng có thể cung cấp chỗ ở cho tới năm trăm khách trong mùa cao điểm."
+  },
+  {
+   "vocabulary": "Secluded",
+   "typeOfWord": "adj",
+   "transcribed": "/sɪˈkluːdɪd/",
+   "viWord": "Hẻo lánh yên tĩnh",
+   "sentenceSample": "They found a secluded beach far from the tourist crowds.",
+   "viSentenceSample": "Họ tìm thấy một bãi biển hẻo lánh yên tĩnh cách xa đám đông du khách."
+  },
+  {
+   "vocabulary": "Embark",
+   "typeOfWord": "v",
+   "transcribed": "/ɪmˈbɑːrk/",
+   "viWord": "Bắt đầu hành trình",
+   "sentenceSample": "They embarked on a cruise around the Mediterranean to celebrate their anniversary.",
+   "viSentenceSample": "Họ bắt đầu hành trình trên một chuyến du thuyền quanh Địa Trung Hải để kỷ niệm ngày cưới."
+  },
+  {
+   "vocabulary": "Immerse",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈmɜːrs/",
+   "viWord": "Đắm mình vào",
+   "sentenceSample": "Traveling abroad gives you the chance to fully immerse yourself in a new culture.",
+   "viSentenceSample": "Du lịch nước ngoài cho bạn cơ hội để hoàn toàn đắm mình vào một nền văn hóa mới."
+  },
+  {
+   "vocabulary": "Picturesque",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌpɪktʃəˈrɛsk/",
+   "viWord": "Đẹp như tranh vẽ",
+   "sentenceSample": "The picturesque village nestled in the Alps attracted thousands of tourists each summer.",
+   "viSentenceSample": "Ngôi làng đẹp như tranh vẽ nằm trong dãy Alps thu hút hàng nghìn du khách mỗi mùa hè."
+  },
+  {
+   "vocabulary": "Expedition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɛkspɪˈdɪʃən/",
+   "viWord": "Chuyến thám hiểm",
+   "sentenceSample": "He joined a scientific expedition to the Amazon rainforest during his holiday.",
+   "viSentenceSample": "Anh ấy tham gia một chuyến thám hiểm khoa học đến rừng nhiệt đới Amazon trong kỳ nghỉ của mình."
+  },
+  {
+   "vocabulary": "Spontaneous",
+   "typeOfWord": "adj",
+   "transcribed": "/spɒnˈteɪniəs/",
+   "viWord": "Bộc phát không có kế hoạch",
+   "sentenceSample": "Their most memorable holiday was a spontaneous road trip with no fixed destination.",
+   "viSentenceSample": "Kỳ nghỉ đáng nhớ nhất của họ là một chuyến đi bộc phát không có kế hoạch mà không có điểm đến cố định."
+  },
+  {
+   "vocabulary": "Heritage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhɛrɪtɪdʒ/",
+   "viWord": "Di sản văn hóa",
+   "sentenceSample": "Visiting UNESCO heritage sites was the highlight of their holiday in Italy.",
+   "viSentenceSample": "Tham quan các địa điểm di sản văn hóa UNESCO là điểm nổi bật trong kỳ nghỉ của họ ở Ý."
+  },
+  {
+   "vocabulary": "Authentic",
+   "typeOfWord": "adj",
+   "transcribed": "/ɔːˈθɛntɪk/",
+   "viWord": "Đích thực",
+   "sentenceSample": "They preferred authentic local restaurants over tourist-oriented dining options.",
+   "viSentenceSample": "Họ thích những nhà hàng địa phương đích thực hơn các lựa chọn ăn uống dành cho du khách."
+  },
+  {
+   "vocabulary": "Tranquil",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtræŋkwɪl/",
+   "viWord": "Yên bình",
+   "sentenceSample": "They chose a tranquil lakeside cottage to escape the noise of the city.",
+   "viSentenceSample": "Họ chọn một ngôi nhà nhỏ yên bình bên hồ để thoát khỏi tiếng ồn của thành phố."
+  },
+  {
+   "vocabulary": "Overindulge",
+   "typeOfWord": "v",
+   "transcribed": "/ˌoʊvərɪnˈdʌldʒ/",
+   "viWord": "Ăn uống quá mức",
+   "sentenceSample": "It is easy to overindulge in local delicacies when you are on holiday.",
+   "viSentenceSample": "Rất dễ ăn uống quá mức với các món đặc sản địa phương khi bạn đang trong kỳ nghỉ."
+  },
+  {
+   "vocabulary": "Breathtaking",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈbrɛθteɪkɪŋ/",
+   "viWord": "Ngoạn mục đến nghẹt thở",
+   "sentenceSample": "The breathtaking view from the mountaintop made every step of the hike worthwhile.",
+   "viSentenceSample": "Cảnh quan ngoạn mục đến nghẹt thở từ đỉnh núi khiến mỗi bước đi bộ đều xứng đáng."
+  },
+  {
+   "vocabulary": "Recharge",
+   "typeOfWord": "v",
+   "transcribed": "/ˌriːˈtʃɑːrdʒ/",
+   "viWord": "Nạp lại năng lượng",
+   "sentenceSample": "A week by the sea was exactly what she needed to recharge after months of overwork.",
+   "viSentenceSample": "Một tuần bên biển chính xác là điều cô ấy cần để nạp lại năng lượng sau nhiều tháng làm việc quá sức."
+  },
+  {
+   "vocabulary": "Nomadic",
+   "typeOfWord": "adj",
+   "transcribed": "/nəʊˈmædɪk/",
+   "viWord": "Sống du mục",
+   "sentenceSample": "His nomadic lifestyle meant he rarely spent more than a month in one place.",
+   "viSentenceSample": "Lối sống du mục của anh ấy có nghĩa là anh ấy hiếm khi ở lại một nơi hơn một tháng."
+  },
+  {
+   "vocabulary": "Unwind",
+   "typeOfWord": "v",
+   "transcribed": "/ˌʌnˈwaɪnd/",
+   "viWord": "Thư giãn hoàn toàn",
+   "sentenceSample": "The whole purpose of this holiday was simply to unwind and forget about work.",
+   "viSentenceSample": "Mục đích của toàn bộ kỳ nghỉ này chỉ đơn giản là thư giãn hoàn toàn và quên đi công việc."
+  },
+  {
+   "vocabulary": "Luxurious",
+   "typeOfWord": "adj",
+   "transcribed": "/lʌɡˈʒʊəriəs/",
+   "viWord": "Sang trọng",
+   "sentenceSample": "They treated themselves to a luxurious five-star resort to celebrate their retirement.",
+   "viSentenceSample": "Họ tự thưởng cho mình một khu nghỉ dưỡng năm sao sang trọng để kỷ niệm ngày nghỉ hưu."
+  },
+  {
+   "vocabulary": "Detour",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdiːtʊər/",
+   "viWord": "Đường vòng ngoài kế hoạch",
+   "sentenceSample": "They made an unexpected detour to visit a medieval castle on their way south.",
+   "viSentenceSample": "Họ đã đi một đường vòng ngoài kế hoạch để thăm một lâu đài thời Trung Cổ trên đường về phía nam."
+  },
+  {
+   "vocabulary": "Hospitality",
+   "typeOfWord": "n",
+   "transcribed": "/ˌhɒspɪˈtælɪti/",
+   "viWord": "Lòng hiếu khách",
+   "sentenceSample": "The warmth and hospitality of the local people made their holiday truly unforgettable.",
+   "viSentenceSample": "Sự ấm áp và lòng hiếu khách của người dân địa phương đã khiến kỳ nghỉ của họ thực sự khó quên."
+  },
+  {
+   "vocabulary": "Awe-inspiring",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɔː ɪnspaɪərɪŋ/",
+   "viWord": "Gây kinh ngạc",
+   "sentenceSample": "Standing before the Grand Canyon was an awe-inspiring moment they would never forget.",
+   "viSentenceSample": "Đứng trước Grand Canyon là một khoảnh khắc gây kinh ngạc mà họ sẽ không bao giờ quên."
+  },
+  {
+   "vocabulary": "Immaculate",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈmækjələt/",
+   "viWord": "Hoàn hảo không tì vết",
+   "sentenceSample": "The villa's immaculate gardens and private pool exceeded all their expectations.",
+   "viSentenceSample": "Khu vườn hoàn hảo không tì vết và hồ bơi riêng của biệt thự đã vượt quá tất cả kỳ vọng của họ."
+  },
+  {
+   "vocabulary": "Itinerant",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈtɪnərənt/",
+   "viWord": "Lưu động hay di chuyển",
+   "sentenceSample": "She lived an itinerant life, working remotely while moving from one country to the next.",
+   "viSentenceSample": "Cô ấy sống một cuộc sống lưu động hay di chuyển, làm việc từ xa trong khi di chuyển từ quốc gia này sang quốc gia khác."
+  },
+  {
+   "vocabulary": "Jet lag",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdʒɛt læɡ/",
+   "viWord": "Mệt mỏi do lệch múi giờ",
+   "sentenceSample": "After a fifteen-hour flight, the jet lag left her unable to sleep for days.",
+   "viSentenceSample": "Sau chuyến bay mười lăm tiếng, sự mệt mỏi do lệch múi giờ khiến cô ấy không thể ngủ trong nhiều ngày."
+  },
+  {
+   "vocabulary": "Pamper",
+   "typeOfWord": "v",
+   "transcribed": "/ˈpæmpər/",
+   "viWord": "Chiều chuộng bản thân",
+   "sentenceSample": "She booked a spa day to pamper herself on the last day of the holiday.",
+   "viSentenceSample": "Cô ấy đặt một ngày spa để chiều chuộng bản thân vào ngày cuối cùng của kỳ nghỉ."
+  },
+  {
+   "vocabulary": "Escapade",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɛskəpeɪd/",
+   "viWord": "Cuộc phiêu lưu liều lĩnh",
+   "sentenceSample": "Their midnight escapade through the ancient ruins became the best story of the trip.",
+   "viSentenceSample": "Cuộc phiêu lưu liều lĩnh lúc nửa đêm qua những tàn tích cổ đại đã trở thành câu chuyện hay nhất của chuyến đi."
+  },
+  {
+   "vocabulary": "Acclimatize",
+   "typeOfWord": "v",
+   "transcribed": "/əˈklaɪmətaɪz/",
+   "viWord": "Thích nghi với khí hậu mới",
+   "sentenceSample": "It took a few days to acclimatize to the intense heat of the desert.",
+   "viSentenceSample": "Phải mất vài ngày để thích nghi với khí hậu mới và cái nóng dữ dội của sa mạc."
+  },
+  {
+   "vocabulary": "Reminisce",
+   "typeOfWord": "v",
+   "transcribed": "/ˌrɛmɪˈnɪs/",
+   "viWord": "Hồi tưởng về kỷ niệm",
+   "sentenceSample": "They sat on the terrace reminiscing about past holidays they had taken together.",
+   "viSentenceSample": "Họ ngồi trên sân thượng hồi tưởng về những kỳ nghỉ trước đây mà họ đã cùng nhau trải qua."
+  },
+  {
+   "vocabulary": "Indulgence",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈdʌldʒəns/",
+   "viWord": "Sự tự thưởng",
+   "sentenceSample": "Hiring a private yacht for the week was an indulgence they had always dreamed of.",
+   "viSentenceSample": "Thuê một chiếc du thuyền riêng trong một tuần là sự tự thưởng mà họ luôn mơ ước."
+  },
+  {
+   "vocabulary": "Pristine",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈprɪstiːn/",
+   "viWord": "Nguyên sơ chưa bị xâm phạm",
+   "sentenceSample": "They traveled deep into the jungle to find a pristine waterfall untouched by tourists.",
+   "viSentenceSample": "Họ đi sâu vào rừng để tìm một thác nước nguyên sơ chưa bị xâm phạm bởi du khách."
+  },
+  {
+   "vocabulary": "Pilgrimage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɪlɡrɪmɪdʒ/",
+   "viWord": "Hành hương",
+   "sentenceSample": "Making a pilgrimage to Kyoto's ancient temples was a deeply spiritual experience for her.",
+   "viSentenceSample": "Hành hương đến các ngôi đền cổ của Kyoto là một trải nghiệm tâm linh sâu sắc đối với cô ấy."
+  },
+  {
+   "vocabulary": "Prolonged",
+   "typeOfWord": "adj",
+   "transcribed": "/prəˈlɒŋd/",
+   "viWord": "Kéo dài",
+   "sentenceSample": "A prolonged holiday of six weeks allowed them to truly explore the country in depth.",
+   "viSentenceSample": "Một kỳ nghỉ kéo dài sáu tuần cho phép họ thực sự khám phá đất nước một cách sâu sắc."
+  },
+  {
+   "vocabulary": "Splurge",
+   "typeOfWord": "v",
+   "transcribed": "/splɜːrdʒ/",
+   "viWord": "Chi tiêu phóng tay",
+   "sentenceSample": "They decided to splurge on a penthouse suite for their anniversary trip.",
+   "viSentenceSample": "Họ quyết định chi tiêu phóng tay cho một phòng suite penthouse trong chuyến đi kỷ niệm."
+  },
+  {
+   "vocabulary": "Enrich",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈrɪtʃ/",
+   "viWord": "Làm phong phú thêm",
+   "sentenceSample": "Traveling to different countries can greatly enrich your understanding of the world.",
+   "viSentenceSample": "Du lịch đến các quốc gia khác nhau có thể làm phong phú thêm đáng kể sự hiểu biết của bạn về thế giới."
+  },
+  {
+   "vocabulary": "Majestic",
+   "typeOfWord": "adj",
+   "transcribed": "/məˈdʒɛstɪk/",
+   "viWord": "Hùng vĩ",
+   "sentenceSample": "The majestic peaks of the Himalayas left every traveller speechless.",
+   "viSentenceSample": "Những đỉnh núi hùng vĩ của dãy Himalaya khiến mọi du khách không nói nên lời."
+  },
+  {
+   "vocabulary": "Traverse",
+   "typeOfWord": "v",
+   "transcribed": "/trəˈvɜːrs/",
+   "viWord": "Băng qua",
+   "sentenceSample": "They traversed the entire length of the Silk Road over the course of three months.",
+   "viSentenceSample": "Họ đã băng qua toàn bộ chiều dài của Con đường Tơ lụa trong ba tháng."
+  },
+  {
+   "vocabulary": "Uncharted",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʌnˈtʃɑːrtɪd/",
+   "viWord": "Chưa được khám phá",
+   "sentenceSample": "He sought out uncharted territories far removed from any popular tourist trail.",
+   "viSentenceSample": "Anh ấy tìm kiếm những vùng lãnh thổ chưa được khám phá, cách xa mọi tuyến đường du lịch phổ biến."
+  },
+  {
+   "vocabulary": "Scenic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsiːnɪk/",
+   "viWord": "Có cảnh đẹp",
+   "sentenceSample": "They chose the scenic coastal route instead of the motorway to enjoy the views.",
+   "viSentenceSample": "Họ chọn tuyến đường ven biển có cảnh đẹp thay vì đường cao tốc để thưởng thức cảnh quan."
+  },
+  {
+   "vocabulary": "Revitalise",
+   "typeOfWord": "v",
+   "transcribed": "/riːˈvaɪtəlaɪz/",
+   "viWord": "Làm tươi mới trở lại",
+   "sentenceSample": "The two-week break helped revitalise her both physically and mentally.",
+   "viSentenceSample": "Kỳ nghỉ hai tuần giúp làm tươi mới trở lại cả thể chất lẫn tinh thần của cô ấy."
+  },
+  {
+   "vocabulary": "Anticipation",
+   "typeOfWord": "n",
+   "transcribed": "/ænˌtɪsɪˈpeɪʃən/",
+   "viWord": "Sự háo hức chờ đợi",
+   "sentenceSample": "The children's anticipation grew with every day leading up to the family holiday.",
+   "viSentenceSample": "Sự háo hức chờ đợi của các em nhỏ ngày càng tăng theo từng ngày trước kỳ nghỉ gia đình."
+  },
+  {
+   "vocabulary": "Solitude",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɒlɪtjuːd/",
+   "viWord": "Sự cô tịch",
+   "sentenceSample": "She craved the solitude of a solo holiday far away from everyday social obligations.",
+   "viSentenceSample": "Cô ấy khao khát sự cô tịch của một kỳ nghỉ một mình xa khỏi những nghĩa vụ xã hội hàng ngày."
+  },
+  {
+   "vocabulary": "Venture",
+   "typeOfWord": "v",
+   "transcribed": "/ˈvɛntʃər/",
+   "viWord": "Mạo hiểm đi đến",
+   "sentenceSample": "They ventured into the unmarked back streets to discover hidden local cafés.",
+   "viSentenceSample": "Họ mạo hiểm đi đến những con phố nhỏ không có biển chỉ dẫn để khám phá những quán cà phê địa phương ẩn."
+  },
+  {
+   "vocabulary": "Nostalgia",
+   "typeOfWord": "n",
+   "transcribed": "/nɒˈstældʒə/",
+   "viWord": "Nỗi nhớ hoài niệm",
+   "sentenceSample": "Returning to the island after twenty years filled him with nostalgia for his childhood summers.",
+   "viSentenceSample": "Trở lại hòn đảo sau hai mươi năm khiến anh ấy tràn ngập nỗi nhớ hoài niệm về những mùa hè thơ ấu."
+  },
+  {
+   "vocabulary": "Serendipity",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsɛrənˈdɪpɪti/",
+   "viWord": "Sự tình cờ may mắn",
+   "sentenceSample": "By pure serendipity, they stumbled upon a hidden festival in a tiny mountain village.",
+   "viSentenceSample": "Hoàn toàn nhờ sự tình cờ may mắn, họ tình cờ gặp một lễ hội ẩn trong một ngôi làng nhỏ trên núi."
+  },
+  {
+   "vocabulary": "Rejuvenate",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈdʒuːvəneɪt/",
+   "viWord": "Làm hồi phục sức sống",
+   "sentenceSample": "A holiday in the countryside can rejuvenate the mind and body after months of stress.",
+   "viSentenceSample": "Một kỳ nghỉ ở vùng nông thôn có thể làm hồi phục sức sống cho cả tâm trí và thể xác sau nhiều tháng căng thẳng."
+  },
+  {
+   "vocabulary": "Backpacking",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbækpækɪŋ/",
+   "viWord": "Du lịch balo",
+   "sentenceSample": "Backpacking through Central America taught her to adapt to unpredictable situations.",
+   "viSentenceSample": "Du lịch balo qua Trung Mỹ đã dạy cô ấy cách thích nghi với những tình huống khó lường."
+  },
+  {
+   "vocabulary": "Charter",
+   "typeOfWord": "v",
+   "transcribed": "/ˈtʃɑːrtər/",
+   "viWord": "Thuê bao nguyên chuyến",
+   "sentenceSample": "They decided to charter a private boat to explore the hidden coves of the island.",
+   "viSentenceSample": "Họ quyết định thuê bao nguyên chuyến một chiếc thuyền riêng để khám phá những vịnh nhỏ ẩn của hòn đảo."
+  },
+  {
+   "vocabulary": "Concierge",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒnsieərʒ/",
+   "viWord": "Nhân viên hỗ trợ khách sạn",
+   "sentenceSample": "The concierge arranged a private tour of the museum after closing hours.",
+   "viSentenceSample": "Nhân viên hỗ trợ khách sạn đã sắp xếp một chuyến tham quan riêng tại bảo tàng sau giờ đóng cửa."
+  },
+  {
+   "vocabulary": "Overland",
+   "typeOfWord": "adv",
+   "transcribed": "/ˌoʊvərˈlænd/",
+   "viWord": "Bằng đường bộ xuyên quốc gia",
+   "sentenceSample": "They traveled overland from Istanbul to Singapore over the course of four months.",
+   "viSentenceSample": "Họ đi bằng đường bộ xuyên quốc gia từ Istanbul đến Singapore trong vòng bốn tháng."
+  },
+  {
+   "vocabulary": "Layover",
+   "typeOfWord": "n",
+   "transcribed": "/ˈleɪoʊvər/",
+   "viWord": "Thời gian chờ nối chuyến",
+   "sentenceSample": "They used their eight-hour layover in Dubai to visit the city's iconic landmarks.",
+   "viSentenceSample": "Họ tận dụng thời gian chờ nối chuyến tám tiếng ở Dubai để tham quan các địa danh nổi tiếng của thành phố."
+  },
+  {
+   "vocabulary": "Panoramic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌpænəˈræmɪk/",
+   "viWord": "Toàn cảnh",
+   "sentenceSample": "The hotel room offered a panoramic view of the entire bay stretching to the horizon.",
+   "viSentenceSample": "Phòng khách sạn có tầm nhìn toàn cảnh của cả vịnh trải dài đến tận chân trời."
+  },
+  {
+   "vocabulary": "Frugal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfruːɡəl/",
+   "viWord": "Tiết kiệm chi tiêu",
+   "sentenceSample": "By being frugal with accommodation costs, they extended their holiday by two extra weeks.",
+   "viSentenceSample": "Bằng cách tiết kiệm chi tiêu cho chỗ ở, họ đã kéo dài kỳ nghỉ thêm hai tuần."
+  },
+  {
+   "vocabulary": "Getaway",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡɛtəweɪ/",
+   "viWord": "Chuyến đi trốn chạy thực tại",
+   "sentenceSample": "A weekend getaway to the countryside was all they needed to reset their minds.",
+   "viSentenceSample": "Một chuyến đi trốn chạy thực tại cuối tuần đến vùng nông thôn là tất cả những gì họ cần để làm mới tinh thần."
+  },
+  {
+   "vocabulary": "Terrain",
+   "typeOfWord": "n",
+   "transcribed": "/təˈreɪn/",
+   "viWord": "Địa hình",
+   "sentenceSample": "The rugged terrain of the Scottish Highlands made hiking both challenging and exhilarating.",
+   "viSentenceSample": "Địa hình gồ ghề của vùng Cao nguyên Scotland khiến việc đi bộ vừa đầy thách thức vừa phấn khích."
+  },
+  {
+   "vocabulary": "Cuisine",
+   "typeOfWord": "n",
+   "transcribed": "/kwɪˈziːn/",
+   "viWord": "Ẩm thực",
+   "sentenceSample": "Sampling the local cuisine was the most memorable part of their holiday in Morocco.",
+   "viSentenceSample": "Thưởng thức ẩm thực địa phương là phần đáng nhớ nhất trong kỳ nghỉ của họ ở Morocco."
+  },
+  {
+   "vocabulary": "Stoic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstəʊɪk/",
+   "viWord": "Bình thản chịu đựng",
+   "sentenceSample": "Despite the cancelled flights and lost luggage, she remained stoic throughout the ordeal.",
+   "viSentenceSample": "Dù các chuyến bay bị hủy và hành lý bị mất, cô ấy vẫn bình thản chịu đựng suốt những khó khăn đó."
+  },
+  {
+   "vocabulary": "Amenity",
+   "typeOfWord": "n",
+   "transcribed": "/əˈmiːnɪti/",
+   "viWord": "Tiện nghi",
+   "sentenceSample": "The resort offered every amenity imaginable, from an infinity pool to a private cinema.",
+   "viSentenceSample": "Khu nghỉ dưỡng cung cấp mọi tiện nghi có thể tưởng tượng, từ hồ bơi vô cực đến rạp chiếu phim riêng."
+  },
+  {
+   "vocabulary": "Off-peak",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɒf ˈpiːk/",
+   "viWord": "Ngoài mùa cao điểm",
+   "sentenceSample": "Travelling during off-peak season allowed them to enjoy the sights without crowds.",
+   "viSentenceSample": "Du lịch vào mùa ngoài mùa cao điểm cho phép họ thưởng ngoạn các danh thắng mà không bị đám đông."
+  },
+  {
+   "vocabulary": "Sabbatical",
+   "typeOfWord": "n",
+   "transcribed": "/səˈbætɪkəl/",
+   "viWord": "Kỳ nghỉ dài có phép",
+   "sentenceSample": "She used her sabbatical from the university to travel across Southeast Asia for six months.",
+   "viSentenceSample": "Cô ấy đã sử dụng kỳ nghỉ dài có phép từ trường đại học để đi du lịch khắp Đông Nam Á trong sáu tháng."
+  },
+  {
+   "vocabulary": "Fortnight",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfɔːrtnaɪt/",
+   "viWord": "Hai tuần",
+   "sentenceSample": "They booked a fortnight in Greece and spent every day exploring a different island.",
+   "viSentenceSample": "Họ đặt hai tuần ở Hy Lạp và dành mỗi ngày để khám phá một hòn đảo khác nhau."
+  },
+  {
+   "vocabulary": "Landmark",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlændmɑːrk/",
+   "viWord": "Địa danh nổi tiếng",
+   "sentenceSample": "The Eiffel Tower is the most iconic landmark that tourists visit in Paris.",
+   "viSentenceSample": "Tháp Eiffel là địa danh nổi tiếng mang tính biểu tượng nhất mà du khách tham quan ở Paris."
+  },
+  {
+   "vocabulary": "Rustic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈrʌstɪk/",
+   "viWord": "Mang phong cách thôn quê",
+   "sentenceSample": "They stayed in a rustic farmhouse surrounded by vineyards in rural Tuscany.",
+   "viSentenceSample": "Họ ở lại trong một ngôi nhà nông trại mang phong cách thôn quê được bao quanh bởi những vườn nho ở vùng nông thôn Tuscany."
+  },
+  {
+   "vocabulary": "Intrepid",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪnˈtrɛpɪd/",
+   "viWord": "Gan dạ không sợ nguy hiểm",
+   "sentenceSample": "Only the most intrepid travellers dare to visit the volcanic island during eruption season.",
+   "viSentenceSample": "Chỉ những du khách gan dạ không sợ nguy hiểm nhất mới dám đến thăm hòn đảo núi lửa vào mùa phun trào."
+  },
+  {
+   "vocabulary": "Sprawling",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsprɔːlɪŋ/",
+   "viWord": "Trải rộng mênh mông",
+   "sentenceSample": "The sprawling national park took several days to explore even partially.",
+   "viSentenceSample": "Vườn quốc gia trải rộng mênh mông mất vài ngày để khám phá dù chỉ một phần."
+  },
+  {
+   "vocabulary": "Opulent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɒpjʊlənt/",
+   "viWord": "Xa hoa lộng lẫy",
+   "sentenceSample": "The opulent decor of the palace hotel made them feel like royalty throughout their stay.",
+   "viSentenceSample": "Sự trang trí xa hoa lộng lẫy của khách sạn cung điện khiến họ cảm thấy như hoàng gia trong suốt thời gian lưu trú."
+  },
+  {
+   "vocabulary": "Exhilarating",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪɡˈzɪləreɪtɪŋ/",
+   "viWord": "Cực kỳ phấn khích",
+   "sentenceSample": "Paragliding over the Alps was one of the most exhilarating experiences of her life.",
+   "viSentenceSample": "Dù lượn trên dãy Alps là một trong những trải nghiệm cực kỳ phấn khích nhất trong cuộc đời cô ấy."
+  },
+  {
+   "vocabulary": "Dock",
+   "typeOfWord": "v",
+   "transcribed": "/dɒk/",
+   "viWord": "Cập bến",
+   "sentenceSample": "The cruise ship docked in Barcelona for twelve hours before continuing to Marseille.",
+   "viSentenceSample": "Con tàu du lịch cập bến ở Barcelona trong mười hai tiếng trước khi tiếp tục đến Marseille."
+  },
+  {
+   "vocabulary": "Verdant",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvɜːrdənt/",
+   "viWord": "Xanh tươi tốt lành",
+   "sentenceSample": "The verdant valleys of New Zealand looked almost too beautiful to be real.",
+   "viSentenceSample": "Những thung lũng xanh tươi tốt lành của New Zealand trông đẹp đến mức gần như không thật."
+  },
+  {
+   "vocabulary": "Tailor-made",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈteɪlər meɪd/",
+   "viWord": "Được thiết kế riêng",
+   "sentenceSample": "The travel agency created a tailor-made itinerary based on her specific interests and budget.",
+   "viSentenceSample": "Công ty du lịch đã tạo ra một lịch trình được thiết kế riêng dựa trên sở thích và ngân sách cụ thể của cô ấy."
+  },
+  {
+   "vocabulary": "Disembark",
+   "typeOfWord": "v",
+   "transcribed": "/ˌdɪsɪmˈbɑːrk/",
+   "viWord": "Xuống tàu hoặc máy bay",
+   "sentenceSample": "Passengers were asked to disembark the ferry and proceed through customs immediately.",
+   "viSentenceSample": "Hành khách được yêu cầu xuống tàu phà và tiến hành qua hải quan ngay lập tức."
+  },
+  {
+   "vocabulary": "Vibrant",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈvaɪbrənt/",
+   "viWord": "Sôi động rực rỡ",
+   "sentenceSample": "The vibrant street markets of Marrakech overwhelmed their senses in the best possible way.",
+   "viSentenceSample": "Những khu chợ đường phố sôi động rực rỡ của Marrakech đã áp đảo các giác quan của họ theo cách tốt nhất có thể."
+  },
+  {
+   "vocabulary": "Escapism",
+   "typeOfWord": "n",
+   "transcribed": "/ɪˈskeɪpɪzəm/",
+   "viWord": "Sự thoát ly thực tại",
+   "sentenceSample": "For many people, holiday travel is a form of escapism from the pressures of daily life.",
+   "viSentenceSample": "Đối với nhiều người, du lịch kỳ nghỉ là một hình thức thoát ly thực tại khỏi áp lực cuộc sống hàng ngày."
+  },
+  {
+   "vocabulary": "Strenuous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈstrɛnjuəs/",
+   "viWord": "Đòi hỏi nhiều sức lực",
+   "sentenceSample": "The strenuous trek to the base camp left the group exhausted but deeply satisfied.",
+   "viSentenceSample": "Chuyến leo núi đòi hỏi nhiều sức lực đến trại cơ sở khiến cả nhóm kiệt sức nhưng cảm thấy rất thỏa mãn."
+  },
+  {
+   "vocabulary": "Unplug",
+   "typeOfWord": "v",
+   "transcribed": "/ˌʌnˈplʌɡ/",
+   "viWord": "Ngắt kết nối công nghệ",
+   "sentenceSample": "She chose a remote island resort specifically so she could unplug from social media entirely.",
+   "viSentenceSample": "Cô ấy chọn một khu nghỉ dưỡng ở đảo xa xôi đặc biệt để có thể ngắt kết nối công nghệ hoàn toàn khỏi mạng xã hội."
+  },
+  {
+   "vocabulary": "Perennial",
+   "typeOfWord": "adj",
+   "transcribed": "/pəˈrɛniəl/",
+   "viWord": "Được yêu thích lâu dài",
+   "sentenceSample": "The Maldives remains a perennial favourite destination for honeymooners around the world.",
+   "viSentenceSample": "Maldives vẫn là điểm đến được yêu thích lâu dài của các cặp đôi trăng mật trên toàn thế giới."
+  },
+  {
+   "vocabulary": "Gruelling",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡruːəlɪŋ/",
+   "viWord": "Cực kỳ vất vả",
+   "sentenceSample": "After a gruelling eighteen-hour journey, they finally arrived at their destination.",
+   "viSentenceSample": "Sau một hành trình cực kỳ vất vả mười tám tiếng, họ cuối cùng cũng đến nơi."
+  },
+  {
+   "vocabulary": "Bask",
+   "typeOfWord": "v",
+   "transcribed": "/bɑːsk/",
+   "viWord": "Tắm nắng thư giãn",
+   "sentenceSample": "They spent the entire afternoon basking on the white sand beach with nowhere to be.",
+   "viSentenceSample": "Họ dành cả buổi chiều tắm nắng thư giãn trên bãi cát trắng mà không cần đi đâu."
+  },
+  {
+   "vocabulary": "Cultural immersion",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkʌltʃərəl ɪˈmɜːrʒən/",
+   "viWord": "Trải nghiệm hòa nhập văn hóa",
+   "sentenceSample": "Living with a host family ensured a genuine cultural immersion that no hotel could offer.",
+   "viSentenceSample": "Sống cùng gia đình bản địa đảm bảo một trải nghiệm hòa nhập văn hóa thực sự mà không khách sạn nào có thể cung cấp."
+  },
+  {
+   "vocabulary": "Desolate",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdɛsələt/",
+   "viWord": "Hoang vắng hiu quạnh",
+   "sentenceSample": "They camped on a desolate stretch of coastline where no other traveller had ventured.",
+   "viSentenceSample": "Họ cắm trại trên một đoạn bờ biển hoang vắng hiu quạnh mà không có du khách nào khác đặt chân đến."
+  },
+  {
+   "vocabulary": "Remote",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈmoʊt/",
+   "viWord": "Xa xôi hẻo lánh",
+   "sentenceSample": "The remote village they visited had no electricity and could only be reached on foot.",
+   "viSentenceSample": "Ngôi làng xa xôi hẻo lánh mà họ ghé thăm không có điện và chỉ có thể đến được bằng đường bộ."
+  },
+  {
+   "vocabulary": "Acculturation",
+   "typeOfWord": "n",
+   "transcribed": "/əˌkʌltʃəˈreɪʃən/",
+   "viWord": "Sự tiếp biến văn hóa",
+   "sentenceSample": "Extended travel accelerates acculturation, allowing visitors to truly understand a foreign society.",
+   "viSentenceSample": "Du lịch dài hạn thúc đẩy sự tiếp biến văn hóa, cho phép du khách thực sự hiểu một xã hội nước ngoài."
+  },
+  {
+   "vocabulary": "Fleeting",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfliːtɪŋ/",
+   "viWord": "Thoáng qua ngắn ngủi",
+   "sentenceSample": "Even a fleeting visit to the city left a lasting impression on everyone in the group.",
+   "viSentenceSample": "Ngay cả một chuyến thăm thoáng qua ngắn ngủi đến thành phố cũng để lại ấn tượng lâu dài cho mọi người trong nhóm."
+  },
+  {
+   "vocabulary": "Vantage point",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈvæntɪdʒ pɔɪnt/",
+   "viWord": "Điểm nhìn lý tưởng",
+   "sentenceSample": "The hilltop ruins offered the perfect vantage point to photograph the entire valley below.",
+   "viSentenceSample": "Những tàn tích trên đỉnh đồi cung cấp điểm nhìn lý tưởng hoàn hảo để chụp ảnh toàn bộ thung lũng bên dưới."
+  },
+  {
+   "vocabulary": "Lush",
+   "typeOfWord": "adj",
+   "transcribed": "/lʌʃ/",
+   "viWord": "Xanh mướt tươi tốt",
+   "sentenceSample": "The lush tropical gardens of Bali made every corner of the island feel like paradise.",
+   "viSentenceSample": "Những khu vườn nhiệt đới xanh mướt tươi tốt ở Bali khiến từng góc của hòn đảo cảm giác như thiên đường."
+  },
+  {
+   "vocabulary": "Sojourn",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsoʊdʒɜːrn/",
+   "viWord": "Kỳ lưu trú tạm thời",
+   "sentenceSample": "Her three-month sojourn in Florence deepened her passion for Renaissance art enormously.",
+   "viSentenceSample": "Kỳ lưu trú tạm thời ba tháng tại Florence đã làm sâu sắc thêm đáng kể niềm đam mê của cô ấy đối với nghệ thuật Phục hưng."
+  },
+  {
+   "vocabulary": "Touristy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtʊərɪsti/",
+   "viWord": "Quá thương mại hóa du lịch",
+   "sentenceSample": "They avoided the touristy main square and explored the quieter residential streets instead.",
+   "viSentenceSample": "Họ tránh quảng trường chính quá thương mại hóa du lịch và thay vào đó khám phá những con phố khu dân cư yên tĩnh hơn."
+  },
+  {
+   "vocabulary": "Arid",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈærɪd/",
+   "viWord": "Khô hạn khắc nghiệt",
+   "sentenceSample": "Despite the arid landscape, the desert safari was one of the most memorable experiences of the trip.",
+   "viSentenceSample": "Dù khung cảnh khô hạn khắc nghiệt, chuyến safari sa mạc là một trong những trải nghiệm đáng nhớ nhất của chuyến đi."
+  },
+  {
+   "vocabulary": "Souvenir hunting",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌsuːvəˈnɪər ˈhʌntɪŋ/",
+   "viWord": "Đi tìm mua quà lưu niệm",
+   "sentenceSample": "She spent the entire last morning souvenir hunting through the winding lanes of the old market.",
+   "viSentenceSample": "Cô ấy dành cả buổi sáng cuối cùng để đi tìm mua quà lưu niệm qua những con hẻm ngoằn ngoèo của chợ cổ."
+  },
+  {
+   "vocabulary": "Expedition cruise",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɛkspɪˈdɪʃən kruːz/",
+   "viWord": "Du thuyền thám hiểm",
+   "sentenceSample": "They booked an expedition cruise to Antarctica to witness the penguins and icebergs up close.",
+   "viSentenceSample": "Họ đặt chỗ trên một du thuyền thám hiểm đến Nam Cực để tận mắt chứng kiến chim cánh cụt và tảng băng trôi."
+  },
+  {
+   "vocabulary": "Overawe",
+   "typeOfWord": "v",
+   "transcribed": "/ˌoʊvərˈɔː/",
+   "viWord": "Làm choáng ngợp kính sợ",
+   "sentenceSample": "The sheer scale of the ancient ruins overawed every visitor who stood before them.",
+   "viSentenceSample": "Quy mô khổng lồ của những tàn tích cổ đại đã làm choáng ngợp kính sợ mọi du khách đứng trước chúng."
+  },
+  {
+   "vocabulary": "Globe-trotting",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɡloʊb trɒtɪŋ/",
+   "viWord": "Đi du lịch vòng quanh thế giới",
+   "sentenceSample": "After years of globe-trotting, she had collected stamps from over sixty different countries.",
+   "viSentenceSample": "Sau nhiều năm đi du lịch vòng quanh thế giới, cô ấy đã sưu tập dấu hộ chiếu từ hơn sáu mươi quốc gia khác nhau."
+  },
+  {
+   "vocabulary": "Transformative",
+   "typeOfWord": "adj",
+   "transcribed": "/trænsˈfɔːrmətɪv/",
+   "viWord": "Mang tính thay đổi sâu sắc",
+   "sentenceSample": "The six-month solo journey proved to be a truly transformative experience that changed her perspective on life.",
+   "viSentenceSample": "Chuyến hành trình một mình kéo dài sáu tháng đã chứng tỏ là một trải nghiệm mang tính thay đổi sâu sắc thực sự, thay đổi quan điểm của cô ấy về cuộc sống."
+  }
+ ]
+}

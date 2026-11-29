@@ -1,0 +1,204 @@
+{
+  "id": "a2-test1-p3",
+  "title": "A2 Accident In The Mountains",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/a2-test1-p3.mp3"
+  },
+  "duration": 126.26,
+  "total": 24,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.4,
+      "end": 3.18,
+      "en": "1. Did anyone go with him?",
+      "vi": "1. Có ai đi cùng cậu ấy không?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 6.66,
+      "end": 10.78,
+      "en": "Who did you go with? I went with two other people.",
+      "vi": "Cậu đi với ai thế? Tớ đi cùng hai người nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 11.3,
+      "end": 16.3,
+      "en": "Your older brothers? No, my uncle and aunt took me.",
+      "vi": "Mấy anh trai cậu à? Không, chú và cô tớ dẫn tớ đi.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 16.5,
+      "end": 18.62,
+      "en": "They often go to the mountains.",
+      "vi": "Hai người hay lên núi lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 22.18,
+      "end": 24.62,
+      "en": "2. What was the weather like?",
+      "vi": "2. Thời tiết lúc đó thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 28.67,
+      "end": 30.07,
+      "en": "Was the weather ok?",
+      "vi": "Thời tiết có ổn không?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 31.15,
+      "end": 38.23,
+      "en": "Well, no. That was part of the problem. It didn't rain. But.",
+      "vi": "À, không ổn lắm. Đó cũng là một phần của vấn đề. Trời không mưa. Nhưng mà...",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 38.25,
+      "end": 39.59,
+      "en": "Was it too cold?",
+      "vi": "Lạnh quá à?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 40.11,
+      "end": 44.47,
+      "en": "Did it snow in the mountains? Not where we were.",
+      "vi": "Trên núi có tuyết rơi không? Chỗ bọn tớ thì không.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 44.91,
+      "end": 48.15,
+      "en": "The problem was fog. We couldn't see.",
+      "vi": "Vấn đề là sương mù. Bọn tớ chẳng nhìn thấy gì cả.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 52.2,
+      "end": 54.56,
+      "en": "3. What happened to John?",
+      "vi": "3. Chuyện gì đã xảy ra với John?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 58.52,
+      "end": 62.4,
+      "en": "What happened next? I fell over a rock.",
+      "vi": "Rồi sao nữa? Tớ vấp phải một tảng đá và ngã.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 62.92,
+      "end": 67.92,
+      "en": "Did you hurt your leg? No, but I broke my left shoulder.",
+      "vi": "Cậu bị đau chân à? Không, nhưng tớ bị gãy vai trái.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 71.56,
+      "end": 74.84,
+      "en": "4. How did he get to hospital?",
+      "vi": "4. Cậu ấy đến bệnh viện bằng cách nào?",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 78.21,
+      "end": 81.37,
+      "en": "It hurt a lot. I couldn't walk.",
+      "vi": "Đau lắm. Tớ không đi nổi.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 81.97,
+      "end": 83.93,
+      "en": "How did you get down the mountain?",
+      "vi": "Thế cậu xuống núi bằng cách nào?",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 84.37,
+      "end": 89.45,
+      "en": "Did someone carry you? No, it was too difficult.",
+      "vi": "Có ai cõng cậu không? Không, khó quá.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 89.89,
+      "end": 97.21,
+      "en": "There wasn't a road for the ambulance, so a helicopter came and took me to hospital. Excellent.",
+      "vi": "Không có đường cho xe cứu thương, nên một chiếc trực thăng đã đến đưa tớ vào viện. Tuyệt thật.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 101.17,
+      "end": 104.89,
+      "en": "5. What is John going to do next weekend?",
+      "vi": "5. Cuối tuần tới John sẽ làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 108.94,
+      "end": 112.5,
+      "en": "Then I spent three days in bed in hospital.",
+      "vi": "Sau đó tớ nằm viện ba ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 113.5,
+      "end": 116.58,
+      "en": "Well, what are you going to do next weekend?",
+      "vi": "Thế cuối tuần tới cậu định làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 117.1,
+      "end": 119.22,
+      "en": "Stay at home and watch television.",
+      "vi": "Ở nhà xem TV thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 119.66,
+      "end": 122.98,
+      "en": "I'm going to stay in my armchair and read a book.",
+      "vi": "Tớ sẽ ngồi yên trên ghế bành đọc sách.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 123.34,
+      "end": 126.66,
+      "en": "That's not dangerous. I think you're right.",
+      "vi": "Thế thì chẳng nguy hiểm gì. Tớ nghĩ cậu nói đúng đấy.",
+      "canSkip": false
+    }
+  ]
+}

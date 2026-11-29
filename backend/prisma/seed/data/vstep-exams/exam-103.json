@@ -1,0 +1,622 @@
+{
+  "id": "exam-103",
+  "title": "Đề thi VLU 103",
+  "duration": 172,
+  "date": "2026-07-19",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Meditation and Yoga: Ancient Practices in the Modern World",
+            "text": "<p>Meditation and yoga trace their roots back thousands of years to ancient India, where <b>they</b> developed as parts of a broader spiritual and philosophical tradition. Early practitioners believed that training the mind through quiet reflection could lead to a calm, settled state, while physical postures were designed to prepare the body for long periods of stillness. Over centuries, these two practices became closely linked, each reinforcing benefits associated with the other. Many of the earliest written descriptions of yogic postures and breathing techniques appear in religious texts that also emphasize ethical conduct and self-discipline.</p><p>In recent decades, meditation and yoga have spread far beyond their original cultural setting and are now practiced by millions of people around the world. Gyms, community centers, and even workplaces offer regular classes, and mobile applications allow beginners to follow guided sessions from home. Some people are drawn to yoga mainly for its physical benefits, such as improved flexibility and muscle strength, while others focus on the mental side, using meditation to manage everyday stress. Choosing the right style often takes some trial and error. Several distinct styles have emerged, ranging from gentle, slow-paced sessions suitable for older adults to <b>vigorous</b> forms that resemble a full workout.</p><p>A growing body of scientific research has examined how these practices affect the body and mind. Several studies have found that regular meditation can lower levels of cortisol, a hormone closely linked to stress, and may also help reduce blood pressure over time. Researchers have also reported improvements in sleep quality among people who meditate consistently for several weeks. Most experts agree, however, that the benefits tend to appear <b>gradually</b> rather than immediately, and that short, irregular sessions produce far weaker results than a steady, ongoing routine. Some findings remain limited by small sample sizes, so scientists continue to call for larger, longer-term studies.</p><p>For beginners, both meditation and yoga are relatively easy to start, since neither requires special equipment beyond a comfortable mat or cushion. Many instructors recommend starting with short sessions, perhaps ten minutes a day, before gradually increasing the duration as the body and mind adjust. People with existing health conditions, particularly joint or back problems, are usually advised to consult a doctor or an experienced instructor before attempting more demanding postures. With patience and regular practice, most people find that these ancient techniques offer a simple, accessible way to support both physical and mental well-being.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q2):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn 1 (nguồn gốc và sự phát triển toàn cầu của thiền & yoga) kết hợp với các đoạn tiếp theo (lợi ích sức khỏe, tính dễ tiếp cận cho người mới bắt đầu) và đoạn cuối. Lựa chọn phương án bao quát bức tranh tổng thể: thiền và yoga đã lan rộng ra toàn cầu và hoàn toàn phù hợp, dễ tiếp cận cho cả người mới bắt đầu.</li><li><b>Dạng câu hỏi Chi tiết (R1Q1, R1Q4 & R1Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R1Q1</b>, quét từ khóa \"early practitioners\", \"training the mind\" ở đoạn 1. Tìm thông tin về niềm tin của những người thực hành thời kỳ đầu: việc rèn luyện tâm trí giúp đạt trạng thái tĩnh lặng, bình thản nhờ sự trợ giúp của việc giữ yên cơ thể (physical stillness).</li><li>Với <b>R1Q4</b>, quét từ khóa \"several weeks\", \"consistently\" ở đoạn 3. Đoạn văn nêu rõ những người kiên trì thiền định trong nhiều tuần có sự cải thiện rõ rệt về chất lượng giấc ngủ (sleep quality).</li><li>Với <b>R1Q9</b>, quét các từ khóa \"consult a doctor\", \"demanding yoga postures\" ở đoạn cuối cùng. Nhận diện đối tượng được khuyên nên tham khảo ý kiến bác sĩ: những người đang có các vấn đề về khớp hoặc lưng (existing joint or back problems).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q6):</b> Đọc quét đoạn 3 để kiểm tra danh sách các lợi ích của thiền được liệt kê: giảm mức hormone căng thẳng (cortisol), hạ huyết áp (blood pressure) và cải thiện giấc ngủ (sleep quality). Phương án đề cập đến việc giảm nguy cơ chấn thương khớp hoặc lưng là chi tiết <i>không hề được đề cập</i> làm lợi ích trực tiếp của thiền.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3 - R1Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R1Q3</b>, từ <strong>\"vigorous\"</strong> ở đoạn 2 mô tả các hình thức tập luyện đòi hỏi nhiều năng lượng, cường độ cao trái ngược với tư thế tĩnh. Do đó, từ này đồng nghĩa với giàu năng lượng, mạnh mẽ (energetic).</li><li>Với <b>R1Q7</b>, từ <strong>\"gradually\"</strong> ở đoạn 3 mô tả quá trình các lợi ích sức khỏe xuất hiện một cách từng bước, từ từ qua thời gian rèn luyện. Từ này sát nghĩa nhất với chậm rãi, từ từ (slowly).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R1Q5):</b> Tìm đại từ <strong>\"they\"</strong> ở đoạn 1. Áp dụng quy tắc đọc ngược lại câu phía trước để xác định danh từ số nhiều được thay thế: câu trước giới thiệu về thiền và yoga (meditation and yoga) như hai phương pháp rèn luyện tâm - thân lâu đời. Đại từ này quy chiếu trực tiếp đến thiền và yoga.</li><li><b>Dạng câu hỏi Suy luận (R1Q8):</b> Kết hợp thông tin ở đoạn 3 về tầm quan trọng của việc duy trì thói quen tập luyện đều đặn (steady routine) để đạt hiệu quả tối ưu. Từ đó suy luận rằng những người chỉ tập thiền ngắn hạn hoặc không đều đặn sẽ nhận được kết quả yếu hơn/ít hơn nhiều so với người tập luyện kiên trì.</li><li><b>Dạng câu hỏi Thái độ của tác giả (R1Q10):</b> Phân tích sắc thái ngôn từ toàn bài: tác giả ghi nhận những lợi ích sức khỏe thực tế đã được khoa học chứng minh của thiền và yoga, nhưng đồng thời lưu ý người tập cần có sự kiên nhẫn và cẩn trọng đối với các bài tập thể chất nặng. Thái độ này thể hiện sự ủng hộ có cẩn trọng (cautiously positive).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết nhanh các câu hỏi <b>Quy chiếu</b> (R1Q5) và <b>Từ vựng</b> (R1Q3, R1Q7). Tiếp theo, tận dụng kỹ năng đọc quét định vị từ khóa để hoàn thành nhóm câu <b>Chi tiết</b> (R1Q1, R1Q4, R1Q9) và <b>Loại trừ</b> (R1Q6). Sau cùng, liên kết tư duy logic toàn bài để chọn đáp án cho các câu hỏi tổng hợp gồm <b>Suy luận</b> (R1Q8), <b>Thái độ tác giả</b> (R1Q10) và <b>Ý chính toàn bài</b> (R1Q2).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did early practitioners believe training the mind could achieve?</span>",
+              "options": [
+                "Better results only when combined with strict dietary rules",
+                "The complete elimination of any need for physical practice",
+                "A calm, settled state supported by physical stillness",
+                "Improved memory mainly for use in religious ceremonies"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Yoga without meditation is far more effective for serious health conditions",
+                "Scientific research proves meditation is the single best remedy for stress",
+                "Meditation and yoga spread globally and remain accessible to beginners",
+                "Meditation and yoga are difficult techniques best suited for experts"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"vigorous\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "vigilant",
+                "energetic",
+                "peaceful",
+                "traditional"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did researchers report about people who meditate consistently for several weeks?</span>",
+              "options": [
+                "Their sleep quality tended to improve",
+                "Their cortisol levels increased before dropping sharply",
+                "Their blood pressure rose noticeably at first",
+                "Their need for physical exercise disappeared completely"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"they\"</strong> in paragraph 1 refers to _______.</span>",
+              "options": [
+                "ancient religious texts",
+                "meditation and yoga",
+                "physical postures",
+                "early practitioners"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a benefit of regular meditation?</span>",
+              "options": [
+                "Improved quality of sleep",
+                "Lower levels of a stress-related hormone",
+                "Reduced blood pressure over time",
+                "Reduced risk of developing joint or back injuries"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"gradually\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "immediately",
+                "gratefully",
+                "slowly",
+                "rarely"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred about people who only practice meditation for short, irregular sessions?</span>",
+              "options": [
+                "Their blood pressure will rise as a direct result of the irregular sessions",
+                "They should switch entirely to yoga instead of meditation",
+                "They are likely to see much weaker results than those with a steady routine",
+                "They will still experience the exact same benefits as regular practitioners"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>According to the last paragraph, who is specifically advised to consult a doctor before attempting demanding yoga postures?</span>",
+              "options": [
+                "People who attend workplace wellness classes",
+                "People who have practiced yoga for over a year",
+                "People who prefer meditation over physical exercise",
+                "People with existing joint or back problems"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward meditation and yoga?</span>",
+              "options": [
+                "Strongly critical of yoga practice while favoring meditation techniques",
+                "Entirely neutral without expressing any personal view on the topic",
+                "Openly skeptical about the overall health benefits of both practices",
+                "Cautiously positive, noting real benefits along with patience"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Dust Bowl: An Environmental Crisis in Texas",
+            "text": "<p>During the 1930s, large areas of Texas and neighboring states became the center of one of the most severe environmental disasters in American history. What later became known as the Dust Bowl was not simply the product of a prolonged drought; rather, it emerged from a combination of natural conditions and decades of farming practices that had stripped the region's native grasses from millions of acres of land. Those grasses, deeply rooted and well suited to the semi-arid climate, had long held the topsoil in place even during dry periods.</p><p>Once farmers replaced native grassland with wheat and other row crops, the soil lost the protection it had relied on for centuries. When a severe drought struck in the early 1930s, the exposed, loosened topsoil had nothing left to hold it down, and <b>it</b> was this vulnerability—more than the drought alone—that turned a difficult season into a lasting <b>catastrophe</b>. Powerful winds swept across the dry fields, lifting enormous clouds of dust that could darken the sky for hours and, in the worst storms, travel hundreds of miles before finally settling. Farming families in the Texas Panhandle watched crops fail season after season, while fine dust worked its way into homes, wells, and even the lungs of those who could not avoid breathing it.</p><p>The human toll of the disaster extended well beyond ruined harvests. Thousands of families, unable to earn a living from land that no longer produced reliable crops, eventually abandoned their farms altogether. Many made the difficult decision to migrate toward California and other western states in search of work, joining a much larger wave of displacement that reshaped rural communities across the southern Plains. Not every family left, however; some stayed and adapted their methods, while government relief programs offered temporary assistance to those struggling the most.</p><p>In response to the crisis, federal and state agencies introduced a range of new farming techniques intended to prevent a similar disaster from happening again. Contour plowing, shelterbelts of trees planted to break the wind, and crop rotation were all promoted as ways to keep soil in place. While these measures did not fully undo the damage already done, they gradually reduced the likelihood of dust storms on a similar scale and reshaped how farmers across the Plains approached the land for generations afterward. Many of the conservation principles introduced during this period continue to influence agricultural policy today, long after the immediate crisis subsided.</p><p>Historians studying the period generally agree that the Dust Bowl offers an early and <b>instructive</b> example of how human activity can intensify a naturally occurring environmental event. Although drought conditions would likely have caused hardship regardless of farming practices, the scale and duration of the disaster owed a great deal to choices made well before the drought began. This lesson, some argue, remains relevant to environmental policy debates that continue in the present day.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q2):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu đầu tiên của đoạn 1 (thảm họa Dust Bowl) kết hợp với câu chủ đề của đoạn 2 (sự kết hợp giữa hạn hán và kỹ thuật canh tác) và đoạn 5 (bài học lịch sử cho chính sách). Lựa chọn phương án bao quát bức tranh tổng thể: Dust Bowl bắt nguồn từ sự kết hợp giữa thiên tai hạn hán và các quyết định canh tác của con người, dẫn đến những thay đổi lớn trong nông nghiệp.</li><li><b>Dạng câu hỏi Chi tiết (R2Q1, R4Q4 & R2Q9):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R2Q1</b>, quét các từ khóa \"native grasses\", \"before farming\" ở đoạn 1. Đoạn văn mô tả vai trò của cỏ bản địa là giữ cho lớp đất mặt cố định ngay cả trong những thời kỳ khô hạn (held the topsoil in place even during dry periods).</li><li>Với <b>R2Q4</b>, quét từ khóa \"shelterbelts of trees\" ở đoạn 4. Tìm lý do việc trồng các dải cây chắn gió được áp dụng: nhằm cản lực gió (break the wind) và giữ đất ở nguyên vị trí.</li><li>Với <b>R2Q9</b>, quét các từ khóa \"no longer earn a living\", \"abandoned\" ở đoạn 3. Nhận diện số phận của nhiều gia đình: họ buộc phải rời bỏ trang trại và di cư về phía tây (California) để tìm kiếm việc làm.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q6):</b> Đọc quét đoạn 3 để kiểm tra danh sách các phản ứng của người dân trước cuộc khủng hoảng: ở lại và thích nghi phương pháp mới (stayed and adapted), di cư sang các bang phía tây (migrate toward California), và dựa vào các chương trình cứu trợ của chính phủ (government relief programs). Tìm phương án chứa thông tin <i>không hề xuất hiện trong bài</i> (như việc đệ đơn kiện chính quyền liên bang).</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3 - R2Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R2Q3</b>, từ <strong>\"catastrophe\"</strong> ở đoạn 2 mô tả thảm họa môi trường nghiêm trọng do đợt hạn hán và đất bị xói mòn gây ra. Từ này đồng nghĩa với thảm họa, thiên tai (disaster).</li><li>Với <b>R2Q7</b>, từ <strong>\"instructive\"</strong> ở đoạn 5 mô tả sự kiện Dust Bowl là một ví dụ mang tính bài học/giáo dục sâu sắc cho các nhà hoạch định chính sách môi trường. Từ này sát nghĩa nhất với mang tính giáo dục, bài học (educational).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R2Q5):</b> Tìm đại từ <strong>\"it\"</strong> trong cấu trúc nhấn mạnh ở đoạn 2: \"...and it was this vulnerability...\". Áp dụng quy tắc đọc ngược lại vế trước để xác định thực thể tạo ra sự tổn thương: tình trạng đất mặt bị phơi ra và tơi xốp do mất lớp cỏ bảo vệ. Đại từ này quy chiếu trực tiếp đến sự tổn thương của lớp đất mặt tơi xốp.</li><li><b>Dạng câu hỏi Suy luận (R2Q8):</b> Đọc đoạn 5 về đánh giá của các nhà lịch sử. Tác giả nhấn mạnh rằng mặc dù hạn hán tự nhiên sẽ gây ra khó khăn, nhưng chính các quyết định canh tác từ trước đó đã làm trầm trọng thêm đáng kể quy mô và mức độ tàn phá của thảm họa. Tìm phương án phản ánh đúng mối quan hệ suy luận này.</li><li><b>Dạng câu hỏi Mục đích của tác giả (R2Q10):</b> Phân tích mục tiêu xuyên suốt bài viết: tác giả trình bày nguyên nhân lịch sử, hậu quả xã hội và các giải pháp nông nghiệp nhằm chứng minh cách tác động của con người kết hợp với điều kiện tự nhiên tạo nên một thảm họa môi trường. Chọn phương án miêu tả chính xác mục đích giải thích sự kết hợp này.</li></ul><p><b>Lời khuyên:</b> Bắt đầu bài làm bằng việc xử lý nhanh các câu hỏi <b>Quy chiếu</b> (R2Q5) và <b>Từ vựng</b> (R2Q3, R2Q7). Kế tiếp, tận dụng kỹ năng đọc quét để hoàn thành nhóm câu hỏi <b>Chi tiết</b> (R2Q1, R2Q4, R2Q9) và <b>Loại trừ</b> (R2Q6). Sau cùng, xâu chuỗi logic thông tin để chọn đáp án cho các câu tổng hợp bao gồm <b>Suy luận</b> (R2Q8), <b>Mục đích tác giả</b> (R2Q10) và <b>Ý chính toàn bài</b> (R2Q2).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what role did native grasses play before farming expanded in the region?</span>",
+              "options": [
+                "They were deliberately planted by early wheat farmers",
+                "They kept the topsoil in place even during dry periods",
+                "They were mainly valued as feed for livestock",
+                "They prevented any drought from occurring in the region"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "The Dust Bowl stemmed from drought and farming choices, driving major changes",
+                "Government relief programs served as the primary factor ending the crisis",
+                "Farmers in Texas strongly opposed every modern conservation technique introduced",
+                "The widespread disaster resulted strictly from severe natural drought conditions alone"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"catastrophe\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "category",
+                "improvement",
+                "disaster",
+                "controversy"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what was the purpose of planting shelterbelts of trees?</span>",
+              "options": [
+                "To offer temporary housing for displaced farming families",
+                "To provide additional farmland once wheat crops had failed",
+                "To replace the need for contour plowing entirely",
+                "To break the force of the wind and help keep soil in place"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 2 refers to _______.</span>",
+              "options": [
+                "the wheat crop",
+                "the severe drought",
+                "the Texas Panhandle",
+                "the exposed, loosened topsoil's vulnerability"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a response families had to the crisis?</span>",
+              "options": [
+                "Staying and adapting their farming methods",
+                "Filing formal lawsuits against the federal government",
+                "Migrating toward California and other western states",
+                "Relying on government relief programs"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"instructive\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "educational",
+                "controversial",
+                "destructive",
+                "instant"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the relationship between the drought and the scale of the Dust Bowl disaster?</span>",
+              "options": [
+                "The drought alone was fully responsible, regardless of any farming practices",
+                "Government relief programs were the main reason the drought became so severe",
+                "Farming decisions made before the drought significantly worsened its effects",
+                "The scale of the disaster had no connection to how the land had been farmed"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happened to many families who could no longer earn a living from their land?</span>",
+              "options": [
+                "They eventually abandoned their farms and migrated in search of work",
+                "They received guaranteed employment through new federal agencies",
+                "They switched permanently to raising livestock instead of crops",
+                "They were required by law to sell their land to the government"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in writing this passage?</span>",
+              "options": [
+                "To criticize local farming families directly for poor land management choices",
+                "To show how human actions combined with natural conditions created a disaster",
+                "To prove that federal conservation programs ultimately failed across affected regions",
+                "To recount personal survivor stories from families during the severe drought"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Uneven Landscape of American Retirement Savings",
+            "text": "<p>A worker who retires today at sixty-five with a median-sized nest egg is, statistically speaking, an outlier rather than a typical case. Surveys conducted over the past decade consistently show that nearly half of American households nearing retirement age hold less than fifty thousand dollars in dedicated retirement accounts, a figure that falls well short of what most financial planners consider sufficient to sustain even a modest standard of living for two or three decades. What complicates the picture further is that this shortfall is not evenly distributed; rather, it clusters sharply around income level, industry, and generation, producing a system in which comfortable retirement has become less a universal expectation and more a privilege tied to particular career paths.</p><p>Divide households into five income groups, and the <b>disparity</b> becomes stark: the top fifth holds roughly two-thirds of all retirement wealth in the country, while the bottom two-fifths combined hold barely five percent. This is not simply because wealthier households save a larger fraction of a similar income; higher earners are also more likely to work for employers who offer matching contributions, a benefit that can effectively double a worker's own savings rate over a career. Lower earners, by contrast, more frequently hold jobs — retail, food service, contract-based gig work — where no such matching exists, so even a disciplined saver among them accumulates far less by retirement age than an equally disciplined saver at a firm with a generous plan.</p><p>Generational data complicates a story that is sometimes told as simply \"older generations saved more.\" Baby boomers, now mostly at or near retirement, do hold considerably more in retirement accounts on average than millennials did at the same age, adjusted for inflation — but boomers also benefited from an era of more widespread pension coverage, coverage that has sharply declined for younger workers even as wages have not kept pace with the cost of housing and education. It would therefore be misleading to attribute the generational savings gap purely to differences in financial discipline; structural shifts in how employers compensate workers explain a substantial share of the difference.</p><p>Employer-sponsored plans remain the primary savings vehicle for most Americans who save at all, yet participation is far from universal. Only around half of private-sector workers currently have access to any employer-sponsored retirement plan, and access itself varies enormously by firm size: large corporations overwhelmingly offer such plans, while small businesses, which employ a substantial share of the American workforce, frequently do not. The rapid growth of gig and contract work over the past fifteen years has widened this gap further, since independent contractors are, by definition, excluded from employer-sponsored benefits altogether and must rely entirely on personal initiative to save.</p><p>Race and ethnicity add another layer that income alone does not fully explain. Even among households with comparable earnings, Black and Hispanic families hold measurably less in retirement savings than white families, a gap researchers attribute to a combination of factors — lower rates of employer plan access in industries where these groups are overrepresented, less accumulated family wealth to draw on during financial emergencies, and, in some studies, longer average gaps in employment history. Some economists caution that <b>these figures</b> likely understate the true disparity, since survey-based wealth data tends to <b>undercount</b> households at the very bottom of the distribution.</p><p>In response to widening gaps, a number of states have introduced auto-enrollment retirement programs for workers whose employers do not offer a plan, automatically deducting a small percentage of pay into a state-managed account unless the worker actively opts out. Early results from these programs are promising: participation rates under auto-enrollment tend to run far higher than under systems requiring workers to sign up voluntarily, since default behavior turns out to matter enormously in retirement decisions. Whether these state-level programs can meaningfully close a gap built up over decades, however, remains to be seen, and several researchers note that a few percentage points of automatic savings cannot fully substitute for stable, well-paid employment with employer matching.</p><p>Projecting these trends forward carries real uncertainty. Some analysts argue that rising longevity, if it continues at recent rates, will only widen the gap between households that can comfortably self-fund thirty years of retirement and those that cannot, while others suggest that expanding auto-enrollment nationally, combined with possible reforms to Social Security, could narrow the disparity somewhat over the coming decades. What most researchers agree on, cautiously, is that the current trajectory — left unaddressed — points toward a retirement system that increasingly sorts Americans by the jobs they held decades earlier rather than by how carefully they managed their money.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc đoạn 1 (thực trạng thâm hụt tài khoản hưu trí không đồng đều) kết hợp với các đoạn tiếp theo về chênh lệch thu nhập, yếu tố thế hệ, sắc tộc và các chính sách can thiệp. Lựa chọn phương án bao quát bức tranh tổng thể: khoản tiết kiệm hưu trí phản ánh các rào cản mang tính cấu trúc về thu nhập và hệ thống hơn là kỷ luật cá nhân đơn thuần.</li><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R3Q1</b>, quét các từ khóa \"higher earners\", \"accumulate more\", \"matching\" ở đoạn 2. Nhận diện lý do người có thu nhập cao tích lũy nhiều hơn: họ dễ làm việc cho các chủ lao động có chính sách đóng góp tương ứng (matching contributions) giúp gia tăng tỷ lệ tiết kiệm.</li><li>Với <b>R3Q5</b>, quét các từ khóa \"millennials\", \"boomers\", \"same age\" ở đoạn 3. Tìm các yếu tố cấu trúc giải thích sự khác biệt: sự suy giảm trợ cấp hưu trí (pension coverage) cùng với mức tăng lương chậm hơn chi phí nhà ở và giáo dục gia tăng.</li><li>Với <b>R3Q8</b>, quét các từ khóa \"auto-enrollment\", \"voluntary sign-up\" ở đoạn 6. Tìm nguyên nhân các chương trình tự động đăng ký đạt tỷ lệ tham gia cao hơn: tâm lý duy trì hành vi mặc định (default behavior) có tác động rất lớn đến quyết định của người lao động.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q6):</b> Đọc quét đoạn 4 & 5 về các nguyên nhân gây ra khoảng cách tiết kiệm theo sắc tộc dù có cùng mức thu nhập: ít được tiếp cận các gói hưu trí của doanh nghiệp, khoảng trống lịch sử làm việc kéo dài hơn, và ít có tài sản gia đình tích lũy cho tình huống khẩn cấp. Tìm phương án đưa ra thông tin <i>không hề xuất hiện trong bài</i> (như việc bị loại trừ hoàn toàn về mặt pháp lý khỏi các kế hoạch hưu trí).</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q2, R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R3Q2</b>, từ <strong>\"disparity\"</strong> ở đoạn 2 mô tả sự chênh lệch lớn về tài sản hưu trí giữa nhóm 20% giàu nhất và nhóm 40% thấp nhất. Do đó, từ này đồng nghĩa với sự mất cân bằng, chênh lệch (imbalance).</li><li>Với <b>R3Q7</b>, từ <strong>\"undercount\"</strong> ở đoạn 5 mô tả việc các số liệu thống kê trung bình có thể tính thiếu/đếm sót mức độ nghiêm trọng thực tế của khoảng cách tài sản. Từ này sát nghĩa nhất với đếm thiếu, thống kê thấp hơn thực tế (misrepresent by counting too few).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R3Q4):</b> Tìm cụm từ <strong>\"these figures\"</strong> ở đoạn 5. Áp dụng quy tắc đọc ngược lại câu/đoạn trước để xác định số liệu được nhắc tới: các con số thể hiện khoảng cách hưu trí giữa các nhóm sắc tộc có cùng mức thu nhập. Cụm từ quy chiếu trực tiếp đến các con số khoảng cách sắc tộc này.</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Đọc đoạn 6 & 7 về tác động của các chương trình tự động đăng ký hưu trí cấp tiểu bang. Mặc dù giúp tăng tỷ lệ tham gia của người lao động, tác giả lưu ý rằng bản thân các chương trình này khó có thể bù đắp hoàn toàn hàng thập kỷ bất lợi mang tính cấu trúc. Tác phẩm suy luận rằng các chính sách này làm tăng tỷ lệ tham gia nhưng chưa đủ để giải quyết triệt để bất bình đẳng lâu đời.</li><li><b>Dạng câu hỏi Thái độ của tác giả (R3Q10):</b> Phân tích giọng văn đoạn kết: tác giả đánh giá cao nỗ lực cải cách hành chính nhưng đồng thời nhấn mạnh sự phức tạp và các rủi ro cấu trúc chưa thể giải quyết nhanh chóng. Thái độ này thể hiện sự quan ngại có cẩn trọng (cautiously concerned).</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bằng cách xử lý nhanh nhóm câu hỏi <b>Quy chiếu</b> (R3Q4) và <b>Từ vựng</b> (R3Q2, R3Q7). Tiếp theo, tận dụng kỹ năng đọc quét định vị từ khóa để hoàn thành nhóm câu <b>Chi tiết</b> (R3Q1, R3Q5, R3Q8) và <b>Loại trừ</b> (R3Q6). Sau cùng, xâu chuỗi logic thông tin để chọn đáp án chuẩn xác cho các câu tổng hợp bao gồm <b>Suy luận</b> (R3Q9), <b>Thái độ tác giả</b> (R3Q10) và <b>Ý chính toàn bài</b> (R3Q3).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do higher earners tend to accumulate more retirement savings than lower earners with similar saving discipline?</span>",
+              "options": [
+                "They are legally required to contribute a larger fixed percentage of their income",
+                "They receive automatic government subsidies unavailable to lower-income workers",
+                "They typically retire several years later than lower-income workers do",
+                "They are more likely to work for employers offering matching contributions that boost their savings rate"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"disparity\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "estimate",
+                "dispersal",
+                "consistency",
+                "imbalance"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Gig economy reliance serves as the sole factor driving systemic retirement shortfalls",
+                "Retirement savings reflect structural income and systemic gaps rather than individual discipline",
+                "State-level automatic enrolment schemes have effectively resolved nationwide retirement disparities",
+                "Older demographic groups consistently demonstrated superior financial discipline across their working careers"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"these figures\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "state auto-enrollment participation rates",
+                "employer matching contribution percentages",
+                "the racial gaps in retirement savings among comparable-income households",
+                "projected longevity trends for future retirees"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>What is one structural factor — beyond generational spending habits — that helps explain why millennials have saved less than boomers did at the same age?</span>",
+              "options": [
+                "Millennial workers remain largely unaware of basic tax-advantaged retirement accounts",
+                "Cultural preferences have shifted toward prioritizing immediate lifestyle and discretionary travel expenses",
+                "Pension coverage declined while wage growth lagged behind rising housing and education costs",
+                "Federal legislation reduced maximum annual contribution thresholds for private-sector retirement plans"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as contributing to the racial retirement savings gap among households with comparable earnings?</span>",
+              "options": [
+                "Lower employer plan access in industries where these groups are overrepresented",
+                "Longer average gaps in employment history in some studies",
+                "A complete legal exclusion of these groups from all employer-sponsored plans",
+                "Less accumulated family wealth available during financial emergencies"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"undercount\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "exclude deliberately",
+                "misrepresent by counting too few",
+                "recalculate periodically",
+                "overestimate"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do auto-enrollment programs tend to achieve higher participation than voluntary sign-up systems?</span>",
+              "options": [
+                "Default behavior strongly drives worker participation choices",
+                "Employees are legally prohibited from opting out of automatic enrolment options",
+                "Voluntary enrolment systems remain restricted exclusively to short-term independent contractors",
+                "State-managed automatic schemes provide substantially higher employer contribution rates"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>Based on the passage, what can be inferred about the likely effect of state auto-enrollment programs on the overall savings gap?</span>",
+              "options": [
+                "They have already been proven to eliminate the racial and generational gaps described earlier in the passage",
+                "They have had no measurable effect on participation rates among any group of workers",
+                "They primarily benefit high earners who already have access to employer-sponsored plans",
+                "They may raise participation but are unlikely on their own to fully offset decades of structural disadvantage"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the future of the American retirement savings gap?</span>",
+              "options": [
+                "Optimistic, expecting existing administrative reforms to eliminate structural disparities rapidly",
+                "Cautiously concerned, highlighting troubling trends while acknowledging uncertainty",
+                "Dismissive, regarding systemic savings inequalities as insignificant policy concerns",
+                "Critical, placing primary responsibility on individual workers for poor long-term financial planning"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Naming Practices Across Diasporas: A Comparative Look at Cambodian-American and Korean-American Names",
+            "text": "<p>Names do more than identify a person; they may also, some researchers argue, encode a family's negotiation with belonging, memory, and assimilation pressure, though the strength of that encoding appears to vary considerably depending on which diaspora community is examined. A study conducted by a researcher at the University of Toronto, drawing on several decades of naming records from two immigrant communities in North America, suggests that Cambodian-American and Korean-American families have arrived at strikingly different — and not always predictable — naming strategies since their respective waves of migration began in the twentieth century.</p><p>Korean-American naming patterns, the study found, have shifted in a fairly linear direction over successive generations: names that pair a Korean given name with an English middle name were common among children born to first-generation immigrant parents, whereas by the third generation, fully Anglicized given names — with a Korean name retained only as a private or ceremonial marker — had become the dominant pattern. This <b>trajectory</b>, the researcher notes, does not appear to reflect a rejection of heritage so much as a calculated response to workplace and school environments in which an unfamiliar given name was, anecdotally at least, associated with subtler forms of professional disadvantage.</p><p>Cambodian-American naming patterns, however — complicated by the community's arrival under very different historical circumstances, largely as refugees following the Cambodian genocide of the late 1970s rather than through the more voluntary migration pathways that shaped much of Korean immigration — did not follow this same linear Anglicization curve. Names in refugee-processing documentation were frequently altered, misspelled, or reordered by immigration officials unfamiliar with Khmer naming conventions, in which family names traditionally precede given names; this bureaucratic disruption, rather than any generational preference, accounts for a substantial share of the naming irregularities the researcher documented across Cambodian-American records, particularly among those who arrived as adults in the first wave.</p><p>What may be surprising is that later-generation Cambodian-American parents, rather than continuing toward fuller Anglicization as Korean-American families largely did, have in some documented cases reversed course, deliberately giving children traditional Khmer given names that their own immigrant parents had, under pressure or confusion, abandoned. The researcher is careful to note that this reversal should not be read as a uniform trend across the entire community — the available records suggest <b>it</b> characterizes a meaningful minority of families rather than the majority — but where it does occur, it appears concentrated among third-generation parents who did not personally experience the disruption of the refugee resettlement process firsthand.</p><p><b>[1]</b> Several explanations for this divergence have been proposed, none of which the researcher treats as fully conclusive on its own. <b>[2]</b> One is that Korean immigration, occurring under comparatively more stable and voluntary conditions, allowed for a more gradual, less traumatic negotiation between heritage and assimilation, whereas Cambodian naming was shaped abruptly by crisis rather than by gradual family deliberation. <b>[3]</b> Another is that the Khmer-heritage reclamation observed in later generations may parallel broader patterns documented among other refugee-origin communities, in which a generation once removed from direct trauma feels more freedom to reconnect with practices their parents had, out of necessity, set aside. <b>[4]</b> A third, more tentative explanation holds that increased public visibility of Cambodian cultural heritage in recent decades may have reduced some of the professional stigma that once made Anglicization feel necessary, though the researcher stresses that this factor alone cannot account for the pattern's concentration among specifically third-generation families.</p><p>It would be a mistake, the researcher cautions, to treat either community's naming trajectory as representative of immigrant naming practices generally, since the historical circumstances of migration — whether voluntary or forced, gradual or abrupt — appear to shape naming outcomes as much as, or more than, generational distance from the country of origin does. Even within the Cambodian-American sample, families who arrived through later, more stable migration pathways showed naming patterns closer to the Korean-American trajectory than to those of refugee-era arrivals, a finding the researcher considers among the study's more significant contributions.</p><p>Taken together, these findings suggest that naming is not simply a passive marker of assimilation proceeding at a fixed generational pace, but rather an active, sometimes reversible negotiation shaped by the specific conditions under which a family's migration occurred. Whether this pattern would replicate among other diaspora communities with similarly divergent migration histories, the researcher acknowledges, remains an open question that would require comparative data this study did not attempt to gather.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu đầu tiên của đoạn 1 (tên gọi thể hiện thuộc tính văn hóa) kết hợp với nhận định xuyên suốt toàn bài so sánh giữa hai cộng đồng nhập cư: hoàn cảnh di cư (bối cảnh lịch sử, tự nguyện hay tị nạn) tác động mạnh mẽ đến quy luật đặt tên hơn là khoảng cách thế hệ đơn thuần.</li><li><b>Dạng câu hỏi Chi tiết (R4Q3 & R4Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu):<ul><li>Với <b>R4Q3</b>, quét các từ khóa \"Korean-American\", \"Cambodian-American\", \"trajectories\" ở đoạn 2 & 3. Đối sánh nguyên nhân: sự chuyển dịch của cộng đồng người Hàn mang tính tự nguyện/chủ động thích nghi với môi trường làm việc, trong khi sự thay đổi ở cộng đồng người Campuchia xuất phát từ những xáo trộn thủ tục hành chính khi tị nạn.</li><li>Với <b>R4Q7</b>, quét các từ khóa \"significant findings\", \"later Cambodian immigrants\" ở đoạn 5. Nhận diện phát hiện quan trọng của nhà nghiên cứu: các nhóm nhập cư Campuchia sau này (di cư tự nguyện) có xu hướng đặt tên tương tự như mô hình của người Mỹ gốc Hàn hơn là nhóm tị nạn giai đoạn đầu.</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q5):</b> Đọc quét đoạn 5 để kiểm tra các lý thuyết được đưa ra để giải thích cho sự đảo ngược (quay lại dùng tên Khmer truyền thống) ở thế hệ thứ ba: thế hệ trẻ cảm thấy tự do hơn khi kết nối lại với cội nguồn, sự gia tăng nhận diện văn hóa Campuchia giúp giảm định kiến xã hội. Tìm phương án đưa ra thông tin <i>không hề xuất hiện trong bài</i> (như một chính sách quốc gia khuyến khích khôi phục tên gốc).</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q2 - R4Q6):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh):<ul><li>Với <b>R4Q2</b>, từ <strong>\"trajectory\"</strong> ở đoạn 2 mô tả hướng phát triển/chuyển biến của quy luật đặt tên qua các thế hệ. Do đó, từ này đồng nghĩa với đường hướng/tiến trình phát triển theo thời gian (path of development over time).</li><li>Với <b>R4Q6</b>, từ <strong>\"tentative\"</strong> ở đoạn 5 mô tả các giải thích hiện tại vẫn chỉ là giả thuyết ban đầu, chưa được khẳng định tuyệt đối. Từ này sát nghĩa nhất với mang tính tạm thời, chưa chắc chắn (provisional and uncertain).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu (R4Q4):</b> Tìm đại từ <strong>\"it\"</strong> ở đoạn 4. Áp dụng quy tắc đọc ngược lại câu phía trước: vế trước thảo luận về hiện tượng các gia đình thế hệ thứ ba quay trở lại sử dụng tên gọi truyền thống Khmer cho con cái. Đại từ này quy chiếu trực tiếp đến sự đảo ngược về xu hướng đặt tên truyền thống này.</li><li><b>Dạng câu hỏi Chèn câu vào vị trí phù hợp (R4Q8):</b> Đọc kỹ câu cần chèn: câu này đưa ra phản biện (\"Yet each explanation...\") rằng các lý thuyết hiện tại chưa giải thích được tại sao sự đảo ngược lại tập trung chủ yếu ở thế hệ thứ ba mà không phải thế hệ thứ hai. Vị trí chèn phù hợp nhất là vị trí <b>[4]</b>, ngay sau khi bài viết vừa liệt kê xong các giả thuyết giải thích ở đoạn 5.</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Đọc tổng thể bài viết và chú ý đến đánh giá của tác giả ở đoạn 1 và đoạn cuối. Mặc dù khoảng cách thế hệ có ảnh hưởng, nhưng việc so sánh hai nhóm người nhập cư cho thấy yếu tố thế hệ đơn thuần là không đủ để giải thích nếu không tính đến hoàn cảnh/bối cảnh di cư.</li><li><b>Dạng câu hỏi Thái độ của tác giả (R4Q10):</b> Xem xét đoạn kết của bài viết khi đề cập đến việc mở rộng kết quả nghiên cứu sang các cộng đồng nhập cư khác. Tác giả thể hiện thái độ thận trọng, xem việc áp dụng rộng rãi kết quả này là một câu hỏi mở cần thêm các nghiên cứu thực nghiệm trong tương lai (cautious, open question needing further research).</li></ul><p><b>Lời khuyên:</b> Hãy bắt đầu bài làm bằng việc hoàn thành nhanh nhóm câu hỏi <b>Quy chiếu</b> (R4Q4) và <b>Từ vựng</b> (R4Q2, R4Q6). Tiếp theo, tận dụng kỹ năng đọc quét định vị từ khóa để xử lý các câu hỏi <b>Chi tiết</b> (R4Q3, R4Q7), <b>Loại trừ</b> (R4Q5) và <b>Chèn câu</b> (R4Q8). Sau cùng, xâu chuỗi lập luận logic toàn bài để chọn đáp án chuẩn xác cho các câu tổng hợp bao gồm <b>Suy luận</b> (R4Q9), <b>Thái độ tác giả</b> (R4Q10) và <b>Ý chính toàn bài</b> (R4Q1).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Korean-American families abandoned traditional names soon after arrival",
+                "Migration circumstances shape naming patterns more than generational distance alone",
+                "Bureaucratic errors fully account for naming changes across all communities",
+                "All North American immigrant groups fully Anglicize names by the third generation"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"trajectory\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "cultural celebration",
+                "path of development over time",
+                "official document",
+                "sudden reversal"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>Why did Korean-American and Cambodian-American naming patterns follow different trajectories in their early generations?</span>",
+              "options": [
+                "Cambodian families arrived much earlier and had more time to adapt gradually",
+                "Korean shifts were voluntary, whereas Cambodian changes stemmed from bureaucratic disruptions",
+                "Korean families were legally required to adopt Anglicized names upon entry",
+                "Korean archives were destroyed during resettlement, leaving only Cambodian records"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"it\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "the linear trajectory of Cambodian name Anglicization",
+                "the trend of restoring traditional Khmer given names",
+                "the bureaucratic alteration of immigrant documents",
+                "the overall shift toward Korean-style naming patterns"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> presented as a proposed explanation for the Cambodian-American naming reversal?</span>",
+              "options": [
+                "Younger generations feeling freer to reconnect with cultural heritage",
+                "Korean immigration occurring under far more stable historical conditions",
+                "Greater public visibility of Cambodian culture reducing social stigma",
+                "A national policy encouraging refugee families to restore original names"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"tentative\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "widely disproven",
+                "provisional and uncertain",
+                "firmly established",
+                "officially documented"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the researcher consider one of the study's more significant findings?</span>",
+              "options": [
+                "All Cambodian-American families systematically restored traditional Khmer names over time",
+                "Later Cambodian immigrants mirrored Korean-American patterns more than refugee-era arrivals",
+                "Later Korean arrivals exhibited naming trends similar to early Cambodian refugees",
+                "Naming irregularities occurred at identical frequencies across all surveyed families"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Yet each explanation, taken alone, struggles to account for why the reversal appears concentrated so specifically among third-generation rather than second-generation parents.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>Based on the passage as a whole, what can be inferred about the researcher's view of generational distance as an explanation for naming change?</span>",
+              "options": [
+                "Generational distance serves as the single primary predictor of naming shifts",
+                "Generational distance bears no meaningful connection to immigrant naming trends",
+                "Generational distance influences Korean families but has zero effect on Cambodians",
+                "Generational distance alone is insufficient, as migration context plays an equally strong role"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward generalizing these findings to other immigrant communities?</span>",
+              "options": [
+                "Certain that migration context is irrelevant when examining other diaspora groups",
+                "Dismissive, regarding the study's conclusions as inapplicable outside these two groups",
+                "Cautious, treating broader generalizations as an open question needing further research",
+                "Fully confident that identical patterns will emerge across every immigrant community"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your close friend, Linh.</p> She has invited you to her brother's wedding and asked for your response.",
+          "content": "<p class='mb-1'>My brother is getting married next month and I would love for you to be there to celebrate with us.</p><ul><li>Say whether you can attend the wedding on that day</li><li>Mention whether you will come alone or with your family</li><li>Ask any questions you have about the wedding or offer to help with preparations</li></ul>",
+          "description": "Write an email responding to Linh. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><p>Đây là dạng <strong>Informal Email</strong> (Thư thân mật) vì người viết cho bạn thân, nên văn phong cần gần gũi, tự nhiên. Bài yêu cầu bạn trả lời ba nội dung chính: xác nhận có thể tham dự đám cưới hay không, cho biết sẽ đi một mình hay cùng gia đình, và có thể hỏi thêm thông tin hoặc đề nghị giúp đỡ chuẩn bị. Bạn cần viết tối thiểu <strong>120 từ</strong> và phải trả lời đầy đủ tất cả các gợi ý trong đề, tránh bỏ sót bất kỳ ý nào vì đây là tiêu chí quan trọng trong Task Fulfillment.</p><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Linh,</li><li><strong>Opening:</strong> Cảm ơn lời mời và bày tỏ cảm xúc. Ví dụ: Thank you so much for inviting me to your brother's wedding, I am truly delighted for him.</li><li><strong>Body 1:</strong> Xác nhận có tham dự được hay không. Ví dụ: I am happy to let you know that I will definitely be able to attend the wedding.</li><li><strong>Body 2:</strong> Cho biết đi một mình hay cùng gia đình. Ví dụ: I will be coming with my husband, as he would love to celebrate this special occasion with your family.</li><li><strong>Closing:</strong> Hỏi thêm thông tin hoặc đề nghị giúp đỡ. Ví dụ: Please let me know if there is anything I can help with before the big day.</li><li><strong>Sign-off:</strong> Kết thư thân mật. Ví dụ: Best wishes, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng thì Hiện tại đơn và Tương lai đơn (will) để nói về kế hoạch tham dự đám cưới. Nên đa dạng hoá từ vựng, tránh lặp lại từ \"wedding\" hay \"attend\" quá nhiều lần bằng cách dùng các từ đồng nghĩa. Câu văn nên có sự liên kết chặt chẽ giữa các ý bằng các từ nối phù hợp.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Wedding ceremony:</strong> Lễ cưới</li><li><strong>To attend / be present at:</strong> Tham dự</li><li><strong>Reception:</strong> Tiệc chiêu đãi</li><li><strong>Congratulations:</strong> Lời chúc mừng</li><li><strong>Special occasion:</strong> Dịp đặc biệt</li><li><strong>To look forward to:</strong> Mong chờ điều gì đó</li><li><strong>Guest list:</strong> Danh sách khách mời</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>In addition / Besides:</strong> Bên cạnh đó</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>As for:</strong> Còn về việc</li><li><strong>Finally:</strong> Cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I am absolutely delighted to hear that...:</strong> Tôi vô cùng vui mừng khi nghe rằng...</li><li><strong>I can't wait to celebrate with you:</strong> Tôi không thể chờ để ăn mừng cùng bạn</li><li><strong>It means a lot to me that you invited me:</strong> Việc bạn mời tôi có ý nghĩa rất lớn</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Sử dụng ngôn ngữ quá trang trọng như \"Dear Madam\" thay vì xưng hô thân mật với bạn bè.</li><li>Không trả lời đầy đủ cả ba yêu cầu trong đề bài (có tham dự không, đi cùng ai, và thông tin/giúp đỡ thêm).</li><li>Quên phần chào hỏi mở đầu hoặc phần kết thư, khiến bố cục thư bị thiếu.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã trả lời đủ 3 nội dung chính của đề bài chưa.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 120 từ.</li><li>Xem lại cách xưng hô và văn phong có phù hợp với thư thân mật hay không.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tưởng tượng bạn đang thực sự viết thư cho một người bạn thân, giữ giọng văn tự nhiên và chân thành. Điều quan trọng nhất là trả lời đầy đủ, rõ ràng các câu hỏi mà bạn của bạn đưa ra.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Public transportation, including buses, trains, and subways, plays an important role in modern cities, offering an alternative to private vehicles for millions of commuters every day.</p><p class='mb-1'>While public transportation systems help reduce traffic congestion and pollution, they also come with certain limitations such as overcrowding, delays, and limited coverage in some areas.</p><p class='mb-1'><strong>Discuss the advantages and disadvantages of public transportation.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages and disadvantages of public transportation. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><p>Đây là dạng bài <strong>Advantages and Disadvantages Essay</strong> (Ưu điểm và Nhược điểm), yêu cầu bạn phân tích cả mặt lợi và mặt hại của phương tiện giao thông công cộng. Cần chú ý không thiên hẳn về một phía như bài Opinion, mà phải trình bày cân bằng cả hai khía cạnh. Bài viết yêu cầu tối thiểu <strong>250 từ</strong> và cần có ví dụ cụ thể để minh hoạ cho từng luận điểm, tránh viết chung chung không có dẫn chứng.</p><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu chủ đề và nêu rằng bài viết sẽ phân tích cả ưu và nhược điểm. Ví dụ: Public transportation has become an integral part of urban life, bringing both benefits and drawbacks to city dwellers.</li><li><strong>Body 1 (Advantages):</strong> Topic sentence nêu lợi ích, sau đó giải thích và cho ví dụ. Ví dụ: One of the most significant advantages of public transportation is that it helps reduce traffic congestion and air pollution.</li><li><strong>Body 2 (Disadvantages):</strong> Topic sentence nêu hạn chế, giải thích, cho ví dụ. Ví dụ: However, public transportation also has certain drawbacks, such as overcrowding during peak hours.</li><li><strong>Conclusion:</strong> Tóm tắt lại hai mặt và đưa ra nhận định chung. Ví dụ: In conclusion, although public transportation has some limitations, its benefits to society clearly outweigh its downsides.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><p>Sử dụng thì Hiện tại đơn để diễn đạt sự thật và xu hướng chung. Mỗi đoạn thân bài nên phát triển ý bằng cách giải thích (explanation) và đưa ví dụ cụ thể (example) để tăng tính thuyết phục. Tránh lặp lại cụm \"public transportation\" nhiều lần bằng cách dùng các cách diễn đạt thay thế. Câu chủ đề (thesis statement) ở phần mở bài cần nêu rõ bài viết sẽ bàn về cả hai mặt.</p><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Traffic congestion:</strong> Tắc nghẽn giao thông</li><li><strong>Carbon emissions:</strong> Khí thải carbon</li><li><strong>Commuters:</strong> Người đi làm bằng phương tiện công cộng</li><li><strong>Overcrowding:</strong> Tình trạng quá tải</li><li><strong>Punctuality:</strong> Tính đúng giờ</li><li><strong>Infrastructure:</strong> Cơ sở hạ tầng</li><li><strong>Affordable fares:</strong> Giá vé phải chăng</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>On the one hand / On the other hand:</strong> Một mặt / Mặt khác</li><li><strong>Furthermore / Moreover:</strong> Hơn nữa (Thêm ý)</li><li><strong>Nevertheless / However:</strong> Tuy nhiên (Đối lập)</li><li><strong>As a result / Consequently:</strong> Do đó (Nguyên nhân - kết quả)</li><li><strong>For instance / For example:</strong> Ví dụ như (Đưa ví dụ)</li><li><strong>In conclusion / To sum up:</strong> Tóm lại (Kết luận)</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Public transit system:</strong> Thay cho \"public transportation\".</li><li><strong>Mass transportation methods:</strong> Thay cho \"public transportation\".</li><li><strong>Urban commuting options:</strong> Thay cho \"ways of traveling in the city\".</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>Despite its drawbacks, ... still plays a vital role:</strong> Dùng để nhấn mạnh lợi ích vượt trội dù có hạn chế.</li><li><strong>Compared to private vehicles, ... proves to be more...:</strong> Dùng để so sánh giữa hai phương tiện.</li><li><strong>One possible solution to this problem would be to...:</strong> Dùng khi đề xuất giải pháp khắc phục nhược điểm.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ tập trung viết về ưu điểm hoặc nhược điểm mà bỏ qua mặt còn lại.</li><li>Không có ví dụ cụ thể để minh hoạ cho các luận điểm, khiến bài viết chung chung.</li><li>Thiếu câu chủ đề (topic sentence) rõ ràng ở đầu mỗi đoạn thân bài.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã trình bày cân bằng cả hai mặt ưu và nhược điểm chưa.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 250 từ.</li><li>Xem lại các từ nối đã được sử dụng hợp lý giữa các đoạn chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy giữ thái độ khách quan khi phân tích cả hai mặt của vấn đề, không nên thiên vị quá mức về một phía. Sự rõ ràng trong lập luận và ví dụ thực tế sẽ giúp bài viết thuyết phục hơn.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "breakfast",
+            "mobile phones"
+          ],
+          "questions": [
+            "What do you usually have for breakfast?",
+            "Do you think breakfast is the most important meal of the day? Why?",
+            "Has your breakfast routine changed since you were a child?",
+            "How often do you use your mobile phone every day?",
+            "What do you mainly use your mobile phone for?",
+            "Do you think people rely too much on mobile phones nowadays?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần 1 kéo dài 3 phút với 6 câu hỏi, kiểm tra khả năng giao tiếp xã hội tự nhiên của bạn.</li><li><strong>Topic A (Bữa sáng):</strong> Câu 1-3 hỏi về thói quen ăn sáng, quan điểm về tầm quan trọng của bữa sáng và sự thay đổi thói quen theo thời gian - kiểm tra khả năng miêu tả và giải thích quan điểm cá nhân.</li><li><strong>Topic B (Điện thoại di động):</strong> Câu 4-6 hỏi về tần suất sử dụng, mục đích sử dụng và quan điểm về sự phụ thuộc vào điện thoại - kiểm tra khả năng đưa ra ý kiến và tranh luận nhẹ.</li><li>Tiêu chí chấm điểm gồm: Độ trôi chảy (Fluency), Vốn từ vựng (Vocabulary), Ngữ pháp (Grammar), Phát âm (Pronunciation).</li><li>Nên phân bổ khoảng 25-35 giây cho mỗi câu, cân bằng thời gian giữa Topic A và Topic B, tránh nói quá dài ở câu đầu rồi hụt hơi ở câu sau.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>ARE</strong> (Answer - Reason - Example) cho trình độ B1/B2 để câu trả lời có chiều sâu thay vì chỉ trả lời một câu ngắn.</li><li><strong>Ví dụ Topic A:</strong> \"I usually have a simple breakfast like bread and eggs, because I don't have much time in the morning before going to school.\"</li><li><strong>Ví dụ Topic B:</strong> \"I use my phone mostly for messaging and checking social media, as it helps me stay connected with friends and family.\"</li><li>Luôn tự hỏi Why?/How? sau khi trả lời để mở rộng ý, tránh câu trả lời cụt chỉ một dòng.</li><li>Dùng một câu chuyển ý mượt mà khi giám khảo chuyển từ Topic A sang Topic B, ví dụ: \"Speaking of daily habits, I'd also like to mention how I use my phone.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Giữ tốc độ nói ổn định, dùng các từ đệm như \"well\", \"actually\", \"you know\" để tránh khoảng lặng dài.</li><li>Về thì: dùng Hiện tại đơn cho thói quen hằng ngày (I usually...), dùng Hiện tại hoàn thành khi nói về sự thay đổi (My habits have changed a lot since...).</li><li>Nếu bí từ, hãy diễn giải (paraphrase) thay vì im lặng, ví dụ thay \"cereal\" bằng \"a type of breakfast food made from grains\".</li><li>Từ vựng Topic A: \"a balanced diet\" (chế độ ăn cân bằng), \"to skip breakfast\" (bỏ bữa sáng), \"nutritious\" (bổ dưỡng).</li><li>Từ vựng Topic B: \"to stay connected\" (giữ liên lạc), \"screen time\" (thời gian dùng màn hình), \"addicted to\" (nghiện).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"a quick bite\" - ăn nhanh, ăn vội</li><li>\"to fuel the body\" - nạp năng lượng cho cơ thể</li><li>\"a heavy/light breakfast\" - bữa sáng nhiều/ít calo</li><li>\"a multi-purpose device\" - thiết bị đa chức năng</li><li>\"to browse the internet\" - lướt mạng</li><li>\"overly reliant on\" - quá phụ thuộc vào</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"Firstly / Secondly\" - Thứ nhất / Thứ hai, dùng để liệt kê ý</li><li>\"In addition\" - Thêm vào đó, dùng để bổ sung ý</li><li>\"However\" - Tuy nhiên, dùng khi đối lập ý</li><li>\"As a result\" - Kết quả là, dùng nêu hệ quả</li><li>\"For example\" - Ví dụ như, dùng khi đưa ra minh chứng cụ thể</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"Personally, I think...\" - ví dụ: \"Personally, I think breakfast is essential for concentration.\" (Cá nhân tôi nghĩ...)</li><li>\"In my opinion...\" - ví dụ: \"In my opinion, skipping breakfast can affect our health.\" (Theo ý kiến của tôi...)</li><li>\"From my point of view...\" - ví dụ: \"From my point of view, phones are useful but can be distracting.\" (Theo quan điểm của tôi...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes/No\" rồi im lặng mà không giải thích thêm - đây là lỗi nghiêm trọng nhất khiến điểm Fluency thấp.</li><li>Với Topic A: chỉ liệt kê món ăn mà không nêu lý do hay cảm nhận cá nhân.</li><li>Với Topic B: trả lời chung chung \"I use it a lot\" mà không cụ thể hóa mục đích sử dụng.</li><li>Chia sai thì, ví dụ dùng thì tương lai khi mô tả thói quen hiện tại.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng cụm câu giờ: \"That's an interesting question, let me think for a second.\"</li><li>Nếu quên từ, hãy mô tả đặc điểm hoặc công dụng của vật đó thay vì dừng lại giữa chừng.</li><li>Với Topic A, nếu quên tên món ăn, có thể mô tả: \"something made from eggs and bread\" thay vì bỏ cuộc.</li><li>Với Topic B, nếu quên từ chuyên ngành công nghệ, hãy dùng từ đơn giản như \"an app for chatting\" thay vì tên ứng dụng cụ thể.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy coi đây là một cuộc trò chuyện thân mật với giám khảo, không phải một bài kiểm tra căng thẳng.</li><li>Chuyển đổi tâm thế linh hoạt khi chuyển từ Topic A (bữa sáng) sang Topic B (điện thoại) để tránh nói lẫn lộn hai chủ đề.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố gắng dùng từ vựng phức tạp gây vấp váp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>You are planning a weekend activity with your friends.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Go on a hiking adventure in the mountains</li><li>Option 2: Visit a museum and relax in a park</li><li>Option 3: Spend the day relaxing at a spa</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Tình huống xoay quanh việc lên kế hoạch cho một hoạt động cuối tuần với bạn bè, với 3 lựa chọn: leo núi, thăm bảo tàng kết hợp công viên, hoặc thư giãn tại spa.</li><li>Tiêu chí chấm điểm gồm Fluency, Vocabulary, Grammar và khả năng lập luận logic.</li><li>Thời gian: 4 phút, khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E</strong> (Introduction - Comparison/Body - End): giới thiệu tình huống, so sánh 3 lựa chọn, kết luận lựa chọn tốt nhất.</li><li>Option 1 (hiking): \"Hiking would be a great way to exercise and enjoy nature, though it might be too tiring for those who are not physically active.\"</li><li>Option 2 (museum & park): \"Visiting a museum combined with relaxing in a park offers both cultural enrichment and a calm atmosphere, which suits a wide range of people.\"</li><li>Option 3 (spa): \"A spa day would help everyone relax and de-stress, but it can be quite costly for a group of friends.\"</li><li>Neo lập luận vào bối cảnh đời sống sinh viên thực tế, ví dụ nhắc đến ngân sách hạn chế hoặc lịch học bận rộn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách biệt từng cái, ví dụ: \"Unlike hiking, which requires good physical stamina, a spa day is more relaxing but less engaging.\"</li><li>Về thì: dùng Câu điều kiện loại 1 hoặc modal verbs (would/could) để đưa ra dự đoán, ví dụ \"This option would allow us to bond as a group.\"</li><li>Paraphrase từ \"relaxing\" bằng \"soothing\" hoặc \"calming\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"to unwind\" - thư giãn, xả stress</li><li>\"physically demanding\" - đòi hỏi thể lực cao</li><li>\"budget-friendly\" - phù hợp túi tiền</li><li>\"to bond as a group\" - gắn kết nhóm bạn</li><li>\"cultural enrichment\" - làm giàu vốn hiểu biết văn hóa</li><li>\"a change of scenery\" - thay đổi không khí</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"On the other hand\" - Mặt khác, dùng để đối lập ý</li><li>\"Compared to\" - So với, dùng để so sánh</li><li>\"Nevertheless\" - Tuy nhiên, dùng khi nêu điểm bất lợi</li><li>\"Taking everything into account\" - Xét tổng thể, dùng khi kết luận</li><li>\"Similarly\" - Tương tự, dùng khi hai lựa chọn có điểm chung</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I would go for...\" - ví dụ: \"I would go for Option 2 because it suits everyone's interests.\" (Tôi sẽ chọn...)</li><li>\"If I had to choose, I'd say...\" - ví dụ: \"If I had to choose, I'd say the museum and park option is the most balanced.\" (Nếu phải chọn, tôi sẽ nói...)</li><li>\"What appeals to me most is...\" - ví dụ: \"What appeals to me most is the relaxing atmosphere of the park.\" (Điều hấp dẫn tôi nhất là...)</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"good\"/\"bad\" liên tục thay vì dùng tính từ học thuật hơn như \"practical\", \"suitable\", \"impractical\".</li><li>Không đưa ra kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng chuyên biệt, hãy chuyển hướng sang bàn về yếu tố chi phí hoặc thời gian.</li><li>Dùng câu giờ: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một lựa chọn, hãy chuyển sang phân tích lựa chọn tiếp theo rồi quay lại sau.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như người ra quyết định thực sự - lựa chọn nào bền vững và phù hợp với cả nhóm nhất?</li><li>Dù chọn phương án nào, vẫn nên đưa ra một gợi ý cải thiện nhỏ để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The positive effects of volunteering on young people's personal development",
+          "mindmap": {
+            "title": "Positive Effects of Volunteering",
+            "ideas": [
+              "Types of volunteer activities",
+              "Personal skills and growth gained",
+              "Benefits for the community and society",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Why do you think young people should get involved in volunteer work?",
+            "What challenges might someone face when volunteering?",
+            "Do you think schools should require students to do volunteer work?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển ý về lợi ích của hoạt động tình nguyện đối với sự phát triển cá nhân của người trẻ, dựa trên 3 nhánh mindmap và 1 ý tưởng cá nhân (nhánh thứ 4 có thể là \"the long-term impact on career opportunities\").</li><li>Tiêu chí chấm điểm gồm Fluency, Vocabulary, Grammar, khả năng phát triển ý mạch lạc.</li><li>Thời gian 5 phút: khoảng 3-3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>FEEL</strong> (Point - Explanation - Example - Link) để phát triển từng nhánh mindmap một cách mạch lạc.</li><li><strong>Ví dụ 1 (mở bài):</strong> \"Today, I would like to talk about how volunteering positively affects young people's personal growth.\"</li><li><strong>Ví dụ 2 (nhánh cá nhân):</strong> \"In addition, volunteering can open up unexpected career opportunities by helping students build a strong network and practical experience.\"</li><li>Khi nói về \"Types of volunteer activities\", nên nêu ví dụ cụ thể như dạy học miễn phí, dọn dẹp môi trường, hỗ trợ người già.</li><li>Bám sát mindmap để tránh lặp ý hoặc lạc đề giữa các nhánh.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm từ chuyển tiếp mượt mà giữa các nhánh mindmap, ví dụ \"Moving on to my next point...\"</li><li>Về thì: dùng Hiện tại đơn cho sự thật hiển nhiên (Volunteering helps...) kết hợp Hiện tại hoàn thành cho kinh nghiệm tích lũy (Many students have gained valuable skills through...).</li><li>Paraphrase từ \"volunteering\" bằng \"community service\" hoặc \"unpaid voluntary work\" để tránh lặp từ nhiều lần.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>\"to give back to the community\" - đóng góp lại cho cộng đồng</li><li>\"to broaden one's horizons\" - mở rộng tầm nhìn</li><li>\"interpersonal skills\" - kỹ năng giao tiếp giữa người với người</li><li>\"a sense of responsibility\" - tinh thần trách nhiệm</li><li>\"to make a tangible difference\" - tạo ra sự thay đổi rõ rệt</li><li>\"selfless act\" - hành động vô vị lợi</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>\"To begin with\" - Trước hết, dùng khi mở đầu nhánh ý đầu tiên</li><li>\"Furthermore\" - Hơn nữa, dùng để bổ sung ý</li><li>\"Not only... but also...\" - Không chỉ... mà còn..., dùng để nhấn mạnh hai lợi ích</li><li>\"On top of that\" - Bên cạnh đó, dùng khi thêm ý mới</li><li>\"In conclusion\" - Tóm lại, dùng khi kết luận bài nói</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>\"I firmly believe that...\" - ví dụ: \"I firmly believe that volunteering shapes a person's character.\" (Tôi tin chắc rằng...)</li><li>\"It seems to me that...\" - ví dụ: \"It seems to me that young volunteers often become more empathetic.\" (Đối với tôi có vẻ như...)</li><li>\"There is no doubt that...\" - ví dụ: \"There is no doubt that volunteering benefits both individuals and society.\" (Không nghi ngờ gì rằng...)</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>\"Why do you think young people should get involved in volunteer work?\" - Trả lời: vì nó giúp phát triển kỹ năng mềm, mở rộng mối quan hệ và nuôi dưỡng lòng đồng cảm từ sớm.</li><li>\"What challenges might someone face when volunteering?\" - Trả lời: khó khăn về thời gian, thiếu kinh nghiệm ban đầu, hoặc đôi khi thiếu sự hỗ trợ từ tổ chức.</li><li>\"Do you think schools should require students to do volunteer work?\" - Trả lời: nên khuyến khích thay vì bắt buộc, để giữ được tinh thần tự nguyện thực sự của hoạt động này.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê ý mà không giải thích hay đưa ví dụ cụ thể, khiến bài nói thiếu chiều sâu.</li><li>Quên nhánh ý cá nhân (nhánh thứ 4) - nên chuẩn bị trước một ý tưởng riêng.</li><li>Nói quá lâu ở phần mở đầu khiến không còn thời gian trả lời follow-up questions.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Khi bí ý, hãy liên hệ đến trải nghiệm thực tế ở trường đại học hoặc đời sống hằng ngày để có thêm ví dụ.</li><li>Dùng câu giờ học thuật: \"That is a complex issue. If we evaluate it from a societal viewpoint...\"</li><li>Nếu quên từ chuyên môn, hãy dùng từ đồng nghĩa đơn giản hoặc mô tả ngắn gọn thay vì dừng lại.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ thực tế từ góc độ xã hội và nhà tuyển dụng - vì sao trải nghiệm tình nguyện lại có giá trị.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố then chốt để đạt điểm cao, quan trọng hơn số lượng từ vựng khó.</li><li>Luôn giữ giọng nói tự tin và nhiệt tình, vì chủ đề này mang tính tích cực và truyền cảm hứng.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

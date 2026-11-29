@@ -14,6 +14,7 @@ import type { Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { handler, me, notFound } from '../../core/http';
 import { pid, vnDateStr } from './learner.shared';
+import { withFlashcards } from './course-cards';
 
 export const studyPlanRouter = Router();
 
@@ -174,6 +175,6 @@ studyPlanRouter.post(
     segs.push({ from, start: plan.today });
     const studyPlans = { ...(settings.studyPlans ?? {}), [courseId]: segs };
     await prisma.user.update({ where: { id: userId }, data: { settings: { ...settings, studyPlans } as Prisma.InputJsonObject } });
-    return buildPlan(userId, courseId);
+    return withFlashcards(await buildPlan(userId, courseId), userId);
   })
 );

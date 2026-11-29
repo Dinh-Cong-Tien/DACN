@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import { coursesRouter } from './courses';
 import { testsRouter } from './tests';
+import { mindmapsRouter } from './mindmaps';
 import { lexiconRouter } from './lexicon';
 
 /**
@@ -11,4 +12,5 @@ export const catalogRouter = Router();
 
 catalogRouter.use(coursesRouter);
 catalogRouter.use(testsRouter);
+catalogRouter.use(mindmapsRouter);
 catalogRouter.use(lexiconRouter);

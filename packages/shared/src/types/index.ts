@@ -15,7 +15,20 @@ export type QuestionType =
   | 'FILL_IN_BLANK'
   | 'MATCHING'
   | 'ESSAY'
-  | 'SPEAKING_AUDIO';
+  | 'SPEAKING_AUDIO'
+  /** Bài nói ghi âm (tên enum trong CSDL) */
+  | 'SPEAKING_RESPONSE';
+
+/** Cấu hình bài tự luận / bài nói (question.task_config) */
+export interface ITaskConfig {
+  title?: string;
+  minutes?: number;
+  /** Viết: số từ tối thiểu */
+  minWords?: number;
+  /** Nói: giây chuẩn bị, giây trả lời tối đa */
+  prepSec?: number;
+  responseSec?: number;
+}
 
 export type AttemptStatus = 'IN_PROGRESS' | 'SUBMITTED' | 'GRADING' | 'COMPLETED' | 'EXPIRED';
 
@@ -80,6 +93,10 @@ export interface IQuestion {
   passageId?: string | null;
   passage?: IPassage | null;
   orderInPassage?: number;
+  /** Ảnh gắn với câu (vd. VSTEP Speaking Part 3) */
+  imageUrl?: string | null;
+  /** Bài Viết / Nói: tiêu đề, thời gian, số từ tối thiểu, thời gian chuẩn bị */
+  taskConfig?: ITaskConfig | null;
   /** Bản dịch câu hỏi + phương án (chỉ khi xem lại bài) */
   translationVi?: string | null;
   /** Script nghe = lời đọc trong audio của câu (chỉ khi xem lại bài): P1 4 câu mô tả, P2 câu hỏi + 3 câu đáp, P3/P4 lời thoại + phần đọc câu hỏi */

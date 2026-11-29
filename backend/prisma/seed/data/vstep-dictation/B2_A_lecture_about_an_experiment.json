@@ -1,0 +1,244 @@
+{
+  "id": "B2_A_lecture_about_an_experiment",
+  "title": "B2 A Lecture About An Experiment",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/b2/B2_A_lecture_about_an_experiment.mp3"
+  },
+  "duration": 168.08,
+  "total": 29,
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.04,
+      "end": 12.8,
+      "en": "In today's lecture, we are going to be talking about experiments, and I thought it might be interesting for you all to learn about the world's oldest continuously running laboratory experiment that is still going today.",
+      "vi": "Trong bài giảng hôm nay, chúng ta sẽ nói về các thí nghiệm, và thầy nghĩ các em sẽ thấy thú vị khi tìm hiểu về thí nghiệm chạy liên tục lâu nhất thế giới, đến giờ vẫn đang tiếp diễn.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 13.36,
+      "end": 18.4,
+      "en": "In fact, it holds the Guinness world record for being the longest running experiment.",
+      "vi": "Thực ra, nó đang giữ kỷ lục Guinness thế giới về thí nghiệm kéo dài lâu nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 18.72,
+      "end": 23.36,
+      "en": "This experiment began in 1927 and has been going ever since.",
+      "vi": "Thí nghiệm này bắt đầu từ năm 1927 và vẫn kéo dài đến tận bây giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 24.24,
+      "end": 32.85,
+      "en": "It's called the pitch drop experiment, and it was created by Professor Thomas Parnell at the University of Queensland, Australia.",
+      "vi": "Nó có tên là thí nghiệm giọt hắc ín, do giáo sư Thomas Parnell ở Đại học Queensland, Úc, thực hiện.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 33.73,
+      "end": 45.25,
+      "en": "Parnell was the university's first physics professor, and he wanted to show in this experiment that everyday materials such as pitch can have quite surprising properties.",
+      "vi": "Parnell là giáo sư vật lý đầu tiên của trường, và qua thí nghiệm này, ông muốn cho thấy những vật liệu quen thuộc như hắc ín có thể có những tính chất khá bất ngờ.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 46.29,
+      "end": 50.53,
+      "en": "You see, when pitch is at room temperature, it feels solid.",
+      "vi": "Các em biết đấy, ở nhiệt độ phòng, hắc ín sờ vào thấy như chất rắn.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 51.01,
+      "end": 53.01,
+      "en": "You can easily break it with a hammer.",
+      "vi": "Có thể dễ dàng dùng búa đập vỡ nó.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 53.55,
+      "end": 55.3,
+      "en": "However, it isn't, in fact, solid.",
+      "vi": "Tuy nhiên, thực ra nó không phải chất rắn.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 55.39,
+      "end": 61.95,
+      "en": "At room temperature, pitch is many billions of times more viscous than water, but it's actually fluid.",
+      "vi": "Ở nhiệt độ phòng, hắc ín đặc quánh hơn nước hàng tỷ lần, nhưng thực ra nó vẫn là chất lỏng.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 62.75,
+      "end": 66.67,
+      "en": "In 1927, Professor Parnell took a sample of pitch.",
+      "vi": "Năm 1927, giáo sư Parnell lấy một mẫu hắc ín.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 67.15,
+      "end": 70.27,
+      "en": "He heated it and poured it into a glass funnel.",
+      "vi": "Ông đun nóng rồi đổ vào một chiếc phễu thủy tinh.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 70.67,
+      "end": 73.87,
+      "en": "He allowed the pitch to cool and settle for three years.",
+      "vi": "Ông để hắc ín nguội và lắng trong ba năm.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 74.43,
+      "end": 78.03,
+      "en": "He then turned the funnel upside down and cut the top off it.",
+      "vi": "Sau đó ông úp ngược chiếc phễu và cắt bỏ phần đầu bịt kín.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 79.08,
+      "end": 82.76,
+      "en": "Since then, the pitch has slowly dropped out of the funnel.",
+      "vi": "Từ đó đến nay, hắc ín cứ chậm chạp nhỏ giọt ra khỏi phễu.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 83.08,
+      "end": 84.04,
+      "en": "How slowly?",
+      "vi": "Chậm đến mức nào?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 84.36,
+      "end": 87.88,
+      "en": "Well, the first drop took eight years to fall.",
+      "vi": "Giọt đầu tiên mất tám năm mới rơi.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 88.28,
+      "end": 91.8,
+      "en": "It took another 40 years for another five drops to fall.",
+      "vi": "Phải mất thêm 40 năm nữa mới có thêm năm giọt rơi xuống.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 92.2,
+      "end": 96.6,
+      "en": "Today, it's been almost 90 years since the experiment started.",
+      "vi": "Đến nay, thí nghiệm đã bắt đầu được gần 90 năm.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 97.24,
+      "end": 100.2,
+      "en": "Only nine drops have fallen from the funnel.",
+      "vi": "Mà mới chỉ có chín giọt rơi khỏi phễu.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 100.44,
+      "end": 107.24,
+      "en": "The last drop fell in April 2014, and the next one is expected to fall in the 2020s.",
+      "vi": "Giọt gần nhất rơi vào tháng Tư năm 2014, và giọt tiếp theo dự kiến sẽ rơi vào những năm 2020.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 108.25,
+      "end": 111.43,
+      "en": "The experiment has a tragic story associated with it.",
+      "vi": "Thí nghiệm này gắn liền với một câu chuyện buồn.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 111.53,
+      "end": 115.05,
+      "en": "Professor Parnell died without seeing a pitch drop.",
+      "vi": "Giáo sư Parnell qua đời mà chưa một lần được thấy giọt hắc ín rơi.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 115.53,
+      "end": 122.49,
+      "en": "His replacement, Professor John Mainstone, became responsible for the pitch drop experiment from 1961.",
+      "vi": "Người kế nhiệm ông, giáo sư John Mainstone, phụ trách thí nghiệm từ năm 1961.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 122.81,
+      "end": 135.87,
+      "en": "He held the job for 52 years and missed seeing the drop fall three times by a day in 1977, by just five minutes in 1988, and finally in 2000",
+      "vi": "Ông làm công việc này suốt 52 năm, và ba lần lỡ mất khoảnh khắc giọt rơi: năm 1977 lỡ mất một ngày, năm 1988 lỡ đúng năm phút, và cuối cùng là năm 2000,",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 135.88,
+      "end": 143.83,
+      "en": "when the webcam that was recording the experiment suffered a power outage for 20 minutes, during which time the pitch dropped.",
+      "vi": "khi webcam ghi hình thí nghiệm bị mất điện 20 phút, và đúng lúc đó giọt hắc ín rơi xuống.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 144.39,
+      "end": 148.61,
+      "en": "The pitch drop experiment is something we can all participate in now.",
+      "vi": "Giờ đây ai cũng có thể theo dõi thí nghiệm giọt hắc ín.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 148.71,
+      "end": 154.47,
+      "en": "There's a live web stream that allows anyone to watch the glass funnel and wait for the fateful moment.",
+      "vi": "Có một kênh phát trực tiếp trên mạng để bất kỳ ai cũng có thể ngắm chiếc phễu thủy tinh và chờ đợi khoảnh khắc định mệnh.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 154.79,
+      "end": 163.91,
+      "en": "A similar experiment to the Queensland pitch drop was set up in Dublin, and the video of the moment the pitch actually dropped went viral on the Internet.",
+      "vi": "Một thí nghiệm tương tự cũng được thực hiện ở Dublin, và video quay lại khoảnh khắc giọt hắc ín rơi đã gây sốt trên mạng.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 164.56,
+      "end": 169.12,
+      "en": "It's interesting to see how a very slow event can spread news so quickly.",
+      "vi": "Thật thú vị khi một sự kiện chậm chạp đến thế lại lan truyền nhanh đến vậy.",
+      "canSkip": false
+    }
+  ]
+}

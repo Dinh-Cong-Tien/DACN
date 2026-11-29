@@ -1,0 +1,648 @@
+{
+ "topic": "Travel & Transport",
+ "slug": "travel-and-transport",
+ "isHot": true,
+ "image": "/img/words/travel-transport.webp",
+ "words": [
+  {
+   "vocabulary": "Intermodal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪntərˈmoʊdl/",
+   "viWord": "Liên phương thức vận tải",
+   "sentenceSample": "Intermodal transport systems combine rail, road, and sea freight efficiently.",
+   "viSentenceSample": "Hệ thống vận tải liên phương thức kết hợp hiệu quả vận chuyển đường sắt, đường bộ và đường biển."
+  },
+  {
+   "vocabulary": "Deregulation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdiːˌreɡjuˈleɪʃn/",
+   "viWord": "Sự bãi bỏ quy định",
+   "sentenceSample": "Airline deregulation has led to lower fares but also reduced service on some routes.",
+   "viSentenceSample": "Sự bãi bỏ quy định ngành hàng không đã dẫn đến giá vé thấp hơn nhưng cũng giảm dịch vụ trên một số tuyến."
+  },
+  {
+   "vocabulary": "Embarkation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌembɑːrˈkeɪʃn/",
+   "viWord": "Sự lên tàu",
+   "sentenceSample": "Passengers were asked to proceed to the embarkation point two hours before departure.",
+   "viSentenceSample": "Hành khách được yêu cầu đến điểm lên tàu hai giờ trước khi khởi hành."
+  },
+  {
+   "vocabulary": "Disembarkation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdɪsembɑːrˈkeɪʃn/",
+   "viWord": "Sự xuống tàu",
+   "sentenceSample": "Disembarkation was delayed due to a technical issue at the arrival terminal.",
+   "viSentenceSample": "Việc xuống tàu bị trì hoãn do sự cố kỹ thuật tại cảng đến."
+  },
+  {
+   "vocabulary": "Nomadic",
+   "typeOfWord": "adj",
+   "transcribed": "/noʊˈmædɪk/",
+   "viWord": "Du mục",
+   "sentenceSample": "A growing number of remote workers have adopted a nomadic lifestyle, traveling constantly.",
+   "viSentenceSample": "Ngày càng nhiều người làm việc từ xa đã áp dụng lối sống du mục, liên tục di chuyển."
+  },
+  {
+   "vocabulary": "Thoroughfare",
+   "typeOfWord": "n",
+   "transcribed": "/ˈθɜːrəfer/",
+   "viWord": "Đường giao thông chính",
+   "sentenceSample": "The main thoroughfare through the city was closed due to a major accident.",
+   "viSentenceSample": "Con đường giao thông chính qua thành phố đã bị đóng cửa do một vụ tai nạn nghiêm trọng."
+  },
+  {
+   "vocabulary": "Bespoke travel",
+   "typeOfWord": "phrase",
+   "transcribed": "/bɪˈspoʊk ˈtrævl/",
+   "viWord": "Du lịch theo yêu cầu riêng",
+   "sentenceSample": "High-end clients prefer bespoke travel experiences tailored to their specific preferences.",
+   "viSentenceSample": "Khách hàng cao cấp thích những trải nghiệm du lịch theo yêu cầu riêng phù hợp với sở thích cụ thể của họ."
+  },
+  {
+   "vocabulary": "Logistics",
+   "typeOfWord": "n",
+   "transcribed": "/ləˈdʒɪstɪks/",
+   "viWord": "Hậu cần",
+   "sentenceSample": "Efficient logistics are essential for the smooth operation of global supply chains.",
+   "viSentenceSample": "Hậu cần hiệu quả là điều cần thiết cho hoạt động trơn tru của các chuỗi cung ứng toàn cầu."
+  },
+  {
+   "vocabulary": "Wayfinding",
+   "typeOfWord": "n",
+   "transcribed": "/ˈweɪfaɪndɪŋ/",
+   "viWord": "Hệ thống chỉ dẫn đường",
+   "sentenceSample": "Good wayfinding signage is critical for passengers navigating large international airports.",
+   "viSentenceSample": "Biển hiệu chỉ dẫn đường tốt rất quan trọng cho hành khách di chuyển trong các sân bay quốc tế lớn."
+  },
+  {
+   "vocabulary": "Repatriation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌriːpætriˈeɪʃn/",
+   "viWord": "Sự hồi hương",
+   "sentenceSample": "The embassy arranged the repatriation of stranded citizens after the crisis.",
+   "viSentenceSample": "Đại sứ quán đã sắp xếp việc hồi hương cho các công dân bị mắc kẹt sau cuộc khủng hoảng."
+  },
+  {
+   "vocabulary": "Hyperloop",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhaɪpərluːp/",
+   "viWord": "Đường ống vận tải siêu tốc",
+   "sentenceSample": "The hyperloop concept promises to transport passengers between cities at speeds exceeding 1,000 km/h.",
+   "viSentenceSample": "Khái niệm hyperloop hứa hẹn vận chuyển hành khách giữa các thành phố với tốc độ vượt quá 1.000 km/h."
+  },
+  {
+   "vocabulary": "Fare evasion",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈfer ɪˌveɪʒn/",
+   "viWord": "Trốn vé",
+   "sentenceSample": "Fare evasion costs public transport systems billions of dollars in lost revenue annually.",
+   "viSentenceSample": "Việc trốn vé khiến các hệ thống giao thông công cộng mất hàng tỷ đô la doanh thu mỗi năm."
+  },
+  {
+   "vocabulary": "Supersonic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌsuːpərˈsɒnɪk/",
+   "viWord": "Siêu thanh",
+   "sentenceSample": "Supersonic aircraft could potentially cut transatlantic flight times in half.",
+   "viSentenceSample": "Máy bay siêu thanh có thể cắt giảm một nửa thời gian bay xuyên Đại Tây Dương."
+  },
+  {
+   "vocabulary": "Disruptive technology",
+   "typeOfWord": "phrase",
+   "transcribed": "/dɪsˈrʌptɪv tekˈnɒlədʒi/",
+   "viWord": "Công nghệ đột phá",
+   "sentenceSample": "Ride-hailing apps represent a disruptive technology that has transformed the taxi industry.",
+   "viSentenceSample": "Các ứng dụng gọi xe là công nghệ đột phá đã thay đổi ngành taxi."
+  },
+  {
+   "vocabulary": "Pedestrianization",
+   "typeOfWord": "n",
+   "transcribed": "/pəˌdestriənɪˈzeɪʃn/",
+   "viWord": "Sự biến thành khu vực đi bộ",
+   "sentenceSample": "The pedestrianization of the city center has boosted retail sales and improved air quality.",
+   "viSentenceSample": "Việc biến trung tâm thành phố thành khu vực đi bộ đã thúc đẩy doanh thu bán lẻ và cải thiện chất lượng không khí."
+  },
+  {
+   "vocabulary": "Overflight",
+   "typeOfWord": "n",
+   "transcribed": "/ˈoʊvərflaɪt/",
+   "viWord": "Quyền bay qua không phận",
+   "sentenceSample": "The airline had to reroute flights after overflight rights were revoked.",
+   "viSentenceSample": "Hãng hàng không phải định tuyến lại các chuyến bay sau khi quyền bay qua không phận bị thu hồi."
+  },
+  {
+   "vocabulary": "Bilateral agreement",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌbaɪˈlætərəl əˈɡriːmənt/",
+   "viWord": "Hiệp định song phương",
+   "sentenceSample": "The two countries signed a bilateral agreement to expand air travel between them.",
+   "viSentenceSample": "Hai nước đã ký kết một hiệp định song phương để mở rộng đường hàng không giữa hai nước."
+  },
+  {
+   "vocabulary": "Multimodal transport",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌmʌltiˈmoʊdl ˈtrænspɔːrt/",
+   "viWord": "Vận tải đa phương thức",
+   "sentenceSample": "Multimodal transport solutions reduce costs and improve delivery efficiency.",
+   "viSentenceSample": "Các giải pháp vận tải đa phương thức giảm chi phí và cải thiện hiệu quả giao hàng."
+  },
+  {
+   "vocabulary": "Urban sprawl",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɜːrbən sprɔːl/",
+   "viWord": "Sự phình to đô thị",
+   "sentenceSample": "Urban sprawl has increased commute times and dependency on private vehicles.",
+   "viSentenceSample": "Sự phình to đô thị đã làm tăng thời gian đi lại và sự phụ thuộc vào phương tiện cá nhân."
+  },
+  {
+   "vocabulary": "Sluggish traffic",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈslʌɡɪʃ ˈtræfɪk/",
+   "viWord": "Giao thông chậm chạp",
+   "sentenceSample": "Sluggish traffic on the motorway added two hours to our journey.",
+   "viSentenceSample": "Giao thông chậm chạp trên đường cao tốc đã thêm hai giờ cho hành trình của chúng tôi."
+  },
+  {
+   "vocabulary": "Cartography",
+   "typeOfWord": "n",
+   "transcribed": "/kɑːrˈtɒɡrəfi/",
+   "viWord": "Khoa học vẽ bản đồ",
+   "sentenceSample": "Modern cartography relies heavily on satellite data and geographic information systems.",
+   "viSentenceSample": "Khoa học vẽ bản đồ hiện đại phụ thuộc nhiều vào dữ liệu vệ tinh và hệ thống thông tin địa lý."
+  },
+  {
+   "vocabulary": "Fuel surcharge",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈfjuːəl ˈsɜːrtʃɑːrdʒ/",
+   "viWord": "Phụ phí nhiên liệu",
+   "sentenceSample": "Airlines impose a fuel surcharge that fluctuates with global oil prices.",
+   "viSentenceSample": "Các hãng hàng không áp đặt phụ phí nhiên liệu dao động theo giá dầu toàn cầu."
+  },
+  {
+   "vocabulary": "Emigration",
+   "typeOfWord": "n",
+   "transcribed": "/ˌemɪˈɡreɪʃn/",
+   "viWord": "Sự di cư ra nước ngoài",
+   "sentenceSample": "Economic hardship has driven mass emigration from several countries in the region.",
+   "viSentenceSample": "Khó khăn kinh tế đã thúc đẩy làn sóng di cư hàng loạt ra nước ngoài từ một số quốc gia trong khu vực."
+  },
+  {
+   "vocabulary": "Ancillary services",
+   "typeOfWord": "phrase",
+   "transcribed": "/ænˈsɪləri ˈsɜːrvɪsɪz/",
+   "viWord": "Dịch vụ phụ trợ",
+   "sentenceSample": "Budget airlines generate significant revenue from ancillary services such as seat upgrades and baggage fees.",
+   "viSentenceSample": "Các hãng hàng không giá rẻ tạo ra doanh thu đáng kể từ các dịch vụ phụ trợ như nâng cấp ghế và phí hành lý."
+  },
+  {
+   "vocabulary": "Peak travel season",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌpiːk ˈtrævl ˈsiːzn/",
+   "viWord": "Mùa du lịch cao điểm",
+   "sentenceSample": "Flight prices soar during peak travel seasons such as the summer holidays.",
+   "viSentenceSample": "Giá vé máy bay tăng vọt trong mùa du lịch cao điểm như kỳ nghỉ hè."
+  },
+  {
+   "vocabulary": "Vehicular",
+   "typeOfWord": "adj",
+   "transcribed": "/vɪˈhɪkjələr/",
+   "viWord": "Thuộc về phương tiện giao thông",
+   "sentenceSample": "Vehicular access to the old town is restricted during festival periods.",
+   "viSentenceSample": "Việc tiếp cận bằng phương tiện giao thông vào khu phố cổ bị hạn chế trong thời gian lễ hội."
+  },
+  {
+   "vocabulary": "Nonstop service",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌnɒnˈstɒp ˈsɜːrvɪs/",
+   "viWord": "Dịch vụ bay thẳng không dừng",
+   "sentenceSample": "The airline recently launched a nonstop service between Ho Chi Minh City and London.",
+   "viSentenceSample": "Hãng hàng không vừa ra mắt dịch vụ bay thẳng không dừng giữa Thành phố Hồ Chí Minh và London."
+  },
+  {
+   "vocabulary": "Diaspora",
+   "typeOfWord": "n",
+   "transcribed": "/daɪˈæspərə/",
+   "viWord": "Cộng đồng người xa xứ",
+   "sentenceSample": "The Vietnamese diaspora maintains strong cultural ties with their homeland through regular visits.",
+   "viSentenceSample": "Cộng đồng người Việt xa xứ duy trì mối liên hệ văn hóa mạnh mẽ với quê hương qua những chuyến thăm thường xuyên."
+  },
+  {
+   "vocabulary": "Transit visa",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈtrænsɪt ˈviːzə/",
+   "viWord": "Visa trung chuyển",
+   "sentenceSample": "Travelers from certain countries require a transit visa even when passing through the airport.",
+   "viSentenceSample": "Du khách từ một số quốc gia cần visa trung chuyển ngay cả khi chỉ quá cảnh qua sân bay."
+  },
+  {
+   "vocabulary": "Congestion charge",
+   "typeOfWord": "phrase",
+   "transcribed": "/kənˈdʒestʃən tʃɑːrdʒ/",
+   "viWord": "Phí ùn tắc giao thông",
+   "sentenceSample": "London's congestion charge has successfully reduced the number of vehicles entering the city center.",
+   "viSentenceSample": "Phí ùn tắc giao thông của London đã thành công trong việc giảm số lượng xe vào trung tâm thành phố."
+  },
+  {
+   "vocabulary": "Airspace",
+   "typeOfWord": "n",
+   "transcribed": "/ˈerˌspeɪs/",
+   "viWord": "Không phận",
+   "sentenceSample": "The country closed its airspace to foreign aircraft following the diplomatic dispute.",
+   "viSentenceSample": "Đất nước này đã đóng không phận đối với máy bay nước ngoài sau tranh chấp ngoại giao."
+  },
+  {
+   "vocabulary": "Sustainable tourism",
+   "typeOfWord": "phrase",
+   "transcribed": "/səˈsteɪnəbl ˈtʊərɪzəm/",
+   "viWord": "Du lịch bền vững",
+   "sentenceSample": "Sustainable tourism aims to minimize environmental impact while maximizing benefits for local communities.",
+   "viSentenceSample": "Du lịch bền vững nhằm giảm thiểu tác động môi trường trong khi tối đa hóa lợi ích cho cộng đồng địa phương."
+  },
+  {
+   "vocabulary": "Overtourism",
+   "typeOfWord": "n",
+   "transcribed": "/ˌoʊvərˈtʊərɪzəm/",
+   "viWord": "Du lịch quá tải",
+   "sentenceSample": "Overtourism has degraded the natural environment and cultural heritage of many popular destinations.",
+   "viSentenceSample": "Du lịch quá tải đã làm suy thoái môi trường tự nhiên và di sản văn hóa của nhiều điểm đến nổi tiếng."
+  },
+  {
+   "vocabulary": "Carrier",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkæriər/",
+   "viWord": "Hãng vận chuyển",
+   "sentenceSample": "Low-cost carriers have made air travel accessible to a much wider population.",
+   "viSentenceSample": "Các hãng vận chuyển giá rẻ đã giúp việc đi lại bằng máy bay trở nên tiếp cận được với nhiều người hơn."
+  },
+  {
+   "vocabulary": "Geopolitical route",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌdʒiːoʊpəˈlɪtɪkl ruːt/",
+   "viWord": "Tuyến đường có yếu tố địa chính trị",
+   "sentenceSample": "Airlines must carefully plan geopolitical routes to avoid conflict zones and restricted airspace.",
+   "viSentenceSample": "Các hãng hàng không phải lên kế hoạch cẩn thận cho các tuyến đường có yếu tố địa chính trị để tránh vùng xung đột và không phận hạn chế."
+  },
+  {
+   "vocabulary": "Emigrant remittance",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈemɪɡrənt rɪˈmɪtəns/",
+   "viWord": "Kiều hối",
+   "sentenceSample": "Emigrant remittances play a vital role in sustaining the economies of many developing nations.",
+   "viSentenceSample": "Kiều hối đóng vai trò quan trọng trong việc duy trì nền kinh tế của nhiều quốc gia đang phát triển."
+  },
+  {
+   "vocabulary": "Interconnectivity",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntəkəˌnektɪˈvɪti/",
+   "viWord": "Sự kết nối liên thông",
+   "sentenceSample": "High-speed rail networks improve the interconnectivity of cities and stimulate economic growth.",
+   "viSentenceSample": "Mạng lưới đường sắt cao tốc cải thiện sự kết nối liên thông giữa các thành phố và kích thích tăng trưởng kinh tế."
+  },
+  {
+   "vocabulary": "Nautical mile",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈnɔːtɪkl maɪl/",
+   "viWord": "Hải lý",
+   "sentenceSample": "The vessel was located approximately 200 nautical miles off the coast.",
+   "viSentenceSample": "Con tàu nằm cách bờ biển khoảng 200 hải lý."
+  },
+  {
+   "vocabulary": "Seamless journey",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌsiːmləs ˈdʒɜːrni/",
+   "viWord": "Hành trình liền mạch",
+   "sentenceSample": "Transport planners aim to create a seamless journey from door to destination for all passengers.",
+   "viSentenceSample": "Các nhà quy hoạch giao thông nhằm tạo ra một hành trình liền mạch từ cửa nhà đến điểm đến cho tất cả hành khách."
+  },
+  {
+   "vocabulary": "Freight forwarding",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈfreɪt ˈfɔːrwərdɪŋ/",
+   "viWord": "Giao nhận hàng hóa quốc tế",
+   "sentenceSample": "The company specializes in freight forwarding between Asia and Europe.",
+   "viSentenceSample": "Công ty chuyên về giao nhận hàng hóa quốc tế giữa châu Á và châu Âu."
+  },
+  {
+   "vocabulary": "Decarbonization of transport",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌdiːkɑːrbənaɪˈzeɪʃn əv ˈtrænspɔːrt/",
+   "viWord": "Sự khử carbon trong vận tải",
+   "sentenceSample": "The decarbonization of transport is central to achieving global climate targets.",
+   "viSentenceSample": "Sự khử carbon trong vận tải là trọng tâm để đạt được các mục tiêu khí hậu toàn cầu."
+  },
+  {
+   "vocabulary": "Expatriate",
+   "typeOfWord": "n",
+   "transcribed": "/ˈekspətriət/",
+   "viWord": "Người sống và làm việc ở nước ngoài",
+   "sentenceSample": "A large expatriate community has settled in Dubai due to its tax-free income policies.",
+   "viSentenceSample": "Một cộng đồng người sống và làm việc ở nước ngoài lớn đã định cư tại Dubai nhờ chính sách thu nhập miễn thuế."
+  },
+  {
+   "vocabulary": "Turnaround time",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈtɜːrəraʊnd taɪm/",
+   "viWord": "Thời gian xoay vòng",
+   "sentenceSample": "Short turnaround times allow budget airlines to maximize the number of daily flights.",
+   "viSentenceSample": "Thời gian xoay vòng ngắn cho phép các hãng hàng không giá rẻ tối đa hóa số chuyến bay hàng ngày."
+  },
+  {
+   "vocabulary": "Hinterland",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhɪntərlənd/",
+   "viWord": "Vùng nội địa xa trung tâm",
+   "sentenceSample": "Improved rail connections are needed to bring the economic benefits of the port to the hinterland.",
+   "viSentenceSample": "Cần cải thiện kết nối đường sắt để đưa lợi ích kinh tế của cảng đến vùng nội địa xa trung tâm."
+  },
+  {
+   "vocabulary": "Mobility as a service",
+   "typeOfWord": "phrase",
+   "transcribed": "/moʊˈbɪlɪti æz ə ˈsɜːrvɪs/",
+   "viWord": "Di chuyển như một dịch vụ",
+   "sentenceSample": "Mobility as a service platforms allow users to plan and pay for all transport needs in one app.",
+   "viSentenceSample": "Các nền tảng di chuyển như một dịch vụ cho phép người dùng lên kế hoạch và thanh toán tất cả nhu cầu di chuyển trong một ứng dụng."
+  },
+  {
+   "vocabulary": "Circumnavigate",
+   "typeOfWord": "v",
+   "transcribed": "/ˌsɜːrkəmˈnævɪɡeɪt/",
+   "viWord": "Đi vòng quanh",
+   "sentenceSample": "She became the first solo sailor to circumnavigate the globe without stopping.",
+   "viSentenceSample": "Cô trở thành người chèo thuyền solo đầu tiên đi vòng quanh thế giới mà không dừng lại."
+  },
+  {
+   "vocabulary": "Toll road",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈtoʊl roʊd/",
+   "viWord": "Đường có thu phí",
+   "sentenceSample": "The new toll road has significantly reduced travel time between the two cities.",
+   "viSentenceSample": "Con đường có thu phí mới đã giảm đáng kể thời gian di chuyển giữa hai thành phố."
+  },
+  {
+   "vocabulary": "Sojourn",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsoʊdʒɜːrn/",
+   "viWord": "Chuyến lưu trú tạm thời",
+   "sentenceSample": "Her month-long sojourn in Kyoto left a lasting impression on her view of Japanese culture.",
+   "viSentenceSample": "Chuyến lưu trú một tháng ở Kyoto của cô đã để lại ấn tượng lâu dài về văn hóa Nhật Bản."
+  },
+  {
+   "vocabulary": "Interoperability",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntərˌɒpərəˈbɪlɪti/",
+   "viWord": "Khả năng tương tác liên thông",
+   "sentenceSample": "The interoperability of ticketing systems across different transport modes is crucial for seamless travel.",
+   "viSentenceSample": "Khả năng tương tác liên thông của hệ thống vé giữa các phương thức giao thông khác nhau rất quan trọng cho hành trình liền mạch."
+  },
+  {
+   "vocabulary": "Cabotage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkæbətɑːʒ/",
+   "viWord": "Vận tải nội địa",
+   "sentenceSample": "Most countries restrict cabotage rights to protect domestic airlines from foreign competition.",
+   "viSentenceSample": "Hầu hết các quốc gia hạn chế quyền vận tải nội địa để bảo vệ hãng hàng không trong nước khỏi cạnh tranh nước ngoài."
+  },
+  {
+   "vocabulary": "Archipelago",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɑːrkɪˈpeləɡoʊ/",
+   "viWord": "Quần đảo",
+   "sentenceSample": "Traveling around the Philippine archipelago requires a combination of boat and air transport.",
+   "viSentenceSample": "Đi lại quanh quần đảo Philippines đòi hỏi sự kết hợp giữa tàu thủy và hàng không."
+  },
+  {
+   "vocabulary": "Groundbreaking",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡraʊndbreɪkɪŋ/",
+   "viWord": "Tiên phong",
+   "sentenceSample": "The groundbreaking high-speed rail project will connect the north and south of the country in under three hours.",
+   "viSentenceSample": "Dự án đường sắt cao tốc tiên phong sẽ kết nối miền bắc và miền nam đất nước trong chưa đầy ba giờ."
+  },
+  {
+   "vocabulary": "Waypoint",
+   "typeOfWord": "n",
+   "transcribed": "/ˈweɪpɔɪnt/",
+   "viWord": "Điểm trung gian trên hành trình",
+   "sentenceSample": "The navigator programmed each waypoint into the GPS before departure.",
+   "viSentenceSample": "Người dẫn đường đã lập trình từng điểm trung gian vào GPS trước khi khởi hành."
+  },
+  {
+   "vocabulary": "Jet lag",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈdʒet læɡ/",
+   "viWord": "Mệt mỏi do lệch múi giờ",
+   "sentenceSample": "Severe jet lag can impair cognitive performance and disrupt sleep patterns for several days.",
+   "viSentenceSample": "Mệt mỏi do lệch múi giờ nghiêm trọng có thể làm giảm hiệu suất nhận thức và phá vỡ nhịp sinh học trong vài ngày."
+  },
+  {
+   "vocabulary": "Feeder route",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈfiːdər ruːt/",
+   "viWord": "Tuyến đường nhánh",
+   "sentenceSample": "Regional airports serve as feeder routes connecting smaller cities to major hubs.",
+   "viSentenceSample": "Các sân bay vùng đóng vai trò là tuyến đường nhánh kết nối các thành phố nhỏ hơn với các trung tâm lớn."
+  },
+  {
+   "vocabulary": "Berthing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbɜːrθɪŋ/",
+   "viWord": "Sự cập cảng",
+   "sentenceSample": "Berthing fees at the port have increased significantly due to high demand.",
+   "viSentenceSample": "Phí cập cảng tại cảng đã tăng đáng kể do nhu cầu cao."
+  },
+  {
+   "vocabulary": "Last-mile connectivity",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌlɑːst maɪl kəˌnektɪˈvɪti/",
+   "viWord": "Kết nối chặng cuối",
+   "sentenceSample": "Last-mile connectivity remains the biggest challenge in urban transport planning.",
+   "viSentenceSample": "Kết nối chặng cuối vẫn là thách thức lớn nhất trong quy hoạch giao thông đô thị."
+  },
+  {
+   "vocabulary": "Reroute",
+   "typeOfWord": "v",
+   "transcribed": "/ˌriːˈruːt/",
+   "viWord": "Định tuyến lại",
+   "sentenceSample": "The captain decided to reroute the flight to avoid severe turbulence over the mountains.",
+   "viSentenceSample": "Cơ trưởng quyết định định tuyến lại chuyến bay để tránh nhiễu động nghiêm trọng trên dãy núi."
+  },
+  {
+   "vocabulary": "Pilgrimage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɪlɡrɪmɪdʒ/",
+   "viWord": "Cuộc hành hương",
+   "sentenceSample": "Millions of Muslims undertake the pilgrimage to Mecca each year during the Hajj season.",
+   "viSentenceSample": "Hàng triệu tín đồ Hồi giáo thực hiện cuộc hành hương đến Mecca mỗi năm trong mùa Hajj."
+  },
+  {
+   "vocabulary": "Customs clearance",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkʌstəmz ˈklɪərəns/",
+   "viWord": "Thông quan hải quan",
+   "sentenceSample": "Delays in customs clearance can disrupt the entire supply chain and increase costs.",
+   "viSentenceSample": "Sự chậm trễ trong thông quan hải quan có thể làm gián đoạn toàn bộ chuỗi cung ứng và tăng chi phí."
+  },
+  {
+   "vocabulary": "Open skies policy",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌoʊpən ˈskaɪz ˈpɒlɪsi/",
+   "viWord": "Chính sách bầu trời mở",
+   "sentenceSample": "An open skies policy between the two nations has increased competition and lowered airfares.",
+   "viSentenceSample": "Chính sách bầu trời mở giữa hai quốc gia đã tăng cạnh tranh và hạ giá vé máy bay."
+  },
+  {
+   "vocabulary": "Embarkation point",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌembɑːrˈkeɪʃn pɔɪnt/",
+   "viWord": "Điểm lên tàu",
+   "sentenceSample": "Passengers were directed to their embarkation point thirty minutes before the ferry's departure.",
+   "viSentenceSample": "Hành khách được hướng dẫn đến điểm lên tàu ba mươi phút trước khi phà khởi hành."
+  },
+  {
+   "vocabulary": "Dead reckoning",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌded ˈrekənɪŋ/",
+   "viWord": "Định vị ước tính",
+   "sentenceSample": "Before GPS, sailors relied on dead reckoning to estimate their position at sea.",
+   "viSentenceSample": "Trước khi có GPS, các thủy thủ dựa vào định vị ước tính để xác định vị trí trên biển."
+  },
+  {
+   "vocabulary": "Stopover",
+   "typeOfWord": "n",
+   "transcribed": "/ˈstɒpoʊvər/",
+   "viWord": "Điểm dừng chân",
+   "sentenceSample": "They chose a flight with a stopover in Istanbul to explore the city for a few days.",
+   "viSentenceSample": "Họ chọn chuyến bay có điểm dừng chân ở Istanbul để khám phá thành phố trong vài ngày."
+  },
+  {
+   "vocabulary": "Displacement tonnage",
+   "typeOfWord": "phrase",
+   "transcribed": "/dɪsˈpleɪsmənt ˈtʌnɪdʒ/",
+   "viWord": "Trọng tải dịch chuyển",
+   "sentenceSample": "The aircraft carrier has a displacement tonnage of over 100,000 tonnes.",
+   "viSentenceSample": "Hàng không mẫu hạm có trọng tải dịch chuyển hơn 100.000 tấn."
+  },
+  {
+   "vocabulary": "Ridesharing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈraɪdʃerɪŋ/",
+   "viWord": "Chia sẻ chuyến đi",
+   "sentenceSample": "Ridesharing platforms have significantly reduced the number of single-occupancy vehicles on city roads.",
+   "viSentenceSample": "Các nền tảng chia sẻ chuyến đi đã làm giảm đáng kể số lượng xe chỉ có một người trên đường phố thành phố."
+  },
+  {
+   "vocabulary": "Embark on a journey",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪmˈbɑːrk ɒn ə ˈdʒɜːrni/",
+   "viWord": "Bắt đầu hành trình",
+   "sentenceSample": "The expedition team was ready to embark on a journey across the Antarctic.",
+   "viSentenceSample": "Đội thám hiểm đã sẵn sàng bắt đầu hành trình vượt qua Nam Cực."
+  },
+  {
+   "vocabulary": "Aerodrome",
+   "typeOfWord": "n",
+   "transcribed": "/ˈeərədrəʊm/",
+   "viWord": "Sân bay nhỏ",
+   "sentenceSample": "The remote island has a small aerodrome serving light aircraft and private jets.",
+   "viSentenceSample": "Hòn đảo hẻo lánh có một sân bay nhỏ phục vụ máy bay hạng nhẹ và máy bay tư nhân."
+  },
+  {
+   "vocabulary": "Propulsion system",
+   "typeOfWord": "phrase",
+   "transcribed": "/prəˈpʌlʃn ˈsɪstəm/",
+   "viWord": "Hệ thống đẩy",
+   "sentenceSample": "Engineers are developing a hydrogen-based propulsion system for commercial aircraft.",
+   "viSentenceSample": "Các kỹ sư đang phát triển hệ thống đẩy chạy bằng hydro cho máy bay thương mại."
+  },
+  {
+   "vocabulary": "Geofencing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdʒiːoʊfensɪŋ/",
+   "viWord": "Hàng rào địa lý ảo",
+   "sentenceSample": "Geofencing technology is used to restrict drone flights near airports and sensitive areas.",
+   "viSentenceSample": "Công nghệ hàng rào địa lý ảo được dùng để hạn chế máy bay không người lái bay gần sân bay và các khu vực nhạy cảm."
+  },
+  {
+   "vocabulary": "Urban air mobility",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɜːrbən er moʊˈbɪlɪti/",
+   "viWord": "Di chuyển hàng không đô thị",
+   "sentenceSample": "Urban air mobility using electric air taxis could revolutionize short-distance travel within cities.",
+   "viSentenceSample": "Di chuyển hàng không đô thị sử dụng taxi bay điện có thể cách mạng hóa việc di chuyển cự ly ngắn trong thành phố."
+  },
+  {
+   "vocabulary": "Congestion pricing",
+   "typeOfWord": "phrase",
+   "transcribed": "/kənˈdʒestʃən ˈpraɪsɪŋ/",
+   "viWord": "Định giá theo mức độ tắc nghẽn",
+   "sentenceSample": "Congestion pricing incentivizes drivers to travel at off-peak hours to reduce gridlock.",
+   "viSentenceSample": "Định giá theo mức độ tắc nghẽn khuyến khích người lái xe di chuyển ngoài giờ cao điểm để giảm kẹt xe."
+  },
+  {
+   "vocabulary": "Expedition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌekspɪˈdɪʃn/",
+   "viWord": "Cuộc thám hiểm",
+   "sentenceSample": "The expedition to the North Pole required months of meticulous planning and preparation.",
+   "viSentenceSample": "Cuộc thám hiểm đến Bắc Cực đòi hỏi nhiều tháng lên kế hoạch và chuẩn bị tỉ mỉ."
+  },
+  {
+   "vocabulary": "Inland waterway",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɪnlænd ˈwɔːtərweɪ/",
+   "viWord": "Đường thủy nội địa",
+   "sentenceSample": "Inland waterways provide an eco-friendly alternative for transporting heavy goods across the country.",
+   "viSentenceSample": "Đường thủy nội địa cung cấp một giải pháp thân thiện với môi trường để vận chuyển hàng hóa nặng qua đất nước."
+  },
+  {
+   "vocabulary": "Itinerant",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈtɪnərənt/",
+   "viWord": "Nay đây mai đó",
+   "sentenceSample": "The itinerant lifestyle of digital nomads has created new demands for flexible accommodation.",
+   "viSentenceSample": "Lối sống nay đây mai đó của những người du mục kỹ thuật số đã tạo ra nhu cầu mới về chỗ ở linh hoạt."
+  },
+  {
+   "vocabulary": "Terminal capacity",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈtɜːrmɪnl kəˈpæsɪti/",
+   "viWord": "Công suất nhà ga",
+   "sentenceSample": "The airport's terminal capacity is insufficient to handle the growing number of passengers.",
+   "viSentenceSample": "Công suất nhà ga của sân bay không đủ để xử lý số lượng hành khách ngày càng tăng."
+  },
+  {
+   "vocabulary": "Divert",
+   "typeOfWord": "v",
+   "transcribed": "/daɪˈvɜːrt/",
+   "viWord": "Chuyển hướng",
+   "sentenceSample": "The flight was diverted to a nearby airport due to a medical emergency on board.",
+   "viSentenceSample": "Chuyến bay đã bị chuyển hướng đến một sân bay gần đó do có tình huống khẩn cấp y tế trên máy bay."
+  },
+  {
+   "vocabulary": "Containerization",
+   "typeOfWord": "n",
+   "transcribed": "/kənˌteɪnərɪˈzeɪʃn/",
+   "viWord": "Vận tải container hóa",
+   "sentenceSample": "Containerization revolutionized global trade by dramatically reducing shipping costs and times.",
+   "viSentenceSample": "Vận tải container hóa đã cách mạng hóa thương mại toàn cầu bằng cách giảm đáng kể chi phí và thời gian vận chuyển."
+  },
+  {
+   "vocabulary": "Aeronautics",
+   "typeOfWord": "n",
+   "transcribed": "/ˌeərəˈnɔːtɪks/",
+   "viWord": "Khoa học hàng không",
+   "sentenceSample": "Advances in aeronautics have made modern aircraft safer and more fuel-efficient than ever before.",
+   "viSentenceSample": "Những tiến bộ trong khoa học hàng không đã làm cho máy bay hiện đại an toàn hơn và tiết kiệm nhiên liệu hơn bao giờ hết."
+  },
+  {
+   "vocabulary": "Waystation",
+   "typeOfWord": "n",
+   "transcribed": "/ˈweɪsteɪʃn/",
+   "viWord": "Trạm dừng chân trên hành trình",
+   "sentenceSample": "The small mountain village served as a waystation for travelers crossing the Himalayas.",
+   "viSentenceSample": "Ngôi làng nhỏ trên núi đóng vai trò là trạm dừng chân cho những người đi qua dãy Himalaya."
+  }
+ ]
+}

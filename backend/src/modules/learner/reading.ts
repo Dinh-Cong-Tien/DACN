@@ -578,29 +578,39 @@ readingRouter.get(
  * có trong từ điển → dùng mục từ điển; chưa có → cần nghĩa do học viên nhập (thêm vào kho tra cứu).
  * Câu chứa từ trong đoạn được giữ ở users.settings.readingWords (tối đa 300 từ gần nhất).
  */
+/** Lưu một từ vào sổ từ ("Từ cần nhớ" + thẻ SRS). Dùng cho nút lưu khi đọc và cho flashcard khoá học (từ quên nhiều lần). */
+export async function saveWordToNotes(userId: string, body: { word: string; sentence?: string; meaning?: string }) {
+  // từ hoặc cụm từ (tối đa 6 từ): "take over", "in charge of"
+  const head = body.word.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z' -]/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!head || head.split(' ').length > 6) throw badRequest('Chỉ lưu một từ hoặc cụm từ ngắn (tối đa 6 từ)');
+  // từ điển chung trước; không có thì từ riêng của chính học viên (từ học viên khác tự thêm không dùng chung)
+  const find = (createdById: string | null) =>
+    prisma.word.findFirst({ where: { headword: { equals: head, mode: 'insensitive' }, createdById }, orderBy: { topicId: 'asc' }, select: { id: true, headword: true, meaningVi: true } });
+  let word = (await find(null)) ?? (await find(userId));
+  if (!word) {
+    if (!body.meaning) throw notFound(`Từ "${head}" chưa có trong từ điển — nhập nghĩa để lưu`);
+    word = await prisma.word.create({ data: { headword: head, pos: head.includes(' ') ? 'phrase' : 'word', meaningVi: body.meaning, exampleEn: body.sentence || null, topicId: null, createdById: userId }, select: { id: true, headword: true, meaningVi: true } });
+  }
+  await prisma.srsCard.upsert({ where: { userId_wordId: { userId, wordId: word.id } }, create: { userId, wordId: word.id }, update: {} });
+  const user = await prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true } });
+  const settings = (user.settings ?? {}) as Record<string, unknown>;
+  const entry: SavedWord = { wordId: word.id, word: word.headword, meaning: word.meaningVi, sentence: body.sentence ?? '', savedAt: new Date().toISOString() };
+  const list = [entry, ...savedWordsOf(settings).filter((w) => w.wordId !== word!.id)].slice(0, 300);
+  await prisma.user.update({ where: { id: userId }, data: { settings: { ...settings, readingWords: list } as Prisma.InputJsonValue } });
+  return entry;
+}
+/** Từ đã có trong "Từ cần nhớ" chưa */
+export async function isWordSaved(userId: string, word: string) {
+  const user = await prisma.user.findUnique({ where: { id: userId }, select: { settings: true } });
+  const w = word.toLowerCase().trim();
+  return savedWordsOf(user?.settings).some((x) => x.word.toLowerCase() === w);
+}
+
 readingRouter.post(
   '/reading/words',
   handler(async (req) => {
-    const userId = me(req).id;
     const body = parse(z.object({ word: z.string().trim().min(1).max(60), sentence: z.string().trim().max(600).default(''), meaning: z.string().trim().max(300).optional() }), req.body);
-    // từ hoặc cụm từ (tối đa 6 từ): "take over", "in charge of"
-    const head = body.word.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z' -]/g, ' ').replace(/\s+/g, ' ').trim();
-    if (!head || head.split(' ').length > 6) throw badRequest('Chỉ lưu một từ hoặc cụm từ ngắn (tối đa 6 từ)');
-    // từ điển chung trước; không có thì từ riêng của chính học viên (từ học viên khác tự thêm không dùng chung)
-    const find = (createdById: string | null) =>
-      prisma.word.findFirst({ where: { headword: { equals: head, mode: 'insensitive' }, createdById }, orderBy: { topicId: 'asc' }, select: { id: true, headword: true, meaningVi: true } });
-    let word = (await find(null)) ?? (await find(userId));
-    if (!word) {
-      if (!body.meaning) throw notFound(`Từ "${head}" chưa có trong từ điển — nhập nghĩa để lưu`);
-      word = await prisma.word.create({ data: { headword: head, pos: head.includes(' ') ? 'phrase' : 'word', meaningVi: body.meaning, exampleEn: body.sentence || null, topicId: null, createdById: userId }, select: { id: true, headword: true, meaningVi: true } });
-    }
-    await prisma.srsCard.upsert({ where: { userId_wordId: { userId, wordId: word.id } }, create: { userId, wordId: word.id }, update: {} });
-    const user = await prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true } });
-    const settings = (user.settings ?? {}) as Record<string, unknown>;
-    const entry: SavedWord = { wordId: word.id, word: word.headword, meaning: word.meaningVi, sentence: body.sentence, savedAt: new Date().toISOString() };
-    const list = [entry, ...savedWordsOf(settings).filter((w) => w.wordId !== word!.id)].slice(0, 300);
-    await prisma.user.update({ where: { id: userId }, data: { settings: { ...settings, readingWords: list } as Prisma.InputJsonValue } });
-    return entry;
+    return saveWordToNotes(me(req).id, body);
   })
 );
 

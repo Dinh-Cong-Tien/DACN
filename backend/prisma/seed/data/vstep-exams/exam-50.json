@@ -1,0 +1,622 @@
+{
+  "id": "exam-50",
+  "title": "Đề thi HANU 50",
+  "duration": 172,
+  "date": "2026-07-21",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Coming of Age: How Different Countries Celebrate Growing Up",
+            "text": "<p>Almost every culture has some kind of special event that marks the moment a young person is officially considered an adult. These events, often called coming-of-age ceremonies, can look very different from one country to another, yet they usually share the same basic purpose: to publicly <strong>recognize</strong> that a young person is ready to take on new responsibilities. Looking at a few examples from around the world shows both how creative these traditions can be and how much they still have in common.</p><p>In Japan, young people who turn twenty during the current year are invited to attend a ceremony called Seijin Shiki, usually held on the second Monday of January. Many young women wear a colorful kimono called a furisode, while young men often wear a formal suit or a traditional outfit, and local city halls organize speeches and small celebrations for everyone turning twenty that year. For many families, the day involves taking formal photographs that are kept for decades afterward.</p><p>In Mexico and several other Latin American countries, many families celebrate a girl's fifteenth birthday with a large party known as a quinceañera. The celebration usually begins with a religious ceremony at a church, followed by a reception with music, dancing, and a large meal for family and friends. Unlike the Japanese ceremony, which treats an entire age group together on the same public day, a quinceañera is planned individually by each family and can range from a small home gathering to an elaborate event with dozens of guests.</p><p>In parts of southern Africa, some communities still practice initiation ceremonies that separate young men from their families for a period of weeks, during which older members of the community teach <b>them</b> skills and traditions considered necessary for adult life. These ceremonies vary considerably between different ethnic groups and regions, and some have become the subject of public debate in recent years, particularly concerning safety during certain physical parts of the tradition. Community leaders in several areas have introduced new health and safety rules while trying to keep the ceremony's deeper cultural meaning <b>intact</b>.</p><p>Although these ceremonies take very different forms, most experts who study them point to a similar underlying idea: young people generally feel more prepared for adult responsibilities when their community formally acknowledges the change happening in their lives. Whether through a shared public ceremony, a family celebration, or a period of teaching and preparation, these traditions give young people a clear sense that childhood has ended and a new stage of life has begun.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R1Q1, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để định vị thông tin trực tiếp trong bài đọc.<ul><li>Với <b>R1Q1</b>, quét từ khóa \"Seijin Shiki\" ở đoạn 2 để tìm thời gian tổ chức: lễ trưởng thành của Nhật Bản thường diễn ra vào ngày thứ Hai tuần thứ hai của tháng 1 (the second Monday of January).</li><li>Với <b>R1Q4</b>, định vị các từ khóa \"quinceañera\" và \"Unlike the Japanese ceremony\" ở đoạn 3 để xác định điểm khác biệt: lễ quinceañera được tổ chức riêng lẻ theo quy mô gia đình thay vì là sự kiện chung cấp chính quyền toàn dân.</li><li>Với <b>R1Q7</b>, quét từ khóa \"quinceañera\" và \"birthday\" ở đoạn 3 để tìm độ tuổi: lễ kỷ niệm này được tổ chức cho các cô gái khi tròn 15 tuổi (fifteenth birthday).</li></ul></li><li><b>Dạng câu hỏi Ý chính (R1Q2):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề ở đoạn 1 và đoạn kết luận (đoạn 5): các nghi lễ trưởng thành có hình thức rất khác nhau trên toàn thế giới nhưng đều chia sẻ chung một mục đích cốt lõi là công nhận người trẻ chính thức bước vào đời sống trưởng thành.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"recognize\"</strong> ở đoạn 1 miêu tả việc công nhận/thừa nhận công khai người trẻ đã sẵn sàng gánh vác trách nhiệm mới. Ngữ cảnh này đồng nghĩa sát nhất với thừa nhận, công nhận (acknowledge).</li><li>Với <b>R1Q8</b>, từ <strong>\"intact\"</strong> ở đoạn 4 nói về việc duy trì ý nghĩa văn hóa sâu sắc của lễ nghi không bị rạn nứt hay mất đi dù áp dụng quy định an toàn mới. Ngữ cảnh này mang nghĩa nguyên vẹn, không bị tổn hại (unbroken).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q5):</b> Đối soát các hoạt động truyền thống được đề cập trong bài: mặc kimono furisode (đoạn 2), nghi lễ tôn giáo và tiệc nhảy (đoạn 3), và khoảng thời gian vài tuần học kỹ năng sống (đoạn 4). Chi tiết về \"kỳ thi viết kiểm tra kiến thức lịch sử địa phương\" hoàn toàn không xuất hiện trong văn bản.</li><li><b>Dạng câu hỏi Quy chiếu (R1Q6):</b> Tập trung vào đại từ <strong>\"them\"</strong> trong cụm \"teach them skills\" ở đoạn 4. Phân tích câu liền trước để xác định danh từ chỉ người số nhiều được nhắc tới: các nghi lễ tách các chàng trai trẻ (young men) khỏi gia đình để các trưởng bối dạy cho họ những kỹ năng cần thiết. Do đó, \"them\" quy chiếu trực tiếp đến các chàng trai trẻ trong cộng đồng.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin ở cuối đoạn 4 về việc các thủ lĩnh cộng đồng ở miền nam châu Phi áp dụng các quy định y tế và an toàn mới nhưng vẫn cố gắng giữ gìn ý nghĩa văn hóa cốt lõi. Từ đó suy luận được rằng mục đích của họ là nâng cao tính an toàn mà không làm mất đi giá trị văn hóa của truyền thống.</li><li><b>Dạng câu hỏi Thái độ tác giả (R1Q10):</b> Phân tích sắc thái toàn bài. Tác giả trình bày thông tin về các nét văn hóa trưởng thành ở các quốc gia khác nhau một cách tôn trọng, tôn vinh sự đa dạng và không đưa ra bất kỳ nhận xét mang tính định kiến hay chỉ trích gay gắt nào. Thái độ này thể hiện sự khách quan và tôn trọng nét đẹp văn hóa (Objective and respectful).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành trước các câu hỏi định vị thông tin nhanh như <b>Quy chiếu</b> (R1Q6) và <b>Từ vựng</b> (R1Q3, R1Q8). Kế tiếp, sử dụng kỹ thuật đọc quét nhanh để giải quyết các câu hỏi <b>Chi tiết</b> (R1Q1, R1Q4, R1Q7) và <b>Loại trừ</b> (R1Q5). Cuối cùng, kết nối ý chính toàn bài để chọn đáp án cho các câu hỏi tổng hợp bao gồm <b>Suy luận</b> (R1Q9), <b>Ý chính toàn bài</b> (R1Q2) và <b>Thái độ tác giả</b> (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, when is Seijin Shiki usually held in Japan?</span>",
+              "options": [
+                "On the last day of the school year",
+                "On the second Monday of January",
+                "On the first Sunday of December",
+                "On a person's exact twentieth birthday"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Japan's Seijin Shiki is the oldest coming-of-age ceremony in the world",
+                "Every country now requires the same official coming-of-age ceremony",
+                "Quinceañera celebrations are always larger than any other coming-of-age event",
+                "Coming-of-age ceremonies look different worldwide but share a similar underlying purpose"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"recognize\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "forget",
+                "acknowledge",
+                "criticize",
+                "postpone"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, how does a quinceañera differ from Japan's Seijin Shiki?</span>",
+              "options": [
+                "It is celebrated only by boys turning fifteen",
+                "It never includes any kind of religious ceremony",
+                "It only takes place inside a government building",
+                "It is a private family party rather than a public event"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as part of a coming-of-age tradition described in the passage?</span>",
+              "options": [
+                "A period of weeks spent learning traditional skills",
+                "A written exam testing knowledge of local history",
+                "Wearing a colorful kimono called a furisode",
+                "A religious ceremony followed by a reception with dancing"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> (in \"teach them skills,\" paragraph 4) refers to _______.</span>",
+              "options": [
+                "older community members",
+                "families celebrating a quinceañera",
+                "the entire ethnic group",
+                "young men in the community"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, at what age do many Latin American families celebrate a quinceañera?</span>",
+              "options": [
+                "Fifteen",
+                "Thirteen",
+                "Eighteen",
+                "Twenty"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"intact\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "hidden",
+                "outdated",
+                "expensive",
+                "unbroken"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about why some community leaders in southern Africa introduced new rules for initiation ceremonies?</span>",
+              "options": [
+                "They wanted to replace the ceremony with a Japanese-style public event",
+                "They sought to improve safety without losing cultural value",
+                "They wanted to completely end the tradition of initiation ceremonies",
+                "They wanted to shorten the ceremony to a single afternoon"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward the different coming-of-age ceremonies described in the passage?</span>",
+              "options": [
+                "Strongly critical of ceremonies that involve any physical challenge",
+                "Biased, presenting the Japanese ceremony as clearly superior to the others",
+                "Objective and respectful toward each cultural tradition",
+                "Dismissive, suggesting these traditions no longer matter to young people"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Why Learning a Language as an Adult Is Different, Not Impossible",
+            "text": "<p>A common belief holds that children learn new languages easily while adults struggle, often citing the fact that young children raised in bilingual homes seem to absorb two languages without visible effort. Not only does this belief oversimplify what actually happens during language acquisition at different ages, but it has also discouraged many adults from attempting to learn a new language at all, on the mistaken assumption that their efforts are largely doomed from the start.</p><p>Adults, in fact, often outperform children in several specific areas of language learning, particularly in the early stages. Because adult learners already possess a fully developed first language and years of experience analyzing grammar, patterns, and meaning, they can often learn vocabulary and grammatical rules more efficiently than young children, who acquire language gradually through years of constant exposure rather than deliberate study. Where children genuinely tend to have an advantage is in eventually achieving native-like pronunciation, a skill that becomes measurably harder to fully master after a certain age.</p><p>This pronunciation gap, researchers studying second-language acquisition suggest, likely stems from how the brain's ability to distinguish unfamiliar speech sounds gradually <b>narrows</b> during early childhood, becoming tuned specifically to the sounds of a person's native language. An adult learner's brain has already specialized in this way, making certain foreign sounds genuinely harder to perceive accurately, let alone reproduce, though <b>this difficulty</b> applies mainly to pronunciation rather than to grammar, vocabulary, or overall fluency, where adults frequently continue improving throughout their lives.</p><p>Motivation and consistent practice, several long-term studies now suggest, may matter considerably more for adult language learning outcomes than age itself. Adults who practice regularly, even in relatively short daily sessions, and who create genuine opportunities to use the language in real conversation, tend to reach conversational fluency within a few years, a pace not dramatically different from many child learners once the difference in available free time is accounted for. Adults who study only occasionally, by contrast, often <b>plateau</b> at a much lower level regardless of how many years technically pass.</p><p>Some language schools have begun designing adult courses specifically around this research, prioritizing early conversational practice over lengthy grammar drills and encouraging students to make mistakes confidently rather than waiting until they feel fully prepared to speak. Early results from several such programs suggest that adult students who begin speaking sooner, even imperfectly, tend to build practical fluency faster than those who spend months studying grammar before attempting real conversation.</p><p>Taken together, this research suggests that the popular belief in children's overwhelming advantage rests on a narrower truth than commonly assumed, limited mainly to pronunciation rather than language learning as a whole. Adults who approach language learning with realistic expectations, consistent practice, and genuine opportunities for conversation appear entirely capable of reaching strong fluency, even if a small accent may remain as one of the few lasting signs of when they began.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R2Q1, R2Q4, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để tìm kiếm các dữ kiện trực tiếp có sẵn trong bài đọc.<ul><li>Với <b>R2Q1</b>, quét từ khóa \"outperform children\" ở đoạn 2 để xác định điểm mạnh của người lớn: người lớn học từ vựng và các quy tắc ngữ pháp hiệu quả hơn trẻ em (learning vocabulary and grammatical rules more efficiently).</li><li>Với <b>R2Q4</b>, định vị các từ khóa \"long-term studies\" và \"more than age\" ở đoạn 4 để tìm yếu tố quan trọng: động lực và việc luyện tập thường xuyên (Motivation and consistent practice) có ảnh hưởng lớn hơn cả độ tuổi.</li><li>Với <b>R2Q7</b>, quét từ khóa \"language schools\" ở các đoạn cuối để xác định phương pháp được ưu tiên: thực hành giao tiếp sớm và tự tin mắc lỗi (Early conversational practice and confident mistake-making).</li></ul></li><li><b>Dạng câu hỏi Ý chính (R2Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của từng đoạn: đoạn 2-3 nêu rõ trẻ em có lợi thế vượt trội về phát âm, trong khi người lớn lại vượt trội về ngữ pháp, từ vựng và hoàn toàn có thể đạt được độ trôi chảy tổng thể. Ý chính toàn bài phản ánh sự so sánh cân bằng này.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q2, R2Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q2</b>, từ <strong>\"narrows\"</strong> ở đoạn 3 mô tả khả năng phân biệt các âm thanh xa lạ của bộ não dần bị thu hẹp/giới hạn lại khi lớn lên (brain's ability to distinguish unfamiliar speech sounds gradually narrows). Ngữ cảnh này đồng nghĩa với trở nên hạn chế hơn (becomes more limited).</li><li>Với <b>R2Q8</b>, từ <strong>\"plateau\"</strong> ở đoạn 4 mô tả tình trạng người học chỉ thỉnh thoảng mới học sẽ bị chững lại, không thể tiến bộ thêm ở mức độ thấp (plateau at a much lower level). Ngữ cảnh này mang nghĩa ngừng cải thiện/dừng tiến bộ (stop improving).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q5):</b> Đối soát các yếu tố dẫn đến thành công của người lớn được nhắc đến trong đoạn 4 và 5: luyện tập hàng ngày (regular daily practice), cơ hội giao tiếp thực tế (real conversation), và sẵn sàng mắc lỗi. Chi tiết \"đăng ký học một chương trình bằng cấp đại học\" (Enrollment in a university degree program) hoàn toàn không được nhắc tới.</li><li><b>Dạng câu hỏi Quy chiếu (R2Q6):</b> Tập trung vào cụm từ <strong>\"this difficulty\"</strong> ở đoạn 3. Đọc lại câu liền trước để xác định khó khăn được mô tả: bộ não người lớn đã chuyên biệt hóa với tiếng mẹ đẻ nên khó nhận biết và phát âm chính xác các âm nước ngoài. Do đó, \"this difficulty\" quy chiếu trực tiếp đến thử thách trong việc nhận thức và phát âm lại các âm thanh xa lạ (perceiving and reproducing unfamiliar sounds).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp logic ở đoạn 4 và 5 về tầm quan trọng của việc thực hành giao tiếp sớm. Việc chỉ tập trung học ngữ pháp trong nhiều tháng mà không chịu nói sẽ làm chậm quá trình đạt độ trôi chảy so với những người bắt đầu nói sớm hơn.</li><li><b>Dạng câu hỏi Thái độ tác giả (R2Q10):</b> Phân tích sắc thái toàn bài. Tác giả đưa ra các bằng chứng khoa học để bác bỏ quan niệm sai lầm rằng người lớn không thể học ngoại ngữ, qua đó thể hiện thái độ khuyến khích, dựa trên căn cứ khoa học và tin tưởng người lớn hoàn toàn có thể đạt độ trôi chảy cao (Encouraging and evidence-based).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị nhanh như <b>Quy chiếu</b> (R2Q6) và <b>Từ vựng</b> (R2Q2, R2Q8). Tiếp theo, sử dụng kỹ thuật đọc quét thông tin để giải quyết các câu <b>Chi tiết</b> (R2Q1, R2Q4, R2Q7) và <b>Loại trừ</b> (R2Q5). Cuối cùng, tổng hợp mạch lập luận toàn bài để chốt chính xác các câu đòi hỏi tư duy cao gồm <b>Suy luận</b> (R2Q9), <b>Ý chính toàn bài</b> (R2Q3) và <b>Thái độ tác giả</b> (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, in what area do adults often outperform children during early language learning?</span>",
+              "options": [
+                "Distinguishing unfamiliar speech sounds accurately",
+                "Learning vocabulary and grammatical rules more efficiently",
+                "Absorbing language purely through years of exposure",
+                "Achieving completely native-like pronunciation"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"narrows\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "becomes more limited",
+                "becomes more flexible",
+                "becomes more accurate",
+                "disappears completely"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Children excel mainly in pronunciation, while adults can achieve overall fluency",
+                "Children learn languages entirely through formal grammar instruction",
+                "Motivation has no measurable effect on adult language learning outcomes",
+                "Adults can never achieve strong fluency in a second language"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do several long-term studies suggest matters more than age for adult learning outcomes?</span>",
+              "options": [
+                "The learner's country of birth",
+                "The total number of grammar rules memorized",
+                "The specific language being studied",
+                "Motivation and consistent practice"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor in adult language-learning success?</span>",
+              "options": [
+                "Willingness to make mistakes while speaking",
+                "Regular daily practice sessions",
+                "Genuine opportunities for real conversation",
+                "Enrollment in a university degree program"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this difficulty\"</strong> (paragraph 3) refers to _______.</span>",
+              "options": [
+                "the challenge of perceiving and reproducing unfamiliar sounds",
+                "the challenge of learning grammar rules as an adult",
+                "the challenge of enrolling in a language course",
+                "the challenge of finding time to study regularly"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what approach have some language schools begun prioritizing for adult courses?</span>",
+              "options": [
+                "Individual study with no group conversation at all",
+                "Written exams as the primary measure of progress",
+                "Early conversational practice and confident mistake-making",
+                "Lengthy grammar drills completed before any speaking practice"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"plateau\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "improve rapidly",
+                "start over",
+                "stop improving",
+                "become fluent"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about adult students who spend months studying grammar before speaking?</span>",
+              "options": [
+                "They develop fluency slower than early speakers",
+                "They no longer need any conversational practice at all",
+                "They always outperform students who begin speaking immediately",
+                "They are guaranteed to achieve perfect native-like pronunciation"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward adults learning a new language?</span>",
+              "options": [
+                "Overly confident, claiming adults always learn faster than children",
+                "Encouraging and evidence-based, arguing adults are capable of strong fluency",
+                "Discouraging, arguing adults should not attempt to learn new languages",
+                "Neutral, offering no view on whether adults can succeed"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Contested Case for Mandatory Helmet Laws",
+            "text": "<p>Few pieces of public-health legislation generate as much recurring debate as mandatory helmet laws for cyclists, a policy now in place, in some form, across dozens of countries. At the level of an individual collision, the protective value of a helmet is not seriously disputed within the medical literature: helmeted cyclists involved in crashes consistently sustain fewer serious head injuries than unhelmeted cyclists in comparable accidents. What remains considerably more contested, and considerably less intuitive, is whether requiring helmets by law actually reduces head injuries at the population level once the policy takes effect.</p><p>Several jurisdictions that introduced mandatory helmet laws have reported a curious pattern: overall cycling rates dropped noticeably in the months following the law's introduction, even as helmet-wearing rates among remaining cyclists rose sharply. Public health researchers studying this pattern generally agree that at least part of the drop reflects cyclists who simply stopped riding rather than complying with the new requirement, though the size of this effect varies considerably between the studies that have attempted to measure it, and researchers disagree about how much weight the finding should carry in evaluating the law's overall public-health impact.</p><p>This decline in ridership complicates the interpretation of injury statistics considerably. Because cycling itself carries substantial public-health benefits — improved cardiovascular fitness, reduced traffic congestion, lower emissions — a policy that reduces head injuries per cyclist but also reduces the overall number of cyclists may, depending on the relative size of each effect, produce a net public-health outcome that is difficult to characterize simply as positive or negative. Some economists modeling this trade-off argue that in cities where cycling rates were already low, the health costs of reduced ridership likely outweigh the injury-prevention benefits, while in cities with already-high ridership, the calculation may run the other way.</p><p>A separate, more behavioral explanation for mixed injury statistics involves what researchers term risk compensation: the tendency of some cyclists, once wearing a helmet, to take <strong>marginally</strong> greater risks than they otherwise would, such as riding somewhat faster or leaving less space from passing vehicles. Whether <b>this effect</b> is large enough to meaningfully offset a helmet's direct protective benefit remains genuinely disputed, with some studies finding a measurable behavioral shift and others finding none, a disagreement that may partly reflect differences in how each study measured risk-taking behavior rather than a genuine difference in cyclist behavior itself.</p><p>Some researchers have proposed an additional, less commonly discussed factor: that drivers may unconsciously give helmeted cyclists less passing distance than unhelmeted cyclists, on the assumption that a helmeted rider appears more experienced or predictable. A small number of controlled studies using instrumented bicycles have found evidence consistent with this pattern, though the studies involved relatively few participants and a limited range of road conditions, leaving open the question of how broadly the finding <strong>generalizes</strong> to typical urban cycling environments.</p><p>Taken together, these competing effects — reduced ridership, possible risk compensation, and possible changes in driver behavior — help explain why population-level studies of mandatory helmet laws have produced considerably less consistent results than the individual-level injury data described earlier would predict on its own. A policy that appears unambiguously protective when studied crash by crash can, once scaled to an entire population responding to the law in various indirect ways, produce outcomes considerably harder to characterize with confidence.</p><p>None of this settles whether mandatory helmet laws represent good public-health policy overall, a judgment that depends heavily on local cycling rates, road conditions, and how heavily policymakers weigh the diffuse benefits of cycling against the concentrated risk of head injury. What the accumulated research does suggest, cautiously, is that a policy justified primarily by individual-level injury data may produce population-level outcomes that individual-level data alone cannot reliably predict.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R3Q1, R3Q4, R3Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để tìm kiếm các dữ kiện trực tiếp có sẵn trong bài đọc.<ul><li>Với <b>R3Q1</b>, quét từ khóa \"not seriously disputed\" ở đoạn 1 để xác định điều không bị tranh cãi: người đi xe đạp đội mũ bảo hiểm khi gặp tai nạn có tỷ lệ chấn thương đầu nghiêm trọng ít hơn hẳn (helmeted cyclists sustain fewer serious head injuries in comparable crashes).</li><li>Với <b>R3Q4</b>, định vị các từ khóa \"reported a curious pattern\" ở đoạn 2 để tìm mô hình: tỷ lệ người đi xe đạp giảm (ridership declined) trong khi tỷ lệ tuân thủ đội mũ bảo hiểm ở những người tiếp tục đạp xe lại tăng mạnh (helmet compliance increased).</li><li>Với <b>R3Q7</b>, quét từ khóa \"instrumented bicycles\" ở đoạn 4-5 để tìm kết quả nghiên cứu: bằng chứng cho thấy tài xế ô tô có xu hướng giữ khoảng cách vượt hẹp hơn đối với người đi xe đạp có đội mũ bảo hiểm (drivers giving helmeted cyclists less passing distance).</li></ul></li><li><b>Dạng câu hỏi Ý chính (R3Q3):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề đoạn 1 và đoạn kết luận: luật bắt buộc đội mũ bảo hiểm bảo vệ tốt cho cá nhân khi có va chạm, nhưng tác động ở quy mô toàn dân số (population-level) lại gây nhiều tranh cãi do ảnh hưởng từ tỷ lệ đạp xe giảm và sự thay đổi hành vi. Phương án đúng phải thể hiện sự đối lập giữa hai cấp độ này.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q2, R3Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q2</b>, từ <strong>\"marginally\"</strong> ở đoạn 4 miêu tả xu hướng chấp nhận rủi ro lớn hơn một chút/nhẹ của người đội mũ (take marginally greater risks). Ngữ cảnh này đồng nghĩa với ở mức độ nhỏ, nhẹ (slightly).</li><li>Với <b>R3Q8</b>, từ <strong>\"generalizes\"</strong> ở đoạn 5 đề cập đến việc liệu kết quả từ một nghiên cứu nhỏ có áp dụng rộng rãi được cho mọi điều kiện giao thực tế hay không. Ngữ cảnh này mang nghĩa áp dụng rộng rãi (applies broadly).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R3Q5):</b> Đối soát các yếu tố phức tạp được liệt kê trong bài: sự giảm tỷ lệ người đạp xe làm giảm lợi ích sức khỏe cộng đồng (đoạn 3), hiện tượng bù trừ rủi ro - risk compensation (đoạn 4), và khoảng cách vượt xe của tài xế (đoạn 4). Chi tiết về \"chi phí trung bình để mua một chiếc mũ bảo hiểm đạt chuẩn\" không hề xuất hiện trong bài đọc.</li><li><b>Dạng câu hỏi Quy chiếu (R3Q6):</b> Tập trung vào cụm đại từ chỉ định <strong>\"this effect\"</strong> ở đoạn 4. Đọc lại câu liền trước để xác định hiệu ứng/hiện tượng được mô tả: câu trước giải thích hiện tượng bù trừ rủi ro (risk compensation), tức xu hướng người đội mũ bảo hiểm có thể vô tình chấp nhận rủi ro cao hơn một chút. Do đó, \"this effect\" quy chiếu trực tiếp đến xu hướng chấp nhận rủi ro cao hơn này.</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp logic ở đoạn 3, 4 và 5 về lý do tại sao nghiên cứu quy mô dân số lại không đồng nhất. Các yếu tố gián tiếp như tỷ lệ người đi xe đạp giảm làm mất đi lợi ích vận động chung, kết hợp với sự thay đổi hành vi người lái xe/người đạp xe làm bức tranh tác động trở nên phức tạp hơn nhiều so với dữ liệu chấn thương cá nhân.</li><li><b>Dạng câu hỏi Mục đích của tác giả (R3Q10):</b> Phân tích sắc thái toàn bài. Tác giả không kêu gọi bãi bỏ luật cũng không chỉ trích người đạp xe, mà tập trung giải thích các nguyên nhân khiến kết quả tác động của luật mũ bảo hiểm ở cấp độ dân số lại phức tạp và gây nhiều tranh cãi (To explain why population outcomes of helmet laws are complex and contested).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên hoàn thành trước các câu hỏi định vị nhanh như <b>Quy chiếu</b> (R3Q6) và <b>Từ vựng</b> (R3Q2, R3Q8). Tiếp theo, sử dụng kỹ thuật đọc quét nhanh để giải quyết các câu hỏi <b>Chi tiết</b> (R3Q1, R3Q4, R3Q7) và <b>Loại trừ</b> (R3Q5). Cuối cùng, tổng hợp mạch lập luận toàn bài để chốt đáp án cho các câu đòi hỏi tư duy cao gồm <b>Suy luận</b> (R3Q9), <b>Ý chính toàn bài</b> (R3Q3) và <b>Mục đích của tác giả</b> (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is not seriously disputed within the medical literature?</span>",
+              "options": [
+                "That helmeted cyclists sustain fewer serious head injuries in comparable crashes",
+                "That unhelmeted cyclists ride faster than helmeted ones on average",
+                "That mandatory helmet laws always reduce injuries at the population level",
+                "That cycling rates always increase after helmet laws are introduced"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"marginally\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "dramatically",
+                "financially",
+                "excluded",
+                "slightly"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Mandatory helmet laws clearly reduce head injuries at both the individual and population level",
+                "Cycling rates always rise sharply once mandatory helmet laws are introduced",
+                "Risk compensation alone fully explains why helmet laws fail to reduce population-level injuries",
+                "Helmet laws protect individuals, but population-level effects remain debated"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what pattern have several jurisdictions with mandatory helmet laws reported?</span>",
+              "options": [
+                "Ridership declined while helmet compliance among active cyclists increased",
+                "Both cycling rates and helmet-wearing rates dropped together",
+                "Cycling rates rose sharply while helmet-wearing rates stayed the same",
+                "Cycling rates and injury rates remained completely unchanged after the law"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor complicating the evaluation of mandatory helmet laws?</span>",
+              "options": [
+                "Reduced cycling ridership offsetting the public-health benefits of cycling",
+                "Drivers giving helmeted cyclists less passing distance",
+                "Risk compensation among cyclists who begin wearing helmets",
+                "The average cost of purchasing a certified helmet"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"this effect\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "the tendency of cycling rates to drop after a new law",
+                "the tendency of helmeted cyclists to take marginally greater risks",
+                "the tendency of economists to disagree about net public-health outcomes",
+                "the tendency of drivers to give less passing distance"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did a small number of controlled studies using instrumented bicycles find?</span>",
+              "options": [
+                "Evidence consistent with drivers giving helmeted cyclists less passing distance",
+                "Conclusive proof that all drivers treat helmeted cyclists identically",
+                "No measurable difference in passing distance based on helmet use",
+                "That helmeted cyclists always ride closer to moving traffic voluntarily"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"generalizes\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "improves",
+                "applies broadly",
+                "becomes outdated",
+                "generates income"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about why population-level studies of helmet laws show less consistent results than individual-level injury data?</span>",
+              "options": [
+                "Population-level studies have been proven completely unreliable and should be discarded",
+                "Individual-level injury data has been shown to be inaccurate in most countries",
+                "Indirect factors like lower ridership and behavioral shifts complicate results",
+                "Helmet laws have been found to cause more injuries than they prevent in every country"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's overall purpose in the passage?</span>",
+              "options": [
+                "To prove that risk compensation is the only factor affecting helmet law outcomes",
+                "To explain why population outcomes of helmet laws are complex and contested",
+                "To criticize cyclists for failing to comply with helmet laws",
+                "To argue that mandatory helmet laws should be repealed in every country"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Breaking the Silence: Samsung Electronics and the Politics of Its First Major Strikes",
+            "text": "<p>For decades, Samsung Electronics maintained a distinctive labor relations profile among major South Korean conglomerates: despite employing hundreds of thousands of workers globally, the company had no independently recognized labor union representing a significant share of its domestic workforce, a position company leadership long attributed to a preference for direct communication between management and staff rather than any active suppression of organizing efforts. Independent labor researchers and former employees have offered a considerably less flattering account of this history, though verifying competing claims about decades-old internal practices remains inherently difficult from outside the company.</p><p>This long-standing arrangement began shifting meaningfully only within the past decade, as changes to South Korean labor law made it somewhat easier for workers at large firms to organize formally, and as a new generation of employees, less inclined to defer automatically to management, began pushing for independent representation. Union membership at Samsung Electronics grew steadily rather than suddenly, and for several years the resulting unions functioned largely without triggering the kind of large-scale, production-halting strikes that had occurred periodically at some other major Korean manufacturers, a pattern some labor economists attribute to management's continued preference for negotiation over confrontation, at least publicly.</p><p><b>That pattern</b> changed when wage negotiations, complicated by disagreements over how annual bonuses should be calculated relative to company profit, broke down repeatedly enough that a portion of the unionized workforce eventually voted to strike, marking what several labor researchers described, with some caution given how difficult comparisons across decades are, as among the most significant work stoppages in the company's modern history. Whether the strike meaningfully disrupted production at Samsung's semiconductor facilities, as some union representatives claimed, or affected output only marginally, as company statements suggested, remains genuinely disputed, since neither side's figures have been independently verified by outside auditors.</p><p>Company representatives characterized the dispute as fundamentally a disagreement over compensation formulas rather than a broader <strong>indictment</strong> of working conditions, while union representatives argued that the strike reflected deeper frustrations accumulated over years of limited formal bargaining power, frustrations that a single wage settlement was unlikely to fully resolve regardless of its specific terms. Some outside labor analysts caution against accepting either framing uncritically, noting that both compensation disputes and broader institutional frustration frequently coexist within the same labor conflict, and that emphasizing one explanation over the other often serves each side's negotiating position as much as it describes the underlying reality.</p><p>Some industry observers have suggested that the strike's significance extends beyond Samsung itself, potentially signaling a broader shift in labor relations across South Korea's traditionally hierarchical corporate culture, particularly within the semiconductor sector, where global supply-chain pressures have simultaneously increased worker leverage and heightened the cost, to employers, of prolonged disruption. Other analysts remain more cautious about generalizing from a single company's experience, arguing that Samsung's scale and symbolic prominence make it an unusually poor case from which to infer broader industry-wide trends with any confidence.</p><p>Whether the strike ultimately strengthens or weakens the unions' longer-term bargaining position, of the kind described earlier as historically limited, remains genuinely uncertain; a favorable settlement could <strong>embolden</strong> further organizing, while a settlement perceived internally as insufficient could instead discourage participation in future collective action, particularly among employees wary of jeopardizing job security at a company that continues to offer among the most competitive compensation packages in Korean manufacturing.</p><p>None of this settles definitively what the strike will ultimately mean for labor relations at Samsung or across the wider industry, a question that will likely only become clearer with the outcome of subsequent negotiating cycles. What the available evidence does suggest, cautiously, is that a company long characterized by unusually limited formal labor organizing has entered a period of genuine, if still uncertain, transition, one whose eventual significance current observers can describe only provisionally.</p>"
+          },
+          "suggestion": "<p><b>Để đạt kết quả tốt cho phần thi này, bạn nên áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q4, R4Q10):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa) để định vị chính xác dữ kiện trực tiếp có sẵn trong bài đọc.<ul><li>Với <b>R4Q2</b>, quét các từ khóa \"Samsung's leadership\", \"absence of a significant independent union\" ở đoạn 1 để tìm câu trả lời: ban lãnh đạo công ty cho rằng việc không có công đoàn độc lập là do định hướng ưu tiên giao tiếp trực tiếp giữa quản lý và nhân viên (preference for direct communication between management and staff).</li><li>Với <b>R4Q4</b>, định vị các từ khóa \"disputed\" và \"semiconductor facilities\" ở đoạn 3 để xác định tranh cãi về mức độ ảnh hưởng của cuộc đình công: liệu sản lượng bán dẫn bị gián đoạn nghiêm trọng hay chỉ ảnh hưởng nhẹ do chưa được kiểm chứng độc lập (Whether semiconductor output was severely or mildly affected without independent verification).</li><li>Với <b>R4Q10</b>, quét từ khóa \"company representatives\" và \"contrast\" ở đoạn 4 để so sánh góc nhìn của công ty: đại diện công ty coi đây chỉ là bất đồng về công thức tính lương/thưởng thay vì sự bất mãn sâu sắc về điều kiện làm việc (a pay formula dispute rather than deep working-condition discontent).</li></ul></li><li><b>Dạng câu hỏi Ý chính (R4Q1):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc câu chủ đề của các đoạn và đoạn kết luận: bài đọc tập trung phân tích cuộc đình công quy mô lớn gần đây của Samsung thể hiện sự chuyển dịch đáng chú ý trong môi trường lao động của tập đoàn này (signals a notable transition in its labor environment), thay thế cho mô hình truyền thống kéo dài hàng thập kỷ.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q8):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <strong>\"indictment\"</strong> ở đoạn 4 mô tả góc nhìn của công đoàn, xem cuộc đình công như một lời lên án/cáo buộc nghiêm trọng đối với văn hóa doanh nghiệp. Ngữ cảnh này đồng nghĩa sát nhất với sự lên án, quy kết (condemnation).</li><li>Với <b>R4Q8</b>, từ <strong>\"embolden\"</strong> ở đoạn 6 mô tả việc kết quả cuộc đình công có thể tiếp thêm động lực/khuyến khích cho các nỗ lực công đoàn tương lai. Ngữ cảnh này mang nghĩa khuyến khích, tiếp thêm sức mạnh (encourage).</li></ul></li><li><b>Dạng câu hỏi Loại trừ NOT (R4Q5):</b> Đối soát các chi tiết được thảo luận trong bài: tranh cãi về cách tính thưởng (đoạn 3), sự khác biệt trong cách giải thích nguyên nhân từ công ty và công đoàn (đoạn 4), và sự chưa rõ ràng về tác động tương lai đối với phong trào công đoàn (đoạn 6). Chi tiết về \"con số chính xác số lượng nhân viên tham gia đình công\" hoàn toàn không được nhắc đến trong văn bản.</li><li><b>Dạng câu hỏi Quy chiếu (R4Q6):</b> Tập trung vào cụm đại từ chỉ định <strong>\"That pattern\"</strong> ở đầu đoạn 3. Áp dụng quy tắc đọc ngược lại đoạn 2 để tìm mô hình được nhắc tới: các công đoàn thành lập nhưng duy trì hoạt động nhiều năm mà không xảy ra các cuộc đình công lớn làm ngừng sản xuất. Do đó, \"That pattern\" quy chiếu trực tiếp đến những năm các công đoàn tránh kích hoạt các cuộc đình công quy mô lớn (the years in which unions avoided triggering large-scale, production-halting strikes).</li><li><b>Dạng câu hỏi Suy luận (R4Q7):</b> Tổng hợp logic ở đoạn 6 về tác động của cuộc đình công tới tương lai phong trào công đoàn tại Samsung. Tác giả lưu ý rằng ảnh hưởng tương lai phụ thuộc vào nhận thức nội bộ của người lao động đối với thỏa thuận cuối cùng đạt được (hinges on internal perception of the final settlement).</li><li><b>Dạng câu hỏi Thái độ tác giả (R4Q9):</b> Phân tích lập trường của tác giả ở đoạn 3 và 4. Tác giả chỉ ra rằng cả số liệu lẫn lập luận của hai bên (công ty và công đoàn) đều chưa được kiểm toán độc lập xác minh, thể hiện thái độ cẩn trọng và hoài nghi đối với việc tiếp nhận thông tin từ một phía mà thiếu sự kiểm chứng (Cautious and skeptical of accepting either side's framing uncritically).</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên làm trước các câu hỏi định vị thông tin nhanh như <b>Quy chiếu</b> (R4Q6) và <b>Từ vựng</b> (R4Q3, R4Q8). Kế tiếp, áp dụng kỹ thuật đọc quét nhanh để giải quyết các câu hỏi <b>Chi tiết</b> (R4Q2, R4Q4, R4Q10) và <b>Loại trừ</b> (R4Q5). Cuối cùng, tổng hợp lập luận toàn bài để chốt chính xác các câu đòi hỏi tư duy phân tích cao gồm <b>Suy luận</b> (R4Q7), <b>Ý chính toàn bài</b> (R4Q1) và <b>Thái độ tác giả</b> (R4Q9).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "The strike has been proven to permanently weaken Samsung's global competitiveness",
+                "Union membership at Samsung grew suddenly within a single year rather than gradually",
+                "Samsung Electronics has never had any unionized employees at any point in its history",
+                "Samsung's major strike signals a notable transition in its labor environment"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how did Samsung's leadership traditionally characterize the absence of a significant independent union?</span>",
+              "options": [
+                "As a preference for direct communication between management and staff",
+                "As a temporary situation the company always intended to change",
+                "As a legal requirement imposed by South Korean labor law",
+                "As a decision made jointly with early employee representatives"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"indictment\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "indication",
+                "condemnation",
+                "investment",
+                "improvement"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what remains genuinely disputed about the strike's effect on production?</span>",
+              "options": [
+                "Whether outside auditors have already confirmed the union's production figures as accurate",
+                "Whether any strike actually occurred at Samsung's facilities at all",
+                "Whether semiconductor output was severely or mildly affected without independent verification",
+                "Whether the strike affected only Samsung's overseas facilities, not domestic ones"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a factor discussed in relation to the Samsung strike?</span>",
+              "options": [
+                "Differing company and union framings of the dispute's underlying cause",
+                "Uncertainty about whether the strike will strengthen or weaken future organizing",
+                "The exact number of employees who participated in the strike",
+                "Disagreement over how bonuses should be calculated relative to profit"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The phrase <strong>\"That pattern\"</strong> at the start of paragraph 3 refers to _______.</span>",
+              "options": [
+                "the pattern of outside analysts disagreeing about industry-wide trends",
+                "the pattern of South Korean labor law changing over the past decade",
+                "the pattern of Samsung offering competitive compensation packages",
+                "the years in which unions avoided triggering large-scale, production-halting strikes"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>What can be inferred from the passage about the strike's effect on future labor organizing at Samsung?</span>",
+              "options": [
+                "The strike has already been shown to have no effect on any other Korean company",
+                "The strike is guaranteed to strengthen union organizing at Samsung regardless of outcome",
+                "Its future impact hinges on internal perception of the final settlement",
+                "The strike is guaranteed to end all future organizing efforts at Samsung"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"embolden\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "finance",
+                "encourage",
+                "embarrass",
+                "discourage"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What is the author's overall attitude toward competing explanations for the strike offered by company and union representatives?</span>",
+              "options": [
+                "Cautious and skeptical of accepting either side's framing uncritically",
+                "Fully persuaded that the union's framing is entirely accurate",
+                "Fully persuaded that the company's framing is entirely accurate",
+                "Indifferent, presenting no view on either framing's plausibility"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>According to the passage, how did company representatives characterize the dispute, in contrast to union representatives?</span>",
+              "options": [
+                "As entirely unrelated to any wage or bonus disagreement",
+                "As a conflict that had already been fully resolved before it began",
+                "As a pay formula dispute rather than deep working-condition discontent",
+                "As a dispute caused primarily by outside labor analysts"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your friend, Jack, who heard that you are planning to organize an event.</p> He has asked you about the event and offered to help. Read part of his email below.",
+          "content": "<p class='mb-1'>I heard you're organizing an event soon, that sounds exciting! Could you tell me more about it? And if you need any help with the preparations, just let me know.</p><ul><li>Tell him what the event is about</li><li>Explain how far you have got with the preparations</li><li>Describe what activities the event will include, and let him know if you need his help</li></ul>",
+          "description": "Write an email responding to Jack. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (Thư thân mật) vì người viết cho bạn bè, nên văn phong cần gần gũi, nhiệt tình, thể hiện sự hào hứng khi kể về sự kiện đang chuẩn bị.</li><li>Đề bài yêu cầu bạn trả lời ba nội dung chính: sự kiện đó là gì, đã chuẩn bị đến đâu, và các hoạt động trong sự kiện kèm phản hồi về lời đề nghị giúp đỡ của Jack.</li><li>Bài viết cần đạt tối thiểu <strong>120 từ</strong> và phải trả lời đầy đủ cả ba nội dung được gợi ý trong đề.</li><li>Cần lưu ý phản hồi lại lời đề nghị giúp đỡ của Jack một cách tự nhiên, có thể nhận lời hoặc từ chối khéo léo, không nên bỏ qua chi tiết này.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Chào hỏi thân mật. Ví dụ: Dear Jack,</li><li><strong>Opening:</strong> Cảm ơn sự quan tâm và dẫn vào chủ đề. Ví dụ: It's so kind of you to ask! I'd love to tell you all about the event I'm organizing.</li><li><strong>Body 1:</strong> Giới thiệu sự kiện. Ví dụ: I'm planning a charity fundraising event for a local orphanage, which will take place at the community hall next month.</li><li><strong>Body 2:</strong> Mức độ chuẩn bị. Ví dụ: So far, I've booked the venue and contacted a few sponsors, but I still need to arrange the decorations and finalize the guest list.</li><li><strong>Body 3:</strong> Hoạt động của sự kiện và phản hồi lời đề nghị giúp đỡ. Ví dụ: The event will include a small performance, a raffle draw, and a charity auction. Actually, I could really use your help with setting up the decorations if you're free that day.</li><li><strong>Closing & Sign-off:</strong> Cảm ơn và kết thư. Ví dụ: Thanks again for offering to help, it means a lot to me. Best wishes, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại tiếp diễn/Tương lai gần khi nói về kế hoạch sự kiện sắp tới, kết hợp thì Hiện tại hoàn thành khi kể những việc đã chuẩn bị xong.</li><li>Sử dụng cấu trúc \"I could really use your help with...\", \"It would be great if you could...\" khi phản hồi lời đề nghị giúp đỡ.</li><li>Tránh lặp lại từ \"event\" hay \"prepare\" quá nhiều lần, nên đa dạng hoá từ vựng liên quan đến tổ chức sự kiện.</li><li>Mỗi đoạn nên tập trung vào một nội dung để bố cục thư rõ ràng, mạch lạc.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Fundraising event:</strong> Sự kiện gây quỹ</li><li><strong>Venue:</strong> Địa điểm tổ chức</li><li><strong>Guest list:</strong> Danh sách khách mời</li><li><strong>Sponsor:</strong> Nhà tài trợ</li><li><strong>Decoration:</strong> Trang trí</li><li><strong>Raffle draw:</strong> Bốc thăm trúng thưởng</li><li><strong>Charity auction:</strong> Đấu giá từ thiện</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>So far:</strong> Cho đến nay</li><li><strong>Besides / Also:</strong> Bên cạnh đó</li><li><strong>Actually:</strong> Thật ra</li><li><strong>Finally:</strong> Cuối cùng</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I'm really excited about this event:</strong> Tôi thực sự rất háo hức về sự kiện này</li><li><strong>It would mean a lot if you could lend a hand:</strong> Điều đó sẽ có ý nghĩa rất lớn nếu bạn có thể giúp một tay</li><li><strong>I really appreciate your offer to help:</strong> Tôi thực sự trân trọng lời đề nghị giúp đỡ của bạn</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Sử dụng ngôn ngữ quá trang trọng như \"Dear Sir/Madam\" thay vì xưng hô thân mật với bạn bè.</li><li>Bỏ qua việc phản hồi lời đề nghị giúp đỡ của Jack, khiến bài thiếu một yêu cầu của đề.</li><li>Không mô tả cụ thể hoạt động của sự kiện, khiến bài viết chung chung, thiếu thông tin.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra đã nêu đủ thông tin về sự kiện, mức độ chuẩn bị, hoạt động và phản hồi lời đề nghị giúp đỡ chưa.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 120 từ.</li><li>Xem lại cách xưng hô và văn phong có phù hợp với thư thân mật hay không.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy viết như thể bạn đang thực sự chia sẻ niềm hào hứng về sự kiện mình tổ chức với một người bạn thân sẵn lòng giúp đỡ, sao cho thư vừa đầy đủ thông tin vừa ấm áp, chân thành.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "adv_dis",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Computer technology has become an integral part of language learning in recent years, with students increasingly relying on applications, online platforms, and digital tools to acquire new languages.</p><p class='mb-1'>While this technological shift offers considerable advantages in terms of accessibility and flexibility, it also raises certain concerns regarding its overall effectiveness compared to traditional learning methods.</p><p class='mb-1'><strong>Discuss the advantages and disadvantages of using computer technology in language learning.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss the advantages and disadvantages of using computer technology in language learning. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Advantages and Disadvantages Essay</strong> (Lợi ích và Bất lợi), yêu cầu bạn trình bày cân đối cả mặt lợi và mặt hại của việc sử dụng công nghệ máy tính trong học ngoại ngữ.</li><li>Cần đảm bảo cả hai phần lợi ích và bất lợi đều được trình bày đầy đủ, tránh thiên lệch về một phía.</li><li>Bài viết yêu cầu tối thiểu <strong>250 từ</strong> và cần có ví dụ cụ thể để minh hoạ cho từng luận điểm, giúp bài viết thuyết phục hơn.</li><li>Nên liên hệ đến các công cụ cụ thể như ứng dụng học ngôn ngữ, nền tảng trực tuyến để bài viết có tính thực tế, tránh chung chung.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu xu hướng sử dụng công nghệ trong học ngoại ngữ và nêu rằng bài viết sẽ phân tích lợi ích và bất lợi. Ví dụ: The use of computer technology in language learning has brought about both significant benefits and certain drawbacks for learners.</li><li><strong>Body 1 (Advantages):</strong> Topic sentence nêu lợi ích, giải thích, cho ví dụ. Ví dụ: One of the main advantages of computer technology is that it provides learners with flexible access to a wide range of learning resources anytime and anywhere.</li><li><strong>Body 2 (Advantages tiếp theo):</strong> Nêu thêm lợi ích khác. Ví dụ: Additionally, interactive applications such as language-learning apps make the process more engaging by incorporating games, quizzes, and instant feedback.</li><li><strong>Body 3 (Disadvantages):</strong> Topic sentence nêu bất lợi, giải thích, cho ví dụ. Ví dụ: On the other hand, excessive reliance on technology can reduce opportunities for real-life communication practice, which is essential for developing genuine speaking skills.</li><li><strong>Conclusion:</strong> Tóm tắt lại lợi ích và bất lợi, đưa ra nhận định chung. Ví dụ: In conclusion, while computer technology offers valuable flexibility and engagement in language learning, it should be combined with traditional practice methods to achieve the best results.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì Hiện tại đơn để diễn đạt sự thật và hiện tượng chung, kết hợp cấu trúc so sánh khi đối chiếu với phương pháp học truyền thống.</li><li>Phát triển ý bằng cách giải thích cơ chế tác động và đưa ví dụ thực tế cho mỗi luận điểm thay vì chỉ liệt kê.</li><li>Tránh lặp lại từ \"technology\" hay \"language learning\" quá nhiều lần bằng cách sử dụng các cách diễn đạt thay thế.</li><li>Câu chủ đề rõ ràng ở đầu mỗi đoạn giúp bài viết mạch lạc, người đọc dễ theo dõi lập luận.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Interactive learning:</strong> Học tập tương tác</li><li><strong>Language-learning app:</strong> Ứng dụng học ngôn ngữ</li><li><strong>Instant feedback:</strong> Phản hồi tức thì</li><li><strong>Real-life communication:</strong> Giao tiếp thực tế</li><li><strong>Self-paced learning:</strong> Học theo tốc độ riêng</li><li><strong>Screen time:</strong> Thời gian sử dụng thiết bị điện tử</li><li><strong>Digital resources:</strong> Tài nguyên số</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>Firstly / Secondly:</strong> Thứ nhất / Thứ hai (Liệt kê ý)</li><li><strong>In addition / Moreover:</strong> Ngoài ra / Hơn nữa (Thêm ý)</li><li><strong>On the other hand / However:</strong> Mặt khác / Tuy nhiên (Đối lập)</li><li><strong>As a result / Consequently:</strong> Do đó (Nguyên nhân - kết quả)</li><li><strong>For instance / For example:</strong> Ví dụ như (Đưa ví dụ)</li><li><strong>In conclusion / Overall:</strong> Tóm lại (Kết luận)</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Digital tools:</strong> Thay cho \"computer technology\".</li><li><strong>Acquiring a foreign language:</strong> Thay cho \"language learning\".</li><li><strong>Face-to-face interaction:</strong> Thay cho \"real-life communication\".</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>One of the most notable benefits is...:</strong> Dùng khi nêu lợi ích chính.</li><li><strong>A major drawback of relying on technology is...:</strong> Dùng khi nêu bất lợi.</li><li><strong>Compared to traditional methods, technology-based learning tends to...:</strong> Dùng khi so sánh hai phương pháp học.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ tập trung vào lợi ích hoặc bất lợi mà bỏ qua phần còn lại, khiến bài viết mất cân đối.</li><li>Không đưa ra ví dụ cụ thể về công cụ hoặc ứng dụng thực tế, khiến lập luận chung chung, thiếu thuyết phục.</li><li>Nhầm lẫn giữa lợi ích của công nghệ nói chung và lợi ích riêng trong việc học ngôn ngữ, dẫn đến lạc đề.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra xem đã trình bày cân đối cả lợi ích và bất lợi chưa.</li><li>Đếm số từ để đảm bảo đạt tối thiểu 250 từ.</li><li>Xem lại các từ nối đối lập và bổ sung đã được sử dụng hợp lý giữa các đoạn chưa.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy đảm bảo mỗi luận điểm đều gắn với ví dụ cụ thể về công nghệ trong học ngôn ngữ, giúp bài viết vừa thực tế vừa thể hiện được khả năng lập luận cân bằng.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "books",
+            "your neighborhood"
+          ],
+          "questions": [
+            "Do you enjoy reading books?",
+            "What kind of books do you usually read?",
+            "Do you prefer reading physical books or e-books? Why?",
+            "Can you describe the neighborhood where you live?",
+            "Do you know your neighbors well?",
+            "What do you like or dislike about living in your neighborhood?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Phần thi này có <strong>2 chủ đề nhỏ</strong>: <strong>Topic A (Books)</strong> và <strong>Topic B (Neighborhood)</strong>.</li><li><strong>Topic A (Books):</strong> Ba câu hỏi đầu kiểm tra khả năng nói về sở thích đọc sách, thể loại sách yêu thích và quan điểm về sách giấy hay sách điện tử.</li><li><strong>Topic B (Neighborhood):</strong> Ba câu hỏi sau kiểm tra khả năng mô tả nơi ở, mức độ quen biết với hàng xóm và cảm nhận về khu vực sinh sống.</li><li>Tiêu chí đánh giá gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>.</li><li>Thời gian Part 1 là <strong>3 phút</strong>, nên dành khoảng 25–35 giây cho mỗi câu hỏi, cân bằng đều giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong> để trả lời đầy đủ và có chiều sâu.</li><li><strong>Ví dụ Topic A:</strong> \"I mostly enjoy reading novels and biographies because they help me understand different perspectives on life.\"</li><li><strong>Ví dụ Topic B:</strong> \"I live in a quiet residential area where most of the houses have small gardens, and it feels very peaceful in the evenings.\"</li><li>Luôn tự hỏi Why?/How? để mở rộng câu trả lời, tránh nói quá ngắn.</li><li>Khi chuyển từ Topic A sang Topic B, dùng câu chuyển ý tự nhiên như \"Besides reading, I'd also like to describe the neighborhood where I live.\"</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định, dùng từ đệm để tránh khoảng lặng dài.</li><li>Dùng <strong>hiện tại đơn</strong> khi nói về thói quen đọc sách và mô tả khu vực sinh sống, dùng <strong>so sánh</strong> khi đối chiếu sách giấy và sách điện tử.</li><li>Nếu bí từ, hãy diễn đạt bằng từ đơn giản hơn thay vì im lặng.</li><li>Từ vựng cho Topic A: get absorbed in a story, a page-turner, broaden one's perspective, flip through pages.</li><li>Từ vựng cho Topic B: a residential area, a close-knit community, a peaceful atmosphere, within walking distance.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>get absorbed in a story</strong> (đắm chìm vào một câu chuyện)</li><li><strong>a page-turner</strong> (một cuốn sách cuốn hút)</li><li><strong>broaden one's perspective</strong> (mở rộng góc nhìn)</li><li><strong>a residential area</strong> (một khu dân cư)</li><li><strong>a close-knit community</strong> (một cộng đồng gắn kết)</li><li><strong>within walking distance</strong> (trong khoảng cách đi bộ)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly</strong> - trước hết, dùng để mở đầu ý.</li><li><strong>Besides</strong> - bên cạnh đó, dùng để bổ sung ý.</li><li><strong>For example</strong> - ví dụ như, dùng khi minh họa.</li><li><strong>However</strong> - tuy nhiên, dùng khi đối chiếu ý kiến.</li><li><strong>That's why</strong> - đó là lý do vì sao, dùng để nêu kết quả.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>Personally, I think...</strong> Ví dụ: \"Personally, I think physical books give a more immersive reading experience than e-books.\"</li><li><strong>In my opinion...</strong> Ví dụ: \"In my opinion, having friendly neighbors makes a neighborhood feel like home.\"</li><li><strong>I would say that...</strong> Ví dụ: \"I would say that my neighborhood is quite convenient since it's close to markets and public transport.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời \"Yes\"/\"No\" rồi im lặng mà không giải thích thêm - lỗi nghiêm trọng nhất.</li><li>Ở Topic A, chỉ nêu tên thể loại sách mà không giải thích lý do yêu thích.</li><li>Ở Topic B, mô tả quá chung chung mà không đưa ra ví dụ cụ thể về khu vực sinh sống.</li><li>Phát âm sai trọng âm từ: <strong>'neighborhood</strong>, <strong>'novel</strong>.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: \"That's an interesting question, let me think for a second.\"</li><li>Nếu quên từ, hãy mô tả khái niệm bằng từ đơn giản hơn.</li><li>Với Topic A, nếu bí ý, hãy kể tên một cuốn sách cụ thể và tóm tắt ngắn gọn nội dung.</li><li>Với Topic B, nếu bí ý, hãy mô tả một địa điểm quen thuộc gần nhà như công viên hay chợ.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Coi đây như một cuộc trò chuyện thân mật với giám khảo, không phải bài kiểm tra căng thẳng.</li><li>Khi chuyển từ Topic A sang Topic B, hãy \"reset\" tâm lý để bắt đầu câu chuyện mới.</li><li>Ưu tiên sự tự nhiên và trôi chảy hơn là cố dùng từ vựng quá phức tạp.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your community center is organizing an event for children, but you can only choose one activity to organize.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Organize a cooking activity</li><li>Option 2: Organize a series of games</li><li>Option 3: Organize a music or fashion performance show</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>. Bạn cần chọn một hoạt động phù hợp nhất để tổ chức cho trẻ em trong ba lựa chọn: hoạt động nấu ăn, tổ chức các trò chơi, hoặc tổ chức buổi trình diễn ca nhạc/thời trang.</li><li>Ba lựa chọn khác nhau về tính giáo dục, mức độ tương tác và sự chuẩn bị cần thiết.</li><li>Thời gian là <strong>4 phút</strong>; cần phân tích cả ba phương án trước khi đưa ra kết luận.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E (Introduction - Comparison/Body - End)</strong> để trình bày mạch lạc từng lựa chọn rồi kết luận.</li><li><strong>Option 1 (Nấu ăn):</strong> \"A cooking activity would teach children practical life skills and encourage teamwork, but it requires careful supervision to ensure safety.\"</li><li><strong>Option 2 (Trò chơi):</strong> \"Organizing games would keep the children active and entertained, though the educational value might be limited compared to other activities.\"</li><li><strong>Option 3 (Trình diễn ca nhạc/thời trang):</strong> \"A performance show would boost children's confidence and creativity on stage, but it requires more preparation time and rehearsal.\"</li><li>Nên neo lập luận vào bối cảnh thực tế của một sự kiện dành cho trẻ em tại khu dân cư.</li><li>Dùng từ nối tương phản như \"however\", \"whereas\" để chuyển giữa ưu và nhược điểm của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Liên kết các lựa chọn với nhau thay vì nói tách rời, ví dụ: \"Unlike games, which mainly focus on fun, cooking activities also teach children valuable practical skills.\"</li><li>Dùng modal verbs (would, could, should) khi giả định và đề xuất giải pháp.</li><li>Paraphrase \"activity\" bằng \"event\" hoặc \"program\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>practical life skills</strong> (kỹ năng sống thực tế)</li><li><strong>boost self-confidence</strong> (tăng sự tự tin)</li><li><strong>hands-on experience</strong> (trải nghiệm thực hành)</li><li><strong>require careful supervision</strong> (đòi hỏi sự giám sát cẩn thận)</li><li><strong>encourage creativity</strong> (khuyến khích sự sáng tạo)</li><li><strong>age-appropriate activities</strong> (hoạt động phù hợp với lứa tuổi)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Compared with</strong> - so với, dùng khi so sánh hai lựa chọn.</li><li><strong>Whereas</strong> - trong khi đó, dùng để đối lập.</li><li><strong>Nevertheless</strong> - tuy nhiên, dùng để chuyển ý ngược lại.</li><li><strong>Taking everything into account</strong> - xét tất cả các yếu tố, dùng trước kết luận.</li><li><strong>In terms of</strong> - xét về mặt, dùng khi so sánh theo tiêu chí cụ thể.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>If I had to choose, I would go with...</strong> Ví dụ: \"If I had to choose, I would go with the cooking activity because it combines fun with useful life skills.\"</li><li><strong>I'm more inclined towards...</strong> Ví dụ: \"I'm more inclined towards something educational rather than purely entertaining.\"</li><li><strong>All things considered...</strong> Ví dụ: \"All things considered, the games seem like the most practical choice given the limited preparation time.\"</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích nhược điểm của nó.</li><li>Lặp lại từ \"fun\"/\"good\" quá nhiều thay vì dùng tính từ học thuật hơn.</li><li>Không có kết luận rõ ràng ở cuối bài nói.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ vựng liên quan đến một lựa chọn, chuyển hướng sang nói về chi phí tổ chức hoặc mức độ an toàn cho trẻ.</li><li>Dùng câu chờ ý: \"Let's evaluate this option from a different perspective.\"</li><li>Nếu bí ý ở một lựa chọn, hãy bình tĩnh chuyển sang phân tích lựa chọn tiếp theo.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Đặt mình vào vị trí ban tổ chức - hoạt động nào vừa an toàn, vừa mang lại giá trị lâu dài cho trẻ em?</li><li>Có thể đề xuất kết hợp, ví dụ chơi trò chơi khởi động trước rồi tổ chức buổi trình diễn, để thể hiện tư duy linh hoạt.</li><li>Đưa ra một vài gợi ý cải thiện ngay cả với lựa chọn đã chọn để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The main reasons why many people lose their jobs",
+          "mindmap": {
+            "title": "Reasons for Job Loss",
+            "ideas": [
+              "Economic factors and recession",
+              "Poor performance or lack of skills",
+              "Workplace conflicts or management changes",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Have you or anyone you know ever experienced losing a job?",
+            "What can people do to reduce the risk of losing their jobs?",
+            "Do you think automation and technology will cause more people to lose their jobs in the future?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn phát triển bài nói về những lý do chính khiến nhiều người mất việc làm, dựa trên ba nhánh chính và một nhánh ý kiến cá nhân.</li><li>Ba nhánh chính gồm: yếu tố kinh tế như cắt giảm nhân sự hay suy thoái, yếu tố cá nhân như hiệu suất kém hoặc thiếu kỹ năng, và yếu tố nơi làm việc như mâu thuẫn hoặc thay đổi quản lý.</li><li><strong>Gợi ý cho nhánh thứ 4 (ý kiến cá nhân):</strong> có thể phát triển theo hướng tác động của tự động hóa và công nghệ đến nguy cơ mất việc trong tương lai.</li><li>Thời gian là <strong>5 phút</strong>: khoảng 3–3.5 phút cho bài nói chính, phần còn lại dành cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>IDEA (Introduction – Detail – Example – Add/wrap up)</strong> để trình bày từng nhánh của sơ đồ tư duy.</li><li><strong>Ví dụ mở bài:</strong> \"Today, I'd like to talk about the main reasons why many people lose their jobs.\"</li><li><strong>Ví dụ cho nhánh ý kiến cá nhân:</strong> \"In my opinion, the rise of automation and artificial intelligence is becoming an increasingly significant reason for job loss in many industries.\"</li><li>Nên đưa ví dụ thực tế như công ty cắt giảm nhân sự do khó khăn tài chính, hoặc nhân viên bị sa thải vì không đáp ứng được yêu cầu công việc.</li><li>Bám sát sơ đồ tư duy để tránh lặp ý hoặc lạc đề sang chủ đề khác.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm từ chuyển ý mượt mà khi chuyển từ nhánh này sang nhánh khác của sơ đồ tư duy.</li><li>Về thì: dùng <strong>hiện tại đơn</strong> cho sự thật chung, dùng <strong>hiện tại hoàn thành</strong> khi nói về xu hướng thị trường lao động đã thay đổi theo thời gian.</li><li>Paraphrase \"lose their jobs\" bằng \"become unemployed\" hoặc \"get laid off\" để tránh lặp từ.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>company downsizing</strong> (cắt giảm nhân sự công ty)</li><li><strong>an economic downturn</strong> (một cuộc suy thoái kinh tế)</li><li><strong>underperform at work</strong> (làm việc kém hiệu quả)</li><li><strong>workplace conflicts</strong> (mâu thuẫn nơi làm việc)</li><li><strong>get laid off</strong> (bị sa thải)</li><li><strong>job insecurity</strong> (sự bất ổn trong công việc)</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>To begin with</strong> - trước hết, dùng để mở đầu nhánh đầu tiên.</li><li><strong>Moving on to</strong> - chuyển sang, dùng khi chuyển nhánh ý.</li><li><strong>Furthermore</strong> - hơn nữa, dùng để bổ sung ý.</li><li><strong>In addition to that</strong> - thêm vào đó, dùng để mở rộng ý.</li><li><strong>To sum up</strong> - tóm lại, dùng khi kết luận.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I firmly believe that...</strong> Ví dụ: \"I firmly believe that continuously updating one's skills is essential to avoid job loss.\"</li><li><strong>It seems to me that...</strong> Ví dụ: \"It seems to me that economic downturns are one of the most unpredictable causes of job loss.\"</li><li><strong>What strikes me most is...</strong> Ví dụ: \"What strikes me most is how quickly technology can make certain jobs obsolete.\"</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>\"Have you or anyone you know ever experienced losing a job?\"</strong> - Có thể chia sẻ trải nghiệm của bản thân hoặc người quen, cùng cách họ đã vượt qua giai đoạn khó khăn đó.</li><li><strong>\"What can people do to reduce the risk of losing their jobs?\"</strong> - Có thể đề cập đến việc không ngừng học hỏi kỹ năng mới, làm việc chăm chỉ và xây dựng mối quan hệ tốt với đồng nghiệp.</li><li><strong>\"Do you think automation and technology will cause more people to lose their jobs in the future?\"</strong> - Có thể lập luận rằng công nghệ vừa tạo ra thách thức vừa mở ra cơ hội việc làm mới nếu người lao động thích nghi kịp thời.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Liệt kê nguyên nhân mà không giải thích cụ thể - luôn cần đưa ví dụ minh họa.</li><li>Quên nhánh ý kiến cá nhân - nên chuẩn bị trước nhánh thứ tư này.</li><li>Nói quá dài ở phần mở đầu khiến không còn thời gian trả lời câu hỏi follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Neo vào trải nghiệm cá nhân hoặc quan sát thực tế khi bí ý, ví dụ câu chuyện của người quen từng mất việc.</li><li>Câu chờ ý học thuật: \"That is a complex issue. If we evaluate it from an economic perspective...\"</li><li>Dùng từ đồng nghĩa hoặc mô tả đơn giản nếu quên từ vựng chuyên môn.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Suy nghĩ thực tế và liên hệ với thị trường lao động biến động hiện nay.</li><li>Sự mạch lạc và logic trong cách triển khai ý là yếu tố quyết định điểm số.</li><li>Luôn giữ giọng điệu tự nhiên, tránh đọc thuộc lòng như một bài văn mẫu.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

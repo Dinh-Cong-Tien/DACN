@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { AiFeedbackPanel } from '@/shared/components/ai/AiFeedbackPanel';
 import { useNavigate, useParams } from 'react-router-dom';
 import { Mic } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
@@ -154,6 +155,25 @@ export const TeacherGradingPage: React.FC = () => {
                 </div>
               )}
             </Panel>
+
+            {selected.ai && (
+              <div className="space-y-2">
+                <AiFeedbackPanel data={selected.ai} compact title="Gợi ý chấm của AI (Gemini)" />
+                {criteria.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const ai = selected.ai!;
+                      setScores(Object.fromEntries(criteria.map((c) => [c.key, ai.criteria.find((x) => x.key === c.key)?.score ?? scores[c.key]]).filter(([, v]) => v !== undefined)) as Record<string, number>);
+                      if (!feedback.trim()) setFeedback(ai.overall);
+                    }}
+                    className="text-[13px] font-semibold text-indigo-700 hover:underline"
+                  >
+                    Dùng điểm AI làm điểm khởi đầu (vẫn chỉnh được trước khi lưu)
+                  </button>
+                )}
+              </div>
+            )}
 
             <Panel title="Chấm điểm" sub={`${selected.rubric ? `${selected.rubric.name} · ` : ''}Thang 0–10 cho mỗi tiêu chí, điểm bài là trung bình ${criteria.length} tiêu chí (làm tròn 0,5).${selected.maxScore && selected.maxScore !== 10 ? ` Quy về thang ${selected.maxScore} của bài giao.` : ''}`}>
               {criteria.length === 0 && <p className="mb-4 rounded-md bg-amber-500/10 px-3 py-2 text-[13px] text-amber-800">Chưa cấu hình bộ tiêu chí chấm cho loại bài này.</p>}

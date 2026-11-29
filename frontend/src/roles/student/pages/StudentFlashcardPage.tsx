@@ -1,13 +1,25 @@
 import React from 'react';
 import { useParams } from 'react-router-dom';
-import { Layers, RotateCcw } from 'lucide-react';
+import { Headphones, Keyboard as KeyboardIcon, Layers, ListChecks, RotateCcw } from 'lucide-react';
 import { useReview, useReviewDue, useVocabWords } from '@/shared/api/learner';
 import { errorMessage } from '@/shared/api/client';
-import { useDocumentTitle } from '@/shared/hooks';
+import { removeWord, saveWord, useInvalidateSavedWords, useSavedWords } from '@/shared/api/vocabNotes';
+import type { VocabWord } from '@/shared/types';
+import { useDocumentTitle, useParamState } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
 import { Breadcrumb, Badge } from '@/shared/components/ui';
 import { Doodles } from '@/shared/components/motion';
-import { VocabFlashcardEngine } from '@/engines';
+import { VocabFlashcardEngine, VocabQuizEngine, VocabQuizSummary, type VocabQuizStats } from '@/engines';
+import { cn } from '@/shared/utils';
+
+/** Chế độ luyện của bộ từ: lật thẻ (FSRS) hoặc luyện chủ động — kết quả cùng cập nhật lịch ôn */
+const MODES = [
+  { v: 'flashcard', label: 'Flashcard', icon: Layers, desc: 'Lật thẻ, tự chấm mức nhớ' },
+  { v: 'quiz', label: 'Trắc nghiệm', icon: ListChecks, desc: 'Chọn nghĩa / chọn từ, 4 đáp án' },
+  { v: 'typing', label: 'Gõ từ', icon: KeyboardIcon, desc: 'Nhìn nghĩa + ví dụ, gõ lại từ' },
+  { v: 'listen', label: 'Nghe – viết', icon: Headphones, desc: 'Nghe phát âm, gõ lại từ' },
+] as const;
+type Mode = (typeof MODES)[number]['v'];
 
 export const StudentFlashcardPage: React.FC = () => {
   const { topicId } = useParams<{ topicId: string }>();
@@ -21,8 +33,30 @@ export const StudentFlashcardPage: React.FC = () => {
     ? (topicData?.words ?? []).filter((w) => !w.isLearning || new Date(w.nextReviewAt).getTime() <= now).slice(0, 20)
     : (dueData?.words ?? []);
   const loading = topicId ? loadingTopic : loadingDue;
+  const [mode, setMode] = useParamState<Mode>('che-do', ['flashcard', 'quiz', 'typing', 'listen'], 'flashcard');
+  // lượt luyện chủ động: giữ danh sách từ lúc bắt đầu (không đổi khi số liệu ôn tập làm mới) — round tăng để làm lượt mới
+  const [round, setRound] = React.useState(0);
+  const [quizDone, setQuizDone] = React.useState<VocabQuizStats | null>(null);
+  const pool = topicId ? (topicData?.words ?? []) : (dueData?.words ?? []);
+  // ưu tiên từ đến hạn / chưa học; đã ôn hết thì lấy ngẫu nhiên 20 từ của bộ để luyện thêm
+  const roundCards = React.useMemo(() => (cards.length ? cards.slice(0, 20) : [...pool].sort(() => Math.random() - 0.5).slice(0, 20)), [mode, round, topicId, loading]); // eslint-disable-line react-hooks/exhaustive-deps
+  React.useEffect(() => setQuizDone(null), [mode, topicId]);
   const title = topic ? topic.name : 'Thẻ đến hạn ôn hôm nay';
   useDocumentTitle(`Flashcard · ${title}`);
+
+  // Lưu/Bỏ từ vào "Từ cần nhớ" (phím B trong phiên flashcard)
+  const { data: savedWords = [] } = useSavedWords();
+  const refreshSaved = useInvalidateSavedWords();
+  const findSaved = (c: VocabWord) => savedWords.find((s) => s.word.toLowerCase() === c.word.toLowerCase());
+  const toggleSave = (c: VocabWord) => {
+    const s = findSaved(c);
+    (s ? removeWord(s.wordId) : saveWord({ word: c.word, sentence: c.example || undefined, meaning: c.meaningVi }))
+      .then(() => {
+        refreshSaved();
+        toast.success(s ? 'Đã bỏ khỏi Từ cần nhớ' : 'Đã lưu vào Từ cần nhớ', c.word);
+      })
+      .catch((e) => toast.error('Chưa lưu được từ', errorMessage(e)));
+  };
 
   return (
     <div className="relative space-y-6">
@@ -32,7 +66,7 @@ export const StudentFlashcardPage: React.FC = () => {
       </div>
       <div className="relative text-center space-y-3 animate-fade-down">
         <span className="sticker tilt-2 !bg-amber-300">
-          <RotateCcw className="w-3.5 h-3.5" /> Phiên ôn SM-2
+          <RotateCcw className="w-3.5 h-3.5" /> Phiên ôn FSRS
         </span>
         <h1 className="font-display text-3xl font-extrabold text-slate-900">{title}</h1>
         <div className="flex items-center justify-center gap-2">
@@ -42,15 +76,57 @@ export const StudentFlashcardPage: React.FC = () => {
           <Badge tone="slate">Lật thẻ · đánh giá · lặp lại</Badge>
         </div>
       </div>
+      {/* Chế độ luyện */}
+      <div className="relative mx-auto grid max-w-3xl grid-cols-2 gap-2 sm:grid-cols-4" role="tablist" aria-label="Chế độ luyện">
+        {MODES.map((m) => (
+          <button
+            key={m.v}
+            type="button"
+            role="tab"
+            aria-selected={mode === m.v}
+            onClick={() => setMode(m.v)}
+            className={cn('flex flex-col items-center gap-0.5 rounded-xl border px-3 py-2 text-center transition-colors', mode === m.v ? 'border-indigo-500/60 bg-indigo-500/[0.08]' : 'border-slate-200 bg-white hover:bg-slate-500/[0.05]')}
+          >
+            <m.icon className={cn('h-4 w-4', mode === m.v ? 'text-indigo-600' : 'text-slate-500')} />
+            <span className="text-sm font-semibold text-slate-900">{m.label}</span>
+            <span className="hidden text-[11px] leading-tight text-slate-500 sm:block">{m.desc}</span>
+          </button>
+        ))}
+      </div>
+      {mode !== 'flashcard' && pool.length < 4 && roundCards.length > 0 && <p className="relative text-center text-sm text-amber-700">Bộ từ cần ít nhất 4 từ để làm trắc nghiệm.</p>}
       <div className="relative">
-        {cards.length === 0 ? (
+        {mode !== 'flashcard' && roundCards.length > 0 ? (
+          quizDone ? (
+            <VocabQuizSummary
+              s={quizDone}
+              onAgain={() => {
+                setQuizDone(null);
+                setRound((r) => r + 1);
+              }}
+            />
+          ) : (
+            <VocabQuizEngine
+              key={`${mode}-${round}-${topicId ?? 'due'}`}
+              mode={mode}
+              cards={roundCards}
+              pool={pool}
+              onAnswer={(c, quality) => review.mutate({ wordId: c.id, quality }, { onError: (e) => toast.error('Chưa lưu được kết quả ôn', errorMessage(e)) })}
+              onComplete={(st) => {
+                setQuizDone(st);
+                toast.success('Xong lượt luyện', `Đúng ngay ${st.firstTry}/${st.total} từ.`);
+              }}
+            />
+          )
+        ) : cards.length === 0 ? (
           <p className="text-center text-sm text-slate-500">{loading ? 'Đang tải thẻ…' : topicId ? 'Bạn đã ôn hết các thẻ đến hạn của bộ này.' : 'Hôm nay không có thẻ nào đến hạn. Chọn một chủ đề để học từ mới.'}</p>
         ) : (
         <VocabFlashcardEngine
           key={topicId ?? 'due'}
           cards={cards}
           exitTo="/app/vocabulary"
-          // Mỗi lần đánh giá thẻ → cập nhật SM-2 trên máy chủ (tạo thẻ nếu từ chưa học)
+          isSaved={(c) => !!findSaved(c)}
+          onToggleSave={toggleSave}
+          // Mỗi lần đánh giá thẻ → cập nhật FSRS trên máy chủ (tạo thẻ nếu từ chưa học)
           onSubmitReview={(wordId, quality) => review.mutate({ wordId, quality }, { onError: (e) => toast.error('Chưa lưu được kết quả ôn', errorMessage(e)) })}
           onCompleteSession={(s) => toast.success('Phiên ôn hoàn tất', `Nhớ tốt ${s.good + s.easy}/${cards.length} thẻ.`)}
         />

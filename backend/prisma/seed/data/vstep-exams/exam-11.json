@@ -1,0 +1,622 @@
+{
+  "id": "exam-11",
+  "title": "Đề thi VLU 11",
+  "duration": 172,
+  "date": "2026-03-07",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Vibrant Culture of Vietnamese Street Food",
+            "text": "<p>Walk along almost any street in Vietnam in the early morning, and you will smell fresh herbs, grilled meat, and boiling broth. Visitors can often smell the food before they see the stall. Street food is not only a quick meal; it is part of daily life and national identity. In the <strong>bustling</strong> cities of Hanoi and Ho Chi Minh City, thousands of small stalls serve people on their way to work, and every neighbourhood has its own favourite places. This passage looks at the most famous dishes, the reasons for their popularity, and the challenges that street vendors face.</p><p>Several Vietnamese dishes have become famous far beyond the borders of the country. Pho, a soup of rice noodles, herbs, and beef or chicken in a clear broth, is probably the best known, and many families eat it for breakfast. Banh mi is a crispy baguette filled with meat, pickled vegetables, and fresh coriander, which makes it a simple and filling lunch. Another favourite is bun cha, a northern dish of grilled pork served with noodles and a sweet and sour dipping sauce. Each dish has many regional versions, and cooks often add their own secret ingredients.</p><p>Street food is popular for several reasons. First, it is <strong>affordable</strong>, so students, office workers, and families can all enjoy a full meal for a small price. Second, the food is usually cooked in front of the customer, which allows people to see the ingredients and watch the cook prepare each portion. Third, eating on small plastic stools beside the road creates a friendly atmosphere, and strangers often chat while they wait for their orders. Many visitors say that <strong>this</strong> is the best way to understand local life.</p><p>However, street vendors in large cities face many serious problems every day. Local governments sometimes remove stalls from busy pavements, because crowded streets cause traffic jams and make it difficult for pedestrians to walk safely, especially in the busiest parts of the city. Food safety is another concern, since some vendors lack clean water or proper places to store fresh ingredients. Rising prices for meat and vegetables also reduce their small profits, and many sellers work more than ten hours a day, often starting before dawn.</p><p>In conclusion, Vietnamese street food is much more than cheap meals on the pavement. It brings neighbours together, supports thousands of families, and attracts tourists who want to taste authentic local flavours. Some cities have tried to protect this tradition by creating special food streets with clean water, shared tables, and fixed opening hours. Tourists often say they remember the taste of the food longer than any museum or temple. If governments and vendors work together, travellers will be able to enjoy these famous dishes for many years, and local people will keep an important part of their culture.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) &amp; Mục đích viết (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc lướt toàn bài để nắm mạch thông tin: đoạn 1 giới thiệu ẩm thực đường phố là một phần của đời sống và văn hóa; đoạn 2 liệt kê các món ăn nổi tiếng (phở, bánh mì, bún chả); đoạn 3 nêu các lý do khiến món ăn đường phố được ưa chuộng (giá rẻ, nấu trực tiếp, không khí gần gũi); đoạn 4 chỉ ra các vấn đề khó khăn mà người bán hàng rong gặp phải (lấn chiếm vỉa hè, an toàn thực phẩm, giá nguyên liệu tăng); đoạn 5 tổng kết ý nghĩa văn hóa và giải pháp bảo tồn. Do đó, phương án đúng cần phản ánh đầy đủ: các món ăn, sự hấp dẫn và các vấn đề của ẩm thực đường phố.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7, R1Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu).<ul><li>Với <b>R1Q2</b>, tìm từ khóa \"banh mi\" ở đoạn 2 để thấy đó là bánh mì kẹp giòn với thịt, rau ngâm và rau mùi.</li><li>Với <b>R1Q4</b>, quét từ khóa \"eating beside the road\" ở đoạn 4 (thực tế ở đoạn 3) để nhận ra việc ngồi ghế nhựa bên đường tạo không khí thân thiện, nơi người lạ trò chuyện cùng nhau.</li><li>Với <b>R1Q7</b>, quét từ khóa \"remove stalls\" ở đoạn 4 để thấy các quầy hàng bị dẹp bỏ vì vỉa hè đông đúc gây kẹt xe và nguy hiểm cho người đi bộ.</li><li>Với <b>R1Q8</b>, rà soát danh sách các vấn đề ở đoạn 4: giá thịt/rau tăng, làm việc hơn mười tiếng, thiếu nước sạch đều được nhắc đến; việc khách du lịch nước ngoài từ chối thử món địa phương hoàn toàn không xuất hiện.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <strong>\"bustling\"</strong> ở đoạn 1 miêu tả các thành phố lớn như Hà Nội và TP.HCM với nhịp sống tấp nập, đông đúc, mang nghĩa náo nhiệt, sống động (lively).</li><li>Với <b>R1Q5</b>, từ <strong>\"affordable\"</strong> ở đoạn 3 đi kèm với việc học sinh, nhân viên văn phòng và gia đình có thể thưởng thức bữa ăn với giá nhỏ, mang nghĩa giá cả phải chăng (reasonably priced).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Tập trung vào đại từ <strong>\"this\"</strong> ở đoạn 3. Đọc ngược lại câu văn ngay trước đó mô tả trải nghiệm ăn uống trên những chiếc ghế nhựa nhỏ bên đường tạo nên bầu không khí thân thiện và cách tuyệt vời để thấu hiểu đời sống địa phương.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ toàn bài, đặc biệt là đoạn cuối về việc chính quyền và người dân cần chung tay bảo vệ, giữ gìn một nét văn hóa quan trọng, qua đó suy luận ra rằng tác giả coi đây là một truyền thống giá trị rất đáng được bảo vệ.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị từ vựng như <b>Từ vựng</b> (R1Q3, R1Q5) và <b>Quy chiếu</b> (R1Q6). Tiếp theo, sử dụng kỹ thuật đọc quét để xử lý nhanh các câu hỏi <b>Chi tiết</b> (R1Q2, R1Q4, R1Q7, R1Q8). Cuối cùng, tổng hợp nội dung toàn bài để hoàn thành các câu hỏi mang tính khái quát cao như <b>Ý chính</b> (R1Q1), <b>Suy luận</b> (R1Q9) và <b>Mục đích viết</b> (R1Q10).</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the passage mainly about?</span>",
+              "options": [
+                "How tourists choose restaurants in large European cities",
+                "Why Vietnamese families prefer eating at home together",
+                "How noodle factories produce food for foreign supermarkets",
+                "The dishes, appeal, and problems of Vietnamese street food"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is banh mi?</span>",
+              "options": [
+                "A sweet soup made from rice and beans",
+                "A baguette filled with meat and vegetables",
+                "A grilled pork dish served with noodles",
+                "A cold salad of herbs and fresh fruit"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"bustling\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "lively",
+                "quiet",
+                "empty",
+                "narrow"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do many people enjoy eating beside the road?</span>",
+              "options": [
+                "Prices are lower than in all supermarkets",
+                "Local governments provide free tables for everyone",
+                "Strangers often chat in a friendly atmosphere",
+                "Customers can order food from their own cars"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"affordable\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "highly decorated",
+                "reasonably priced",
+                "freshly cooked",
+                "easily damaged"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"this\"</strong> in paragraph 3 refers to _______.</span>",
+              "options": [
+                "Watching food being cooked",
+                "Paying a small price",
+                "Visiting a famous restaurant",
+                "Eating beside the road"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do some governments remove stalls?</span>",
+              "options": [
+                "Crowded pavements cause traffic jams and danger",
+                "Vendors refuse to pay taxes on their profits",
+                "Customers complain that the food is too spicy",
+                "Tourists prefer to eat inside air-conditioned restaurants"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> a problem for vendors?</span>",
+              "options": [
+                "Rising prices for meat and fresh vegetables",
+                "Working more than ten hours each day",
+                "Foreign tourists refusing to try local dishes",
+                "Lack of clean water for cooking food"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred about the writer's opinion of street food?</span>",
+              "options": [
+                "It should be replaced by modern restaurants",
+                "It is a valuable tradition worth protecting",
+                "It is mainly popular with visitors from abroad",
+                "It will soon disappear from large cities"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>Why did the writer write this passage?</span>",
+              "options": [
+                "To describe famous street dishes and their problems",
+                "To teach foreign tourists how to cook pho",
+                "To compare food prices in several Asian cities",
+                "To advertise a new noodle restaurant in Hanoi"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Barriers to Foreign Language Acquisition Among Students",
+            "text": "<p>Learning a foreign language is widely seen as valuable, yet many students never become confident speakers. Schools devote hundreds of hours to grammar and vocabulary, but graduates often report that they can read a text far more easily than they can hold a conversation. Researchers have therefore turned their attention to the barriers that obstruct progress, which fall broadly into psychological, instructional, and social categories.</p><p>The most frequently cited obstacle is language anxiety, a feeling of tension that arises when learners must speak or write in the new language in front of others. Students who fear making mistakes in front of classmates tend to remain silent, and silence deprives them of the practice that fluency requires. Over time, a cycle forms in which avoidance reduces confidence, lower confidence increases anxiety, and anxiety prompts further avoidance. Teachers can interrupt this cycle by treating errors as a normal part of learning.</p><p>Motivation is another decisive factor in whether students succeed or give up. Learners who study mainly to pass an examination often lose interest once the test is over, whereas those who see the language as a tool for travel, work, or friendship are more likely to persist. Unfortunately, school curricula tend to emphasise the former purpose, and students rarely meet situations in which the language is genuinely needed. Without a personal reason to communicate, even capable students may consider the effort <strong>futile</strong>.</p><p>Instructional methods can also hinder progress, particularly when they ignore speaking skills. Many classrooms rely on translation exercises, memorised word lists, and grammar drills, which build knowledge about a language but offer little opportunity to use it. Large class sizes compound the problem, since a teacher with forty students can allow each learner only a few minutes of speaking time per lesson. Moreover, examinations frequently reward accuracy in writing rather than fluency in speech, encouraging both teachers and students to prioritise what will be tested.</p><p>Exposure outside the classroom matters enormously, and here many students are at a disadvantage. In countries where the target language is rarely heard, learners may encounter it only in lessons lasting a few hours a week, an amount that is <strong>insufficient</strong> for genuine immersion. Films, music, and online communities can supply additional input, but many learners use <strong>them</strong> passively, reading subtitles in their own language instead of engaging with the original audio.</p><p>Individual differences between learners also play a significant role in their progress. Learners whose first language is structurally distant from the target language, such as speakers of Vietnamese learning English, face unfamiliar sounds, grammar, and writing conventions that demand more time to master. Age, aptitude, and learning habits matter too, although research suggests that consistent practice is a stronger predictor of success than any innate talent. Importantly, these differences describe tendencies rather than limits, and they can be partly offset by well-designed instruction.</p><p>Overcoming these barriers requires coordinated effort from schools, teachers, and learners themselves. Classrooms that prioritise communication, reduce anxiety, and connect study to learners' real interests are more likely to produce confident speakers, while students who seek regular listening and speaking practice progress faster. Ultimately, language acquisition is less a matter of intelligence than of environment, motivation, and sustained practice, and each of these can be improved.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) &amp; Mục đích viết (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc lướt toàn bài để nắm mạch thông tin: đoạn 1 đặt vấn đề về sự khó khăn khi nói ngoại ngữ và phân chia các rào cản thành tâm lý, phương pháp giảng dạy và xã hội; đoạn 2 bàn về lo âu ngôn ngữ (language anxiety); đoạn 3 nói về động lực học tập; đoạn 4 phân tích phương pháp giảng dạy và sĩ số lớp học; đoạn 5 đề cập đến mức độ tiếp xúc ngoài lớp học; đoạn 6 bàn về sự khác biệt cá nhân; đoạn 7 kết luận về sự cần thiết phối hợp nỗ lực để vượt qua. Do đó, phương án đúng cần phản ánh việc có nhiều rào cản ngăn cản học sinh làm chủ ngoại ngữ.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7, R2Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu).<ul><li>Với <b>R2Q2</b>, tìm từ khóa \"anxiety reduce students' progress\" ở đoạn 2 để thấy sự sợ hãi sai lầm khiến học sinh giữ im lặng và thiếu thực hành.</li><li>Với <b>R2Q4</b>, quét từ khóa \"large classes\" ở đoạn 4 để thấy sĩ số lớp đông khiến mỗi học sinh chỉ có vài phút phát biểu mỗi bài học.</li><li>Với <b>R2Q7</b>, quét từ khóa \"predicts success better than innate talent\" ở đoạn 6 để ghi nhận việc luyện tập kiên trì, đều đặn dự báo thành công tốt hơn tài năng bẩm sinh.</li><li>With <b>R2Q8</b>, rà soát các vấn đề về phương pháp giảng dạy ở đoạn 4: lệ thuộc vào bài dịch/từ vựng ghi nhớ, lớp quá đông giới hạn thời gian nói, và kỳ thi ưu chuộng độ chính xác viết đều được nêu; việc giáo viên chưa bao giờ học ngôn ngữ mục tiêu hoàn toàn không xuất hiện.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <strong>\"futile\"</strong> ở đoạn 3 đi kèm với việc thiếu lý do cá nhân để giao tiếp khiến học sinh cảm thấy nỗ lực bỏ ra trở nên vô ích, mang nghĩa vô ích, không có kết quả (pointless).</li><li>Với <b>R2Q5</b>, từ <strong>\"insufficient\"</strong> ở đoạn 5 xuất hiện trong bối cảnh học vài giờ một tuần là không đủ cho việc ngâm mình thực sự vào ngôn ngữ, mang nghĩa không đủ (not enough).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Tập trung vào đại từ <strong>\"them\"</strong> ở đoạn 5. Đọc ngược lại mệnh đề ngay trước đó nói về việc học sinh sử dụng các phương tiện như phim ảnh, âm nhạc và cộng đồng trực tuyến nhưng lại dùng chúng một cách thụ động (đọc phụ đề tiếng mẹ đẻ thay vì nghe âm thanh gốc).</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp thông tin từ các đoạn 2, 3 và 4 về việc giảm lo âu, kết nối bài học với mục đích thực tế và cải thiện phương pháp sẽ giúp ích, từ đó suy luận ra rằng việc giảm lo âu và liên kết bài học với mục đích sẽ mang lại hiệu quả cải thiện rõ rệt.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị từ vựng rõ ràng như <b>Từ vựng</b> (R2Q3, R2Q5) và <b>Quy chiếu</b> (R2Q6). Tiếp theo, sử dụng kỹ thuật đọc quét để xử lý nhanh các câu hỏi <b>Chi tiết</b> (R2Q2, R2Q4, R2Q7, R2Q8). Cuối cùng, tổng hợp nội dung toàn bài để hoàn thành các câu hỏi mang tính khái quát cao như <b>Ý chính</b> (R2Q1), <b>Suy luận</b> (R2Q9) và <b>Mục đích viết</b> (R2Q10).</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Young children always acquire languages faster than students",
+                "Overcrowded classes are the only reason students fail",
+                "Several barriers prevent students from mastering foreign languages",
+                "Digital media have solved most language learning problems"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why does anxiety reduce students' progress?</span>",
+              "options": [
+                "Fear of mistakes keeps them silent and unpractised",
+                "Anxious students refuse to attend any classes at all",
+                "Teachers punish students who make grammatical errors aloud",
+                "Nervous learners read too slowly to finish tasks"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"futile\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "exciting",
+                "necessary",
+                "rewarding",
+                "pointless"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do large classes limit speaking practice?</span>",
+              "options": [
+                "Teachers cannot find enough rooms for oral examinations",
+                "Each learner gets only a few minutes to speak",
+                "Students are forbidden from speaking in written lessons",
+                "Schools provide too few textbooks for every learner"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"insufficient\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "very costly",
+                "too varied",
+                "not enough",
+                "highly useful"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Films and online communities",
+                "Weekly classroom lessons",
+                "Original audio tracks",
+                "Children's first languages"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what predicts success better than innate talent?</span>",
+              "options": [
+                "Natural talent identified in early childhood tests",
+                "Consistent practice sustained over a long period",
+                "Attending classes taught entirely by native speakers",
+                "The number of different languages spoken at home"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> identified as a problem with instruction?</span>",
+              "options": [
+                "Heavy reliance on translation and memorised word lists",
+                "Very large classes that limit individual speaking time",
+                "Examinations that reward writing accuracy over speech",
+                "Teachers who have never studied the target language"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 2, 3, and 4 about improving language teaching?</span>",
+              "options": [
+                "Reducing anxiety and linking lessons to purposes would help",
+                "Replacing grammar exercises with oral tests would solve everything",
+                "Shorter examinations are the only change that is needed",
+                "Students will succeed simply by studying more hours each week"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To promote a new method for teaching vocabulary",
+                "To compare language exams in several different countries",
+                "To examine why students struggle with foreign languages",
+                "To explain how young children acquire their first language"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "The Remarkable Symbiosis of Fiddler Crabs",
+            "text": "<p>On muddy shores, thousands of small crabs emerge at low tide to feed, court, and defend burrows. Fiddler crabs, named for the males' strikingly enlarged claw, which resembles a violin held in front of the body, are among the most <strong>conspicuous</strong> inhabitants of the intertidal zone. Yet their significance extends far beyond their appearance, since their activities profoundly alter the sediments and plant communities on which both they and many other species depend.</p><p>The enlarged claw is carried only by males and serves two purposes. Waved rhythmically, it attracts females, who prefer males with larger claws and more vigorous displays; wielded in combat, it deters rivals from entering a male's territory. Females, by contrast, have two small claws and spend much of their time scooping sediment into their mouths, filtering out algae and organic particles.</p><p>Burrowing is the activity with the greatest ecological consequences. <strong>[1]</strong> Each crab digs a tunnel that may extend a few dozen centimetres into the mud, providing shelter from predators, extreme heat, and the incoming tide, and serving as a site for moulting and mating. <strong>[2]</strong> In waterlogged sediments, which are typically starved of oxygen, these tunnels act as channels that carry air and water downward. <strong>[3]</strong> Such oxygenation allows plant roots and beneficial microbes to survive in conditions that would otherwise be toxic. <strong>[4]</strong> Burrowing also loosens compacted mud and brings nutrients from deeper layers to the surface.</p><p>In return, the plants that colonise these muddy flats provide the crabs with much of what they need. Marsh grasses and mangroves bind sediment with dense root systems, preventing the burrows from collapsing, and their shade lowers surface temperatures that can otherwise become lethal in the midday sun. Their fallen leaves decompose into detritus that supports the algae and microbes on which the crabs feed. Ecologists therefore describe the relationship as <strong>reciprocal</strong>, although they debate whether it fits the strict definition of mutualism, in which both partners must gain measurable benefits.</p><p>Experimental studies in several regions have helped to clarify the nature of these benefits. In field experiments on salt marshes, researchers found that plots from which crabs were excluded showed reduced plant growth, lower soil oxygen, and slower decomposition than plots where crabs remained active. These differences are largely attributed to the crabs' burrowing, <strong>which</strong> increases oxygen supply and accelerates the breakdown of organic matter. However, the magnitude of the effect varies with climate, sediment type, and the density of crabs.</p><p>This delicate partnership is vulnerable to disturbance from several distinct human activities today. Coastal development removes the marshes and mangroves on which both partners depend, while pollution from agriculture and urban runoff can alter sediment chemistry and reduce crab populations. Sea-level rise poses a further threat, because rising water may drown low-lying habitats faster than vegetation can migrate inland, a process sometimes described as coastal squeeze. Because fiddler crabs are also eaten by birds, fish, and larger crabs, their decline would ripple through the food web.</p><p>The fiddler crab therefore illustrates how small organisms can shape entire ecosystems. By oxygenating sediments, recycling nutrients, and sustaining plant growth, crabs help to maintain the very habitats in which they live, and in doing so they support fisheries, coastal protection, and biodiversity. Protecting these habitats demands attention to the connections between species rather than to each species in isolation, a principle that applies far beyond the mudflats.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) &amp; Mục đích viết (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc lướt toàn bài để nắm mạch thông tin: đoạn 1 giới thiệu cua còng và ý nghĩa sinh thái của chúng đối với trầm tích; đoạn 2 miêu tả cấu tạo và mục đích của chiếc càng lớn ở con đực; đoạn 3 giải thích tầm quan trọng sinh thái của việc đào hang (oxygen hóa bùn); đoạn 4 nêu mối quan hệ tương hỗ giữa thực vật ngập mặn và cua; đoạn 5 nói về các nghiên cứu thực nghiệm xác thực lợi ích; đoạn 6 liệt kê các mối đe dọa từ con người và biến đổi khí hậu; đoạn 7 kết luận về vai trò kết nối hệ sinh thái. Do đó, phương án đúng cần phản ánh việc cua còng và thực vật đầm lầy mang lại lợi ích cho nhau và cùng định hình môi trường sống.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu).<ul><li>Với <b>R3Q2</b>, tìm từ khóa \"enlarged claw\" ở đoạn 2 để thấy con đực dùng càng lớn để thu hút bạn tình (attract mates) và xua đuổi đối thủ khỏi lãnh thổ (deter rivals).</li><li>Với <b>R3Q5</b>, quét từ khóa \"plants benefit crabs\" ở đoạn 4 để ghi nhận việc rễ thực vật giúp ổn định hang (stabilise burrows) và bóng râm làm giảm nhiệt độ bề mặt.</li><li>Với <b>R3Q8</b>, rà soát danh sách các mối đe dọa ở đoạn 6: phát triển ven biển, ô nhiễm nông nghiệp/đô thị, và nước biển dâng đều được nêu rõ; việc khai thác quá mức cua cho ngành thương mại thủy sinh hoàn toàn không xuất hiện trong bài.</li></ul></li><li><b>Dạng câu hỏi Chèn câu (R3Q4):</b> Đọc kỹ ý nghĩa câu cần chèn <i>'As a result, oxygen penetrates layers of mud that would otherwise remain stagnant.'</i> (Kết quả là, oxy thâm nhập vào các lớp bùn vốn dĩ sẽ bị tù đọng). Câu này diễn tả kết quả trực tiếp của việc các đường hầm hoạt động như các kênh dẫn không khí và nước xuống dưới (được miêu tả ngay trước vị trí [3]). Do đó, vị trí [3] là hoàn hảo để chèn câu này nhằm liên kết trực tiếp với hiện tượng oxy hóa bùn.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <strong>\"conspicuous\"</strong> ở đoạn 1 đi kèm với hình ảnh những chú cua còng xuất hiện nổi bật ở vùng triều, mang nghĩa dễ dàng nhận thấy, nổi bật (easily noticed).</li><li>Với <b>R3Q7</b>, từ <strong>\"reciprocal\"</strong> ở đoạn 4 mô tả mối quan hệ hai chiều giữa cua và thực vật đầm lầy, mang nghĩa trao đổi hai chiều, tương hỗ (exchanged in both directions).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Tập trung vào đại từ <strong>\"which\"</strong> ở đoạn 5. Đọc ngược lại mệnh đề ngay trước đó nói về việc cua đào hang (the crabs' burrowing), hành động này làm tăng nguồn cung cấp oxy và đẩy nhanh quá trình phân hủy chất hữu cơ.</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 3, 5 và 6 về vai trò thiết yếu của việc đào hang trong việc cung cấp oxy và tái chế chất dinh dưỡng, từ đó suy luận ra rằng sự biến mất của loài cua này sẽ làm suy yếu thảm thực vật đầm lầy và giảm khả năng phục hồi của hệ sinh thái.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị từ vựng như <b>Từ vựng</b> (R3Q3, R3Q7) và <b>Quy chiếu</b> (R3Q6). Tiếp theo, sử dụng kỹ thuật đọc quét để xử lý nhanh các câu hỏi <b>Chi tiết</b> (R3Q2, R3Q5, R3Q8) và câu hỏi <b>Chèn câu</b> (R3Q4). Cuối cùng, tổng hợp nội dung toàn bài để hoàn thành các câu hỏi mang tính khái quát cao như <b>Ý chính</b> (R3Q1), <b>Suy luận</b> (R3Q9) và <b>Mục đích viết</b> (R3Q10).</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Large claws allow male crabs to dominate every marine ecosystem on Earth",
+                "Fiddler crabs and marsh plants benefit each other and shape habitats",
+                "Crabs depend entirely on predators to keep their burrows clean",
+                "Rising seas have already destroyed every fiddler crab population worldwide"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do males use their enlarged claw?</span>",
+              "options": [
+                "To dig deep burrows and collect algae",
+                "To filter organic particles from the sediment",
+                "To carry food pellets back to females",
+                "To attract mates and deter rivals from territories"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"conspicuous\"</strong> in paragraph 1 is closest in meaning to _______.</span>",
+              "options": [
+                "easily noticed",
+                "rarely studied",
+                "highly venomous",
+                "deeply buried"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'As a result, oxygen penetrates layers of mud that would otherwise remain stagnant.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do plants benefit crabs?</span>",
+              "options": [
+                "Leaves release poisonous chemicals that deter every predator",
+                "Roots stabilise burrows and shade lowers surface temperatures",
+                "Flowers attract insects that crabs eat daily",
+                "Stems carry tidal water directly into the burrows"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"which\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "Reduced plant growth",
+                "Slower decomposition",
+                "Active crab plots",
+                "The crabs' burrowing"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"reciprocal\"</strong> in paragraph 4 is closest in meaning to _______.</span>",
+              "options": [
+                "limited to one side",
+                "decided by outsiders",
+                "exchanged in both directions",
+                "ignored by scientists"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> identified as a threat to fiddler crab habitats?</span>",
+              "options": [
+                "Overharvesting of crabs for the aquarium trade",
+                "Coastal development that removes marshes and mangroves",
+                "Agricultural and urban pollution altering sediment chemistry",
+                "Rising seas drowning habitats faster than plants migrate"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 3, 5, and 6 about the loss of fiddler crabs?</span>",
+              "options": [
+                "It would benefit marshes by reducing competition for nutrients",
+                "It would have little effect because other species burrow similarly",
+                "It would only matter to birds that feed on crabs",
+                "It could weaken marsh vegetation and reduce habitat resilience"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To describe courtship behaviour in different crab species",
+                "To explain how fiddler crabs and plants sustain coastal ecosystems",
+                "To argue that crabs should be bred in captivity",
+                "To compare crab populations in tropical and temperate regions"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Volcanoes: Architects of the Earth's Surface",
+            "text": "<p>Volcanoes are often portrayed as agents of destruction, yet they are also powerful builders. The oceanic crust, many of the world's islands, and large parts of the continental landscape owe their existence to eruptions that deposited molten rock at the surface. Even the atmosphere and oceans are thought to have originated partly from gases released by volcanic activity during Earth's early history.</p><p>Most of the world's active volcanoes are located where tectonic plates interact. At subduction zones, where one plate descends beneath another, water carried downward lowers the melting point of the overlying mantle, generating magma that feeds chains of volcanoes such as those around the Pacific. At mid-ocean ridges, plates move apart and molten rock wells up to form new crust, while at hotspots such as Hawaii, plumes of hot material rise through the mantle, often far from plate boundaries.</p><p>The style of an eruption depends largely on the properties of the magma. <strong>[1]</strong> In basaltic magma, common at ocean ridges and hotspots, both properties favour gentle activity, because the melt is fluid and releases gas easily, allowing lava to flow across the surface and build broad shield volcanoes. <strong>[2]</strong> Silica-rich magma, typical of subduction zones, is far more viscous and traps gas bubbles, so that pressure accumulates until the eruption becomes explosive. <strong>[3]</strong> The 1980 eruption of Mount St Helens and the 1991 eruption of Mount Pinatubo, which ejected ash high into the stratosphere, belong to this second category. <strong>[4]</strong> Intermediate cases produce the steep stratovolcanoes, built from alternating layers of lava and ash, that dominate many skylines.</p><p>Eruptions are constructive in several ways that are easily overlooked in news coverage. Volcanic islands such as Iceland, Hawaii, and the Azores have been built from accumulated lava. Surtsey, which emerged off Iceland's southern coast in 1963, has become a natural laboratory for studying how life colonises new land. Volcanic ash and weathered lava also release minerals that make soils exceptionally fertile, helping to explain why densely populated farming regions have developed on the slopes of volcanoes in many parts of the world.</p><p>Their influence extends beyond the land itself to the climate of the entire planet. Large explosive eruptions inject sulphur dioxide into the stratosphere, where it forms fine aerosol particles that reflect sunlight and cool the surface for a year or two. The 1991 eruption of Pinatubo is thought to have lowered average global temperatures by roughly half a degree Celsius. Over millions of years, by contrast, volcanic carbon dioxide has helped to <strong>replenish</strong> the atmospheric reservoir that rock weathering steadily depletes.</p><p>Yet the same processes that enrich landscapes can also endanger the people who live on them. Pyroclastic flows, fast-moving avalanches of hot gas and volcanic debris, are the deadliest hazard, while lahars, mudflows formed when eruptions melt snow or mix with rain, can devastate valleys many kilometres from the crater. Because soils are fertile and land is scarce, millions of people live near active volcanoes, many of <strong>which</strong> are <strong>dormant</strong> rather than extinct. Long quiet intervals can lull communities into complacency, so monitoring and education are as important as engineering.</p><p>Modern monitoring has considerably reduced the human toll of eruptions in many regions. Seismometers detect the tremors caused by rising magma, satellites measure ground swelling, and gas sensors track changes in emissions, allowing authorities to issue warnings and organise evacuations. Prediction remains imperfect, however, since volcanoes can change behaviour abruptly or remain restless for years without erupting. Understanding volcanoes therefore means accepting a paradox: the forces that built the planet's surface continue to threaten the societies that depend upon it.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật sau đây:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) &amp; Mục đích viết (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đọc lướt toàn bài để nắm mạch thông tin: đoạn 1 giới thiệu núi lửa vừa là tác nhân hủy diệt vừa là nhà kiến tạo mạnh mẽ; đoạn 2 nói về vị trí và hoạt động của núi lửa tại các ranh giới mảng kiến tạo; đoạn 3 giải thích tính chất của mác-ma ảnh hưởng đến kiểu phun trào; đoạn 4 bàn về các cách xây dựng kiến tạo có lợi (đảo núi lửa, đất màu mỡ); đoạn 5 đề cập đến tác động khí hậu toàn cầu; đoạn 6 nêu các mối nguy hiểm đối với con người sống gần đó; đoạn 7 nói về công nghệ giám sát hiện đại và kết luận về nghịch lý giữa việc kiến tạo và đe dọa. Do đó, phương án đúng cần phản ánh đầy đủ: núi lửa vừa kiến tạo đất đai vừa mang lại những rủi ro nghiêm trọng.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa đặc hiệu).<ul><li>Với <b>R4Q2</b>, tìm từ khóa \"subduction zones\" ở đoạn 2 để thấy nước bị kéo xuống làm hạ thấp điểm nóng chảy của lớp mantle phía trên, tạo ra mác-ma.</li><li>Với <b>R4Q5</b>, quét từ khóa \"Surtsey\" ở đoạn 4 để ghi nhận đây là phòng thí nghiệm tự nhiên cho thấy sự sống định cư trên vùng đất mới hình thành.</li><li>Với <b>R4Q8</b>, rà soát các phương pháp giám sát ở đoạn 7: máy đo địa chấn phát hiện chấn động, vệ tinh đo độ phồng mặt đất, và cảm biến khí thải đều được nhắc đến; việc dùng camera quay phim vĩnh viễn từng miệng núi lửa hoàn toàn không xuất hiện.</li></ul></li><li><b>Dạng câu hỏi Chèn câu (R4Q4):</b> Đọc kỹ ý nghĩa câu cần chèn <i>'Two properties matter above all: the viscosity of the melt and its dissolved gas content.'</i> (Hai đặc tính quan trọng nhất: độ nhớt của chất nóng chảy và hàm lượng khí hòa tan trong đó). Câu này giới thiệu trực tiếp về hai thuộc tính quan trọng chi phối phong cách phun trào, xuất hiện ngay trước câu bắt đầu bằng <i>'In basaltic magma...'</i> ở vị trí [1]. Do đó, vị trí [1] là hoàn hảo để chèn câu này nhằm làm câu chủ đề mở đầu cho đoạn giải thích tính chất mác-ma.</li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Sử dụng kỹ năng <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <strong>\"replenish\"</strong> ở đoạn 5 đi kèm với việc khí CO2 từ núi lửa giúp bổ sung, khôi phục lại kho dự trữ khí quyển bị quá trình phong hóa đá làm cạn kiệt, mang nghĩa khôi phục, làm đầy lại (restore).</li><li>Với <b>R4Q7</b>, từ <strong>\"dormant\"</strong> ở đoạn 6 kết hợp với tình trạng của các núi lửa thay vì đã tuyệt chủng hẳn, mang nghĩa tạm thời không hoạt động (temporarily inactive).</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Tập trung vào đại từ <strong>\"which\"</strong> ở đoạn 6. Đọc ngược lại danh từ số nhiều đứng ngay trước đó là các ngọn núi lửa hoạt động (active volcanoes), nơi có hàng triệu người sinh sống vì đất đai màu mỡ và sự khan hiếm đất đai.</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 4, 6 và 7 về việc đất màu mỡ thu hút con người sinh sống dẫu cho nguy hiểm vẫn rình rập và việc dự đoán còn chưa hoàn hảo, từ đó suy luận ra rằng đất màu mỡ thu hút sự định cư nên rủi ro vẫn tồn tại bất chấp việc giám sát được cải thiện.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết trước các câu hỏi định vị từ vựng rõ ràng như <b>Từ vựng</b> (R4Q3, R4Q7) và <b>Quy chiếu</b> (R4Q6). Tiếp theo, sử dụng kỹ thuật đọc quét để xử lý nhanh các câu hỏi <b>Chi tiết</b> (R4Q2, R4Q5, R4Q8) và câu hỏi <b>Chèn câu</b> (R4Q4). Cuối cùng, tổng hợp nội dung toàn bài để hoàn thành các câu hỏi mang tính khái quát cao như <b>Ý chính</b> (R4Q1), <b>Suy luận</b> (R4Q9) và <b>Mục đích viết</b> (R4Q10).</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Volcanic eruptions are always predictable with modern monitoring technology",
+                "Explosive eruptions occur only where tectonic plates collide directly",
+                "Volcanoes build land constructively yet also pose serious risks",
+                "Volcanic soils are too toxic to support any large-scale agriculture"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happens at subduction zones?</span>",
+              "options": [
+                "Water carried downward lowers mantle melting point",
+                "Plates move apart and new crust forms",
+                "Plumes of hot material rise regardless of boundaries",
+                "Plates slide past each other without generating magma"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"replenish\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "remove",
+                "restore",
+                "predict",
+                "absorb"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Two properties matter above all: the viscosity of the melt and its dissolved gas content.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, why is Surtsey scientifically valuable?</span>",
+              "options": [
+                "It is the oldest volcano on any continent",
+                "Its soils contain rare minerals unknown elsewhere",
+                "It shows life colonising newly formed land",
+                "It erupts predictably every few decades"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"which\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "Fertile soils",
+                "Pyroclastic flows",
+                "Farming regions",
+                "Active volcanoes"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"dormant\"</strong> in paragraph 6 is closest in meaning to _______.</span>",
+              "options": [
+                "currently erupting",
+                "temporarily inactive",
+                "completely submerged",
+                "slowly sinking"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned as a monitoring method?</span>",
+              "options": [
+                "Seismometers detecting tremors caused by rising magma",
+                "Satellites measuring swelling of the ground",
+                "Sensors tracking changes in gas emissions",
+                "Cameras permanently filming every volcanic crater"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>What can be inferred from paragraphs 4, 6, and 7 about living near volcanoes?</span>",
+              "options": [
+                "Improved monitoring has made volcanic settlements completely safe now",
+                "Only the poorest communities choose to live near active volcanoes",
+                "Fertile soils attract settlement, so risk persists despite monitoring",
+                "Fertile soils form only after volcanoes have become extinct"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To show how volcanoes both shape Earth and endanger societies",
+                "To persuade governments to evacuate volcanic regions permanently",
+                "To compare volcanic eruptions with earthquakes and tsunamis",
+                "To describe the formation of the first oceans"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your English friend, Mark, who is planning to visit your city next month.</p> He is asking for some advice and help with his trip. Read part of his email below.",
+          "content": "<p class='mb-1'>I am so excited to visit your city next month! Since it is my first time there, I have a few questions for you.</p><ul><li>Could you please pick me up at the airport?</li><li>What will the weather be like then and what kind of clothes should I pack?</li><li>Which places should I visit, and which one is the most worth-visiting in your opinion?</li></ul>",
+          "description": "Write an email responding to Mark. You should write at least 120 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng thư thân mật (Informal Email) gửi cho một người bạn tên Mark.</li><li>Bạn cần thực hiện 4 yêu cầu: Xác nhận việc đón bạn tại sân bay, tư vấn về thời tiết/quần áo, gợi ý các địa điểm đi chơi và nhấn mạnh địa điểm đáng đi nhất.</li><li>Đảm bảo độ dài tối thiểu 120 từ và sử dụng ngôn ngữ gần gũi, tự nhiên.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li>Greeting: Dear Mark, / Hi Mark,</li><li>Opening: Bày tỏ sự hào hứng về chuyến thăm của bạn mình. Ví dụ: I was thrilled to hear that you are finally coming to my city!</li><li>Body Paragraph 1: Trả lời về việc đón ở sân bay. Ví dụ: Of course, I can pick you up. Just send me your flight details.</li><li>Body Paragraph 2: Thông tin về thời tiết và trang phục. Ví dụ: Since it's summer, the weather is quite hot, so you should pack light clothes.</li><li>Body Paragraph 3: Gợi ý các địa điểm tham quan và nhấn mạnh nơi tốt nhất. Ví dụ: You should visit the Old Quarter, but the most worth-visiting place is the City Museum.</li><li>Closing & Sign-off: Best wishes, / Take care, [Your Name].</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng các cấu trúc đưa ra lời khuyên như \"I suggest that...\", \"You should...\", \"It would be a good idea to...\".</li><li>Sử dụng so sánh nhất để nhấn mạnh địa điểm đáng đi nhất.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Pick someone up: Đón ai đó</li><li>Flight details: Thông tin chuyến bay</li><li>Predictable: Có thể dự đoán được</li><li>Casual clothes: Quần áo thông thường</li><li>Breathtaking scenery: Phong cảnh ngoạn mục</li><li>Must-see attraction: Điểm đến nhất định phải thấy</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>Regarding: Liên quan đến (vấn đề gì đó)</li><li>In terms of: Về mặt</li><li>Additionally: Thêm vào đó</li><li>In my opinion: Theo ý kiến của tôi</li><li>For instance: Ví dụ như</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li>I am looking forward to seeing you: Tôi rất mong được gặp bạn</li><li>I am more than happy to help: Tôi rất sẵn lòng giúp đỡ</li><li>It would be my pleasure: Đó là niềm vinh hạnh của tôi</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Quên không trả lời một trong các câu hỏi của Mark (đặc biệt là ý đón ở sân bay).</li><li>Sử dụng từ ngữ quá trang trọng (Formal) như \"I would like to inform you\" trong thư gửi bạn bè.</li><li>Nhầm lẫn giữa tính từ đuôi -ing và -ed (ví dụ: I am exciting thay vì I am excited).</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra xem đã có đủ lời chào và lời kết chưa.</li><li>Đếm số từ để đảm bảo không dưới 120 từ.</li><li>Sửa lỗi chính tả tên riêng của địa danh hoặc thành phố.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy tưởng tượng bạn đang thực sự lên kế hoạch cho một người bạn thân để viết bài một cách chân thực nhất.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "opinion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>Natural disasters such as floods, storms, and earthquakes have become more frequent and severe in many parts of the world.</p><p class='mb-1'>Some people argue that building strong connections and maintaining good relationships with people in the local community is essential when facing these disasters.</p><p class='mb-1'><strong>To what extent do you agree or disagree with this opinion? Give reasons for your answer and include any relevant examples from your own knowledge or experience.</strong></p>",
+          "description": "Write an essay to an educated reader to give your opinion on whether community connection is important during natural disasters. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng Opinion Essay (Agree or Disagree). Đề bài yêu cầu bạn nêu quan điểm về tầm quan trọng của kết nối cộng đồng trong thiên tai.</li><li>Bạn cần sử dụng trải nghiệm hoặc kiến thức thực tế để minh họa.</li><li>Yêu cầu tối thiểu 250 từ, tập trung vào tính thuyết phục của lập luận.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li>Introduction: Dẫn dắt về sự gia tăng của thiên tai và nêu rõ quan điểm (hoàn toàn đồng ý/đồng ý một phần). Ví dụ: I strongly agree that community bonds are the first line of defense during environmental crises.</li><li>Body 1: Lợi ích của sự hỗ trợ tức thì. Hàng xóm là người giúp đỡ nhanh nhất trước khi lực lượng chức năng đến.</li><li>Body 2: Chia sẻ nguồn lực và thông tin. Sự đoàn kết giúp phân phối thực phẩm, nước uống và cảnh báo an toàn hiệu quả hơn.</li><li>Body 3: Khía cạnh tinh thần và hồi phục sau thiên tai. Sự động viên giúp cộng đồng vượt qua mất mát.</li><li>Conclusion: Tóm tắt lại các ý chính và khẳng định lại tầm quan trọng của tinh thần láng giềng.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng câu điều kiện (Type 2, 3) để nói về các tình huống giả định trong thiên tai.</li><li>Sử dụng các trạng từ chỉ mức độ để thể hiện sự khẳng định mạnh mẽ.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Natural disasters: Thiên tai</li><li>Community cohesion: Sự gắn kết cộng đồng</li><li>Emergency assistance: Hỗ trợ khẩn cấp</li><li>Resilience: Khả năng phục hồi</li><li>Mutual support: Sự hỗ trợ lẫn nhau</li><li>First responders: Những người ứng cứu đầu tiên</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>First and foremost: Đầu tiên và quan trọng nhất</li><li>In the event of: Trong trường hợp xảy ra</li><li>Consequently: Hậu quả là / Kết quả là</li><li>From my own experience: Từ trải nghiệm của bản thân tôi</li><li>To illustrate: Để minh họa</li><li>In conclusion: Kết luận lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li>Local residents: Thay cho \"people in the neighborhood\"</li><li>Environmental catastrophes: Thay cho \"natural disasters\"</li><li>Strong social bonds: Thay cho \"connections with people\"</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li>I am of the opinion that: Tôi có ý kiến cho rằng</li><li>It is undeniable that: Không thể phủ nhận rằng</li><li>There is no doubt that: Không còn nghi ngờ gì khi</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Viết quá lan man về các loại thiên tai mà quên mất trọng tâm là \"kết nối cộng đồng\".</li><li>Không đưa được ví dụ cụ thể từ trải nghiệm cá nhân (đây là yêu cầu bắt buộc của đề bài này).</li><li>Thiếu câu chủ đề (Topic sentence) ở đầu mỗi đoạn thân bài.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra các danh từ số nhiều và sự hòa hợp giữa chủ ngữ - động từ.</li><li>Đảm bảo các ví dụ thực tế liên kết chặt chẽ với luận điểm.</li><li>Rà soát lại các từ nối để bài viết mạch lạc hơn.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy nghĩ về các ví dụ thực tế tại Việt Nam (như tinh thần tương thân tương ái trong các đợt bão lũ miền Trung) để làm dẫn chứng sinh động cho bài viết.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "restaurants",
+            "public transportation"
+          ],
+          "questions": [
+            "How often do you go to restaurants?",
+            "What is your favorite type of restaurant and why?",
+            "Do you prefer eating at home or eating out at a restaurant?",
+            "What are some common forms of public transport in your city?",
+            "Do you prefer using public transport or private vehicles? Why?",
+            "How could public transport in your country be improved in the future?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 của bài thi nói gồm 6 câu hỏi cá nhân trong khoảng 3 phút nhằm kiểm tra khả năng giao tiếp tự nhiên và phản xạ tiếng Anh của bạn.</li><li><strong>Topic A (Restaurants):</strong> Các câu hỏi 1–3 tập trung vào thói quen ăn uống, nhà hàng yêu thích và sở thích ăn ở nhà hay ăn ngoài. Giám khảo muốn đánh giá vốn từ về ẩm thực và khả năng giải thích sở thích cá nhân.</li><li><strong>Topic B (Public Transport):</strong> Các câu hỏi 4–6 liên quan đến phương tiện công cộng, thói quen di chuyển và ý tưởng cải thiện giao thông trong tương lai.</li><li>Tiêu chí chấm điểm gồm: độ trôi chảy, phát âm, ngữ pháp và vốn từ vựng.</li><li>Bạn nên dành khoảng 25–35 giây cho mỗi câu hỏi và giữ sự cân bằng thời gian giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc ARE: Answer → Reason → Example để phát triển ý rõ ràng.</li><li><strong>Ví dụ Topic A:</strong> I usually go to restaurants once or twice a month because I enjoy trying different kinds of food with my friends.</li><li><strong>Ví dụ Topic B:</strong> I prefer public transport because it is cheaper and more environmentally friendly than using private vehicles.</li><li>Luôn tự hỏi “Why?” hoặc “How?” để kéo dài câu trả lời tự nhiên.</li><li>Khi chuyển chủ đề, bạn có thể dùng câu như: Besides eating habits, transportation also plays an important role in daily life.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định và dùng filler tự nhiên như “Well”, “Actually”, “To be honest”.</li><li>Dùng hiện tại đơn để nói về thói quen và tương lai đơn khi nói về cải thiện giao thông trong tương lai.</li><li>Nếu quên từ, hãy diễn đạt bằng từ đơn giản hơn thay vì dừng quá lâu.</li><li>Từ vựng Topic A: fine dining (nhà hàng cao cấp), homemade meals (bữa ăn tự nấu), affordable prices (giá cả hợp lý), cozy atmosphere (không gian ấm cúng).</li><li>Từ vựng Topic B: public transportation (giao thông công cộng), traffic congestion (kẹt xe), eco-friendly transport (phương tiện thân thiện môi trường), subway system (hệ thống tàu điện ngầm).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Try local cuisine – thử ẩm thực địa phương</li><li>Eat out with friends – đi ăn ngoài với bạn bè</li><li>Save time and effort – tiết kiệm thời gian và công sức</li><li>Reduce traffic jams – giảm ùn tắc giao thông</li><li>Convenient means of transport – phương tiện giao thông tiện lợi</li><li>Improve air quality – cải thiện chất lượng không khí</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước tiên</li><li>Besides that – bên cạnh đó</li><li>For example – ví dụ</li><li>As a result – kết quả là</li><li>On the other hand – mặt khác</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I personally believe that eating at home is healthier and cheaper. – Tôi tin rằng ăn ở nhà tốt cho sức khỏe và tiết kiệm hơn.</li><li>From my perspective, public transport should be improved to reduce pollution. – Theo quan điểm của tôi, giao thông công cộng nên được cải thiện để giảm ô nhiễm.</li><li>As far as I am concerned, restaurants are great places to relax with friends and family. – Theo tôi, nhà hàng là nơi tuyệt vời để thư giãn cùng bạn bè và gia đình.</li><li>I would say that buses are the most common form of public transport in my city. – Tôi cho rằng xe buýt là phương tiện công cộng phổ biến nhất ở thành phố tôi.</li><li>Personally, I prefer private vehicles because they are more flexible and comfortable. – Cá nhân tôi thích phương tiện cá nhân vì linh hoạt và thoải mái hơn.</li><li>In my opinion, public transport will become more modern in the future. – Theo tôi, giao thông công cộng sẽ hiện đại hơn trong tương lai.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời quá ngắn chỉ bằng “Yes” hoặc “No”.</li><li>Lặp lại các tính từ đơn giản như good hoặc nice khi nói về nhà hàng.</li><li>Nói lan man về giao thông mà không trả lời đúng trọng tâm câu hỏi.</li><li>Dùng sai thì khi nói về kế hoạch cải thiện giao thông trong tương lai.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Sử dụng câu đệm như: That is an interesting question. Let me think for a second.</li><li>Nếu quên từ, hãy mô tả chức năng hoặc ví dụ liên quan.</li><li>Với Topic A, nếu ít đi nhà hàng, bạn có thể nói về trải nghiệm gần đây hoặc món ăn yêu thích.</li><li>Với Topic B, nếu khó nghĩ ý, hãy nói về vấn đề giao thông bạn thấy hằng ngày.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy xem phần thi như một cuộc trò chuyện tự nhiên với giám khảo.</li><li>Khi chuyển từ chủ đề ăn uống sang giao thông, hãy thay đổi hướng suy nghĩ rõ ràng để tránh lặp ý.</li><li>Sự tự nhiên và mạch lạc quan trọng hơn việc dùng quá nhiều từ vựng khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your friend is looking for a 60th birthday present for her mother, who really enjoys sightseeing and traveling.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: A book about famous landmarks</li><li>Option 2: A new dress</li><li>Option 3: A holiday trip to a scenic destination</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đề bài yêu cầu bạn lựa chọn món quà phù hợp nhất cho mẹ của một người bạn nhân dịp sinh nhật 60 tuổi.</li><li>Ba lựa chọn gồm: sách về danh lam thắng cảnh, một chiếc váy mới và chuyến du lịch đến địa điểm đẹp.</li><li>Giám khảo đánh giá khả năng so sánh, lập luận logic và đưa ra quyết định rõ ràng.</li><li>Thời gian làm bài khoảng 4 phút, trong đó nên dành khoảng 1 phút chuẩn bị và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E: Introduction → Comparison/Body → End để trình bày logic.</li><li>Option 1 phù hợp với người thích đọc và khám phá văn hóa nhưng có thể hơi đơn giản cho dịp sinh nhật đặc biệt.</li><li>Option 2 thực tế và dễ sử dụng nhưng không liên quan nhiều đến sở thích du lịch của người mẹ.</li><li>Option 3 mang lại trải nghiệm đáng nhớ và phù hợp với sở thích tham quan, tuy nhiên chi phí có thể cao hơn.</li><li>Hãy liên hệ đến độ tuổi, sở thích và ý nghĩa tinh thần của món quà để lập luận thuyết phục hơn.</li><li>Sử dụng từ nối đối lập như however, in contrast hoặc compared to để chuyển ý tự nhiên.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Kết nối các lựa chọn với nhau thay vì phân tích từng lựa chọn riêng lẻ.</li><li>Dùng hiện tại đơn để nói về ưu nhược điểm và tương lai đơn khi nói về trải nghiệm của chuyến đi.</li><li>Nếu quên từ vựng về du lịch, hãy dùng cách diễn đạt đơn giản như beautiful place hoặc relaxing trip.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Memorable experience – trải nghiệm đáng nhớ</li><li>Scenic destination – điểm đến phong cảnh đẹp</li><li>Thoughtful present – món quà đầy ý nghĩa</li><li>Relax and unwind – thư giãn và nghỉ ngơi</li><li>Personal interests – sở thích cá nhân</li><li>Create happy memories – tạo ra kỷ niệm đẹp</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all – trước tiên</li><li>Moreover – hơn nữa</li><li>On the other hand – mặt khác</li><li>As a result – kết quả là</li><li>In conclusion – kết luận lại</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I strongly believe that a holiday trip would be the most meaningful gift. – Tôi tin rằng một chuyến du lịch sẽ là món quà ý nghĩa nhất.</li><li>Compared to a dress, a travel experience can create more unforgettable memories. – So với một chiếc váy, trải nghiệm du lịch có thể tạo ra nhiều kỷ niệm khó quên hơn.</li><li>In my opinion, gifts should match the receiver’s hobbies and interests. – Theo tôi, quà tặng nên phù hợp với sở thích của người nhận.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ nói về lựa chọn yêu thích mà không đánh giá các lựa chọn còn lại.</li><li>Lặp lại các từ đơn giản như good hoặc beautiful quá nhiều.</li><li>Không đưa ra quyết định cuối cùng rõ ràng ở phần kết luận.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu quên từ, hãy chuyển sang nói về chi phí, ý nghĩa tinh thần hoặc sự tiện lợi.</li><li>Sử dụng câu đệm như: Let's evaluate this option from another perspective.</li><li>Nếu bí ở một lựa chọn, hãy nhanh chóng chuyển sang lựa chọn tiếp theo để giữ mạch nói.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như người thật sự đang chọn quà cho người thân yêu.</li><li>Ngay cả khi chọn một phương án, bạn vẫn nên chỉ ra một vài hạn chế nhỏ để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The importance of soft skills for students",
+          "mindmap": {
+            "title": "Importance of Soft Skills",
+            "ideas": [
+              "Enhance career opportunities and employability",
+              "Improve social relationships and communication",
+              "Help in managing stress and complex problems",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": "https://cdn.thanhnamnguyen.dev/vstep/speaking/vlu-11.webp"
+          },
+          "followUp": [
+            "In your opinion, which soft skill is the most difficult to learn?",
+            "Do you think schools should replace some academic subjects with soft skills training?",
+            "How have soft skills helped you in your personal life or studies?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu bạn nói về tầm quan trọng của kỹ năng mềm đối với học sinh hoặc sinh viên.</li><li>Ba nhánh mindmap gồm: cơ hội nghề nghiệp, giao tiếp xã hội và khả năng quản lý căng thẳng. Nhánh thứ tư có thể nói về kỹ năng lãnh đạo hoặc làm việc nhóm.</li><li>Giám khảo đánh giá khả năng phát triển ý tưởng, liên kết nội dung và trả lời câu hỏi follow-up.</li><li>Thời gian khoảng 5 phút, nên dành khoảng 3–3.5 phút cho bài nói chính và thời gian còn lại cho phần hỏi đáp.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc FEEL: Point → Explanation → Example → Link để triển khai từng ý trong sơ đồ tư duy.</li><li><strong>Ví dụ 1:</strong> Today, I would like to talk about why soft skills are becoming increasingly important for students.</li><li><strong>Ví dụ 2:</strong> Another important soft skill is teamwork because students often need to cooperate with others in projects.</li><li>Hãy đưa ví dụ thực tế như thuyết trình nhóm, phỏng vấn xin việc hoặc hoạt động ngoại khóa.</li><li>Luôn bám theo thứ tự của mindmap để tránh lặp ý hoặc bỏ sót nội dung.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Sử dụng cụm chuyển ý mượt mà giữa các nhánh của mindmap.</li><li>Dùng hiện tại đơn để nói về lợi ích chung và hiện tại hoàn thành để nói về trải nghiệm cá nhân.</li><li>Có thể paraphrase soft skills bằng interpersonal skills, communication abilities hoặc practical skills.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>Communication skills – kỹ năng giao tiếp</li><li>Problem-solving ability – khả năng giải quyết vấn đề</li><li>Career development – phát triển nghề nghiệp</li><li>Work effectively in teams – làm việc hiệu quả theo nhóm</li><li>Handle pressure – xử lý áp lực</li><li>Build professional relationships – xây dựng mối quan hệ nghề nghiệp</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>To begin with – để bắt đầu</li><li>Another important point is – một điểm quan trọng khác là</li><li>For instance – ví dụ</li><li>As a consequence – kết quả là</li><li>Finally – cuối cùng</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>In my opinion, communication is one of the most essential soft skills. – Theo tôi, giao tiếp là một trong những kỹ năng mềm quan trọng nhất.</li><li>I personally think that soft skills help students adapt to real-life situations more easily. – Tôi nghĩ rằng kỹ năng mềm giúp học sinh thích nghi với tình huống thực tế dễ dàng hơn.</li><li>From my perspective, employers today value soft skills as much as academic knowledge. – Theo quan điểm của tôi, nhà tuyển dụng hiện nay coi trọng kỹ năng mềm ngang với kiến thức học thuật.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>In your opinion, which soft skill is the most difficult to learn?</strong> – I think leadership is the most difficult because it requires confidence and experience.</li><li><strong>Do you think schools should replace some academic subjects with soft skills training?</strong> – No, schools should balance both academic subjects and soft skills instead of replacing one with another.</li><li><strong>How have soft skills helped you in your personal life or studies?</strong> – Soft skills have helped me communicate better and work more effectively in group projects.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê kỹ năng mềm mà không giải thích lợi ích cụ thể.</li><li>Quên phát triển ý tưởng cá nhân ở nhánh thứ tư của mindmap.</li><li>Dành quá nhiều thời gian cho bài nói chính và không đủ thời gian trả lời follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu bí ý, hãy liên hệ đến trải nghiệm học tập, làm việc nhóm hoặc hoạt động ngoại khóa.</li><li>Sử dụng câu đệm như: That is a complex issue. If we evaluate it from an educational perspective...</li><li>Nếu quên từ chuyên môn, hãy dùng cách diễn đạt đơn giản hơn để giữ mạch nói.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn chủ đề từ góc độ thực tế và nhu cầu của xã hội hiện đại.</li><li>Sự logic và liên kết giữa các ý là yếu tố quan trọng để đạt điểm cao.</li><li>Đừng cố học thuộc lòng; hãy nói tự nhiên như đang chia sẻ trải nghiệm cá nhân.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,720 @@
+{
+ "topic": "Tourism & Over-tourism",
+ "slug": "tourism-and-over-tourism",
+ "isHot": true,
+ "image": "/img/words/tourism-and-over-tourism.webp",
+ "words": [
+  {
+   "vocabulary": "Overnight stay",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌəʊvəˈnaɪt steɪ/",
+   "viWord": "Lưu trú qua đêm",
+   "sentenceSample": "The tour package includes a two-night overnight stay in a luxury hotel.",
+   "viSentenceSample": "Gói tour bao gồm hai đêm lưu trú qua đêm trong một khách sạn sang trọng."
+  },
+  {
+   "vocabulary": "Mass tourism",
+   "typeOfWord": "phrase",
+   "transcribed": "/mæs ˈtʊərɪzəm/",
+   "viWord": "Du lịch đại chúng",
+   "sentenceSample": "Mass tourism can lead to the loss of local traditions and culture.",
+   "viSentenceSample": "Du lịch đại chúng có thể dẫn đến việc đánh mất truyền thống và văn hóa địa phương."
+  },
+  {
+   "vocabulary": "Quantifiable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkwɒntɪfaɪəbl/",
+   "viWord": "Có thể định lượng",
+   "sentenceSample": "The economic impact of tourism is easily quantifiable through tax data.",
+   "viSentenceSample": "Tác động kinh tế của du lịch có thể dễ dàng định lượng thông qua dữ liệu thuế."
+  },
+  {
+   "vocabulary": "Backpacker",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbækpækə(r)/",
+   "viWord": "Khách du lịch bụi",
+   "sentenceSample": "He traveled across Southeast Asia as a backpacker for six months.",
+   "viSentenceSample": "Anh ấy đã du lịch khắp Đông Nam Á như một khách du lịch bụi trong sáu tháng."
+  },
+  {
+   "vocabulary": "Impact",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪmpækt/",
+   "viWord": "Tác động",
+   "sentenceSample": "The environmental impact of air travel is a major concern.",
+   "viSentenceSample": "Tác động môi trường của việc di chuyển bằng máy bay là một mối lo ngại lớn."
+  },
+  {
+   "vocabulary": "Inbound",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɪnbaʊnd/",
+   "viWord": "Chiều về",
+   "sentenceSample": "Inbound tourism is a major source of foreign currency for the country.",
+   "viSentenceSample": "Du lịch chiều về là nguồn ngoại tệ chính của đất nước."
+  },
+  {
+   "vocabulary": "Preservation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌprezəˈveɪʃn/",
+   "viWord": "Sự bảo tồn",
+   "sentenceSample": "The preservation of cultural heritage is a priority for the local government.",
+   "viSentenceSample": "Sự bảo tồn di sản văn hóa là ưu tiên của chính quyền địa phương."
+  },
+  {
+   "vocabulary": "Pollute",
+   "typeOfWord": "v",
+   "transcribed": "/pəˈluːt/",
+   "viWord": "Làm ô nhiễm",
+   "sentenceSample": "Motorboats can pollute the lake with oil and noise.",
+   "viSentenceSample": "Thuyền máy có thể làm ô nhiễm hồ bằng dầu và tiếng ồn."
+  },
+  {
+   "vocabulary": "Vandalism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvændəlɪzəm/",
+   "viWord": "Hành vi phá hoại",
+   "sentenceSample": "The historic temple suffered from vandalism by some disrespectful tourists.",
+   "viSentenceSample": "Ngôi đền lịch sử đã phải chịu đựng hành vi phá hoại của một số du khách thiếu tôn trọng."
+  },
+  {
+   "vocabulary": "Harmful",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈhɑːmf l/",
+   "viWord": "Có hại",
+   "sentenceSample": "Too many visitors can have a harmful effect on historic buildings.",
+   "viSentenceSample": "Quá nhiều khách tham quan có thể gây ra tác động có hại cho các tòa nhà lịch sử."
+  },
+  {
+   "vocabulary": "Cap",
+   "typeOfWord": "v",
+   "transcribed": "/kæp/",
+   "viWord": "Giới hạn",
+   "sentenceSample": "The government decided to cap the number of daily visitors to the island.",
+   "viSentenceSample": "Chính phủ đã quyết định giới hạn số lượng khách du lịch hàng ngày lên hòn đảo."
+  },
+  {
+   "vocabulary": "Commercialization",
+   "typeOfWord": "n",
+   "transcribed": "/kəˌmɜːʃəlaɪˈzeɪʃn/",
+   "viWord": "Sự thương mại hóa",
+   "sentenceSample": "Excessive commercialization can ruin the traditional charm of a village.",
+   "viSentenceSample": "Sự thương mại hóa quá mức có thể hủy hoại nét quyến rũ truyền thống của một ngôi làng."
+  },
+  {
+   "vocabulary": "Avert",
+   "typeOfWord": "v",
+   "transcribed": "/əˈvɜːt/",
+   "viWord": "Ngăn chặn",
+   "sentenceSample": "Better management is needed to avert an environmental crisis.",
+   "viSentenceSample": "Cần có sự quản lý tốt hơn để ngăn chặn một cuộc khủng hoảng môi trường."
+  },
+  {
+   "vocabulary": "Obtrusive",
+   "typeOfWord": "adj",
+   "transcribed": "/əbˈtruːsɪv/",
+   "viWord": "Quá nổi bật",
+   "sentenceSample": "They tried to build the hotel so that it wasn't too obtrusive in the landscape.",
+   "viSentenceSample": "Họ cố gắng xây dựng khách sạn sao cho nó không quá nổi bật trong cảnh quan."
+  },
+  {
+   "vocabulary": "Local community",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈləʊkl kəˈmjuːnəti/",
+   "viWord": "Cộng đồng địa phương",
+   "sentenceSample": "Tourism should benefit the local community by creating new jobs.",
+   "viSentenceSample": "Du lịch nên mang lại lợi ích cho cộng đồng địa phương bằng cách tạo ra các công việc mới."
+  },
+  {
+   "vocabulary": "Carrying capacity",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkæriɪŋ kəˈpæsəti/",
+   "viWord": "Sức chứa",
+   "sentenceSample": "Environmentalists warn that the island has exceeded its carrying capacity.",
+   "viSentenceSample": "Các nhà môi trường cảnh báo rằng hòn đảo đã vượt quá sức chứa của nó."
+  },
+  {
+   "vocabulary": "Eco-friendly",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌiːkəʊ ˈfrendli/",
+   "viWord": "Thân thiện với môi trường",
+   "sentenceSample": "The resort uses eco-friendly practices like solar power and water recycling.",
+   "viSentenceSample": "Khu nghỉ dưỡng sử dụng các phương pháp thân thiện với môi trường như năng lượng mặt trời và tái chế nước."
+  },
+  {
+   "vocabulary": "Carbon footprint",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌkɑːbən ˈfʊtprɪnt/",
+   "viWord": "Dấu chân carbon",
+   "sentenceSample": "Flying long distances significantly increases your carbon footprint.",
+   "viSentenceSample": "Bay đường dài làm tăng đáng kể dấu chân carbon của bạn."
+  },
+  {
+   "vocabulary": "Peak season",
+   "typeOfWord": "phrase",
+   "transcribed": "/piːk ˈsiːzn/",
+   "viWord": "Mùa cao điểm",
+   "sentenceSample": "Prices for hotels are much higher during the peak season.",
+   "viSentenceSample": "Giá khách sạn cao hơn nhiều vào mùa cao điểm."
+  },
+  {
+   "vocabulary": "Hospitality",
+   "typeOfWord": "n",
+   "transcribed": "/ˌhɒspɪˈtæləti/",
+   "viWord": "Sự hiếu khách",
+   "sentenceSample": "We were overwhelmed by the warmth and hospitality of the local people.",
+   "viSentenceSample": "Chúng tôi đã bị choáng ngợp bởi sự ấm áp và hiếu khách của người dân địa phương."
+  },
+  {
+   "vocabulary": "Degrade",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈɡreɪd/",
+   "viWord": "Làm suy thoái",
+   "sentenceSample": "Pollution can degrade the quality of the surrounding natural environment.",
+   "viSentenceSample": "Ô nhiễm có thể làm suy thoái chất lượng của môi trường tự nhiên xung quanh."
+  },
+  {
+   "vocabulary": "Crowded",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkraʊdɪd/",
+   "viWord": "Đông đúc",
+   "sentenceSample": "The beaches become very crowded during the peak summer months.",
+   "viSentenceSample": "Các bãi biển trở nên rất đông đúc trong những tháng hè cao điểm."
+  },
+  {
+   "vocabulary": "Standardize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈstændədaɪz/",
+   "viWord": "Tiêu chuẩn hóa",
+   "sentenceSample": "International hotel chains tend to standardize their services across the world.",
+   "viSentenceSample": "Các chuỗi khách sạn quốc tế có xu hướng tiêu chuẩn hóa dịch vụ của họ trên toàn thế giới."
+  },
+  {
+   "vocabulary": "Monotonous",
+   "typeOfWord": "adj",
+   "transcribed": "/məˈnɒtənəs/",
+   "viWord": "Đơn điệu",
+   "sentenceSample": "Mass-produced souvenir shops can make different cities look monotonous.",
+   "viSentenceSample": "Các cửa hàng lưu niệm sản xuất hàng loạt có thể làm cho các thành phố khác nhau trông đơn điệu."
+  },
+  {
+   "vocabulary": "Bucket list",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈbʌkɪt lɪst/",
+   "viWord": "Danh sách những việc cần làm",
+   "sentenceSample": "Visiting the Great Wall of China is on my travel bucket list.",
+   "viSentenceSample": "Thăm Vạn Lý Trường Thành là một việc trong danh sách những việc cần làm khi đi du lịch của tôi."
+  },
+  {
+   "vocabulary": "Wildlife",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwaɪldlaɪf/",
+   "viWord": "Động vật hoang dã",
+   "sentenceSample": "The national park is home to many rare species of wildlife.",
+   "viSentenceSample": "Công viên quốc gia là nơi cư trú của nhiều loài động vật hoang dã quý hiếm."
+  },
+  {
+   "vocabulary": "Erode",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈrəʊd/",
+   "viWord": "Xói mòn",
+   "sentenceSample": "Large numbers of visitors can erode the natural beauty of the landscape.",
+   "viSentenceSample": "Số lượng lớn du khách có thể làm xói mòn vẻ đẹp tự nhiên của cảnh quan."
+  },
+  {
+   "vocabulary": "Expenditure",
+   "typeOfWord": "n",
+   "transcribed": "/ɪkˈspendɪtʃə(r)/",
+   "viWord": "Mức chi tiêu",
+   "sentenceSample": "Tourist expenditure is a vital part of the island's economy.",
+   "viSentenceSample": "Mức chi tiêu của du khách là một phần quan trọng của nền kinh tế hòn đảo."
+  },
+  {
+   "vocabulary": "Replenish",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈplenɪʃ/",
+   "viWord": "Bổ sung",
+   "sentenceSample": "The resort needs to replenish its fresh water supply every week.",
+   "viSentenceSample": "Khu nghỉ dưỡng cần bổ sung nguồn cung cấp nước ngọt hàng tuần."
+  },
+  {
+   "vocabulary": "Destination",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdestɪˈneɪʃn/",
+   "viWord": "Điểm đến",
+   "sentenceSample": "Paris remains the most popular tourist destination in the world.",
+   "viSentenceSample": "Paris vẫn là điểm đến du lịch phổ biến nhất trên thế giới."
+  },
+  {
+   "vocabulary": "Fragile",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfrædʒaɪl/",
+   "viWord": "Mỏng manh",
+   "sentenceSample": "The fragile ecosystem of the coral reef is being damaged by divers.",
+   "viSentenceSample": "Hệ sinh thái mỏng manh của rạn san hô đang bị hư hại bởi những người thợ lặn."
+  },
+  {
+   "vocabulary": "Excursion",
+   "typeOfWord": "n",
+   "transcribed": "/ɪkˈskɜːʃn/",
+   "viWord": "Chuyến tham quan ngắn",
+   "sentenceSample": "The hotel organizes daily excursions to the nearby islands.",
+   "viSentenceSample": "Khách sạn tổ chức các chuyến tham quan ngắn hàng ngày đến các hòn đảo lân cận."
+  },
+  {
+   "vocabulary": "Gentrification",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdʒentrɪfɪˈkeɪʃn/",
+   "viWord": "Chỉnh trang đô thị",
+   "sentenceSample": "Tourism-driven gentrification often forces local shops to close down.",
+   "viSentenceSample": "Chỉnh trang đô thị do du lịch thúc đẩy thường buộc các cửa hàng địa phương phải đóng cửa."
+  },
+  {
+   "vocabulary": "Enclave",
+   "typeOfWord": "n",
+   "transcribed": "/ˈenkleɪv/",
+   "viWord": "Khu biệt lập",
+   "sentenceSample": "The resort is a tourist enclave that has little contact with the local village.",
+   "viSentenceSample": "Khu nghỉ dưỡng là một khu biệt lập du lịch ít tiếp xúc với ngôi làng địa phương."
+  },
+  {
+   "vocabulary": "Outbound",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈaʊtbaʊnd/",
+   "viWord": "Chiều đi",
+   "sentenceSample": "The airline is seeing a huge increase in outbound tourism this year.",
+   "viSentenceSample": "Hãng hàng không đang thấy sự gia tăng khổng lồ về lượng khách du lịch chiều đi trong năm nay."
+  },
+  {
+   "vocabulary": "Outweigh",
+   "typeOfWord": "v",
+   "transcribed": "/ˌaʊtˈweɪ/",
+   "viWord": "Lớn hơn",
+   "sentenceSample": "The economic benefits of tourism often outweigh the environmental costs.",
+   "viSentenceSample": "Lợi ích kinh tế của du lịch thường lớn hơn chi phí về môi trường."
+  },
+  {
+   "vocabulary": "Customs",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌstəmz/",
+   "viWord": "Hải quan",
+   "sentenceSample": "You must go through customs when you enter a foreign country.",
+   "viSentenceSample": "Bạn phải đi qua hải quan khi nhập cảnh vào một quốc gia khác."
+  },
+  {
+   "vocabulary": "Exploit",
+   "typeOfWord": "v",
+   "transcribed": "/ɪkˈsplɔɪt/",
+   "viWord": "Khai thác",
+   "sentenceSample": "Large companies sometimes exploit local resources for profit.",
+   "viSentenceSample": "Các công ty lớn đôi khi khai thác tài nguyên địa phương vì lợi nhuận."
+  },
+  {
+   "vocabulary": "Over-tourism",
+   "typeOfWord": "n",
+   "transcribed": "/ˌəʊvəˈtʊərɪzəm/",
+   "viWord": "Quá tải du lịch",
+   "sentenceSample": "Many historic cities are struggling with the negative effects of over-tourism.",
+   "viSentenceSample": "Nhiều thành phố lịch sử đang phải vật lộn với những tác động tiêu cực của tình trạng quá tải du lịch."
+  },
+  {
+   "vocabulary": "Vulnerability",
+   "typeOfWord": "n",
+   "transcribed": "/ˌvʌlnərəˈbɪləti/",
+   "viWord": "Sự dễ bị tổn thương",
+   "sentenceSample": "Small island nations show a high vulnerability to changes in tourism trends.",
+   "viSentenceSample": "Các quốc gia đảo nhỏ cho thấy sự dễ bị tổn thương cao trước những thay đổi trong xu hướng du lịch."
+  },
+  {
+   "vocabulary": "Resident",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrezɪdənt/",
+   "viWord": "Cư dân",
+   "sentenceSample": "Local residents often complain about the noise from tourist bars.",
+   "viSentenceSample": "Cư dân địa phương thường phàn nàn về tiếng ồn từ các quán bar du lịch."
+  },
+  {
+   "vocabulary": "Tour operator",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈtʊər ɒpəreɪtə(r)/",
+   "viWord": "Đơn vị lữ hành",
+   "sentenceSample": "The tour operator organized everything from transport to accommodation.",
+   "viSentenceSample": "Đơn vị lữ hành đã tổ chức mọi thứ từ vận chuyển đến chỗ ở."
+  },
+  {
+   "vocabulary": "Biodegradable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+   "viWord": "Có thể phân hủy sinh học",
+   "sentenceSample": "Tourists are encouraged to use biodegradable products to minimize waste.",
+   "viSentenceSample": "Du khách được khuyến khích sử dụng các sản phẩm có thể phân hủy sinh học để giảm thiểu rác thải."
+  },
+  {
+   "vocabulary": "Lush",
+   "typeOfWord": "adj",
+   "transcribed": "/lʌʃ/",
+   "viWord": "Tươi tốt",
+   "sentenceSample": "The islands are known for their lush green forests and clear water.",
+   "viSentenceSample": "Các hòn đảo này nổi tiếng với những khu rừng xanh tươi tốt và làn nước trong vắt."
+  },
+  {
+   "vocabulary": "Breathtaking",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈbreθteɪkɪŋ/",
+   "viWord": "Hấp dẫn đến nín thở",
+   "sentenceSample": "The view from the top of the mountain was absolutely breathtaking.",
+   "viSentenceSample": "Tầm nhìn từ đỉnh núi hoàn toàn hấp dẫn đến nín thở."
+  },
+  {
+   "vocabulary": "Displace",
+   "typeOfWord": "v",
+   "transcribed": "/dɪsˈpleɪs/",
+   "viWord": "Đuổi đi",
+   "sentenceSample": "The construction of new hotels can displace local families from their homes.",
+   "viSentenceSample": "Việc xây dựng các khách sạn mới có thể đuổi các gia đình địa phương khỏi nhà của họ."
+  },
+  {
+   "vocabulary": "Sustainable",
+   "typeOfWord": "adj",
+   "transcribed": "/səˈsteɪnəbl/",
+   "viWord": "Bền vững",
+   "sentenceSample": "We need to promote sustainable tourism to protect our natural resources.",
+   "viSentenceSample": "Chúng ta cần thúc đẩy du lịch bền vững để bảo vệ nguồn tài nguyên thiên nhiên."
+  },
+  {
+   "vocabulary": "Aesthetics",
+   "typeOfWord": "n",
+   "transcribed": "/esˈθetɪks/",
+   "viWord": "Tính thẩm mỹ",
+   "sentenceSample": "The new hotel was criticized for ruining the aesthetics of the historic square.",
+   "viSentenceSample": "Khách sạn mới đã bị chỉ trích vì làm hỏng tính thẩm mỹ của quảng trường lịch sử."
+  },
+  {
+   "vocabulary": "Itinerary",
+   "typeOfWord": "n",
+   "transcribed": "/aɪˈtɪnərəri/",
+   "viWord": "Lịch trình",
+   "sentenceSample": "The travel agent provided us with a detailed itinerary for our trip.",
+   "viSentenceSample": "Đại lý du lịch đã cung cấp cho chúng tôi một lịch trình chi tiết cho chuyến đi."
+  },
+  {
+   "vocabulary": "Mitigate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈmɪtɪɡeɪt/",
+   "viWord": "Giảm nhẹ",
+   "sentenceSample": "New policies were introduced to mitigate the damage caused by mass tourism.",
+   "viSentenceSample": "Các chính sách mới đã được ban hành để giảm nhẹ thiệt hại do du lịch đại chúng gây ra."
+  },
+  {
+   "vocabulary": "Souvenir",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsuːvəˈnɪə(r)/",
+   "viWord": "Quà lưu niệm",
+   "sentenceSample": "I bought a small model of a gondola as a souvenir of my trip to Venice.",
+   "viSentenceSample": "Tôi đã mua một mô hình thuyền gondola nhỏ làm quà lưu niệm cho chuyến đi đến Venice."
+  },
+  {
+   "vocabulary": "Congestion",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈdʒestʃən/",
+   "viWord": "Sự tắc nghẽn",
+   "sentenceSample": "Traffic congestion is a common problem in popular tourist cities.",
+   "viSentenceSample": "Tắc nghẽn giao thông là một vấn đề phổ biến ở các thành phố du lịch nổi tiếng."
+  },
+  {
+   "vocabulary": "Regulate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈreɡjuleɪt/",
+   "viWord": "Điều tiết",
+   "sentenceSample": "The authorities need to regulate tourism to ensure it doesn't harm the city.",
+   "viSentenceSample": "Cơ quan chức năng cần điều tiết du lịch để đảm bảo nó không gây hại cho thành phố."
+  },
+  {
+   "vocabulary": "Biodiversity",
+   "typeOfWord": "n",
+   "transcribed": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+   "viWord": "Đa dạng sinh học",
+   "sentenceSample": "Over-tourism can threaten the biodiversity of national parks.",
+   "viSentenceSample": "Quá tải du lịch có thể đe dọa sự đa dạng sinh học của các công viên quốc gia."
+  },
+  {
+   "vocabulary": "Charter",
+   "typeOfWord": "v",
+   "transcribed": "/ˈtʃɑːtə(r)/",
+   "viWord": "Thuê riêng",
+   "sentenceSample": "The company decided to charter a private jet for the executive team.",
+   "viSentenceSample": "Công ty đã quyết định thuê riêng một chiếc chuyên cơ cho đội ngũ điều hành."
+  },
+  {
+   "vocabulary": "Disruption",
+   "typeOfWord": "n",
+   "transcribed": "/dɪsˈrʌpʃn/",
+   "viWord": "Sự gián đoạn",
+   "sentenceSample": "The heavy rain caused a major disruption to the flight schedule.",
+   "viSentenceSample": "Cơn mưa lớn đã gây ra sự gián đoạn lớn cho lịch trình chuyến bay."
+  },
+  {
+   "vocabulary": "Trek",
+   "typeOfWord": "v",
+   "transcribed": "/trek/",
+   "viWord": "Đi bộ đường dài",
+   "sentenceSample": "They plan to trek through the jungle for three days.",
+   "viSentenceSample": "Họ dự định đi bộ đường dài xuyên rừng trong ba ngày."
+  },
+  {
+   "vocabulary": "Underrated",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʌndəˈreɪtɪd/",
+   "viWord": "Bị đánh giá thấp",
+   "sentenceSample": "Many people think the city is boring, but I think it is very underrated.",
+   "viSentenceSample": "Nhiều người nghĩ thành phố này thật nhàm chán, nhưng tôi nghĩ nó bị đánh giá thấp."
+  },
+  {
+   "vocabulary": "Degradation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdeɡrəˈdeɪʃn/",
+   "viWord": "Sự suy thoái",
+   "sentenceSample": "Environmental degradation is often caused by unplanned tourism growth.",
+   "viSentenceSample": "Sự suy thoái môi trường thường do sự phát triển du lịch không có kế hoạch gây ra."
+  },
+  {
+   "vocabulary": "Embark",
+   "typeOfWord": "v",
+   "transcribed": "/ɪmˈbɑːk/",
+   "viWord": "Bắt đầu",
+   "sentenceSample": "They are about to embark on a journey of a lifetime.",
+   "viSentenceSample": "Họ chuẩn bị bắt đầu một cuộc hành trình để đời."
+  },
+  {
+   "vocabulary": "Off the beaten track",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɒf ðə ˈbiːtn træk/",
+   "viWord": "Vùng hẻo lánh",
+   "sentenceSample": "Some travelers prefer going off the beaten track to avoid the crowds.",
+   "viSentenceSample": "Một số du khách thích đi đến những vùng hẻo lánh để tránh đám đông."
+  },
+  {
+   "vocabulary": "Sanitation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsænɪˈteɪʃn/",
+   "viWord": "Hệ thống vệ sinh",
+   "sentenceSample": "Over-tourism can put a strain on the city's water and sanitation systems.",
+   "viSentenceSample": "Quá tải du lịch có thể gây áp lực lên hệ thống nước và hệ thống vệ sinh của thành phố."
+  },
+  {
+   "vocabulary": "Rejuvenate",
+   "typeOfWord": "v",
+   "transcribed": "/rɪˈdʒuːvəneɪt/",
+   "viWord": "Trẻ hóa",
+   "sentenceSample": "A week at the spa helped to rejuvenate her body and mind.",
+   "viSentenceSample": "Một tuần ở spa đã giúp trẻ hóa cơ thể và tâm trí của cô ấy."
+  },
+  {
+   "vocabulary": "Litter",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɪtə(r)/",
+   "viWord": "Rác thải",
+   "sentenceSample": "Tourists are often blamed for leaving litter on the hiking trails.",
+   "viSentenceSample": "Du khách thường bị đổ lỗi vì để lại rác thải trên các đường mòn đi bộ."
+  },
+  {
+   "vocabulary": "Overrated",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌəʊvəˈreɪtɪd/",
+   "viWord": "Được đánh giá quá cao",
+   "sentenceSample": "In my opinion, that famous beach is completely overrated and too crowded.",
+   "viSentenceSample": "Theo ý kiến của tôi, bãi biển nổi tiếng đó hoàn toàn được đánh giá quá cao và quá đông đúc."
+  },
+  {
+   "vocabulary": "Tourist trap",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈtʊərɪst træp/",
+   "viWord": "Bẫy du lịch",
+   "sentenceSample": "That restaurant is a typical tourist trap with high prices and poor quality.",
+   "viSentenceSample": "Nhà hàng đó là một cái bẫy du lịch điển hình với giá cao và chất lượng kém."
+  },
+  {
+   "vocabulary": "Scenic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈsiːnɪk/",
+   "viWord": "Cảnh đẹp",
+   "sentenceSample": "We took a scenic route through the mountains to enjoy the view.",
+   "viSentenceSample": "Chúng tôi đi theo con đường có cảnh đẹp qua những ngọn núi để tận hưởng tầm nhìn."
+  },
+  {
+   "vocabulary": "Indigenous",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪnˈdɪdʒənəs/",
+   "viWord": "Bản địa",
+   "sentenceSample": "Tourists should respect the culture of indigenous peoples.",
+   "viSentenceSample": "Du khách nên tôn trọng văn hóa của các dân tộc bản địa."
+  },
+  {
+   "vocabulary": "Provocative",
+   "typeOfWord": "adj",
+   "transcribed": "/prəˈvɒkətɪv/",
+   "viWord": "Gây tranh cãi",
+   "sentenceSample": "The documentary about the dark side of tourism was very provocative.",
+   "viSentenceSample": "Bộ phim tài liệu về mặt tối của du lịch rất gây tranh cãi."
+  },
+  {
+   "vocabulary": "Income",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪnkʌm/",
+   "viWord": "Thu nhập",
+   "sentenceSample": "Tourism provides a vital source of income for many developing countries.",
+   "viSentenceSample": "Du lịch cung cấp một nguồn thu nhập quan trọng cho nhiều quốc gia đang phát triển."
+  },
+  {
+   "vocabulary": "All-inclusive",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɔːl ɪnˈkluːsɪv/",
+   "viWord": "Trọn gói",
+   "sentenceSample": "We booked an all-inclusive resort so we didn't have to worry about meals.",
+   "viSentenceSample": "Chúng tôi đã đặt một khu nghỉ dưỡng trọn gói để không phải lo lắng về các bữa ăn."
+  },
+  {
+   "vocabulary": "Alienate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈeɪliəneɪt/",
+   "viWord": "Làm xa lánh",
+   "sentenceSample": "High prices and noise can alienate the local residents.",
+   "viSentenceSample": "Giá cả cao và tiếng ồn có thể làm xa lánh các cư dân địa phương."
+  },
+  {
+   "vocabulary": "Ecotourism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈiːkəʊtʊərɪzəm/",
+   "viWord": "Du lịch sinh thái",
+   "sentenceSample": "Ecotourism focuses on observing wildlife and preserving the environment.",
+   "viSentenceSample": "Du lịch sinh thái tập trung vào việc quan sát động vật hoang dã và bảo vệ môi trường."
+  },
+  {
+   "vocabulary": "Intermediary",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntəˈmiːdiəri/",
+   "viWord": "Người trung gian",
+   "sentenceSample": "The travel agency acts as an intermediary between the hotel and the customer.",
+   "viSentenceSample": "Đại lý du lịch đóng vai trò là người trung gian giữa khách sạn và khách hàng."
+  },
+  {
+   "vocabulary": "Authenticity",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɔːθenˈtɪsəti/",
+   "viWord": "Tính xác thực",
+   "sentenceSample": "Many travelers seek cultural authenticity when they visit remote villages.",
+   "viSentenceSample": "Nhiều du khách tìm kiếm tính xác thực về văn hóa khi họ đến thăm các ngôi làng hẻo lánh."
+  },
+  {
+   "vocabulary": "Responsible",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈspɒnsəbl/",
+   "viWord": "Có trách nhiệm",
+   "sentenceSample": "Travelers should be responsible and respect local customs.",
+   "viSentenceSample": "Du khách nên có trách nhiệm và tôn trọng phong tục địa phương."
+  },
+  {
+   "vocabulary": "Influx",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪnflʌks/",
+   "viWord": "Sự tràn vào",
+   "sentenceSample": "The sudden influx of visitors caused chaos at the train station.",
+   "viSentenceSample": "Sự tràn vào đột ngột của du khách đã gây ra sự hỗn loạn tại nhà ga."
+  },
+  {
+   "vocabulary": "High-end",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌhaɪ ˈend/",
+   "viWord": "Cao cấp",
+   "sentenceSample": "The city is focusing on attracting high-end tourists who spend more money.",
+   "viSentenceSample": "Thành phố đang tập trung thu hút những du khách cao cấp, những người chi tiêu nhiều tiền hơn."
+  },
+  {
+   "vocabulary": "Infrastructure",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪnfrəstrʌktʃə(r)/",
+   "viWord": "Cơ sở hạ tầng",
+   "sentenceSample": "The city needs to improve its infrastructure to accommodate more visitors.",
+   "viSentenceSample": "Thành phố cần cải thiện cơ sở hạ tầng để tiếp đón thêm nhiều du khách."
+  },
+  {
+   "vocabulary": "Unspoilt",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʌnˈspɔɪlt/",
+   "viWord": "Hoang sơ",
+   "sentenceSample": "The village is still unspoilt by the modern tourism industry.",
+   "viSentenceSample": "Ngôi làng vẫn còn hoang sơ, chưa bị ảnh hưởng bởi ngành du lịch hiện đại."
+  },
+  {
+   "vocabulary": "Off-season",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɒf siːzn/",
+   "viWord": "Mùa thấp điểm",
+   "sentenceSample": "Traveling during the off-season is much cheaper and less stressful.",
+   "viSentenceSample": "Đi du lịch trong mùa thấp điểm rẻ hơn nhiều và ít căng thẳng hơn."
+  },
+  {
+   "vocabulary": "Stagnate",
+   "typeOfWord": "v",
+   "transcribed": "/stæɡˈneɪt/",
+   "viWord": "Trì trệ",
+   "sentenceSample": "Without innovation, the local tourism industry will begin to stagnate.",
+   "viSentenceSample": "Nếu không có sự đổi mới, ngành du lịch địa phương sẽ bắt đầu trì trệ."
+  },
+  {
+   "vocabulary": "Seasonality",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsiːzəˈnæləti/",
+   "viWord": "Tính thời vụ",
+   "sentenceSample": "The problem of seasonality means that many tourism jobs are only temporary.",
+   "viSentenceSample": "Vấn đề về tính thời vụ có nghĩa là nhiều công việc du lịch chỉ mang tính tạm thời."
+  },
+  {
+   "vocabulary": "Heritage site",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈherɪtɪdʒ saɪt/",
+   "viWord": "Di sản",
+   "sentenceSample": "Angkor Wat is a famous heritage site that attracts millions of tourists.",
+   "viSentenceSample": "Angkor Wat là một di sản nổi tiếng thu hút hàng triệu du khách."
+  },
+  {
+   "vocabulary": "Overprice",
+   "typeOfWord": "v",
+   "transcribed": "/ˌəʊvəˈpraɪs/",
+   "viWord": "Định giá quá cao",
+   "sentenceSample": "Shops in tourist areas often overprice their goods to exploit visitors.",
+   "viSentenceSample": "Các cửa hàng ở khu vực du lịch thường định giá quá cao hàng hóa của họ để khai thác du khách."
+  },
+  {
+   "vocabulary": "Preserve",
+   "typeOfWord": "v",
+   "transcribed": "/prɪˈzɜːv/",
+   "viWord": "Bảo tồn",
+   "sentenceSample": "It is important to preserve ancient monuments for future generations.",
+   "viSentenceSample": "Việc bảo tồn các di tích cổ cho thế hệ mai sau là rất quan trọng."
+  },
+  {
+   "vocabulary": "Layover",
+   "typeOfWord": "n",
+   "transcribed": "/ˈleɪəʊvə(r)/",
+   "viWord": "Điểm dừng chân",
+   "sentenceSample": "We had a twelve-hour layover in Dubai before our next flight.",
+   "viSentenceSample": "Chúng tôi đã có mười hai giờ dừng chân tại Dubai trước chuyến bay tiếp theo."
+  },
+  {
+   "vocabulary": "Hospitable",
+   "typeOfWord": "adj",
+   "transcribed": "/hɒˈspɪtəbl/",
+   "viWord": "Mến khách",
+   "sentenceSample": "The villagers were very hospitable and offered us tea.",
+   "viSentenceSample": "Người dân làng rất mến khách và mời chúng tôi uống trà."
+  },
+  {
+   "vocabulary": "Landmark",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlændmɑːk/",
+   "viWord": "Thắng cảnh",
+   "sentenceSample": "The Eiffel Tower is the most iconic landmark in France.",
+   "viSentenceSample": "Tháp Eiffel là thắng cảnh mang tính biểu tượng nhất ở Pháp."
+  }
+ ]
+}

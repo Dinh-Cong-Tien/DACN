@@ -1,0 +1,364 @@
+{
+  "id": "C1_living_online_short",
+  "title": "C1 Living Online",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/C1_living_online_short.mp3"
+  },
+  "duration": 227.13,
+  "total": 44,
+  "segments": [
+    {
+      "id": 1,
+      "start": 2.4,
+      "end": 4.92,
+      "en": "I think that even up until just a few years ago,",
+      "vi": "Tôi nghĩ thậm chí cho đến vài năm trước,",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 5,
+      "end": 9.92,
+      "en": "we could never have imagined how our behaviour would change with regards to using mobiles and tablets.",
+      "vi": "chúng ta cũng không thể tưởng tượng được hành vi của mình sẽ thay đổi thế nào khi dùng điện thoại và máy tính bảng.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 10.8,
+      "end": 14,
+      "en": "I know that I would find it incredibly difficult to live without my mobile.",
+      "vi": "Tôi biết mình sẽ thấy cực kỳ khó khăn nếu phải sống mà không có điện thoại.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 14.48,
+      "end": 21.2,
+      "en": "I'm constantly looking at my phone to see if I've got any new messages or updates and checking my apps to see what's new.",
+      "vi": "Tôi liên tục nhìn điện thoại xem có tin nhắn hay thông báo mới không và kiểm tra các ứng dụng xem có gì mới.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 22.72,
+      "end": 29.55,
+      "en": "I wouldn't say that I post my life online, not like some people I know, but I do like to keep up with what people are up to.",
+      "vi": "Tôi không dám nói mình đăng cả cuộc sống lên mạng, không như vài người tôi biết, nhưng tôi thích theo dõi mọi người đang làm gì.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 29.71,
+      "end": 34.59,
+      "en": "Friends, family and even other people I know but maybe haven't seen for years,",
+      "vi": "Bạn bè, gia đình và thậm chí những người tôi quen nhưng có thể đã nhiều năm không gặp,",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 34.7,
+      "end": 38.99,
+      "en": "like old school friends and check out photos of what they look like now.",
+      "vi": "như bạn học cũ, và xem ảnh xem bây giờ họ trông thế nào.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 43.31,
+      "end": 49.39,
+      "en": "In a way, I think. It's quite funny that we're always worrying about teenagers and young people becoming obsessed with online communication.",
+      "vi": "Theo một cách nào đó, tôi thấy thật buồn cười khi chúng ta cứ lo thanh thiếu niên và người trẻ bị ám ảnh bởi giao tiếp trên mạng.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 49.95,
+      "end": 52.99,
+      "en": "But if you ask me, we need to worry just as much about adults.",
+      "vi": "Nhưng nếu hỏi tôi, chúng ta cũng cần lo cho người lớn không kém.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 53.81,
+      "end": 56.49,
+      "en": "At the office where I work, even when we have a break,",
+      "vi": "Ở văn phòng nơi tôi làm, ngay cả khi nghỉ giải lao,",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 56.6,
+      "end": 61.49,
+      "en": "nobody talks to each other unless they absolutely have to, which is a sorry state of affairs to say the least.",
+      "vi": "chẳng ai nói chuyện với ai trừ khi thật sự bắt buộc, một tình trạng đáng buồn nếu nói nhẹ đi.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 62.13,
+      "end": 67.89,
+      "en": "Everyone's too busy checking their social networks and sending messages to have time to communicate face to face.",
+      "vi": "Ai cũng quá bận kiểm tra mạng xã hội và nhắn tin nên không có thời gian giao tiếp trực tiếp.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 68.61,
+      "end": 73.01,
+      "en": "People spend their lunchtime glued to their screens or barely glance up from their phones.",
+      "vi": "Mọi người dành cả giờ ăn trưa dán mắt vào màn hình hoặc hầu như không ngẩng lên khỏi điện thoại.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 73.97,
+      "end": 77.17,
+      "en": "Even during meetings, people can't resist subtly checking their phone.",
+      "vi": "Ngay cả trong các cuộc họp, người ta cũng không cưỡng lại được việc lén kiểm tra điện thoại.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 77.49,
+      "end": 80.21,
+      "en": "And what really irritates me is when you're trying to talk to someone",
+      "vi": "Và điều làm tôi khó chịu nhất là khi bạn đang cố nói chuyện với ai đó",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 80.3,
+      "end": 84,
+      "en": "and they're more interested in looking at their phone than paying attention to what you're saying",
+      "vi": "mà họ lại quan tâm đến việc nhìn điện thoại hơn là chú ý đến điều bạn đang nói",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 84.05,
+      "end": 88.61,
+      "en": "even though you're right in front of them, fubbing, I think it's called.",
+      "vi": "dù bạn đang ở ngay trước mặt họ, hình như hành vi này gọi là \"phubbing\".",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 91.51,
+      "end": 94.4,
+      "en": "I was listening to this discussion on the radio the other day",
+      "vi": "Hôm trước tôi nghe một cuộc thảo luận trên radio",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 94.45,
+      "end": 98.72,
+      "en": "talking about online communication and they were talking about FOMO",
+      "vi": "nói về giao tiếp trực tuyến và họ nhắc đến FOMO",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 98.8,
+      "end": 105.7,
+      "en": "or what was it, Fear of missing out, which apparently is a kind of modern day psychological syndrome",
+      "vi": "hay gì đó nhỉ, nỗi sợ bỏ lỡ, dường như là một dạng hội chứng tâm lý thời hiện đại",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 105.8,
+      "end": 110.08,
+      "en": "which we're affected by because of our obsession with online communication.",
+      "vi": "mà ta mắc phải vì quá ám ảnh với giao tiếp trên mạng.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 110.17,
+      "end": 115,
+      "en": "Basically they were saying that the reason why people feel that they have to be connected 24/7",
+      "vi": "Về cơ bản họ nói rằng lý do người ta cảm thấy phải kết nối 24/7",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 115.1,
+      "end": 118.55,
+      "en": "and communicate everything they're doing and keep up with everything",
+      "vi": "và chia sẻ mọi việc mình làm, cũng như theo dõi mọi thứ",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 118.6,
+      "end": 122.39,
+      "en": "that other people we know are doing is down to this fear of missing out.",
+      "vi": "người khác làm chính là do nỗi sợ bỏ lỡ này.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 122.71,
+      "end": 127.75,
+      "en": "We're worried that everyone is having more fun than us or doing something more exciting than us.",
+      "vi": "Chúng ta lo rằng mọi người đang vui hơn hoặc đang làm điều gì đó thú vị hơn mình.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 128.23,
+      "end": 135.27,
+      "en": "They also said that because we're spending more time communicating in the online world, we're losing the ability to enjoy the present.",
+      "vi": "Họ cũng nói rằng vì dành nhiều thời gian giao tiếp trong thế giới trực tuyến hơn, chúng ta đang mất dần khả năng tận hưởng hiện tại.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 139.28,
+      "end": 141.84,
+      "en": "My generation is so different to my parents.",
+      "vi": "Thế hệ của tôi khác xa thế hệ bố mẹ tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 141.92,
+      "end": 148.16,
+      "en": "I mean, they're always telling me that they grew up in a world without mobiles and social networking and they managed fine.",
+      "vi": "Ý tôi là, họ luôn bảo tôi rằng họ lớn lên trong một thế giới không có điện thoại di động hay mạng xã hội mà vẫn ổn.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 148.8,
+      "end": 153.68,
+      "en": "Hard to imagine how they arranged to meet their friends without a phone, but they say they did.",
+      "vi": "Thật khó tưởng tượng họ hẹn gặp bạn bè thế nào khi không có điện thoại, nhưng họ nói là họ làm được.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 154.8,
+      "end": 159.48,
+      "en": "I had so many arguments with them while I was growing up until they let me have my first smartphone,",
+      "vi": "Tôi đã cãi nhau với họ rất nhiều lần trong lúc lớn lên, cho đến khi họ cho tôi dùng chiếc điện thoại thông minh đầu tiên,",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 159.6,
+      "end": 163.28,
+      "en": "but they didn't let me have Snapchat or Instagram or anything like that.",
+      "vi": "nhưng họ không cho tôi dùng Snapchat hay Instagram hay gì đại loại thế.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 163.67,
+      "end": 165.83,
+      "en": "It's not the end of the world, they'd say.",
+      "vi": "Họ bảo không phải tận thế đâu mà.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 166.23,
+      "end": 170.15,
+      "en": "They just didn't understand that that's the way people my age communicate with each other.",
+      "vi": "Họ chỉ không hiểu rằng đó là cách những người tuổi tôi giao tiếp với nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 170.31,
+      "end": 172.71,
+      "en": "Nobody actually talks on the phone anymore.",
+      "vi": "Thực ra bây giờ chẳng ai nói chuyện qua điện thoại nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 172.95,
+      "end": 177.91,
+      "en": "They have no idea how much I missed out on at school being the only one who didn't have Snapchat.",
+      "vi": "Họ không hiểu tôi đã bị thiệt thòi ở trường thế nào khi là đứa duy nhất không có Snapchat.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 178.15,
+      "end": 182.4,
+      "en": "Also at school we had loads of talks and stuff on how to stay safe online,",
+      "vi": "Ở trường chúng tôi cũng có rất nhiều buổi nói chuyện về cách giữ an toàn trên mạng,",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 182.5,
+      "end": 186.79,
+      "en": "and most of us knew that anything you post online was going to be there forever.",
+      "vi": "và hầu hết chúng tôi đều biết bất cứ thứ gì đăng lên mạng cũng sẽ tồn tại mãi mãi.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 191.03,
+      "end": 199.07,
+      "en": "For me, one of the best things about online communication is that you can stay in touch with everyone at the same time all the time.",
+      "vi": "Với tôi, một trong những điều tuyệt nhất của giao tiếp trực tuyến là bạn có thể giữ liên lạc với mọi người cùng lúc, mọi lúc.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 199.55,
+      "end": 204.59,
+      "en": "You know exactly what's going on, when and where, so you never miss out on anything.",
+      "vi": "Bạn biết chính xác chuyện gì đang diễn ra, khi nào và ở đâu, nên không bao giờ bỏ lỡ điều gì.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 205.31,
+      "end": 209.16,
+      "en": "I love the fact that you can update all your friends on what's going on in your life",
+      "vi": "Tôi thích việc bạn có thể cập nhật cho bạn bè biết cuộc sống của mình đang ra sao",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 209.3,
+      "end": 212.89,
+      "en": "and they can respond immediately with a like or a comment",
+      "vi": "và họ có thể phản hồi ngay bằng một lượt thích hay bình luận",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 213,
+      "end": 219.85,
+      "en": "so you feel like you're together with people even though you might be completely alone, sitting on a bus or at home.",
+      "vi": "nhờ đó bạn cảm thấy như đang ở bên mọi người dù có thể hoàn toàn một mình, ngồi trên xe buýt hoặc ở nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 220.57,
+      "end": 225.29,
+      "en": "I share loads of photos, but I only post up my best edited shots.",
+      "vi": "Tôi chia sẻ rất nhiều ảnh, nhưng chỉ đăng những tấm đã chỉnh sửa đẹp nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 225.85,
+      "end": 229.53,
+      "en": "I hate it when people I know post photos of me not looking my best.",
+      "vi": "Tôi ghét khi những người tôi quen đăng ảnh tôi lúc trông không đẹp nhất.",
+      "canSkip": false
+    }
+  ]
+}

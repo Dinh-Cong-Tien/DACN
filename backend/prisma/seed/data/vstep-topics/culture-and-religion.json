@@ -1,0 +1,792 @@
+{
+ "topic": "Culture & Religion",
+ "slug": "culture-and-religion",
+ "isHot": false,
+ "image": "/img/words/culture-and-religion.webp",
+ "words": [
+  {
+   "vocabulary": "Angel",
+   "typeOfWord": "n",
+   "transcribed": "/ˈeɪndʒəl/",
+   "viWord": "Thiên thần/Thiên sứ",
+   "sentenceSample": "She looks like an angel.",
+   "viSentenceSample": "Cô ấy trông như một thiên thần."
+  },
+  {
+   "vocabulary": "Cathedral",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈθiːdrəl/",
+   "viWord": "Nhà thờ lớn",
+   "sentenceSample": "Notre Dame is a famous cathedral in Paris.",
+   "viSentenceSample": "Đức Bà là một nhà thờ lớn nổi tiếng ở Paris."
+  },
+  {
+   "vocabulary": "Custom",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌstəm/",
+   "viWord": "Phong tục",
+   "sentenceSample": "It is the custom in that country to remove your shoes before entering.",
+   "viSentenceSample": "Phong tục ở quốc gia đó là cởi giày trước khi vào nhà."
+  },
+  {
+   "vocabulary": "Chapel",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtʃæpl/",
+   "viWord": "Nhà thờ nhỏ",
+   "sentenceSample": "There is a small chapel inside the hospital.",
+   "viSentenceSample": "Có một nhà thờ nhỏ bên trong bệnh viện."
+  },
+  {
+   "vocabulary": "Monk",
+   "typeOfWord": "n",
+   "transcribed": "/mʌŋk/",
+   "viWord": "Thầy tu",
+   "sentenceSample": "The monk lives a simple life.",
+   "viSentenceSample": "Vị thầy tu sống cuộc sống giản dị."
+  },
+  {
+   "vocabulary": "Symbolism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɪmbəlɪzəm/",
+   "viWord": "Tính biểu tượng",
+   "sentenceSample": "The lotus flower has deep spiritual symbolism in Buddhism.",
+   "viSentenceSample": "Hoa sen mang tính biểu tượng tâm linh sâu sắc trong Phật giáo."
+  },
+  {
+   "vocabulary": "Martyr",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɑːtə(r)/",
+   "viWord": "Người tử vì đạo",
+   "sentenceSample": "He is remembered as a martyr for his faith.",
+   "viSentenceSample": "Anh ấy được nhớ đến như một người tử vì đạo vì đức tin của mình."
+  },
+  {
+   "vocabulary": "Gospel",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡɒspl/",
+   "viWord": "Phúc âm",
+   "sentenceSample": "The choir sang traditional gospel music.",
+   "viSentenceSample": "Dàn đồng ca đã hát nhạc phúc âm truyền thống."
+  },
+  {
+   "vocabulary": "Interfaith",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪntəˈfeɪθ/",
+   "viWord": "Liên tôn giáo",
+   "sentenceSample": "The city organized an interfaith prayer meeting.",
+   "viSentenceSample": "Thành phố đã tổ chức một buổi cầu nguyện liên tôn giáo."
+  },
+  {
+   "vocabulary": "Piety",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpaɪəti/",
+   "viWord": "Sự sùng đạo/Lòng hiếu thảo",
+   "sentenceSample": "Filial piety is a core value in Vietnamese culture.",
+   "viSentenceSample": "Lòng hiếu thảo là một giá trị cốt lõi trong văn hóa Việt Nam."
+  },
+  {
+   "vocabulary": "Mosque",
+   "typeOfWord": "n",
+   "transcribed": "/mɒsk/",
+   "viWord": "Nhà thờ Hồi giáo",
+   "sentenceSample": "They visited the mosque yesterday.",
+   "viSentenceSample": "Họ đã thăm nhà thờ Hồi giáo hôm qua."
+  },
+  {
+   "vocabulary": "Identity",
+   "typeOfWord": "n",
+   "transcribed": "/aɪˈdentəti/",
+   "viWord": "Bản sắc",
+   "sentenceSample": "Language is an essential part of cultural identity.",
+   "viSentenceSample": "Ngôn ngữ là một phần thiết yếu của bản sắc văn hóa."
+  },
+  {
+   "vocabulary": "Veneration",
+   "typeOfWord": "n",
+   "transcribed": "/ˌvenəˈreɪʃn/",
+   "viWord": "Sự tôn kính",
+   "sentenceSample": "The relics are held in great veneration by the people.",
+   "viSentenceSample": "Các thánh tích được người dân hết sức tôn kính."
+  },
+  {
+   "vocabulary": "Bishop",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbɪʃəp/",
+   "viWord": "Giám mục",
+   "sentenceSample": "He was appointed the new bishop of the city church.",
+   "viSentenceSample": "Ông ấy được bổ nhiệm làm giám mục mới của nhà thờ thành phố."
+  },
+  {
+   "vocabulary": "Doctrine",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdɒktrɪn/",
+   "viWord": "Học thuyết",
+   "sentenceSample": "He rejected the traditional doctrines.",
+   "viSentenceSample": "Anh ấy bác bỏ các học thuyết truyền thống."
+  },
+  {
+   "vocabulary": "Spirituality",
+   "typeOfWord": "n",
+   "transcribed": "/ˌspɪrɪtʃuˈæləti/",
+   "viWord": "Tâm linh",
+   "sentenceSample": "Yoga can help people improve their spirituality.",
+   "viSentenceSample": "Yoga có thể giúp mọi người cải thiện đời sống tâm linh."
+  },
+  {
+   "vocabulary": "Priest",
+   "typeOfWord": "n",
+   "transcribed": "/priːst/",
+   "viWord": "Linh mục",
+   "sentenceSample": "The priest led the ceremony.",
+   "viSentenceSample": "Vị linh mục dẫn dắt buổi lễ."
+  },
+  {
+   "vocabulary": "Pagoda",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈɡəʊdə/",
+   "viWord": "Chùa",
+   "sentenceSample": "Many tourists visit the pagoda every year.",
+   "viSentenceSample": "Nhiều du khách đến thăm chùa mỗi năm."
+  },
+  {
+   "vocabulary": "Offering",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɒfərɪŋ/",
+   "viWord": "Lễ vật dâng cúng",
+   "sentenceSample": "They brought offerings to the temple.",
+   "viSentenceSample": "Họ mang lễ vật đến đền."
+  },
+  {
+   "vocabulary": "Values",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvæljuːz/",
+   "viWord": "Các giá trị",
+   "sentenceSample": "Family values are very strong in Vietnamese society.",
+   "viSentenceSample": "Các giá trị gia đình rất mạnh mẽ trong xã hội Việt Nam."
+  },
+  {
+   "vocabulary": "Sacrament",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsækrəmənt/",
+   "viWord": "Bí tích",
+   "sentenceSample": "Baptism is an important sacrament in Christianity.",
+   "viSentenceSample": "Rửa tội là một bí tích quan trọng trong Kitô giáo."
+  },
+  {
+   "vocabulary": "Legend",
+   "typeOfWord": "n",
+   "transcribed": "/ˈledʒənd/",
+   "viWord": "Truyền thuyết",
+   "sentenceSample": "According to ancient legend, a dragon created these islands.",
+   "viSentenceSample": "Theo truyền thuyết cổ xưa, một con rồng đã tạo ra những hòn đảo này."
+  },
+  {
+   "vocabulary": "Ancestry",
+   "typeOfWord": "n",
+   "transcribed": "/ˈænsestri/",
+   "viWord": "Tổ tiên/Dòng dõi",
+   "sentenceSample": "She can trace her ancestry back to the 18th century.",
+   "viSentenceSample": "Cô ấy có thể truy tìm dòng dõi của mình từ tận thế kỷ 18."
+  },
+  {
+   "vocabulary": "Offer",
+   "typeOfWord": "v",
+   "transcribed": "/ˈɒfə(r)/",
+   "viWord": "Dâng hiến/Cúng tế",
+   "sentenceSample": "They offer fruit and incense at the altar.",
+   "viSentenceSample": "Họ cúng trái cây và nhang trên bàn thờ."
+  },
+  {
+   "vocabulary": "Soul",
+   "typeOfWord": "n",
+   "transcribed": "/səʊl/",
+   "viWord": "Linh hồn",
+   "sentenceSample": "They believe that the soul is eternal.",
+   "viSentenceSample": "Họ tin rằng linh hồn là vĩnh cửu."
+  },
+  {
+   "vocabulary": "Theology",
+   "typeOfWord": "n",
+   "transcribed": "/θiˈɒlədʒi/",
+   "viWord": "Thần học",
+   "sentenceSample": "He studied theology at university.",
+   "viSentenceSample": "Anh ấy học thần học ở đại học."
+  },
+  {
+   "vocabulary": "Sermon",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɜːmən/",
+   "viWord": "Bài giảng đạo",
+   "sentenceSample": "The priest delivered a powerful sermon on forgiveness.",
+   "viSentenceSample": "Vị linh mục đã giảng một bài giảng đạo mạnh mẽ về sự tha thứ."
+  },
+  {
+   "vocabulary": "Sacred",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈseɪkrɪd/",
+   "viWord": "Thiêng liêng",
+   "sentenceSample": "This is a sacred place.",
+   "viSentenceSample": "Đây là nơi linh thiêng."
+  },
+  {
+   "vocabulary": "Monastery",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɒnəstri/",
+   "viWord": "Tu viện",
+   "sentenceSample": "The monks live a simple life in the mountain monastery.",
+   "viSentenceSample": "Các nhà sư sống một cuộc đời giản dị trong tu viện trên núi."
+  },
+  {
+   "vocabulary": "Orthodox",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɔːθədɒks/",
+   "viWord": "Chính thống",
+   "sentenceSample": "He holds very orthodox religious views.",
+   "viSentenceSample": "Anh ấy có những quan điểm tôn giáo rất chính thống."
+  },
+  {
+   "vocabulary": "Prophet",
+   "typeOfWord": "n",
+   "transcribed": "/ˈprɒfɪt/",
+   "viWord": "Nhà tiên tri",
+   "sentenceSample": "The prophet delivered a message to the people.",
+   "viSentenceSample": "Nhà tiên tri truyền thông điệp cho mọi người."
+  },
+  {
+   "vocabulary": "Assimilate",
+   "typeOfWord": "v",
+   "transcribed": "/əˈsɪməleɪt/",
+   "viWord": "Đồng hóa",
+   "sentenceSample": "Immigrants often struggle to assimilate into a new culture.",
+   "viSentenceSample": "Người nhập cư thường gặp khó khăn trong việc đồng hóa vào một nền văn hóa mới."
+  },
+  {
+   "vocabulary": "Appreciate",
+   "typeOfWord": "v",
+   "transcribed": "/əˈpriːʃieɪt/",
+   "viWord": "Trân trọng/Cảm kích",
+   "sentenceSample": "Living abroad helps you appreciate your own culture more.",
+   "viSentenceSample": "Sống ở nước ngoài giúp bạn trân trọng văn hóa của chính mình hơn."
+  },
+  {
+   "vocabulary": "Hymn",
+   "typeOfWord": "n",
+   "transcribed": "/hɪm/",
+   "viWord": "Thánh ca",
+   "sentenceSample": "The congregation sang a beautiful hymn during the service.",
+   "viSentenceSample": "Giáo đoàn đã hát một bài thánh ca tuyệt đẹp trong buổi lễ."
+  },
+  {
+   "vocabulary": "Cult",
+   "typeOfWord": "n",
+   "transcribed": "/kʌlt/",
+   "viWord": "Giáo phái/Sự sùng bái",
+   "sentenceSample": "He joined a religious cult.",
+   "viSentenceSample": "Anh ấy gia nhập một giáo phái tôn giáo."
+  },
+  {
+   "vocabulary": "Parish",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpærɪʃ/",
+   "viWord": "Giáo khu",
+   "sentenceSample": "The priest is responsible for everyone in his parish.",
+   "viSentenceSample": "Vị linh mục chịu trách nhiệm cho tất cả mọi người trong giáo khu của mình."
+  },
+  {
+   "vocabulary": "Worshipper",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɜːʃɪpər/",
+   "viWord": "Người thờ cúng",
+   "sentenceSample": "The temple was full of worshippers.",
+   "viSentenceSample": "Ngôi đền đầy người thờ cúng."
+  },
+  {
+   "vocabulary": "Confession",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈfeʃn/",
+   "viWord": "Sự xưng tội",
+   "sentenceSample": "He went to the priest for confession.",
+   "viSentenceSample": "Anh ấy đã đến gặp linh mục để xưng tội."
+  },
+  {
+   "vocabulary": "Preserve",
+   "typeOfWord": "v",
+   "transcribed": "/prɪˈzɜːv/",
+   "viWord": "Bảo tồn",
+   "sentenceSample": "It is vital to preserve traditional crafts from disappearing.",
+   "viSentenceSample": "Việc bảo tồn các nghề thủ công truyền thống khỏi bị biến mất là rất quan trọng."
+  },
+  {
+   "vocabulary": "Missionary",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmɪʃənri/",
+   "viWord": "Nhà truyền giáo",
+   "sentenceSample": "He spent ten years as a missionary in Africa.",
+   "viSentenceSample": "Ông ấy đã dành mười năm làm nhà truyền giáo ở Châu Phi."
+  },
+  {
+   "vocabulary": "Diversity",
+   "typeOfWord": "n",
+   "transcribed": "/daɪˈvɜːsəti/",
+   "viWord": "Sự đa dạng",
+   "sentenceSample": "We celebrate the diversity of our community.",
+   "viSentenceSample": "Chúng ta tôn vinh sự đa dạng của cộng đồng."
+  },
+  {
+   "vocabulary": "Tradition",
+   "typeOfWord": "n",
+   "transcribed": "/trəˈdɪʃn/",
+   "viWord": "Truyền thống",
+   "sentenceSample": "This festival is an old tradition.",
+   "viSentenceSample": "Lễ hội này là một truyền thống lâu đời."
+  },
+  {
+   "vocabulary": "Benediction",
+   "typeOfWord": "n",
+   "transcribed": "/ˌbenɪˈdɪkʃn/",
+   "viWord": "Lời chúc phúc",
+   "sentenceSample": "The priest gave a benediction at the end of the service.",
+   "viSentenceSample": "Vị linh mục đã đọc lời chúc phúc vào cuối buổi lễ."
+  },
+  {
+   "vocabulary": "Tolerance",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtɒlərəns/",
+   "viWord": "Sự khoan dung",
+   "sentenceSample": "Religious tolerance is essential for peace in a diverse society.",
+   "viSentenceSample": "Sự khoan dung tôn giáo là cần thiết cho hòa bình trong một xã hội đa dạng."
+  },
+  {
+   "vocabulary": "Indigenous",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪnˈdɪdʒənəs/",
+   "viWord": "Bản địa",
+   "sentenceSample": "The island has indigenous people.",
+   "viSentenceSample": "Hòn đảo có người bản địa sinh sống."
+  },
+  {
+   "vocabulary": "Altar",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɔːltə(r)/",
+   "viWord": "Bàn thờ",
+   "sentenceSample": "She placed fresh flowers on the family altar.",
+   "viSentenceSample": "Cô ấy đặt hoa tươi lên bàn thờ gia đình."
+  },
+  {
+   "vocabulary": "Myth",
+   "typeOfWord": "n",
+   "transcribed": "/mɪθ/",
+   "viWord": "Huyền thoại",
+   "sentenceSample": "Every culture has its own myths.",
+   "viSentenceSample": "Mỗi nền văn hóa có những huyền thoại riêng."
+  },
+  {
+   "vocabulary": "Morality",
+   "typeOfWord": "n",
+   "transcribed": "/məˈræləti/",
+   "viWord": "Đạo đức",
+   "sentenceSample": "Religion often provides a framework for morality.",
+   "viSentenceSample": "Tôn giáo thường cung cấp một khuôn khổ cho đạo đức."
+  },
+  {
+   "vocabulary": "Devil",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdevl/",
+   "viWord": "Ma quỷ",
+   "sentenceSample": "They believed she was possessed by devils.",
+   "viSentenceSample": "Họ tin rằng cô ấy bị ma quỷ ám."
+  },
+  {
+   "vocabulary": "Congregation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒŋɡrɪˈɡeɪʃən/",
+   "viWord": "Giáo đoàn",
+   "sentenceSample": "The congregation stood to sing.",
+   "viSentenceSample": "Giáo đoàn đứng lên để hát."
+  },
+  {
+   "vocabulary": "Prophecy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈprɒfəsi/",
+   "viWord": "Lời tiên tri",
+   "sentenceSample": "She claimed that her prophecy would soon come true.",
+   "viSentenceSample": "Cô ấy khẳng định rằng lời tiên tri của mình sẽ sớm thành hiện thực."
+  },
+  {
+   "vocabulary": "Divine",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪˈvaɪn/",
+   "viWord": "Thuộc thần thánh",
+   "sentenceSample": "They believed it was divine intervention.",
+   "viSentenceSample": "Họ tin rằng đó là sự can thiệp thần thánh."
+  },
+  {
+   "vocabulary": "Spiritual",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈspɪrɪtʃuəl/",
+   "viWord": "Thuộc tâm linh",
+   "sentenceSample": "She is on a spiritual journey.",
+   "viSentenceSample": "Cô ấy đang trong hành trình tâm linh."
+  },
+  {
+   "vocabulary": "Worship",
+   "typeOfWord": "v",
+   "transcribed": "/ˈwɜːʃɪp/",
+   "viWord": "Thờ cúng",
+   "sentenceSample": "They worship their ancestors.",
+   "viSentenceSample": "Họ thờ cúng tổ tiên."
+  },
+  {
+   "vocabulary": "Enlightenment",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈlaɪtnmənt/",
+   "viWord": "Sự khai sáng",
+   "sentenceSample": "Meditation is a path toward spiritual enlightenment.",
+   "viSentenceSample": "Thiền định là một con đường hướng tới sự khai sáng tâm linh."
+  },
+  {
+   "vocabulary": "Superstition",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsuːpəˈstɪʃn/",
+   "viWord": "Sự mê tín",
+   "sentenceSample": "Walking under a ladder is a common superstition.",
+   "viSentenceSample": "Đi dưới một cái thang là một sự mê tín phổ biến."
+  },
+  {
+   "vocabulary": "Norm",
+   "typeOfWord": "n",
+   "transcribed": "/nɔːm/",
+   "viWord": "Chuẩn mực",
+   "sentenceSample": "Respecting elders is a social norm in many Asian cultures.",
+   "viSentenceSample": "Tôn trọng người già là một chuẩn mực xã hội trong nhiều nền văn hóa Á Đông."
+  },
+  {
+   "vocabulary": "Worshipping",
+   "typeOfWord": "v",
+   "transcribed": "/ˈwɜːʃɪpɪŋ/",
+   "viWord": "Đang thờ cúng",
+   "sentenceSample": "They are worshipping at the temple.",
+   "viSentenceSample": "Họ đang thờ cúng tại đền."
+  },
+  {
+   "vocabulary": "Denomination",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˌnɒmɪˈneɪʃn/",
+   "viWord": "Giáo phái/Tông phái",
+   "sentenceSample": "Christians of all denominations attended the meeting.",
+   "viSentenceSample": "Kitô hữu thuộc tất cả các giáo phái đã tham dự cuộc họp."
+  },
+  {
+   "vocabulary": "Shrine",
+   "typeOfWord": "n",
+   "transcribed": "/ʃraɪn/",
+   "viWord": "Đền thờ",
+   "sentenceSample": "The shrine attracts many visitors.",
+   "viSentenceSample": "Ngôi đền thu hút nhiều du khách."
+  },
+  {
+   "vocabulary": "Ethical",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈeθɪkl/",
+   "viWord": "Thuộc về đạo đức",
+   "sentenceSample": "The priest gave a speech on ethical behavior in business.",
+   "viSentenceSample": "Vị linh mục đã có bài phát biểu về hành vi đạo đức trong kinh doanh."
+  },
+  {
+   "vocabulary": "Taboo",
+   "typeOfWord": "n",
+   "transcribed": "/təˈbuː/",
+   "viWord": "Điều cấm kỵ",
+   "sentenceSample": "In some cultures, eating certain meats is a taboo.",
+   "viSentenceSample": "Trong một số nền văn hóa, ăn một số loại thịt nhất định là một điều cấm kỵ."
+  },
+  {
+   "vocabulary": "Faith",
+   "typeOfWord": "n",
+   "transcribed": "/feɪθ/",
+   "viWord": "Đức tin",
+   "sentenceSample": "Her faith helped her get through the difficult times.",
+   "viSentenceSample": "Đức tin đã giúp cô ấy vượt qua những thời điểm khó khăn."
+  },
+  {
+   "vocabulary": "Convert",
+   "typeOfWord": "v",
+   "transcribed": "/kənˈvɜːt/",
+   "viWord": "Cải đạo/Chuyển đổi",
+   "sentenceSample": "She decided to convert to Buddhism after years of study.",
+   "viSentenceSample": "Cô ấy quyết định cải đạo sang Phật giáo sau nhiều năm nghiên cứu."
+  },
+  {
+   "vocabulary": "Nirvana",
+   "typeOfWord": "n",
+   "transcribed": "/nɪəˈvɑːnə/",
+   "viWord": "Niết bàn",
+   "sentenceSample": "In Buddhism, the ultimate goal is to reach Nirvana.",
+   "viSentenceSample": "Trong Phật giáo, mục tiêu cuối cùng là đạt tới Niết bàn."
+  },
+  {
+   "vocabulary": "Artifact",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɑːtɪfækt/",
+   "viWord": "Hiện vật",
+   "sentenceSample": "The museum displays many ancient cultural artifacts.",
+   "viSentenceSample": "Bảo tàng trưng bày nhiều hiện vật văn hóa cổ xưa."
+  },
+  {
+   "vocabulary": "Preach",
+   "typeOfWord": "v",
+   "transcribed": "/priːtʃ/",
+   "viWord": "Giảng đạo",
+   "sentenceSample": "The minister began to preach to the congregation.",
+   "viSentenceSample": "Vị mục sư bắt đầu giảng đạo cho giáo đoàn."
+  },
+  {
+   "vocabulary": "Heretic",
+   "typeOfWord": "n",
+   "transcribed": "/ˈherətɪk/",
+   "viWord": "Người dị giáo",
+   "sentenceSample": "In the past, heretics were often severely punished.",
+   "viSentenceSample": "Trong quá khứ, những người dị giáo thường bị trừng phạt nghiêm khắc."
+  },
+  {
+   "vocabulary": "Heritage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈherɪtɪdʒ/",
+   "viWord": "Di sản",
+   "sentenceSample": "Traditional songs are part of our heritage.",
+   "viSentenceSample": "Các bài hát truyền thống là một phần di sản của chúng ta."
+  },
+  {
+   "vocabulary": "Ancestor",
+   "typeOfWord": "n",
+   "transcribed": "/ˈænsestə(r)/",
+   "viWord": "Ông bà tổ tiên",
+   "sentenceSample": "Vietnamese people have great respect for their ancestors.",
+   "viSentenceSample": "Người Việt Nam rất tôn kính ông bà tổ tiên."
+  },
+  {
+   "vocabulary": "Agnostic",
+   "typeOfWord": "n",
+   "transcribed": "/æɡˈnɒstɪk/",
+   "viWord": "Người thuyết bất khả tri",
+   "sentenceSample": "As an agnostic, he believes we cannot know if God exists.",
+   "viSentenceSample": "Là một người thuyết bất khả tri, anh ta tin rằng chúng ta không thể biết liệu Chúa có tồn tại hay không."
+  },
+  {
+   "vocabulary": "Kneel",
+   "typeOfWord": "v",
+   "transcribed": "/niːl/",
+   "viWord": "Quỳ gối",
+   "sentenceSample": "The worshipers kneel down to pray.",
+   "viSentenceSample": "Những người thờ phụng quỳ xuống để cầu nguyện."
+  },
+  {
+   "vocabulary": "Sin",
+   "typeOfWord": "n",
+   "transcribed": "/sɪn/",
+   "viWord": "Tội lỗi",
+   "sentenceSample": "In many religions, lying is considered a sin.",
+   "viSentenceSample": "Trong nhiều tôn giáo, nói dối được coi là một tội lỗi."
+  },
+  {
+   "vocabulary": "Legacy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈleɡəsi/",
+   "viWord": "Di sản để lại",
+   "sentenceSample": "The culture left a rich legacy.",
+   "viSentenceSample": "Nền văn hóa để lại một di sản phong phú."
+  },
+  {
+   "vocabulary": "Firework",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfaɪəwɜːk/",
+   "viWord": "Pháo hoa",
+   "sentenceSample": "They watched fireworks at the festival.",
+   "viSentenceSample": "Họ xem pháo hoa tại lễ hội."
+  },
+  {
+   "vocabulary": "Reincarnation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌriːɪnkɑːˈneɪʃn/",
+   "viWord": "Sự đầu thai/Luân hồi",
+   "sentenceSample": "Many Eastern religions believe in reincarnation.",
+   "viSentenceSample": "Nhiều tôn giáo phương Đông tin vào sự luân hồi."
+  },
+  {
+   "vocabulary": "Ornament",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɔːnəmənt/",
+   "viWord": "Đồ trang trí",
+   "sentenceSample": "The temple was decorated with golden ornaments.",
+   "viSentenceSample": "Ngôi đền được trang trí bằng các đồ trang trí vàng."
+  },
+  {
+   "vocabulary": "Immortal",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈmɔːtl/",
+   "viWord": "Bất tử",
+   "sentenceSample": "Gods are often depicted as immortal beings.",
+   "viSentenceSample": "Các vị thần thường được mô tả là những thực thể bất tử."
+  },
+  {
+   "vocabulary": "Bless",
+   "typeOfWord": "v",
+   "transcribed": "/bles/",
+   "viWord": "Ban phước",
+   "sentenceSample": "He blessed the children.",
+   "viSentenceSample": "Ông ấy ban phước cho những đứa trẻ."
+  },
+  {
+   "vocabulary": "Blessing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈblesɪŋ/",
+   "viWord": "Phúc lành",
+   "sentenceSample": "They asked God's blessing.",
+   "viSentenceSample": "Họ cầu xin phúc lành từ Chúa."
+  },
+  {
+   "vocabulary": "Ideology",
+   "typeOfWord": "n",
+   "transcribed": "/ˌaɪdiˈɒlədʒi/",
+   "viWord": "Hệ tư tưởng",
+   "sentenceSample": "Cultural ideology shapes how we see the world.",
+   "viSentenceSample": "Hệ tư tưởng văn hóa định hình cách chúng ta nhìn thế giới."
+  },
+  {
+   "vocabulary": "Ritual",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrɪtʃuəl/",
+   "viWord": "Nghi lễ",
+   "sentenceSample": "The ritual takes place every year.",
+   "viSentenceSample": "Nghi lễ diễn ra mỗi năm."
+  },
+  {
+   "vocabulary": "Folklore",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfəʊklɔː(r)/",
+   "viWord": "Văn hóa dân gian",
+   "sentenceSample": "The story is based on Vietnamese folklore.",
+   "viSentenceSample": "Câu chuyện dựa trên văn hóa dân gian Việt Nam."
+  },
+  {
+   "vocabulary": "Temple",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtempl/",
+   "viWord": "Đền/Chùa",
+   "sentenceSample": "They visited the temple yesterday.",
+   "viSentenceSample": "Họ đã thăm đền hôm qua."
+  },
+  {
+   "vocabulary": "Belief",
+   "typeOfWord": "n",
+   "transcribed": "/bɪˈliːf/",
+   "viWord": "Niềm tin/Tín ngưỡng",
+   "sentenceSample": "It is a common belief that kindness begets kindness.",
+   "viSentenceSample": "Có một niềm tin phổ biến rằng lòng tốt sẽ tạo ra lòng tốt."
+  },
+  {
+   "vocabulary": "Demon",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdiːmən/",
+   "viWord": "Quỷ",
+   "sentenceSample": "They believed she was possessed by demons.",
+   "viSentenceSample": "Họ tin rằng cô ấy bị quỷ ám."
+  },
+  {
+   "vocabulary": "Diverse",
+   "typeOfWord": "adj",
+   "transcribed": "/daɪˈvɜːs/",
+   "viWord": "Đa dạng",
+   "sentenceSample": "People from diverse cultures joined the festival.",
+   "viSentenceSample": "Mọi người từ nhiều nền văn hóa đa dạng tham gia lễ hội."
+  },
+  {
+   "vocabulary": "Ceremony",
+   "typeOfWord": "n",
+   "transcribed": "/ˈserəməni/",
+   "viWord": "Nghi lễ",
+   "sentenceSample": "The wedding ceremony was held in a traditional pagoda.",
+   "viSentenceSample": "Lễ cưới được tổ chức tại một ngôi chùa truyền thống."
+  },
+  {
+   "vocabulary": "Meditation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌmedɪˈteɪʃn/",
+   "viWord": "Thiền định",
+   "sentenceSample": "Meditation helps to calm the mind and reduce stress.",
+   "viSentenceSample": "Thiền định giúp làm dịu tâm trí và giảm căng thẳng."
+  },
+  {
+   "vocabulary": "Liturgy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɪtədʒi/",
+   "viWord": "Phụng vụ",
+   "sentenceSample": "The liturgy follows a strict sequence of events.",
+   "viSentenceSample": "Phụng vụ tuân theo một chuỗi sự kiện nghiêm ngặt."
+  },
+  {
+   "vocabulary": "Atheist",
+   "typeOfWord": "n",
+   "transcribed": "/ˈeɪθiɪst/",
+   "viWord": "Người vô thần",
+   "sentenceSample": "An atheist does not believe in any gods.",
+   "viSentenceSample": "Một người vô thần không tin vào bất kỳ vị thần nào."
+  },
+  {
+   "vocabulary": "Saint",
+   "typeOfWord": "n",
+   "transcribed": "/seɪnt/",
+   "viWord": "Thánh",
+   "sentenceSample": "They prayed to the saint.",
+   "viSentenceSample": "Họ cầu nguyện với vị thánh."
+  },
+  {
+   "vocabulary": "Pilgrim",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɪlɡrɪm/",
+   "viWord": "Người hành hương",
+   "sentenceSample": "Pilgrims travel to the holy site.",
+   "viSentenceSample": "Những người hành hương đến địa điểm linh thiêng."
+  },
+  {
+   "vocabulary": "Zen",
+   "typeOfWord": "n",
+   "transcribed": "/zen/",
+   "viWord": "Thiền",
+   "sentenceSample": "He practices Zen to keep his life balanced.",
+   "viSentenceSample": "Anh ấy thực hành Thiền để giữ cho cuộc sống cân bằng."
+  },
+  {
+   "vocabulary": "Pilgrimage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɪlɡrɪmɪdʒ/",
+   "viWord": "Cuộc hành hương",
+   "sentenceSample": "Every year, thousands make a pilgrimage to the holy city.",
+   "viSentenceSample": "Mỗi năm, hàng ngàn người thực hiện cuộc hành hương đến thành phố thánh."
+  },
+  {
+   "vocabulary": "Parable",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpærəbl/",
+   "viWord": "Truyện ngụ ngôn",
+   "sentenceSample": "The teacher used a parable to explain a moral lesson.",
+   "viSentenceSample": "Giáo viên đã sử dụng một câu chuyện ngụ ngôn để giải thích một bài học đạo đức."
+  },
+  {
+   "vocabulary": "Resurrection",
+   "typeOfWord": "n",
+   "transcribed": "/ˌrezəˈrekʃn/",
+   "viWord": "Sự phục sinh",
+   "sentenceSample": "Easter celebrates the resurrection of Jesus.",
+   "viSentenceSample": "Lễ Phục sinh kỷ niệm sự phục sinh của Chúa Giêsu."
+  },
+  {
+   "vocabulary": "Mythology",
+   "typeOfWord": "n",
+   "transcribed": "/mɪˈθɒlədʒi/",
+   "viWord": "Thần thoại",
+   "sentenceSample": "Greek mythology is full of stories about powerful gods.",
+   "viSentenceSample": "Thần thoại Hy Lạp đầy rẫy những câu chuyện về các vị thần quyền năng."
+  }
+ ]
+}

@@ -1,0 +1,622 @@
+{
+  "id": "exam-65",
+  "title": "Đề thi VLU 65",
+  "duration": 172,
+  "date": "2026-06-28",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Teeth, Gums, and Daily Care",
+            "text": "<p>Tooth decay is described as the most common disease in the world, and one estimate suggests that about 3.6 billion people had decay in their permanent teeth in 2016. Decay does not only cause pain. It can make eating difficult, cause bad breath and, in serious cases, lead to infection. Gum disease is also common, and severe cases are said to cause at least one third of tooth loss in adults. The good news is that most dental problems can be reduced with simple daily care. This passage explains how to protect teeth and gums with a few easy daily habits.</p><p>Brushing is the foundation of good care. Dentists advise brushing at least twice a day with a toothpaste that contains fluoride, once before bed and once after breakfast. Each session should last at least two minutes, yet studies suggest that most people brush for only thirty to sixty seconds. A toothbrush alone removes only about half of the plaque on tooth surfaces. Plaque is a sticky film of bacteria that turns sugar into acid, and this acid <strong>gradually</strong> dissolves the hard outer layer of the tooth until a hole, or cavity, appears.</p><p>What people eat and drink also matters. Cavities become more common as sugar intake rises, and sweet drinks between meals can be especially harmful. Sugar-free chewing gum may help <strong>prevent</strong> decay because it makes the mouth produce more saliva, and saliva helps to wash food and acid away from the teeth. Fluoride gives strong protection too, and one source says that it reduces decay by about twenty-five per cent. Children need special care, and adults are advised to supervise their brushing until they are about eight years old.</p><p>A toothbrush cannot clean everywhere. About forty per cent of tooth surfaces lie between the teeth, where bristles rarely reach. Small interdental brushes can reach the gaps between teeth, and many dentists advise people to use <strong>these</strong> once a day. The tongue also holds many bacteria that can cause bad breath, so some dentists recommend cleaning it gently with a tongue scraper. Bleeding when brushing or flossing can be a sign of gum inflammation, called gingivitis, and smoking is one of the main risk factors for more serious gum disease.</p><p>Regular visits to the dentist complete the routine. In the United Kingdom, check-ups every six months are common, but one study found that they may be unnecessary for people at low risk of mouth disease. Australian guidance suggests a check-up every three years for adults and every two years for children. Professional cleaning can also remove hard tartar, which a toothbrush cannot remove at home. The best approach is therefore a steady routine, with brushing twice a day, cleaning between the teeth and a visit to the dentist when advised.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật giải chi tiết sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 mở bài nêu vấn đề sâu răng và bệnh nướu răng phổ biến, đồng thời đúc kết rằng các vấn đề nha khoa có thể được giảm thiểu bằng các thói quen chăm sóc hàng ngày đơn giản; các đoạn 2-4 hướng dẫn chi tiết cách chải răng, kiểm soát đường, dùng bàn chải kẽ răng và làm sạch lưỡi; đoạn 5 bổ sung khám nha khoa định kỳ. Do đó, bài viết tập trung giải thích cách các thói quen hàng ngày bảo vệ răng và nướu, tránh chọn các đáp án mang tính cực đoan hoặc hẹp hòi.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R1Q2</b>, định vị đoạn 2 để xác định thời gian chải răng: mỗi lần chải ít nhất hai phút, hai lần một ngày (two minutes or longer, twice daily).</li><li>Với <b>R1Q4</b>, quét từ khóa \"sugar-free chewing gum\" ở đoạn 3 để nhận diện lợi ích: làm cho miệng tiết ra nhiều nước bọt giúp rửa trôi thức ăn và axit (it makes the mouth produce more saliva).</li><li>Với <b>R1Q7</b>, quét đoạn 5 để xác định điều phổ biến ở Vương quốc Anh: khám nha khoa sáu tháng một lần (dental check-ups booked once every six months).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <b>\"gradually\"</b> ở đoạn 2 mô tả quá trình axit từ mảng bám hòa tan lớp men răng bên ngoài một cách từ từ, từng chút một cho đến khi xuất hiện lỗ hổng, đồng nghĩa với \"little by little\".</li><li>Với <b>R1Q5</b>, từ <b>\"prevent\"</b> ở đoạn 3 đi liền với việc kẹo cao su không đường giúp ngăn ngừa sâu răng, đồng nghĩa với \"stop from happening\".</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Đọc ngược câu chứa đại từ <b>\"these\"</b> ở đoạn 4. Câu trước nhắc đến bàn chải kẽ răng nhỏ có thể với tới khoảng trống giữa các răng, và nhiều nha sĩ khuyên dùng \"chúng\" (\"Small interdental brushes... dentists advise people to use these once a day\"), từ đó quy chiếu thẳng đến bàn chải kẽ răng (interdental brushes).</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q8):</b> Đối chiếu các chi tiết được liệt kê ở đoạn 4 gồm: bàn chải nhỏ làm sạch kẽ răng, cạo lưỡi nhẹ nhàng để giảm hôi miệng, hút thuốc là yếu tố nguy cơ gây bệnh nướu răng. Chi tiết về \"nước súc miệng làm ố răng và lưỡi\" hoàn toàn không được đề cập trong bài.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ các đoạn 2 và 3: việc chải răng quá nhanh (không đủ thời gian hai phút) và việc tiêu thụ đồ uống ngọt thường xuyên giữa các bữa ăn đều làm tăng nguy cơ sâu răng, từ đó suy luận rằng chải răng vội vã và đồ uống ngọt thường xuyên đều có thể làm tăng khả năng sâu răng.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị nhanh (từ vựng, quy chiếu, chi tiết đoạn) trước để tích lũy điểm số, sau đó tập trung phân tích kỹ ngữ cảnh cho câu hỏi tổng hợp ý nghĩa và suy luận để đạt kết quả hoàn hảo.</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Only children need to brush daily because adults grow stronger enamel",
+                "Expensive electric toothbrushes are the only way to avoid tooth decay",
+                "Simple daily habits can protect both teeth and gums from common diseases",
+                "Dentists should remove most teeth early so that decay never starts"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how long should each brushing session last?</span>",
+              "options": [
+                "Two minutes or longer, twice daily",
+                "Only thirty seconds, like most people do",
+                "Until the toothpaste has fully dried out",
+                "Five minutes after every meal and snack"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"gradually\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "extremely fast",
+                "very suddenly",
+                "quite rarely",
+                "little by little"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, how can sugar-free chewing gum help?</span>",
+              "options": [
+                "It replaces all brushing after every big meal",
+                "It makes the mouth produce more saliva",
+                "It removes tartar from the gum line",
+                "It makes teeth harder than natural enamel"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"prevent\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "quickly increase",
+                "carefully measure",
+                "stop from happening",
+                "slightly improve"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"these\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "interdental brushes",
+                "smoking habits",
+                "tongue scrapers",
+                "soft toothbrushes"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is common in the United Kingdom?</span>",
+              "options": [
+                "Free treatments given by the national health service",
+                "Cleaning sessions held only once every three years",
+                "Children seeing a dentist before learning to brush",
+                "Dental check-ups booked once every six months"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Small brushes that reach the gaps between teeth",
+                "Mouthwash that stains the teeth and tongue",
+                "Cleaning the tongue gently to reduce bad breath",
+                "Smoking as a risk factor for gum disease"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 2 and 3?</span>",
+              "options": [
+                "Rushed brushing and frequent sugary drinks can both make decay more likely",
+                "Fluoride toothpaste makes sugary drinks safe for children to enjoy daily",
+                "Brushing for two minutes removes all plaque from the whole mouth",
+                "Chewing gum is a complete replacement for daily brushing and flossing"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To advertise electric toothbrushes to parents of young children",
+                "To describe how dentists in many different countries are trained",
+                "To explain how daily habits protect teeth and gums",
+                "To warn readers that sugar should be removed from meals"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Facebook, Phones, and Children: Finding the Right Balance",
+            "text": "<p>Few parents today can imagine raising their children entirely without screens in the home. Phones and social networks such as Facebook now shape how many young people talk to friends, study and relax, and this has produced a lively debate about how much access is safe. This passage reviews the main evidence and argues that the question is better framed around how devices are used than around how many hours they occupy.</p><p>Most major social networks, Facebook among them, set a minimum age of thirteen. The figure comes largely from an American law, the Children's Online Privacy Protection Act, signed in 1998 and in force since April 2000. The law requires verifiable parental consent before operators collect personal information from children under thirteen, and many platforms find it simpler to ban younger users altogether than to comply.</p><p>In practice the rule is weak, because a child can easily <strong>circumvent</strong> it with a false birth date. A 2011 study reportedly found that parents often help their children to lie about their age on Facebook, and critics say that an outright ban encourages exactly this behaviour. Mandatory age verification is not an easy remedy either, since a task force report concluded that it can itself threaten privacy.</p><p>Sleep is one area where the evidence looks fairly consistent. In a 2018 survey, about 70 per cent of American teenagers said they used a mobile device within half an hour of going to sleep. A 2016 meta-analysis linked bedtime access to devices with insufficient sleep, poor sleep quality and daytime sleepiness. For this reason, the American Academy of Pediatrics suggests keeping devices out of bedrooms and putting screens away at least an hour before bed.</p><p>The evidence on mental health is more <strong>tentative</strong>. A 2023 systematic review linked social media use with depressive symptoms, mostly among girls, but some researchers have questioned these findings and most studies are correlational. Children who already feel low may spend more time online, so the direction of cause is unclear. Younger children, by contrast, are said to be affected more in language and learning than in mood, though most of this evidence is also observational.</p><p>Parents are therefore better placed than any law to shape children's habits. The same organisation also recommends a family use plan, <strong>which</strong> sets consistent limits, screen-free times and places, and shared viewing. A 2020 study associated more parental involvement with more controlled use and more educational content, whereas children who received less guidance were more likely to overuse screens.</p><p>Official guidance for the youngest children is clear, since in 2019 the World Health Organization advised no sedentary screen time for infants and no more than an hour a day for ages two to four. For older children, high-quality educational content may support learning, whereas violent media and gaming on school nights have been linked to lower achievement. Taken together, the evidence supports neither panic nor complacency about children's screen use today. The most useful question is not how many hours a child spends on a phone, but what the child is doing, when and with whom.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật giải chi tiết sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 mở bài đặt vấn đề rằng câu hỏi tốt nhất xoay quanh cách sử dụng thiết bị thay vì tổng số giờ; các đoạn 2-6 phân tích quy định độ tuổi, giấc ngủ, sức khỏe tâm thần, và vai trò định hướng của phụ huynh; đoạn 7 kết luận rằng bằng chứng cho thấy sự cân bằng, không hoảng loạn cũng không chủ quan. Do đó, bài viết tập trung chứng minh thói quen màn hình của trẻ phụ thuộc vào sự định hướng và nội dung hơn là số giờ đơn thuần, tránh chọn các đáp án cực đoan hoặc hẹp hòi.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R2Q2</b>, định vị đoạn 2 để xác định lý do các nền tảng cấm trẻ em dưới 13 tuổi: việc cấm người dùng nhỏ tuổi đơn giản hơn là tuân thủ luật yêu cầu sự đồng ý của phụ huynh (banning them is simpler than complying with the law).</li><li>Với <b>R2Q4</b>, quét nghiên cứu năm 2011 ở đoạn 3 để tìm kết quả: cha mẹ thường giúp con cái nói dối về độ tuổi của chúng trên Facebook (parents often help children lie about their age).</li><li>Với <b>R2Q7</b>, quét đoạn 4 để xác định đề xuất của Viện Hàn lâm Nhi khoa Hoa Kỳ: giữ các thiết bị ra khỏi phòng ngủ của trẻ vào ban đêm (keeping devices out of children's bedrooms at night).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <b>\"circumvent\"</b> ở đoạn 3 mô tả việc trẻ em dễ dàng tìm cách lách luật giới hạn độ tuổi bằng ngày sinh giả, đồng nghĩa với \"find ways around\".</li><li>Với <b>R2Q5</b>, từ <b>\"tentative\"</b> ở đoạn 5 mô tả bằng chứng về sức khỏe tâm thần vẫn chưa chắc chắn, còn mang tính thăm dò, đồng nghĩa với \"not yet certain\".</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Đọc ngược câu chứa đại từ <b>\"which\"</b> ở đoạn 6. Cụm từ trước nhắc đến kế hoạch sử dụng cho gia đình (\"a family use plan... which sets consistent limits...\"), từ đó quy chiếu thẳng đến kế hoạch này (family use plan).</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q8):</b> Đối chiếu các chi tiết được liệt kê ở đoạn 2 gồm: luật của Mỹ có hiệu lực từ tháng 4 năm 2000, phụ huynh được yêu cầu đồng ý trước khi dữ liệu được thu thập, độ tuổi tối thiểu là 13 trên hầu hết các mạng. Chi tiết về \"tiền phạt tòa án do các công ty công nghệ lớn chi trả\" hoàn toàn không được đề cập trong bài.</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp thông tin từ các đoạn 4, 5 và 6: các bằng chứng chủ yếu mang tính tương quan và phụ thuộc vào cách sử dụng cũng như sự hướng dẫn của phụ huynh thay vì chỉ đếm số giờ thô, từ đó suy luận rằng sự hướng dẫn của phụ huynh có thể quan trọng hơn số giờ thô vì phần lớn bằng chứng chỉ mang tính tương quan.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị nhanh (từ vựng, quy chiếu, chi tiết đoạn) trước để tích lũy đáp án chắc chắn, sau đó tập trung phân tích kỹ ngữ cảnh cho câu hỏi tổng hợp ý nghĩa và suy luận để đạt kết quả tốt nhất.</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Social networks should be banned for under-eighteens because evidence clearly proves harm",
+                "Children's screen habits depend more on guidance and content than on raw hours",
+                "Age limits such as thirteen work well because platforms enforce them strictly",
+                "Phones help children sleep better because the blue light calms the body"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why do many platforms ban younger users?</span>",
+              "options": [
+                "Younger users are unable to read the terms and conditions",
+                "Courts forbid firms from selling any goods to children online",
+                "Platforms have no technology able to store children's birth dates",
+                "Banning them is simpler than complying with the law"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"circumvent\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "find ways around",
+                "openly support",
+                "carefully follow",
+                "quickly forget"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the 2011 study find?</span>",
+              "options": [
+                "Children soon leave Facebook after reaching the minimum age",
+                "Companies often check birth dates against official records",
+                "Parents often help children lie about their age",
+                "Teachers rarely notice pupils who use social networks"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"tentative\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "fully proven",
+                "not yet certain",
+                "widely ignored",
+                "highly dramatic"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"which\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "screen-free times",
+                "consistent limits",
+                "shared viewing",
+                "family use plan"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the American Academy of Pediatrics suggest?</span>",
+              "options": [
+                "Keeping devices out of children's bedrooms at night",
+                "Giving children phones as soon as they enter school",
+                "Using screens as a calming activity just before sleep",
+                "Banning all video calls with grandparents and other relatives"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "An American law in force since April 2000",
+                "Parents asked for consent before data is collected",
+                "Court fines paid by large technology companies",
+                "A minimum age of thirteen on most networks"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 4, 5, and 6?</span>",
+              "options": [
+                "Teenagers who use phones at night will certainly develop serious clinical depression",
+                "School screen limits alone would solve every sleep problem among all teenagers",
+                "Younger children are more harmed by social media than by television viewing",
+                "Parental guidance may matter more than raw hours because most evidence is correlational"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To criticise parents who allow young children to use any digital device",
+                "To examine the evidence on children's screen use and recommend balance",
+                "To explain how Facebook became the most popular network among young people",
+                "To prove that American privacy law has successfully protected children online"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Viruses: The Strange Boundary Between Life and Non-Life",
+            "text": "<p>Few distinctions in science seem as secure as the one between living and non-living things, yet viruses sit uncomfortably on that line. They carry genes, evolve by natural selection and multiply, but they can do so only inside host cells. This passage explains why scientists still disagree about whether viruses are alive, and why the disagreement matters for how their origins and behaviour are understood.</p><p>Viruses are extremely small. Most are about one hundredth the size of a typical bacterium, and more than a thousand bacteriophages could fit inside a single Escherichia coli cell. Each particle, or virion, consists of a genome of DNA or RNA enclosed in a protein coat called a capsid, and some also carry a lipid envelope taken from the host cell. Genome sizes range from about two kilobases in circoviruses to about two megabases in pandoraviruses.</p><p>Outside a host, a virion is <strong>inert</strong>, because it cannot grow, move or generate energy by itself. Rivers defined viruses as obligate parasites in 1926, and a typical infection follows six stages. The virion attaches to a host cell, releases its genome, directs the cell to copy that genome and build proteins, and assembles new particles that escape by bursting the cell or budding from it.</p><p>Whether this behaviour makes viruses alive is disputed. On one side, viruses contain genes, evolve by natural selection and assemble themselves from simpler components. On the other side, they lack any cellular structure and any metabolism of their own, which is why they have been described both as organisms at the edge of life and as mere replicators. Definitions of life are therefore tested, not settled, by an entity that is neither plainly alive nor plainly inanimate.</p><p>The origin of viruses is as unsettled as their status, and three main hypotheses compete. The regressive hypothesis suggests that viruses descend from small cells that lost genes as they adopted a parasitic lifestyle. <strong>[1]</strong> The escape hypothesis proposes that they arose from fragments of genetic material, such as plasmids or transposons, that broke free from cells. <strong>[2]</strong> A third hypothesis, co-evolution, holds that viruses developed alongside the earliest cells and are therefore at least as ancient as the three domains of life. <strong>[3]</strong> That entanglement may also help to explain why viruses probably arose many times rather than once. <strong>[4]</strong></p><p>Viruses are also powerful agents of evolutionary change. They are an important route for horizontal gene transfer, which raises genetic diversity. RNA viruses copy their genes less accurately than DNA viruses do, which limits the size of their genomes and keeps them smaller than <strong>those</strong> of most DNA viruses. When two influenza strains infect the same cell, their genetic segments can be reshuffled, and reassortment of this kind has produced pandemic strains. The 1918 influenza pandemic is estimated to have killed between 40 million and 100 million people.</p><p>Giant viruses have blurred the boundary even further. Megavirus chilensis, described in 2011, can be seen under a basic optical microscope, and pandoraviruses reportedly carry genomes that encode about 2,500 proteins. Some biologists therefore favour the virocell model, in which the infected cell is the living form of the virus with the virion itself resembling a spore. A definitive answer remains <strong>elusive</strong>, because it depends on how life is defined.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật giải chi tiết sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 đặt vấn đề virus nằm lấp lửng giữa ranh giới sống và không sống; các đoạn 2-4 phân tích cấu trúc, chu kỳ lây nhiễm và những tranh cãi xoay quanh việc định nghĩa sự sống; đoạn 5 trình bày các giả thuyết về nguồn gốc; đoạn 6-7 thảo luận về vai trò tiến hóa và các virus khổng lồ làm mờ thêm ranh giới. Do đó, bài viết tập trung chứng minh virus làm mờ ranh giới giữa sự sống và không sống và các nhà khoa học vẫn tranh cãi, tránh chọn các đáp án cực đoan hoặc hẹp hòi.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R3Q2</b>, định vị đoạn 2 để xác định thành phần bao bọc bộ gen của virion: lớp vỏ protein gọi là capsid (a protein coat called a capsid).</li><li>Với <b>R3Q5</b>, quét đoạn 3 để xác định cách virus rời khỏi tế bào chủ: bằng cách làm vỡ tế bào hoặc nảy chồi từ màng tế bào (by bursting the cell or budding from its membrane).</li><li>Với <b>R3Q8</b>, đối chiếu các chi tiết được liệt kê ở đoạn 6 gồm: chuyển gen ngang tăng đa dạng di truyền, các đoạn gen cúm tái tổ hợp khi nhiễm cùng tế bào, ước tính số người chết trong đại dịch cúm 1918. Chi tiết về \"vắc-xin bảo vệ con người chống lại nhiều bệnh nhiễm trùng do virus\" hoàn toàn không được đề cập trong bài.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <b>\"inert\"</b> ở đoạn 3 mô tả trạng thái trơ, không hoạt động của virion bên ngoài tế bào chủ, đồng nghĩa với \"showing no activity\".</li><li>Với <b>R3Q7</b>, từ <b>\"elusive\"</b> ở đoạn 7 đi liền với việc câu trả lời dứt khoát về việc virus có sống hay không vẫn khó nắm bắt, khó đạt được, đồng nghĩa với \"hard to capture\".</li></ul></li><li><b>Dạng câu hỏi Điền câu (Sentence Insertion - R3Q4):</b> Đọc ngữ cảnh tại các vị trí ngoặc vuông ở đoạn 5. Vị trí <b>[4]</b> nằm ngay sau câu nói về giả thuyết đồng tiến hóa (co-evolution) phát triển song song với các tế bào đầu tiên và cổ xưa như ba vực sự sống. Câu cần điền (\"Sự đồng tiến hóa như vậy sẽ giúp giải thích tại sao virus lại gắn kết sâu sắc với lịch sử của sự sống tế bào\") liên kết hoàn hảo ở vị trí này để giải thích trực tiếp cho sự vướng víu, gắn kết từ giả thuyết đồng tiến hóa trước khi mở rộng sang ý nghĩa phát sinh nhiều lần ở câu sau.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Đọc ngược câu chứa đại từ <b>\"those\"</b> ở đoạn 6. Cụm từ so sánh kích thước bộ gen của virus RNA nhỏ hơn kích thước bộ gen (\"those\") của hầu hết virus DNA, từ đó quy chiếu thẳng đến danh từ \"genomes\" (bộ gen).</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 3, 4 và 5: sự bất định về nguồn gốc (nhiều giả thuyết cạnh tranh) song hành cùng tranh cãi về việc phân loại virus, từ đó suy luận rằng virus có thể khó phân loại một phần vì nguồn gốc của chúng vẫn còn rất không chắc chắn.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị nhanh (từ vựng, quy chiếu, chi tiết đoạn) trước để tích lũy điểm số, sau đó tập trung phân tích kỹ ngữ cảnh cho câu hỏi điền câu và các câu hỏi tổng hợp ý nghĩa để đạt kết quả hoàn hảo.</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Viruses are clearly living organisms because they carry genes and evolve",
+                "Viruses blur the line between life and non-life, and scientists still disagree today",
+                "Viruses are simple chemicals and their origins have been fully explained today",
+                "Bacteria are more numerous than viruses and cause most human diseases worldwide"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what encloses the genome of a virion?</span>",
+              "options": [
+                "A wall of cellulose built by the virion",
+                "A shell of calcium secreted by bacteria",
+                "A protein coat called a capsid",
+                "A layer of fat produced inside the virion"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"inert\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "showing no activity",
+                "highly infectious",
+                "fully dissolved",
+                "rapidly growing"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such co-evolution would help to explain why viruses are so deeply entangled with the history of cellular life.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, how can new virus particles leave the host cell?</span>",
+              "options": [
+                "By dissolving the nucleus and travelling through the bloodstream alone",
+                "By remaining inside the nucleus for the host's lifetime",
+                "By bursting the cell or budding from its membrane",
+                "By waiting until the host cell divides normally"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"those\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "genomes",
+                "particles",
+                "proteins",
+                "hosts"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"elusive\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "freely available",
+                "hard to capture",
+                "widely shared",
+                "quickly achieved"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Gene transfer between hosts that increases genetic diversity",
+                "Reshuffled segments in influenza strains infecting the same cell",
+                "Estimates of deaths in the 1918 influenza pandemic",
+                "Vaccines protecting people against many viral infections"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3, 4, and 5 about viruses?</span>",
+              "options": [
+                "Viruses may be hard to classify partly because their origins remain so uncertain",
+                "Viruses must be alive because they evolve by natural selection alone",
+                "Viruses arose just once, from bacteria that lost their genes through parasitism",
+                "Viruses can reproduce independently once they have escaped from their host cell"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To argue that viruses should be eradicated through universal vaccination programmes worldwide",
+                "To describe how viruses were first discovered in tobacco plants",
+                "To show why viruses resist classification as simply living or non-living",
+                "To compare the dangers of bacterial and viral infections in humans"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Plate Tectonics and the Architecture of a Restless Earth",
+            "text": "<p>The surface of the Earth is not a single shell but a mosaic of rigid plates, and the slow movement of these plates shapes mountains, oceans, earthquakes and volcanoes. Plate tectonics, the theory that describes this movement, divides the rigid outer shell into seven or eight major plates and many smaller ones that move at up to about ten centimetres a year. This passage examines how the movement works, why it occurs and how the theory came to be accepted.</p><p>Plates are segments of the lithosphere, the cool and rigid layer that includes the crust and upper mantle. Beneath it lies the asthenosphere, a hotter and more <strong>ductile</strong> layer that flows slowly and carries the plates on its surface. Oceanic lithosphere averages about 100 kilometres in thickness, whereas continental lithosphere is about 200 kilometres thick, a contrast that helps to explain why the two behave so differently.</p><p>At divergent boundaries, plates move apart, creating new ocean basins such as the Mid-Atlantic Ridge or continental rifts such as the East African Rift. At convergent boundaries, plates collide, raising mountain ranges such as the Andes, the Alps and the Himalayas and forming trenches where one plate sinks. At transform boundaries, plates slide past one another, as along the San Andreas Fault in California. Speeds vary, from about ten to forty millimetres a year at the Mid-Atlantic Ridge to as much as sixteen centimetres a year for the Nazca plate.</p><p>Where plates converge, the denser oceanic plate usually sinks beneath its neighbour into the mantle, forming a deep trench. <strong>[1]</strong> As the descending slab sinks, it releases water into the overlying mantle, and this water lowers the melting point of the rock enough for partial melting to begin. <strong>[2]</strong> That volcanism helps to explain why most of the world's active volcanoes lie along plate boundaries, especially around the Pacific Ring of Fire. <strong>[3]</strong> Earthquakes, meanwhile, trace the descending plate, and deep trenches mark the surface line where it begins to sink. <strong>[4]</strong> Subduction therefore destroys oceanic crust as steadily as ridges create it, which is why the ocean floors are much younger than the continents.</p><p>Mantle convection provides the broad background to plate motion, but slab pull, the sinking of a dense oceanic plate at a subduction zone, is generally regarded as the strongest driver. Ridge push, the gravitational sliding of plates away from elevated ridges, is considered secondary, and other proposed influences such as tidal drag from the Moon remain debated. Hotspots, by contrast, seem to stay roughly fixed while plates drift over them.</p><p>Alfred Wegener, <strong>whose</strong> 1915 book The Origin of Continents and Oceans expanded a proposal first presented in 1912, argued that the continents had once formed a single landmass later called Pangaea. His idea was largely rejected because he could not explain what moved the continents, although Arthur Holmes later proposed that mantle convection might be responsible. Evidence then accumulated from the ocean floor, where magnetic stripes of alternating polarity, explained by Vine, Matthews and Morley in 1963, showed that new crust forms at ridges and spreads outward. By the mid-1960s the new theory of plate tectonics had been largely accepted by geophysicists.</p><p>Plate motion has repeatedly assembled and broken up supercontinents, among them Nuna, Rodinia and Pangaea. The date at which plate tectonics began is still <strong>contested</strong>, with estimates ranging from about 3.8 billion to about 800 million years ago. The restless planet beneath our feet is therefore best understood not as a fixed map but as a slowly moving system in which mountains, oceans and hazards all follow from the motion of its plates.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật giải chi tiết sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 giới thiệu các mảng kiến tạo di chuyển và hình thành nên địa hình bề mặt trái đất cùng quá trình thuyết này được chấp nhận; các đoạn 2-5 phân tích cấu trúc mảng, ranh giới mảng (phân kỳ, hội tụ, biến dạng), hoạt động núi lửa, động đất và các lực thúc đẩy (slab pull, ridge push); các đoạn 6-7 kể lại lịch sử hình thành thuyết của Alfred Wegener và các bằng chứng từ đáy đại dương. Do đó, bài viết tập trung giải thích cách các mảng chuyển động định hình bề mặt trái đất và cách lý thuyết đó giành được sự chấp nhận, tránh chọn các đáp án mang tính cực đoan hoặc hẹp hòi.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R4Q2</b>, định vị đoạn 2 để xác định vai trò của tầng quyển mềm (asthenosphere): chảy chậm và mang các mảng kiến tạo ở phía trên (it flows slowly and carries the plates above).</li><li>Với <b>R4Q5</b>, quét đoạn 3 để xác định hiện tượng xảy ra tại ranh giới hội tụ (convergent boundaries): dãy núi dâng cao và rãnh sâu hình thành khi các mảng va chạm (Mountain ranges rise and trenches form where plates collide).</li><li>Với <b>R4Q8</b>, đối chiếu các chi tiết được liệt kê ở đoạn 3 gồm: rách lục địa như Đới tách giãn Đông Phi, các dãy núi hình thành khi mảng va chạm (bao gồm Alps), đứt gãy San Andreas như ranh giới biến đổi. Chi tiết về \"các hòn đảo núi lửa như Hawaii phía trên các điểm nóng (hotspots)\" hoàn toàn không được đề cập trong đoạn 3 này (điểm nóng nằm ở đoạn 5).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <b>\"ductile\"</b> ở đoạn 2 mô tả tầng asthenosphere nóng hơn, có khả năng chảy chậm và dẻo dai, đồng nghĩa với khả năng chảy (capable of flowing).</li><li>Với <b>R4Q7</b>, từ <b>\"contested\"</b> ở đoạn 7 đi liền với việc mốc thời gian bắt đầu của kiến tạo mảng vẫn còn ước tính và tranh cãi, đồng nghĩa với việc vẫn còn tranh chấp (still under dispute).</li></ul></li><li><b>Dạng câu hỏi Điền câu (Sentence Insertion - R4Q4):</b> Đọc ngữ cảnh tại các vị trí ngoặc vuông ở đoạn 4. Vị trí <b>[2]</b> nằm ngay sau câu nói về việc tấm mảng chìm giải phóng nước làm giảm điểm nóng chảy của đá để bắt đầu tan chảy một phần. Câu cần điền (\"Sự tan chảy như vậy tạo ra magma dâng lên để nuôi dưỡng các chuỗi núi lửa phía trên mảng đang chìm\") liên kết hoàn hảo ở vị trí này để giải thích trực tiếp kết quả của sự tan chảy trước khi dẫn đến câu nói về hoạt động núi lửa ở vị trí [3].</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Đọc ngược câu chứa đại từ <b>\"whose\"</b> ở đoạn 6. Mệnh đề nhắc đến sách năm 1915 của Alfred Wegener (\"Alfred Wegener, whose 1915 book...\"), từ đó quy chiếu thẳng đến nhà khoa học Alfred Wegener.</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 4, 5 và 6: Wegener ban đầu bị bác bỏ vì thiếu cơ chế lực và bằng chứng đáy đại dương, và thuyết chỉ được chấp nhận sau khi bổ sung thêm các lực động học (như dòng đối lưu mantle) và bằng chứng sọc từ tính đáy đại dương, từ đó suy luận rằng sự chấp nhận của thuyết phụ thuộc vào việc tìm ra các lực và bằng chứng đáy đại dương mà Wegener còn thiếu.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị nhanh (từ vựng, quy chiếu, chi tiết đoạn) trước để tích lũy điểm số, sau đó tập trung phân tích kỹ ngữ cảnh cho câu hỏi điền câu và các câu hỏi tổng hợp ý nghĩa để đạt kết quả hoàn hảo.</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Continents have stayed fixed since Pangaea formed about 200 million years ago",
+                "Earthquakes and volcanoes are caused mainly by heat from the Earth's core",
+                "Ridge push alone drives every plate at the same speed today",
+                "Moving plates shape the Earth's surface, and the theory describing them won acceptance"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what does the asthenosphere do?</span>",
+              "options": [
+                "It flows slowly and carries the plates above",
+                "It forms the cold outer shell of the planet",
+                "It remains completely solid and never moves at all",
+                "It is thinner than the crust beneath the oceans"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"ductile\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "easily broken",
+                "extremely dense",
+                "capable of flowing",
+                "firmly fixed"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such melting generates the magma that rises to feed chains of volcanoes above the sinking plate.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what happens at convergent boundaries?</span>",
+              "options": [
+                "New ocean basins open as the plates move steadily apart",
+                "Plates slide past one another without creating new crust",
+                "Plates stop moving once they reach the coast",
+                "Mountain ranges rise and trenches form where plates collide"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whose\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "Alfred Wegener",
+                "Arthur Holmes",
+                "Harry Hess",
+                "Fred Vine"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"contested\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "firmly settled",
+                "still under dispute",
+                "clearly measured",
+                "widely forgotten"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Continental rifts such as the East African Rift",
+                "Mountain ranges raised where plates collide, including the Alps",
+                "Volcanic islands such as Hawaii above hotspots",
+                "The San Andreas Fault as a transform boundary"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 4, 5, and 6 about plate tectonics?</span>",
+              "options": [
+                "Wegener's theory was rejected because he had ignored the evidence from fossils",
+                "Slab pull alone explains why every ocean floor is older than continents",
+                "Seafloor evidence appeared only after the theory was already fully accepted",
+                "Its acceptance depended on finding the forces and ocean-floor evidence that Wegener lacked"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To explain how plates shape Earth and how the theory arose",
+                "To predict where the next major earthquake will strike along transform boundaries",
+                "To argue that Wegener deserves more credit than the geophysicists who followed",
+                "To compare Earth's tectonics with the geology of Venus and Mars"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your friend asking about a summer trip you can take together.</p> Your friend wants to know about a suitable beach destination and how you can enjoy the trip without spending too much money.",
+          "content": "<p class='mb-1'>Write an email to your friend to discuss your plan for the summer holiday. Give some information about the beach, activities you can do there and ways to manage your expenses.</p><ul><li>Describe the beach destination you suggest.</li><li>Tell your friend about activities you can do during the trip.</li><li>Explain how to spend money reasonably during the holiday.</li></ul>",
+          "description": "Write an email responding to your friend. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng <strong>Informal Email</strong> (thư thân mật) vì người nhận là bạn bè. Bạn cần sử dụng giọng văn tự nhiên, gần gũi thay vì quá trang trọng.</li><li>Đề yêu cầu bạn trả lời 3 ý chính: giới thiệu địa điểm biển phù hợp, đề xuất hoạt động trong chuyến đi và đưa ra cách chi tiêu hợp lí.</li><li>Bài viết cần đạt tối thiểu <strong>120 từ</strong>, vì vậy cần phát triển ý bằng cách thêm ví dụ và cảm nhận cá nhân thay vì chỉ trả lời ngắn gọn từng câu hỏi.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li><strong>Greeting:</strong> Bắt đầu bằng lời chào thân mật. Ví dụ: Dear John,</li><li><strong>Opening:</strong> Cảm ơn thư của bạn và giới thiệu chủ đề. Ví dụ: It was great to hear from you. I am excited about our summer trip.</li><li><strong>Body:</strong> Chia phần thân bài thành các đoạn nhỏ: giới thiệu bãi biển, hoạt động vui chơi và cách tiết kiệm chi phí.</li><li><strong>Closing:</strong> Kết thúc bằng lời mong chờ chuyến đi. Ví dụ: I hope we can have a wonderful holiday together.</li><li><strong>Sign-off:</strong> Sử dụng cách kết thúc thân mật như Best wishes hoặc See you soon.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì hiện tại đơn để mô tả địa điểm và hoạt động phổ biến, sử dụng tương lai đơn hoặc be going to để nói về kế hoạch chuyến đi.</li><li>Mỗi ý nên được mở rộng bằng lý do hoặc ví dụ cụ thể để tăng điểm Task Fulfillment.</li><li>Tránh lặp lại các từ đơn giản như good, nice, fun quá nhiều lần; thay bằng từ vựng đa dạng hơn.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Beach destination:</strong> Điểm đến bãi biển</li><li><strong>Beautiful coastline:</strong> Đường bờ biển đẹp</li><li><strong>Seafood restaurant:</strong> Nhà hàng hải sản</li><li><strong>Outdoor activities:</strong> Hoạt động ngoài trời</li><li><strong>Travel expenses:</strong> Chi phí du lịch</li><li><strong>Budget-friendly:</strong> Phù hợp với ngân sách</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>First of all:</strong> Trước hết</li><li><strong>Besides:</strong> Bên cạnh đó</li><li><strong>Moreover:</strong> Hơn nữa</li><li><strong>However:</strong> Tuy nhiên</li><li><strong>Therefore:</strong> Vì vậy</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li><strong>I am really excited about:</strong> Tôi rất hào hứng về</li><li><strong>I am looking forward to:</strong> Tôi mong chờ</li><li><strong>I think it will be a memorable experience:</strong> Tôi nghĩ đây sẽ là trải nghiệm đáng nhớ</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Viết thư như một bài luận, thiếu yếu tố giao tiếp thân mật.</li><li>Không đề cập đầy đủ cả ba yêu cầu trong đề bài.</li><li>Sử dụng sai thì khi nói về kế hoạch tương lai hoặc trải nghiệm du lịch.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Kiểm tra bài đã có lời chào và lời kết chưa.</li><li>Đảm bảo đã trả lời đủ địa điểm, hoạt động và cách tiết kiệm tiền.</li><li>Kiểm tra lỗi chia động từ, chính tả và số lượng từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy xem đây như một cuộc trò chuyện với bạn bè. Ưu tiên sự rõ ràng, đầy đủ thông tin và cách diễn đạt tự nhiên thay vì cố sử dụng cấu trúc quá phức tạp.</p>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "discussion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>In today's rapidly changing world, many people believe that education is a lifelong process rather than something that ends after school or university.</p><p class='mb-1'>Some people argue that people should continue learning throughout their lives to improve themselves, while others think formal education is enough for personal and professional development.</p><p class='mb-1'><strong>Discuss both views and give your own opinion.</strong></p>",
+          "description": "Write an essay to an educated reader to discuss both views and give your own opinion about whether education should continue after school and university. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng bài <strong>Discussion Essay</strong>. Bạn cần trình bày hai quan điểm khác nhau về việc giáo dục có nên tiếp tục sau trường học và đại học hay không, sau đó đưa ra ý kiến cá nhân.</li><li>Từ khóa quan trọng là <strong>education should not stop</strong> và <strong>after school and university</strong>. Cần tập trung vào việc học suốt đời, không chỉ nói về giáo dục chính quy.</li><li>Bài viết yêu cầu tối thiểu <strong>250 từ</strong>. Cần đảm bảo có mở bài, các đoạn thân bài và kết luận rõ ràng để đáp ứng tiêu chí Task Response.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li><strong>Introduction:</strong> Giới thiệu vấn đề và nêu quan điểm chung. Ví dụ: Education is no longer limited to schools and universities in modern society.</li><li><strong>Body 1:</strong> Trình bày lý do ủng hộ việc học suốt đời. Cấu trúc nên gồm Topic sentence → Explanation → Example → Mini-conclusion. Ví dụ: Lifelong learning helps people adapt to changes in their careers.</li><li><strong>Body 2:</strong> Trình bày quan điểm cho rằng giáo dục chính thức đã đủ hoặc việc học thêm có thể gây áp lực. Ví dụ: Some people believe that continuous learning requires a great amount of time and effort.</li><li><strong>Body 3 (nếu cần):</strong> Có thể mở rộng bằng cách so sánh lợi ích lâu dài của việc tiếp tục học tập.</li><li><strong>Conclusion:</strong> Tóm tắt hai quan điểm và khẳng định ý kiến cá nhân. Ví dụ: In conclusion, I believe lifelong learning is essential for personal growth and career success.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng hiện tại đơn để nói về xu hướng và sự thật chung. Có thể dùng hiện tại hoàn thành khi nói về sự thay đổi trong xã hội.</li><li>Phát triển ý bằng công thức Explanation + Example + Result để đoạn văn không bị ngắn.</li><li>Cần có Thesis Statement rõ ràng trong mở bài và sử dụng từ nối để tạo sự mạch lạc.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li><strong>Lifelong learning:</strong> Học tập suốt đời</li><li><strong>Professional development:</strong> Phát triển nghề nghiệp</li><li><strong>Personal growth:</strong> Sự phát triển cá nhân</li><li><strong>Acquire new skills:</strong> Tiếp thu kỹ năng mới</li><li><strong>Knowledge expansion:</strong> Mở rộng kiến thức</li><li><strong>Career opportunities:</strong> Cơ hội nghề nghiệp</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li><strong>On the one hand:</strong> Một mặt</li><li><strong>On the other hand:</strong> Mặt khác</li><li><strong>In addition:</strong> Ngoài ra</li><li><strong>As a result:</strong> Kết quả là</li><li><strong>For example:</strong> Ví dụ</li><li><strong>In conclusion:</strong> Tóm lại</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li><strong>Formal education:</strong> Giáo dục chính quy, thay cho school and university education.</li><li><strong>Continuous learning:</strong> Việc học liên tục, thay cho education that does not stop.</li><li><strong>Developing knowledge and abilities:</strong> Phát triển kiến thức và năng lực, thay cho improving yourself.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li><strong>It is widely believed that:</strong> Nhiều người tin rằng, dùng để giới thiệu quan điểm chung.</li><li><strong>I strongly believe that:</strong> Tôi hoàn toàn tin rằng, dùng để nêu ý kiến cá nhân.</li><li><strong>Compared with:</strong> So với, dùng để so sánh hai quan điểm.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ trình bày một mặt mà không thảo luận quan điểm còn lại.</li><li>Viết ý quá chung chung như education is important nhưng không giải thích tại sao.</li><li>Sử dụng từ vựng học thuật nhưng sai ngữ cảnh hoặc lặp từ quá nhiều.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra đã có quan điểm cá nhân rõ ràng trong mở bài và kết luận chưa.</li><li>Đảm bảo cả hai mặt của vấn đề đều được thảo luận.</li><li>Kiểm tra lỗi ngữ pháp, chính tả và số lượng từ tối thiểu 250 từ.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><p>Hãy tập trung vào việc phát triển ý tưởng rõ ràng và có dẫn chứng. Một bài viết logic, đầy đủ và dễ hiểu thường đạt điểm cao hơn một bài cố gắng sử dụng quá nhiều cấu trúc phức tạp.</p>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "drinks",
+            "clothes"
+          ],
+          "questions": [
+            "What is your favorite drink and why do you like it?",
+            "How often do you drink your favorite beverage?",
+            "Do you think people should pay more attention to choosing healthy drinks? Why?",
+            "What kind of clothes do you like wearing most?",
+            "Do you prefer shopping online or shopping at physical stores?",
+            "What are the advantages and disadvantages of online shopping?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 là phần trò chuyện cá nhân trong khoảng <strong>3 phút</strong> với tổng cộng <strong>6 câu hỏi</strong> thuộc 2 chủ đề khác nhau.</li><li><strong>Topic A (Favorite Drinks):</strong> Các câu hỏi 1–3 tập trung vào sở thích cá nhân, thói quen ăn uống và quan điểm về việc lựa chọn đồ uống. Bạn cần thể hiện khả năng mô tả sở thích và đưa ra lý do.</li><li><strong>Topic B (Clothing and Shopping):</strong> Các câu hỏi 4–6 nói về phong cách ăn mặc, thói quen mua sắm và so sánh giữa mua hàng trực tuyến với cửa hàng truyền thống.</li><li>Tiêu chí chấm điểm chính gồm <strong>Fluency, Vocabulary, Grammar và Pronunciation</strong>. Bạn cần nói tự nhiên, phát triển câu trả lời thay vì chỉ trả lời ngắn.</li><li>Nên phân bổ khoảng <strong>25–35 giây cho mỗi câu hỏi</strong> để đảm bảo cân bằng giữa Topic A và Topic B.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>Answer – Reason – Example (ARE)</strong>: trả lời trực tiếp → giải thích lý do → đưa ví dụ cá nhân.</li><li><strong>Ví dụ Topic A:</strong> I really like coffee because it helps me feel more energetic in the morning. For example, I usually drink a cup of coffee before going to work.</li><li><strong>Ví dụ Topic B:</strong> I prefer shopping online because it is convenient and saves a lot of time. For instance, I can buy clothes without going outside.</li><li>Luôn tự hỏi thêm câu hỏi <strong>Why?</strong> hoặc <strong>How?</strong> sau câu trả lời để kéo dài ý tưởng.</li><li>Khi chuyển từ Topic A sang Topic B, có thể dùng câu chuyển tự nhiên như: Now, moving to another topic, I would like to talk about my clothing style.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Duy trì tốc độ nói ổn định, sử dụng các cụm từ như well, actually, I think để tránh khoảng lặng.</li><li>Dùng <strong>hiện tại đơn</strong> khi nói về thói quen: I usually drink... / I often buy...</li><li>Dùng cấu trúc so sánh khi nói về mua sắm: Online shopping is more convenient than traditional shopping.</li><li><strong>Vocabulary Topic A:</strong> healthy beverage (đồ uống tốt cho sức khỏe), refreshing drink (đồ uống giải khát), drinking habit (thói quen uống nước).</li><li><strong>Vocabulary Topic B:</strong> fashion style (phong cách thời trang), casual clothes (quần áo thường ngày), shopping experience (trải nghiệm mua sắm).</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Favorite beverage:</strong> đồ uống yêu thích.</li><li><strong>Quench my thirst:</strong> giải khát, làm dịu cơn khát.</li><li><strong>A healthy lifestyle:</strong> lối sống lành mạnh.</li><li><strong>Fashion trend:</strong> xu hướng thời trang.</li><li><strong>Online shopping platform:</strong> nền tảng mua sắm trực tuyến.</li><li><strong>Try on clothes:</strong> thử quần áo.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên, dùng để bắt đầu ý.</li><li><strong>Because:</strong> bởi vì, dùng để giải thích lý do.</li><li><strong>For example:</strong> ví dụ là, dùng để mở rộng câu trả lời.</li><li><strong>However:</strong> tuy nhiên, dùng khi đưa ra sự khác biệt.</li><li><strong>In my opinion:</strong> theo quan điểm của tôi, dùng để nêu ý kiến cá nhân.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I personally prefer...</strong> (Tôi cá nhân thích...) Ví dụ: I personally prefer drinking tea because it is relaxing.</li><li><strong>I believe that...</strong> (Tôi tin rằng...) Ví dụ: I believe online shopping is useful for busy people.</li><li><strong>From my point of view...</strong> (Theo quan điểm của tôi...) Ví dụ: From my point of view, choosing healthy drinks is important.</li><li><strong>In my opinion...</strong> (Theo ý kiến của tôi...) Ví dụ: In my opinion, clothes should be comfortable and suitable.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời chỉ bằng Yes hoặc No rồi dừng lại, đây là lỗi khiến điểm Fluency giảm mạnh.</li><li>Với Topic A, tránh chỉ nói tên đồ uống mà không giải thích tại sao bạn thích nó.</li><li>Với Topic B, tránh chỉ nói online shopping tốt hoặc xấu mà không đưa ra ví dụ cụ thể.</li><li>Dùng sai thì khi nói về thói quen như dùng quá khứ cho hoạt động thường xuyên.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: That is an interesting question, let me think for a second.</li><li>Nếu quên từ vựng, hãy mô tả đặc điểm thay vì dừng lại.</li><li>Với Topic A, có thể chuyển sang nói về hương vị, lợi ích hoặc thời điểm uống.</li><li>Với Topic B, có thể chuyển sang nói về giá cả, sự tiện lợi hoặc chất lượng sản phẩm.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Xem Part 1 như một cuộc trò chuyện tự nhiên với giám khảo.</li><li>Khi chuyển từ Topic A sang Topic B, hãy giữ tâm lý thoải mái và bắt đầu lại bằng ý mới.</li><li>Ưu tiên sự tự nhiên, rõ ràng và mạch lạc hơn việc cố sử dụng từ vựng quá khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>You have the opportunity to learn one new skill to improve yourself in the future.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Learn a foreign language</li><li>Option 2: Learn communication skills</li><li>Option 3: Learn computer and technology skills</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Solution Discussion</strong>. Bạn cần phân tích tình huống và so sánh 3 lựa chọn trước khi đưa ra quyết định cuối cùng.</li><li>Bạn cần xác định rõ mục tiêu của việc học kỹ năng mới và đánh giá lợi ích của từng phương án.</li><li>Tiêu chí chấm điểm gồm khả năng lập luận, sử dụng từ vựng phù hợp, ngữ pháp và sự mạch lạc trong bài nói.</li><li>Thời gian tổng cộng khoảng <strong>4 phút</strong>, nên dành khoảng 1 phút chuẩn bị ý và 3 phút trình bày.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>I-C-E (Introduction - Comparison/Body - End)</strong>: giới thiệu vấn đề → phân tích từng lựa chọn → kết luận.</li><li>Với Option 1: Có thể nói ngoại ngữ giúp giao tiếp quốc tế tốt hơn nhưng cần nhiều thời gian để thành thạo.</li><li>Với Option 2: Kỹ năng giao tiếp giúp xây dựng mối quan hệ và hỗ trợ trong công việc.</li><li>Với Option 3: Kỹ năng công nghệ hữu ích trong thời đại số nhưng có thể cần cập nhật liên tục.</li><li>Hãy liên hệ với cuộc sống thực tế như học tập, công việc và phát triển bản thân.</li><li>Sử dụng các từ nối thể hiện sự đối lập để chuyển ý giữa ưu điểm và hạn chế của từng lựa chọn.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Không nên nói từng lựa chọn riêng biệt mà cần liên kết và so sánh chúng với nhau.</li><li>Dùng hiện tại đơn để nói về sự thật chung: Learning a foreign language improves communication.</li><li>Dùng cấu trúc so sánh: Compared with other options, this skill is more practical because...</li><li>Nếu quên từ, hãy diễn đạt bằng cách giải thích ý nghĩa đơn giản hơn.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Personal development:</strong> sự phát triển bản thân.</li><li><strong>Improve career opportunities:</strong> cải thiện cơ hội nghề nghiệp.</li><li><strong>Communication ability:</strong> khả năng giao tiếp.</li><li><strong>Digital skills:</strong> kỹ năng số.</li><li><strong>Long-term benefits:</strong> lợi ích lâu dài.</li><li><strong>A valuable skill:</strong> một kỹ năng có giá trị.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>On the one hand:</strong> một mặt, dùng để giới thiệu ưu điểm.</li><li><strong>On the other hand:</strong> mặt khác, dùng để đưa ra hạn chế.</li><li><strong>Moreover:</strong> hơn nữa, bổ sung ý.</li><li><strong>Compared to:</strong> so với, dùng để so sánh.</li><li><strong>Therefore:</strong> vì vậy, dùng để kết luận.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I would choose...</strong> Ví dụ: I would choose communication skills because they are useful in many situations.</li><li><strong>I think the most effective option is...</strong> Ví dụ: I think the most effective option is learning a foreign language.</li><li><strong>In comparison with other choices...</strong> Ví dụ: In comparison with other choices, technology skills are more suitable for modern life.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Chỉ khen lựa chọn mình chọn mà không phân tích các phương án còn lại.</li><li>Lặp lại các từ đơn giản như good hoặc useful quá nhiều lần.</li><li>Không đưa ra quyết định rõ ràng ở phần kết luận.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Nếu thiếu ý, hãy quay về các yếu tố quen thuộc như thời gian, chi phí và lợi ích lâu dài.</li><li>Dùng câu chuyển ý: Let's evaluate this option from a different perspective.</li><li>Nếu bí ở một lựa chọn, hãy chuyển sang phương án tiếp theo thay vì dừng quá lâu.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy suy nghĩ như một người đang đưa ra quyết định thực tế.</li><li>Kể cả lựa chọn được chọn, bạn vẫn có thể đề cập cách cải thiện để thể hiện tư duy phản biện.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "The importance of travelling in people's lives",
+          "mindmap": {
+            "title": "Benefits of Travelling",
+            "ideas": [
+              "Reasons why people travel",
+              "Benefits of travelling for personal development",
+              "Popular travel activities and experiences",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "Why do many people enjoy travelling nowadays?",
+            "Do you think travelling is more beneficial than staying at home? Why?",
+            "How can people travel in a more environmentally friendly way?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng <strong>Topic Development</strong>. Bạn cần phát triển chủ đề về vai trò của việc du lịch dựa trên 3 ý chính trong sơ đồ và thêm một ý tưởng cá nhân.</li><li>Các tiêu chí chấm gồm khả năng phát triển ý tưởng, từ vựng, ngữ pháp, phát âm và tính logic của bài nói.</li><li>Thời gian khoảng <strong>5 phút</strong>, nên dành khoảng 3–3.5 phút cho bài nói chính và thời gian còn lại cho câu hỏi follow-up.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc <strong>IDEA (Introduction - Detail - Example - Add/wrap up)</strong>: giới thiệu → giải thích → ví dụ → mở rộng.</li><li><strong>Ví dụ 1:</strong> Travelling plays an important role in people's lives because it helps them relax, learn new things and experience different cultures.</li><li><strong>Ví dụ 2:</strong> For my own idea, I think travelling can also improve relationships because people can create memorable moments with family and friends.</li><li>Phát triển từng nhánh trong mindmap thay vì chỉ liệt kê ý.</li><li>Đi theo thứ tự mindmap để tránh lặp ý hoặc chuyển sang chủ đề không liên quan.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng câu chuyển ý mượt giữa các ý trong mindmap.</li><li>Dùng hiện tại đơn cho sự thật chung và hiện tại hoàn thành khi nói về trải nghiệm đã tích lũy.</li><li>Có thể thay thế travelling bằng các cách nói như exploring new places hoặc going on trips.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li><strong>Broaden my horizons:</strong> mở rộng hiểu biết.</li><li><strong>Explore new destinations:</strong> khám phá điểm đến mới.</li><li><strong>Cultural experience:</strong> trải nghiệm văn hóa.</li><li><strong>Travel experience:</strong> kinh nghiệm du lịch.</li><li><strong>Reduce stress:</strong> giảm căng thẳng.</li><li><strong>Create unforgettable memories:</strong> tạo ra những kỷ niệm đáng nhớ.</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li><strong>Firstly:</strong> đầu tiên, dùng để bắt đầu ý.</li><li><strong>Besides:</strong> bên cạnh đó, dùng để thêm ý.</li><li><strong>For instance:</strong> ví dụ như, dùng để minh họa.</li><li><strong>As a result:</strong> kết quả là, dùng để nói tác động.</li><li><strong>In conclusion:</strong> kết luận lại.</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li><strong>I strongly believe that...</strong> Ví dụ: I strongly believe that travelling helps people become more open-minded.</li><li><strong>From my perspective...</strong> Ví dụ: From my perspective, travelling is a great way to learn outside the classroom.</li><li><strong>I would say that...</strong> Ví dụ: I would say that travelling is important for personal growth.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li><strong>Why do many people enjoy travelling nowadays?</strong> → Many people enjoy travelling because it helps them relax, escape daily stress and discover new cultures.</li><li><strong>Is travelling more beneficial than staying at home?</strong> → I think travelling brings more experiences, but staying at home is also useful for saving money and resting.</li><li><strong>How can people travel environmentally?</strong> → People can use public transport, avoid wasting resources and protect natural places.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê địa điểm du lịch mà không giải thích lợi ích.</li><li>Quên thêm ý tưởng cá nhân ở nhánh thứ tư.</li><li>Dành quá nhiều thời gian cho một ý khiến không đủ thời gian trả lời follow-up.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Liên hệ với trải nghiệm cá nhân hoặc các chuyến đi quen thuộc trong cuộc sống.</li><li>Dùng câu trì hoãn học thuật: That is a complex issue. If we evaluate it from a societal viewpoint...</li><li>Nếu quên từ khó, hãy dùng từ đơn giản hơn hoặc mô tả ý nghĩa của từ đó.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Hãy nhìn chủ đề từ góc độ thực tế như lợi ích cho cá nhân và xã hội.</li><li>Sự mạch lạc và logic trong cách phát triển ý quan trọng hơn việc sử dụng quá nhiều từ khó.</li><li>Luôn cố gắng đưa ví dụ cá nhân để bài nói tự nhiên và thuyết phục hơn.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

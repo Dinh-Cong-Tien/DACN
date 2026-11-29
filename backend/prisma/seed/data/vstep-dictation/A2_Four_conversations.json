@@ -1,0 +1,516 @@
+{
+  "id": "A2_Four_conversations",
+  "title": "A2 Four Conversations",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_Four_conversations.mp3"
+  },
+  "duration": 226.29,
+  "total": 63,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.46,
+      "end": 3.74,
+      "en": "Hey, how did it go?",
+      "vi": "Này, thế nào rồi?",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 5.34,
+      "end": 7.74,
+      "en": "I think it went quite well.",
+      "vi": "Mình nghĩ là khá ổn.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 8.3,
+      "end": 11.58,
+      "en": "I did a lot of research and prepared a lot.",
+      "vi": "Mình đã tìm hiểu kỹ và chuẩn bị rất nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 12.14,
+      "end": 16.539,
+      "en": "I was in there for, I don't know, half an hour.",
+      "vi": "Mình ở trong đó chắc khoảng, không biết nữa, nửa tiếng.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 16.94,
+      "end": 18.94,
+      "en": "And what did they say?",
+      "vi": "Thế họ nói gì?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 19.5,
+      "end": 20.54,
+      "en": "Nothing much.",
+      "vi": "Cũng không có gì nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 21.02,
+      "end": 24.3,
+      "en": "At the end I asked them, what happens now?",
+      "vi": "Cuối buổi mình hỏi họ là tiếp theo sẽ thế nào.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 24.62,
+      "end": 29.51,
+      "en": "And the woman said, will call you back with news in three or four days.",
+      "vi": "Rồi chị phụ trách bảo là ba, bốn ngày nữa sẽ gọi báo kết quả.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 29.91,
+      "end": 30.31,
+      "en": "Really?",
+      "vi": "Thật à?",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 30.87,
+      "end": 33.83,
+      "en": "Yeah. I think I've got the job.",
+      "vi": "Ừ. Mình nghĩ là mình đậu rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 34.31,
+      "end": 36.71,
+      "en": "There weren't a lot of other people there.",
+      "vi": "Ở đó cũng không có nhiều người khác.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 37.27,
+      "end": 40.31,
+      "en": "I was the only interview that day, you know.",
+      "vi": "Hôm đó chỉ có mỗi mình đi phỏng vấn thôi đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 40.63,
+      "end": 42.469,
+      "en": "Well, good luck with it.",
+      "vi": "Thế chúc bạn may mắn nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 46.79,
+      "end": 48.23,
+      "en": "Anyway, you were saying?",
+      "vi": "Mà nãy bạn đang nói gì ấy nhỉ?",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 48.55,
+      "end": 51,
+      "en": "Oh, yeah. Let's see. Yes.",
+      "vi": "À, ừ. Để xem nào. À đúng rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 51.19,
+      "end": 59.2,
+      "en": "So I was in the museum and there were, I don't know, a hundred people waiting to get into the room.",
+      "vi": "Lúc đó mình đang ở bảo tàng, và có chắc khoảng cả trăm người đang chờ vào phòng.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 60,
+      "end": 66.24,
+      "en": "Finally, I got in and I tried to see the Mona Lisa, but I couldn't look at it.",
+      "vi": "Mãi mới vào được, mình cố ngắm bức Mona Lisa mà chẳng nhìn được gì.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 66.64,
+      "end": 67.28,
+      "en": "Why not?",
+      "vi": "Sao thế?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 67.44,
+      "end": 71.76,
+      "en": "Because the room was filled with people taking photographs of it.",
+      "vi": "Vì cả phòng toàn người đang chụp ảnh bức tranh.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 71.92,
+      "end": 73.04,
+      "en": "Oh, right.",
+      "vi": "À, ra thế.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 73.28,
+      "end": 75.28,
+      "en": "Yes. And selfies.",
+      "vi": "Ừ. Còn chụp cả selfie nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 75.68,
+      "end": 78.96,
+      "en": "Wait a minute. You can take photos while you're in there?",
+      "vi": "Khoan đã. Trong đó được chụp ảnh à?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 79.38,
+      "end": 81.38,
+      "en": "Yes. But you can't use Flash.",
+      "vi": "Được. Nhưng không được bật flash.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 81.54,
+      "end": 87.22,
+      "en": "I don't know. Why do we take photos of everything we see when we travel?",
+      "vi": "Chẳng hiểu sao nữa. Sao đi du lịch thấy gì mình cũng chụp nhỉ?",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 87.46,
+      "end": 89.94,
+      "en": "I know. And we never look at the photos after.",
+      "vi": "Đúng thế. Mà chụp xong chẳng bao giờ xem lại.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 90.82,
+      "end": 95.14,
+      "en": "Exactly. I'm tired of always taking photos.",
+      "vi": "Chuẩn luôn. Mình chán cảnh lúc nào cũng phải chụp ảnh lắm rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 95.62,
+      "end": 97.7,
+      "en": "I don't feel I'm enjoying things.",
+      "vi": "Mình chẳng thấy mình được tận hưởng gì cả.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 102.5,
+      "end": 103.46,
+      "en": "Who took this?",
+      "vi": "Ai chụp tấm này nhỉ?",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 104.1,
+      "end": 105.3,
+      "en": "I can't remember.",
+      "vi": "Chị không nhớ nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 107.8,
+      "end": 109,
+      "en": "What am I doing?",
+      "vi": "Em đang làm gì thế này?",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 110.04,
+      "end": 113.96,
+      "en": "You're sitting on the sofa watching TV and eating chocolates.",
+      "vi": "Em đang ngồi trên sofa xem tivi và ăn sô-cô-la.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 114.6,
+      "end": 115.72,
+      "en": "Nothing changes.",
+      "vi": "Chẳng có gì thay đổi cả.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 116.2,
+      "end": 119.16,
+      "en": "Very funny. You look very young, though.",
+      "vi": "Hài hước ghê. Mà hồi đó trông chị trẻ thật.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 119.96,
+      "end": 123.08,
+      "en": "I know. Look at my hair. It was so long.",
+      "vi": "Biết mà. Nhìn tóc chị này. Dài ghê.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 123.48,
+      "end": 125.32,
+      "en": "Mine too. Look at me.",
+      "vi": "Em cũng thế. Nhìn em này.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 126.44,
+      "end": 129.08,
+      "en": "Hey, I think I know who took this photo.",
+      "vi": "Này, chị nghĩ chị biết ai chụp tấm ảnh này rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 131.08,
+      "end": 132.52,
+      "en": "Who? Was it dad?",
+      "vi": "Ai cơ? Bố à?",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 133.29,
+      "end": 135.21,
+      "en": "No, it wasn't dad or mum.",
+      "vi": "Không, không phải bố cũng không phải mẹ.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 135.61,
+      "end": 136.97,
+      "en": "Do you remember Barry?",
+      "vi": "Em còn nhớ Barry không?",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 137.69,
+      "end": 138.09,
+      "en": "No.",
+      "vi": "Không.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 139.2,
+      "end": 144.65,
+      "en": "Yes, you do remember Barry, Your boyfriend at high school.",
+      "vi": "Có mà, em nhớ Barry mà, bạn trai của em hồi cấp ba ấy.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 145.21,
+      "end": 149.85,
+      "en": "You were 17 and he was 16. And he was so very polite.",
+      "vi": "Em 17 tuổi còn cậu ấy 16. Mà cậu ấy lễ phép cực kỳ.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 150.25,
+      "end": 153.8,
+      "en": "Hello, I'm Barry. It's very nice to meet you.",
+      "vi": "Cháu chào cô, cháu là Barry. Rất vui được gặp cô ạ.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 154.57,
+      "end": 156.17,
+      "en": "Stop it. He was nice.",
+      "vi": "Thôi đi. Cậu ấy dễ thương mà.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 157.13,
+      "end": 159.54,
+      "en": "Yeah, well, he took the photo.",
+      "vi": "Ừ thì, chính cậu ấy chụp tấm này.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 164.02,
+      "end": 168.98,
+      "en": "Let's see. Ok. I'm glad we could talk about this.",
+      "vi": "Để xem nào. Rồi. Mình mừng là chúng ta nói chuyện được với nhau về việc này.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 169.54,
+      "end": 171.14,
+      "en": "It's not easy to say.",
+      "vi": "Chuyện này khó nói lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 171.86,
+      "end": 172.26,
+      "en": "What?",
+      "vi": "Chuyện gì thế?",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 173.06,
+      "end": 178.42,
+      "en": "Well, you're not in our group for the class project.",
+      "vi": "Ừm, bạn không có tên trong nhóm làm dự án của lớp với bọn mình.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 179.3,
+      "end": 180.26,
+      "en": "What do you mean?",
+      "vi": "Ý bạn là sao?",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 181.06,
+      "end": 183.3,
+      "en": "You know I'm always in a group with you.",
+      "vi": "Bạn biết mà, lúc nào mình cũng chung nhóm với các bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 183.62,
+      "end": 187.07,
+      "en": "I know. It's just that this time.",
+      "vi": "Mình biết. Chỉ là lần này thì...",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 187.87,
+      "end": 192.91,
+      "en": "This time we made the group differently. And because you were late.",
+      "vi": "Lần này bọn mình chia nhóm khác đi. Mà còn vì bạn đến muộn nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 193.15,
+      "end": 195.47,
+      "en": "I see. You don't want me in the group.",
+      "vi": "Mình hiểu rồi. Các bạn không muốn mình vào nhóm.",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 195.95,
+      "end": 198.11,
+      "en": "No, no, it isn't that.",
+      "vi": "Không, không, không phải thế.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 198.67,
+      "end": 201.39,
+      "en": "It's that we've already made the group.",
+      "vi": "Chỉ là bọn mình đã chia nhóm xong rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 201.47,
+      "end": 205.47,
+      "en": "See, there's four of us already, so.",
+      "vi": "Bạn thấy đấy, bọn mình đã đủ bốn người rồi, nên...",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "start": 205.63,
+      "end": 207.31,
+      "en": "We can't be a group of five.",
+      "vi": "Không thể lập nhóm năm người được.",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "start": 207.95,
+      "end": 211.71,
+      "en": "Well, the teacher said four people per group.",
+      "vi": "Thì thầy bảo mỗi nhóm bốn người mà.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "start": 213.39,
+      "end": 217.87,
+      "en": "It's not about you or your work or anything like that.",
+      "vi": "Không phải do bạn hay bài làm của bạn hay gì đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "start": 218.11,
+      "end": 222.43,
+      "en": "It's well, we already have the group.",
+      "vi": "Chỉ là, ừm, bọn mình đã có nhóm rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "start": 223.23,
+      "end": 225.15,
+      "en": "So I have to find another group.",
+      "vi": "Vậy là mình phải đi tìm nhóm khác.",
+      "canSkip": false
+    },
+    {
+      "id": 63,
+      "start": 225.71,
+      "end": 226.75,
+      "en": "I'm sorry.",
+      "vi": "Mình xin lỗi.",
+      "canSkip": false
+    }
+  ]
+}

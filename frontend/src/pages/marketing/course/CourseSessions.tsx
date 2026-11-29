@@ -6,9 +6,9 @@
  */
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { AlertCircle, BookOpen, CalendarClock, CalendarDays, Check, CheckCircle2, ChevronDown, ChevronRight, Clock, LayoutGrid, Lock, Milestone, Play, RotateCcw, Trophy } from 'lucide-react';
+import { AlertCircle, Award, BookOpen, ClipboardCheck, CalendarClock, CalendarDays, Check, CheckCircle2, ChevronDown, ChevronRight, Clock, Layers, LayoutGrid, Lock, Milestone, Play, RotateCcw, Trophy } from 'lucide-react';
 import { Button, Skeleton } from '@/shared/components/ui';
-import type { StudyPlan, StudySession } from '@/shared/api/learner';
+import { useCourseMastery, type StudyPlan, type StudySession } from '@/shared/api/learner';
 import { cn } from '@/shared/utils';
 
 const WEEKDAY = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
@@ -50,6 +50,66 @@ const rows = (lessons: PlanLesson[]): ({ kind: 'lesson'; lesson: PlanLesson } | 
   return out;
 };
 
+/**
+ * Flashcard của buổi: thẻ lấy từ từ vựng / mẫu câu / ngữ pháp / phát âm của các bài trong buổi (buổi ôn tập: thẻ các buổi liền trước).
+ * Khoá khi chưa học khoá hoặc mọi bài của buổi còn khoá; hiện số thẻ đã nhớ và số thẻ đến hạn ôn.
+ */
+const FlashcardLink: React.FC<{ s: StudySession; courseId?: string; className?: string }> = ({ s, courseId, className }) => {
+  const f = s.flashcards;
+  if (!f || !courseId) return null;
+  const label = f.review ? 'Flashcard ôn tập' : 'Flashcard';
+  const base = 'flex items-center gap-1.5 rounded-lg border px-2 py-1.5 text-[11px] leading-tight';
+  if (f.locked)
+    return (
+      <div title={f.available ? '' : 'Mở khi bạn học tới các bài của buổi này'} className={cn(base, 'cursor-not-allowed border-dashed border-slate-300 text-slate-400', className)}>
+        <Lock className="h-3 w-3 shrink-0" />
+        <span className="min-w-0 truncate">
+          {label} · {f.total} thẻ
+        </span>
+      </div>
+    );
+  return (
+    <Link
+      to={`/app/courses/${courseId}/buoi/${s.no}/flashcard`}
+      title={`${f.available} thẻ · đã nhớ ${f.learned} · thuộc ${f.mastered}${f.due ? ` · ${f.due} thẻ đến hạn ôn` : ''}`}
+      className={cn(base, 'border-violet-500/30 bg-violet-500/[0.07] text-slate-700 transition-colors hover:border-violet-500/60 hover:bg-violet-500/[0.12]', className)}
+    >
+      <Layers className="h-3 w-3 shrink-0 text-violet-600" />
+      <span className="min-w-0 flex-1 truncate font-semibold">{label}</span>
+      {f.due > 0 ? (
+        <span className="shrink-0 rounded-full bg-amber-500 px-1.5 text-[10px] font-bold tabular-nums text-white">{f.due} ôn</span>
+      ) : (
+        <span className="shrink-0 tabular-nums text-slate-500">
+          {f.learned}/{f.available}
+        </span>
+      )}
+    </Link>
+  );
+};
+
+/** Kiểm tra nhanh cuối buổi: mở khi đã hoàn thành ≥ 1 bài có bài tập trong buổi; hiện điểm cao nhất và số bài "nắm chắc" */
+const QuizLink: React.FC<{ s: StudySession; courseId?: string; className?: string }> = ({ s, courseId, className }) => {
+  const { data } = useCourseMastery(courseId);
+  const m = data?.sessions.find((x) => x.no === s.no);
+  if (!courseId || !m || (!m.quizAvailable && !m.quiz)) return null;
+  const passed = !!m.quiz?.passed;
+  return (
+    <Link
+      to={`/app/courses/${courseId}/buoi/${s.no}/kiem-tra`}
+      title={`Kiểm tra nhanh 10 câu trộn từ các bài đã học · ${m.mastered}/${m.lessons} bài nắm chắc`}
+      className={cn(
+        'flex items-center gap-1.5 rounded-lg border px-2 py-1.5 text-[11px] leading-tight transition-colors',
+        passed ? 'border-emerald-500/40 bg-emerald-500/[0.08] text-emerald-800 hover:bg-emerald-500/[0.14]' : 'border-sky-500/30 bg-sky-500/[0.07] text-slate-700 hover:border-sky-500/60 hover:bg-sky-500/[0.12]',
+        className
+      )}
+    >
+      {passed ? <Award className="h-3 w-3 shrink-0 text-emerald-600" /> : <ClipboardCheck className="h-3 w-3 shrink-0 text-sky-600" />}
+      <span className="min-w-0 flex-1 truncate font-semibold">{passed ? 'Đã củng cố' : 'Kiểm tra nhanh'}</span>
+      <span className="shrink-0 tabular-nums text-slate-500">{m.quiz ? `${m.quiz.best}%` : `${m.mastered}/${m.lessons}`}</span>
+    </Link>
+  );
+};
+
 const TILE: Record<StudySession['state'], string> = {
   done: 'bg-emerald-500/[0.09]',
   missed: 'bg-amber-500/[0.09]',
@@ -59,7 +119,7 @@ const TILE: Record<StudySession['state'], string> = {
 const TILE_MAX = 2;
 
 /** Thẻ buổi gọn cho dạng lưới: tối đa 2 dòng bài, 1 chip kỹ năng, 1 dòng trạng thái */
-const SessionTile: React.FC<{ s: StudySession; link: LessonLink; tracked: boolean }> = ({ s, link, tracked }) => {
+const SessionTile: React.FC<{ s: StudySession; link: LessonLink; tracked: boolean; courseId?: string }> = ({ s, link, tracked, courseId }) => {
   const state = tracked ? s.state : 'upcoming';
   const st = STATE_STYLE[state];
   const skills = [...new Set(s.lessons.map((l) => (l.skill ? SKILL[l.skill] : TYPE[l.type])).filter(Boolean))] as string[];
@@ -117,6 +177,9 @@ const SessionTile: React.FC<{ s: StudySession; link: LessonLink; tracked: boolea
           {skills.length > 1 && ` +${skills.length - 1} kỹ năng`}
         </span>
       )}
+
+      <FlashcardLink s={s} courseId={courseId} className="self-start" />
+      <QuizLink s={s} courseId={courseId} className="self-start" />
 
       <div className="mt-auto flex items-center justify-between gap-2 text-xs">
         <span className={tracked ? st.note : 'text-slate-500'}>{note}</span>
@@ -201,7 +264,7 @@ const PlanBlock: React.FC<{ b: Block; link: LessonLink; tracked: boolean; nextId
 };
 
 /** Thẻ buổi trên bảng lộ trình: nhãn "Buổi n" + các khối bài mới / kiểm tra / ôn tập */
-const PlanCard: React.FC<{ s: StudySession; blocks: Block[]; link: LessonLink; tracked: boolean; nextId?: string; onChapter?: (sectionId: string) => void }> = ({ s, blocks, link, tracked, nextId, onChapter }) => {
+const PlanCard: React.FC<{ s: StudySession; blocks: Block[]; link: LessonLink; tracked: boolean; nextId?: string; onChapter?: (sectionId: string) => void; courseId?: string }> = ({ s, blocks, link, tracked, nextId, onChapter, courseId }) => {
   const [open, setOpen] = useState(false);
   const state = tracked ? s.state : 'upcoming';
   const main = blocks.filter((b) => b.from === undefined);
@@ -232,6 +295,8 @@ const PlanCard: React.FC<{ s: StudySession; blocks: Block[]; link: LessonLink; t
         {reviews.map((b) => (
           <PlanBlock key={b.key} b={b} link={link} tracked={tracked} nextId={nextId} />
         ))}
+        <FlashcardLink s={s} courseId={courseId} className="mt-auto" />
+        <QuizLink s={s} courseId={courseId} />
       </div>
       <footer className="mt-2.5 flex items-center gap-2.5 border-t border-slate-100 pt-2 text-[11px] tabular-nums text-slate-500">
         <span className="inline-flex items-center gap-1">
@@ -256,7 +321,7 @@ type StageGroup = { label: string; sessions: StudySession[] };
  * Bảng lộ trình theo buổi (kiểu study plan): lưới thẻ "Buổi n", mỗi thẻ gồm khối Bài mới / Kiểm tra
  * và khối ôn lại bài của buổi trước đó (Ôn lần 1: 2 buổi trước, Ôn lần 2: 6 buổi trước). Gom theo tháng học.
  */
-const Roadmap: React.FC<{ groups: StageGroup[]; link: LessonLink; tracked: boolean; onChapter?: (sectionId: string) => void }> = ({ groups, link, tracked, onChapter }) => {
+const Roadmap: React.FC<{ groups: StageGroup[]; link: LessonLink; tracked: boolean; onChapter?: (sectionId: string) => void; courseId?: string }> = ({ groups, link, tracked, onChapter, courseId }) => {
   const all = useMemo(() => groups.flatMap((g) => g.sessions), [groups]);
   const byNo = useMemo(() => new Map(all.map((s) => [s.no, s])), [all]);
   const courseDone = tracked && all.length > 0 && all.every((x) => x.state === 'done');
@@ -271,7 +336,10 @@ const Roadmap: React.FC<{ groups: StageGroup[]; link: LessonLink; tracked: boole
             {BLOCK[k].label}
           </span>
         ))}
-        <span className="text-[11px] text-slate-500 sm:ml-auto">Bài của mỗi buổi được ôn lại sau 2 buổi và sau 6 buổi.</span>
+        <span className="inline-flex items-center gap-1.5">
+          <Layers className="h-3 w-3 text-violet-600" /> Flashcard của buổi
+        </span>
+        <span className="text-[11px] text-slate-500 sm:ml-auto">Bài của mỗi buổi được ôn lại sau 2 buổi và sau 6 buổi; thẻ flashcard tự hẹn ngày ôn.</span>
       </div>
 
       {groups.map((g, gi) => {
@@ -286,7 +354,7 @@ const Roadmap: React.FC<{ groups: StageGroup[]; link: LessonLink; tracked: boole
             </div>
             <div className="grid grid-cols-2 gap-x-3 gap-y-2 sm:grid-cols-3 xl:grid-cols-4">
               {g.sessions.map((s) => (
-                <PlanCard key={s.no} s={s} blocks={blocksOf(s, byNo)} link={link} tracked={tracked} nextId={nextId} onChapter={onChapter} />
+                <PlanCard key={s.no} s={s} blocks={blocksOf(s, byNo)} link={link} tracked={tracked} nextId={nextId} onChapter={onChapter} courseId={courseId} />
               ))}
             </div>
           </section>
@@ -362,7 +430,7 @@ export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link:
       </div>
       {loading && <Skeleton className="h-64 w-full" />}
       {view === 'roadmap' ? (
-        <Roadmap groups={groups} link={link} tracked={tracked} onChapter={onChapter} />
+        <Roadmap groups={groups} link={link} tracked={tracked} onChapter={onChapter} courseId={plan?.course.id} />
       ) : (
         groups.map((g, gi) => (
           <section key={`${g.label}-${gi}`}>
@@ -373,7 +441,7 @@ export const SessionBoard: React.FC<{ plan?: StudyPlan; loading?: boolean; link:
             </div>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {g.sessions.map((s) => (
-                <SessionTile key={s.no} s={s} link={link} tracked={tracked} />
+                <SessionTile key={s.no} s={s} link={link} tracked={tracked} courseId={plan?.course.id} />
               ))}
             </div>
           </section>

@@ -1,0 +1,712 @@
+{
+ "topic": "Crime & Law",
+ "slug": "crime-and-law",
+ "isHot": true,
+ "image": "/img/words/crime-and-law.webp",
+ "words": [
+  {
+   "vocabulary": "Sentence",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsen.təns/",
+   "viWord": "tuyên án",
+   "sentenceSample": "He was sentenced to life imprisonment.",
+   "viSentenceSample": "Anh ta đã bị tuyên án tù chung thân."
+  },
+  {
+   "vocabulary": "Evidence",
+   "typeOfWord": "n",
+   "transcribed": "/ˈev.ɪ.dəns/",
+   "viWord": "bằng chứng",
+   "sentenceSample": "The police are still gathering evidence against the suspect.",
+   "viSentenceSample": "Cảnh sát vẫn đang thu thập bằng chứng chống lại kẻ tình nghi."
+  },
+  {
+   "vocabulary": "Hijacking",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhaɪ.dʒæk.ɪŋ/",
+   "viWord": "vụ cướp máy bay",
+   "sentenceSample": "Security was tightened at the airport to prevent hijacking.",
+   "viSentenceSample": "An ninh được thắt chặt tại sân bầy để ngăn chặn vụ cướp máy bay."
+  },
+  {
+   "vocabulary": "Contempt of court",
+   "typeOfWord": "phrase",
+   "transcribed": "/kənˈtempt əv kɔːrt/",
+   "viWord": "tội xúc phạm tòa án",
+   "sentenceSample": "He was held in contempt of court for shouting at the judge.",
+   "viSentenceSample": "Anh ta bị buộc tội xúc phạm tòa án vì đã hét vào mặt thẩm phán."
+  },
+  {
+   "vocabulary": "Suspect",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsʌs.pekt/",
+   "viWord": "người tình nghi",
+   "sentenceSample": "The police have arrested a suspect in connection with the robbery.",
+   "viSentenceSample": "Cảnh sát đã bắt giữ một người tình nghi liên quan đến vụ cướp."
+  },
+  {
+   "vocabulary": "Manslaughter",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmænˌslɔː.tər/",
+   "viWord": "tội ngộ sát",
+   "sentenceSample": "The driver was convicted of involuntary manslaughter.",
+   "viSentenceSample": "Người lái xe đã bị kết tội ngộ sát vô ý."
+  },
+  {
+   "vocabulary": "Legislature",
+   "typeOfWord": "n",
+   "transcribed": "/ˈledʒ.ɪ.slə.tʃər/",
+   "viWord": "cơ quan lập pháp",
+   "sentenceSample": "The legislature passed a bill to improve public safety.",
+   "viSentenceSample": "Cơ quan lập pháp đã thông qua một dự luật để cải thiện an toàn công cộng."
+  },
+  {
+   "vocabulary": "Oath",
+   "typeOfWord": "n",
+   "transcribed": "/əʊθ/",
+   "viWord": "lời thề",
+   "sentenceSample": "The witness was placed under oath before testifying.",
+   "viSentenceSample": "Nhân chứng đã được đặt dưới lời thề trước khi làm chứng."
+  },
+  {
+   "vocabulary": "Burglary",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbɜː.ɡlər.i/",
+   "viWord": "tội trộm cắp",
+   "sentenceSample": "He was charged with burglary after breaking into the warehouse.",
+   "viSentenceSample": "Anh ta bị buộc tội trộm cắp sau khi đột nhập vào kho hàng."
+  },
+  {
+   "vocabulary": "Parole",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈrəʊl/",
+   "viWord": "phóng thích có điều kiện",
+   "sentenceSample": "He was released on parole after serving five years of his sentence.",
+   "viSentenceSample": "Anh ta đã được phóng thích có điều kiện sau khi chấp hành năm năm tù."
+  },
+  {
+   "vocabulary": "Offense",
+   "typeOfWord": "n",
+   "transcribed": "/əˈfens/",
+   "viWord": "hành vi vi phạm",
+   "sentenceSample": "Driving without a license is a serious offense.",
+   "viSentenceSample": "Lái xe không có bằng là một hành vi vi phạm nghiêm trọng."
+  },
+  {
+   "vocabulary": "Corruption",
+   "typeOfWord": "n",
+   "transcribed": "/kəˈrʌp.ʃən/",
+   "viWord": "tham nhũng",
+   "sentenceSample": "The government is determined to fight corruption in the police force.",
+   "viSentenceSample": "Chính phủ quyết tâm chống tham nhũng trong lực lượng cảnh sát."
+  },
+  {
+   "vocabulary": "Libel",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlaɪ.bəl/",
+   "viWord": "tội phỉ báng bằng văn bản",
+   "sentenceSample": "The newspaper was sued for libel after printing the false story.",
+   "viSentenceSample": "Tờ báo bị kiện vì tội phỉ báng bằng văn bản sau khi in câu chuyện sai sự thật."
+  },
+  {
+   "vocabulary": "Criminal record",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkrɪm.ɪ.nəl ˈrek.ɔːd/",
+   "viWord": "tiền án tiền sự",
+   "sentenceSample": "Having a criminal record can make it hard to find a job.",
+   "viSentenceSample": "Việc có tiền án tiền sự có thể khiến việc tìm việc làm trở nên khó khăn."
+  },
+  {
+   "vocabulary": "Cross-examine",
+   "typeOfWord": "v",
+   "transcribed": "/ˌkrɒs.ɪɡˈzæm.ɪn/",
+   "viWord": "đối chất",
+   "sentenceSample": "The defense lawyer will cross-examine the witness tomorrow.",
+   "viSentenceSample": "Luật sư bào chữa sẽ đối chất với nhân chứng vào ngày mai."
+  },
+  {
+   "vocabulary": "Deliberate",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈlɪb.ə.reɪt/",
+   "viWord": "thảo luận kỹ lưỡng",
+   "sentenceSample": "The jury will deliberate to decide the fate of the accused.",
+   "viSentenceSample": "Bồi thẩm đoàn sẽ thảo luận kỹ lưỡng để quyết định số phận của bị cáo."
+  },
+  {
+   "vocabulary": "Judge",
+   "typeOfWord": "n",
+   "transcribed": "/dʒʌdʒ/",
+   "viWord": "thẩm phán",
+   "sentenceSample": "The judge sentenced him to five years in prison.",
+   "viSentenceSample": "Thẩm phán đã tuyên án anh ta năm năm tù."
+  },
+  {
+   "vocabulary": "Acquittal",
+   "typeOfWord": "n",
+   "transcribed": "/əˈkwɪt.əl/",
+   "viWord": "sự trắng án",
+   "sentenceSample": "The trial ended in an acquittal due to insufficient evidence.",
+   "viSentenceSample": "Phiên tòa kết thúc với một sự trắng án do không đủ bằng chứng."
+  },
+  {
+   "vocabulary": "Lawsuit",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɔː.suːt/",
+   "viWord": "vụ kiện",
+   "sentenceSample": "The company is facing a multi-million dollar lawsuit.",
+   "viSentenceSample": "Công ty đang đối mặt với một vụ kiện trị giá hàng triệu đô la."
+  },
+  {
+   "vocabulary": "Investigation",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˌves.tɪˈɡeɪ.ʃən/",
+   "viWord": "cuộc điều tra",
+   "sentenceSample": "The police have launched a full investigation into the incident.",
+   "viSentenceSample": "Cảnh sát đã mở một cuộc điều tra toàn diện về vụ việc."
+  },
+  {
+   "vocabulary": "Jurisdiction",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdʒʊə.rɪsˈdɪk.ʃən/",
+   "viWord": "thẩm quyền tài phán",
+   "sentenceSample": "The case falls outside the jurisdiction of this local court.",
+   "viSentenceSample": "Vụ án nằm ngoài thẩm quyền tài phán của tòa án địa phương này."
+  },
+  {
+   "vocabulary": "Counsel",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkaʊn.səl/",
+   "viWord": "luật sư bào chữa",
+   "sentenceSample": "The defendant has the right to legal counsel.",
+   "viSentenceSample": "Bị cáo có quyền có luật sư bào chữa."
+  },
+  {
+   "vocabulary": "Misdemeanor",
+   "typeOfWord": "n",
+   "transcribed": "/ˌmɪs.dɪˈmiː.nər/",
+   "viWord": "tội nhẹ",
+   "sentenceSample": "Driving with an expired license is usually a misdemeanor.",
+   "viSentenceSample": "Lái xe với bằng lái hết hạn thường là một tội nhẹ."
+  },
+  {
+   "vocabulary": "Acquit",
+   "typeOfWord": "v",
+   "transcribed": "/əˈkwɪt/",
+   "viWord": "tuyên bố trắng án",
+   "sentenceSample": "The jury decided to acquit the defendant due to lack of evidence.",
+   "viSentenceSample": "Bồi thẩm đoàn đã quyết định tuyên bố trắng án cho bị cáo do thiếu bằng chứng."
+  },
+  {
+   "vocabulary": "Confession",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈfeʃ.ən/",
+   "viWord": "lời thú tội",
+   "sentenceSample": "The suspect signed a full confession after the interrogation.",
+   "viSentenceSample": "Nghi phạm đã ký vào bản lời thú tội đầy đủ sau cuộc thẩm vấn."
+  },
+  {
+   "vocabulary": "Civil law",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈsɪv.əl lɔː/",
+   "viWord": "luật dân sự",
+   "sentenceSample": "Civil law deals with disputes between individuals or organizations.",
+   "viSentenceSample": "Luật dân sự giải quyết các tranh chấp giữa các cá nhân hoặc tổ chức."
+  },
+  {
+   "vocabulary": "Bail",
+   "typeOfWord": "n",
+   "transcribed": "/beɪl/",
+   "viWord": "tiền bảo lãnh",
+   "sentenceSample": "The judge set the bail at ten thousand dollars.",
+   "viSentenceSample": "Thẩm phán đã ấn định số tiền bảo lãnh là mười nghìn đô la."
+  },
+  {
+   "vocabulary": "Jury",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdʒʊə.ri/",
+   "viWord": "bồi thẩm đoàn",
+   "sentenceSample": "The jury took two days to reach a verdict.",
+   "viSentenceSample": "Bồi thẩm đoàn mất hai ngày để đưa ra phán quyết."
+  },
+  {
+   "vocabulary": "Death penalty",
+   "typeOfWord": "phrase",
+   "transcribed": "/deθ ˈpen.əl.ti/",
+   "viWord": "hình phạt tử hình",
+   "sentenceSample": "The death penalty remains a controversial topic worldwide.",
+   "viSentenceSample": "Hình phạt tử hình vẫn là một chủ đề gây tranh cãi trên toàn thế giới."
+  },
+  {
+   "vocabulary": "Perjury",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɜː.dʒər.i/",
+   "viWord": "tội khai man",
+   "sentenceSample": "She was found guilty of perjury after lying under oath.",
+   "viSentenceSample": "Cô ấy bị kết tội khai man sau khi nói dối dưới lời thề."
+  },
+  {
+   "vocabulary": "Defendant",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈfen.dənt/",
+   "viWord": "bị cáo",
+   "sentenceSample": "The defendant pleaded not guilty to all charges.",
+   "viSentenceSample": "Bị cáo đã bào chữa không có tội đối với mọi cáo buộc."
+  },
+  {
+   "vocabulary": "Convict",
+   "typeOfWord": "v",
+   "transcribed": "/kənˈvɪkt/",
+   "viWord": "kết án",
+   "sentenceSample": "There wasn't enough evidence to convict her of the robbery.",
+   "viSentenceSample": "Không có đủ bằng chứng để kết án cô ấy về vụ cướp."
+  },
+  {
+   "vocabulary": "Forgery",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfɔː.dʒər.i/",
+   "viWord": "tội làm giả",
+   "sentenceSample": "The painting was a forgery, not an original.",
+   "viSentenceSample": "Bức tranh là một tác phẩm của tội làm giả, không phải bản gốc."
+  },
+  {
+   "vocabulary": "Smuggling",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsmʌɡ.lɪŋ/",
+   "viWord": "buôn lậu",
+   "sentenceSample": "The customs officers caught him smuggling drugs into the country.",
+   "viSentenceSample": "Các nhân viên hải quan đã bắt quả tang anh ta buôn lậu ma túy vào nước."
+  },
+  {
+   "vocabulary": "Attorney",
+   "typeOfWord": "n",
+   "transcribed": "/əˈtɜː.ni/",
+   "viWord": "luật sư",
+   "sentenceSample": "You should consult an attorney before signing the contract.",
+   "viSentenceSample": "Bạn nên tham khảo ý kiến luật sư trước khi ký hợp đồng."
+  },
+  {
+   "vocabulary": "Deterrent",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈter.ənt/",
+   "viWord": "biện pháp ngăn chặn",
+   "sentenceSample": "Heavy fines serve as a deterrent to speeding.",
+   "viSentenceSample": "Mức phạt nặng đóng vai trò như một biện pháp ngăn chặn việc chạy quá tốc độ."
+  },
+  {
+   "vocabulary": "Guilty",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡɪl.ti/",
+   "viWord": "có tội",
+   "sentenceSample": "The court found him guilty of tax evasion.",
+   "viSentenceSample": "Tòa án tuyên bố anh ta có tội trốn thuế."
+  },
+  {
+   "vocabulary": "Money laundering",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈmʌn.i ˌlɔːn.də.rɪŋ/",
+   "viWord": "rửa tiền",
+   "sentenceSample": "The bank was fined for its involvement in money laundering.",
+   "viSentenceSample": "Ngân hàng đã bị phạt vì liên quan đến việc rửa tiền."
+  },
+  {
+   "vocabulary": "Admissible",
+   "typeOfWord": "adj",
+   "transcribed": "/ədˈmɪs.ə.bəl/",
+   "viWord": "có thể chấp nhận được",
+   "sentenceSample": "The judge ruled that the recordings were admissible in court.",
+   "viSentenceSample": "Thẩm phán phán quyết rằng các đoạn ghi âm là có thể chấp nhận được tại tòa."
+  },
+  {
+   "vocabulary": "Bench",
+   "typeOfWord": "n",
+   "transcribed": "/bentʃ/",
+   "viWord": "ghế quan tòa",
+   "sentenceSample": "The lawyers approached the bench to speak with the judge.",
+   "viSentenceSample": "Các luật sư tiến lại gần ghế quan tòa để nói chuyện với thẩm phán."
+  },
+  {
+   "vocabulary": "Appellate",
+   "typeOfWord": "adj",
+   "transcribed": "/əˈpel.ət/",
+   "viWord": "phúc thẩm",
+   "sentenceSample": "The case was moved to the appellate court for review.",
+   "viSentenceSample": "Vụ án đã được chuyển đến tòa án phúc thẩm để xem xét."
+  },
+  {
+   "vocabulary": "Damages",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdæm.ɪ.dʒɪz/",
+   "viWord": "tiền bồi thường thiệt hại",
+   "sentenceSample": "The court ordered the company to pay damages to the victims.",
+   "viSentenceSample": "Tòa án đã yêu cầu công ty trả tiền bồi thường thiệt hại cho các nạn nhân."
+  },
+  {
+   "vocabulary": "Bribery",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbraɪ.bər.i/",
+   "viWord": "sự hối lộ",
+   "sentenceSample": "The official was arrested on charges of bribery.",
+   "viSentenceSample": "Viên chức này đã bị bắt vì cáo buộc về sự hối lộ."
+  },
+  {
+   "vocabulary": "Interrogate",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈter.ə.ɡeɪt/",
+   "viWord": "thẩm vấn",
+   "sentenceSample": "The police had to interrogate the suspect for several hours.",
+   "viSentenceSample": "Cảnh sát đã phải thẩm vấn nghi phạm trong vài giờ."
+  },
+  {
+   "vocabulary": "Embezzlement",
+   "typeOfWord": "n",
+   "transcribed": "/ɪmˈbez.əl.mənt/",
+   "viWord": "sự tham ô",
+   "sentenceSample": "He was charged with embezzlement of company funds.",
+   "viSentenceSample": "Anh ta bị buộc tội về sự tham ô công quỹ của công ty."
+  },
+  {
+   "vocabulary": "Kidnapping",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɪd.næp.ɪŋ/",
+   "viWord": "bắt cóc",
+   "sentenceSample": "The child was safely recovered after the kidnapping.",
+   "viSentenceSample": "Đứa trẻ đã được tìm thấy an toàn sau vụ bắt cóc."
+  },
+  {
+   "vocabulary": "Illegal",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈliː.ɡəl/",
+   "viWord": "bất hợp pháp",
+   "sentenceSample": "It is illegal to sell alcohol to minors.",
+   "viSentenceSample": "Bán rượu cho trẻ vị thành niên là bất hợp pháp."
+  },
+  {
+   "vocabulary": "Prosecute",
+   "typeOfWord": "v",
+   "transcribed": "/ˈprɒs.ɪ.kjuːt/",
+   "viWord": "truy tố",
+   "sentenceSample": "The state decided to prosecute the case.",
+   "viSentenceSample": "Nhà nước đã quyết định truy tố vụ án."
+  },
+  {
+   "vocabulary": "Outlaw",
+   "typeOfWord": "v",
+   "transcribed": "/ˈaʊt.lɔː/",
+   "viWord": "ngoài vòng pháp luật",
+   "sentenceSample": "The government plans to outlaw the sale of certain chemicals.",
+   "viSentenceSample": "Chính phủ có kế hoạch đưa việc bán một số loại hóa chất ra ngoài vòng pháp luật."
+  },
+  {
+   "vocabulary": "Felony",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfel.ə.ni/",
+   "viWord": "trọng tội",
+   "sentenceSample": "Armed robbery is classified as a felony in this state.",
+   "viSentenceSample": "Cướp có vũ khí được phân loại là một trọng tội ở tiểu bang này."
+  },
+  {
+   "vocabulary": "Assault",
+   "typeOfWord": "v",
+   "transcribed": "/əˈsɔːlt/",
+   "viWord": "hành hung",
+   "sentenceSample": "He was charged with an attempt to assault a police officer.",
+   "viSentenceSample": "Anh ta bị cáo buộc có ý định hành hung một sĩ quan cảnh sát."
+  },
+  {
+   "vocabulary": "Pardon",
+   "typeOfWord": "v",
+   "transcribed": "/ˈpɑː.dən/",
+   "viWord": "ân xá",
+   "sentenceSample": "The president decided to pardon the prisoner.",
+   "viSentenceSample": "Tổng thống đã quyết định ân xá cho tù nhân."
+  },
+  {
+   "vocabulary": "Verdict",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvɜː.dɪkt/",
+   "viWord": "phán quyết",
+   "sentenceSample": "The jury reached a unanimous verdict of guilty.",
+   "viSentenceSample": "Bồi thẩm đoàn đã đưa ra phán quyết có tội đồng thanh."
+  },
+  {
+   "vocabulary": "Commit",
+   "typeOfWord": "v",
+   "transcribed": "/kəˈmɪt/",
+   "viWord": "phạm tội",
+   "sentenceSample": "It is difficult to understand why someone would commit such a crime.",
+   "viSentenceSample": "Thật khó để hiểu tại sao ai đó lại phạm một tội ác như vậy."
+  },
+  {
+   "vocabulary": "Probation",
+   "typeOfWord": "n",
+   "transcribed": "/prəˈbeɪ.ʃən/",
+   "viWord": "án treo",
+   "sentenceSample": "He was given three years of probation instead of jail time.",
+   "viSentenceSample": "Anh ta được hưởng ba năm án treo thay vì ngồi tù."
+  },
+  {
+   "vocabulary": "Custody",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌs.tə.di/",
+   "viWord": "sự tạm giam",
+   "sentenceSample": "The suspect is currently in police custody.",
+   "viSentenceSample": "Nghi phạm hiện đang bị cảnh sát tạm giam."
+  },
+  {
+   "vocabulary": "Shoplifting",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʃɒp.lɪf.tɪŋ/",
+   "viWord": "tội trộm đồ ở cửa hàng",
+   "sentenceSample": "He was caught shoplifting in the supermarket.",
+   "viSentenceSample": "Anh ta bị bắt vì tội trộm đồ ở cửa hàng trong siêu thị."
+  },
+  {
+   "vocabulary": "Inadmissible",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪn.ədˈmɪs.ə.bəl/",
+   "viWord": "không thể chấp nhận được",
+   "sentenceSample": "The confession was ruled inadmissible because it was obtained by force.",
+   "viSentenceSample": "Lời thú tội bị phán quyết là không thể chấp nhận được vì nó được lấy bằng vũ lực."
+  },
+  {
+   "vocabulary": "Juvenile",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈdʒuː.və.naɪl/",
+   "viWord": "vị thành niên",
+   "sentenceSample": "He was sent to a juvenile detention center.",
+   "viSentenceSample": "Anh ta đã được gửi đến một trung tâm giam giữ vị thành niên."
+  },
+  {
+   "vocabulary": "Vandalism",
+   "typeOfWord": "n",
+   "transcribed": "/ˈvæn.dəl.ɪ.zəm/",
+   "viWord": "tội phá hoại của công",
+   "sentenceSample": "The park was closed due to acts of vandalism.",
+   "viSentenceSample": "Công viên đã bị đóng cửa do các hành vi của tội phá hoại của công."
+  },
+  {
+   "vocabulary": "Negligence",
+   "typeOfWord": "n",
+   "transcribed": "/ˈneɡ.lɪ.dʒəns/",
+   "viWord": "sự cẩu thả",
+   "sentenceSample": "The accident was a result of gross negligence by the contractor.",
+   "viSentenceSample": "Vụ tai nạn là kết quả của sự cẩu thả nghiêm trọng của nhà thầu."
+  },
+  {
+   "vocabulary": "Cybercrime",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsaɪ.bə.kraɪm/",
+   "viWord": "tội phạm mạng",
+   "sentenceSample": "The government is investing more in fighting cybercrime.",
+   "viSentenceSample": "Chính phủ đang đầu tư nhiều hơn vào việc chống tội phạm mạng."
+  },
+  {
+   "vocabulary": "Capital punishment",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkæp.ɪ.təl ˈpʌn.ɪʃ.mənt/",
+   "viWord": "án tử hình",
+   "sentenceSample": "Many countries have abolished capital punishment.",
+   "viSentenceSample": "Nhiều quốc gia đã bãi bỏ án tử hình."
+  },
+  {
+   "vocabulary": "Death row",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌdeθ ˈrəʊ/",
+   "viWord": "khu dành cho tử tù",
+   "sentenceSample": "The prisoner spent ten years on death row before his execution.",
+   "viSentenceSample": "Tù nhân đã trải qua mười năm trong khu dành cho tử tù trước khi bị hành quyết."
+  },
+  {
+   "vocabulary": "Accomplice",
+   "typeOfWord": "n",
+   "transcribed": "/əˈkʌm.plɪs/",
+   "viWord": "đồng phạm",
+   "sentenceSample": "The police are still looking for the driver's accomplice.",
+   "viSentenceSample": "Cảnh sát vẫn đang tìm kiếm đồng phạm của tên tài xế."
+  },
+  {
+   "vocabulary": "Plaintiff",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpleɪn.tɪf/",
+   "viWord": "nguyên đơn",
+   "sentenceSample": "The plaintiff is seeking damages for the breach of contract.",
+   "viSentenceSample": "Nguyên đơn đang yêu cầu bồi thường thiệt hại cho việc vi phạm hợp đồng."
+  },
+  {
+   "vocabulary": "Fine",
+   "typeOfWord": "n",
+   "transcribed": "/faɪn/",
+   "viWord": "tiền phạt",
+   "sentenceSample": "He had to pay a heavy fine for illegal parking.",
+   "viSentenceSample": "Anh ta đã phải nộp một khoản tiền phạt nặng vì đỗ xe trái phép."
+  },
+  {
+   "vocabulary": "Witness",
+   "typeOfWord": "n",
+   "transcribed": "/ˈwɪt.nəs/",
+   "viWord": "nhân chứng",
+   "sentenceSample": "The witness provided a detailed description of the attacker.",
+   "viSentenceSample": "Nhân chứng đã cung cấp một bản mô tả chi tiết về kẻ tấn công."
+  },
+  {
+   "vocabulary": "Abide by",
+   "typeOfWord": "v",
+   "transcribed": "/əˈbaɪd baɪ/",
+   "viWord": "tuân theo",
+   "sentenceSample": "All citizens must abide by the laws of the country.",
+   "viSentenceSample": "Tất cả công dân phải tuân theo luật pháp của quốc gia."
+  },
+  {
+   "vocabulary": "Blackmail",
+   "typeOfWord": "n",
+   "transcribed": "/ˈblæk.meɪl/",
+   "viWord": "tội tống tiền",
+   "sentenceSample": "She was a victim of blackmail by her former employer.",
+   "viSentenceSample": "Cô ấy là nạn nhân của tội tống tiền bởi chủ cũ của mình."
+  },
+  {
+   "vocabulary": "Indictment",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈdaɪt.mənt/",
+   "viWord": "bản cáo trạng",
+   "sentenceSample": "The grand jury issued an indictment against the governor.",
+   "viSentenceSample": "Bồi thẩm đoàn lớn đã ban hành một bản cáo trạng chống lại thống đốc."
+  },
+  {
+   "vocabulary": "Fraud",
+   "typeOfWord": "n",
+   "transcribed": "/frɔːd/",
+   "viWord": "lừa đảo",
+   "sentenceSample": "He was found guilty of credit card fraud.",
+   "viSentenceSample": "Anh ta bị kết tội lừa đảo thẻ tín dụng."
+  },
+  {
+   "vocabulary": "Homicide",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhɒm.ɪ.saɪd/",
+   "viWord": "tội giết người",
+   "sentenceSample": "The police are investigating it as a case of homicide.",
+   "viSentenceSample": "Cảnh sát đang điều tra vụ việc như một vụ án về tội giết người."
+  },
+  {
+   "vocabulary": "Statute",
+   "typeOfWord": "n",
+   "transcribed": "/ˈstætʃ.uːt/",
+   "viWord": "đạo luật",
+   "sentenceSample": "The new statute aims to protect the environment.",
+   "viSentenceSample": "Đạo luật mới nhằm mục đích bảo vệ môi trường."
+  },
+  {
+   "vocabulary": "Arson",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɑː.sən/",
+   "viWord": "tội phóng hỏa",
+   "sentenceSample": "The factory fire was caused by arson.",
+   "viSentenceSample": "Vụ cháy nhà máy là do tội phóng hỏa gây ra."
+  },
+  {
+   "vocabulary": "Brief",
+   "typeOfWord": "n",
+   "transcribed": "/briːf/",
+   "viWord": "hồ sơ tóm tắt vụ kiện",
+   "sentenceSample": "The attorney prepared a detailed brief for the upcoming trial.",
+   "viSentenceSample": "Luật sư đã chuẩn bị một hồ sơ tóm tắt vụ kiện chi tiết cho phiên tòa sắp tới."
+  },
+  {
+   "vocabulary": "Subpoena",
+   "typeOfWord": "n",
+   "transcribed": "/səˈpiː.nə/",
+   "viWord": "trát hầu tòa",
+   "sentenceSample": "The bank received a subpoena to provide financial records.",
+   "viSentenceSample": "Ngân hàng đã nhận được trát hầu tòa yêu cầu cung cấp hồ sơ tài chính."
+  },
+  {
+   "vocabulary": "Larceny",
+   "typeOfWord": "n",
+   "transcribed": "/ˈlɑː.sən.i/",
+   "viWord": "tội trộm cắp",
+   "sentenceSample": "He was arrested and charged with grand larceny.",
+   "viSentenceSample": "Anh ta đã bị bắt và bị buộc tội trộm cắp tài sản lớn."
+  },
+  {
+   "vocabulary": "Presumption of innocence",
+   "typeOfWord": "phrase",
+   "transcribed": "/prɪˈzʌmp.ʃən əv ˈɪn.ə.səns/",
+   "viWord": "nguyên tắc suy đoán vô tội",
+   "sentenceSample": "Every defendant is entitled to the presumption of innocence.",
+   "viSentenceSample": "Mọi bị cáo đều có quyền đối với nguyên tắc suy đoán vô tội."
+  },
+  {
+   "vocabulary": "Plea",
+   "typeOfWord": "n",
+   "transcribed": "/pliː/",
+   "viWord": "lời bào chữa",
+   "sentenceSample": "The defendant entered a plea of not guilty.",
+   "viSentenceSample": "Bị cáo đã đưa ra một lời bào chữa không có tội."
+  },
+  {
+   "vocabulary": "Domestic violence",
+   "typeOfWord": "phrase",
+   "transcribed": "/dəˌmes.tɪk ˈvaɪə.ləns/",
+   "viWord": "bạo lực gia đình",
+   "sentenceSample": "She works for a charity that helps victims of domestic violence.",
+   "viSentenceSample": "Cô ấy làm việc cho một tổ chức từ thiện giúp đỡ các nạn nhân của bạo lực gia đình."
+  },
+  {
+   "vocabulary": "Imprisonment",
+   "typeOfWord": "n",
+   "transcribed": "/ɪmˈprɪz.ən.mənt/",
+   "viWord": "hình phạt tù",
+   "sentenceSample": "The judge sentenced him to life imprisonment.",
+   "viSentenceSample": "Thẩm phán đã tuyên án anh ta hình phạt tù chung thân."
+  },
+  {
+   "vocabulary": "Rehabilitate",
+   "typeOfWord": "v",
+   "transcribed": "/ˌriː.həˈbɪl.ɪ.teɪt/",
+   "viWord": "cải tạo",
+   "sentenceSample": "Prisons should aim to rehabilitate offenders.",
+   "viSentenceSample": "Các nhà tù nên hướng tới việc cải tạo những người phạm tội."
+  },
+  {
+   "vocabulary": "Imprison",
+   "typeOfWord": "v",
+   "transcribed": "/ɪmˈprɪz.ən/",
+   "viWord": "bỏ tù",
+   "sentenceSample": "The dictator decided to imprison his political opponents.",
+   "viSentenceSample": "Kẻ độc tài đã quyết định bỏ tù các đối thủ chính trị của mình."
+  },
+  {
+   "vocabulary": "Allegation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌæl.əˈɡeɪ.ʃən/",
+   "viWord": "cáo buộc",
+   "sentenceSample": "The company denied the allegation of corruption.",
+   "viSentenceSample": "Công ty đã phủ nhận cáo buộc về tham nhũng."
+  },
+  {
+   "vocabulary": "Forensic",
+   "typeOfWord": "adj",
+   "transcribed": "/fəˈren.zɪk/",
+   "viWord": "pháp y",
+   "sentenceSample": "Forensic evidence was used to identify the killer.",
+   "viSentenceSample": "Bằng chứng pháp y đã được sử dụng để xác định kẻ giết người."
+  },
+  {
+   "vocabulary": "Innocent",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɪn.ə.sənt/",
+   "viWord": "vô tội",
+   "sentenceSample": "He maintained that he was innocent of the crime.",
+   "viSentenceSample": "Anh ta khẳng định rằng mình vô tội trong vụ án đó."
+  },
+  {
+   "vocabulary": "Litigation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌlɪt.ɪˈɡeɪ.ʃən/",
+   "viWord": "sự kiện tụng",
+   "sentenceSample": "The company settled the dispute through litigation.",
+   "viSentenceSample": "Công ty đã giải quyết tranh chấp thông qua sự kiện tụng."
+  }
+ ]
+}

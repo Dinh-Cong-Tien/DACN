@@ -1,0 +1,748 @@
+{
+  "id": "listening-18",
+  "title": "Listening 18",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-18/part1-2.mp3"
+  },
+  "duration": 471.8,
+  "total": 92,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.16,
+      "end": 4.48,
+      "en": "Conversation 1. And today I'm talking to Angela Morgan.",
+      "vi": "Đoạn hội thoại 1. Hôm nay tôi trò chuyện với Angela Morgan.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 5.04,
+      "end": 9.52,
+      "en": "Angela, what made you decide to fly around the world in a helicopter?",
+      "vi": "Angela, điều gì khiến chị quyết định bay vòng quanh thế giới bằng trực thăng?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 9.84,
+      "end": 16.96,
+      "en": "People often ask me why I decided to do it, but I'm surprised they don't ask, why did you wait so long?",
+      "vi": "Mọi người hay hỏi tôi vì sao lại quyết định làm vậy, nhưng tôi ngạc nhiên là chẳng ai hỏi: sao chị đợi lâu thế?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 17.36,
+      "end": 24.96,
+      "en": "Because I'm 57 now. I'm sorry I didn't do it years ago because it was such a wonderful experience.",
+      "vi": "Vì giờ tôi đã 57 tuổi. Tôi tiếc là đã không làm từ nhiều năm trước, vì đó là một trải nghiệm tuyệt vời.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 26.21,
+      "end": 37.01,
+      "en": "But the main purpose for going was to collect 500,000 pounds for sick children by getting different companies to pay us money for each kilometre that we flew.",
+      "vi": "Nhưng mục đích chính của chuyến đi là quyên góp 500.000 bảng cho trẻ em bị bệnh, bằng cách kêu gọi các công ty tài trợ theo mỗi ki-lô-mét chúng tôi bay được.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 37.33,
+      "end": 40.29,
+      "en": "And now everyone calls you the flying grandmother.",
+      "vi": "Và giờ mọi người gọi chị là \"bà ngoại bay\".",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 40.45,
+      "end": 45.89,
+      "en": "Yes. The thing about growing older is that you don't feel any different inside.",
+      "vi": "Vâng. Có tuổi rồi nhưng trong lòng mình vẫn thấy chẳng khác gì.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 46.53,
+      "end": 49.97,
+      "en": "So you have to do as much as you can while you can.",
+      "vi": "Nên phải tranh thủ làm được nhiều nhất có thể khi còn làm được.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 50.53,
+      "end": 56.01,
+      "en": "I'm healthy and my own children are grown up, so I was free to go.",
+      "vi": "Tôi còn khỏe, các con đã lớn, nên tôi được tự do đi.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 56.49,
+      "end": 58.89,
+      "en": "And what about preparing for the trip?",
+      "vi": "Thế còn khâu chuẩn bị cho chuyến đi?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 59.21,
+      "end": 61.85,
+      "en": "Well, it took five months to plan.",
+      "vi": "À, mất năm tháng để lên kế hoạch.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 62.49,
+      "end": 66.89,
+      "en": "I was going to go with my husband, but he couldn't take time off work.",
+      "vi": "Tôi định đi cùng chồng, nhưng anh ấy không xin nghỉ làm được.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 67.69,
+      "end": 74.6,
+      "en": "Instead, I made the trip with my flying teacher, who became a great friend while she was teaching me to fly.",
+      "vi": "Thay vào đó, tôi đi cùng cô giáo dạy bay của mình, người đã trở thành bạn thân trong thời gian dạy tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 74.77,
+      "end": 80.65,
+      "en": "Three years ago, I passed my flying test after two weeks. Found it quite easy.",
+      "vi": "Ba năm trước, tôi thi đỗ bằng lái chỉ sau hai tuần học. Thấy cũng khá dễ.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 81.1,
+      "end": 86.98,
+      "en": "And what was the trip like? It was really exciting flying over so many different countries.",
+      "vi": "Chuyến đi thế nào ạ? Bay qua bao nhiêu nước như thế thật sự rất thú vị.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 87.58,
+      "end": 95.42,
+      "en": "The only thing was that we weren't able to spend much time sightseeing because we only stopped to get water and to camp.",
+      "vi": "Chỉ có điều là chúng tôi không có nhiều thời gian tham quan, vì chỉ dừng lại để lấy nước và cắm trại.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 96.06,
+      "end": 101.74,
+      "en": "We took very little with us, but we did have tents and cooking things to use at night.",
+      "vi": "Chúng tôi mang theo rất ít đồ, nhưng có lều và đồ nấu ăn để dùng buổi tối.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 102.46,
+      "end": 110.22,
+      "en": "We had to spend two days in Thailand because of an engine problem, but that was the longest we spent anywhere.",
+      "vi": "Chúng tôi phải ở lại Thái Lan hai ngày vì động cơ trục trặc, đó là nơi chúng tôi dừng lâu nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 110.78,
+      "end": 115.9,
+      "en": "Fortunately, nothing else went wrong, so we just kept on going after that.",
+      "vi": "May là sau đó không có trục trặc gì nữa, nên chúng tôi cứ thế bay tiếp.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 116.54,
+      "end": 118.78,
+      "en": "What did you enjoy most about the trip?",
+      "vi": "Chị thích nhất điều gì trong chuyến đi?",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 119.5,
+      "end": 129.58,
+      "en": "The most wonderful thing about flying was seeing the differences in the countryside as we flew across 26 countries in 97 days.",
+      "vi": "Điều tuyệt vời nhất là được ngắm cảnh vật thay đổi khi bay qua 26 quốc gia trong 97 ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 130.62,
+      "end": 137.18,
+      "en": "We flew over oceans and close to mountains. Sometimes it was quite frightening.",
+      "vi": "Chúng tôi bay qua đại dương và sát những dãy núi. Đôi khi cũng khá sợ.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 137.63,
+      "end": 139.55,
+      "en": "But we didn't travel when it was dark.",
+      "vi": "Nhưng chúng tôi không bay khi trời tối.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 140.59,
+      "end": 146.99,
+      "en": "We spent several nights camping in the desert and the sky was just full of stars.",
+      "vi": "Có nhiều đêm chúng tôi cắm trại giữa sa mạc, bầu trời đầy sao.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 147.47,
+      "end": 150.83,
+      "en": "I made a video of the trip. You'll see it in a minute.",
+      "vi": "Tôi có quay video chuyến đi. Lát nữa mọi người sẽ được xem.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 151.31,
+      "end": 154.11,
+      "en": "Was there anything that you missed while you were away?",
+      "vi": "Trong thời gian đi xa, có điều gì chị thấy nhớ không?",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 154.67,
+      "end": 160.91,
+      "en": "Well, to my surprise, I didn't miss going to work or going out to restaurants or films.",
+      "vi": "À, ngạc nhiên là tôi không hề nhớ chuyện đi làm hay đi ăn nhà hàng, đi xem phim.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 161.55,
+      "end": 164.99,
+      "en": "The most difficult thing was sitting still all the time.",
+      "vi": "Khó nhất là lúc nào cũng phải ngồi một chỗ.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 165.67,
+      "end": 171.67,
+      "en": "I normally play tennis and swim several times a week, so I started to feel very unfit.",
+      "vi": "Bình thường tôi chơi tennis và bơi mấy lần một tuần, nên tôi bắt đầu thấy người ì ạch hẳn.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 172.39,
+      "end": 179.51,
+      "en": "I missed hot water and proper showers sometimes too, but not as much as I thought I would.",
+      "vi": "Thỉnh thoảng tôi cũng nhớ nước nóng và được tắm vòi sen đàng hoàng, nhưng không nhiều như tôi tưởng.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 182.3,
+      "end": 187.27,
+      "en": "Conversation 2. Britta, you're English, but you live in Berlin.",
+      "vi": "Đoạn hội thoại 2. Britta, chị là người Anh nhưng sống ở Berlin.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 187.59,
+      "end": 189.27,
+      "en": "Have you lived here for a Long time?",
+      "vi": "Chị sống ở đây lâu chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 189.67,
+      "end": 194.39,
+      "en": "Well, I was born in England, but I've lived in Germany for the past 20 years.",
+      "vi": "À, tôi sinh ra ở Anh, nhưng đã sống ở Đức 20 năm nay.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 194.79,
+      "end": 201.09,
+      "en": "I arrived in Berlin about four years ago. Before that I lived in Bonn for six years.",
+      "vi": "Tôi đến Berlin khoảng bốn năm trước. Trước đó tôi sống ở Bonn sáu năm.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 201.41,
+      "end": 206.61,
+      "en": "But I work as a journalist and when the newspaper moved to Berlin, I moved with them.",
+      "vi": "Tôi làm nhà báo, và khi tòa soạn chuyển về Berlin thì tôi chuyển theo.",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 207.01,
+      "end": 208.85,
+      "en": "Were you pleased to come to Berlin?",
+      "vi": "Chị có thích chuyển đến Berlin không?",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 209.09,
+      "end": 213.809,
+      "en": "Yes, I was. I was looking forward to being in a big city like Berlin.",
+      "vi": "Có chứ. Tôi đã mong được sống ở một thành phố lớn như Berlin.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 214.13,
+      "end": 220.45,
+      "en": "Bonn was quite a lot smaller, so I love the busy atmosphere and all the cultural entertainments here.",
+      "vi": "Bonn nhỏ hơn nhiều, nên tôi rất thích không khí nhộn nhịp và đủ loại hoạt động văn hóa ở đây.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 220.61,
+      "end": 225.69,
+      "en": "Museums, theatres and so on. The only thing I don't like is the traffic.",
+      "vi": "Bảo tàng, nhà hát các thứ. Điều duy nhất tôi không thích là xe cộ.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 225.69,
+      "end": 229.95,
+      "en": "It's a bit noisy in the mornings. It wakes me up about 6:30.",
+      "vi": "Buổi sáng hơi ồn. Khoảng 6 rưỡi là tôi bị đánh thức.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 230.35,
+      "end": 232.83,
+      "en": "But most days I have to get up early anyway.",
+      "vi": "Nhưng thật ra hầu như hôm nào tôi cũng phải dậy sớm.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 233.15,
+      "end": 234.43,
+      "en": "Where do you live in Berlin?",
+      "vi": "Chị sống ở khu nào của Berlin?",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 235.15,
+      "end": 241.39,
+      "en": "I have a flat in the old part of the city. It's right in the centre and it's not too expensive.",
+      "vi": "Tôi có một căn hộ ở khu phố cổ. Ngay trung tâm mà không đắt lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 241.87,
+      "end": 247.87,
+      "en": "It costs me about 500 pounds a month. My street is becoming very popular.",
+      "vi": "Mỗi tháng tôi trả khoảng 500 bảng. Con phố tôi ở đang ngày càng nổi tiếng.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 248.43,
+      "end": 253.87,
+      "en": "There are lots of new art galleries and small cafes and friendly restaurants everywhere.",
+      "vi": "Khắp nơi là phòng tranh mới, quán cà phê nhỏ và nhà hàng thân thiện.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 254.11,
+      "end": 258.99,
+      "en": "Eating out in Berlin is fun and it's cheap, so it's something I do quite often.",
+      "vi": "Đi ăn ngoài ở Berlin vừa vui vừa rẻ, nên tôi khá hay đi.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 259.81,
+      "end": 261.97,
+      "en": "How do you find transport in Berlin?",
+      "vi": "Chị thấy giao thông ở Berlin thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 262.33,
+      "end": 268.13,
+      "en": "Well, the transport system here is very good, so I have a tram and bus ticket.",
+      "vi": "À, hệ thống giao thông công cộng ở đây rất tốt, tôi có vé tháng đi tàu điện và xe buýt.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 268.61,
+      "end": 274.85,
+      "en": "But in fact most of the time I cycle travel here is much cheaper than in other countries I know.",
+      "vi": "Nhưng thật ra phần lớn thời gian tôi đạp xe. Đi lại ở đây rẻ hơn nhiều so với những nước khác mà tôi biết.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 275.169,
+      "end": 277.33,
+      "en": "Perhaps that's why people don't walk very much.",
+      "vi": "Có lẽ vì thế mà người ta không đi bộ nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 278.13,
+      "end": 280.93,
+      "en": "What do you like to do in Berlin at the weekends?",
+      "vi": "Cuối tuần ở Berlin chị thích làm gì?",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 281.57,
+      "end": 286.21,
+      "en": "Well, I like art, so sometimes I go to one of the galleries.",
+      "vi": "À, tôi thích nghệ thuật, nên thỉnh thoảng tôi đi xem phòng tranh.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 286.91,
+      "end": 291.39,
+      "en": "I have a nephew called Philippe. He's only three, but he likes coming with me.",
+      "vi": "Tôi có đứa cháu trai tên Philippe. Cháu mới ba tuổi, nhưng thích đi cùng tôi lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 291.79,
+      "end": 296.51,
+      "en": "He likes the cafe best, I think, and it's a change from going to the park.",
+      "vi": "Chắc cháu thích nhất là quán cà phê, mà như vậy cũng đổi gió so với đi công viên.",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 296.75,
+      "end": 302.03,
+      "en": "That's something he does very often. He usually comes out with me while his parents go shopping.",
+      "vi": "Công viên thì cháu đi suốt rồi. Cháu thường đi chơi với tôi khi bố mẹ cháu đi mua sắm.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "start": 302.19,
+      "end": 304.59,
+      "en": "Do you miss your friends and family in England?",
+      "vi": "Chị có nhớ bạn bè và gia đình ở Anh không?",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "start": 305.23,
+      "end": 309.07,
+      "en": "I don't really miss England. Most of my friends are here.",
+      "vi": "Tôi không nhớ nước Anh lắm. Bạn bè tôi phần lớn đều ở đây.",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "start": 309.63,
+      "end": 316.19,
+      "en": "I don't see much of my work colleagues socially, but I've got some very good friends who live in the same street as me.",
+      "vi": "Ngoài giờ làm tôi ít khi gặp đồng nghiệp, nhưng tôi có vài người bạn rất thân sống cùng phố.",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "start": 316.59,
+      "end": 320.67,
+      "en": "I enjoy meeting people and I find Berlin is a very friendly city.",
+      "vi": "Tôi thích gặp gỡ mọi người và thấy Berlin là một thành phố rất thân thiện.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "start": 321.07,
+      "end": 322.91,
+      "en": "Thank you for talking to us, Britta.",
+      "vi": "Cảm ơn chị đã trò chuyện cùng chúng tôi, Britta.",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "start": 325.39,
+      "end": 330.95,
+      "en": "Conversation 3. Rachel, tell us how your shows for children started.",
+      "vi": "Đoạn hội thoại 3. Rachel, chị kể cho chúng tôi nghe các buổi biểu diễn cho thiếu nhi của chị bắt đầu thế nào đi.",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "start": 331.23,
+      "end": 333.61,
+      "en": "You studied art at college, didn't you?",
+      "vi": "Chị học mỹ thuật ở trường cao đẳng phải không?",
+      "canSkip": false
+    },
+    {
+      "id": 63,
+      "start": 333.71,
+      "end": 338.91,
+      "en": "That's right, but I gave up my career as an artist when my twin daughters were born.",
+      "vi": "Đúng vậy, nhưng tôi từ bỏ nghề họa sĩ khi hai cô con gái sinh đôi của tôi chào đời.",
+      "canSkip": false
+    },
+    {
+      "id": 64,
+      "start": 339.55,
+      "end": 342.43,
+      "en": "Painting took up too much time when I was looking after them.",
+      "vi": "Vừa chăm con vừa vẽ thì tốn thời gian quá.",
+      "canSkip": false
+    },
+    {
+      "id": 65,
+      "start": 343.07,
+      "end": 349.95,
+      "en": "I thought about teaching art classes part time, but instead I started making dolls for my daughters.",
+      "vi": "Tôi đã nghĩ đến việc dạy vẽ bán thời gian, nhưng rồi tôi lại bắt đầu làm búp bê cho các con.",
+      "canSkip": false
+    },
+    {
+      "id": 66,
+      "start": 350.35,
+      "end": 356.03,
+      "en": "I love acting, so I often invented little plays for the dolls. Doing the voices Myself.",
+      "vi": "Tôi thích diễn kịch, nên hay nghĩ ra những vở kịch nhỏ cho búp bê. Tự mình lồng tiếng.",
+      "canSkip": false
+    },
+    {
+      "id": 67,
+      "start": 356.43,
+      "end": 359.47,
+      "en": "And when did you start doing shows for other people?",
+      "vi": "Thế chị bắt đầu biểu diễn cho người khác xem từ khi nào?",
+      "canSkip": false
+    },
+    {
+      "id": 68,
+      "start": 360.03,
+      "end": 361.79,
+      "en": "When our daughters were five.",
+      "vi": "Khi các con gái tôi lên năm.",
+      "canSkip": false
+    },
+    {
+      "id": 69,
+      "start": 362.03,
+      "end": 366.67,
+      "en": "My husband suggested using the dolls to entertain the children at their birthday party.",
+      "vi": "Chồng tôi gợi ý dùng búp bê để mua vui cho bọn trẻ trong tiệc sinh nhật của các con.",
+      "canSkip": false
+    },
+    {
+      "id": 70,
+      "start": 367.15,
+      "end": 370.51,
+      "en": "I wrote a little show and he built a dolls theatre.",
+      "vi": "Tôi viết một vở diễn nhỏ, còn anh ấy làm một sân khấu múa rối.",
+      "canSkip": false
+    },
+    {
+      "id": 71,
+      "start": 371.43,
+      "end": 373.35,
+      "en": "My daughters and their friends loved it.",
+      "vi": "Các con và bạn bè của chúng rất thích.",
+      "canSkip": false
+    },
+    {
+      "id": 72,
+      "start": 373.67,
+      "end": 378.47,
+      "en": "As a result, other parents asked me to come and do the show at their children's parties.",
+      "vi": "Thế là các phụ huynh khác nhờ tôi đến biểu diễn ở tiệc sinh nhật con họ.",
+      "canSkip": false
+    },
+    {
+      "id": 73,
+      "start": 378.63,
+      "end": 379.67,
+      "en": "That's how it all began.",
+      "vi": "Mọi chuyện bắt đầu như thế đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 74,
+      "start": 380.23,
+      "end": 381.83,
+      "en": "Must be a lot of work for you.",
+      "vi": "Chắc là vất vả lắm nhỉ.",
+      "canSkip": false
+    },
+    {
+      "id": 75,
+      "start": 381.91,
+      "end": 387.91,
+      "en": "Yes. I love making the dolls, but I decided that I needed someone to help me with the shows.",
+      "vi": "Vâng. Tôi thích làm búp bê, nhưng tôi thấy cần có người giúp mình biểu diễn.",
+      "canSkip": false
+    },
+    {
+      "id": 76,
+      "start": 388.39,
+      "end": 391.91,
+      "en": "Luckily my neighbour Lena was keen to perform with me.",
+      "vi": "May là chị hàng xóm Lena rất muốn diễn cùng tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 77,
+      "start": 392.15,
+      "end": 395.19,
+      "en": "Her husband records the music to go with the shows.",
+      "vi": "Chồng chị ấy thu âm nhạc nền cho các buổi diễn.",
+      "canSkip": false
+    },
+    {
+      "id": 78,
+      "start": 395.43,
+      "end": 397.75,
+      "en": "It would be impossible to do everything on my own.",
+      "vi": "Một mình tôi thì không thể lo hết được.",
+      "canSkip": false
+    },
+    {
+      "id": 79,
+      "start": 398.58,
+      "end": 400.18,
+      "en": "Have you ever had any problems?",
+      "vi": "Chị đã bao giờ gặp sự cố gì chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 80,
+      "start": 400.5,
+      "end": 407.3,
+      "en": "Only once. I did a show for a group of three year olds and I'd written a story about a lion.",
+      "vi": "Chỉ một lần. Tôi diễn cho một nhóm bé ba tuổi, và tôi đã viết một câu chuyện về con sư tử.",
+      "canSkip": false
+    },
+    {
+      "id": 81,
+      "start": 407.86,
+      "end": 411.94,
+      "en": "Unfortunately, the children were really afraid of the lion and started crying.",
+      "vi": "Không may là bọn trẻ sợ con sư tử quá nên bắt đầu khóc.",
+      "canSkip": false
+    },
+    {
+      "id": 82,
+      "start": 412.58,
+      "end": 417.62,
+      "en": "I was worried the parents might complain, but luckily they were all able to laugh about it afterwards.",
+      "vi": "Tôi lo phụ huynh sẽ phàn nàn, nhưng may là sau đó ai cũng cười xòa.",
+      "canSkip": false
+    },
+    {
+      "id": 83,
+      "start": 417.94,
+      "end": 419.62,
+      "en": "And what did you learn from that?",
+      "vi": "Thế chị rút ra được bài học gì?",
+      "canSkip": false
+    },
+    {
+      "id": 84,
+      "start": 420.18,
+      "end": 426.87,
+      "en": "The experience taught me that I had to find out beforehand just what children enjoy like me.",
+      "vi": "Trải nghiệm đó dạy tôi phải tìm hiểu trước xem trẻ con thực sự thích gì. Cũng như tôi,",
+      "canSkip": false
+    },
+    {
+      "id": 85,
+      "start": 426.87,
+      "end": 433.27,
+      "en": "Lina has two daughters, so whenever we've invented a news story, we show it to our four girls first.",
+      "vi": "Lena có hai con gái, nên mỗi khi nghĩ ra câu chuyện mới, chúng tôi cho bốn cô bé xem trước.",
+      "canSkip": false
+    },
+    {
+      "id": 86,
+      "start": 433.83,
+      "end": 436.15,
+      "en": "They always tell us exactly what they think of it.",
+      "vi": "Các con luôn nói thẳng là chúng thấy thế nào.",
+      "canSkip": false
+    },
+    {
+      "id": 87,
+      "start": 436.71,
+      "end": 441.51,
+      "en": "And sometimes I take new dolls to the local primary school to check that children like them.",
+      "vi": "Thỉnh thoảng tôi còn mang búp bê mới đến trường tiểu học gần nhà để xem các bạn nhỏ có thích không.",
+      "canSkip": false
+    },
+    {
+      "id": 88,
+      "start": 441.67,
+      "end": 444.07,
+      "en": "And the shows continue to be successful.",
+      "vi": "Và các buổi diễn vẫn tiếp tục thành công.",
+      "canSkip": false
+    },
+    {
+      "id": 89,
+      "start": 444.39,
+      "end": 449.03,
+      "en": "They do. I have a range of different shows for 5 to 9 year olds.",
+      "vi": "Đúng vậy. Tôi có nhiều tiết mục khác nhau cho trẻ từ 5 đến 9 tuổi.",
+      "canSkip": false
+    },
+    {
+      "id": 90,
+      "start": 449.43,
+      "end": 455.11,
+      "en": "In fact, the shows have become so successful I could do one every day. But I don't want to do that.",
+      "vi": "Thật ra các buổi diễn đắt khách đến mức ngày nào tôi cũng có thể diễn. Nhưng tôi không muốn thế.",
+      "canSkip": false
+    },
+    {
+      "id": 91,
+      "start": 455.64,
+      "end": 463.56,
+      "en": "The reason the shows have become popular, I think, is because I love every minute of every show and so other people love them too.",
+      "vi": "Tôi nghĩ lý do các buổi diễn được yêu thích là vì tôi tận hưởng từng phút của mỗi buổi diễn, nên mọi người cũng yêu thích theo.",
+      "canSkip": false
+    },
+    {
+      "id": 92,
+      "start": 464.28,
+      "end": 471.96,
+      "en": "I certainly didn't realise when I organised that birthday party for my daughters all those years ago that it would change my life so much.",
+      "vi": "Hồi tổ chức bữa tiệc sinh nhật cho các con nhiều năm trước, tôi chẳng bao giờ ngờ nó lại thay đổi cuộc đời mình nhiều đến vậy.",
+      "canSkip": false
+    }
+  ]
+}

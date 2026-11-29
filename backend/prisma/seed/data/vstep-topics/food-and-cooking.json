@@ -1,0 +1,1048 @@
+{
+ "topic": "Food & Cooking",
+ "slug": "food-and-cooking",
+ "isHot": true,
+ "image": "/img/words/food-and-nutrition.webp",
+ "words": [
+  {
+   "vocabulary": "Gastronomy",
+   "typeOfWord": "n",
+   "transcribed": "/ɡæˈstrɒnəmi/",
+   "viWord": "Nghệ thuật ẩm thực",
+   "sentenceSample": "The city is often called the capital of gastronomy.",
+   "viSentenceSample": "Thành phố này thường được gọi là thủ đô của nghệ thuật ẩm thực."
+  },
+  {
+   "vocabulary": "Aroma",
+   "typeOfWord": "n",
+   "transcribed": "/əˈrəʊmə/",
+   "viWord": "Mùi thơm",
+   "sentenceSample": "The aroma of fresh coffee filled the room.",
+   "viSentenceSample": "Mùi thơm của cà phê tươi lan tỏa khắp phòng."
+  },
+  {
+   "vocabulary": "Dairy",
+   "typeOfWord": "n, adj",
+   "transcribed": "/ˈdeəri/",
+   "viWord": "Sản phẩm bơ sữa",
+   "sentenceSample": "The doctor told me to eat less red meat and dairy.",
+   "viSentenceSample": "Bác sĩ bảo tôi nên ăn ít thịt đỏ và sản phẩm bơ sữa."
+  },
+  {
+   "vocabulary": "Saute",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsəʊteɪ/",
+   "viWord": "Áp chảo/Xào nhanh",
+   "sentenceSample": "Saute the onions until they are translucent.",
+   "viSentenceSample": "Xào nhanh hành tây cho đến khi chúng trong suốt."
+  },
+  {
+   "vocabulary": "Buffet",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbʊfeɪ/",
+   "viWord": "Tiệc đứng/Tiệc buffet",
+   "sentenceSample": "Dinner was served as a cold buffet.",
+   "viSentenceSample": "Bữa tối được phục vụ dưới hình thức tiệc buffet nguội."
+  },
+  {
+   "vocabulary": "Soak",
+   "typeOfWord": "v",
+   "transcribed": "/səʊk/",
+   "viWord": "Ngâm",
+   "sentenceSample": "Leave the apricots to soak for 20 minutes.",
+   "viSentenceSample": "Để mơ ngâm trong 20 phút."
+  },
+  {
+   "vocabulary": "Vanilla",
+   "typeOfWord": "n",
+   "transcribed": "/vəˈnɪlə/",
+   "viWord": "Va-ni",
+   "sentenceSample": "Add a drop of vanilla extract to the batter.",
+   "viSentenceSample": "Thêm một giọt chiết xuất va-ni vào bột bánh."
+  },
+  {
+   "vocabulary": "Season",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsiːzn/",
+   "viWord": "Nêm gia vị",
+   "sentenceSample": "Season the steak with salt and pepper before grilling.",
+   "viSentenceSample": "Nêm thịt bít tết với muối và tiêu trước khi nướng."
+  },
+  {
+   "vocabulary": "Grease",
+   "typeOfWord": "v",
+   "transcribed": "/ɡriːs/",
+   "viWord": "Bôi mỡ/Dầu",
+   "sentenceSample": "Grease the baking tin with butter before pouring the batter.",
+   "viSentenceSample": "Bôi bơ lên khuôn nướng trước khi đổ bột vào."
+  },
+  {
+   "vocabulary": "Quiche",
+   "typeOfWord": "n",
+   "transcribed": "/kiːʃ/",
+   "viWord": "Bánh mặn kiểu Pháp",
+   "sentenceSample": "We had a spinach and mushroom quiche for lunch.",
+   "viSentenceSample": "Chúng tôi ăn bánh quiche rau chân vịt và nấm cho bữa trưa."
+  },
+  {
+   "vocabulary": "Residue",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrezɪdjuː/",
+   "viWord": "Phần còn lại",
+   "sentenceSample": "She cut off the best meat and threw away the residue.",
+   "viSentenceSample": "Cô ấy cắt phần thịt ngon nhất và bỏ phần còn lại."
+  },
+  {
+   "vocabulary": "Wok",
+   "typeOfWord": "n",
+   "transcribed": "/wɒk/",
+   "viWord": "Chảo lòng sâu",
+   "sentenceSample": "A wok is perfect for cooking stir-fry dishes.",
+   "viSentenceSample": "Chảo lòng sâu rất hoàn hảo để nấu các món xào."
+  },
+  {
+   "vocabulary": "Flaky",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfleɪki/",
+   "viWord": "Dễ bong tróc/Có nhiều lớp",
+   "sentenceSample": "The pastry should be light and flaky.",
+   "viSentenceSample": "Vỏ bánh phải nhẹ và có nhiều lớp bong tróc."
+  },
+  {
+   "vocabulary": "Drain",
+   "typeOfWord": "v",
+   "transcribed": "/dreɪn/",
+   "viWord": "Làm ráo nước",
+   "sentenceSample": "Drain off any liquid that is left in the rice.",
+   "viSentenceSample": "Làm ráo phần nước còn lại trong cơm."
+  },
+  {
+   "vocabulary": "Loaf",
+   "typeOfWord": "n",
+   "transcribed": "/ləʊf/",
+   "viWord": "Ổ",
+   "sentenceSample": "Could you buy a loaf of white bread?",
+   "viSentenceSample": "Bạn có thể mua một ổ bánh mì trắng không?"
+  },
+  {
+   "vocabulary": "Cuisine",
+   "typeOfWord": "n",
+   "transcribed": "/kwɪˈziːn/",
+   "viWord": "Ẩm thực",
+   "sentenceSample": "Vietnamese cuisine is famous for its balance of five flavors.",
+   "viSentenceSample": "Ẩm thực Việt Nam nổi tiếng vì sự cân bằng của năm vị."
+  },
+  {
+   "vocabulary": "Steam",
+   "typeOfWord": "v",
+   "transcribed": "/stiːm/",
+   "viWord": "Hấp",
+   "sentenceSample": "Steaming vegetables is a healthy way to cook them.",
+   "viSentenceSample": "Hấp rau củ là một cách nấu ăn tốt cho sức khỏe."
+  },
+  {
+   "vocabulary": "Savory",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈseɪvəri/",
+   "viWord": "Có vị mặn",
+   "sentenceSample": "I prefer savory snacks like crisps to chocolate.",
+   "viSentenceSample": "Tôi thích đồ ăn nhẹ có vị mặn như khoai tây chiên hơn là sô-cô-la."
+  },
+  {
+   "vocabulary": "Complement",
+   "typeOfWord": "v",
+   "transcribed": "/ˈkɒmplɪment/",
+   "viWord": "Bổ sung",
+   "sentenceSample": "The excellent menu is complemented by a good wine list.",
+   "viSentenceSample": "Thực đơn tuyệt vời được bổ sung bởi danh sách rượu vang tốt."
+  },
+  {
+   "vocabulary": "Honeycomb",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhʌnikəʊm/",
+   "viWord": "Tảng mật ong",
+   "sentenceSample": "We ate fresh honeycomb with our yogurt.",
+   "viSentenceSample": "Chúng tôi ăn tảng mật ong tươi với sữa chua."
+  },
+  {
+   "vocabulary": "Rancid",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈrænsɪd/",
+   "viWord": "Ôi thiu",
+   "sentenceSample": "The butter has gone rancid because it wasn't refrigerated.",
+   "viSentenceSample": "Bơ đã bị ôi thiu vì không được để vào tủ lạnh."
+  },
+  {
+   "vocabulary": "Crockery",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkrɒkəri/",
+   "viWord": "Bát đĩa sứ",
+   "sentenceSample": "We only use our best crockery on special occasions.",
+   "viSentenceSample": "Chúng tôi chỉ sử dụng bộ bát đĩa sứ tốt nhất vào những dịp đặc biệt."
+  },
+  {
+   "vocabulary": "Organic",
+   "typeOfWord": "adj",
+   "transcribed": "/ɔːˈɡænɪk/",
+   "viWord": "Hữu cơ",
+   "sentenceSample": "Supermarkets have recognized the increasing popularity of organic food.",
+   "viSentenceSample": "Siêu thị đã nhận ra sự phổ biến ngày càng tăng của thực phẩm hữu cơ."
+  },
+  {
+   "vocabulary": "Cater",
+   "typeOfWord": "v",
+   "transcribed": "/ˈkeɪtə(r)/",
+   "viWord": "Phục vụ ăn uống",
+   "sentenceSample": "Who will be catering the wedding?",
+   "viSentenceSample": "Ai sẽ phục vụ ăn uống cho đám cưới?"
+  },
+  {
+   "vocabulary": "Oven",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʌvn/",
+   "viWord": "Lò nướng",
+   "sentenceSample": "Put the chicken in the oven for 45 minutes.",
+   "viSentenceSample": "Cho gà vào lò nướng trong 45 phút."
+  },
+  {
+   "vocabulary": "Grasp",
+   "typeOfWord": "v, n",
+   "transcribed": "/ɡrɑːsp/",
+   "viWord": "Nắm lấy",
+   "sentenceSample": "He grasped the pan by its handle.",
+   "viSentenceSample": "Anh ấy nắm chảo bằng tay cầm."
+  },
+  {
+   "vocabulary": "Cutlery",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkʌtləri/",
+   "viWord": "Bộ dụng cụ ăn",
+   "sentenceSample": "Can you put the cutlery on the table?",
+   "viSentenceSample": "Bạn có thể đặt bộ dụng cụ ăn lên bàn được không?"
+  },
+  {
+   "vocabulary": "Drizzle",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdrɪzl/",
+   "viWord": "Rưới",
+   "sentenceSample": "Drizzle a little olive oil over the salad.",
+   "viSentenceSample": "Rưới một ít dầu ô liu lên món xà lách."
+  },
+  {
+   "vocabulary": "Taste",
+   "typeOfWord": "v",
+   "transcribed": "/teɪst/",
+   "viWord": "Nếm",
+   "sentenceSample": "Taste the soup to see if it needs more salt.",
+   "viSentenceSample": "Nếm thử súp để xem nó có cần thêm muối không."
+  },
+  {
+   "vocabulary": "Zesty",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈzesti/",
+   "viWord": "Đậm đà/Hăng",
+   "sentenceSample": "The salad has a zesty lime dressing.",
+   "viSentenceSample": "Món salad có nước sốt chanh đậm đà."
+  },
+  {
+   "vocabulary": "Knead",
+   "typeOfWord": "v",
+   "transcribed": "/niːd/",
+   "viWord": "Nhào",
+   "sentenceSample": "You need to knead the dough for ten minutes.",
+   "viSentenceSample": "Bạn cần nhào bột trong mười phút."
+  },
+  {
+   "vocabulary": "Condiment",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒndɪmənt/",
+   "viWord": "Gia vị",
+   "sentenceSample": "Ketchup and mustard are common condiments.",
+   "viSentenceSample": "Tương cà và mù tạt là những gia vị phổ biến."
+  },
+  {
+   "vocabulary": "Thyme",
+   "typeOfWord": "n",
+   "transcribed": "/taɪm/",
+   "viWord": "Cỏ xạ hương",
+   "sentenceSample": "Thyme goes very well with roasted potatoes.",
+   "viSentenceSample": "Cỏ xạ hương rất hợp với khoai tây quay."
+  },
+  {
+   "vocabulary": "Parchment",
+   "typeOfWord": "n",
+   "transcribed": "/ˈpɑːrtʃmənt/",
+   "viWord": "Giấy nến",
+   "sentenceSample": "Line the baking sheet with parchment paper.",
+   "viSentenceSample": "Lót giấy nến lên khay nướng bánh."
+  },
+  {
+   "vocabulary": "Confectionery",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈfektʃənəri/",
+   "viWord": "Bánh kẹo",
+   "sentenceSample": "The shop is famous for its handmade confectionery.",
+   "viSentenceSample": "Cửa hàng nổi tiếng với các loại bánh kẹo làm thủ công."
+  },
+  {
+   "vocabulary": "Peel",
+   "typeOfWord": "v",
+   "transcribed": "/piːl/",
+   "viWord": "Gọt vỏ",
+   "sentenceSample": "Peel the potatoes before boiling them.",
+   "viSentenceSample": "Gọt vỏ khoai tây trước khi luộc chúng."
+  },
+  {
+   "vocabulary": "Tender",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtendə(r)/",
+   "viWord": "Mềm",
+   "sentenceSample": "The steak was so tender that it melted in my mouth.",
+   "viSentenceSample": "Miếng bít tết mềm đến mức nó tan chảy trong miệng tôi."
+  },
+  {
+   "vocabulary": "Zest",
+   "typeOfWord": "n",
+   "transcribed": "/zest/",
+   "viWord": "Vỏ",
+   "sentenceSample": "Add some lemon zest to the cake mix for a citrus flavor.",
+   "viSentenceSample": "Thêm một ít vỏ chanh vào hỗn hợp bánh để có hương vị cam chanh."
+  },
+  {
+   "vocabulary": "Remains",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈmeɪnz/",
+   "viWord": "Đồ ăn thừa",
+   "sentenceSample": "The remains of the meal were put on the table.",
+   "viSentenceSample": "Phần thức ăn thừa của bữa ăn được đặt lên bàn."
+  },
+  {
+   "vocabulary": "Mince",
+   "typeOfWord": "v",
+   "transcribed": "/mɪns/",
+   "viWord": "Băm nhỏ",
+   "sentenceSample": "Mince the beef and mix it with chopped onions.",
+   "viSentenceSample": "Băm nhỏ thịt bò và trộn với hành tây cắt nhỏ."
+  },
+  {
+   "vocabulary": "Garnish",
+   "typeOfWord": "v",
+   "transcribed": "/ˈɡɑːrnɪʃ/",
+   "viWord": "Trang trí",
+   "sentenceSample": "The chef used parsley to garnish the plate.",
+   "viSentenceSample": "Đầu bếp đã dùng rau mùi tây để trang trí đĩa thức ăn."
+  },
+  {
+   "vocabulary": "Broil",
+   "typeOfWord": "v",
+   "transcribed": "/brɔɪl/",
+   "viWord": "Nướng",
+   "sentenceSample": "Broil the fish for about 5 minutes on each side.",
+   "viSentenceSample": "Nướng cá khoảng 5 phút mỗi mặt."
+  },
+  {
+   "vocabulary": "Marinate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈmærɪneɪt/",
+   "viWord": "Ướp",
+   "sentenceSample": "You should marinate the beef for at least two hours.",
+   "viSentenceSample": "Bạn nên ướp thịt bò ít nhất hai tiếng đồng hồ."
+  },
+  {
+   "vocabulary": "Appetite",
+   "typeOfWord": "n",
+   "transcribed": "/ˈæpɪtaɪt/",
+   "viWord": "Sự thèm ăn",
+   "sentenceSample": "He suffered from headaches and loss of appetite.",
+   "viSentenceSample": "Anh ấy bị đau đầu và mất cảm giác thèm ăn."
+  },
+  {
+   "vocabulary": "Swallow",
+   "typeOfWord": "v",
+   "transcribed": "/ˈswɒləʊ/",
+   "viWord": "Nuốt",
+   "sentenceSample": "He put a grape into his mouth and swallowed it whole.",
+   "viSentenceSample": "Anh ấy cho quả nho vào miệng và nuốt nguyên quả."
+  },
+  {
+   "vocabulary": "Yield",
+   "typeOfWord": "v",
+   "transcribed": "/jiːld/",
+   "viWord": "Mang lại/Cho ra",
+   "sentenceSample": "This recipe will yield four large servings.",
+   "viSentenceSample": "Công thức này sẽ cho ra bốn phần ăn lớn."
+  },
+  {
+   "vocabulary": "Dough",
+   "typeOfWord": "n",
+   "transcribed": "/dəʊ/",
+   "viWord": "Bột nhào",
+   "sentenceSample": "Roll out the dough on a floured surface.",
+   "viSentenceSample": "Cán bột trên một bề mặt đã phủ bột mì."
+  },
+  {
+   "vocabulary": "Kebab",
+   "typeOfWord": "n",
+   "transcribed": "/kɪˈbæb/",
+   "viWord": "Thịt nướng xiên",
+   "sentenceSample": "We bought lamb kebabs from a street stall.",
+   "viSentenceSample": "Chúng tôi mua thịt cừu nướng xiên từ một gian hàng trên phố."
+  },
+  {
+   "vocabulary": "Poach",
+   "typeOfWord": "v",
+   "transcribed": "/pəʊtʃ/",
+   "viWord": "Kho/Chần",
+   "sentenceSample": "I prefer my eggs poached rather than fried.",
+   "viSentenceSample": "Tôi thích trứng của mình được kho hơn là chiên."
+  },
+  {
+   "vocabulary": "Recipe",
+   "typeOfWord": "n",
+   "transcribed": "/ˈresəpi/",
+   "viWord": "Công thức nấu ăn",
+   "sentenceSample": "I’m looking for a simple recipe for chocolate cake.",
+   "viSentenceSample": "Tôi đang tìm kiếm một công thức nấu món bánh sô-cô-la đơn giản."
+  },
+  {
+   "vocabulary": "Uncooked",
+   "typeOfWord": "adj",
+   "transcribed": "/ʌnˈkʊkt/",
+   "viWord": "Chưa nấu chín",
+   "sentenceSample": "Some vegetables are healthier when eaten uncooked.",
+   "viSentenceSample": "Một số loại rau củ sẽ tốt cho sức khỏe hơn khi ăn lúc chưa nấu chín."
+  },
+  {
+   "vocabulary": "Oiliness",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɔɪlinəs/",
+   "viWord": "Độ dầu mỡ",
+   "sentenceSample": "A squeeze of lemon juice helps cut through the oiliness.",
+   "viSentenceSample": "Một chút nước chanh giúp giảm bớt độ dầu mỡ."
+  },
+  {
+   "vocabulary": "Yeast",
+   "typeOfWord": "n",
+   "transcribed": "/jiːst/",
+   "viWord": "Men nở",
+   "sentenceSample": "Yeast is needed to make the bread rise.",
+   "viSentenceSample": "Men là cần thiết để làm cho bánh mì nở ra."
+  },
+  {
+   "vocabulary": "Nutritious",
+   "typeOfWord": "adj",
+   "transcribed": "/njuːˈtrɪʃəs/",
+   "viWord": "Bổ dưỡng",
+   "sentenceSample": "Eggs are a highly nutritious and inexpensive source of protein.",
+   "viSentenceSample": "Trứng là một nguồn protein rất bổ dưỡng và rẻ tiền."
+  },
+  {
+   "vocabulary": "Infuse",
+   "typeOfWord": "v",
+   "transcribed": "/ɪnˈfjuːz/",
+   "viWord": "Ngâm/Pha",
+   "sentenceSample": "Let the tea infuse for five minutes for a better flavor.",
+   "viSentenceSample": "Để trà ngâm trong năm phút để có hương vị tốt hơn."
+  },
+  {
+   "vocabulary": "Hearth",
+   "typeOfWord": "n",
+   "transcribed": "/hɑːθ/",
+   "viWord": "Bếp lửa",
+   "sentenceSample": "In the old days, the hearth was the center of the kitchen.",
+   "viSentenceSample": "Ngày xưa, bếp lửa là trung tâm của căn bếp."
+  },
+  {
+   "vocabulary": "Herb",
+   "typeOfWord": "n",
+   "transcribed": "/hɜːb/",
+   "viWord": "Thảo mộc",
+   "sentenceSample": "The shop sells a large range of herbs and spices.",
+   "viSentenceSample": "Cửa hàng bán rất nhiều loại thảo mộc và gia vị."
+  },
+  {
+   "vocabulary": "Protein",
+   "typeOfWord": "n",
+   "transcribed": "/ˈprəʊtiːn/",
+   "viWord": "Chất đạm",
+   "sentenceSample": "Peas, beans and lentils are a good source of vegetable protein.",
+   "viSentenceSample": "Đậu Hà Lan, đậu và đậu lăng là nguồn protein thực vật tốt."
+  },
+  {
+   "vocabulary": "Icing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaɪsɪŋ/",
+   "viWord": "Lớp kem phủ bánh",
+   "sentenceSample": "She spread a thick layer of icing on the cake.",
+   "viSentenceSample": "Cô ấy phết một lớp kem dày lên bánh."
+  },
+  {
+   "vocabulary": "Chunk",
+   "typeOfWord": "n",
+   "transcribed": "/tʃʌŋk/",
+   "viWord": "Miếng lớn",
+   "sentenceSample": "He cut the food up into bite-size chunks.",
+   "viSentenceSample": "Anh ấy cắt thức ăn thành những miếng vừa ăn."
+  },
+  {
+   "vocabulary": "Juiciness",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdʒuːsinəs/",
+   "viWord": "Độ mọng nước",
+   "sentenceSample": "The slow cooking preserved the juiciness of the meat.",
+   "viSentenceSample": "Việc nấu chậm đã bảo toàn độ mọng nước của thịt."
+  },
+  {
+   "vocabulary": "Bittersweet",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌbɪtəˈswiːt/",
+   "viWord": "Đắng ngọt xen lẫn",
+   "sentenceSample": "The dark chocolate has a bittersweet taste.",
+   "viSentenceSample": "Sô-cô-la đen có vị đắng ngọt xen lẫn."
+  },
+  {
+   "vocabulary": "Tavern",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtævən/",
+   "viWord": "Quán rượu/Quán ăn",
+   "sentenceSample": "They stopped at a local tavern for a quick meal.",
+   "viSentenceSample": "Họ dừng lại ở một quán ăn địa phương để ăn nhanh."
+  },
+  {
+   "vocabulary": "Nibble",
+   "typeOfWord": "v",
+   "transcribed": "/ˈnɪbl/",
+   "viWord": "Gặm/Nhấm nháp",
+   "sentenceSample": "We nibbled on the cheese and cookies.",
+   "viSentenceSample": "Chúng tôi nhấm nháp phô mai và bánh quy."
+  },
+  {
+   "vocabulary": "Simmer",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsɪmə(r)/",
+   "viWord": "Nấu sủi tăm/Đun nhỏ lửa",
+   "sentenceSample": "Let the soup simmer for about 20 minutes.",
+   "viSentenceSample": "Để món súp sôi liu riu trong khoảng 20 phút."
+  },
+  {
+   "vocabulary": "Non-stick",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌnɒn ˈstɪk/",
+   "viWord": "Chống dính",
+   "sentenceSample": "It’s easier to flip pancakes in a non-stick pan.",
+   "viSentenceSample": "Lật bánh pancake trong chảo chống dính sẽ dễ dàng hơn."
+  },
+  {
+   "vocabulary": "Edible",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈedəbl/",
+   "viWord": "Ăn được",
+   "sentenceSample": "Some wild mushrooms are edible, but others are poisonous.",
+   "viSentenceSample": "Một số loại nấm rừng ăn được, nhưng những loại khác thì có độc."
+  },
+  {
+   "vocabulary": "Odorous",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈəʊdərəs/",
+   "viWord": "Có mùi",
+   "sentenceSample": "Durian is a very odorous fruit.",
+   "viSentenceSample": "Sầu riêng là một loại trái cây có mùi rất mạnh."
+  },
+  {
+   "vocabulary": "Earthenware",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɜːθnweə(r)/",
+   "viWord": "Đồ gốm",
+   "sentenceSample": "Traditional meals are often cooked in earthenware pots.",
+   "viSentenceSample": "Các món ăn truyền thống thường được nấu trong nồi gốm."
+  },
+  {
+   "vocabulary": "Griddle",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɡrɪdl/",
+   "viWord": "Vỉ nướng/Chảo nướng",
+   "sentenceSample": "She cooked the pancakes on a hot griddle.",
+   "viSentenceSample": "Cô ấy nấu bánh pancake trên một chiếc vỉ nướng nóng."
+  },
+  {
+   "vocabulary": "Handful",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhændfʊl/",
+   "viWord": "Một nắm",
+   "sentenceSample": "He grabbed a handful of cookies and left.",
+   "viSentenceSample": "Anh ấy lấy một nắm bánh quy rồi rời đi."
+  },
+  {
+   "vocabulary": "Entree",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɒntreɪ/",
+   "viWord": "Món chính",
+   "sentenceSample": "The entree was a grilled salmon with asparagus.",
+   "viSentenceSample": "Món chính là cá hồi nướng với măng tây."
+  },
+  {
+   "vocabulary": "Vinaigrette",
+   "typeOfWord": "n",
+   "transcribed": "/ˌvɪnɪˈɡret/",
+   "viWord": "Sốt dầu giấm",
+   "sentenceSample": "She made a simple vinaigrette with olive oil and lemon.",
+   "viSentenceSample": "Cô ấy đã pha một loại sốt dầu giấm đơn giản với dầu ô liu và chanh."
+  },
+  {
+   "vocabulary": "Bland",
+   "typeOfWord": "adj",
+   "transcribed": "/blænd/",
+   "viWord": "Nhạt nhẽo/Vô vị",
+   "sentenceSample": "The sauce was a bit bland, so I added some salt.",
+   "viSentenceSample": "Nước sốt hơi nhạt nhẽo nên tôi đã thêm một chút muối."
+  },
+  {
+   "vocabulary": "Utensil",
+   "typeOfWord": "n",
+   "transcribed": "/juːˈtensl/",
+   "viWord": "Dụng cụ nhà bếp",
+   "sentenceSample": "Spoons and forks are common eating utensils.",
+   "viSentenceSample": "Thìa và nĩa là những dụng cụ ăn uống phổ biến."
+  },
+  {
+   "vocabulary": "Heavy-bottomed",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌhevi ˈbɒtəmd/",
+   "viWord": "Có đáy dày",
+   "sentenceSample": "Use a heavy-bottomed pan to prevent the sugar from burning.",
+   "viSentenceSample": "Sử dụng chảo có đáy dày để ngăn đường bị cháy."
+  },
+  {
+   "vocabulary": "Wheat",
+   "typeOfWord": "n",
+   "transcribed": "/wiːt/",
+   "viWord": "Lúa mì",
+   "sentenceSample": "Wheat is a staple crop for millions of people across the world.",
+   "viSentenceSample": "Lúa mì là cây lương thực chính của hàng triệu người trên thế giới."
+  },
+  {
+   "vocabulary": "Cocktail",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɒkteɪl/",
+   "viWord": "Cocktail",
+   "sentenceSample": "He made me fruit cocktail.",
+   "viSentenceSample": "Anh ấy pha cho tôi cocktail trái cây."
+  },
+  {
+   "vocabulary": "Blend",
+   "typeOfWord": "v, n",
+   "transcribed": "/blend/",
+   "viWord": "Pha trộn",
+   "sentenceSample": "Blend the flour with the milk to make a smooth paste.",
+   "viSentenceSample": "Trộn bột với sữa để tạo thành hỗn hợp mịn."
+  },
+  {
+   "vocabulary": "Ladle",
+   "typeOfWord": "n",
+   "transcribed": "/ˈleɪdlz/",
+   "viWord": "Cái muôi/Vá",
+   "sentenceSample": "He used a ladle to serve the soup into bowls.",
+   "viSentenceSample": "Anh ấy đã dùng muôi để múc súp vào bát."
+  },
+  {
+   "vocabulary": "Spice",
+   "typeOfWord": "n",
+   "transcribed": "/spaɪs/",
+   "viWord": "Gia vị",
+   "sentenceSample": "The danger added spice to their romance.",
+   "viSentenceSample": "Sự nguy hiểm làm tăng thêm sự hấp dẫn cho mối tình của họ."
+  },
+  {
+   "vocabulary": "Wholemeal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈhəʊlmiːl/",
+   "viWord": "Làm từ bột nguyên cám",
+   "sentenceSample": "Wholemeal bread is healthier than white bread.",
+   "viSentenceSample": "Bánh mì nguyên cám tốt cho sức khỏe hơn bánh mì trắng."
+  },
+  {
+   "vocabulary": "Savor",
+   "typeOfWord": "v",
+   "transcribed": "/ˈseɪvə(r)/",
+   "viWord": "Thưởng thức/Nhấm nháp",
+   "sentenceSample": "He closed his eyes to savor the delicious smell of fresh bread.",
+   "viSentenceSample": "Anh ấy nhắm mắt lại để thưởng thức mùi bánh mì tươi thơm phức."
+  },
+  {
+   "vocabulary": "Frying pan",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfraɪɪŋ pæn/",
+   "viWord": "Chảo rán",
+   "sentenceSample": "Heat the oil in a large frying pan.",
+   "viSentenceSample": "Đun nóng dầu trong một chiếc chảo rán lớn."
+  },
+  {
+   "vocabulary": "Dip",
+   "typeOfWord": "v",
+   "transcribed": "/dɪp/",
+   "viWord": "Nhúng",
+   "sentenceSample": "The fruit had been dipped in chocolate.",
+   "viSentenceSample": "Trái cây đã được nhúng vào sô cô la."
+  },
+  {
+   "vocabulary": "Nutmeg",
+   "typeOfWord": "n",
+   "transcribed": "/ˈnʌtməɡ/",
+   "viWord": "Nhục đậu khấu",
+   "sentenceSample": "Grate a little nutmeg over the spinach.",
+   "viSentenceSample": "Nạo một ít nhục đậu khấu lên rau chân vịt."
+  },
+  {
+   "vocabulary": "Whisk",
+   "typeOfWord": "v",
+   "transcribed": "/wɪsk/",
+   "viWord": "Đánh",
+   "sentenceSample": "Whisk the egg whites until they are stiff.",
+   "viSentenceSample": "Đánh lòng trắng trứng cho đến khi chúng đông cứng lại."
+  },
+  {
+   "vocabulary": "Dehydrate",
+   "typeOfWord": "v",
+   "transcribed": "/ˌdiːhaɪˈdreɪt/",
+   "viWord": "Làm mất nước/Sấy khô",
+   "sentenceSample": "You can dehydrate fruits to make healthy snacks.",
+   "viSentenceSample": "Bạn có thể sấy khô trái cây để làm đồ ăn nhẹ lành mạnh."
+  },
+  {
+   "vocabulary": "Wooden",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈwʊdn/",
+   "viWord": "Bằng gỗ",
+   "sentenceSample": "I prefer using a wooden spoon for stirring sauce.",
+   "viSentenceSample": "Tôi thích dùng thìa gỗ để khuấy nước sốt."
+  },
+  {
+   "vocabulary": "Flavor",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfleɪvə(r)/",
+   "viWord": "Hương vị",
+   "sentenceSample": "The tomatoes give extra flavor to the sauce.",
+   "viSentenceSample": "Cà chua làm tăng hương vị cho nước sốt."
+  },
+  {
+   "vocabulary": "Jar",
+   "typeOfWord": "n",
+   "transcribed": "/dʒɑː(r)/",
+   "viWord": "Hũ/Lọ",
+   "sentenceSample": "She keeps her homemade jam in glass jars.",
+   "viSentenceSample": "Cô ấy giữ mứt tự làm trong các hũ thủy tinh."
+  },
+  {
+   "vocabulary": "Mashed",
+   "typeOfWord": "adj",
+   "transcribed": "/mæʃt/",
+   "viWord": "Được nghiền nát",
+   "sentenceSample": "I like my fish with mashed potatoes.",
+   "viSentenceSample": "Tôi thích ăn cá với khoai tây nghiền."
+  },
+  {
+   "vocabulary": "Grind",
+   "typeOfWord": "v",
+   "transcribed": "/ɡraɪnd/",
+   "viWord": "Xay/Nghiền",
+   "sentenceSample": "The coffee is ground to a fine powder.",
+   "viSentenceSample": "Cà phê được xay thành bột mịn."
+  },
+  {
+   "vocabulary": "Allergy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈælədʒi/",
+   "viWord": "Dị ứng",
+   "sentenceSample": "He has a severe nut allergy, so he is very careful.",
+   "viSentenceSample": "Anh ấy bị dị ứng hạt rất nặng, nên anh ấy rất cẩn thận."
+  },
+  {
+   "vocabulary": "Dice",
+   "typeOfWord": "v",
+   "transcribed": "/daɪs/",
+   "viWord": "Cắt hạt lựu",
+   "sentenceSample": "Please dice the carrots and onions before adding them to the soup.",
+   "viSentenceSample": "Làm ơn hãy cắt hạt lựu cà rốt và hành tây trước khi cho chúng vào súp."
+  },
+  {
+   "vocabulary": "Stall",
+   "typeOfWord": "n",
+   "transcribed": "/stɔːl/",
+   "viWord": "Quầy hàng",
+   "sentenceSample": "She runs a vegetable stall in the market.",
+   "viSentenceSample": "Cô ấy bán rau tại một quầy trong chợ."
+  },
+  {
+   "vocabulary": "Lemony",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈleməni/",
+   "viWord": "Có vị chanh",
+   "sentenceSample": "The sauce has a fresh, lemony taste.",
+   "viSentenceSample": "Nước sốt có vị chanh tươi mát."
+  },
+  {
+   "vocabulary": "Vegetarian",
+   "typeOfWord": "n",
+   "transcribed": "/ˌvedʒəˈteəriən/",
+   "viWord": "Người ăn chay",
+   "sentenceSample": "She has been a vegetarian since she was ten.",
+   "viSentenceSample": "Cô ấy đã là người ăn chay từ khi lên mười."
+  },
+  {
+   "vocabulary": "Acidity",
+   "typeOfWord": "n",
+   "transcribed": "/əˈsɪdəti/",
+   "viWord": "Độ chua/Tính axit",
+   "sentenceSample": "Lemon juice adds a nice acidity to the seafood.",
+   "viSentenceSample": "Nước chanh thêm độ chua dễ chịu cho món hải sản."
+  },
+  {
+   "vocabulary": "Zester",
+   "typeOfWord": "n",
+   "transcribed": "/ˈzestə(r)/",
+   "viWord": "Dụng cụ bào vỏ chanh",
+   "sentenceSample": "Use a zester to get thin strips of orange peel.",
+   "viSentenceSample": "Dùng dụng cụ bào vỏ để lấy những sợi vỏ cam mỏng."
+  },
+  {
+   "vocabulary": "Balanced",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈbælənst/",
+   "viWord": "Cân bằng",
+   "sentenceSample": "A balanced diet will help you keep fit.",
+   "viSentenceSample": "Chế độ ăn cân bằng giúp bạn giữ dáng khỏe mạnh."
+  },
+  {
+   "vocabulary": "Consumption",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈsʌmpʃən/",
+   "viWord": "Sự tiêu thụ",
+   "sentenceSample": "The meat was declared unfit for human consumption.",
+   "viSentenceSample": "Thịt được xác định không phù hợp cho con người tiêu thụ."
+  },
+  {
+   "vocabulary": "Appetizing",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈæpɪtaɪzɪŋ/",
+   "viWord": "Ngon miệng",
+   "sentenceSample": "The roasted chicken looked very appetizing with its golden skin.",
+   "viSentenceSample": "Món gà quay trông rất ngon miệng với lớp da vàng óng."
+  },
+  {
+   "vocabulary": "Kitchenware",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkɪtʃɪnweə(r)/",
+   "viWord": "Dụng cụ làm bếp",
+   "sentenceSample": "The shop sells a wide range of modern kitchenware.",
+   "viSentenceSample": "Cửa hàng bán rất nhiều loại dụng cụ làm bếp hiện đại."
+  },
+  {
+   "vocabulary": "Stir",
+   "typeOfWord": "v",
+   "transcribed": "/stɜː(r)/",
+   "viWord": "Khuấy",
+   "sentenceSample": "Stir the sauce gently until it begins to boil.",
+   "viSentenceSample": "Khuấy nhẹ nước sốt cho đến khi bắt đầu sôi."
+  },
+  {
+   "vocabulary": "Unsalted",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʌnˈsɔːltɪd/",
+   "viWord": "Không muối",
+   "sentenceSample": "The recipe calls for unsalted butter.",
+   "viSentenceSample": "Công thức yêu cầu bơ không muối."
+  },
+  {
+   "vocabulary": "Barrel",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbærəl/",
+   "viWord": "Thùng",
+   "sentenceSample": "They filled the barrels with cider.",
+   "viSentenceSample": "Họ đổ đầy rượu táo vào các thùng."
+  },
+  {
+   "vocabulary": "Delicacy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdelɪkəsi/",
+   "viWord": "Cao lương mỹ vị/Món đặc sản",
+   "sentenceSample": "Bird's nest soup is considered a delicacy in Asia.",
+   "viSentenceSample": "Súp tổ yến được coi là một món cao lương mỹ vị ở châu Á."
+  },
+  {
+   "vocabulary": "Infusion",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈfjuːʒn/",
+   "viWord": "Nước ngâm",
+   "sentenceSample": "A herbal infusion can help you relax before bed.",
+   "viSentenceSample": "Một loại nước ngâm thảo mộc có thể giúp bạn thư giãn trước khi ngủ."
+  },
+  {
+   "vocabulary": "Fillet",
+   "typeOfWord": "v",
+   "transcribed": "/ˈfɪlɪt/",
+   "viWord": "Lọc thịt",
+   "sentenceSample": "The chef showed us how to fillet a sea bass.",
+   "viSentenceSample": "Đầu bếp đã cho chúng tôi xem cách lọc thịt cá vược."
+  },
+  {
+   "vocabulary": "Espresso",
+   "typeOfWord": "n",
+   "transcribed": "/eˈspresəʊ/",
+   "viWord": "Cà phê đậm đặc",
+   "sentenceSample": "He ordered a strong espresso after dinner.",
+   "viSentenceSample": "Anh ấy gọi một tách cà phê đậm đặc sau bữa tối."
+  },
+  {
+   "vocabulary": "Roast",
+   "typeOfWord": "v",
+   "transcribed": "/rəʊst/",
+   "viWord": "Quay/Nướng",
+   "sentenceSample": "We're going to roast a turkey for Thanksgiving.",
+   "viSentenceSample": "Chúng tôi sẽ quay một con gà tây cho lễ Tạ ơn."
+  },
+  {
+   "vocabulary": "Ramekin",
+   "typeOfWord": "n",
+   "transcribed": "/ˈræmɪkɪn/",
+   "viWord": "Chén nhỏ",
+   "sentenceSample": "Bake the souffles in individual ramekins.",
+   "viSentenceSample": "Nướng bánh souffle trong từng chiếc chén nhỏ riêng biệt."
+  },
+  {
+   "vocabulary": "Warming",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈwɔːmɪŋ/",
+   "viWord": "Làm ấm",
+   "sentenceSample": "I want a warming bowl of soup.",
+   "viSentenceSample": "Tôi muốn một bát súp nóng làm ấm người."
+  },
+  {
+   "vocabulary": "Liter",
+   "typeOfWord": "n",
+   "transcribed": "/ˈliːtə(r)/",
+   "viWord": "Lít",
+   "sentenceSample": "Add a scant half liter of milk to the mixture and stir well.",
+   "viSentenceSample": "Thêm khoảng nửa lít sữa vào hỗn hợp và khuấy đều."
+  },
+  {
+   "vocabulary": "Beverage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbevərɪdʒ/",
+   "viWord": "Đồ uống",
+   "sentenceSample": "Coffee and tea are the most popular beverages in the morning.",
+   "viSentenceSample": "Cà phê và trà là những loại đồ uống phổ biến nhất vào buổi sáng."
+  },
+  {
+   "vocabulary": "Underdone",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʌndəˈdʌn/",
+   "viWord": "Nấu chưa chín kỹ",
+   "sentenceSample": "The steak was underdone, so I sent it back to the kitchen.",
+   "viSentenceSample": "Miếng bít tết chưa chín kỹ nên tôi đã gửi lại nhà bếp."
+  },
+  {
+   "vocabulary": "Blanch",
+   "typeOfWord": "v",
+   "transcribed": "/blɑːntʃ/",
+   "viWord": "Chần sơ",
+   "sentenceSample": "You should blanch the spinach in boiling water for 30 seconds.",
+   "viSentenceSample": "Bạn nên chần sơ rau chân vịt trong nước sôi khoảng 30 giây."
+  },
+  {
+   "vocabulary": "Patisserie",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈtiːsəri/",
+   "viWord": "Cửa hàng bánh ngọt",
+   "sentenceSample": "We bought some delicious eclairs from the patisserie.",
+   "viSentenceSample": "Chúng tôi đã mua vài chiếc bánh eclair ngon tuyệt từ cửa hàng bánh ngọt."
+  },
+  {
+   "vocabulary": "Yogurt",
+   "typeOfWord": "n",
+   "transcribed": "/ˈjɒɡət/",
+   "viWord": "Sữa chua",
+   "sentenceSample": "I usually have yogurt and fruit for breakfast.",
+   "viSentenceSample": "Tôi thường ăn sữa chua và trái cây cho bữa sáng."
+  },
+  {
+   "vocabulary": "Julienne",
+   "typeOfWord": "v",
+   "transcribed": "/ˌdʒuːliˈen/",
+   "viWord": "Thái sợi",
+   "sentenceSample": "Julienne the cucumbers to use in the spring rolls.",
+   "viSentenceSample": "Thái sợi dưa chuột để dùng trong món cuốn."
+  },
+  {
+   "vocabulary": "Ingredient",
+   "typeOfWord": "n",
+   "transcribed": "/ɪnˈɡriːdiənt/",
+   "viWord": "Nguyên liệu",
+   "sentenceSample": "Coconut milk is a key ingredient in many Thai curries.",
+   "viSentenceSample": "Nước cốt dừa là một nguyên liệu chính trong nhiều món cà ri Thái."
+  },
+  {
+   "vocabulary": "Whip",
+   "typeOfWord": "v",
+   "transcribed": "/wɪp/",
+   "viWord": "Đánh",
+   "sentenceSample": "Could you whip the cream for me?",
+   "viSentenceSample": "Bạn có thể đánh kem giúp tôi không?"
+  },
+  {
+   "vocabulary": "Suck",
+   "typeOfWord": "v",
+   "transcribed": "/sʌk/",
+   "viWord": "Mút",
+   "sentenceSample": "She was sitting in the dining room sucking lemonade through a straw.",
+   "viSentenceSample": "Cô ấy ngồi trong phòng ăn và mút nước chanh qua ống hút."
+  },
+  {
+   "vocabulary": "Quench",
+   "typeOfWord": "v",
+   "transcribed": "/kwentʃ/",
+   "viWord": "Giải khát",
+   "sentenceSample": "Nothing quenches your thirst like a glass of cold water.",
+   "viSentenceSample": "Không gì giải khát tốt hơn một ly nước lạnh."
+  },
+  {
+   "vocabulary": "Stir-fry",
+   "typeOfWord": "v",
+   "transcribed": "/ˈstɜːr fraɪ/",
+   "viWord": "Xào",
+   "sentenceSample": "Stir-fry the chicken with ginger and garlic.",
+   "viSentenceSample": "Xào thịt gà với gừng và tỏi."
+  },
+  {
+   "vocabulary": "Processing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈprəʊsesɪŋ/",
+   "viWord": "Sự chế biến/Xử lý",
+   "sentenceSample": "They found cans containing rotting meat, which was the result of poor processing when the cans were sealed.",
+   "viSentenceSample": "Họ tìm thấy các lon thịt bị thối, do quá trình chế biến kém khi đóng lon."
+  },
+  {
+   "vocabulary": "Marrow",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmærəʊ/",
+   "viWord": "Tủy xương/Bí ngòi lớn",
+   "sentenceSample": "Roasted bone marrow is a gourmet delicacy.",
+   "viSentenceSample": "Tủy xương nướng là một món ăn tinh tế của người sành ăn."
+  },
+  {
+   "vocabulary": "Eliminate",
+   "typeOfWord": "v",
+   "transcribed": "/ɪˈlɪmɪneɪt/",
+   "viWord": "Loại bỏ",
+   "sentenceSample": "This diet claims to eliminate toxins from the body.",
+   "viSentenceSample": "Chế độ ăn này tuyên bố loại bỏ độc tố khỏi cơ thể."
+  },
+  {
+   "vocabulary": "Chop",
+   "typeOfWord": "v",
+   "transcribed": "/tʃɒp/",
+   "viWord": "Băm/Chặt",
+   "sentenceSample": "Add the finely chopped onions.",
+   "viSentenceSample": "Thêm hành tây đã băm nhỏ."
+  }
+ ]
+}

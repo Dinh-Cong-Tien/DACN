@@ -1,0 +1,220 @@
+{
+  "id": "A2_Changing_plans",
+  "title": "A2 Changing Plans",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_Changing_plans.mp3"
+  },
+  "duration": 93.74,
+  "total": 26,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.48,
+      "end": 3.84,
+      "en": "Sachi. Sachi. Sachiko.",
+      "vi": "Sachi. Sachi. Sachiko.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 5.68,
+      "end": 8.96,
+      "en": "Francesco. Is everything okay?",
+      "vi": "Francesco. Có chuyện gì vậy?",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 9.36,
+      "end": 15.68,
+      "en": "Yes, yes, sorry. I saw you and I was across the street. I ran.",
+      "vi": "Không, không sao, xin lỗi. Anh đang ở bên kia đường thì thấy em. Thế là anh chạy sang.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 16.079,
+      "end": 18.4,
+      "en": "I see. What's up?",
+      "vi": "Ra vậy. Có chuyện gì thế?",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 18.96,
+      "end": 21.6,
+      "en": "Do you have the tickets for the play?",
+      "vi": "Em mua vé xem kịch chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 22.24,
+      "end": 26.16,
+      "en": "No, I don't. I'm going to buy them this afternoon.",
+      "vi": "Chưa. Chiều nay em mới định đi mua.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 26.5,
+      "end": 30.66,
+      "en": "Oh, good, good. Listen, don't buy tickets for this Friday.",
+      "vi": "À, may quá, may quá. Nghe này, đừng mua vé thứ Sáu này nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 30.98,
+      "end": 32.66,
+      "en": "Oh, why not?",
+      "vi": "Ơ, sao thế?",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 32.82,
+      "end": 36.34,
+      "en": "I can't go to the theatre on Friday. Something's come up.",
+      "vi": "Thứ Sáu anh không đi xem kịch được. Anh có việc đột xuất.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 36.42,
+      "end": 37.86,
+      "en": "I have a concert this Friday.",
+      "vi": "Thứ Sáu này anh có buổi diễn.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 38.42,
+      "end": 41.06,
+      "en": "Another concert? But you said.",
+      "vi": "Lại diễn nữa à? Nhưng anh đã bảo...",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 41.3,
+      "end": 44.18,
+      "en": "I know, I know. I'm sorry, I forgot.",
+      "vi": "Anh biết, anh biết. Anh xin lỗi, anh quên mất.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 44.74,
+      "end": 49.06,
+      "en": "Francesco. How about next week? Are you free then?",
+      "vi": "Francesco. Thế tuần sau thì sao? Em rảnh không?",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 49.22,
+      "end": 51.14,
+      "en": "I can definitely go next Friday.",
+      "vi": "Thứ Sáu tuần sau thì anh chắc chắn đi được.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 52.19,
+      "end": 55.63,
+      "en": "Francesco, you did this two weeks ago, remember?",
+      "vi": "Francesco, hai tuần trước anh cũng thế rồi, nhớ không?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 56.03,
+      "end": 59.39,
+      "en": "I had cinema tickets for the new Marvel movie.",
+      "vi": "Em đã mua vé xem phim Marvel mới.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 59.55,
+      "end": 63.9,
+      "en": "And you changed the plans then too, for band practice.",
+      "vi": "Thế mà anh cũng đổi kế hoạch, để đi tập với ban nhạc.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 64.19,
+      "end": 65.05,
+      "en": "I know, and I...",
+      "vi": "Anh biết, nhưng anh...",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 65.25,
+      "end": 71.63,
+      "en": "I also missed my favorite dance group because your band was playing at some child's birthday party.",
+      "vi": "Em còn lỡ buổi diễn của nhóm nhảy em thích nhất, vì ban nhạc của anh đi chơi ở tiệc sinh nhật của đứa bé nào đó.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 72.03,
+      "end": 73.79,
+      "en": "It was my nephew's birthday.",
+      "vi": "Đó là sinh nhật cháu trai anh mà.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 75.55,
+      "end": 79.15,
+      "en": "Ok. Why don't we go out for dinner before my concert?",
+      "vi": "Thôi được. Hay là mình đi ăn tối trước buổi diễn của anh?",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 79.66,
+      "end": 81.9,
+      "en": "Then next Friday we can go to the play.",
+      "vi": "Rồi thứ Sáu tuần sau mình đi xem kịch.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 83.02,
+      "end": 85.42,
+      "en": "Oh, come on, Sachi.",
+      "vi": "Ôi thôi mà, Sachi.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 85.82,
+      "end": 87.34,
+      "en": "Just this one more time.",
+      "vi": "Chỉ lần này nữa thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 87.82,
+      "end": 92.06,
+      "en": "Ok, but promise me next Friday. Okay?",
+      "vi": "Thôi được, nhưng anh phải hứa là thứ Sáu tuần sau đấy. Nhé?",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 92.54,
+      "end": 94.22,
+      "en": "I promise, I promise.",
+      "vi": "Anh hứa, anh hứa mà.",
+      "canSkip": false
+    }
+  ]
+}

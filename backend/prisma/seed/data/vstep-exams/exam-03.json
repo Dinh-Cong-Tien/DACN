@@ -1,0 +1,622 @@
+{
+  "id": "exam-03",
+  "title": "Đề thi UEH 03",
+  "duration": 172,
+  "date": "2026-06-28",
+  "sections": [
+    {
+      "type": "reading",
+      "label": "Reading",
+      "timeLimit": 60,
+      "totalQuestions": 40,
+      "tasks": [
+        {
+          "id": "part1",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Living with FOMO",
+            "text": "<p>Many people feel uneasy when they see friends enjoying a party, a trip or a new success that they are not part of. This feeling has a name, which is fear of missing out, or FOMO. It is the worry that others are having rewarding experiences while you are absent, and it often comes with a strong urge to stay connected. The term was popularised in 2004 by Patrick McGinnis, who wrote about it in a student newspaper while studying at Harvard Business School. For some, the feeling lasts only a moment, but for others it becomes a daily source of stress.</p><p>Social media has made this feeling stronger and more common. Users can see what hundreds of people are doing at any moment, and most post only their best moments, such as holidays, parties and achievements. Seeing only these happy pictures can make users feel <strong>inadequate</strong>, as if everyone else lives a more exciting life. Researchers have linked FOMO to heavy social media use on platforms such as Instagram and Snapchat. One survey reported in 2012 that about four in ten young people felt it sometimes or often.</p><p>FOMO can affect both the mind and the body. People who feel it strongly often report more stress, anxiety and loneliness, and they are usually less satisfied with their lives than people who feel calmer. Sleep can suffer too, because many users stay up late to check messages and posts. Students may become <strong>distracted</strong> in class when they keep wondering what their friends are doing, and some even check their phones during lessons. Studies also suggest that FOMO is stronger among younger people than among older adults, and men may report it more often than women.</p><p>The good news is that FOMO can be managed. A useful first step is to notice how you feel after using social media, and to ask whether the time online is really making you happier. Another idea is to turn off most notifications and to check messages only at fixed times. A third idea is to list the activities that matter most and to protect <strong>them</strong> in the weekly calendar. Talking honestly with friends can also help, because it reminds everyone that online lives are not as perfect as they look. Small changes like these do not remove the feeling completely, but they give people more control.</p><p>Some people go further and try to enjoy missing out. The phrase joy of missing out, or JOMO, is usually credited to Anil Dash in 2004 and describes the pleasure of being offline and fully present. It does not mean avoiding other people. Instead it means choosing carefully how to spend time and energy, and accepting that nobody can attend every event or follow every story. In the end, a sense of connection depends on how meaningful people's own choices feel.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật giải chi tiết sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R1Q1) & Mục đích tác giả (R1Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 định nghĩa hội chứng FOMO; đoạn 2 phân tích vai trò của mạng xã hội trong việc khuếch đại cảm giác này; đoạn 3 nêu tác động tiêu cực đến thể chất và tinh thần; đoạn 4 đưa ra các giải pháp quản lý; đoạn 5 mở rộng sang khái niệm JOMO. Do đó, ý chính và mục đích bao quát nhất là giải thích FOMO là gì và cách mọi người có thể học cách kiểm soát nó, tránh chọn các đáp án mang tính cực đoan hoặc hẹp hòi.</li><li><b>Dạng câu hỏi Chi tiết (R1Q2, R1Q4, R1Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R1Q2</b>, định vị đoạn 2 để xác định lý do mạng xã hội làm người dùng cảm thấy bị bỏ lại: phần lớn người dùng chỉ chia sẻ những khoảnh khắc tuyệt vời nhất của họ (most users share only the best parts of their lives).</li><li>Với <b>R1Q4</b>, quét từ khóa \"sleep\" ở đoạn 3 để nhận diện ảnh hưởng đến giấc ngủ: người dùng thức khuya để kiểm tra tin nhắn và bài đăng (users may stay up late checking messages and posts).</li><li>Với <b>R1Q7</b>, quét từ khóa \"first step\" ở đoạn 4 để tìm bước đầu tiên hữu ích: chú ý cảm giác của bản thân sau khi sử dụng mạng xã hội (noticing how you feel after using social media).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R1Q3, R1Q5):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R1Q3</b>, từ <b>\"inadequate\"</b> ở đoạn 2 đi kèm với việc chỉ nhìn thấy hình ảnh hạnh phúc của người khác khiến người dùng cảm thấy bản thân kém cỏi, không đủ tốt, đồng nghĩa với \"not good enough\".</li><li>Với <b>R1Q5</b>, từ <b>\"distracted\"</b> ở đoạn 3 mô tả học sinh mất tập trung trong lớp khi cứ thắc mắc bạn bè đang làm gì, đồng nghĩa với \"unable to focus\".</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R1Q6):</b> Đọc ngược câu chứa đại từ <b>\"them\"</b> ở đoạn 4. Câu trước nhắc đến việc liệt kê các hoạt động quan trọng nhất và bảo vệ \"chúng\" trong lịch hàng tuần (\"list the activities that matter most and to protect them...\"), từ đó quy chiếu thẳng đến các hoạt động này (activities).</li><li><b>Dạng câu hỏi Loại trừ NOT (R1Q8):</b> Đối chiếu các chi tiết được liệt kê ở đoạn 3 gồm: mức độ hài lòng với cuộc sống thấp hơn ở những người cảm nhận mạnh, học sinh mất tập trung trong lớp, việc kiểm tra điện thoại đêm khuya làm giảm giờ ngủ. Chi tiết về \"tăng cân nhanh do ăn bữa tối nặng\" hoàn toàn không được đề cập trong bài.</li><li><b>Dạng câu hỏi Suy luận (R1Q9):</b> Tổng hợp thông tin từ các đoạn 2 và 3: việc sử dụng mạng xã hội nhiều khiến người dùng liên tục so sánh, dẫn đến căng thẳng, lo âu, cô đơn và ảnh hưởng đến giấc ngủ, từ đó suy luận rằng việc sử dụng mạng xã hội nhiều có thể khiến một số người căng thẳng và thiếu ngủ.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị nhanh (từ vựng, quy chiếu, chi tiết đoạn) trước để tích lũy đáp án chắc chắn, sau đó tập trung phân tích kỹ ngữ cảnh cho các câu hỏi tổng hợp ý nghĩa và suy luận để đạt kết quả tốt nhất.</p>",
+          "questions": [
+            {
+              "id": "R1Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Only young adults suffer from FOMO, and it cannot be treated",
+                "Social media was invented to make people feel less lonely online",
+                "Missing events is harmless, so nobody should worry about their friends",
+                "FOMO is a common worry that many people can learn to manage"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why can social media make users feel left out?</span>",
+              "options": [
+                "Platforms delete every message sent by people who live far away",
+                "Most users share only the best parts of their lives",
+                "Friends are not allowed to comment on any photos after midnight",
+                "Posts are usually written by strangers who want to sell products"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"inadequate\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "not good enough",
+                "deeply tired",
+                "quite angry",
+                "highly excited"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, how can FOMO affect sleep?</span>",
+              "options": [
+                "Students sleep longer so that they can avoid their friends",
+                "Loud phone alarms wake people at the same hour",
+                "Users may stay up late checking messages and posts",
+                "Dreams become more vivid after reading many online comments"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"distracted\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "deeply relaxed",
+                "unable to focus",
+                "highly motivated",
+                "very cheerful"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R1Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"them\"</strong> in paragraph 4 refers to _______.</span>",
+              "options": [
+                "classmates",
+                "neighbours",
+                "notifications",
+                "activities"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what is a useful first step?</span>",
+              "options": [
+                "Noticing how you feel after using social media",
+                "Deleting every account and moving to a quiet village",
+                "Asking friends to stop posting photos of their holidays",
+                "Buying a newer phone with a much bigger screen"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R1Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Lower life satisfaction among people who feel it strongly",
+                "Students losing concentration while they sit in the classroom",
+                "Rapid weight gain caused by eating heavy dinners",
+                "Late-night phone checking that reduces the hours people sleep"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R1Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 2 and 3?</span>",
+              "options": [
+                "Instagram and Snapchat are the only places where FOMO can ever appear",
+                "Older adults are affected by FOMO far more strongly than most students",
+                "Sleeping badly is the main reason why people begin using social media",
+                "Heavy social media use may leave some people stressed and short of sleep"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R1Q10",
+              "type": "mcq",
+              "question": "<span>What is the writer's main purpose in the passage?</span>",
+              "options": [
+                "To advertise new apps that help friends share their photos",
+                "To explain what FOMO involves and how people handle it",
+                "To prove that young people should never use any social media",
+                "To describe how a young student wrote a famous newspaper article"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part2",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Organic Farming and the Question of Sustainability",
+            "text": "<p>Organic farming relies on natural inputs such as compost, manure and crop rotation, and it generally prohibits synthetic pesticides, synthetic fertilisers and genetically modified organisms. Its modern form emerged in the early twentieth century, when Albert Howard promoted composting and systematic crop rotation, and the term itself is usually traced to Lord Northbourne's 1940 book Look to the Land. Today it is often presented as a sustainable alternative to conventional farming. Yet its record is more mixed than that reputation suggests.</p><p>In practice, organic farmers rotate crops, grow legumes that <strong>replenish</strong> nitrogen in the soil, and encourage predatory insects to control pests. Weeds are tackled mainly by mechanical means and hand labour, since herbicides are prohibited. Certification schemes, such as the European rules introduced in 1991 and the American National Organic Program of 2002, define what may be sold as organic. Even so, only about 96 million hectares were reportedly farmed organically in 2022, roughly two per cent of the world's farmland.</p><p>The most persistent criticism concerns yield per hectare, which is lower on most organic farms. A 2011 meta-analysis of 362 datasets reportedly found that organic yields averaged about 80 per cent of conventional ones. A 2012 Oxford review of 71 studies suggested that organic production needed roughly 84 per cent more land for the same harvest. Supporters reply that the gap narrows to around 13 per cent when the best organic practices are used, and that organic systems may cope relatively well with drought.</p><p>Environmental results are mixed. Organic farms reportedly host about 30 per cent more species on average, and nitrate leaching per hectare can be much lower than on conventional land. However, because yields are lower, several of these advantages shrink when measured per unit of food, and the extra land that organic production requires may harm wildlife if natural habitats are cleared elsewhere. Soil quality is a further point in its favour, since compost and cover crops build organic matter.</p><p>The climate case is <strong>contentious</strong>. Organic systems tend to emit less per hectare, and cover crops may store more carbon. Yet a 2019 analysis of converting England and Wales entirely to organic farming reportedly estimated that domestic emissions would fall by only six per cent while food production dropped by about 40 per cent. Global emissions might even rise as imports replaced the lost output.</p><p>Economics also shapes the debate. Organic farmers avoid costly synthetic inputs, but labour costs on organic farms tend to exceed <strong>those</strong> on conventional ones, and the business depends on price premiums that shoppers must be willing to pay. A 2015 meta-analysis reportedly found organic farming to be 22 to 35 per cent more profitable on average, yet premiums have been narrowing in recent years, which weakens the incentive to convert. Certification also concentrates on growing methods rather than working conditions, so labour standards can be weakly enforced.</p><p>Organic farming therefore offers genuine benefits for biodiversity, soil and farm incomes, but it cannot be judged simply as sustainable or unsustainable. A more realistic view treats organic methods as one tool among several. The key question is not whether organic farming is good in principle, but where, how and at what cost it can help feed a growing population without damaging the environment.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật giải chi tiết sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R2Q1) & Mục đích tác giả (R2Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 định nghĩa canh tác hữu cơ và đặt vấn đề về hồ sơ thực tế của nó; đoạn 2-5 phân tích năng suất, kết quả môi trường, khí hậu và kinh tế; đoạn 7 kết luận rằng nông nghiệp hữu cơ mang lại lợi ích thực sự nhưng có những giới hạn phức tạp đòi hỏi cách nhìn thực tế. Do đó, bài viết tập trung cân nhắc cả lợi ích lẫn giới hạn của nông nghiệp hữu cơ, tránh chọn các đáp án mang tính cực đoan hoặc hẹp hòi.</li><li><b>Dạng câu hỏi Chi tiết (R2Q2, R2Q4, R2Q7):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R2Q2</b>, định vị đoạn 2 để xác định cách nông dân hữu cơ kiểm soát dịch hại: bằng cách khuyến khích các loài côn trùng ăn thịt các loài gây hại (by encouraging insects that prey on harmful species).</li><li>Với <b>R2Q4</b>, quét từ khóa \"yields\" ở đoạn 3 để nắm bắt lập luận của những người ủng hộ: khoảng cách năng suất thu hẹp lại khi người trồng áp dụng các phương pháp tốt nhất (the shortfall shrinks when growers follow best practice).</li><li>Với <b>R2Q7</b>, quét đoạn 5 để xác định kết quả phân tích năm 2019: lượng phát thải trong nước sẽ giảm chỉ một chút trong khi sản lượng lương thực giảm sút (domestic emissions would fall only slightly while food output dropped).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R2Q3, R2Q5):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R2Q3</b>, từ <b>\"replenish\"</b> ở đoạn 2 mô tả việc trồng cây họ đậu giúp bổ sung, làm đầy lại nitơ cho đất, đồng nghĩa với \"fill up again\".</li><li>Với <b>R2Q5</b>, từ <b>\"contentious\"</b> ở đoạn 5 mô tả vấn đề khí hậu liên quan đến canh tác hữu cơ vẫn còn gây tranh cãi, chưa ngã ngũ, đồng nghĩa với \"open to debate\".</li></ul></li><li><b>Dạng câu hỏi Quy chiếu đại từ (R2Q6):</b> Đọc ngược câu chứa đại từ <b>\"those\"</b> ở đoạn 6. Cụm từ so sánh chi phí lao động trên các trang trại hữu cơ có xu hướng vượt quá chi phí lao động trên các trang trại thông thường, từ đó quy chiếu thẳng đến danh từ \"labour costs\" (chi phí lao động).</li><li><b>Dạng câu hỏi Loại trừ NOT (R2Q8):</b> Đối chiếu các chi tiết được liệt kê ở đoạn 4 gồm: lượng loài động vật hoang dã cao hơn 30% trên các trang trại hữu cơ, sự rò rỉ nitrat thấp hơn mỗi héc-ta, và phân hữu cơ giúp xây dựng chất hữu cơ trong đất. Chi tiết về \"sự xói mòn đất biến mất hoàn toàn trên các trang trại hữu cơ\" hoàn toàn không được đề cập trong bài.</li><li><b>Dạng câu hỏi Suy luận (R2Q9):</b> Tổng hợp thông tin từ các đoạn 3, 4 và 5: mặc dù các trang trại hữu cơ có ưu điểm trên mỗi héc-ta (như nhiều loài hơn hoặc ít phát thải hơn trên diện tích), nhưng vì năng suất thấp hơn nên khi tính trên mỗi đơn vị thực phẩm, các lợi ích đó bị thu hẹp lại, từ đó suy luận rằng các lợi ích trông nhỏ hơn khi đo bằng mỗi đơn vị thực phẩm so với mỗi héc-ta.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị nhanh (từ vựng, quy chiếu, chi tiết đoạn) trước để tích lũy đáp án chắc chắn, sau đó tập trung phân tích kỹ ngữ cảnh cho các câu hỏi tổng hợp ý nghĩa và suy luận để đạt kết quả tốt nhất.</p>",
+          "questions": [
+            {
+              "id": "R2Q1",
+              "type": "mcq",
+              "question": "<span>What is the main idea of the passage?</span>",
+              "options": [
+                "Synthetic fertilisers should be banned worldwide because they harm all wild animals",
+                "Conventional farming has been shown to feed people far more cheaply today",
+                "Organic farming offers real benefits but has limits that complicate claims of sustainability",
+                "Shoppers pay higher prices for organic food only because of clever advertising"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, how do organic farmers control pests?</span>",
+              "options": [
+                "By encouraging insects that prey on harmful species",
+                "By spraying fields with strong synthetic chemicals each week",
+                "By covering each plant with costly plastic nets overnight",
+                "By releasing modified bees onto all neighbouring farms"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"replenish\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "slowly remove",
+                "fill up again",
+                "carefully test",
+                "quickly spread"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q4",
+              "type": "mcq",
+              "question": "<span>According to the passage, what do supporters of organic farming argue about yields?</span>",
+              "options": [
+                "Organic fields always produce more food than conventional fields",
+                "Yields are irrelevant because shoppers prefer natural labels",
+                "Droughts reduce organic crops more than conventional ones",
+                "The shortfall shrinks when growers follow best practice"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q5",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"contentious\"</strong> in paragraph 5 is closest in meaning to _______.</span>",
+              "options": [
+                "open to debate",
+                "easily proven",
+                "fully accepted",
+                "widely praised"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"those\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "price premiums",
+                "synthetic inputs",
+                "labour costs",
+                "farm incomes"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R2Q7",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the 2019 analysis estimate?</span>",
+              "options": [
+                "Food output would rise by half while energy bills fell sharply",
+                "Global emissions would drop at once because all imports would stop",
+                "England and Wales would export more organic food to neighbouring countries",
+                "Domestic emissions would fall only slightly while food output dropped"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R2Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Thirty per cent more species on organic farms",
+                "Soil erosion disappearing entirely on organic farms",
+                "Lower nitrate leaching per hectare on organic fields",
+                "Compost and cover crops that build organic matter"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R2Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3, 4, and 5?</span>",
+              "options": [
+                "Its gains look smaller when measured per unit of food than per hectare",
+                "Conventional farming is always worse for wildlife because it uses more land",
+                "Governments should ban all organic produce until yields finally reach conventional levels",
+                "Consumers who buy organic food are certain to enjoy much better health"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R2Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To persuade farmers to abandon organic methods and use chemicals",
+                "To trace how certification rules spread across Europe and Asia",
+                "To prove organic food is healthier than other food",
+                "To weigh the benefits and limits of organic farming"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "id": "part3",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Rehabilitating Dietary Fat",
+            "text": "<p>For much of the late twentieth century, public advice often treated fat as a single dietary villain, and many people learned to associate it with weight gain and heart disease. More recent research, however, paints a considerably more discriminating picture of the evidence. This passage argues that the reputation of dietary fat is being rehabilitated, but only in part, because the type of fat and the food that replaces it matter more than the total amount.</p><p>Far from being a mere indulgence, fat is <strong>indispensable</strong> to human biology. It supplies about nine kilocalories per gram, compared with roughly four for carbohydrates, so it is the most concentrated source of food energy. Vitamins A, D, E and K are fat-soluble, so the body depends on dietary fat to absorb them. Two fatty acids, alpha-linolenic acid (omega-3) and linoleic acid (omega-6), are classed as essential because the body cannot make them and they must therefore come from food.</p><p>Saturated fats are found mostly in beef, butter, cheese and other dairy products, and coconut and palm oils are also high in them. Olive oil is about 75 per cent monounsaturated, while fish, nuts and seeds supply polyunsaturated fats. Trans fats occur naturally in small amounts, typically 2 to 5 per cent of total fat, in the meat and milk of ruminant animals, but hydrogenation of oils can also create them.</p><p>Yet rehabilitation does not mean that every fat is equally benign, and the older habit of speaking of fat in the singular was itself an oversimplification. <strong>[1]</strong> That difference matters, because lauric, myristic and palmitic acids have strong evidence of raising LDL cholesterol, whereas stearic acid appears more neutral. <strong>[2]</strong> Guidelines therefore tend to cap saturated fat, with the World Health Organization advising less than ten per cent of daily energy. <strong>[3]</strong> A 2017 American Heart Association advisory reportedly estimated that replacing saturated fat with unsaturated fat could reduce cardiovascular risk by about 30 per cent. <strong>[4]</strong> Cochrane reviewers reported moderate-quality evidence that sustained cuts in saturated fat lower cardiovascular risk.</p><p>Substitution therefore matters as much as subtraction. Critics at a 2010 conference of the American Dietetic Association reportedly warned that blanket advice had focused too narrowly on saturated fat. They added that replacing it with refined carbohydrates, <strong>which</strong> may encourage obesity and heart disease, could do more harm than good, especially when the swap is made without thought. A 2023 Nordic review reportedly found that swapping some saturated fat for omega-6 fatty acids lowered cardiovascular risk.</p><p>Mediterranean-style diets, rich in olive oil, nuts and fish, were linked in a 2017 review to lower risk of cardiovascular disease, certain cancers, neurodegenerative disease, diabetes and death. Evidence about saturated fat is also less uniform than slogans suggest, since a 2022 analysis reportedly found that total saturated fat, palmitic acid and stearic acid were not associated with type 2 diabetes risk. By contrast, the evidence linking saturated fat to cancer is weaker than that for heart disease.</p><p>Rehabilitating dietary fat therefore requires abandoning an <strong>indiscriminate</strong> suspicion of it, but not replacing that suspicion with indulgence. A 2004 review noted that no lower safe limit for specific saturated fatty acids had been identified, so researchers continue to ask how intake should vary across lifestyles and genetic backgrounds. For most people, a sensible reading is to treat fat as a nutrient to be chosen carefully, with more olive oil, nuts and fish, and less butter and hydrogenated oil.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật giải chi tiết sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R3Q1) & Mục đích tác giả (R3Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 mở bài giới thiệu sự thay đổi trong cách nhìn nhận về chất béo (được khôi phục một phần uy tín); các đoạn 2-6 phân tích vai trò sinh học, sự khác biệt giữa các loại chất béo, tầm quan trọng của việc thay thế chất béo bão hòa bằng chất béo không bão hòa hay carbohydrate tinh chế; đoạn 7 kết luận rằng chất béo cần được chọn lọc kỹ càng chứ không thể bị nghi ngờ vơ đũa cả nắm. Do đó, ý chính và mục đích bao quát nhất là chứng minh chất béo xứng đáng được phục hồi một phần uy tín vì loại chất béo và chất thay thế quan trọng hơn số lượng, tránh chọn các đáp án cực đoan hoặc hẹp hòi.</li><li><b>Dạng câu hỏi Chi tiết (R3Q2, R3Q5, R3Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R3Q2</b>, định vị đoạn 2 để tìm lý do các axit béo thiết yếu được phân loại như vậy: cơ thể không tự tổng hợp được nên thực phẩm phải cung cấp chúng (the body cannot make them, so food must supply them).</li><li>Với <b>R3Q5</b>, quét từ khóa \"2017 American Heart Association advisory\" ở đoạn 4 để tìm kết quả ước tính: thay thế chất béo bão hòa bằng chất béo không bão hòa có thể làm giảm nguy cơ tim mạch khoảng 30%.</li><li>Với <b>R3Q8</b>, đối chiếu các chi tiết được liệt kê ở đoạn 3 gồm: dầu dừa và dầu cọ giàu chất béo bão hòa, dầu ô-liu có khoảng 75% chất béo không bão hòa đơn, chất béo chuyển hóa xuất hiện tự nhiên trong thịt và sữa động vật nhai lại. Chi tiết về \"bơ thực vật/quả bơ chiếm phần lớn chất béo không bão hòa đa\" hoàn toàn không được đề cập trong bài.</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R3Q3, R3Q7):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R3Q3</b>, từ <b>\"indispensable\"</b> ở đoạn 2 mô tả chất béo không thể thiếu đối với sinh học con người, cung cấp năng lượng cô đặc và hòa tan vitamin, đồng nghĩa với \"absolutely necessary\".</li><li>Với <b>R3Q7</b>, từ <b>\"indiscriminate\"</b> ở đoạn 7 đi liền với việc bãi bỏ sự nghi ngờ bừa bãi, không có sự phân biệt đối với chất béo, đồng nghĩa với \"without careful distinction\".</li></ul></li><li><b>Dạng câu hỏi Điền câu (Sentence Insertion - R3Q4):</b> Đọc ngữ cảnh tại các vị trí ngoặc vuông ở đoạn 4. Vị trí <b>[1]</b> nằm ngay sau câu nói về việc thói quen gọi chất béo ở số ít là một sự đơn giản hóa quá mức. Câu cần điền (\"Sự đơn giản hóa thái quá như vậy che giấu thực tế rằng các axit béo khác nhau ảnh hưởng đến máu theo những cách khá khác nhau\") liên kết hoàn hảo ở vị trí này để làm rõ hậu quả của sự đơn giản hóa trước khi đi vào chi tiết các axit béo cụ thể ở câu sau.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R3Q6):</b> Đọc ngược câu chứa đại từ <b>\"which\"</b> ở đoạn 5. Mệnh đề trước nhắc đến \"refined carbohydrates\" (carbohydrate tinh chế) có thể thúc đẩy béo phì và bệnh tim, từ đó quy chiếu thẳng đến nhóm carbohydrate này.</li><li><b>Dạng câu hỏi Suy luận (R3Q9):</b> Tổng hợp thông tin từ các đoạn 4, 5 và 6: việc cắt giảm chất béo bão hòa chỉ mang lại hiệu quả bảo vệ tim mạch tốt nhất khi loại thực phẩm thay thế được lựa chọn cẩn thận (thay bằng chất béo không bão hòa thay vì carbohydrate tinh chế), từ đó suy luận rằng việc cắt giảm chất béo bão hòa giúp ích nhiều nhất khi các thực phẩm thay thế được chọn lựa cẩn thận.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị nhanh (từ vựng, quy chiếu, chi tiết đoạn) trước để tích lũy đáp án chắc chắn, sau đó tập trung phân tích kỹ ngữ cảnh cho câu hỏi điền câu và các câu hỏi tổng hợp ý nghĩa để đạt kết quả tốt nhất.</p>",
+          "questions": [
+            {
+              "id": "R3Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Saturated fat is proven harmless, so guidelines limiting it are obsolete",
+                "Low-fat diets remain the safest choice because carbohydrates never harm the heart",
+                "Hydrogenated oils should replace olive oil in diets because they cost less",
+                "Fat deserves partial rehabilitation because its type and replacement matter more than quantity"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, why are some fatty acids classed as essential?</span>",
+              "options": [
+                "They are stored in adipose tissue until the body needs extra energy",
+                "The body cannot make them, so food must supply them",
+                "They supply nine kilocalories per gram, more than any other nutrient",
+                "They allow vitamins A, D, E and K to be absorbed"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"indispensable\"</strong> in paragraph 2 is closest in meaning to _______.</span>",
+              "options": [
+                "easily replaced",
+                "rarely noticed",
+                "absolutely necessary",
+                "slightly harmful"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such an oversimplification hid the fact that different fatty acids affect the blood in quite different ways.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the 2017 advisory estimate?</span>",
+              "options": [
+                "Higher saturated fat intake would double cancer risk in men over 50",
+                "Saturated fat should provide at least 20 per cent of energy",
+                "Trans fats are safer than any natural source of fat",
+                "Unsaturated replacements could lower cardiovascular risk by about 30 per cent"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"which\"</strong> in paragraph 5 refers to _______.</span>",
+              "options": [
+                "saturated fat",
+                "refined carbohydrates",
+                "blanket advice",
+                "heart disease"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R3Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"indiscriminate\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "without careful distinction",
+                "highly effective",
+                "newly discovered",
+                "widely admired"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R3Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "Coconut and palm oils being rich in saturated fat",
+                "Olive oil being about 75 per cent monounsaturated fat",
+                "Avocados holding the largest share of polyunsaturated fat",
+                "Trans fats occurring naturally in ruminant meat and milk"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R3Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 4, 5, and 6 about saturated fat?</span>",
+              "options": [
+                "Any reduction in saturated fat will lower heart risk regardless of replacement",
+                "All saturated fatty acids raise LDL cholesterol to exactly the same degree",
+                "Researchers now agree that fat intake has no effect on diabetes",
+                "Cutting saturated fat helps most when the replacement foods are chosen with care"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R3Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To warn consumers that unsaturated oils cause serious weight gain and disease",
+                "To argue that fat's reputation deserves selective rather than total repair",
+                "To trace how manufacturers invented hydrogenated oils during the twentieth century",
+                "To compare the fat content of olive oil and butter"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "part4",
+          "instructions": "<b>Directions:</b> Read the passage and choose the best answer (A, B, C, or D) for each question.",
+          "passage": {
+            "title": "Genomic Research and the Persistence of Interpretive Uncertainty",
+            "text": "<p>The cost of reading a human genome has fallen dramatically, and expectations once ran high that sequencing would soon link every disease to a specific gene. Reading DNA, however, is not the same thing as understanding what it means. This passage examines why interpretive uncertainty has persisted even as sequencing has become routine, and what that means for patients and researchers.</p><p>Clinical geneticists sort variants into five categories under guidelines published in 2015 by the American College of Medical Genetics and Genomics and partners. The categories run from pathogenic and likely pathogenic through uncertain significance, abbreviated VUS, to likely benign and benign. A likely pathogenic label implies a probability above 90 per cent that a variant causes disease, whereas a VUS is one for which the evidence is missing or conflicting.</p><p>The scale of the problem is considerable, and it grows with every genome that is sequenced. A 2016 study of seven cancer genes reportedly found 15,311 variants in 102 patients, and a crude extrapolation suggests that a single genome may carry nearly half a million uncertain variants. In the United Kingdom in 2015, a BRCA result of uncertain significance reportedly occurred in 10 to 20 per cent of tests. Such labels are <strong>provisional</strong>, however, because a VUS is frequently reclassified as evidence accumulates, often as likely benign or benign.</p><p>Uncertainty has human consequences. A 2009 US study of more than 200 women with a BRCA result of uncertain significance reportedly found that their distress persisted for a year. A 2015 UK survey found that 39 per cent of breast cancer specialists could not explain a VUS to a patient with no family history, and 71 per cent were unsure of its clinical implications. Patients with lower health literacy reportedly find such results hardest to grasp, so the burden falls unevenly.</p><p>Interpretation is also uneven across populations, because reference genomes are overwhelmingly built from European genomes and people of other ancestries therefore receive uncertain results more often. <strong>[1]</strong> Less than five per cent of the genome encodes proteins, and variants in the remaining regions are hard to interpret because their targets may lie far away. <strong>[2]</strong> A variant in an intron of the FTO gene was long assumed to act on FTO itself, yet it was later shown to regulate a distant gene, IRX3, a misattribution no database predicted. <strong>[3]</strong> That danger is compounded by the fact that most variants of uncertain significance are never investigated in peer-reviewed research. <strong>[4]</strong> Clinicians therefore cannot reliably interpret results that earlier research has not clarified.</p><p>A related puzzle, named in 2008, concerns the gap between heritability estimated from twin and family data and the variation explained by early genome-wide association studies. Rare mutations, interactions between genes and epigenetic inheritance were all proposed as explanations, and critics also suggested that twin studies had overstated genetic influence. The main resolution is polygenicity, in which thousands of common variants, <strong>whose</strong> individual effects are tiny, jointly shape a trait. A 2022 study of 5.4 million people reportedly identified about 12,000 independent height variants.</p><p>Genomic medicine therefore continues to advance alongside a considerable measure of persistent uncertainty. Some of that uncertainty is <strong>inherent</strong>, because biology is polygenic, context-dependent and shaped by environments that no database fully captures. Some of it can be reduced through larger and more diverse reference samples, functional experiments and the steady reclassification of variants as evidence accumulates. Until then, results labelled uncertain should be treated as open questions rather than answers, and clinicians must explain them honestly without implying either reassurance or alarm.</p>"
+          },
+          "suggestion": "<p><b>Để hoàn thành tốt phần đọc hiểu này, bạn có thể áp dụng các chiến thuật giải chi tiết sau:</b></p><ul><li><b>Dạng câu hỏi Ý chính (R4Q1) & Mục đích tác giả (R4Q10):</b> Sử dụng kỹ năng <b>Skimming</b> (Đọc lướt). Đoạn 1 mở bài đặt vấn đề: việc đọc ADN không đồng nghĩa với việc hiểu ý nghĩa của nó và sự không chắc chắn vẫn tồn tại; các đoạn 2-5 phân tích các biến thể ý nghĩa chưa rõ (VUS), hậu quả tâm lý xã hội và sự thiên vị sắc tộc trong bộ gen tham chiếu; đoạn 6-7 thảo luận về tính đa gen (polygenicity) và kết luận rằng sự không chắc chắn mang tính tự nhiên nhưng có thể cải thiện qua thời gian. Do đó, bài viết tập trung giải thích lý do tại sao các biến thể gen vẫn khó phiên giải trong thực tế, tránh chọn các đáp án mang tính cực đoan hoặc hẹp hòi.</li><li><b>Dạng câu hỏi Chi tiết (R4Q2, R4Q5, R4Q8):</b> Sử dụng kỹ năng <b>Scanning</b> (Đọc quét từ khóa).<ul><li>Với <b>R4Q2</b>, định vị đoạn 2 để hiểu bối cảnh trước các hướng dẫn năm 2015 của ACMG: các phòng thí nghiệm tự áp dụng tiêu chuẩn riêng của họ để phân loại biến thể (they applied their own criteria to classify variants).</li><li>Với <b>R4Q5</b>, quét từ khóa \"2015 UK survey\" ở đoạn 4 để tìm kết quả khảo sát: nhiều chuyên gia không chắc chắn về ý nghĩa lâm sàng của kết quả VUS (many specialists were unsure what a VUS result means clinically).</li><li>Với <b>R4Q8</b>, đối chiếu các chi tiết được liệt kê ở đoạn 6 gồm: những người chỉ trích cho rằng các nghiên cứu sinh đôi phóng đại ảnh hưởng di truyền, hàng ngàn biến thể phổ biến có tác động nhỏ cùng định hình một tính trạng, các tương tác giữa các gen được đề xuất là lời giải thích. Chi tiết về \"một gen đơn lẻ giải thích hầu hết sự khác biệt về chiều cao ở người trưởng thành\" hoàn toàn không được đề cập (thực tế bài viết nói về hàng nghìn biến thể phổ biến).</li></ul></li><li><b>Dạng câu hỏi Từ vựng theo ngữ cảnh (R4Q3, R4Q7):</b> Dựa vào <b>Context Clues</b> (Manh mối ngữ cảnh).<ul><li>Với <b>R4Q3</b>, từ <b>\"provisional\"</b> ở đoạn 3 mô tả các nhãn VUS mang tính tạm thời vì chúng thường được phân loại lại khi có thêm bằng chứng tích lũy, đồng nghĩa với \"subject to revision\".</li><li>Với <b>R4Q7</b>, từ <b>\"inherent\"</b> ở đoạn 7 đi liền với việc sinh học mang tính đa gen và phụ thuộc vào bối cảnh, thể hiện sự vốn có, tự nhiên bên trong, đồng nghĩa với \"naturally built in\".</li></ul></li><li><b>Dạng câu hỏi Điền câu (Sentence Insertion - R4Q4):</b> Đọc ngữ cảnh tại các vị trí ngoặc vuông ở đoạn 5. Vị trí <b>[3]</b> nằm ngay sau câu ví dụ về việc gán sai vị trí điều hòa từ một intron của gen FTO sang gen IRX3 mà không cơ sở dữ liệu nào dự đoán được. Câu cần điền (\"Sự gán sai như vậy cho thấy một cơ chế sinh học hợp lý có thể đánh lừa người phiên giải dễ dàng như thế nào\") liên kết hoàn hảo ở vị trí này để khái quát hóa ngay bài học từ ví dụ trước khi dẫn đến câu kết luận về các biến thể chưa được nghiên cứu ở phía sau.</li><li><b>Dạng câu hỏi Quy chiếu đại từ (R4Q6):</b> Đọc ngược câu chứa đại từ <b>\"whose\"</b> ở đoạn 6. Mệnh đề trước nhắc đến \"thousands of common variants\" (hàng nghìn biến thể phổ biến) có tác động cá nhân rất nhỏ, từ đó quy chiếu thẳng đến nhóm biến thể phổ biến này (common variants).</li><li><b>Dạng câu hỏi Suy luận (R4Q9):</b> Tổng hợp thông tin từ các đoạn 3, 4 và 5: các bộ gen tham chiếu chủ yếu từ người châu Âu khiến nhóm phi châu Âu chịu kết quả VUS nhiều hơn, và người có trình độ đọc viết y tế thấp hơn cũng khó nắm bắt kết quả hơn, từ đó suy luận rằng các kết quả không chắc chắn có thể rơi nặng nề nhất vào bệnh nhân phi châu Âu và ít biết chữ hơn.</li></ul><p><b>Lời khuyên:</b> Hãy ưu tiên giải quyết các câu hỏi định vị nhanh (từ vựng, quy chiếu, chi tiết đoạn) trước để tích lũy điểm số, sau đó tập trung phân tích kỹ ngữ cảnh cho câu hỏi điền câu và các câu hỏi tổng hợp ý nghĩa để đạt kết quả hoàn hảo.</p>",
+          "questions": [
+            {
+              "id": "R4Q1",
+              "type": "mcq",
+              "question": "<span>Which statement best summarises the passage?</span>",
+              "options": [
+                "Genomic testing has solved the interpretation problem for nearly every inherited disease",
+                "Genomic interpretation remains uncertain because variants, ancestries and complex traits resist simple classification",
+                "Uncertain variants are caused by laboratory errors that new machines will eliminate",
+                "European genomes alone explain why some patients receive uncertain genetic test results"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q2",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did laboratories do before the 2015 guidelines?</span>",
+              "options": [
+                "They shared a single database of variants across hospitals worldwide",
+                "They refused to report any variant with incomplete evidence",
+                "They classified variants only by comparing them with European genomes",
+                "They applied their own criteria to classify variants"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q3",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"provisional\"</strong> in paragraph 3 is closest in meaning to _______.</span>",
+              "options": [
+                "subject to revision",
+                "permanently fixed",
+                "easily ignored",
+                "widely trusted"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q4",
+              "type": "mcq",
+              "question": "<span>Which of the following square brackets <strong>[1]</strong>, <strong>[2]</strong>, <strong>[3]</strong>, or <strong>[4]</strong> best indicates where the following sentence could be added? 'Such a misattribution shows how easily a plausible biological mechanism can mislead interpreters.'</span>",
+              "options": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q5",
+              "type": "mcq",
+              "question": "<span>According to the passage, what did the 2015 UK survey find?</span>",
+              "options": [
+                "Patients with high literacy rejected every VUS result after genetic counselling",
+                "Many specialists were unsure what a VUS result means clinically",
+                "Most specialists had never ordered a test for breast cancer",
+                "A family history made every VUS easy to explain"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "R4Q6",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"whose\"</strong> in paragraph 6 refers to _______.</span>",
+              "options": [
+                "rare mutations",
+                "twin studies",
+                "candidate genes",
+                "common variants"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q7",
+              "type": "mcq",
+              "question": "<span>The word <strong>\"inherent\"</strong> in paragraph 7 is closest in meaning to _______.</span>",
+              "options": [
+                "recently added",
+                "easily avoided",
+                "naturally built in",
+                "rarely present"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "R4Q8",
+              "type": "mcq",
+              "question": "<span>According to the passage, which of the following is <b class='uppercase'>NOT</b> mentioned?</span>",
+              "options": [
+                "A single gene explaining most differences in adult height",
+                "Critics arguing that twin studies overstated the genetic influence on traits",
+                "Thousands of common variants of tiny effect jointly shaping one trait",
+                "Interactions between genes offered as a possible explanation for the gap"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "R4Q9",
+              "type": "mcq",
+              "question": "<span>Which of the following can be inferred from paragraphs 3, 4, and 5 about uncertain variants?</span>",
+              "options": [
+                "Every uncertain variant will eventually be reclassified as harmless by new research",
+                "Clinician training alone would remove the distress caused by uncertain results",
+                "European ancestry causes uncertain results because European genomes contain more disease variants",
+                "Uncertain results may therefore fall most heavily on non-European and less literate patients"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "R4Q10",
+              "type": "mcq",
+              "question": "<span>What is the author's main purpose in the passage?</span>",
+              "options": [
+                "To argue that patient sequencing should stop until every variant is understood",
+                "To explain why genomic variants remain hard to interpret in practice",
+                "To show that twin studies were proved wrong by genomic research",
+                "To describe how the Human Genome Project was finally completed"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "writing",
+      "label": "Writing",
+      "timeLimit": 60,
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "email",
+          "formatType": "informal",
+          "minWords": 120,
+          "title": "<p class='mb-1'>You should spend about 20 minutes on this task. You received an email from your English friend, Emma.</p> She is planning to visit Vietnam during her next holiday and wants your advice before booking her trip.",
+          "content": "<p class='mb-1'>I finally have a chance to visit Vietnam next month. I know you know your country very well, so I really need your suggestions before I make my travel plan.</p><ul><li>Recommend some Vietnamese dishes that I should try and explain why they are special.</li><li>Suggest some interesting places or activities that I should experience during my trip.</li><li>Give me advice on which destinations are worth visiting and any useful travel tips.</li></ul>",
+          "description": "Write an email responding to Emma. You should write at least 120 words. You don't need to include your name or addresses. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng đề:</strong></p><ul><li>Đây là dạng Informal Email gửi cho một người bạn nước ngoài.</li><li>Giọng văn thân thiện, tự nhiên, không quá trang trọng.</li><li>Cần trả lời đầy đủ ba yêu cầu: món ăn, hoạt động vui chơi và địa điểm du lịch.</li><li>Viết tối thiểu 120 từ, nên đạt khoảng 140–170 từ.</li><li>Nên bổ sung lý do và ví dụ thay vì chỉ liệt kê tên địa điểm.</li><li>Đảm bảo các ý được liên kết mạch lạc.</li></ul><p><strong>2. Cách xây dựng bố cục logic (Organization):</strong></p><ul><li>Greeting: Dear Emma,</li><li>Opening: Thanks for your email. I'm glad that you are coming to Vietnam.</li><li>Body 1: Giới thiệu các món ăn nổi tiếng và lý do nên thử.</li><li>Body 2: Gợi ý hoạt động giải trí và trải nghiệm văn hóa.</li><li>Body 3: Đề xuất điểm đến phù hợp cùng lời khuyên khi du lịch.</li><li>Closing: I hope you will have an unforgettable trip.</li><li>Sign-off: Best wishes,</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì hiện tại đơn để mô tả sự thật.</li><li>Dùng thì tương lai khi nói về chuyến đi của bạn.</li><li>Kết hợp câu đơn và câu phức.</li><li>Giải thích vì sao bạn đưa ra từng gợi ý.</li><li>Tránh lặp lại từ very hoặc good quá nhiều.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Local cuisine - Ẩm thực địa phương.</li><li>Traditional dish - Món ăn truyền thống.</li><li>Street food - Đồ ăn đường phố.</li><li>Tourist attraction - Điểm tham quan.</li><li>Breathtaking scenery - Phong cảnh tuyệt đẹp.</li><li>Cultural experience - Trải nghiệm văn hóa.</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>First of all - Trước hết.</li><li>Besides - Bên cạnh đó.</li><li>Moreover - Hơn nữa.</li><li>For example - Ví dụ.</li><li>Finally - Cuối cùng.</li></ul><p><strong>Cách diễn đạt cảm xúc (Expressing feelings):</strong></p><ul><li>I'm sure you'll love...</li><li>I highly recommend...</li><li>You'll definitely enjoy...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không trả lời đủ ba ý của đề.</li><li>Liệt kê địa điểm nhưng không giải thích.</li><li>Dùng ngôn ngữ quá trang trọng.</li></ul><p><strong>5. Cách kiểm tra bài trong 2 phút cuối:</strong></p><ul><li>Đếm số từ.</li><li>Kiểm tra đủ mở bài và kết bài.</li><li>Kiểm tra lỗi chia động từ và chính tả.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Hãy viết như đang thực sự tư vấn cho một người bạn.</li><li>Ưu tiên trả lời đầy đủ yêu cầu hơn là sử dụng cấu trúc quá khó.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "essay",
+          "formatType": "opinion",
+          "minWords": 250,
+          "title": "You should spend about 40 minutes on this task.",
+          "content": "<p class='mb-1'>In recent years, an increasing number of people have chosen to travel during the Tet holiday instead of visiting relatives and celebrating at home.</p><p class='mb-1'>Some people believe this trend reflects a positive change in modern lifestyles, while others argue that it weakens traditional family values.</p><p class='mb-1'><strong>Do you think this trend is positive or negative? Give reasons for your answer and include any relevant examples from your own knowledge or experience.</strong></p>",
+          "description": "Write an essay to an educated reader to give your opinion on whether travelling during the Tet holiday instead of visiting relatives is a positive or negative trend. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfilment, Organization, Vocabulary and Grammar.",
+          "suggestion": "<p><strong>1. Phân tích đề bài và xác định dạng bài:</strong></p><ul><li>Đây là dạng Opinion Essay.</li><li>Bạn phải nêu rõ quan điểm tích cực hay tiêu cực.</li><li>Quan điểm phải nhất quán từ mở bài đến kết luận.</li><li>Có thể thừa nhận mặt còn lại nhưng không được thay đổi lập trường.</li><li>Viết tối thiểu 250 từ.</li><li>Mỗi luận điểm cần có giải thích và ví dụ.</li></ul><p><strong>2. Cách xây dựng bố cục (Organization):</strong></p><ul><li>Introduction: Paraphrase đề và nêu thesis.</li><li>Body 1: Luận điểm mạnh nhất.</li><li>Body 2: Luận điểm thứ hai cùng ví dụ.</li><li>Có thể thêm đoạn phản biện ngắn nếu cần.</li><li>Conclusion: Khẳng định lại quan điểm.</li><li>Ví dụ mở bài: I believe that this is an overall positive trend.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Vocabulary & Grammar):</strong></p><ul><li>Sử dụng thì hiện tại đơn để trình bày quan điểm.</li><li>Phát triển ý theo mô hình Topic sentence - Explanation - Example.</li><li>Tránh lặp lại travel và Tet bằng cách paraphrase.</li><li>Sử dụng câu phức với because, although, while.</li><li>Đưa ví dụ thực tế để tăng tính thuyết phục.</li></ul><p><strong>Từ vựng quan trọng:</strong></p><ul><li>Family reunion - Sum họp gia đình.</li><li>Traditional values - Giá trị truyền thống.</li><li>Domestic tourism - Du lịch nội địa.</li><li>Quality time - Thời gian chất lượng.</li><li>Work-life balance - Cân bằng công việc và cuộc sống.</li><li>Cultural heritage - Di sản văn hóa.</li></ul><p><strong>Từ nối (Linking words):</strong></p><ul><li>Firstly - Thứ nhất.</li><li>In addition - Hơn nữa.</li><li>However - Tuy nhiên.</li><li>As a result - Kết quả là.</li><li>For instance - Chẳng hạn.</li><li>In conclusion - Kết luận.</li></ul><p><strong>Diễn đạt lại ý (Paraphrasing):</strong></p><ul><li>Holiday travel instead of family visits.</li><li>Travelling during the Lunar New Year.</li><li>Choosing vacations over traditional celebrations.</li></ul><p><strong>Cách diễn đạt ý kiến / so sánh / giải pháp:</strong></p><ul><li>From my perspective...</li><li>I firmly believe that...</li><li>Although this trend has some drawbacks, its benefits are greater.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không nêu rõ quan điểm.</li><li>Viết hai mặt nhưng không kết luận.</li><li>Luận điểm thiếu ví dụ minh họa.</li></ul><p><strong>5. Cách kiểm tra bài trong 3–5 phút cuối:</strong></p><ul><li>Kiểm tra thesis statement.</li><li>Kiểm tra sự thống nhất của quan điểm.</li><li>Sửa lỗi ngữ pháp và chính tả.</li></ul><p><strong>6. Tư duy làm bài:</strong></p><ul><li>Tập trung phát triển ít ý nhưng phân tích sâu.</li><li>Ưu tiên tính logic và mạch lạc hơn từ vựng quá phức tạp.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "speaking",
+      "label": "Speaking",
+      "tasks": [
+        {
+          "id": "part1",
+          "type": "social_interaction",
+          "timeLimit": 3,
+          "topics": [
+            "parties",
+            "planning"
+          ],
+          "questions": [
+            "Do you enjoy going to parties? Why or why not?",
+            "What kind of party do you like the most?",
+            "Can you tell me about a memorable party you have attended?",
+            "Do you like planning things in advance? Why or why not?",
+            "What do you usually plan before going on a trip or attending an event?",
+            "Do you think planning is important in daily life? Why?"
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Part 1 kéo dài khoảng 3 phút với 6 câu hỏi nhằm kiểm tra khả năng giao tiếp tự nhiên, phản xạ và diễn đạt ý kiến cá nhân.</li><li><strong>Topic A (Party):</strong> Ba câu đầu hỏi về sở thích tham gia tiệc, loại tiệc yêu thích và trải nghiệm cá nhân.</li><li><strong>Topic B (Planning):</strong> Ba câu sau tập trung vào thói quen lập kế hoạch, những việc thường chuẩn bị và vai trò của việc lên kế hoạch.</li><li>Giám khảo đánh giá độ trôi chảy, vốn từ, ngữ pháp và phát âm.</li><li>Nên trả lời khoảng 25–35 giây cho mỗi câu, cân bằng thời gian giữa hai chủ đề.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc ARE: Answer → Reason → Example.</li><li><strong>Ví dụ Topic A:</strong> I enjoy birthday parties because they give me a chance to meet my friends and relax after studying.</li><li><strong>Ví dụ Topic B:</strong> I usually make a plan before travelling because it helps me save time and money.</li><li>Luôn tự hỏi Why hoặc Can you give an example? để mở rộng câu trả lời.</li><li>Khi chuyển ý có thể dùng: Speaking of that, it reminds me of...</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng các cụm đệm như Well, Actually, To be honest để tránh ngập ngừng.</li><li>Hiện tại đơn cho thói quen, quá khứ đơn khi kể trải nghiệm về một bữa tiệc.</li><li>Nếu quên từ hãy diễn đạt bằng từ đơn giản thay vì dừng lại.</li><li>Vocabulary Topic A: celebrate a special occasion, throw a party, have a great time, social gathering.</li><li>Vocabulary Topic B: make a schedule, stay organized, prepare in advance, avoid unexpected problems.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>celebrate with friends – ăn mừng cùng bạn bè</li><li>special occasion – dịp đặc biệt</li><li>have a great time – có khoảng thời gian vui vẻ</li><li>plan ahead – lên kế hoạch trước</li><li>manage my time – quản lý thời gian</li><li>be well-prepared – chuẩn bị kỹ lưỡng</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>First of all</li><li>Besides</li><li>For example</li><li>As a result</li><li>Finally</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I personally think... Ví dụ: I personally think parties help people strengthen relationships.</li><li>From my point of view...</li><li>If you ask me...</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Trả lời Yes hoặc No rồi dừng lại.</li><li>Chỉ kể tên loại tiệc mà không giải thích lý do.</li><li>Nói chung chung về planning mà không đưa ví dụ thực tế.</li><li>Dùng sai thì khi kể trải nghiệm.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Dùng câu đệm: That is an interesting question. Let me think for a second.</li><li>Nếu bí ý về party hãy kể về sinh nhật, lễ tốt nghiệp hoặc họp mặt gia đình.</li><li>Nếu bí ý về planning hãy nói về việc chuẩn bị cho chuyến đi hoặc kỳ thi.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Hãy nói như đang trò chuyện với giám khảo.</li><li>Giữ sự tự nhiên và mạch lạc quan trọng hơn dùng từ khó.</li><li>Sau khi kết thúc Topic A hãy chuyển sang Topic B với tâm lý thoải mái.</li></ul>"
+        },
+        {
+          "id": "part2",
+          "type": "solution_discussion",
+          "timeLimit": 4,
+          "situation": "<p class='mb-1'>Your 10-year-old nephew is on summer vacation, and you want to take him out for a fun day.</p><p class='mb-1'>You are considering the following options:</p><ul><li>Option 1: Take him to a park</li><li>Option 2: Take him to a shopping mall</li><li>Option 3: Take him to the cinema</li></ul><p class='mb-2'>Choose the best option and explain your reasons.</p>",
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Đây là dạng lựa chọn giải pháp với ba phương án phù hợp cho trẻ em.</li><li>Bạn cần so sánh ưu và nhược điểm của từng lựa chọn trước khi quyết định.</li><li>Thời gian khoảng 4 phút, nên dành khoảng 1 phút chuẩn bị.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc I-C-E: Introduction → Comparison → Ending.</li><li>Option 1: Công viên giúp trẻ vận động, gần gũi thiên nhiên nhưng phụ thuộc thời tiết.</li><li>Option 2: Trung tâm thương mại có nhiều hoạt động nhưng khá đông và tốn chi phí.</li><li>Option 3: Rạp chiếu phim thú vị, thư giãn nhưng ít tương tác và vận động.</li><li>Liên hệ đến nhu cầu của một đứa trẻ 10 tuổi để lập luận.</li><li>Dùng từ nối để chuyển giữa ưu và nhược điểm.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>So sánh trực tiếp các lựa chọn.</li><li>Dùng hiện tại đơn và điều kiện loại 2 khi giả định.</li><li>Nếu quên từ shopping mall có thể nói a large place with many shops.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>spend quality time – dành thời gian chất lượng</li><li>outdoor activities – hoạt động ngoài trời</li><li>keep children active – giúp trẻ năng động</li><li>educational experience – trải nghiệm mang tính giáo dục</li><li>have fun together – vui chơi cùng nhau</li><li>create happy memories – tạo kỷ niệm đẹp</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>Firstly</li><li>However</li><li>On the other hand</li><li>Therefore</li><li>In conclusion</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I would choose the park because...</li><li>Compared with the cinema...</li><li>In the long run, ... is a better choice.</li></ul><p><strong>4. Các lỗi thường gặp:</strong></p><ul><li>Không phân tích cả ba lựa chọn.</li><li>Lặp lại good hoặc fun quá nhiều.</li><li>Không đưa ra quyết định cuối cùng.</li></ul><p><strong>5. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Phân tích theo tiêu chí chi phí, sức khỏe và mức độ thú vị.</li><li>Dùng câu đệm: Let's look at this option from another perspective.</li><li>Nếu bí ở một lựa chọn hãy chuyển sang lựa chọn khác rồi quay lại.</li></ul><p><strong>6. Tư duy làm bài nói:</strong></p><ul><li>Đặt mình vào vị trí người chăm sóc trẻ.</li><li>Chọn phương án mang lại lợi ích lâu dài thay vì chỉ giải trí.</li></ul>"
+        },
+        {
+          "id": "part3",
+          "type": "topic_development",
+          "timeLimit": 5,
+          "topic": "How Parents Influence Their Children",
+          "mindmap": {
+            "title": "Parents' Influence",
+            "ideas": [
+              "Attitudes and beliefs",
+              "Behaviour and communication",
+              "Children's personality and future development",
+              "[your own ideas]"
+            ]
+          },
+          "media": {
+            "image": ""
+          },
+          "followUp": [
+            "What should parents do to become good role models for their children?",
+            "Do you think schools or parents have a greater influence on children? Why?",
+            "Can children influence their parents? Give some examples."
+          ],
+          "suggestion": "<p><strong>1. Phân tích đề bài:</strong></p><ul><li>Chủ đề yêu cầu trình bày cách cha mẹ ảnh hưởng đến sự phát triển của con cái.</li><li>Ba nhánh chính gồm thái độ, hành vi và cách ứng xử; nhánh cuối nên bổ sung ý tưởng như việc dành thời gian cho con hoặc giáo dục bằng tấm gương.</li><li>Khoảng 3 phút cho bài nói chính và phần còn lại cho câu hỏi phụ.</li></ul><p><strong>2. Cách xây dựng bố cục khi nói (Organization):</strong></p><ul><li>Sử dụng cấu trúc IDEA: Introduction → Detail → Example → Wrap up.</li><li><strong>Ví dụ mở bài:</strong> Today I would like to talk about how parents influence their children in many aspects of life.</li><li><strong>Ví dụ ý cá nhân:</strong> I believe parents should spend more quality time with their children because children learn by observing adults.</li><li>Mỗi nhánh nên có một ví dụ thực tế.</li><li>Đi theo mindmap để tránh bỏ sót ý.</li></ul><p><strong>3. Chiến lược đạt điểm cao (Fluency, Vocabulary & Grammar):</strong></p><ul><li>Dùng từ nối để chuyển giữa các ý.</li><li>Hiện tại đơn phù hợp để nói về sự thật chung.</li><li>Có thể thay influence bằng shape, affect hoặc play an important role in.</li></ul><p><strong>Cụm từ quan trọng nên dùng:</strong></p><ul><li>set a good example – làm gương tốt</li><li>shape children's personality – hình thành tính cách</li><li>develop good habits – hình thành thói quen tốt</li><li>family values – giá trị gia đình</li><li>positive behaviour – hành vi tích cực</li><li>emotional support – sự hỗ trợ tinh thần</li></ul><p><strong>Từ nối khi nói (Linking Words):</strong></p><ul><li>To begin with</li><li>Moreover</li><li>For example</li><li>As a result</li><li>Finally</li></ul><p><strong>Cách thể hiện quan điểm tự nhiên:</strong></p><ul><li>I strongly believe that parents have the biggest influence on children.</li><li>From my perspective...</li><li>If parents behave responsibly, children are more likely to do the same.</li></ul><p><strong>4. Gợi ý trả lời câu hỏi follow-up:</strong></p><ul><li>Cha mẹ nên làm gương tốt, dành thời gian trò chuyện và khuyến khích con.</li><li>Cả trường học và cha mẹ đều quan trọng nhưng cha mẹ có ảnh hưởng lâu dài hơn.</li><li>Trẻ cũng có thể ảnh hưởng đến cha mẹ, ví dụ giúp cha mẹ học công nghệ hoặc thay đổi lối sống.</li></ul><p><strong>5. Các lỗi thường gặp:</strong></p><ul><li>Chỉ liệt kê ý mà không giải thích.</li><li>Quên phát triển ý tưởng cá nhân.</li><li>Dành quá nhiều thời gian cho bài nói chính.</li></ul><p><strong>6. Chiến lược xử lý khi bí ý hoặc quên từ:</strong></p><ul><li>Liên hệ với trải nghiệm của bản thân hoặc gia đình.</li><li>Dùng câu đệm: That is a complex issue. If we look at it from a family perspective...</li><li>Nếu quên từ hãy mô tả bằng câu đơn giản.</li></ul><p><strong>7. Tư duy làm bài nói:</strong></p><ul><li>Luôn cân bằng giữa quan điểm cá nhân và ví dụ thực tế.</li><li>Đảm bảo các ý được liên kết logic.</li><li>Kết thúc bằng thông điệp tích cực về vai trò của cha mẹ trong sự phát triển của trẻ.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

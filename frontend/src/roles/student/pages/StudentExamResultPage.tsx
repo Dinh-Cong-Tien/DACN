@@ -1,15 +1,77 @@
 import React, { useMemo } from 'react';
 import { fireConfetti } from '@/shared/components/motion/confetti';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
-import { Clock, RotateCcw, Share2, Flag, CheckCircle2, XCircle } from 'lucide-react';
+import { Clock, RotateCcw, Share2, Flag, CheckCircle2, XCircle, PenLine, Mic, Hourglass } from 'lucide-react';
+import { countWords, isTaskQuestion } from '@/engines/exam/ExamTaskInput';
+import type { AttemptResult } from '@/shared/api/learner';
+import type { IQuestion } from '@toeic-vstep/shared';
 import { VocabCapture } from '@/shared/components/vocab/VocabCapture';
 import { ExamReview } from '@/roles/student/components/ExamReview';
+import { CompareAttempt, TypeBreakdown, VstepBandLadder } from '@/roles/student/components/ExamInsights';
 import { useDocumentTitle } from '@/shared/hooks';
 import { Button, PageHeader, RingProgress, EmptyState } from '@/shared/components/ui';
 import { useAttempt, useAttempts } from '@/shared/api/learner';
 import { errorMessage } from '@/shared/api/client';
 import { toast } from '@/shared/stores/uiStore';
 import { cn, examSetupQuery, formatDuration, getCorrectKey } from '@/shared/utils';
+
+/** Bài Viết / Nói trong đề: bài đã nộp, điểm + nhận xét của giáo viên (khi đã chấm), gợi ý làm bài */
+const TaskResults: React.FC<{ tasks: IQuestion[]; answers: AttemptResult['answers'] }> = ({ tasks, answers }) => (
+  <section className="mb-6 rounded-xl border border-slate-200 bg-white">
+    <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-slate-200 px-5 py-3">
+      <h2 className="font-semibold text-slate-900">Bài Viết & Nói</h2>
+      <span className="text-[12px] text-slate-500">Giáo viên chấm theo tiêu chí VSTEP, thang 10</span>
+    </div>
+    <ul className="divide-y divide-slate-200">
+      {tasks.map((q) => {
+        const a = answers.find((x) => x.questionId === q.id);
+        const essay = q.type === 'ESSAY';
+        const done = essay ? !!a?.textAnswer?.trim() : !!a?.audioUrl;
+        const min = q.taskConfig?.minWords;
+        return (
+          <li key={q.id} className="space-y-3 px-5 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="flex items-center gap-2 font-semibold text-slate-900">
+                {essay ? <PenLine className="h-4 w-4 text-slate-500" /> : <Mic className="h-4 w-4 text-slate-500" />}
+                {q.taskConfig?.title ?? (essay ? 'Bài viết' : 'Bài nói')}
+              </p>
+              {!done ? (
+                <span className="rounded-full bg-rose-500/10 px-2.5 py-0.5 text-[12px] font-semibold text-rose-600">Bỏ trống · 0 điểm</span>
+              ) : a?.grading ? (
+                <span className="rounded-full bg-emerald-500/10 px-2.5 py-0.5 text-[12px] font-semibold text-emerald-700">{a.grading.totalScore}/10 điểm</span>
+              ) : (
+                <span className="inline-flex items-center gap-1 rounded-full bg-slate-500/10 px-2.5 py-0.5 text-[12px] font-semibold text-slate-600">
+                  <Hourglass className="h-3 w-3" /> Chờ giáo viên chấm
+                </span>
+              )}
+            </div>
+            {done && essay && (
+              <div className="rounded-lg border border-slate-200 bg-slate-500/[0.04] p-3">
+                <p className="mb-1 text-[12px] text-slate-500">
+                  Bài làm · {countWords(a!.textAnswer!)} từ{min ? ` (tối thiểu ${min})` : ''}
+                </p>
+                <p className="line-clamp-6 whitespace-pre-line text-[14px] leading-relaxed text-slate-800">{a!.textAnswer}</p>
+              </div>
+            )}
+            {done && !essay && <audio src={a!.audioUrl!} controls className="w-full max-w-md" />}
+            {a?.grading?.feedback && (
+              <p className="text-[14px] text-slate-700">
+                <b className="text-slate-900">Nhận xét: </b>
+                {a.grading.feedback}
+              </p>
+            )}
+            {q.explanation && (
+              <details className="group text-[13px] text-slate-600">
+                <summary className="cursor-pointer font-semibold text-indigo-700">Xem gợi ý làm bài</summary>
+                <p className="mt-2 whitespace-pre-line leading-relaxed">{q.explanation}</p>
+              </details>
+            )}
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+);
 
 const barTone = (p: number) => (p >= 70 ? 'bg-emerald-500' : p >= 40 ? 'bg-amber-500' : 'bg-rose-500');
 
@@ -34,7 +96,11 @@ export const StudentExamResultPage: React.FC = () => {
   const test = payload?.test;
   const setup = payload?.attempt.setup;
   const practice = setup?.mode === 'PRACTICE' || (!!payload && payload.attempt.mode !== 'FULL');
-  const questions = useMemo(() => (test ? test.sections.flatMap((s) => s.questions) : []), [test]);
+  // Câu trắc nghiệm (chấm tự động) và bài Viết / Nói (giáo viên chấm) tách riêng
+  const all = useMemo(() => (test ? test.sections.flatMap((s) => s.questions) : []), [test]);
+  const questions = useMemo(() => all.filter((q) => !isTaskQuestion(q)), [all]);
+  const tasks = useMemo(() => all.filter((q) => isTaskQuestion(q)), [all]);
+  const objectiveSections = useMemo(() => (test ? test.sections.map((s) => ({ ...s, questions: s.questions.filter((q) => !isTaskQuestion(q)) })).filter((s) => s.questions.length) : []), [test]);
   useDocumentTitle(`Kết quả · ${test?.title ?? ''}`);
 
   const result = useMemo<ViewResult | null>(() => {
@@ -48,10 +114,10 @@ export const StudentExamResultPage: React.FC = () => {
       flagged: ans.filter((a) => a.isFlagged).map((a) => a.questionId),
       timeSpentSec: payload.result.summary.durationSec,
       correctCount: payload.result.summary.correct,
-      total: payload.result.summary.total,
-      bySection: test.sections.map((s) => ({ name: s.name, total: s.questions.length, correct: s.questions.filter((q) => correctSet.has(q.id)).length })),
+      total: tasks.length ? questions.length : payload.result.summary.total,
+      bySection: objectiveSections.map((s) => ({ name: s.name, total: s.questions.length, correct: s.questions.filter((q) => correctSet.has(q.id)).length })),
     };
-  }, [payload, test]);
+  }, [payload, test, tasks.length, questions.length, objectiveSections]);
 
   const pct = result ? Math.round((result.correctCount / Math.max(1, result.total)) * 100) : 0;
   React.useEffect(() => { if (result && pct >= 60) fireConfetti(); }, [pct, result]);
@@ -220,9 +286,16 @@ export const StudentExamResultPage: React.FC = () => {
         </div>
       </section>
 
+      {/* Phân tích sâu: bậc VSTEP · so với lần trước · theo dạng câu */}
+      {isVstep && !practice && !pending && <VstepBandLadder score={score} skills={skillScores} />}
+      {!practice && attemptId && <CompareAttempt current={summary} attemptId={attemptId} />}
+      <TypeBreakdown questions={questions} answers={result.answers} examType={test.examType} />
+
+      {tasks.length > 0 && <TaskResults tasks={tasks} answers={payload.result!.answers} />}
+
       <VocabCapture>
 
-      <ExamReview sections={test.sections} answers={result.answers} flagged={result.flagged} onOpenMistakes={() => navigate('/app/mistakes')} />
+      <ExamReview sections={objectiveSections} answers={result.answers} flagged={result.flagged} onOpenMistakes={() => navigate('/app/mistakes')} />
       </VocabCapture>
     </div>
   );

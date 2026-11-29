@@ -1,0 +1,568 @@
+{
+ "topic": "Technology",
+ "slug": "technology",
+ "isHot": true,
+ "image": "/img/words/technology.webp",
+ "words": [
+  {
+   "vocabulary": "Data breach",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈdeɪtə briːtʃ/",
+   "viWord": "Rò rỉ dữ liệu",
+   "sentenceSample": "The data breach exposed the personal information of millions of customers and severely damaged the company's reputation.",
+   "viSentenceSample": "Vụ rò rỉ dữ liệu đã để lộ thông tin cá nhân của hàng triệu khách hàng và gây tổn hại nghiêm trọng đến danh tiếng công ty."
+  },
+  {
+   "vocabulary": "Decentralisation",
+   "typeOfWord": "n",
+   "transcribed": "/diːˌsentrəlaɪˈzeɪʃən/",
+   "viWord": "Phi tập trung hóa",
+   "sentenceSample": "Decentralisation of internet services aims to reduce the control held by a small number of tech giants.",
+   "viSentenceSample": "Phi tập trung hóa các dịch vụ internet nhằm mục tiêu giảm bớt quyền kiểm soát của một số ít tập đoàn công nghệ lớn."
+  },
+  {
+   "vocabulary": "Generative AI",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈdʒenərətɪv eɪ aɪ/",
+   "viWord": "AI tạo sinh",
+   "sentenceSample": "Generative AI tools can now produce realistic images, music, and written content from simple text prompts.",
+   "viSentenceSample": "Các công cụ AI tạo sinh hiện có thể tạo ra hình ảnh, âm nhạc và nội dung văn bản thực tế chỉ từ các gợi ý văn bản đơn giản."
+  },
+  {
+   "vocabulary": "Phishing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈfɪʃɪŋ/",
+   "viWord": "Tấn công giả mạo",
+   "sentenceSample": "Phishing emails are designed to trick recipients into revealing passwords or clicking malicious links.",
+   "viSentenceSample": "Email tấn công giả mạo được thiết kế để lừa người nhận tiết lộ mật khẩu hoặc nhấp vào các liên kết độc hại."
+  },
+  {
+   "vocabulary": "Prototype",
+   "typeOfWord": "n",
+   "transcribed": "/ˈprəʊtətaɪp/",
+   "viWord": "Nguyên mẫu",
+   "sentenceSample": "Engineers built a working prototype of the device to test its functionality before mass production.",
+   "viSentenceSample": "Các kỹ sư đã chế tạo một nguyên mẫu hoạt động được của thiết bị để kiểm tra chức năng trước khi sản xuất hàng loạt."
+  },
+  {
+   "vocabulary": "Quantum computing",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkwɒntəm kəmˈpjuːtɪŋ/",
+   "viWord": "Điện toán lượng tử",
+   "sentenceSample": "Quantum computing promises to solve certain complex problems exponentially faster than classical computers.",
+   "viSentenceSample": "Điện toán lượng tử hứa hẹn giải quyết một số bài toán phức tạp nhanh hơn theo cấp số nhân so với máy tính cổ điển."
+  },
+  {
+   "vocabulary": "Ransomware",
+   "typeOfWord": "n",
+   "transcribed": "/ˈrænsəmweə/",
+   "viWord": "Phần mềm tống tiền",
+   "sentenceSample": "A ransomware attack paralysed the hospital's systems, forcing staff to revert to paper-based records.",
+   "viSentenceSample": "Một cuộc tấn công phần mềm tống tiền đã làm tê liệt hệ thống của bệnh viện, buộc nhân viên phải quay lại sử dụng hồ sơ giấy."
+  },
+  {
+   "vocabulary": "Semiconductor",
+   "typeOfWord": "n",
+   "transcribed": "/ˌsemikənˈdʌktə/",
+   "viWord": "Chất bán dẫn",
+   "sentenceSample": "The global shortage of semiconductors severely disrupted the automotive and consumer electronics industries.",
+   "viSentenceSample": "Sự thiếu hụt chất bán dẫn toàn cầu đã làm gián đoạn nghiêm trọng ngành ô tô và điện tử tiêu dùng."
+  },
+  {
+   "vocabulary": "Vulnerability",
+   "typeOfWord": "n",
+   "transcribed": "/ˌvʌlnərəˈbɪlɪti/",
+   "viWord": "Lỗ hổng bảo mật",
+   "sentenceSample": "Security researchers discovered a critical vulnerability in the operating system that could allow remote code execution.",
+   "viSentenceSample": "Các nhà nghiên cứu bảo mật phát hiện ra một lỗ hổng bảo mật nghiêm trọng trong hệ điều hành có thể cho phép thực thi mã từ xa."
+  },
+  {
+   "vocabulary": "Digital footprint",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈdɪdʒɪtəl ˈfʊtprɪnt/",
+   "viWord": "Dấu vết kỹ thuật số",
+   "sentenceSample": "Every time you browse the internet or use an app, you leave behind a digital footprint that can be tracked.",
+   "viSentenceSample": "Mỗi lần bạn duyệt internet hoặc sử dụng ứng dụng, bạn để lại một dấu vết kỹ thuật số có thể bị theo dõi."
+  },
+  {
+   "vocabulary": "Edge computing",
+   "typeOfWord": "phrase",
+   "transcribed": "/edʒ kəmˈpjuːtɪŋ/",
+   "viWord": "Điện toán biên",
+   "sentenceSample": "Edge computing processes data closer to the source, reducing latency and bandwidth usage in IoT systems.",
+   "viSentenceSample": "Điện toán biên xử lý dữ liệu gần nguồn hơn, giảm độ trễ và mức sử dụng băng thông trong các hệ thống IoT."
+  },
+  {
+   "vocabulary": "Iteration",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪtəˈreɪʃən/",
+   "viWord": "Vòng lặp phát triển",
+   "sentenceSample": "Each iteration of the product brought meaningful improvements based on user feedback and testing results.",
+   "viSentenceSample": "Mỗi vòng lặp phát triển của sản phẩm mang lại những cải tiến đáng kể dựa trên phản hồi người dùng và kết quả kiểm thử."
+  },
+  {
+   "vocabulary": "Privacy policy",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈprɪvəsi ˈpɒlɪsi/",
+   "viWord": "Chính sách bảo mật",
+   "sentenceSample": "Users rarely read the privacy policy before agreeing to share their personal data with an application.",
+   "viSentenceSample": "Người dùng hiếm khi đọc chính sách bảo mật trước khi đồng ý chia sẻ dữ liệu cá nhân của họ với một ứng dụng."
+  },
+  {
+   "vocabulary": "Two-factor authentication",
+   "typeOfWord": "phrase",
+   "transcribed": "/tuː ˈfæktər ɔːˌθentɪˈkeɪʃən/",
+   "viWord": "Xác thực hai yếu tố",
+   "sentenceSample": "Enabling two-factor authentication significantly reduces the risk of unauthorised access to your accounts.",
+   "viSentenceSample": "Bật xác thực hai yếu tố giúp giảm đáng kể nguy cơ truy cập trái phép vào tài khoản của bạn."
+  },
+  {
+   "vocabulary": "Obsolete",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɒbsəˈliːt/",
+   "viWord": "Lạc hậu/lỗi thời",
+   "sentenceSample": "Many traditional skills have become obsolete as software increasingly takes over routine tasks.",
+   "viSentenceSample": "Nhiều kỹ năng truyền thống đã trở nên lạc hậu khi phần mềm ngày càng đảm nhận các công việc thường nhật."
+  },
+  {
+   "vocabulary": "Glitch",
+   "typeOfWord": "n",
+   "transcribed": "/ɡlɪtʃ/",
+   "viWord": "Lỗi nhỏ tạm thời",
+   "sentenceSample": "A software glitch caused the app to crash repeatedly until the update was released.",
+   "viSentenceSample": "Một lỗi nhỏ tạm thời trong phần mềm đã khiến ứng dụng bị treo liên tục cho đến khi bản cập nhật được phát hành."
+  },
+  {
+   "vocabulary": "Streamline",
+   "typeOfWord": "v",
+   "transcribed": "/ˈstriːmlaɪn/",
+   "viWord": "Tinh giản",
+   "sentenceSample": "The new software was designed to streamline the company's order processing system.",
+   "viSentenceSample": "Phần mềm mới được thiết kế để tinh giản hệ thống xử lý đơn hàng của công ty."
+  },
+  {
+   "vocabulary": "Digitize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdɪdʒɪtaɪz/",
+   "viWord": "Số hóa",
+   "sentenceSample": "The library spent years digitizing its archive of historical documents.",
+   "viSentenceSample": "Thư viện đã dành nhiều năm để số hóa kho lưu trữ tài liệu lịch sử của mình."
+  },
+  {
+   "vocabulary": "Proprietary",
+   "typeOfWord": "adj",
+   "transcribed": "/prəˈpraɪətəri/",
+   "viWord": "Thuộc sở hữu riêng",
+   "sentenceSample": "The company uses proprietary software that cannot be modified or shared without a license.",
+   "viSentenceSample": "Công ty sử dụng phần mềm thuộc sở hữu riêng không thể chỉnh sửa hoặc chia sẻ mà không có giấy phép."
+  },
+  {
+   "vocabulary": "Compatibility",
+   "typeOfWord": "n",
+   "transcribed": "/kəmˌpætəˈbɪlɪti/",
+   "viWord": "Tính tương thích",
+   "sentenceSample": "Before installing the update, check the compatibility of your device with the new operating system.",
+   "viSentenceSample": "Trước khi cài đặt bản cập nhật, hãy kiểm tra tính tương thích của thiết bị với hệ điều hành mới."
+  },
+  {
+   "vocabulary": "Cryptocurrency",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkrɪptoʊˈkʌrənsi/",
+   "viWord": "Tiền điện tử",
+   "sentenceSample": "The value of cryptocurrency can fluctuate dramatically within a single day.",
+   "viSentenceSample": "Giá trị của tiền điện tử có thể biến động mạnh chỉ trong một ngày."
+  },
+  {
+   "vocabulary": "Drone",
+   "typeOfWord": "n",
+   "transcribed": "/droʊn/",
+   "viWord": "Thiết bị bay không người lái",
+   "sentenceSample": "Delivery companies are experimenting with drones to speed up shipments in remote areas.",
+   "viSentenceSample": "Các công ty giao hàng đang thử nghiệm thiết bị bay không người lái để rút ngắn thời gian giao hàng ở các khu vực xa xôi."
+  },
+  {
+   "vocabulary": "Outage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈaʊtɪdʒ/",
+   "viWord": "Sự cố mất kết nối",
+   "sentenceSample": "A nationwide internet outage left millions of users unable to access online services for hours.",
+   "viSentenceSample": "Sự cố mất kết nối internet trên toàn quốc đã khiến hàng triệu người dùng không thể truy cập các dịch vụ trực tuyến trong nhiều giờ."
+  },
+  {
+   "vocabulary": "Breakthrough",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbreɪkθruː/",
+   "viWord": "Bước đột phá",
+   "sentenceSample": "Scientists announced a major breakthrough in battery technology that could double smartphone battery life.",
+   "viSentenceSample": "Các nhà khoa học đã công bố một bước đột phá lớn trong công nghệ pin có thể tăng gấp đôi thời lượng pin điện thoại."
+  },
+  {
+   "vocabulary": "Disruptive",
+   "typeOfWord": "adj",
+   "transcribed": "/dɪsˈrʌptɪv/",
+   "viWord": "Mang tính đột phá",
+   "sentenceSample": "Ride-hailing apps were a disruptive innovation that transformed the traditional taxi industry.",
+   "viSentenceSample": "Các ứng dụng gọi xe là một sự đổi mới mang tính đột phá đã làm thay đổi ngành công nghiệp taxi truyền thống."
+  },
+  {
+   "vocabulary": "Interoperability",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntərˌɒpərəˈbɪlɪti/",
+   "viWord": "Khả năng liên kết hoạt động",
+   "sentenceSample": "Interoperability between different software platforms allows users to share data seamlessly.",
+   "viSentenceSample": "Khả năng liên kết hoạt động giữa các nền tảng phần mềm khác nhau cho phép người dùng chia sẻ dữ liệu một cách liền mạch."
+  },
+  {
+   "vocabulary": "Cutting-edge",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkʌtɪŋ ɛdʒ/",
+   "viWord": "Tiên tiến nhất",
+   "sentenceSample": "The laboratory is equipped with cutting-edge technology used to research renewable energy sources.",
+   "viSentenceSample": "Phòng thí nghiệm được trang bị công nghệ tiên tiến nhất dùng để nghiên cứu các nguồn năng lượng tái tạo."
+  },
+  {
+   "vocabulary": "Tech-savvy",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈtɛk ˈsævi/",
+   "viWord": "Am hiểu công nghệ",
+   "sentenceSample": "Tech-savvy employees adapted quickly to the new digital workflow, while others required additional training.",
+   "viSentenceSample": "Những nhân viên am hiểu công nghệ đã thích nghi nhanh chóng với quy trình làm việc số mới, trong khi những người khác cần được đào tạo thêm."
+  },
+  {
+   "vocabulary": "Ubiquitous",
+   "typeOfWord": "adj",
+   "transcribed": "/juːˈbɪkwɪtəs/",
+   "viWord": "Có mặt ở mọi nơi",
+   "sentenceSample": "Smartphones have become so ubiquitous that it is rare to see someone without one.",
+   "viSentenceSample": "Điện thoại thông minh đã trở nên có mặt ở mọi nơi đến mức hiếm khi thấy ai không có một chiếc."
+  },
+  {
+   "vocabulary": "Ephemeral",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈfɛmərəl/",
+   "viWord": "Tồn tại ngắn ngủi",
+   "sentenceSample": "Many viral trends on social media are ephemeral, disappearing within days.",
+   "viSentenceSample": "Nhiều xu hướng lan truyền trên mạng xã hội chỉ tồn tại ngắn ngủi, biến mất trong vòng vài ngày."
+  },
+  {
+   "vocabulary": "Proliferation",
+   "typeOfWord": "n",
+   "transcribed": "/prəˌlɪfəˈreɪʃən/",
+   "viWord": "Sự lan rộng nhanh chóng",
+   "sentenceSample": "The proliferation of smart devices has raised new questions about data privacy.",
+   "viSentenceSample": "Sự lan rộng nhanh chóng của các thiết bị thông minh đã đặt ra những vấn đề mới về quyền riêng tư dữ liệu."
+  },
+  {
+   "vocabulary": "Mitigate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈmɪtɪɡeɪt/",
+   "viWord": "Giảm thiểu",
+   "sentenceSample": "Regular software updates help mitigate the risk of cyberattacks.",
+   "viSentenceSample": "Việc cập nhật phần mềm thường xuyên giúp giảm thiểu bị tấn công mạng."
+  },
+  {
+   "vocabulary": "Exploit",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɛksplɔɪt/",
+   "viWord": "Đoạn mã khai thác lỗ hổng",
+   "sentenceSample": "Hackers used an exploit to gain unauthorized access to the company's servers.",
+   "viSentenceSample": "Tin tặc đã sử dụng một đoạn mã khai thác lỗ hổng để truy cập trái phép vào máy chủ của công ty."
+  },
+  {
+   "vocabulary": "Decentralized",
+   "typeOfWord": "adj",
+   "transcribed": "/diːˈsɛntrəlaɪzd/",
+   "viWord": "Phi tập trung",
+   "sentenceSample": "Decentralized networks distribute control across many participants rather than a single authority.",
+   "viSentenceSample": "Các mạng phi tập trung phân bổ quyền kiểm soát cho nhiều bên tham gia thay vì một cơ quan duy nhất."
+  },
+  {
+   "vocabulary": "Convergence",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈvɜːrdʒəns/",
+   "viWord": "Sự hội tụ",
+   "sentenceSample": "The convergence of telecommunications and computing has transformed how people communicate.",
+   "viSentenceSample": "Sự hội tụ của viễn thông và công nghệ máy tính đã làm thay đổi cách con người giao tiếp."
+  },
+  {
+   "vocabulary": "Deprecate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdɛprɪkeɪt/",
+   "viWord": "Loại bỏ dần",
+   "sentenceSample": "The company announced it would deprecate the old API in favour of a faster alternative.",
+   "viSentenceSample": "Công ty thông báo sẽ loại bỏ dần API cũ để thay bằng một giải pháp nhanh hơn."
+  },
+  {
+   "vocabulary": "Throughput",
+   "typeOfWord": "n",
+   "transcribed": "/ˈθruːpʊt/",
+   "viWord": "Thông lượng xử lý",
+   "sentenceSample": "Upgrading the network infrastructure significantly increased data throughput.",
+   "viSentenceSample": "Việc nâng cấp hạ tầng mạng đã làm tăng đáng kể thông lượng xử lý dữ liệu."
+  },
+  {
+   "vocabulary": "Obsolescence",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɒbsəˈlɛsəns/",
+   "viWord": "Sự lỗi thời",
+   "sentenceSample": "Planned obsolescence encourages consumers to replace devices more frequently than necessary.",
+   "viSentenceSample": "Sự lỗi thời có chủ đích khuyến khích người tiêu dùng thay thế thiết bị thường xuyên hơn mức cần thiết."
+  },
+  {
+   "vocabulary": "Interconnectedness",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪntərkəˈnɛktɪdnəs/",
+   "viWord": "Tính liên kết chặt chẽ",
+   "sentenceSample": "The interconnectedness of global supply chains means a single disruption can affect industries worldwide.",
+   "viSentenceSample": "Tính liên kết chặt chẽ của các chuỗi cung ứng toàn cầu có nghĩa là một sự gián đoạn nhỏ có thể ảnh hưởng đến các ngành công nghiệp trên toàn thế giới."
+  },
+  {
+   "vocabulary": "Synergy",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsɪnərdʒi/",
+   "viWord": "Sự hợp lực",
+   "sentenceSample": "The merger created synergy between the two companies' research teams.",
+   "viSentenceSample": "Việc sáp nhập đã tạo ra sự hợp lực giữa các nhóm nghiên cứu của hai công ty."
+  },
+  {
+   "vocabulary": "Net neutrality",
+   "typeOfWord": "phrase",
+   "transcribed": "/nɛt njuːˈtrælɪti/",
+   "viWord": "Tính trung lập của mạng",
+   "sentenceSample": "Net neutrality ensures that internet providers treat all data equally, without favouring certain services.",
+   "viSentenceSample": "Tính trung lập của mạng đảm bảo rằng các nhà cung cấp internet đối xử công bằng với mọi dữ liệu, không ưu tiên dịch vụ nào."
+  },
+  {
+   "vocabulary": "Bottleneck",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbɒtəlnɛk/",
+   "viWord": "Điểm nghẽn",
+   "sentenceSample": "The outdated server became a bottleneck that slowed down the entire system.",
+   "viSentenceSample": "Máy chủ lỗi thời đã trở thành điểm nghẽn làm chậm toàn bộ hệ thống."
+  },
+  {
+   "vocabulary": "Anonymize",
+   "typeOfWord": "v",
+   "transcribed": "/əˈnɒnɪmaɪz/",
+   "viWord": "Ẩn danh hóa",
+   "sentenceSample": "Researchers anonymize personal data before sharing it for academic studies.",
+   "viSentenceSample": "Các nhà nghiên cứu ẩn danh hóa dữ liệu cá nhân trước khi chia sẻ nó cho các nghiên cứu học thuật."
+  },
+  {
+   "vocabulary": "Crowdsourcing",
+   "typeOfWord": "n",
+   "transcribed": "/ˈkraʊdsɔːrsɪŋ/",
+   "viWord": "Huy động nguồn lực cộng đồng",
+   "sentenceSample": "The app relies on crowdsourcing to gather real-time traffic information from users.",
+   "viSentenceSample": "Ứng dụng dựa vào việc huy động nguồn lực cộng đồng để thu thập thông tin giao thông theo thời gian thực từ người dùng."
+  },
+  {
+   "vocabulary": "Disinformation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌdɪsɪnfərˈmeɪʃən/",
+   "viWord": "Thông tin sai lệch có chủ đích",
+   "sentenceSample": "Social media platforms are under pressure to limit the spread of disinformation.",
+   "viSentenceSample": "Các nền tảng mạng xã hội đang chịu áp lực phải hạn chế sự lan truyền của thông tin sai lệch có chủ đích."
+  },
+  {
+   "vocabulary": "Deepfake",
+   "typeOfWord": "n",
+   "transcribed": "/ˈdiːpfeɪk/",
+   "viWord": "Video/ảnh giả mạo bằng AI",
+   "sentenceSample": "Experts warn that deepfakes could be used to spread political misinformation.",
+   "viSentenceSample": "Các chuyên gia cảnh báo rằng video/ảnh giả mạo bằng AI có thể bị lợi dụng để lan truyền thông tin sai lệch về chính trị."
+  },
+  {
+   "vocabulary": "Bespoke",
+   "typeOfWord": "adj",
+   "transcribed": "/bɪˈspoʊk/",
+   "viWord": "Được thiết kế riêng theo yêu cầu",
+   "sentenceSample": "The firm developed a bespoke software solution tailored to the client's specific needs.",
+   "viSentenceSample": "Công ty đã phát triển một giải pháp phần mềm được thiết kế riêng theo yêu cầu phù hợp với nhu cầu cụ thể của khách hàng."
+  },
+  {
+   "vocabulary": "Legacy system",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈlɛɡəsi ˈsɪstəm/",
+   "viWord": "Hệ thống cũ",
+   "sentenceSample": "Many banks still rely on legacy systems that are decades old.",
+   "viSentenceSample": "Nhiều ngân hàng vẫn phụ thuộc vào các hệ thống cũ đã tồn tại từ hàng chục năm trước."
+  },
+  {
+   "vocabulary": "Sandbox",
+   "typeOfWord": "n",
+   "transcribed": "/ˈsændbɒks/",
+   "viWord": "Môi trường thử nghiệm cách ly",
+   "sentenceSample": "Developers test new code in a sandbox before deploying it to the live website.",
+   "viSentenceSample": "Các nhà phát triển thử nghiệm mã mới trong một môi trường thử nghiệm cách ly trước khi triển khai lên trang web chính thức."
+  },
+  {
+   "vocabulary": "Granular",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈɡrænjʊlər/",
+   "viWord": "Chi tiết đến từng phần nhỏ",
+   "sentenceSample": "The new settings allow for granular control over which apps can access your location.",
+   "viSentenceSample": "Các cài đặt mới cho phép kiểm soát chi tiết đến từng phần nhỏ đối với ứng dụng nào có thể truy cập vị trí của bạn."
+  },
+  {
+   "vocabulary": "Agile development",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈædʒaɪl dɪˈvɛləpmənt/",
+   "viWord": "Phát triển linh hoạt",
+   "sentenceSample": "Agile development allows teams to release software updates in short, frequent cycles.",
+   "viSentenceSample": "Phát triển linh hoạt cho phép các nhóm phát hành các bản cập nhật phần mềm theo các chu kỳ ngắn và thường xuyên."
+  },
+  {
+   "vocabulary": "Vendor lock-in",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈvɛndər lɒk ɪn/",
+   "viWord": "Sự ràng buộc với nhà cung cấp",
+   "sentenceSample": "Vendor lock-in occurs when switching to a different provider becomes prohibitively expensive.",
+   "viSentenceSample": "Sự ràng buộc với nhà cung cấp xảy ra khi việc chuyển sang nhà cung cấp khác trở nên quá đắt đỏ."
+  },
+  {
+   "vocabulary": "Predictive analytics",
+   "typeOfWord": "phrase",
+   "transcribed": "/prɪˈdɪktɪv ænəˈlɪtɪks/",
+   "viWord": "Phân tích dự đoán",
+   "sentenceSample": "Retailers use predictive analytics to forecast demand and manage inventory more efficiently.",
+   "viSentenceSample": "Các nhà bán lẻ sử dụng phân tích dự đoán để ước tính nhu cầu và quản lý hàng tồn kho hiệu quả hơn."
+  },
+  {
+   "vocabulary": "Anomaly detection",
+   "typeOfWord": "phrase",
+   "transcribed": "/əˈnɒməli dɪˈtɛkʃən/",
+   "viWord": "Phát hiện bất thường",
+   "sentenceSample": "Anomaly detection systems can flag unusual login attempts that may indicate fraud.",
+   "viSentenceSample": "Các hệ thống phát hiện bất thường có thể đánh dấu các lần đăng nhập lạ có thể là dấu hiệu của hành vi gian lận."
+  },
+  {
+   "vocabulary": "Data sovereignty",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈdeɪtə ˈsɒvrɪnti/",
+   "viWord": "Quyền chủ quyền dữ liệu",
+   "sentenceSample": "Data sovereignty laws require companies to store certain information within national borders.",
+   "viSentenceSample": "Các luật về quyền chủ quyền dữ liệu yêu cầu các công ty lưu trữ một số thông tin trong phạm vi biên giới quốc gia."
+  },
+  {
+   "vocabulary": "Backward compatibility",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈbækwərd kəmˌpætəˈbɪlɪti/",
+   "viWord": "Tính tương thích ngược",
+   "sentenceSample": "The new software maintains backward compatibility, allowing users to open older file formats.",
+   "viSentenceSample": "Phần mềm mới vẫn giữ tính tương thích ngược, cho phép người dùng mở các định dạng tệp cũ."
+  },
+  {
+   "vocabulary": "Refactor",
+   "typeOfWord": "v",
+   "transcribed": "/riːˈfæktər/",
+   "viWord": "Tái cấu trúc mã nguồn",
+   "sentenceSample": "The development team spent weeks refactoring the codebase to improve readability.",
+   "viSentenceSample": "Nhóm phát triển đã dành nhiều tuần để tái cấu trúc mã nguồn nhằm cải thiện khả năng đọc hiểu."
+  },
+  {
+   "vocabulary": "Algorithmic bias",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌælɡəˈrɪðmɪk ˈbaɪəs/",
+   "viWord": "Thiên kiến thuật toán",
+   "sentenceSample": "Algorithmic bias can lead to unfair outcomes when systems are trained on unrepresentative data.",
+   "viSentenceSample": "Thiên kiến thuật toán có thể dẫn đến những kết quả thiếu công bằng khi hệ thống được huấn luyện trên dữ liệu không đại diện."
+  },
+  {
+   "vocabulary": "Digital divide",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈdɪdʒɪtəl dɪˈvaɪd/",
+   "viWord": "Khoảng cách số",
+   "sentenceSample": "The digital divide between urban and rural areas became more apparent during remote learning.",
+   "viSentenceSample": "Khoảng cách số giữa khu vực thành thị và nông thôn đã trở nên rõ rệt hơn trong giai đoạn học trực tuyến."
+  },
+  {
+   "vocabulary": "Paradigm shift",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈpærədaɪm ʃɪft/",
+   "viWord": "Sự thay đổi mô hình tư duy",
+   "sentenceSample": "The rise of mobile devices represented a paradigm shift in how people access information.",
+   "viSentenceSample": "Sự nổi lên của các thiết bị di động đại diện cho một sự thay đổi mô hình tư duy trong cách con người tiếp cận thông tin."
+  },
+  {
+   "vocabulary": "Obfuscation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɒbfʌsˈkeɪʃən/",
+   "viWord": "Sự làm mơ hồ",
+   "sentenceSample": "Code obfuscation makes it harder for competitors to reverse-engineer proprietary software.",
+   "viSentenceSample": "Sự làm mơ hồ giúp đối thủ cạnh tranh khó dịch ngược phần mềm độc quyền hơn."
+  },
+  {
+   "vocabulary": "Redundancy",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈdʌndənsi/",
+   "viWord": "Sự dự phòng",
+   "sentenceSample": "Built-in redundancy ensures that the system keeps running even if one server fails.",
+   "viSentenceSample": "Sự dự phòng được tích hợp sẵn đảm bảo hệ thống vẫn hoạt động dù một máy chủ gặp lỗi."
+  },
+  {
+   "vocabulary": "Mainstream adoption",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈmeɪnstriːm əˈdɒpʃən/",
+   "viWord": "Sự chấp nhận rộng rãi",
+   "sentenceSample": "Electric vehicles are gradually moving towards mainstream adoption as prices fall.",
+   "viSentenceSample": "Xe điện đang dần tiến tới sự chấp nhận rộng rãi khi giá cả giảm xuống."
+  },
+  {
+   "vocabulary": "Throttle",
+   "typeOfWord": "v",
+   "transcribed": "/ˈθrɒtəl/",
+   "viWord": "Giới hạn",
+   "sentenceSample": "Internet providers sometimes throttle bandwidth during peak hours to manage network load.",
+   "viSentenceSample": "Các nhà cung cấp internet đôi khi giới hạn trong giờ cao điểm để quản lý tải mạng."
+  },
+  {
+   "vocabulary": "Mundane",
+   "typeOfWord": "adj",
+   "transcribed": "/mʌnˈdeɪn/",
+   "viWord": "Tầm thường",
+   "sentenceSample": "Automation has freed employees from mundane, repetitive tasks.",
+   "viSentenceSample": "Tự động hóa đã giúp nhân viên thoát khỏi những công việc tầm thường và lặp đi lặp lại."
+  },
+  {
+   "vocabulary": "Algorithmic transparency",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌælɡəˈrɪðmɪk trænsˈpærənsi/",
+   "viWord": "Tính minh bạch của thuật toán",
+   "sentenceSample": "Calls for algorithmic transparency have grown as automated decisions affect more areas of life.",
+   "viSentenceSample": "Các yêu cầu về tính minh bạch của thuật toán đã tăng lên khi các quyết định tự động ảnh hưởng đến nhiều khía cạnh của cuộc sống hơn."
+  },
+  {
+   "vocabulary": "Cybernetic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌsaɪbərˈnɛtɪk/",
+   "viWord": "Thuộc điều khiển học",
+   "sentenceSample": "Cybernetic systems use feedback loops to regulate their own behaviour automatically.",
+   "viSentenceSample": "Các hệ thống thuộc điều khiển học sử dụng các vòng phản hồi để tự điều chỉnh hành vi của chính chúng một cách tự động."
+  },
+  {
+   "vocabulary": "Heuristic",
+   "typeOfWord": "n",
+   "transcribed": "/hjʊəˈrɪstɪk/",
+   "viWord": "Phương pháp suy luận thực nghiệm",
+   "sentenceSample": "The search engine relies on a heuristic to quickly estimate the most relevant results.",
+   "viSentenceSample": "Công cụ tìm kiếm dựa vào một phương pháp suy luận thực nghiệm để nhanh chóng ước tính các kết quả phù hợp nhất."
+  },
+  {
+   "vocabulary": "Quantify",
+   "typeOfWord": "v",
+   "transcribed": "/ˈkwɒntɪfaɪ/",
+   "viWord": "Định lượng",
+   "sentenceSample": "It can be difficult to quantify the long-term impact of a single software update.",
+   "viSentenceSample": "Việc định lượng tác động lâu dài của một bản cập nhật phần mềm duy nhất có thể rất khó khăn."
+  },
+  {
+   "vocabulary": "Workflow automation",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈwɜːrkfloʊ ˌɔːtəˈmeɪʃən/",
+   "viWord": "Tự động hóa quy trình làm việc",
+   "sentenceSample": "Workflow automation tools reduce the time employees spend on repetitive administrative tasks.",
+   "viSentenceSample": "Các công cụ tự động hóa quy trình làm việc giúp giảm thời gian nhân viên dành cho các công việc hành chính lặp đi lặp lại."
+  }
+ ]
+}

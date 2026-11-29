@@ -3,6 +3,7 @@
  * quy đổi điểm, SM-2, ngày giờ VN, cộng XP/streak, cập nhật daily_activities.
  */
 import type { ExamPart, ExamType, Passage, Prisma, PrismaClient, Question, SkillType } from '@prisma/client';
+import { fromSm2, fsrsReview, gradeFromQuality, type FsrsCard } from '@toeic-vstep/shared';
 import { prisma } from '../../lib/prisma';
 import { badRequest, notFound } from '../../core/http';
 import { realTranscript, scriptOf } from './listening-script';
@@ -215,6 +216,36 @@ export function sm2(s: Sm2State, quality: number) {
   ef = Math.max(1.3, Math.round((ef + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02))) * 100) / 100);
   const status = interval >= 21 ? 'MASTERED' : reps >= 1 ? 'REVIEWING' : 'LEARNING';
   return { easeFactor: ef, intervalDays: interval, repetitions: reps, lapses, status: status as 'MASTERED' | 'REVIEWING' | 'LEARNING', nextReviewAt: new Date(Date.now() + interval * 86400_000) };
+}
+
+/**
+ * Lịch ôn FSRS-5 (thay SM-2) cho mọi thẻ ôn: sổ từ, câu sai, flashcard khoá học.
+ * Nhận trạng thái hiện có (FSRS nếu đã có, không thì chuyển từ SM-2), chất lượng 0–5 của giao diện → trạng thái mới.
+ * Vẫn trả các trường SM-2 cũ (ease, repetitions…) để giao diện / thống kê cũ không đổi:
+ *   repetitions = số lần nhớ liên tiếp (quên → 0) · ease suy từ độ khó (D 5 ≈ 2.5, D 9 ≈ 1.3).
+ */
+export function fsrsSchedule(
+  s: { stability?: number | null; difficulty?: number | null; state?: number | null; easeFactor: number; intervalDays: number; repetitions: number; lapses: number; lastReviewAt?: Date | null },
+  quality: number,
+  now = new Date()
+) {
+  const base: FsrsCard =
+    s.stability && s.stability > 0 && s.difficulty
+      ? { stability: s.stability, difficulty: s.difficulty, state: (s.state ?? 2) as FsrsCard['state'], reps: s.repetitions, lapses: s.lapses, lastReviewAt: s.lastReviewAt ?? null }
+      : fromSm2({ intervalDays: s.intervalDays, easeFactor: s.easeFactor, repetitions: s.repetitions, lapses: s.lapses, lastReviewAt: s.lastReviewAt ?? null });
+  const r = fsrsReview(base, gradeFromQuality(quality), now);
+  return {
+    stability: r.stability,
+    difficulty: r.difficulty,
+    state: r.state,
+    intervalDays: r.intervalDays,
+    nextReviewAt: r.due,
+    lapses: r.lapses,
+    repetitions: quality >= 3 ? s.repetitions + 1 : 0,
+    easeFactor: Math.round(Math.min(3, Math.max(1.3, 2.5 + (5 - r.difficulty) * 0.3)) * 100) / 100,
+    status: r.status,
+    retrievability: r.retrievability,
+  };
 }
 
 /** NEW/LEARNING → LEARNING (ReviewStatus của frontend chỉ có 3 giá trị) */

@@ -7,7 +7,7 @@ import { errorMessage } from '@/shared/api/client';
 import { teacherApi, useTeacherAssignments, useTeacherClasses, useTeacherLibrary, useTeacherMutation, type AssignmentInput, type TAssignment } from '@/shared/api/teacher';
 import { ASSIGNMENT_TYPE_LABEL, describeTarget } from '@/shared/constants/teacher';
 import type { Assignment, AssignmentTarget } from '@/shared/types';
-import { assignmentHref, cn, formatDateTime } from '@/shared/utils';
+import { assignmentHref, assignmentKindLabel, cn, formatDateTime } from '@/shared/utils';
 import { ConfirmDialog, Input, Modal, Textarea } from '@/shared/components/ui';
 import { Figures, Meter, Panel, Status, TBtn, TPageHead, TTabs, inputCls, tbl, type StatusTone } from '../components/TeacherKit';
 import { AssignDialog } from '../components/AssignDialog';
@@ -158,7 +158,7 @@ export const TeacherAssignmentsPage: React.FC = () => {
                       <td className={cn(tbl.td, 'min-w-[320px]')}>
                         <p className="font-medium text-slate-900">{a.title}</p>
                         <p className="mt-0.5 text-[12px] text-slate-500">
-                          {a.className} · {ASSIGNMENT_TYPE_LABEL[a.type]}
+                          {a.className} · {assignmentKindLabel(a.type, a.target, ASSIGNMENT_TYPE_LABEL)}
                         </p>
                         <p className="text-[12px] text-slate-500">{describeTarget(a.target, lib)}</p>
                       </td>

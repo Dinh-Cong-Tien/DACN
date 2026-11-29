@@ -1,0 +1,968 @@
+{
+ "topic": "Energy & Resources",
+ "slug": "energy-and-resources",
+ "isHot": false,
+ "image": "/img/words/energy-and-resources.webp",
+ "words": [
+  {
+   "vocabulary": "Finite",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈfaɪnaɪt/",
+   "viWord": "có hạn",
+   "sentenceSample": "We must remember that the world's oil reserves are finite.",
+   "viSentenceSample": "Chúng ta phải nhớ rằng trữ lượng dầu mỏ của thế giới là có hạn."
+  },
+  {
+   "vocabulary": "Environmental impact",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪnˌvaɪrənˈmentl ˈɪmpækt/",
+   "viWord": "tác động môi trường",
+   "sentenceSample": "Scientists are studying the environmental impact of plastic waste in the ocean.",
+   "viSentenceSample": "Các nhà khoa học đang nghiên cứu tác động môi trường của rác thải nhựa đại dương."
+  },
+  {
+   "vocabulary": "Wind farm",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈwɪnd fɑːm/",
+   "viWord": "trang trại gió",
+   "sentenceSample": "A large wind farm is being planned for the coastal area.",
+   "viSentenceSample": "Một trang trại gió lớn đang được lên kế hoạch cho khu vực ven biển."
+  },
+  {
+   "vocabulary": "Power generation",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈpaʊə ˌdʒenəˈreɪʃn/",
+   "viWord": "sự phát điện",
+   "sentenceSample": "The country is shifting from coal to gas for power generation.",
+   "viSentenceSample": "Quốc gia này đang chuyển từ than sang khí đốt để phát điện."
+  },
+  {
+   "vocabulary": "Waste management",
+   "typeOfWord": "phrase",
+   "transcribed": "/weɪst ˈmænɪdʒmənt/",
+   "viWord": "quản lý chất thải",
+   "sentenceSample": "Effective waste management is necessary to prevent environmental pollution.",
+   "viSentenceSample": "Quản lý chất thải hiệu quả là cần thiết để ngăn ngừa ô nhiễm môi trường."
+  },
+  {
+   "vocabulary": "Solar panel",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈsəʊlə ˈpænl/",
+   "viWord": "tấm pin mặt trời",
+   "sentenceSample": "Installing solar panels can help homeowners save on electricity bills.",
+   "viSentenceSample": "Lắp đặt các tấm pin mặt trời có thể giúp chủ nhà tiết kiệm hóa đơn tiền điện."
+  },
+  {
+   "vocabulary": "Scarcity of resources",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈskeəsəti əv rɪˈsɔːsɪz/",
+   "viWord": "sự khan hiếm tài nguyên",
+   "sentenceSample": "The global scarcity of resources is leading to more conflicts.",
+   "viSentenceSample": "Sự khan hiếm tài nguyên toàn cầu đang dẫn đến nhiều cuộc xung đột hơn."
+  },
+  {
+   "vocabulary": "Tide",
+   "typeOfWord": "n",
+   "transcribed": "/taɪd/",
+   "viWord": "thủy triều",
+   "sentenceSample": "The movement of the tide can be used to generate clean electricity.",
+   "viSentenceSample": "Sự chuyển động của thủy triều có thể được sử dụng để tạo ra điện sạch."
+  },
+  {
+   "vocabulary": "Resource allocation",
+   "typeOfWord": "phrase",
+   "transcribed": "/rɪˈsɔːs ˌæləˈkeɪʃn/",
+   "viWord": "sự phân bổ nguồn lực",
+   "sentenceSample": "Efficient resource allocation is key to economic growth.",
+   "viSentenceSample": "Sự phân bổ nguồn lực hiệu quả là chìa khóa cho tăng trưởng kinh tế."
+  },
+  {
+   "vocabulary": "Extraction",
+   "typeOfWord": "n",
+   "transcribed": "/ɪkˈstrækʃn/",
+   "viWord": "sự chiết xuất",
+   "sentenceSample": "The extraction of minerals can cause significant damage to the environment.",
+   "viSentenceSample": "Việc chiết xuất khoáng sản có thể gây ra thiệt hại đáng kể cho môi trường."
+  },
+  {
+   "vocabulary": "Convert",
+   "typeOfWord": "v",
+   "transcribed": "/kənˈvɜːt/",
+   "viWord": "chuyển đổi",
+   "sentenceSample": "Solar panels convert sunlight into electrical energy.",
+   "viSentenceSample": "Các tấm pin mặt trời chuyển đổi ánh sáng mặt trời thành điện năng."
+  },
+  {
+   "vocabulary": "Offshore wind farm",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɒfˈʃɔː wɪnd fɑːm/",
+   "viWord": "trang trại gió ngoài khơi",
+   "sentenceSample": "The country is investing heavily in its first offshore wind farm.",
+   "viSentenceSample": "Quốc gia này đang đầu tư mạnh mẽ vào trang trại gió ngoài khơi đầu tiên của mình."
+  },
+  {
+   "vocabulary": "Alternative",
+   "typeOfWord": "adj",
+   "transcribed": "/ɔːlˈtɜːnətɪv/",
+   "viWord": "thay thế",
+   "sentenceSample": "Alternative energy sources are becoming more affordable.",
+   "viSentenceSample": "Các nguồn năng lượng thay thế đang trở nên hợp túi tiền hơn."
+  },
+  {
+   "vocabulary": "Crude oil",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌkruːd ˈɔɪl/",
+   "viWord": "dầu thô",
+   "sentenceSample": "Crude oil is refined to produce gasoline and other fuels.",
+   "viSentenceSample": "Dầu thô được tinh chế để sản xuất xăng và các loại nhiên liệu khác."
+  },
+  {
+   "vocabulary": "Tidal power",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈtaɪdl ˈpaʊə(r)/",
+   "viWord": "năng lượng thủy triều",
+   "sentenceSample": "Tidal power is a predictable form of renewable energy compared to wind.",
+   "viSentenceSample": "Năng lượng thủy triều là một dạng năng lượng tái tạo có thể dự đoán được so với gió."
+  },
+  {
+   "vocabulary": "Subsidize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈsʌbsɪdaɪz/",
+   "viWord": "trợ cấp",
+   "sentenceSample": "The government decided to subsidize the installation of solar panels.",
+   "viSentenceSample": "Chính phủ quyết định trợ cấp cho việc lắp đặt các tấm pin mặt trời."
+  },
+  {
+   "vocabulary": "Hydroelectric",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌhaɪdrəʊɪˈlektrɪk/",
+   "viWord": "thuộc thủy điện",
+   "sentenceSample": "The dam was built to provide hydroelectric power to the region.",
+   "viSentenceSample": "Con đập được xây dựng để cung cấp điện năng thủy điện cho khu vực."
+  },
+  {
+   "vocabulary": "Grid-connected",
+   "typeOfWord": "adj",
+   "transcribed": "/ɡrɪd kəˈnektɪd/",
+   "viWord": "kết nối lưới điện",
+   "sentenceSample": "Most homes in the city are grid-connected.",
+   "viSentenceSample": "Hầu hết các ngôi nhà trong thành phố đều được kết nối lưới điện."
+  },
+  {
+   "vocabulary": "Storage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈstɔːrɪdʒ/",
+   "viWord": "sự lưu trữ",
+   "sentenceSample": "Battery storage is essential for using solar power at night.",
+   "viSentenceSample": "Lưu trữ bằng pin là thiết yếu để sử dụng năng lượng mặt trời vào ban đêm."
+  },
+  {
+   "vocabulary": "Sustainable development",
+   "typeOfWord": "phrase",
+   "transcribed": "/səˈsteɪnəbl dɪˈveləpmənt/",
+   "viWord": "phát triển bền vững",
+   "sentenceSample": "Sustainable development ensures that we don't damage the future for our children.",
+   "viSentenceSample": "Phát triển bền vững đảm bảo rằng chúng ta không làm hại tương lai của con cháu mình."
+  },
+  {
+   "vocabulary": "Conservation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌkɒnsəˈveɪʃn/",
+   "viWord": "sự bảo tồn",
+   "sentenceSample": "Energy conservation is important for protecting the environment.",
+   "viSentenceSample": "Bảo tồn năng lượng là quan trọng để bảo vệ môi trường."
+  },
+  {
+   "vocabulary": "Non-renewable",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌnɒn rɪˈnjuːəbl/",
+   "viWord": "không tái tạo được",
+   "sentenceSample": "Coal is a non-renewable resource that will eventually run out.",
+   "viSentenceSample": "Than đá là một nguồn tài nguyên không tái tạo được mà cuối cùng sẽ cạn kiệt."
+  },
+  {
+   "vocabulary": "Photovoltaic",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌfəʊtəʊvɒlˈteɪɪk/",
+   "viWord": "thuộc về quang điện",
+   "sentenceSample": "Photovoltaic cells convert sunlight directly into electricity.",
+   "viSentenceSample": "Các tế bào quang điện chuyển đổi ánh sáng mặt trời trực tiếp thành điện năng."
+  },
+  {
+   "vocabulary": "Electricity bill",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪˌlekˈtrɪsəti bɪl/",
+   "viWord": "hóa đơn tiền điện",
+   "sentenceSample": "Switching to LED bulbs can help reduce your electricity bill.",
+   "viSentenceSample": "Chuyển sang bóng đèn LED có thể giúp giảm hóa đơn tiền điện của bạn."
+  },
+  {
+   "vocabulary": "Exploitation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌeksplɔɪˈteɪʃn/",
+   "viWord": "sự khai thác",
+   "sentenceSample": "The exploitation of natural resources must be regulated to protect wildlife.",
+   "viSentenceSample": "Sự khai thác tài nguyên thiên nhiên phải được quy định để bảo vệ động vật hoang dã."
+  },
+  {
+   "vocabulary": "Renewable resource",
+   "typeOfWord": "phrase",
+   "transcribed": "/rɪˈnjuːəbl rɪˈsɔːs/",
+   "viWord": "tài nguyên tái tạo",
+   "sentenceSample": "Timber can be a renewable resource if forests are managed properly.",
+   "viSentenceSample": "Gỗ có thể là một tài nguyên tái tạo nếu rừng được quản lý đúng cách."
+  },
+  {
+   "vocabulary": "Efficient",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪˈfɪʃnt/",
+   "viWord": "hiệu quả",
+   "sentenceSample": "We need to find more efficient ways to heat our homes.",
+   "viSentenceSample": "Chúng ta cần tìm ra những cách hiệu quả hơn để sưởi ấm ngôi nhà của mình."
+  },
+  {
+   "vocabulary": "Carbon capture",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkɑːbən ˈkæptʃə(r)/",
+   "viWord": "thu giữ carbon",
+   "sentenceSample": "Carbon capture technology aims to trap CO2 before it enters the atmosphere.",
+   "viSentenceSample": "Công nghệ thu giữ carbon nhằm bẫy khí CO2 trước khi nó đi vào khí quyển."
+  },
+  {
+   "vocabulary": "Short-lived",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌʃɔːt ˈlɪvd/",
+   "viWord": "ngắn ngủi",
+   "sentenceSample": "The benefits of using cheap, low-quality fuels are usually short-lived.",
+   "viSentenceSample": "Lợi ích của việc sử dụng các loại nhiên liệu rẻ tiền, chất lượng thấp thường ngắn ngủi."
+  },
+  {
+   "vocabulary": "Pollution",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈluːʃn/",
+   "viWord": "sự ô nhiễm",
+   "sentenceSample": "The factory was fined for causing air pollution in the area.",
+   "viSentenceSample": "Nhà máy đã bị phạt vì gây ô nhiễm không khí trong khu vực."
+  },
+  {
+   "vocabulary": "Conserve",
+   "typeOfWord": "v",
+   "transcribed": "/kənˈsɜːv/",
+   "viWord": "tiết kiệm",
+   "sentenceSample": "We need to conserve energy by turning off unused electronic devices.",
+   "viSentenceSample": "Chúng ta cần tiết kiệm năng lượng bằng cách tắt các thiết bị điện tử không sử dụng."
+  },
+  {
+   "vocabulary": "Pollutant",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈluːtənt/",
+   "viWord": "chất gây ô nhiễm",
+   "sentenceSample": "Sulphur dioxide is a major pollutant from coal-burning power plants.",
+   "viSentenceSample": "Sulphur dioxide là một chất gây ô nhiễm chính từ các nhà máy điện đốt than."
+  },
+  {
+   "vocabulary": "Natural habitat",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈnætʃrəl ˈhæbɪtæt/",
+   "viWord": "môi trường sống tự nhiên",
+   "sentenceSample": "Mining activities can destroy the natural habitat of many animals.",
+   "viSentenceSample": "Các hoạt động khai thác mỏ có thể phá hủy môi trường sống tự nhiên của nhiều loài động vật."
+  },
+  {
+   "vocabulary": "Off-grid",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɒf ˈɡrɪd/",
+   "viWord": "không kết nối lưới điện",
+   "sentenceSample": "Many remote villages rely on off-grid solar systems for power.",
+   "viSentenceSample": "Nhiều ngôi làng vùng sâu vùng xa dựa vào hệ thống năng lượng mặt trời không kết nối lưới điện."
+  },
+  {
+   "vocabulary": "Coal-fired",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈkəʊl faɪəd/",
+   "viWord": "chạy bằng than",
+   "sentenceSample": "Coal-fired power plants are being phased out in many European countries.",
+   "viSentenceSample": "Các nhà máy điện chạy bằng than đang dần bị loại bỏ ở nhiều quốc gia châu Âu."
+  },
+  {
+   "vocabulary": "Shortfall in energy",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈʃɔːtfɔːl ɪn ˈenədʒi/",
+   "viWord": "sự thiếu hụt năng lượng",
+   "sentenceSample": "The country experienced a shortfall in energy due to the cold winter.",
+   "viSentenceSample": "Quốc gia này đã trải qua một sự thiếu hụt năng lượng do mùa đông lạnh giá."
+  },
+  {
+   "vocabulary": "Non-exhaustible",
+   "typeOfWord": "adj",
+   "transcribed": "/nɒn ɪɡˈzɔːstəbl/",
+   "viWord": "không thể cạn kiệt",
+   "sentenceSample": "The wind is a non-exhaustible resource.",
+   "viSentenceSample": "Gió là một nguồn tài nguyên không thể cạn kiệt."
+  },
+  {
+   "vocabulary": "Electricity grid",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɪˌlekˈtrɪsəti ɡrɪd/",
+   "viWord": "lưới điện",
+   "sentenceSample": "The national electricity grid needs to be modernized.",
+   "viSentenceSample": "Lưới điện quốc gia cần được hiện đại hóa."
+  },
+  {
+   "vocabulary": "Nuclear power",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈnjuːkliə ˈpaʊə/",
+   "viWord": "năng lượng hạt nhân",
+   "sentenceSample": "Nuclear power provides a significant portion of the country's energy.",
+   "viSentenceSample": "Năng lượng hạt nhân cung cấp một phần đáng kể năng lượng của quốc gia."
+  },
+  {
+   "vocabulary": "Sustainable source",
+   "typeOfWord": "phrase",
+   "transcribed": "/səˈsteɪnəbl sɔːs/",
+   "viWord": "nguồn bền vững",
+   "sentenceSample": "Wind is considered a highly sustainable source of electricity.",
+   "viSentenceSample": "Gió được coi là một nguồn điện rất bền vững."
+  },
+  {
+   "vocabulary": "Infrastructure",
+   "typeOfWord": "n",
+   "transcribed": "/ˈɪnfrəstrʌktʃə(r)/",
+   "viWord": "cơ sở hạ tầng",
+   "sentenceSample": "We need to invest in new energy infrastructure to support electric vehicles.",
+   "viSentenceSample": "Chúng ta cần đầu tư vào cơ sở hạ tầng năng lượng mới để hỗ trợ xe điện."
+  },
+  {
+   "vocabulary": "Alternative energy",
+   "typeOfWord": "phrase",
+   "transcribed": "/ɔːlˈtɜːnətɪv ˈenədʒi/",
+   "viWord": "năng lượng thay thế",
+   "sentenceSample": "Many people are switching to alternative energy to reduce costs.",
+   "viSentenceSample": "Nhiều người đang chuyển sang năng lượng thay thế để giảm chi phí."
+  },
+  {
+   "vocabulary": "Natural gas",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌnætʃrəl ˈɡæs/",
+   "viWord": "khí tự nhiên",
+   "sentenceSample": "Natural gas is often used for heating and cooking in urban areas.",
+   "viSentenceSample": "Khí tự nhiên thường được sử dụng để sưởi ấm và nấu ăn ở các khu vực đô thị."
+  },
+  {
+   "vocabulary": "Natural resource",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈnætʃrəl rɪˈsɔːs/",
+   "viWord": "tài nguyên thiên nhiên",
+   "sentenceSample": "Water is a vital natural resource that must be managed carefully.",
+   "viSentenceSample": "Nước là một tài nguyên thiên nhiên thiết yếu cần phải được quản lý cẩn thận."
+  },
+  {
+   "vocabulary": "Geothermal power station",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌdʒiːəʊˈθɜːml ˈpaʊə steɪʃn/",
+   "viWord": "nhà máy điện địa nhiệt",
+   "sentenceSample": "The geothermal power station uses steam from underground to turn turbines.",
+   "viSentenceSample": "Nhà máy điện địa nhiệt sử dụng hơi nước từ lòng đất để làm quay các tua-bin."
+  },
+  {
+   "vocabulary": "Solar farm",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈsəʊlə fɑːm/",
+   "viWord": "cánh đồng điện mặt trời",
+   "sentenceSample": "A new solar farm was built on the outskirts of the city.",
+   "viSentenceSample": "Một cánh đồng điện mặt trời mới đã được xây dựng ở ngoại ô thành phố."
+  },
+  {
+   "vocabulary": "Depletion",
+   "typeOfWord": "n",
+   "transcribed": "/dɪˈpliːʃn/",
+   "viWord": "sự cạn kiệt",
+   "sentenceSample": "The depletion of the ozone layer is a major environmental concern.",
+   "viSentenceSample": "Sự cạn kiệt tầng ozone là một mối lo ngại lớn về môi trường."
+  },
+  {
+   "vocabulary": "Wasteful",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈweɪstfl/",
+   "viWord": "lãng phí",
+   "sentenceSample": "Leaving the lights on all night is very wasteful.",
+   "viSentenceSample": "Để đèn sáng cả đêm là rất lãng phí."
+  },
+  {
+   "vocabulary": "Abundant",
+   "typeOfWord": "adj",
+   "transcribed": "/əˈbʌndənt/",
+   "viWord": "dồi dào",
+   "sentenceSample": "Natural gas is an abundant resource in this region.",
+   "viSentenceSample": "Khí tự nhiên là một nguồn tài nguyên dồi dào ở vùng này."
+  },
+  {
+   "vocabulary": "Carbon-neutral",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌkɑːbən ˈnjuːtrəl/",
+   "viWord": "trung hòa carbon",
+   "sentenceSample": "The company aims to become carbon-neutral by the year 2040.",
+   "viSentenceSample": "Công ty đặt mục tiêu trở nên trung hòa carbon vào năm 2040."
+  },
+  {
+   "vocabulary": "Refinery",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈfaɪnəri/",
+   "viWord": "nhà máy lọc dầu",
+   "sentenceSample": "The oil refinery processes thousands of barrels of oil every day.",
+   "viSentenceSample": "Nhà máy lọc dầu xử lý hàng ngàn thùng dầu mỗi ngày."
+  },
+  {
+   "vocabulary": "Energy-intensive",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈenədʒi ɪnˈtensɪv/",
+   "viWord": "tiêu tốn nhiều năng lượng",
+   "sentenceSample": "Steel production is an energy-intensive process.",
+   "viSentenceSample": "Sản xuất thép là một quá trình tiêu tốn nhiều năng lượng."
+  },
+  {
+   "vocabulary": "Scarcity of water",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈskeəsəti əv ˈwɔːtə(r)/",
+   "viWord": "sự khan hiếm nước",
+   "sentenceSample": "Climate change is worsening the scarcity of water in many regions.",
+   "viSentenceSample": "Biến đổi khí hậu đang làm trầm trọng thêm sự khan hiếm nước ở nhiều khu vực."
+  },
+  {
+   "vocabulary": "Environmentally-friendly",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪnˌvaɪrənˈmentli ˈfrendli/",
+   "viWord": "thân thiện với môi trường",
+   "sentenceSample": "Solar energy is an environmentally-friendly alternative to coal.",
+   "viSentenceSample": "Năng lượng mặt trời là một lựa chọn thay thế thân thiện với môi trường cho than đá."
+  },
+  {
+   "vocabulary": "Scarcity",
+   "typeOfWord": "n",
+   "transcribed": "/ˈskeəsəti/",
+   "viWord": "sự khan hiếm",
+   "sentenceSample": "The scarcity of oil led to a rapid increase in prices.",
+   "viSentenceSample": "Sự khan hiếm dầu mỏ đã dẫn đến việc tăng giá nhanh chóng."
+  },
+  {
+   "vocabulary": "Solar array",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈsəʊlə əˈreɪ/",
+   "viWord": "dãy pin mặt trời",
+   "sentenceSample": "A vast solar array covers the roof of the factory.",
+   "viSentenceSample": "Một dãy pin mặt trời khổng lồ bao phủ mái của nhà máy."
+  },
+  {
+   "vocabulary": "Offshore drilling",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɒfˈʃɔː ˈdrɪlɪŋ/",
+   "viWord": "khoan ngoài khơi",
+   "sentenceSample": "Offshore drilling can be dangerous and expensive.",
+   "viSentenceSample": "Khoan ngoài khơi có thể nguy hiểm và tốn kém."
+  },
+  {
+   "vocabulary": "Overconsumption",
+   "typeOfWord": "n",
+   "transcribed": "/ˌəʊvəkənˈsʌmpʃn/",
+   "viWord": "sự tiêu thụ quá mức",
+   "sentenceSample": "The overconsumption of resources is a major threat to the environment.",
+   "viSentenceSample": "Sự tiêu thụ quá mức tài nguyên là một mối đe dọa lớn đối với môi trường."
+  },
+  {
+   "vocabulary": "Solar energy",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈsəʊlə ˈenədʒi/",
+   "viWord": "năng lượng mặt trời",
+   "sentenceSample": "The government provides incentives for companies using solar energy.",
+   "viSentenceSample": "Chính phủ cung cấp các ưu đãi cho các công ty sử dụng năng lượng mặt trời."
+  },
+  {
+   "vocabulary": "Inexhaustible resource",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɪnɪɡˈzɔːstəbl rɪˈsɔːs/",
+   "viWord": "tài nguyên vô tận",
+   "sentenceSample": "Solar power is an inexhaustible resource that we should utilize more.",
+   "viSentenceSample": "Năng lượng mặt trời là một tài nguyên vô tận mà chúng ta nên tận dụng nhiều hơn."
+  },
+  {
+   "vocabulary": "Offshore",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɒfˈʃɔː(r)/",
+   "viWord": "ngoài khơi",
+   "sentenceSample": "Offshore wind farms can produce a large amount of power.",
+   "viSentenceSample": "Các trang trại gió ngoài khơi có thể sản xuất một lượng điện lớn."
+  },
+  {
+   "vocabulary": "Inexhaustible",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌɪnɪɡˈzɔːstəbl/",
+   "viWord": "vô tận",
+   "sentenceSample": "The sun is an inexhaustible source of energy for our planet.",
+   "viSentenceSample": "Mặt trời là một nguồn năng lượng vô tận cho hành tinh của chúng ta."
+  },
+  {
+   "vocabulary": "Sustainability",
+   "typeOfWord": "n",
+   "transcribed": "/səˌsteɪnəˈbɪləti/",
+   "viWord": "sự bền vững",
+   "sentenceSample": "Environmental sustainability is a key goal for modern industries.",
+   "viSentenceSample": "Sự bền vững môi trường là một mục tiêu then chốt cho các ngành công nghiệp hiện đại."
+  },
+  {
+   "vocabulary": "Utilize",
+   "typeOfWord": "v",
+   "transcribed": "/ˈjuːtəlaɪz/",
+   "viWord": "tận dụng",
+   "sentenceSample": "Modern technology allows us to utilize solar energy more effectively.",
+   "viSentenceSample": "Công nghệ hiện đại cho phép chúng ta tận dụng năng lượng mặt trời hiệu quả hơn."
+  },
+  {
+   "vocabulary": "Wind turbine",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈwɪnd tɜːbaɪn/",
+   "viWord": "tua bin gió",
+   "sentenceSample": "The huge wind turbine can provide enough electricity for a whole village.",
+   "viSentenceSample": "Tua bin gió khổng lồ có thể cung cấp đủ điện cho cả một ngôi làng."
+  },
+  {
+   "vocabulary": "Exhaustible",
+   "typeOfWord": "adj",
+   "transcribed": "/ɪɡˈzɔːstəbl/",
+   "viWord": "có thể bị cạn kiệt",
+   "sentenceSample": "Fossil fuels are exhaustible, meaning we cannot replace them once used.",
+   "viSentenceSample": "Nhiên liệu hóa thạch có thể bị cạn kiệt, nghĩa là chúng ta không thể thay thế chúng một khi đã sử dụng."
+  },
+  {
+   "vocabulary": "Consumption",
+   "typeOfWord": "n",
+   "transcribed": "/kənˈsʌmpʃn/",
+   "viWord": "sự tiêu thụ",
+   "sentenceSample": "The government aims to reduce energy consumption in public buildings.",
+   "viSentenceSample": "Chính phủ đặt mục tiêu giảm tiêu thụ năng lượng trong các tòa nhà công cộng."
+  },
+  {
+   "vocabulary": "Renewable energy source",
+   "typeOfWord": "phrase",
+   "transcribed": "/rɪˈnjuːəbl ˈenədʒi sɔːs/",
+   "viWord": "nguồn năng lượng tái tạo",
+   "sentenceSample": "Investments in renewable energy sources have increased significantly.",
+   "viSentenceSample": "Các khoản đầu tư vào các nguồn năng lượng tái tạo đã tăng lên đáng kể."
+  },
+  {
+   "vocabulary": "Biomass",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbaɪəʊmæs/",
+   "viWord": "sinh khối",
+   "sentenceSample": "Biomass is organic matter used as a fuel, especially in power stations.",
+   "viSentenceSample": "Sinh khối là vật chất hữu cơ được dùng làm nhiên liệu, đặc biệt là trong các nhà máy điện."
+  },
+  {
+   "vocabulary": "Raw material",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌrɔː məˈtɪəriəl/",
+   "viWord": "nguyên liệu thô",
+   "sentenceSample": "Iron ore is the primary raw material for making steel.",
+   "viSentenceSample": "Quặng sắt là nguyên liệu thô chính để sản xuất thép."
+  },
+  {
+   "vocabulary": "Finite resource",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈfaɪnaɪt rɪˈsɔːs/",
+   "viWord": "tài nguyên có hạn",
+   "sentenceSample": "Oil is a finite resource that will not last forever.",
+   "viSentenceSample": "Dầu mỏ là một nguồn tài nguyên có hạn và sẽ không tồn tại mãi mãi."
+  },
+  {
+   "vocabulary": "Polluting",
+   "typeOfWord": "adj",
+   "transcribed": "/pəˈluːtɪŋ/",
+   "viWord": "gây ô nhiễm",
+   "sentenceSample": "Heavy industries are often the most polluting sectors of the economy.",
+   "viSentenceSample": "Các ngành công nghiệp nặng thường là những lĩnh vực gây ô nhiễm nhất của nền kinh tế."
+  },
+  {
+   "vocabulary": "Ore",
+   "typeOfWord": "n",
+   "transcribed": "/ɔː(r)/",
+   "viWord": "quặng",
+   "sentenceSample": "Iron ore is extracted from the ground and used to make steel.",
+   "viSentenceSample": "Quặng sắt được khai thác từ lòng đất và được sử dụng để chế tạo thép."
+  },
+  {
+   "vocabulary": "Carbon footprint",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌkɑːbən ˈfʊtprɪnt/",
+   "viWord": "dấu chân carbon",
+   "sentenceSample": "You can reduce your carbon footprint by cycling instead of driving.",
+   "viSentenceSample": "Bạn có thể giảm dấu chân carbon của mình bằng cách đi xe đạp thay vì lái xe."
+  },
+  {
+   "vocabulary": "Storage capacity",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈstɔːrɪdʒ kəˈpæsəti/",
+   "viWord": "dung lượng lưu trữ",
+   "sentenceSample": "The new battery has a much higher storage capacity than the old model.",
+   "viSentenceSample": "Loại pin mới có dung lượng lưu trữ cao hơn nhiều so với mẫu cũ."
+  },
+  {
+   "vocabulary": "Generate",
+   "typeOfWord": "v",
+   "transcribed": "/ˈdʒenəreɪt/",
+   "viWord": "tạo ra",
+   "sentenceSample": "Wind turbines generate electricity without emitting carbon dioxide.",
+   "viSentenceSample": "Các tua-bin gió tạo ra điện mà không phát thải khí carbon dioxide."
+  },
+  {
+   "vocabulary": "Efficiency",
+   "typeOfWord": "n",
+   "transcribed": "/ɪˈfɪʃnsi/",
+   "viWord": "hiệu suất/hiệu quả",
+   "sentenceSample": "We need to increase the efficiency of our power stations.",
+   "viSentenceSample": "Chúng ta cần tăng hiệu suất của các nhà máy điện."
+  },
+  {
+   "vocabulary": "Geothermal energy",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌdʒiːəʊˈθɜːml ˈenədʒi/",
+   "viWord": "năng lượng địa nhiệt",
+   "sentenceSample": "Geothermal energy is highly sustainable as the heat from the Earth is constant.",
+   "viSentenceSample": "Năng lượng địa nhiệt rất bền vững vì nhiệt lượng từ Trái đất là không đổi."
+  },
+  {
+   "vocabulary": "Resourceful",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈsɔːsfl/",
+   "viWord": "tháo vát",
+   "sentenceSample": "Being resourceful can help us find new ways to save energy at home.",
+   "viSentenceSample": "Việc tháo vát có thể giúp chúng ta tìm ra những cách mới để tiết kiệm năng lượng tại nhà."
+  },
+  {
+   "vocabulary": "Blackout",
+   "typeOfWord": "n",
+   "transcribed": "/ˈblækaʊt/",
+   "viWord": "sự mất điện",
+   "sentenceSample": "The storm caused a major blackout that lasted for three days.",
+   "viSentenceSample": "Cơn bão đã gây ra một đợt mất điện lớn kéo dài trong ba ngày."
+  },
+  {
+   "vocabulary": "Petroleum",
+   "typeOfWord": "n",
+   "transcribed": "/pəˈtrəʊliəm/",
+   "viWord": "dầu mỏ",
+   "sentenceSample": "Petroleum is used to manufacture a wide variety of plastic products.",
+   "viSentenceSample": "Dầu mỏ được sử dụng để sản xuất nhiều loại sản phẩm nhựa khác nhau."
+  },
+  {
+   "vocabulary": "Insulation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌɪnsjuˈleɪʃn/",
+   "viWord": "vật liệu cách nhiệt",
+   "sentenceSample": "Good wall insulation keeps the house warm in winter and cool in summer.",
+   "viSentenceSample": "Vật liệu cách nhiệt tường tốt giúp ngôi nhà ấm áp vào mùa đông và mát mẻ vào mùa hè."
+  },
+  {
+   "vocabulary": "Deplete",
+   "typeOfWord": "v",
+   "transcribed": "/dɪˈpliːt/",
+   "viWord": "làm cạn kiệt",
+   "sentenceSample": "If we continue to use water at this rate, we will deplete our resources.",
+   "viSentenceSample": "Nếu chúng ta tiếp tục sử dụng nước với tốc độ này, chúng ta sẽ làm cạn kiệt tài nguyên của mình."
+  },
+  {
+   "vocabulary": "Energy crisis",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈenədʒi ˈkraɪsɪs/",
+   "viWord": "khủng hoảng năng lượng",
+   "sentenceSample": "The energy crisis in the 1970s led to a rise in fuel prices.",
+   "viSentenceSample": "Cuộc khủng hoảng năng lượng vào những năm 1970 đã dẫn đến sự tăng giá nhiên liệu."
+  },
+  {
+   "vocabulary": "Shortage of resources",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈʃɔːtɪdʒ əv rɪˈsɔːsɪz/",
+   "viWord": "sự thiếu hụt tài nguyên",
+   "sentenceSample": "The rapid growth of the population leads to a shortage of resources.",
+   "viSentenceSample": "Sự gia tăng nhanh chóng của dân số dẫn đến sự thiếu hụt tài nguyên."
+  },
+  {
+   "vocabulary": "Methane",
+   "typeOfWord": "n",
+   "transcribed": "/ˈmiːθeɪn/",
+   "viWord": "khí methane",
+   "sentenceSample": "Methane is a powerful greenhouse gas that contributes to climate change.",
+   "viSentenceSample": "Methane là một loại khí nhà kính mạnh mẽ góp phần vào biến đổi khí hậu."
+  },
+  {
+   "vocabulary": "Energy efficiency",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈenədʒi ɪˈfɪʃnsi/",
+   "viWord": "hiệu quả năng lượng",
+   "sentenceSample": "Improving energy efficiency can help save money on utility bills.",
+   "viSentenceSample": "Cải thiện hiệu quả năng lượng có thể giúp tiết kiệm tiền hóa đơn tiện ích."
+  },
+  {
+   "vocabulary": "Greenhouse gas",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈɡriːnhaʊs ɡæs/",
+   "viWord": "khí nhà kính",
+   "sentenceSample": "Reducing greenhouse gas emissions is the main goal of the climate summit.",
+   "viSentenceSample": "Giảm phát thải khí nhà kính là mục tiêu chính của hội nghị thượng đỉnh về khí hậu."
+  },
+  {
+   "vocabulary": "Petrochemical",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌpetrəʊˈkemɪkl/",
+   "viWord": "thuộc hóa dầu",
+   "sentenceSample": "The petrochemical industry produces various types of fertilizers.",
+   "viSentenceSample": "Ngành công nghiệp hóa dầu sản xuất nhiều loại phân bón khác nhau."
+  },
+  {
+   "vocabulary": "Harness",
+   "typeOfWord": "v",
+   "transcribed": "/ˈhɑːnɪs/",
+   "viWord": "khai thác để sử dụng",
+   "sentenceSample": "Scientists are trying to harness the power of the tides.",
+   "viSentenceSample": "Các nhà khoa học đang cố gắng khai thác sức mạnh của thủy triều."
+  },
+  {
+   "vocabulary": "Bioenergy",
+   "typeOfWord": "n",
+   "transcribed": "/ˌbaɪəʊˈenədʒi/",
+   "viWord": "năng lượng sinh học",
+   "sentenceSample": "Bioenergy is produced from materials such as agricultural waste.",
+   "viSentenceSample": "Năng lượng sinh học được sản xuất từ các vật liệu như chất thải nông nghiệp."
+  },
+  {
+   "vocabulary": "Preservation",
+   "typeOfWord": "n",
+   "transcribed": "/ˌprezəˈveɪʃn/",
+   "viWord": "sự bảo tồn",
+   "sentenceSample": "The preservation of natural habitats is crucial for biodiversity.",
+   "viSentenceSample": "Sự bảo tồn môi trường sống tự nhiên là quan trọng đối với đa dạng sinh học."
+  },
+  {
+   "vocabulary": "Geology",
+   "typeOfWord": "n",
+   "transcribed": "/dʒiˈɒlədʒi/",
+   "viWord": "địa chất học",
+   "sentenceSample": "Knowledge of local geology is essential before drilling for oil.",
+   "viSentenceSample": "Kiến thức về địa chất địa phương là thiết yếu trước khi khoan dầu."
+  },
+  {
+   "vocabulary": "Dam",
+   "typeOfWord": "n",
+   "transcribed": "/dæm/",
+   "viWord": "đập thủy điện",
+   "sentenceSample": "The construction of a new dam will affect the local ecosystem.",
+   "viSentenceSample": "Việc xây dựng một con đập mới sẽ ảnh hưởng đến hệ sinh thái địa phương."
+  },
+  {
+   "vocabulary": "Sustainable energy",
+   "typeOfWord": "phrase",
+   "transcribed": "/səˈsteɪnəbl ˈenədʒi/",
+   "viWord": "năng lượng bền vững",
+   "sentenceSample": "Transitioning to sustainable energy is vital for the planet's future.",
+   "viSentenceSample": "Chuyển đổi sang năng lượng bền vững là quan trọng cho tương lai của hành tinh."
+  },
+  {
+   "vocabulary": "Fossil fuel",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈfɒsl fjuːəl/",
+   "viWord": "nhiên liệu hóa thạch",
+   "sentenceSample": "Burning fossil fuels is a major cause of global warming.",
+   "viSentenceSample": "Đốt nhiên liệu hóa thạch là nguyên nhân chính gây ra hiện tượng nóng lên toàn cầu."
+  },
+  {
+   "vocabulary": "Energy-saving",
+   "typeOfWord": "adj",
+   "transcribed": "/ˈenədʒi seɪvɪŋ/",
+   "viWord": "tiết kiệm năng lượng",
+   "sentenceSample": "Using energy-saving light bulbs is an easy way to reduce bills.",
+   "viSentenceSample": "Sử dụng bóng đèn tiết kiệm năng lượng là một cách dễ dàng để giảm hóa đơn."
+  },
+  {
+   "vocabulary": "Emission",
+   "typeOfWord": "n",
+   "transcribed": "/ɪˈmɪʃn/",
+   "viWord": "sự phát thải",
+   "sentenceSample": "We must work together to reduce carbon emissions.",
+   "viSentenceSample": "Chúng ta phải cùng nhau làm việc để giảm lượng phát thải carbon."
+  },
+  {
+   "vocabulary": "Exploit",
+   "typeOfWord": "v",
+   "transcribed": "/ɪkˈsplɔɪt/",
+   "viWord": "khai thác",
+   "sentenceSample": "Companies are looking for new ways to exploit deep-sea resources.",
+   "viSentenceSample": "Các công ty đang tìm kiếm những cách thức mới để khai thác tài nguyên dưới đáy biển sâu."
+  },
+  {
+   "vocabulary": "Coal mine",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈkəʊl maɪn/",
+   "viWord": "mỏ than",
+   "sentenceSample": "Many workers lost their jobs when the local coal mine closed down.",
+   "viSentenceSample": "Nhiều công nhân đã mất việc khi mỏ than địa phương đóng cửa."
+  },
+  {
+   "vocabulary": "Non-polluting",
+   "typeOfWord": "adj",
+   "transcribed": "/nɒn pəˈluːtɪŋ/",
+   "viWord": "không gây ô nhiễm",
+   "sentenceSample": "Wind power is a clean and non-polluting way to generate electricity.",
+   "viSentenceSample": "Năng lượng gió là một cách sạch và không gây ô nhiễm để tạo ra điện."
+  },
+  {
+   "vocabulary": "Waste energy",
+   "typeOfWord": "phrase",
+   "transcribed": "/weɪst ˈenədʒi/",
+   "viWord": "lãng phí năng lượng",
+   "sentenceSample": "We should not waste energy by leaving appliances on standby.",
+   "viSentenceSample": "Chúng ta không nên lãng phí năng lượng bằng cách để các thiết bị ở chế độ chờ."
+  },
+  {
+   "vocabulary": "Drill",
+   "typeOfWord": "v",
+   "transcribed": "/drɪl/",
+   "viWord": "khoan",
+   "sentenceSample": "They plan to drill for natural gas in the North Sea.",
+   "viSentenceSample": "Họ có kế hoạch khoan tìm khí tự nhiên ở Biển Bắc."
+  },
+  {
+   "vocabulary": "Hydroelectricity",
+   "typeOfWord": "n",
+   "transcribed": "/ˌhaɪdrəʊɪˌlekˈtrɪsəti/",
+   "viWord": "thủy điện",
+   "sentenceSample": "Hydroelectricity is the most widely used form of renewable energy.",
+   "viSentenceSample": "Thủy điện là dạng năng lượng tái tạo được sử dụng rộng rãi nhất."
+  },
+  {
+   "vocabulary": "Fuel cell",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈfjuːəl sel/",
+   "viWord": "tế bào nhiên liệu",
+   "sentenceSample": "A fuel cell generates electricity through a chemical reaction.",
+   "viSentenceSample": "Tế bào nhiên liệu tạo ra điện thông qua một phản ứng hóa học."
+  },
+  {
+   "vocabulary": "Uranium",
+   "typeOfWord": "n",
+   "transcribed": "/juˈreɪniəm/",
+   "viWord": "uranium",
+   "sentenceSample": "Uranium is the primary fuel used in nuclear reactors.",
+   "viSentenceSample": "Uranium là nhiên liệu chính được sử dụng trong các lò phản ứng hạt nhân."
+  },
+  {
+   "vocabulary": "Hydropower",
+   "typeOfWord": "n",
+   "transcribed": "/ˈhaɪdrəʊpaʊə(r)/",
+   "viWord": "năng lượng nước",
+   "sentenceSample": "Hydropower is a clean source of energy but can affect river ecosystems.",
+   "viSentenceSample": "Năng lượng nước là một nguồn năng lượng sạch nhưng có thể ảnh hưởng đến hệ sinh thái sông."
+  },
+  {
+   "vocabulary": "Sustainable practice",
+   "typeOfWord": "phrase",
+   "transcribed": "/səˈsteɪnəbl ˈpræktɪs/",
+   "viWord": "thực hành bền vững",
+   "sentenceSample": "Businesses are adopting sustainable practices to reduce their environmental impact.",
+   "viSentenceSample": "Các doanh nghiệp đang áp dụng các thực hành bền vững để giảm tác động đến môi trường."
+  },
+  {
+   "vocabulary": "Supply",
+   "typeOfWord": "n",
+   "transcribed": "/səˈplaɪ/",
+   "viWord": "nguồn cung",
+   "sentenceSample": "The global supply of oil is controlled by several large nations.",
+   "viSentenceSample": "Nguồn cung dầu mỏ toàn cầu được kiểm soát bởi một vài quốc gia lớn."
+  },
+  {
+   "vocabulary": "Reserve",
+   "typeOfWord": "n",
+   "transcribed": "/rɪˈzɜːv/",
+   "viWord": "trữ lượng",
+   "sentenceSample": "The country has large oil reserves in the desert area.",
+   "viSentenceSample": "Quốc gia này có trữ lượng dầu mỏ lớn ở vùng sa mạc."
+  },
+  {
+   "vocabulary": "Supply chain",
+   "typeOfWord": "phrase",
+   "transcribed": "/səˈplaɪ tʃeɪn/",
+   "viWord": "chuỗi cung ứng",
+   "sentenceSample": "A break in the supply chain can lead to shortages in many countries.",
+   "viSentenceSample": "Một sự đứt gãy trong chuỗi cung ứng có thể dẫn đến sự thiếu hụt ở nhiều quốc gia."
+  },
+  {
+   "vocabulary": "Bio-waste",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbaɪəʊ weɪst/",
+   "viWord": "rác thải sinh học",
+   "sentenceSample": "Bio-waste can be recycled to produce compost or biogas.",
+   "viSentenceSample": "Rác thải sinh học có thể được tái chế để sản xuất phân bón hoặc khí sinh học."
+  },
+  {
+   "vocabulary": "Shortage",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʃɔːtɪdʒ/",
+   "viWord": "sự thiếu hụt",
+   "sentenceSample": "Many countries are facing a severe water shortage due to drought.",
+   "viSentenceSample": "Nhiều quốc gia đang đối mặt với sự thiếu hụt nước trầm trọng do hạn hán."
+  },
+  {
+   "vocabulary": "Renewable",
+   "typeOfWord": "adj",
+   "transcribed": "/rɪˈnjuːəbl/",
+   "viWord": "có thể tái tạo",
+   "sentenceSample": "Solar and wind are popular sources of renewable energy.",
+   "viSentenceSample": "Năng lượng mặt trời và gió là những nguồn năng lượng tái tạo phổ biến."
+  },
+  {
+   "vocabulary": "Geothermal",
+   "typeOfWord": "adj",
+   "transcribed": "/ˌdʒiːəʊˈθɜːml/",
+   "viWord": "thuộc địa nhiệt",
+   "sentenceSample": "Geothermal energy is heat derived from within the sub-surface of the earth.",
+   "viSentenceSample": "Năng lượng địa nhiệt là nhiệt lượng thu được từ bên trong lòng đất."
+  },
+  {
+   "vocabulary": "Turbine",
+   "typeOfWord": "n",
+   "transcribed": "/ˈtɜːbaɪn/",
+   "viWord": "tua bin",
+   "sentenceSample": "Steam turns the turbine to generate electrical power.",
+   "viSentenceSample": "Hơi nước làm quay tua bin để tạo ra điện năng."
+  },
+  {
+   "vocabulary": "Global warming",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˌɡləʊbl ˈwɔːmɪŋ/",
+   "viWord": "sự nóng lên toàn cầu",
+   "sentenceSample": "The transition to clean energy is necessary to fight global warming.",
+   "viSentenceSample": "Việc chuyển đổi sang năng lượng sạch là cần thiết để chống lại sự nóng lên toàn cầu."
+  },
+  {
+   "vocabulary": "Power plant",
+   "typeOfWord": "phrase",
+   "transcribed": "/ˈpaʊə plɑːnt/",
+   "viWord": "nhà máy điện",
+   "sentenceSample": "The local power plant provides electricity to thousands of homes.",
+   "viSentenceSample": "Nhà máy điện địa phương cung cấp điện cho hàng ngàn ngôi nhà."
+  },
+  {
+   "vocabulary": "Biofuel",
+   "typeOfWord": "n",
+   "transcribed": "/ˈbaɪəʊfjuːəl/",
+   "viWord": "nhiên liệu sinh học",
+   "sentenceSample": "Biofuel can be made from plants such as corn and sugarcane.",
+   "viSentenceSample": "Nhiên liệu sinh học có thể được làm từ các loại cây như ngô và mía."
+  },
+  {
+   "vocabulary": "Shortfall",
+   "typeOfWord": "n",
+   "transcribed": "/ˈʃɔːtfɔːl/",
+   "viWord": "sự thâm hụt",
+   "sentenceSample": "The country is facing a power shortfall during the summer months.",
+   "viSentenceSample": "Quốc gia đang đối mặt với sự thâm hụt điện năng trong những tháng hè."
+  }
+ ]
+}

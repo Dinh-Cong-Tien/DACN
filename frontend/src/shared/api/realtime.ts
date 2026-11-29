@@ -33,7 +33,7 @@ export function useRealtime() {
         const wsProto = u.protocol === 'https:' ? 'wss:' : 'ws:';
         wsUrl = `${wsProto}//${u.host}/api/ws`;
       } else {
-        wsUrl = `${location.protocol === 'https:' ? 'wss:' : 'ws'}://${location.host}/api/ws`;
+        wsUrl = `${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/api/ws`;
       }
       ws = new WebSocket(wsUrl);
       ws.onopen = () => (retry = 0);

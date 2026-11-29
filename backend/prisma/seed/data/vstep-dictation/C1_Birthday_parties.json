@@ -1,0 +1,452 @@
+{
+  "id": "C1_Birthday_parties",
+  "title": "C1 Birthday Parties",
+  "isPremium": false,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/c1/C1_Birthday_parties.mp3"
+  },
+  "duration": 231.15,
+  "total": 55,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.48,
+      "end": 1.92,
+      "en": "The big four zero. Charles.",
+      "vi": "Sắp bốn mươi tuổi rồi đấy. Charles.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 2.08,
+      "end": 3.84,
+      "en": "Oh, it's your 40th.",
+      "vi": "Ồ, sinh nhật 40 tuổi của cậu à.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 3.92,
+      "end": 5.04,
+      "en": "Are you planning a party?",
+      "vi": "Cậu định mở tiệc không?",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 5.12,
+      "end": 7.36,
+      "en": "Nah, I never celebrate birthdays.",
+      "vi": "Thôi, mình chẳng bao giờ tổ chức sinh nhật.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 7.36,
+      "end": 8.96,
+      "en": "I don't see why this one should be any different.",
+      "vi": "Mình chẳng thấy lý do gì lần này phải khác.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 9.12,
+      "end": 9.76,
+      "en": "Why not?",
+      "vi": "Sao lại không?",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 9.84,
+      "end": 12.8,
+      "en": "Well, first, you know me. I can't be bothered with the hassle.",
+      "vi": "Thứ nhất, cậu biết mình rồi đấy. Mình ngại phiền phức lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 13.12,
+      "end": 16,
+      "en": "It's my birthday. But I'm supposed to do all the hard work.",
+      "vi": "Sinh nhật của mình. Thế mà mình lại phải lo hết mọi việc vất vả.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 16.16,
+      "end": 22.56,
+      "en": "Contacting people, finding a venue, organizing food, worrying who will show up. No thanks.",
+      "vi": "Liên lạc với mọi người, tìm chỗ, lo đồ ăn, rồi lo không biết ai sẽ đến. Thôi, xin kiếu.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 22.88,
+      "end": 26.24,
+      "en": "Ah, someone's angling for a surprise party? Dora?",
+      "vi": "À, có người đang ngầm mong được tổ chức tiệc bất ngờ đây? Dora nhỉ?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 26.7,
+      "end": 36.06,
+      "en": "Marco, stop. Even worse, having to pretend to be delighted 50 people just sprang up in your living room when you thought you were coming home to put your feet up.",
+      "vi": "Marco, thôi đi. Còn tệ hơn là phải giả vờ mừng rỡ khi 50 người bỗng nhảy ra trong phòng khách, lúc mình tưởng về nhà để gác chân lên nghỉ ngơi.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 36.38,
+      "end": 38.46,
+      "en": "Probably having a heart attack of a shock.",
+      "vi": "Có khi còn đau tim vì sốc ấy chứ.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 38.94,
+      "end": 43.26,
+      "en": "Note to self, never to organize you a surprise party. Okay then.",
+      "vi": "Ghi nhớ: không bao giờ tổ chức tiệc bất ngờ cho cậu. Thôi được.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 43.66,
+      "end": 46.78,
+      "en": "You've got to do something though. Charles. It's your 40th.",
+      "vi": "Nhưng cậu cũng phải làm gì đó chứ, Charles. Sinh nhật 40 tuổi cơ mà.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 46.86,
+      "end": 49.34,
+      "en": "Why? What's so great about getting old?",
+      "vi": "Sao phải thế? Già đi thì có gì hay?",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 50.46,
+      "end": 52.54,
+      "en": "Still being here to have your birthday?",
+      "vi": "Vẫn còn sống để mà có sinh nhật chứ sao?",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "start": 52.9,
+      "end": 55.9,
+      "en": "Yeah, aging is better than the alternative, as they say.",
+      "vi": "Ừ, như người ta vẫn bảo, già đi vẫn còn hơn là không được già.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "start": 56.02,
+      "end": 59.1,
+      "en": "Yeah, and it's true. So why not celebrate?",
+      "vi": "Ừ, đúng thật. Vậy sao lại không ăn mừng?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "start": 59.3,
+      "end": 62.2,
+      "en": "You guys can have parties for your fortieths if you like.",
+      "vi": "Các cậu muốn thì cứ mở tiệc sinh nhật 40 của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "start": 62.34,
+      "end": 66.74,
+      "en": "I just don't go in for that kind of self indulgent attention seeking.",
+      "vi": "Chỉ là mình không thích cái kiểu tự tung hô bản thân để được chú ý đó.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "start": 66.98,
+      "end": 74.42,
+      "en": "Wow, that's a bit harsh. I had a huge bash for my 30th and you came and enjoyed yourself, if I recall.",
+      "vi": "Trời, nói thế hơi gắt đấy. Sinh nhật 30 tuổi mình mở tiệc to, mà nếu mình nhớ không nhầm thì cậu cũng đến và vui ra phết.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "start": 74.98,
+      "end": 77.7,
+      "en": "Are you trying to say I was just doing it for attention?",
+      "vi": "Ý cậu là mình làm thế chỉ để được chú ý à?",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "start": 77.94,
+      "end": 85.97,
+      "en": "Not exactly, but. Well, at least a small part of you must have been.",
+      "vi": "Không hẳn, nhưng mà... Ít nhất thì một phần nhỏ trong cậu chắc cũng thế.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "start": 86.37,
+      "end": 94.37,
+      "en": "Remind me not to invite you to my 40th then, so you won't have to put up with my huge ego while I feed you and provide free drinks all night.",
+      "vi": "Vậy nhắc mình đừng mời cậu dự sinh nhật 40 nhé, để cậu khỏi phải chịu đựng cái tôi to đùng của mình trong lúc mình đãi cậu ăn uống miễn phí cả đêm.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "start": 94.45,
+      "end": 96.05,
+      "en": "Because I thought we were friends.",
+      "vi": "Vì mình cứ tưởng tụi mình là bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "start": 96.21,
+      "end": 104.05,
+      "en": "I meant. I mean, not all attention seeking is bad. It's just not my style is all.",
+      "vi": "Ý mình là... Ý mình là không phải cứ muốn được chú ý là xấu. Chỉ là không phải phong cách của mình thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "start": 104.29,
+      "end": 108,
+      "en": "Whereas it isn't mine anyway. I didn't say that.",
+      "vi": "Còn của mình thì phải chắc? Mình có nói thế đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "start": 108.08,
+      "end": 113.84,
+      "en": "Uh, yes, yes you did. You said celebrating birthdays is self indulgent. And guys, guys.",
+      "vi": "Ơ, có, có đấy. Cậu bảo tổ chức sinh nhật là tự tung hô bản thân. Thôi nào, thôi nào mọi người.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "start": 114.32,
+      "end": 116.8,
+      "en": "Who knew birthdays was such a touchy subject?",
+      "vi": "Ai ngờ chuyện sinh nhật lại nhạy cảm đến thế chứ?",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "start": 117.12,
+      "end": 121.2,
+      "en": "Speaking of which, I have to sort out my 9 year old's party the weekend after next.",
+      "vi": "Nhân nói chuyện này, cuối tuần sau nữa mình phải lo tiệc sinh nhật cho đứa con 9 tuổi.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "start": 121.36,
+      "end": 124.32,
+      "en": "Now that's a party I'd love to organize.",
+      "vi": "Đó mới là kiểu tiệc mình thích tổ chức.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "start": 124.8,
+      "end": 128.64,
+      "en": "Really? It's a nightmare. It's not like when we were kids.",
+      "vi": "Thật á? Ác mộng thì có. Đâu có như hồi tụi mình còn bé.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "start": 128.8,
+      "end": 135.5,
+      "en": "Now you have to take them all rock climbing or hire a makeup artist to come and teach them how to look like a zombie or a film star",
+      "vi": "Giờ phải dẫn cả lũ đi leo núi nhân tạo, hoặc thuê chuyên gia trang điểm đến dạy tụi nhỏ hóa trang thành xác sống hay ngôi sao điện ảnh.",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "start": 135.73,
+      "end": 138.6,
+      "en": "And there'd be trouble if someone else in school had the same kind of party.",
+      "vi": "Mà nếu đứa nào khác trong trường tổ chức tiệc giống y như vậy là có chuyện ngay.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "start": 138.7,
+      "end": 143.53,
+      "en": "And your kid gets accused of copying that fear you said about no one turning up.",
+      "vi": "Rồi con mình bị bảo là bắt chước. Cái nỗi sợ không ai đến mà cậu nói ấy,",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "start": 143.69,
+      "end": 148,
+      "en": "It's a million times worse when you're scared your kid is going to have no one turn up.",
+      "vi": "còn tệ gấp triệu lần khi cậu sợ con mình mở tiệc mà chẳng ai đến.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "start": 148.17,
+      "end": 149.93,
+      "en": "Is there that much pressure?",
+      "vi": "Áp lực đến thế cơ à?",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "start": 150.73,
+      "end": 151.7,
+      "en": "Yeah, it's crazy.",
+      "vi": "Ừ, điên rồ lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "start": 151.85,
+      "end": 156.49,
+      "en": "Last year I got it right with a cinema trip. Simple, but always a winner.",
+      "vi": "Năm ngoái mình chọn đúng, cho cả lũ đi xem phim. Đơn giản mà chưa bao giờ trật.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "start": 156.81,
+      "end": 159.13,
+      "en": "But we can't do the same thing again. Apparently.",
+      "vi": "Nhưng hình như không được làm lại y như vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "start": 159.29,
+      "end": 162.81,
+      "en": "It says it in my Official laws for 9 year olds book.",
+      "vi": "Trong cuốn \"Luật chính thức dành cho trẻ 9 tuổi\" của mình ghi thế.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "start": 166.01,
+      "end": 169.29,
+      "en": "I've got so many fond memories of birthday parties as a kid.",
+      "vi": "Hồi bé mình có bao nhiêu kỷ niệm đẹp về tiệc sinh nhật.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "start": 169.69,
+      "end": 174.73,
+      "en": "Party food and games and watching cartoons. Until your parents arrived.",
+      "vi": "Đồ ăn tiệc, trò chơi, xem hoạt hình. Cho đến khi bố mẹ đến đón.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "start": 174.89,
+      "end": 177.21,
+      "en": "Trust me, your parents were stressing out.",
+      "vi": "Tin mình đi, lúc đó bố mẹ cậu căng thẳng lắm đấy.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "start": 177.53,
+      "end": 183.13,
+      "en": "At the risk of restarting the argument, when do you think you stopped enjoying birthdays then?",
+      "vi": "Dù có nguy cơ khơi lại cuộc cãi nhau, nhưng cậu nghĩ cậu hết thích sinh nhật từ lúc nào?",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "start": 183.37,
+      "end": 189.45,
+      "en": "I don't know really. Somewhere around moving away from home and getting a job and being a grown up.",
+      "vi": "Mình cũng không rõ. Chắc là quanh khoảng thời gian dọn ra ở riêng, đi làm, rồi thành người lớn.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "start": 190.34,
+      "end": 192.66,
+      "en": "I don't mean birthdays are immature.",
+      "vi": "Ý mình không phải là sinh nhật là trò trẻ con.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "start": 193.22,
+      "end": 204.66,
+      "en": "I mean it takes a while to make new friends and so birthdays just become more low key and it's drinks with a couple of friends or dinner or something and I just got out of the habit. I guess.",
+      "vi": "Ý mình là phải mất một thời gian mới có bạn mới, nên sinh nhật cứ thế giản dị dần, chỉ đi uống với vài người bạn hay ăn tối, rồi mình quen luôn không tổ chức nữa. Chắc vậy.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "start": 205.38,
+      "end": 208.74,
+      "en": "Maybe I just need to have a kid style party like we used to have.",
+      "vi": "Có khi mình chỉ cần một bữa tiệc kiểu trẻ con như hồi xưa.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "start": 208.98,
+      "end": 213.46,
+      "en": "Play musical chairs and eat pineapple and cheese on sticks and all that.",
+      "vi": "Chơi trò tranh ghế, ăn dứa với phô mai xiên que, đủ thứ.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "start": 213.7,
+      "end": 216.66,
+      "en": "Very retro. I bet people would love that.",
+      "vi": "Hoài cổ ghê. Mình cá là mọi người sẽ thích lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "start": 217.39,
+      "end": 218.27,
+      "en": "Yeah, they would.",
+      "vi": "Ừ, chắc chắn rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "start": 218.51,
+      "end": 223.9,
+      "en": "Well, I would anyway. And maybe it'll catch on with my kids and it'll start a new party trend.",
+      "vi": "Ít nhất là mình thích. Biết đâu bọn trẻ nhà mình cũng mê, rồi thành trào lưu tiệc mới.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "start": 224,
+      "end": 228.27,
+      "en": "You've got me thinking it's not a terrible idea.",
+      "vi": "Cậu làm mình thấy đó không phải ý tồi.",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "start": 229.23,
+      "end": 231.63,
+      "en": "Maybe I will have a party this year.",
+      "vi": "Có khi năm nay mình sẽ mở tiệc thật.",
+      "canSkip": false
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "A2_travelling_abroad_short",
+  "title": "A2 Travelling Abroad",
+  "isPremium": true,
+  "media": {
+    "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening-roadmap/a2/A2_travelling_abroad_short.mp3"
+  },
+  "duration": 132.7,
+  "total": 16,
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.6,
+      "end": 13.12,
+      "en": "Good morning. This is an announcement for all passengers traveling on the 9:25 flight Tom 12:23 to Rome.",
+      "vi": "Xin chào quý khách. Đây là thông báo dành cho tất cả hành khách đi chuyến bay TOM 1223 lúc 9 giờ 25 đến Rome.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "start": 13.6,
+      "end": 17.28,
+      "en": "This flight is delayed by two hours because of bad weather.",
+      "vi": "Chuyến bay này bị hoãn hai tiếng do thời tiết xấu.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "start": 24.4,
+      "end": 30.73,
+      "en": "Would all passengers traveling to Tokyo on flight FR3421.",
+      "vi": "Đề nghị tất cả hành khách đi Tokyo trên chuyến bay FR3421.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "start": 30.88,
+      "end": 34.72,
+      "en": "Please have your boarding passes and passports ready for boarding.",
+      "vi": "Vui lòng chuẩn bị sẵn thẻ lên máy bay và hộ chiếu.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "start": 35.28,
+      "end": 40.56,
+      "en": "Light FR3421 now boarding at gate 21.",
+      "vi": "Chuyến bay FR3421 đang cho hành khách lên máy bay tại cửa số 21.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "start": 48.64,
+      "end": 59.22,
+      "en": "This is the final boarding call for passengers Gemma and Ryan Gray flying to Athens on Flight EZ9753.",
+      "vi": "Đây là lần gọi cuối cùng dành cho hành khách Gemma và Ryan Gray đi Athens trên chuyến bay EZ9753.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "start": 60.02,
+      "end": 61.86,
+      "en": "Your flight is ready to leave.",
+      "vi": "Chuyến bay của quý khách sắp cất cánh.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "start": 62.66,
+      "end": 65.46,
+      "en": "Please go to gate 14 immediately.",
+      "vi": "Xin vui lòng đến ngay cửa số 14.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "start": 65.94,
+      "end": 68.9,
+      "en": "The doors of the plane will close in five minutes.",
+      "vi": "Cửa máy bay sẽ đóng sau năm phút nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "start": 69.78,
+      "end": 74.02,
+      "en": "Final boarding call for passengers Gemma and Ryan Gray.",
+      "vi": "Lần gọi cuối cùng dành cho hành khách Gemma và Ryan Gray.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "start": 81.14,
+      "end": 88.9,
+      "en": "This is an announcement for passengers traveling to Amsterdam on flight KN1050.",
+      "vi": "Đây là thông báo dành cho hành khách đi Amsterdam trên chuyến bay KN1050.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "start": 89.6,
+      "end": 99.52,
+      "en": "Will all passengers with express boarding tickets and passengers traveling with young children please go to gate six for boarding.",
+      "vi": "Đề nghị tất cả hành khách có vé ưu tiên lên máy bay và hành khách đi cùng trẻ nhỏ đến cửa số sáu để lên máy bay.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "start": 100,
+      "end": 110.88,
+      "en": "That's all passengers with express boarding tickets and passengers traveling with young children go to gate six for boarding. Thank you.",
+      "vi": "Xin nhắc lại, tất cả hành khách có vé ưu tiên lên máy bay và hành khách đi cùng trẻ nhỏ xin đến cửa số sáu để lên máy bay. Xin cảm ơn.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "start": 118.25,
+      "end": 120.41,
+      "en": "Good evening, ladies and gentlemen.",
+      "vi": "Kính chào quý khách.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "start": 120.65,
+      "end": 129.05,
+      "en": "We have landed at JFK Airport in New York, where the local time is 18:30 and the temperature is 76 degrees.",
+      "vi": "Chúng ta đã hạ cánh xuống sân bay JFK ở New York, giờ địa phương hiện là 18 giờ 30 và nhiệt độ là 76 độ F.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "start": 129.53,
+      "end": 136.3,
+      "en": "We hope you have enjoyed your flight with American Airlines this evening and wish you a very safe journey to your final destination.",
+      "vi": "Cảm ơn quý khách đã bay cùng American Airlines tối nay, chúc quý khách thượng lộ bình an đến điểm đến cuối cùng.",
+      "canSkip": false
+    }
+  ]
+}
