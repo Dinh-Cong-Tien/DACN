@@ -187,3 +187,5 @@ export function classifyMistake(params: {
 
 export * from './article-graphrag';
 export * from './fsrs';
+export * from './exam-clock';
+export * from './text-match';

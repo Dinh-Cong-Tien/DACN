@@ -2,11 +2,12 @@
  * /api/v1/head — Trưởng bộ môn (giám sát chuyên môn trong phạm vi bộ môn của mình).
  * Luồng 10.7: #8 kiểm định chấm, #11 duyệt nội dung.
  */
+import fs from 'node:fs';
 import { Router, type Request } from 'express';
 import { z } from 'zod';
 import { Prisma, type ContentStatus, type ExamPart, type SkillType } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
-import { allow, auth, refreshLiveAfterWrite } from '../../core/auth';
+import { allow, auth, forgetLiveUser, refreshLiveAfterWrite } from '../../core/auth';
 import { badRequest, conflict, forbidden, handler, me, notFound, pageQuery, paged, parse } from '../../core/http';
 import { audit, notify } from '../admin/audit';
 import {
@@ -26,7 +27,12 @@ import {
 import { oversightRouter } from './head.oversight';
 import { recomputeVstep } from '../learner/attempts';
 import { summaryRouter } from './head.summary';
-import { CLASS_TRACK, classCourseData, classCourseProgress, classTrackData, enrollClassCourse, nextClassCode, CLASS_LEVEL, codeWithLevel } from '../catalog/class-track';
+import { CLASS_TRACK, classCourseData, classCourseProgress, classTrackData, enrollClassCourse, nextClassCode, newJoinCode, fillJoinCodes, CLASS_LEVEL, codeWithLevel } from '../catalog/class-track';
+import { bFromDifficulty } from '../admin/question-difficulty';
+import { correctKeyOf, resolveMistakesForNewKey } from '../learner/learner.shared';
+import { KIND_LABEL, afterVideoChange, applyLessonChange, localVideoFile } from '../teacher/lesson-change';
+import { LIST_CAP, openPlusRecent } from '../../core/list-cap';
+import { withBands } from '../../core/rubric-bands';
 
 export const headRouter = Router();
 headRouter.use(auth, allow('HEAD_TEACHER'), refreshLiveAfterWrite);
@@ -54,7 +60,7 @@ headRouter.get(
     const [pendingApprovals, pendingReviews, newComplaints, upcomingObs, teachers] = await Promise.all([
       scopedQueue(req).then((r) => r.length),
       prisma.grading.count({ where: { reviewStatus: 'PENDING', ...gradingScope(scope) } }),
-      prisma.ticket.count({ where: { category: 'ACADEMIC', status: 'OPEN' } }),
+      complaintWhere(req).then((w) => prisma.ticket.count({ where: { ...w, status: 'OPEN' } })),
       prisma.classSession.count({ where: { observerId: me(req).id, sessionDate: { gte: startOfToday() }, class: classWhere(scope) } }),
       prisma.user.findMany({ where: { deletedAt: null, role: { in: ['TEACHER', 'HEAD_TEACHER'] }, ...(scope ? { departmentId: { in: scope } } : {}) }, select: { status: true } }),
     ]);
@@ -131,6 +137,8 @@ headRouter.get(
 headRouter.post(
   '/subjects',
   handler(async (req) => {
+    // Trưởng bộ môn tự tạo bộ môn = tự mở rộng phạm vi (vd. TBM TOEIC tạo bộ môn VSTEP → sửa được mọi câu VSTEP)
+    if (me(req).role !== 'ADMIN') throw forbidden('Chỉ quản trị viên được mở bộ môn mới');
     const { headId, ...body } = parse(subjectBody, req.body);
     const head = await resolveHead(req, headId);
     const d = await prisma.department.create({ data: { ...body, headId: me(req).role === 'ADMIN' ? (head ?? null) : me(req).id } });
@@ -146,15 +154,19 @@ headRouter.patch(
     const scope = await scopeOf(req);
     if (scope && !scope.includes(id)) throw forbidden('Bộ môn này không thuộc phạm vi bạn phụ trách');
     const { headId, ...body } = parse(subjectBody.partial(), req.body);
+    const before = await prisma.department.findUnique({ where: { id }, select: { examType: true } });
+    if (me(req).role !== 'ADMIN' && body.examType !== undefined && body.examType !== before?.examType) throw forbidden('Chỉ quản trị viên được đổi kỳ thi của bộ môn');
     const head = await resolveHead(req, headId);
     await prisma.department.update({ where: { id }, data: { ...body, ...(head !== undefined ? { headId: head } : {}) } });
     if (head !== undefined) await audit(req, 'DEPARTMENT_HEAD_CHANGE', 'department', id, { after: { headId: head } });
+    if (body.examType !== undefined && body.examType !== before?.examType) await audit(req, 'DEPARTMENT_EXAM_CHANGE', 'department', id, { severity: 'WARN', before: { examType: before?.examType }, after: { examType: body.examType } });
     return (await toSubjects({ id }))[0];
   })
 );
 headRouter.delete(
   '/subjects/:id',
   handler(async (req) => {
+    if (me(req).role !== 'ADMIN') throw forbidden('Chỉ quản trị viên được xoá bộ môn');
     const id = idParam(req);
     if (!(await prisma.department.findFirst({ where: { id, deletedAt: null }, select: { id: true } }))) throw notFound('Bộ môn');
     const scope = await scopeOf(req);
@@ -197,8 +209,29 @@ headRouter.get(
       orderBy: { sessionDate: 'desc' },
     });
     const reviews = await prisma.grading.findMany({ where: { graderId: id, reviewStatus: { not: null } }, select: { reviewStatus: true, totalScore: true, reviewTotal: true } });
+    // Chỉ số chấm bài 90 ngày: thời gian trả bài (nộp → chấm chính thức, trung vị), bài nộp chờ > 72 giờ, đồng thuận với AI
+    const since = new Date(Date.now() - 90 * 86_400_000);
+    const [[turn], [backlog], [ai]] = await Promise.all([
+      prisma.$queryRaw<{ n: number; p50: number | null }[]>`
+        SELECT count(*)::int AS n, percentile_cont(0.5) WITHIN GROUP (ORDER BY extract(epoch FROM g.graded_at - s.submitted_at) / 3600)::float8 AS p50
+        FROM gradings g JOIN assignment_submissions s ON s.id = g.submission_id
+        WHERE g.grader_id = ${id}::uuid AND g.grader_type = 'TEACHER' AND g.is_final AND g.graded_at >= ${since} AND s.submitted_at IS NOT NULL`,
+      prisma.$queryRaw<{ n: number }[]>`
+        SELECT count(*)::int AS n FROM assignment_submissions s JOIN assignments a ON a.id = s.assignment_id JOIN classes c ON c.id = a.class_id
+        WHERE c.teacher_id = ${id}::uuid AND c.deleted_at IS NULL AND a.deleted_at IS NULL AND a.type::text IN ('ESSAY', 'SPEAKING')
+          AND s.status::text IN ('SUBMITTED', 'LATE') AND s.submitted_at < now() - interval '72 hours'`,
+      prisma.$queryRaw<{ n: number; mae: number | null; within1: number | null }[]>`
+        WITH t AS (SELECT COALESCE(answer_id, submission_id) AS k, total_score::float8 AS ts FROM gradings
+                   WHERE grader_id = ${id}::uuid AND grader_type = 'TEACHER' AND is_final AND graded_at >= ${since}),
+             a AS (SELECT DISTINCT ON (COALESCE(answer_id, submission_id)) COALESCE(answer_id, submission_id) AS k, total_score::float8 AS ai
+                   FROM gradings WHERE grader_type = 'AI' AND COALESCE(answer_id, submission_id) IN (SELECT k FROM t)
+                   ORDER BY COALESCE(answer_id, submission_id), graded_at DESC)
+        SELECT count(*)::int AS n, avg(abs(ts - ai))::float8 AS mae, avg((abs(ts - ai) < 1)::int)::float8 AS within1 FROM t JOIN a USING (k)`,
+    ]);
+    const r2 = (x: number | null | undefined) => (x === null || x === undefined ? null : Math.round(x * 100) / 100);
     return {
       teacher: summary,
+      metrics: { graded90d: turn?.n ?? 0, medianTurnaroundHours: r2(turn?.p50), backlogOver72h: backlog?.n ?? 0, aiPairs: ai?.n ?? 0, aiMae: r2(ai?.mae), aiWithin1: r2(ai?.within1) },
       classes: classes.map((c) => toClassRoom(c, stats.get(c.id))),
       sessions: sessions.map(toSessionRow),
       observations: observations.filter((o) => o.observation).map(toObservation),
@@ -237,7 +270,17 @@ headRouter.patch(
     const body = parse(z.object({ status: z.enum(['ACTIVE', 'LOCKED']), reason: z.string().max(500).optional() }), req.body);
     const t = await prisma.user.findFirst({ where: { id, deletedAt: null, role: 'TEACHER', ...(scope ? { departmentId: { in: scope } } : {}) } });
     if (!t) throw notFound('Giáo viên');
-    await prisma.user.update({ where: { id }, data: { status: body.status, lockedReason: body.status === 'LOCKED' ? (body.reason ?? null) : null } });
+    await prisma.user.update({
+      where: { id },
+      data: {
+        status: body.status,
+        lockedReason: body.status === 'LOCKED' ? (body.reason ?? null) : null,
+        // trưởng bộ môn duyệt hồ sơ (chờ duyệt → hoạt động) = đã xác minh → lần đăng nhập Google sau không bị coi là tài khoản lạ (xoá mật khẩu)
+        ...(t.status === 'PENDING' && body.status === 'ACTIVE' && !t.emailVerifiedAt ? { emailVerifiedAt: new Date() } : {}),
+      },
+    });
+    if (body.status === 'LOCKED') await prisma.userToken.updateMany({ where: { userId: id, type: 'REFRESH', revokedAt: null }, data: { revokedAt: new Date() } });
+    forgetLiveUser(id);
     await audit(req, body.status === 'LOCKED' ? 'USER_LOCK' : 'USER_ACTIVATE', 'user', id, { severity: 'WARN', before: { status: t.status }, after: body });
     return (await teacherSummaries({ id }))[0];
   })
@@ -249,8 +292,23 @@ headRouter.get(
   handler(async (req) => {
     const scope = await scopeOf(req);
     const classes = await prisma.class.findMany({ where: classWhere(scope), include: classInclude, orderBy: { createdAt: 'asc' } });
+    await fillJoinCodes(classes);
     const stats = await classStats(classes);
     return classes.map((c) => toClassRoom(c, stats.get(c.id)));
+  })
+);
+
+/** Mở khoá sổ điểm lớp (giáo viên khoá; sửa điểm sau khoá cần trưởng bộ môn mở) */
+headRouter.post(
+  '/classes/:id/gradebook/unlock',
+  handler(async (req) => {
+    const c = await scopedClass(req, idParam(req));
+    const cfg = (c.gradebook ?? {}) as { lockedAt?: string | null };
+    if (!cfg.lockedAt) return { ok: true, lockedAt: null };
+    await prisma.class.update({ where: { id: c.id }, data: { gradebook: { ...(c.gradebook as object), lockedAt: null, lockedBy: null, snapshot: null } } });
+    await audit(req, 'GRADEBOOK_UNLOCK', 'CLASS', c.id, {});
+    await notify(c.teacherId ? [c.teacherId] : [], { type: 'CLASS', title: 'Sổ điểm đã được mở khoá', message: `Trưởng bộ môn đã mở khoá sổ điểm lớp ${c.name}`, link: '/teacher/gradebook' });
+    return { ok: true, lockedAt: null };
   })
 );
 
@@ -363,9 +421,9 @@ headRouter.post(
     const level = CLASS_LEVEL.safeParse(body.level);
     if (!level.success) throw badRequest('Chọn trình độ của lớp (A1, A2, B1, B2, C1, C2)', 'LEVEL_REQUIRED');
     const code = await nextClassCode(prisma, cc.courseId, level.data);
-    const c = await prisma.class.create({ data: { ...body, ...cc, name: code, departmentId, code }, include: classInclude });
+    const c = await prisma.class.create({ data: { ...body, ...cc, name: code, departmentId, code, joinCode: await newJoinCode() }, include: classInclude });
     await audit(req, 'CLASS_CREATE', 'class', c.id, { after: { name: c.name, teacherId: c.teacherId } });
-    await notify([c.teacherId], { type: 'CLASS', title: 'Bạn được phân công lớp mới', message: `${c.name} · mã lớp ${c.code}`, link: `/teacher/classes/${c.id}`, refType: 'CLASS', refId: c.id });
+    await notify([c.teacherId], { type: 'CLASS', title: 'Bạn được phân công lớp mới', message: `${c.name} · mã mời ${c.joinCode}`, link: `/teacher/classes/${c.id}`, refType: 'CLASS', refId: c.id });
     return toClassRoom(c);
   })
 );
@@ -378,6 +436,8 @@ headRouter.patch(
     const body = parse(classBody.partial().extend({ isArchived: z.boolean().optional() }), req.body);
     const scope = await scopeOf(req);
     if (body.teacherId) await assertTeacherInScope(body.teacherId, scope);
+    // chuyển lớp sang bộ môn khác: phải là bộ môn mình phụ trách (không đẩy lớp ra ngoài / vào bộ môn người khác)
+    if (body.departmentId !== undefined && scope && !scope.includes(body.departmentId)) throw forbidden('Bộ môn đích không thuộc phạm vi bạn phụ trách');
     const cc = body.courseId ? await classCourseData(body.courseId) : null;
     const { courseId: _cid, ...rest } = body;
     const updated = await prisma.$transaction(async (tx) => {
@@ -387,6 +447,7 @@ headRouter.patch(
       if (cc && cc.courseId !== c.courseId) await enrollClassCourse(tx, cc.courseId, (await tx.classMember.findMany({ where: { classId: c.id, status: 'ACTIVE' }, select: { studentId: true } })).map((m) => m.studentId));
       return row;
     });
+    if (body.departmentId && body.departmentId !== c.departmentId) await audit(req, 'CLASS_MOVE_DEPARTMENT', 'class', c.id, { severity: 'WARN', before: { departmentId: c.departmentId }, after: { departmentId: body.departmentId } });
     if (body.teacherId && body.teacherId !== c.teacherId) {
       await audit(req, 'CLASS_REASSIGN', 'class', c.id, { severity: 'WARN', before: { teacherId: c.teacherId }, after: { teacherId: body.teacherId } });
       await notify([body.teacherId], { type: 'CLASS', title: 'Bạn được phân công phụ trách lớp', message: updated.name, link: `/teacher/classes/${c.id}`, refType: 'CLASS', refId: c.id });
@@ -483,9 +544,19 @@ type QueueRow = { resource_type: string; id: string; title: string | null; autho
  */
 async function scopedQueue(req: Request, id?: string): Promise<QueueRow[]> {
   const scope = await scopeOf(req);
-  const rows = id
+  const viewRows = id
     ? await prisma.$queryRaw<QueueRow[]>`SELECT resource_type, id::text AS id, title, author_id::text AS author_id, updated_at FROM v_review_queue WHERE id = ${id}::uuid`
     : await prisma.$queryRaw<QueueRow[]>`SELECT resource_type, id::text AS id, title, author_id::text AS author_id, updated_at FROM v_review_queue ORDER BY updated_at ASC`;
+  // Đề xuất sửa bài học khoá dùng chung (bảng riêng — không đổi view v_review_queue mà app gốc dùng chung DB đang đọc)
+  const lc = await prisma.lessonChangeRequest.findMany({
+    where: { status: 'PENDING_REVIEW', deletedAt: null, lesson: { deletedAt: null }, ...(id ? { id } : {}) },
+    select: { id: true, kind: true, authorId: true, updatedAt: true, lesson: { select: { title: true } } },
+    orderBy: { updatedAt: 'asc' },
+  });
+  const rows: QueueRow[] = [
+    ...viewRows,
+    ...lc.map((r) => ({ resource_type: 'LESSON_CHANGE', id: r.id, title: `${r.lesson.title} · ${KIND_LABEL[r.kind] ?? r.kind}`, author_id: r.authorId, updated_at: r.updatedAt })),
+  ].sort((a, b) => a.updated_at.getTime() - b.updated_at.getTime());
   if (!scope) return rows;
   const authorIds = [...new Set(rows.map((r) => r.author_id).filter((x): x is string => !!x))];
   const authors = await prisma.user.findMany({ where: { id: { in: authorIds } }, select: { id: true, departmentId: true } });
@@ -504,12 +575,21 @@ const APPROVAL_TYPE: Record<string, 'QUESTION' | 'TEST' | 'LESSON' | 'POST'> = {
   GRAMMAR: 'POST',
   SPEAKING: 'POST',
   POST: 'POST',
+  LESSON_CHANGE: 'LESSON',
 };
-const RESOURCE_TYPES = ['COURSE', 'LESSON', 'PASSAGE', 'QUESTION', 'TEST', 'GRAMMAR', 'SPEAKING', 'POST'] as const;
+const RESOURCE_TYPES = ['COURSE', 'LESSON', 'PASSAGE', 'QUESTION', 'TEST', 'GRAMMAR', 'SPEAKING', 'POST', 'LESSON_CHANGE'] as const;
 type ResourceType = (typeof RESOURCE_TYPES)[number];
 
 async function summaryOf(type: string, id: string): Promise<string> {
   switch (type) {
+    case 'LESSON_CHANGE': {
+      const r = await prisma.lessonChangeRequest.findUnique({ where: { id }, select: { kind: true, payload: true } });
+      const p = (r?.payload ?? {}) as { videoUrl?: string | null; exercises?: unknown[]; passScorePct?: number | null; cues?: unknown[] | null };
+      if (r?.kind === 'VIDEO') return p.videoUrl ? `Video mới: ${p.videoUrl}` : 'Gỡ video khỏi bài';
+      if (r?.kind === 'TEST') return `${p.exercises?.length ?? 0} câu${p.passScorePct ? ` · đạt ${p.passScorePct}%` : ''}`;
+      if (r?.kind === 'TRANSCRIPT') return p.cues?.length ? `${p.cues.length} câu thoại` : 'Gỡ phụ đề';
+      return '';
+    }
     case 'COURSE':
       return (await prisma.course.findUnique({ where: { id }, select: { description: true } }))?.description.slice(0, 200) ?? '';
     case 'LESSON':
@@ -586,10 +666,30 @@ async function review(req: Request, decision: 'APPROVE' | 'REJECT') {
   const reviewer = me(req).id;
   const row = (await scopedQueue(req, id))[0];
   if (!row || row.resource_type !== type) throw notFound('Nội dung chờ duyệt');
+  // Nguyên tắc 4 mắt: người soạn không tự duyệt (quản trị viên vẫn duyệt được để không tắc khi bộ môn chỉ có 1 trưởng bộ môn)
+  if (row.author_id === reviewer && me(req).role !== 'ADMIN') throw forbidden('Không tự duyệt nội dung do chính bạn soạn — cần trưởng bộ môn khác hoặc quản trị viên');
   const summary = await summaryOf(type, id);
   const data = { status, reviewNote: note ?? null };
+  let videoChange: { lessonId: string; oldUrl: string | null | undefined; newUrl: string | null | undefined } | null = null;
+  let rejectedVideo: string | null = null;
   await prisma.$transaction(async (tx) => {
     switch (type) {
+      case 'LESSON_CHANGE': {
+        // chỉ một kết luận (2 trưởng bộ môn / bấm đúp); claim TRƯỚC rồi mới đọc payload (khoá dòng → giáo viên không đổi payload giữa chừng)
+        const claim = await tx.lessonChangeRequest.updateMany({ where: { id, status: 'PENDING_REVIEW' }, data: { ...data, reviewedById: reviewer } });
+        if (!claim.count) throw conflict('Đề xuất vừa được xử lý', 'ALREADY_REVIEWED');
+        const r = await tx.lessonChangeRequest.findUniqueOrThrow({ where: { id } });
+        const p = r.payload as { baseUpdatedAt?: string; videoUrl?: string | null };
+        if (status === 'PUBLISHED') {
+          if (r.kind === 'TEST' && p.baseUpdatedAt) {
+            const l = await tx.lesson.findUniqueOrThrow({ where: { id: r.lessonId }, select: { updatedAt: true } });
+            if (l.updatedAt.toISOString() !== p.baseUpdatedAt) throw conflict('Đề đã được sửa sau khi giáo viên đề xuất — từ chối để giáo viên soạn lại trên bản mới', 'STALE_PROPOSAL');
+          }
+          const out = await applyLessonChange(tx, r.lessonId, r.kind, r.payload as never);
+          if (r.kind === 'VIDEO') videoChange = { lessonId: r.lessonId, oldUrl: out.oldVideoUrl, newUrl: out.newVideoUrl };
+        } else if (r.kind === 'VIDEO') rejectedVideo = p.videoUrl ?? null;
+        break;
+      }
       case 'COURSE':
         await tx.course.update({ where: { id }, data: { ...data, reviewedById: reviewer, publishedAt: status === 'PUBLISHED' ? new Date() : undefined } });
         break;
@@ -603,9 +703,26 @@ async function review(req: Request, decision: 'APPROVE' | 'REJECT') {
         await tx.question.update({ where: { id }, data: { ...data, reviewedById: reviewer } });
         break;
       case 'TEST': {
+        // Chốt chặn: đề không được xuất bản khi còn câu nháp / bị từ chối / đã xoá / chờ duyệt của tác giả khác (học viên sẽ làm câu chưa duyệt)
+        if (status === 'PUBLISHED') {
+          const bad = await tx.mockTestQuestion.count({
+            where: {
+              testId: id,
+              question: {
+                OR: [
+                  { deletedAt: { not: null } },
+                  { status: { in: ['DRAFT', 'REJECTED', 'ARCHIVED'] } },
+                  // đề không có tác giả (hệ thống / tác giả đã xoá) → mọi câu chờ duyệt đều chặn
+                  row.author_id ? { status: 'PENDING_REVIEW' as const, OR: [{ authorId: { not: row.author_id } }, { authorId: null }] } : { status: 'PENDING_REVIEW' as const },
+                ],
+              },
+            },
+          });
+          if (bad) throw conflict(`Đề có ${bad} câu chưa được duyệt / đang nháp / đã xoá — từ chối để giáo viên xử lý`, 'TEST_HAS_UNREVIEWED');
+        }
         await tx.mockTest.update({ where: { id }, data: { ...data, reviewedById: reviewer } });
         // Câu hỏi mới của chính tác giả nằm trong đề được duyệt/từ chối cùng đề
-        const own = await tx.mockTestQuestion.findMany({ where: { testId: id, question: { status: 'PENDING_REVIEW', authorId: row.author_id ?? undefined, deletedAt: null } }, select: { questionId: true } });
+        const own = row.author_id ? await tx.mockTestQuestion.findMany({ where: { testId: id, question: { status: 'PENDING_REVIEW', authorId: row.author_id, deletedAt: null } }, select: { questionId: true } }) : [];
         if (own.length) await tx.question.updateMany({ where: { id: { in: own.map((o) => o.questionId) } }, data: { ...data, reviewedById: reviewer } });
         break;
       }
@@ -621,6 +738,10 @@ async function review(req: Request, decision: 'APPROVE' | 'REJECT') {
     }
     const author = row.author_id ? await tx.user.findUnique({ where: { id: row.author_id }, select: { fullName: true } }) : null;
     await audit(req, decision === 'APPROVE' ? 'CONTENT_APPROVE' : 'CONTENT_REJECT', type, id, { tx, after: { title: row.title, author: author?.fullName, note, summary } });
+    if (type === 'LESSON_CHANGE') {
+      await notify([row.author_id], { type: 'REVIEW', title: decision === 'APPROVE' ? 'Đề xuất sửa bài học đã được duyệt' : 'Đề xuất sửa bài học bị từ chối', message: decision === 'APPROVE' ? `"${row.title}" đã áp dụng cho các lớp học khoá này.` : `"${row.title}": ${note}`, refType: type, refId: id }, tx);
+      return;
+    }
     await notify(
       [row.author_id],
       {
@@ -633,6 +754,13 @@ async function review(req: Request, decision: 'APPROVE' | 'REJECT') {
       tx
     );
   });
+  // sau commit: xoá tệp video cũ / tệp của đề xuất bị từ chối, báo học viên có video mới
+  const vc = videoChange as { lessonId: string; oldUrl: string | null | undefined; newUrl: string | null | undefined } | null;
+  if (vc) await afterVideoChange(vc.lessonId, vc.oldUrl, vc.newUrl).catch(() => undefined);
+  if (rejectedVideo) {
+    const f = localVideoFile(rejectedVideo);
+    if (f) fs.rmSync(f, { force: true });
+  }
   return { id, status };
 }
 headRouter.post('/approvals/:type/:id/approve', handler((req) => review(req, 'APPROVE')));
@@ -713,6 +841,8 @@ const qEditBody = z.object({
   correctAnswer: z.string().max(4).nullish(),
   explanation: z.string().max(20000).nullish(),
   translationVi: z.string().max(20000).nullish(),
+  /** độ khó ước lượng 1–5 (→ irt_b) */
+  difficulty: z.number().int().min(1).max(5).optional(),
 });
 /** Hiệu đính câu hỏi (vd sau khiếu nại). Câu nằm trong đề đã xuất bản: trigger CSDL lưu phiên bản cũ; trưởng bộ môn tự sửa nên xuất bản lại ngay. */
 headRouter.patch(
@@ -723,13 +853,15 @@ headRouter.patch(
     const data: Prisma.QuestionUpdateInput = {
       ...(b.stem !== undefined ? { stem: b.stem } : {}),
       ...(b.options !== undefined ? { options: b.options ?? Prisma.JsonNull } : {}),
-      ...(b.correctAnswer !== undefined ? { correctAnswer: b.correctAnswer ? { keys: [b.correctAnswer] } : Prisma.JsonNull } : {}),
+      ...(b.correctAnswer !== undefined ? { correctAnswer: b.correctAnswer ? { keys: [b.correctAnswer.toUpperCase()] } : Prisma.JsonNull } : {}),
       ...(b.explanation !== undefined ? { explanationMd: b.explanation } : {}),
       ...(b.translationVi !== undefined ? { translationVi: b.translationVi } : {}),
+      ...(b.difficulty !== undefined ? { irtB: bFromDifficulty(b.difficulty) } : {}),
     };
     const inc = { passage: { select: { id: true, title: true } } } as const;
     const updated = await prisma.$transaction(async (tx) => {
       const u = await tx.question.update({ where: { id: q.id }, data, include: inc });
+      if (b.correctAnswer !== undefined) await resolveMistakesForNewKey(tx, q.id, correctKeyOf(q), b.correctAnswer);
       const fixed = q.status === 'PUBLISHED' && u.status === 'PENDING_REVIEW' ? await tx.question.update({ where: { id: q.id }, data: { status: 'PUBLISHED', reviewedById: me(req).id }, include: inc }) : u;
       await audit(req, 'QUESTION_EDIT', 'question', q.id, { tx, before: { stem: q.stem, correctAnswer: q.correctAnswer, version: q.version }, after: { stem: fixed.stem, correctAnswer: fixed.correctAnswer, version: fixed.version } });
       return fixed;
@@ -744,6 +876,8 @@ headRouter.post(
     const q = await scopedQuestion(req);
     const { archived } = parse(z.object({ archived: z.boolean().default(true) }), req.body ?? {});
     if (archived && q.status === 'ARCHIVED') throw conflict('Câu hỏi đã được lưu trữ');
+    // chỉ lưu trữ câu ĐÃ XUẤT BẢN: lưu trữ rồi khôi phục (→ PUBLISHED) câu nháp / chờ duyệt = xuất bản không qua duyệt 4 mắt
+    if (archived && q.status !== 'PUBLISHED') throw conflict('Chỉ lưu trữ được câu đã xuất bản — câu nháp / chờ duyệt hãy dùng Duyệt / Từ chối', 'NOT_PUBLISHED');
     if (!archived && q.status !== 'ARCHIVED') throw conflict('Câu hỏi không ở trạng thái lưu trữ');
     const u = await prisma.question.update({ where: { id: q.id }, data: { status: archived ? 'ARCHIVED' : 'PUBLISHED', reviewedById: me(req).id }, include: { passage: { select: { id: true, title: true } } } });
     await audit(req, archived ? 'QUESTION_ARCHIVE' : 'QUESTION_RESTORE', 'question', q.id, { after: { title: q.stem.slice(0, 80) } });
@@ -764,8 +898,8 @@ headRouter.get(
 headRouter.get(
   '/question-bank/:id',
   handler(async (req) => {
-    const q = await prisma.question.findFirst({ where: { id: idParam(req), deletedAt: null }, include: { passage: true } });
-    if (!q) throw notFound('Câu hỏi');
+    const base = await scopedQuestion(req);
+    const q = await prisma.question.findUniqueOrThrow({ where: { id: base.id }, include: { passage: true } });
     return { ...toQuestionRow(q), passage: q.passage ? { id: q.passage.id, title: q.passage.title, contentMd: q.passage.contentMd, transcript: q.passage.transcript, audioUrl: q.passage.audioUrl, imageUrl: q.passage.imageUrl } : null };
   })
 );
@@ -785,7 +919,26 @@ function gradingScope(scope: string[] | null): Prisma.GradingWhereInput {
   return { OR: [{ submission: { assignment: { class: { departmentId: { in: scope } } } } }, { grader: { departmentId: { in: scope } } }] };
 }
 
-function toGradingReview(g: GradingFull) {
+/** Điểm AI gần nhất của cùng bài (answer / submission) → hiển thị cạnh điểm GV */
+async function aiTotals(rows: { answerId: string | null; submissionId: string | null }[]) {
+  const answerIds = rows.flatMap((r) => (r.answerId ? [r.answerId] : []));
+  const submissionIds = rows.flatMap((r) => (r.submissionId ? [r.submissionId] : []));
+  if (!answerIds.length && !submissionIds.length) return new Map<string, number>();
+  const ai = await prisma.grading.findMany({
+    where: { graderType: 'AI', OR: [{ answerId: { in: answerIds } }, { submissionId: { in: submissionIds } }] },
+    orderBy: { gradedAt: 'asc' },
+    select: { answerId: true, submissionId: true, totalScore: true },
+  });
+  const m = new Map<string, number>();
+  for (const a of ai) m.set((a.answerId ?? a.submissionId)!, Number(a.totalScore)); // asc → bản cuối thắng
+  return m;
+}
+const withAi = async (rows: GradingFull[]) => {
+  const m = await aiTotals(rows);
+  return rows.map((g) => toGradingReview(g, m.get((g.answerId ?? g.submissionId) ?? '')));
+};
+
+function toGradingReview(g: GradingFull, aiTotal?: number) {
   const student = g.submission?.student ?? g.answer?.attempt.user;
   const cls = g.submission?.assignment.class;
   return {
@@ -805,24 +958,64 @@ function toGradingReview(g: GradingFull) {
     teacherTotal: Number(g.totalScore),
     teacherFeedback: g.feedback ?? '',
     status: (g.reviewStatus ?? 'PENDING') as 'PENDING' | 'AGREED' | 'ADJUSTED',
+    reviewReason: (g.reviewReason ?? undefined) as 'SAMPLE' | 'AI_GAP' | 'APPEAL' | undefined,
+    aiTotal,
     headCriteria: (g.reviewScores as Record<string, number> | null) ?? undefined,
     headTotal: g.reviewTotal === null ? undefined : Number(g.reviewTotal),
     headNote: g.reviewNote ?? undefined,
-    rubric: { code: g.rubric.code, name: g.rubric.name, scaleMax: Number(g.rubric.scaleMax), criteria: g.rubric.criteria as Criterion[] },
+    rubric: { code: g.rubric.code, name: g.rubric.name, scaleMax: Number(g.rubric.scaleMax), criteria: withBands(g.rubric.criteria as Criterion[]) },
   };
 }
+
+/**
+ * Mức đồng thuận AI – giáo viên (bản chấm chính thức của GV so với bản AI chấm gần nhất cùng bài, thang 10):
+ * MAE, tỉ lệ lệch < 1 điểm, độ lệch hệ thống (GV − AI; dương = GV chấm cao hơn AI), theo từng giáo viên.
+ */
+headRouter.get(
+  '/ai-agreement',
+  handler(async (req) => {
+    const scope = await scopeOf(req);
+    const { days } = parse(z.object({ days: z.coerce.number().int().min(7).max(365).default(90) }), req.query);
+    const since = new Date(Date.now() - days * 86_400_000);
+    const rows = await prisma.$queryRaw<{ grader_id: string; name: string; n: number; mae: number; within1: number; bias: number }[]>`
+      WITH t AS (
+        SELECT g.grader_id, COALESCE(g.answer_id, g.submission_id) AS k, g.total_score::float8 AS ts
+        FROM gradings g JOIN users u ON u.id = g.grader_id
+        WHERE g.grader_type = 'TEACHER' AND g.is_final AND g.graded_at >= ${since}
+          AND (${scope === null} OR u.department_id = ANY(${scope ?? []}::uuid[]))),
+      a AS (
+        SELECT DISTINCT ON (COALESCE(answer_id, submission_id)) COALESCE(answer_id, submission_id) AS k, total_score::float8 AS ai
+        FROM gradings WHERE grader_type = 'AI' AND COALESCE(answer_id, submission_id) IN (SELECT k FROM t)
+        ORDER BY COALESCE(answer_id, submission_id), graded_at DESC)
+      SELECT t.grader_id::text, max(u.full_name) AS name, count(*)::int AS n,
+        avg(abs(t.ts - a.ai))::float8 AS mae, avg((abs(t.ts - a.ai) < 1)::int)::float8 AS within1, avg(t.ts - a.ai)::float8 AS bias
+      FROM t JOIN a USING (k) JOIN users u ON u.id = t.grader_id
+      GROUP BY t.grader_id ORDER BY count(*) DESC`;
+    const n = rows.reduce((s, r) => s + r.n, 0);
+    const wavg = (f: (r: (typeof rows)[number]) => number) => (n ? rows.reduce((s, r) => s + f(r) * r.n, 0) / n : null);
+    const r2 = (x: number | null) => (x === null ? null : Math.round(x * 100) / 100);
+    return {
+      days,
+      n,
+      mae: r2(wavg((r) => r.mae)),
+      within1: r2(wavg((r) => r.within1)),
+      bias: r2(wavg((r) => r.bias)),
+      teachers: rows.map((r) => ({ id: r.grader_id, name: r.name, n: r.n, mae: r2(r.mae), within1: r2(r.within1), bias: r2(r.bias) })),
+    };
+  })
+);
 
 headRouter.get(
   '/grading-reviews',
   handler(async (req) => {
     const scope = await scopeOf(req);
     const { status } = parse(z.object({ status: z.enum(['PENDING', 'AGREED', 'ADJUSTED']).optional() }), req.query);
-    const rows = await prisma.grading.findMany({
-      where: { reviewStatus: status ? status : { not: null }, ...gradingScope(scope) },
-      include: gradingInclude,
-      orderBy: { gradedAt: 'desc' },
-    });
-    return rows.map(toGradingReview);
+    // PENDING chỉ tính bản còn hiệu lực (bản đã bị chấm lại thay thế không treo trong hàng); chờ kiểm định trả đủ, đã kết luận LIST_CAP gần nhất
+    const pending = () => prisma.grading.findMany({ where: { ...gradingScope(scope), reviewStatus: 'PENDING', isFinal: true }, include: gradingInclude, orderBy: { gradedAt: 'desc' } });
+    const reviewed = (take: number) =>
+      prisma.grading.findMany({ where: { ...gradingScope(scope), reviewStatus: status && status !== 'PENDING' ? status : { in: ['AGREED', 'ADJUSTED'] } }, include: gradingInclude, orderBy: { gradedAt: 'desc' }, take });
+    const rows = status === 'PENDING' ? await pending() : status ? await reviewed(LIST_CAP) : await openPlusRecent(pending, reviewed, (r) => r.gradedAt);
+    return withAi(rows);
   })
 );
 headRouter.get(
@@ -831,9 +1024,29 @@ headRouter.get(
     const scope = await scopeOf(req);
     const g = await prisma.grading.findFirst({ where: { id: idParam(req), reviewStatus: { not: null }, ...gradingScope(scope) }, include: gradingInclude });
     if (!g) throw notFound('Bài kiểm định');
-    return toGradingReview(g);
+    return (await withAi([g]))[0];
   })
 );
+
+/** Điểm tổng theo trọng số tiêu chí, làm tròn 0,5 như điểm giáo viên chấm */
+function reviewTotalOf(criteria: Criterion[], scores: Record<string, number>) {
+  const missing = criteria.filter((c) => scores[c.key] === undefined).map((c) => c.key);
+  if (missing.length) throw badRequest(`Thiếu điểm tiêu chí: ${missing.join(', ')}`);
+  const wSum = criteria.reduce((a, c) => a + (c.weight ?? 1), 0) || 1;
+  return Math.round((criteria.reduce((a, c) => a + scores[c.key] * (c.weight ?? 1), 0) / wSum) * 2) / 2;
+}
+/** Điểm điều chỉnh → điểm bài nộp (quy thang bài giao) / điểm câu Viết-Nói (+ tính lại điểm VSTEP) */
+async function applyAdjustedScore(tx: Prisma.TransactionClient, g: { submissionId: string | null; answerId: string | null; rubric: { scaleMax: Prisma.Decimal | number | null } }, reviewTotal: number) {
+  if (g.submissionId) {
+    const sub = await tx.assignmentSubmission.findUniqueOrThrow({ where: { id: g.submissionId }, select: { assignment: { select: { maxScore: true } } } });
+    // điểm tiêu chí thang 0–10 (khớp công thức giáo viên chấm: avg10 / 10 × maxScore)
+    await tx.assignmentSubmission.update({ where: { id: g.submissionId }, data: { score: Math.round((reviewTotal / 10) * Number(sub.assignment.maxScore) * 10) / 10 } });
+  }
+  if (g.answerId) {
+    const upd = await tx.attemptAnswer.update({ where: { id: g.answerId }, data: { score: reviewTotal } });
+    await recomputeVstep(tx, upd.attemptId);
+  }
+}
 
 /** Kết luận kiểm định (luồng #8): AGREED giữ điểm GV; ADJUSTED ghi điểm mới + cập nhật điểm bài nộp */
 headRouter.post(
@@ -846,18 +1059,20 @@ headRouter.post(
     );
     const g = await prisma.grading.findFirst({ where: { id: idParam(req), reviewStatus: { not: null }, ...gradingScope(scope) }, include: gradingInclude });
     if (!g) throw notFound('Bài kiểm định');
+    if (g.reviewStatus !== 'PENDING') throw conflict('Bài này đã có kết luận kiểm định', 'ALREADY_REVIEWED');
+    // Giáo viên đã chấm lại sau khi bài được chọn kiểm định → bản này không còn là điểm chính thức
+    if (!g.isFinal) throw conflict('Giáo viên đã chấm lại bài này — bản chấm cũ không còn hiệu lực', 'SUPERSEDED');
+    if (g.graderId === me(req).id && me(req).role !== 'ADMIN') throw forbidden('Không tự kiểm định bài do chính bạn chấm');
     const criteria = g.rubric.criteria as Criterion[];
     let reviewTotal: number | null = null;
     if (body.decision === 'ADJUSTED') {
       if (!body.scores || !body.note) throw badRequest('Điều chỉnh điểm cần điểm từng tiêu chí và lý do', 'NOTE_REQUIRED');
-      const missing = criteria.filter((c) => body.scores![c.key] === undefined).map((c) => c.key);
-      if (missing.length) throw badRequest(`Thiếu điểm tiêu chí: ${missing.join(', ')}`);
-      const wSum = criteria.reduce((a, c) => a + (c.weight ?? 1), 0);
-      reviewTotal = Math.round((criteria.reduce((a, c) => a + body.scores![c.key] * (c.weight ?? 1), 0) / wSum) * 10) / 10;
+      reviewTotal = reviewTotalOf(criteria, body.scores);
     }
     await prisma.$transaction(async (tx) => {
-      await tx.grading.update({
-        where: { id: g.id },
+      // chỉ một kết luận: 2 trưởng bộ môn / 2 tab gửi cùng lúc → lượt sau thấy count = 0
+      const claim = await tx.grading.updateMany({
+        where: { id: g.id, reviewStatus: 'PENDING', isFinal: true },
         data: {
           reviewStatus: body.decision,
           reviewerId: me(req).id,
@@ -867,15 +1082,8 @@ headRouter.post(
           reviewedAt: new Date(),
         },
       });
-      if (body.decision === 'ADJUSTED' && g.submissionId && reviewTotal !== null) {
-        const max = Number(g.submission!.assignment.maxScore);
-        const scale = Number(g.rubric.scaleMax) || 10;
-        await tx.assignmentSubmission.update({ where: { id: g.submissionId }, data: { score: Math.round((reviewTotal / scale) * max * 10) / 10 } });
-      }
-      if (body.decision === 'ADJUSTED' && g.answerId && reviewTotal !== null) {
-        const upd = await tx.attemptAnswer.update({ where: { id: g.answerId }, data: { score: reviewTotal } });
-        await recomputeVstep(tx, upd.attemptId);
-      }
+      if (!claim.count) throw conflict('Bài này vừa được kiểm định hoặc chấm lại', 'ALREADY_REVIEWED');
+      if (body.decision === 'ADJUSTED' && reviewTotal !== null) await applyAdjustedScore(tx, g, reviewTotal);
       await audit(req, body.decision === 'ADJUSTED' ? 'SCORE_ADJUST' : 'GRADING_REVIEW_AGREE', 'grading', g.id, {
         tx,
         severity: body.decision === 'ADJUSTED' ? 'WARN' : 'INFO',
@@ -884,10 +1092,10 @@ headRouter.post(
       });
       const student = g.submission?.studentId ?? g.answer?.attempt.userId;
       await notify([g.graderId], { type: 'REVIEW', title: body.decision === 'AGREED' ? 'Kiểm định: đồng ý điểm chấm' : 'Kiểm định: điểm đã được điều chỉnh', message: body.note ?? 'Trưởng bộ môn đồng ý với điểm bạn chấm.', link: '/teacher/grading', refType: 'GRADING', refId: g.id }, tx);
-      if (body.decision === 'ADJUSTED') await notify([student], { type: 'REVIEW', title: 'Điểm bài làm đã được điều chỉnh', message: `Điểm mới: ${reviewTotal}/${Number(g.rubric.scaleMax)}.`, refType: 'GRADING', refId: g.id }, tx);
+      if (body.decision === 'ADJUSTED') await notify([student], { type: 'REVIEW', title: 'Điểm bài làm đã được điều chỉnh', message: `Điểm mới: ${reviewTotal}/10.`, refType: 'GRADING', refId: g.id }, tx);
     });
     const fresh = await prisma.grading.findUniqueOrThrow({ where: { id: g.id }, include: gradingInclude });
-    return toGradingReview(fresh);
+    return (await withAi([fresh]))[0];
   })
 );
 
@@ -895,7 +1103,8 @@ headRouter.post(
 type ObsJson = { status?: 'PLANNED' | 'DONE'; rating?: number; strengths?: string; improvements?: string };
 type SessionWithClass = Prisma.ClassSessionGetPayload<{ include: { class: { select: { id: true; name: true } } } }>;
 function presentRate(attendance: Prisma.JsonValue | null | undefined): number | null {
-  const marks = Object.values((attendance ?? {}) as Record<string, { mark?: string } | string>).map((v) => (typeof v === 'string' ? v : v?.mark)).filter(Boolean);
+  // vắng có phép không tính (khớp chuyên cần ở mọi màn khác)
+  const marks = Object.values((attendance ?? {}) as Record<string, { mark?: string } | string>).map((v) => (typeof v === 'string' ? v : v?.mark)).filter((m) => m && m !== 'EXCUSED');
   return marks.length ? Math.round((marks.filter((m) => m === 'PRESENT' || m === 'LATE').length / marks.length) * 100) : null;
 }
 function toSessionRow(s: SessionWithClass) {
@@ -938,6 +1147,7 @@ headRouter.get(
       where: { observerId: { not: null }, observation: { not: Prisma.DbNull }, class: classWhere(scope) },
       include: { class: { select: { id: true, teacher: { select: { fullName: true } } } } },
       orderBy: { sessionDate: 'desc' },
+      take: LIST_CAP,
     });
     return rows.filter((r) => r.observation).map(toObservation);
   })
@@ -1011,7 +1221,12 @@ async function complaintWhere(req: Request): Promise<Prisma.TicketWhereInput> {
 headRouter.get(
   '/complaints',
   handler(async (req) => {
-    const rows = await prisma.ticket.findMany({ where: await complaintWhere(req), include: ticketInclude, orderBy: { createdAt: 'desc' } });
+    const where = await complaintWhere(req);
+    const rows = await openPlusRecent(
+      () => prisma.ticket.findMany({ where: { AND: [where, { status: { in: ['OPEN', 'IN_REVIEW', 'PENDING'] } }] }, include: ticketInclude, orderBy: { createdAt: 'desc' } }),
+      (take) => prisma.ticket.findMany({ where: { AND: [where, { status: { in: ['RESOLVED', 'REJECTED'] } }] }, include: ticketInclude, orderBy: { createdAt: 'desc' }, take }),
+      (r) => r.createdAt
+    );
     return rows.map(toComplaint);
   })
 );
@@ -1022,10 +1237,18 @@ headRouter.patch(
     const t = await prisma.ticket.findFirst({ where: { id: idParam(req), ...(await complaintWhere(req)) } });
     if (!t) throw notFound('Khiếu nại');
     const status = body.status === 'NEW' ? 'OPEN' : body.status === 'IN_REVIEW' ? 'IN_REVIEW' : 'RESOLVED';
-    const updated = await prisma.ticket.update({
-      where: { id: t.id },
-      data: { status, assigneeId: t.assigneeId ?? me(req).id, resolvedAt: status === 'RESOLVED' ? new Date() : null },
-      include: ticketInclude,
+    // Đã kết luận (RESOLVED / REJECTED) là đóng — mở lại sẽ cho phép kết luận lần 2 (cộng điểm đóng góp 2 lần, đổi kết quả không dấu vết)
+    if ((t.status === 'RESOLVED' || t.status === 'REJECTED') && status !== t.status) throw conflict('Khiếu nại đã được giải quyết — không mở lại được', 'TICKET_CLOSED');
+    if (status === t.status) return toComplaint((await prisma.ticket.findUniqueOrThrow({ where: { id: t.id }, include: ticketInclude })));
+    if (status === 'RESOLVED' && t.submissionId) throw badRequest('Phúc khảo cần kết luận kèm điểm — dùng "Trả lời & kết luận"', 'USE_REPLY');
+    const updated = await prisma.$transaction(async (tx) => {
+      const u = await tx.ticket.update({
+        where: { id: t.id },
+        data: { status, assigneeId: t.assigneeId ?? me(req).id, resolvedAt: status === 'RESOLVED' ? new Date() : null },
+        include: ticketInclude,
+      });
+      await audit(req, 'COMPLAINT_STATUS', 'ticket', t.id, { tx, before: { status: t.status }, after: { status } });
+      return u;
     });
     return toComplaint(updated);
   })
@@ -1033,17 +1256,59 @@ headRouter.patch(
 headRouter.post(
   '/complaints/:id/reply',
   handler(async (req) => {
-    const body = parse(z.object({ text: z.string().trim().min(1).max(5000), resolve: z.boolean().optional(), accepted: z.boolean().optional() }), req.body);
+    const body = parse(
+      z.object({
+        text: z.string().trim().min(1).max(5000),
+        resolve: z.boolean().optional(),
+        accepted: z.boolean().optional(),
+        /** phúc khảo được chấp nhận: điểm từng tiêu chí do trưởng bộ môn chấm lại */
+        scores: z.record(z.number().min(0).max(10)).optional(),
+      }),
+      req.body
+    );
     const t = await prisma.ticket.findFirst({ where: { id: idParam(req), ...(await complaintWhere(req)) } });
     if (!t) throw notFound('Khiếu nại');
     if (body.resolve && (t.status === 'RESOLVED' || t.status === 'REJECTED')) throw conflict('Khiếu nại đã được giải quyết trước đó');
+    // Phúc khảo chấp nhận → phải có điểm mới (nếu không, "chấp nhận" mà điểm học viên không đổi)
+    const appealAccept = !!(body.resolve && body.accepted !== false && t.submissionId);
+    const appealGrading = appealAccept
+      ? await prisma.grading.findFirst({ where: { submissionId: t.submissionId!, graderType: 'TEACHER', isFinal: true }, orderBy: { gradedAt: 'desc' }, include: { rubric: true } })
+      : null;
+    let appealTotal: number | null = null;
+    if (appealAccept) {
+      if (!appealGrading) throw badRequest('Bài chưa có điểm chính thức của giáo viên — chưa thể chấp nhận phúc khảo', 'NOT_GRADED');
+      if (appealGrading.graderId === me(req).id && me(req).role !== 'ADMIN') throw forbidden('Không tự phúc khảo bài do chính bạn chấm');
+      const adjustedAfter = appealGrading.reviewStatus === 'ADJUSTED' && appealGrading.reviewedAt && appealGrading.reviewedAt > t.createdAt;
+      if (body.scores) appealTotal = reviewTotalOf(appealGrading.rubric.criteria as Criterion[], body.scores);
+      else if (!adjustedAfter) throw badRequest('Chấp nhận phúc khảo cần nhập điểm chấm lại từng tiêu chí', 'SCORES_REQUIRED');
+    }
     const updated = await prisma.$transaction(async (tx) => {
+      // Kết luận đúng 1 lần (khoá theo trạng thái trong transaction) → điểm đóng góp không cộng 2 lần khi bấm đúp / 2 người cùng xử lý
+      if (body.resolve) {
+        const claim = await tx.ticket.updateMany({ where: { id: t.id, status: { notIn: ['RESOLVED', 'REJECTED'] } }, data: { updatedAt: new Date() } });
+        if (!claim.count) throw conflict('Khiếu nại đã được giải quyết trước đó');
+      }
+      if (appealGrading && appealTotal !== null) {
+        const claim = await tx.grading.updateMany({
+          where: { id: appealGrading.id, isFinal: true },
+          data: { reviewStatus: 'ADJUSTED', reviewerId: me(req).id, reviewScores: body.scores, reviewTotal: appealTotal, reviewNote: `Phúc khảo: ${body.text.slice(0, 1900)}`, reviewedAt: new Date() },
+        });
+        if (!claim.count) throw conflict('Giáo viên vừa chấm lại bài này — tải lại để xem điểm mới', 'SUPERSEDED');
+        await applyAdjustedScore(tx, appealGrading, appealTotal);
+        await audit(req, 'SCORE_ADJUST', 'grading', appealGrading.id, {
+          tx,
+          severity: 'WARN',
+          before: { total: Number(appealGrading.reviewTotal ?? appealGrading.totalScore), criteria: appealGrading.reviewScores ?? appealGrading.criteriaScores },
+          after: { total: appealTotal, criteria: body.scores, ticketId: t.id },
+        });
+      }
       await tx.ticketMessage.create({ data: { ticketId: t.id, senderType: 'STAFF', senderId: me(req).id, text: body.text } });
       const u = await tx.ticket.update({
         where: { id: t.id },
         data: {
           assigneeId: t.assigneeId ?? me(req).id,
-          status: body.resolve ? (body.accepted === false ? 'REJECTED' : 'RESOLVED') : 'IN_REVIEW',
+          // khiếu nại đã kết luận: trả lời thêm giữ nguyên trạng thái (không mở lại → không kết luận / cộng điểm đóng góp lần 2)
+          status: body.resolve ? (body.accepted === false ? 'REJECTED' : 'RESOLVED') : t.status === 'RESOLVED' || t.status === 'REJECTED' ? t.status : 'IN_REVIEW',
           resolution: body.resolve ? body.text : undefined,
           resolvedAt: body.resolve ? new Date() : undefined,
         },
@@ -1055,7 +1320,10 @@ headRouter.post(
         {
           type: 'SYSTEM',
           title: body.resolve ? (accepted ? 'Khiếu nại được chấp nhận' : 'Khiếu nại không được chấp nhận') : 'Phản hồi khiếu nại',
-          message: (accepted && t.questionId ? `Cảm ơn bạn đã báo lỗi, bạn được cộng ${CONTRIBUTION_XP} điểm ghi nhận đóng góp. ` : '') + body.text.slice(0, 300),
+          message:
+            (accepted && t.questionId ? `Cảm ơn bạn đã báo lỗi, bạn được cộng ${CONTRIBUTION_XP} điểm ghi nhận đóng góp. ` : '') +
+            (appealTotal !== null && appealGrading ? `Điểm mới: ${appealTotal}/10. ` : '') +
+            body.text.slice(0, 300),
           refType: 'TICKET',
           refId: t.id,
         },
@@ -1145,7 +1413,7 @@ headRouter.get(
         let all = 0;
         for (const s of sessions.filter((x) => x.sessionDate >= m.start && x.sessionDate < m.end))
           for (const v of Object.values((s.attendance ?? {}) as Record<string, { mark?: string }>)) {
-            if (!v?.mark) continue;
+            if (!v?.mark || v.mark === 'EXCUSED') continue; // vắng có phép không tính chuyên cần
             all++;
             if (v.mark === 'PRESENT' || v.mark === 'LATE') ok++;
           }

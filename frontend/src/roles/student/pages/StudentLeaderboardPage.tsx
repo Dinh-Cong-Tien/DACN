@@ -31,7 +31,9 @@ const PODIUM: { rank: number; h: number; label: string; metal: { top: string; fr
 export const StudentLeaderboardPage: React.FC = () => {
   useDocumentTitle('Bảng vinh danh');
   const [scope, setScope] = useState<'week' | 'month' | 'all'>('week');
-  const { data, isLoading } = useLeaderboard(scope);
+  const [inLeague, setInLeague] = useState(false);
+  const { data, isLoading } = useLeaderboard(scope, scope === 'week' && inLeague ? 'league' : 'all');
+  const league = data?.league;
   const leaderboard = data?.entries ?? [];
   const me = leaderboard.find((e) => e.isMe);
   const rest = leaderboard.filter((e) => e.rank > 3);
@@ -49,6 +51,21 @@ export const StudentLeaderboardPage: React.FC = () => {
         description="Xếp hạng theo điểm nỗ lực tự học. Làm mới mỗi thứ Hai hằng tuần."
         actions={<Segmented options={[{ value: 'week', label: 'Tuần' }, { value: 'month', label: 'Tháng' }, { value: 'all', label: 'Tất cả' }]} value={scope} onChange={(v) => setScope(v as 'week' | 'month' | 'all')} />}
       />
+
+      {scope === 'week' && league && (
+        <Card hard className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p className="font-display font-extrabold text-slate-900">
+              Giải {league.label} <span className="text-sm font-semibold text-slate-500">· tuần này {formatNumber(league.weekPoints)} XP</span>
+            </p>
+            <p className="text-xs text-slate-600 mt-0.5">
+              {league.next ? (league.next.need > 0 ? `Thêm ${formatNumber(league.next.need)} XP tuần này để tuần sau lên giải ${league.next.label}.` : `Đã đủ XP để tuần sau lên giải ${league.next.label}!`) : 'Bạn đang ở giải cao nhất.'}
+              {league.keepNeed > 0 && ` Cần thêm ${formatNumber(league.keepNeed)} XP để giữ giải.`} XP mỗi loại hoạt động có trần theo ngày.
+            </p>
+          </div>
+          <Segmented options={[{ value: 'all', label: 'Toàn bộ' }, { value: 'league', label: `Giải ${league.label}` }]} value={inLeague ? 'league' : 'all'} onChange={(v) => setInLeague(v === 'league')} />
+        </Card>
+      )}
 
       <div className="grid grid-cols-1 xl:grid-cols-[1fr_300px] gap-6">
         <div className="space-y-6">

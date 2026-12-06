@@ -7,8 +7,10 @@ import type { Assignment, AssignmentSubmission, Class, Prisma } from '@prisma/cl
 import { prisma } from '../../lib/prisma';
 import { badRequest, conflict, forbidden, handler, me, notFound, parse } from '../../core/http';
 import { iso } from '../../core/dto';
-import { classGradient, classMetrics } from '../../core/metrics';
+import { classGradient, classMetrics, syncRiskCache } from '../../core/metrics';
+import { assertActiveMember, assertWorkable, dueOf, openedWhere, visibleAssignmentWhere } from './assignment-rules';
 import { classCourseSelect, courseOfClass, enrollClassCourse, memberCode, trackOfClass } from '../catalog/class-track';
+import { limits, rateLimit } from '../../middleware/rate-limit';
 
 export const classesRouter = Router();
 
@@ -97,9 +99,10 @@ async function toAssignment(a: AsgRow) {
 /** MyAssignmentState */
 function myState(s: AssignmentSubmission | undefined, a: Assignment, appeal?: AppealState) {
   if (!s) return { status: 'TODO' as const };
-  const overdue = !!a.dueAt && a.dueAt < new Date();
+  const due = dueOf(a, s);
+  const overdue = !!due && due < new Date();
   const status = s.status === 'GRADED' ? 'GRADED' : s.status === 'SUBMITTED' || s.status === 'LATE' ? 'SUBMITTED' : s.status === 'MISSED' || (s.status === 'TODO' && overdue && !a.allowLate) ? 'MISSED' : 'TODO';
-  return { status, submittedAt: iso(s.submittedAt), score: s.score === null ? undefined : Number(s.score), feedback: s.feedback ?? undefined, appeal } as const;
+  return { status, extendedDueAt: iso(s.extendedDueAt) ?? undefined, submittedAt: iso(s.submittedAt), score: s.score === null ? undefined : Number(s.score), feedback: s.feedback ?? undefined, appeal, late: s.isLate || s.status === 'LATE' || undefined } as const;
 }
 
 // ---------------- Phúc khảo bài Viết / Nói đã chấm (ticket ACADEMIC gắn submission, trưởng bộ môn xử lý) ----------------
@@ -133,10 +136,13 @@ classesRouter.get(
 classesRouter.post(
   '/classes/join',
   onlyStudent,
+  // chống dò mã mời: tối đa vài lần nhập / 10 phút / tài khoản
+  rateLimit('join-class', limits.joinClass, { key: (req) => me(req).id, message: 'Bạn nhập mã lớp quá nhiều lần. Hỏi lại giáo viên mã mời rồi thử lại sau ít phút.' }),
   handler(async (req) => {
     const userId = me(req).id;
     const { code } = parse(z.object({ code: z.string().trim().min(3).max(16) }), req.body);
-    const c = await prisma.class.findFirst({ where: { code: { equals: code, mode: 'insensitive' }, deletedAt: null }, include: { teacher: { select: { fullName: true } }, course: classCourseSelect } });
+    // chỉ nhận MÃ MỜI (ngẫu nhiên) — mã lớp T203A1… đoán được nên không dùng để vào lớp
+    const c = await prisma.class.findFirst({ where: { joinCode: code.toUpperCase(), deletedAt: null }, include: { teacher: { select: { fullName: true } }, course: classCourseSelect } });
     if (!c || c.isArchived) throw notFound('Lớp với mã này');
     const existing = await prisma.classMember.findUnique({ where: { classId_studentId: { classId: c.id, studentId: userId } } });
     if (existing?.status === 'ACTIVE') throw conflict('Bạn đã ở trong lớp này', 'ALREADY_MEMBER');
@@ -153,8 +159,8 @@ classesRouter.post(
       });
       // vào lớp = học theo khoá của lớp
       await enrollClassCourse(tx, c.courseId, [userId]);
-      // Bài đang mở của lớp → tạo sẵn submission TODO cho học viên mới
-      const open = await tx.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: 'OPEN' }, select: { id: true } });
+      // Bài đang mở & CHƯA quá hạn → tạo sẵn submission TODO cho học viên mới (bài hết hạn trước khi vào lớp không tính là "chưa nộp")
+      const open = await tx.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: 'OPEN', OR: [{ dueAt: null }, { dueAt: { gt: new Date() } }] }, select: { id: true } });
       if (open.length) await tx.assignmentSubmission.createMany({ data: open.map((a) => ({ assignmentId: a.id, studentId: userId })), skipDuplicates: true });
       await tx.notification.create({ data: { userId: c.teacherId, type: 'CLASS', title: `Học viên mới vào lớp ${c.name}`, message: `${(await tx.user.findUniqueOrThrow({ where: { id: userId } })).fullName} đã tham gia bằng mã mời.`, link: `/teacher/classes/${c.id}` } });
       return member;
@@ -167,7 +173,12 @@ classesRouter.post(
   '/classes/:id/leave',
   handler(async (req) => {
     const m = await myMembership(pid(req), me(req).id);
-    await prisma.classMember.update({ where: { id: m.id }, data: { status: 'LEFT' } });
+    // rời lớp: bỏ các bài CHƯA làm (bài đã nộp / đã chấm giữ trong lịch sử) — như khi giáo viên xoá học viên khỏi lớp
+    await prisma.$transaction([
+      prisma.classMember.update({ where: { id: m.id }, data: { status: 'LEFT' } }),
+      prisma.assignmentSubmission.deleteMany({ where: { studentId: m.studentId, status: 'TODO', assignment: { classId: m.classId } } }),
+    ]);
+    await syncRiskCache([m.classId]).catch(() => undefined);
     return { ok: true };
   })
 );
@@ -181,7 +192,8 @@ classesRouter.get(
     const [announcements, materials, assignments, sessions] = await Promise.all([
       prisma.classAnnouncement.findMany({ where: { classId: c.id, deletedAt: null }, orderBy: [{ isPinned: 'desc' }, { createdAt: 'desc' }] }),
       prisma.material.findMany({ where: { classId: c.id, deletedAt: null }, orderBy: { createdAt: 'desc' } }),
-      prisma.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: { not: 'DRAFT' } }, include: { class: { select: { name: true } } }, orderBy: { dueAt: 'asc' } }),
+      // bài hẹn giờ mở: ẩn tới giờ mở
+      prisma.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: { not: 'DRAFT' }, ...openedWhere() }, include: { class: { select: { name: true } } }, orderBy: { dueAt: 'asc' } }),
       prisma.classSession.findMany({ where: { classId: c.id, status: { not: 'CANCELLED' }, sessionDate: { gte: new Date(Date.now() - 86400_000) } }, orderBy: [{ sessionDate: 'asc' }, { startTime: 'asc' }], take: 10 }),
     ]);
     const [subs, done] = await Promise.all([
@@ -242,7 +254,7 @@ classesRouter.get(
   handler(async (req) => {
     const userId = me(req).id;
     const subs = await prisma.assignmentSubmission.findMany({
-      where: { studentId: userId, assignment: { deletedAt: null, status: { not: 'DRAFT' }, class: { deletedAt: null } } },
+      where: { studentId: userId, assignment: visibleAssignmentWhere(userId) },
       include: { assignment: { include: { class: { select: { name: true } } } } },
       orderBy: { assignment: { dueAt: 'asc' } },
     });
@@ -263,20 +275,21 @@ classesRouter.post(
     const sub = await prisma.assignmentSubmission.findUnique({ where: { assignmentId_studentId: { assignmentId: pid(req), studentId: userId } }, include: { assignment: { include: { class: true } } } });
     if (!sub || sub.assignment.deletedAt) throw notFound('Bài tập');
     const a = sub.assignment;
-    if (a.status === 'CLOSED') throw badRequest('Bài tập đã đóng', 'CLOSED');
     if (sub.status === 'GRADED') throw conflict('Bài đã được chấm', 'ALREADY_GRADED');
+    await assertActiveMember(prisma, a.classId, userId);
     const now = new Date();
-    const late = !!a.dueAt && a.dueAt < now;
-    if (late && !a.allowLate) throw badRequest('Đã quá hạn nộp', 'OVERDUE');
+    const { late } = assertWorkable(a, now, sub);
     if ((a.type === 'ESSAY' || a.type === 'SPEAKING') && !body.content && !body.audioUrl) throw badRequest('Bài nộp trống');
     if (a.type === 'MOCK_TEST' || a.type === 'PRACTICE') throw badRequest('Bài trắc nghiệm được nộp qua phòng thi', 'USE_EXAM');
     if (a.type === 'DICTATION') throw badRequest('Bài chép chính tả được nộp ở trang Chép chính tả', 'USE_DICTATION');
+    if (a.type === 'LESSON') throw badRequest('Bài giảng tự chấm khi bạn học xong các bài được giao — không cần nộp tay', 'AUTO_GRADED');
     const kind = (a.targetConfig as { kind?: string } | null)?.kind;
     if (kind === 'TRANSLATION' || kind === 'FLASHCARD') throw badRequest('Bài này tự chấm khi bạn luyện đạt 80% — không cần nộp tay', 'AUTO_GRADED');
     const updated = await prisma.$transaction(async (tx) => {
       const s = await tx.assignmentSubmission.update({
         where: { id: sub.id },
-        data: { content: body.content, audioUrl: body.audioUrl, submittedAt: now, status: late ? 'LATE' : 'SUBMITTED' },
+        // dấu trễ theo lần nộp ĐẦU (nộp lại bản sửa sau hạn không biến bài đúng hạn thành trễ và ngược lại)
+        data: { content: body.content, audioUrl: body.audioUrl, submittedAt: now, isLate: sub.submittedAt ? sub.isLate : late, status: (sub.submittedAt ? sub.isLate : late) ? 'LATE' : 'SUBMITTED' },
       });
       await tx.notification.create({
         data: { userId: a.class.teacherId, type: 'ASSIGNMENT', title: `Bài nộp mới: ${a.title}`, message: `${(await tx.user.findUniqueOrThrow({ where: { id: userId } })).fullName} vừa nộp bài${late ? ' (trễ hạn)' : ''}.`, link: '/teacher/grading', refType: 'ASSIGNMENT', refId: a.id },
@@ -321,7 +334,8 @@ classesRouter.post(
       });
       // Lượt chấm cuối của giáo viên vào hàng kiểm định (nếu chưa có kết luận đang chờ)
       const g = await tx.grading.findFirst({ where: { submissionId: sub.id, graderType: 'TEACHER', isFinal: true }, orderBy: { gradedAt: 'desc' } });
-      if (g && g.reviewStatus !== 'PENDING') await tx.grading.update({ where: { id: g.id }, data: { reviewStatus: 'PENDING', reviewerId: null, reviewedAt: null } });
+      // chỉ đưa vào hàng kiểm định khi CHƯA có kết luận — bản đã kiểm định không mở lại (trưởng bộ môn xử lý trong màn khiếu nại)
+      if (g && g.reviewStatus === null) await tx.grading.update({ where: { id: g.id }, data: { reviewStatus: 'PENDING', reviewerId: null, reviewedAt: null } });
       const msg = `${student.fullName} xin phúc khảo "${a.title}" (lớp ${a.class.name}, điểm ${Number(sub.score)}/${Number(a.maxScore)}).`;
       const heads = a.class.department?.headId ? [a.class.department.headId] : [];
       if (heads.length) await tx.notification.createMany({ data: heads.map((h) => ({ userId: h, type: 'REVIEW' as const, title: 'Yêu cầu phúc khảo', message: msg, link: '/head/complaints', refType: 'TICKET', refId: t.id })) });

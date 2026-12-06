@@ -123,9 +123,10 @@ export const TeacherClassDetailPage: React.FC = () => {
       }
     );
 
+  const inviteCode = cls.inviteCode ?? cls.code;
   const copy = () => {
-    navigator.clipboard?.writeText(cls.code).catch(() => undefined);
-    toast.success('Đã sao chép mã mời', cls.code);
+    navigator.clipboard?.writeText(inviteCode).catch(() => undefined);
+    toast.success('Đã sao chép mã mời', inviteCode);
   };
 
   const invite = () => {
@@ -137,8 +138,8 @@ export const TeacherClassDetailPage: React.FC = () => {
       onSuccess: (r) => {
         setInviteOpen(false);
         setEmails('');
-        if (r.added) toast.success(`Đã thêm ${r.added} học viên`, r.notFound.length ? `Chưa có tài khoản: ${r.notFound.join(', ')}` : `Học viên nhận thông báo kèm mã lớp ${cls.code}.`);
-        else toast.error('Không thêm được học viên nào', r.notFound.length ? `Chưa có tài khoản học viên: ${r.notFound.join(', ')}. Gửi mã ${cls.code} để các bạn tự tham gia sau khi đăng ký.` : undefined);
+        if (r.added) toast.success(`Đã thêm ${r.added} học viên`, r.notFound.length ? `Chưa có tài khoản: ${r.notFound.join(', ')}` : `Học viên nhận thông báo vào lớp ${cls.name}.`);
+        else toast.error('Không thêm được học viên nào', r.notFound.length ? `Chưa có tài khoản học viên: ${r.notFound.join(', ')}. Gửi mã mời ${inviteCode} để các bạn tự tham gia sau khi đăng ký.` : undefined);
       },
       onError: (e) => toast.error('Không thêm được học viên', errorMessage(e)),
     });
@@ -207,7 +208,7 @@ export const TeacherClassDetailPage: React.FC = () => {
   const askRegen = () =>
     setConfirm({
       title: 'Đổi mã mời?',
-      message: `Mã ${cls.code} sẽ hết hiệu lực; học viên đã vào lớp không bị ảnh hưởng. Bạn cần gửi mã mới cho học viên chưa tham gia.`,
+      message: `Mã mời ${inviteCode} sẽ hết hiệu lực; học viên đã vào lớp không bị ảnh hưởng. Bạn cần gửi mã mới cho học viên chưa tham gia.`,
       confirmText: 'Đổi mã',
       run: () => regenCode.mutate(undefined, { onSuccess: (r) => toast.success('Đã đổi mã mời', r.code), onError: fail('Không đổi được mã mời') }),
     });
@@ -295,16 +296,14 @@ export const TeacherClassDetailPage: React.FC = () => {
             <button type="button" onClick={copy} className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-left backdrop-blur hover:bg-white/15" title="Sao chép mã mời">
               <span>
                 <span className="block text-[11px] text-slate-300">Mã mời vào lớp</span>
-                <span className="block font-mono text-lg font-semibold tracking-wider">{cls.code}</span>
+                <span className="block font-mono text-lg font-semibold tracking-wider">{inviteCode}</span>
               </span>
               <Copy className="h-4 w-4 text-slate-300" />
             </button>
             <div className="flex flex-wrap gap-2 sm:justify-end">
-              {!cls.course && (
-                <button type="button" onClick={askRegen} disabled={regenCode.isPending} title="Đổi mã mời" className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-white/25 px-3 text-sm font-semibold hover:bg-white/10 disabled:opacity-60">
-                  <RefreshCw className="h-4 w-4" /> Đổi mã
-                </button>
-              )}
+              <button type="button" onClick={askRegen} disabled={regenCode.isPending} title="Đổi mã mời" className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-white/25 px-3 text-sm font-semibold hover:bg-white/10 disabled:opacity-60">
+                <RefreshCw className="h-4 w-4" /> Đổi mã
+              </button>
               <button type="button" onClick={openEdit} className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-white/25 px-3 text-sm font-semibold hover:bg-white/10">
                 <Pencil className="h-4 w-4" /> Sửa lớp
               </button>
@@ -478,7 +477,7 @@ export const TeacherClassDetailPage: React.FC = () => {
               {stuView === 'all' ? 'Học viên của lớp: điểm, hoàn thành bài tập, hoạt động gần nhất. Bấm tên để mở hồ sơ và nhật ký trao đổi.' : 'Vắng nhiều, nộp bài thiếu hoặc điểm giảm — nên nhắc nhở, liên hệ sớm.'}
             </p>
           </div>
-          {students.length === 0 && <TEmpty title="Lớp chưa có học viên" sub={`Gửi mã ${cls.code} cho học viên hoặc bấm “Mời học viên”.`} />}
+          {students.length === 0 && <TEmpty title="Lớp chưa có học viên" sub={`Gửi mã mời ${inviteCode} cho học viên hoặc bấm “Mời học viên”.`} />}
           {students.length > 0 && stuView === 'watch' && !students.some((x) => x.status !== 'GOOD') && <TEmpty title="Không có học viên cần theo dõi" sub="Cả lớp đang học ổn định." />}
           <div className="overflow-x-auto">
             <table className={tbl.table}>
@@ -720,7 +719,7 @@ export const TeacherClassDetailPage: React.FC = () => {
         open={inviteOpen}
         onClose={() => setInviteOpen(false)}
         title="Thêm học viên bằng email"
-        description={`Nhập email tài khoản học viên đã đăng ký. Bạn nào chưa có tài khoản có thể tự tham gia bằng mã ${cls.code}.`}
+        description={`Nhập email tài khoản học viên đã đăng ký. Bạn nào chưa có tài khoản có thể tự tham gia bằng mã mời ${inviteCode}.`}
         icon={<UserPlus />}
         footer={
           <>

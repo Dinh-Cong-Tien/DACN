@@ -4,6 +4,7 @@
  */
 import type { Prisma, User } from '@prisma/client';
 import { prisma } from '../lib/prisma';
+import { streakOf } from '../modules/learner/motivation';
 
 export const iso = (d: Date | null | undefined) => (d ? d.toISOString() : undefined);
 export const ymd = (d: Date | null | undefined) => (d ? d.toISOString().slice(0, 10) : undefined);
@@ -31,13 +32,16 @@ export async function toAppUser(u: User) {
     fullName: u.fullName,
     email: u.email,
     role: u.role,
+    mustChangePassword: u.mustChangePassword || undefined,
     avatarUrl: u.avatarUrl,
     status: u.status,
     plan: await planOf(u.id),
     target: goal
       ? { examType: goal.examType, score: goal.targetScore ? String(goal.targetScore) : (goal.targetLevel ?? ''), examDate: ymd(goal.targetDate) }
       : undefined,
-    streak: u.streakCurrent,
+    // chuỗi đã đứt (không học hôm qua, hết lượt bảo vệ) → 0, không hiện số cũ
+    streak: streakOf(u),
+    streakFreezes: Number((u.settings as { streakFreezes?: number } | null)?.streakFreezes ?? 0),
     effortPoints: u.xpTotal,
     joinedAt: u.createdAt.toISOString(),
     lastActiveAt: u.lastActiveAt?.toISOString() ?? null, // null = chưa từng hoạt động (không lấy ngày cập nhật thay thế)

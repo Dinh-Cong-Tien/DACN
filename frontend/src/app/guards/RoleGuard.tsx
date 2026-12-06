@@ -16,6 +16,8 @@ interface RoleGuardProps {
 export const RoleGuard: React.FC<RoleGuardProps> = ({ minRole, exact }) => {
   const user = useAuthStore((s) => s.user);
   if (!user) return <Navigate to="/auth/login" replace />;
+  // Đang dùng mật khẩu tạm (quản trị viên cấp) → phải đặt mật khẩu mới trước khi dùng hệ thống (máy chủ cũng chặn)
+  if (user.mustChangePassword) return <Navigate to="/auth/reset-password" replace />;
   const ok = exact ? user.role === minRole : RANK[user.role] >= RANK[minRole];
   if (!ok) return <Navigate to={ROLE_HOME[user.role]} replace />;
   return <Outlet />;

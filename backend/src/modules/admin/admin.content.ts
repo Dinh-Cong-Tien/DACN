@@ -13,6 +13,8 @@ import { applyExercisesText, exercisesToText } from '../catalog/lesson-exercise-
 import { completedAttempts, courseStats, ratingOf } from '../catalog/counts';
 import { byTitleNatural, levelLabel } from '../catalog/mappers';
 import { listQuestions, toQuestionRow } from '../head/head.routes';
+import { bFromDifficulty, priorIrtB } from './question-difficulty';
+import { correctKeyOf, resolveMistakesForNewKey } from '../learner/learner.shared';
 
 export const contentRouter = Router();
 
@@ -331,11 +333,14 @@ export const questionBody = z.object({
   taskConfig: z.record(z.unknown()).nullish(),
   rubricId: uuid.nullish(),
   status: CONTENT_STATUS.optional(),
+  /** người soạn ước lượng độ khó 1–5 (→ irt_b); bỏ trống = ước lượng theo CEFR / Part */
+  difficulty: z.number().int().min(1).max(5).nullish(),
 });
 export const toQuestionData = (b: Partial<z.infer<typeof questionBody>>) => {
-  const { correctAnswer, explanation, options, taskConfig, ...rest } = b;
+  const { correctAnswer, explanation, options, taskConfig, difficulty, ...rest } = b;
   return {
     ...rest,
+    ...(difficulty != null ? { irtB: bFromDifficulty(difficulty) } : {}),
     ...(options !== undefined ? { options: options ?? undefined } : {}),
     ...(taskConfig !== undefined ? { taskConfig: (taskConfig ?? undefined) as Prisma.InputJsonValue | undefined } : {}),
     ...(explanation !== undefined ? { explanationMd: explanation } : {}),
@@ -354,7 +359,7 @@ contentRouter.post(
   '/questions',
   handler(async (req) => {
     const b = parse(questionBody, req.body);
-    const q = await prisma.question.create({ data: { ...toQuestionData(b), authorId: me(req).id, status: b.status ?? 'PUBLISHED' } as Prisma.QuestionUncheckedCreateInput, include: { passage: { select: { id: true, title: true } } } });
+    const q = await prisma.question.create({ data: { irtB: priorIrtB(b), ...toQuestionData(b), authorId: me(req).id, status: b.status ?? 'PUBLISHED' } as Prisma.QuestionUncheckedCreateInput, include: { passage: { select: { id: true, title: true } } } });
     await bumpTagCounts(q.tagIds);
     await audit(req, 'QUESTION_CREATE', 'question', q.id, { after: { title: q.stem.slice(0, 80) } });
     return toQuestionRow(q);
@@ -364,7 +369,12 @@ contentRouter.patch(
   '/questions/:id',
   handler(async (req) => {
     const b = parse(questionBody.partial(), req.body);
-    const q = await prisma.question.update({ where: { id: idOf(req) }, data: toQuestionData(b) as Prisma.QuestionUncheckedUpdateInput, include: { passage: { select: { id: true, title: true } } } });
+    const q = await prisma.$transaction(async (tx) => {
+      const before = await tx.question.findUniqueOrThrow({ where: { id: idOf(req) }, select: { correctAnswer: true } });
+      const u = await tx.question.update({ where: { id: idOf(req) }, data: toQuestionData(b) as Prisma.QuestionUncheckedUpdateInput, include: { passage: { select: { id: true, title: true } } } });
+      if (b.correctAnswer != null) await resolveMistakesForNewKey(tx, u.id, correctKeyOf(before), Array.isArray(b.correctAnswer) ? (b.correctAnswer.length === 1 ? b.correctAnswer[0] : null) : b.correctAnswer);
+      return u;
+    });
     if (b.tagIds) await bumpTagCounts(q.tagIds);
     await audit(req, 'QUESTION_UPDATE', 'question', q.id, { after: { title: q.stem.slice(0, 80), version: q.version } });
     return toQuestionRow(q);

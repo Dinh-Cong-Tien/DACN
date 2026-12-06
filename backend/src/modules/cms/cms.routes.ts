@@ -7,6 +7,7 @@ import { limits, rateLimit } from '../../middleware/rate-limit';
 import { badRequest, handler, notFound, pageQuery, paged, parse } from '../../core/http';
 import { ymd } from '../../core/dto';
 import { gradientAt } from '../catalog/mappers';
+import { streakOf } from '../learner/motivation';
 
 /**
  * /api/v1/cms — nội dung công khai của website: blog & bài giới thiệu kỳ thi, FAQ, bảng giá,
@@ -424,7 +425,7 @@ cmsRouter.get(
     const top = cur.list.slice(0, q.limit);
     const ids = top.map((x) => x.userId);
     const [users, goals] = await Promise.all([
-      prisma.user.findMany({ where: { id: { in: ids } }, select: { id: true, fullName: true, avatarUrl: true, streakCurrent: true } }),
+      prisma.user.findMany({ where: { id: { in: ids } }, select: { id: true, fullName: true, avatarUrl: true, streakCurrent: true, lastStudyDate: true, settings: true } }),
       prisma.learningGoal.findMany({ where: { userId: { in: ids }, isActive: true } }),
     ]);
     const umap = new Map(users.map((u) => [u.id, u]));
@@ -439,7 +440,7 @@ cmsRouter.get(
         initials: u.fullName.split(/\s+/).slice(-2).map((w) => w[0]).join('').toUpperCase(),
         avatarUrl: u.avatarUrl ?? undefined,
         points: x.points,
-        streak: u.streakCurrent,
+        streak: streakOf(u),
         delta: pr ? pr - (i + 1) : 0,
         target: g ? `${g.examType} ${g.targetScore ?? g.targetLevel ?? ''}`.trim() : '',
       };
@@ -464,15 +465,21 @@ cmsRouter.get(
       prisma.word.count(),
       prisma.passage.count({ where: { ...PUBLISHED, purpose: 'EXAM' } }),
       prisma.courseEnrollment.aggregate({ _avg: { rating: true }, _count: { rating: true }, where: { rating: { not: null } } }),
-      prisma.user.findFirst({
-        where: { role: 'STUDENT', deletedAt: null, streakCurrent: { gt: 0 } },
+      // chuỗi còn hiệu lực (học trong 3 ngày gần nhất) — chuỗi đã đứt không lên trang chủ
+      prisma.user.findMany({
+        where: { role: 'STUDENT', deletedAt: null, streakCurrent: { gt: 0 }, lastStudyDate: { gte: new Date(Date.now() - 3 * 86400_000) } },
         orderBy: { streakCurrent: 'desc' },
-        select: { fullName: true, streakCurrent: true, settings: true },
+        take: 20,
+        select: { fullName: true, streakCurrent: true, lastStudyDate: true, settings: true },
       }),
       prisma.user.findMany({ where: { role: 'STUDENT', deletedAt: null, status: 'ACTIVE', avatarUrl: { not: null } }, orderBy: { createdAt: 'desc' }, take: 5, select: { avatarUrl: true } }),
       prisma.question.aggregate({ _max: { updatedAt: true }, where: PUBLISHED }),
     ]);
-    const showTop = !!top && (top.settings as { showOnLeaderboard?: boolean } | null)?.showOnLeaderboard !== false;
+    const best = top
+      .filter((u) => (u.settings as { showOnLeaderboard?: boolean } | null)?.showOnLeaderboard !== false)
+      .map((u) => ({ name: u.fullName.split(' ').slice(-1)[0], days: streakOf(u) }))
+      .filter((u) => u.days > 0)
+      .sort((a, b) => b.days - a.days)[0];
     return {
       students,
       teachers,
@@ -483,7 +490,7 @@ cmsRouter.get(
       words,
       passages,
       rating: rating._count.rating ? { avg: Math.round(Number(rating._avg.rating) * 10) / 10, count: rating._count.rating } : null,
-      topStreak: showTop && top ? { name: top.fullName.split(' ').slice(-1)[0], days: top.streakCurrent } : null,
+      topStreak: best ?? null,
       studentAvatars: avatars.map((a) => a.avatarUrl as string),
       contentUpdatedAt: lastContent._max.updatedAt?.toISOString() ?? null,
     };

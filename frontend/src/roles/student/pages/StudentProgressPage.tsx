@@ -6,7 +6,7 @@ import type { AttemptSummary } from '@/shared/types';
 import { formatDate, formatDuration } from '@/shared/utils';
 import { useDocumentTitle } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
-import { Badge, Card, CardHeader, Column, DataTable, Heatmap, MiniBars, PageHeader, ProgressBar, RadarChart, Segmented, Sparkline, StatCard } from '@/shared/components/ui';
+import { Badge, Card, CardHeader, Column, DataTable, Heatmap, LoadErrorBanner, MiniBars, PageHeader, ProgressBar, RadarChart, Segmented, Sparkline, StatCard } from '@/shared/components/ui';
 import { Reveal } from '@/shared/components/motion';
 import { ProgressInsightsPanel } from '@/roles/student/components/ProgressInsightsPanel';
 
@@ -14,8 +14,11 @@ export const StudentProgressPage: React.FC = () => {
   useDocumentTitle('Tiến độ & Phân tích');
   const user = useAuthStore((s) => s.user);
   const [range, setRange] = useState('7');
-  const { data: progress } = useProgress();
-  const { data: history } = useAttempts({ pageSize: 100 });
+  const progressQ = useProgress();
+  const historyQ = useAttempts({ pageSize: 100 });
+  const { data: progress } = progressQ;
+  const { data: history } = historyQ;
+  const failed = [progressQ, historyQ].filter((q) => q.isError);
   const SCORE_HISTORY = progress?.scoreHistory ?? [];
   const DAILY_ACTIVITY = progress?.dailyActivity ?? [];
   const HEATMAP_DATA = progress?.heatmap ?? {};
@@ -52,6 +55,7 @@ export const StudentProgressPage: React.FC = () => {
 
   return (
     <div className="space-y-6">
+      <LoadErrorBanner errors={failed.map((q) => q.error)} onRetry={() => failed.forEach((q) => void q.refetch())} />
       <PageHeader
         title={
           <>

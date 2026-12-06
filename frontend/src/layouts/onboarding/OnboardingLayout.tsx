@@ -10,7 +10,7 @@ const STEPS = [
   { path: '/onboarding/target', label: 'Điểm số', description: 'Mục tiêu & ngày thi' },
   { path: '/onboarding/schedule', label: 'Lịch học', description: 'Thời gian mỗi ngày' },
   { path: '/onboarding/skills', label: 'Kỹ năng', description: 'Tự đánh giá' },
-  { path: '/onboarding/placement-test', label: 'Xếp lớp', description: 'Bài test 15 phút' },
+  { path: '/onboarding/placement-test', label: 'Xếp lớp', description: 'Bài test 20 phút' },
   { path: '/onboarding/placement-result', label: 'Kết quả', description: 'Lộ trình của bạn' },
 ];
 

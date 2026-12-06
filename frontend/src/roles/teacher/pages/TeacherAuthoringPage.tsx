@@ -5,7 +5,7 @@ import { FilePenLine, FileText, ListChecks, MessageSquareWarning, Send, Undo2, C
 import { useDocumentTitle } from '@/shared/hooks';
 import { Column } from '@/shared/components/ui';
 import { CrudEditor, type CrudField } from '@/engines';
-import { authoringApi, tKeys, useAuthorBank, useAuthorQuestions, useAuthorTests, type AuthorTest, type ContentStatus } from '@/shared/api/teacher';
+import { authoringApi, tKeys, useAuthorBank, useAuthorQuestions, useAuthorTests, useTeacherClasses, type AuthorTest, type ContentStatus } from '@/shared/api/teacher';
 import type { QuestionRow } from '@/shared/api/head';
 import { errorMessage } from '@/shared/api/client';
 import { EXAM_PARTS, partLabel } from '@/shared/constants/staff';
@@ -39,7 +39,7 @@ const StatusCell: React.FC<{ status: string; note?: string }> = ({ status, note 
 );
 
 // ---------------- Câu hỏi ----------------
-type QForm = QuestionRow & { reviewNote?: string; optA?: string; optB?: string; optC?: string; optD?: string };
+type QForm = QuestionRow & { reviewNote?: string; optA?: string; optB?: string; optC?: string; optD?: string; estDifficulty?: string };
 
 const QTYPE_OPTS = [
   { value: 'SINGLE_CHOICE', label: 'Trắc nghiệm' },
@@ -58,7 +58,8 @@ function skillOf(part: string, type: string) {
 }
 const toForm = (q: QuestionRow & { reviewNote?: string }): QForm => {
   const o = Object.fromEntries((q.options ?? []).map((x) => [x.key, x.text]));
-  return { ...q, optA: o.A ?? '', optB: o.B ?? '', optC: o.C ?? '', optD: o.D ?? '' };
+  // độ khó ước lượng chỉ gửi khi người soạn chọn (để trống = giữ độ khó hiện có / ước lượng theo trình độ, Part)
+  return { ...q, optA: o.A ?? '', optB: o.B ?? '', optC: o.C ?? '', optD: o.D ?? '', estDifficulty: '' };
 };
 function toInput(v: Partial<QForm>) {
   const type = (v.type as 'SINGLE_CHOICE' | 'ESSAY' | 'SPEAKING_RESPONSE') ?? 'SINGLE_CHOICE';
@@ -80,6 +81,7 @@ function toInput(v: Partial<QForm>) {
     explanation: v.explanation || null,
     audioUrl: v.audioUrl || null,
     imageUrl: v.imageUrl || null,
+    ...(v.estDifficulty ? { difficulty: Number(v.estDifficulty) } : {}),
   };
 }
 
@@ -106,6 +108,18 @@ const qFields: CrudField<QForm>[] = [
   { key: 'part', label: 'Part', type: 'select', required: true, options: EXAM_PARTS.map((p) => ({ value: p.value, label: p.label })) },
   { key: 'type', label: 'Loại câu', type: 'select', required: true, options: QTYPE_OPTS },
   { key: 'correctAnswer', label: 'Đáp án đúng (trắc nghiệm)', type: 'select', options: ['A', 'B', 'C', 'D'].map((k) => ({ value: k, label: k })) },
+  {
+    key: 'estDifficulty',
+    label: 'Độ khó ước lượng',
+    type: 'select',
+    options: [
+      { value: '1', label: '1 · Rất dễ' },
+      { value: '2', label: '2 · Dễ' },
+      { value: '3', label: '3 · Vừa' },
+      { value: '4', label: '4 · Khó' },
+      { value: '5', label: '5 · Rất khó' },
+    ],
+  },
   { key: 'stem', label: 'Nội dung câu hỏi / đề bài', type: 'textarea', required: true, colSpan: 2 },
   { key: 'optA', label: 'Phương án A', type: 'text' },
   { key: 'optB', label: 'Phương án B', type: 'text' },
@@ -174,7 +188,10 @@ export const TeacherAuthoringPage: React.FC = () => {
     ...(row.status === 'PENDING_REVIEW' ? [{ label: 'Rút lại để sửa', icon: <Undo2 />, onClick: () => void act(() => authoringApi.withdraw(kind, row.id), 'Đã rút lại', 'Nội dung trở về bản nháp.') }] : []),
   ];
 
+  const { data: myClasses = [] } = useTeacherClasses();
   const source: TestQuestionsSource = {
+    blueprint: (id, items, avoidClassId) => authoringApi.blueprint(id, { items, avoidClassId }),
+    classes: myClasses.map((c) => ({ id: c.id, name: c.name })),
     load: (id) => authoringApi.test(id),
     save: (id, ids) => authoringApi.setTestQuestions(id, ids),
     useBank: useAuthorBank,

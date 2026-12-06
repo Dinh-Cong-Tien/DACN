@@ -187,7 +187,7 @@ export const Avatar: React.FC<AvatarProps> = ({ name, src, size = 'md', classNam
 export const AvatarGroup: React.FC<{ names: string[]; srcs?: (string | undefined)[]; max?: number; size?: AvatarProps['size'] }> = ({ names, srcs, max = 4, size = 'sm' }) => (
   <div className="flex -space-x-2">
     {names.slice(0, max).map((n, i) => (
-      <Avatar key={n} name={n} src={srcs?.[i]} size={size} ring />
+      <Avatar key={`${i}-${n}`} name={n} src={srcs?.[i]} size={size} ring />
     ))}
     {names.length > max && <div className={cn('rounded-full bg-slate-900 text-white font-bold flex items-center justify-center ring-2 ring-white', avatarSize[size])}>+{names.length - max}</div>}
   </div>

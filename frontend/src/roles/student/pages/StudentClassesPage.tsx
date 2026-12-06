@@ -23,15 +23,15 @@ const MARK: Record<ClassDetailDto['attendance'][number]['mark'], { label: string
   ABSENT: { label: 'Vắng', cls: 'text-rose-600' },
   EXCUSED: { label: 'Vắng có phép', cls: 'text-slate-600' },
 };
-/** Mã lớp = tên lớp: chữ đầu khoá + số + trình độ (T203A1); lớp cũ dạng ORB-XXXX */
-const CLASS_CODE_RE = /^([A-Z]\d{3}(A1|A2|B1|B2|C1|C2)|ORB-[A-Z0-9]{4})$/;
+/** Mã mời: 8 ký tự ngẫu nhiên (giáo viên gửi, khác mã lớp T203A1…); lớp cũ giữ mã cũ (ORB-XXXX, 6 ký tự…) — máy chủ quyết định mã đúng/sai */
+const CLASS_CODE_RE = /^[A-Z0-9-]{4,16}$/;
 const APPEAL_TEXT = { OPEN: 'Đang phúc khảo', RESOLVED: 'Đã phúc khảo', REJECTED: 'Phúc khảo không chấp nhận' } as const;
 
 /** Bài đã nộp đang chờ chấm, bài trắc nghiệm / bài giảng đã làm xong thì không cần giáo viên chấm */
 const doneText = (r: Row) => (r.type === 'ESSAY' || r.type === 'SPEAKING' ? 'Đã nộp, chờ giáo viên chấm' : 'Đã hoàn thành');
 
-/** Điểm hiển thị: đề full theo thang điểm, bài luyện Part / ngữ pháp theo số câu đúng, Viết / Nói thang 10 */
-const scoreText = (r: Row) => (r.me.score === undefined ? '' : r.type === 'PRACTICE' || r.type === 'GRAMMAR' ? `${r.me.score} câu đúng` : r.type === 'ESSAY' || r.type === 'SPEAKING' ? `${r.me.score}/10` : String(r.me.score));
+/** Điểm hiển thị theo thang điểm của bài giao (máy chủ đã quy mọi loại bài về thang này) */
+const scoreText = (r: Row) => (r.me.score === undefined ? '' : r.maxScore ? `${r.me.score}/${r.maxScore}` : String(r.me.score));
 
 const dueText = (iso: string) => {
   const days = Math.ceil((new Date(iso).getTime() - Date.now()) / 86400000);
@@ -100,7 +100,7 @@ export const StudentClassesPage: React.FC = () => {
   };
 
   const join = () => {
-    if (!CLASS_CODE_RE.test(code.trim())) return toast.error('Mã lớp chưa đúng', 'Mã lớp có dạng T203A1, giáo viên gửi khi mở lớp.');
+    if (!CLASS_CODE_RE.test(code.trim())) return toast.error('Mã mời chưa đúng', 'Mã mời gồm 8 ký tự (vd. K7Q2M9XA), giáo viên gửi cho bạn — không phải tên lớp.');
     joinClass.mutate(code.trim(), {
       onSuccess: (c) => {
         toast.success('Đã vào lớp', c.name);
@@ -151,6 +151,7 @@ export const StudentClassesPage: React.FC = () => {
                 const next = d?.upcomingSessions.find((x) => x.status !== 'DONE' && x.date >= todayIso);
                 const marks = d?.attendance ?? [];
                 const present = marks.filter((m) => m.mark === 'PRESENT' || m.mark === 'LATE').length;
+                const excused = marks.filter((m) => m.mark === 'EXCUSED').length;
                 return (
                   <>
                     {next && (
@@ -164,7 +165,7 @@ export const StudentClassesPage: React.FC = () => {
                     )}
                     <div className="flex gap-2">
                       <dt className="w-20 shrink-0 text-slate-500">Chuyên cần</dt>
-                      <dd className="text-slate-800">{marks.length ? `${present}/${marks.length} buổi có mặt` : 'Chưa điểm danh'}</dd>
+                      <dd className="text-slate-800">{marks.length ? `${present}/${marks.length - excused} buổi có mặt${excused ? ` · ${excused} buổi vắng có phép` : ''}` : 'Chưa điểm danh'}</dd>
                     </div>
                   </>
                 );
@@ -181,7 +182,7 @@ export const StudentClassesPage: React.FC = () => {
           <h2 className="text-[15px] font-semibold text-slate-900">Vào lớp mới</h2>
           <p className="mt-1 text-[13px] text-slate-500">Nhập mã mời giáo viên gửi cho bạn.</p>
           <div className="mt-3 flex gap-2">
-            <input value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} maxLength={8} placeholder="T203A1" className="h-9 min-w-0 flex-1 rounded-md border border-slate-300 bg-white px-3 font-mono text-sm uppercase tracking-wider text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20" />
+            <input value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} maxLength={16} placeholder="K7Q2M9XA" className="h-9 min-w-0 flex-1 rounded-md border border-slate-300 bg-white px-3 font-mono text-sm uppercase tracking-wider text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20" />
             <button type="button" onClick={join} className="h-9 rounded-md bg-indigo-600 px-3.5 text-sm font-medium text-white hover:bg-indigo-700">
               Vào lớp
             </button>
@@ -264,13 +265,13 @@ export const StudentClassesPage: React.FC = () => {
                     ) : tab === 'SUBMITTED' ? (
                       <span className="text-right text-[13px]">
                         <span className="block text-slate-700">{doneText(r)}</span>
-                        {r.me.submittedAt && <span className="block tabular-nums text-slate-500">Nộp lúc {formatDateTime(r.me.submittedAt)}</span>}
+                        {r.me.submittedAt && <span className="block tabular-nums text-slate-500">Nộp lúc {formatDateTime(r.me.submittedAt)}{r.me.late ? ' · trễ hạn' : ''}</span>}
                       </span>
                     ) : (
                       <>
                         <span className="text-right">
                           <span className="block text-lg font-semibold tabular-nums text-slate-900">{scoreText(r)}</span>
-                          {r.me.submittedAt && <span className="block text-[12px] tabular-nums text-slate-500">Nộp ngày {formatDate(r.me.submittedAt)}</span>}
+                          {r.me.submittedAt && <span className="block text-[12px] tabular-nums text-slate-500">Nộp ngày {formatDate(r.me.submittedAt)}{r.me.late ? ' · trễ hạn' : ''}</span>}
                           {r.me.appeal && <span className={cn('block text-[12px]', r.me.appeal.status === 'OPEN' ? 'text-amber-700' : 'text-slate-500')}>{APPEAL_TEXT[r.me.appeal.status]}</span>}
                         </span>
                         {isStudent && (r.type === 'ESSAY' || r.type === 'SPEAKING') && r.me.appeal?.status !== 'OPEN' && (

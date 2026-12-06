@@ -9,6 +9,8 @@ import { memberCode } from '../catalog/class-track';
 import { iso, num, planOf, ymd } from '../../core/dto';
 import { classGradient, classMetrics, rateOf, round1, type ClassMetrics } from '../../core/metrics';
 import { classCourseSelect, courseOfClass, trackOfClass } from '../catalog/class-track';
+import { streakOf } from '../learner/motivation';
+import { slaFields } from '../../jobs/review/ticket-sla';
 
 const GRADIENTS = [
   'from-indigo-500 via-violet-500 to-fuchsia-500',
@@ -60,6 +62,8 @@ export function toClassRoom(c: ClassWithTeacher, s?: ClassStats) {
     id: c.id,
     name: c.name,
     code: c.code,
+    /** Mã mời học viên nhập để vào lớp (ngẫu nhiên, khác mã lớp) */
+    inviteCode: c.joinCode ?? '',
     examType: c.examType,
     track: trackOfClass(c),
     course: courseOfClass(c),
@@ -108,7 +112,7 @@ export async function deptStudents(classes: Pick<Class, 'id' | 'examType'>[]) {
       email: m.student.email,
       avgScore: p?.avgScore ?? null, // null = chưa có bài được chấm
       completion: rateOf(p?.completion), // null = chưa có bài nào đến hạn
-      streak: m.student.streakCurrent,
+      streak: streakOf(m.student),
       lastActive: m.student.lastActiveAt?.toISOString() ?? null,
       status: p?.risk ?? 'GOOD',
       classId: m.classId,
@@ -169,7 +173,18 @@ type TicketFull = Prisma.TicketGetPayload<{
   include: { user: true; assignee: { select: { fullName: true } }; question: { select: { id: true; part: true; stem: true } }; submission: { select: typeof submissionRef }; ticketMessageTickets: true };
 }>;
 /** Bài nộp được phúc khảo: tên bài, lớp, điểm hiện tại */
-const submissionRef = { id: true, score: true, assignment: { select: { title: true, type: true, maxScore: true, class: { select: { id: true, name: true } } } } } as const;
+const submissionRef = {
+  id: true,
+  score: true,
+  assignment: { select: { title: true, type: true, maxScore: true, class: { select: { id: true, name: true } } } },
+  // bản chấm chính thức của giáo viên — phúc khảo chấp nhận thì trưởng bộ môn chấm lại theo đúng rubric này
+  gradingSubmissions: {
+    where: { graderType: 'TEACHER', isFinal: true },
+    orderBy: { gradedAt: 'desc' },
+    take: 1,
+    select: { id: true, criteriaScores: true, totalScore: true, reviewStatus: true, reviewScores: true, reviewTotal: true, rubric: { select: { criteria: true, scaleMax: true } } },
+  },
+} as const;
 export const ticketInclude = {
   user: true,
   assignee: { select: { fullName: true } },
@@ -190,6 +205,7 @@ export async function toSupportTicket(t: TicketFull) {
     category: (t.category === 'ACADEMIC' ? 'CONTENT' : t.category) as 'ACCOUNT' | 'PAYMENT' | 'EXAM' | 'CONTENT' | 'OTHER',
     subject: t.subject,
     status: TICKET_STATUS[t.status] ?? 'OPEN',
+    ...slaFields(t),
     rawStatus: t.status,
     priority: t.priority as 'LOW' | 'NORMAL' | 'HIGH',
     createdAt: t.createdAt.toISOString(),
@@ -223,8 +239,23 @@ export function toComplaint(t: TicketFull) {
     content: first?.text ?? '',
     status: COMPLAINT_STATUS[t.status] ?? 'NEW',
     createdAt: t.createdAt.toISOString(),
+    ...slaFields(t),
     resolution: t.resolution ?? undefined,
     messages: t.ticketMessageTickets.map((m) => ({ from: m.senderType, text: m.text, at: m.createdAt.toISOString() })),
+    grading: gradingOfAppeal(t),
+  };
+}
+function gradingOfAppeal(t: TicketFull) {
+  const g = t.submission?.gradingSubmissions?.[0];
+  if (!g) return undefined;
+  const adjusted = g.reviewStatus === 'ADJUSTED';
+  return {
+    id: g.id,
+    criteria: ((g.rubric.criteria ?? []) as { key: string; label: string }[]).map((c) => ({ key: c.key, label: c.label })),
+    scaleMax: 10, // điểm tiêu chí luôn thang 0–10 (khớp giáo viên chấm)
+    scores: ((adjusted ? g.reviewScores : g.criteriaScores) ?? {}) as Record<string, number>,
+    total: Number(adjusted && g.reviewTotal !== null ? g.reviewTotal : g.totalScore),
+    reviewStatus: g.reviewStatus ?? undefined,
   };
 }
 

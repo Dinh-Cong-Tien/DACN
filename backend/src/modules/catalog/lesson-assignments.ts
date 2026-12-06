@@ -1,4 +1,5 @@
 import type { Prisma } from '@prisma/client';
+import { dueOf, openedWhere } from '../learner/assignment-rules';
 
 /**
  * Bài giao loại "Bài giảng" (giáo viên chọn bài trong khoá) chấm tự động theo tiến độ học thật:
@@ -10,7 +11,7 @@ import type { Prisma } from '@prisma/client';
  */
 export async function gradeLessonAssignments(tx: Prisma.TransactionClient, userId: string, courseId: string, opts: { lessonId?: string; assignmentId?: string; notify: boolean }) {
   const subs = await tx.assignmentSubmission.findMany({
-    where: { studentId: userId, status: { in: ['TODO', 'GRADED'] }, assignment: { ...(opts.assignmentId ? { id: opts.assignmentId } : {}), type: 'LESSON', targetId: courseId, deletedAt: null, status: 'OPEN' } },
+    where: { studentId: userId, status: { in: ['TODO', 'GRADED'] }, assignment: { ...(opts.assignmentId ? { id: opts.assignmentId } : {}), type: 'LESSON', targetId: courseId, deletedAt: null, status: 'OPEN', ...openedWhere(), class: { classMemberClasss: { some: { studentId: userId, status: 'ACTIVE' } } } } },
     include: { assignment: { include: { class: { select: { teacherId: true } } } } },
   });
   if (!subs.length) return;
@@ -21,14 +22,15 @@ export async function gradeLessonAssignments(tx: Prisma.TransactionClient, userI
     const picked = ((a.targetConfig ?? {}) as { lessonIds?: string[] }).lessonIds ?? [];
     const ids = picked.length ? picked.filter((id) => courseLessonIds.includes(id)) : courseLessonIds;
     if (!ids.length || (opts.lessonId && !ids.includes(opts.lessonId))) continue;
-    if (s.status === 'TODO' && a.dueAt && a.dueAt < now && !a.allowLate) continue;
+    const due = dueOf(a, s);
+    if (due && due < now && !a.allowLate) continue; // quá hạn, không cho trễ: không chấm / không nâng điểm
     const rows = await tx.lessonProgress.findMany({ where: { userId, lessonId: { in: ids }, status: 'COMPLETED' }, select: { bestScorePct: true } });
     if (rows.length < ids.length) continue;
     const avgPct = rows.reduce((t, r) => t + (r.bestScorePct ?? 100), 0) / rows.length;
     const max = Number(a.maxScore ?? 10);
     const score = Math.round((avgPct / 100) * max * 10) / 10;
     if (s.status === 'GRADED' && Number(s.score ?? 0) >= score) continue;
-    await tx.assignmentSubmission.update({ where: { id: s.id }, data: { status: 'GRADED', score, submittedAt: s.submittedAt ?? now, gradedAt: now } });
+    await tx.assignmentSubmission.update({ where: { id: s.id }, data: { status: 'GRADED', score, submittedAt: s.submittedAt ?? now, gradedAt: now, ...(s.submittedAt ? {} : { isLate: !!due && due < now }) } });
     if (opts.notify && s.status === 'TODO') {
       const name = (await tx.user.findUnique({ where: { id: userId }, select: { fullName: true } }))?.fullName ?? 'Học viên';
       await tx.notification.create({

@@ -16,6 +16,8 @@ export type PlanType = 'FREE' | 'VIP';
 
 export interface AppUser {
   id: string;
+  /** Mật khẩu tạm do quản trị viên cấp → phải đổi trước khi dùng hệ thống */
+  mustChangePassword?: boolean;
   fullName: string;
   email: string;
   role: AppRole;
@@ -221,6 +223,8 @@ export interface AttemptSummary {
   /** GRADING: còn bài Viết/Nói chờ chấm, chưa có điểm tổng */
   status?: string;
   mode?: string;
+  /** VSTEP đang chờ giáo viên chấm: điểm TẠM do AI chấm Viết/Nói (không phải điểm chính thức) */
+  provisional?: { total: number; writing: number | null; speaking: number | null; cefr: string | null };
 }
 
 export interface SkillScore {
@@ -251,6 +255,12 @@ export interface Mistake {
   isResolved: boolean;
   nextReviewAt: string;
   note?: string;
+  /** Làm lại đúng (cách ngày) done / need — đủ thì tự gỡ */
+  retry?: { done: number; need: number };
+  /** RETRY làm lại đúng · REVIEW ôn thẻ thuộc · KEY_FIX hiệu đính đáp án · USER tự đánh dấu */
+  resolvedBy?: 'RETRY' | 'REVIEW' | 'KEY_FIX' | 'USER';
+  /** nhóm trong sổ lỗi: chủ điểm (tag:…) hoặc Part (part:…) */
+  group?: { key: string; label: string };
 }
 
 export interface VocabWord {
@@ -317,6 +327,8 @@ export interface PathItem {
   status: PathStatus;
   link: string;
   skill?: string;
+  /** lý do: theo bài đầu vào / bỏ qua vì đã thành thạo / thêm vì còn yếu */
+  note?: string;
 }
 
 export interface Milestone {
@@ -374,6 +386,8 @@ export interface DailyActivity {
 
 // ---------- TEACHER ----------
 export interface ClassRoom {
+  /** Mã mời học viên nhập để vào lớp (ngẫu nhiên, đổi được — khác mã lớp T203A1…); chỉ trả cho giáo viên / TBM / admin */
+  inviteCode?: string;
   /** Học viên: STT + mã học viên của mình trong lớp (T203A1-07) */
   myNo?: number;
   myCode?: string;
@@ -476,6 +490,8 @@ export interface MyAssignmentState {
   feedback?: string;
   /** Phúc khảo gần nhất (bài Viết / Nói đã có điểm) */
   appeal?: { status: 'OPEN' | 'RESOLVED' | 'REJECTED'; resolution?: string };
+  /** nộp sau hạn */
+  late?: boolean;
 }
 
 /** Tiêu chí chấm bài tự luận: dùng chung cho trang Luyện Viết / Luyện Nói của học viên và bàn chấm của giáo viên */
@@ -500,6 +516,8 @@ export interface Assignment {
   target: AssignmentTarget;
   /** Lời dặn của giáo viên, hiện cho học viên */
   note?: string;
+  /** thang điểm của bài giao (điểm mọi loại bài được quy về thang này) */
+  maxScore?: number;
 }
 
 export interface Submission {
@@ -612,6 +630,10 @@ export interface Complaint {
   content: string;
   status: 'NEW' | 'IN_REVIEW' | 'RESOLVED';
   createdAt: string;
+  /** SLA: hạn xử lý hiệu lực, đã quá hạn chưa, thời điểm leo thang */
+  dueAt?: string;
+  overdue?: boolean;
+  escalatedAt?: string;
 }
 
 export interface ClassReport {
@@ -888,6 +910,10 @@ export interface SupportTicket {
   status: TicketStatus;
   priority: 'LOW' | 'NORMAL' | 'HIGH';
   createdAt: string;
+  /** SLA: hạn xử lý hiệu lực, đã quá hạn chưa, thời điểm leo thang */
+  dueAt?: string;
+  overdue?: boolean;
+  escalatedAt?: string;
   assignee?: string;
   messages: { from: 'USER' | 'STAFF'; text: string; at: string }[];
 }

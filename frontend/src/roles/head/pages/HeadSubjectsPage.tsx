@@ -87,7 +87,7 @@ export const HeadSubjectsPage: React.FC = () => {
           return r;
         }}
         onUpdate={async (row, v) => {
-          const r = await headApi.updateSubject(row.id, { name: v.name, code: v.code, examType: v.examType, ...headOf(v) });
+          const r = await headApi.updateSubject(row.id, { name: v.name, code: v.code, ...(isAdmin ? { examType: v.examType } : {}), ...headOf(v) });
           void refresh();
           return r;
         }}
@@ -96,6 +96,9 @@ export const HeadSubjectsPage: React.FC = () => {
           void refresh();
         }}
         columns={columns}
+        // mở / xoá bộ môn và đổi kỳ thi chỉ quản trị viên (kỳ thi quyết định phạm vi câu hỏi + phúc khảo của trưởng bộ môn)
+        canCreate={isAdmin}
+        canDeleteRow={() => isAdmin}
         entityName={isAdmin ? 'bộ môn' : 'môn học'}
         createLabel={isAdmin ? 'Thêm bộ môn' : 'Thêm môn học'}
         idPrefix="sj"
@@ -105,7 +108,7 @@ export const HeadSubjectsPage: React.FC = () => {
         fields={[
           { key: 'name', label: 'Tên môn học', type: 'text', required: true, placeholder: 'VD: TOEIC Speaking & Writing' },
           { key: 'code', label: 'Mã môn', type: 'text', required: true, placeholder: 'VD: TOEIC-SW' },
-          { key: 'examType', label: 'Kỳ thi', type: 'select', options: [{ value: 'TOEIC', label: 'TOEIC' }, { value: 'VSTEP', label: 'VSTEP' }] },
+          ...(isAdmin ? [{ key: 'examType' as const, label: 'Kỳ thi', type: 'select' as const, options: [{ value: 'TOEIC', label: 'TOEIC' }, { value: 'VSTEP', label: 'VSTEP' }] }] : []),
           ...(isAdmin ? [{ key: 'headId' as const, label: 'Trưởng bộ môn phụ trách', type: 'select' as const, options: [{ value: '', label: '— Chưa chỉ định —' }, ...heads], hint: 'Tạo tài khoản vai trò Trưởng bộ môn ở mục Tài khoản trước' }] : []),
         ]}
       />

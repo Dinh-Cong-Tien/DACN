@@ -2,7 +2,8 @@
  * Báo cáo học tập của một lớp (tab "Tiến độ học viên" của giáo viên) — GET /teacher/classes/:id/insights
  *
  *   students  : mỗi học viên — bài học xong / tổng bài của khoá lớp, từ đã nhớ / từ đã học (flashcard khoá), thẻ đến hạn,
- *               câu dịch đạt, bài giao đã làm / tổng, điểm thi thử gần nhất, phút học 7 ngày, ngày học gần nhất, cảnh báo
+ *               câu dịch đạt, bài giao đã làm / tổng, điểm thi thử gần nhất, phút học 7 ngày, ngày học gần nhất, cảnh báo sớm:
+ *               lâu chưa học · thiếu bài giao · bài sắp hết hạn chưa làm · thẻ quá hạn ôn · điểm thi thử giảm · tỉ lệ đúng 7 ngày giảm so với 3 tuần trước
  *   hardWords : từ cả lớp hay quên — gộp flashcard khoá học (cột forgot) + sổ từ (srs_cards.lapses), xếp theo số học viên quên
  *   weakParts : tỉ lệ đúng theo Part của cả lớp 30 ngày qua (Part yếu nhất lên đầu)
  */
@@ -11,6 +12,7 @@ import { prisma } from '../../lib/prisma';
 import { handler, me } from '../../core/http';
 import { assertClass, activeStudentIds } from './teacher.service';
 import { partToFe, vnDate, addDays } from '../learner/learner.shared';
+import { streakOf } from '../learner/motivation';
 
 export const classInsightsRouter = Router();
 
@@ -24,25 +26,33 @@ classInsightsRouter.get(
     const since30 = addDays(vnDate(), -30);
     const now = new Date();
 
-    const [users, lessonsTotal, lessonsDone, cards, translation, subs, attempts, acts, lastAct, srsHard, partRows] = await Promise.all([
-      prisma.user.findMany({ where: { id: { in: ids } }, select: { id: true, fullName: true, avatarUrl: true, streakCurrent: true } }),
+    const [users, lessonsTotal, lessonsDone, cards, translation, subs, allAttempts, acts, lastAct, srsHard, partRows, accRows] = await Promise.all([
+      prisma.user.findMany({ where: { id: { in: ids } }, select: { id: true, fullName: true, avatarUrl: true, streakCurrent: true, lastStudyDate: true, settings: true } }),
       c.courseId ? prisma.lesson.count({ where: { deletedAt: null, status: 'PUBLISHED', section: { courseId: c.courseId } } }) : Promise.resolve(0),
       c.courseId
         ? prisma.lessonProgress.groupBy({ by: ['userId'], where: { userId: { in: ids }, status: 'COMPLETED', lesson: { section: { courseId: c.courseId } } }, _count: { _all: true } })
         : Promise.resolve([] as { userId: string; _count: { _all: number } }[]),
       prisma.courseCardProgress.findMany({ where: { userId: { in: ids }, ...(c.courseId ? { courseId: c.courseId } : {}) }, select: { userId: true, cardKey: true, word: true, state: true, forgot: true, difficulty: true, dueAt: true, lessonId: true } }),
       prisma.translationProgress.groupBy({ by: ['userId'], where: { userId: { in: ids }, bestScore: { gte: 70 } }, _count: { _all: true } }),
-      prisma.assignmentSubmission.findMany({ where: { studentId: { in: ids }, assignment: { classId: c.id, deletedAt: null, status: { not: 'DRAFT' } } }, select: { studentId: true, status: true, score: true, assignment: { select: { maxScore: true, dueAt: true } } } }),
-      prisma.examAttempt.findMany({ where: { userId: { in: ids }, mode: 'FULL', status: 'COMPLETED' }, orderBy: { submittedAt: 'desc' }, select: { userId: true, scoreTotal: true, submittedAt: true, test: { select: { examType: true } } } }),
+      prisma.assignmentSubmission.findMany({ where: { studentId: { in: ids }, assignment: { classId: c.id, deletedAt: null, status: { not: 'DRAFT' } } }, select: { studentId: true, status: true, score: true, extendedDueAt: true, assignment: { select: { maxScore: true, dueAt: true } } } }),
+      prisma.examAttempt.findMany({ where: { userId: { in: ids }, mode: 'FULL', status: 'COMPLETED' }, orderBy: { submittedAt: 'desc' }, select: { userId: true, scoreTotal: true, submittedAt: true, correctCount: true, totalCount: true, test: { select: { examType: true } } } }),
       prisma.dailyActivity.groupBy({ by: ['userId'], where: { userId: { in: ids }, activityDate: { gte: since7 } }, _sum: { minutes: true } }),
       prisma.dailyActivity.groupBy({ by: ['userId'], where: { userId: { in: ids }, minutes: { gt: 0 } }, _max: { activityDate: true } }),
       prisma.srsCard.findMany({ where: { userId: { in: ids }, wordId: { not: null }, lapses: { gt: 0 } }, select: { userId: true, lapses: true, word: { select: { headword: true, meaningVi: true } } } }),
       prisma.$queryRaw<{ part: string; correct: bigint; total: bigint }[]>`
         SELECT q.part::text AS part, count(*) FILTER (WHERE a.is_correct) AS correct, count(*) AS total
         FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id JOIN questions q ON q.id = a.question_id
-        WHERE e.user_id = ANY(${ids}::uuid[]) AND a.is_correct IS NOT NULL AND e.started_at >= ${since30} GROUP BY q.part`,
+        WHERE e.user_id = ANY(${ids}::uuid[]) AND a.is_correct IS NOT NULL AND a.selected IS NOT NULL AND e.started_at >= ${since30} GROUP BY q.part`,
+      // tỉ lệ đúng từng học viên: 7 ngày gần nhất (recent) so với 21 ngày trước đó (base) — phát hiện học viên đang tụt
+      prisma.$queryRaw<{ user_id: string; recent: boolean; correct: bigint; total: bigint }[]>`
+        SELECT e.user_id::text, e.started_at >= ${since7} AS recent, count(*) FILTER (WHERE a.is_correct) AS correct, count(*) AS total
+        FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id
+        WHERE e.user_id = ANY(${ids}::uuid[]) AND a.is_correct IS NOT NULL AND a.selected IS NOT NULL AND e.started_at >= ${addDays(since7, -21)}
+        GROUP BY 1, 2`,
     ]);
 
+    // bỏ bài nộp gần như trắng (< 10% câu đúng) — không phản ánh trình độ
+    const attempts = allAttempts.filter((x) => (x.correctCount ?? 0) >= x.totalCount * 0.1);
     const by = <T extends { userId: string }>(rows: T[]) => new Map(rows.map((r) => [r.userId, r]));
     const done = by(lessonsDone);
     const tr = by(translation);
@@ -52,7 +62,9 @@ classInsightsRouter.get(
       .map((u) => {
         const mine = cards.filter((x) => x.userId === u.id);
         const mySubs = subs.filter((s) => s.studentId === u.id);
-        const due = mySubs.filter((s) => s.assignment.dueAt && s.assignment.dueAt < now);
+        // hạn hiệu lực từng học viên (gia hạn riêng thay hạn chung)
+        const dueAtOf = (s: (typeof mySubs)[number]) => s.extendedDueAt ?? s.assignment.dueAt;
+        const due = mySubs.filter((s) => { const d = dueAtOf(s); return !!d && d < now; });
         const graded = mySubs.filter((s) => s.status === 'GRADED' && s.score !== null);
         const latest = attempts.find((a) => a.userId === u.id);
         const lastDay = last.get(u.id)?._max.activityDate ?? null;
@@ -63,12 +75,28 @@ classInsightsRouter.get(
         if (missed >= 2) flags.push(`Thiếu ${missed} bài giao`);
         const dueCards = mine.filter((x) => x.state > 0 && x.dueAt <= now).length;
         if (dueCards >= 30) flags.push(`${dueCards} thẻ quá hạn ôn`);
+        // bài giao hết hạn trong 48 giờ mà chưa làm
+        const soon = mySubs.filter((s) => { const d = dueAtOf(s); return s.status === 'TODO' && !!d && d > now && d.getTime() - now.getTime() <= 48 * 3600_000; }).length;
+        if (soon) flags.push(`${soon} bài sắp hết hạn chưa làm`);
+        // điểm 2 đề full gần nhất cùng kỳ thi giảm (TOEIC ≥ 50 điểm, VSTEP ≥ 1 điểm)
+        const mine2 = attempts.filter((a) => a.userId === u.id && a.test?.examType === latest?.test?.examType).slice(0, 2);
+        if (mine2.length === 2) {
+          const drop = Number(mine2[1].scoreTotal ?? 0) - Number(mine2[0].scoreTotal ?? 0);
+          if (drop >= (latest?.test?.examType === 'VSTEP' ? 1 : 50)) flags.push(`Điểm thi thử giảm ${drop.toLocaleString('vi-VN')}`);
+        }
+        // tỉ lệ đúng 7 ngày giảm ≥ 15 điểm % so với 3 tuần trước (đủ ≥ 20 câu mỗi giai đoạn)
+        const rec = accRows.find((r) => r.user_id === u.id && r.recent);
+        const base = accRows.find((r) => r.user_id === u.id && !r.recent);
+        if (rec && base && Number(rec.total) >= 20 && Number(base.total) >= 20) {
+          const d = Math.round((Number(base.correct) / Number(base.total) - Number(rec.correct) / Number(rec.total)) * 100);
+          if (d >= 15) flags.push(`Tỉ lệ đúng tuần này giảm ${d}%`);
+        }
         return {
           id: u.id,
           name: u.fullName,
           avatarUrl: u.avatarUrl ?? undefined,
           // chuỗi ngày học chỉ còn ý nghĩa khi học gần đây (cột streak chỉ cập nhật lúc học viên học)
-          streak: idleDays !== null && idleDays <= 1 ? u.streakCurrent : 0,
+          streak: streakOf(u),
           lessonsDone: done.get(u.id)?._count._all ?? 0,
           lessonsTotal,
           wordsLearned: mine.filter((x) => x.state === 2).length,

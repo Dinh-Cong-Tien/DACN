@@ -16,8 +16,9 @@ export const LessonTestDialog: React.FC<{ lesson: (LibLesson & { no?: number }) 
 
   useEffect(() => {
     if (!data) return;
-    setText(data.exercisesText);
-    setPass(String(data.passScorePct));
+    // có đề xuất đang chờ duyệt → mở bản đang chờ để sửa tiếp
+    setText(data.pending?.exercisesText ?? data.exercisesText);
+    setPass(String(data.pending?.passScorePct ?? data.passScorePct));
   }, [data]);
 
   if (!lesson) return null;
@@ -27,7 +28,14 @@ export const LessonTestDialog: React.FC<{ lesson: (LibLesson & { no?: number }) 
     if (!Number.isInteger(p) || p < 10 || p > 100) return toast.error('Điểm đạt từ 10 đến 100%');
     save.mutate(
       { id: lesson.id, exercisesText: text, passScorePct: p },
-      { onSuccess: (r) => (toast.success('Đã lưu đề kiểm tra', `${r.total} câu · áp dụng cho học viên mọi lớp học khoá này`), onClose()), onError: (e) => toast.error('Chưa lưu được', errorMessage(e)) }
+      {
+        onSuccess: (r) => {
+          if (r.pending) toast.success('Đã gửi đề xuất sửa đề', `${r.total} câu · trưởng bộ môn duyệt xong mới áp dụng cho các lớp học khoá này`);
+          else toast.success('Đã lưu đề kiểm tra', `${r.total} câu · áp dụng cho học viên mọi lớp học khoá này`);
+          onClose();
+        },
+        onError: (e) => toast.error('Chưa lưu được', errorMessage(e)),
+      }
     );
   };
 
@@ -56,6 +64,9 @@ export const LessonTestDialog: React.FC<{ lesson: (LibLesson & { no?: number }) 
         <p className="py-8 text-center text-sm text-rose-600">{errorMessage(error)}</p>
       ) : (
         <div className="space-y-4">
+          {data?.pending && (
+            <p className="rounded-md bg-amber-50 px-3 py-2 text-[13px] text-amber-800">Đang hiện bản đề xuất của bạn (chờ trưởng bộ môn duyệt). Lưu lại sẽ cập nhật đề xuất này.</p>
+          )}
           <div className="flex flex-wrap items-end gap-4">
             <p className="flex-1 text-sm text-slate-600">
               <span className="font-semibold text-slate-900">{count + (data?.fixed ?? 0)} câu</span>

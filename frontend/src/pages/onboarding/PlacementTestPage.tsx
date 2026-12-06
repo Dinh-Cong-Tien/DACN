@@ -1,48 +1,63 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Clock, ChevronLeft, ChevronRight, Send, Headphones, BookOpen, Timer } from 'lucide-react';
-import { useCountdown, useDocumentTitle } from '@/shared/hooks';
+import { useDocumentTitle } from '@/shared/hooks';
 import { Badge, Button, Card, ProgressBar, Modal } from '@/shared/components/ui';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { QuestionRenderer } from '@/engines';
 import { useLocalStorage } from '@/shared/hooks';
-import { startAttempt, submitAttempt, type AttemptPayload } from '@/shared/api/learner';
+import { placementApi, type PlacementStage } from '@/shared/api/learner';
 import { errorMessage } from '@/shared/api/client';
 import { DEFAULT_ONBOARDING, type OnboardingState } from './GoalPage';
 import { cn, formatClock } from '@/shared/utils';
 import { toast } from '@/shared/stores/uiStore';
 
-const TOTAL_SEC = 15 * 60;
+const TOTAL_MIN = 20;
 
 export const PlacementTestPage: React.FC = () => {
   useDocumentTitle('Bài thi xếp lớp');
   const navigate = useNavigate();
   const [ob] = useLocalStorage<OnboardingState>('orbi-onboarding', DEFAULT_ONBOARDING);
-  // Đề xếp lớp lấy ngẫu nhiên từ ngân hàng câu hỏi thật: Nghe (Part 2) + Ngữ pháp (Part 5) + Đọc (Part 7), hoặc Đọc/Nghe VSTEP
-  const [session, setSession] = useState<AttemptPayload | null>(null);
+  // Bài đầu vào THÍCH ỨNG 2 chặng do máy chủ chọn câu + chấm (không gửi đáp án xuống trình duyệt):
+  // chặng 1 độ khó trung bình → chặng 2 theo năng lực ước lượng từ chặng 1
+  const [session, setSession] = useState<PlacementStage | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   useEffect(() => {
-    const parts = ob.examType === 'VSTEP' ? ['VSTEP_READING', 'VSTEP_LISTENING'] : ['PART_2', 'PART_5', 'PART_7'];
-    startAttempt({ parts, questionCount: 4, examType: ob.examType })
+    placementApi
+      .start(ob.examType)
       .then(setSession)
       .catch((e) => setLoadError(errorMessage(e)));
   }, [ob.examType]);
-  const questions = useMemo(() => (session ? session.test.sections.flatMap((s) => s.questions) : []), [session]);
+  const questions = session?.questions ?? [];
   const [started, setStarted] = useState(false);
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [confirm, setConfirm] = useState(false);
   const [done, setDone] = useState(false);
+  // đồng hồ theo hạn của máy chủ (bù lệch giờ máy)
+  const skew = useRef(0);
+  useEffect(() => {
+    if (session) skew.current = new Date(session.serverNow).getTime() - Date.now();
+  }, [session]);
+  const leftSec = () => (session ? Math.round((new Date(session.deadlineAt).getTime() - (Date.now() + skew.current)) / 1000) : TOTAL_MIN * 60);
+  const [remaining, setRemaining] = useState(TOTAL_MIN * 60);
 
   const finish = () => {
-    if (done) return;
-    if (!session) return;
+    if (done || !session) return;
     setDone(true);
-    // Chấm trên máy chủ (luồng #2: exam_attempts) rồi chuyển sang trang kết quả
-    submitAttempt(session.attempt.id, Object.entries(answers).map(([questionId, selectedKey]) => ({ questionId, selectedKey })))
+    setConfirm(false);
+    placementApi
+      .submitStage(session.attemptId, questions.map((q) => ({ questionId: q.id, selectedKey: answers[q.id] ?? null })))
       .then((r) => {
-        const res = r.result;
-        localStorage.setItem('orbi-placement', JSON.stringify({ correct: res?.summary.correct ?? 0, total: res?.summary.total ?? questions.length, attemptId: r.attempt.id, partResults: res?.partResults ?? [] }));
+        if (r.next) {
+          // sang chặng 2: câu mới theo năng lực
+          setSession(r.next);
+          setIndex(0);
+          setDone(false);
+          toast.info('Chặng 2', 'Câu hỏi đã được chọn theo năng lực của bạn ở chặng 1.');
+          return;
+        }
+        localStorage.setItem('orbi-placement', JSON.stringify({ attemptId: r.result?.attemptId }));
         navigate('/onboarding/placement-result');
       })
       .catch((e) => {
@@ -50,14 +65,24 @@ export const PlacementTestPage: React.FC = () => {
         toast.error('Chưa nộp được bài', errorMessage(e));
       });
   };
-
-  const remaining = useCountdown(TOTAL_SEC, () => {
-    toast.warning('Hết giờ', 'Tự động nộp bài xếp lớp.');
-    finish();
-  }, started && !done);
+  const finishRef = useRef(finish);
+  finishRef.current = finish;
+  useEffect(() => {
+    if (!started || done) return;
+    const t = setInterval(() => {
+      const s = leftSec();
+      setRemaining(s);
+      if (s <= 0) {
+        clearInterval(t);
+        toast.warning('Hết giờ', 'Tự động nộp bài xếp lớp.');
+        finishRef.current();
+      }
+    }, 1000);
+    return () => clearInterval(t);
+  }, [started, done, session]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const q = questions[index];
-  const answered = Object.keys(answers).length;
+  const answered = questions.filter((x) => answers[x.id]).length;
 
   if (!started) {
     return (
@@ -66,13 +91,13 @@ export const PlacementTestPage: React.FC = () => {
           <div className="p-7 md:p-10 space-y-6">
             <span className="sticker tilt-1">Bước 5 / 6</span>
             <h1 className="font-display text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
-              Bài thi xếp lớp <span className="mark">15 phút</span>
+              Bài thi xếp lớp <span className="mark">{TOTAL_MIN} phút</span>
             </h1>
-            <p className="text-sm text-slate-600 leading-relaxed">{questions.length} câu trộn Nghe – Đọc – Ngữ pháp, chọn ngẫu nhiên từ ngân hàng đề thi. Kết quả dùng để ước lượng năng lực ban đầu và sinh lộ trình 3 chặng phù hợp.</p>
+            <p className="text-sm text-slate-600 leading-relaxed">Bài thích ứng 2 chặng (Nghe – Đọc – Ngữ pháp): chặng 1 gồm {questions.length} câu độ khó trung bình, chặng 2 được chọn theo kết quả chặng 1. Máy chủ chấm và ước lượng điểm kèm khoảng tin cậy, rồi sinh lộ trình ưu tiên phần bạn còn yếu.</p>
             <div className="grid grid-cols-3 gap-3">
               {[
-                { v: `${questions.length}`, l: 'câu hỏi', Icon: BookOpen, cls: 'bg-indigo-100' },
-                { v: '15', l: 'phút', Icon: Timer, cls: 'bg-amber-100' },
+                { v: '2', l: 'chặng', Icon: BookOpen, cls: 'bg-indigo-100' },
+                { v: String(TOTAL_MIN), l: 'phút', Icon: Timer, cls: 'bg-amber-100' },
                 { v: '1 lần', l: 'phát audio', Icon: Headphones, cls: 'bg-violet-100' },
               ].map((s, i) => (
                 <div key={s.l} className={cn('rounded-2xl border-2 border-slate-900 p-3 text-center animate-pop', s.cls)} style={{ animationDelay: `${i * 80}ms` }}>
@@ -94,7 +119,7 @@ export const PlacementTestPage: React.FC = () => {
             <Img src={PHOTOS.writing} alt="Làm bài xếp lớp" wrapperClass="absolute inset-0" fallbackClass="bg-indigo-600" />
             <div className="absolute bottom-4 left-4 right-4 bg-white rounded-2xl border-2 border-slate-900 p-3 shadow-hard-sm tilt-3">
               <p className="text-[11px] font-extrabold uppercase text-slate-500">Mẹo nhỏ</p>
-              <p className="text-xs font-bold text-slate-900">Đeo tai nghe, tắt thông báo, ngồi 15 phút không gián đoạn.</p>
+              <p className="text-xs font-bold text-slate-900">Đeo tai nghe, tắt thông báo, ngồi {TOTAL_MIN} phút không gián đoạn.</p>
             </div>
           </div>
         </div>
@@ -108,7 +133,7 @@ export const PlacementTestPage: React.FC = () => {
         <div className="flex items-center justify-between gap-3 flex-wrap">
           <div className="flex items-center gap-2">
             <Badge tone="indigo" solid>
-              Câu {index + 1}/{questions.length}
+              Chặng {session?.stage ?? 1}/2 · Câu {index + 1}/{questions.length}
             </Badge>
             <span className="text-xs text-slate-600 font-bold">{answered} đã trả lời</span>
           </div>
@@ -131,8 +156,8 @@ export const PlacementTestPage: React.FC = () => {
           Câu trước
         </Button>
         {index === questions.length - 1 ? (
-          <Button size="sm" variant="success" rightIcon={<Send className="w-4 h-4" />} onClick={() => setConfirm(true)}>
-            Nộp bài
+          <Button size="sm" variant="success" disabled={done} rightIcon={<Send className="w-4 h-4" />} onClick={() => setConfirm(true)}>
+            {session?.stage === 1 ? 'Nộp chặng 1' : 'Nộp bài'}
           </Button>
         ) : (
           <Button size="sm" rightIcon={<ChevronRight className="w-4 h-4" />} onClick={() => setIndex((i) => i + 1)}>
@@ -144,15 +169,15 @@ export const PlacementTestPage: React.FC = () => {
       <Modal
         open={confirm}
         onClose={() => setConfirm(false)}
-        title="Nộp bài xếp lớp?"
+        title={session?.stage === 1 ? 'Nộp chặng 1?' : 'Nộp bài xếp lớp?'}
         size="sm"
         footer={
           <>
             <Button variant="ghost" onClick={() => setConfirm(false)}>
               Làm tiếp
             </Button>
-            <Button variant="success" onClick={finish}>
-              Nộp bài
+            <Button variant="success" disabled={done} onClick={finish}>
+              {done ? 'Đang chấm…' : 'Nộp'}
             </Button>
           </>
         }

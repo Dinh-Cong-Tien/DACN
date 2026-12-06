@@ -2,27 +2,30 @@ import { Navigate, RouteObject } from 'react-router-dom';
 import { AuthGuard } from '../guards/AuthGuard';
 import { RoleGuard } from '../guards/RoleGuard';
 import { HeadTeacherLayout } from '@/layouts/head/HeadTeacherLayout';
-import { HeadDashboardPage } from '@/roles/head/pages/HeadDashboardPage';
-import { HeadSubjectsPage } from '@/roles/head/pages/HeadSubjectsPage';
-import { HeadQuestionBankPage } from '@/roles/head/pages/HeadQuestionBankPage';
-import { HeadTeachersPage } from '@/roles/head/pages/HeadTeachersPage';
-import { HeadTeacherDetailPage } from '@/roles/head/pages/HeadTeacherDetailPage';
-import { HeadClassesPage } from '@/roles/head/pages/HeadClassesPage';
-import { HeadClassDetailPage } from '@/roles/head/pages/HeadClassDetailPage';
-import { HeadStudentsPage } from '@/roles/head/pages/HeadStudentsPage';
-import { HeadSchedulePage } from '@/roles/head/pages/HeadSchedulePage';
-import { HeadGradingReviewPage } from '@/roles/head/pages/HeadGradingReviewPage';
-import { HeadLibraryPage } from '@/roles/head/pages/HeadLibraryPage';
-import { HeadApprovalsPage } from '@/roles/head/pages/HeadApprovalsPage';
-import { HeadReportsPage } from '@/roles/head/pages/HeadReportsPage';
-import { HeadComplaintsPage } from '@/roles/head/pages/HeadComplaintsPage';
-import { HeadAssignmentsPage } from '@/roles/head/pages/HeadAssignmentsPage';
-import { HeadResultsPage } from '@/roles/head/pages/HeadResultsPage';
-import { HeadClassContentPage } from '@/roles/head/pages/HeadClassContentPage';
-import { HeadStudentDetailPage } from '@/roles/head/pages/HeadStudentDetailPage';
-import { NotificationsPage } from '@/roles/common/NotificationsPage';
-import { AccountSettingsPage } from '@/roles/common/AccountSettingsPage';
-import { HeadCoursesPage } from '@/roles/teacher/pages/TeacherCoursesPage';
+import { lazyPage } from './lazyPage';
+
+// Trang tải theo nhu cầu (mỗi trang một chunk) — xem lazyPage.tsx
+const HeadDashboardPage = lazyPage(() => import('@/roles/head/pages/HeadDashboardPage'), 'HeadDashboardPage');
+const HeadSubjectsPage = lazyPage(() => import('@/roles/head/pages/HeadSubjectsPage'), 'HeadSubjectsPage');
+const HeadQuestionBankPage = lazyPage(() => import('@/roles/head/pages/HeadQuestionBankPage'), 'HeadQuestionBankPage');
+const HeadTeachersPage = lazyPage(() => import('@/roles/head/pages/HeadTeachersPage'), 'HeadTeachersPage');
+const HeadTeacherDetailPage = lazyPage(() => import('@/roles/head/pages/HeadTeacherDetailPage'), 'HeadTeacherDetailPage');
+const HeadClassesPage = lazyPage(() => import('@/roles/head/pages/HeadClassesPage'), 'HeadClassesPage');
+const HeadClassDetailPage = lazyPage(() => import('@/roles/head/pages/HeadClassDetailPage'), 'HeadClassDetailPage');
+const HeadStudentsPage = lazyPage(() => import('@/roles/head/pages/HeadStudentsPage'), 'HeadStudentsPage');
+const HeadSchedulePage = lazyPage(() => import('@/roles/head/pages/HeadSchedulePage'), 'HeadSchedulePage');
+const HeadGradingReviewPage = lazyPage(() => import('@/roles/head/pages/HeadGradingReviewPage'), 'HeadGradingReviewPage');
+const HeadLibraryPage = lazyPage(() => import('@/roles/head/pages/HeadLibraryPage'), 'HeadLibraryPage');
+const HeadApprovalsPage = lazyPage(() => import('@/roles/head/pages/HeadApprovalsPage'), 'HeadApprovalsPage');
+const HeadReportsPage = lazyPage(() => import('@/roles/head/pages/HeadReportsPage'), 'HeadReportsPage');
+const HeadComplaintsPage = lazyPage(() => import('@/roles/head/pages/HeadComplaintsPage'), 'HeadComplaintsPage');
+const HeadAssignmentsPage = lazyPage(() => import('@/roles/head/pages/HeadAssignmentsPage'), 'HeadAssignmentsPage');
+const HeadResultsPage = lazyPage(() => import('@/roles/head/pages/HeadResultsPage'), 'HeadResultsPage');
+const HeadClassContentPage = lazyPage(() => import('@/roles/head/pages/HeadClassContentPage'), 'HeadClassContentPage');
+const HeadStudentDetailPage = lazyPage(() => import('@/roles/head/pages/HeadStudentDetailPage'), 'HeadStudentDetailPage');
+const NotificationsPage = lazyPage(() => import('@/roles/common/NotificationsPage'), 'NotificationsPage');
+const AccountSettingsPage = lazyPage(() => import('@/roles/common/AccountSettingsPage'), 'AccountSettingsPage');
+const HeadCoursesPage = lazyPage(() => import('@/roles/teacher/pages/TeacherCoursesPage'), 'HeadCoursesPage');
 
 export const headRoutes: RouteObject[] = [
   {

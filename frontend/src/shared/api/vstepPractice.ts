@@ -5,6 +5,7 @@
  */
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { api } from './client';
+import type { SentenceMatch } from '@toeic-vstep/shared';
 
 // ---------- Luyện dịch ----------
 export type TranslationGroup = 'GRAMMAR' | 'LETTER' | 'ESSAY';
@@ -33,9 +34,11 @@ export interface TranslationLessonSummary {
 export interface TranslationSentence {
   id: number;
   vi: string;
-  /** câu mẫu */
+  /** câu mẫu — rỗng khi câu chưa đạt và chưa xem đáp án (máy chủ ẩn) */
   en: string;
   hint?: string;
+  /** true: câu mẫu đang ẩn */
+  locked?: boolean;
 }
 export interface TranslationLesson extends Omit<TranslationLessonSummary, 'progress'> {
   /** đề bài gốc (thư / bài luận) */
@@ -55,10 +58,22 @@ export const useTranslationLesson = (id?: string) => useQuery({ queryKey: ['lear
 export function useSaveTranslationSentence(lessonId: string) {
   const qc = useQueryClient();
   return useMutation({
-    mutationFn: (v: { sentenceId: number; score: number; revealed?: boolean }) =>
-      api.post<{ scores: Record<string, number>; revealed: number[]; progress: TranslationProgress }>(`/learner/translation/${lessonId}/sentence`, v),
-    onSuccess: (r) => {
-      qc.setQueryData<TranslationLesson>(['learner', 'translation', lessonId], (old) => (old ? { ...old, scores: r.scores, revealed: r.revealed, progress: r.progress } : old));
+    // text = câu dịch (máy chủ chấm) · revealed = xem đáp án
+    mutationFn: (v: { sentenceId: number; text?: string; revealed?: boolean }) =>
+      api.post<{ scores: Record<string, number>; revealed: number[]; progress: TranslationProgress; match: SentenceMatch | null; en: string | null }>(`/learner/translation/${lessonId}/sentence`, v),
+    onSuccess: (r, v) => {
+      qc.setQueryData<TranslationLesson>(['learner', 'translation', lessonId], (old) =>
+        old
+          ? {
+              ...old,
+              scores: r.scores,
+              revealed: r.revealed,
+              progress: r.progress,
+              // câu mẫu máy chủ vừa mở (đạt / xem đáp án)
+              sentences: r.en ? old.sentences.map((x) => (x.id === v.sentenceId ? { ...x, en: r.en!, locked: false } : x)) : old.sentences,
+            }
+          : old
+      );
       qc.invalidateQueries({ queryKey: ['learner', 'translation'], exact: true });
       qc.invalidateQueries({ queryKey: ['learner', 'progress'] });
     },

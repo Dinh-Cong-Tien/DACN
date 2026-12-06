@@ -6,12 +6,13 @@
  */
 import React, { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowDownRight, ArrowRight, ArrowUpRight, Minus, Target, TrendingUp } from 'lucide-react';
-import type { IQuestion } from '@toeic-vstep/shared';
+import { ArrowDownRight, ArrowRight, ArrowUpRight, Minus, ShieldCheck, Target, TrendingUp } from 'lucide-react';
+import type { IMockTest, IQuestion } from '@toeic-vstep/shared';
+import { buildStages } from '@/shared/utils/examStages';
 import type { AttemptSummary } from '@/shared/types';
 import { useAttempts } from '@/shared/api/learner';
 import { QTYPE, VSTEP_BANDS, questionType, vstepBandOf, type QType } from '@/shared/utils/questionTypes';
-import { cn, formatDate, getCorrectKey } from '@/shared/utils';
+import { cn, formatClock, formatDate, getCorrectKey } from '@/shared/utils';
 
 const pctTone = (p: number) => (p >= 70 ? 'bg-emerald-500' : p >= 50 ? 'bg-amber-500' : 'bg-rose-500');
 
@@ -78,7 +79,7 @@ const skillOf = (q: IQuestion): 'Nghe' | 'Đọc' | null => {
   return null;
 };
 
-export const TypeBreakdown: React.FC<{ questions: IQuestion[]; answers: Record<string, string>; examType: string }> = ({ questions, answers, examType }) => {
+export const TypeBreakdown: React.FC<{ questions: IQuestion[]; answers: Record<string, string>; examType: string; correctIds?: Set<string> }> = ({ questions, answers, examType, correctIds }) => {
   const groups = useMemo(() => {
     const m = new Map<string, { skill: 'Nghe' | 'Đọc'; type: QType; total: number; correct: number; blank: number }>();
     for (const q of questions) {
@@ -89,7 +90,7 @@ export const TypeBreakdown: React.FC<{ questions: IQuestion[]; answers: Record<s
       const g = m.get(k) ?? { skill, type, total: 0, correct: 0, blank: 0 };
       g.total++;
       if (!answers[q.id]) g.blank++;
-      else if (answers[q.id] === getCorrectKey(q)) g.correct++;
+      else if (correctIds ? correctIds.has(q.id) : answers[q.id] === getCorrectKey(q)) g.correct++;
       m.set(k, g);
     }
     return [...m.values()];
@@ -217,6 +218,67 @@ export const CompareAttempt: React.FC<{ current: AttemptSummary & { mode?: strin
             </div>
           ))}
       </dl>
+    </section>
+  );
+};
+
+// ---------------- Phân bổ thời gian theo phần + chế độ thi thật ----------------
+/**
+ * Thời gian thực dùng cho từng phần (cộng thời gian trên từng câu) so với giờ chuẩn của phần đó (examStages.ts),
+ * kèm số câu đã trả lời. Thi thật: hiện số lần rời màn hình / thoát toàn màn hình.
+ */
+export const StageTimeUsage: React.FC<{
+  test: IMockTest;
+  answers: { questionId: string; timeSpentMs: number; selectedKey?: string; textAnswer?: string; audioUrl?: string }[];
+  integrity?: { strict: boolean; tabSwitches: number; fullscreenExits: number } | null;
+}> = ({ test, answers, integrity }) => {
+  const stages = useMemo(() => buildStages(test), [test]);
+  const all = useMemo(() => test.sections.flatMap((s) => s.questions), [test]);
+  if (!stages.length) return null;
+  const byId = new Map(answers.map((a) => [a.questionId, a]));
+  const rows = stages.map((st) => {
+    const qs = all.slice(st.startIndex, st.endIndex + 1);
+    const used = Math.round(qs.reduce((a, q) => a + (byId.get(q.id)?.timeSpentMs ?? 0), 0) / 1000);
+    const answered = qs.filter((q) => {
+      const a = byId.get(q.id);
+      return a && (a.selectedKey || a.textAnswer || a.audioUrl);
+    }).length;
+    return { st, used, answered, pct: Math.min(100, Math.round((used / Math.max(1, st.seconds)) * 100)) };
+  });
+  const leaves = integrity ? integrity.tabSwitches + integrity.fullscreenExits : 0;
+  return (
+    <section className="mb-6 rounded-xl border border-slate-200 bg-white p-5">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h2 className="font-semibold text-slate-900">Phân bổ thời gian theo phần</h2>
+        {integrity?.strict ? (
+          <span className={cn('inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[12px] font-semibold', leaves ? 'bg-amber-500/15 text-amber-700' : 'bg-emerald-500/15 text-emerald-700')}>
+            <ShieldCheck className="h-3.5 w-3.5" />
+            Thi thật · {leaves ? `rời màn hình ${integrity.tabSwitches} lần, thoát toàn màn hình ${integrity.fullscreenExits} lần` : 'không rời màn hình thi'}
+          </span>
+        ) : (
+          <span className="text-[12px] text-slate-500">So với giờ chuẩn của từng phần</span>
+        )}
+      </div>
+      <ul className="mt-4 space-y-3">
+        {rows.map(({ st, used, answered, pct }) => (
+          <li key={st.key}>
+            <div className="flex flex-wrap items-baseline justify-between gap-x-3 text-[13px]">
+              <span className="font-medium text-slate-700">
+                {st.label} <span className="font-normal text-slate-400">· {answered}/{st.questions} câu đã trả lời</span>
+              </span>
+              <span className="tabular-nums text-slate-500">
+                <b className="font-semibold text-slate-900">{formatClock(used)}</b> / {Math.round(st.seconds / 60)} phút
+              </span>
+            </div>
+            <span className="mt-1.5 block h-1.5 overflow-hidden rounded-full bg-slate-100">
+              <span className={cn('block h-full rounded-full', pct >= 95 ? 'bg-rose-500' : pct >= 70 ? 'bg-amber-500' : 'bg-indigo-500')} style={{ width: `${pct}%` }} />
+            </span>
+          </li>
+        ))}
+      </ul>
+      {rows.some((r) => r.answered < r.st.questions && r.pct >= 95) && (
+        <p className="mt-3 text-[12px] text-rose-600">Có phần dùng hết giờ mà chưa làm xong — luyện nhịp: chọn đáp án hợp lý nhất, đánh dấu rồi đi tiếp.</p>
+      )}
     </section>
   );
 };

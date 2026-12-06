@@ -9,6 +9,7 @@
  *   Điểm TB học viên = trung bình các lượt của học viên; điểm TB lớp = trung bình điểm TB của các học viên có điểm.
  * - Hoàn thành: bài đã nộp (SUBMITTED/LATE/GRADED) / bài đã đến hạn hoặc đã nộp (không tính bài chưa tới hạn chưa nộp).
  * - Chuyên cần: (Có mặt + Đi muộn) / số lượt đã điểm danh ở các buổi DONE (chỉ tính học viên đang trong lớp).
+ *   Vắng CÓ PHÉP (EXCUSED) trung tính: không tính vào cả tử lẫn mẫu.
  * - Mức nguy cơ: chuyên cần < 60% (≥ 3 buổi) hoặc hoàn thành < 50% (≥ 2 bài) → RISK; chuyên cần < 80% hoặc hoàn thành < 70% → WARNING.
  */
 import { Prisma, type ExamType } from '@prisma/client';
@@ -39,6 +40,8 @@ export function marksOf(att: Prisma.JsonValue | null): Record<string, string> {
   return out;
 }
 export const isPresent = (mark: string) => mark === 'PRESENT' || mark === 'LATE';
+/** Vắng có phép không tính vào chuyên cần (không cộng, không trừ) */
+export const countsForAttendance = (mark: string | undefined | null) => !!mark && mark !== 'EXCUSED';
 
 /** Mức nguy cơ — định nghĩa duy nhất */
 export function riskLevel(attendance?: Ratio | null, completion?: Ratio | null): RiskLevel {
@@ -89,7 +92,7 @@ export async function classMetrics(classes: { id: string; examType: ExamType }[]
     prisma.classMember.findMany({ where: { classId: { in: ids }, status: 'ACTIVE' }, select: { classId: true, studentId: true } }),
     prisma.assignment.findMany({
       where: { classId: { in: ids }, deletedAt: null, status: { not: 'DRAFT' } },
-      select: { classId: true, dueAt: true, assignmentSubmissionAssignments: { select: { studentId: true, status: true } } },
+      select: { classId: true, dueAt: true, assignmentSubmissionAssignments: { select: { studentId: true, status: true, extendedDueAt: true } } },
     }),
     prisma.classSession.findMany({ where: { classId: { in: ids }, status: 'DONE', NOT: { attendance: { equals: Prisma.DbNull } } }, select: { classId: true, attendance: true } }),
   ]);
@@ -108,7 +111,7 @@ export async function classMetrics(classes: { id: string; examType: ExamType }[]
     for (const a of asg)
       for (const s of a.assignmentSubmissionAssignments) {
         const p = per.get(s.studentId);
-        if (!p || !countsForCompletion(s.status, a.dueAt, now)) continue;
+        if (!p || !countsForCompletion(s.status, s.extendedDueAt ?? a.dueAt, now)) continue;
         p.completion.total++;
         if (DONE_STATUSES.has(s.status)) p.completion.ok++;
       }
@@ -116,7 +119,7 @@ export async function classMetrics(classes: { id: string; examType: ExamType }[]
       if (s.classId === c.id)
         for (const [sid, mark] of Object.entries(marksOf(s.attendance))) {
           const p = per.get(sid);
-          if (!p) continue;
+          if (!p || !countsForAttendance(mark)) continue;
           p.attendance.total++;
           if (isPresent(mark)) p.attendance.ok++;
         }

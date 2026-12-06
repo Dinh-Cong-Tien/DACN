@@ -646,7 +646,7 @@ export const UI_EN: Record<string, string> = {
   "Bài tập vị trí danh từ": "Noun position exercises",
   "Bài tập, bảng điểm và lịch sử điểm danh của lớp được giữ nguyên. Giáo viên mới nhận thông báo ngay.": "The class's exercises, gradebook and attendance history are kept. The new teacher is notified right away.",
   "Bài tập: {v0}": "Exercises: {v0}",
-  "Bài test 15 phút": "15-minute test",
+  "Bài test 20 phút": "20-minute test",
   "Bài test đầu vào": "Placement test",
   "bài thi": "test",
   "Bài thi": "Test",

@@ -3,10 +3,11 @@ import { Link } from 'react-router-dom';
 import { Compass, CheckCircle2, Lock, Play, Clock, PlayCircle, Layers, FileText, RotateCcw, BookOpen, Target, CalendarDays, Check } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
-import { Badge, Button, Card, PageHeader, ProgressBar, StatCard } from '@/shared/components/ui';
+import { Badge, Button, Card, LoadErrorBanner, PageHeader, ProgressBar, StatCard } from '@/shared/components/ui';
 import { Stagger } from '@/shared/components/motion';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
-import { usePath } from '@/shared/api/learner';
+import { usePath, useToday } from '@/shared/api/learner';
+import { GoalPaceCard, TodayPlanCard } from '@/roles/student/components/TodayPlan';
 import type { PathItemType, PathStatus } from '@/shared/types';
 import { cn } from '@/shared/utils';
 import { Books3DIcon, OwlMascotIcon, VideoBadgeIcon, BlueCirclePlayIcon } from '@/shared/components/media/EdmicroIcons';
@@ -32,7 +33,11 @@ export const StudentLearningPathPage: React.FC = () => {
   useDocumentTitle('Lộ trình của tôi');
   const user = useAuthStore((s) => s.user);
   const daysLeft = user?.target?.examDate ? Math.max(0, Math.ceil((new Date(user.target.examDate).getTime() - Date.now()) / 86400000)) : null;
-  const { data: path, isLoading } = usePath();
+  const pathQ = usePath();
+  const todayQ = useToday();
+  const { data: path, isLoading } = pathQ;
+  const { data: today, isLoading: todayLoading } = todayQ;
+  const failed = [pathQ, todayQ].filter((q) => q.isError);
   const LEARNING_PATH = path?.milestones ?? [];
   const allItems = LEARNING_PATH.flatMap((m) => m.items);
   const done = allItems.filter((i) => i.status === 'DONE').length;
@@ -58,7 +63,9 @@ export const StudentLearningPathPage: React.FC = () => {
         }
       />
 
-      {!path && (
+      <LoadErrorBanner className="mb-6" errors={failed.map((q) => q.error)} onRetry={() => failed.forEach((q) => void q.refetch())} />
+      {/* lỗi tải lộ trình ≠ chưa có lộ trình: không mời tạo lộ trình mới khi chỉ là lỗi mạng */}
+      {!path && !pathQ.isError && (
         <Card hard className="mb-8">
           <div className="flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div>
@@ -71,6 +78,23 @@ export const StudentLearningPathPage: React.FC = () => {
               </Button>
             )}
           </div>
+        </Card>
+      )}
+
+      <section className="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-6 mb-8">
+        <GoalPaceCard pace={today?.pace} />
+        <TodayPlanCard data={today} loading={todayLoading} />
+      </section>
+
+      {/* điều chỉnh hằng tuần theo mức thành thạo (máy chủ) */}
+      {!!path?.replan?.notes.length && (
+        <Card hard tone="sky" className="mb-8">
+          <p className="font-display font-extrabold text-slate-900 text-sm">Lộ trình đã được điều chỉnh theo kết quả học tuần qua</p>
+          <ul className="mt-2 space-y-1 text-xs font-semibold text-slate-700 list-disc pl-5">
+            {path.replan.notes.map((n) => (
+              <li key={n}>{n}</li>
+            ))}
+          </ul>
         </Card>
       )}
 
@@ -141,6 +165,7 @@ export const StudentLearningPathPage: React.FC = () => {
                               </div>
                               <div className="flex-1 min-w-0">
                                 <p className={cn('text-sm font-semibold truncate', isCurrent ? 'font-bold text-slate-900' : itemLocked ? 'text-slate-400' : 'text-slate-900')}>{it.title}</p>
+                                {it.note && <p className="text-[11px] font-semibold text-violet-700 mt-0.5">{it.note}</p>}
                                 <div className="flex items-center gap-2 mt-1 text-xs font-semibold text-sky-700 flex-wrap">
                                   <span className="inline-flex items-center gap-1">
                                     <BlueCirclePlayIcon size={13} />

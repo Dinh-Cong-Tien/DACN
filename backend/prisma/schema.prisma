@@ -332,6 +332,8 @@ model User {
   role UserRole @default(STUDENT)
   status UserStatus @default(PENDING)
   emailVerifiedAt DateTime? @db.Timestamptz(6) @map("email_verified_at")
+  /// Mật khẩu tạm (admin cấp / đặt lại) → bắt đổi ở lần đăng nhập kế tiếp
+  mustChangePassword Boolean @default(false) @map("must_change_password")
   lockedReason String? @map("locked_reason")
   fullName String @db.VarChar(120) @map("full_name")
   avatarUrl String? @map("avatar_url")
@@ -364,6 +366,8 @@ model User {
   courseAuthors Course[] @relation("Course_author")
   courseReviewedBys Course[] @relation("Course_reviewedBy")
   lessonReviewedBys Lesson[] @relation("Lesson_reviewedBy")
+  lessonChangeRequestAuthors LessonChangeRequest[] @relation("LessonChangeRequest_author")
+  lessonChangeRequestReviewedBys LessonChangeRequest[] @relation("LessonChangeRequest_reviewedBy")
   courseEnrollmentUsers CourseEnrollment[] @relation("CourseEnrollment_user")
   lessonProgressUsers LessonProgress[] @relation("LessonProgress_user")
   bookmarkUsers Bookmark[] @relation("Bookmark_user")
@@ -538,6 +542,9 @@ model LearningPath {
   isActive Boolean @default(true) @map("is_active")
   progressPct Decimal @default(0) @db.Decimal(5, 2) @map("progress_pct")
   milestones Json
+  /// lần điều chỉnh lộ trình theo mức thành thạo gần nhất (hằng tuần) + ghi chú thay đổi
+  replannedAt DateTime? @db.Timestamptz(6) @map("replanned_at")
+  replanNotes Json? @map("replan_notes")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
   learningPathItemPaths LearningPathItem[] @relation("LearningPathItem_path")
@@ -683,9 +690,31 @@ model Lesson {
   lessonProgressLessons LessonProgress[] @relation("LessonProgress_lesson")
   passageSourceLessons Passage[] @relation("Passage_sourceLesson")
   examAttemptLessons ExamAttempt[] @relation("ExamAttempt_lesson")
+  lessonChangeRequests LessonChangeRequest[] @relation("LessonChangeRequest_lesson")
 
   @@unique([sectionId, orderIndex])
   @@map("lessons")
+}
+
+/// Đề xuất sửa video / đề kiểm tra / phụ đề của bài học khoá dùng chung — trưởng bộ môn duyệt mới áp dụng
+model LessonChangeRequest {
+  id String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  lessonId String @db.Uuid @map("lesson_id")
+  lesson Lesson @relation("LessonChangeRequest_lesson", fields: [lessonId], references: [id], onDelete: Cascade)
+  kind String @db.VarChar(12)
+  payload Json
+  status ContentStatus @default(PENDING_REVIEW)
+  authorId String? @db.Uuid @map("author_id")
+  author User? @relation("LessonChangeRequest_author", fields: [authorId], references: [id], onDelete: SetNull)
+  reviewedById String? @db.Uuid @map("reviewed_by_id")
+  reviewedBy User? @relation("LessonChangeRequest_reviewedBy", fields: [reviewedById], references: [id], onDelete: SetNull)
+  reviewNote String? @map("review_note")
+  createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
+  updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
+  deletedAt DateTime? @db.Timestamptz(6) @map("deleted_at")
+
+  @@index([lessonId, status])
+  @@map("lesson_change_requests")
 }
 
 model CourseEnrollment {
@@ -885,6 +914,8 @@ model Question {
   calibratedN Int @default(0) @map("calibrated_n")
   exposureCount Int @default(0) @map("exposure_count")
   correctRate Decimal? @db.Decimal(4, 3) @map("correct_rate")
+  /// Độ phân biệt (point-biserial câu ↔ tổng điểm lượt), NULL = chưa đủ dữ liệu
+  discrimination Decimal? @db.Decimal(4, 3)
   version Int @default(1) @db.SmallInt
   source String @default("ORIGINAL") @db.VarChar(10)
   status ContentStatus @default(DRAFT)
@@ -1022,6 +1053,8 @@ model ExamAttempt {
   partResults Json? @map("part_results")
   resultDetail Json? @map("result_detail")
   clientInfo Json? @map("client_info")
+  /// VSTEP tự luyện: điểm tạm do AI chấm Viết/Nói {total, writing, speaking, cefr} — không phải điểm chính thức
+  provisionalScores Json? @map("provisional_scores")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
   attemptAnswerAttempts AttemptAnswer[] @relation("AttemptAnswer_attempt")
@@ -1051,6 +1084,8 @@ model AttemptAnswer {
   timeSpentMs Int @default(0) @map("time_spent_ms")
   isFlagged Boolean @default(false) @map("is_flagged")
   answeredAt DateTime? @db.Timestamptz(6) @map("answered_at")
+  /// đáp án đúng tại lúc chấm (câu trắc nghiệm)
+  correctSnapshot Json? @map("correct_snapshot")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   gradingAnswers Grading[] @relation("Grading_answer")
 
@@ -1084,6 +1119,8 @@ model Grading {
   reviewTotal Decimal? @db.Decimal(4, 1) @map("review_total")
   reviewNote String? @map("review_note")
   reviewedAt DateTime? @db.Timestamptz(6) @map("reviewed_at")
+  /// SAMPLE (lấy mẫu) · AI_GAP (lệch AI ≥ 1 điểm)
+  reviewReason String? @db.VarChar(16) @map("review_reason")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
 
@@ -1111,6 +1148,11 @@ model MistakeEntry {
   firstWrongAt DateTime @db.Timestamptz(6) @map("first_wrong_at")
   lastWrongAt DateTime @db.Timestamptz(6) @map("last_wrong_at")
   resolvedAt DateTime? @db.Timestamptz(6) @map("resolved_at")
+  /// Số lần làm lại đúng liên tiếp (cách nhau ≥ 20 giờ); đủ 2 → tự gỡ
+  correctStreak Int @default(0) @db.SmallInt @map("correct_streak")
+  lastCorrectAt DateTime? @db.Timestamptz(6) @map("last_correct_at")
+  /// RETRY · REVIEW · KEY_FIX · USER (NULL = dữ liệu cũ)
+  resolvedBy String? @db.VarChar(8) @map("resolved_by")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
   srsCardMistakes SrsCard[] @relation("SrsCard_mistake")
@@ -1253,6 +1295,8 @@ model Class {
   teacher User @relation("Class_teacher", fields: [teacherId], references: [id], onDelete: Restrict)
   name String @db.VarChar(160)
   code String @unique @db.VarChar(16)
+  /// Mã mời học viên nhập để vào lớp — ngẫu nhiên, đổi được (mã lớp thuộc khoá = tên lớp nên không dùng làm mã mời)
+  joinCode String? @unique @db.VarChar(16) @map("join_code")
   examType ExamType @map("exam_type")
   /// Mục của lớp (TOEIC / VSTEP / Tiếng Anh THPT) — trùng 3 mục khoá học; lớp THPT chấm thang 10 như VSTEP
   track CourseTrack?
@@ -1268,6 +1312,8 @@ model Class {
   endDate DateTime? @db.Date @map("end_date")
   maxStudents Int? @db.SmallInt @map("max_students")
   isArchived Boolean @default(false) @map("is_archived")
+  /// Sổ điểm: trọng số, trừ điểm trễ, khoá sổ
+  gradebook Json?
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
   deletedAt DateTime? @db.Timestamptz(6) @map("deleted_at")
@@ -1387,6 +1433,8 @@ model Assignment {
   allowLate Boolean @default(true) @map("allow_late")
   maxScore Decimal @default(10) @db.Decimal(5, 1) @map("max_score")
   status String @default("DRAFT") @db.VarChar(6)
+  /// đã kích hoạt (tạo bài nộp + thông báo) — bài hẹn giờ mở được kích hoạt khi tới open_at
+  notifiedAt DateTime? @db.Timestamptz(6) @map("notified_at")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
   deletedAt DateTime? @db.Timestamptz(6) @map("deleted_at")
@@ -1413,6 +1461,10 @@ model AssignmentSubmission {
   score Decimal? @db.Decimal(5, 1)
   feedback String?
   gradedAt DateTime? @db.Timestamptz(6) @map("graded_at")
+  /// nộp sau hạn (giữ cả khi đã GRADED)
+  isLate Boolean @default(false) @map("is_late")
+  /// Gia hạn riêng học viên này (thay hạn chung khi muộn hơn)
+  extendedDueAt DateTime? @db.Timestamptz(6) @map("extended_due_at")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
   gradingSubmissions Grading[] @relation("Grading_submission")
@@ -1453,6 +1505,8 @@ model DailyActivity {
   xp Int @default(0)
   goalMet Boolean @default(false) @map("goal_met")
   aiUsage Json @default("{}") @map("ai_usage")
+  /// XP trong ngày theo nguồn (giới hạn / nguồn / ngày)
+  xpSources Json @default("{}") @map("xp_sources")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
 
@@ -1646,6 +1700,8 @@ model Ticket {
   assignee User? @relation("Ticket_assignee", fields: [assigneeId], references: [id], onDelete: SetNull)
   resolution String?
   resolvedAt DateTime? @db.Timestamptz(6) @map("resolved_at")
+  dueAt DateTime? @db.Timestamptz(6) @map("due_at")
+  escalatedAt DateTime? @db.Timestamptz(6) @map("escalated_at")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
   ticketMessageTickets TicketMessage[] @relation("TicketMessage_ticket")

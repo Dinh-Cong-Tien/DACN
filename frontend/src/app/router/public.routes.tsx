@@ -1,27 +1,30 @@
 import { RouteObject } from 'react-router-dom';
 import { GuestLayout } from '@/layouts/guest/GuestLayout';
-import { HomePage } from '@/pages/marketing/HomePage';
-import { ToeicPage } from '@/pages/marketing/ToeicPage';
-import { VstepPage } from '@/pages/marketing/VstepPage';
-import { CoursesPage } from '@/pages/marketing/CoursesPage';
-import { LessonPathPage } from '@/pages/marketing/LessonPathPage';
-import { PracticePage } from '@/pages/marketing/PracticePage';
-import { MockTestsPage } from '@/pages/marketing/MockTestsPage';
-import { QuestionBankPage } from '@/pages/marketing/QuestionBankPage';
-import { LeaderboardPage } from '@/pages/marketing/LeaderboardPage';
-import { PricingPage } from '@/pages/marketing/PricingPage';
-import { BlogPage } from '@/pages/marketing/BlogPage';
-import { BlogDetailPage } from '@/pages/marketing/BlogDetailPage';
-import { BlogCategoryPage } from '@/pages/marketing/BlogCategoryPage';
-import { FAQPage } from '@/pages/marketing/FAQPage';
-import { AboutPage } from '@/pages/marketing/AboutPage';
-import { ContactPage } from '@/pages/marketing/ContactPage';
-import { HelpPage } from '@/pages/marketing/HelpPage';
-import { LegalPage } from '@/pages/marketing/LegalPage';
-import { ScoreConverterPage } from '@/pages/marketing/ScoreConverterPage';
-import { ResourcesPage } from '@/pages/marketing/ResourcesPage';
-import { NotFoundPage } from '@/pages/marketing/NotFoundPage';
-import { TryPage } from '@/pages/marketing/TryPage';
+import { lazyPage } from './lazyPage';
+
+// Trang tải theo nhu cầu (mỗi trang một chunk) — xem lazyPage.tsx
+const HomePage = lazyPage(() => import('@/pages/marketing/HomePage'), 'HomePage');
+const ToeicPage = lazyPage(() => import('@/pages/marketing/ToeicPage'), 'ToeicPage');
+const VstepPage = lazyPage(() => import('@/pages/marketing/VstepPage'), 'VstepPage');
+const CoursesPage = lazyPage(() => import('@/pages/marketing/CoursesPage'), 'CoursesPage');
+const LessonPathPage = lazyPage(() => import('@/pages/marketing/LessonPathPage'), 'LessonPathPage');
+const PracticePage = lazyPage(() => import('@/pages/marketing/PracticePage'), 'PracticePage');
+const MockTestsPage = lazyPage(() => import('@/pages/marketing/MockTestsPage'), 'MockTestsPage');
+const QuestionBankPage = lazyPage(() => import('@/pages/marketing/QuestionBankPage'), 'QuestionBankPage');
+const LeaderboardPage = lazyPage(() => import('@/pages/marketing/LeaderboardPage'), 'LeaderboardPage');
+const PricingPage = lazyPage(() => import('@/pages/marketing/PricingPage'), 'PricingPage');
+const BlogPage = lazyPage(() => import('@/pages/marketing/BlogPage'), 'BlogPage');
+const BlogDetailPage = lazyPage(() => import('@/pages/marketing/BlogDetailPage'), 'BlogDetailPage');
+const BlogCategoryPage = lazyPage(() => import('@/pages/marketing/BlogCategoryPage'), 'BlogCategoryPage');
+const FAQPage = lazyPage(() => import('@/pages/marketing/FAQPage'), 'FAQPage');
+const AboutPage = lazyPage(() => import('@/pages/marketing/AboutPage'), 'AboutPage');
+const ContactPage = lazyPage(() => import('@/pages/marketing/ContactPage'), 'ContactPage');
+const HelpPage = lazyPage(() => import('@/pages/marketing/HelpPage'), 'HelpPage');
+const LegalPage = lazyPage(() => import('@/pages/marketing/LegalPage'), 'LegalPage');
+const ScoreConverterPage = lazyPage(() => import('@/pages/marketing/ScoreConverterPage'), 'ScoreConverterPage');
+const ResourcesPage = lazyPage(() => import('@/pages/marketing/ResourcesPage'), 'ResourcesPage');
+const NotFoundPage = lazyPage(() => import('@/pages/marketing/NotFoundPage'), 'NotFoundPage');
+const TryPage = lazyPage(() => import('@/pages/marketing/TryPage'), 'TryPage');
 
 export const publicRoutes: RouteObject[] = [
   {

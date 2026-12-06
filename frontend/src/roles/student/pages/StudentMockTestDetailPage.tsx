@@ -82,7 +82,10 @@ const TestDetail: React.FC<{ test: MockTestSummary }> = ({ test }) => {
   const toggle = (pid: string) => setPicked((s) => (s.includes(pid) ? s.filter((x) => x !== pid) : [...s, pid]));
   const setup: ExamSetup = full ? { mode: 'FULL', parts: test.partIds, minutes: test.durationMinutes } : { mode: 'PRACTICE', parts: chosen.map((p) => p.id), minutes };
   const vipRequest = { exam: test.examType, subject: `đề “${test.title}”`, reason: 'Đề này thuộc kho đề VIP. Nâng cấp để làm full test hoặc luyện từng Part của đề.' };
-  const start = () => (locked ? openUpgrade(vipRequest) : navigate(`/app/exam/${test.slug ?? test.id}${examSetupQuery(setup)}`));
+  // Chế độ thi thật (mặc định bật cho full test): chặng theo kỹ năng có giờ riêng, khoá phần đã qua, ghi số lần rời màn hình
+  const [real, setReal] = useState(true);
+  const start = () => (locked ? openUpgrade(vipRequest) : navigate(`/app/exam/${test.slug ?? test.id}${examSetupQuery(setup)}${full && real ? '?real=1' : ''}`));
+  const stagePlan = test.examType === 'VSTEP' ? 'Nghe 40′ → Đọc 60′ → Viết 60′ → Nói 12′' : 'Nghe 45′ → Đọc 75′';
 
   return (
     <div className="space-y-6">
@@ -188,6 +191,18 @@ const TestDetail: React.FC<{ test: MockTestSummary }> = ({ test }) => {
               );
             })}
           </ul>
+
+          {full && (
+            <label className="mt-5 flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 px-4 py-3 hover:bg-slate-900/[0.025]">
+              <input type="checkbox" checked={real} onChange={(e) => setReal(e.target.checked)} className="mt-0.5 h-4 w-4 accent-indigo-600" />
+              <span className="min-w-0">
+                <span className="block text-sm font-semibold text-slate-900">Chế độ thi thật</span>
+                <span className="block text-[13px] leading-relaxed text-slate-500">
+                  Mỗi phần có giờ riêng ({stagePlan}). Hết giờ hoặc bấm kết thúc thì khoá phần đó, phần Nghe không quay lại câu đã qua. Bài mở toàn màn hình và ghi lại số lần rời màn hình thi.
+                </span>
+              </span>
+            </label>
+          )}
 
           <div className="mt-6 flex justify-end border-t border-slate-200 pt-5">
             <ActionButton size="lg" disabled={!locked && !chosen.length} onClick={start} className="w-full sm:w-auto">

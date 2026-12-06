@@ -51,7 +51,8 @@ export const TeacherAttendancePage: React.FC = () => {
   const count = (m: AttendanceMark) => Object.values(marks).filter((x) => x === m).length;
   /** null = chưa có buổi nào điểm danh */
   const rateOf = (studentId: string): number | null => {
-    const v = done.map((s) => s.attendance?.[studentId]).filter(Boolean);
+    // vắng có phép không tính vào chuyên cần (khớp backend)
+    const v = done.map((s) => s.attendance?.[studentId]).filter((x) => x && x !== 'EXCUSED');
     return v.length ? Math.round((v.filter((x) => x === 'PRESENT' || x === 'LATE').length / v.length) * 100) : null;
   };
   const absentStreak = useMemo(

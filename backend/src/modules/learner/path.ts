@@ -6,6 +6,8 @@ import type { ExamType, LearningPathItem, PathItemType, Prisma, SkillType } from
 import { prisma } from '../../lib/prisma';
 import { handler, me, notFound, parse } from '../../core/http';
 import { ymd } from '../../core/dto';
+import { refreshPathMeta, replanPath, syncPathProgress } from './path-sync';
+import { latestPlacement, type PlacementResult } from './placement';
 
 export const pathRouter = Router();
 
@@ -20,6 +22,8 @@ const goalBody = z
     studyDays: z.array(z.number().int().min(1).max(7)).min(1).max(7).default([1, 2, 3, 4, 5]),
     minutesPerDay: z.number().int().min(10).max(480).default(60),
     preferredSlot: z.enum(['MORNING', 'AFTERNOON', 'EVENING']).nullable().optional(),
+    /** lượt bài đầu vào (máy chủ chấm) → trình độ hiện tại + thứ tự phần yếu lấy từ máy chủ, không tin client */
+    placementAttemptId: z.string().uuid().optional(),
   })
   .refine((g) => g.targetScore || g.targetLevel, 'Cần điểm mục tiêu (TOEIC) hoặc bậc mục tiêu (VSTEP)');
 
@@ -50,6 +54,9 @@ pathRouter.put(
   handler(async (req) => {
     const userId = me(req).id;
     const body = parse(goalBody, req.body);
+    const placement = body.placementAttemptId ? await latestPlacement(userId, body.examType, body.placementAttemptId) : null;
+    if (body.placementAttemptId && !placement) throw notFound('Kết quả bài đầu vào');
+    if (placement) body.currentLevel = body.examType === 'VSTEP' ? (placement.level ?? String(placement.score)) : String(placement.score);
     const goal = await prisma.$transaction(async (tx) => {
       await tx.learningGoal.updateMany({ where: { userId, isActive: true }, data: { isActive: false } });
       const g = await tx.learningGoal.create({
@@ -66,7 +73,9 @@ pathRouter.put(
           preferredSlot: body.preferredSlot ?? null,
         },
       });
-      await generatePath(tx, userId, g.id, body.examType);
+      await generatePath(tx, userId, g.id, body.examType, placement);
+      const u = await tx.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true } });
+      await tx.user.update({ where: { id: userId }, data: { settings: { ...((u.settings ?? {}) as object), dailyGoalMinutes: body.minutesPerDay } as Prisma.InputJsonObject } });
       return g;
     });
     return { goal: toGoal(goal), path: await pathOf(userId) };
@@ -76,7 +85,10 @@ pathRouter.put(
 type ItemSeed = { phase: 1 | 2 | 3; title: string; itemType: PathItemType; refId?: string; refConfig?: Prisma.InputJsonValue; skill?: SkillType; durationMin: number };
 
 /** Lộ trình theo quy tắc: Chặng 1 nền tảng · Chặng 2 luyện từng phần · Chặng 3 thi thử. Nội dung lấy từ dữ liệu đã PUBLISHED. */
-async function generatePath(tx: Prisma.TransactionClient, userId: string, goalId: string, examType: ExamType) {
+async function generatePath(tx: Prisma.TransactionClient, userId: string, goalId: string, examType: ExamType, placement?: PlacementResult | null) {
+  // % đúng theo phần ở bài đầu vào (chưa có → 60 = trung tính): phần yếu luyện trước
+  const pctOf = (fe: string) => placement?.parts.find((p) => p.part === fe)?.pct ?? 60;
+  const reasonOf = (fe: string) => (placement?.parts.find((p) => p.part === fe) ? { reason: `Bài đầu vào: đúng ${pctOf(fe)}%` } : {});
   const [course, vocab, tests] = await Promise.all([
     tx.course.findFirst({
       // khoá đúng kỳ thi (TOEIC / VSTEP) của lớp học viên đang học — 3 bài đầu; chưa vào lớp nào thì lộ trình không có bài học khoá
@@ -91,12 +103,16 @@ async function generatePath(tx: Prisma.TransactionClient, userId: string, goalId
   const items: ItemSeed[] = [];
   lessons.forEach((l) => items.push({ phase: 1, title: l.title, itemType: 'LESSON', refId: l.id, refConfig: { courseSlug: course!.slug }, skill: l.skill ?? undefined, durationMin: l.durationMin }));
   const toeic = examType === 'TOEIC';
-  items.push({ phase: 1, title: toeic ? 'Luyện Part 5 — 20 câu' : 'Luyện Reading — 10 câu', itemType: 'PRACTICE', refConfig: { parts: [toeic ? 'PART_5' : 'VSTEP_READING'], questions: toeic ? 20 : 10 }, skill: toeic ? 'GRAMMAR' : 'READING', durationMin: 15 });
+  // chặng 1: phần yếu nhất của bài đầu vào (mặc định Part 5 / Reading)
+  const p1 = placement?.weakParts[0] ?? (toeic ? 'PART_5' : 'VSTEP_READING');
+  const p1Label = p1.replace('PART_', 'Part ').replace('VSTEP_LISTENING', 'Listening').replace('VSTEP_READING', 'Reading');
+  const p1Skill: SkillType = p1 === 'PART_5' ? 'GRAMMAR' : /PART_[1-4]|LISTENING/.test(p1) ? 'LISTENING' : 'READING';
+  items.push({ phase: 1, title: `Luyện ${p1Label} — ${toeic ? 20 : 10} câu`, itemType: 'PRACTICE', refConfig: { parts: [p1], questions: toeic ? 20 : 10, ...reasonOf(p1) }, skill: p1Skill, durationMin: 15 });
   if (vocab[0]) items.push({ phase: 1, title: `Flashcard: ${vocab[0].name}`, itemType: 'VOCAB', refId: vocab[0].id, skill: 'VOCABULARY', durationMin: 10 });
 
-  const phase2Parts = toeic ? ['PART_2', 'PART_3', 'PART_4', 'PART_6', 'PART_7'] : ['VSTEP_LISTENING', 'VSTEP_READING'];
+  const phase2Parts = (toeic ? ['PART_2', 'PART_3', 'PART_4', 'PART_6', 'PART_7'] : ['VSTEP_LISTENING', 'VSTEP_READING']).sort((a, b) => pctOf(a) - pctOf(b));
   for (const p of phase2Parts)
-    items.push({ phase: 2, title: `Luyện ${p.replace('PART_', 'Part ').replace('VSTEP_', '').replace(/^(\w)(\w+)$/, (_, a, b) => a + b.toLowerCase())} — 15 câu`, itemType: 'PRACTICE', refConfig: { parts: [p], questions: 15 }, skill: /PART_[1-4]|LISTENING/.test(p) ? 'LISTENING' : 'READING', durationMin: 15 });
+    items.push({ phase: 2, title: `Luyện ${p.replace('PART_', 'Part ').replace('VSTEP_', '').replace(/^(\w)(\w+)$/, (_, a, b) => a + b.toLowerCase())} — 15 câu`, itemType: 'PRACTICE', refConfig: { parts: [p], questions: 15, ...reasonOf(p) }, skill: /PART_[1-4]|LISTENING/.test(p) ? 'LISTENING' : 'READING', durationMin: 15 });
   items.push({ phase: 2, title: 'Ôn tập lỗi sai tuần này', itemType: 'REVIEW', skill: undefined, durationMin: 10 });
   if (vocab[1]) items.push({ phase: 2, title: `Flashcard: ${vocab[1].name}`, itemType: 'VOCAB', refId: vocab[1].id, skill: 'VOCABULARY', durationMin: 10 });
 
@@ -111,6 +127,8 @@ async function generatePath(tx: Prisma.TransactionClient, userId: string, goalId
       goalId,
       examType,
       version: prev + 1,
+      generatedBy: placement ? 'PLACEMENT' : 'ALGORITHM',
+      replannedAt: new Date(),
       milestones: MILESTONES as unknown as Prisma.InputJsonValue,
     },
   });
@@ -155,10 +173,21 @@ function linkOf(it: LearningPathItem): string {
   }
 }
 
+/** Lý do mục có mặt / được bỏ qua (bài đầu vào, điều chỉnh tuần) */
+function noteOf(it: LearningPathItem): string | undefined {
+  const c = (it.refConfig ?? {}) as { reason?: string; skippedReason?: string };
+  if (c.skippedReason === 'MASTERED') return 'Bỏ qua — đã thành thạo';
+  if (c.reason === 'WEAK') return 'Thêm vì tuần qua phần này còn yếu';
+  return c.reason;
+}
+
 const SKILL_LABEL: Record<string, string> = { LISTENING: 'Listening', READING: 'Reading', WRITING: 'Writing', SPEAKING: 'Speaking', VOCABULARY: 'Vocabulary', GRAMMAR: 'Grammar' };
 
 /** Milestone[] / PathItem[] theo hợp đồng frontend */
 async function pathOf(userId: string) {
+  // mục lộ trình tự hoàn thành theo dữ liệu học thật (bài học, số câu luyện, ôn thẻ…)
+  await syncPathProgress(userId).catch(() => undefined);
+  await replanPath(userId).catch(() => undefined);
   const path = await prisma.learningPath.findFirst({ where: { userId, isActive: true }, include: { learningPathItemPaths: { orderBy: [{ phase: 'asc' }, { orderIndex: 'asc' }] } } });
   if (!path) return null;
   // bài học của khoá ngoài lớp học viên đang học (lộ trình sinh trước khi đổi lớp) → ẩn
@@ -187,13 +216,20 @@ async function pathOf(userId: string) {
         durationMin: i.durationMin,
         status: i.status === 'COMPLETED' ? 'DONE' : i.id === firstOpen?.id ? 'CURRENT' : 'LOCKED',
         link: linkOf(i),
+        note: noteOf(i),
         skill: i.skill ? SKILL_LABEL[i.skill] : i.itemType === 'REVIEW' ? 'Review' : i.itemType === 'MOCK_TEST' ? 'Full' : undefined,
       })),
     };
   });
   const total = items.length;
   const done = items.filter((i) => i.status === 'COMPLETED').length;
-  return { id: path.id, examType: path.examType, version: path.version, progress: total ? Math.round((done / total) * 100) : 0, milestones: ms };
+  return {
+    id: path.id,
+    examType: path.examType,
+    version: path.version,
+    generatedBy: path.generatedBy,
+    replan: path.replanNotes ? { at: path.replannedAt?.toISOString() ?? null, notes: path.replanNotes as string[] } : null,
+    progress: total ? Math.round((done / total) * 100) : 0, milestones: ms };
 }
 
 pathRouter.get(
@@ -210,10 +246,7 @@ pathRouter.post(
     if (!item || item.path.userId !== userId) throw notFound('Nhiệm vụ');
     await prisma.$transaction(async (tx) => {
       await tx.learningPathItem.update({ where: { id: item.id }, data: { status: 'COMPLETED', completedAt: new Date() } });
-      const next = await tx.learningPathItem.findFirst({ where: { pathId: item.pathId, status: 'LOCKED' }, orderBy: [{ phase: 'asc' }, { orderIndex: 'asc' }] });
-      if (next) await tx.learningPathItem.update({ where: { id: next.id }, data: { status: 'AVAILABLE' } });
-      const all = await tx.learningPathItem.findMany({ where: { pathId: item.pathId }, select: { status: true } });
-      await tx.learningPath.update({ where: { id: item.pathId }, data: { progressPct: Math.round((all.filter((a) => a.status === 'COMPLETED').length / all.length) * 10000) / 100 } });
+      await refreshPathMeta(tx, item.pathId);
     });
     return pathOf(userId);
   })

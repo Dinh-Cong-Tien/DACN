@@ -7,8 +7,122 @@ import { fromSm2, fsrsReview, gradeFromQuality, type FsrsCard } from '@toeic-vst
 import { prisma } from '../../lib/prisma';
 import { badRequest, notFound } from '../../core/http';
 import { realTranscript, scriptOf } from './listening-script';
+import { nextStreak } from './motivation';
+import { difficultyFromB } from '../admin/question-difficulty';
 
 export type Tx = Prisma.TransactionClient | PrismaClient;
+
+// ---------------- Phiên bản câu hỏi ----------------
+/**
+ * Hiệu đính đáp án: lỗi sai mà đáp án học viên đã chọn nay CHÍNH LÀ đáp án đúng → gỡ khỏi sổ lỗi sai (không bắt ôn câu mình làm đúng).
+ * Gọi trong transaction sửa câu khi correctAnswer đổi.
+ */
+export async function resolveMistakesForNewKey(tx: Pick<Tx, 'mistakeEntry' | 'srsCard'>, questionId: string, oldKey: string, newKey: string | null | undefined) {
+  if (!newKey || newKey.toUpperCase() === oldKey.toUpperCase()) return 0;
+  // chấm so không phân biệt hoa thường → khớp cả hai dạng đã lưu
+  const variants = [...new Set([newKey, newKey.toUpperCase(), newKey.toLowerCase()])];
+  const hit = await tx.mistakeEntry.findMany({ where: { questionId, isResolved: false, OR: variants.map((k) => ({ lastWrongAnswer: { path: ['keys'], array_contains: [k] } })) }, select: { id: true } });
+  if (!hit.length) return 0;
+  const ids = hit.map((h) => h.id);
+  await tx.mistakeEntry.updateMany({ where: { id: { in: ids } }, data: { isResolved: true, resolvedAt: new Date(), resolvedBy: 'KEY_FIX' } });
+  // thẻ ôn của lỗi đã gỡ không còn đến hạn (khớp luồng gỡ tay)
+  await tx.srsCard.updateMany({ where: { mistakeId: { in: ids } }, data: { status: 'MASTERED' } });
+  return hit.length;
+}
+// ---------------- Thẻ ôn đến hạn ----------------
+/** Điều kiện "thẻ đến hạn" DUY NHẤT (Ôn tập, Tổng quan, Tiến độ, Kế hoạch hôm nay, giáo viên): bỏ thẻ tạm dừng + thẻ của lỗi sai đã gỡ */
+export const srsDueWhere = (userId: string, now = new Date()) =>
+  ({ userId, status: { not: 'SUSPENDED' }, nextReviewAt: { lte: now }, OR: [{ mistakeId: null }, { mistake: { isResolved: false } }] }) satisfies Prisma.SrsCardWhereInput;
+
+// ---------------- Sổ lỗi sai ----------------
+/** Làm lại đúng cách nhau ≥ 20 giờ mới tính lần mới (đúng 2 lần liền trong 1 phiên chưa chứng tỏ đã nhớ) */
+export const MISTAKE_RETRY_GAP_MS = 20 * 3600_000;
+/** Số lần làm lại đúng (cách ngày) để tự gỡ khỏi sổ */
+export const MISTAKE_RETRY_TO_RESOLVE = 2;
+
+/**
+ * Kết quả một lượt nộp lên sổ lỗi sai — gộp thành vài câu SQL (trước: 2 truy vấn / câu sai):
+ *  - câu sai: thêm / cập nhật lỗi (reset chuỗi làm lại đúng), thẻ ôn về đầu
+ *  - câu đúng của lỗi đang mở: +1 lần làm lại đúng (cách ≥ 20 giờ); đủ 2 → tự gỡ (RETRY), thẻ ôn MASTERED
+ */
+export async function applyMistakeOutcomes(
+  tx: Tx,
+  userId: string,
+  attemptId: string,
+  source: string,
+  wrong: { questionId: string; selected: string; cause: string; tagId: string | null }[],
+  correctIds: string[],
+  now: Date
+) {
+  if (wrong.length) {
+    const rows = await tx.$queryRaw<{ id: string }[]>`
+      INSERT INTO mistake_entries (user_id, question_id, last_wrong_answer, source, last_attempt_id, cause, tag_id, first_wrong_at, last_wrong_at, updated_at)
+      SELECT ${userId}::uuid, v.qid, jsonb_build_object('keys', jsonb_build_array(v.sel)), ${source}, ${attemptId}::uuid, v.cause::mistake_cause, v.tag, ${now}, ${now}, now()
+      FROM unnest(${wrong.map((w) => w.questionId)}::uuid[], ${wrong.map((w) => w.selected)}::text[], ${wrong.map((w) => w.cause)}::text[], ${wrong.map((w) => w.tagId)}::uuid[]) AS v(qid, sel, cause, tag)
+      ON CONFLICT (user_id, question_id) DO UPDATE SET
+        last_wrong_answer = EXCLUDED.last_wrong_answer, wrong_count = LEAST(mistake_entries.wrong_count + 1, 32000),
+        last_attempt_id = EXCLUDED.last_attempt_id, last_wrong_at = EXCLUDED.last_wrong_at,
+        is_resolved = false, resolved_at = NULL, resolved_by = NULL, correct_streak = 0, last_correct_at = NULL, updated_at = now()
+      RETURNING id::text AS id`;
+    await tx.$executeRaw`
+      INSERT INTO srs_cards (user_id, mistake_id, status, next_review_at, updated_at)
+      SELECT ${userId}::uuid, m, 'NEW'::srs_status, ${now}, now() FROM unnest(${rows.map((r) => r.id)}::uuid[]) AS m
+      ON CONFLICT (user_id, mistake_id) DO UPDATE SET status = 'LEARNING'::srs_status, repetitions = 0, interval_days = 0, next_review_at = EXCLUDED.next_review_at, updated_at = now()`;
+  }
+  if (!correctIds.length) return 0;
+  const ids = await tx.mistakeEntry.findMany({ where: { userId, isResolved: false, questionId: { in: correctIds } }, select: { id: true } });
+  return recordMistakeRetry(tx, userId, ids.map((m) => m.id), true, now);
+}
+
+/**
+ * Một lần làm lại câu trong sổ lỗi sai (lượt nộp bài / phiên ôn / luyện lỗi sai):
+ *  đúng → +1 (chỉ khi cách lần đúng trước ≥ 20 giờ), đủ 2 → tự gỡ (RETRY) + thẻ ôn MASTERED; sai → về 0.
+ * Trả số lỗi vừa được gỡ.
+ */
+export async function recordMistakeRetry(tx: Tx, userId: string, mistakeIds: string[], ok: boolean, now = new Date()) {
+  if (!mistakeIds.length) return 0;
+  if (!ok) {
+    await tx.mistakeEntry.updateMany({ where: { id: { in: mistakeIds }, userId, isResolved: false }, data: { correctStreak: 0, lastCorrectAt: null } });
+    return 0;
+  }
+  const gapFrom = new Date(now.getTime() - MISTAKE_RETRY_GAP_MS);
+  const done = await tx.$queryRaw<{ id: string; is_resolved: boolean }[]>`
+    UPDATE mistake_entries SET
+      correct_streak = correct_streak + 1, last_correct_at = ${now}, updated_at = now(),
+      is_resolved = (correct_streak + 1 >= ${MISTAKE_RETRY_TO_RESOLVE}),
+      resolved_at = CASE WHEN correct_streak + 1 >= ${MISTAKE_RETRY_TO_RESOLVE} THEN ${now}::timestamptz ELSE NULL END,
+      resolved_by = CASE WHEN correct_streak + 1 >= ${MISTAKE_RETRY_TO_RESOLVE} THEN 'RETRY' ELSE NULL END
+    WHERE user_id = ${userId}::uuid AND is_resolved = false AND id = ANY(${mistakeIds}::uuid[])
+      AND (last_correct_at IS NULL OR last_correct_at < ${gapFrom})
+    RETURNING id::text AS id, is_resolved`;
+  const resolved = done.filter((d) => d.is_resolved).map((d) => d.id);
+  if (resolved.length) await tx.srsCard.updateMany({ where: { mistakeId: { in: resolved } }, data: { status: 'MASTERED' } });
+  return resolved.length;
+}
+
+type QSnap = { stem?: string; options?: Prisma.JsonValue; correctAnswer?: Prisma.JsonValue; explanationMd?: string | null };
+/**
+ * Nội dung câu theo phiên bản lượt làm đã chốt (question_order[].version). Câu đã sửa sau đó (version tăng)
+ * → lấy snapshot question_versions của đúng phiên bản đó (đề, đáp án, giải thích lúc học viên làm).
+ */
+export async function asOfVersions<Q extends Question>(order: { questionId: string; version: number }[], qs: Q[], db: Pick<Tx, 'questionVersion'> = prisma): Promise<Q[]> {
+  const cur = new Map(qs.map((q) => [q.id, q.version]));
+  const stale = order.filter((o) => cur.has(o.questionId) && cur.get(o.questionId) !== o.version);
+  if (!stale.length) return qs;
+  const snaps = await db.questionVersion.findMany({ where: { OR: stale.map((o) => ({ questionId: o.questionId, version: o.version })) } });
+  const sm = new Map(snaps.map((s) => [s.questionId, s.snapshot as QSnap]));
+  return qs.map((q) => {
+    const s = sm.get(q.id);
+    if (!s) return q;
+    return {
+      ...q,
+      stem: s.stem ?? q.stem,
+      options: 'options' in s ? (s.options as Q['options']) : q.options,
+      correctAnswer: 'correctAnswer' in s ? (s.correctAnswer as Q['correctAnswer']) : q.correctAnswer,
+      explanationMd: 'explanationMd' in s ? (s.explanationMd ?? null) : q.explanationMd,
+    };
+  });
+}
 
 // ---------------- Part: DB enum ↔ id frontend ----------------
 /** TOEIC_P5 → PART_5 · VSTEP_L1..3 → VSTEP_LISTENING · VSTEP_R* → VSTEP_READING · VSTEP_W* → VSTEP_WRITING · VSTEP_S* → VSTEP_SPEAKING */
@@ -77,7 +191,7 @@ export function selectedKeyOf(sel: unknown): string | undefined {
 }
 
 /** Độ khó 1–5 suy từ tham số IRT b (−4…4) */
-const difficultyOf = (b: Prisma.Decimal | number) => Math.min(5, Math.max(1, Math.round(Number(b) / 2 + 3)));
+const difficultyOf = (b: Prisma.Decimal | number) => difficultyFromB(b);
 
 /**
  * IQuestion (packages/shared). `withKey=false` khi đang làm bài: ẩn đáp án, giải thích, bản dịch.
@@ -252,7 +366,7 @@ export function fsrsSchedule(
 export const reviewStatusOf = (s?: string | null): 'LEARNING' | 'REVIEWING' | 'MASTERED' => (s === 'MASTERED' ? 'MASTERED' : s === 'REVIEWING' ? 'REVIEWING' : 'LEARNING');
 
 // ---------------- Ngày theo giờ Việt Nam ----------------
-const VN_OFFSET = 7 * 3600_000;
+export const VN_OFFSET = 7 * 3600_000;
 /** 'YYYY-MM-DD' theo giờ VN */
 export const vnDateStr = (d = new Date()) => new Date(d.getTime() + VN_OFFSET).toISOString().slice(0, 10);
 /** Date (UTC 00:00) đại diện cho ngày VN — dùng cho cột DATE */
@@ -265,15 +379,33 @@ export function vnWeekStart(d = new Date()) {
   return addDays(day, -dow);
 }
 
+// ---------------- Mục tiêu phút / ngày ----------------
+export const goalFromSettings = (s: unknown) => {
+  const n = Number((s as { dailyGoalMinutes?: number } | null)?.dailyGoalMinutes);
+  return Number.isFinite(n) && n > 0 ? n : 20;
+};
+/** Nguồn DUY NHẤT cho mục tiêu phút/ngày: mục tiêu học đang bật → cài đặt → 20 (Tổng quan, Kế hoạch hôm nay, cờ đạt mục tiêu, gợi ý tuần dùng chung) */
+export async function resolveDailyGoal(db: Pick<Tx, 'learningGoal'>, userId: string, settings?: unknown) {
+  const g = await db.learningGoal.findFirst({ where: { userId, isActive: true }, select: { minutesPerDay: true } });
+  return g?.minutesPerDay || goalFromSettings(settings);
+}
+
 // ---------------- XP, streak, daily_activities ----------------
+/**
+ * Trần XP mỗi nguồn / ngày (giờ VN): vượt trần vẫn ghi phút / câu / bài nhưng không cộng XP → chống "cày" XP bằng
+ * một hoạt động lặp lại (vd. lật thẻ dễ hàng trăm lần, làm đi làm lại cùng phiên luyện). Ghi theo daily_activities.xp_sources.
+ */
+export const XP_DAILY_CAP = { EXAM: 600, PRACTICE: 300, LESSON: 200, CARDS: 150, DICTATION: 150, TRANSLATION: 100, PLACEMENT: 100, OTHER: 200 } as const;
+export type XpSource = keyof typeof XP_DAILY_CAP;
+
 export async function recordActivity(
   tx: Tx,
   userId: string,
-  delta: { minutes?: number; questions?: number; lessons?: number; cards?: number; xp?: number }
-) {
+  delta: { minutes?: number; questions?: number; lessons?: number; cards?: number; xp?: number; source?: XpSource }
+): Promise<{ xpGranted: number }> {
   const today = vnDate();
   const user = await tx.user.findUniqueOrThrow({ where: { id: userId }, select: { lastStudyDate: true, streakCurrent: true, streakLongest: true, settings: true } });
-  const goalMin = Number((user.settings as { dailyGoalMinutes?: number } | null)?.dailyGoalMinutes ?? 20);
+  const goalMin = await resolveDailyGoal(tx, userId, user.settings);
   const act = await tx.dailyActivity.upsert({
     where: { userId_activityDate: { userId, activityDate: today } },
     create: {
@@ -283,33 +415,51 @@ export async function recordActivity(
       questionsAnswered: delta.questions ?? 0,
       lessonsCompleted: delta.lessons ?? 0,
       cardsReviewed: delta.cards ?? 0,
-      xp: delta.xp ?? 0,
     },
     update: {
       minutes: { increment: delta.minutes ?? 0 },
       questionsAnswered: { increment: delta.questions ?? 0 },
       lessonsCompleted: { increment: delta.lessons ?? 0 },
       cardsReviewed: { increment: delta.cards ?? 0 },
-      xp: { increment: delta.xp ?? 0 },
     },
   });
+  // XP trong trần của nguồn: một câu UPDATE (khoá dòng) → 2 yêu cầu song song không cùng vượt trần
+  let xpGranted = 0;
+  const want = Math.max(0, Math.round(delta.xp ?? 0));
+  if (want) {
+    const src = delta.source ?? 'OTHER';
+    const [g] = await tx.$queryRaw<{ granted: number }[]>`
+      WITH cur AS (
+        SELECT COALESCE((xp_sources->>${src})::int, 0) AS used FROM daily_activities
+        WHERE user_id = ${userId}::uuid AND activity_date = ${today}::date FOR UPDATE),
+      g AS (SELECT used, LEAST(${want}::int, GREATEST(0, ${XP_DAILY_CAP[src]}::int - used)) AS granted FROM cur)
+      UPDATE daily_activities d SET xp = d.xp + g.granted, xp_sources = jsonb_set(d.xp_sources, ARRAY[${src}]::text[], to_jsonb(g.used + g.granted))
+      FROM g WHERE d.user_id = ${userId}::uuid AND d.activity_date = ${today}::date
+      RETURNING g.granted::int AS granted`;
+    xpGranted = g?.granted ?? 0;
+  }
   if (!act.goalMet && act.minutes >= goalMin) await tx.dailyActivity.update({ where: { userId_activityDate: { userId, activityDate: today } }, data: { goalMet: true } });
 
-  // Streak: học hôm qua → +1, hôm nay đã tính → giữ, gián đoạn → 1
+  // Streak: học hôm qua → +1, hôm nay đã tính → giữ, lỡ đúng 1 ngày + còn lượt bảo vệ → +1 (motivation.nextStreak), gián đoạn → 1
   const last = user.lastStudyDate ? vnDateStr(user.lastStudyDate) : null;
-  const todayStr = vnDateStr();
-  const yesterday = addDays(today, -1).toISOString().slice(0, 10);
-  const streak = last === todayStr ? user.streakCurrent : last === yesterday ? user.streakCurrent + 1 : 1;
+  const settings = (user.settings ?? {}) as { streakFreezes?: number; frozenDays?: string[] } & Record<string, unknown>;
+  const ns = nextStreak({ last, today: vnDateStr(), streak: user.streakCurrent, freezes: Number(settings.streakFreezes ?? 0) });
+  const streak = ns.streak;
+  const settingsChanged = ns.freezes !== Number(settings.streakFreezes ?? 0) || !!ns.frozeDay;
   await tx.user.update({
     where: { id: userId },
     data: {
-      xpTotal: { increment: delta.xp ?? 0 },
+      ...(settingsChanged
+        ? { settings: { ...settings, streakFreezes: ns.freezes, frozenDays: [...(settings.frozenDays ?? []), ...(ns.frozeDay ? [ns.frozeDay] : [])].slice(-10) } as Prisma.InputJsonObject }
+        : {}),
+      xpTotal: { increment: xpGranted },
       streakCurrent: streak,
       streakLongest: Math.max(user.streakLongest, streak),
       lastStudyDate: today,
       lastActiveAt: new Date(),
     },
   });
+  return { xpGranted };
 }
 
 export const initials = (name: string) =>

@@ -74,6 +74,8 @@ export const AssignDialog: React.FC<{ open: boolean; onClose: () => void; onSave
   const [title, setTitle] = useState('');
   const [titleEdited, setTitleEdited] = useState(false);
   const [due, setDue] = useState(defaultDue());
+  const [openAt, setOpenAt] = useState('');
+  const [allowLate, setAllowLate] = useState(true);
   const [note, setNote] = useState('');
 
   // Mở hộp thoại: nạp lớp / nội dung truyền vào (từ trang Học liệu hoặc trang lớp)
@@ -104,6 +106,8 @@ export const AssignDialog: React.FC<{ open: boolean; onClose: () => void; onSave
     setTime('auto');
     setTitleEdited(false);
     setDue(defaultDue());
+    setOpenAt('');
+    setAllowLate(true);
     setNote('');
   }, [open, initial, classes.length, lib.isLoading]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -199,7 +203,17 @@ export const AssignDialog: React.FC<{ open: boolean; onClose: () => void; onSave
 
   const save = (status: 'DRAFT' | 'OPEN') => {
     if (!target || !title.trim() || !cls) return;
-    onSave({ classId: cls.id, title: title.trim(), type, target, status, dueDate: due ? new Date(due).toISOString() : null, note: note.trim() || null });
+    onSave({
+      classId: cls.id,
+      title: title.trim(),
+      type,
+      target,
+      status,
+      dueDate: due ? new Date(due).toISOString() : null,
+      openAt: openAt ? new Date(openAt).toISOString() : null,
+      allowLate,
+      note: note.trim() || null,
+    });
   };
 
   const toggle = (list: string[], id: string) => (list.includes(id) ? list.filter((x) => x !== id) : [...list, id]);
@@ -520,7 +534,16 @@ export const AssignDialog: React.FC<{ open: boolean; onClose: () => void; onSave
               <Label>Hạn nộp</Label>
               <input type="datetime-local" value={due} onChange={(e) => setDue(e.target.value)} className={fieldCls} />
             </label>
+            <label className="block">
+              <Label>Hẹn giờ mở (không bắt buộc)</Label>
+              <input type="datetime-local" value={openAt} onChange={(e) => setOpenAt(e.target.value)} className={fieldCls} />
+            </label>
+            <label className="flex items-center gap-2 self-end pb-2 text-[13px] text-slate-700">
+              <input type="checkbox" checked={allowLate} onChange={(e) => setAllowLate(e.target.checked)} />
+              Cho nộp trễ (đánh dấu “Trễ”)
+            </label>
           </div>
+          {openAt && <p className="-mt-2 text-[12px] text-slate-500">Học viên chỉ thấy bài và nhận thông báo khi tới giờ mở.</p>}
           <label className="block">
             <Label>Lời dặn cho học viên (không bắt buộc)</Label>
             <textarea value={note} onChange={(e) => setNote(e.target.value)} rows={2} className={cn(fieldCls, 'h-auto py-2')} placeholder="VD: Làm trong một lần, không tạm dừng." />

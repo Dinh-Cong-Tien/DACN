@@ -24,4 +24,6 @@ export const env = {
   GEMINI_MODEL: process.env.GEMINI_MODEL || 'gemini-2.5-flash',
   /** số lần chấm AI tối đa mỗi học viên mỗi ngày (kiểm soát chi phí) */
   AI_DAILY_LIMIT: Number(process.env.AI_DAILY_LIMIT ?? 20),
+  /** Số bài giáo viên cho AI chấm trước mỗi ngày (chấm hàng loạt) */
+  AI_TEACHER_DAILY_LIMIT: Number(process.env.AI_TEACHER_DAILY_LIMIT ?? 100),
 };

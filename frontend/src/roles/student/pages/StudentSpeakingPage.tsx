@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Mic, Square, Play, Send, Clock, CheckCircle2, RotateCcw, MessageSquare, Bot, FileText } from 'lucide-react';
 import { gradeAssignmentAi, gradeAttemptAi, previewAi, useAiStatus, useRefreshAiStatus, type AiFeedback } from '@/shared/api/aiGrading';
 import { AiFeedbackPanel } from '@/shared/components/ai/AiFeedbackPanel';
+import { AiProgress } from '@/shared/components/ai/AiProgress';
 import { useSpeechTranscript } from '@/shared/hooks/useSpeechTranscript';
 import { Textarea } from '@/shared/components/ui';
 import { useSearchParams } from 'react-router-dom';
@@ -87,6 +88,15 @@ export const StudentSpeakingPage: React.FC = () => {
     }
   };
   const transcriptWords = speech.transcript.trim().split(/\s+/).filter(Boolean).length;
+  // File ghi âm tải lên 1 lần cho mỗi bản ghi (chấm thử bằng audio + nộp bài dùng chung đường dẫn)
+  const uploadedRef = useRef<{ blob: Blob; url: string } | null>(null);
+  const uploadRecording = async () => {
+    const blob = blobRef.current!;
+    if (uploadedRef.current?.blob === blob) return uploadedRef.current.url;
+    const up = await http.post<{ data: { url: string } }>('/learner/uploads/recording', blob, { headers: { 'Content-Type': 'audio/webm' } });
+    uploadedRef.current = { blob, url: up.data.data.url };
+    return up.data.data.url;
+  };
 
   useEffect(() => {
     setPhase('IDLE');
@@ -167,8 +177,7 @@ export const StudentSpeakingPage: React.FC = () => {
     setSending(true);
     try {
       // 1. Tải file ghi âm lên máy chủ  2. Nộp bài kèm đường dẫn file
-      const up = await http.post<{ data: { url: string } }>('/learner/uploads/recording', blobRef.current, { headers: { 'Content-Type': 'audio/webm' } });
-      const audio = up.data.data.url;
+      const audio = await uploadRecording();
       const transcript = speech.transcript.trim();
       let grade: (() => Promise<AiFeedback>) | null = null;
       if (assignmentId) {
@@ -183,7 +192,8 @@ export const StudentSpeakingPage: React.FC = () => {
       qc.invalidateQueries({ queryKey: ['learner', 'speaking-history'] });
       toast.success('Đã nộp bài nói', 'Giáo viên sẽ nhận xét theo 4 tiêu chí: Pronunciation, Fluency, Vocabulary, Grammar.');
       // AI chấm sơ bộ trên bản chép lời (lưu cho giáo viên tham khảo); ở lại trang để xem kết quả
-      if (ai?.enabled && ai.left > 0 && transcriptWords >= 10 && grade) {
+      // AI nghe thẳng file ghi âm → không cần bản chép lời đủ dài
+      if (ai?.enabled && ai.left > 0 && grade) {
         setPhase('IDLE');
         void runAi(grade, 'AI đã chấm sơ bộ bài nói');
       } else setPartId(null);
@@ -348,9 +358,9 @@ export const StudentSpeakingPage: React.FC = () => {
                         variant="outline"
                         leftIcon={<Bot className="w-4 h-4" />}
                         loading={aiBusy}
-                        disabled={transcriptWords < 10 || ai.left === 0}
-                        title={ai.left === 0 ? 'Đã hết lượt chấm AI hôm nay' : transcriptWords < 10 ? 'Cần bản chép lời ít nhất 10 từ' : `Còn ${ai.left} lượt hôm nay`}
-                        onClick={() => part && void runAi(() => previewAi(part.id, speech.transcript), 'AI đã chấm thử')}
+                        disabled={ai.left === 0}
+                        title={ai.left === 0 ? 'Đã hết lượt chấm AI hôm nay' : `AI nghe file ghi âm để chấm phát âm, độ trôi chảy · còn ${ai.left} lượt hôm nay`}
+                        onClick={() => part && void runAi(async () => previewAi(part.id, speech.transcript, await uploadRecording()), 'AI đã chấm thử')}
                       >
                         Chấm thử bằng AI
                       </Button>
@@ -362,8 +372,9 @@ export const StudentSpeakingPage: React.FC = () => {
                 </div>
               )}
             </div>
-            {aiBusy && <p className="rounded-xl border border-indigo-500/30 bg-indigo-500/[0.05] px-4 py-3 text-sm text-indigo-800">AI đang chấm bản chép lời theo 4 tiêu chí VSTEP… (khoảng 10–20 giây)</p>}
+            {aiBusy && <p className="rounded-xl border border-indigo-500/30 bg-indigo-500/[0.05] px-4 py-3 text-sm text-indigo-800">AI đang nghe file ghi âm và chấm theo 4 tiêu chí VSTEP… (khoảng 20–40 giây)</p>}
             {aiResult && <AiFeedbackPanel data={aiResult} title={aiResult.stored ? 'AI chấm sơ bộ bài đã nộp' : 'AI chấm thử bài nói'} />}
+            <AiProgress kind="SPEAKING" />
           </div>
           <aside className="space-y-4">
             <Card hard padding="sm" className="animate-slide-in-right">

@@ -87,8 +87,8 @@ export const LeaderboardPage: React.FC = () => {
                       </td>
                     </tr>
                   )}
-                  {rows.map((u) => (
-                    <tr key={u.name}>
+                  {rows.map((u, i) => (
+                    <tr key={`${i}-${u.name}`}>
                       <td className="px-4 py-3">
                         {u.place <= 3 ? (
                           <span className={cn('inline-flex h-7 w-7 items-center justify-center rounded-full text-[13px] font-semibold', MEDAL[u.place - 1])}>{u.place}</span>

@@ -7,6 +7,7 @@
 import { prisma } from '../../lib/prisma';
 import { env } from '../../config/env';
 import { badRequest, forbidden, unauthorized } from '../../core/http';
+import { forgetLiveUser } from '../../core/auth';
 
 export type OAuthProvider = 'google' | 'facebook';
 export interface OAuthProfile {
@@ -60,14 +61,22 @@ export async function verifyFacebook(accessToken: string): Promise<OAuthProfile>
 /**
  * Tìm hoặc tạo tài khoản cho hồ sơ OAuth:
  * 1) đã liên kết (google_id / facebook_id) → dùng luôn
- * 2) trùng email đã xác minh → liên kết vào tài khoản sẵn có (giữ nguyên mật khẩu, vai trò)
+ * 2) trùng email → liên kết vào tài khoản sẵn có (giữ vai trò). Tài khoản tự đăng ký chưa xác minh email thì bỏ mật khẩu cũ
+ *    + thu hồi phiên (chống chiếm tài khoản đăng ký trước — xem chú thích bên dưới)
  * 3) chưa có → tạo học viên mới (không mật khẩu)
  */
+/** Tài khoản đang dùng mật khẩu tạm đăng nhập bằng mạng xã hội → bỏ mật khẩu tạm (admin biết) và cờ bắt đổi mật khẩu */
+async function dropTemporaryPassword(userId: string) {
+  await prisma.user.update({ where: { id: userId }, data: { passwordHash: null, mustChangePassword: false } });
+  forgetLiveUser(userId);
+}
+
 export async function upsertOAuthUser(p: OAuthProfile): Promise<{ userId: string; isNew: boolean }> {
   const idField = p.provider === 'google' ? 'googleId' : 'facebookId';
   const linked = await prisma.user.findFirst({ where: { [idField]: p.providerId, deletedAt: null } });
   if (linked) {
     if (linked.status === 'LOCKED') throw forbidden(linked.lockedReason ? `Tài khoản đã bị khoá: ${linked.lockedReason}` : 'Tài khoản đã bị khoá');
+    if (linked.mustChangePassword) await dropTemporaryPassword(linked.id);
     return { userId: linked.id, isNew: false };
   }
   if (!p.email) throw badRequest(`Tài khoản ${p.provider === 'google' ? 'Google' : 'Facebook'} chưa cấp quyền email. Hãy cho phép chia sẻ email hoặc đăng ký bằng email.`, 'OAUTH_NO_EMAIL');
@@ -76,10 +85,25 @@ export async function upsertOAuthUser(p: OAuthProfile): Promise<{ userId: string
   const byEmail = await prisma.user.findFirst({ where: { email: p.email, deletedAt: null } });
   if (byEmail) {
     if (byEmail.status === 'LOCKED') throw forbidden(byEmail.lockedReason ? `Tài khoản đã bị khoá: ${byEmail.lockedReason}` : 'Tài khoản đã bị khoá');
-    await prisma.user.update({
-      where: { id: byEmail.id },
-      data: { [idField]: p.providerId, emailVerifiedAt: byEmail.emailVerifiedAt ?? new Date(), avatarUrl: byEmail.avatarUrl ?? p.avatarUrl, status: byEmail.status === 'PENDING' ? 'ACTIVE' : byEmail.status },
-    });
+    // Chống chiếm tài khoản đăng ký trước (pre-hijacking): ai cũng đăng ký được bằng email của người khác mà không cần xác minh.
+    // Tài khoản email CHƯA xác minh mà có mật khẩu → khi chủ thật của email đăng nhập Google/Facebook (nhà cung cấp đã xác minh email):
+    // bỏ mật khẩu cũ + thu hồi mọi phiên, người đã đặt mật khẩu đó không vào được nữa. Chủ email đặt mật khẩu mới trong Cài đặt nếu muốn.
+    const untrusted = !byEmail.emailVerifiedAt && !!byEmail.passwordHash;
+    await prisma.$transaction([
+      prisma.user.update({
+        where: { id: byEmail.id },
+        data: {
+          [idField]: p.providerId,
+          emailVerifiedAt: new Date(),
+          avatarUrl: byEmail.avatarUrl ?? p.avatarUrl,
+          // PENDING (chờ duyệt) giữ nguyên — đăng nhập mạng xã hội không thay được bước duyệt tài khoản
+          // mật khẩu tạm quản trị viên cấp cũng bỏ: chủ email đã đăng nhập Google, không còn bị kẹt ở bước đổi mật khẩu tạm
+          ...(untrusted || byEmail.mustChangePassword ? { passwordHash: null, mustChangePassword: false } : {}),
+        },
+      }),
+      ...(untrusted ? [prisma.userToken.updateMany({ where: { userId: byEmail.id, revokedAt: null }, data: { revokedAt: new Date() } })] : []),
+    ]);
+    if (untrusted || byEmail.mustChangePassword) forgetLiveUser(byEmail.id);
     return { userId: byEmail.id, isNew: false };
   }
 

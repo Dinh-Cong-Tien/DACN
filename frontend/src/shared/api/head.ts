@@ -69,9 +69,23 @@ export type HeadComplaint = Complaint & {
   issue?: string;
   resolution?: string;
   messages: { from: string; text: string; at: string }[];
+  /** Phúc khảo: bản chấm chính thức (điểm hiệu lực) + tiêu chí để trưởng bộ môn chấm lại */
+  grading?: { id: string; criteria: { key: string; label: string }[]; scaleMax: number; scores: Record<string, number>; total: number; reviewStatus?: string };
 };
+/** Đồng thuận AI – giáo viên (thang 10): within1 = tỉ lệ lệch < 1 điểm, bias = GV − AI */
+export interface AiAgreement {
+  days: number;
+  n: number;
+  mae: number | null;
+  within1: number | null;
+  bias: number | null;
+  teachers: { id: string; name: string; n: number; mae: number | null; within1: number | null; bias: number | null }[];
+}
 export type HeadGradingReview = GradingReview & {
   taskTitle: string;
+  /** Lý do vào hàng kiểm định: lấy mẫu 10% / lệch AI ≥ 1 điểm */
+  reviewReason?: 'SAMPLE' | 'AI_GAP' | 'APPEAL';
+  aiTotal?: number;
   audioUrl?: string;
   teacherTotal: number;
   headTotal?: number;
@@ -104,6 +118,8 @@ export interface HeadTeacherDetail {
   sessions: SessionRow[];
   observations: ClassObservation[];
   review: { total: number; agreed: number; adjusted: number; pending: number; avgDeviation: number };
+  /** chỉ số chấm bài 90 ngày: thời gian trả bài trung vị (giờ), bài chờ chấm > 72 giờ, đồng thuận với AI (thang 10) */
+  metrics?: { graded90d: number; medianTurnaroundHours: number | null; backlogOver72h: number; aiPairs: number; aiMae: number | null; aiWithin1: number | null };
 }
 export type ReportRow = ClassReport & { examType: ExamType; completion: number; /** false = chưa điểm danh buổi nào */ hasAttendance?: boolean };
 export interface HeadReports {
@@ -269,6 +285,7 @@ export const headApi = {
   archiveQuestion: (id: string, archived: boolean) => api.post<QuestionRow>(`/head/question-bank/${id}/archive`, { archived }),
   question: (id: string) => api.get<QuestionRow & { passage: { id: string; title?: string; contentMd?: string; transcript?: string; audioUrl?: string; imageUrl?: string } | null }>(`/head/question-bank/${id}`),
   gradingReviews: () => api.get<HeadGradingReview[]>('/head/grading-reviews'),
+  aiAgreement: (days = 90) => api.get<AiAgreement>('/head/ai-agreement', { days }),
   gradingReview: (id: string) => api.get<HeadGradingReview>(`/head/grading-reviews/${id}`),
   decideReview: (id: string, b: { decision: 'AGREED' | 'ADJUSTED'; scores?: Record<string, number>; note?: string }) => api.post<HeadGradingReview>(`/head/grading-reviews/${id}`, b),
   observations: () => api.get<ClassObservation[]>('/head/observations'),
@@ -277,7 +294,7 @@ export const headApi = {
   cancelObservation: (id: string) => api.delete(`/head/observations/${id}`),
   complaints: () => api.get<HeadComplaint[]>('/head/complaints'),
   setComplaintStatus: (id: string, status: 'NEW' | 'IN_REVIEW' | 'RESOLVED') => api.patch<HeadComplaint>(`/head/complaints/${id}`, { status }),
-  replyComplaint: (id: string, b: { text: string; resolve?: boolean; accepted?: boolean }) => api.post<HeadComplaint>(`/head/complaints/${id}/reply`, b),
+  replyComplaint: (id: string, b: { text: string; resolve?: boolean; accepted?: boolean; scores?: Record<string, number> }) => api.post<HeadComplaint>(`/head/complaints/${id}/reply`, b),
   assignments: (q: { classId?: string; status?: string; q?: string } = {}) => api.get<OversightAssignment[]>('/head/assignments', q),
   assignment: (id: string) => api.get<OversightAssignmentDetail>(`/head/assignments/${id}`),
   results: (q: ResultQuery) => api.get<ResultPage>('/head/results', q),

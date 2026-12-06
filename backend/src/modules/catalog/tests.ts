@@ -1,9 +1,11 @@
-import { Router } from 'express';
+import { Router, type Request } from 'express';
 import { z } from 'zod';
 import type { ExamPart, Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
-import { optionalAuth } from '../../core/auth';
-import { handler, notFound, parse } from '../../core/http';
+import { auth, optionalAuth } from '../../core/auth';
+import { forbidden, handler, notFound, parse } from '../../core/http';
+import { planOf } from '../../core/dto';
+import { limits, rateLimit } from '../../middleware/rate-limit';
 import { isUuid } from './courses';
 import { completedAttempts } from './counts';
 import { byTitleNatural, PART_TITLE, partId, partsOf, sortPartIds, toPassage, toQuestion, toTestSummary, type QuestionWithPassage } from './mappers';
@@ -97,11 +99,12 @@ testsRouter.get(
  */
 testsRouter.get(
   '/tests/:idOrSlug/paper',
-  optionalAuth,
+  auth,
   handler(async (req) => {
     const q = parse(z.object({ parts: z.string().optional() }), req.query);
     const t = await findTest(String(req.params.idOrSlug));
     if (!t) throw notFound('Đề thi');
+    if (!t.isFree && (await planOf(req.user!.id)) !== 'VIP') throw forbidden('Đề này dành cho gói VIP');
     const wanted = q.parts ? q.parts.split(',').flatMap((p) => partsOf(p.trim())) : undefined;
     const links = await prisma.mockTestQuestion.findMany({
       where: { testId: t.id, ...(wanted ? { part: { in: wanted } } : {}) },
@@ -140,6 +143,7 @@ testsRouter.get(
  */
 testsRouter.get(
   '/practice/questions',
+  optionalAuth,
   handler(async (req) => {
     const q = parse(
       z.object({
@@ -183,14 +187,14 @@ testsRouter.get(
         total += Number(r.n);
       }
       const rows = await prisma.question.findMany({ where: { ...base, passageId: { in: pick } }, include: { passage: true }, orderBy: [{ passageId: 'asc' }, { orderInPassage: 'asc' }] });
-      return rows.map((r) => toQuestion(r, tags));
+      return (await withoutLocked(req, rows)).map((r) => toQuestion(r, tags));
     }
 
     const all = await prisma.question.findMany({ where: base, select: { id: true } });
     const chosen = shuffle(all.map((a) => a.id)).slice(0, q.limit);
     const rows = await prisma.question.findMany({ where: { id: { in: chosen } }, include: { passage: true } });
     const order = new Map(chosen.map((id, i) => [id, i]));
-    return rows.sort((a, b) => (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0)).map((r) => toQuestion(r, tags));
+    return (await withoutLocked(req, rows)).sort((a, b) => (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0)).map((r) => toQuestion(r, tags));
   })
 );
 
@@ -212,28 +216,58 @@ const answerOf = (correct: Prisma.JsonValue | null) => {
  * POST /catalog/practice/check { answers: [{ questionId, answer }] }
  * Chấm ngay từng câu ở chế độ luyện tập (không lưu lượt làm). Trả đáp án đúng + lời giải.
  */
+/** Khách chỉ được xem đáp án một bộ câu nhỏ mỗi lần — trang Làm thử lấy trọn passage (VSTEP: 3 + 15 câu) nên để dư 30 */
+const GUEST_CHECK_MAX = 30;
+
+/** Bỏ câu người hỏi không xem được đáp án (đang trong bài thi của chính họ / chỉ có trong đề VIP) — không phát câu luyện mà không chấm được */
+async function withoutLocked<T extends { id: string }>(req: Request, rows: T[]) {
+  const vip = req.user ? (await planOf(req.user.id)) === 'VIP' : false;
+  const locked = await lockedQuestionIds(rows.map((r) => r.id), vip, req.user?.id);
+  return locked.size ? rows.filter((r) => !locked.has(r.id)) : rows;
+}
+
+/**
+ * Câu không được lộ đáp án qua endpoint luyện tập:
+ *  - đang nằm trong một lượt thi chưa nộp (FULL / PRACTICE / bài giao). Endpoint công khai (khách gọi được) → xét lượt
+ *    của BẤT KỲ ai (`onlyUserId` bỏ trống); luồng đã đăng nhập (tạo phiên luyện, bookmark) → chỉ lượt của chính người đó. Chỉ tính lượt còn "sống" (bắt đầu trong 12 giờ) — lượt bỏ dở lâu không khoá câu mãi.
+ *  - chỉ xuất hiện trong đề VIP (không nằm trong đề miễn phí nào) mà người hỏi không có gói VIP.
+ */
+export async function lockedQuestionIds(ids: string[], vip: boolean, onlyUserId?: string) {
+  if (!ids.length) return new Set<string>();
+  const rows = await prisma.$queryRaw<{ id: string }[]>`
+    SELECT DISTINCT (e->>'questionId') AS id
+    FROM exam_attempts a, jsonb_array_elements(a.question_order) e
+    WHERE a.status = 'IN_PROGRESS' AND a.mode NOT IN ('PART_SESSION', 'DICTATION')
+      AND a.started_at > now() - interval '12 hours'
+      AND (${onlyUserId ?? null}::uuid IS NULL OR a.user_id = ${onlyUserId ?? null}::uuid)
+      AND (e->>'questionId') = ANY(${ids}::text[])
+    UNION
+    SELECT m.question_id::text AS id
+    FROM mock_test_questions m JOIN mock_tests t ON t.id = m.test_id
+    WHERE ${!vip} AND m.question_id::text = ANY(${ids}::text[])
+    GROUP BY m.question_id
+    HAVING bool_and(NOT t.is_free)`;
+  return new Set(rows.map((r) => r.id));
+}
+
 testsRouter.post(
   '/practice/check',
+  optionalAuth,
+  // khách: theo IP, ít lượt; học viên: theo tài khoản — chặn script quét cả ngân hàng câu lấy đáp án
+  rateLimit('practice-check-guest', limits.practiceCheckGuest, { onlyGuest: true }),
+  rateLimit('practice-check', limits.practiceCheck, { key: (req) => req.user?.id ?? 'guest' }),
   handler(async (req) => {
     const body = parse(
       z.object({ answers: z.array(z.object({ questionId: z.string().uuid(), answer: z.union([z.string(), z.array(z.string())]).nullable() })).min(1).max(200) }),
       req.body
     );
-    const rows = await prisma.question.findMany({ where: { id: { in: body.answers.map((a) => a.questionId) }, deletedAt: null }, include: { passage: { select: { transcript: true } } } });
+    if (!req.user && body.answers.length > GUEST_CHECK_MAX) throw forbidden('Đăng nhập để luyện tập nhiều câu hơn');
+    const rows = await prisma.question.findMany({ where: { id: { in: body.answers.map((a) => a.questionId) }, deletedAt: null, status: 'PUBLISHED' }, include: { passage: { select: { transcript: true } } } });
     const byId = new Map(rows.map((r) => [r.id, r]));
-    // Câu đang nằm trong một lượt thi chưa nộp (trừ phiên luyện Part — vốn đã có đáp án) → không trả đáp án / lời giải / script,
-    // tránh lấy mã câu từ đề đang làm rồi gọi endpoint công khai này để xem đáp án
-    const ids = rows.map((r) => r.id);
-    const locked = new Set(
-      ids.length
-        ? (
-            await prisma.$queryRaw<{ id: string }[]>`
-              SELECT DISTINCT (e->>'questionId') AS id
-              FROM exam_attempts a, jsonb_array_elements(a.question_order) e
-              WHERE a.status = 'IN_PROGRESS' AND a.mode <> 'PART_SESSION' AND (e->>'questionId') = ANY(${ids}::text[])`
-          ).map((r) => r.id)
-        : []
-    );
+    const vip = req.user ? (await planOf(req.user.id)) === 'VIP' : false;
+    // đã đăng nhập: chỉ khoá câu trong bài thi CHÍNH MÌNH đang làm (khoá theo lượt thi của mọi người làm hỏng luyện tập của người khác);
+    // khách: xét mọi lượt thi đang diễn ra (người đang thi mở tab ẩn danh tra đáp án)
+    const locked = await lockedQuestionIds(rows.map((r) => r.id), vip, req.user?.id);
     return body.answers.map((a) => {
       const qn = byId.get(a.questionId);
       if (!qn || locked.has(qn.id)) return { questionId: a.questionId, isCorrect: false, correctAnswer: null, explanation: null };

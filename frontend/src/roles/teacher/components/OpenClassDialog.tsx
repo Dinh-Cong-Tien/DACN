@@ -31,7 +31,7 @@ export const OpenClassDialog: React.FC<{ open: boolean; course?: string; onClose
       {
         onSuccess: (c) => {
           onClose();
-          toast.success(`Đã mở lớp ${c.code}`, `${c.schedule} · học viên nhập mã ${c.code} để vào lớp`);
+          toast.success(`Đã mở lớp ${c.code}`, `${c.schedule} · học viên nhập mã mời ${c.inviteCode ?? c.code} để vào lớp`);
         },
         onError: (e) => setError(errorMessage(e)),
       }

@@ -138,6 +138,7 @@ export const AdminSupportPage: React.FC = () => {
                         </span>
                         <span>· {CATEGORY[t.category]}</span>
                         {t.priority !== 'NORMAL' && <span className={cn('rounded px-1.5 py-0.5 font-semibold', PRIORITY[t.priority].cls)}>{PRIORITY[t.priority].label}</span>}
+                        {t.overdue && <span className="rounded bg-rose-50 px-1.5 py-0.5 font-semibold text-rose-700" title={t.dueAt ? `Hạn ${new Date(t.dueAt).toLocaleString('vi-VN')}` : undefined}>Quá hạn SLA</span>}
                       </div>
                     </div>
                   </button>

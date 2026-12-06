@@ -1,11 +1,12 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { AiFeedbackPanel } from '@/shared/components/ai/AiFeedbackPanel';
 import { useNavigate, useParams } from 'react-router-dom';
-import { Mic } from 'lucide-react';
+import { Bot, Mic } from 'lucide-react';
+import { useAiStatus } from '@/shared/api/aiGrading';
 import { useDocumentTitle } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
 import { errorMessage } from '@/shared/api/client';
-import { teacherApi, useGradingQueue, useTeacherMutation, type GradingCriterion } from '@/shared/api/teacher';
+import { bandOf, teacherApi, useGradingQueue, useTeacherMutation, type GradingCriterion } from '@/shared/api/teacher';
 import type { Submission } from '@/shared/types';
 import { cn, formatDateTime } from '@/shared/utils';
 import { Avatar } from '@/shared/components/ui';
@@ -37,6 +38,31 @@ export const TeacherGradingPage: React.FC = () => {
   const [feedback, setFeedback] = useState('');
   const grade = useTeacherMutation((v: { id: string; criteria: Record<string, number>; feedback: string; release: boolean }) => teacherApi.grade(v.id, { criteria: v.criteria, feedback: v.feedback || null, release: v.release }));
 
+  // AI chấm trước: các bài đang chờ chưa có bản chấm AI → giáo viên chỉ cần duyệt / chỉnh điểm
+  const { data: aiStatus } = useAiStatus();
+  const [pregrading, setPregrading] = useState(false);
+  const waitingAi = subs.filter((s) => s.status !== 'GRADED' && !(s as Submission & { ai?: unknown }).ai).length;
+  const pregrade = async () => {
+    setPregrading(true);
+    try {
+      let r = await teacherApi.aiPregrade({ limit: 10 });
+      // chạy nền phía máy chủ → hỏi tiến độ tới khi xong (tối đa ~5 phút)
+      for (let i = 0; r.running && i < 150; i++) {
+        await new Promise((ok) => setTimeout(ok, 2000));
+        r = (await teacherApi.aiPregradeStatus()) ?? { ...r, running: false };
+        if (i % 3 === 2) void refetch();
+      }
+      if (r.running) return void toast.info('AI vẫn đang chấm', `Đã xong ${r.graded}/${r.total} bài — tải lại trang sau ít phút.`);
+      if (r.failed.length) toast.warning(`AI đã chấm ${r.graded} bài, lỗi ${r.failed.length} bài`, r.failed[0].error);
+      else toast.success(`AI đã chấm trước ${r.graded} bài`, r.remaining ? `Còn ${r.remaining} bài chờ — bấm tiếp để chấm.` : 'Mở từng bài để duyệt điểm gợi ý.');
+      void refetch();
+    } catch (e) {
+      toast.error('AI chưa chấm được', errorMessage(e));
+    } finally {
+      setPregrading(false);
+    }
+  };
+
   const inTab = (s: Submission) => (tab === 'GRADED' ? s.status === 'GRADED' : s.status !== 'GRADED');
   const list = subs.filter(inTab).sort((a, b) => a.submittedAt.localeCompare(b.submittedAt));
   const selected = useMemo(() => subs.find((s) => s.id === submissionId) ?? list[0], [subs, submissionId, list]);
@@ -65,7 +91,12 @@ export const TeacherGradingPage: React.FC = () => {
           toast.success(release ? 'Đã trả bài' : 'Đã lưu nháp điểm', `${cur.studentName} · ${avg}/10${release ? ' · học viên nhận được thông báo' : ''}${r.reviewSampled ? ' · bài được chọn để trưởng bộ môn kiểm định' : ''}`);
           if (release && nextSub && tab === 'TODO') go(nextSub.id);
         },
-        onError: (e) => toast.error('Không lưu được điểm', errorMessage(e)),
+        onError: (e) => {
+          // bài vừa bị khoá (kiểm định / phúc khảo) → tải lại để hiện trạng thái khoá
+          const code = (e as { code?: string })?.code;
+          if (code === 'REVIEW_LOCKED' || code === 'APPEAL_OPEN' || code === 'SUPERSEDED') void refetch();
+          toast.error('Không lưu được điểm', errorMessage(e));
+        },
       }
     );
   };
@@ -75,7 +106,18 @@ export const TeacherGradingPage: React.FC = () => {
 
   return (
     <div className="space-y-6">
-      <TPageHead eyebrow="Giảng dạy" title="Bàn chấm bài" sub="Bài Viết và bài Nói học viên nộp từ bài tập được giao. Bài trắc nghiệm, ngữ pháp, từ vựng được chấm tự động." />
+      <TPageHead
+        eyebrow="Giảng dạy"
+        title="Bàn chấm bài"
+        sub="Bài Viết và bài Nói học viên nộp từ bài tập được giao. Bài trắc nghiệm, ngữ pháp, từ vựng được chấm tự động."
+        actions={
+          aiStatus?.enabled && waitingAi > 0 ? (
+            <TBtn icon={<Bot />} disabled={pregrading} onClick={() => void pregrade()} title="AI chấm nháp theo rubric (tối đa 10 bài / lần) — điểm chỉ là gợi ý, bạn duyệt rồi mới trả điểm">
+              {pregrading ? 'AI đang chấm…' : `AI chấm trước ${Math.min(10, waitingAi)}/${waitingAi} bài`}
+            </TBtn>
+          ) : undefined
+        }
+      />
 
       <div className="grid items-start gap-6 lg:grid-cols-[320px_minmax(0,1fr)]">
         <Panel flush className="lg:sticky lg:top-20">
@@ -103,8 +145,8 @@ export const TeacherGradingPage: React.FC = () => {
                         {s.score !== undefined ? <span className="text-[13px] tabular-nums text-slate-700">{s.score}</span> : <span className="shrink-0 text-[12px] text-slate-500">{s.type === 'ESSAY' ? 'Viết' : 'Nói'}</span>}
                       </span>
                       <span className="block truncate text-[12px] text-slate-500">{s.assignmentTitle}</span>
-                      <span className={cn('block text-[12px]', s.status === 'LATE' ? 'text-rose-600' : 'text-slate-400')}>
-                        {s.status === 'LATE' ? 'Nộp muộn · ' : ''}
+                      <span className={cn('block text-[12px]', s.status === 'LATE' || s.late ? 'text-rose-600' : 'text-slate-400')}>
+                        {s.status === 'LATE' || s.late ? 'Nộp muộn · ' : ''}
                         {s.submittedAt ? formatDateTime(s.submittedAt) : ''}
                       </span>
                     </span>
@@ -158,7 +200,7 @@ export const TeacherGradingPage: React.FC = () => {
 
             {selected.ai && (
               <div className="space-y-2">
-                <AiFeedbackPanel data={selected.ai} compact title="Gợi ý chấm của AI (Gemini)" />
+                <AiFeedbackPanel data={selected.ai} compact text={selected.type === 'ESSAY' ? selected.content ?? undefined : undefined} title="Gợi ý chấm của AI (Gemini)" />
                 {criteria.length > 0 && (
                   <button
                     type="button"
@@ -183,6 +225,12 @@ export const TeacherGradingPage: React.FC = () => {
                     <div className="min-w-0">
                       <p className="text-sm font-medium text-slate-900">{c.label}</p>
                       <p className="text-[12px] text-slate-500">{c.desc}</p>
+                      {/* mô tả mức điểm đang chọn — chấm theo cùng thang mô tả với AI và trưởng bộ môn */}
+                      {bandOf(c.bands, scores[c.key]) && (
+                        <p className="mt-0.5 text-[12px] text-indigo-700">
+                          Mức {bandOf(c.bands, scores[c.key])!.min}–{bandOf(c.bands, scores[c.key])!.max}: {bandOf(c.bands, scores[c.key])!.text}
+                        </p>
+                      )}
                     </div>
                     <select value={scores[c.key] ?? ''} onChange={(e) => setScores((s) => ({ ...s, [c.key]: Number(e.target.value) }))} className={cn(inputCls, 'w-24 text-right tabular-nums')} aria-label={c.label}>
                       <option value="" disabled>
@@ -215,11 +263,19 @@ export const TeacherGradingPage: React.FC = () => {
                 ))}
               </div>
 
+              {selected.locked && (
+                <p className="mt-5 rounded-md bg-amber-50 px-4 py-3 text-[13px] text-amber-800">
+                  Bài đã được trưởng bộ môn kiểm định / phúc khảo — điểm đã chốt, không chấm lại được. Cần sửa điểm: đề nghị trưởng bộ môn xử lý qua phúc khảo.
+                </p>
+              )}
+              {!selected.locked && selected.draft && (
+                <p className="mt-5 rounded-md bg-slate-50 px-4 py-2 text-[12px] text-slate-600">Đang mở bản nháp — học viên vẫn thấy điểm đã trả trước đó cho tới khi bạn bấm “Cập nhật điểm”.</p>
+              )}
               <div className="mt-5 flex justify-end gap-2 border-t border-slate-200 pt-4">
-                <TBtn onClick={() => save(false)} disabled={grade.isPending}>
+                <TBtn onClick={() => save(false)} disabled={grade.isPending || !!selected.locked}>
                   Lưu nháp
                 </TBtn>
-                <TBtn variant="primary" onClick={() => save(true)} disabled={grade.isPending}>
+                <TBtn variant="primary" onClick={() => save(true)} disabled={grade.isPending || !!selected.locked}>
                   {grade.isPending ? 'Đang lưu…' : selected.status === 'GRADED' ? 'Cập nhật điểm' : 'Trả bài'}
                 </TBtn>
               </div>

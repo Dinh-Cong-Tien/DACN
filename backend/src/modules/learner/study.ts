@@ -5,9 +5,12 @@ import { z } from 'zod';
 import type { MistakeCause, Prisma, SrsCard, Word } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { badRequest, forbidden, handler, me, notFound, parse } from '../../core/http';
-import { correctKeyOf, feToParts, fsrsSchedule, recordActivity, reviewStatusOf, selectedKeyOf, toIQuestion } from './learner.shared';
+import { PART_NAME, partToFe, srsDueWhere, MISTAKE_RETRY_TO_RESOLVE, recordMistakeRetry, correctKeyOf, feToParts, fsrsSchedule, recordActivity, reviewStatusOf, vnDate, VN_OFFSET, selectedKeyOf, toIQuestion } from './learner.shared';
 import { evaluateAchievements } from './progress';
 import { dueCourseCards } from './course-cards';
+import { assertActiveMember, assertWorkable, toAssignmentScale } from './assignment-rules';
+import { lockedQuestionIds } from '../catalog/tests';
+import { planOf } from '../../core/dto';
 
 export const studyRouter = Router();
 
@@ -17,6 +20,7 @@ const SOURCE_LABEL: Record<string, string> = { MOCK_TEST: 'Đề thi thử', PRA
 // ---------------- Mistake DTO ----------------
 const mistakeInclude = {
   question: { include: { passage: true } },
+  tag: { select: { id: true, name: true } },
   lastAttempt: { include: { test: { select: { title: true } } } },
   srsCardMistakes: true,
 } satisfies Prisma.MistakeEntryInclude;
@@ -34,11 +38,63 @@ function toMistake(m: MistakeRow) {
     date: m.lastWrongAt.toISOString(),
     count: m.wrongCount,
     isResolved: m.isResolved,
+    /** Số lần làm lại đúng (cách ngày) / số lần cần để tự gỡ */
+    retry: { done: m.correctStreak, need: MISTAKE_RETRY_TO_RESOLVE },
+    resolvedBy: m.resolvedBy ?? undefined,
     nextReviewAt: (card?.nextReviewAt ?? m.lastWrongAt).toISOString(),
     note: m.note ?? undefined,
     cardId: card?.id,
+    /** nhóm trong sổ lỗi: theo chủ điểm (tag) nếu có, không thì theo Part */
+    group: m.tag ? { key: `tag:${m.tag.id}`, label: m.tag.name } : { key: `part:${partToFe(m.question.part)}`, label: PART_NAME[partToFe(m.question.part)] ?? partToFe(m.question.part) },
   };
 }
+
+/**
+ * Luyện câu TƯƠNG TỰ lỗi sai: cùng chủ điểm (tag) của các lỗi được chọn (không có tag → cùng Part), độ khó gần độ khó TB
+ * của câu đã sai (|irt_b − b̄| nhỏ nhất, chọn ngẫu nhiên trong nhóm gần), bỏ câu đang nằm trong sổ lỗi, câu đã làm 14 ngày qua
+ * và câu bị khoá (đề VIP khi chưa có gói / đề đang thi dở). Trả questionIds → client mở phiên luyện (POST /attempts questionIds).
+ */
+studyRouter.post(
+  '/mistakes/similar',
+  handler(async (req) => {
+    const userId = me(req).id;
+    const b = parse(z.object({ mistakeIds: z.array(z.string().uuid()).min(1).max(50).optional(), groupKey: z.string().max(80).optional(), count: z.number().int().min(3).max(20).default(10) }), req.body);
+    if (!b.mistakeIds && !b.groupKey) throw badRequest('Chọn lỗi sai hoặc nhóm lỗi để luyện');
+    const tagKey = b.groupKey?.startsWith('tag:') ? b.groupKey.slice(4) : undefined;
+    const partKey = b.groupKey?.startsWith('part:') ? b.groupKey.slice(5) : undefined;
+    const seeds = await prisma.mistakeEntry.findMany({
+      where: {
+        userId,
+        ...(b.mistakeIds ? { id: { in: b.mistakeIds } } : tagKey ? { tagId: tagKey, isResolved: false } : { tagId: null, isResolved: false, question: { part: { in: feToParts(partKey ?? 'PART_5') } } }),
+      },
+      select: { tagId: true, question: { select: { id: true, part: true, examType: true, irtB: true, tagIds: true } } },
+      take: 50,
+    });
+    if (!seeds.length) throw notFound('Lỗi sai');
+    const tags = [...new Set(seeds.flatMap((s) => (s.tagId ? [s.tagId] : s.question.tagIds)))];
+    const parts = [...new Set(seeds.map((s) => s.question.part))];
+    const examType = seeds[0].question.examType;
+    const bMean = seeds.reduce((a, s) => a + Number(s.question.irtB), 0) / seeds.length;
+    const pool = await prisma.$queryRaw<{ id: string; b: number }[]>`
+      SELECT q.id::text, q.irt_b::float8 AS b FROM questions q
+      WHERE q.status = 'PUBLISHED' AND q.deleted_at IS NULL AND q.exam_type::text = ${examType}
+        AND q.type::text NOT IN ('ESSAY', 'SPEAKING_RESPONSE')
+        AND (${tags.length > 0} AND q.tag_ids && ${tags}::uuid[] OR ${tags.length === 0} AND q.part::text = ANY(${parts}::text[]))
+        AND NOT EXISTS (SELECT 1 FROM mistake_entries m WHERE m.user_id = ${userId}::uuid AND m.question_id = q.id)
+        AND NOT EXISTS (SELECT 1 FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id
+                        WHERE e.user_id = ${userId}::uuid AND a.question_id = q.id AND a.answered_at > now() - interval '14 days')
+      ORDER BY abs(q.irt_b::float8 - ${bMean}) LIMIT ${b.count * 4}`;
+    const locked = await lockedQuestionIds(pool.map((p) => p.id), (await planOf(userId)) === 'VIP', userId);
+    const free = pool.filter((p) => !locked.has(p.id));
+    for (let i = free.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [free[i], free[j]] = [free[j], free[i]];
+    }
+    const questionIds = free.slice(0, b.count).map((p) => p.id);
+    if (!questionIds.length) throw badRequest('Chưa có câu tương tự chưa làm — hãy ôn lại các lỗi trong sổ', 'NO_SIMILAR');
+    return { questionIds, basis: tags.length ? 'TAG' : 'PART', targetB: Math.round(bMean * 100) / 100 };
+  })
+);
 
 studyRouter.get(
   '/mistakes',
@@ -70,6 +126,8 @@ studyRouter.patch(
     const body = parse(z.object({ note: z.string().max(2000).nullable().optional(), cause: z.enum(CAUSES).optional(), isResolved: z.boolean().optional() }), req.body);
     const m = await prisma.mistakeEntry.findUnique({ where: { id: pid(req) } });
     if (!m || m.userId !== me(req).id) throw notFound('Lỗi sai');
+    // đặt lại đúng trạng thái đang có → không đụng mốc / cách gỡ (bấm "Đã hiểu" trên lỗi đã tự gỡ không biến RETRY thành USER)
+    if (body.isResolved === m.isResolved) body.isResolved = undefined;
     const updated = await prisma.mistakeEntry.update({
       where: { id: m.id },
       data: {
@@ -78,6 +136,9 @@ studyRouter.patch(
         causeSource: body.cause ? 'USER' : undefined,
         isResolved: body.isResolved,
         resolvedAt: body.isResolved === undefined ? undefined : body.isResolved ? new Date() : null,
+        // tự bấm "Đã hiểu": gỡ khỏi sổ nhưng KHÔNG tính là làm lại (việc hôm nay, lộ trình chỉ đếm làm lại thật)
+        resolvedBy: body.isResolved === undefined ? undefined : body.isResolved ? 'USER' : null,
+        ...(body.isResolved === false ? { correctStreak: 0, lastCorrectAt: null } : {}),
       },
       include: mistakeInclude,
     });
@@ -230,18 +291,20 @@ studyRouter.get(
     const userId = me(req).id;
     const { limit } = parse(z.object({ limit: z.coerce.number().int().min(1).max(200).default(50) }), req.query);
     const now = new Date();
+    // thẻ của lỗi sai đã gỡ không còn đến hạn (gỡ bằng tay / hiệu đính đáp án / dữ liệu cũ)
+    const live = { OR: [{ mistakeId: null }, { mistake: { isResolved: false } }] };
     const cards = await prisma.srsCard.findMany({
-      where: { userId, status: { not: 'SUSPENDED' }, nextReviewAt: { lte: now } },
+      where: srsDueWhere(userId, now),
       include: { word: { include: { topic: { select: { name: true } } } }, mistake: { include: mistakeInclude } },
       orderBy: { nextReviewAt: 'asc' },
       take: limit,
     });
-    const dueWhere = { userId, status: { not: 'SUSPENDED' as const }, nextReviewAt: { lte: now } };
+    const dueWhere = srsDueWhere(userId, now);
     // Đếm đủ số thẻ đến hạn (danh sách chỉ trả `limit` thẻ) — các trang hiện tổng phải dùng số này
     const [srsDue, dueMistakes, upcoming, courses] = await Promise.all([
       prisma.srsCard.count({ where: dueWhere }),
       prisma.srsCard.count({ where: { ...dueWhere, mistakeId: { not: null } } }),
-      prisma.srsCard.count({ where: { userId, status: { not: 'SUSPENDED' }, nextReviewAt: { gt: now, lte: new Date(now.getTime() + 7 * 86400_000) } } }),
+      prisma.srsCard.count({ where: { userId, status: { not: 'SUSPENDED' }, nextReviewAt: { gt: now, lte: new Date(now.getTime() + 7 * 86400_000) }, ...live } }),
       dueCourseCards(userId, now.getTime()),
     ]);
     // Một hàng "Hôm nay cần ôn": câu sai + sổ từ (SRS) + flashcard khoá học (theo buổi)
@@ -284,6 +347,14 @@ studyRouter.post(
     if (!card && body.wordId) card = await prisma.srsCard.create({ data: { userId, wordId: body.wordId } });
     if (!card) throw notFound('Thẻ ôn tập');
     if (card.userId !== userId) throw forbidden();
+    // Thẻ lỗi sai: mỗi lần trả lời là một lần LÀM LẠI (luật tự gỡ có giãn cách riêng) — tính cả khi ôn trước hạn (luyện lỗi sai)
+    if (card.mistakeId) await recordMistakeRetry(prisma, userId, [card.mistakeId], body.quality >= 3);
+    // Ôn TRƯỚC hạn (thẻ đã ôn, còn > 20 phút mới đến hạn): không đổi lịch, không tính lượt ôn, không cộng XP
+    // (bấm ôn lại liên tục không farm được XP / không đẩy lịch ôn ra xa sai) — 20 phút cho bước học lại trong phiên
+    if (card.lastReviewedAt && card.nextReviewAt.getTime() > Date.now() + 20 * 60_000) {
+      const fresh = card.mistakeId ? await prisma.srsCard.findUniqueOrThrow({ where: { id: card.id } }) : card;
+      return { cardId: card.id, status: reviewStatusOf(card.status), intervalDays: card.intervalDays, easeFactor: Number(card.easeFactor), repetitions: card.repetitions, nextReviewAt: card.nextReviewAt.toISOString(), early: true as const, ...(fresh.status === 'MASTERED' ? { status: reviewStatusOf(fresh.status) } : {}) };
+    }
 
     // FSRS-5: thẻ cũ (chưa có stability) được chuyển từ SM-2 ở lần ôn này
     const next = fsrsSchedule(
@@ -310,9 +381,12 @@ studyRouter.post(
         data: { cardId: c.id, userId, quality: body.quality, prevInterval: card!.intervalDays, newInterval: next.intervalDays, newEase: next.easeFactor, responseMs: body.responseMs },
       });
       if (c.mistakeId) {
-        if (next.status === 'MASTERED') await tx.mistakeEntry.update({ where: { id: c.mistakeId }, data: { isResolved: true, resolvedAt: new Date() } });
+        if (next.status === 'MASTERED') await tx.mistakeEntry.updateMany({ where: { id: c.mistakeId, isResolved: false }, data: { isResolved: true, resolvedAt: new Date(), resolvedBy: 'REVIEW' } });
+        // lỗi vừa tự gỡ do làm lại đúng → thẻ thôi đến hạn (lịch FSRS không kéo thẻ của lỗi đã gỡ quay lại)
+        else if ((await tx.mistakeEntry.findUnique({ where: { id: c.mistakeId }, select: { isResolved: true } }))?.isResolved)
+          await tx.srsCard.update({ where: { id: c.id }, data: { status: 'MASTERED' } });
       }
-      await recordActivity(tx, userId, { cards: 1, xp: body.quality >= 3 ? 2 : 1 });
+      await recordActivity(tx, userId, { cards: 1, xp: body.quality >= 3 ? 2 : 1, source: 'CARDS' });
       return c;
     });
     if (next.status === 'MASTERED') await evaluateAchievements(userId).catch(() => undefined);
@@ -369,32 +443,50 @@ studyRouter.post(
     if (!ref.length) throw badRequest('Bài chưa có đáp án');
     const { matched, diff } = diffWords(ref, norm(body.typedText));
     const accuracy = Math.round((matched / ref.length) * 1000) / 10;
+    const now = new Date();
     const at = await prisma.$transaction(async (tx) => {
+      // khoá theo học viên: các lần nộp song song tính phút / XP tuần tự
+      await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`dictation:${userId}`}))`;
+      const dayStart = new Date(vnDate().getTime() - VN_OFFSET); // 00:00 giờ VN hôm nay
+      const [last, doneToday] = await Promise.all([
+        tx.examAttempt.findFirst({ where: { userId, mode: 'DICTATION' }, orderBy: { submittedAt: 'desc' }, select: { submittedAt: true } }),
+        tx.examAttempt.count({ where: { userId, mode: 'DICTATION', passageId: p.id, submittedAt: { gte: dayStart } } }),
+      ]);
+      // Phút học: không vượt thời gian THẬT đã trôi từ lần nộp trước (timeSpentSec do trình duyệt gửi) — gọi lặp không cộng được 600 phút / lần
+      const elapsedSec = last?.submittedAt ? (now.getTime() - last.submittedAt.getTime()) / 1000 : Infinity;
+      const spentSec = Math.max(0, Math.min(body.timeSpentSec ?? 60, elapsedSec, 3600));
+      // XP: lần nộp ĐẦU của bài này trong ngày (làm lại để luyện tai vẫn lưu lịch sử, không cộng XP)
+      const xp = doneToday === 0 ? Math.round(accuracy / 10) : 0;
       const a = await tx.examAttempt.create({
         data: {
           userId,
           passageId: p.id,
           mode: 'DICTATION',
           status: 'COMPLETED',
-          submittedAt: new Date(),
-          timeSpentSec: body.timeSpentSec ?? 0,
+          submittedAt: now,
+          timeSpentSec: Math.round(spentSec),
           correctCount: matched,
           totalCount: Math.min(ref.length, 32767),
           scoreTotal: accuracy,
           resultDetail: { typedText: body.typedText, diff, replays: body.replays ?? 0, segmentIndex: body.segmentIndex ?? null },
         },
       });
-      await recordActivity(tx, userId, { minutes: Math.max(1, Math.round((body.timeSpentSec ?? 60) / 60)), xp: Math.round(accuracy / 10) });
+      await recordActivity(tx, userId, { minutes: Math.round(spentSec / 60), xp, source: 'DICTATION' });
       // Bài chép chính tả giáo viên giao: chấm tự động theo % chép đúng (giữ điểm cao nhất nếu làm lại)
       if (body.assignmentId && body.segmentIndex === undefined) {
         const sub = await tx.assignmentSubmission.findUnique({ where: { assignmentId_studentId: { assignmentId: body.assignmentId, studentId: userId } }, include: { assignment: true } });
         const asg = sub?.assignment;
         if (!sub || !asg || asg.deletedAt || asg.type !== 'DICTATION' || asg.targetId !== p.id) throw badRequest('Bài tập chép chính tả không hợp lệ');
-        if (asg.status === 'CLOSED') throw badRequest('Bài tập đã đóng', 'CLOSED');
-        const now = new Date();
-        if (asg.dueAt && asg.dueAt < now && !asg.allowLate) throw badRequest('Đã quá hạn nộp', 'OVERDUE');
-        const best = Math.max(accuracy, sub.score === null ? 0 : Number(sub.score));
-        await tx.assignmentSubmission.update({ where: { id: sub.id }, data: { attemptId: a.id, submittedAt: now, status: 'GRADED', score: best, gradedAt: now } });
+        await assertActiveMember(tx, asg.classId, userId);
+        const { late } = assertWorkable(asg, now, sub);
+        // Bài giao tính LẦN NỘP ĐẦU: nộp xong mới thấy câu gốc → làm lại để lấy điểm cao hơn là chép đáp án
+        if (sub.score === null) {
+          // where score = null: 2 lần nộp song song → chỉ lần đầu được ghi; % chép đúng quy về thang bài giao
+          await tx.assignmentSubmission.updateMany({
+            where: { id: sub.id, score: null },
+            data: { attemptId: a.id, submittedAt: now, status: 'GRADED', score: toAssignmentScale(accuracy, 100, asg.maxScore), gradedAt: now, isLate: late },
+          });
+        }
       }
       return a;
     });

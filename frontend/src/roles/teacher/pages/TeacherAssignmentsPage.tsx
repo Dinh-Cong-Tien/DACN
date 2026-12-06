@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ExternalLink, Pencil, Plus } from 'lucide-react';
+import { BarChart3, ExternalLink, Pencil, Plus } from 'lucide-react';
 import { useLocation, useSearchParams } from 'react-router-dom';
 import { useDocumentTitle } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
@@ -11,8 +11,11 @@ import { assignmentHref, assignmentKindLabel, cn, formatDateTime } from '@/share
 import { ConfirmDialog, Input, Modal, Textarea } from '@/shared/components/ui';
 import { Figures, Meter, Panel, Status, TBtn, TPageHead, TTabs, inputCls, tbl, type StatusTone } from '../components/TeacherKit';
 import { AssignDialog } from '../components/AssignDialog';
+import { ItemAnalysisDialog } from '../components/ItemAnalysisDialog';
 import { TError, TLoading } from '../components/TeacherState';
 
+/** Bài giao có câu trắc nghiệm chấm tự động → phân tích câu hỏi được */
+const OBJECTIVE_TYPES: Assignment['type'][] = ['MOCK_TEST', 'PRACTICE', 'GRAMMAR'];
 const STATUS: Record<Assignment['status'], [StatusTone, string]> = { OPEN: ['green', 'Đang mở'], CLOSED: ['gray', 'Đã đóng'], DRAFT: ['amber', 'Bản nháp'] };
 
 /** Điểm TB: đề full hiện theo thang điểm, bài luyện / ngữ pháp hiện số câu đúng */
@@ -32,6 +35,7 @@ export const TeacherAssignmentsPage: React.FC = () => {
   const remove = useTeacherMutation(teacherApi.deleteAssignment);
   const edit = useTeacherMutation((v: { id: string; title: string; dueDate: string | null; note: string | null }) => teacherApi.updateAssignment(v.id, { title: v.title, dueDate: v.dueDate, note: v.note }));
   const [editing, setEditing] = useState<{ id: string; title: string; due: string; note: string } | null>(null);
+  const [analysing, setAnalysing] = useState<TAssignment | null>(null);
   /** ISO → giá trị cho <input type="datetime-local"> theo giờ máy */
   const toLocalInput = (iso?: string) => {
     if (!iso) return '';
@@ -165,6 +169,7 @@ export const TeacherAssignmentsPage: React.FC = () => {
                       <td className={cn(tbl.td, 'whitespace-nowrap')}>
                         <p className="tabular-nums text-slate-700">{a.dueDate ? formatDateTime(a.dueDate) : 'Không hạn'}</p>
                         {late && <p className="text-[12px] text-rose-600">Đã quá hạn</p>}
+                        {a.openAt && new Date(a.openAt).getTime() > now && <p className="text-[12px] text-sky-700">Hẹn mở {formatDateTime(a.openAt)}</p>}
                       </td>
                       <td className={tbl.td}>
                         <span className="flex items-center gap-2">
@@ -192,6 +197,11 @@ export const TeacherAssignmentsPage: React.FC = () => {
                               {a.status === 'OPEN' ? 'Đóng' : 'Mở lại'}
                             </TBtn>
                           )}
+                          {OBJECTIVE_TYPES.includes(a.type) && a.submitted > 0 && (
+                            <button type="button" title="Phân tích câu hỏi" onClick={() => setAnalysing(a)} className="inline-flex h-8 w-8 items-center justify-center rounded-md text-slate-500 hover:bg-slate-900/[0.05] hover:text-slate-900">
+                              <BarChart3 className="h-4 w-4" />
+                            </button>
+                          )}
                           <button type="button" title="Sửa tên, hạn nộp, lời dặn" onClick={() => setEditing({ id: a.id, title: a.title, due: toLocalInput(a.dueDate), note: a.note ?? '' })} className="inline-flex h-8 w-8 items-center justify-center rounded-md text-slate-500 hover:bg-slate-900/[0.05] hover:text-slate-900">
                             <Pencil className="h-4 w-4" />
                           </button>
@@ -208,6 +218,8 @@ export const TeacherAssignmentsPage: React.FC = () => {
           </div>
         )}
       </Panel>
+
+      <ItemAnalysisDialog assignment={analysing} onClose={() => setAnalysing(null)} />
 
       <AssignDialog open={open} onClose={close} onSave={save} saving={create.isPending} initial={preset?.assign ? { target: preset.assign, classId: preset.classId } : undefined} />
 

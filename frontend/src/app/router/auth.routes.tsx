@@ -1,11 +1,14 @@
 import { RouteObject } from 'react-router-dom';
 import { AuthLayout } from '@/layouts/auth/AuthLayout';
 import { GuestGuard } from '../guards/GuestGuard';
-import { LoginPage } from '@/pages/auth/LoginPage';
-import { RegisterPage } from '@/pages/auth/RegisterPage';
-import { VerifyPage } from '@/pages/auth/VerifyPage';
-import { ForgotPasswordPage } from '@/pages/auth/ForgotPasswordPage';
-import { ResetPasswordPage } from '@/pages/auth/ResetPasswordPage';
+import { lazyPage } from './lazyPage';
+
+// Trang tải theo nhu cầu (mỗi trang một chunk) — xem lazyPage.tsx
+const LoginPage = lazyPage(() => import('@/pages/auth/LoginPage'), 'LoginPage');
+const RegisterPage = lazyPage(() => import('@/pages/auth/RegisterPage'), 'RegisterPage');
+const VerifyPage = lazyPage(() => import('@/pages/auth/VerifyPage'), 'VerifyPage');
+const ForgotPasswordPage = lazyPage(() => import('@/pages/auth/ForgotPasswordPage'), 'ForgotPasswordPage');
+const ResetPasswordPage = lazyPage(() => import('@/pages/auth/ResetPasswordPage'), 'ResetPasswordPage');
 
 export const authRoutes: RouteObject[] = [
   {

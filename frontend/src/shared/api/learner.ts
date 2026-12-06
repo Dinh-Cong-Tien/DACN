@@ -3,7 +3,7 @@
  * Hook TanStack Query; mutation tự invalidate các truy vấn liên quan.
  */
 import { useMutation, useQuery, useQueryClient, type QueryKey } from '@tanstack/react-query';
-import type { IMockTest, IQuestion } from '@toeic-vstep/shared';
+import type { ExamState, IMockTest, IQuestion } from '@toeic-vstep/shared';
 import type {
   Achievement,
   AppNotification,
@@ -42,14 +42,52 @@ export interface Goal {
   minutesPerDay: number;
   preferredSlot?: string | null;
 }
-export type GoalInput = Omit<Goal, 'id'>;
+export type GoalInput = Omit<Goal, 'id'> & { placementAttemptId?: string };
 export interface LearningPathDto {
   id: string;
   examType: ExamType;
   version: number;
+  /** PLACEMENT = sinh theo kết quả bài đầu vào */
+  generatedBy?: string;
+  /** điều chỉnh hằng tuần theo mức thành thạo gần nhất */
+  replan?: { at: string | null; notes: string[] } | null;
   progress: number;
   milestones: Milestone[];
 }
+
+// ---------- Bài kiểm tra đầu vào thích ứng (máy chủ chấm) ----------
+export interface PlacementStage {
+  attemptId: string;
+  examType: ExamType;
+  stage: 1 | 2;
+  stages: 2;
+  serverNow: string;
+  deadlineAt: string;
+  /** câu của chặng hiện tại — không kèm đáp án */
+  questions: IQuestion[];
+}
+export interface PlacementResult {
+  attemptId: string;
+  examType: ExamType;
+  theta: number;
+  se: number;
+  correct: number;
+  total: number;
+  score: number;
+  /** khoảng tin cậy 95% */
+  scoreLow: number;
+  scoreHigh: number;
+  level: string | null;
+  parts: { part: string; label: string; correct: number; total: number; pct: number }[];
+  weakParts: string[];
+  completedAt: string;
+}
+export const placementApi = {
+  start: (examType: ExamType) => api.post<PlacementStage>('/learner/placement', { examType }),
+  submitStage: (id: string, answers: { questionId: string; selectedKey: string | null }[]) =>
+    api.post<{ next?: PlacementStage; result?: PlacementResult }>(`/learner/placement/${id}/answers`, { answers }),
+  latest: (examType?: ExamType) => api.get<PlacementResult | null>('/learner/placement/latest', examType ? { examType } : undefined),
+};
 
 export interface AttemptAnswerDto {
   questionId: string;
@@ -68,6 +106,14 @@ export interface AttemptDto {
   timeLimitSec: number | null;
   timeSpentSec: number;
   setup: { mode: 'FULL' | 'PRACTICE'; parts: string[]; minutes: number | null };
+  /** chế độ thi thật — null: thi thường */
+  integrity?: { strict: boolean; tabSwitches: number; fullscreenExits: number } | null;
+  /** Giờ máy chủ lúc trả dữ liệu — bù lệch đồng hồ máy học viên */
+  serverNow?: string;
+  /** Đề full có giờ: hạn nộp theo máy chủ (thoát ra / tải lại trang vẫn tính giờ). null = luyện tập */
+  deadlineAt?: string | null;
+  /** Trạng thái phòng thi do máy chủ lưu (chế độ thi thật, khoá chặng, audio đã phát) */
+  examState?: ExamState | null;
   answers: AttemptAnswerDto[];
 }
 export interface PartResult {
@@ -81,7 +127,15 @@ export interface AttemptResult {
   summary: AttemptSummary & { mode?: string; status?: string };
   partResults: PartResult[] | null;
   cefr: string | null;
-  answers: (AttemptAnswerDto & { isCorrect: boolean | null; timeSpentMs: number; grading?: { totalScore: number; criteria: Record<string, number>; feedback?: string | null } })[];
+  answers: (AttemptAnswerDto & {
+    isCorrect: boolean | null;
+    timeSpentMs: number;
+    /** đáp án dùng để chấm câu này lúc nộp */
+    gradedKey?: string;
+    /** đáp án hiện tại nếu câu đã được hiệu đính sau đó (điểm cũ không đổi) */
+    revisedKey?: string;
+    grading?: { totalScore: number; criteria: Record<string, number>; feedback?: string | null; adjusted?: boolean; adjustNote?: string };
+  })[];
 }
 /** Câu hỏi trả từ API có thêm vài trường ngoài IQuestion */
 export type ApiQuestion = IQuestion & { translationVi?: string | null; audioUrl?: string; imageUrl?: string; taskConfig?: Record<string, unknown> };
@@ -90,6 +144,8 @@ export interface AttemptPayload {
   test: IMockTest;
   result?: AttemptResult;
   xpGained?: number;
+  /** nộp kèm bài giao: false = lượt này KHÔNG được tính vào bài giao (đã đóng / đã nộp trước / không còn trong lớp) */
+  assignmentAccepted?: boolean;
   /** true: máy chủ trả lại lượt đang làm dở cùng đề (chưa nộp) */
   resumed?: boolean;
 }
@@ -105,7 +161,11 @@ export interface StartAttemptInput {
   restart?: boolean;
   /** Làm trên các câu chỉ định (đề Viết/Nói tự luyện) */
   questionIds?: string[];
+  /** Chế độ thi thật (đề FULL có giờ) — máy chủ khoá chặng theo giờ */
+  strict?: boolean;
 }
+/** Tiến trình phòng thi gửi kèm khi lưu / nộp (máy chủ chỉ cho tăng) */
+export type ExamStateInput = Partial<Pick<ExamState, 'shiftSec' | 'lockBefore' | 'played'>>;
 export interface SaveAnswerItem {
   questionId: string;
   selectedKey?: string | null;
@@ -150,6 +210,8 @@ export interface ReviewResult {
   easeFactor: number;
   repetitions: number;
   nextReviewAt: string;
+  /** Ôn trước hạn: không đổi lịch, không tính lượt ôn / XP */
+  early?: true;
 }
 
 export type Confidence = 'LOW' | 'MEDIUM' | 'HIGH';
@@ -185,10 +247,60 @@ export interface ProgressDto {
     dailyGoalMinutes: number;
   };
 }
+/** GET /learner/today — kế hoạch hôm nay + tiến độ tới mục tiêu (backend: today.ts, pace.ts) */
+export type TodayTaskKind = 'REVIEW' | 'SESSION' | 'WEAK' | 'MISTAKES' | 'PATH' | 'TEST';
+export interface TodayTask {
+  id: string;
+  kind: TodayTaskKind;
+  title: string;
+  detail: string;
+  reason: string;
+  minutes: number;
+  to: string;
+  done: boolean;
+  optional?: boolean;
+}
+export type PaceStatus = 'NO_GOAL' | 'NO_DATA' | 'NO_DATE' | 'REACHED' | 'ON_TRACK' | 'BEHIND' | 'AT_RISK';
+export interface TodayPace {
+  exam: 'TOEIC' | 'VSTEP';
+  status: PaceStatus;
+  target: number | null;
+  targetLabel: string | null;
+  current: number | null;
+  currentSource: 'FULL' | 'PREDICTED' | null;
+  daysLeft: number | null;
+  targetDate: string | null;
+  history: { date: string; score: number }[];
+  gap: number | null;
+  weeksLeft: number | null;
+  needPerWeek: number | null;
+  ratePerWeek: number | null;
+  rateSource: 'HISTORY' | 'HOURS' | null;
+  projected: number | null;
+  minutesPerDayNeeded: number | null;
+}
+export interface TodayDto {
+  date: string;
+  restDay: boolean;
+  minutesGoal: number;
+  minutesDone: number;
+  tasks: TodayTask[];
+  extra: TodayTask[];
+  doneCount: number;
+  totalCount: number;
+  pace: TodayPace;
+  week: { minutes: number; goalMinutes: number; activeDays: number; goalDays: number };
+  streak: { current: number; freezes: number; atRisk: boolean; lastFrozen: string | null };
+}
+
+export type LeagueKey = 'BRONZE' | 'SILVER' | 'GOLD' | 'PLATINUM' | 'DIAMOND';
 export interface LeaderboardDto {
   period: 'week' | 'month' | 'all';
-  entries: (LeaderboardEntry & { isMe?: boolean; avatarUrl?: string })[];
+  scope?: 'all' | 'league';
+  entries: (LeaderboardEntry & { isMe?: boolean; avatarUrl?: string; league?: LeagueKey })[];
   myRank: number | null;
+  /** giải đấu tuần (theo XP tuần trước) + XP tuần này cần để lên giải kế / giữ giải */
+  league?: { key: LeagueKey; label: string; weekPoints: number; next: { key: LeagueKey; label: string; need: number } | null; keepNeed: number } | null;
 }
 
 export type ClassRoomDto = ClassRoom & { room?: string; level?: string; description?: string; teacherAvatarUrl?: string; teacherEmail?: string };
@@ -265,6 +377,7 @@ const K = {
   mistakes: ['learner', 'mistakes'] as QueryKey,
   review: ['learner', 'review'] as QueryKey,
   progress: ['learner', 'progress'] as QueryKey,
+  today: ['learner', 'today'] as QueryKey,
   achievements: ['learner', 'achievements'] as QueryKey,
   leaderboard: (p: string) => ['learner', 'leaderboard', p] as QueryKey,
   classes: ['learner', 'classes'] as QueryKey,
@@ -283,7 +396,8 @@ const useAuthed = () => !!useAuthStore((s) => s.user && s.token);
 
 // ---------- Mục tiêu & lộ trình ----------
 export const useGoal = () => useQuery({ queryKey: K.goal, queryFn: () => api.get<Goal | null>('/learner/goal'), enabled: useAuthed() });
-export const usePath = () => useQuery({ queryKey: K.path, queryFn: () => api.get<LearningPathDto | null>('/learner/path'), enabled: useAuthed() });
+// lộ trình tự tiến theo dữ liệu học → luôn lấy lại khi mở trang
+export const usePath = () => useQuery({ queryKey: K.path, queryFn: () => api.get<LearningPathDto | null>('/learner/path'), enabled: useAuthed(), refetchOnMount: 'always' });
 export function useSaveGoal() {
   const qc = useQueryClient();
   return useMutation({
@@ -304,9 +418,13 @@ export function useCompletePathItem() {
 
 // ---------- Làm bài ----------
 export const startAttempt = (body: StartAttemptInput) => api.post<AttemptPayload>('/learner/attempts', body);
-export const saveAnswers = (id: string, answers: SaveAnswerItem[], timeSpentSec?: number) => api.put<{ savedAt: string }>(`/learner/attempts/${id}/answers`, { answers, timeSpentSec });
-export const submitAttempt = (id: string, answers: SaveAnswerItem[], timeSpentSec?: number) =>
-  api.post<AttemptPayload>(`/learner/attempts/${id}/submit`, { answers, timeSpentSec });
+/** Câu tương tự lỗi sai (cùng chủ điểm / Part, độ khó gần) → mở phiên luyện bằng startAttempt({ questionIds }) */
+export const similarQuestions = (b: { mistakeIds?: string[]; groupKey?: string; count?: number }) =>
+  api.post<{ questionIds: string[]; basis: 'TAG' | 'PART'; targetB: number }>('/learner/mistakes/similar', b);
+export const saveAnswers = (id: string, answers: SaveAnswerItem[], timeSpentSec?: number, examState?: ExamStateInput) =>
+  api.put<{ savedAt: string; count: number; dropped?: number; examState?: ExamState | null }>(`/learner/attempts/${id}/answers`, { answers, timeSpentSec, examState });
+export const submitAttempt = (id: string, answers: SaveAnswerItem[], timeSpentSec?: number, clientInfo?: Record<string, unknown>, examState?: ExamStateInput) =>
+  api.post<AttemptPayload>(`/learner/attempts/${id}/submit`, { answers, timeSpentSec, clientInfo, examState });
 
 // useAuthed() gọi trước, không đặt sau && — nếu không, số hook đổi khi id từ undefined → có giá trị (React báo sai thứ tự hook, trang sập)
 export const useAttempt = (id?: string) => {
@@ -322,10 +440,10 @@ export function useSaveAnswers(id?: string) {
 export function useSubmitAttempt() {
   const qc = useQueryClient();
   return useMutation({
-    mutationFn: (v: { id: string; answers: SaveAnswerItem[]; timeSpentSec?: number }) => submitAttempt(v.id, v.answers, v.timeSpentSec),
+    mutationFn: (v: { id: string; answers: SaveAnswerItem[]; timeSpentSec?: number; clientInfo?: Record<string, unknown>; examState?: ExamStateInput }) => submitAttempt(v.id, v.answers, v.timeSpentSec, v.clientInfo, v.examState),
     onSuccess: (r) => {
       qc.setQueryData(K.attempt(r.attempt.id), r);
-      ['attempts', 'mistakes', 'review', 'progress', 'achievements', 'path', 'assignments', 'leaderboard'].forEach((k) => qc.invalidateQueries({ queryKey: ['learner', k] }));
+      ['attempts', 'mistakes', 'review', 'progress', 'today', 'achievements', 'path', 'assignments', 'leaderboard'].forEach((k) => qc.invalidateQueries({ queryKey: ['learner', k] }));
     },
   });
 }
@@ -363,7 +481,7 @@ export function useReview() {
   return useMutation({
     mutationFn: (v: { cardId?: string; wordId?: string; mistakeId?: string; quality: number; responseMs?: number }) => api.post<ReviewResult>('/learner/review', v),
     onSuccess: () => {
-      ['progress', 'mistakes', 'vocab'].forEach((k) => qc.invalidateQueries({ queryKey: ['learner', k] }));
+      ['progress', 'mistakes', 'vocab', 'path', 'today'].forEach((k) => qc.invalidateQueries({ queryKey: ['learner', k] }));
     },
   });
 }
@@ -392,9 +510,11 @@ export function useLearnWords() {
 
 // ---------- Tiến độ, thành tích, BXH ----------
 export const useProgress = () => useQuery({ queryKey: K.progress, queryFn: () => api.get<ProgressDto>('/learner/progress'), enabled: useAuthed() });
+/** luôn lấy lại khi mở trang — trạng thái "đã xong" đổi sau mỗi lượt học */
+export const useToday = () => useQuery({ queryKey: K.today, queryFn: () => api.get<TodayDto>('/learner/today'), enabled: useAuthed(), refetchOnMount: 'always', staleTime: 0 });
 export const useAchievements = () => useQuery({ queryKey: K.achievements, queryFn: () => api.get<Achievement[]>('/learner/achievements'), enabled: useAuthed() });
-export const useLeaderboard = (period: 'week' | 'month' | 'all' = 'week') =>
-  useQuery({ queryKey: K.leaderboard(period), queryFn: () => api.get<LeaderboardDto>('/learner/leaderboard', { period, limit: 50 }), enabled: useAuthed() });
+export const useLeaderboard = (period: 'week' | 'month' | 'all' = 'week', scope: 'all' | 'league' = 'all') =>
+  useQuery({ queryKey: [...K.leaderboard(period), scope], queryFn: () => api.get<LeaderboardDto>('/learner/leaderboard', { period, limit: 50, scope }), enabled: useAuthed() });
 
 // ---------- Lớp & bài tập ----------
 export const useMyClasses = () => useQuery({ queryKey: K.classes, queryFn: () => api.get<ClassRoomDto[]>('/learner/classes'), enabled: useAuthed() });

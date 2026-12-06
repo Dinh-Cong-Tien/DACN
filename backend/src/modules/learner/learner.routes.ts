@@ -4,6 +4,7 @@ import { attemptsRouter } from './attempts';
 import { classesRouter } from './classes';
 import { miscRouter } from './misc';
 import { pathRouter } from './path';
+import { placementRouter } from './placement';
 import { AVATAR_DIR, LESSON_VIDEO_DIR, practiceRouter, UPLOAD_DIR } from './practice';
 import { progressRouter } from './progress';
 import { studyRouter } from './study';
@@ -14,6 +15,7 @@ import { aiGradingRouter } from './ai-grading';
 import { translationRouter } from './translation';
 import { readingRouter } from './reading';
 import { translateRouter } from './translate';
+import { todayRouter } from './today';
 
 /**
  * /api/v1/learner — chức năng cơ bản phía học viên (mọi route cần đăng nhập).
@@ -28,6 +30,8 @@ learnerRouter.use('/avatars', express.static(AVATAR_DIR, { fallthrough: false, m
 learnerRouter.use('/lesson-videos', express.static(LESSON_VIDEO_DIR, { fallthrough: false, maxAge: '7d' }));
 learnerRouter.use(auth);
 learnerRouter.use(pathRouter);
+learnerRouter.use(placementRouter);
+learnerRouter.use(todayRouter);
 learnerRouter.use(studyPlanRouter);
 learnerRouter.use(courseCardsRouter);
 learnerRouter.use(courseMasteryRouter);

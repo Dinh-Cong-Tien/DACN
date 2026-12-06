@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { PenTool, Clock, Play, Send, Save, FileText, CheckCircle2, Pause, Bot } from 'lucide-react';
 import { gradeAssignmentAi, gradeAttemptAi, previewAi, useAiStatus, useRefreshAiStatus, type AiFeedback } from '@/shared/api/aiGrading';
 import { AiFeedbackPanel } from '@/shared/components/ai/AiFeedbackPanel';
+import { AiProgress } from '@/shared/components/ai/AiProgress';
 import { useSearchParams } from 'react-router-dom';
 import { WRITING_CRITERIA } from '@/shared/constants/student';
 import { errorMessage } from '@/shared/api/client';
@@ -52,13 +53,14 @@ export const StudentWritingPage: React.FC = () => {
   // Chấm sơ bộ bằng AI: chấm thử khi đang viết (không lưu) · tự chấm khi nộp (lưu bản nháp cho giáo viên)
   const { data: ai } = useAiStatus();
   const refreshAi = useRefreshAiStatus();
-  const [aiResult, setAiResult] = useState<{ taskId: string; data: AiFeedback } | null>(null);
+  // text: bài đã chấm (giữ lại để đánh dấu lỗi ngay trong bài, kể cả khi ô viết đã được xoá sau khi nộp)
+  const [aiResult, setAiResult] = useState<{ taskId: string; data: AiFeedback; text: string } | null>(null);
   const [aiBusy, setAiBusy] = useState(false);
   const runAi = async (fn: () => Promise<AiFeedback>, label: string) => {
     setAiBusy(true);
     try {
       const data = await fn();
-      setAiResult({ taskId: task.id, data });
+      setAiResult({ taskId: task.id, data, text });
       toast.success(label, `Điểm tham khảo ${data.total}/10`);
     } catch (e) {
       toast.error('AI chưa chấm được', errorMessage(e));
@@ -68,6 +70,7 @@ export const StudentWritingPage: React.FC = () => {
     }
   };
   const shownAi = aiResult?.taskId === task.id ? aiResult.data : null;
+  const shownText = aiResult?.taskId === task.id ? aiResult.text : undefined;
 
   useEffect(() => {
     setRunning(false);
@@ -201,7 +204,8 @@ export const StudentWritingPage: React.FC = () => {
             </div>
           </div>
           {aiBusy && !shownAi && <p className="rounded-xl border border-indigo-500/30 bg-indigo-500/[0.05] px-4 py-3 text-sm text-indigo-800">AI đang đọc và chấm bài theo 4 tiêu chí VSTEP… (khoảng 10–20 giây)</p>}
-          {shownAi && <AiFeedbackPanel data={shownAi} title={shownAi.stored ? 'AI chấm sơ bộ bài đã nộp' : 'AI chấm thử bài đang viết'} />}
+          {shownAi && <AiFeedbackPanel data={shownAi} text={shownText} title={shownAi.stored ? 'AI chấm sơ bộ bài đã nộp' : 'AI chấm thử bài đang viết'} />}
+          <AiProgress kind="WRITING" />
           {ai?.enabled && <p className="text-[12px] text-slate-500">Còn {ai.left}/{ai.limit} lượt chấm AI hôm nay. Chấm thử không gửi cho giáo viên — sửa bài theo gợi ý rồi nộp.</p>}
         </div>
 

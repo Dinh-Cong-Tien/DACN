@@ -2,40 +2,43 @@ import { RouteObject } from 'react-router-dom';
 import { AuthGuard } from '../guards/AuthGuard';
 import { RoleGuard } from '../guards/RoleGuard';
 import { AdminLayout } from '@/layouts/admin/AdminLayout';
-import { AdminDashboardPage } from '@/roles/admin/pages/AdminDashboardPage';
-import { AdminUsersPage } from '@/roles/admin/pages/AdminUsersPage';
-import { AdminSkillTagsPage } from '@/roles/admin/pages/AdminSkillTagsPage';
-import { AdminCoursesPage } from '@/roles/admin/pages/AdminCoursesPage';
-import { AdminQuestionsPage } from '@/roles/admin/pages/AdminQuestionsPage';
-import { AdminTestsPage } from '@/roles/admin/pages/AdminTestsPage';
-import { AdminBlogPage } from '@/roles/admin/pages/AdminBlogPage';
-import { AdminAnalyticsPage } from '@/roles/admin/pages/AdminAnalyticsPage';
-import { AdminSystemPage } from '@/roles/admin/pages/AdminSystemPage';
-import { AdminAuditLogsPage } from '@/roles/admin/pages/AdminAuditLogsPage';
-import { NotificationsPage } from '@/roles/common/NotificationsPage';
-import { AdminSettingsPage } from '@/roles/admin/pages/AdminSettingsPage';
-import { AdminLearningPage } from '@/roles/admin/pages/AdminLearningPage';
-import { AdminClassesPage } from '@/roles/admin/pages/AdminClassesPage';
-import { AdminSupportPage } from '@/roles/admin/pages/AdminSupportPage';
-import { AdminBillingPage } from '@/roles/admin/pages/AdminBillingPage';
-import { AdminBroadcastsPage } from '@/roles/admin/pages/AdminBroadcastsPage';
+import { lazyPage } from './lazyPage';
+
+// Trang tải theo nhu cầu (mỗi trang một chunk) — xem lazyPage.tsx
+const AdminDashboardPage = lazyPage(() => import('@/roles/admin/pages/AdminDashboardPage'), 'AdminDashboardPage');
+const AdminUsersPage = lazyPage(() => import('@/roles/admin/pages/AdminUsersPage'), 'AdminUsersPage');
+const AdminSkillTagsPage = lazyPage(() => import('@/roles/admin/pages/AdminSkillTagsPage'), 'AdminSkillTagsPage');
+const AdminCoursesPage = lazyPage(() => import('@/roles/admin/pages/AdminCoursesPage'), 'AdminCoursesPage');
+const AdminQuestionsPage = lazyPage(() => import('@/roles/admin/pages/AdminQuestionsPage'), 'AdminQuestionsPage');
+const AdminTestsPage = lazyPage(() => import('@/roles/admin/pages/AdminTestsPage'), 'AdminTestsPage');
+const AdminBlogPage = lazyPage(() => import('@/roles/admin/pages/AdminBlogPage'), 'AdminBlogPage');
+const AdminAnalyticsPage = lazyPage(() => import('@/roles/admin/pages/AdminAnalyticsPage'), 'AdminAnalyticsPage');
+const AdminSystemPage = lazyPage(() => import('@/roles/admin/pages/AdminSystemPage'), 'AdminSystemPage');
+const AdminAuditLogsPage = lazyPage(() => import('@/roles/admin/pages/AdminAuditLogsPage'), 'AdminAuditLogsPage');
+const NotificationsPage = lazyPage(() => import('@/roles/common/NotificationsPage'), 'NotificationsPage');
+const AdminSettingsPage = lazyPage(() => import('@/roles/admin/pages/AdminSettingsPage'), 'AdminSettingsPage');
+const AdminLearningPage = lazyPage(() => import('@/roles/admin/pages/AdminLearningPage'), 'AdminLearningPage');
+const AdminClassesPage = lazyPage(() => import('@/roles/admin/pages/AdminClassesPage'), 'AdminClassesPage');
+const AdminSupportPage = lazyPage(() => import('@/roles/admin/pages/AdminSupportPage'), 'AdminSupportPage');
+const AdminBillingPage = lazyPage(() => import('@/roles/admin/pages/AdminBillingPage'), 'AdminBillingPage');
+const AdminBroadcastsPage = lazyPage(() => import('@/roles/admin/pages/AdminBroadcastsPage'), 'AdminBroadcastsPage');
+const HeadSubjectsPage = lazyPage(() => import('@/roles/head/pages/HeadSubjectsPage'), 'HeadSubjectsPage');
+const HeadTeachersPage = lazyPage(() => import('@/roles/head/pages/HeadTeachersPage'), 'HeadTeachersPage');
+const HeadTeacherDetailPage = lazyPage(() => import('@/roles/head/pages/HeadTeacherDetailPage'), 'HeadTeacherDetailPage');
+const HeadClassDetailPage = lazyPage(() => import('@/roles/head/pages/HeadClassDetailPage'), 'HeadClassDetailPage');
+const HeadStudentsPage = lazyPage(() => import('@/roles/head/pages/HeadStudentsPage'), 'HeadStudentsPage');
+const HeadStudentDetailPage = lazyPage(() => import('@/roles/head/pages/HeadStudentDetailPage'), 'HeadStudentDetailPage');
+const HeadSchedulePage = lazyPage(() => import('@/roles/head/pages/HeadSchedulePage'), 'HeadSchedulePage');
+const HeadAssignmentsPage = lazyPage(() => import('@/roles/head/pages/HeadAssignmentsPage'), 'HeadAssignmentsPage');
+const HeadResultsPage = lazyPage(() => import('@/roles/head/pages/HeadResultsPage'), 'HeadResultsPage');
+const HeadClassContentPage = lazyPage(() => import('@/roles/head/pages/HeadClassContentPage'), 'HeadClassContentPage');
+const HeadApprovalsPage = lazyPage(() => import('@/roles/head/pages/HeadApprovalsPage'), 'HeadApprovalsPage');
+const HeadGradingReviewPage = lazyPage(() => import('@/roles/head/pages/HeadGradingReviewPage'), 'HeadGradingReviewPage');
+const HeadComplaintsPage = lazyPage(() => import('@/roles/head/pages/HeadComplaintsPage'), 'HeadComplaintsPage');
+const HeadReportsPage = lazyPage(() => import('@/roles/head/pages/HeadReportsPage'), 'HeadReportsPage');
+const HeadCoursesPage = lazyPage(() => import('@/roles/teacher/pages/TeacherCoursesPage'), 'HeadCoursesPage');
 
 /** Khu Đào tạo của admin dùng lại các trang học vụ của Trưởng bộ môn (API /head, phạm vi = toàn hệ thống) */
-import { HeadSubjectsPage } from '@/roles/head/pages/HeadSubjectsPage';
-import { HeadTeachersPage } from '@/roles/head/pages/HeadTeachersPage';
-import { HeadTeacherDetailPage } from '@/roles/head/pages/HeadTeacherDetailPage';
-import { HeadClassDetailPage } from '@/roles/head/pages/HeadClassDetailPage';
-import { HeadStudentsPage } from '@/roles/head/pages/HeadStudentsPage';
-import { HeadStudentDetailPage } from '@/roles/head/pages/HeadStudentDetailPage';
-import { HeadSchedulePage } from '@/roles/head/pages/HeadSchedulePage';
-import { HeadAssignmentsPage } from '@/roles/head/pages/HeadAssignmentsPage';
-import { HeadResultsPage } from '@/roles/head/pages/HeadResultsPage';
-import { HeadClassContentPage } from '@/roles/head/pages/HeadClassContentPage';
-import { HeadApprovalsPage } from '@/roles/head/pages/HeadApprovalsPage';
-import { HeadGradingReviewPage } from '@/roles/head/pages/HeadGradingReviewPage';
-import { HeadComplaintsPage } from '@/roles/head/pages/HeadComplaintsPage';
-import { HeadReportsPage } from '@/roles/head/pages/HeadReportsPage';
-import { HeadCoursesPage } from '@/roles/teacher/pages/TeacherCoursesPage';
 
 export const adminRoutes: RouteObject[] = [
   {

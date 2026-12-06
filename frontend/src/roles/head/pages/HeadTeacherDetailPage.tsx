@@ -119,6 +119,28 @@ export const HeadTeacherDetailPage: React.FC = () => {
           { label: 'Điểm dự giờ TB', value: avgRating ? `${avgRating}/5` : '—', note: `${rated.length} buổi đã dự`, icon: Star, tone: 'rose' },
         ]}
       />
+      {q.data.metrics && (
+        <Figures
+          className="lg:grid-cols-3"
+          items={[
+            {
+              label: 'Thời gian trả bài (trung vị)',
+              value: q.data.metrics.medianTurnaroundHours === null ? '—' : q.data.metrics.medianTurnaroundHours < 48 ? `${Math.round(q.data.metrics.medianTurnaroundHours)} giờ` : `${Math.round(q.data.metrics.medianTurnaroundHours / 24)} ngày`,
+              note: `${q.data.metrics.graded90d} bài chấm trong 90 ngày`,
+              icon: ClipboardCheck,
+              tone: 'sky',
+            },
+            { label: 'Bài chờ chấm > 72 giờ', value: q.data.metrics.backlogOver72h, note: 'bài Viết / Nói đã nộp', icon: PenTool, tone: q.data.metrics.backlogOver72h ? 'rose' : 'emerald' },
+            {
+              label: 'Đồng thuận với AI',
+              value: q.data.metrics.aiWithin1 === null ? '—' : `${Math.round(q.data.metrics.aiWithin1 * 100)}%`,
+              note: q.data.metrics.aiPairs ? `lệch < 1 điểm · ${q.data.metrics.aiPairs} bài · lệch TB ${q.data.metrics.aiMae}` : 'chưa có bài AI chấm trước',
+              icon: TrendingUp,
+              tone: 'violet',
+            },
+          ]}
+        />
+      )}
 
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_360px]">
         <div className="min-w-0 space-y-6">

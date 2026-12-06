@@ -7,7 +7,7 @@ import type { AttemptResult } from '@/shared/api/learner';
 import type { IQuestion } from '@toeic-vstep/shared';
 import { VocabCapture } from '@/shared/components/vocab/VocabCapture';
 import { ExamReview } from '@/roles/student/components/ExamReview';
-import { CompareAttempt, TypeBreakdown, VstepBandLadder } from '@/roles/student/components/ExamInsights';
+import { CompareAttempt, TypeBreakdown, VstepBandLadder, StageTimeUsage } from '@/roles/student/components/ExamInsights';
 import { useDocumentTitle } from '@/shared/hooks';
 import { Button, PageHeader, RingProgress, EmptyState } from '@/shared/components/ui';
 import { useAttempt, useAttempts } from '@/shared/api/learner';
@@ -77,6 +77,9 @@ const barTone = (p: number) => (p >= 70 ? 'bg-emerald-500' : p >= 40 ? 'bg-amber
 
 interface ViewResult {
   answers: Record<string, string>;
+  /** câu chấm đúng theo máy chủ */
+  correct: Set<string>;
+  revised: Record<string, string>;
   flagged: string[];
   timeSpentSec: number;
   correctCount: number;
@@ -92,7 +95,7 @@ export const StudentExamResultPage: React.FC = () => {
   // Không có ?attempt → lấy lượt nộp gần nhất của đề này
   const latest = useAttempts({ testId: id, pageSize: 1 }, !attemptParam);
   const attemptId = attemptParam ?? latest.data?.items[0]?.id;
-  const { data: payload, isLoading, error } = useAttempt(attemptId);
+  const { data: payload, isLoading, error, refetch } = useAttempt(attemptId);
   const test = payload?.test;
   const setup = payload?.attempt.setup;
   const practice = setup?.mode === 'PRACTICE' || (!!payload && payload.attempt.mode !== 'FULL');
@@ -109,8 +112,12 @@ export const StudentExamResultPage: React.FC = () => {
     const answers: Record<string, string> = {};
     ans.forEach((a) => a.selectedKey && (answers[a.questionId] = a.selectedKey));
     const correctSet = new Set(ans.filter((a) => a.isCorrect).map((a) => a.questionId));
+    const revised: Record<string, string> = {};
+    ans.forEach((a) => a.revisedKey && (revised[a.questionId] = a.revisedKey));
     return {
       answers,
+      correct: correctSet,
+      revised,
       flagged: ans.filter((a) => a.isFlagged).map((a) => a.questionId),
       timeSpentSec: payload.result.summary.durationSec,
       correctCount: payload.result.summary.correct,
@@ -121,6 +128,14 @@ export const StudentExamResultPage: React.FC = () => {
 
   const pct = result ? Math.round((result.correctCount / Math.max(1, result.total)) * 100) : 0;
   React.useEffect(() => { if (result && pct >= 60) fireConfetti(); }, [pct, result]);
+  // VSTEP chờ chấm Viết/Nói: AI chấm tạm chạy nền sau khi nộp → hỏi lại vài lần tới khi có điểm tạm (tối đa ~2 phút)
+  const waitingAi = payload?.result?.summary.status === 'GRADING' && !payload.result.summary.provisional && payload.test.examType === 'VSTEP';
+  React.useEffect(() => {
+    if (!waitingAi) return;
+    let n = 0;
+    const t = window.setInterval(() => (++n > 24 ? window.clearInterval(t) : void refetch()), 5000);
+    return () => window.clearInterval(t);
+  }, [waitingAi, refetch]);
 
   if (!result || !test || !payload) {
     const loading = isLoading || latest.isLoading;
@@ -144,19 +159,23 @@ export const StudentExamResultPage: React.FC = () => {
   // Điểm do server quy đổi (TOEIC theo bảng quy đổi, VSTEP thang 10); luyện tập = số câu đúng
   const summary = payload.result!.summary;
   const pending = summary.status === 'GRADING';
-  const score = summary.score;
-  const maxScore = practice ? result.total : payload.result!.summary.maxScore || (isVstep ? 10 : 990);
-  const wrong = questions.filter((q) => result.answers[q.id] !== getCorrectKey(q));
+  /** điểm tạm (AI) khi đang chờ giáo viên chấm Viết/Nói */
+  const prov = pending ? summary.provisional : undefined;
+  const score = prov ? prov.total : summary.score;
+  // luyện có Viết / Nói: điểm = câu đúng + mỗi bài tự luận quy về 0–1 (server) → thang = tổng số câu kể cả bài tự luận
+  const mixed = practice && tasks.length > 0;
+  const maxScore = mixed ? all.length : practice ? result.total : payload.result!.summary.maxScore || (isVstep ? 10 : 990);
+  const wrong = questions.filter((q) => !result.correct.has(q.id));
   const flaggedQ = questions.filter((q) => result.flagged.includes(q.id));
   // Điểm từng kỹ năng (đề full): TOEIC Nghe/Đọc thang 495; VSTEP 4 kỹ năng thang 10
-  const skillScores: { label: string; value?: number; max: number }[] = practice
+  const skillScores: { label: string; value?: number; max: number; tentative?: boolean }[] = practice
     ? []
     : isVstep
       ? [
           { label: 'Nghe', value: summary.listening, max: 10 },
           { label: 'Đọc', value: summary.reading, max: 10 },
-          { label: 'Viết', value: summary.writing, max: 10 },
-          { label: 'Nói', value: summary.speaking, max: 10 },
+          { label: 'Viết', value: summary.writing ?? (prov?.writing ?? undefined), max: 10, tentative: summary.writing === undefined && prov?.writing != null },
+          { label: 'Nói', value: summary.speaking ?? (prov?.speaking ?? undefined), max: 10, tentative: summary.speaking === undefined && prov?.speaking != null },
         ].filter((k) => k.value !== undefined || pending)
       : [
           { label: 'Nghe (Listening)', value: summary.listening, max: 495 },
@@ -164,12 +183,14 @@ export const StudentExamResultPage: React.FC = () => {
         ].filter((k) => k.value !== undefined);
   const wrongAnswered = wrong.filter((q) => result.answers[q.id]).length;
   const blank = wrong.length - wrongAnswered;
-  const ringPct = practice ? pct : Math.round((score / Math.max(1, maxScore)) * 100);
+  const ringPct = practice && !mixed ? pct : Math.round((score / Math.max(1, maxScore)) * 100);
   // Đề full: xếp mức theo điểm quy đổi (thang 990 / 10); luyện tập: theo tỉ lệ câu đúng
-  const lv = practice ? pct : ringPct;
+  const lv = practice && !mixed ? pct : ringPct;
   const tone = lv >= 75 ? 'emerald' : lv >= 50 ? 'amber' : 'rose';
-  const level = pending
-    ? { label: 'Đang chờ chấm', badge: 'bg-slate-100 text-slate-600', dot: 'bg-slate-400', message: 'Giáo viên đang chấm bài Viết / Nói. Điểm tổng sẽ có khi chấm xong.' }
+  const level = prov
+    ? { label: 'Điểm tạm (AI chấm)', badge: 'bg-sky-500/10 text-sky-700', dot: 'bg-sky-500', message: 'Viết / Nói do AI chấm tạm theo tiêu chí VSTEP — điểm chính thức có khi giáo viên chấm xong.' }
+    : pending
+    ? { label: 'Đang chờ chấm', badge: 'bg-slate-100 text-slate-600', dot: 'bg-slate-400', message: waitingAi ? 'AI đang chấm tạm bài Viết / Nói — điểm tạm sẽ hiện sau ít phút.' : 'Giáo viên đang chấm bài Viết / Nói. Điểm tổng sẽ có khi chấm xong.' }
     : lv >= 75
       ? { label: 'Tốt', badge: 'bg-emerald-500/10 text-emerald-600', dot: 'bg-emerald-500', message: 'Bạn đã vượt mục tiêu chặng. Giữ nhịp luyện đề đều đặn.' }
       : lv >= 50
@@ -204,13 +225,13 @@ export const StudentExamResultPage: React.FC = () => {
           <div className="flex flex-col items-center justify-center gap-3 border-b border-slate-200 px-6 py-7 text-center md:border-b-0 md:border-r">
             <RingProgress value={ringPct} size={152} stroke={10} tone={tone}>
               <div>
-                {pending ? (
+                {pending && !prov ? (
                   <p className="font-display text-xl font-bold text-slate-500">Chờ chấm</p>
                 ) : (
                   <>
                     <p className="font-display text-[40px] font-bold leading-none tabular-nums text-slate-900">{score}</p>
                     <p className="mt-1 text-[12px] font-medium text-slate-500">
-                      / {maxScore} {practice ? 'câu đúng' : 'điểm'}
+                      / {maxScore} {practice && !mixed ? 'câu đúng' : prov ? 'điểm (tạm)' : 'điểm'}
                     </p>
                   </>
                 )}
@@ -226,13 +247,19 @@ export const StudentExamResultPage: React.FC = () => {
                 {skillScores.map((k) => (
                   <div key={k.label} className="flex items-center justify-between py-1.5">
                     <dt className="text-slate-500">{k.label}</dt>
-                    <dd className="tabular-nums text-slate-900">{k.value === undefined ? <span className="text-slate-400">Chờ chấm</span> : <><b className="font-semibold">{k.value}</b><span className="text-slate-400">/{k.max}</span></>}</dd>
+                    <dd className="tabular-nums text-slate-900">{k.value === undefined ? <span className="text-slate-400">Chờ chấm</span> : <><b className="font-semibold">{k.value}</b><span className="text-slate-400">/{k.max}{k.tentative ? ' (tạm)' : ''}</span></>}</dd>
                   </div>
                 ))}
                 {isVstep && summary.cefr && !pending && (
                   <div className="flex items-center justify-between py-1.5">
                     <dt className="text-slate-500">Bậc CEFR</dt>
                     <dd className="font-semibold text-slate-900">{summary.cefr}</dd>
+                  </div>
+                )}
+                {isVstep && prov?.cefr && (
+                  <div className="flex items-center justify-between py-1.5">
+                    <dt className="text-slate-500">Bậc CEFR (tạm)</dt>
+                    <dd className="font-semibold text-slate-900">{prov.cefr}</dd>
                   </div>
                 )}
               </dl>
@@ -287,15 +314,16 @@ export const StudentExamResultPage: React.FC = () => {
       </section>
 
       {/* Phân tích sâu: bậc VSTEP · so với lần trước · theo dạng câu */}
+      {!practice && <StageTimeUsage test={test} answers={payload.result!.answers} integrity={payload.attempt.integrity} />}
       {isVstep && !practice && !pending && <VstepBandLadder score={score} skills={skillScores} />}
       {!practice && attemptId && <CompareAttempt current={summary} attemptId={attemptId} />}
-      <TypeBreakdown questions={questions} answers={result.answers} examType={test.examType} />
+      <TypeBreakdown questions={questions} answers={result.answers} examType={test.examType} correctIds={result.correct} />
 
       {tasks.length > 0 && <TaskResults tasks={tasks} answers={payload.result!.answers} />}
 
       <VocabCapture>
 
-      <ExamReview sections={objectiveSections} answers={result.answers} flagged={result.flagged} onOpenMistakes={() => navigate('/app/mistakes')} />
+      <ExamReview sections={objectiveSections} answers={result.answers} flagged={result.flagged} correctIds={result.correct} revised={result.revised} onOpenMistakes={() => navigate('/app/mistakes')} />
       </VocabCapture>
     </div>
   );

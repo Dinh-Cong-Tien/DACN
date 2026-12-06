@@ -108,12 +108,23 @@ courseMasteryRouter.post(
     const no = Number(req.params.no);
     if (!Number.isInteger(no) || no < 1) throw badRequest('Buổi không hợp lệ');
     const { scorePct } = parse(z.object({ scorePct: z.number().min(0).max(100) }), req.body);
+    // chỉ buổi CÓ THẬT trong lộ trình và đã có bài hoàn thành (đúng điều kiện GET đề) — chặn gửi sessionNo tuỳ ý để cày XP
+    const plan = await buildPlan(userId, courseId);
+    const s = plan.sessions.find((x) => x.no === no);
+    if (!s) throw notFound('Buổi học');
+    if (!s.lessons.some((l) => l.completed)) throw badRequest('Hoàn thành ít nhất một bài trong buổi để làm kiểm tra nhanh');
     const pct = Math.round(scorePct);
     const saved = await prisma.$transaction(async (tx) => {
+      // khoá theo (học viên, khoá, buổi): 2 lần nộp song song không cùng thấy "chưa đạt" → không cộng XP lần đầu 2 lần
+      await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`quiz:${userId}:${courseId}:${no}`}))`;
+      const before = await tx.sessionQuizResult.findUnique({ where: { userId_courseId_sessionNo: { userId, courseId, sessionNo: no } }, select: { bestPct: true, attempts: true } });
       // upsert + GREATEST trong một câu lệnh: hai lần nộp đồng thời vẫn giữ đúng điểm cao nhất
       await tx.$executeRaw`INSERT INTO session_quiz_results (user_id, course_id, session_no, best_pct, last_pct, attempts) VALUES (${userId}::uuid, ${courseId}::uuid, ${no}, ${pct}, ${pct}, 1)
         ON CONFLICT (user_id, course_id, session_no) DO UPDATE SET best_pct = GREATEST(session_quiz_results.best_pct, EXCLUDED.best_pct), last_pct = EXCLUDED.last_pct, attempts = session_quiz_results.attempts + 1, updated_at = now()`;
-      await recordActivity(tx, userId, { questions: QUIZ_SIZE, xp: pct >= MASTERY_PCT ? 10 : 3 });
+      // XP: +10 lần ĐẦU đạt buổi này; 3 lần làm đầu chưa đạt +3 — làm lại nhiều lần không cộng thêm (chống cày XP lên bảng xếp hạng)
+      const firstPass = pct >= MASTERY_PCT && (before?.bestPct ?? 0) < MASTERY_PCT;
+      const xp = firstPass ? 10 : pct < MASTERY_PCT && (before?.attempts ?? 0) < 3 ? 3 : 0;
+      await recordActivity(tx, userId, { questions: QUIZ_SIZE, xp, source: 'LESSON' });
       return tx.sessionQuizResult.findUniqueOrThrow({ where: { userId_courseId_sessionNo: { userId, courseId, sessionNo: no } } });
     });
     return { best: saved.bestPct, attempts: saved.attempts, passed: saved.bestPct >= MASTERY_PCT };

@@ -105,6 +105,11 @@ http.interceptors.response.use(
       }
     }
     const body = err.response?.data?.error;
+    // Mật khẩu tạm: máy chủ chỉ cho đổi mật khẩu → đưa sang trang đặt mật khẩu mới
+    if (err.response?.status === 403 && body?.code === 'PASSWORD_CHANGE_REQUIRED' && !window.location.pathname.startsWith('/auth/reset-password')) {
+      // trang đặt mật khẩu không nằm sau GuestGuard/RoleGuard → tải lại tới đây là dừng, không nhảy qua lại
+      window.location.assign('/auth/reset-password');
+    }
     const message = body?.message ?? (err.code === 'ERR_NETWORK' ? 'Không kết nối được máy chủ. Hãy kiểm tra backend đã chạy chưa.' : err.message);
     return Promise.reject(new ApiError(err.response?.status ?? 0, body?.code ?? 'NETWORK', message, body?.details));
   }

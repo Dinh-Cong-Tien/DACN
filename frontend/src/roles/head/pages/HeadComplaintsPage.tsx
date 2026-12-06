@@ -6,7 +6,7 @@ import { headApi, useHeadComplaints, useHeadMutation, type HeadComplaint } from 
 import { errorMessage } from '@/shared/api/client';
 import type { Complaint } from '@/shared/types';
 import { timeAgo, formatDateTime, staffPath } from '@/shared/utils';
-import { Avatar, Button, EmptyState, Modal, Textarea } from '@/shared/components/ui';
+import { Avatar, Button, EmptyState, Input, Modal, Textarea } from '@/shared/components/ui';
 import { Figures, Panel, Status, TBtn, TPageHead, TTabs, type StatusTone } from '@/roles/teacher/components/TeacherKit';
 
 const STATUS: Record<Complaint['status'], { label: string; tone: StatusTone }> = { NEW: { label: 'Mới', tone: 'red' }, IN_REVIEW: { label: 'Đang xử lý', tone: 'amber' }, RESOLVED: { label: 'Đã giải quyết', tone: 'green' } };
@@ -19,7 +19,10 @@ export const HeadComplaintsPage: React.FC = () => {
   const items = data ?? EMPTY;
   const studentAvatar = (id: string) => items.find((c) => c.id === id)?.avatarUrl;
   const setStatus = useHeadMutation((a: { id: string; status: 'NEW' | 'IN_REVIEW' | 'RESOLVED' }) => headApi.setComplaintStatus(a.id, a.status));
-  const replyM = useHeadMutation((a: { id: string; text: string; accepted: boolean }) => headApi.replyComplaint(a.id, { text: a.text, resolve: true, accepted: a.accepted }));
+  const replyM = useHeadMutation((a: { id: string; text: string; accepted: boolean; scores?: Record<string, number> }) =>
+    headApi.replyComplaint(a.id, { text: a.text, resolve: true, accepted: a.accepted, scores: a.scores })
+  );
+  const [scores, setScores] = useState<Record<string, string>>({});
   const [tab, setTab] = useState<Complaint['status']>('NEW');
   const [replying, setReplying] = useState<HeadComplaint | null>(null);
   const [reply, setReply] = useState('');
@@ -34,13 +37,25 @@ export const HeadComplaintsPage: React.FC = () => {
     if (!replying) return;
     if (!reply.trim()) return toast.error('Vui lòng nhập nội dung phản hồi');
     const who = replying.student;
+    // phúc khảo chấp nhận → điểm chấm lại từng tiêu chí (bắt buộc đủ tiêu chí)
+    const g = replying.kind === 'APPEAL' && accepted ? replying.grading : undefined;
+    let sc: Record<string, number> | undefined;
+    if (g) {
+      sc = {};
+      for (const c of g.criteria) {
+        const v = Number(scores[c.key]);
+        if (scores[c.key] === undefined || scores[c.key] === '' || !Number.isFinite(v) || v < 0 || v > 10) return toast.error('Thiếu điểm chấm lại', `Nhập điểm 0–10 cho tiêu chí "${c.label}".`);
+        sc[c.key] = v;
+      }
+    }
     replyM.mutate(
-      { id: replying.id, text: reply.trim(), accepted },
+      { id: replying.id, text: reply.trim(), accepted, scores: sc },
       {
         onSuccess: () => {
           toast.success(accepted ? 'Đã chấp nhận & đóng khiếu nại' : 'Đã từ chối & đóng khiếu nại', accepted && replying?.questionId ? `${who} được cộng điểm ghi nhận đóng góp và nhận thông báo.` : `${who} sẽ nhận được thông báo.`);
           setReplying(null);
           setReply('');
+          setScores({});
         },
         onError: (e) => toast.error('Không gửi được', errorMessage(e)),
       }
@@ -74,6 +89,11 @@ export const HeadComplaintsPage: React.FC = () => {
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
                     <h3 className="font-display text-[17px] font-bold text-slate-900">{c.subject}</h3>
                     <Status tone={STATUS[c.status].tone}>{STATUS[c.status].label}</Status>
+                    {c.overdue ? (
+                      <Status tone="red">Quá hạn xử lý{c.escalatedAt ? ' · đã leo thang' : ''}</Status>
+                    ) : (
+                      c.status !== 'RESOLVED' && c.dueAt && <span className="text-[12px] text-slate-500">Hạn xử lý {formatDateTime(c.dueAt)}</span>
+                    )}
                   </div>
                   <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[13px] text-slate-500">
                     <span className="font-semibold text-slate-700">{c.student}</span>
@@ -95,7 +115,15 @@ export const HeadComplaintsPage: React.FC = () => {
                     </TBtn>
                   )}
                   {c.status !== 'RESOLVED' && (
-                    <TBtn variant="primary" icon={<Reply />} onClick={() => setReplying(c)}>
+                    <TBtn
+                      variant="primary"
+                      icon={<Reply />}
+                      onClick={() => {
+                        setReplying(c);
+                        // điền sẵn điểm hiện tại để trưởng bộ môn chỉ sửa tiêu chí cần đổi
+                        setScores(Object.fromEntries(Object.entries(c.grading?.scores ?? {}).map(([k, v]) => [k, String(v)])));
+                      }}
+                    >
                       Phản hồi & đóng
                     </TBtn>
                   )}
@@ -134,9 +162,22 @@ export const HeadComplaintsPage: React.FC = () => {
         {replying && <p className="mb-4 rounded-xl border-l-4 border-violet-400 bg-violet-500/[0.05] p-3 text-xs text-slate-600">"{replying.content}"</p>}
         <p className="mb-3 text-xs text-slate-500">
           {replying?.kind === 'APPEAL'
-            ? 'Phúc khảo: kết luận điểm ở Kiểm định chấm điểm (giữ hoặc điều chỉnh) trước, rồi phản hồi tại đây. Học viên và giáo viên chấm đều nhận được thông báo.'
+            ? 'Phúc khảo: "Chấp nhận" = chấm lại theo điểm từng tiêu chí bên dưới (điểm bài nộp được cập nhật, giáo viên không chấm đè được). "Không chấp nhận" = giữ nguyên điểm. Học viên và giáo viên chấm đều nhận được thông báo.'
             : 'Chấp nhận khi khiếu nại đúng (đã hiệu đính câu hỏi trong Ngân hàng câu hỏi hoặc đã điều chỉnh điểm). Học viên báo lỗi câu hỏi được chấp nhận sẽ được cộng 20 điểm ghi nhận đóng góp.'}
         </p>
+        {replying?.kind === 'APPEAL' && replying.grading && (
+          <div className="mb-4 rounded-xl border border-slate-200 p-3">
+            <p className="mb-2 text-xs font-semibold text-slate-700">
+              Điểm hiện tại: {replying.grading.total}/{replying.grading.scaleMax} — điểm chấm lại (chỉ áp dụng khi chấp nhận)
+            </p>
+            <div className="grid grid-cols-2 gap-2">
+              {replying.grading.criteria.map((c) => (
+                <Input key={c.key} label={c.label} type="number" min={0} max={10} step={0.5} inputSize="sm" value={scores[c.key] ?? ''} onChange={(e) => setScores((s) => ({ ...s, [c.key]: e.target.value }))} />
+              ))}
+            </div>
+          </div>
+        )}
+        {replying?.kind === 'APPEAL' && !replying.grading && <p className="mb-3 text-xs text-amber-700">Bài chưa có điểm chính thức của giáo viên — chỉ có thể "Không chấp nhận" hoặc chờ giáo viên chấm.</p>}
         <Textarea label="Nội dung phản hồi" required value={reply} onChange={(e) => setReply(e.target.value)} placeholder="Giải thích kết luận chuyên môn, kết quả phúc khảo hoặc hướng xử lý..." />
       </Modal>
     </div>

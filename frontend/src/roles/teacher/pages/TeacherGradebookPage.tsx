@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Award, Download, Percent, UserX } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
@@ -10,6 +10,8 @@ import { Figures, Panel, TBtn, TPageHead, inputCls, tbl } from '../components/Te
 import { TEmpty, TError, TLoading } from '../components/TeacherState';
 import { LEVEL_NAME, TARGETS, TrackTabs, isBelow, levelOf, minScoreOf, useTrackClasses } from '../components/ExamTrack';
 import { appLocale } from '@/shared/i18n';
+import { downloadCsv } from '@/shared/utils/csv';
+import { ExtensionDialog, GradebookSettings } from '../components/GradebookSettings';
 
 /** Ô điểm: số = đã chấm; còn lại hiện theo trạng thái bài nộp */
 const STATE_TEXT: Record<string, [string, string]> = {
@@ -175,6 +177,7 @@ export const TeacherGradebookPage: React.FC = () => {
   const target = targets.includes(params.get('muctieu') ?? '') ? params.get('muctieu')! : targets[0] ?? '';
   const gb = useGradebook(cls?.id);
   const roster = useTeacherStudents({ classId: cls?.id }).data ?? [];
+  const [ext, setExt] = useState<React.ComponentProps<typeof ExtensionDialog>['target']>(null);
   const setParam = (k: string, v: string) => setParams((p) => ({ ...Object.fromEntries(p), [k]: v }), { replace: true });
 
   if (classesQ.isLoading || (cls && gb.isLoading)) return <TLoading />;
@@ -189,31 +192,16 @@ export const TeacherGradebookPage: React.FC = () => {
   const attendance = (id: string) => roster.find((r) => r.id === id)?.attendanceRate ?? null;
   const scoreOf = (sid: string, aid: string) => gb.data?.scores[sid]?.[aid] ?? null;
   const stateOf = (sid: string, aid: string) => gb.data?.states[sid]?.[aid];
-  /** Điểm quá trình = 70% trung bình các bài (quy về thang 10; bài quá hạn chưa nộp tính 0) + 30% chuyên cần */
-  const processScore = (sid: string): number | null => {
-    const parts = cols
-      .map((a) => {
-        const v = scoreOf(sid, a.id);
-        if (v !== null) return (v / (a.maxScore || 10)) * 10;
-        const st = stateOf(sid, a.id);
-        const overdue = st === 'MISSED' || (st === 'TODO' && !!a.dueDate && new Date(a.dueDate).getTime() < Date.now());
-        return overdue ? 0 : null;
-      })
-      .filter((x): x is number => x !== null);
-    const att = attendance(sid);
-    // chưa có bài nào được chấm / quá hạn → chưa có điểm quá trình (không lấy riêng chuyên cần làm điểm)
-    if (!parts.length) return null;
-    const avg = parts.reduce((x, y) => x + y, 0) / parts.length;
-    const total = att !== null ? avg * 0.7 + (att / 10) * 0.3 : avg;
-    return Math.round(total * 10) / 10;
-  };
+  /** Điểm quá trình do máy chủ tính theo cấu hình lớp (trọng số, trừ trễ, gia hạn riêng); sổ khoá → điểm chốt lúc khoá */
+  const processScore = (sid: string): number | null => gb.data?.process?.[sid]?.score ?? null;
+  const cfg = gb.data?.config;
+  const locked = !!cfg?.lockedAt;
   const rows = students.map((st) => ({ st, ps: processScore(st.id), att: attendance(st.id), missing: cols.filter((a) => ['TODO', 'MISSED'].includes(stateOf(st.id, a.id) ?? '')).length })).sort((a, b) => (b.ps ?? -1) - (a.ps ?? -1));
   const passedOf = (type: ExamKey) => students.filter((st) => verdictOf(type, exams[type][st.id], overallOf(type, exams[type][st.id]), attendance(st.id), target).ok).length;
   const atts = rows.map((r) => r.att).filter((x): x is number => x !== null);
 
   const exportCsv = () => {
     if (!cls) return;
-    const esc = (v: unknown) => `"${String(v ?? '').replace(/"/g, '""')}"`;
     const examCols = order.flatMap((t) => [...SHEET[t].skills.map((k) => `${k.label} (${k.scale})`), `${SHEET[t].total} (${SHEET[t].totalNote})`, `${t === 'VSTEP' ? 'Bậc' : 'Mốc điểm'}`, `Mục tiêu ${t === 'TOEIC' ? target : LEVEL_NAME[target]}`]);
     const header = ['Học viên', 'Email', ...examCols, 'Chuyên cần (%)', ...cols.map((a) => `${a.title} (/${a.maxScore})`), 'Điểm quá trình'];
     const lines = rows.map(({ st, ps, att }) => [
@@ -229,12 +217,7 @@ export const TeacherGradebookPage: React.FC = () => {
       ...cols.map((a) => scoreOf(st.id, a.id) ?? STATE_TEXT[stateOf(st.id, a.id) ?? '']?.[0] ?? ''),
       ps ?? '',
     ]);
-    const csv = '﻿' + [header, ...lines].map((l) => l.map(esc).join(',')).join('\r\n');
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
-    a.download = `bang-diem-${cls.code}.csv`;
-    a.click();
-    URL.revokeObjectURL(a.href);
+    downloadCsv(`bang-diem-${cls.code}`, [header, ...lines]);
     toast.success('Đã xuất bảng điểm', `${cls.name} · ${rows.length} học viên`);
   };
 
@@ -293,7 +276,13 @@ export const TeacherGradebookPage: React.FC = () => {
             <ExamSheet key={t} type={t} className={cls.name} students={students} exam={exams[t]} attendance={attendance} target={target} />
           ))}
 
-          <Panel title={`Điểm bài tập trên lớp · ${cls.name}`} sub={`Điểm các bài giáo viên giao, theo thang của từng bài — tách riêng, không tính vào điểm thi${order[0] ? ` ${order[0]}` : ''}. Điểm quá trình = 70% trung bình các bài (quy về thang 10) + 30% chuyên cần`} flush>
+          {cfg && <GradebookSettings classId={cls.id} config={cfg} />}
+
+          <Panel
+            title={`Điểm bài tập trên lớp · ${cls.name}`}
+            sub={`Điểm các bài giáo viên giao, theo thang của từng bài — tách riêng, không tính vào điểm thi${order[0] ? ` ${order[0]}` : ''}. Điểm quá trình = ${cfg?.assignmentWeight ?? 70}% bài tập + ${cfg?.attendanceWeight ?? 30}% chuyên cần${cfg?.latePenaltyPct ? `, nộp trễ trừ ${cfg.latePenaltyPct}%/ngày` : ''}${locked ? ' · ĐÃ KHOÁ SỔ' : ''}. Bấm ô chưa nộp để gia hạn riêng.`}
+            flush
+          >
             {students.length === 0 ? (
               <TEmpty title="Lớp chưa có học viên" />
             ) : (
@@ -325,10 +314,24 @@ export const TeacherGradebookPage: React.FC = () => {
                         </td>
                         {cols.map((a) => {
                           const val = scoreOf(st.id, a.id);
-                          const s = STATE_TEXT[stateOf(st.id, a.id) ?? ''];
+                          const state = stateOf(st.id, a.id) ?? '';
+                          const s = STATE_TEXT[state];
+                          const pen = gb.data?.process?.[st.id]?.penalties?.[a.id];
+                          const extended = gb.data?.extensions?.[st.id]?.[a.id];
+                          const canExtend = !locked && !!a.dueDate && a.status !== 'CLOSED' && ['TODO', 'MISSED'].includes(state);
                           return (
                             <td key={a.id} className={cn(tbl.td, 'whitespace-nowrap text-right tabular-nums', val === null ? s?.[1] ?? 'text-slate-400' : 'text-slate-800')}>
-                              {val !== null ? val.toLocaleString(appLocale()) : s?.[0] ?? '—'}
+                              {canExtend ? (
+                                <button type="button" className="underline decoration-dotted underline-offset-2" title="Gia hạn riêng cho học viên" onClick={() => setExt({ assignmentId: a.id, title: a.title, studentId: st.id, studentName: st.name, dueDate: a.dueDate, current: extended })}>
+                                  {s?.[0] ?? '—'}
+                                </button>
+                              ) : val !== null ? (
+                                val.toLocaleString(appLocale())
+                              ) : (
+                                s?.[0] ?? '—'
+                              )}
+                              {gb.data?.late?.[st.id]?.includes(a.id) && <span className="ml-1 text-[10px] font-semibold text-rose-600" title="Nộp sau hạn">trễ{pen ? ` −${pen}%` : ''}</span>}
+                              {extended && <span className="ml-1 text-[10px] font-semibold text-sky-700" title={`Gia hạn tới ${extended}`}>GH</span>}
                             </td>
                           );
                         })}
@@ -342,6 +345,7 @@ export const TeacherGradebookPage: React.FC = () => {
           </Panel>
         </>
       )}
+      <ExtensionDialog target={ext} onClose={() => setExt(null)} />
     </div>
   );
 };

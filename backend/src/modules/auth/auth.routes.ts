@@ -2,11 +2,12 @@ import { Router } from 'express';
 import { z } from 'zod';
 import type { Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
-import { hashPassword, comparePassword } from '../../lib/password';
-import { auth, issueRefreshToken, revokeRefreshToken, rotateRefreshToken, signAccessToken } from '../../core/auth';
-import { badRequest, conflict, forbidden, handler, me, parse, unauthorized } from '../../core/http';
+import { burnPasswordCheck, hashPassword, comparePassword } from '../../lib/password';
+import { auth, forgetLiveUser, issueRefreshToken, revokeRefreshToken, rotateRefreshToken, signAccessToken } from '../../core/auth';
+import { badRequest, conflict, forbidden, handler, HttpError, me, parse, unauthorized } from '../../core/http';
 import { toAppUser } from '../../core/dto';
-import { limits, loginGuard, rateLimit, recordLoginFailure, resetLoginFailures } from '../../middleware/rate-limit';
+import { blockedFor, clearKey, hit, limits, loginGuard, rateLimit, recordLoginFailure, resetLoginFailures, tooMany } from '../../middleware/rate-limit';
+import { audit } from '../admin/audit';
 import { env } from '../../config/env';
 import { upsertOAuthUser, verifyFacebook, verifyGoogle } from './oauth';
 
@@ -23,6 +24,9 @@ const loginBody = z.object({ email: z.string().trim().toLowerCase().email(), pas
 
 async function session(userId: string, req: Parameters<typeof meta>[0]) {
   const user = await prisma.user.update({ where: { id: userId }, data: { lastActiveAt: new Date() } });
+  // mọi đường cấp phiên (mật khẩu / Google / Facebook / đăng ký) đều chặn tài khoản chưa kích hoạt
+  if (user.status === 'LOCKED') throw forbidden(user.lockedReason ? `Tài khoản đã bị khoá: ${user.lockedReason}` : 'Tài khoản đã bị khoá');
+  if (user.status !== 'ACTIVE') throw new HttpError(403, 'ACCOUNT_PENDING', 'Tài khoản đang chờ duyệt. Bạn sẽ đăng nhập được sau khi quản trị viên / trưởng bộ môn kích hoạt.');
   return {
     user: await toAppUser(user),
     accessToken: signAccessToken({ id: user.id, role: user.role, email: user.email }),
@@ -39,7 +43,7 @@ authRouter.post(
     const exists = await prisma.user.findFirst({ where: { email: body.email, deletedAt: null }, select: { id: true } });
     if (exists) throw conflict('Email đã được sử dụng', 'EMAIL_TAKEN');
     const user = await prisma.user.create({
-      data: { email: body.email, fullName: body.fullName, passwordHash: await hashPassword(body.password), role: 'STUDENT', status: 'ACTIVE', emailVerifiedAt: new Date() },
+      data: { email: body.email, fullName: body.fullName, passwordHash: await hashPassword(body.password), role: 'STUDENT', status: 'ACTIVE', emailVerifiedAt: null }, // chưa xác minh email (chưa có gửi mail) — xem oauth.ts upsertOAuthUser
     });
     return session(user.id, req);
   })
@@ -48,16 +52,26 @@ authRouter.post(
 authRouter.post(
   '/login',
   loginGuard,
-  handler(async (req) => {
+  handler(async (req, res) => {
     const body = parse(loginBody, req.body);
+    // Sai nhiều lần trên CÙNG tài khoản từ CÙNG IP → tạm khoá cặp (tài khoản, IP) đó. Không khoá cả tài khoản:
+    // kẻ xấu cố tình nhập sai để khoá admin / giáo viên ở nơi khác thì chủ tài khoản vẫn đăng nhập được (IP đổi liên tục đã có giới hạn theo IP)
+    const accKey = `login-acc:${body.email}:${req.ip}`;
+    const accSec = blockedFor(accKey, limits.loginAccount);
+    if (accSec) return void tooMany(res, accSec, 'Bạn nhập sai mật khẩu tài khoản này quá nhiều lần — thử lại sau ít phút hoặc dùng "Quên mật khẩu".');
     const user = await prisma.user.findFirst({ where: { email: body.email, deletedAt: null } });
-    if (!user?.passwordHash || !(await comparePassword(body.password, user.passwordHash))) {
+    // email không tồn tại / tài khoản mạng xã hội vẫn chạy bcrypt → thời gian phản hồi như nhau
+    const ok = user?.passwordHash ? await comparePassword(body.password, user.passwordHash) : (await burnPasswordCheck(body.password), false);
+    if (!ok) {
       recordLoginFailure(req);
+      hit(accKey, limits.loginAccount);
       throw unauthorized('Email hoặc mật khẩu không đúng');
     }
     resetLoginFailures(req);
-    if (user.status === 'LOCKED') throw forbidden(user.lockedReason ? `Tài khoản đã bị khoá: ${user.lockedReason}` : 'Tài khoản đã bị khoá');
-    return session(user.id, req);
+    clearKey(accKey);
+    if (user!.status === 'LOCKED') throw forbidden(user!.lockedReason ? `Tài khoản đã bị khoá: ${user!.lockedReason}` : 'Tài khoản đã bị khoá');
+    if (user!.status !== 'ACTIVE') throw new HttpError(403, 'ACCOUNT_PENDING', 'Tài khoản đang chờ duyệt. Bạn sẽ đăng nhập được sau khi quản trị viên / trưởng bộ môn kích hoạt.');
+    return session(user!.id, req);
   })
 );
 
@@ -141,10 +155,14 @@ authRouter.post(
     const user = await prisma.user.findUniqueOrThrow({ where: { id: me(req).id } });
     // Tài khoản tạo bằng Google/Facebook chưa có mật khẩu → được đặt mật khẩu lần đầu, không cần mật khẩu cũ
     if (user.passwordHash && !(await comparePassword(body.currentPassword, user.passwordHash))) throw badRequest('Mật khẩu hiện tại không đúng', 'WRONG_PASSWORD');
+    if (body.currentPassword && body.newPassword === body.currentPassword) throw badRequest('Mật khẩu mới phải khác mật khẩu hiện tại', 'SAME_PASSWORD');
     await prisma.$transaction([
-      prisma.user.update({ where: { id: user.id }, data: { passwordHash: await hashPassword(body.newPassword) } }),
+      // đổi xong → hết trạng thái mật khẩu tạm
+      prisma.user.update({ where: { id: user.id }, data: { passwordHash: await hashPassword(body.newPassword), mustChangePassword: false } }),
       prisma.userToken.updateMany({ where: { userId: user.id, type: 'REFRESH', revokedAt: null }, data: { revokedAt: new Date() } }),
     ]);
+    forgetLiveUser(user.id);
+    await audit(req, 'PASSWORD_CHANGE', 'user', user.id, {});
     return { ok: true };
   })
 );

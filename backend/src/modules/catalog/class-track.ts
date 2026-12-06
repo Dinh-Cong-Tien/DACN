@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import { z } from 'zod';
 import type { Class, Course, CourseTrack, ExamType, Prisma, UserRole } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
@@ -106,6 +107,37 @@ export async function nextClassCode(tx: Prisma.TransactionClient | typeof prisma
   const codes = (await tx.class.findMany({ where: { code: { startsWith: prefix } }, select: { code: true } })).map((x) => x.code);
   const used = codes.map((x) => Number(splitClassCode(x)?.prefix === prefix ? splitClassCode(x)!.no : 0));
   return `${prefix}${Math.max(200, ...used) + 1}${level}`;
+}
+
+/** Bảng chữ mã mời: bỏ 0/O/1/I/L dễ nhầm khi đọc cho học viên */
+const JOIN_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+
+/**
+ * Mã mời vào lớp: 8 ký tự ngẫu nhiên (31^8 ≈ 850 tỉ tổ hợp) — tách khỏi mã lớp (T203A1… đoán được).
+ * Kèm giới hạn số lần nhập mã (limits.joinClass) → không dò được.
+ */
+/**
+ * Lớp chưa có mã mời (tạo từ seed / từ bản app cũ dùng chung DB) → cấp mã ngay (ghi DB + sửa luôn object truyền vào).
+ * Gọi trước khi trả danh sách lớp cho giáo viên / trưởng bộ môn / admin, và một lần lúc khởi động.
+ */
+export async function fillJoinCodes<T extends { id: string; joinCode: string | null }>(rows?: T[]) {
+  const missing = rows ? rows.filter((r) => !r.joinCode) : await prisma.class.findMany({ where: { joinCode: null }, select: { id: true, joinCode: true } });
+  for (const r of missing) {
+    const code = await newJoinCode();
+    // where joinCode null: hai request cùng cấp → giữ mã của request đầu
+    const done = await prisma.class.updateMany({ where: { id: r.id, joinCode: null }, data: { joinCode: code } });
+    r.joinCode = done.count ? code : ((await prisma.class.findUnique({ where: { id: r.id }, select: { joinCode: true } }))?.joinCode ?? null);
+  }
+  return rows;
+}
+
+export async function newJoinCode(tx: Prisma.TransactionClient | typeof prisma = prisma) {
+  for (let i = 0; i < 10; i++) {
+    const bytes = crypto.randomBytes(8);
+    const code = Array.from(bytes, (b) => JOIN_ALPHABET[b % JOIN_ALPHABET.length]).join('');
+    if (!(await tx.class.findUnique({ where: { joinCode: code }, select: { id: true } }))) return code;
+  }
+  throw new Error('Không sinh được mã mời');
 }
 
 /** Tên gọi (bỏ họ): "Lương Gia Bảo" → "Gia Bảo"; tên 1 chữ giữ nguyên */

@@ -7,12 +7,13 @@
  */
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { AlertTriangle, BookOpen, Flame, Languages } from 'lucide-react';
+import { AlertTriangle, BookOpen, Download, Flame, Languages } from 'lucide-react';
 import { useClassInsights } from '@/shared/api/teacher';
 import { Avatar } from '@/shared/components/ui';
 import { cn } from '@/shared/utils';
-import { Panel, tbl } from './TeacherKit';
+import { Panel, TBtn, tbl } from './TeacherKit';
 import { TEmpty, TError, TLoading } from './TeacherState';
+import { downloadCsv } from '@/shared/utils/csv';
 
 const PART: Record<string, string> = { PART_1: 'Part 1 · Mô tả tranh', PART_2: 'Part 2 · Hỏi đáp', PART_3: 'Part 3 · Hội thoại', PART_4: 'Part 4 · Bài nói', PART_5: 'Part 5 · Câu chưa hoàn chỉnh', PART_6: 'Part 6 · Hoàn thành đoạn', PART_7: 'Part 7 · Đọc hiểu', VSTEP_LISTENING: 'VSTEP Nghe', VSTEP_READING: 'VSTEP Đọc' };
 type Sort = 'flags' | 'name' | 'minutes' | 'words';
@@ -41,11 +42,33 @@ export const ClassLearningPanel: React.FC<{ classId: string }> = ({ classId }) =
     setTimeout(() => setCopied(false), 1500);
   };
 
+  /** Xuất bảng tiến độ ra CSV (UTF-8 có BOM — mở thẳng bằng Excel không lỗi tiếng Việt) */
+  const exportCsv = () => {
+    const header = ['Học viên', 'Bài học xong', 'Tổng bài', 'Từ đã nhớ', 'Từ đã học', 'Thẻ quá hạn', 'Câu dịch đạt', 'Bài giao đã làm', 'Tổng bài giao', 'Điểm bài giao TB (%)', 'Thi thử gần nhất', 'Phút học 7 ngày', 'Học gần nhất', 'Cảnh báo'];
+    const lines = rows.map((s) => [
+      s.name,
+      s.lessonsDone,
+      s.lessonsTotal,
+      s.wordsLearned,
+      s.wordsStudied,
+      s.dueCards,
+      s.translationPassed,
+      s.assignmentsDone,
+      s.assignmentsTotal,
+      s.assignmentAvgPct ?? '',
+      s.latestTest ? `${s.latestTest.examType ?? ''} ${s.latestTest.score}` : '',
+      s.weekMinutes,
+      s.lastActive ?? '',
+      s.flags.join('; '),
+    ]);
+    downloadCsv(`tien-do-hoc-vien-${new Date().toISOString().slice(0, 10)}`, [header, ...lines]);
+  };
+
   return (
     <div className="space-y-5">
       {flagged > 0 && (
         <p className="flex items-center gap-2 rounded-md bg-amber-500/10 px-4 py-2.5 text-[13px] text-amber-800">
-          <AlertTriangle className="h-4 w-4 shrink-0" /> {flagged} học viên cần theo dõi (lâu chưa học, thiếu bài giao hoặc nhiều thẻ quá hạn) — xếp ở đầu bảng.
+          <AlertTriangle className="h-4 w-4 shrink-0" /> {flagged} học viên cần theo dõi (lâu chưa học, thiếu bài giao, điểm hoặc tỉ lệ đúng đang giảm…) — xếp ở đầu bảng.
         </p>
       )}
 
@@ -53,12 +76,17 @@ export const ClassLearningPanel: React.FC<{ classId: string }> = ({ classId }) =
         title="Tiến độ từng học viên"
         sub="Bài học của khoá lớp · từ vựng flashcard · luyện dịch · bài giao · thi thử · thời gian học 7 ngày"
         action={
-          <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} className="h-8 rounded-md border border-slate-300 bg-white px-2 text-[13px]">
-            <option value="flags">Cần theo dõi trước</option>
-            <option value="name">Theo tên</option>
-            <option value="minutes">Học nhiều nhất tuần</option>
-            <option value="words">Nhớ nhiều từ nhất</option>
-          </select>
+          <div className="flex items-center gap-2">
+            <select aria-label="Sắp xếp" value={sort} onChange={(e) => setSort(e.target.value as Sort)} className="h-8 rounded-md border border-slate-300 bg-white px-2 text-[13px]">
+              <option value="flags">Cần theo dõi trước</option>
+              <option value="name">Theo tên</option>
+              <option value="minutes">Học nhiều nhất tuần</option>
+              <option value="words">Nhớ nhiều từ nhất</option>
+            </select>
+            <TBtn size="sm" icon={<Download />} onClick={exportCsv}>
+              Xuất CSV
+            </TBtn>
+          </div>
         }
       >
         <div className="overflow-x-auto">

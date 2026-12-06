@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { useParams } from 'react-router-dom';
+import { useLocation, useParams } from 'react-router-dom';
 import { useDocumentTitle } from '@/shared/hooks';
 import { Breadcrumb, EmptyState, Button } from '@/shared/components/ui';
 import { PracticeEngine } from '@/engines';
@@ -14,9 +14,12 @@ const SESSION_SIZE = 10;
 
 export const StudentPracticeSessionPage: React.FC = () => {
   const { part = 'PART_5' } = useParams<{ part: string }>();
+  // /practice/session/similar: phiên luyện câu tương tự lỗi sai (danh sách câu do Sổ lỗi sai chọn)
+  const location = useLocation();
+  const similar = part === 'similar' ? ((location.state ?? null) as { questionIds?: string[]; title?: string } | null) : null;
   const { data: partsInfo = [] } = usePartsInfo('TOEIC');
   const info = partsInfo.find((p) => p.id === part);
-  const title = info ? `${info.name} · ${info.nameVi}` : part === 'VSTEP_READING' ? 'VSTEP Reading' : part === 'VSTEP_LISTENING' ? 'VSTEP Listening' : part.replace('_', ' ');
+  const title = similar ? (similar.title ?? 'Câu tương tự lỗi sai') : info ? `${info.name} · ${info.nameVi}` : part === 'VSTEP_READING' ? 'VSTEP Reading' : part === 'VSTEP_LISTENING' ? 'VSTEP Listening' : part.replace('_', ' ');
   useDocumentTitle(`Luyện ${title}`);
 
   const [session, setSession] = useState<AttemptPayload | null>(null);
@@ -34,7 +37,11 @@ export const StudentPracticeSessionPage: React.FC = () => {
     wrongKeys.current.clear();
     times.current.clear();
     submitted.current = false;
-    startAttempt({ parts: [part], questionCount: SESSION_SIZE, examType: part.startsWith('VSTEP') ? 'VSTEP' : 'TOEIC' })
+    if (part === 'similar' && !similar?.questionIds?.length) {
+      setError('Hãy chọn nhóm lỗi trong Sổ tay lỗi sai để luyện câu tương tự.');
+      return;
+    }
+    (similar?.questionIds?.length ? startAttempt({ questionIds: similar.questionIds }) : startAttempt({ parts: [part], questionCount: SESSION_SIZE, examType: part.startsWith('VSTEP') ? 'VSTEP' : 'TOEIC' }))
       .then((r) => alive && setSession(r))
       .catch((e) => alive && setError(errorMessage(e)));
     return () => {

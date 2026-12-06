@@ -21,6 +21,10 @@ interface Props {
   answers: Record<string, string>;
   flagged: string[];
   onOpenMistakes?: () => void;
+  /** câu chấm đúng theo máy chủ (đáp án lúc nộp) — ưu tiên hơn so khớp đáp án hiện tại */
+  correctIds?: Set<string>;
+  /** câu đã được hiệu đính đáp án sau khi nộp: questionId → đáp án mới */
+  revised?: Record<string, string>;
 }
 
 const CELL: Record<Status, string> = {
@@ -36,11 +40,11 @@ interface Group {
   items: IQuestion[];
 }
 
-export const ExamReview: React.FC<Props> = ({ sections, answers, flagged, onOpenMistakes }) => {
+export const ExamReview: React.FC<Props> = ({ sections, answers, flagged, onOpenMistakes, correctIds, revised }) => {
   const questions = useMemo(() => sections.flatMap((s) => s.questions), [sections]);
   const numberOf = useMemo(() => new Map(questions.map((q, i) => [q.id, i + 1])), [questions]);
   const flagSet = useMemo(() => new Set(flagged), [flagged]);
-  const statusOf = (q: IQuestion): Status => (!answers[q.id] ? 'blank' : answers[q.id] === getCorrectKey(q) ? 'ok' : 'bad');
+  const statusOf = (q: IQuestion): Status => (!answers[q.id] ? 'blank' : (correctIds ? correctIds.has(q.id) : answers[q.id] === getCorrectKey(q)) ? 'ok' : 'bad');
   const counts = useMemo(() => {
     const c = { ok: 0, bad: 0, blank: 0 };
     questions.forEach((q) => c[statusOf(q)]++);
@@ -317,6 +321,7 @@ export const ExamReview: React.FC<Props> = ({ sections, answers, flagged, onOpen
                     status={
                       <span className="flex flex-col items-end gap-1">
                         <AnswerStatus selected={answers[q.id]} correctKey={getCorrectKey(q)} />
+                        {revised?.[q.id] && <span className="text-[11px] font-semibold text-amber-700">Đáp án đã hiệu đính sau khi bạn nộp: nay là {revised[q.id]}</span>}
                         {flagSet.has(q.id) && (
                           <span className="qr-warn qr-ink inline-flex items-center gap-1 text-[11px] font-semibold">
                             <Flag className="h-3 w-3" /> Đã đánh dấu

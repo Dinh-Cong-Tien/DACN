@@ -3,10 +3,10 @@ import { Router, type Request } from 'express';
 import { z } from 'zod';
 import type { Prisma, UserRole, UserStatus } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
-import { hashPassword } from '../../lib/password';
+import { hashPassword, temporaryPassword } from '../../lib/password';
 import { badRequest, conflict, handler, me, notFound, pageQuery, paged, parse } from '../../core/http';
 import { toAppUser } from '../../core/dto';
-import { refreshLiveAfterWrite } from '../../core/auth';
+import { forgetLiveUser, refreshLiveAfterWrite } from '../../core/auth';
 import { audit, notify } from './audit';
 
 export const usersRouter = Router();
@@ -93,9 +93,10 @@ usersRouter.post(
     const body = parse(userBody, req.body);
     if (await prisma.user.findFirst({ where: { email: body.email, deletedAt: null }, select: { id: true } })) throw conflict('Email đã được sử dụng', 'EMAIL_TAKEN');
     await assertDepartment(body.role, body.departmentId);
-    const password = body.password ?? Math.random().toString(36).slice(2, 10) + 'A1';
+    const password = body.password ?? temporaryPassword();
     const { password: _p, ...data } = body;
-    const u = await prisma.user.create({ data: { ...data, passwordHash: await hashPassword(password), emailVerifiedAt: body.status === 'ACTIVE' ? new Date() : null } });
+    // mật khẩu do quản trị viên đặt / cấp → người dùng phải đổi ở lần đăng nhập đầu (admin không biết mật khẩu thật của họ)
+    const u = await prisma.user.create({ data: { ...data, passwordHash: await hashPassword(password), mustChangePassword: true, emailVerifiedAt: body.status === 'ACTIVE' ? new Date() : null } });
     await audit(req, 'USER_CREATE', 'user', u.id, { after: { email: u.email, role: u.role, target: u.fullName } });
     // Trả mật khẩu tạm 1 lần để admin gửi cho người dùng khi không nhập mật khẩu
     return { ...(await toAppUser(u)), temporaryPassword: body.password ? undefined : password };
@@ -109,7 +110,8 @@ usersRouter.patch(
     const body = parse(userBody.partial().extend({ lockedReason: z.string().max(500).nullish() }), req.body);
     const cur = await prisma.user.findFirst({ where: { id, deletedAt: null } });
     if (!cur) throw notFound('Tài khoản');
-    if (id === me(req).id && ((body.role && body.role !== cur.role) || body.status === 'LOCKED')) throw badRequest('Không thể tự đổi vai trò hoặc khoá tài khoản của chính mình');
+    // tự chuyển mình sang LOCKED / PENDING đều mất quyền đăng nhập ngay
+    if (id === me(req).id && ((body.role && body.role !== cur.role) || (body.status && body.status !== 'ACTIVE'))) throw badRequest('Không thể tự đổi vai trò, khoá hoặc chuyển tài khoản của chính mình về chờ duyệt');
     if (body.email && body.email !== cur.email && (await prisma.user.findFirst({ where: { email: body.email, deletedAt: null, NOT: { id } }, select: { id: true } }))) throw conflict('Email đã được sử dụng', 'EMAIL_TAKEN');
     const { password, ...data } = body;
     const nextRole = body.role ?? cur.role;
@@ -119,14 +121,29 @@ usersRouter.patch(
     if (nextRole === 'STUDENT' || nextRole === 'ADMIN') data.departmentId = null;
     const u = await prisma.user.update({
       where: { id },
-      data: { ...data, ...(password ? { passwordHash: await hashPassword(password) } : {}), lockedReason: body.status && body.status !== 'LOCKED' ? null : data.lockedReason },
+      // đặt lại mật khẩu cho người khác (quên mật khẩu) → bắt đổi ở lần đăng nhập kế tiếp
+      data: {
+        ...data,
+        ...(password ? { passwordHash: await hashPassword(password), mustChangePassword: id !== me(req).id } : {}),
+        lockedReason: body.status && body.status !== 'LOCKED' ? null : data.lockedReason,
+        // kích hoạt tài khoản chờ duyệt = quản trị viên đã xác minh
+        ...(cur.status === 'PENDING' && body.status === 'ACTIVE' && !cur.emailVerifiedAt ? { emailVerifiedAt: new Date() } : {}),
+      },
     });
     if (body.role && body.role !== cur.role) {
       await audit(req, 'ROLE_CHANGE', 'user', id, { severity: 'WARN', before: { role: cur.role }, after: { role: u.role, target: `${u.fullName} → ${u.role}` } });
       await notify([id], { type: 'SYSTEM', title: 'Vai trò tài khoản đã thay đổi', message: `Vai trò mới: ${u.role}. Vui lòng đăng nhập lại.` });
     }
-    if (body.status && body.status !== cur.status) await lockAudit(req, cur.id, cur.fullName, cur.status, body.status, body.lockedReason);
-    if (password) await prisma.userToken.updateMany({ where: { userId: id, type: 'REFRESH', revokedAt: null }, data: { revokedAt: new Date() } });
+    if (body.status && body.status !== cur.status) {
+      await lockAudit(req, cur.id, cur.fullName, cur.status, body.status, body.lockedReason);
+      // về chờ duyệt cũng thu hồi phiên (lockAudit chỉ thu hồi khi khoá)
+      if (body.status === 'PENDING') await prisma.userToken.updateMany({ where: { userId: id, type: 'REFRESH', revokedAt: null }, data: { revokedAt: new Date() } });
+    }
+    if ((body.status && body.status !== cur.status) || (body.role && body.role !== cur.role) || password) forgetLiveUser(id);
+    if (password) {
+      await prisma.userToken.updateMany({ where: { userId: id, type: 'REFRESH', revokedAt: null }, data: { revokedAt: new Date() } });
+      await audit(req, 'PASSWORD_RESET', 'user', id, { severity: 'WARN', after: { target: u.fullName } });
+    }
     // Lớp của giáo viên chưa thuộc bộ môn nào → về bộ môn vừa gán (để trưởng bộ môn quản lý được)
     if (u.departmentId && u.departmentId !== cur.departmentId) await prisma.class.updateMany({ where: { teacherId: id, departmentId: null, deletedAt: null }, data: { departmentId: u.departmentId } });
     if (!body.role && !body.status) await audit(req, 'USER_UPDATE', 'user', id, { after: { target: u.fullName, fields: Object.keys(body) } });

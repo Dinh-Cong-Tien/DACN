@@ -19,6 +19,7 @@ import { badRequest, handler, me, notFound, parse } from '../../core/http';
 import { audit } from '../admin/audit';
 import { uniqueSlug } from '../admin/admin.content';
 import { htmlToLines, parseLines, type PartNo } from './docx-parser';
+import { priorIrtB } from '../admin/question-difficulty';
 
 export const importRouter = Router();
 
@@ -291,6 +292,7 @@ importRouter.post(
               source: 'IMPORT',
               status,
               authorId: u.id,
+              irtB: priorIrtB({ part: PART_ENUM[p] }),
             },
           });
           ids.push(row.id);

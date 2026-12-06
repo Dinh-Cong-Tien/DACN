@@ -1,12 +1,15 @@
 import { RouteObject } from 'react-router-dom';
 import { AuthGuard } from '../guards/AuthGuard';
 import { OnboardingLayout } from '@/layouts/onboarding/OnboardingLayout';
-import { GoalPage } from '@/pages/onboarding/GoalPage';
-import { TargetPage } from '@/pages/onboarding/TargetPage';
-import { SchedulePage } from '@/pages/onboarding/SchedulePage';
-import { SkillsPage } from '@/pages/onboarding/SkillsPage';
-import { PlacementTestPage } from '@/pages/onboarding/PlacementTestPage';
-import { PlacementResultPage } from '@/pages/onboarding/PlacementResultPage';
+import { lazyPage } from './lazyPage';
+
+// Trang tải theo nhu cầu (mỗi trang một chunk) — xem lazyPage.tsx
+const GoalPage = lazyPage(() => import('@/pages/onboarding/GoalPage'), 'GoalPage');
+const TargetPage = lazyPage(() => import('@/pages/onboarding/TargetPage'), 'TargetPage');
+const SchedulePage = lazyPage(() => import('@/pages/onboarding/SchedulePage'), 'SchedulePage');
+const SkillsPage = lazyPage(() => import('@/pages/onboarding/SkillsPage'), 'SkillsPage');
+const PlacementTestPage = lazyPage(() => import('@/pages/onboarding/PlacementTestPage'), 'PlacementTestPage');
+const PlacementResultPage = lazyPage(() => import('@/pages/onboarding/PlacementResultPage'), 'PlacementResultPage');
 
 export const onboardingRoutes: RouteObject[] = [
   {

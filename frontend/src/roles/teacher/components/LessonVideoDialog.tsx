@@ -29,28 +29,30 @@ export const LessonVideoDialog: React.FC<{ lesson: (LibLesson & { no?: number })
 
   if (!lesson) return null;
   const current = lesson.videoUrl ? videoSource(lesson.videoUrl) : null;
-  const done = (msg: string) => {
-    toast.success(msg, lesson.title);
+  /** giáo viên: thay đổi chỉ là ĐỀ XUẤT (khoá học dùng chung nhiều lớp) — trưởng bộ môn duyệt mới áp dụng */
+  const done = (msg: string, r?: { pending?: true }) => {
+    if (r?.pending) toast.success('Đã gửi đề xuất, chờ trưởng bộ môn duyệt', `${lesson.title} · áp dụng cho các lớp khi được duyệt`);
+    else toast.success(msg, lesson.title);
     onClose();
   };
   const save = () => {
     if (mode === 'file') {
       if (!file) return toast.error('Chọn tệp video MP4 hoặc WebM');
       if (file.size > MAX_VIDEO_MB * 1048576) return toast.error(`Video tối đa ${MAX_VIDEO_MB} MB`, 'Video dài nên tải lên Vimeo/YouTube rồi dán link.');
-      return upload.mutate({ id: lesson.id, file }, { onSuccess: () => done('Đã đăng video bài giảng'), onError: (e) => toast.error('Không tải lên được', errorMessage(e)) });
+      return upload.mutate({ id: lesson.id, file }, { onSuccess: (r) => done('Đã đăng video bài giảng', r), onError: (e) => toast.error('Không tải lên được', errorMessage(e)) });
     }
     const v = url.trim();
     if (!/^https?:\/\/\S+$/.test(v)) return toast.error('Link chưa hợp lệ', 'Dán link Vimeo, YouTube hoặc tệp .mp4');
-    setVideo.mutate({ id: lesson.id, videoUrl: v }, { onSuccess: () => done('Đã gắn video bài giảng'), onError: (e) => toast.error('Không lưu được', errorMessage(e)) });
+    setVideo.mutate({ id: lesson.id, videoUrl: v }, { onSuccess: (r) => done('Đã gắn video bài giảng', r), onError: (e) => toast.error('Không lưu được', errorMessage(e)) });
   };
   // phụ đề lưu ngay khi chọn tệp (không cần bấm Lưu video)
   const pickSubs = async (f: File | undefined) => {
     if (!f) return;
     if (f.size > 2 * 1048576) return toast.error('Tệp phụ đề tối đa 2 MB');
-    setSubs.mutate({ id: lesson.id, text: await f.text() }, { onSuccess: (r) => { setHasSubs(true); toast.success('Đã gắn phụ đề', `${r.cues} câu thoại · kiến thức mạo từ của bài lấy từ lời thoại này`); }, onError: (e) => toast.error('Không đọc được phụ đề', errorMessage(e)) });
+    setSubs.mutate({ id: lesson.id, text: await f.text() }, { onSuccess: (r) => { if (r.pending) return void toast.success('Đã gửi đề xuất phụ đề', `${r.cues} câu thoại · chờ trưởng bộ môn duyệt`); setHasSubs(true); toast.success('Đã gắn phụ đề', `${r.cues} câu thoại · kiến thức mạo từ của bài lấy từ lời thoại này`); }, onError: (e) => toast.error('Không đọc được phụ đề', errorMessage(e)) });
   };
-  const removeSubs = () => setSubs.mutate({ id: lesson.id, text: null }, { onSuccess: () => { setHasSubs(false); toast.success('Đã gỡ phụ đề'); }, onError: (e) => toast.error('Không gỡ được', errorMessage(e)) });
-  const remove = () => setVideo.mutate({ id: lesson.id, videoUrl: null }, { onSuccess: () => done('Đã gỡ video'), onError: (e) => toast.error('Không gỡ được', errorMessage(e)) });
+  const removeSubs = () => setSubs.mutate({ id: lesson.id, text: null }, { onSuccess: (r) => { if (r.pending) return void toast.success('Đã gửi đề xuất gỡ phụ đề', 'Chờ trưởng bộ môn duyệt'); setHasSubs(false); toast.success('Đã gỡ phụ đề'); }, onError: (e) => toast.error('Không gỡ được', errorMessage(e)) });
+  const remove = () => setVideo.mutate({ id: lesson.id, videoUrl: null }, { onSuccess: (r) => done('Đã gỡ video', r), onError: (e) => toast.error('Không gỡ được', errorMessage(e)) });
 
   return (
     <Modal

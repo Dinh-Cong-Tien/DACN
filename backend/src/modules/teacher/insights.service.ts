@@ -9,10 +9,12 @@ import { iso, ymd } from '../../core/dto';
 import { resultOf } from '../learner/attempts';
 import { partToFe } from '../learner/learner.shared';
 import { initialsOf } from './teacher.service';
+import { asOfVersions, srsDueWhere } from '../learner/learner.shared';
+import { streakOf } from '../learner/motivation';
 
 export const MODE_LABEL: Record<string, string> = { FULL: 'Thi thử', PRACTICE: 'Luyện Part', ADAPTIVE: 'Thích ứng', DRILL: 'Luyện điểm yếu', PART_SESSION: 'Luyện Part', LESSON_QUIZ: 'Bài kiểm tra', DICTATION: 'Chép chính tả' };
 
-type StudentRow = { id: string; streakCurrent: number; xpTotal: number; lastActiveAt: Date | null; createdAt: Date };
+type StudentRow = { id: string; streakCurrent: number; lastStudyDate: Date | null; settings?: unknown; xpTotal: number; lastActiveAt: Date | null; createdAt: Date };
 
 /** Tự học: mục tiêu, 7 ngày gần nhất, từ vựng, lỗi sai chưa xử lý, khoá học — như trang Tổng quan của học viên */
 export async function selfStudyOf(user: StudentRow) {
@@ -21,7 +23,7 @@ export async function selfStudyOf(user: StudentRow) {
     prisma.learningGoal.findFirst({ where: { userId: user.id, isActive: true } }),
     prisma.dailyActivity.findMany({ where: { userId: user.id, activityDate: { gte: weekAgo } }, select: { minutes: true, questionsAnswered: true, lessonsCompleted: true, cardsReviewed: true } }),
     prisma.srsCard.count({ where: { userId: user.id, repetitions: { gt: 0 } } }),
-    prisma.srsCard.count({ where: { userId: user.id, nextReviewAt: { lte: new Date() } } }),
+    prisma.srsCard.count({ where: srsDueWhere(user.id) }),
     prisma.mistakeEntry.count({ where: { userId: user.id, isResolved: false } }),
     prisma.courseEnrollment.findMany({ where: { userId: user.id }, include: { course: { select: { title: true, slug: true } } }, orderBy: { updatedAt: 'desc' }, take: 6 }),
   ]);
@@ -29,7 +31,7 @@ export async function selfStudyOf(user: StudentRow) {
   return {
     goal: goal ? { examType: goal.examType, score: goal.targetScore ? String(goal.targetScore) : (goal.targetLevel ?? ''), examDate: ymd(goal.targetDate) } : null,
     week: { minutes: sum('minutes'), questions: sum('questionsAnswered'), lessons: sum('lessonsCompleted'), cards: sum('cardsReviewed'), activeDays: activity.filter((d) => d.minutes > 0 || d.questionsAnswered > 0).length },
-    streak: user.streakCurrent,
+    streak: streakOf(user),
     xp: user.xpTotal,
     lastActiveAt: user.lastActiveAt?.toISOString() ?? null,
     vocab: { learned: cardsLearned, due: cardsDue },
@@ -56,10 +58,9 @@ export async function attemptDetailOf(studentId: string, attemptId: string) {
   const a = await prisma.examAttempt.findFirst({ where: { id: attemptId, userId: studentId }, include: { test: { select: { title: true, examType: true } }, passage: { select: { title: true } } } });
   if (!a) throw notFound('Lượt làm bài');
   const r = await resultOf(a.id);
-  const qs = await prisma.question.findMany({
-    where: { id: { in: r.answers.map((x) => x.questionId) } },
-    select: { id: true, part: true, stem: true, options: true, correctAnswer: true, explanationMd: true, passage: { select: { title: true } } },
-  });
+  const cur = await prisma.question.findMany({ where: { id: { in: r.answers.map((x) => x.questionId) } }, include: { passage: { select: { title: true } } } });
+  // nội dung câu theo phiên bản học viên đã làm (câu được hiệu đính sau đó không đổi bài làm cũ)
+  const qs = await asOfVersions((a.questionOrder ?? []) as unknown as { questionId: string; version: number }[], cur);
   const qmap = new Map(qs.map((q) => [q.id, q]));
   return {
     id: a.id,
@@ -81,7 +82,9 @@ export async function attemptDetailOf(studentId: string, attemptId: string) {
         stem: q?.stem ?? '',
         passageTitle: q?.passage?.title ?? undefined,
         options: (q?.options as { key: string; text: string }[] | null) ?? [],
-        correctKey: ((q?.correctAnswer as { keys?: string[] } | null)?.keys ?? [])[0],
+        // đáp án dùng để chấm lúc nộp (khớp nhãn Đúng/Sai); revisedKey = đáp án hiện tại nếu đã hiệu đính
+        correctKey: x.gradedKey ?? ((q?.correctAnswer as { keys?: string[] } | null)?.keys ?? [])[0],
+        revisedKey: x.revisedKey,
         selectedKey: x.selectedKey,
         textAnswer: x.textAnswer,
         audioUrl: x.audioUrl,
@@ -99,7 +102,7 @@ export type LeaderboardPeriod = 'week' | 'month' | 'all';
 export async function classLeaderboardOf(classId: string, period: LeaderboardPeriod) {
   const members = await prisma.classMember.findMany({
     where: { classId, status: 'ACTIVE' },
-    include: { student: { select: { id: true, fullName: true, avatarUrl: true, xpTotal: true, streakCurrent: true, lastActiveAt: true } } },
+    include: { student: { select: { id: true, fullName: true, avatarUrl: true, xpTotal: true, streakCurrent: true, lastStudyDate: true, settings: true, lastActiveAt: true } } },
   });
   const ids = members.map((m) => m.studentId);
   let points = new Map<string, number>();
@@ -113,7 +116,7 @@ export async function classLeaderboardOf(classId: string, period: LeaderboardPer
     points = new Map(rows.map((r) => [r.userId, r._sum.xp ?? 0]));
   }
   const list = members
-    .map((m) => ({ userId: m.studentId, name: m.student.fullName, initials: initialsOf(m.student.fullName), avatarUrl: m.student.avatarUrl ?? undefined, points: points.get(m.studentId) ?? 0, streak: m.student.streakCurrent, lastActiveAt: iso(m.student.lastActiveAt) }))
+    .map((m) => ({ userId: m.studentId, name: m.student.fullName, initials: initialsOf(m.student.fullName), avatarUrl: m.student.avatarUrl ?? undefined, points: points.get(m.studentId) ?? 0, streak: streakOf(m.student), lastActiveAt: iso(m.student.lastActiveAt) }))
     .sort((x, y) => y.points - x.points || y.streak - x.streak || x.name.localeCompare(y.name, 'vi'));
   let rank = 0;
   let prev = -1;

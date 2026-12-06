@@ -3,6 +3,7 @@ import { Plus, Pencil, Trash2, Download, Filter, MoreHorizontal } from 'lucide-r
 import { Button, Card, Column, ConfirmDialog, DataTable, Dropdown, Field, Input, Modal, Pagination, SearchInput, Select, Textarea, Switch, MenuItem } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
 import { cn } from '@/shared/utils';
+import { downloadCsv } from '@/shared/utils/csv';
 
 export type FieldType = 'text' | 'number' | 'email' | 'textarea' | 'select' | 'toggle' | 'date';
 
@@ -191,13 +192,12 @@ export function CrudEditor<T extends { id: string }>({
   };
 
   const exportCsv = () => {
-    const header = columns.map((c) => (typeof c.header === 'string' ? c.header : c.key)).join(',');
-    const body = filtered.map((r) => columns.map((c) => JSON.stringify((r as Record<string, unknown>)[c.key] ?? '')).join(',')).join('\n');
-    const blob = new Blob([`${header}\n${body}`], { type: 'text/csv;charset=utf-8;' });
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = `${(title ?? 'export').replace(/\s+/g, '_')}.csv`;
-    a.click();
+    const header = columns.map((c) => (typeof c.header === 'string' ? c.header : c.key));
+    const body = filtered.map((r) => columns.map((c) => {
+      const v = (r as Record<string, unknown>)[c.key];
+      return v !== null && typeof v === 'object' ? JSON.stringify(v) : v;
+    }));
+    downloadCsv((title ?? 'export').replace(/\s+/g, '_'), [header, ...body]);
     toast.info('Đang tải xuống', `Xuất ${filtered.length} dòng ra CSV.`);
   };
 

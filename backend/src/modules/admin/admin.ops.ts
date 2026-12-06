@@ -8,7 +8,8 @@ import { logger } from '../../lib/logger';
 import { badRequest, handler, me, notFound, pageQuery, paged, parse } from '../../core/http';
 import { audit, notify } from './audit';
 import { classInclude, classStats, lastMonths, ticketInclude, toClassRoom, toSupportTicket } from '../head/shared';
-import { CLASS_LEVEL, CLASS_TRACK, classCourseData, classTrackData, codeWithLevel, enrollClassCourse } from '../catalog/class-track';
+import { CLASS_LEVEL, CLASS_TRACK, classCourseData, classTrackData, codeWithLevel, enrollClassCourse, fillJoinCodes, newJoinCode } from '../catalog/class-track';
+import { openPlusRecent } from '../../core/list-cap';
 
 export const opsRouter = Router();
 const uuid = z.string().uuid();
@@ -20,6 +21,7 @@ opsRouter.get(
   '/classes',
   handler(async () => {
     const classes = await prisma.class.findMany({ where: { deletedAt: null }, include: { ...classInclude, department: { select: { name: true } } }, orderBy: { createdAt: 'desc' } });
+    await fillJoinCodes(classes);
     const stats = await classStats(classes);
     return classes.map((c) => ({ ...toClassRoom(c, stats.get(c.id)), departmentName: c.department?.name }));
   })
@@ -55,14 +57,12 @@ opsRouter.patch(
 opsRouter.post(
   '/classes/:id/regenerate-code',
   handler(async (req) => {
-    const cur = await prisma.class.findFirst({ where: { id: idOf(req), deletedAt: null }, select: { courseId: true } });
+    const cur = await prisma.class.findFirst({ where: { id: idOf(req), deletedAt: null }, select: { id: true } });
     if (!cur) throw notFound('Lớp học');
-    // lớp thuộc khoá: mã lớp cố định, trùng tên lớp (T201…) — không đổi
-    if (cur.courseId) throw badRequest('Mã lớp trùng tên lớp nên không đổi được', 'CLASS_CODE_FIXED');
-    const code = Math.random().toString(36).slice(2, 8).toUpperCase();
-    const c = await prisma.class.update({ where: { id: idOf(req) }, data: { code } });
+    // đổi MÃ MỜI ngẫu nhiên (mã lớp T201… là tên lớp, giữ nguyên)
+    const c = await prisma.class.update({ where: { id: cur.id }, data: { joinCode: await newJoinCode() } });
     await audit(req, 'CLASS_CODE_RESET', 'class', c.id, { after: { target: c.name } });
-    return { code };
+    return { code: c.joinCode! };
   })
 );
 opsRouter.delete(
@@ -81,7 +81,12 @@ opsRouter.get(
   handler(async (req) => {
     const { status } = parse(z.object({ status: z.enum(['OPEN', 'PENDING', 'RESOLVED']).optional() }), req.query);
     const where: Prisma.TicketWhereInput = { category: { not: 'ACADEMIC' }, ...(status === 'PENDING' ? { status: { in: ['PENDING', 'IN_REVIEW'] } } : status === 'RESOLVED' ? { status: { in: ['RESOLVED', 'REJECTED'] } } : status ? { status } : {}) };
-    const rows = await prisma.ticket.findMany({ where, include: ticketInclude, orderBy: [{ createdAt: 'desc' }] });
+    // ticket đang mở trả đủ; đã xử lý: LIST_CAP gần nhất
+    const rows = await openPlusRecent(
+      () => prisma.ticket.findMany({ where: { AND: [where, { status: { in: ['OPEN', 'IN_REVIEW', 'PENDING'] } }] }, include: ticketInclude, orderBy: [{ createdAt: 'desc' }] }),
+      (take) => prisma.ticket.findMany({ where: { AND: [where, { status: { in: ['RESOLVED', 'REJECTED'] } }] }, include: ticketInclude, orderBy: [{ createdAt: 'desc' }], take }),
+      (r) => r.createdAt
+    );
     return Promise.all(rows.map(toSupportTicket));
   })
 );
@@ -338,7 +343,11 @@ opsRouter.get(
   handler(async () => {
     await flushScheduled();
     await refreshOpenCounts();
-    const rows = await prisma.broadcast.findMany({ orderBy: { createdAt: 'desc' } });
+    const rows = await openPlusRecent(
+      () => prisma.broadcast.findMany({ where: { status: { in: ['DRAFT', 'SCHEDULED'] } }, orderBy: { createdAt: 'desc' } }),
+      (take) => prisma.broadcast.findMany({ where: { status: { notIn: ['DRAFT', 'SCHEDULED'] } }, orderBy: { createdAt: 'desc' }, take }),
+      (r) => r.createdAt
+    );
     const counts = Object.fromEntries(await Promise.all((['ALL', 'STUDENT', 'VIP', 'TEACHER', 'HEAD_TEACHER'] as Audience[]).map(async (a) => [a, (await recipients(a)).length])));
     return { items: rows.map(toBroadcast), audienceCounts: counts };
   })

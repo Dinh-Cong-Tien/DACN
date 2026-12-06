@@ -7,6 +7,7 @@ import { useDocumentTitle } from '@/shared/hooks';
 import { Avatar, Pagination } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
 import { Figures, Panel, Status, TBtn, TPageHead, inputCls, tbl, type StatusTone } from '@/roles/teacher/components/TeacherKit';
+import { downloadCsv } from '@/shared/utils/csv';
 
 const SEVERITY: Record<AuditLog['severity'], { tone: StatusTone; label: string }> = {
   INFO: { tone: 'blue', label: 'Thông tin' },
@@ -54,12 +55,10 @@ export const AdminAuditLogsPage: React.FC = () => {
         sub="Lưu vết mọi thao tác nhạy cảm: thay đổi phân quyền, khoá tài khoản, sửa cấu hình, xoá dữ liệu. Bản ghi không thể chỉnh sửa."
         actions={
           <TBtn icon={<Download />} onClick={() => {
-              const esc = (v: unknown) => `"${String(v ?? '').replace(/"/g, '""')}"`;
-              const csv = ['Thời gian,Người thực hiện,Vai trò,Hành động,Đối tượng,Mức độ,IP', ...filtered.map((l) => [l.createdAt, l.actor, l.role, l.action, l.target, l.severity, l.ip].map(esc).join(','))].join(String.fromCharCode(10));
-              const a = document.createElement('a');
-              a.href = URL.createObjectURL(new Blob([String.fromCharCode(0xfeff) + csv], { type: 'text/csv;charset=utf-8' }));
-              a.download = `nhat-ky-he-thong-${new Date().toISOString().slice(0, 10)}.csv`;
-              a.click();
+              downloadCsv(`nhat-ky-he-thong-${new Date().toISOString().slice(0, 10)}`, [
+                ['Thời gian', 'Người thực hiện', 'Vai trò', 'Hành động', 'Đối tượng', 'Mức độ', 'IP'],
+                ...filtered.map((l) => [l.createdAt, l.actor, l.role, l.action, l.target, l.severity, l.ip]),
+              ]);
               toast.info('Đã xuất CSV', `${filtered.length} bản ghi theo bộ lọc hiện tại.`);
             }}>
             Xuất CSV

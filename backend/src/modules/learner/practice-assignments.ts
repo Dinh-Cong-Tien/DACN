@@ -7,6 +7,7 @@
  */
 import type { Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
+import { dueOf, openedWhere } from './assignment-rules';
 
 export const PRACTICE_DONE_PCT = 80;
 type Tx = Prisma.TransactionClient | typeof prisma;
@@ -16,7 +17,8 @@ async function openSubs(tx: Tx, userId: string, kind: 'TRANSLATION' | 'FLASHCARD
     where: {
       studentId: userId,
       status: { in: ['TODO', 'SUBMITTED', 'LATE', 'GRADED'] },
-      assignment: { deletedAt: null, status: 'OPEN', targetConfig: { path: ['kind'], equals: kind } },
+      // đã mở + học viên còn trong lớp (rời lớp / bài hẹn giờ chưa mở → không tự chấm)
+      assignment: { deletedAt: null, status: 'OPEN', targetConfig: { path: ['kind'], equals: kind }, ...openedWhere(), class: { classMemberClasss: { some: { studentId: userId, status: 'ACTIVE' } } } },
     },
     include: { assignment: true },
   });
@@ -27,20 +29,22 @@ async function grade(tx: Tx, subs: Awaited<ReturnType<typeof openSubs>>, pct: nu
   const now = new Date();
   for (const s of subs) {
     const a = s.assignment;
-    if (a.dueAt && a.dueAt < now && !a.allowLate) continue;
+    const due = dueOf(a, s);
+    if (due && due < now && !a.allowLate) continue;
     if (pct < PRACTICE_DONE_PCT) continue;
     const score = Math.round(((pct * Number(a.maxScore)) / 100) * 10) / 10;
     const best = Math.max(score, s.score === null ? 0 : Number(s.score));
     if (s.status === 'GRADED' && best === Number(s.score)) continue;
-    await tx.assignmentSubmission.update({ where: { id: s.id }, data: { status: 'GRADED', score: best, submittedAt: s.submittedAt ?? now, gradedAt: now } });
+    await tx.assignmentSubmission.update({ where: { id: s.id }, data: { status: 'GRADED', score: best, submittedAt: s.submittedAt ?? now, gradedAt: now, ...(s.submittedAt ? {} : { isLate: !!due && due < now }) } });
   }
 }
 
 /** Sau khi lưu một câu dịch: % câu đạt của bài → chấm các bài giao luyện dịch tương ứng */
-export async function gradeTranslationAssignments(userId: string, lessonId: string, totalSentences: number, pass: number) {
+export async function gradeTranslationAssignments(userId: string, lessonId: string, totalSentences: number, countPassed: () => Promise<number>) {
   const subs = await openSubs(prisma, userId, 'TRANSLATION', { lessonId });
   if (!subs.length) return;
-  const passed = await prisma.translationProgress.count({ where: { userId, lessonId, bestScore: { gte: pass } } });
+  // số câu tự làm đạt (bỏ câu đã xem đáp án trước khi đạt — kể cả ở bài khác cùng câu mẫu), do translation.ts tính
+  const passed = await countPassed();
   await grade(prisma, subs, Math.round((passed / Math.max(1, totalSentences)) * 100));
 }
 

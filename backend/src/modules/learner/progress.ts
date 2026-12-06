@@ -3,8 +3,10 @@ import { Router } from 'express';
 import { z } from 'zod';
 import { prisma } from '../../lib/prisma';
 import { handler, me, parse } from '../../core/http';
-import { addDays, initials, isListeningPart, partToFe, vnDate, vnWeekStart } from './learner.shared';
+import { addDays, initials, resolveDailyGoal, isListeningPart, partToFe, vnDate, vnWeekStart } from './learner.shared';
 import { buildInsights } from './insights';
+import { streakOf } from './motivation';
+import { srsDueWhere } from './learner.shared';
 
 export const progressRouter = Router();
 
@@ -30,20 +32,69 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   { code: 'PERFECT_20', title: 'Hoàn hảo', description: 'Đạt 100% một bài luyện tập 20+ câu', icon: 'Gem', total: 1, rarity: 'LEGENDARY' },
   { code: 'TOP10_WEEK', title: 'Top 10 tuần', description: 'Vào top 10 bảng xếp hạng tuần', icon: 'Medal', total: 1, rarity: 'EPIC' },
   { code: 'CONTRIBUTOR_5', title: 'Người đóng góp', description: 'Báo cáo 5 câu hỏi có vấn đề được duyệt', icon: 'Wrench', total: 5, rarity: 'RARE' },
+  // Theo kỹ năng
+  { code: 'LISTEN_300', title: 'Đôi tai vàng', description: 'Trả lời đúng 300 câu Nghe', icon: 'Headphones', total: 300, rarity: 'RARE' },
+  { code: 'READ_300', title: 'Mọt sách', description: 'Trả lời đúng 300 câu Đọc', icon: 'BookOpen', total: 300, rarity: 'RARE' },
+  { code: 'WRITE_10', title: 'Ngòi bút chăm chỉ', description: 'Nộp 10 bài Viết', icon: 'PenTool', total: 10, rarity: 'COMMON' },
+  { code: 'SPEAK_10', title: 'Tự tin cất lời', description: 'Nộp 10 bài Nói', icon: 'Mic', total: 10, rarity: 'COMMON' },
+  { code: 'REVIEW_1000', title: 'Bền bỉ ôn tập', description: 'Ôn 1.000 thẻ đúng lịch', icon: 'Brain', total: 1000, rarity: 'EPIC' },
+  { code: 'WEEK_GOAL_4', title: 'Đều như vắt chanh', description: 'Đạt mục tiêu ngày ít nhất 5 ngày/tuần trong 4 tuần', icon: 'CalendarClock', total: 4, rarity: 'RARE' },
 ];
 
-async function achievementProgress(userId: string): Promise<Record<string, number>> {
-  const [user, completed, resolved, mastered, best, nightRows, perfect, contributed, weekRank] = await Promise.all([
-    prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { streakLongest: true } }),
-    prisma.examAttempt.count({ where: { userId, status: { in: ['COMPLETED', 'GRADING'] } } }),
-    prisma.mistakeEntry.count({ where: { userId, isResolved: true } }),
-    prisma.srsCard.count({ where: { userId, wordId: { not: null }, status: 'MASTERED' } }),
-    prisma.examAttempt.aggregate({ where: { userId, mode: 'FULL', status: 'COMPLETED', test: { examType: 'TOEIC' } }, _max: { scoreTotal: true } }),
-    prisma.$queryRaw<{ n: bigint }[]>`SELECT count(DISTINCT (submitted_at AT TIME ZONE 'Asia/Ho_Chi_Minh')::date) AS n FROM exam_attempts
-       WHERE user_id = ${userId}::uuid AND submitted_at IS NOT NULL AND extract(hour FROM submitted_at AT TIME ZONE 'Asia/Ho_Chi_Minh') >= 22`,
-    prisma.$queryRaw<{ n: bigint }[]>`SELECT count(*) AS n FROM exam_attempts WHERE user_id = ${userId}::uuid AND status = 'COMPLETED' AND total_count >= 20 AND correct_count = total_count`.then((r) => Number(r[0]?.n ?? 0)),
-    prisma.ticket.count({ where: { userId, category: 'ACADEMIC', status: 'RESOLVED' } }),
-    weeklyRankOf(userId),
+/**
+ * Tiến độ các huy hiệu CHƯA đạt (huy hiệu đã đạt không cần đếm lại). Mỗi truy vấn đếm dừng ở ngưỡng của huy hiệu (LIMIT total)
+ * → chi phí giới hạn, không quét toàn bộ lịch sử làm bài sau mỗi lần nộp.
+ */
+async function achievementProgress(userId: string, need: Set<string>): Promise<Record<string, number>> {
+  const total = (code: string) => ACHIEVEMENTS.find((a) => a.code === code)!.total;
+  const want = (...codes: string[]) => codes.some((c) => need.has(c));
+  const n = (r: { n: bigint }[]) => Number(r[0]?.n ?? 0);
+  const skip = Promise.resolve(0);
+  const [user, completed, resolved, mastered, best, night, perfect, contributed, weekRank, listen, read, write, speak, cards, weeks] = await Promise.all([
+    want('STREAK_7', 'STREAK_30') ? prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { streakLongest: true } }) : Promise.resolve({ streakLongest: 0 }),
+    want('FIRST_TEST') ? prisma.examAttempt.count({ where: { userId, status: { in: ['COMPLETED', 'GRADING'] } }, take: 1 }) : skip,
+    // gỡ bằng tay ("Đã hiểu") không tính — huy hiệu dành cho câu sai được làm lại đúng / ôn thuộc
+    want('MISTAKE_HUNTER_50') ? prisma.mistakeEntry.count({ where: { userId, isResolved: true, OR: [{ resolvedBy: null }, { resolvedBy: { not: 'USER' } }] }, take: total('MISTAKE_HUNTER_50') }) : skip,
+    want('VOCAB_500') ? prisma.srsCard.count({ where: { userId, wordId: { not: null }, status: 'MASTERED' }, take: total('VOCAB_500') }) : skip,
+    want('SCORE_700')
+      ? prisma.examAttempt.count({ where: { userId, mode: 'FULL', status: 'COMPLETED', test: { examType: 'TOEIC' }, scoreTotal: { gte: 700 } }, take: 1 })
+      : skip,
+    want('NIGHT_OWL_5')
+      ? prisma.$queryRaw<{ n: bigint }[]>`SELECT count(*) AS n FROM (SELECT DISTINCT (submitted_at AT TIME ZONE 'Asia/Ho_Chi_Minh')::date FROM exam_attempts
+           WHERE user_id = ${userId}::uuid AND submitted_at IS NOT NULL AND extract(hour FROM submitted_at AT TIME ZONE 'Asia/Ho_Chi_Minh') >= 22 LIMIT ${total('NIGHT_OWL_5')}) t`.then(n)
+      : skip,
+    want('PERFECT_20')
+      ? prisma.$queryRaw<{ n: bigint }[]>`SELECT count(*) AS n FROM (SELECT 1 FROM exam_attempts WHERE user_id = ${userId}::uuid AND status = 'COMPLETED' AND total_count >= 20 AND correct_count = total_count LIMIT 1) t`.then(n)
+      : skip,
+    want('CONTRIBUTOR_5') ? prisma.ticket.count({ where: { userId, category: 'ACADEMIC', status: 'RESOLVED' }, take: total('CONTRIBUTOR_5') }) : skip,
+    want('TOP10_WEEK') ? weeklyRankOf(userId) : Promise.resolve(null),
+    want('LISTEN_300')
+      ? prisma.$queryRaw<{ n: bigint }[]>`SELECT count(*) AS n FROM (SELECT 1 FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id JOIN questions q ON q.id = a.question_id
+          WHERE e.user_id = ${userId}::uuid AND a.is_correct AND (q.part::text ~ '^TOEIC_P[1-4]$' OR q.part::text LIKE 'VSTEP_L%') LIMIT ${total('LISTEN_300')}) t`.then(n)
+      : skip,
+    want('READ_300')
+      ? prisma.$queryRaw<{ n: bigint }[]>`SELECT count(*) AS n FROM (SELECT 1 FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id JOIN questions q ON q.id = a.question_id
+          WHERE e.user_id = ${userId}::uuid AND a.is_correct AND (q.part::text ~ '^TOEIC_P[5-7]$' OR q.part::text LIKE 'VSTEP_R%') LIMIT ${total('READ_300')}) t`.then(n)
+      : skip,
+    want('WRITE_10')
+      ? prisma.$queryRaw<{ n: bigint }[]>`SELECT
+          (SELECT count(*) FROM (SELECT 1 FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id JOIN questions q ON q.id = a.question_id
+            WHERE e.user_id = ${userId}::uuid AND q.type = 'ESSAY' AND coalesce(a.text_answer, '') <> '' AND e.status <> 'IN_PROGRESS' LIMIT ${total('WRITE_10')}) t)
+          + (SELECT count(*) FROM assignment_submissions s JOIN assignments g ON g.id = s.assignment_id
+            WHERE s.student_id = ${userId}::uuid AND g.type = 'ESSAY' AND s.status IN ('SUBMITTED', 'LATE', 'GRADED')) AS n`.then(n)
+      : skip,
+    want('SPEAK_10')
+      ? prisma.$queryRaw<{ n: bigint }[]>`SELECT
+          (SELECT count(*) FROM (SELECT 1 FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id
+            WHERE e.user_id = ${userId}::uuid AND a.audio_url IS NOT NULL AND e.status <> 'IN_PROGRESS' LIMIT ${total('SPEAK_10')}) t)
+          + (SELECT count(*) FROM assignment_submissions s JOIN assignments g ON g.id = s.assignment_id
+            WHERE s.student_id = ${userId}::uuid AND g.type = 'SPEAKING' AND s.status IN ('SUBMITTED', 'LATE', 'GRADED')) AS n`.then(n)
+      : skip,
+    want('REVIEW_1000') ? prisma.dailyActivity.aggregate({ where: { userId }, _sum: { cardsReviewed: true } }).then((r) => r._sum.cardsReviewed ?? 0) : skip,
+    want('WEEK_GOAL_4')
+      ? prisma.$queryRaw<{ n: bigint }[]>`SELECT count(*) AS n FROM (SELECT date_trunc('week', activity_date) w FROM daily_activities
+          WHERE user_id = ${userId}::uuid AND goal_met GROUP BY 1 HAVING count(*) >= 5) t`.then(n)
+      : skip,
   ]);
   return {
     FIRST_TEST: completed,
@@ -51,31 +102,40 @@ async function achievementProgress(userId: string): Promise<Record<string, numbe
     STREAK_30: user.streakLongest,
     MISTAKE_HUNTER_50: resolved,
     VOCAB_500: mastered,
-    SCORE_700: Number(best._max.scoreTotal ?? 0) >= 700 ? 1 : 0,
-    NIGHT_OWL_5: Number(nightRows[0]?.n ?? 0),
-    PERFECT_20: perfect > 0 ? 1 : 0,
+    SCORE_700: best,
+    NIGHT_OWL_5: night,
+    PERFECT_20: perfect,
     TOP10_WEEK: weekRank !== null && weekRank <= 10 ? 1 : 0,
     CONTRIBUTOR_5: contributed,
+    LISTEN_300: listen,
+    READ_300: read,
+    WRITE_10: write,
+    SPEAK_10: speak,
+    REVIEW_1000: cards,
+    WEEK_GOAL_4: weeks,
   };
 }
 
-/** Tính lại tiến độ, lưu user_achievements; tạo thông báo khi đạt huy hiệu mới. */
+/** Tính lại tiến độ huy hiệu chưa đạt, lưu user_achievements; tạo thông báo khi đạt huy hiệu mới. */
 export async function evaluateAchievements(userId: string) {
-  const prog = await achievementProgress(userId);
   const current = await prisma.userAchievement.findMany({ where: { userId } });
   const cur = new Map(current.map((c) => [c.achievementCode, c]));
+  const need = new Set(ACHIEVEMENTS.filter((d) => !cur.get(d.code)?.earnedAt).map((d) => d.code));
+  if (!need.size) return;
+  const prog = await achievementProgress(userId, need);
   for (const def of ACHIEVEMENTS) {
+    if (!need.has(def.code)) continue;
     const p = Math.min(def.total, prog[def.code] ?? 0);
     const prev = cur.get(def.code);
     const earned = p >= def.total;
-    if (prev && prev.progress === p && (!!prev.earnedAt || !earned)) continue;
-    const newlyEarned = earned && !prev?.earnedAt;
-    await prisma.userAchievement.upsert({
-      where: { userId_achievementCode: { userId, achievementCode: def.code } },
-      create: { userId, achievementCode: def.code, progress: p, earnedAt: earned ? new Date() : null },
-      update: { progress: p, earnedAt: prev?.earnedAt ?? (earned ? new Date() : null) },
-    });
-    if (newlyEarned)
+    if (prev && prev.progress === p && !earned) continue;
+    await prisma.userAchievement
+      .upsert({ where: { userId_achievementCode: { userId, achievementCode: def.code } }, create: { userId, achievementCode: def.code, progress: p }, update: { progress: p } })
+      .catch(() => prisma.userAchievement.updateMany({ where: { userId, achievementCode: def.code }, data: { progress: p } })); // 2 lần tính song song tạo trùng
+    if (!earned) continue;
+    // claim nguyên tử: chỉ một lần tính ghi mốc đạt + gửi thông báo (nộp bài và mở trang huy hiệu cùng lúc)
+    const claim = await prisma.userAchievement.updateMany({ where: { userId, achievementCode: def.code, earnedAt: null }, data: { earnedAt: new Date() } });
+    if (claim.count)
       await prisma.notification.create({
         data: { userId, type: 'ACHIEVEMENT', title: `Huy hiệu mới: ${def.title}`, message: def.description, link: '/app/achievements' },
       });
@@ -123,13 +183,13 @@ function periodRange(p: Period, back = 0): { from: Date; to: Date } | null {
 async function ranking(p: Period, back = 0) {
   const r = periodRange(p, back);
   if (!r) {
-    const users = await prisma.user.findMany({
-      where: { role: 'STUDENT', deletedAt: null, status: 'ACTIVE', xpTotal: { gt: 0 }, NOT: { settings: { path: ['showOnLeaderboard'], equals: false } } },
-      select: { id: true, xpTotal: true },
-      orderBy: { xpTotal: 'desc' },
-      take: 200,
-    });
-    return users.map((u) => ({ userId: u.id, points: u.xpTotal }));
+    // NOT + JSON path của Prisma loại cả user CHƯA có cài đặt (path NULL) → lọc bằng SQL như kỳ tuần/tháng: thiếu cài đặt = hiện
+    const users = await prisma.$queryRaw<{ id: string; xp: number }[]>`
+      SELECT u.id::text AS id, u.xp_total AS xp FROM users u
+      WHERE u.role = 'STUDENT' AND u.deleted_at IS NULL AND u.status = 'ACTIVE' AND u.xp_total > 0
+        AND coalesce((u.settings->>'showOnLeaderboard')::boolean, true)
+      ORDER BY u.xp_total DESC, u.id LIMIT 200`;
+    return users.map((u) => ({ userId: u.id, points: Number(u.xp) }));
   }
   const rows = await prisma.$queryRaw<{ user_id: string; points: bigint }[]>`
     SELECT d.user_id, SUM(d.xp) AS points FROM daily_activities d JOIN users u ON u.id = d.user_id
@@ -137,6 +197,29 @@ async function ranking(p: Period, back = 0) {
       AND coalesce((u.settings->>'showOnLeaderboard')::boolean, true)
     GROUP BY d.user_id HAVING SUM(d.xp) > 0 ORDER BY points DESC LIMIT 200`;
   return rows.map((x) => ({ userId: x.user_id, points: Number(x.points) }));
+}
+
+/**
+ * Giải đấu tuần: hạng giải = XP TUẦN TRƯỚC (XP đã qua trần mỗi nguồn / ngày); trong tuần chỉ so với người cùng giải.
+ * XP tuần này quyết định giải tuần sau (tự lên / xuống giải, không cần lưu trạng thái).
+ */
+export const LEAGUES = [
+  { key: 'BRONZE', label: 'Đồng', min: 0 },
+  { key: 'SILVER', label: 'Bạc', min: 150 },
+  { key: 'GOLD', label: 'Vàng', min: 400 },
+  { key: 'PLATINUM', label: 'Bạch kim', min: 800 },
+  { key: 'DIAMOND', label: 'Kim cương', min: 1500 },
+] as const;
+export const leagueOf = (weekXp: number) => [...LEAGUES].reverse().find((l) => weekXp >= l.min)!;
+
+async function prevWeekXp(userIds: string[]) {
+  const r = periodRange('week', 1)!;
+  if (!userIds.length) return new Map<string, number>();
+  const rows = await prisma.$queryRaw<{ user_id: string; points: bigint }[]>`
+    SELECT user_id::text, SUM(xp) AS points FROM daily_activities
+    WHERE user_id = ANY(${userIds}::uuid[]) AND activity_date >= ${r.from.toISOString().slice(0, 10)}::date AND activity_date < ${r.to.toISOString().slice(0, 10)}::date
+    GROUP BY user_id`;
+  return new Map(rows.map((x) => [x.user_id, Number(x.points)]));
 }
 
 async function weeklyRankOf(userId: string) {
@@ -149,14 +232,21 @@ progressRouter.get(
   '/leaderboard',
   handler(async (req) => {
     const userId = me(req).id;
-    const { period, limit } = parse(z.object({ period: z.enum(['week', 'month', 'all']).default('week'), limit: z.coerce.number().int().min(3).max(100).default(20) }), req.query);
-    const [list, prev] = await Promise.all([ranking(period), period === 'all' ? Promise.resolve([]) : ranking(period, 1)]);
+    const { period, limit, scope } = parse(
+      z.object({ period: z.enum(['week', 'month', 'all']).default('week'), limit: z.coerce.number().int().min(3).max(100).default(20), scope: z.enum(['all', 'league']).default('all') }),
+      req.query
+    );
+    const [full, prev] = await Promise.all([ranking(period), period === 'all' ? Promise.resolve([]) : ranking(period, 1)]);
+    // giải đấu (chỉ kỳ tuần): giải của từng người theo XP tuần trước
+    const prevXp = period === 'week' ? await prevWeekXp([...new Set([...full.map((x) => x.userId), userId])]) : new Map<string, number>();
+    const myLeague = period === 'week' ? leagueOf(prevXp.get(userId) ?? 0) : null;
+    const list = myLeague && scope === 'league' ? full.filter((x) => leagueOf(prevXp.get(x.userId) ?? 0).key === myLeague.key) : full;
     const prevRank = new Map(prev.map((x, i) => [x.userId, i + 1]));
     const ids = list.slice(0, limit).map((x) => x.userId);
     const myIdx = list.findIndex((x) => x.userId === userId);
     if (myIdx >= limit) ids.push(userId);
     const [users, goals] = await Promise.all([
-      prisma.user.findMany({ where: { id: { in: ids } }, select: { id: true, fullName: true, avatarUrl: true, streakCurrent: true } }),
+      prisma.user.findMany({ where: { id: { in: ids } }, select: { id: true, fullName: true, avatarUrl: true, streakCurrent: true, lastStudyDate: true, settings: true } }),
       prisma.learningGoal.findMany({ where: { userId: { in: ids }, isActive: true } }),
     ]);
     const umap = new Map(users.map((u) => [u.id, u]));
@@ -172,13 +262,23 @@ progressRouter.get(
         initials: initials(u.fullName),
         avatarUrl: u.avatarUrl ?? undefined,
         points: list[idx].points,
-        streak: u.streakCurrent,
+        streak: streakOf(u),
         delta: pr ? pr - (idx + 1) : 0,
         target: g ? `${g.examType} ${g.targetScore ?? g.targetLevel ?? ''}`.trim() : '',
+        league: period === 'week' ? leagueOf(prevXp.get(id) ?? 0).key : undefined,
         isMe: id === userId,
       };
     });
-    return { period, entries, myRank: myIdx < 0 ? null : myIdx + 1 };
+    const myPoints = full.find((x) => x.userId === userId)?.points ?? 0;
+    const next = myLeague ? LEAGUES.find((l) => l.min > myLeague.min) : undefined;
+    return {
+      period,
+      scope,
+      entries,
+      myRank: myIdx < 0 ? null : myIdx + 1,
+      // giải hiện tại + XP tuần này cần để tuần sau lên giải kế (giữ giải: đạt mức tối thiểu của giải hiện tại)
+      league: myLeague ? { key: myLeague.key, label: myLeague.label, weekPoints: myPoints, next: next ? { key: next.key, label: next.label, need: Math.max(0, next.min - myPoints) } : null, keepNeed: Math.max(0, myLeague.min - myPoints) } : null,
+    };
   })
 );
 
@@ -202,8 +302,8 @@ progressRouter.get(
         SELECT q.part::text AS part, q.skill::text AS skill,
                count(*) FILTER (WHERE a.is_correct) AS correct, count(*) AS total
         FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id JOIN questions q ON q.id = a.question_id
-        WHERE e.user_id = ${userId}::uuid AND a.is_correct IS NOT NULL GROUP BY q.part, q.skill`,
-      prisma.srsCard.count({ where: { userId, status: { not: 'SUSPENDED' }, nextReviewAt: { lte: new Date() } } }),
+        WHERE e.user_id = ${userId}::uuid AND a.is_correct IS NOT NULL AND a.selected IS NOT NULL GROUP BY q.part, q.skill`,
+      prisma.srsCard.count({ where: srsDueWhere(userId) }),
       prisma.mistakeEntry.count({ where: { userId, isResolved: false } }),
       prisma.examAttempt.count({ where: { userId, status: { in: ['COMPLETED', 'GRADING'] } } }),
       prisma.srsCard.count({ where: { userId, wordId: { not: null }, status: 'MASTERED' } }),
@@ -253,7 +353,7 @@ progressRouter.get(
     const toeicHistory = fullAttempts.filter((a) => a.test?.examType === 'TOEIC').map((a) => Number(a.scoreTotal ?? 0));
     const vstepHistory = fullAttempts.filter((a) => a.test?.examType === 'VSTEP').map((a) => Number(a.scoreTotal ?? 0));
     const totalMinutes = await prisma.dailyActivity.aggregate({ where: { userId }, _sum: { minutes: true, questionsAnswered: true } });
-    const dailyGoalMinutes = Number((user.settings as { dailyGoalMinutes?: number } | null)?.dailyGoalMinutes ?? 20);
+    const dailyGoalMinutes = await resolveDailyGoal(prisma, userId, user.settings);
     const goal = await prisma.learningGoal.findFirst({ where: { userId, isActive: true }, select: { examType: true, targetScore: true, targetLevel: true } });
     // Điểm dự đoán + gợi ý tuần này
     const insights = await buildInsights(userId, {
@@ -275,7 +375,7 @@ progressRouter.get(
         minutes: totalMinutes._sum.minutes ?? 0,
         questions: totalMinutes._sum.questionsAnswered ?? 0,
         attempts: attemptsCount,
-        streak: user.streakCurrent,
+        streak: streakOf(user),
         longestStreak: user.streakLongest,
         xp: user.xpTotal,
         cardsDue,
@@ -284,19 +384,11 @@ progressRouter.get(
         bestToeic: toeicHistory.length ? Math.max(...toeicHistory) : null,
         latestToeic: toeicHistory.at(-1) ?? null,
         todayMinutes: actMap.get(today.toISOString().slice(0, 10))?.minutes ?? 0,
-        dailyGoalMinutes: Number((user.settings as { dailyGoalMinutes?: number } | null)?.dailyGoalMinutes ?? 20),
+        dailyGoalMinutes,
       },
     };
   })
 );
 
-/** Ghi thời gian học (xem video, đọc bài…) để tính streak/heatmap */
-progressRouter.post(
-  '/activity',
-  handler(async (req) => {
-    const body = parse(z.object({ minutes: z.number().int().min(1).max(240), lessons: z.number().int().min(0).max(20).optional() }), req.body);
-    const { recordActivity } = await import('./learner.shared');
-    await prisma.$transaction((tx) => recordActivity(tx, me(req).id, { minutes: body.minutes, lessons: body.lessons, xp: body.minutes }));
-    return { ok: true };
-  })
-);
+// (Đã bỏ POST /activity: nhận số phút tuỳ ý và cộng XP = số phút, không trang nào gọi → chỉ dùng được để cày XP bảng xếp hạng.
+//  Thời gian học ghi ở chính các luồng học: nộp bài, ôn thẻ, học bài, chép chính tả, luyện dịch.)

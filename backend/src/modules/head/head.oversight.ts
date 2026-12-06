@@ -10,10 +10,12 @@ import { handler, me, notFound, pageQuery, paged, parse } from '../../core/http'
 import { iso, num, planOf, ymd } from '../../core/dto';
 import { audit, notify } from '../admin/audit';
 import { classWhere, deptScope } from './shared';
-import { marksOf } from '../../core/metrics';
+import { countsForAttendance, marksOf } from '../../core/metrics';
 import { submissionInclude, toAssignments, toSubmission, formatSize } from '../teacher/teacher.service';
 import { attemptDetailOf, classLeaderboardOf, mistakeSummaryOf, selfStudyOf } from '../teacher/insights.service';
 import { periodQuery } from '../teacher/teacher.insights';
+import { streakOf } from '../learner/motivation';
+import { LIST_CAP } from '../../core/list-cap';
 
 export const oversightRouter = Router();
 
@@ -172,6 +174,7 @@ oversightRouter.get(
       where: { classId: { in: classes.map((c) => c.id) }, deletedAt: null },
       include: { class: classLite, uploadedBy: { select: { fullName: true } } },
       orderBy: { createdAt: 'desc' },
+      take: LIST_CAP,
     });
     return rows.map((m) => ({
       id: m.id,
@@ -199,6 +202,7 @@ oversightRouter.get(
       where: { classId: { in: classes.map((c) => c.id) }, deletedAt: null },
       include: { class: classLite, author: { select: { fullName: true } } },
       orderBy: { createdAt: 'desc' },
+      take: LIST_CAP,
     });
     const reads = rows.length
       ? await prisma.notification.groupBy({ by: ['refId'], where: { refType: 'ANNOUNCEMENT', refId: { in: rows.map((r) => r.id) }, readAt: { not: null } }, _count: { _all: true } })
@@ -279,7 +283,8 @@ oversightRouter.get(
         teacherName: c.teacher.fullName,
         memberStatus: m.status,
         joinedAt: ymd(m.joinedAt),
-        attendanceRate: marks.length ? Math.round((marks.filter((k) => k === 'PRESENT' || k === 'LATE').length / marks.length) * 100) : null,
+        // vắng có phép không tính (khớp classMetrics)
+        attendanceRate: marks.filter(countsForAttendance).length ? Math.round((marks.filter((k) => k === 'PRESENT' || k === 'LATE').length / marks.filter(countsForAttendance).length) * 100) : null,
         sessionsMarked: marks.length,
         absent: marks.filter((k) => k === 'ABSENT').length,
         assignmentsDone: done,
@@ -297,7 +302,7 @@ oversightRouter.get(
         plan: await planOf(user.id),
         joinedAt: user.createdAt.toISOString(),
         lastActiveAt: user.lastActiveAt?.toISOString() ?? null,
-        streak: user.streakCurrent,
+        streak: streakOf(user),
         xp: user.xpTotal,
         target: goal ? { examType: goal.examType, score: goal.targetScore ? String(goal.targetScore) : (goal.targetLevel ?? ''), examDate: ymd(goal.targetDate) } : undefined,
       },

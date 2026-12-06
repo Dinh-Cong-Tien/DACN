@@ -7,7 +7,8 @@ import { onlyStudent } from '../../core/auth';
 import type { Notification } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { badRequest, handler, me, notFound, pageQuery, paged, parse } from '../../core/http';
-import { iso } from '../../core/dto';
+import { iso, planOf } from '../../core/dto';
+import { lockedQuestionIds } from '../catalog/tests';
 
 export const miscRouter = Router();
 
@@ -75,7 +76,7 @@ const TARGETS = ['QUESTION', 'LESSON', 'WORD', 'GRAMMAR_TOPIC', 'POST', 'TEST'] 
 type Target = (typeof TARGETS)[number];
 
 /** Tên + đường dẫn của đối tượng được lưu */
-async function resolveTargets(items: { targetType: string; targetId: string }[]) {
+async function resolveTargets(items: { targetType: string; targetId: string }[], userId: string) {
   const ids = (t: Target) => items.filter((i) => i.targetType === t).map((i) => i.targetId);
   const [qs, ls, ws, gs, ps, ts] = await Promise.all([
     prisma.question.findMany({ where: { id: { in: ids('QUESTION') } }, select: { id: true, stem: true, part: true, examType: true, options: true, correctAnswer: true } }),
@@ -85,6 +86,8 @@ async function resolveTargets(items: { targetType: string; targetId: string }[])
     prisma.post.findMany({ where: { id: { in: ids('POST') } }, select: { id: true, title: true, slug: true } }),
     prisma.mockTest.findMany({ where: { id: { in: ids('TEST') } }, select: { id: true, title: true, slug: true } }),
   ]);
+  // Câu đang nằm trong lượt thi chưa nộp của chính học viên / chỉ thuộc đề VIP mà chưa có gói → không lộ đáp án qua mục đã lưu
+  const locked = qs.length ? await lockedQuestionIds(qs.map((q) => q.id), (await planOf(userId)) === 'VIP', userId) : new Set<string>();
   const m = new Map<string, { title: string; subtitle?: string; link: string; detail?: Record<string, unknown> }>();
   // detail: dữ liệu để trang "Đã lưu" hiển thị đầy đủ (phương án + đáp án, IPA, khoá học của bài)
   qs.forEach((q) =>
@@ -92,7 +95,7 @@ async function resolveTargets(items: { targetType: string; targetId: string }[])
       title: q.stem.slice(0, 160),
       subtitle: q.part.replace('TOEIC_P', 'Part '),
       link: '/app/mistakes',
-      detail: { stem: q.stem, part: partToFe(q.part), examType: q.examType, options: q.options ?? [], correctKey: correctKeyOf(q) },
+      detail: { stem: q.stem, part: partToFe(q.part), examType: q.examType, options: q.options ?? [], correctKey: locked.has(q.id) ? undefined : correctKeyOf(q) },
     })
   );
   ls.forEach((l) =>
@@ -115,7 +118,7 @@ miscRouter.get(
   handler(async (req) => {
     const { type } = parse(z.object({ type: z.enum(TARGETS).optional() }), req.query);
     const rows = await prisma.bookmark.findMany({ where: { userId: me(req).id, ...(type ? { targetType: type } : {}) }, orderBy: { createdAt: 'desc' } });
-    const info = await resolveTargets(rows);
+    const info = await resolveTargets(rows, me(req).id);
     return rows
       .filter((r) => info.has(r.targetId))
       .map((r) => ({ id: r.id, targetType: r.targetType, targetId: r.targetId, note: r.note ?? undefined, createdAt: r.createdAt.toISOString(), ...info.get(r.targetId)! }));
@@ -126,7 +129,7 @@ miscRouter.post(
   '/bookmarks',
   handler(async (req) => {
     const body = parse(z.object({ targetType: z.enum(TARGETS), targetId: z.string().uuid(), note: z.string().max(1000).optional() }), req.body);
-    const info = await resolveTargets([body]);
+    const info = await resolveTargets([body], me(req).id);
     if (!info.has(body.targetId)) throw notFound('Mục cần lưu');
     const userId = me(req).id;
     const b = await prisma.bookmark.upsert({

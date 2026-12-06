@@ -8,6 +8,31 @@ import type { Assignment, AssignmentTarget, AssignmentType, AttendanceMark, Clas
 import { api, apiUrl, http, tokenStore } from './client';
 import type { QuestionPage, QuestionQuery, QuestionRow } from './head';
 
+/** Phân tích câu hỏi của một bài giao (GET /teacher/assignments/:id/item-analysis) */
+export type ItemFlag = 'TOO_HARD' | 'TOO_EASY' | 'LOW_DISC' | 'NEG_DISC' | 'DISTRACTOR_TOP' | 'DEAD_DISTRACTOR';
+export interface ItemStat {
+  questionId: string;
+  no: number;
+  stem: string;
+  part: string;
+  correctKey: string;
+  n: number;
+  correctRate: number | null;
+  /** point-biserial với điểm phần còn lại; null khi < 5 lượt */
+  discrimination: number | null;
+  bankRate?: number | null;
+  bankDisc?: number | null;
+  blank: number;
+  distribution: { key: string; count: number; pct: number; top: number; bottom: number; isKey: boolean }[];
+  flags: ItemFlag[];
+}
+export interface ItemAnalysis {
+  assignmentId: string;
+  title: string;
+  attempts: number;
+  items: ItemStat[];
+}
+
 // ======================= Types =======================
 
 export interface TClassRoom extends ClassRoom {
@@ -54,19 +79,51 @@ export interface TMaterial {
   downloads: number;
 }
 
+/** Sửa bài học khoá dùng chung: giáo viên gửi đề xuất (pending), trưởng bộ môn duyệt mới áp dụng */
+export interface LessonChangeResult {
+  pending?: true;
+  requestId?: string;
+}
+
+export interface PregradeJob {
+  running: boolean;
+  total: number;
+  graded: number;
+  failed: { id: string; error: string }[];
+  skipped: number;
+  remaining: number;
+  quotaLeft: number;
+  startedAt: string;
+  finishedAt?: string;
+}
+
 export interface GradingCriterion {
   key: string;
   label: string;
   desc: string;
   weight?: number;
+  /** mô tả mức điểm (band descriptors) thang 0–10 */
+  bands?: RubricBand[];
 }
+export interface RubricBand {
+  min: number;
+  max: number;
+  text: string;
+}
+/** Mô tả của mức chứa điểm v */
+export const bandOf = (bands: RubricBand[] | undefined, v: number | undefined) => (v === undefined ? undefined : bands?.find((b) => v >= b.min && v <= b.max + 0.25));
 
 export interface TSubmission extends Submission {
   classId: string;
   studentId: string;
   audioUrl?: string;
   criteriaScores?: Record<string, number>;
+  /** có bản nháp mới hơn điểm đã trả (điểm học viên thấy vẫn là bản chính thức) */
   draft?: boolean;
+  /** nộp sau hạn (giữ cả khi đã chấm) */
+  late?: boolean;
+  /** đã được trưởng bộ môn kiểm định / phúc khảo → khoá chấm lại */
+  locked?: 'REVIEWED';
   state?: string;
 }
 
@@ -116,12 +173,36 @@ export interface Gradebook {
   scores: Record<string, Record<string, number | null>>;
   /** trạng thái bài nộp: TODO | SUBMITTED | LATE | GRADED | MISSED */
   states: Record<string, Record<string, string>>;
+  /** bài nộp trễ theo học viên (giữ cả khi đã chấm) */
+  late?: Record<string, string[]>;
   /** kỳ thi của lớp — bảng điểm thi chỉ gồm đề full của kỳ thi này */
   examType: ExamType;
   /** điểm thi thử từng học viên (trung bình các lượt): TOEIC Nghe / Đọc thang 495, tổng 990; VSTEP 4 kỹ năng thang 10 */
   exam: Record<string, GradebookExam>;
   /** bảng điểm thi riêng từng kỳ thi (mọi học viên trong lớp) */
   exams: Record<'TOEIC' | 'VSTEP', Record<string, GradebookExam>>;
+  /** cấu hình sổ điểm của lớp */
+  config: GradebookConfig;
+  /** điểm quá trình do máy chủ tính (sổ khoá → ảnh chụp lúc khoá) */
+  process: Record<string, ProcessScore>;
+  /** gia hạn riêng: studentId → assignmentId → hạn mới (ISO) */
+  extensions: Record<string, Record<string, string>>;
+}
+export interface GradebookConfig {
+  assignmentWeight: number;
+  attendanceWeight: number;
+  /** % trừ mỗi ngày nộp trễ */
+  latePenaltyPct: number;
+  /** % trừ tối đa (0 = không giới hạn) */
+  latePenaltyMaxPct: number;
+  lockedAt: string | null;
+  lockedBy?: string | null;
+}
+export interface ProcessScore {
+  score: number | null;
+  assignmentAvg: number | null;
+  attendance: number | null;
+  penalties: Record<string, number>;
 }
 export interface GradebookExam {
   attempts: number;
@@ -320,6 +401,10 @@ export interface AssignmentInput {
   target: AssignmentTarget;
   note?: string | null;
   dueDate?: string | null;
+  /** hẹn giờ mở (ẩn với học viên + thông báo khi tới giờ); bỏ trống = mở ngay */
+  openAt?: string | null;
+  /** cho nộp sau hạn (đánh dấu trễ) */
+  allowLate?: boolean;
   status: 'DRAFT' | 'OPEN';
 }
 export interface SessionInput {
@@ -371,13 +456,16 @@ export const teacherApi = {
         timeout: 120_000,
       })
       .then((r) => r.data.data),
-  getLessonTest: (id: string) => api.get<{ id: string; title: string; exercisesText: string; fixed: number; total: number; passScorePct: number }>(`${T}/lessons/${id}/test`),
-  saveLessonTest: (id: string, body: { exercisesText: string; passScorePct?: number }) => api.put<{ id: string; total: number }>(`${T}/lessons/${id}/test`, body),
-  setLessonTranscript: (id: string, text: string | null) => api.put<{ id: string; cues: number }>(`${T}/lessons/${id}/transcript`, { text }),
-  setLessonVideo: (id: string, videoUrl: string | null) => api.put<{ id: string; type: string; videoUrl?: string }>(`${T}/lessons/${id}/video`, { videoUrl }),
+  /** pending: đề xuất sửa đề của chính giáo viên đang chờ trưởng bộ môn duyệt */
+  getLessonTest: (id: string) =>
+    api.get<{ id: string; title: string; exercisesText: string; fixed: number; total: number; passScorePct: number; pending?: { id: string; updatedAt: string; exercisesText: string; passScorePct: number } }>(`${T}/lessons/${id}/test`),
+  /** Giáo viên: trả pending = đề xuất chờ trưởng bộ môn duyệt (khoá học dùng chung nhiều lớp); trưởng bộ môn / quản trị: áp dụng ngay */
+  saveLessonTest: (id: string, body: { exercisesText: string; passScorePct?: number }) => api.put<{ id: string; total: number } & LessonChangeResult>(`${T}/lessons/${id}/test`, body),
+  setLessonTranscript: (id: string, text: string | null) => api.put<{ id: string; cues: number } & LessonChangeResult>(`${T}/lessons/${id}/transcript`, { text }),
+  setLessonVideo: (id: string, videoUrl: string | null) => api.put<{ id?: string; type?: string; videoUrl?: string } & LessonChangeResult>(`${T}/lessons/${id}/video`, { videoUrl }),
   uploadLessonVideo: (id: string, file: File) =>
     http
-      .post<{ data: { id: string; type: string; videoUrl?: string } }>(`${T}/lessons/${id}/video/upload`, file, {
+      .post<{ data: { id?: string; type?: string; videoUrl?: string } & LessonChangeResult }>(`${T}/lessons/${id}/video/upload`, file, {
         headers: { 'Content-Type': file.type || 'application/octet-stream', 'X-File-Name': encodeURIComponent(file.name) },
         timeout: 600_000,
       })
@@ -387,9 +475,18 @@ export const teacherApi = {
   createAssignment: (b: AssignmentInput) => api.post<TAssignment>(`${T}/assignments`, b),
   updateAssignment: (id: string, b: { status?: 'OPEN' | 'CLOSED'; title?: string; dueDate?: string | null; note?: string | null }) => api.patch<TAssignment>(`${T}/assignments/${id}`, b),
   deleteAssignment: (id: string) => api.delete<{ ok: true }>(`${T}/assignments/${id}`),
+  itemAnalysis: (id: string) => api.get<ItemAnalysis>(`${T}/assignments/${id}/item-analysis`),
   grading: (status: 'pending' | 'graded' | 'all' = 'all') => api.get<GradingItem[]>(`${T}/grading`, { status }),
+  /** AI chấm trước các bài đang chờ chưa có bản chấm AI (tối đa `limit` bài / lần) */
+  /** Bắt đầu đợt AI chấm trước (chạy nền) — trả tiến độ; đợt cũ còn chạy thì trả tiến độ đợt đó */
+  aiPregrade: (body: { classId?: string; assignmentId?: string; limit?: number } = {}) => api.post<PregradeJob>(`${T}/grading/ai-pregrade`, body),
+  aiPregradeStatus: () => api.get<PregradeJob | null>(`${T}/grading/ai-pregrade`),
   grade: (id: string, b: { criteria: Record<string, number>; feedback?: string | null; release: boolean }) => api.post<TSubmission & { released: boolean; reviewSampled: boolean }>(`${T}/grading/${encodeURIComponent(id)}`, b),
   gradebook: (classId: string) => api.get<Gradebook>(`${T}/classes/${classId}/gradebook`),
+  gradebookConfig: (classId: string, b: Omit<GradebookConfig, 'lockedAt' | 'lockedBy'>) => api.put<GradebookConfig>(`${T}/classes/${classId}/gradebook/config`, b),
+  gradebookLock: (classId: string, locked: boolean) => api.post<GradebookConfig>(`${T}/classes/${classId}/gradebook/lock`, { locked }),
+  setExtension: (assignmentId: string, studentId: string, dueAt: string | null) =>
+    api.put<{ studentId: string; extendedDueAt: string | null; status: string }>(`${T}/assignments/${assignmentId}/extensions`, { studentId, dueAt }),
   students: (q: { classId?: string } = {}) => api.get<TClassStudent[]>(`${T}/students`, q),
   studentProfile: (id: string) => api.get<StudentProfile>(`${T}/students/${id}`),
   /** base: '/teacher' hoặc '/head' (trưởng bộ môn, admin) — cùng DTO */
@@ -427,6 +524,7 @@ export const tKeys = {
 
 const LIB_STALE = 10 * 60_000;
 
+export const useItemAnalysis = (id?: string) => useQuery({ queryKey: ['teacher', 'item-analysis', id], queryFn: () => teacherApi.itemAnalysis(id!), enabled: !!id, staleTime: 60_000 });
 export const useTeacherDashboard = () => useQuery({ queryKey: tKeys.dashboard, queryFn: teacherApi.dashboard, staleTime: 30_000 });
 export const useTeacherClasses = () => useQuery({ queryKey: tKeys.classes, queryFn: () => teacherApi.classes(), staleTime: 60_000 });
 export const useArchivedClasses = (enabled: boolean) => useQuery({ queryKey: [...tKeys.classes, 'archived'], queryFn: () => teacherApi.classes('true'), enabled });
@@ -537,6 +635,8 @@ export interface AuthorQuestionInput {
   translationVi?: string | null;
   audioUrl?: string | null;
   imageUrl?: string | null;
+  /** độ khó ước lượng 1–5 (máy chủ quy ra tham số b; đủ lượt làm thì hiệu chỉnh theo số liệu thật) */
+  difficulty?: number | null;
 }
 export interface AuthorTest {
   id: string;
@@ -562,7 +662,26 @@ export interface AuthorTestInput {
 }
 
 const C = '/teacher/content';
+/** Tạo đề theo ma trận — xem backend teacher/blueprint.ts */
+export type BlueprintLevel = 'EASY' | 'MEDIUM' | 'HARD' | 'MIXED';
+export interface BlueprintRow {
+  part: string;
+  requested: number;
+  picked: number;
+  easy: number;
+  medium: number;
+  hard: number;
+  seen: number;
+  avgB: number | null;
+  /** số câu còn thiếu so với yêu cầu */
+  short?: number;
+  /** POOL = ngân hàng không đủ · GROUP_SIZE = nhóm câu theo đoạn không ghép vừa số câu yêu cầu */
+  reason?: 'POOL' | 'GROUP_SIZE';
+}
 export const authoringApi = {
+  /** Xem trước câu chọn theo ma trận (không lưu) */
+  blueprint: (id: string, body: { items: { part: string; count: number; level: BlueprintLevel }[]; avoidClassId?: string }) =>
+    api.post<{ questions: QuestionRow[]; rows: BlueprintRow[]; poolSize: number }>(`${C}/tests/${id}/blueprint`, body),
   questions: (q: QuestionQuery) => api.get<QuestionPage>(`${C}/questions`, q),
   bank: (q: QuestionQuery) => api.get<QuestionPage>(`${C}/bank`, q),
   /** Chi tiết 1 câu (kèm đoạn văn) để xem trước */

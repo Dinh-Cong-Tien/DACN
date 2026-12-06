@@ -11,6 +11,7 @@ import { cn, staffPath, formatNumber } from '@/shared/utils';
 import { Avatar } from '@/shared/components/ui';
 import { Figures, Meter, Panel, TBtn, TPageHead, TTabs, inputCls, tbl } from '@/roles/teacher/components/TeacherKit';
 import { HeadReportSummary } from './HeadReportSummary';
+import { downloadCsv } from '@/shared/utils/csv';
 
 const GRADE_CLS: Record<NonNullable<ClassReport['grade']>, string> = { A: 'bg-emerald-500/10 text-emerald-700', B: 'bg-sky-500/10 text-sky-700', C: 'bg-amber-500/15 text-amber-800', D: 'bg-rose-500/10 text-rose-700' };
 const GRADE_LABEL: Record<NonNullable<ClassReport['grade']>, string> = { A: 'Xuất sắc', B: 'Khá', C: 'Trung bình', D: 'Cần cải thiện' };
@@ -29,12 +30,8 @@ export const HeadReportsPage: React.FC = () => {
   const HEAD_MONTHLY = data?.monthly ?? { labels: [], attendance: [], completion: [] };
   const toeicRows = rows.filter((r) => r.examType === 'TOEIC' && r.avgScore > 0);
   const exportCsv = () => {
-    const esc = (v: unknown) => `"${String(v ?? '').replace(/"/g, '""')}"`;
     const lines = [['Lớp', 'Giáo viên', 'Kỳ thi', 'Học viên', 'Điểm TB', 'Chuyên cần %', 'Hoàn thành bài %', 'Xếp loại', 'Xu hướng %'], ...rows.map((r) => [r.className, r.teacher, r.examType, r.students, r.avgScore, r.attendance, r.completion, r.grade ?? '', r.trend ?? ''])];
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([String.fromCharCode(0xfeff) + lines.map((l) => l.map(esc).join(',')).join(String.fromCharCode(10))], { type: 'text/csv;charset=utf-8' }));
-    a.download = `bao-cao-bo-mon-${new Date().toISOString().slice(0, 10)}.csv`;
-    a.click();
+    downloadCsv(`bao-cao-bo-mon-${new Date().toISOString().slice(0, 10)}`, lines);
     toast.success('Đã xuất báo cáo', `${rows.length} lớp · tệp CSV mở được bằng Excel.`);
   };
   const grades = (['A', 'B', 'C', 'D'] as const).map((g) => ({ g, n: rows.filter((r) => r.grade === g).length }));

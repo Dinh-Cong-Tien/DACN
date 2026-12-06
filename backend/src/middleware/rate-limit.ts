@@ -28,6 +28,18 @@ export const limits = {
   translate: { max: envNum('RATE_LIMIT_TRANSLATE_PER_MIN', 60), windowMs: 60_000 },
   /** Chat hỗ trợ / liên hệ / nhận bản tin của khách theo IP */
   guestForms: { max: envNum('RATE_LIMIT_GUEST_FORMS_PER_10MIN', 20), windowMs: 10 * 60_000 },
+  /** Gọi chấm AI (Gemini) theo học viên — chống bấm liên tục; hạn mức ngày tính riêng (AI_DAILY_LIMIT) */
+  ai: { max: envNum('RATE_LIMIT_AI_PER_MIN', 6), windowMs: 60_000 },
+  /** Giáo viên cho AI chấm trước hàng loạt */
+  aiBatch: { max: envNum('RATE_LIMIT_AI_BATCH_PER_MIN', 2), windowMs: 60_000 },
+  /** Chấm nhanh câu luyện tập (trả đáp án + lời giải) — khách theo IP, học viên theo tài khoản: chặn quét cả ngân hàng câu */
+  practiceCheckGuest: { max: envNum('RATE_LIMIT_PRACTICE_CHECK_GUEST_PER_10MIN', 20), windowMs: 10 * 60_000 },
+  practiceCheck: { max: envNum('RATE_LIMIT_PRACTICE_CHECK_PER_MIN', 40), windowMs: 60_000 },
+  /** Vào lớp bằng mã — theo tài khoản (chống dò mã lớp) */
+  joinClass: { max: envNum('RATE_LIMIT_JOIN_CLASS_PER_10MIN', 8), windowMs: 10 * 60_000 },
+  /** Đăng nhập sai theo TÀI KHOẢN (mọi IP) — chống dò mật khẩu bằng cách đổi IP */
+  // sai mật khẩu trên một tài khoản, tính theo (tài khoản, IP)
+  loginAccount: { max: envNum('RATE_LIMIT_LOGIN_ACCOUNT_FAILS', 10), windowMs: 60 * 60_000 },
 } as const;
 
 type Rule = { max: number; windowMs: number };

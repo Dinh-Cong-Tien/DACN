@@ -30,7 +30,7 @@ export const StudentSettingsPage: React.FC = () => {
   const [examType, setExamType] = useState<ExamType>(user?.target?.examType ?? 'TOEIC');
   const [score, setScore] = useState(user?.target?.score ?? '750');
   const [examDate, setExamDate] = useState(user?.target?.examDate?.slice(0, 10) ?? '');
-  const [minutes, setMinutes] = useState(settings.dailyGoalMinutes ?? 20); // cùng mặc định với backend (progress.ts)
+  const [minutes, setMinutes] = useState(settings.dailyGoalMinutes ?? 20); // ghi đè bằng mục tiêu học đang bật (resolveDailyGoal ở backend)
   const [notif, setNotif] = useState({ review: true, assignment: true, streak: true, marketing: false, ...(settings.notifyTypes ?? {}) });
   // Đồng bộ form mục tiêu với mục tiêu đang hiệu lực trên máy chủ
   React.useEffect(() => {
@@ -108,7 +108,7 @@ export const StudentSettingsPage: React.FC = () => {
   };
 
   const joinClass = () => {
-    if (code.trim().length < 6) return toast.error('Mã mời không hợp lệ', 'Mã lớp có dạng T203A1, giáo viên gửi khi mở lớp.');
+    if (code.trim().length < 6) return toast.error('Mã mời không hợp lệ', 'Mã mời gồm 8 ký tự (vd. K7Q2M9XA), giáo viên gửi cho bạn.');
     join.mutate(code.trim().toUpperCase(), {
       onSuccess: (c) => {
         toast.success('Đã vào lớp', c.name);
@@ -181,7 +181,7 @@ export const StudentSettingsPage: React.FC = () => {
               <CardHeader title="Tham gia lớp học" subtitle="Nhập mã mời do giáo viên cung cấp" icon={<Users />} />
               <div className="flex flex-col sm:flex-row gap-2">
                 <div className="flex-1">
-                  <Input placeholder="T203A1" value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} maxLength={8} leftIcon={<KeyRound />} className="font-mono tracking-widest uppercase" />
+                  <Input placeholder="K7Q2M9XA" value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} maxLength={8} leftIcon={<KeyRound />} className="font-mono tracking-widest uppercase" />
                 </div>
                 <Button variant="secondary" onClick={joinClass}>
                   Tham gia
@@ -233,7 +233,7 @@ export const StudentSettingsPage: React.FC = () => {
           <div className="flex justify-end mt-6">
             <Button leftIcon={<Save className="w-4 h-4" />} onClick={() =>
                 authApi
-                  .updateMe({ settings: { notifyTypes: notif, dailyGoalMinutes: minutes } })
+                  .updateMe({ settings: { notifyTypes: notif } }) // phút/ngày lưu cùng mục tiêu học (một nguồn duy nhất)
                   .then((u) => {
                     updateUser(u);
                     toast.success('Đã lưu tuỳ chọn thông báo');

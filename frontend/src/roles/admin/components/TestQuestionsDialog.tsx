@@ -9,6 +9,8 @@ import { EXAM_PARTS, partLabel } from '@/shared/constants/staff';
 import { Modal } from '@/shared/components/ui';
 import { TBtn, inputCls } from '@/roles/teacher/components/TeacherKit';
 import { toast } from '@/shared/stores/uiStore';
+import { BlueprintPanel, type BlueprintItem } from '@/roles/teacher/components/BlueprintPanel';
+import type { BlueprintRow } from '@/shared/api/teacher';
 import { cn } from '@/shared/utils';
 import { appLocale } from '@/shared/i18n';
 
@@ -23,6 +25,10 @@ export interface TestQuestionsSource {
   bankStatus?: string;
   onSaved?: () => void;
   bankTitle?: string;
+  /** Tạo đề theo ma trận (giáo viên) — trả câu đã chọn để điền vào danh sách */
+  blueprint?: (id: string, items: BlueprintItem[], avoidClassId?: string) => Promise<{ questions: Picked[]; rows: BlueprintRow[] }>;
+  /** lớp của giáo viên — chọn để tránh câu học viên đã làm */
+  classes?: { id: string; name: string }[];
 }
 const ADMIN_SOURCE: TestQuestionsSource = {
   load: (id) => adminApi.test(id),
@@ -111,6 +117,26 @@ export const TestQuestionsDialog: React.FC<{ test: { id: string; title: string; 
         </>
       }
     >
+      {source.blueprint && test && list && (
+        <BlueprintPanel
+          key={test.id}
+          examType={test.examType}
+          classes={source.classes}
+          onRun={async (items, avoidClassId) => {
+            try {
+              const r = await source.blueprint!(test.id, items, avoidClassId);
+              setList(r.questions.map((x) => ({ id: x.id, part: x.part, stem: x.stem, passageTitle: x.passageTitle })));
+              const short = r.rows.filter((x) => x.picked < x.requested);
+              if (short.length) toast.warning('Ngân hàng chưa đủ câu', short.map((x) => `${partLabel(x.part)}: ${x.picked}/${x.requested}`).join(' · '));
+              else toast.success('Đã chọn câu theo ma trận', `${r.questions.length} câu — xem lại rồi bấm Lưu`);
+              return r.rows;
+            } catch (e) {
+              toast.error('Chưa chọn được câu', errorMessage(e));
+              return [];
+            }
+          }}
+        />
+      )}
       <div className="grid gap-5 lg:grid-cols-2">
         <section className="min-w-0">
           <h3 className="mb-2 text-sm font-semibold text-slate-900">Đang có trong đề</h3>

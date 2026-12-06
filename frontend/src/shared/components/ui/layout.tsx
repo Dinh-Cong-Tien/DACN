@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRight, Home, Inbox, TrendingDown, TrendingUp } from 'lucide-react';
+import { AlertTriangle, ChevronRight, Home, Inbox, RotateCcw, TrendingDown, TrendingUp } from 'lucide-react';
 import { cn } from '@/shared/utils';
 import { CountUp } from '@/shared/components/motion';
 import type { Tone } from './primitives';
@@ -243,6 +243,28 @@ export const EmptyState: React.FC<{ icon?: React.ReactNode; title: string; descr
     {action && <div className="mt-5">{action}</div>}
   </div>
 );
+
+// ============ LỖI TẢI DỮ LIỆU ============
+/**
+ * Dải báo lỗi khi một / nhiều truy vấn của trang lỗi — trang vẫn hiện phần tải được, nhưng KHÔNG để lỗi API trông như "chưa có dữ liệu".
+ * Hiện khi có ít nhất 1 lỗi; "Thử lại" gọi lại mọi truy vấn lỗi.
+ */
+export const LoadErrorBanner: React.FC<{ errors: unknown[]; onRetry: () => void; className?: string }> = ({ errors, onRetry, className }) => {
+  const errs = errors.filter(Boolean);
+  if (!errs.length) return null;
+  const msg = errs[0] instanceof Error ? errs[0].message : 'Đã có lỗi xảy ra';
+  return (
+    <div role="alert" className={cn('qr-bad qr-tint flex flex-wrap items-center gap-3 rounded-xl border px-4 py-3 text-sm', className)}>
+      <AlertTriangle className="qr-ink h-4 w-4 shrink-0" />
+      <p className="min-w-0 flex-1 text-slate-800">
+        <b className="font-semibold">Không tải được {errs.length > 1 ? `${errs.length} phần dữ liệu` : 'một phần dữ liệu'}.</b> Số liệu bên dưới có thể chưa đầy đủ — {msg}
+      </p>
+      <button type="button" onClick={onRetry} className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 font-semibold text-slate-700 transition hover:border-slate-400">
+        <RotateCcw className="h-3.5 w-3.5" /> Thử lại
+      </button>
+    </div>
+  );
+};
 
 // ============ SKELETON ============
 export const Skeleton: React.FC<{ className?: string }> = ({ className }) => <div className={cn('skeleton h-4 w-full', className)} />;

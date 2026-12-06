@@ -4,6 +4,7 @@
  * Luồng ghi: #7 GV chấm bài, #12 Điểm danh (KE_HOACH mục 10.7).
  */
 import crypto from 'node:crypto';
+import { audit } from '../admin/audit';
 import fs from 'node:fs';
 import path from 'node:path';
 import express, { Router, type Request } from 'express';
@@ -13,10 +14,11 @@ import { z } from 'zod';
 import { Prisma, type ExamPart } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { allow, auth, liveUser } from '../../core/auth';
-import { badRequest, forbidden, handler, me, notFound, parse, unauthorized } from '../../core/http';
+import { badRequest, conflict, forbidden, handler, me, notFound, parse, unauthorized } from '../../core/http';
 import { iso, num, ymd } from '../../core/dto';
 import { pushTestAttempts, recomputeVstep } from '../learner/attempts';
-import { fromStored as aiFromStored } from '../learner/ai-grading';
+import { aiDraftFor, fromStored as aiFromStored, teacherAiUsedToday } from '../learner/ai-grading';
+import { geminiEnabled } from '../../lib/gemini';
 import { translationLessonById, translationLessonList } from '../learner/translation';
 import { classInsightsRouter } from './class-insights';
 import {
@@ -46,12 +48,12 @@ import { contentRouter } from './teacher.content';
 import { insightsRouter } from './teacher.insights';
 import { MODE_LABEL, mistakeSummaryOf, selfStudyOf } from './insights.service';
 import { completedAttempts } from '../catalog/counts';
-import { gradeLessonAssignments } from '../catalog/lesson-assignments';
+import { activateAssignment, ensureSubmissions } from './assignment-schedule';
 import { toExercises } from '../catalog/lesson-exercises';
 import { parseSubtitles } from '../catalog/lesson-transcript';
 import { applyExercisesText, exercisesToText } from '../catalog/lesson-exercise-text';
 import { byTitleNatural, levelLabel } from '../catalog/mappers';
-import { CLASS_TRACK, classCourseData, classCourseProgress, classCourseSelect, classTrackData, enrollClassCourse, nextClassCode, CLASS_LEVEL, codeWithLevel, memberCode } from '../catalog/class-track';
+import { CLASS_TRACK, classCourseData, classCourseProgress, classCourseSelect, classTrackData, enrollClassCourse, nextClassCode, newJoinCode, CLASS_LEVEL, codeWithLevel, memberCode } from '../catalog/class-track';
 
 export const teacherRouter = Router();
 
@@ -62,7 +64,12 @@ export const teacherRouter = Router();
 export const MATERIAL_DIR = path.resolve(__dirname, '../../../uploads/materials');
 /** Video bài giảng giáo viên tải lên — phát công khai theo tên UUID (thẻ <video> không gửi được header Authorization) */
 import { LESSON_VIDEO_DIR } from '../learner/practice';
-const LESSON_VIDEO_URL = '/api/v1/learner/lesson-videos/';
+import { limits, rateLimit } from '../../middleware/rate-limit';
+import { LESSON_VIDEO_URL, afterVideoChange, applyLessonChange, myPendingChange, proposeLessonChange } from './lesson-change';
+import { analyzeItems, type ItemMeta, type ItemResponse } from './item-analysis';
+import { correctKeyOf, isObjective, partToFe, selectedKeyOf } from '../learner/learner.shared';
+import { configOf, processScores } from './gradebook';
+import { withBands, type CriterionWithBands } from '../../core/rubric-bands';
 const VIDEO_EXT: Record<string, string> = { 'video/mp4': 'mp4', 'video/webm': 'webm' };
 const MIME_EXT: Record<string, string> = {
   'application/pdf': 'pdf',
@@ -100,7 +107,8 @@ teacherRouter.get(
     }
     // Trạng thái/vai trò thật trong DB (tài khoản bị khoá/xoá không mở được tài liệu dù token còn hạn)
     const live = await liveUser(viewer.id);
-    if (!live || live.deleted || live.status === 'LOCKED') throw unauthorized('Tài khoản không còn hiệu lực');
+    // chờ duyệt / đang dùng mật khẩu tạm cũng không mở được (giống middleware auth)
+    if (!live || live.deleted || live.status !== 'ACTIVE' || live.mustChangePassword) throw unauthorized('Tài khoản không còn hiệu lực');
     viewer.role = live.role;
     if (!FILE_NAME.test(key)) throw notFound('Tài liệu');
     const url = `/api/v1/teacher/files/${key}`;
@@ -292,14 +300,6 @@ const classBody = z.object({
   maxStudents: z.number().int().min(1).max(500).nullish(),
 });
 
-async function uniqueClassCode() {
-  for (let i = 0; i < 20; i++) {
-    const code = `ORB-${crypto.randomBytes(3).toString('base64url').replace(/[-_]/g, 'X').slice(0, 4).toUpperCase()}`;
-    if (!(await prisma.class.findUnique({ where: { code }, select: { id: true } }))) return code;
-  }
-  throw badRequest('Không sinh được mã lớp, thử lại');
-}
-
 const classData = ({ courseId: _c, ...b }: Partial<z.infer<typeof classBody>>) => ({
   name: b.name,
   ...classTrackData(b),
@@ -325,8 +325,8 @@ teacherRouter.post(
     const code = await nextClassCode(prisma, cc.courseId, level.data);
     const teacher = await prisma.user.findUniqueOrThrow({ where: { id: u.id } });
     const c = await prisma.class.create({
-      // mã lớp = tên lớp (T201, T202…), cũng là mã mời
-      data: { ...classData(body), ...cc, name: code, examType: cc.examType, code, teacherId: u.id, departmentId: teacher.departmentId },
+      // mã lớp = tên lớp (T201, T202…); mã mời riêng, ngẫu nhiên
+      data: { ...classData(body), ...cc, name: code, examType: cc.examType, code, joinCode: await newJoinCode(), teacherId: u.id, departmentId: teacher.departmentId },
       include: classInclude,
     });
     return (await toClassRooms([c]))[0];
@@ -369,10 +369,10 @@ teacherRouter.post(
   '/classes/:id/regenerate-code',
   handler(async (req) => {
     const c = await assertClass(me(req), P(req));
-    // lớp thuộc khoá: mã lớp cố định, trùng tên lớp (T201…) — không đổi
-    if (c.courseId) throw badRequest('Mã lớp trùng tên lớp nên không đổi được', 'CLASS_CODE_FIXED');
-    const updated = await prisma.class.update({ where: { id: c.id }, data: { code: await uniqueClassCode() } });
-    return { id: c.id, code: updated.code };
+    // đổi MÃ MỜI (mã lớp T203A1… giữ nguyên vì là tên lớp): mã cũ lộ ra ngoài → hết hiệu lực ngay
+    const updated = await prisma.class.update({ where: { id: c.id }, data: { joinCode: await newJoinCode() } });
+    await audit(req, 'CLASS_INVITE_ROTATE', 'class', c.id, {});
+    return { id: c.id, code: updated.joinCode! };
   })
 );
 
@@ -405,8 +405,8 @@ teacherRouter.post(
       // vào lớp = học theo khoá của lớp
       await enrollClassCourse(tx, c.courseId, users.map((s) => s.id));
     });
-    // Bài đang mở: tạo sẵn bài nộp TODO cho học viên mới
-    const open = await prisma.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: 'OPEN' }, select: { id: true } });
+    // Bài đang mở & chưa quá hạn: tạo sẵn bài nộp TODO cho học viên mới (bài hết hạn trước khi vào lớp không tính "chưa nộp")
+    const open = await prisma.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: 'OPEN', OR: [{ dueAt: null }, { dueAt: { gt: new Date() } }] }, select: { id: true } });
     if (open.length) await prisma.assignmentSubmission.createMany({ data: open.flatMap((a) => users.map((s) => ({ assignmentId: a.id, studentId: s.id }))), skipDuplicates: true });
     await notifyUsers(users.map((s) => s.id), { type: 'CLASS', title: `Bạn đã được thêm vào lớp ${c.name}`, message: `Mã lớp ${c.code}. Xem bảng tin và bài tập trong mục Lớp của tôi.`, link: '/app/classes', refType: 'CLASS', refId: c.id });
     return { added: users.length, notFound: notFoundEmails, students: await toClassStudents([c.id], c.examType) };
@@ -874,6 +874,51 @@ teacherRouter.get(
   })
 );
 
+/**
+ * Phân tích câu hỏi của bài giao trắc nghiệm: lượt NỘP GẦN NHẤT của mỗi học viên (COMPLETED / GRADING).
+ * Câu trong question_order mà không có lựa chọn = bỏ trống (tính sai). So kèm số liệu toàn ngân hàng (correct_rate / discrimination).
+ */
+teacherRouter.get(
+  '/assignments/:id/item-analysis',
+  handler(async (req) => {
+    const a = await assertAssignment(me(req), P(req));
+    const attempts = await prisma.$queryRaw<{ id: string; question_order: { questionId: string }[] }[]>`
+      SELECT DISTINCT ON (user_id) id, question_order FROM exam_attempts
+      WHERE assignment_id = ${a.id}::uuid AND status IN ('COMPLETED', 'GRADING')
+      ORDER BY user_id, submitted_at DESC NULLS LAST`;
+    const qIds = [...new Set(attempts.flatMap((t) => (t.question_order ?? []).map((o) => o.questionId)))];
+    const [qs, answers] = await Promise.all([
+      prisma.question.findMany({ where: { id: { in: qIds } }, select: { id: true, stem: true, part: true, type: true, options: true, correctAnswer: true, correctRate: true, discrimination: true } }),
+      prisma.attemptAnswer.findMany({ where: { attemptId: { in: attempts.map((t) => t.id) } }, select: { attemptId: true, questionId: true, selected: true, isCorrect: true } }),
+    ]);
+    const objective = new Map(qs.filter(isObjective).map((q) => [q.id, q]));
+    const no = new Map<string, number>();
+    for (const t of attempts) (t.question_order ?? []).forEach((o, i) => no.set(o.questionId, Math.min(no.get(o.questionId) ?? Infinity, i + 1)));
+    const items: ItemMeta[] = [...objective.values()]
+      .map((q) => ({
+        questionId: q.id,
+        no: no.get(q.id) ?? 0,
+        stem: q.stem.slice(0, 200),
+        part: partToFe(q.part),
+        correctKey: correctKeyOf(q),
+        options: ((q.options as { key: string }[] | null) ?? []).map((o) => o.key),
+        bankRate: q.correctRate === null ? null : Number(q.correctRate),
+        bankDisc: q.discrimination === null ? null : Number(q.discrimination),
+      }))
+      .sort((x, y) => x.no - y.no);
+    const ans = new Map(answers.map((r) => [`${r.attemptId}:${r.questionId}`, r]));
+    const responses: ItemResponse[] = attempts.flatMap((t) =>
+      (t.question_order ?? [])
+        .filter((o) => objective.has(o.questionId))
+        .map((o) => {
+          const r = ans.get(`${t.id}:${o.questionId}`);
+          return { attemptId: t.id, questionId: o.questionId, key: selectedKeyOf(r?.selected) ?? null, correct: r?.isCorrect === true };
+        })
+    );
+    return { assignmentId: a.id, title: a.title, ...analyzeItems(items, responses) };
+  })
+);
+
 teacherRouter.post(
   '/assignments',
   handler(async (req) => {
@@ -881,6 +926,7 @@ teacherRouter.post(
     const b = parse(assignBody, req.body);
     const c = await assertClass(u, b.classId);
     if (b.dueDate && new Date(b.dueDate) < new Date() && b.status === 'OPEN') throw badRequest('Hạn nộp phải ở tương lai');
+    if (b.openAt && b.dueDate && new Date(b.openAt) >= new Date(b.dueDate)) throw badRequest('Giờ mở phải trước hạn nộp');
     const r = await resolveTarget(b.type, b.target, c.track === 'THPT' ? null : c.examType);
     // bài giảng nằm trong khoá của lớp: chỉ giao bài của chính khoá đó (học viên đã được ghi danh khoá khi vào lớp)
     if (r.target.kind === 'LESSON' && c.courseId && r.targetId !== c.courseId) throw badRequest('Chỉ giao được bài giảng thuộc khoá học của lớp', 'COURSE_MISMATCH');
@@ -907,21 +953,11 @@ teacherRouter.post(
       await tx.assignmentSubmission.createMany({ data: students.map((studentId) => ({ assignmentId: created.id, studentId })), skipDuplicates: true });
       return created;
     });
-    if (b.status === 'OPEN') await notifyAssigned(a.id, a.title, c.name, a.dueAt, students);
-    if (b.status === 'OPEN' && b.type === 'LESSON') await gradeLearnedLessons(a.id, r.targetId, students);
+    // tới giờ mở (hoặc không hẹn giờ) → thông báo + chấm sẵn bài giảng ngay; hẹn giờ tương lai → bộ hẹn giờ kích hoạt sau
+    if (b.status === 'OPEN') await activateAssignment(a.id);
     return (await toAssignments([a]))[0];
   })
 );
-
-/** Bài giao "Bài giảng": học viên đã học xong các bài này từ trước → có điểm ngay, không phải học lại */
-async function gradeLearnedLessons(assignmentId: string, courseId: string, students: string[]) {
-  for (const id of students) await prisma.$transaction((tx) => gradeLessonAssignments(tx, id, courseId, { assignmentId, notify: false }));
-}
-
-async function notifyAssigned(id: string, title: string, className: string, dueAt: Date | null, students: string[]) {
-  const due = dueAt ? ` · hạn ${new Intl.DateTimeFormat('vi-VN', { dateStyle: 'short', timeStyle: 'short', timeZone: 'Asia/Ho_Chi_Minh' }).format(dueAt)}` : '';
-  await notifyUsers(students, { type: 'ASSIGNMENT', title: `Bài tập mới: ${title}`, message: `Lớp ${className}${due}`, link: '/app/classes', refType: 'ASSIGNMENT', refId: id });
-}
 
 teacherRouter.patch(
   '/assignments/:id',
@@ -930,6 +966,11 @@ teacherRouter.patch(
     const a = await assertAssignment(u, P(req));
     const b = parse(assignBody.omit({ classId: true, type: true, target: true }).partial().extend({ status: z.enum(['DRAFT', 'OPEN', 'CLOSED']).optional() }), req.body);
     if (a.status !== 'DRAFT' && b.status === 'DRAFT') throw badRequest('Bài đã giao không thể chuyển về nháp');
+    const nextOpen = b.openAt !== undefined ? (b.openAt ? new Date(b.openAt) : null) : a.openAt;
+    const nextDue = b.dueDate !== undefined ? (b.dueDate ? new Date(b.dueDate) : null) : a.dueAt;
+    if (nextOpen && nextDue && nextOpen >= nextDue) throw badRequest('Giờ mở phải trước hạn nộp');
+    if (b.status === 'OPEN' && a.status !== 'OPEN' && nextDue && nextDue < new Date() && !(b.allowLate ?? a.allowLate))
+      throw badRequest('Hạn nộp đã qua — gia hạn hoặc bật "cho nộp trễ" trước khi mở bài', 'DUE_PASSED');
     const updated = await prisma.$transaction(async (tx) => {
       const row = await tx.assignment.update({
         where: { id: a.id },
@@ -937,7 +978,8 @@ teacherRouter.patch(
           title: b.title,
           note: b.note,
           dueAt: b.dueDate === undefined ? undefined : b.dueDate ? new Date(b.dueDate) : null,
-          openAt: b.status === 'OPEN' && a.status === 'DRAFT' ? new Date() : b.openAt === undefined ? undefined : b.openAt ? new Date(b.openAt) : null,
+          // giữ giờ hẹn mở khi chuyển nháp → giao; không hẹn thì mở ngay
+          openAt: b.openAt !== undefined ? (b.openAt ? new Date(b.openAt) : null) : b.status === 'OPEN' && a.status === 'DRAFT' && !a.openAt ? new Date() : undefined,
           maxScore: b.maxScore,
           allowLate: b.allowLate,
           status: b.status,
@@ -946,12 +988,20 @@ teacherRouter.patch(
       });
       // Đóng bài: học viên chưa nộp → MISSED
       if (b.status === 'CLOSED' && a.status !== 'CLOSED') await tx.assignmentSubmission.updateMany({ where: { assignmentId: a.id, status: 'TODO' }, data: { status: 'MISSED' } });
-      // Mở lại: MISSED → TODO
-      if (b.status === 'OPEN' && a.status === 'CLOSED') await tx.assignmentSubmission.updateMany({ where: { assignmentId: a.id, status: 'MISSED' }, data: { status: 'TODO' } });
+      // Mở lại: MISSED → TODO (chỉ học viên còn trong lớp)
+      if (b.status === 'OPEN' && a.status === 'CLOSED')
+        await tx.assignmentSubmission.updateMany({ where: { assignmentId: a.id, status: 'MISSED', student: { classMemberStudents: { some: { classId: a.classId, status: 'ACTIVE' } } } }, data: { status: 'TODO' } });
+      // Đổi thang điểm: quy lại điểm đã chấm theo tỉ lệ (giữ đúng % của học viên)
+      if (b.maxScore !== undefined && Number(a.maxScore) > 0 && b.maxScore !== Number(a.maxScore))
+        await tx.$executeRaw`UPDATE assignment_submissions SET score = LEAST(${b.maxScore}::numeric, ROUND(score * ${b.maxScore}::numeric / ${Number(a.maxScore)}::numeric, 1))
+                             WHERE assignment_id = ${a.id}::uuid AND score IS NOT NULL`;
       return row;
     });
-    if (b.status === 'OPEN' && a.status === 'DRAFT') await notifyAssigned(a.id, updated.title, updated.class.name, updated.dueAt, await activeStudentIds(a.classId));
-    if (b.status === 'OPEN' && a.status !== 'OPEN' && a.type === 'LESSON' && a.targetId) await gradeLearnedLessons(a.id, a.targetId, await activeStudentIds(a.classId));
+    // giao / mở lại: học viên vào lớp lúc bài còn nháp / đã đóng cũng có bài nộp; kích hoạt (thông báo) đúng 1 lần
+    if (b.status === 'OPEN' && a.status !== 'OPEN') {
+      await ensureSubmissions(a.id, a.classId);
+      await activateAssignment(a.id);
+    }
     if (b.status === 'CLOSED') await recomputeRisk(a.classId);
     return (await toAssignments([updated]))[0];
   })
@@ -985,7 +1035,8 @@ async function practiceAnswers(classIds: string[], status: 'pending' | 'graded' 
   if (!students.size) return [];
   const answers = await prisma.attemptAnswer.findMany({
     where: {
-      attempt: { userId: { in: [...students.keys()] }, assignmentId: null, status: { in: ['SUBMITTED', 'GRADING', 'COMPLETED'] } },
+      // bài tự luyện + đề / Part được giao ở lớp của giáo viên (VSTEP có Viết / Nói) — trước đây lượt bài giao không vào hàng chấm
+      attempt: { userId: { in: [...students.keys()] }, OR: [{ assignmentId: null }, { assignment: { classId: { in: classIds } } }], status: { in: ['SUBMITTED', 'GRADING', 'COMPLETED'] } },
       question: { type: { in: ['ESSAY', 'SPEAKING_RESPONSE'] } },
       OR: [{ textAnswer: { not: null } }, { audioUrl: { not: null } }],
       ...(status === 'pending' ? { gradingAnswers: { none: { graderType: 'TEACHER', isFinal: true } } } : status === 'graded' ? { gradingAnswers: { some: { graderType: 'TEACHER', isFinal: true } } } : {}),
@@ -993,13 +1044,17 @@ async function practiceAnswers(classIds: string[], status: 'pending' | 'graded' 
     include: {
       attempt: { select: { userId: true, user: { select: { id: true, fullName: true, avatarUrl: true } } } },
       question: { select: { stem: true, type: true } },
-      gradingAnswers: { where: { graderType: 'TEACHER' }, orderBy: { gradedAt: 'desc' }, take: 1 },
+      gradingAnswers: { where: { graderType: 'TEACHER' }, orderBy: { gradedAt: 'desc' } },
     },
     orderBy: { answeredAt: 'asc' },
     take: 200,
   });
   return answers.map((a) => {
-    const g = a.gradingAnswers[0];
+    // bản chính thức (điểm học viên đang thấy) + bản nháp mới hơn nếu có (bàn chấm mở bản nháp để chấm tiếp)
+    const fin = a.gradingAnswers.find((x) => x.isFinal);
+    const last = a.gradingAnswers[0];
+    const draft = last && !last.isFinal && (!fin || last.gradedAt > fin.gradedAt) ? last : undefined;
+    const g = draft ?? fin;
     const name = a.attempt.user.fullName;
     return {
       id: `ans:${a.id}`,
@@ -1011,15 +1066,18 @@ async function practiceAnswers(classIds: string[], status: 'pending' | 'graded' 
       initials: name.split(/\s+/).slice(-2).map((w) => w[0]).join('').toUpperCase(),
       avatarUrl: a.attempt.user.avatarUrl ?? undefined,
       submittedAt: iso(a.answeredAt ?? a.createdAt)!,
-      score: g?.isFinal ? num(g.totalScore) : undefined,
+      // điểm hiệu lực: trưởng bộ môn điều chỉnh thì lấy điểm điều chỉnh
+      score: fin ? num(fin.reviewStatus === 'ADJUSTED' && fin.reviewTotal !== null ? fin.reviewTotal : fin.totalScore) : undefined,
       maxScore: 10,
-      status: (g?.isFinal ? 'GRADED' : 'PENDING') as 'GRADED' | 'PENDING',
+      status: (fin ? 'GRADED' : 'PENDING') as 'GRADED' | 'PENDING',
+      /** đã kiểm định → khoá chấm lại */
+      locked: fin?.reviewStatus === 'AGREED' || fin?.reviewStatus === 'ADJUSTED' ? ('REVIEWED' as const) : undefined,
       type: (a.question.type === 'ESSAY' ? 'ESSAY' : 'SPEAKING') as 'ESSAY' | 'SPEAKING',
       content: a.textAnswer ?? undefined,
       audioUrl: a.audioUrl ?? undefined,
       feedback: g?.feedback ?? undefined,
       criteriaScores: (g?.criteriaScores as Record<string, number> | undefined) ?? undefined,
-      draft: g && !g.isFinal ? true : undefined,
+      draft: draft ? true : undefined,
     };
   });
 }
@@ -1046,6 +1104,81 @@ teacherRouter.get(
 );
 
 type GradingItem = { id: string; assignmentId: string; classId: string; type: string };
+
+/**
+ * AI chấm trước các bài Viết / Nói đang chờ chấm (bài chưa có bản chấm AI) — giáo viên chỉ cần duyệt / chỉnh điểm.
+ * Tối đa `limit` bài mỗi lần (mặc định 10), chạy 3 bài song song; hạn mức AI_TEACHER_DAILY_LIMIT bài / giáo viên / ngày.
+ * Trả số bài đã chấm, bỏ qua (đã có bản AI), lỗi, và số bài còn chờ để giáo viên bấm tiếp.
+ */
+type PregradeJob = { running: boolean; total: number; graded: number; failed: { id: string; error: string }[]; skipped: number; remaining: number; quotaLeft: number; startedAt: string; finishedAt?: string };
+/** Một đợt chấm trước / giáo viên (trong bộ nhớ tiến trình) */
+const pregradeJobs = new Map<string, PregradeJob>();
+
+teacherRouter.post(
+  '/grading/ai-pregrade',
+  rateLimit('ai-batch', limits.aiBatch, { key: (req) => me(req).id, message: 'AI đang chấm đợt trước — thử lại sau ít giây.' }),
+  handler(async (req) => {
+    const u = me(req);
+    if (!geminiEnabled()) throw badRequest('Tính năng chấm AI chưa được bật (thiếu GEMINI_API_KEY)');
+    // đợt trước còn chạy → trả tiến độ, không chạy chồng (bấm đúp / 2 tab)
+    const running = pregradeJobs.get(u.id);
+    if (running?.running) return running;
+    const placeholder: PregradeJob = { running: true, total: 0, graded: 0, failed: [], skipped: 0, remaining: 0, quotaLeft: 0, startedAt: new Date().toISOString() };
+    pregradeJobs.set(u.id, placeholder);
+    try {
+      return await startPregrade(req, u, placeholder);
+    } catch (e) {
+      if (pregradeJobs.get(u.id) === placeholder) pregradeJobs.delete(u.id);
+      throw e;
+    }
+  })
+);
+async function startPregrade(req: Request, u: ReturnType<typeof me>, job: PregradeJob) {
+  {
+    const b = parse(z.object({ classId: uuid.optional(), assignmentId: uuid.optional(), limit: z.number().int().min(1).max(30).default(10) }), req.body);
+    const ids = b.classId ? [(await assertClass(u, b.classId)).id] : await myClassIds(u);
+    const subs = await prisma.assignmentSubmission.findMany({
+      where: { status: { in: ['SUBMITTED', 'LATE'] }, assignment: { classId: { in: ids }, deletedAt: null, type: { in: ['ESSAY', 'SPEAKING'] }, ...(b.assignmentId ? { id: b.assignmentId } : {}) } },
+      select: { id: true },
+      orderBy: { submittedAt: 'asc' },
+    });
+    const practice = b.assignmentId ? [] : await practiceAnswers(ids, 'pending');
+    const targets: ({ submissionId: string } | { answerId: string })[] = [...subs.map((s) => ({ submissionId: s.id })), ...practice.map((p) => ({ answerId: p.id.slice(4) }))];
+    const has = await prisma.grading.findMany({
+      where: { graderType: 'AI', OR: [{ submissionId: { in: subs.map((s) => s.id) } }, { answerId: { in: practice.map((p) => p.id.slice(4)) } }] },
+      select: { submissionId: true, answerId: true },
+    });
+    const done = new Set(has.map((h) => h.submissionId ?? h.answerId));
+    const todo = targets.filter((t) => !done.has('submissionId' in t ? t.submissionId : t.answerId));
+    const quotaLeft = Math.max(0, env.AI_TEACHER_DAILY_LIMIT - (await teacherAiUsedToday(u.id)));
+    if (!quotaLeft && todo.length) throw badRequest(`Đã dùng hết ${env.AI_TEACHER_DAILY_LIMIT} lượt AI chấm trước hôm nay`);
+    const batch = todo.slice(0, Math.min(b.limit, quotaLeft));
+    // chạy NỀN: 10–30 bài × vài giây/bài vượt timeout HTTP → trả ngay, frontend hỏi tiến độ qua GET
+    Object.assign(job, { total: batch.length, skipped: targets.length - todo.length, remaining: todo.length, quotaLeft });
+    void (async () => {
+      for (let i = 0; i < batch.length; i += 3) {
+        await Promise.all(
+          batch.slice(i, i + 3).map((t) =>
+            aiDraftFor(t, u.id)
+              .then(() => void (job.graded++, job.remaining--, job.quotaLeft--))
+              .catch((e: Error) => void job.failed.push({ id: 'submissionId' in t ? t.submissionId : `ans:${t.answerId}`, error: e.message }))
+          )
+        );
+      }
+    })()
+      .catch((e: Error) => void job.failed.push({ id: '-', error: e.message }))
+      .finally(() => {
+        job.running = false;
+        job.finishedAt = new Date().toISOString();
+      });
+    return job;
+  }
+}
+/** Tiến độ đợt AI chấm trước gần nhất của giáo viên (null = chưa chạy từ khi khởi động máy chủ) */
+teacherRouter.get(
+  '/grading/ai-pregrade',
+  handler(async (req) => pregradeJobs.get(me(req).id) ?? null)
+);
 
 /** Thêm đề bài (stem), số từ tối thiểu, tên lớp, tiêu chí chấm cho từng bài trong hàng chấm. */
 async function enrichGrading<T extends GradingItem>(items: T[]) {
@@ -1087,7 +1220,7 @@ async function enrichGrading<T extends GradingItem>(items: T[]) {
       minWords: cfg.minWords,
       ai: aiOf(it),
       rubric: rubric
-        ? { id: rubric.id, name: rubric.name, criteria: ((rubric.criteria as { key: string; label: string; description?: string; desc?: string; weight?: number }[]) ?? []).map((c) => ({ key: c.key, label: c.label, desc: c.description ?? c.desc ?? '', weight: c.weight })) }
+        ? { id: rubric.id, name: rubric.name, criteria: withBands((rubric.criteria as CriterionWithBands[]) ?? []).map((c) => ({ key: c.key, label: c.label, desc: c.description ?? c.desc ?? '', weight: c.weight, bands: c.bands })) }
         : undefined,
     });
   }
@@ -1121,7 +1254,7 @@ teacherRouter.get(
       examType: r.examType,
       skill: r.skill,
       scaleMax: num(r.scaleMax),
-      criteria: ((r.criteria as { key: string; label: string; description?: string; desc?: string; weight?: number }[]) ?? []).map((c) => ({ key: c.key, label: c.label, desc: c.description ?? c.desc ?? '', weight: c.weight })),
+      criteria: withBands((r.criteria as CriterionWithBands[]) ?? []).map((c) => ({ key: c.key, label: c.label, desc: c.description ?? c.desc ?? '', weight: c.weight, bands: c.bands })),
     }));
   })
 );
@@ -1139,6 +1272,22 @@ async function sampleForReview(graderId: string) {
   return n % 10 === 0 ? ('PENDING' as const) : null;
 }
 
+/** Lệch giữa điểm giáo viên và bản AI chấm (thang 10) từ mức này → người chấm thứ hai (hàng kiểm định của trưởng bộ môn) */
+export const AI_GAP_THRESHOLD = 1;
+
+/**
+ * Bài công bố có vào hàng kiểm định không, vì sao:
+ *  - bản trước đang chờ kiểm định → vẫn chờ (không né kiểm định bằng cách chấm lại)
+ *  - giáo viên lệch bản AI ≥ 1 điểm → AI_GAP (chấm hai vòng: trưởng bộ môn là người chấm thứ hai)
+ *  - còn lại lấy mẫu 10% → SAMPLE
+ */
+async function reviewDecision(graderId: string, cur: { reviewStatus: string | null; reviewReason?: string | null } | null, total: number, ai: Prisma.GradingWhereInput) {
+  if (cur?.reviewStatus === 'PENDING') return { reviewStatus: 'PENDING' as const, reviewReason: cur.reviewReason ?? 'SAMPLE' };
+  const aiG = await prisma.grading.findFirst({ where: { ...ai, graderType: 'AI' }, orderBy: { gradedAt: 'desc' }, select: { totalScore: true } });
+  if (aiG && Math.abs(Number(aiG.totalScore) - total) >= AI_GAP_THRESHOLD) return { reviewStatus: 'PENDING' as const, reviewReason: 'AI_GAP' };
+  return (await sampleForReview(graderId)) ? { reviewStatus: 'PENDING' as const, reviewReason: 'SAMPLE' } : { reviewStatus: null, reviewReason: null };
+}
+
 function scoreOf(criteria: Record<string, number>, rubricCriteria: { key: string; weight?: number }[]) {
   const keys: { key: string; weight?: number }[] = rubricCriteria.length ? rubricCriteria : Object.keys(criteria).map((key) => ({ key }));
   const missing = keys.filter((c) => criteria[c.key] === undefined).map((c) => c.key);
@@ -1146,6 +1295,17 @@ function scoreOf(criteria: Record<string, number>, rubricCriteria: { key: string
   const wsum = keys.reduce((a, c) => a + (c.weight ?? 1), 0);
   const avg = keys.reduce((a, c) => a + criteria[c.key]! * (c.weight ?? 1), 0) / wsum;
   return Math.round(avg * 2) / 2; // làm tròn 0.5 như bàn chấm
+}
+
+/**
+ * Bài đã có kết luận kiểm định (AGREED / ADJUSTED) hoặc đang phúc khảo → khoá chấm lại: điểm do trưởng bộ môn quyết định
+ * (sửa điểm sau kiểm định chỉ qua phúc khảo). Bài mới được lấy mẫu (PENDING) vẫn chấm lại được — cờ PENDING chuyển sang bản mới.
+ */
+async function assertRegradable(cur: { reviewStatus: string | null } | null, submissionId?: string) {
+  if (cur?.reviewStatus === 'AGREED' || cur?.reviewStatus === 'ADJUSTED')
+    throw conflict('Bài đã được trưởng bộ môn kiểm định — không chấm lại được. Cần sửa điểm: đề nghị trưởng bộ môn xử lý qua phúc khảo.', 'REVIEW_LOCKED');
+  if (submissionId && (await prisma.ticket.count({ where: { submissionId, category: 'ACADEMIC', status: { in: ['OPEN', 'IN_REVIEW', 'PENDING'] } } })))
+    throw conflict('Bài đang được phúc khảo — chờ trưởng bộ môn kết luận', 'APPEAL_OPEN');
 }
 
 teacherRouter.post(
@@ -1165,10 +1325,16 @@ teacherRouter.post(
       const rubric = await rubricFor(ans.question.type === 'ESSAY' ? 'ESSAY' : 'SPEAKING', examType, ans.question.rubricId);
       if (!rubric) throw badRequest('Chưa cấu hình rubric chấm');
       const total = scoreOf(b.criteria, rubric.criteria as { key: string; weight?: number }[]);
-      const review = b.release ? await sampleForReview(u.id) : null;
+      const cur = await prisma.grading.findFirst({ where: { answerId, graderType: 'TEACHER', isFinal: true }, orderBy: { gradedAt: 'desc' }, select: { reviewStatus: true, reviewReason: true } });
+      await assertRegradable(cur);
+      const review = b.release ? await reviewDecision(u.id, cur, total, { answerId }) : { reviewStatus: null, reviewReason: null };
       await prisma.$transaction(async (tx) => {
-        await tx.grading.updateMany({ where: { answerId, graderType: 'TEACHER' }, data: { isFinal: false } });
-        await tx.grading.create({ data: { answerId, graderType: 'TEACHER', graderId: u.id, rubricId: rubric.id, criteriaScores: b.criteria, totalScore: total, feedback: b.feedback, isFinal: b.release, reviewStatus: review } });
+        // LƯU NHÁP không hạ bản chính thức đang có (điểm đã công bố giữ nguyên tới khi công bố bản mới)
+        if (b.release) {
+          const d = await tx.grading.updateMany({ where: { answerId, graderType: 'TEACHER', isFinal: true, OR: [{ reviewStatus: null }, { reviewStatus: 'PENDING' }] }, data: { isFinal: false, reviewStatus: null, reviewReason: null } });
+          if (cur && !d.count) throw conflict('Bài vừa được trưởng bộ môn kiểm định', 'REVIEW_LOCKED');
+        }
+        await tx.grading.create({ data: { answerId, graderType: 'TEACHER', graderId: u.id, rubricId: rubric.id, criteriaScores: b.criteria, totalScore: total, feedback: b.feedback, isFinal: b.release, ...review } });
         if (b.release) await tx.attemptAnswer.update({ where: { id: answerId }, data: { score: total } });
         if (b.release) await recomputeVstep(tx, ans.attemptId); // cập nhật điểm tổng VSTEP 4 kỹ năng
       });
@@ -1179,7 +1345,7 @@ teacherRouter.post(
       }
       if (b.release)
         await notifyUsers([ans.attempt.userId], { type: 'ASSIGNMENT', title: 'Bài luyện đã được chấm', message: `Điểm ${total}/10${b.feedback ? ` — ${b.feedback.slice(0, 160)}` : ''}`, link: ans.question.type === 'ESSAY' ? '/app/writing' : '/app/speaking', refType: 'ATTEMPT', refId: ans.attemptId });
-      return { id, score: total, released: b.release, reviewSampled: review === 'PENDING' };
+      return { id, score: total, released: b.release, reviewSampled: review.reviewStatus === 'PENDING', reviewReason: review.reviewReason };
     }
 
     // ---- Bài nộp theo bài giao ----
@@ -1188,16 +1354,24 @@ teacherRouter.post(
     if (u.role !== 'ADMIN' && sub.assignment.class.teacherId !== u.id) throw notFound('Bài nộp');
     if (!['ESSAY', 'SPEAKING'].includes(sub.assignment.type)) throw badRequest('Bài trắc nghiệm được chấm tự động');
     if (!['SUBMITTED', 'LATE', 'GRADED'].includes(sub.status)) throw badRequest('Học viên chưa nộp bài');
-    const q = sub.assignment.targetId ? await prisma.question.findUnique({ where: { id: sub.assignment.targetId }, select: { rubricId: true } }) : null;
-    const rubric = await rubricFor(sub.assignment.type as 'ESSAY' | 'SPEAKING', sub.assignment.class.examType, q?.rubricId);
+    assertGradebookOpen(sub.assignment.class.gradebook);
+    const q = sub.assignment.targetId ? await prisma.question.findUnique({ where: { id: sub.assignment.targetId }, select: { rubricId: true, examType: true } }) : null;
+    // cùng cách chọn rubric với bàn chấm (enrichGrading): kỳ thi của câu trước, rồi kỳ thi của lớp
+    const rubric = await rubricFor(sub.assignment.type as 'ESSAY' | 'SPEAKING', q?.examType ?? sub.assignment.class.examType, q?.rubricId);
     if (!rubric) throw badRequest('Chưa cấu hình rubric chấm');
     const avg10 = scoreOf(b.criteria, rubric.criteria as { key: string; weight?: number }[]);
     const max = Number(sub.assignment.maxScore);
     const score = round1((avg10 / 10) * max);
-    const review = b.release ? await sampleForReview(u.id) : null;
+    const cur = await prisma.grading.findFirst({ where: { submissionId: sub.id, graderType: 'TEACHER', isFinal: true }, orderBy: { gradedAt: 'desc' }, select: { reviewStatus: true, reviewReason: true } });
+    await assertRegradable(cur, sub.id);
+    const review = b.release ? await reviewDecision(u.id, cur, avg10, { submissionId: sub.id }) : { reviewStatus: null, reviewReason: null };
     await prisma.$transaction(async (tx) => {
-      await tx.grading.updateMany({ where: { submissionId: sub.id, graderType: 'TEACHER' }, data: { isFinal: false } });
-      await tx.grading.create({ data: { submissionId: sub.id, graderType: 'TEACHER', graderId: u.id, rubricId: rubric.id, criteriaScores: b.criteria, totalScore: avg10, feedback: b.feedback, isFinal: b.release, reviewStatus: review } });
+      // LƯU NHÁP không hạ bản chính thức (điểm đã trả cho học viên + phúc khảo vẫn tìm thấy bản chấm)
+      if (b.release) {
+        const d = await tx.grading.updateMany({ where: { submissionId: sub.id, graderType: 'TEACHER', isFinal: true, OR: [{ reviewStatus: null }, { reviewStatus: 'PENDING' }] }, data: { isFinal: false, reviewStatus: null, reviewReason: null } });
+        if (cur && !d.count) throw conflict('Bài vừa được trưởng bộ môn kiểm định', 'REVIEW_LOCKED');
+      }
+      await tx.grading.create({ data: { submissionId: sub.id, graderType: 'TEACHER', graderId: u.id, rubricId: rubric.id, criteriaScores: b.criteria, totalScore: avg10, feedback: b.feedback, isFinal: b.release, ...review } });
       if (b.release) await tx.assignmentSubmission.update({ where: { id: sub.id }, data: { status: 'GRADED', score, feedback: b.feedback, gradedAt: new Date() } });
     });
     if (b.release) {
@@ -1205,7 +1379,7 @@ teacherRouter.post(
       await recomputeRisk(sub.assignment.classId);
     }
     const full = await prisma.assignmentSubmission.findUniqueOrThrow({ where: { id: sub.id }, include: submissionInclude });
-    return { ...toSubmission(full), released: b.release, reviewSampled: review === 'PENDING' };
+    return { ...toSubmission(full), released: b.release, reviewSampled: review.reviewStatus === 'PENDING', reviewReason: review.reviewReason };
   })
 );
 
@@ -1217,13 +1391,16 @@ teacherRouter.get(
   '/classes/:id/gradebook',
   handler(async (req) => {
     const c = await assertClass(me(req), P(req));
-    const [assignments, students, subs] = await Promise.all([
+    const [assignments, students, subs, roster] = await Promise.all([
       prisma.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: { not: 'DRAFT' } }, orderBy: [{ dueAt: 'asc' }, { createdAt: 'asc' }] }),
       prisma.classMember.findMany({ where: { classId: c.id, status: 'ACTIVE' }, include: { student: { select: { id: true, fullName: true, avatarUrl: true, email: true } } }, orderBy: { memberNo: 'asc' } }),
-      prisma.assignmentSubmission.findMany({ where: { assignment: { classId: c.id, deletedAt: null, status: { not: 'DRAFT' } } }, select: { assignmentId: true, studentId: true, status: true, score: true } }),
+      prisma.assignmentSubmission.findMany({ where: { assignment: { classId: c.id, deletedAt: null, status: { not: 'DRAFT' } } }, select: { assignmentId: true, studentId: true, status: true, score: true, isLate: true, submittedAt: true, extendedDueAt: true } }),
+      toClassStudents([c.id]),
     ]);
     const scores: Record<string, Record<string, number | null>> = {};
     const states: Record<string, Record<string, string>> = {};
+    /** bài nộp trễ (giữ cả khi đã chấm) theo học viên */
+    const late: Record<string, string[]> = {};
     for (const m of students) {
       scores[m.studentId] = {};
       states[m.studentId] = {};
@@ -1232,6 +1409,7 @@ teacherRouter.get(
       if (!scores[s.studentId]) continue;
       scores[s.studentId]![s.assignmentId] = s.status === 'GRADED' && s.score !== null ? Number(s.score) : null;
       states[s.studentId]![s.assignmentId] = s.status;
+      if (s.isLate || s.status === 'LATE') (late[s.studentId] ??= []).push(s.assignmentId);
     }
     // Bảng điểm thi của từng học viên — tách riêng TOEIC và VSTEP (mỗi bảng chỉ gồm đề full của kỳ thi đó, không gộp chung)
     const attempts = await prisma.examAttempt.findMany({
@@ -1264,7 +1442,23 @@ teacherRouter.get(
       })
     );
     const exams = { TOEIC: sheet('TOEIC'), VSTEP: sheet('VSTEP') };
+    // điểm quá trình tính ở máy chủ theo cấu hình lớp; sổ đã khoá → ảnh chụp lúc khoá
+    const cfg = configOf(c.gradebook);
+    const attOf = new Map(roster.map((r) => [r.id, r.attendanceRate]));
+    const live = processScores(
+      cfg,
+      assignments.map((a) => ({ id: a.id, maxScore: Number(a.maxScore), dueAt: a.dueAt })),
+      students.map((m) => m.studentId),
+      subs.map((s) => ({ ...s, score: s.score === null ? null : Number(s.score) })),
+      (id) => attOf.get(id) ?? null
+    );
+    const extensions: Record<string, Record<string, string>> = {};
+    for (const s of subs) if (s.extendedDueAt) (extensions[s.studentId] ??= {})[s.assignmentId] = s.extendedDueAt.toISOString();
+    const { snapshot, ...config } = cfg;
     return {
+      config,
+      process: cfg.lockedAt && snapshot ? snapshot : live,
+      extensions,
       classId: c.id,
       examType: c.examType,
       exam: exams[c.examType],
@@ -1273,7 +1467,100 @@ teacherRouter.get(
       students: students.map((m) => ({ id: m.student.id, memberNo: m.memberNo, studentCode: memberCode(c.code, m.memberNo, m.student.fullName), name: m.student.fullName, avatarUrl: m.student.avatarUrl ?? undefined, email: m.student.email, status: m.riskLevel })),
       scores,
       states,
+      late,
     };
+  })
+);
+
+const gradebookBody = z.object({
+  assignmentWeight: z.number().int().min(0).max(100),
+  attendanceWeight: z.number().int().min(0).max(100),
+  latePenaltyPct: z.number().int().min(0).max(100),
+  latePenaltyMaxPct: z.number().int().min(0).max(100),
+}).refine((b) => b.assignmentWeight + b.attendanceWeight > 0, 'Tổng trọng số phải > 0');
+
+function assertGradebookOpen(raw: unknown) {
+  if (configOf(raw).lockedAt) throw conflict('Sổ điểm lớp đã khoá — đề nghị trưởng bộ môn mở khoá trước khi sửa', 'GRADEBOOK_LOCKED');
+}
+
+/** Cấu hình sổ điểm: trọng số bài tập / chuyên cần, trừ điểm nộp trễ */
+teacherRouter.put(
+  '/classes/:id/gradebook/config',
+  handler(async (req) => {
+    const u = me(req);
+    const c = await assertClass(u, P(req));
+    assertGradebookOpen(c.gradebook);
+    const b = parse(gradebookBody, req.body);
+    const next = { ...configOf(c.gradebook), ...b };
+    await prisma.class.update({ where: { id: c.id }, data: { gradebook: next as unknown as Prisma.InputJsonValue } });
+    await audit(req, 'GRADEBOOK_CONFIG', 'CLASS', c.id, { after: b });
+    const { snapshot: _s, ...config } = next;
+    return config;
+  })
+);
+
+/** Khoá sổ (chụp điểm quá trình) / mở khoá (chỉ trưởng bộ môn hoặc quản trị) */
+teacherRouter.post(
+  '/classes/:id/gradebook/lock',
+  handler(async (req) => {
+    const u = me(req);
+    const c = await assertClass(u, P(req));
+    const { locked } = parse(z.object({ locked: z.boolean() }), req.body);
+    const cfg = configOf(c.gradebook);
+    if (!locked) {
+      if (u.role !== 'ADMIN' && u.role !== 'HEAD_TEACHER') throw forbidden('Chỉ trưởng bộ môn hoặc quản trị được mở khoá sổ điểm');
+      if (!cfg.lockedAt) return { ...cfg, snapshot: undefined };
+      const next = { ...cfg, lockedAt: null, lockedBy: null, snapshot: null };
+      await prisma.class.update({ where: { id: c.id }, data: { gradebook: next as unknown as Prisma.InputJsonValue } });
+      await audit(req, 'GRADEBOOK_UNLOCK', 'CLASS', c.id, {});
+      return { ...next, snapshot: undefined };
+    }
+    if (cfg.lockedAt) throw conflict('Sổ điểm đã khoá', 'GRADEBOOK_LOCKED');
+    const [assignments, members, subs, roster] = await Promise.all([
+      prisma.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: { not: 'DRAFT' } }, select: { id: true, maxScore: true, dueAt: true } }),
+      prisma.classMember.findMany({ where: { classId: c.id, status: 'ACTIVE' }, select: { studentId: true } }),
+      prisma.assignmentSubmission.findMany({ where: { assignment: { classId: c.id, deletedAt: null, status: { not: 'DRAFT' } } }, select: { assignmentId: true, studentId: true, status: true, score: true, submittedAt: true, extendedDueAt: true } }),
+      toClassStudents([c.id]),
+    ]);
+    const attOf = new Map(roster.map((r) => [r.id, r.attendanceRate]));
+    const snapshot = processScores(
+      cfg,
+      assignments.map((a) => ({ id: a.id, maxScore: Number(a.maxScore), dueAt: a.dueAt })),
+      members.map((m) => m.studentId),
+      subs.map((s) => ({ ...s, score: s.score === null ? null : Number(s.score) })),
+      (id) => attOf.get(id) ?? null
+    );
+    const next = { ...cfg, lockedAt: new Date().toISOString(), lockedBy: u.id, snapshot };
+    // khoá có điều kiện: 2 yêu cầu khoá cùng lúc → chỉ một bản chụp được ghi
+    const n = await prisma.$executeRaw`UPDATE classes SET gradebook = ${JSON.stringify(next)}::jsonb WHERE id = ${c.id}::uuid AND (gradebook IS NULL OR gradebook->>'lockedAt' IS NULL)`;
+    if (!n) throw conflict('Sổ điểm đã khoá', 'GRADEBOOK_LOCKED');
+    await audit(req, 'GRADEBOOK_LOCK', 'CLASS', c.id, {});
+    return { ...next, snapshot: undefined };
+  })
+);
+
+/** Gia hạn riêng cho một học viên (dueAt = null → bỏ gia hạn). Hạn mới phải sau hạn chung. */
+teacherRouter.put(
+  '/assignments/:id/extensions',
+  handler(async (req) => {
+    const u = me(req);
+    const a = await assertAssignment(u, P(req));
+    assertGradebookOpen(a.class.gradebook);
+    const b = parse(z.object({ studentId: uuid, dueAt: z.string().datetime({ offset: true }).nullable() }), req.body);
+    if (!a.dueAt) throw badRequest('Bài không có hạn nộp — không cần gia hạn', 'NO_DUE');
+    // bài đã đóng thì học viên không nộp được dù có hạn riêng → mở lại bài trước
+    if (a.status === 'CLOSED') throw badRequest('Bài tập đã đóng — mở lại bài trước khi gia hạn', 'CLOSED');
+    const due = b.dueAt ? new Date(b.dueAt) : null;
+    if (due && due <= a.dueAt) throw badRequest('Hạn gia hạn phải sau hạn chung của bài', 'EXTENSION_BEFORE_DUE');
+    const sub = await prisma.assignmentSubmission.findUnique({ where: { assignmentId_studentId: { assignmentId: a.id, studentId: b.studentId } } });
+    if (!sub) throw notFound('Học viên trong bài giao');
+    if (['SUBMITTED', 'LATE', 'GRADED'].includes(sub.status) && sub.submittedAt) throw conflict('Học viên đã nộp bài — không cần gia hạn', 'ALREADY_SUBMITTED');
+    const reopen = !!due && due > new Date() && sub.status === 'MISSED';
+    const updated = await prisma.assignmentSubmission.update({ where: { id: sub.id }, data: { extendedDueAt: due, ...(reopen ? { status: 'TODO' } : {}) } });
+    await audit(req, 'ASSIGNMENT_EXTENSION', 'ASSIGNMENT', a.id, { after: { studentId: b.studentId, dueAt: b.dueAt } });
+    if (due)
+      await notifyUsers([b.studentId], { type: 'ASSIGNMENT', title: 'Bạn được gia hạn bài tập', message: `"${a.title}" — hạn mới ${due.toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' })}`, link: '/app/classes', refType: 'ASSIGNMENT', refId: a.id });
+    return { studentId: b.studentId, extendedDueAt: iso(updated.extendedDueAt), status: updated.status };
   })
 );
 
@@ -1638,20 +1925,16 @@ async function assertCourseLesson(req: Request, lessonId: string) {
   if (u.role === 'TEACHER' && !classes.length) throw forbidden('Bạn chỉ đăng video cho khoá học của lớp mình dạy');
   return { l, classIds: classes.map((c) => c.id) };
 }
-const localVideoFile = (url?: string | null) => (url?.startsWith(LESSON_VIDEO_URL) ? path.join(LESSON_VIDEO_DIR, path.basename(url)) : null);
-
-/** Gắn video vào bài: bài đọc chuyển thành bài video, phần chữ cũ thành ghi chú dưới video. Gỡ video: bài có nội dung chữ trở lại bài đọc. */
+/**
+ * Gắn / gỡ video bài giảng. Khoá học dùng chung cho nhiều lớp → giáo viên chỉ ĐỀ XUẤT (trưởng bộ môn duyệt mới áp dụng);
+ * trưởng bộ môn / quản trị áp dụng ngay.
+ */
 async function setLessonVideo(req: Request, lessonId: string, videoUrl: string | null) {
-  const { l, classIds } = await assertCourseLesson(req, lessonId);
-  const type = videoUrl ? 'VIDEO' : l.type === 'VIDEO' && l.contentMd ? 'READING' : l.type;
-  const row = await prisma.lesson.update({ where: { id: l.id }, data: { videoUrl, type }, select: { id: true, type: true, videoUrl: true } });
-  const old = localVideoFile(l.videoUrl);
-  if (old && l.videoUrl !== videoUrl) fs.rmSync(old, { force: true });
-  if (videoUrl && !l.videoUrl) {
-    const students = [...new Set((await Promise.all(classIds.map((id) => activeStudentIds(id)))).flat())];
-    await notifyUsers(students, { type: 'CLASS', title: `Video bài giảng mới — ${l.section.course.title}`, message: l.title, link: `/app/courses/${l.section.course.slug}/lessons/${l.id}`, refType: 'LESSON', refId: l.id });
-  }
-  return { id: row.id, type: row.type, videoUrl: row.videoUrl ?? undefined };
+  const { l } = await assertCourseLesson(req, lessonId);
+  if (me(req).role === 'TEACHER') return proposeLessonChange(me(req).id, l.id, 'VIDEO', { videoUrl });
+  const r = await prisma.$transaction((tx) => applyLessonChange(tx, l.id, 'VIDEO', { videoUrl }));
+  await afterVideoChange(l.id, r.oldVideoUrl, r.newVideoUrl);
+  return { id: r.row.id, type: r.row.type, videoUrl: r.row.videoUrl ?? undefined };
 }
 
 teacherRouter.put(
@@ -1704,7 +1987,18 @@ teacherRouter.get(
   handler(async (req) => {
     const l = await assertCourseTest(req, String(req.params.id));
     const ex = exercisesToText(l.exercises);
-    return { id: l.id, title: l.title, exercisesText: ex.text, fixed: ex.fixed, total: toExercises(l.exercises).length, passScorePct: l.passScorePct ?? 70 };
+    // đề xuất sửa đề của chính giáo viên đang chờ duyệt → hiện bản đang chờ để sửa tiếp
+    const p = me(req).role === 'TEACHER' ? await myPendingChange(me(req).id, l.id, 'TEST') : null;
+    const pp = p?.payload as { exercises?: unknown; passScorePct?: number | null } | undefined;
+    return {
+      id: l.id,
+      title: l.title,
+      exercisesText: ex.text,
+      fixed: ex.fixed,
+      total: toExercises(l.exercises).length,
+      passScorePct: l.passScorePct ?? 70,
+      pending: p ? { id: p.id, updatedAt: p.updatedAt.toISOString(), exercisesText: exercisesToText(pp?.exercises as never).text, passScorePct: pp?.passScorePct ?? l.passScorePct ?? 70 } : undefined,
+    };
   })
 );
 
@@ -1716,7 +2010,11 @@ teacherRouter.put(
     const l = await assertCourseTest(req, String(req.params.id));
     const qs = applyExercisesText(l.id, l.exercises, b.exercisesText);
     if (!qs.length) throw badRequest('Đề phải có ít nhất 1 câu', 'EMPTY_TEST');
-    await prisma.lesson.update({ where: { id: l.id }, data: { exercises: qs as unknown as Prisma.InputJsonValue, ...(b.passScorePct ? { passScorePct: b.passScorePct } : {}) } });
+    const base = await prisma.lesson.findUniqueOrThrow({ where: { id: l.id }, select: { updatedAt: true } });
+    const payload = { exercises: qs as unknown, passScorePct: b.passScorePct ?? null, baseUpdatedAt: base.updatedAt.toISOString() };
+    // giáo viên: đề xuất (trưởng bộ môn duyệt mới áp dụng cho mọi lớp học khoá này)
+    if (me(req).role === 'TEACHER') return { id: l.id, total: qs.length, ...(await proposeLessonChange(me(req).id, l.id, 'TEST', payload)) };
+    await prisma.$transaction((tx) => applyLessonChange(tx, l.id, 'TEST', payload));
     return { id: l.id, total: qs.length };
   })
 );
@@ -1728,7 +2026,8 @@ teacherRouter.put(
     const b = parse(z.object({ text: z.string().max(500000).nullable() }), req.body ?? {});
     const { l } = await assertCourseLesson(req, String(req.params.id));
     const cues = parseSubtitles(b.text ?? '');
-    await prisma.lesson.update({ where: { id: l.id }, data: { transcript: (cues as Prisma.InputJsonValue | null) ?? Prisma.DbNull } });
+    if (me(req).role === 'TEACHER') return { id: l.id, cues: cues?.length ?? 0, ...(await proposeLessonChange(me(req).id, l.id, 'TRANSCRIPT', { cues: cues ?? null })) };
+    await prisma.$transaction((tx) => applyLessonChange(tx, l.id, 'TRANSCRIPT', { cues: cues ?? null }));
     return { id: l.id, cues: cues?.length ?? 0 };
   })
 );

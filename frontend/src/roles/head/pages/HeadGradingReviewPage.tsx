@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { useQuery } from '@tanstack/react-query';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { CheckCircle2, Scale, TriangleAlert } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
@@ -17,6 +18,7 @@ const STATUS: Record<GradingReview['status'], [StatusTone, string]> = { PENDING:
 const round = (v: number) => Math.round(v * 2) / 2;
 const fmt = (v: number) => v.toLocaleString(appLocale(), { minimumFractionDigits: 1, maximumFractionDigits: 2 });
 const EMPTY: HeadGradingReview[] = [];
+const REASON: Record<NonNullable<HeadGradingReview['reviewReason']>, string> = { SAMPLE: 'Lấy mẫu 10%', AI_GAP: 'Lệch AI ≥ 1 điểm', APPEAL: 'Phúc khảo' };
 
 /** Kiểm định chấm bài: trưởng bộ môn chấm lại bài Viết/Nói giáo viên đã chấm, cùng đề và bộ tiêu chí học viên thấy, để đảm bảo chấm thống nhất giữa các lớp */
 export const HeadGradingReviewPage: React.FC = () => {
@@ -24,6 +26,7 @@ export const HeadGradingReviewPage: React.FC = () => {
   const { reviewId } = useParams();
   const navigate = useNavigate();
   const reviewsQ = useHeadReviews();
+  const agreement = useQuery({ queryKey: ['head', 'ai-agreement'], queryFn: () => headApi.aiAgreement(90), staleTime: 300_000 }).data;
   const refresh = useHeadInvalidate();
   const teachers = useHeadTeachers().data ?? [];
   const teacherByName = (name: string) => teachers.find((t) => t.name === name);
@@ -77,6 +80,13 @@ export const HeadGradingReviewPage: React.FC = () => {
           { label: 'Chờ kiểm định', value: reviews.filter((r) => r.status === 'PENDING').length, icon: Scale, tone: 'amber' },
           { label: 'Đã kiểm định', value: done.length, icon: CheckCircle2, tone: 'emerald' },
           { label: 'Lệch từ 1 điểm', value: deviated.length, note: done.length ? `${Math.round((deviated.length / done.length) * 100)}% số bài đã kiểm định` : undefined, icon: TriangleAlert, tone: 'rose' },
+          {
+            label: 'Đồng thuận AI – GV',
+            value: agreement?.within1 != null ? `${Math.round(agreement.within1 * 100)}%` : '—',
+            note: agreement?.n ? `${agreement.n} bài 90 ngày · lệch TB ${fmt(agreement.mae ?? 0)} · GV ${(agreement.bias ?? 0) >= 0 ? 'cao' : 'thấp'} hơn AI ${fmt(Math.abs(agreement.bias ?? 0))}` : 'chưa có bài vừa AI vừa GV chấm',
+            icon: Scale,
+            tone: 'sky',
+          },
         ]}
       />
 
@@ -109,7 +119,11 @@ export const HeadGradingReviewPage: React.FC = () => {
                       <span className="block truncate text-[12px] text-slate-500">
                         {r.className} · GV {r.teacher}
                       </span>
-                      <span className="block text-[12px] tabular-nums text-slate-400">GV chấm {fmt(round(criteriaAvg(r.teacherCriteria)))}/10</span>
+                      <span className="flex items-center gap-2 text-[12px] tabular-nums text-slate-400">
+                        GV chấm {fmt(round(criteriaAvg(r.teacherCriteria)))}/10
+                        {r.aiTotal !== undefined && <> · AI {fmt(round(r.aiTotal))}</>}
+                        {r.reviewReason === 'AI_GAP' && <span className="rounded bg-rose-50 px-1.5 text-[11px] font-medium text-rose-700">Lệch AI</span>}
+                      </span>
                     </span>
                   </button>
                 </li>
@@ -135,7 +149,12 @@ export const HeadGradingReviewPage: React.FC = () => {
                   chấm lúc {formatDateTime(selected.gradedAt)}
                 </>
               }
-              action={<Status tone={STATUS[selected.status][0]}>{STATUS[selected.status][1]}</Status>}
+              action={
+                <span className="flex items-center gap-2">
+                  {selected.reviewReason && <Status tone={selected.reviewReason === 'AI_GAP' ? 'red' : 'gray'}>{REASON[selected.reviewReason]}</Status>}
+                  <Status tone={STATUS[selected.status][0]}>{STATUS[selected.status][1]}</Status>
+                </span>
+              }
             >
               {selected.taskTitle && (
                 <div className="mb-4 rounded-md bg-slate-50 px-4 py-3">
@@ -156,6 +175,12 @@ export const HeadGradingReviewPage: React.FC = () => {
                   {selected.audioUrl ? <audio controls src={selected.audioUrl} className="w-full" /> : <p className="text-sm text-slate-500">Bài nói không có tệp ghi âm.</p>}
                   {selected.content && <p className="text-[12px] text-slate-500">{selected.content}</p>}
                 </div>
+              )}
+              {selected.aiTotal !== undefined && (
+                <p className="mt-4 text-[13px] text-slate-600">
+                  Điểm AI tạm chấm: <b className="tabular-nums">{fmt(round(selected.aiTotal))}</b> · giáo viên: <b className="tabular-nums">{fmt(round(selected.teacherTotal))}</b> · lệch{' '}
+                  <b className={cn('tabular-nums', Math.abs(selected.aiTotal - selected.teacherTotal) >= 1 && 'text-rose-700')}>{fmt(round(Math.abs(selected.aiTotal - selected.teacherTotal)))}</b>
+                </p>
               )}
               <div className="mt-4 rounded-md border-l-4 border-l-indigo-400 bg-indigo-500/[0.05] px-4 py-2.5 text-sm text-slate-700">
                 <span className="font-medium text-slate-900">Nhận xét của giáo viên:</span> {selected.teacherFeedback || '—'}

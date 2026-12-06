@@ -6,7 +6,7 @@ import { auth, optionalAuth } from '../../core/auth';
 import { assertCourseAccess, memberCode, studentCourseIds } from './class-track';
 import { forbidden, handler, me, notFound, parse } from '../../core/http';
 import { num } from '../../core/dto';
-import { recordActivity } from './activity';
+import { recordActivity } from '../learner/learner.shared';
 import { gradientAt } from './mappers';
 import { toKnowledge } from './lesson-knowledge';
 import { lessonArticleGraph } from './lesson-article-graph';
@@ -313,7 +313,7 @@ coursesRouter.post(
 
       const minutes = Math.round(spent / 60);
       const justCompleted = body.action === 'complete' && !wasDone;
-      if (minutes > 0 || justCompleted) await recordActivity(tx, userId, { minutes, lessons: justCompleted ? 1 : 0, xp: justCompleted ? 10 : 0 });
+      if (minutes > 0 || justCompleted) await recordActivity(tx, userId, { minutes, lessons: justCompleted ? 1 : 0, xp: justCompleted ? 10 : 0, source: 'LESSON' });
 
       return { lessonId: lesson.id, status: row.status, lastPositionSec: row.lastPositionSec, bestScorePct: row.bestScorePct, courseProgress: Math.round(pct), nextLessonId: flat[idx + 1]?.id };
     });

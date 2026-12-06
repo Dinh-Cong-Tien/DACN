@@ -12,6 +12,9 @@ import { badRequest, conflict, handler, me, notFound, parse } from '../../core/h
 import { listQuestions, toQuestionRow } from '../head/head.routes';
 import { notify } from '../admin/audit';
 import { questionBody, setTestQuestions, testRow, toQuestionData, uniqueSlug } from '../admin/admin.content';
+import { pickByBlueprint } from './blueprint';
+import { assertClass } from './teacher.service';
+import { priorIrtB } from '../admin/question-difficulty';
 
 export const contentRouter = Router();
 
@@ -83,17 +86,27 @@ contentRouter.post(
   handler(async (req) => {
     const b = parse(teacherQuestionBody, req.body);
     const q = await prisma.question.create({
-      data: { ...toQuestionData(b), authorId: me(req).id, status: 'DRAFT', source: 'ORIGINAL' } as Prisma.QuestionUncheckedCreateInput,
+      data: { irtB: priorIrtB(b), ...toQuestionData(b), authorId: me(req).id, status: 'DRAFT', source: 'ORIGINAL' } as Prisma.QuestionUncheckedCreateInput,
       include: qInclude,
     });
     return toQuestionRow(q);
   })
 );
+/** Câu nằm trong đề đang chờ duyệt / đã xuất bản: không rút / sửa / xoá lẻ (đề đã duyệt sẽ chứa nội dung chưa duyệt) */
+async function assertNotInLockedTest(questionId: string) {
+  const t = await prisma.mockTestQuestion.findFirst({
+    where: { questionId, test: { deletedAt: null, status: { in: ['PENDING_REVIEW', 'PUBLISHED'] } } },
+    select: { test: { select: { title: true, status: true } } },
+  });
+  if (t) throw conflict(`Câu đang nằm trong đề "${t.test.title}" ${t.test.status === 'PUBLISHED' ? 'đã xuất bản' : 'đang chờ duyệt'} — hãy rút lại cả đề`, 'IN_PENDING_TEST');
+}
+
 contentRouter.patch(
   '/questions/:id',
   handler(async (req) => {
     const cur = await ownQuestion(req);
     mustEditable(cur.status);
+    await assertNotInLockedTest(cur.id);
     const b = parse(teacherQuestionBody.partial(), req.body);
     const q = await prisma.question.update({ where: { id: cur.id }, data: toQuestionData(b) as Prisma.QuestionUncheckedUpdateInput, include: qInclude });
     return toQuestionRow(q);
@@ -104,6 +117,7 @@ contentRouter.delete(
   handler(async (req) => {
     const cur = await ownQuestion(req);
     mustEditable(cur.status);
+    await assertNotInLockedTest(cur.id);
     const inTests = await prisma.mockTestQuestion.count({ where: { questionId: cur.id, test: { deletedAt: null } } });
     if (inTests) throw conflict(`Câu hỏi đang nằm trong ${inTests} đề, hãy bỏ khỏi đề trước khi xoá`, 'IN_USE');
     await prisma.question.update({ where: { id: cur.id }, data: { deletedAt: new Date() } });
@@ -172,6 +186,46 @@ contentRouter.delete(
   })
 );
 
+/**
+ * Tạo đề theo ma trận (xem trước, không lưu): mỗi dòng = Part + số câu + mức độ khó → danh sách câu từ ngân hàng
+ * (câu đã duyệt + câu của giáo viên). avoidClassId: câu học viên lớp đó đã làm trong 90 ngày xếp sau câu mới.
+ * Giáo viên xem / sửa danh sách rồi lưu bằng PUT /tests/:id/questions như bình thường.
+ */
+contentRouter.post(
+  '/tests/:id/blueprint',
+  handler(async (req) => {
+    const cur = await ownTest(req);
+    mustEditable(cur.status);
+    const b = parse(
+      z.object({
+        items: z.array(z.object({ part: z.string().regex(/^(TOEIC_P[1-7]|VSTEP_[LRWS]\d)$/), count: z.number().int().min(1).max(100), level: z.enum(['EASY', 'MEDIUM', 'HARD', 'MIXED']) })).min(1).max(20),
+        avoidClassId: uuid.optional(),
+      }),
+      req.body
+    );
+    const parts = [...new Set(b.items.map((i) => i.part))] as Prisma.QuestionWhereInput['part'][];
+    const pool = await prisma.question.findMany({
+      where: { examType: cur.examType, deletedAt: null, part: { in: parts as never }, OR: [{ status: 'PUBLISHED' }, { authorId: me(req).id, status: { in: ['DRAFT', 'REJECTED', 'PENDING_REVIEW'] } }] },
+      include: qInclude,
+    });
+    let seen = new Set<string>();
+    if (b.avoidClassId) {
+      const c = await assertClass(me(req), b.avoidClassId);
+      const rows = await prisma.$queryRaw<{ id: string }[]>`
+        SELECT DISTINCT a.question_id::text AS id FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id
+        JOIN class_members m ON m.student_id = e.user_id AND m.class_id = ${c.id}::uuid AND m.status = 'ACTIVE'
+        WHERE e.started_at >= now() - interval '90 days'`;
+      seen = new Set(rows.map((r) => r.id));
+    }
+    const byId = new Map(pool.map((q) => [q.id, q]));
+    const { ids, rows } = pickByBlueprint(
+      pool.map((q) => ({ id: q.id, part: q.part, passageId: q.passageId, orderInPassage: q.orderInPassage, b: Number(q.irtB), seen: seen.has(q.id) })),
+      b.items
+    );
+    return { questions: ids.map((id) => toQuestionRow(byId.get(id)!)), rows, poolSize: pool.length };
+  })
+);
+
 // ============================ GỬI DUYỆT / RÚT LẠI ============================
 contentRouter.post(
   '/questions/:id/submit',
@@ -209,10 +263,15 @@ contentRouter.post(
     const isTest = req.params.kind === 'tests';
     const cur = isTest ? await ownTest(req) : await ownQuestion(req);
     if (cur.status !== 'PENDING_REVIEW') throw conflict('Chỉ rút lại được nội dung đang chờ duyệt');
+    if (!isTest) await assertNotInLockedTest(cur.id);
     await prisma.$transaction(async (tx) => {
       if (isTest) {
         await tx.mockTest.update({ where: { id: cur.id }, data: { status: 'DRAFT' } });
-        const own = await tx.mockTestQuestion.findMany({ where: { testId: cur.id, question: { authorId: me(req).id, status: 'PENDING_REVIEW' } }, select: { questionId: true } });
+        // câu còn nằm trong đề khác đang chờ duyệt / đã xuất bản giữ nguyên trạng thái (không làm kẹt đề kia)
+        const own = await tx.mockTestQuestion.findMany({
+          where: { testId: cur.id, question: { authorId: me(req).id, status: 'PENDING_REVIEW', mockTestQuestionQuestions: { none: { testId: { not: cur.id }, test: { status: { in: ['PENDING_REVIEW', 'PUBLISHED'] }, deletedAt: null } } } } },
+          select: { questionId: true },
+        });
         if (own.length) await tx.question.updateMany({ where: { id: { in: own.map((o) => o.questionId) } }, data: { status: 'DRAFT' } });
       } else await tx.question.update({ where: { id: cur.id }, data: { status: 'DRAFT' } });
     });

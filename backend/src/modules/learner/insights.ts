@@ -19,11 +19,11 @@ const PRACTICE_URL = (fe: string) => (fe.startsWith('PART_') ? (['PART_5', 'PART
 
 export async function buildInsights(userId: string, opts: { cardsDue: number; mistakesOpen: number; weekMinutes: number; dailyGoal: number; target?: { examType?: string; score?: string } | null }) {
   const since = addDays(vnDate(), -30);
-  const [rows, fulls] = await Promise.all([
+  const [rows, allFulls] = await Promise.all([
     prisma.$queryRaw<PartRow[]>`
       SELECT q.part::text AS part, count(*) FILTER (WHERE a.is_correct) AS correct, count(*) AS total
       FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id JOIN questions q ON q.id = a.question_id
-      WHERE e.user_id = ${userId}::uuid AND a.is_correct IS NOT NULL AND e.started_at >= ${since} GROUP BY q.part`,
+      WHERE e.user_id = ${userId}::uuid AND a.is_correct IS NOT NULL AND a.selected IS NOT NULL AND e.started_at >= ${since} GROUP BY q.part`,
     prisma.examAttempt.findMany({
       where: { userId, mode: 'FULL', status: 'COMPLETED' },
       include: { test: { select: { examType: true } } },
@@ -31,6 +31,8 @@ export async function buildInsights(userId: string, opts: { cardsDue: number; mi
       take: 20,
     }),
   ]);
+  // bài nộp gần như trắng (< 10% câu đúng, dưới mức đoán bừa) không phản ánh trình độ → bỏ qua
+  const fulls = allFulls.filter((f) => (f.correctCount ?? 0) >= f.totalCount * 0.1);
   const sum = (f: (p: string) => boolean) => rows.filter((r) => f(r.part)).reduce((a, r) => ({ c: a.c + Number(r.correct), t: a.t + Number(r.total) }), { c: 0, t: 0 });
   const recentFull = (exam: 'TOEIC' | 'VSTEP') => fulls.find((f) => f.test?.examType === exam && f.submittedAt && f.submittedAt >= since);
   const lastGraded = fulls.find((f) => f.test?.examType === 'VSTEP' && (f.scoreWriting !== null || f.scoreSpeaking !== null));

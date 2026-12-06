@@ -2,23 +2,26 @@ import { Navigate, RouteObject } from 'react-router-dom';
 import { AuthGuard } from '../guards/AuthGuard';
 import { RoleGuard } from '../guards/RoleGuard';
 import { TeacherLayout } from '@/layouts/teacher/TeacherLayout';
-import { TeacherDashboardPage } from '@/roles/teacher/pages/TeacherDashboardPage';
-import { TeacherClassesPage } from '@/roles/teacher/pages/TeacherClassesPage';
-import { TeacherCoursesPage } from '@/roles/teacher/pages/TeacherCoursesPage';
-import { TeacherClassDetailPage } from '@/roles/teacher/pages/TeacherClassDetailPage';
-import { TeacherAssignmentsPage } from '@/roles/teacher/pages/TeacherAssignmentsPage';
-import { TeacherGradingPage } from '@/roles/teacher/pages/TeacherGradingPage';
-import { TeacherLibraryPage } from '@/roles/teacher/pages/TeacherLibraryPage';
-import { TeacherSchedulePage } from '@/roles/teacher/pages/TeacherSchedulePage';
-import { TeacherAttendancePage } from '@/roles/teacher/pages/TeacherAttendancePage';
-import { TeacherGradebookPage } from '@/roles/teacher/pages/TeacherGradebookPage';
-import { TeacherStudentsPage } from '@/roles/teacher/pages/TeacherStudentsPage';
-import { TeacherMaterialsPage } from '@/roles/teacher/pages/TeacherMaterialsPage';
-import { TeacherAnalyticsPage } from '@/roles/teacher/pages/TeacherAnalyticsPage';
-import { TeacherAuthoringPage } from '@/roles/teacher/pages/TeacherAuthoringPage';
-import { TeacherQuestionBankPage } from '@/roles/teacher/pages/TeacherQuestionBankPage';
-import { NotificationsPage } from '@/roles/common/NotificationsPage';
-import { AccountSettingsPage } from '@/roles/common/AccountSettingsPage';
+import { lazyPage } from './lazyPage';
+
+// Trang tải theo nhu cầu (mỗi trang một chunk) — xem lazyPage.tsx
+const TeacherDashboardPage = lazyPage(() => import('@/roles/teacher/pages/TeacherDashboardPage'), 'TeacherDashboardPage');
+const TeacherClassesPage = lazyPage(() => import('@/roles/teacher/pages/TeacherClassesPage'), 'TeacherClassesPage');
+const TeacherCoursesPage = lazyPage(() => import('@/roles/teacher/pages/TeacherCoursesPage'), 'TeacherCoursesPage');
+const TeacherClassDetailPage = lazyPage(() => import('@/roles/teacher/pages/TeacherClassDetailPage'), 'TeacherClassDetailPage');
+const TeacherAssignmentsPage = lazyPage(() => import('@/roles/teacher/pages/TeacherAssignmentsPage'), 'TeacherAssignmentsPage');
+const TeacherGradingPage = lazyPage(() => import('@/roles/teacher/pages/TeacherGradingPage'), 'TeacherGradingPage');
+const TeacherLibraryPage = lazyPage(() => import('@/roles/teacher/pages/TeacherLibraryPage'), 'TeacherLibraryPage');
+const TeacherSchedulePage = lazyPage(() => import('@/roles/teacher/pages/TeacherSchedulePage'), 'TeacherSchedulePage');
+const TeacherAttendancePage = lazyPage(() => import('@/roles/teacher/pages/TeacherAttendancePage'), 'TeacherAttendancePage');
+const TeacherGradebookPage = lazyPage(() => import('@/roles/teacher/pages/TeacherGradebookPage'), 'TeacherGradebookPage');
+const TeacherStudentsPage = lazyPage(() => import('@/roles/teacher/pages/TeacherStudentsPage'), 'TeacherStudentsPage');
+const TeacherMaterialsPage = lazyPage(() => import('@/roles/teacher/pages/TeacherMaterialsPage'), 'TeacherMaterialsPage');
+const TeacherAnalyticsPage = lazyPage(() => import('@/roles/teacher/pages/TeacherAnalyticsPage'), 'TeacherAnalyticsPage');
+const TeacherAuthoringPage = lazyPage(() => import('@/roles/teacher/pages/TeacherAuthoringPage'), 'TeacherAuthoringPage');
+const TeacherQuestionBankPage = lazyPage(() => import('@/roles/teacher/pages/TeacherQuestionBankPage'), 'TeacherQuestionBankPage');
+const NotificationsPage = lazyPage(() => import('@/roles/common/NotificationsPage'), 'NotificationsPage');
+const AccountSettingsPage = lazyPage(() => import('@/roles/common/AccountSettingsPage'), 'AccountSettingsPage');
 
 export const teacherRoutes: RouteObject[] = [
   {

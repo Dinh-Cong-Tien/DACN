@@ -5,6 +5,7 @@
 import type { ExamPart, ExamType, MockTest, Passage, Prisma, Question, SrsCard, Word } from '@prisma/client';
 import { scriptOf } from '../learner/listening-script';
 import { num } from '../../core/dto';
+import { difficultyFromB } from '../admin/question-difficulty';
 
 // ---------- Part ----------
 /** exam_part (DB) → id phần dùng ở frontend: TOEIC_P5 → PART_5; VSTEP_L1 → VSTEP_LISTENING */
@@ -80,7 +81,7 @@ export const toPassage = (p: Passage) => ({
 });
 
 /** irt_b (−4…4) → độ khó 1–5 hiển thị */
-const difficulty = (b: Prisma.Decimal) => Math.min(5, Math.max(1, Math.round(Number(b) / 1.5 + 3)));
+const difficulty = (b: Prisma.Decimal) => difficultyFromB(b);
 
 const LEVEL_LABEL = (q: Question) => q.level ?? (q.examType === 'TOEIC' ? '' : '');
 

@@ -19,7 +19,8 @@ export const geminiEnabled = () => !!env.GEMINI_API_KEY;
 
 type Schema = Record<string, unknown>;
 
-export async function geminiJson<T>(opts: { system: string; prompt: string; schema: Schema; temperature?: number; timeoutMs?: number }): Promise<{ data: T; model: string; tokens?: number }> {
+/** media: file gửi kèm (inlineData base64, ≤ 20 MB / yêu cầu) — vd. file ghi âm bài Nói để chấm phát âm trực tiếp */
+export async function geminiJson<T>(opts: { system: string; prompt: string; schema: Schema; temperature?: number; timeoutMs?: number; media?: { mimeType: string; data: string }[] }): Promise<{ data: T; model: string; tokens?: number }> {
   if (!env.GEMINI_API_KEY) throw new GeminiError('NOT_CONFIGURED', 'Chưa cấu hình GEMINI_API_KEY');
   const model = env.GEMINI_MODEL;
   const ctrl = new AbortController();
@@ -32,7 +33,7 @@ export async function geminiJson<T>(opts: { system: string; prompt: string; sche
       signal: ctrl.signal,
       body: JSON.stringify({
         systemInstruction: { parts: [{ text: opts.system }] },
-        contents: [{ role: 'user', parts: [{ text: opts.prompt }] }],
+        contents: [{ role: 'user', parts: [{ text: opts.prompt }, ...(opts.media ?? []).map((m) => ({ inlineData: m }))] }],
         generationConfig: { temperature: opts.temperature ?? 0.2, responseMimeType: 'application/json', responseSchema: opts.schema },
       }),
     });

@@ -40,6 +40,8 @@ export async function rotateRefreshToken(raw: string, meta: { userAgent?: string
   }
   if (row.expiresAt < new Date()) throw unauthorized('Phiên đăng nhập đã hết hạn');
   if (row.user.deletedAt || row.user.status === 'LOCKED') throw forbidden('Tài khoản đã bị khoá');
+  // chờ duyệt (hoặc bị chuyển về chờ duyệt) → không gia hạn phiên; client đăng xuất + hiện thông báo
+  if (row.user.status !== 'ACTIVE') throw new HttpError(403, 'ACCOUNT_PENDING', 'Tài khoản đang chờ duyệt. Bạn sẽ dùng được sau khi quản trị viên / trưởng bộ môn kích hoạt.');
   await prisma.userToken.update({ where: { id: row.id }, data: { usedAt: new Date() } });
   const refreshToken = await issueRefreshToken(row.userId, { familyId: row.familyId ?? undefined, ...meta });
   const accessToken = signAccessToken({ id: row.user.id, role: row.user.role, email: row.user.email });
@@ -64,19 +66,19 @@ const decode = (token: string): AuthUser => {
  * Trạng thái tài khoản đọc từ DB (cache 5 giây/tài khoản) thay vì tin hoàn toàn vào JWT:
  * khoá / xoá / đổi vai trò có hiệu lực ngay ở request kế tiếp, không phải đợi access token 15 phút hết hạn.
  */
-type Live = { role: UserRole; status: string; deleted: boolean; at: number };
+type Live = { role: UserRole; status: string; deleted: boolean; mustChangePassword: boolean; at: number };
 const liveCache = new Map<string, Live>();
 const LIVE_TTL = 5_000;
 
 export async function liveUser(id: string): Promise<Live | null> {
   const c = liveCache.get(id);
   if (c && Date.now() - c.at < LIVE_TTL) return c;
-  const u = await prisma.user.findUnique({ where: { id }, select: { role: true, status: true, deletedAt: true } });
+  const u = await prisma.user.findUnique({ where: { id }, select: { role: true, status: true, deletedAt: true, mustChangePassword: true } });
   if (!u) {
     liveCache.delete(id);
     return null;
   }
-  const v = { role: u.role, status: u.status, deleted: !!u.deletedAt, at: Date.now() };
+  const v = { role: u.role, status: u.status, deleted: !!u.deletedAt, mustChangePassword: u.mustChangePassword, at: Date.now() };
   liveCache.set(id, v);
   return v;
 }
@@ -89,11 +91,19 @@ export const refreshLiveAfterWrite = (req: Request, res: Response, next: NextFun
   next();
 };
 
-async function resolveUser(token: string): Promise<AuthUser> {
+/** Đang dùng mật khẩu tạm: chỉ được xem hồ sơ, đổi mật khẩu, đăng xuất */
+const PASSWORD_CHANGE_ALLOWED = /^(\/api(\/v\d+)?)?\/auth\/(me|change-password|logout|refresh)\/?$/;
+
+async function resolveUser(token: string, url = ''): Promise<AuthUser> {
   const u = decode(token);
   const live = await liveUser(u.id);
   if (!live || live.deleted) throw new HttpError(401, 'ACCOUNT_GONE', 'Tài khoản không còn tồn tại');
   if (live.status === 'LOCKED') throw new HttpError(401, 'ACCOUNT_LOCKED', 'Tài khoản đã bị khoá. Vui lòng liên hệ quản trị viên.');
+  // Chờ duyệt (giáo viên mới đăng ký / admin tạo ở trạng thái chờ) → chưa được dùng hệ thống
+  if (live.status !== 'ACTIVE') throw new HttpError(401, 'ACCOUNT_PENDING', 'Tài khoản đang chờ duyệt. Bạn sẽ dùng được sau khi quản trị viên / trưởng bộ môn kích hoạt.');
+  // so trên ĐƯỜNG DẪN (bỏ query) và neo 2 đầu — `/learner/x?y=/auth/me` không lọt qua
+  if (live.mustChangePassword && !PASSWORD_CHANGE_ALLOWED.test(url.split('?')[0]))
+    throw new HttpError(403, 'PASSWORD_CHANGE_REQUIRED', 'Bạn đang dùng mật khẩu tạm — hãy đặt mật khẩu mới để tiếp tục.');
   return { ...u, role: live.role };
 }
 
@@ -101,7 +111,7 @@ async function resolveUser(token: string): Promise<AuthUser> {
 export function auth(req: Request, _res: Response, next: NextFunction) {
   const token = readBearer(req);
   if (!token) return next(unauthorized());
-  resolveUser(token)
+  resolveUser(token, req.originalUrl)
     .then((u) => {
       req.user = u;
       next();

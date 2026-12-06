@@ -12,7 +12,7 @@ import { useDocumentTitle } from '@/shared/hooks';
 import { Breadcrumb, Button, EmptyState, Skeleton } from '@/shared/components/ui';
 import { errorMessage } from '@/shared/api/client';
 import { TRANSLATION_PASS, useSaveTranslationSentence, useTranslationLesson, type TranslationGroup } from '@/shared/api/vstepPractice';
-import { matchSentence, type SentenceMatch } from '@/shared/utils/textMatch';
+import type { SentenceMatch } from '@/shared/utils/textMatch';
 import { toast } from '@/shared/stores/uiStore';
 import { cn } from '@/shared/utils';
 
@@ -66,20 +66,21 @@ export const StudentTranslationLessonPage: React.FC = () => {
   }, [idx, s?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const best = s && l ? l.scores[String(s.id)] : undefined;
-  const hint = s ? s.hint ?? `Bắt đầu bằng: “${s.en.split(/\s+/).slice(0, 3).join(' ')} …”` : '';
+  const hint = s?.hint ?? '';
 
+  // kết quả trả về muộn khi học viên đã chuyển sang câu khác → bỏ (không hiện điểm / câu mẫu của câu cũ lên câu mới)
+  const curId = useRef<number | undefined>(undefined);
+  curId.current = s?.id;
   const check = () => {
     if (!s || !input.trim()) return toast.warning('Hãy gõ câu dịch của bạn');
-    const r = matchSentence(s.en, input);
-    setResult(r);
     setTyped((t) => ({ ...t, [s.id]: input.trim() }));
-    save.mutate({ sentenceId: s.id, score: r.score }, { onError: (e) => toast.error('Chưa lưu được kết quả', errorMessage(e)) });
+    // máy chủ chấm (cùng công thức) — chưa đạt thì câu mẫu được che, sửa rồi kiểm tra lại
+    save.mutate({ sentenceId: s.id, text: input }, { onSuccess: (r, v) => v.sentenceId === curId.current && setResult(r.match), onError: (e) => toast.error('Chưa chấm được câu này', errorMessage(e)) });
   };
   const reveal = () => {
     if (!s) return;
-    setRevealed(true);
-    // xem đáp án khi chưa kiểm tra → ghi nhận đã xem (không tính đạt)
-    if (!result) save.mutate({ sentenceId: s.id, score: 0, revealed: true });
+    // xem đáp án khi chưa đạt → ghi nhận đã xem (câu này không tính vào bài giáo viên giao)
+    save.mutate({ sentenceId: s.id, revealed: true }, { onSuccess: (_r, v) => { if (v.sentenceId === curId.current) (setResult(null), setRevealed(true)); }, onError: (e) => toast.error('Chưa mở được đáp án', errorMessage(e)) });
   };
   const go = (d: 1 | -1) => l && setIdx((i) => Math.min(l.sentences.length - 1, Math.max(0, i + d)));
 
@@ -204,9 +205,9 @@ export const StudentTranslationLessonPage: React.FC = () => {
                     {w.yours && <sub className="ml-0.5 text-[10px] font-semibold opacity-80">({w.yours})</sub>}
                   </span>
                 ))}
-                <button type="button" onClick={() => speak(s.en)} className="ml-1 rounded p-0.5 text-slate-400 hover:text-indigo-600" aria-label="Nghe câu mẫu">
+                {s.en && <button type="button" onClick={() => speak(s.en)} className="ml-1 rounded p-0.5 text-slate-400 hover:text-indigo-600" aria-label="Nghe câu mẫu">
                   <Volume2 className="h-4 w-4" />
-                </button>
+                </button>}
               </p>
               {result.extra.length > 0 && <p className="text-[13px] text-slate-500">Từ không có trong câu mẫu: {result.extra.slice(0, 12).join(', ')}</p>}
               <p className="text-[12px] text-slate-400">Hệ thống đã chấp nhận từ đồng nghĩa thông dụng, chính tả Anh – Mỹ và dạng viết tắt. Câu mẫu chỉ là một cách dịch — cách diễn đạt khác đúng ngữ pháp vẫn đúng dù điểm thấp hơn.</p>
@@ -230,7 +231,7 @@ export const StudentTranslationLessonPage: React.FC = () => {
               <Button variant="ghost" size="sm" leftIcon={<Lightbulb className="h-4 w-4" />} onClick={() => setShowHint(true)} disabled={showHint}>
                 Gợi ý
               </Button>
-              <Button variant="ghost" size="sm" leftIcon={<Eye className="h-4 w-4" />} onClick={reveal} disabled={revealed || !!result}>
+              <Button variant="ghost" size="sm" leftIcon={<Eye className="h-4 w-4" />} onClick={reveal} disabled={revealed || (!!result && result.score >= TRANSLATION_PASS)} loading={save.isPending && !result}>
                 Xem đáp án
               </Button>
               {result && (
@@ -328,7 +329,10 @@ export const StudentTranslationLessonPage: React.FC = () => {
             </div>
             <div>
               <p className="mb-1 text-xs font-semibold text-slate-500">Bài mẫu</p>
-              <p className="rounded-xl bg-emerald-500/[0.06] p-3 text-[14px] leading-relaxed text-slate-800">{l.sentences.map((x) => x.en).join(' ')}</p>
+              <p className="rounded-xl bg-emerald-500/[0.06] p-3 text-[14px] leading-relaxed text-slate-800">
+                {l.sentences.map((x) => x.en || '[…]').join(' ')}
+              </p>
+              {l.sentences.some((x) => x.locked) && <p className="mt-1 text-[12px] text-slate-500">[…] = câu chưa đạt — làm đạt hoặc bấm Xem đáp án để mở câu mẫu.</p>}
             </div>
           </div>
         </section>

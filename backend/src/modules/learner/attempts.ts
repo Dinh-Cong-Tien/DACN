@@ -17,18 +17,27 @@ import {
   isListeningPart,
   isObjective,
   partToFe,
+  toIQuestion,
   recordActivity,
   selectedKeyOf,
   toIMockTest,
   toeicScaled,
   vstepCefr,
   vstepScaled,
+  asOfVersions,
+  applyMistakeOutcomes,
   type Tx,
 } from './learner.shared';
 import { evaluateAchievements } from './progress';
 import { completedAttempts } from '../catalog/counts';
 import { broadcast } from '../../lib/realtime';
 import { assertCourseAccess } from '../catalog/class-track';
+import { lockedQuestionIds } from '../catalog/tests';
+import { EMPTY_EXAM_STATE, canWriteAnswer, examClockSec, mergeExamState, planStages, stageKeyOfPart, type ExamState } from '@toeic-vstep/shared';
+import { refreshPathMeta } from './path-sync';
+import { assertActiveMember, assertWorkable, dueOf, syncAssignmentScore } from './assignment-rules';
+import { aiDraftFor } from './ai-grading';
+import { geminiEnabled } from '../../lib/gemini';
 
 export const attemptsRouter = Router();
 
@@ -54,10 +63,11 @@ const half = (x: number) => Math.round(x * 2) / 2;
  */
 export async function recomputeVstep(tx: Tx, attemptId: string) {
   const at = await tx.examAttempt.findUnique({ where: { id: attemptId }, include: { test: { select: { examType: true } } } });
-  if (!at || at.mode !== 'FULL' || at.test?.examType !== 'VSTEP' || !at.submittedAt) return;
+  if (!at || !at.submittedAt) return;
+  if (at.mode !== 'FULL' || at.test?.examType !== 'VSTEP') return completeManualAttempt(tx, at.id, at.status);
   const rows = await tx.attemptAnswer.findMany({ where: { attemptId }, include: { question: { select: { part: true, type: true } } } });
   const obj = { L: { c: 0, t: 0 }, R: { c: 0, t: 0 } };
-  const manual: Record<'W' | 'S', { w: number; v: number }[]> = { W: [], S: [] };
+  const manual: Record<'W' | 'S', { id: string; waiting: boolean; w: number; v: number }[]> = { W: [], S: [] };
   const waiting = { W: false, S: false };
   for (const r of rows) {
     const k = vstepSkill(r.question.part);
@@ -70,7 +80,7 @@ export async function recomputeVstep(tx: Tx, attemptId: string) {
     }
     const answered = !!(r.textAnswer?.trim() || r.audioUrl);
     if (answered && r.score === null) waiting[k] = true;
-    manual[k].push({ w: r.question.part === 'VSTEP_W2' ? 2 : 1, v: answered && r.score !== null ? Number(r.score) : 0 });
+    manual[k].push({ id: r.id, waiting: answered && r.score === null, w: r.question.part === 'VSTEP_W2' ? 2 : 1, v: answered && r.score !== null ? Number(r.score) : 0 });
   }
   const wavg = (xs: { w: number; v: number }[]) => (xs.length ? half(xs.reduce((a, x) => a + x.w * x.v, 0) / xs.reduce((a, x) => a + x.w, 0)) : null);
   const L = obj.L.t ? vstepScaled(obj.L.c, obj.L.t) : null;
@@ -81,6 +91,22 @@ export async function recomputeVstep(tx: Tx, attemptId: string) {
   const pending = waiting.W || waiting.S;
   const skills = [L, R, W, S].filter((x): x is number => x !== null);
   const total = pending || !skills.length ? null : half(skills.reduce((a, b) => a + b, 0) / skills.length);
+  // Còn bài chưa chấm: điểm TẠM theo bản chấm AI (đủ AI cho mọi bài đang chờ) — lưu riêng, không ghi score_total / CEFR chính thức
+  let provisional: Prisma.InputJsonObject | null = null;
+  if (pending) {
+    const waitIds = [...manual.W, ...manual.S].filter((m) => m.waiting).map((m) => m.id);
+    const ai = await tx.grading.findMany({ where: { answerId: { in: waitIds }, graderType: 'AI' }, orderBy: { gradedAt: 'desc' }, select: { answerId: true, totalScore: true } });
+    const aiOf = new Map<string, number>();
+    for (const g of ai) if (g.answerId && !aiOf.has(g.answerId)) aiOf.set(g.answerId, Number(g.totalScore));
+    if (waitIds.every((id) => aiOf.has(id))) {
+      const fill = (xs: typeof manual.W) => wavg(xs.map((m) => (m.waiting ? { ...m, v: aiOf.get(m.id)! } : m)));
+      const pw = fill(manual.W);
+      const ps = fill(manual.S);
+      const pskills = [L, R, pw, ps].filter((x): x is number => x !== null);
+      const pt = pskills.length ? half(pskills.reduce((a, b) => a + b, 0) / pskills.length) : null;
+      if (pt !== null) provisional = { total: pt, writing: pw, speaking: ps, cefr: vstepCefr(pt), by: 'AI' };
+    }
+  }
   await tx.examAttempt.update({
     where: { id: attemptId },
     data: {
@@ -91,8 +117,64 @@ export async function recomputeVstep(tx: Tx, attemptId: string) {
       scoreTotal: total,
       cefrResult: (total === null ? null : vstepCefr(total)) as never,
       status: pending ? 'GRADING' : 'COMPLETED',
+      provisionalScores: provisional ?? Prisma.DbNull,
     },
   });
+  // bài giao trỏ tới lượt này: chấm xong đủ 4 kỹ năng → sổ điểm có điểm (quy thang bài giao)
+  await syncAssignmentScore(tx, attemptId);
+}
+
+/**
+ * Lượt luyện (không phải VSTEP full) có bài Viết / Nói: chấm đủ → COMPLETED, điểm = số câu trắc nghiệm đúng + điểm tự luận quy về 0–1 câu
+ * (cùng thang totalCount của luyện tập), rồi đồng bộ điểm bài giao.
+ */
+async function completeManualAttempt(tx: Tx, attemptId: string, status: string) {
+  if (status !== 'GRADING') return;
+  const rows = await tx.attemptAnswer.findMany({ where: { attemptId }, include: { question: { select: { part: true, type: true } } } });
+  let total = 0;
+  for (const r of rows) {
+    if (isObjective(r.question)) {
+      if (r.isCorrect) total += 1;
+      continue;
+    }
+    const answered = !!(r.textAnswer?.trim() || r.audioUrl);
+    if (answered && r.score === null) return; // còn bài chưa chấm
+    if (answered) total += Math.min(1, Math.max(0, Number(r.score) / 10));
+  }
+  await tx.examAttempt.update({ where: { id: attemptId }, data: { status: 'COMPLETED', scoreTotal: Math.round(total * 10) / 10 } });
+  await syncAssignmentScore(tx, attemptId);
+}
+
+/** Số bài Viết/Nói AI chấm tạm tối đa / học viên / ngày (VSTEP tự luyện) */
+const PROVISIONAL_DAILY = 10;
+/**
+ * VSTEP đề full tự luyện: AI chấm tạm các bài Viết/Nói đang chờ → học viên có điểm (tạm) ngay, không treo "chờ chấm" mãi
+ * khi không có giáo viên. Bản AI chỉ là gợi ý cho giáo viên (isFinal = false); điểm chính thức vẫn do giáo viên chấm.
+ * graderId = học viên → không trừ lượt "AI chấm thử" của học viên (đếm graderId null) và không tính vào hạn mức giáo viên.
+ */
+const provisionalRunning = new Set<string>();
+export async function provisionalAiGrade(attemptId: string, userId: string) {
+  if (!geminiEnabled() || provisionalRunning.has(attemptId)) return;
+  provisionalRunning.add(attemptId);
+  try {
+    await runProvisional(attemptId, userId);
+  } finally {
+    provisionalRunning.delete(attemptId);
+  }
+}
+async function runProvisional(attemptId: string, userId: string) {
+  const at = await prisma.examAttempt.findUnique({ where: { id: attemptId }, select: { userId: true, mode: true, status: true, test: { select: { examType: true } } } });
+  if (!at || at.userId !== userId || at.mode !== 'FULL' || at.status !== 'GRADING' || at.test?.examType !== 'VSTEP') return;
+  const waiting = await prisma.attemptAnswer.findMany({
+    where: { attemptId, score: null, question: { part: { in: ['VSTEP_W1', 'VSTEP_W2', 'VSTEP_S1', 'VSTEP_S2', 'VSTEP_S3'] } }, OR: [{ textAnswer: { not: null } }, { audioUrl: { not: null } }], gradingAnswers: { none: { graderType: 'AI' } } },
+    select: { id: true, textAnswer: true, audioUrl: true },
+  });
+  const todo = waiting.filter((w) => w.textAnswer?.trim() || w.audioUrl);
+  if (!todo.length) return;
+  const dayStart = new Date(Date.now() - ((Date.now() + 7 * 3600_000) % 86_400_000));
+  const used = await prisma.grading.count({ where: { graderType: 'AI', graderId: userId, gradedAt: { gte: dayStart } } });
+  for (const w of todo.slice(0, Math.max(0, PROVISIONAL_DAILY - used))) await aiDraftFor({ answerId: w.id }, userId).catch(() => undefined);
+  await prisma.$transaction((tx) => recomputeVstep(tx, attemptId));
 }
 
 
@@ -115,6 +197,8 @@ const startBody = z.object({
   restart: z.boolean().optional(),
   /** Làm trên các câu chỉ định (vd. một đề Viết/Nói tự luyện để nộp giáo viên chấm) */
   questionIds: z.array(z.string().uuid()).min(1).max(50).optional(),
+  /** Chế độ thi thật (chỉ đề FULL có giờ): máy chủ khoá chặng theo giờ — bật lúc bắt đầu, client không tắt được */
+  strict: z.boolean().optional(),
 });
 
 const answerItem = z.object({
@@ -125,8 +209,73 @@ const answerItem = z.object({
   isFlagged: z.boolean().optional(),
   timeSpentMs: z.number().int().min(0).max(3_600_000).optional(),
 });
-const saveBody = z.object({ answers: z.array(answerItem).max(250).default([]), timeSpentSec: z.number().int().min(0).optional() });
-const submitBody = saveBody.extend({ clientInfo: z.record(z.unknown()).optional() });
+/** Tiến trình phòng thi client báo lên — máy chủ gộp kiểu chỉ tăng (mergeExamState) */
+const examStateBody = z.object({ shiftSec: z.number().int().min(0).optional(), lockBefore: z.number().int().min(0).optional(), played: z.array(z.string().max(64)).max(500).optional() }).optional();
+const saveBody = z.object({ answers: z.array(answerItem).max(250).default([]), timeSpentSec: z.number().int().min(0).optional(), examState: examStateBody });
+/** Chỉ nhận số liệu nghiêm túc khi làm bài đúng khuôn (không cho ghi đè userAgent / examState / khoá lạ vào client_info) */
+const integrityBody = z.object({ tabSwitches: z.number().int().min(0).max(10_000), fullscreenExits: z.number().int().min(0).max(10_000) });
+const submitBody = saveBody.extend({ clientInfo: z.object({ integrity: integrityBody.passthrough().optional() }).optional() });
+
+// ================= Đồng hồ thi do máy chủ quyết định =================
+type ClientInfo = { userAgent?: string; integrity?: { strict: boolean; tabSwitches: number; fullscreenExits: number }; examState?: ExamState };
+type AttemptRow = { mode: AttemptMode; timeLimitSec: number | null; startedAt: Date; clientInfo: Prisma.JsonValue | null; questionOrder: Prisma.JsonValue };
+
+const infoOf = (at: Pick<AttemptRow, 'clientInfo'>) => (at.clientInfo ?? {}) as ClientInfo;
+export const examStateOf = (at: Pick<AttemptRow, 'clientInfo'>): ExamState => ({ ...EMPTY_EXAM_STATE, ...(infoOf(at).examState ?? {}) });
+/**
+ * Đề full có giờ: thời gian tính theo đồng hồ thật (không dừng khi thoát ra).
+ * Chỉ lượt bắt đầu SAU khi có đồng hồ máy chủ (start ghi examState) — lượt cũ dừng-được-giờ giữ cách tính cũ, không bị tự nộp khi mở lại.
+ */
+const serverTimed = (at: Pick<AttemptRow, 'mode' | 'timeLimitSec' | 'clientInfo'>) => at.mode === 'FULL' && !!at.timeLimitSec && !!infoOf(at).examState;
+
+/**
+ * Thứ tự câu phẳng như phòng thi hiển thị (toIMockTest gom câu theo Part theo thứ tự xuất hiện) + chặng thi.
+ * Chỉ số câu (lockBefore, chặng) client gửi lên đều theo thứ tự này.
+ */
+async function examLayout(at: AttemptRow & { test?: { examType: ExamType } | null }) {
+  const order = at.questionOrder as unknown as OrderItem[];
+  const parts = await prisma.question.findMany({ where: { id: { in: order.map((o) => o.questionId) } }, select: { id: true, part: true, examType: true } });
+  const partOf = new Map(parts.map((q) => [q.id, q.part]));
+  // gom theo phần của PHÒNG THI (partToFe — VSTEP L1/L2/L3 chung một phần Nghe), y như toIMockTest → chỉ số câu khớp từng câu với client
+  const groups: { fe: string; items: { id: string; part: string }[] }[] = [];
+  for (const o of order) {
+    const part = partOf.get(o.questionId);
+    if (!part) continue;
+    const fe = partToFe(part);
+    const g = groups.find((x) => x.fe === fe);
+    if (g) g.items.push({ id: o.questionId, part });
+    else groups.push({ fe, items: [{ id: o.questionId, part }] });
+  }
+  const flat = groups.flatMap((g) => g.items.map((x) => ({ id: x.id, key: stageKeyOfPart(x.part) })));
+  const exam = (at.test?.examType ?? parts[0]?.examType ?? 'TOEIC') === 'VSTEP' ? 'VSTEP' : 'TOEIC';
+  const limitSec = at.timeLimitSec ?? 0;
+  return {
+    indexOf: new Map(flat.map((f, i) => [f.id, i])),
+    questions: flat.length,
+    limitSec,
+    stages: serverTimed(at) ? planStages(exam, limitSec, flat.map((f) => f.key)) : [],
+  };
+}
+
+/**
+ * Lọc đáp án được phép ghi theo đồng hồ máy chủ. Đề không tính giờ theo máy chủ (luyện tập) → giữ nguyên.
+ * Trả `timeUp` khi đã quá hạn nộp (kể cả gia hạn) — tự lưu bị từ chối, nộp bài chỉ giữ đáp án đã lưu trước đó.
+ */
+async function guardAnswers<T extends { questionId: string }>(at: AttemptRow & { test?: { examType: ExamType } | null }, answers: T[], incoming?: Partial<ExamState>) {
+  if (!serverTimed(at)) return { allowed: answers, dropped: 0, timeUp: false, state: examStateOf(at), clockSec: null as number | null, limits: null };
+  const lay = await examLayout(at);
+  const limits = { maxShiftSec: lay.limitSec, questions: lay.questions };
+  // Lọc theo trạng thái ĐÃ LƯU (trước khi gộp phần client gửi kèm): đáp án chọn ngay trước khi chuyển câu / sang chặng
+  // đi CÙNG request với lockBefore / shiftSec mới — lọc theo trạng thái mới sẽ bỏ nhầm chính các đáp án hợp lệ đó.
+  const saved = examStateOf(at);
+  const clockSec = examClockSec(at.startedAt.getTime(), Date.now(), saved.shiftSec);
+  const allowed = answers.filter((a) => {
+    const index = lay.indexOf.get(a.questionId);
+    return index !== undefined && canWriteAnswer({ index, clockSec, limitSec: lay.limitSec, state: saved, stages: lay.stages });
+  });
+  const state = mergeExamState(saved, incoming, limits);
+  return { allowed, dropped: answers.length - allowed.length, timeUp: !canWriteAnswer({ index: 0, clockSec, limitSec: lay.limitSec, state: { ...saved, strict: false }, stages: [] }), state, clockSec, limits };
+}
 
 const questionInclude = { passage: true } as const;
 
@@ -170,8 +319,22 @@ export async function attemptPayload(attemptId: string, userId: string) {
   const at = await prisma.examAttempt.findUnique({ where: { id: attemptId }, include: { test: true, attemptAnswerAttempts: true } });
   if (!at || at.userId !== userId) throw notFound('Lượt làm bài');
   const order = at.questionOrder as unknown as OrderItem[];
-  const { ids, qs } = await loadOrdered(order);
+  const loaded = await loadOrdered(order);
+  const ids = loaded.ids;
+  let qs = loaded.qs;
   const done = at.status !== 'IN_PROGRESS';
+  // đề / đáp án theo phiên bản lượt đã chốt — cả lúc ĐANG làm (bản hiển thị = bản dùng để chấm khi nộp)
+  qs = await asOfVersions(order, qs);
+  if (done) {
+    // xem lại bài: đáp án = đáp án lúc chấm (hiệu đính sau đó không đổi kết quả cũ)
+    const snap = new Map(at.attemptAnswerAttempts.map((a) => [a.questionId, a]));
+    qs = qs.map((q) => {
+      const a = snap.get(q.id);
+      if (a?.correctSnapshot != null) return { ...q, correctAnswer: a.correctSnapshot };
+      const sel = a?.isCorrect === true ? selectedKeyOf(a.selected) : undefined;
+      return sel ? { ...q, correctAnswer: { keys: [sel] } } : q;
+    });
+  }
   const examType = at.test?.examType ?? qs[0]?.examType ?? 'TOEIC';
   const partNames = [...new Set(at.selectedParts.map(partToFe))].map((p) => PART_NAME[p]?.split(' · ')[0] ?? p).join(', ');
   const title = at.test ? (at.mode === 'FULL' ? at.test.title : `${at.test.title} · Luyện ${partNames}`) : `Luyện ${partNames}`;
@@ -182,6 +345,14 @@ export async function attemptPayload(attemptId: string, userId: string) {
     // Phiên luyện Part (PracticeEngine) chấm ngay từng câu nên trả kèm đáp án; thi thử chỉ lộ đáp án sau khi nộp
     done || at.mode === 'PART_SESSION'
   );
+  // Phiên luyện Part tạo TRƯỚC khi vào thi: câu trùng bài thi mình đang làm dở → không trả đáp án (chặn lúc tạo chưa đủ)
+  if (!done && at.mode === 'PART_SESSION') {
+    const locked = await lockedQuestionIds(ids, true, userId);
+    if (locked.size) {
+      const qById = new Map(qs.map((q) => [q.id, q]));
+      for (const sec of test.sections) sec.questions = sec.questions.map((x) => (locked.has(x.id) && qById.get(x.id) ? toIQuestion(qById.get(x.id)!, false) : x));
+    }
+  }
   return {
     attempt: {
       id: at.id,
@@ -191,6 +362,12 @@ export async function attemptPayload(attemptId: string, userId: string) {
       startedAt: at.startedAt.toISOString(),
       timeLimitSec: at.timeLimitSec,
       timeSpentSec: at.timeSpentSec,
+      // Đồng hồ máy chủ: client tính thời gian còn lại = deadlineAt − serverNow (bù lệch giờ máy), không tự dừng khi thoát ra
+      serverNow: new Date().toISOString(),
+      deadlineAt: serverTimed(at) ? new Date(at.startedAt.getTime() + (at.timeLimitSec! - examStateOf(at).shiftSec) * 1000).toISOString() : null,
+      examState: serverTimed(at) ? examStateOf(at) : null,
+      // chế độ thi thật: số lần rời màn hình thi / thoát toàn màn hình (frontend gửi khi nộp, lưu trong client_info)
+      integrity: ((at.clientInfo as { integrity?: unknown } | null)?.integrity ?? null) as { strict: boolean; tabSwitches: number; fullscreenExits: number } | null,
       setup: { mode: at.mode === 'FULL' ? 'FULL' : 'PRACTICE', parts: [...new Set(at.selectedParts.map(partToFe))], minutes: at.timeLimitSec ? Math.round(at.timeLimitSec / 60) : null },
       answers: at.attemptAnswerAttempts.map((a) => ({
         questionId: a.questionId,
@@ -209,16 +386,25 @@ attemptsRouter.post(
   '/attempts',
   handler(async (req) => {
     const user = me(req);
-    const body = parse(startBody, req.body);
+    let body = parse(startBody, req.body);
     const test = body.testId ? await findTest(body.testId) : null;
     if (test && test.status !== 'PUBLISHED') throw forbidden('Đề thi chưa được phát hành');
     // Luồng #3: kiểm tra quyền đề VIP theo gói
     if (test && !test.isFree && (await planOf(user.id)) !== 'VIP') throw forbidden('Đề này dành cho gói VIP');
 
-    // Bài giao: phải là thành viên lớp
+    // Bài giao: đúng đề được giao, còn trong lớp, đã mở / chưa đóng / chưa quá hạn, chưa nộp; cấu hình theo bài giao (không theo URL)
     if (body.assignmentId) {
-      const sub = await prisma.assignmentSubmission.findUnique({ where: { assignmentId_studentId: { assignmentId: body.assignmentId, studentId: user.id } } });
+      const sub = await prisma.assignmentSubmission.findUnique({ where: { assignmentId_studentId: { assignmentId: body.assignmentId, studentId: user.id } }, include: { assignment: true } });
       if (!sub) throw forbidden('Bạn không được giao bài này');
+      const asg = sub.assignment;
+      if (!test || !['MOCK_TEST', 'PRACTICE'].includes(asg.type) || asg.targetId !== test.id) throw badRequest('Bài giao không khớp đề', 'ASSIGNMENT_MISMATCH');
+      await assertActiveMember(prisma, asg.classId, user.id);
+      // đang làm dở lượt của bài giao này (vd bắt đầu trước hạn, tải lại trang sau hạn) → cho làm tiếp, nộp do luật nộp quyết định
+      const resumable = await prisma.examAttempt.findFirst({ where: { userId: user.id, assignmentId: asg.id, testId: test.id, status: 'IN_PROGRESS' }, select: { id: true } });
+      if (!resumable) assertWorkable(asg, new Date(), sub);
+      if (sub.attemptId && ['SUBMITTED', 'LATE', 'GRADED'].includes(sub.status)) throw conflict('Bạn đã nộp bài này — muốn luyện lại hãy làm ở chế độ tự luyện', 'ALREADY_SUBMITTED');
+      const s = ((asg.targetConfig ?? {}) as { setup?: { parts?: string[]; minutes?: number | null } }).setup ?? {};
+      body = { ...body, lessonId: undefined, mode: asg.type === 'MOCK_TEST' ? 'FULL' : 'PRACTICE', parts: s.parts ?? body.parts, minutes: s.minutes !== undefined ? s.minutes : body.minutes };
     }
 
     // Bài kiểm tra trong bài học: học viên phải thuộc lớp của khoá
@@ -256,6 +442,9 @@ attemptsRouter.post(
     } else if (body.questionIds?.length) {
       const qs = await prisma.question.findMany({ where: { id: { in: body.questionIds }, status: 'PUBLISHED', deletedAt: null }, select: { id: true, part: true } });
       if (qs.length !== new Set(body.questionIds).size) throw badRequest('Có câu hỏi không tồn tại hoặc chưa xuất bản');
+      // Phiên luyện (PART_SESSION) trả kèm đáp án → không cho tạo từ câu của đề mình đang thi dở / câu chỉ thuộc đề VIP khi chưa có gói
+      const locked = await lockedQuestionIds(body.questionIds, (await planOf(user.id)) === 'VIP', user.id);
+      if (locked.size) throw forbidden('Có câu hỏi đang nằm trong bài thi bạn chưa nộp hoặc thuộc đề VIP');
       questionIds = body.questionIds.filter((id, i, a) => a.indexOf(id) === i);
       parts = [...new Set(qs.map((q) => q.part))];
     } else {
@@ -286,7 +475,10 @@ attemptsRouter.post(
           timeLimitSec,
           questionOrder: order as unknown as Prisma.InputJsonValue,
           totalCount: order.length,
-          clientInfo: { userAgent: String(req.headers['user-agent'] ?? '').slice(0, 300) },
+          clientInfo: {
+            userAgent: String(req.headers['user-agent'] ?? '').slice(0, 300),
+            ...(mode === 'FULL' && timeLimitSec ? { examState: { ...EMPTY_EXAM_STATE, strict: !!body.strict } } : {}),
+          } as Prisma.InputJsonValue,
         },
       });
       return attemptPayload(at.id, user.id);
@@ -299,31 +491,52 @@ attemptsRouter.post(
 
 /** Ghi đáp án (UPSERT attempt_answers). selectedKey = null → xoá lựa chọn. */
 async function saveAnswers(tx: Tx, attemptId: string, order: OrderItem[], answers: z.infer<typeof answerItem>[]) {
+  if (!answers.length) return;
   const pos = new Map(order.map((o, i) => [o.questionId, { i, v: o.version }]));
-  for (const a of answers) {
-    const p = pos.get(a.questionId);
-    if (!p) throw badRequest('Câu hỏi không thuộc lượt làm bài này');
-    const selected = a.selectedKey ? { keys: [a.selectedKey] } : a.selectedKey === null ? Prisma.DbNull : undefined;
-    const data = {
-      selected,
-      textAnswer: a.textAnswer === undefined ? undefined : a.textAnswer,
-      audioUrl: a.audioUrl === undefined ? undefined : a.audioUrl,
-      isFlagged: a.isFlagged,
-      timeSpentMs: a.timeSpentMs,
-      answeredAt: a.selectedKey || a.textAnswer || a.audioUrl ? new Date() : undefined,
-    };
-    await tx.attemptAnswer.upsert({
-      where: { attemptId_questionId: { attemptId, questionId: a.questionId } },
-      create: { attemptId, questionId: a.questionId, questionVersion: p.v, orderIndex: p.i, ...data },
-      update: data,
-    });
-  }
+  // trùng câu trong một lần gửi → gộp theo thứ tự (trường gửi sau đè trường gửi trước, trường không gửi giữ) — như ghi lần lượt
+  const merged = new Map<string, z.infer<typeof answerItem>>();
+  for (const a of answers) merged.set(a.questionId, { ...merged.get(a.questionId), ...(Object.fromEntries(Object.entries(a).filter(([, v]) => v !== undefined)) as typeof a) });
+  const list = [...merged.values()];
+  for (const a of list) if (!pos.has(a.questionId)) throw badRequest('Câu hỏi không thuộc lượt làm bài này');
+  // trường KHÔNG gửi (undefined) giữ nguyên; null = xoá — như upsert từng câu trước đây, nhưng 2 câu SQL thay vì 1 / câu
+  const col = {
+    qid: list.map((a) => a.questionId),
+    ver: list.map((a) => pos.get(a.questionId)!.v),
+    idx: list.map((a) => pos.get(a.questionId)!.i),
+    selSet: list.map((a) => !!a.selectedKey || a.selectedKey === null),
+    sel: list.map((a) => a.selectedKey || null),
+    txtSet: list.map((a) => a.textAnswer !== undefined),
+    txt: list.map((a) => a.textAnswer ?? null),
+    audSet: list.map((a) => a.audioUrl !== undefined),
+    aud: list.map((a) => a.audioUrl ?? null),
+    flag: list.map((a) => a.isFlagged ?? null),
+    tms: list.map((a) => a.timeSpentMs ?? null),
+    has: list.map((a) => !!(a.selectedKey || a.textAnswer || a.audioUrl)),
+  };
+  await tx.$executeRaw`
+    INSERT INTO attempt_answers (attempt_id, question_id, question_version, order_index)
+    SELECT ${attemptId}::uuid, v.qid, v.ver, v.idx FROM unnest(${col.qid}::uuid[], ${col.ver}::int[], ${col.idx}::int[]) AS v(qid, ver, idx)
+    ON CONFLICT (attempt_id, question_id) DO NOTHING`;
+  await tx.$executeRaw`
+    UPDATE attempt_answers a SET
+      selected = CASE WHEN v.sel_set THEN CASE WHEN v.sel IS NULL THEN NULL ELSE jsonb_build_object('keys', jsonb_build_array(v.sel)) END ELSE a.selected END,
+      text_answer = CASE WHEN v.txt_set THEN v.txt ELSE a.text_answer END,
+      audio_url = CASE WHEN v.aud_set THEN v.aud ELSE a.audio_url END,
+      is_flagged = coalesce(v.flag, a.is_flagged),
+      time_spent_ms = coalesce(v.tms, a.time_spent_ms),
+      answered_at = CASE WHEN v.has THEN now() ELSE a.answered_at END
+    FROM unnest(${col.qid}::uuid[], ${col.selSet}::boolean[], ${col.sel}::text[], ${col.txtSet}::boolean[], ${col.txt}::text[], ${col.audSet}::boolean[], ${col.aud}::text[],
+                ${col.flag}::boolean[], ${col.tms}::int[], ${col.has}::boolean[])
+      AS v(qid, sel_set, sel, txt_set, txt, aud_set, aud, flag, tms, has)
+    WHERE a.attempt_id = ${attemptId}::uuid AND a.question_id = v.qid`;
 }
 
 async function ownOpenAttempt(id: string, userId: string) {
   const at = await prisma.examAttempt.findUnique({ where: { id } });
   if (!at || at.userId !== userId) throw notFound('Lượt làm bài');
   if (at.status !== 'IN_PROGRESS') throw conflict('Lượt làm bài đã nộp', 'ALREADY_SUBMITTED');
+  // bài đầu vào thích ứng chấm theo chặng ở /placement (không tự lưu / nộp kiểu thường)
+  if (at.purpose === 'PLACEMENT') throw badRequest('Bài đầu vào nộp theo chặng', 'PLACEMENT_ONLY');
   return at;
 }
 
@@ -344,11 +557,30 @@ attemptsRouter.put(
     const user = me(req);
     const body = parse(saveBody, req.body);
     const at = await ownOpenAttempt(pid(req), user.id);
+    // loại đề lấy theo đề thi (như lúc nộp) — không đoán theo câu đầu tiên
+    const test = at.testId ? await prisma.mockTest.findUnique({ where: { id: at.testId }, select: { examType: true } }) : null;
+    const g = await guardAnswers({ ...at, test }, body.answers, body.examState);
+    if (g.timeUp) throw conflict('Đã hết giờ làm bài — bài sẽ được nộp với các câu đã lưu', 'TIME_UP');
+    let state = g.state;
     await prisma.$transaction(async (tx) => {
-      await saveAnswers(tx, at.id, at.questionOrder as unknown as OrderItem[], body.answers);
-      await tx.examAttempt.update({ where: { id: at.id }, data: { lastSavedAt: new Date(), timeSpentSec: body.timeSpentSec ?? undefined } });
+      // Khoá theo trạng thái ngay trong transaction: tab khác vừa nộp → không ghi đè bài đã nộp
+      const ok = await tx.examAttempt.updateMany({
+        where: { id: at.id, status: 'IN_PROGRESS' },
+        data: {
+          lastSavedAt: new Date(),
+          timeSpentSec: g.clockSec !== null ? Math.min(at.timeLimitSec ?? g.clockSec, Math.floor((Date.now() - at.startedAt.getTime()) / 1000)) : (body.timeSpentSec ?? undefined),
+        },
+      });
+      if (!ok.count) throw conflict('Lượt làm bài đã nộp', 'ALREADY_SUBMITTED');
+      // Dòng đã bị khoá bởi updateMany ở trên → đọc lại client_info MỚI NHẤT rồi gộp (2 lần lưu chồng nhau không làm lùi lockBefore / played)
+      if (g.limits && body.examState) {
+        const fresh = await tx.examAttempt.findUniqueOrThrow({ where: { id: at.id }, select: { clientInfo: true } });
+        state = mergeExamState(examStateOf(fresh), body.examState, g.limits);
+        await tx.examAttempt.update({ where: { id: at.id }, data: { clientInfo: { ...infoOf(fresh), examState: state } as unknown as Prisma.InputJsonValue } });
+      }
+      await saveAnswers(tx, at.id, at.questionOrder as unknown as OrderItem[], g.allowed);
     });
-    return { savedAt: new Date().toISOString(), count: body.answers.length };
+    return { savedAt: new Date().toISOString(), count: g.allowed.length, dropped: g.dropped, examState: serverTimed(at) ? state : null };
   })
 );
 
@@ -372,13 +604,19 @@ attemptsRouter.post(
     const body = parse(submitBody, req.body);
     const at = await ownOpenAttempt(pid(req), user.id);
     const order = at.questionOrder as unknown as OrderItem[];
-    const { qs } = await loadOrdered(order);
+    // câu bị sửa trong lúc đang làm → chấm theo phiên bản lúc bắt đầu
+    const qs = await asOfVersions(order, (await loadOrdered(order)).qs);
     const qmap = new Map(qs.map((q) => [q.id, q]));
     const test = at.testId ? await prisma.mockTest.findUnique({ where: { id: at.testId } }) : null;
+    // Quá giờ → bỏ đáp án gửi kèm (chỉ chấm các câu đã tự lưu trong giờ); strict → bỏ câu của chặng đã khoá
+    const g = await guardAnswers({ ...at, test }, body.answers, body.examState);
 
     const xpGained = await prisma.$transaction(
       async (tx) => {
-        await saveAnswers(tx, at.id, order, body.answers);
+        // Nhận bài đúng 1 lần: 2 yêu cầu nộp cùng lúc (bấm đúp / 2 tab) → yêu cầu sau chờ khoá dòng rồi thấy count = 0
+        const claim = await tx.examAttempt.updateMany({ where: { id: at.id, status: 'IN_PROGRESS' }, data: { status: 'SUBMITTED' } });
+        if (!claim.count) throw conflict('Lượt làm bài đã nộp', 'ALREADY_SUBMITTED');
+        await saveAnswers(tx, at.id, order, g.allowed);
         const existing = await tx.attemptAnswer.findMany({ where: { attemptId: at.id } });
         const amap = new Map(existing.map((a) => [a.questionId, a]));
 
@@ -395,6 +633,7 @@ attemptsRouter.post(
         let objectiveTotal = 0;
         let pendingManual = false;
         const wrong: { q: Question; selected: string; timeMs: number }[] = [];
+        const graded: { id: string; ok: boolean; snap: string }[] = [];
         for (const o of order) {
           const q = qmap.get(o.questionId);
           if (!q) continue;
@@ -415,8 +654,14 @@ attemptsRouter.post(
             agg.correct += 1;
           } else if (sel) wrong.push({ q, selected: sel, timeMs: a?.timeSpentMs ?? 0 });
           partAgg.set(q.part, agg);
-          await tx.attemptAnswer.update({ where: { attemptId_questionId: { attemptId: at.id, questionId: q.id } }, data: { isCorrect: ok, score: ok ? 1 : 0 } });
+          graded.push({ id: q.id, ok, snap: JSON.stringify(q.correctAnswer ?? null) });
         }
+        // một câu UPDATE cho mọi câu trắc nghiệm (trước: 1 truy vấn / câu — đề TOEIC full 200 câu)
+        if (graded.length)
+          await tx.$executeRaw`
+            UPDATE attempt_answers a SET is_correct = v.ok, score = CASE WHEN v.ok THEN 1 ELSE 0 END, correct_snapshot = v.snap::jsonb
+            FROM unnest(${graded.map((g) => g.id)}::uuid[], ${graded.map((g) => g.ok)}::boolean[], ${graded.map((g) => g.snap)}::text[]) AS v(qid, ok, snap)
+            WHERE a.attempt_id = ${at.id}::uuid AND a.question_id = v.qid`;
 
         // Quy đổi điểm
         const examType: ExamType = test?.examType ?? qs[0]?.examType ?? 'TOEIC';
@@ -448,7 +693,9 @@ attemptsRouter.post(
         );
 
         const now = new Date();
-        const timeSpentSec = body.timeSpentSec ?? Math.round((now.getTime() - at.startedAt.getTime()) / 1000);
+        const wallSec = Math.round((now.getTime() - at.startedAt.getTime()) / 1000);
+        // Đề full có giờ: thời gian theo máy chủ; luyện tập (được tạm dừng): theo client nhưng không vượt thời gian thực
+        const timeSpentSec = serverTimed(at) ? Math.min(at.timeLimitSec!, wallSec) : Math.min(body.timeSpentSec ?? wallSec, wallSec);
         await tx.examAttempt.update({
           where: { id: at.id },
           data: {
@@ -462,77 +709,91 @@ attemptsRouter.post(
             scoreReading,
             cefrResult: cefr as never,
             partResults: partResults as unknown as Prisma.InputJsonValue,
-            clientInfo: body.clientInfo ? ({ ...(at.clientInfo as object), ...body.clientInfo } as Prisma.InputJsonValue) : undefined,
+            clientInfo: {
+              ...infoOf(at),
+              ...(serverTimed(at) ? { examState: g.state } : {}),
+              // strict lấy theo máy chủ (bật lúc bắt đầu), không theo client
+              ...(body.clientInfo?.integrity ? { integrity: { strict: g.state.strict, tabSwitches: body.clientInfo.integrity.tabSwitches, fullscreenExits: body.clientInfo.integrity.fullscreenExits } } : {}),
+            } as Prisma.InputJsonValue,
           },
         });
 
         if (examType === 'VSTEP' && at.mode === 'FULL') await recomputeVstep(tx, at.id);
 
-        // Sổ tay lỗi sai + thẻ SRS
-        for (const w of wrong) {
-          const entry = await tx.mistakeEntry.upsert({
-            where: { userId_questionId: { userId: user.id, questionId: w.q.id } },
-            create: {
-              userId: user.id,
-              questionId: w.q.id,
-              lastWrongAnswer: { keys: [w.selected] },
-              source: at.assignmentId ? 'ASSIGNMENT' : SOURCE_OF[at.mode],
-              lastAttemptId: at.id,
-              cause: causeOf(w.q, w.timeMs),
-              tagId: w.q.tagIds[0] ?? null,
-              firstWrongAt: now,
-              lastWrongAt: now,
-            },
-            update: { lastWrongAnswer: { keys: [w.selected] }, wrongCount: { increment: 1 }, lastAttemptId: at.id, lastWrongAt: now, isResolved: false, resolvedAt: null },
-          });
-          await tx.srsCard.upsert({
-            where: { userId_mistakeId: { userId: user.id, mistakeId: entry.id } },
-            create: { userId: user.id, mistakeId: entry.id, status: 'NEW', nextReviewAt: now },
-            update: { status: 'LEARNING', repetitions: 0, intervalDays: 0, nextReviewAt: now },
-          });
-        }
+        // Sổ tay lỗi sai + thẻ SRS: câu sai ghi lỗi; câu đúng của lỗi đang mở tính lần làm lại đúng (đủ 2 lần cách ngày → tự gỡ)
+        await applyMistakeOutcomes(
+          tx,
+          user.id,
+          at.id,
+          at.assignmentId ? 'ASSIGNMENT' : SOURCE_OF[at.mode],
+          wrong.map((w) => ({ questionId: w.q.id, selected: w.selected, cause: causeOf(w.q, w.timeMs), tagId: w.q.tagIds[0] ?? null })),
+          graded.filter((g) => g.ok).map((g) => g.id),
+          now
+        );
 
         // XP: 10 điểm hoàn thành + 2 điểm mỗi câu đúng
         const xp = 10 + correct * 2;
-        const answered = existing.filter((a) => a.selected || a.textAnswer || a.audioUrl).length + body.answers.filter((a) => a.selectedKey && !amap.has(a.questionId)).length;
-        await recordActivity(tx, user.id, { minutes: Math.max(1, Math.round(timeSpentSec / 60)), questions: answered, xp });
+        const answered = existing.filter((a) => a.selected || a.textAnswer || a.audioUrl).length;
+        const { xpGranted } = await recordActivity(tx, user.id, { minutes: Math.max(1, Math.round(timeSpentSec / 60)), questions: answered, xp, source: at.mode === 'FULL' ? 'EXAM' : 'PRACTICE' });
 
         if (test) await tx.mockTest.update({ where: { id: test.id }, data: { attemptsCount: { increment: 1 } } });
 
-        // Bài được giao
+        // Bài được giao: chỉ LẦN NỘP ĐẦU được tính (attemptId null — chống ghi đè điểm, chống 2 tab); điểm quy thang bài giao
+        let assignmentAccepted: boolean | undefined;
         if (at.assignmentId) {
           const asg = await tx.assignment.findUnique({ where: { id: at.assignmentId } });
-          if (asg) {
-            const late = !!asg.dueAt && asg.dueAt < now;
-            const auto = !pendingManual;
-            await tx.assignmentSubmission.update({
-              where: { assignmentId_studentId: { assignmentId: asg.id, studentId: user.id } },
-              data: {
-                attemptId: at.id,
-                submittedAt: now,
-                status: auto ? 'GRADED' : late ? 'LATE' : 'SUBMITTED',
-                score: auto ? scoreTotal : undefined,
-                gradedAt: auto ? now : undefined,
-              },
+          const member = asg && (await tx.classMember.findUnique({ where: { classId_studentId: { classId: asg.classId, studentId: user.id } }, select: { status: true } }));
+          const mySub = asg && (await tx.assignmentSubmission.findUnique({ where: { assignmentId_studentId: { assignmentId: asg.id, studentId: user.id } }, select: { extendedDueAt: true } }));
+          const due = asg ? dueOf(asg, mySub) : null;
+          const late = !!due && due < now;
+          // bắt đầu trước hạn, nộp sau hạn (đề có giờ) vẫn nhận + đánh dấu trễ; bắt đầu sau hạn mà không cho trễ thì không nhận
+          // quá hạn mà không cho trễ: chỉ nhận lượt CÓ GIỜ bắt đầu trước hạn và nộp trong giờ làm (+2 phút) — lượt không giờ bỏ treo tới sau hạn không được nhận
+          const inTime = !!at.timeLimitSec && !!due && at.startedAt < due && now.getTime() <= at.startedAt.getTime() + (at.timeLimitSec + 120) * 1000;
+          const accepted = !!asg && !asg.deletedAt && asg.status === 'OPEN' && member?.status === 'ACTIVE' && (!late || asg.allowLate || inTime);
+          assignmentAccepted = false;
+          if (accepted) {
+            const linked = await tx.assignmentSubmission.updateMany({
+              where: { assignmentId: asg.id, studentId: user.id, attemptId: null },
+              data: { attemptId: at.id, submittedAt: now, isLate: late, status: late ? 'LATE' : 'SUBMITTED' },
             });
+            assignmentAccepted = linked.count > 0;
+            if (linked.count) await syncAssignmentScore(tx, at.id);
           }
         }
 
         // Nhiệm vụ lộ trình trỏ tới đề này
         if (test) {
-          await tx.learningPathItem.updateMany({
-            where: { refId: test.id, status: { not: 'COMPLETED' }, path: { userId: user.id, isActive: true } },
-            data: { status: 'COMPLETED', completedAt: now },
-          });
+          const hit = await tx.learningPathItem.findMany({ where: { refId: test.id, status: { not: 'COMPLETED' }, path: { userId: user.id, isActive: true } }, select: { id: true, pathId: true } });
+          if (hit.length) {
+            await tx.learningPathItem.updateMany({ where: { id: { in: hit.map((h) => h.id) } }, data: { status: 'COMPLETED', completedAt: now } });
+            // mở mục kế tiếp + cập nhật % lộ trình
+            for (const pathId of new Set(hit.map((h) => h.pathId))) await refreshPathMeta(tx, pathId);
+          }
         }
-        return xp;
+        return { xp: xpGranted, assignmentAccepted };
       },
       { timeout: 30_000 }
     );
 
-    await evaluateAchievements(user.id).catch(() => undefined);
+    // huy hiệu tính nền — không giữ phản hồi nộp bài
+    void evaluateAchievements(user.id).catch(() => undefined);
     if (test) void pushTestAttempts(test.id, test.slug);
-    return { ...(await attemptPayload(at.id, user.id)), result: await resultOf(at.id), xpGained };
+    // VSTEP full còn Viết/Nói chờ chấm → AI chấm tạm (nền) để học viên có điểm tạm
+    void provisionalAiGrade(at.id, user.id).catch(() => undefined);
+    return { ...(await attemptPayload(at.id, user.id)), result: await resultOf(at.id), xpGained: xpGained.xp, assignmentAccepted: xpGained.assignmentAccepted };
+  })
+);
+
+/** VSTEP tự luyện: yêu cầu AI chấm tạm Viết/Nói đang chờ (khi lần tự động lúc nộp lỗi / hết lượt hôm trước) */
+attemptsRouter.post(
+  '/attempts/:id/provisional-grade',
+  handler(async (req) => {
+    const user = me(req);
+    const at = await prisma.examAttempt.findFirst({ where: { id: pid(req), userId: user.id }, select: { id: true } });
+    if (!at) throw notFound('Lượt làm bài');
+    if (!geminiEnabled()) throw badRequest('Tính năng chấm AI chưa được bật');
+    await provisionalAiGrade(at.id, user.id);
+    return resultOf(at.id);
   })
 );
 
@@ -565,6 +826,7 @@ export function toAttemptSummary(a: {
   timeSpentSec: number;
   selectedParts: ExamPart[];
   test?: { title: string; examType: ExamType; slug: string } | null;
+  provisionalScores?: Prisma.JsonValue | null;
 }) {
   const examType: ExamType = a.test?.examType ?? (a.selectedParts[0]?.startsWith('VSTEP') ? 'VSTEP' : 'TOEIC');
   const parts = [...new Set(a.selectedParts.map(partToFe))].map((p) => PART_NAME[p]?.split(' · ')[0] ?? p);
@@ -588,12 +850,37 @@ export function toAttemptSummary(a: {
     cefr: a.cefrResult ?? undefined,
     mode: a.mode,
     status: a.status,
+    /** VSTEP đang chờ giáo viên chấm Viết/Nói: điểm TẠM theo AI (không phải điểm chính thức) */
+    provisional: a.status === 'GRADING' && a.provisionalScores ? (a.provisionalScores as { total: number; writing: number | null; speaking: number | null; cefr: string | null }) : undefined,
   };
+}
+
+/** Điểm hiệu lực của bản chấm: trưởng bộ môn đã điều chỉnh (kiểm định / phúc khảo) thì lấy điểm điều chỉnh */
+function gradingView(g: { totalScore: Prisma.Decimal; criteriaScores: Prisma.JsonValue; feedback: string | null; reviewStatus: string | null; reviewTotal: Prisma.Decimal | null; reviewScores: Prisma.JsonValue; reviewNote: string | null } | undefined) {
+  if (!g) return undefined;
+  const adj = g.reviewStatus === 'ADJUSTED' && g.reviewTotal !== null;
+  return {
+    totalScore: Number(adj ? g.reviewTotal : g.totalScore),
+    criteria: adj ? g.reviewScores : g.criteriaScores,
+    feedback: g.feedback,
+    ...(adj ? { adjusted: true, adjustNote: g.reviewNote ?? undefined } : {}),
+  };
+}
+
+/**
+ * Đáp án dùng để chấm câu này (gradedKey) + đáp án hiện tại nếu đã được hiệu đính sau đó (revisedKey).
+ * Lượt cũ chưa lưu snapshot: chấm đúng ⇒ đáp án lúc chấm = đáp án đã chọn.
+ */
+function keysOf(x: { correctSnapshot: Prisma.JsonValue; isCorrect: boolean | null; selected: Prisma.JsonValue; question: { correctAnswer: Prisma.JsonValue } }) {
+  if (x.isCorrect === null) return {};
+  const graded = x.correctSnapshot != null ? correctKeyOf({ correctAnswer: x.correctSnapshot }) : x.isCorrect ? selectedKeyOf(x.selected) : undefined;
+  const now = correctKeyOf(x.question);
+  return { gradedKey: graded || undefined, revisedKey: graded && now && now.toUpperCase() !== graded.toUpperCase() ? now : undefined };
 }
 
 /** Kết quả chi tiết: tóm tắt + đáp án từng câu */
 export async function resultOf(attemptId: string) {
-  const a = await prisma.examAttempt.findUniqueOrThrow({ where: { id: attemptId }, include: { test: true, attemptAnswerAttempts: true } });
+  const a = await prisma.examAttempt.findUniqueOrThrow({ where: { id: attemptId }, include: { test: true, attemptAnswerAttempts: { include: { question: { select: { correctAnswer: true } } } } } });
   const gradings = await prisma.grading.findMany({ where: { answerId: { in: a.attemptAnswerAttempts.map((x) => x.id) }, isFinal: true } });
   const gmap = new Map(gradings.map((g) => [g.answerId, g]));
   return {
@@ -610,7 +897,8 @@ export async function resultOf(attemptId: string) {
         isCorrect: x.isCorrect,
         isFlagged: x.isFlagged,
         timeSpentMs: x.timeSpentMs,
-        grading: gmap.get(x.id) ? { totalScore: Number(gmap.get(x.id)!.totalScore), criteria: gmap.get(x.id)!.criteriaScores, feedback: gmap.get(x.id)!.feedback } : undefined,
+        ...keysOf(x),
+        grading: gradingView(gmap.get(x.id)),
       })),
   };
 }

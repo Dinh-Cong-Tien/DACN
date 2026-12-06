@@ -1,4 +1,5 @@
 /** Dữ liệu nền (mục 10.13): tài khoản, bộ môn, lớp, quyền, tham số, gói, rubric, nhãn kỹ năng, CMS. */
+import crypto from 'node:crypto';
 import bcrypt from 'bcryptjs';
 import type { ExamPart, ExamType, SkillType, UserRole, UserStatus } from '@prisma/client';
 import { DAY_MS, MOCKS, dateOnly, insertMany, log, prisma, slugify, timeOf, uuid } from './lib';
@@ -181,6 +182,8 @@ export async function seedBase(): Promise<SeedCtx> {
       teacherId,
       name: c.name,
       code: c.code,
+      // mã mời 8 ký tự (bảng chữ không có 0/O/1/I/L) — học viên vào lớp bằng mã này, không phải mã lớp
+      joinCode: Array.from(crypto.randomBytes(8), (b) => 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'[b % 31]).join(''),
       examType: c.examType,
       room: c.room,
       scheduleText: c.schedule,

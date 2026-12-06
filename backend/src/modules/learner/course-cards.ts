@@ -333,7 +333,7 @@ courseCardsRouter.post(
           word: p.word ?? card.front.slice(0, 160),
         },
       });
-      await recordActivity(tx, userId, { cards: 1, xp: body.quality >= 3 ? 2 : 1 });
+      await recordActivity(tx, userId, { cards: 1, xp: body.quality >= 3 ? 2 : 1, source: 'CARDS' });
       return row;
     });
     // bài flashcard giáo viên giao (theo buổi): tự chấm khi nhớ ≥ 80% từ của buổi
@@ -359,14 +359,25 @@ courseCardsRouter.post(
  */
 export async function dueCourseCards(userId: string, now = Date.now()) {
   const week = now + 7 * 86400_000;
-  const courses = await prisma.courseCardProgress.groupBy({ by: ['courseId'], where: { userId, state: { gt: 0 }, dueAt: { lte: new Date(week) } } });
+  // Đếm thẳng từ tiến độ thẻ (đã học → có lesson_id, due_at); chỉ cần ánh xạ bài → buổi của kế hoạch học,
+  // không dựng lại nội dung bộ thẻ từng khoá (trước: sessionDecks đọc + tách thẻ mọi bài của mọi khoá mỗi lần mở trang)
+  const rows = await prisma.courseCardProgress.findMany({ where: { userId, state: { gt: 0 }, dueAt: { lte: new Date(week) } }, select: { courseId: true, lessonId: true, cardKey: true, dueAt: true } });
+  const byCourse = new Map<string, typeof rows>();
+  for (const r of rows) byCourse.set(r.courseId, [...(byCourse.get(r.courseId) ?? []), r]);
   const out: { courseId: string; slug: string; title: string; due: number; upcoming7d: number; sessions: { no: number; due: number }[] }[] = [];
-  for (const { courseId } of courses) {
+  for (const [courseId, cards] of byCourse) {
     const plan = await buildPlan(userId, courseId).catch(() => null);
     if (!plan?.enrolled) continue;
-    const { decks } = await sessionDecks(plan, userId);
-    const sessions = decks.map((d) => ({ no: d.no, due: d.cards.filter((c) => isDue(c, now)).length })).filter((s) => s.due > 0);
-    const upcoming7d = decks.flatMap((d) => d.cards).filter((c) => c.dueAt && Date.parse(c.dueAt) > now && Date.parse(c.dueAt) <= week).length;
+    const sessionOf = new Map(plan.sessions.flatMap((s) => s.lessons.map((l) => [l.id, s.no] as const)));
+    const perSession = new Map<number, number>();
+    let upcoming7d = 0;
+    for (const c of cards) {
+      const no = c.lessonId ? sessionOf.get(c.lessonId) : undefined;
+      if (no === undefined) continue; // bài đã gỡ khỏi khoá
+      if (c.dueAt.getTime() <= now) perSession.set(no, (perSession.get(no) ?? 0) + 1);
+      else upcoming7d += 1;
+    }
+    const sessions = [...perSession].map(([no, due]) => ({ no, due })).sort((x, y) => x.no - y.no);
     const due = sessions.reduce((a, s) => a + s.due, 0);
     if (due || upcoming7d) out.push({ courseId, slug: plan.course.slug, title: plan.course.title, due, upcoming7d, sessions });
   }

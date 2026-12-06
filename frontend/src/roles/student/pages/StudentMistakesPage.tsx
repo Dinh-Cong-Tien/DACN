@@ -4,9 +4,10 @@ import { useDocumentTitle } from '@/shared/hooks';
 import { Button, Card, EmptyState, PageHeader, StatCard, Tabs } from '@/shared/components/ui';
 import { Stagger } from '@/shared/components/motion';
 import { MISTAKE_CAUSE_LABEL } from '@/shared/constants/student';
-import { useMistakes, useUpdateMistake } from '@/shared/api/learner';
+import { similarQuestions, useMistakes, useUpdateMistake } from '@/shared/api/learner';
+import { useNavigate } from 'react-router-dom';
 import { errorMessage } from '@/shared/api/client';
-import type { MistakeCause } from '@/shared/types';
+import type { Mistake, MistakeCause } from '@/shared/types';
 import { cn, formatDate, timeAgo } from '@/shared/utils';
 import { toast } from '@/shared/stores/uiStore';
 import '@/engines/exam/QuestionRenderer.css';
@@ -24,11 +25,31 @@ export const StudentMistakesPage: React.FC = () => {
   const update = useUpdateMistake();
   const [tab, setTab] = useState('open');
   const [cause, setCause] = useState<MistakeCause | 'ALL'>('ALL');
+  const [group, setGroup] = useState<string>('ALL');
+  const [similarBusy, setSimilarBusy] = useState(false);
+  const navigate = useNavigate();
   const [expanded, setExpanded] = useState<string | null>(null);
   const now = Date.now();
 
   const inTab = useMemo(() => items.filter((m) => (tab === 'open' ? !m.isResolved : m.isResolved)), [items, tab]);
-  const list = useMemo(() => inTab.filter((m) => cause === 'ALL' || m.cause === cause), [inTab, cause]);
+  const list = useMemo(() => inTab.filter((m) => (cause === 'ALL' || m.cause === cause) && (group === 'ALL' || m.group?.key === group)), [inTab, cause, group]);
+  // nhóm theo chủ điểm / Part (nhiều lỗi nhất trước)
+  const groups = useMemo(() => {
+    const m = new Map<string, { key: string; label: string; value: number }>();
+    for (const x of inTab) if (x.group) m.set(x.group.key, { ...x.group, value: (m.get(x.group.key)?.value ?? 0) + 1 });
+    return [...m.values()].sort((a, b) => b.value - a.value);
+  }, [inTab]);
+  const practiceSimilar = async (b: { groupKey?: string; mistakeIds?: string[] }, title: string) => {
+    setSimilarBusy(true);
+    try {
+      const r = await similarQuestions({ ...b, count: 10 });
+      navigate('/app/practice/session/similar', { state: { questionIds: r.questionIds, title: `Câu tương tự · ${title}` } });
+    } catch (e) {
+      toast.error('Chưa lấy được câu tương tự', errorMessage(e));
+    } finally {
+      setSimilarBusy(false);
+    }
+  };
   const dueToday = items.filter((m) => !m.isResolved && new Date(m.nextReviewAt).getTime() <= now).length;
   const causes = Object.keys(MISTAKE_CAUSE_LABEL) as MistakeCause[];
   // bộ lọc đếm theo tab đang xem; biểu đồ bên phải tính trên toàn bộ câu sai
@@ -39,6 +60,7 @@ export const StudentMistakesPage: React.FC = () => {
     .sort((a, b) => b.value - a.value);
   const topCauses = causeStats.slice(0, 2).map((c) => c.label);
 
+  const RESOLVED_LABEL: Record<NonNullable<Mistake['resolvedBy']>, string> = { RETRY: 'Đã làm lại đúng', REVIEW: 'Đã ôn thuộc', KEY_FIX: 'Đáp án được hiệu đính', USER: 'Đã hiểu' };
   const resolve = (id: string) => {
     update.mutate(
       { id, isResolved: true },
@@ -78,6 +100,7 @@ export const StudentMistakesPage: React.FC = () => {
               onChange={(k) => {
                 setTab(k);
                 setCause('ALL');
+                setGroup('ALL');
               }}
               items={[
                 { key: 'open', label: 'Chưa giải quyết', count: items.filter((m) => !m.isResolved).length },
@@ -102,6 +125,31 @@ export const StudentMistakesPage: React.FC = () => {
                     <span className="text-xs tabular-nums opacity-70">{c.value}</span>
                   </button>
                 ))}
+              </div>
+            )}
+            {groups.length > 1 && (
+              <div className="flex gap-1.5 flex-wrap items-center" role="radiogroup" aria-label="Lọc theo chủ điểm">
+                <span className="text-xs font-semibold text-slate-500 mr-1">Chủ điểm:</span>
+                {[{ key: 'ALL', label: 'Tất cả', value: inTab.length }, ...groups.slice(0, 10)].map((g) => (
+                  <button
+                    key={g.key}
+                    type="button"
+                    role="radio"
+                    aria-checked={group === g.key}
+                    onClick={() => setGroup(g.key)}
+                    className={cn('inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-medium transition', group === g.key ? 'qr-info qr-tint qr-ink' : 'border-slate-200 text-slate-600 hover:border-slate-300')}
+                  >
+                    {g.label}
+                    <span className="tabular-nums opacity-70">{g.value}</span>
+                  </button>
+                ))}
+              </div>
+            )}
+            {tab === 'open' && group !== 'ALL' && (
+              <div>
+                <Button size="sm" variant="outline" leftIcon={<Target className="w-4 h-4" />} disabled={similarBusy} onClick={() => practiceSimilar({ groupKey: group }, groups.find((g) => g.key === group)?.label ?? '')}>
+                  {similarBusy ? 'Đang chọn câu…' : 'Luyện 10 câu tương tự chủ điểm này'}
+                </Button>
               </div>
             )}
           </div>
@@ -136,7 +184,11 @@ export const StudentMistakesPage: React.FC = () => {
                       )}
                       {m.isResolved ? (
                         <span className="qr-ok qr-ink ml-auto inline-flex items-center gap-1 font-semibold">
-                          <CheckCircle2 className="h-3.5 w-3.5" /> Đã hiểu
+                          <CheckCircle2 className="h-3.5 w-3.5" /> {RESOLVED_LABEL[m.resolvedBy ?? 'USER']}
+                        </span>
+                      ) : m.retry && m.retry.done > 0 ? (
+                        <span className="qr-ok qr-ink ml-auto inline-flex items-center gap-1 font-semibold" title="Làm lại đúng thêm ở một ngày khác để tự gỡ khỏi sổ">
+                          <RotateCcw className="h-3.5 w-3.5" /> Làm lại đúng {m.retry.done}/{m.retry.need}
                         </span>
                       ) : (
                         due && (

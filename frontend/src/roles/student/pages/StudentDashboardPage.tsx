@@ -4,11 +4,12 @@ import { Link } from 'react-router-dom';
 import { Flame, ArrowRight, Play, Clock, BookOpen, AlertTriangle, RotateCcw, Trophy, ChevronRight, CalendarDays, Target, Layers } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
-import { Badge, Button, Card, ProgressBar, MiniBars, Sparkline, Heatmap, Avatar, AvatarGroup } from '@/shared/components/ui';
+import { Badge, Button, Card, LoadErrorBanner, ProgressBar, MiniBars, Sparkline, Heatmap, Avatar, AvatarGroup } from '@/shared/components/ui';
 import { Stagger, CountUp, Reveal } from '@/shared/components/motion';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { MISTAKE_CAUSE_LABEL } from '@/shared/constants/student';
-import { useAchievements, useAttempts, useLeaderboard, usePath, useProgress, useReviewDue, useTests } from '@/shared/api/learner';
+import { useAchievements, useAttempts, useLeaderboard, usePath, useProgress, useReviewDue, useTests, useToday } from '@/shared/api/learner';
+import { GoalPaceCard, TodayPlanCard } from '@/roles/student/components/TodayPlan';
 import { cn, formatNumber } from '@/shared/utils';
 import { VipBadge } from '@/shared/components/vip/VipBadge';
 import { appLocale } from '@/shared/i18n';
@@ -25,13 +26,19 @@ export const StudentDashboardPage: React.FC = () => {
   useDocumentTitle('Tổng quan');
   const user = useAuthStore((s) => s.user);
   const now = Date.now();
-  const { data: due } = useReviewDue();
-  const { data: path } = usePath();
-  const { data: progress } = useProgress();
+  const dueQ = useReviewDue();
+  const pathQ = usePath();
+  const progressQ = useProgress();
+  const { data: due } = dueQ;
+  const { data: path } = pathQ;
+  const { data: progress } = progressQ;
   const { data: achievements = [] } = useAchievements();
   const { data: board } = useLeaderboard('week');
   const { data: allTests = [] } = useTests();
   const { data: fullHistory } = useAttempts({ mode: 'FULL', pageSize: 20 });
+  const todayQ = useToday();
+  const { data: todayPlan, isLoading: todayLoading } = todayQ;
+  const failed = [dueQ, pathQ, progressQ, todayQ].filter((q) => q.isError);
   const dueMistakes = due?.mistakes ?? [];
   const dueVocab = due?.words ?? [];
   const dueTotal = due?.totalDue ?? dueMistakes.length + dueVocab.length;
@@ -57,6 +64,7 @@ export const StudentDashboardPage: React.FC = () => {
 
   return (
     <div className="space-y-10">
+      <LoadErrorBanner errors={failed.map((q) => q.error)} onRetry={() => failed.forEach((q) => void q.refetch())} />
       {/* ===== Chào + số liệu hôm nay (một dải, không hộp màu) ===== */}
       <section className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-8 items-end animate-fade-up">
         <div className="space-y-4">
@@ -112,6 +120,12 @@ export const StudentDashboardPage: React.FC = () => {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* ===== Kế hoạch hôm nay (tự sinh) + tiến độ tới mục tiêu ===== */}
+      <section className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-6">
+        <TodayPlanCard data={todayPlan} loading={todayLoading} />
+        <GoalPaceCard pace={todayPlan?.pace} />
       </section>
 
       {/* ===== Tiếp tục học (khối nhấn duy nhất) + điểm thi thử ===== */}
@@ -361,8 +375,8 @@ export const StudentDashboardPage: React.FC = () => {
               <span className="text-sm font-semibold text-slate-700">{peers.length ? `${board?.entries.length ?? 0} người có điểm tuần này` : 'Chưa có ai ghi điểm tuần này'}</span>
             </div>
             <ul className="mt-5 space-y-2.5">
-              {peers.slice(0, 3).map((p) => (
-                <li key={p.name} className="flex items-center gap-3 text-sm">
+              {peers.slice(0, 3).map((p, i) => (
+                <li key={`${i}-${p.name}`} className="flex items-center gap-3 text-sm">
                   <Avatar name={p.name} src={p.avatarUrl} size="xs" />
                   <span className="flex-1 truncate text-slate-700">{p.name}</span>
                   <span className="text-xs text-slate-500">{p.target}</span>

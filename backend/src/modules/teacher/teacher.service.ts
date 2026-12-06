@@ -8,6 +8,8 @@ import { forbidden, notFound, type AuthUser } from '../../core/http';
 import { iso, num, ymd } from '../../core/dto';
 import { aggregateStudents, classGradient, classMetrics, marksOf, rateOf, riskLevel, round1, syncRiskCache } from '../../core/metrics';
 import { courseOfClass, memberCode, trackOfClass } from '../catalog/class-track';
+import { fillJoinCodes } from '../catalog/class-track';
+import { streakOf } from '../learner/motivation';
 
 // ---------------- Quyền sở hữu ----------------
 
@@ -106,6 +108,7 @@ export const recomputeRisk = (classId: string) => syncRiskCache([classId]);
 /** ClassRoom (kèm số liệu thật) cho danh sách lớp. */
 export async function toClassRooms(classes: (Class & { teacher: Pick<User, 'fullName'>; course?: Parameters<typeof courseOfClass>[0]['course'] })[]) {
   if (!classes.length) return [];
+  await fillJoinCodes(classes); // lớp chưa có mã mời → cấp ngay để giáo viên gửi cho học viên
   const metrics = await classMetrics(classes);
   // tiến độ khoá học trung bình của học viên trong lớp (lớp nằm trong khoá)
   const courseIds = [...new Set(classes.map((c) => c.courseId).filter((x): x is string => !!x))];
@@ -123,6 +126,8 @@ export async function toClassRooms(classes: (Class & { teacher: Pick<User, 'full
       id: c.id,
       name: c.name,
       code: c.code,
+      /** Mã mời học viên nhập để vào lớp (ngẫu nhiên, đổi được — khác mã lớp T203A1…) */
+      inviteCode: c.joinCode ?? '',
       examType: c.examType,
       track: trackOfClass(c),
       course: courseOfClass(c),
@@ -175,7 +180,7 @@ export async function toClassStudents(classIds: string[], _examType?: 'TOEIC' | 
         avgScore: v.avgScore ?? 0,
         completion: rateOf(v.completion), // null = chưa có bài nào đến hạn
         attendanceRate: rateOf(v.attendance),
-        streak: user.streakCurrent,
+        streak: streakOf(user),
         lastActive: user.lastActiveAt?.toISOString() ?? null,
         status: v.risk,
         classIds: v.classIds,
@@ -241,11 +246,15 @@ export async function toAssignments(rows: AssignmentWithClass[]) {
 type SubmissionRow = AssignmentSubmission & {
   student: Pick<User, 'id' | 'fullName' | 'avatarUrl'>;
   assignment: Pick<Assignment, 'id' | 'title' | 'type' | 'maxScore' | 'classId'>;
-  gradingSubmissions?: { criteriaScores: Prisma.JsonValue; isFinal: boolean; gradedAt: Date }[];
+  gradingSubmissions?: { criteriaScores: Prisma.JsonValue; isFinal: boolean; gradedAt: Date; reviewStatus?: string | null; feedback?: string | null }[];
 };
 
 export function toSubmission(s: SubmissionRow) {
-  const finalGrading = s.gradingSubmissions?.find((g) => g.isFinal) ?? s.gradingSubmissions?.[0];
+  // bản chính thức + bản nháp mới hơn (bàn chấm mở bản nháp); điểm/trạng thái lấy theo bản chính thức
+  const fin = s.gradingSubmissions?.find((g) => g.isFinal);
+  const last = s.gradingSubmissions?.[0];
+  const draft = last && !last.isFinal && (!fin || last.gradedAt > fin.gradedAt) ? last : undefined;
+  const finalGrading = draft ?? fin;
   return {
     id: s.id,
     assignmentId: s.assignmentId,
@@ -262,16 +271,20 @@ export function toSubmission(s: SubmissionRow) {
     type: s.assignment.type,
     content: s.content ?? undefined,
     audioUrl: s.audioUrl ?? undefined,
-    feedback: s.feedback ?? undefined,
+    // đang mở bản nháp → nhận xét của bản nháp (bản đã trả nằm ở submission.feedback)
+    feedback: (draft ? draft.feedback : s.feedback) ?? undefined,
     criteriaScores: (finalGrading?.criteriaScores as Record<string, number> | undefined) ?? undefined,
-    draft: finalGrading && !finalGrading.isFinal ? true : undefined,
+    draft: draft ? true : undefined,
+    late: s.isLate || s.status === 'LATE' || undefined,
+    /** đã kiểm định → khoá chấm lại (điểm do trưởng bộ môn quyết định) */
+    locked: fin?.reviewStatus === 'AGREED' || fin?.reviewStatus === 'ADJUSTED' ? ('REVIEWED' as const) : undefined,
   };
 }
 
 export const submissionInclude = {
   student: { select: { id: true, fullName: true, avatarUrl: true } },
   assignment: { select: { id: true, title: true, type: true, maxScore: true, classId: true } },
-  gradingSubmissions: { where: { graderType: 'TEACHER' }, orderBy: { gradedAt: 'desc' }, select: { criteriaScores: true, isFinal: true, gradedAt: true } },
+  gradingSubmissions: { where: { graderType: 'TEACHER' }, orderBy: { gradedAt: 'desc' }, select: { criteriaScores: true, isFinal: true, gradedAt: true, reviewStatus: true, feedback: true } },
 } satisfies Prisma.AssignmentSubmissionInclude;
 
 /** Gửi thông báo cho danh sách học viên. */
