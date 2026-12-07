@@ -947,6 +947,9 @@ teacherRouter.post(
     if (r.target.kind === 'LESSON' && c.courseId && r.targetId !== c.courseId) throw badRequest('Chỉ giao được bài giảng thuộc khoá học của lớp', 'COURSE_MISMATCH');
     if (r.target.kind === 'FLASHCARD' && c.courseId && r.targetId !== c.courseId) throw badRequest('Chỉ giao được flashcard thuộc khoá học của lớp', 'COURSE_MISMATCH');
     const students = await activeStudentIds(c.id);
+    // giờ mở < 90 giây tới (máy giáo viên lệch giờ / hẹn "1 phút nữa") → mở ngay: bộ hẹn giờ chỉ quét bài có open_at > created_at + 1 phút (dư 30 giây cho độ trễ ghi DB)
+    const openAt = b.openAt ? new Date(b.openAt) : b.status === 'OPEN' ? new Date() : null;
+    if (openAt && openAt.getTime() > Date.now() && openAt.getTime() - Date.now() < 90_000) openAt.setTime(Date.now());
     const a = await prisma.$transaction(async (tx) => {
       const created = await tx.assignment.create({
         data: {
@@ -957,7 +960,7 @@ teacherRouter.post(
           targetId: r.targetId || null,
           targetConfig: r.target as Prisma.InputJsonObject,
           note: b.note,
-          openAt: b.openAt ? new Date(b.openAt) : b.status === 'OPEN' ? new Date() : null,
+          openAt,
           dueAt: b.dueDate ? new Date(b.dueDate) : null,
           allowLate: b.allowLate ?? true,
           maxScore: b.maxScore ?? r.maxScore,
