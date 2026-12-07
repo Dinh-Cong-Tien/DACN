@@ -301,6 +301,9 @@ export interface GoalPlanDto {
   target: number;
   targetLabel: string;
   targetDate: string;
+  startScore: number;
+  /** trình độ xuất phát lấy từ: mục tiêu · đề full gần nhất · điểm dự đoán · mức nền */
+  startSource: 'GOAL' | 'FULL' | 'PREDICTED' | 'DEFAULT';
 }
 /** Tóm tắt lúc đặt mục tiêu (PUT /learner/goal) */
 export interface GoalPlanSummary {
@@ -318,7 +321,7 @@ export interface TodayDto {
   restDay: boolean;
   minutesGoal: number;
   /** phút hôm nay: GOAL = bù/giảm để về đích đúng ngày thi · BALANCE = cân đối 7 ngày quanh phút/ngày; null = chưa đặt mục tiêu */
-  budget: { mode: 'GOAL' | 'BALANCE'; base: number; minutes: number; delta: number; reason: string | null; balance?: number; plan?: GoalPlanDto } | null;
+  budget: { mode: 'GOAL' | 'BALANCE'; base: number; minutes: number; delta: number; reason: string | null; balance?: number; plan?: GoalPlanDto; missing?: ('TARGET_DATE' | 'TARGET')[] } | null;
   minutesDone: number;
   tasks: TodayTask[];
   extra: TodayTask[];

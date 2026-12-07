@@ -156,6 +156,21 @@ export const TodayPlanCard: React.FC<{ data?: TodayDto; loading?: boolean }> = (
       </span>
 
       {budget?.mode === 'GOAL' && budget.plan && <GoalTrack p={budget.plan} reason={budget.reason} />}
+      {/* chưa có mục tiêu / thiếu ngày thi → chưa lập được kế hoạch về đích */}
+      {(!budget || budget.missing?.length) && (
+        <Link to="/onboarding/goal" className="mt-3 flex items-start gap-2.5 rounded-xl border border-dashed border-indigo-400/60 bg-indigo-500/5 px-3 py-2.5 text-[12px] text-slate-700 hover:border-indigo-500">
+          <Target className="mt-0.5 h-4 w-4 shrink-0 text-indigo-600" />
+          <span className="min-w-0 flex-1">
+            <b className="text-slate-900">{!budget ? 'Đặt mục tiêu để có kế hoạch về đích' : 'Chọn ngày thi để kế hoạch bám theo mục tiêu'}</b>
+            <span className="block text-slate-500">
+              {!budget
+                ? 'Chọn kỳ thi, điểm mục tiêu và ngày thi — hệ thống chia khối lượng học cho từng buổi, mỗi ngày tự bù khi bạn học thiếu và giảm khi học vượt.'
+                : 'Có ngày thi, hệ thống tính số giờ cần học và chia đều cho các buổi còn lại, cập nhật lại mỗi ngày theo thời gian học thật.'}
+            </span>
+          </span>
+          <ArrowRight className="mt-0.5 h-4 w-4 shrink-0 text-indigo-600" />
+        </Link>
+      )}
 
       {/* Mục tiêu tuần + chuỗi ngày học */}
       <div className="mt-3 grid gap-2 sm:grid-cols-2">

@@ -104,17 +104,33 @@ export async function buildToday(userId: string) {
   const dowOf = (ymd: string) => ((new Date(`${ymd}T00:00:00Z`).getUTCDay() + 6) % 7) + 1;
   const isStudyDay = (ymd: string) => !goal?.studyDays?.length || goal.studyDays.includes(dowOf(ymd));
   const restDay = !isStudyDay(today);
+  const insights = await buildInsights(userId, { cardsDue: 0, mistakesOpen: 0, weekMinutes: 0, dailyGoal: 0, target: null });
   // ---- Ngân sách phút hôm nay
   //  GOAL    (có điểm mục tiêu + ngày thi + trình độ xuất phát): bù / giảm để về đích đúng ngày thi (goal-plan.ts)
   //  BALANCE (thiếu một trong ba): cân đối theo 7 ngày qua quanh mục tiêu phút/ngày (pace.ts → adaptiveBudget)
-  type Budget = { mode: 'GOAL' | 'BALANCE'; base: number; minutes: number; delta: number; reason: string | null; balance?: number; plan?: GoalPlan & { target: number; targetLabel: string; targetDate: string } };
+  type Budget = {
+    mode: 'GOAL' | 'BALANCE';
+    base: number;
+    minutes: number;
+    delta: number;
+    reason: string | null;
+    balance?: number;
+    plan?: GoalPlan & { target: number; targetLabel: string; targetDate: string; startScore: number; startSource: 'GOAL' | 'FULL' | 'PREDICTED' | 'DEFAULT' };
+    /** thiếu gì để lập kế hoạch về đích (BALANCE): ngày thi / điểm mục tiêu */
+    missing?: ('TARGET_DATE' | 'TARGET')[];
+  };
   let budget: Budget | null = null;
   if (goal) {
     const exam0: 'TOEIC' | 'VSTEP' = goal.examType === 'VSTEP' ? 'VSTEP' : 'TOEIC';
     const tgt = exam0 === 'TOEIC' ? goal.targetScore ?? null : goal.targetLevel ? VSTEP_MIN[goal.targetLevel] ?? null : null;
-    const startScore = levelToScore(exam0, goal.currentLevel);
+    // trình độ xuất phát: lưu ở mục tiêu → đề full gần nhất TRƯỚC ngày đặt mục tiêu → điểm dự đoán → mức nền (TOEIC 300 / VSTEP A2)
+    const fullBefore = fulls.filter((f) => f.test?.examType === exam0 && f.submittedAt && f.submittedAt < goal.createdAt && (f.correctCount ?? 0) >= f.totalCount * 0.1).at(-1);
+    const predicted0 = exam0 === 'TOEIC' ? insights.toeic?.total ?? null : insights.vstep?.total ?? null;
+    const fromGoal = levelToScore(exam0, goal.currentLevel);
+    const [startScore, startSource]: [number, 'GOAL' | 'FULL' | 'PREDICTED' | 'DEFAULT'] =
+      fromGoal !== null ? [fromGoal, 'GOAL'] : fullBefore ? [Number(fullBefore.scoreTotal), 'FULL'] : predicted0 !== null ? [predicted0, 'PREDICTED'] : [exam0 === 'TOEIC' ? 300 : 3, 'DEFAULT'];
     const targetDate = goal.targetDate ? goal.targetDate.toISOString().slice(0, 10) : null;
-    if (tgt !== null && startScore !== null && targetDate) {
+    if (tgt !== null && targetDate) {
       // điểm thật = đề full cùng kỳ thi nộp SAU ngày đặt mục tiêu (bỏ bài nộp gần như trắng)
       const measuredRow = fulls.filter((f) => f.test?.examType === exam0 && f.submittedAt && f.submittedAt >= goal.createdAt && (f.correctCount ?? 0) >= f.totalCount * 0.1).at(-1);
       const input = { exam: exam0, base: baseMinutes, start: startScore, measured: measuredRow ? Number(measuredRow.scoreTotal) : null, target: tgt, studyDays: goal.studyDays ?? [], startDate: vnDateStr(goal.createdAt), today, targetDate, doneMinutes: doneSinceGoal };
@@ -125,8 +141,12 @@ export async function buildToday(userId: string) {
         base: baseMinutes,
         minutes,
         delta: minutes - baseMinutes,
-        reason: goalPlanReason(plan, input, restDay),
-        plan: { ...plan, target: tgt, targetLabel: exam0 === 'TOEIC' ? `TOEIC ${tgt}` : `VSTEP ${goal.targetLevel}`, targetDate },
+        reason:
+          goalPlanReason(plan, input, restDay) +
+          (startSource === 'GOAL' || plan.source === 'SCORE'
+            ? ''
+            : ` Trình độ xuất phát tạm tính ${startScore} (${startSource === 'FULL' ? 'đề full gần nhất' : startSource === 'PREDICTED' ? 'điểm dự đoán từ bài luyện' : 'mức nền — làm 1 đề full để kế hoạch chính xác hơn'}).`),
+        plan: { ...plan, target: tgt, targetLabel: exam0 === 'TOEIC' ? `TOEIC ${tgt}` : `VSTEP ${goal.targetLevel}`, targetDate, startScore, startSource },
       };
     } else {
       const from = vnDateStr(goal.createdAt);
@@ -138,7 +158,8 @@ export async function buildToday(userId: string) {
         past.push({ date: d, planned: isStudyDay(d), minutes: byDate.get(d) ?? 0 });
       }
       const b: AdaptiveBudget = adaptiveBudget(baseMinutes, past, !restDay);
-      budget = { mode: 'BALANCE', base: b.base, minutes: b.minutes, delta: b.delta, reason: b.reason, balance: b.balance };
+      const missing: ('TARGET_DATE' | 'TARGET')[] = [...(targetDate ? [] : ['TARGET_DATE' as const]), ...(tgt === null ? ['TARGET' as const] : [])];
+      budget = { mode: 'BALANCE', base: b.base, minutes: b.minutes, delta: b.delta, reason: b.reason, balance: b.balance, missing };
     }
   }
   const minutesGoal = budget?.minutes ?? baseMinutes;
@@ -295,7 +316,6 @@ export async function buildToday(userId: string) {
   const extra = tasks.filter((t) => !picked.includes(t) && !t.done);
 
   // ---- Tiến độ tới mục tiêu
-  const insights = await buildInsights(userId, { cardsDue: 0, mistakesOpen: 0, weekMinutes: 0, dailyGoal: 0, target: null });
   const target = !goal ? null : exam === 'TOEIC' ? goal.targetScore ?? null : goal.targetLevel ? VSTEP_MIN[goal.targetLevel] ?? null : null;
   const recent = examFulls.at(-1);
   const recentOk = recent?.submittedAt && Date.now() - recent.submittedAt.getTime() <= 30 * DAY;
