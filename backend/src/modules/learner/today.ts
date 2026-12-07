@@ -7,21 +7,24 @@
  *   2. SESSION  — buổi học hôm nay của khoá đang học (hoặc học bù buổi đã lỡ)
  *   3. WEAK     — luyện 15 câu phần yếu nhất 30 ngày (đúng kỳ thi mục tiêu)
  *   4. MISTAKES — làm lại câu sai khi tồn ≥ 5
- *   5. PATH     — nhiệm vụ kế tiếp của lộ trình (nếu chưa trùng các mục trên)
+ *   5. PATH     — các bước kế tiếp của lộ trình ĐÚNG THỨ TỰ (tới khi đủ ngân sách, tối đa 6) — xếp ngay sau ôn thẻ / buổi học,
+ *                 trước các nhiệm vụ bổ trợ (3, 4); bước ôn lỗi sai / thi thử của lộ trình thay cho 4 / 6
  *   6. TEST     — đề full khi ≥ 14 ngày chưa làm (tuỳ chọn, không tính vào ngân sách)
+ * Ngân sách phút hôm nay tự cân đối (pace.ts → adaptiveBudget): 7 ngày qua học thiếu thì bù dần, học dư thì giảm.
  * Ngày nghỉ (không thuộc studyDays): chỉ giữ ôn thẻ đến hạn.
  * "Đã xong" tính từ dữ liệu thật trong ngày (giờ VN): câu trả lời theo Part, thẻ đã ôn, câu sai đã giải, bài học hoàn thành, đề full nộp.
  */
 import { Router } from 'express';
 import { prisma } from '../../lib/prisma';
 import { handler, me } from '../../core/http';
-import { goalFromSettings, partToFe, vnDate, vnDateStr, vnWeekStart } from './learner.shared';
+import { addDays, goalFromSettings, partToFe, vnDate, vnDateStr, vnWeekStart } from './learner.shared';
 import { liveStreak } from './motivation';
 import { buildPlan } from './study-plan';
 import { dueCourseCards } from './course-cards';
 import { buildInsights } from './insights';
-import { computePace, fitBudget, VSTEP_MIN, type Pace } from './pace';
+import { adaptiveBudget, computePace, fitBudget, VSTEP_MIN, type AdaptiveBudget, type BudgetDay, type Pace } from './pace';
 import { replanPath, syncPathProgress } from './path-sync';
+import { goalPlan, goalPlanReason, levelToScore, type GoalPlan } from './goal-plan';
 import { srsDueWhere } from './learner.shared';
 
 export type TodayTaskKind = 'REVIEW' | 'SESSION' | 'WEAK' | 'MISTAKES' | 'PATH' | 'TEST';
@@ -50,10 +53,16 @@ export async function buildToday(userId: string) {
   const since30 = new Date(Date.now() - 30 * DAY);
   await syncPathProgress(userId).catch(() => undefined);
   await replanPath(userId).catch(() => undefined);
-  const [goal, user, act, srsDue, courseDue, mistakesOpen, resolvedToday, partRows, todayRows, fulls, enrolls, path] = await Promise.all([
+  const [goal, user, act, pastActs, doneSinceGoal, srsDue, courseDue, mistakesOpen, resolvedToday, partRows, todayRows, fulls, enrolls, path] = await Promise.all([
     prisma.learningGoal.findFirst({ where: { userId, isActive: true } }),
     prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true, streakCurrent: true, lastStudyDate: true } }),
     prisma.dailyActivity.findUnique({ where: { userId_activityDate: { userId, activityDate: vnDate() } } }),
+    // 7 ngày trước hôm nay — cân đối phút học (học thiếu thì bù, học dư thì giảm)
+    prisma.dailyActivity.findMany({ where: { userId, activityDate: { gte: addDays(vnDate(), -7), lt: vnDate() } }, select: { activityDate: true, minutes: true } }),
+    // tổng phút học thật từ ngày đặt mục tiêu tới hết hôm qua (kế hoạch về đích)
+    prisma.learningGoal
+      .findFirst({ where: { userId, isActive: true }, select: { createdAt: true } })
+      .then((g) => (g ? prisma.dailyActivity.aggregate({ where: { userId, activityDate: { gte: vnDate(g.createdAt), lt: vnDate() } }, _sum: { minutes: true } }).then((a) => a._sum.minutes ?? 0) : 0)),
     prisma.srsCard.count({ where: srsDueWhere(userId) }),
     dueCourseCards(userId),
     prisma.mistakeEntry.count({ where: { userId, isResolved: false } }),
@@ -80,9 +89,10 @@ export async function buildToday(userId: string) {
     prisma.examAttempt.findMany({
       where: { userId, mode: 'FULL', status: 'COMPLETED', scoreTotal: { not: null } },
       select: { submittedAt: true, scoreTotal: true, correctCount: true, totalCount: true, test: { select: { examType: true } } },
-      orderBy: { submittedAt: 'asc' },
+      // 30 đề MỚI NHẤT (desc + take) rồi đảo lại tăng dần — asc + take lấy nhầm 30 đề cũ nhất khi học viên làm > 30 đề
+      orderBy: { submittedAt: 'desc' },
       take: 30,
-    }),
+    }).then((r) => r.reverse()),
     prisma.courseEnrollment.findMany({ where: { userId, completedAt: null, course: { deletedAt: null } }, select: { courseId: true }, orderBy: { updatedAt: 'desc' }, take: 2 }),
     // mục chưa xong + mục xong HÔM NAY (hiện "đã xong" trong kế hoạch hôm nay)
     prisma.learningPath.findFirst({ where: { userId, isActive: true }, include: { learningPathItemPaths: { where: { OR: [{ status: { not: 'COMPLETED' } }, { completedAt: { gte: start } }] }, orderBy: [{ phase: 'asc' }, { orderIndex: 'asc' }] } } }),
@@ -90,9 +100,48 @@ export async function buildToday(userId: string) {
 
   const exam: 'TOEIC' | 'VSTEP' = goal?.examType === 'VSTEP' ? 'VSTEP' : 'TOEIC';
   // cùng nguồn với resolveDailyGoal (mục tiêu học → cài đặt → 20)
-  const minutesGoal = goal?.minutesPerDay || goalFromSettings(user.settings);
-  const dow = ((new Date(`${today}T00:00:00Z`).getUTCDay() + 6) % 7) + 1;
-  const restDay = !!goal?.studyDays?.length && !goal.studyDays.includes(dow);
+  const baseMinutes = goal?.minutesPerDay || goalFromSettings(user.settings);
+  const dowOf = (ymd: string) => ((new Date(`${ymd}T00:00:00Z`).getUTCDay() + 6) % 7) + 1;
+  const isStudyDay = (ymd: string) => !goal?.studyDays?.length || goal.studyDays.includes(dowOf(ymd));
+  const restDay = !isStudyDay(today);
+  // ---- Ngân sách phút hôm nay
+  //  GOAL    (có điểm mục tiêu + ngày thi + trình độ xuất phát): bù / giảm để về đích đúng ngày thi (goal-plan.ts)
+  //  BALANCE (thiếu một trong ba): cân đối theo 7 ngày qua quanh mục tiêu phút/ngày (pace.ts → adaptiveBudget)
+  type Budget = { mode: 'GOAL' | 'BALANCE'; base: number; minutes: number; delta: number; reason: string | null; balance?: number; plan?: GoalPlan & { target: number; targetLabel: string; targetDate: string } };
+  let budget: Budget | null = null;
+  if (goal) {
+    const exam0: 'TOEIC' | 'VSTEP' = goal.examType === 'VSTEP' ? 'VSTEP' : 'TOEIC';
+    const tgt = exam0 === 'TOEIC' ? goal.targetScore ?? null : goal.targetLevel ? VSTEP_MIN[goal.targetLevel] ?? null : null;
+    const startScore = levelToScore(exam0, goal.currentLevel);
+    const targetDate = goal.targetDate ? goal.targetDate.toISOString().slice(0, 10) : null;
+    if (tgt !== null && startScore !== null && targetDate) {
+      // điểm thật = đề full cùng kỳ thi nộp SAU ngày đặt mục tiêu (bỏ bài nộp gần như trắng)
+      const measuredRow = fulls.filter((f) => f.test?.examType === exam0 && f.submittedAt && f.submittedAt >= goal.createdAt && (f.correctCount ?? 0) >= f.totalCount * 0.1).at(-1);
+      const input = { exam: exam0, base: baseMinutes, start: startScore, measured: measuredRow ? Number(measuredRow.scoreTotal) : null, target: tgt, studyDays: goal.studyDays ?? [], startDate: vnDateStr(goal.createdAt), today, targetDate, doneMinutes: doneSinceGoal };
+      const plan = goalPlan(input);
+      const minutes = restDay ? baseMinutes : plan.minutes;
+      budget = {
+        mode: 'GOAL',
+        base: baseMinutes,
+        minutes,
+        delta: minutes - baseMinutes,
+        reason: goalPlanReason(plan, input, restDay),
+        plan: { ...plan, target: tgt, targetLabel: exam0 === 'TOEIC' ? `TOEIC ${tgt}` : `VSTEP ${goal.targetLevel}`, targetDate },
+      };
+    } else {
+      const from = vnDateStr(goal.createdAt);
+      const byDate = new Map(pastActs.map((a) => [a.activityDate.toISOString().slice(0, 10), a.minutes]));
+      const past: BudgetDay[] = [];
+      for (let k = 7; k >= 1; k--) {
+        const d = addDays(vnDate(), -k).toISOString().slice(0, 10);
+        if (d < from) continue;
+        past.push({ date: d, planned: isStudyDay(d), minutes: byDate.get(d) ?? 0 });
+      }
+      const b: AdaptiveBudget = adaptiveBudget(baseMinutes, past, !restDay);
+      budget = { mode: 'BALANCE', base: b.base, minutes: b.minutes, delta: b.delta, reason: b.reason, balance: b.balance };
+    }
+  }
+  const minutesGoal = budget?.minutes ?? baseMinutes;
   const answeredToday = new Map<string, number>();
   for (const r of todayRows) answeredToday.set(partToFe(r.part as never), (answeredToday.get(partToFe(r.part as never)) ?? 0) + Number(r.total));
 
@@ -174,23 +223,61 @@ export async function buildToday(userId: string) {
       done: resolvedToday >= 5 || mistakesOpen === 0,
     });
 
-  // 5. Nhiệm vụ lộ trình
-  // mục đã xong HÔM NAY hiện là "đã xong"; chưa có thì mục kế tiếp (bỏ qua đề thi / ôn lỗi sai — đã có việc riêng ở trên)
-  const SKIP = ['MOCK_TEST', 'REVIEW'];
+  // 5. Nhiệm vụ lộ trình — ĐÚNG THỨ TỰ lộ trình: mục đã xong hôm nay + các mục kế tiếp tới khi đủ ngân sách phút (tối đa 6 mục mới).
+  // Lộ trình chỉ tiến tuần tự (mục sau tính từ mốc xong của mục trước) nên không bỏ qua loại mục nào: ôn lỗi sai / đề thi của lộ trình
+  // thay cho nhiệm vụ "Làm lại câu sai" / "Đề full" chung.
   const pItems = path?.learningPathItemPaths ?? [];
-  const next = pItems.find((i) => i.status === 'COMPLETED' && !SKIP.includes(i.itemType)) ?? pItems.find((i) => i.status !== 'COMPLETED' && !SKIP.includes(i.itemType));
-  if (next && !tasks.some((t) => t.title.includes(next.title))) {
-    const cfg = (next.refConfig ?? {}) as { courseSlug?: string; parts?: string[] };
-    const to = next.itemType === 'LESSON' ? `/app/courses/${cfg.courseSlug ?? ''}/lessons/${next.refId}` : next.itemType === 'PRACTICE' ? practiceUrl(cfg.parts?.[0] ?? 'PART_5') : next.itemType === 'VOCAB' && next.refId ? `/app/vocabulary/flashcards/${next.refId}` : '/app/learning-path';
-    tasks.push({ id: `path-${next.id}`, kind: 'PATH', title: next.title, detail: next.status === 'COMPLETED' ? 'Đã xong hôm nay · lộ trình' : `Lộ trình · chặng ${next.phase}`, reason: 'Nhiệm vụ kế tiếp trong lộ trình của bạn.', minutes: next.durationMin, to, done: next.status === 'COMPLETED' });
+  const pathTasks: TodayTask[] = [];
+  const linkOf = (it: (typeof pItems)[number]) => {
+    const cfg = (it.refConfig ?? {}) as { courseSlug?: string; parts?: string[]; slug?: string; link?: string };
+    if (it.itemType === 'LESSON') return `/app/courses/${cfg.courseSlug ?? ''}/lessons/${it.refId}`;
+    if (it.itemType === 'PRACTICE') return practiceUrl(cfg.parts?.[0] ?? 'PART_5');
+    if (it.itemType === 'VOCAB') return it.refId ? `/app/vocabulary/flashcards/${it.refId}` : '/app/vocabulary';
+    if (it.itemType === 'MOCK_TEST') return `/app/mock-tests/${cfg.slug ?? it.refId}`;
+    if (it.itemType === 'GRAMMAR') return `/app/grammar/${cfg.slug ?? ''}`;
+    return cfg.link ?? '/app/mistakes';
+  };
+  let pathMin = tasks.filter((t) => !t.done && !t.optional).reduce((a, t) => a + t.minutes, 0);
+  let step = 0;
+  for (const it of pItems) {
+    const done = it.status === 'COMPLETED';
+    if (!done) {
+      // lấp đủ phút hôm nay (đã bù/giảm theo kế hoạch về đích) — tối đa 6 bước để danh sách gọn
+      if (step >= 6 || (step > 0 && pathMin + it.durationMin > minutesGoal * 1.2)) break;
+      step++;
+      pathMin += it.durationMin;
+    }
+    const cfg = (it.refConfig ?? {}) as { reason?: string };
+    const why = cfg.reason && cfg.reason !== 'WEAK' ? ` (${cfg.reason})` : cfg.reason === 'WEAK' ? ' — thêm vì tuần qua phần này còn yếu' : '';
+    // bài học lộ trình trùng buổi học khoá đang hiện → không lặp
+    if (tasks.some((t) => t.kind === 'SESSION' && t.to === linkOf(it))) continue;
+    pathTasks.push({
+      id: `path-${it.id}`,
+      kind: 'PATH',
+      title: it.title,
+      detail: done ? `Đã xong hôm nay · lộ trình chặng ${it.phase}` : `Lộ trình · chặng ${it.phase} · ${step === 1 ? 'bước tiếp theo' : 'làm sau bước trên'}`,
+      reason: step <= 1 ? `Bước kế tiếp trong lộ trình của bạn${why}. Lộ trình mở khoá tuần tự — xong bước này mới tính bước sau.` : `Làm sau bước trước trong lộ trình${why}.`,
+      minutes: it.durationMin,
+      to: linkOf(it),
+      done,
+    });
   }
+  // lộ trình đang ở bước ôn lỗi sai / thi thử → bỏ nhiệm vụ chung trùng ý nghĩa
+  const pathHas = (t: string) => pItems.some((i) => i.status !== 'COMPLETED' && pathTasks.some((p) => p.id === `path-${i.id}`) && i.itemType === t);
+  // phần yếu trùng Part với bước lộ trình đang hiện → chỉ giữ bước lộ trình
+  const pathParts = new Set(pItems.filter((i) => pathTasks.some((p) => p.id === `path-${i.id}`)).map((i) => ((i.refConfig ?? {}) as { parts?: string[] }).parts?.[0]).filter(Boolean));
+  const extraTasks = tasks.filter((t) => !(t.kind === 'WEAK' && pathParts.has(t.id.replace(/^weak-/, ''))) && !(t.kind === 'MISTAKES' && pathHas('REVIEW')) && !(t.kind === 'TEST' && pathHas('MOCK_TEST')));
+  // thứ tự: ôn thẻ đến hạn (ngắn, làm trước) → buổi học khoá → lộ trình theo thứ tự → bổ trợ (phần yếu, câu sai)
+  const ordered = [...extraTasks.filter((t) => t.kind === 'REVIEW' || t.kind === 'SESSION'), ...pathTasks, ...extraTasks.filter((t) => t.kind === 'WEAK' || t.kind === 'MISTAKES')];
+  tasks.length = 0;
+  tasks.push(...ordered);
 
   // 6. Đề full định kỳ
   // bỏ bài nộp gần như trắng (< 10% câu đúng — dưới mức đoán bừa) để không làm lệch điểm hiện tại / xu hướng
   const examFulls = fulls.filter((f) => f.test?.examType === exam && f.submittedAt && (f.correctCount ?? 0) >= f.totalCount * 0.1);
   const lastFull = examFulls.at(-1)?.submittedAt ?? null;
   const daysSinceFull = lastFull ? Math.floor((Date.now() - lastFull.getTime()) / DAY) : null;
-  if (daysSinceFull === null || daysSinceFull >= 14 || lastFull! >= start)
+  if ((daysSinceFull === null || daysSinceFull >= 14 || lastFull! >= start) && !pathHas('MOCK_TEST'))
     tasks.push({
       id: 'test',
       kind: 'TEST',
@@ -231,7 +318,7 @@ export async function buildToday(userId: string) {
       current,
       history: examFulls.slice(-8).map((f) => ({ date: f.submittedAt!.toISOString().slice(0, 10), score: Number(f.scoreTotal) })),
       daysLeft: daysLeft !== null && daysLeft >= 0 ? daysLeft : null,
-      weeklyMinutes: minutesGoal * studyDaysN,
+      weeklyMinutes: baseMinutes * studyDaysN,
     }),
   };
 
@@ -246,7 +333,7 @@ export async function buildToday(userId: string) {
     restDay,
     week: {
       minutes: weekActs.reduce((a, d) => a + d.minutes, 0),
-      goalMinutes: minutesGoal * studyDaysN,
+      goalMinutes: baseMinutes * studyDaysN,
       activeDays: weekActs.filter((d) => d.minutes > 0).length,
       goalDays: studyDaysN,
     },
@@ -258,6 +345,8 @@ export async function buildToday(userId: string) {
       lastFrozen: settings.frozenDays?.at(-1) ?? null,
     },
     minutesGoal,
+    /** mục tiêu ban đầu + phần bù/giảm hôm nay (null = chưa đặt mục tiêu) */
+    budget,
     minutesDone: act?.minutes ?? 0,
     tasks: picked,
     extra,

@@ -55,7 +55,8 @@ export const StudentDashboardPage: React.FC = () => {
   const goalExam = user?.target?.examType ?? 'TOEIC';
   const lastFull = fullHistory?.items.find((a) => a.examType === goalExam && a.score != null);
   const activeDays = Object.values(HEATMAP_DATA).filter((m) => m > 0).length;
-  const goalMinutes = progress?.totals.dailyGoalMinutes ?? 20;
+  // phút hôm nay theo kế hoạch về đích (đã bù / giảm) — trùng con số trong Kế hoạch hôm nay
+  const goalMinutes = todayQ.data?.minutesGoal ?? progress?.totals.dailyGoalMinutes ?? 20;
   const daysLeft = user?.target?.examDate ? Math.max(0, Math.ceil((new Date(user.target.examDate).getTime() - now) / 86400000)) : null;
   const today = new Date().toLocaleDateString(appLocale(), { weekday: 'long', day: '2-digit', month: '2-digit' });
   const peers = (board?.entries ?? []).filter((p) => !p.isMe).slice(0, 5);

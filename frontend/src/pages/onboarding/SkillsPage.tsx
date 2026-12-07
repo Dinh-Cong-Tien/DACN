@@ -22,11 +22,11 @@ export const SkillsPage: React.FC = () => {
   return (
     <Card hard padding="lg" className="animate-scale-in">
       <div className="text-center space-y-3 mb-8">
-        <span className="sticker tilt-1">Bước 4 / 6</span>
+        <span className="sticker tilt-1">Bước 4 / 5</span>
         <h1 className="font-display text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">
           Tự đánh giá <span className="mark">4 kỹ năng</span>
         </h1>
-        <p className="text-sm text-slate-600 max-w-lg mx-auto">Cảm nhận của bạn sẽ được đối chiếu với bài test xếp lớp ở bước tiếp theo.</p>
+        <p className="text-sm text-slate-600 max-w-lg mx-auto">Hệ thống dùng tự đánh giá để ước lượng trình độ và quyết định phần nào luyện trước — lộ trình tự điều chỉnh theo kết quả học thật của bạn.</p>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-8 items-center">
@@ -73,8 +73,8 @@ export const SkillsPage: React.FC = () => {
         <Button variant="ghost" leftIcon={<ArrowLeft className="w-4 h-4" />} onClick={() => navigate('/onboarding/schedule')}>
           Quay lại
         </Button>
-        <Button size="lg" variant="gradient" rightIcon={<ArrowRight className="w-4 h-4" />} onClick={() => navigate('/onboarding/placement-test')}>
-          Làm bài xếp lớp
+        <Button size="lg" variant="gradient" rightIcon={<ArrowRight className="w-4 h-4" />} onClick={() => navigate('/onboarding/placement-result')}>
+          Xem lộ trình
         </Button>
       </div>
     </Card>

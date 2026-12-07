@@ -56,7 +56,7 @@ export const GoalPage: React.FC = () => {
   return (
     <Card hard padding="lg" className="animate-scale-in">
       <div className="text-center space-y-3 mb-8">
-        <span className="sticker tilt-1">Bước 1 / 6</span>
+        <span className="sticker tilt-1">Bước 1 / 5</span>
         <h1 className="font-display text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">
           Bạn đang hướng tới <span className="mark">kỳ thi nào</span>?
         </h1>

@@ -24,7 +24,7 @@ export const SchedulePage: React.FC = () => {
   return (
     <Card hard padding="lg" className="animate-scale-in">
       <div className="text-center space-y-3 mb-8">
-        <span className="sticker tilt-3">Bước 3 / 6</span>
+        <span className="sticker tilt-3">Bước 3 / 5</span>
         <h1 className="font-display text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">
           Mỗi ngày bạn học được <span className="mark-teal mark">bao lâu</span>?
         </h1>

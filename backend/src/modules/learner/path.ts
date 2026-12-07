@@ -7,7 +7,10 @@ import { prisma } from '../../lib/prisma';
 import { handler, me, notFound, parse } from '../../core/http';
 import { ymd } from '../../core/dto';
 import { refreshPathMeta, replanPath, syncPathProgress } from './path-sync';
-import { latestPlacement, type PlacementResult } from './placement';
+import { latestPlacement } from './placement';
+import { goalPlan, levelToScore, studyHoursNeeded } from './goal-plan';
+import { VSTEP_MIN } from './pace';
+import { vnDateStr } from './learner.shared';
 
 export const pathRouter = Router();
 
@@ -24,6 +27,8 @@ const goalBody = z
     preferredSlot: z.enum(['MORNING', 'AFTERNOON', 'EVENING']).nullable().optional(),
     /** lượt bài đầu vào (máy chủ chấm) → trình độ hiện tại + thứ tự phần yếu lấy từ máy chủ, không tin client */
     placementAttemptId: z.string().uuid().optional(),
+    /** tự đánh giá 1–5 (onboarding, không làm bài xếp lớp) → ước trình độ hiện tại + thứ tự phần cần luyện trước */
+    selfAssessment: z.object({ Listening: z.number().int().min(1).max(5), Reading: z.number().int().min(1).max(5), Writing: z.number().int().min(1).max(5).optional(), Speaking: z.number().int().min(1).max(5).optional() }).optional(),
   })
   // TOEIC đo bằng điểm 10–990, VSTEP đo bằng bậc — VSTEP kèm điểm kiểu TOEIC (vd 900) làm lộ trình tính sai mức
   .refine((g) => (g.examType === 'TOEIC' ? !!g.targetScore : !!g.targetLevel && g.targetScore == null), 'TOEIC cần điểm mục tiêu (10–990); VSTEP cần bậc mục tiêu (B1/B2/C1), không dùng điểm');
@@ -58,6 +63,8 @@ pathRouter.put(
     const placement = body.placementAttemptId ? await latestPlacement(userId, body.examType, body.placementAttemptId) : null;
     if (body.placementAttemptId && !placement) throw notFound('Kết quả bài đầu vào');
     if (placement) body.currentLevel = body.examType === 'VSTEP' ? (placement.level ?? String(placement.score)) : String(placement.score);
+    const seed: PathSeed | null = placement ? { source: 'PLACEMENT', parts: placement.parts, weakParts: placement.weakParts } : body.selfAssessment ? selfSeed(body.examType, body.selfAssessment) : null;
+    if (!placement && body.selfAssessment && !body.currentLevel) body.currentLevel = selfLevel(body.examType, body.selfAssessment);
     const goal = await prisma.$transaction(async (tx) => {
       await tx.learningGoal.updateMany({ where: { userId, isActive: true }, data: { isActive: false } });
       const g = await tx.learningGoal.create({
@@ -74,22 +81,64 @@ pathRouter.put(
           preferredSlot: body.preferredSlot ?? null,
         },
       });
-      await generatePath(tx, userId, g.id, body.examType, placement);
+      await generatePath(tx, userId, g.id, body.examType, seed);
       const u = await tx.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true } });
       await tx.user.update({ where: { id: userId }, data: { settings: { ...((u.settings ?? {}) as object), dailyGoalMinutes: body.minutesPerDay } as Prisma.InputJsonObject } });
       return g;
     });
-    return { goal: toGoal(goal), path: await pathOf(userId) };
+    return { goal: toGoal(goal), path: await pathOf(userId), plan: planOf(goal) };
   })
 );
+
+/** Nguồn sắp thứ tự lộ trình: bài xếp lớp (máy chủ chấm) hoặc tự đánh giá lúc onboarding */
+type PathSeed = { source: 'PLACEMENT' | 'SELF'; parts: { part: string; pct: number }[]; weakParts: string[] };
+type SelfRating = { Listening: number; Reading: number; Writing?: number; Speaking?: number };
+
+/** Tự đánh giá 1–5 → % "đúng" giả định theo phần: Nghe cho Part 1–4 / VSTEP Nghe; Đọc cho Part 5–7 / VSTEP Đọc.
+ *  Part 1–2 / Part 5 dễ hơn (+10%) để cùng mức tự đánh giá thì phần khó (Part 3–4, 6–7) được luyện trước. */
+export function selfSeed(exam: ExamType, r: SelfRating): PathSeed {
+  const base = (v: number) => v * 20 - 10; // 1→10% … 5→90%
+  const parts =
+    exam === 'TOEIC'
+      ? [
+          ['PART_1', r.Listening, 10], ['PART_2', r.Listening, 5], ['PART_3', r.Listening, 0], ['PART_4', r.Listening, 0],
+          ['PART_5', r.Reading, 10], ['PART_6', r.Reading, 5], ['PART_7', r.Reading, 0],
+        ]
+      : [['VSTEP_LISTENING', r.Listening, 0], ['VSTEP_READING', r.Reading, 0]];
+  const list = parts.map(([part, v, bonus]) => ({ part: part as string, pct: Math.min(95, base(v as number) + (bonus as number)) }));
+  return { source: 'SELF', parts: list, weakParts: [...list].sort((a, b) => a.pct - b.pct).map((p) => p.part) };
+}
+
+/** Trình độ ước lượng từ tự đánh giá (chỉ để hiển thị / làm mốc tới khi có đề full) */
+export function selfLevel(exam: ExamType, r: SelfRating): string {
+  const vals = [r.Listening, r.Reading, r.Writing, r.Speaking].filter((v): v is number => typeof v === 'number');
+  const avg = vals.reduce((a, b) => a + b, 0) / vals.length;
+  if (exam === 'VSTEP') return avg < 1.75 ? 'A2' : avg < 3 ? 'B1' : avg < 4.25 ? 'B2' : 'C1';
+  // TOEIC: Nghe + Đọc quyết định điểm (mỗi kỹ năng 5–495) — 1→~250 … 5→~850
+  const lr = (r.Listening + r.Reading) / 2;
+  return String(Math.round((100 + lr * 150) / 5) * 5);
+}
+
+/** Kế hoạch về đích lúc đặt mục tiêu: tổng giờ cần + phút/buổi cần để kịp ngày thi (null khi thiếu ngày thi / điểm) */
+function planOf(g: Prisma.LearningGoalGetPayload<object>) {
+  const exam = g.examType === 'VSTEP' ? 'VSTEP' : 'TOEIC';
+  const target = exam === 'TOEIC' ? g.targetScore ?? null : g.targetLevel ? VSTEP_MIN[g.targetLevel] ?? null : null;
+  const start = levelToScore(exam, g.currentLevel);
+  if (target === null || start === null) return null;
+  const hours = studyHoursNeeded(exam, start, target);
+  if (!g.targetDate) return { hours, neededPerDay: null, status: null, suggestDate: null, reachableScore: null, studyDays: null, cap: null };
+  const today = vnDateStr();
+  const p = goalPlan({ exam, base: g.minutesPerDay, start, measured: null, target, studyDays: g.studyDays, startDate: today, today, targetDate: g.targetDate.toISOString().slice(0, 10), doneMinutes: 0 });
+  return { hours, neededPerDay: p.neededPerDay, status: p.status, suggestDate: p.suggestDate, reachableScore: p.reachableScore, studyDays: p.studyDaysLeft, cap: p.cap };
+}
 
 type ItemSeed = { phase: 1 | 2 | 3; title: string; itemType: PathItemType; refId?: string; refConfig?: Prisma.InputJsonValue; skill?: SkillType; durationMin: number };
 
 /** Lộ trình theo quy tắc: Chặng 1 nền tảng · Chặng 2 luyện từng phần · Chặng 3 thi thử. Nội dung lấy từ dữ liệu đã PUBLISHED. */
-async function generatePath(tx: Prisma.TransactionClient, userId: string, goalId: string, examType: ExamType, placement?: PlacementResult | null) {
+async function generatePath(tx: Prisma.TransactionClient, userId: string, goalId: string, examType: ExamType, placement?: PathSeed | null) {
   // % đúng theo phần ở bài đầu vào (chưa có → 60 = trung tính): phần yếu luyện trước
   const pctOf = (fe: string) => placement?.parts.find((p) => p.part === fe)?.pct ?? 60;
-  const reasonOf = (fe: string) => (placement?.parts.find((p) => p.part === fe) ? { reason: `Bài đầu vào: đúng ${pctOf(fe)}%` } : {});
+  const reasonOf = (fe: string) => (!placement?.parts.find((p) => p.part === fe) ? {} : placement.source === 'SELF' ? { reason: 'Ưu tiên theo phần tự đánh giá' } : { reason: `Bài đầu vào: đúng ${pctOf(fe)}%` });
   const [course, vocab, tests] = await Promise.all([
     tx.course.findFirst({
       // khoá đúng kỳ thi (TOEIC / VSTEP) của lớp học viên đang học — 3 bài đầu; chưa vào lớp nào thì lộ trình không có bài học khoá
@@ -128,7 +177,7 @@ async function generatePath(tx: Prisma.TransactionClient, userId: string, goalId
       goalId,
       examType,
       version: prev + 1,
-      generatedBy: placement ? 'PLACEMENT' : 'ALGORITHM',
+      generatedBy: placement?.source === 'PLACEMENT' ? 'PLACEMENT' : placement ? 'SELF' : 'ALGORITHM',
       replannedAt: new Date(),
       milestones: MILESTONES as unknown as Prisma.InputJsonValue,
     },

@@ -5,11 +5,79 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, CalendarClock, Check, ChevronDown, Coffee, FileText, Flame, Info, ListChecks, Map as MapIcon, RotateCcw, Shield, Target, TrendingDown, TrendingUp } from 'lucide-react';
-import type { PaceStatus, TodayDto, TodayPace, TodayTask, TodayTaskKind } from '@/shared/api/learner';
+import type { GoalPlanDto, GoalPlanStatus, PaceStatus, TodayDto, TodayPace, TodayTask, TodayTaskKind } from '@/shared/api/learner';
 import { Sparkline } from '@/shared/components/ui';
 import { cn } from '@/shared/utils';
 
 const KIND_ICON: Record<TodayTaskKind, React.ElementType> = { REVIEW: RotateCcw, SESSION: BookOpen, WEAK: Target, MISTAKES: ListChecks, PATH: MapIcon, TEST: FileText };
+
+const PLAN_TONE: Record<GoalPlanStatus, { label: string; cls: string }> = {
+  REACHED: { label: 'Đã đạt mục tiêu', cls: 'bg-emerald-500/10 text-emerald-700' },
+  AHEAD: { label: 'Vượt tiến độ', cls: 'bg-emerald-500/10 text-emerald-700' },
+  ON_TRACK: { label: 'Đúng tiến độ', cls: 'bg-sky-500/10 text-sky-700' },
+  CATCH_UP: { label: 'Cần bù', cls: 'bg-amber-500/10 text-amber-800' },
+  AT_RISK: { label: 'Khó kịp', cls: 'bg-rose-500/10 text-rose-700' },
+  PASSED: { label: 'Đã qua ngày thi', cls: 'bg-slate-500/10 text-slate-600' },
+};
+const hrs = (m: number) => (m >= 600 ? Math.round(m / 60) : Math.round(m / 6) / 10);
+
+/** Kế hoạch về đích: khối lượng đã học so với thời gian đã trôi qua tới ngày thi (backend goal-plan.ts) */
+const GoalTrack: React.FC<{ p: GoalPlanDto; reason: string | null }> = ({ p, reason }) => {
+  const tone = PLAN_TONE[p.status];
+  const behind = p.progressPct < p.expectedPct;
+  return (
+    <div className="mt-3 rounded-xl border border-slate-200 px-3 py-2.5">
+      <div className="flex flex-wrap items-center justify-between gap-2 text-[12px]">
+        <span className="font-semibold text-slate-700">
+          Về đích {p.targetLabel} · thi {dmy(p.targetDate)}
+        </span>
+        <span className={cn('rounded-full px-2 py-0.5 text-[11px] font-semibold', tone.cls)}>{tone.label}</span>
+      </div>
+      {/* 2 thanh: khối lượng đã xong vs thời gian đã trôi — khối lượng thấp hơn thời gian = đang chậm */}
+      <div className="mt-2 space-y-1.5 text-[11px] text-slate-500">
+        <div>
+          <div className="flex justify-between">
+            <span>Khối lượng đã học {p.source === 'SCORE' ? `(theo điểm thi thử ${p.current})` : ''}</span>
+            <span className="tabular-nums font-semibold text-slate-700">
+              {p.progressPct}% · {hrs(p.requiredMinutes - p.remainingMinutes)}/{hrs(p.requiredMinutes)} giờ
+            </span>
+          </div>
+          <span className="mt-1 block h-1.5 overflow-hidden rounded-full bg-slate-500/15" role="progressbar" aria-valuenow={p.progressPct} aria-valuemax={100} aria-label="Khối lượng đã học">
+            <span className={cn('block h-full rounded-full', behind ? 'bg-amber-500' : 'bg-emerald-500')} style={{ width: `${p.progressPct}%` }} />
+          </span>
+        </div>
+        <div>
+          <div className="flex justify-between">
+            <span>Thời gian đã qua</span>
+            <span className="tabular-nums font-semibold text-slate-700">
+              {p.expectedPct}% · còn {p.studyDaysLeft}/{p.totalStudyDays} buổi
+            </span>
+          </div>
+          <span className="mt-1 block h-1.5 overflow-hidden rounded-full bg-slate-500/15" role="progressbar" aria-valuenow={p.expectedPct} aria-valuemax={100} aria-label="Thời gian đã qua">
+            <span className="block h-full rounded-full bg-slate-400" style={{ width: `${p.expectedPct}%` }} />
+          </span>
+        </div>
+      </div>
+      <p className="mt-2 grid grid-cols-3 gap-2 text-center text-[11px] text-slate-500">
+        <span>
+          <b className="block font-display text-base tabular-nums text-slate-900">{hrs(p.remainingMinutes)}</b>giờ còn lại
+        </span>
+        <span>
+          <b className="block font-display text-base tabular-nums text-slate-900">{p.neededPerDay}</b>phút/buổi cần
+        </span>
+        <span>
+          <b className="block font-display text-base tabular-nums text-slate-900">{p.plannedPerDay}</b>phút/buổi theo kế hoạch
+        </span>
+      </p>
+      {reason && <p className="mt-2 text-[12px] leading-snug text-slate-600">{reason}</p>}
+      {p.status === 'AT_RISK' && (
+        <Link to="/onboarding/target" className="mt-1 inline-flex items-center gap-1 text-[12px] font-semibold text-indigo-600 hover:text-indigo-800">
+          Điều chỉnh ngày thi / mục tiêu <ArrowRight className="h-3 w-3" />
+        </Link>
+      )}
+    </div>
+  );
+};
 
 const TaskRow: React.FC<{ t: TodayTask }> = ({ t }) => {
   const [why, setWhy] = useState(false);
@@ -46,7 +114,7 @@ const TaskRow: React.FC<{ t: TodayTask }> = ({ t }) => {
 export const TodayPlanCard: React.FC<{ data?: TodayDto; loading?: boolean }> = ({ data, loading }) => {
   const [more, setMore] = useState(false);
   if (loading || !data) return <section className="h-64 animate-pulse rounded-2xl border border-slate-200 bg-white" aria-busy="true" />;
-  const { tasks, extra, doneCount, totalCount, minutesDone, minutesGoal, restDay, week, streak } = data;
+  const { tasks, extra, doneCount, totalCount, minutesDone, minutesGoal, restDay, week, streak, budget } = data;
   const weekPct = week.goalMinutes ? Math.min(100, Math.round((week.minutes / week.goalMinutes) * 100)) : 0;
   const allDone = totalCount > 0 && doneCount === totalCount;
   const planned = tasks.filter((t) => !t.optional).reduce((a, t) => a + t.minutes, 0);
@@ -56,8 +124,22 @@ export const TodayPlanCard: React.FC<{ data?: TodayDto; loading?: boolean }> = (
         <div>
           <h2 className="font-display text-lg font-bold text-slate-900">Kế hoạch hôm nay</h2>
           <p className="text-[12px] text-slate-500">
-            {restDay ? 'Hôm nay là ngày nghỉ theo lịch — chỉ cần ôn thẻ đến hạn.' : `Tự sắp theo mục tiêu ${minutesGoal} phút/ngày · khoảng ${planned} phút`}
+            {restDay ? 'Hôm nay là ngày nghỉ theo lịch — chỉ cần ôn thẻ đến hạn.' : `Theo thứ tự lộ trình · mục tiêu hôm nay ${minutesGoal} phút · khoảng ${planned} phút`}
           </p>
+          {/* Tự cân đối: 7 ngày qua học thiếu thì bù, học vượt thì giảm (backend pace.ts → adaptiveBudget) */}
+          {budget?.mode === 'BALANCE' && budget.reason && (
+            <p className={cn('mt-1.5 inline-flex items-start gap-1.5 rounded-lg px-2 py-1 text-[12px] leading-snug', budget.delta > 0 ? 'bg-amber-500/10 text-amber-800' : budget.delta < 0 ? 'bg-emerald-500/10 text-emerald-800' : 'bg-sky-500/10 text-sky-800')}>
+              {budget.delta > 0 ? <TrendingUp className="mt-0.5 h-3.5 w-3.5 shrink-0" /> : budget.delta < 0 ? <TrendingDown className="mt-0.5 h-3.5 w-3.5 shrink-0" /> : <Info className="mt-0.5 h-3.5 w-3.5 shrink-0" />}
+              <span>
+                {budget.delta !== 0 && (
+                  <b className="tabular-nums">
+                    {budget.base} → {budget.minutes} phút.{' '}
+                  </b>
+                )}
+                {budget.reason}
+              </span>
+            </p>
+          )}
         </div>
         <div className="text-right">
           <p className="font-display text-2xl font-extrabold tabular-nums text-slate-900">
@@ -72,6 +154,8 @@ export const TodayPlanCard: React.FC<{ data?: TodayDto; loading?: boolean }> = (
       <span className="mt-3 block h-1.5 overflow-hidden rounded-full bg-slate-500/15" role="progressbar" aria-valuenow={doneCount} aria-valuemax={totalCount} aria-label="Nhiệm vụ đã xong">
         <span className="block h-full rounded-full bg-emerald-500 transition-[width] duration-700" style={{ width: `${totalCount ? (doneCount / totalCount) * 100 : 0}%` }} />
       </span>
+
+      {budget?.mode === 'GOAL' && budget.plan && <GoalTrack p={budget.plan} reason={budget.reason} />}
 
       {/* Mục tiêu tuần + chuỗi ngày học */}
       <div className="mt-3 grid gap-2 sm:grid-cols-2">

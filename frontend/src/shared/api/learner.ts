@@ -42,7 +42,7 @@ export interface Goal {
   minutesPerDay: number;
   preferredSlot?: string | null;
 }
-export type GoalInput = Omit<Goal, 'id'> & { placementAttemptId?: string };
+export type GoalInput = Omit<Goal, 'id'> & { placementAttemptId?: string; selfAssessment?: { Listening: number; Reading: number; Writing?: number; Speaking?: number } };
 export interface LearningPathDto {
   id: string;
   examType: ExamType;
@@ -279,10 +279,46 @@ export interface TodayPace {
   projected: number | null;
   minutesPerDayNeeded: number | null;
 }
+export type GoalPlanStatus = 'REACHED' | 'AHEAD' | 'ON_TRACK' | 'CATCH_UP' | 'AT_RISK' | 'PASSED';
+/** Kế hoạch về đích (backend goal-plan.ts) */
+export interface GoalPlanDto {
+  status: GoalPlanStatus;
+  minutes: number;
+  cap: number;
+  requiredMinutes: number;
+  doneMinutes: number;
+  remainingMinutes: number;
+  studyDaysLeft: number;
+  totalStudyDays: number;
+  neededPerDay: number;
+  plannedPerDay: number;
+  progressPct: number;
+  expectedPct: number;
+  source: 'SCORE' | 'TIME';
+  current: number;
+  suggestDate: string | null;
+  reachableScore: number | null;
+  target: number;
+  targetLabel: string;
+  targetDate: string;
+}
+/** Tóm tắt lúc đặt mục tiêu (PUT /learner/goal) */
+export interface GoalPlanSummary {
+  hours: number;
+  neededPerDay: number | null;
+  status: GoalPlanStatus | null;
+  suggestDate: string | null;
+  reachableScore: number | null;
+  studyDays: number | null;
+  cap: number | null;
+}
+
 export interface TodayDto {
   date: string;
   restDay: boolean;
   minutesGoal: number;
+  /** phút hôm nay: GOAL = bù/giảm để về đích đúng ngày thi · BALANCE = cân đối 7 ngày quanh phút/ngày; null = chưa đặt mục tiêu */
+  budget: { mode: 'GOAL' | 'BALANCE'; base: number; minutes: number; delta: number; reason: string | null; balance?: number; plan?: GoalPlanDto } | null;
   minutesDone: number;
   tasks: TodayTask[];
   extra: TodayTask[];
@@ -401,7 +437,7 @@ export const usePath = () => useQuery({ queryKey: K.path, queryFn: () => api.get
 export function useSaveGoal() {
   const qc = useQueryClient();
   return useMutation({
-    mutationFn: (g: GoalInput) => api.put<{ goal: Goal; path: LearningPathDto | null }>('/learner/goal', g),
+    mutationFn: (g: GoalInput) => api.put<{ goal: Goal; path: LearningPathDto | null; plan: GoalPlanSummary | null }>('/learner/goal', g),
     onSuccess: (r) => {
       qc.setQueryData(K.goal, r.goal);
       qc.setQueryData(K.path, r.path);

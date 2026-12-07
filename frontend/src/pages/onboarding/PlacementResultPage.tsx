@@ -6,8 +6,7 @@ import { useDocumentTitle, useLocalStorage } from '@/shared/hooks';
 import { Badge, Button, Card, RingProgress, RadarChart, ProgressBar } from '@/shared/components/ui';
 import { CountUp } from '@/shared/components/motion';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
-import { useQuery } from '@tanstack/react-query';
-import { placementApi, useSaveGoal } from '@/shared/api/learner';
+import { useSaveGoal } from '@/shared/api/learner';
 import { authApi } from '@/shared/api/auth';
 import { errorMessage } from '@/shared/api/client';
 import { useAuthStore } from '@/shared/stores/authStore';
@@ -18,66 +17,63 @@ import { DEFAULT_ONBOARDING, OnboardingState } from './GoalPage';
 const CONFETTI = ['bg-indigo-500', 'bg-amber-300', 'bg-violet-500', 'bg-sky-400', 'bg-emerald-400', 'bg-amber-400', 'bg-violet-400', 'bg-indigo-300'];
 
 export const PlacementResultPage: React.FC = () => {
-  useDocumentTitle('Kết quả xếp lớp');
+  useDocumentTitle('Lộ trình của bạn');
   const navigate = useNavigate();
   const [state] = useLocalStorage<OnboardingState>('orbi-onboarding', DEFAULT_ONBOARDING);
   const completeOnboarding = useAuthStore((s) => s.completeOnboarding);
   const updateUser = useAuthStore((s) => s.updateUser);
-
-  // Kết quả do máy chủ chấm (bài thích ứng 2 chặng) — không đọc điểm từ localStorage
-  const { data: placement, isLoading, error } = useQuery({ queryKey: ['placement', 'latest', state.examType], queryFn: () => placementApi.latest(state.examType) });
-  const result = { correct: placement?.correct ?? 0, total: placement?.total ?? 0 };
-  /** % đúng của các phần thuộc một kỹ năng; null = bài xếp lớp không có câu của kỹ năng đó */
-  const accOf = (ids: string[]): number | null => {
-    const rs = (placement?.parts ?? []).filter((r) => ids.includes(r.part));
-    const t = rs.reduce((a, r) => a + r.total, 0);
-    return t ? Math.round((rs.reduce((a, r) => a + r.correct, 0) / t) * 100) : null;
-  };
-  // Bản đồ năng lực: chỉ các kỹ năng bài xếp lớp thực sự có câu hỏi
-  const RADAR_SKILLS = useMemo(
-    () =>
-      [
-        { label: 'Nghe', value: accOf(['PART_1', 'PART_2', 'PART_3', 'PART_4', 'VSTEP_LISTENING']) },
-        { label: 'Đọc hiểu', value: accOf(['PART_6', 'PART_7', 'VSTEP_READING']) },
-        { label: 'Ngữ pháp', value: accOf(['PART_5']) },
-      ].filter((s): s is { label: string; value: number } => s.value !== null),
-    [placement] // eslint-disable-line react-hooks/exhaustive-deps
-  );
-  const weakest = RADAR_SKILLS.length > 1 ? [...RADAR_SKILLS].sort((a, b) => a.value - b.value)[0] : null;
-
-  const pct = result.total ? Math.round((result.correct / result.total) * 100) : 0;
-  React.useEffect(() => {
-    if (placement) fireConfetti({ count: 90 });
-  }, [placement]);
   const isVstep = state.examType === 'VSTEP';
-  // Điểm ước lượng IRT (θ → bảng quy đổi) + khoảng tin cậy 95% do máy chủ tính
-  const estimated = placement ? placement.score : null;
-  const level = placement?.level ?? (isVstep ? 'dưới B1' : '');
   const target = state.targetScore || (isVstep ? 'B2' : '750');
+  const sk = (k: string) => Math.min(5, Math.max(1, Math.round(state.skills[k] ?? 3)));
 
-  // Lưu mục tiêu + lịch học lên máy chủ → hệ thống sinh lộ trình 3 chặng (luồng #2)
+  // Bản đồ năng lực theo tự đánh giá (1–5 → %)
+  const RADAR_SKILLS = useMemo(
+    () => [
+      { label: 'Nghe', value: sk('Listening') * 20 },
+      { label: 'Đọc', value: sk('Reading') * 20 },
+      { label: 'Viết', value: sk('Writing') * 20 },
+      { label: 'Nói', value: sk('Speaking') * 20 },
+    ],
+    [state.skills] // eslint-disable-line react-hooks/exhaustive-deps
+  );
+  // TOEIC (Nghe + Đọc) chỉ xét 2 kỹ năng thi; VSTEP xét đủ 4
+  const weakest = [...RADAR_SKILLS].filter((s) => isVstep || s.label === 'Nghe' || s.label === 'Đọc').sort((a, b) => a.value - b.value)[0];
+  const pct = Math.round(RADAR_SKILLS.reduce((a, s) => a + s.value, 0) / RADAR_SKILLS.length);
+
+  // Lưu mục tiêu + lịch học + tự đánh giá → máy chủ ước trình độ và sinh lộ trình 3 chặng (phần yếu luyện trước)
   const saveGoal = useSaveGoal();
   const saved = useRef(false);
-  useEffect(() => {
-    if (saved.current || !placement) return; // chờ kết quả máy chủ
-    saved.current = true;
+  const save = () => {
     const DAY_NO: Record<string, number> = { T2: 1, T3: 2, T4: 3, T5: 4, T6: 5, T7: 6, CN: 7 };
     saveGoal.mutate(
       {
         examType: state.examType,
-        currentLevel: isVstep ? level : String(estimated),
         targetScore: isVstep ? null : Math.min(990, parseInt(String(target), 10) || 750),
         targetLevel: isVstep ? String(target) : null,
         targetDate: state.examDate || null,
         studyDays: state.days.map((d) => DAY_NO[d]).filter(Boolean),
         minutesPerDay: Math.min(480, Math.max(10, state.minutesPerDay)),
-        placementAttemptId: placement.attemptId,
+        selfAssessment: { Listening: sk('Listening'), Reading: sk('Reading'), Writing: sk('Writing'), Speaking: sk('Speaking') },
       } as Parameters<typeof saveGoal.mutate>[0],
       { onError: (e) => toast.error('Chưa lưu được mục tiêu', errorMessage(e)) }
     );
+  };
+  useEffect(() => {
+    if (saved.current) return;
+    saved.current = true;
+    save();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [placement]);
+  }, []);
+  useEffect(() => {
+    if (saveGoal.isSuccess) fireConfetti({ count: 90 });
+  }, [saveGoal.isSuccess]);
   const LEARNING_PATH = saveGoal.data?.path?.milestones ?? [];
+  // kế hoạch về đích: tổng giờ cần + phút/buổi cần để kịp ngày thi (máy chủ tính)
+  const plan = saveGoal.data?.plan ?? null;
+  const dmy = (s: string) => `${s.slice(8, 10)}/${s.slice(5, 7)}/${s.slice(0, 4)}`;
+  // trình độ ước lượng do máy chủ tính từ tự đánh giá
+  const level = saveGoal.data?.goal.currentLevel ?? null;
+  const estimated = !isVstep && level ? parseInt(level, 10) : null;
 
   const start = () => {
     completeOnboarding();
@@ -86,14 +82,17 @@ export const PlacementResultPage: React.FC = () => {
     navigate('/');
   };
 
-  if (!placement)
+  if (!saveGoal.isSuccess)
     return (
       <Card hard className="max-w-xl mx-auto text-center space-y-4">
-        <p className="font-display text-xl font-extrabold text-slate-900">{isLoading ? 'Đang tải kết quả…' : 'Chưa có kết quả bài xếp lớp'}</p>
-        {!isLoading && (
+        <p className="font-display text-xl font-extrabold text-slate-900">{saveGoal.isError ? 'Chưa tạo được lộ trình' : 'Đang tạo lộ trình cho bạn…'}</p>
+        {saveGoal.isError && (
           <>
-            <p className="text-sm text-slate-600">{error ? errorMessage(error) : 'Bạn cần hoàn thành bài xếp lớp để hệ thống ước lượng trình độ và sinh lộ trình.'}</p>
-            <Button onClick={() => navigate('/onboarding/placement-test')}>Làm bài xếp lớp</Button>
+            <p className="text-sm text-slate-600">{errorMessage(saveGoal.error)}</p>
+            <div className="flex justify-center gap-2">
+              <Button variant="ghost" onClick={() => navigate('/onboarding/skills')}>Quay lại</Button>
+              <Button onClick={save}>Thử lại</Button>
+            </div>
           </>
         )}
       </Card>
@@ -113,10 +112,8 @@ export const PlacementResultPage: React.FC = () => {
             <div className="flex flex-col items-center">
               <RingProgress value={pct} size={170} stroke={14} tone={pct >= 70 ? 'emerald' : pct >= 40 ? 'indigo' : 'amber'}>
                 <div className="text-center">
-                  <p className="font-display text-3xl font-extrabold text-slate-900">
-                    {result.correct}/{result.total}
-                  </p>
-                  <p className="text-[10px] font-extrabold uppercase text-slate-500">câu đúng</p>
+                  <p className="font-display text-3xl font-extrabold text-slate-900">{pct}%</p>
+                  <p className="text-[10px] font-extrabold uppercase text-slate-500">tự đánh giá</p>
                 </div>
               </RingProgress>
               <span className="sticker tilt-2 -mt-3 !bg-amber-300">
@@ -124,30 +121,24 @@ export const PlacementResultPage: React.FC = () => {
               </span>
             </div>
             <div className="space-y-3">
-              <span className="sticker tilt-3">Bước 6 / 6</span>
+              <span className="sticker tilt-3">Bước 5 / 5</span>
               <h1 className="font-display text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
                 Năng lực <span className="mark">ước lượng</span> của bạn
               </h1>
               <div className="flex items-end gap-3">
                 <p className="font-display text-6xl font-extrabold text-indigo-600 leading-none">
-                  {estimated === null ? '…' : <CountUp value={isVstep ? Math.round(estimated * 10) : estimated} format={(n) => (isVstep ? (n / 10).toFixed(1) : String(n))} />}
+                  {isVstep ? level ?? '…' : estimated === null ? '…' : <CountUp value={estimated} />}
                 </p>
                 <div className="pb-1">
-                  <p className="text-sm font-bold text-slate-700">{isVstep ? 'điểm VSTEP' : 'điểm TOEIC'}</p>
-                  {level && (
-                    <Badge tone="emerald" size="xs">
-                      Tương đương CEFR {level}
-                    </Badge>
-                  )}
+                  <p className="text-sm font-bold text-slate-700">{isVstep ? 'bậc VSTEP (ước lượng)' : 'điểm TOEIC (ước lượng)'}</p>
+                  <Badge tone="indigo" size="xs">
+                    Theo tự đánh giá
+                  </Badge>
                 </div>
               </div>
-              {placement && (
-                <p className="text-xs font-bold text-slate-500">
-                  Khoảng tin cậy 95%: {placement.scoreLow} – {placement.scoreHigh} · bài thích ứng {placement.total} câu, máy chủ chấm
-                </p>
-              )}
+              <p className="text-xs font-bold text-slate-500">Mức xuất phát tạm tính — hệ thống cập nhật theo kết quả luyện tập và đề thi thử thật của bạn.</p>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Mục tiêu của bạn: <b className="text-slate-900">{isVstep ? `VSTEP ${target}` : `TOEIC ${target}`}</b>. Lịch học: {state.minutesPerDay} phút/ngày, {state.days.length} ngày/tuần. Lộ trình 3 chặng bên dưới được tạo theo kết quả bài xếp lớp của bạn.
+                Mục tiêu của bạn: <b className="text-slate-900">{isVstep ? `VSTEP ${target}` : `TOEIC ${target}`}</b>. Lịch học: {state.minutesPerDay} phút/ngày, {state.days.length} ngày/tuần. Lộ trình 3 chặng bên dưới ưu tiên phần bạn tự đánh giá yếu hơn; mỗi ngày mục Kế hoạch hôm nay tự bù khi bạn học thiếu và giảm khi bạn học vượt.
               </p>
             </div>
           </div>
@@ -157,20 +148,37 @@ export const PlacementResultPage: React.FC = () => {
         </div>
       </Card>
 
+      {plan && (
+        <Card hard tone={plan.status === 'AT_RISK' ? 'yellow' : 'sky'} className="animate-fade-up">
+          <p className="font-display font-bold text-slate-900">Kế hoạch về đích</p>
+          <p className="mt-1 text-sm text-slate-700 leading-relaxed">
+            Từ mức hiện tại lên <b>{isVstep ? `VSTEP ${target}` : `TOEIC ${target}`}</b> cần khoảng <b>{plan.hours} giờ</b> học.
+            {plan.neededPerDay !== null && state.examDate ? (
+              <>
+                {' '}Có <b>{plan.studyDays} buổi</b> tới ngày thi {dmy(state.examDate)} → cần <b>{plan.neededPerDay} phút/buổi</b> (bạn chọn {state.minutesPerDay} phút).
+                {plan.status === 'AT_RISK' && plan.suggestDate && (
+                  <> Mức này vượt tối đa {plan.cap} phút/buổi: với {state.minutesPerDay} phút/buổi bạn sẽ đạt vào khoảng <b>{dmy(plan.suggestDate)}</b>; giữ ngày thi thì mục tiêu khả thi khoảng <b>{plan.reachableScore}</b>.</>
+                )}
+                {' '}Mỗi ngày, mục Kế hoạch hôm nay tự tính lại số phút theo khối lượng còn lại và số buổi còn lại — học thiếu thì bù, học vượt hoặc điểm thi thử tăng nhanh thì giảm.
+              </>
+            ) : (
+              <> Chọn ngày thi để hệ thống chia khối lượng theo từng buổi và tự bù khi bạn học thiếu.</>
+            )}
+          </p>
+          {plan.status === 'AT_RISK' && (
+            <div className="mt-3 flex flex-wrap gap-2">
+              <Button size="sm" variant="ghost" onClick={() => navigate('/onboarding/target')}>Đổi ngày thi / mục tiêu</Button>
+              <Button size="sm" variant="ghost" onClick={() => navigate('/onboarding/schedule')}>Tăng thời gian học</Button>
+            </div>
+          )}
+        </Card>
+      )}
+
       <div className="grid grid-cols-1 lg:grid-cols-[auto_1fr] gap-5">
         <Card hard tone="sky" className="flex flex-col items-center animate-fade-up" style={{ animationDelay: '120ms' }}>
           <p className="font-display font-bold text-slate-900 text-sm self-start mb-1">Bản đồ năng lực</p>
-          {RADAR_SKILLS.length >= 3 ? <RadarChart data={RADAR_SKILLS} size={230} /> : (
-            <ul className="w-full space-y-2 py-2">
-              {RADAR_SKILLS.map((s) => (
-                <li key={s.label}>
-                  <p className="flex justify-between text-xs font-bold text-slate-700"><span>{s.label}</span><span>{s.value}%</span></p>
-                  <ProgressBar value={s.value} size="xs" animate={false} />
-                </li>
-              ))}
-            </ul>
-          )}
-          {weakest && <p className="text-[11px] text-slate-700 font-bold -mt-2">Cần cải thiện nhất: {weakest.label} ({weakest.value}%)</p>}
+          <RadarChart data={RADAR_SKILLS} size={230} />
+          <p className="text-[11px] text-slate-700 font-bold -mt-2">Cần cải thiện nhất: {weakest.label} ({weakest.value / 20}/5)</p>
         </Card>
         <Card hard className="animate-fade-up" style={{ animationDelay: '200ms' }}>
           <div className="flex items-center gap-2 mb-4">

@@ -32,7 +32,7 @@ export const TargetPage: React.FC = () => {
   return (
     <Card hard padding="lg" className="animate-scale-in">
       <div className="text-center space-y-3 mb-8">
-        <span className="sticker tilt-2">Bước 2 / 6 · {state.examType}</span>
+        <span className="sticker tilt-2">Bước 2 / 5 · {state.examType}</span>
         <h1 className="font-display text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">
           Mục tiêu <span className="mark-coral mark">điểm số</span> & ngày thi
         </h1>

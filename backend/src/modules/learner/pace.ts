@@ -93,3 +93,51 @@ export function fitBudget<T extends { minutes: number; optional?: boolean }>(tas
   }
   return out;
 }
+
+/** Một ngày trong cửa sổ cân đối: có trong lịch học không + số phút đã học thật */
+export interface BudgetDay {
+  date: string;
+  planned: boolean;
+  minutes: number;
+}
+export interface AdaptiveBudget {
+  /** phút/ngày theo mục tiêu ban đầu */
+  base: number;
+  /** phút mục tiêu HÔM NAY sau khi bù / giảm */
+  minutes: number;
+  /** minutes − base (dương = học bù, âm = được giảm) */
+  delta: number;
+  /** tổng (kế hoạch − đã học) trong cửa sổ: dương = còn thiếu, âm = học dư */
+  balance: number;
+  reason: string | null;
+}
+
+/** Bù/giảm tối đa 50% mục tiêu mỗi ngày — tránh dồn cả tuần vào một buổi */
+export const BUDGET_CAP = 0.5;
+/** chia phần chênh cho 2 buổi học kế tiếp */
+export const BUDGET_SPREAD = 2;
+const r5 = (x: number) => Math.round(x / 5) * 5;
+
+/**
+ * Kế hoạch tự cân đối (cửa sổ trượt 7 ngày, chỉ tính từ khi đặt mục tiêu):
+ *   balance = Σ (phút kế hoạch − phút học thật); ngày nghỉ kế hoạch = 0 nên học ngày nghỉ được tính là học dư.
+ *   Hôm nay (ngày học) = base + balance / 2 buổi, giới hạn ±50% base, làm tròn 5 phút, tối thiểu 10 phút.
+ * Học thiếu → các buổi sau tăng dần tới khi bù đủ; học dư → được giảm. Chênh quá 7 ngày thì bỏ (không nợ mãi).
+ * Ngày nghỉ: không đổi mục tiêu, chỉ gợi ý học bù nếu đang thiếu.
+ */
+export function adaptiveBudget(base: number, past: BudgetDay[], todayPlanned: boolean): AdaptiveBudget {
+  const balance = past.reduce((a, d) => a + (d.planned ? base : 0) - d.minutes, 0);
+  if (!todayPlanned)
+    return { base, minutes: base, delta: 0, balance, reason: balance >= 10 ? `Hôm nay là ngày nghỉ — 7 ngày qua bạn còn thiếu ${balance} phút, học thêm hôm nay sẽ giảm tải cho các buổi tới.` : null };
+  const cap = Math.max(5, r5(base * BUDGET_CAP));
+  const delta = Math.abs(balance) < 5 ? 0 : Math.max(-cap, Math.min(cap, r5(balance / BUDGET_SPREAD)));
+  const minutes = Math.max(10, base + delta);
+  const real = minutes - base;
+  const reason =
+    real > 0
+      ? `Bù ${real} phút: 7 ngày qua bạn học thiếu ${balance} phút so với kế hoạch ${base} phút/buổi — phần thiếu được chia dần cho các buổi tới.`
+      : real < 0
+        ? `Giảm ${-real} phút: 7 ngày qua bạn học vượt ${-balance} phút so với kế hoạch — hôm nay nhẹ hơn mà vẫn đúng tiến độ.`
+        : null;
+  return { base, minutes, delta: real, balance, reason };
+}
