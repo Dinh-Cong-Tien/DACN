@@ -27,7 +27,7 @@ import { badRequest, forbidden, handler, me, notFound, parse } from '../../core/
 import { env } from '../../config/env';
 import { GeminiError, geminiEnabled, geminiJson } from '../../lib/gemini';
 import { vnDate, VN_OFFSET } from './learner.shared';
-import { UPLOAD_DIR } from './practice';
+import { fileSize, readFile } from '../../lib/storage';
 import { limits, rateLimit } from '../../middleware/rate-limit';
 import { bandsText, withBands } from '../../core/rubric-bands';
 
@@ -140,10 +140,11 @@ export async function audioOf(url: string | null | undefined, ownerId: string): 
   if (!name) return null;
   const media = await prisma.mediaFile.findFirst({ where: { url: url!, ownerId }, select: { mimeType: true } });
   if (!media) return null;
-  const file = path.join(UPLOAD_DIR, name);
-  const stat = await fs.promises.stat(file).catch(() => null);
-  if (!stat || stat.size > 15 * 1024 * 1024) return null;
-  return { mimeType: media.mimeType, data: (await fs.promises.readFile(file)).toString('base64') };
+  const key = `recordings/${name}`;
+  const size = await fileSize(key);
+  if (size === null || size > 15 * 1024 * 1024) return null;
+  const buf = await readFile(key);
+  return buf ? { mimeType: media.mimeType, data: buf.toString('base64') } : null;
 }
 
 const SYSTEM = `Bạn là giám khảo chấm thi VSTEP (Khung năng lực ngoại ngữ 6 bậc Việt Nam) giàu kinh nghiệm, chấm khách quan và nhất quán.
@@ -261,7 +262,11 @@ const toStored = (r: AiResult) => ({
   inlineComments: { ...r, criteria: r.criteria } as unknown as Prisma.InputJsonObject,
 });
 /** Bản chấm AI đã lưu → kết quả hiển thị */
-export const fromStored = (g: { inlineComments: Prisma.JsonValue; totalScore: Prisma.Decimal; gradedAt: Date; id: string }) => ({ id: g.id, gradedAt: g.gradedAt.toISOString(), ...(g.inlineComments as unknown as AiResult), total: Number(g.totalScore) });
+/** bản lưu có thể thiếu trường (dữ liệu cũ / dòng AI chỉ có điểm) → luôn đủ mảng để giao diện không vỡ */
+export const fromStored = (g: { inlineComments: Prisma.JsonValue; totalScore: Prisma.Decimal; gradedAt: Date; id: string }) => {
+  const r = (g.inlineComments && typeof g.inlineComments === 'object' && !Array.isArray(g.inlineComments) ? g.inlineComments : {}) as unknown as Partial<AiResult>;
+  return { criteria: [], strengths: [], improvements: [], errors: [], suggestions: [], wordCount: 0, model: '', ...r, id: g.id, gradedAt: g.gradedAt.toISOString(), total: Number(g.totalScore) } as AiResult & { id: string; gradedAt: string };
+};
 
 /**
  * Câu Viết / Nói đang là bài thi chưa nộp của chính học viên → không chấm thử (bài mẫu nâng bậc = đáp án viết sẵn).

@@ -70,6 +70,15 @@ function matchWords(target: string[], typed: string[]): boolean[] {
   return hit;
 }
 
+/** Tên bài dài kiểu "English Short Talk - Easy — English Short Talk - Easy Level - Test 19" bị cắt giống hệt nhau → đưa số đề lên đầu */
+const shortLessonTitle = (raw: string) => {
+  const t = raw.replace(/^VSTEP\s+/, '');
+  const [head, tail] = t.split(' — ');
+  if (!tail) return t;
+  const no = tail.match(/(Test|Đề|Bài|Part)\s*\d+/i)?.[0];
+  return no ? `${no} · ${head}` : tail.toLowerCase().startsWith(head.toLowerCase()) ? tail : t;
+};
+
 export const StudentDictationPage: React.FC = () => {
   useDocumentTitle('Nghe chép chính tả');
   const [index, setIndex] = useState(0);
@@ -380,7 +389,7 @@ export const StudentDictationPage: React.FC = () => {
                 className={cn('flex w-full items-center gap-2 rounded-lg border px-3 py-2 text-left text-[13px] transition-colors', p.id === passageId ? 'border-indigo-500/60 bg-indigo-500/[0.08] font-semibold text-slate-900' : 'border-slate-200 text-slate-700 hover:bg-slate-500/[0.05]')}
               >
                 <span className="shrink-0 rounded bg-slate-500/10 px-1.5 text-[11px] font-bold text-slate-600">{groupOf(p)}</span>
-                <span className="min-w-0 flex-1 truncate">{String(p.title).replace(/^VSTEP\s+/, '')}</span>
+                <span className="min-w-0 flex-1 truncate" title={String(p.title)}>{shortLessonTitle(String(p.title))}</span>
                 <span className="shrink-0 tabular-nums text-[11px] text-slate-400">{p.sentences ?? 0} câu</span>
               </button>
             </li>

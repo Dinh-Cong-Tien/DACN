@@ -23,6 +23,7 @@ export const StudentSettingsPage: React.FC = () => {
   const [tab, setTab] = useParamState('tab', ['profile', 'target', 'notifications', 'security'] as const, 'profile');
   const [fullName, setFullName] = useState(user?.fullName ?? '');
   const settings = ((user as (typeof user & { settings?: Record<string, unknown>; phone?: string }) | null)?.settings ?? {}) as { notifyTypes?: Record<string, boolean>; dailyGoalMinutes?: number };
+  const [organization, setOrganization] = useState(user?.organization ?? '');
   const [phone, setPhone] = useState((user as (typeof user & { phone?: string }) | null)?.phone ?? '');
   const { data: goal } = useGoal();
   const saveGoal = useSaveGoal();
@@ -43,6 +44,7 @@ export const StudentSettingsPage: React.FC = () => {
   const [pw, setPw] = useState({ current: '', next: '', confirm: '' });
   const [code, setCode] = useState('');
   const [deleteOpen, setDeleteOpen] = useState(false);
+  const [deletePw, setDeletePw] = useState('');
   const [saving, setSaving] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
   const [uploading, setUploading] = useState(false);
@@ -65,7 +67,7 @@ export const StudentSettingsPage: React.FC = () => {
   const saveProfile = () => {
     setSaving(true);
     authApi
-      .updateMe({ fullName, phone: phone || null })
+      .updateMe({ fullName, phone: phone || null, organization: organization.trim() || null })
       .then((u) => {
         updateUser(u);
         toast.success('Đã lưu hồ sơ');
@@ -169,7 +171,7 @@ export const StudentSettingsPage: React.FC = () => {
                 <Input label="Họ và tên" value={fullName} onChange={(e) => setFullName(e.target.value)} />
                 <Input label="Email" value={user.email} disabled hint="Email đăng nhập không thể thay đổi" />
                 <Input label="Số điện thoại" placeholder="0901 234 567" value={phone} onChange={(e) => setPhone(e.target.value)} />
-                <Input label="Trường / Đơn vị" placeholder="Đại học Duy Tân" />
+                <Input label="Trường / Đơn vị" placeholder="Đại học Duy Tân" value={organization} onChange={(e) => setOrganization(e.target.value)} maxLength={160} />
               </div>
               <div className="flex justify-end mt-5">
                 <Button leftIcon={<Save className="w-4 h-4" />} onClick={saveProfile} loading={saving}>
@@ -269,16 +271,23 @@ export const StudentSettingsPage: React.FC = () => {
 
       <ConfirmDialog
         open={deleteOpen}
-        onClose={() => setDeleteOpen(false)}
+        onClose={() => { setDeleteOpen(false); setDeletePw(''); }}
         danger
         title="Xoá tài khoản vĩnh viễn?"
-        message={`Toàn bộ dữ liệu của ${user.email} sẽ bị xoá và không thể khôi phục.`}
+        message={
+          <>
+            <p>Toàn bộ dữ liệu của {user.email} sẽ bị xoá và không thể khôi phục.</p>
+            <p className="mt-3 mb-1.5 font-medium text-slate-700">Nhập mật khẩu để xác nhận (tài khoản đăng nhập Google/Facebook: nhập email)</p>
+            <PasswordInput value={deletePw} onChange={(e) => setDeletePw(e.target.value)} autoComplete="current-password" />
+          </>
+        }
         confirmText="Xoá tài khoản"
         onConfirm={() => {
-          setDeleteOpen(false);
+          if (!deletePw) return toast.error('Chưa xác nhận', 'Nhập mật khẩu (hoặc email) để xoá tài khoản.');
           api
-            .post('/learner/account/delete')
+            .post('/learner/account/delete', { password: deletePw })
             .then(() => {
+              setDeleteOpen(false);
               toast.info('Đã xoá tài khoản', 'Cảm ơn bạn đã học cùng OrbiLingo.');
               logout();
             })

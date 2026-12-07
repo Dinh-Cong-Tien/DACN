@@ -26,8 +26,12 @@ export function errorHandler(err: unknown, req: Request, res: Response, _next: N
     const message = status === 404 ? 'Không tìm thấy tệp' : status === 413 ? 'Tệp quá lớn' : 'Yêu cầu không hợp lệ';
     return res.status(status).json({ error: { code, message } });
   }
-  // Vi phạm CHECK / trigger trong PostgreSQL (mã 23514)
   const msg = err instanceof Error ? err.message : String(err);
+  // id trên URL/body không phải UUID hợp lệ (Prisma P2023 / validation, PostgreSQL 22P02) → coi như không tồn tại, không trả 500
+  if (/Error creating UUID|invalid character: expected an optional prefix of `urn:uuid:`|invalid input syntax for type uuid|P2023|22P02/.test(msg)) {
+    return res.status(404).json({ error: { code: 'NOT_FOUND', message: 'Không tìm thấy dữ liệu' } });
+  }
+  // Vi phạm CHECK / trigger trong PostgreSQL (mã 23514)
   if (/23514|check_violation/.test(msg)) return res.status(400).json({ error: { code: 'CONSTRAINT', message: msg.split('\n').pop() } });
 
   logger.error({ err, path: req.path }, 'Unhandled error');

@@ -10,6 +10,9 @@ import path from 'node:path';
 import express, { Router } from 'express';
 import { prisma } from '../../lib/prisma';
 import { badRequest, handler, me } from '../../core/http';
+import { forgetLiveUser } from '../../core/auth';
+import { comparePassword } from '../../lib/password';
+import { putFile } from '../../lib/storage';
 import { partToFe } from './learner.shared';
 
 export const practiceRouter = Router();
@@ -49,9 +52,8 @@ practiceRouter.post(
     const buf = req.body as Buffer;
     if (!ext) throw badRequest('Định dạng ghi âm không được hỗ trợ');
     if (!Buffer.isBuffer(buf) || buf.length < 100) throw badRequest('File ghi âm trống');
-    fs.mkdirSync(UPLOAD_DIR, { recursive: true });
     const name = `${crypto.randomUUID()}.${ext}`;
-    fs.writeFileSync(path.join(UPLOAD_DIR, name), buf);
+    await putFile(`recordings/${name}`, buf, mime);
     const url = `/api/v1/learner/media/${name}`;
     await prisma.mediaFile.create({
       data: { ownerId: userId, storageKey: `recordings/${name}`, url, mimeType: mime, sizeBytes: BigInt(buf.length), checksumSha256: crypto.createHash('sha256').update(buf).digest('hex'), purpose: 'RECORDING', isPrivate: true },
@@ -101,12 +103,18 @@ practiceRouter.post(
   handler(async (req) => {
     const user = me(req);
     if (user.role !== 'STUDENT') throw badRequest('Chỉ tài khoản học viên được tự xoá; vai trò khác liên hệ quản trị viên');
+    // thao tác không hoàn tác → xác minh lại chủ tài khoản (token bị lộ / máy dùng chung không xoá được tài khoản)
+    const confirm = String(req.body?.password ?? '');
+    const row = await prisma.user.findUniqueOrThrow({ where: { id: user.id }, select: { passwordHash: true, email: true } });
+    const verified = row.passwordHash ? !!confirm && (await comparePassword(confirm, row.passwordHash)) : confirm.trim().toLowerCase() === row.email.toLowerCase();
+    if (!verified) throw badRequest(row.passwordHash ? 'Mật khẩu không đúng' : 'Nhập đúng email tài khoản để xác nhận', 'CONFIRM_FAILED');
     const now = new Date();
     await prisma.$transaction([
       prisma.user.update({ where: { id: user.id }, data: { deletedAt: now, status: 'LOCKED', lockedReason: 'Người dùng tự xoá tài khoản', email: `deleted+${user.id}@orbi.invalid` } }),
       prisma.userToken.updateMany({ where: { userId: user.id, revokedAt: null }, data: { revokedAt: now } }),
       prisma.auditLog.create({ data: { actorId: user.id, actorRole: user.role, action: 'USER_SELF_DELETE', resourceType: 'USER', resourceId: user.id, severity: 'WARN' } }),
     ]);
+    forgetLiveUser(user.id);
     return { ok: true };
   })
 );

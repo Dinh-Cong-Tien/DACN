@@ -158,7 +158,7 @@ export const AdminUsersPage: React.FC = () => {
         items={[
           { label: 'Tổng tài khoản', value: total, note: `${data?.stats.vipStudents ?? 0} học viên VIP`, icon: Users, tone: 'indigo' },
           { label: 'Đang hoạt động', value: byStatus.ACTIVE ?? 0, note: `${data?.stats.activeLast7d ?? 0} đăng nhập 7 ngày qua`, icon: UserCheck, tone: 'emerald' },
-          { label: 'Chờ kích hoạt', value: byStatus.PENDING ?? 0, note: 'chưa xác thực email', icon: UserPlus, tone: 'amber' },
+          { label: 'Chờ kích hoạt', value: byStatus.PENDING ?? 0, note: 'chờ quản trị viên duyệt', icon: UserPlus, tone: 'amber' },
           { label: 'Đã khoá', value: byStatus.LOCKED ?? 0, note: 'vi phạm hoặc theo yêu cầu', icon: Lock, tone: 'rose' },
         ]}
       />

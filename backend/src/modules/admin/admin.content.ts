@@ -3,7 +3,7 @@ import { Router, type Request } from 'express';
 import { z } from 'zod';
 import { Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
-import { badRequest, conflict, handler, me, notFound, parse } from '../../core/http';
+import { badRequest, conflict, handler, me, notFound, parse, httpUrl } from '../../core/http';
 import { audit } from './audit';
 import { gradientOf } from '../head/shared';
 import { knowledgeToText, parseKnowledgeText, toKnowledge } from '../catalog/lesson-knowledge';
@@ -136,7 +136,7 @@ const courseBody = z.object({
   trackOrder: z.number().int().min(0).max(999).optional(),
   level: CEFR.nullish(),
   description: z.string().max(5000).default(''),
-  coverUrl: z.string().url().nullish(),
+  coverUrl: httpUrl().nullish(),
   themeGradient: z.string().max(80).nullish(),
   isSequential: z.boolean().optional(),
   isFree: z.boolean().optional(),
@@ -336,7 +336,17 @@ export const questionBody = z.object({
   /** người soạn ước lượng độ khó 1–5 (→ irt_b); bỏ trống = ước lượng theo CEFR / Part */
   difficulty: z.number().int().min(1).max(5).nullish(),
 });
+/** câu trắc nghiệm: đáp án phải là một (hoặc nhiều — MULTIPLE_CHOICE) khoá có trong danh sách lựa chọn, khoá không trùng */
+function assertAnswerInOptions(b: Partial<z.infer<typeof questionBody>>) {
+  if (!b.options?.length || b.correctAnswer == null || !['SINGLE_CHOICE', 'MULTIPLE_CHOICE', undefined].includes(b.type)) return;
+  const keys = b.options.map((o) => o.key.trim().toUpperCase());
+  if (new Set(keys).size !== keys.length) throw badRequest('Các lựa chọn bị trùng khoá (A, B, C…)', 'DUPLICATE_OPTION_KEY');
+  const ans = (Array.isArray(b.correctAnswer) ? b.correctAnswer : [b.correctAnswer]).map((k) => k.trim().toUpperCase());
+  if (!ans.length || ans.some((k) => !keys.includes(k))) throw badRequest(`Đáp án đúng phải là một trong các lựa chọn: ${keys.join(', ')}`, 'ANSWER_NOT_IN_OPTIONS');
+  if ((b.type ?? 'SINGLE_CHOICE') === 'SINGLE_CHOICE' && ans.length > 1) throw badRequest('Câu một đáp án chỉ được chọn 1 đáp án đúng', 'ANSWER_NOT_IN_OPTIONS');
+}
 export const toQuestionData = (b: Partial<z.infer<typeof questionBody>>) => {
+  assertAnswerInOptions(b);
   const { correctAnswer, explanation, options, taskConfig, difficulty, ...rest } = b;
   return {
     ...rest,
@@ -829,7 +839,7 @@ const dictBody = z.object({
   title: z.string().trim().min(2).max(200),
   examType: EXAM.nullish(),
   level: CEFR.nullish(),
-  audioUrl: z.string().url().nullish().or(z.literal('').transform(() => null)),
+  audioUrl: httpUrl().nullish().or(z.literal('').transform(() => null)),
   isFree: z.boolean().optional(),
   status: z.enum(['DRAFT', 'PUBLISHED', 'ARCHIVED']).optional(),
   segmentsText: z.string().max(20000),

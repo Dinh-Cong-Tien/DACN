@@ -4,7 +4,7 @@ import { z } from 'zod';
 import type { Prisma, UserRole, UserStatus } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { hashPassword, temporaryPassword } from '../../lib/password';
-import { badRequest, conflict, handler, me, notFound, pageQuery, paged, parse } from '../../core/http';
+import { badRequest, conflict, handler, me, notFound, pageQuery, paged, parse, httpUrl } from '../../core/http';
 import { toAppUser } from '../../core/dto';
 import { forgetLiveUser, refreshLiveAfterWrite } from '../../core/auth';
 import { audit, notify } from './audit';
@@ -84,7 +84,7 @@ const userBody = z.object({
   password: z.string().min(8, 'Mật khẩu cần ít nhất 8 ký tự').max(100).optional(),
   phone: z.string().max(20).nullish(),
   departmentId: uuid.nullish(),
-  avatarUrl: z.string().url().nullish(),
+  avatarUrl: httpUrl().nullish(),
 });
 
 usersRouter.post(

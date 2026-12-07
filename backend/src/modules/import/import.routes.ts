@@ -20,12 +20,14 @@ import { audit } from '../admin/audit';
 import { uniqueSlug } from '../admin/admin.content';
 import { htmlToLines, parseLines, type PartNo } from './docx-parser';
 import { priorIrtB } from '../admin/question-difficulty';
+import { fileSize, moveFile, putFile, readFile, sendStored, useS3 } from '../../lib/storage';
 
 export const importRouter = Router();
 
 const UPLOAD_ROOT = path.resolve(__dirname, '../../../uploads');
 const IMG_DIR = path.join(UPLOAD_ROOT, 'question-images');
-const AUDIO_DIR = path.join(UPLOAD_ROOT, 'question-audio');
+const IMG = 'question-images';
+const AUDIO = 'question-audio';
 const TEMPLATE = path.resolve(__dirname, '../../../assets/mau-nhap-de-toeic.docx');
 const TMP_PREFIX = 'tmp-';
 const TMP_TTL_MS = 24 * 3600_000;
@@ -48,8 +50,9 @@ const PART_TITLE: Record<PartNo, string> = {
 };
 const PART_MINUTES: Record<PartNo, number> = { 1: 4, 2: 9, 3: 17, 4: 15, 5: 10, 6: 8, 7: 57 };
 
-/** Xoá ảnh tạm (bản xem trước không được lưu) quá 24 giờ */
+/** Xoá ảnh tạm (bản xem trước không được lưu) quá 24 giờ — trên S3 do Lifecycle rule (tiền tố question-images/tmp-) lo */
 function sweepTemp() {
+  if (useS3) return;
   try {
     const now = Date.now();
     for (const f of fs.readdirSync(IMG_DIR)) {
@@ -67,16 +70,20 @@ importRouter.get('/template.docx', (_req, res, next) => {
   if (!fs.existsSync(TEMPLATE)) return next(notFound('File mẫu'));
   res.download(TEMPLATE, 'mau-nhap-de-toeic.docx');
 });
-const serve = (dir: string, mimeOf: (ext: string) => string | undefined) => (req: express.Request, res: express.Response, next: express.NextFunction) => {
-  const file = String(req.params.file ?? '');
-  if (!SAFE_FILE.test(file)) return next(notFound('Tệp'));
-  const p = path.join(dir, file);
-  if (!fs.existsSync(p)) return next(notFound('Tệp'));
-  // sendFile: có Content-Length + Range (206) → trình duyệt biết thời lượng audio và tua được
-  res.sendFile(p, { headers: { 'Content-Type': mimeOf(file.split('.').pop()!.toLowerCase()) ?? 'application/octet-stream', 'Cache-Control': file.startsWith(TMP_PREFIX) ? 'no-store' : 'public, max-age=604800' } }, (err) => err && next(err));
+const serve = (dir: string, mimeOf: (ext: string) => string | undefined) => async (req: express.Request, res: express.Response, next: express.NextFunction) => {
+  try {
+    const file = String(req.params.file ?? '');
+    if (!SAFE_FILE.test(file)) return next(notFound('Tệp'));
+    const key = `${dir}/${file}`;
+    if (!useS3 && (await fileSize(key)) === null) return next(notFound('Tệp'));
+    // local: sendFile có Range (206); S3: 302 sang link ký, S3 tự hỗ trợ Range → audio tua được
+    await sendStored(res, key, { contentType: mimeOf(file.split('.').pop()!.toLowerCase()) ?? 'application/octet-stream', cache: file.startsWith(TMP_PREFIX) ? 'no-store' : 'public, max-age=604800' });
+  } catch (e) {
+    next(e);
+  }
 };
-importRouter.get('/images/:file', serve(IMG_DIR, (e) => IMG_MIME[e]));
-importRouter.get('/audio/:file', serve(AUDIO_DIR, (e) => AUDIO_MIME[e]));
+importRouter.get('/images/:file', serve(IMG, (e) => IMG_MIME[e]));
+importRouter.get('/audio/:file', serve(AUDIO, (e) => AUDIO_MIME[e]));
 
 // ----------------------------------------------------------------- cần đăng nhập
 importRouter.use(auth, allow('TEACHER', 'HEAD_TEACHER'));
@@ -89,7 +96,6 @@ importRouter.post(
     if (!Buffer.isBuffer(buf) || buf.length === 0) throw badRequest('Chưa chọn file');
     // .docx là gói ZIP: bắt đầu bằng "PK\x03\x04"
     if (buf.length < 4 || buf[0] !== 0x50 || buf[1] !== 0x4b || buf[2] !== 0x03 || buf[3] !== 0x04) throw badRequest('File không phải định dạng Word .docx (file .doc cũ hãy mở bằng Word và lưu lại thành .docx)', 'NOT_DOCX');
-    fs.mkdirSync(IMG_DIR, { recursive: true });
     sweepTemp();
     let html: string;
     try {
@@ -102,7 +108,7 @@ importRouter.post(
             if (!ext) return { src: '' };
             const data = Buffer.from(await image.read('base64'), 'base64');
             const name = `${TMP_PREFIX}${crypto.randomUUID()}.${ext}`;
-            fs.writeFileSync(path.join(IMG_DIR, name), data);
+            await putFile(`${IMG}/${name}`, data, image.contentType);
             return { src: `/api/v1/import/images/${name}` };
           }),
         }
@@ -140,9 +146,8 @@ importRouter.post(
       (ext === 'ogg' && sig.toString('latin1', 0, 4) === 'OggS') ||
       (ext === 'm4a' && sig.toString('latin1', 4, 8) === 'ftyp');
     if (!okSig) throw badRequest('Nội dung file không đúng định dạng audio');
-    fs.mkdirSync(AUDIO_DIR, { recursive: true });
     const name = `${crypto.randomUUID()}.${ext}`;
-    fs.writeFileSync(path.join(AUDIO_DIR, name), buf);
+    await putFile(`${AUDIO}/${name}`, buf, AUDIO_MIME[ext]);
     const url = `/api/v1/import/audio/${name}`;
     await prisma.mediaFile.create({
       data: { ownerId: me(req).id, storageKey: `question-audio/${name}`, url, mimeType: AUDIO_MIME[ext], sizeBytes: BigInt(buf.length), checksumSha256: crypto.createHash('sha256').update(buf).digest('hex'), purpose: 'QUESTION_AUDIO' },
@@ -190,7 +195,7 @@ const confirmBody = z.object({
 });
 
 /** Ảnh tạm → ảnh chính thức (đổi tên, ghi media_files). Trả map url cũ → url mới. */
-function promoteImages(urls: string[], ownerId: string) {
+async function promoteImages(urls: string[], ownerId: string) {
   const map = new Map<string, string>();
   const media: Prisma.MediaFileCreateManyInput[] = [];
   for (const u of new Set(urls)) {
@@ -199,12 +204,11 @@ function promoteImages(urls: string[], ownerId: string) {
       map.set(u, u);
       continue;
     }
-    const src = path.join(IMG_DIR, file);
-    if (!fs.existsSync(src)) throw badRequest('Ảnh trong bản xem trước đã hết hạn — hãy tải file Word lên lại');
+    if ((await fileSize(`${IMG}/${file}`)) === null) throw badRequest('Ảnh trong bản xem trước đã hết hạn — hãy tải file Word lên lại');
     const finalName = file.slice(TMP_PREFIX.length);
-    fs.renameSync(src, path.join(IMG_DIR, finalName));
+    await moveFile(`${IMG}/${file}`, `${IMG}/${finalName}`);
     const finalUrl = `/api/v1/import/images/${finalName}`;
-    const data = fs.readFileSync(path.join(IMG_DIR, finalName));
+    const data = (await readFile(`${IMG}/${finalName}`))!;
     media.push({ ownerId, storageKey: `question-images/${finalName}`, url: finalUrl, mimeType: IMG_MIME[finalName.split('.').pop()!.toLowerCase()] ?? 'image/png', sizeBytes: BigInt(data.length), checksumSha256: crypto.createHash('sha256').update(data).digest('hex'), purpose: 'QUESTION_IMAGE' });
     map.set(u, finalUrl);
   }
@@ -237,7 +241,7 @@ importRouter.post(
 
     const tags = await prisma.skillTag.findMany({ where: { slug: { in: Object.keys(PART_ENUM).map((p) => `toeic-p${p}`) } }, select: { id: true, slug: true } });
     const tagOf = (p: PartNo) => tags.find((t) => t.slug === `toeic-p${p}`)?.id;
-    const { map: imgMap, media } = promoteImages([...b.groups.flatMap((g) => g.imageUrls), ...b.questions.flatMap((q) => q.imageUrls)], u.id);
+    const { map: imgMap, media } = await promoteImages([...b.groups.flatMap((g) => g.imageUrls), ...b.questions.flatMap((q) => q.imageUrls)], u.id);
     const img = (x?: string) => (x ? (imgMap.get(x) ?? x) : null);
     const ordered = [...b.questions].sort((x, y) => x.part - y.part || x.questionNo - y.questionNo);
 

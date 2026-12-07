@@ -139,6 +139,7 @@ export const TeacherClassDetailPage: React.FC = () => {
         setInviteOpen(false);
         setEmails('');
         if (r.added) toast.success(`Đã thêm ${r.added} học viên`, r.notFound.length ? `Chưa có tài khoản: ${r.notFound.join(', ')}` : `Học viên nhận thông báo vào lớp ${cls.name}.`);
+        else if (r.alreadyInClass && !r.notFound.length) toast.info('Học viên đã có trong lớp', `${r.alreadyInClass} học viên này đang học trong lớp rồi.`);
         else toast.error('Không thêm được học viên nào', r.notFound.length ? `Chưa có tài khoản học viên: ${r.notFound.join(', ')}. Gửi mã mời ${inviteCode} để các bạn tự tham gia sau khi đăng ký.` : undefined);
       },
       onError: (e) => toast.error('Không thêm được học viên', errorMessage(e)),

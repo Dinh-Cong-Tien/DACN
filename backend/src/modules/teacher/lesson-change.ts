@@ -8,12 +8,13 @@ import path from 'node:path';
 import { Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { notify } from '../admin/audit';
-import { LESSON_VIDEO_DIR } from '../learner/practice';
+import { removeFile } from '../../lib/storage';
 import { activeStudentIds, notifyUsers } from './teacher.service';
 
 export type LessonChangeKind = 'VIDEO' | 'TEST' | 'TRANSCRIPT';
 export const LESSON_VIDEO_URL = '/api/v1/learner/lesson-videos/';
-export const localVideoFile = (url?: string | null) => (url?.startsWith(LESSON_VIDEO_URL) ? path.join(LESSON_VIDEO_DIR, path.basename(url)) : null);
+/** Khoá lưu trữ của video tự tải lên (null nếu là link YouTube/Vimeo/ngoài) */
+export const localVideoFile = (url?: string | null) => (url?.startsWith(LESSON_VIDEO_URL) ? `lesson-videos/${path.basename(url)}` : null);
 
 type Payload = { videoUrl?: string | null; exercises?: unknown; passScorePct?: number | null; baseUpdatedAt?: string; cues?: unknown };
 export const KIND_LABEL: Record<string, string> = { VIDEO: 'Đổi video', TEST: 'Sửa đề kiểm tra', TRANSCRIPT: 'Phụ đề video' };
@@ -39,7 +40,7 @@ export async function applyLessonChange(tx: Prisma.TransactionClient, lessonId: 
 /** Sau khi video đổi đã commit: xoá tệp video cũ tự lưu trữ, báo học viên các lớp học khoá này khi bài mới có video */
 export async function afterVideoChange(lessonId: string, oldUrl: string | null | undefined, newUrl: string | null | undefined) {
   const old = localVideoFile(oldUrl);
-  if (old && oldUrl !== newUrl) fs.rmSync(old, { force: true });
+  if (old && oldUrl !== newUrl) await removeFile(old).catch(() => undefined);
   if (!newUrl || oldUrl) return;
   const l = await prisma.lesson.findUnique({ where: { id: lessonId }, select: { id: true, title: true, section: { select: { courseId: true, course: { select: { title: true, slug: true } } } } } });
   if (!l) return;
@@ -70,7 +71,7 @@ export async function proposeLessonChange(authorId: string, lessonId: string, ki
     : 0;
   if (replacedVideo && replacedVideo !== payload.videoUrl && !stillUsed) {
     const f = localVideoFile(replacedVideo);
-    if (f) fs.rmSync(f, { force: true });
+    if (f) await removeFile(f).catch(() => undefined);
   }
   return { pending: true as const, requestId: id };
 }

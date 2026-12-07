@@ -77,7 +77,7 @@ const ModelAnswer: React.FC<{ m: NonNullable<AiFeedback['modelAnswer']> }> = ({ 
         <p className="whitespace-pre-line text-[14px] leading-7 text-slate-800">{m.text}</p>
         {m.highlights.length > 0 && (
           <ul className="list-disc space-y-1 pl-5 text-[13px] text-slate-600">
-            {m.highlights.map((h, i) => (
+            {(m.highlights ?? []).map((h, i) => (
               <li key={i}>{h}</li>
             ))}
           </ul>
@@ -120,7 +120,7 @@ const SpeechStats: React.FC<{ s: NonNullable<AiFeedback['speech']> }> = ({ s }) 
         <>
           <p className="mb-1.5 mt-3 text-[12px] font-semibold text-slate-600">Từ cần sửa phát âm</p>
           <ul className="divide-y divide-slate-200 rounded-xl border border-slate-200">
-            {s.pronunciation.map((p, i) => (
+            {(s.pronunciation ?? []).map((p, i) => (
               <li key={i} className="px-4 py-2 text-[13px]">
                 <b className="text-slate-900">{p.word}</b> <span className="text-slate-500">— {p.issue}</span>
                 <span className="block text-[12px] text-emerald-700">{p.tip}</span>

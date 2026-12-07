@@ -259,7 +259,7 @@ export const ToastContainer: React.FC = () => {
       {toasts.map((t) => {
         const { Icon, cls } = map[t.type];
         return (
-          <div key={t.id} className="relative overflow-hidden flex items-start gap-3 p-4 rounded-2xl bg-white border border-slate-900/10 shadow-card animate-slide-in-right">
+          <div key={t.id} role={t.type === 'error' ? 'alert' : 'status'} aria-live={t.type === 'error' ? 'assertive' : 'polite'} className="relative overflow-hidden flex items-start gap-3 p-4 rounded-2xl bg-white border border-slate-900/10 shadow-card animate-slide-in-right">
             <div className={cn('w-9 h-9 rounded-xl flex items-center justify-center shrink-0 animate-pop', cls)}>
               <Icon className="w-5 h-5" />
             </div>

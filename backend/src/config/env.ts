@@ -26,4 +26,11 @@ export const env = {
   AI_DAILY_LIMIT: Number(process.env.AI_DAILY_LIMIT ?? 20),
   /** Số bài giáo viên cho AI chấm trước mỗi ngày (chấm hàng loạt) */
   AI_TEACHER_DAILY_LIMIT: Number(process.env.AI_TEACHER_DAILY_LIMIT ?? 100),
+  // Lưu file tải lên trên kho chuẩn S3 (AWS S3 / Backblaze B2 / R2…; bucket private, phát qua link ký tạm thời) — để trống S3_BUCKET thì lưu ổ đĩa backend/uploads
+  /** Địa chỉ máy chủ S3 khác AWS, vd Backblaze B2: https://s3.us-west-004.backblazeb2.com — để trống = AWS */
+  S3_ENDPOINT: process.env.S3_ENDPOINT ?? '',
+  S3_BUCKET: process.env.S3_BUCKET ?? '',
+  S3_REGION: process.env.S3_REGION || 'ap-southeast-1',
+  S3_ACCESS_KEY_ID: process.env.S3_ACCESS_KEY_ID ?? '',
+  S3_SECRET_ACCESS_KEY: process.env.S3_SECRET_ACCESS_KEY ?? '',
 };

@@ -25,7 +25,8 @@ const goalBody = z
     /** lượt bài đầu vào (máy chủ chấm) → trình độ hiện tại + thứ tự phần yếu lấy từ máy chủ, không tin client */
     placementAttemptId: z.string().uuid().optional(),
   })
-  .refine((g) => g.targetScore || g.targetLevel, 'Cần điểm mục tiêu (TOEIC) hoặc bậc mục tiêu (VSTEP)');
+  // TOEIC đo bằng điểm 10–990, VSTEP đo bằng bậc — VSTEP kèm điểm kiểu TOEIC (vd 900) làm lộ trình tính sai mức
+  .refine((g) => (g.examType === 'TOEIC' ? !!g.targetScore : !!g.targetLevel && g.targetScore == null), 'TOEIC cần điểm mục tiêu (10–990); VSTEP cần bậc mục tiêu (B1/B2/C1), không dùng điểm');
 
 const toGoal = (g: Prisma.LearningGoalGetPayload<object>) => ({
   id: g.id,

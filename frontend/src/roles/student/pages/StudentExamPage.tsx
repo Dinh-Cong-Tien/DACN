@@ -240,11 +240,11 @@ export const StudentExamPage: React.FC = () => {
             .then((res) => {
               if (res.xpGained) toast.success('Đã nộp bài', `+${res.xpGained} điểm nỗ lực.`);
               if (assignmentId && res.assignmentAccepted === false) toast.warning('Lượt này không tính vào bài giao', 'Bài tập đã đóng / quá hạn hoặc bạn đã nộp trước đó — kết quả được lưu như bài tự luyện.');
-              navigate(`/app/mock-tests/${id}/result?attempt=${payload.attempt.id}`);
+              navigate(`/app/mock-tests/${id}/result?attempt=${payload.attempt.id}`, { replace: true });
             })
             .catch((e) => {
               // tab khác đã nộp → xem kết quả luôn
-              if (e instanceof ApiError && e.code === 'ALREADY_SUBMITTED') return navigate(`/app/mock-tests/${id}/result?attempt=${payload.attempt.id}`);
+              if (e instanceof ApiError && e.code === 'ALREADY_SUBMITTED') return navigate(`/app/mock-tests/${id}/result?attempt=${payload.attempt.id}`, { replace: true });
               submittedRef.current = false;
               toast.error('Nộp bài chưa thành công', errorMessage(e));
               throw e;

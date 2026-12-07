@@ -31,3 +31,7 @@ Thumbs.db
 
 # File người dùng tải lên (ghi âm…)
 backend/uploads/
+
+# bản sao lưu .env (chứa mật khẩu)
+*.env.*.bak
+.env.local-db.bak

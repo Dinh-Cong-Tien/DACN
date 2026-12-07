@@ -4,7 +4,7 @@ import type { Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { burnPasswordCheck, hashPassword, comparePassword } from '../../lib/password';
 import { auth, forgetLiveUser, issueRefreshToken, revokeRefreshToken, rotateRefreshToken, signAccessToken } from '../../core/auth';
-import { badRequest, conflict, forbidden, handler, HttpError, me, parse, unauthorized } from '../../core/http';
+import { badRequest, conflict, forbidden, handler, HttpError, me, parse, unauthorized, httpUrl } from '../../core/http';
 import { toAppUser } from '../../core/dto';
 import { blockedFor, clearKey, hit, limits, loginGuard, rateLimit, recordLoginFailure, resetLoginFailures, tooMany } from '../../middleware/rate-limit';
 import { audit } from '../admin/audit';
@@ -125,7 +125,7 @@ authRouter.get(
 
 const profileBody = z.object({
   fullName: z.string().trim().min(2).max(120).optional(),
-  avatarUrl: z.string().url().nullable().optional(),
+  avatarUrl: httpUrl().nullable().optional(),
   phone: z.string().max(20).nullable().optional(),
   bio: z.string().max(2000).nullable().optional(),
   organization: z.string().max(160).nullable().optional(),

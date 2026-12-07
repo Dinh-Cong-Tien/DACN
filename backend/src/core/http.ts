@@ -44,6 +44,8 @@ export function handler<T>(fn: (req: Request, res: Response) => Promise<T> | T):
 }
 
 /** Parse + validate body/query/params bằng Zod; ném ZodError (error-handler trả 400). */
+/** Liên kết người dùng nhập (tài liệu, ảnh bìa, video…): chỉ http(s) — chặn javascript:/data: chạy script khi người khác bấm */
+export const httpUrl = (max = 2000) => z.string().trim().max(max).url().refine((u) => /^https?:\/\//i.test(u), 'Chỉ chấp nhận liên kết http:// hoặc https://');
 export const parse = <S extends ZodTypeAny>(schema: S, value: unknown): z.infer<S> => schema.parse(value);
 
 /** Phân trang chuẩn: ?page=1&pageSize=20 */

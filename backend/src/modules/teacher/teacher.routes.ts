@@ -14,7 +14,7 @@ import { z } from 'zod';
 import { Prisma, type ExamPart } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { allow, auth, liveUser } from '../../core/auth';
-import { badRequest, conflict, forbidden, handler, me, notFound, parse, unauthorized } from '../../core/http';
+import { badRequest, conflict, forbidden, handler, me, notFound, parse, unauthorized, httpUrl } from '../../core/http';
 import { iso, num, ymd } from '../../core/dto';
 import { pushTestAttempts, recomputeVstep } from '../learner/attempts';
 import { aiDraftFor, fromStored as aiFromStored, teacherAiUsedToday } from '../learner/ai-grading';
@@ -61,9 +61,8 @@ export const teacherRouter = Router();
 // FILE TÀI LIỆU LỚP — đặt TRƯỚC middleware vai trò để học viên trong lớp cũng mở được.
 // Thẻ <a>/<iframe> không gửi được header nên nhận access token qua ?token= (hoặc header Bearer).
 // =====================================================================
-export const MATERIAL_DIR = path.resolve(__dirname, '../../../uploads/materials');
+import { fileSize, putFile, removeFile, sendStored } from '../../lib/storage';
 /** Video bài giảng giáo viên tải lên — phát công khai theo tên UUID (thẻ <video> không gửi được header Authorization) */
-import { LESSON_VIDEO_DIR } from '../learner/practice';
 import { limits, rateLimit } from '../../middleware/rate-limit';
 import { LESSON_VIDEO_URL, afterVideoChange, applyLessonChange, myPendingChange, proposeLessonChange } from './lesson-change';
 import { analyzeItems, type ItemMeta, type ItemResponse } from './item-analysis';
@@ -117,16 +116,17 @@ teacherRouter.get(
     const member = await prisma.classMember.findFirst({ where: { classId: m.classId, studentId: viewer.id, status: 'ACTIVE' }, select: { id: true } });
     const allowed = viewer.role === 'ADMIN' || viewer.role === 'HEAD_TEACHER' || m.class?.teacherId === viewer.id || !!member;
     if (!allowed) throw forbidden('Chỉ thành viên lớp mới mở được tài liệu này');
-    const file = path.join(MATERIAL_DIR, key);
-    if (!fs.existsSync(file)) throw notFound('Tệp tài liệu');
+    const fileKey = `materials/${key}`;
+    if ((await fileSize(fileKey)) === null) throw notFound('Tệp tài liệu');
     const media = await prisma.mediaFile.findFirst({ where: { storageKey: `materials/${key}` }, select: { mimeType: true } });
     // Học viên mở tài liệu → tính một lượt tải
     if (member) await prisma.material.update({ where: { id: m.id }, data: { downloadsCount: { increment: 1 } } });
     const ext = key.split('.').pop();
-    res.setHeader('Content-Type', media?.mimeType ?? 'application/octet-stream');
-    res.setHeader('Content-Disposition', `inline; filename*=UTF-8''${encodeURIComponent(`${m.title}.${ext}`)}`);
-    res.setHeader('Cache-Control', 'private, max-age=300');
-    res.sendFile(file);
+    await sendStored(res, fileKey, {
+      contentType: media?.mimeType ?? 'application/octet-stream',
+      disposition: `inline; filename*=UTF-8''${encodeURIComponent(`${m.title}.${ext}`)}`,
+      cache: 'private, max-age=300',
+    });
   })
 );
 
@@ -294,7 +294,7 @@ const classBody = z.object({
   description: z.string().max(5000).nullish(),
   room: z.string().max(80).nullish(),
   schedule: z.string().max(120).nullish(),
-  coverUrl: z.string().url().nullish(),
+  coverUrl: httpUrl().nullish(),
   startDate: ymdStr.nullish(),
   endDate: ymdStr.nullish(),
   maxStudents: z.number().int().min(1).max(500).nullish(),
@@ -391,11 +391,15 @@ teacherRouter.post(
   handler(async (req) => {
     const c = await assertClass(me(req), P(req));
     const body = parse(z.object({ emails: z.array(z.string().trim().toLowerCase().email()).max(200).optional(), studentIds: z.array(uuid).max(200).optional() }).refine((b) => b.emails?.length || b.studentIds?.length, 'Cần emails hoặc studentIds'), req.body);
-    const users = await prisma.user.findMany({
+    let users = await prisma.user.findMany({
       where: { deletedAt: null, role: 'STUDENT', OR: [{ email: { in: body.emails ?? [] } }, { id: { in: body.studentIds ?? [] } }] },
       select: { id: true, email: true },
     });
     const notFoundEmails = (body.emails ?? []).filter((e) => !users.some((u) => u.email.toLowerCase() === e));
+    // đã đang học trong lớp → bỏ qua: không reset ngày vào lớp (làm lệch "chưa nộp"), không tính trùng sĩ số, không báo lại
+    const active = new Set((await prisma.classMember.findMany({ where: { classId: c.id, status: 'ACTIVE', studentId: { in: users.map((u) => u.id) } }, select: { studentId: true } })).map((m) => m.studentId));
+    const already = users.length;
+    users = users.filter((u) => !active.has(u.id));
     if (c.maxStudents) {
       const cur = await prisma.classMember.count({ where: { classId: c.id, status: 'ACTIVE' } });
       if (cur + users.length > c.maxStudents) throw badRequest(`Lớp tối đa ${c.maxStudents} học viên`);
@@ -408,8 +412,8 @@ teacherRouter.post(
     // Bài đang mở & chưa quá hạn: tạo sẵn bài nộp TODO cho học viên mới (bài hết hạn trước khi vào lớp không tính "chưa nộp")
     const open = await prisma.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: 'OPEN', OR: [{ dueAt: null }, { dueAt: { gt: new Date() } }] }, select: { id: true } });
     if (open.length) await prisma.assignmentSubmission.createMany({ data: open.flatMap((a) => users.map((s) => ({ assignmentId: a.id, studentId: s.id }))), skipDuplicates: true });
-    await notifyUsers(users.map((s) => s.id), { type: 'CLASS', title: `Bạn đã được thêm vào lớp ${c.name}`, message: `Mã lớp ${c.code}. Xem bảng tin và bài tập trong mục Lớp của tôi.`, link: '/app/classes', refType: 'CLASS', refId: c.id });
-    return { added: users.length, notFound: notFoundEmails, students: await toClassStudents([c.id], c.examType) };
+    if (users.length) await notifyUsers(users.map((s) => s.id), { type: 'CLASS', title: `Bạn đã được thêm vào lớp ${c.name}`, message: `Mã lớp ${c.code}. Xem bảng tin và bài tập trong mục Lớp của tôi.`, link: '/app/classes', refType: 'CLASS', refId: c.id });
+    return { added: users.length, alreadyInClass: already - users.length, notFound: notFoundEmails, students: await toClassStudents([c.id], c.examType) };
   })
 );
 
@@ -479,6 +483,14 @@ const sessionBody = z.object({
 });
 
 /** Thêm buổi (dạy bù / buổi ngoài lịch). */
+/** Một giáo viên không dạy 2 buổi chồng giờ (cùng lớp bấm tạo 2 lần, hoặc 2 lớp khác nhau) */
+async function assertNoOverlap(teacherId: string, date: string, start: string, end: string, exceptId?: string) {
+  const clash = await prisma.classSession.findFirst({
+    where: { teacherId, sessionDate: dateOf(date), status: { not: 'CANCELLED' }, startTime: { lt: timeOf(end) }, endTime: { gt: timeOf(start) }, class: { deletedAt: null }, ...(exceptId ? { id: { not: exceptId } } : {}) },
+    select: { startTime: true, endTime: true, class: { select: { name: true } } },
+  });
+  if (clash) throw conflict(`Trùng giờ với buổi ${clash.startTime.toISOString().slice(11, 16)}–${clash.endTime.toISOString().slice(11, 16)} của lớp ${clash.class.name}`, 'SESSION_OVERLAP');
+}
 teacherRouter.post(
   '/classes/:id/sessions',
   handler(async (req) => {
@@ -486,6 +498,7 @@ teacherRouter.post(
     const c = await assertClass(u, P(req));
     const b = parse(sessionBody, req.body);
     if (b.end <= b.start) throw badRequest('Giờ kết thúc phải sau giờ bắt đầu');
+    if (b.status !== 'CANCELLED') await assertNoOverlap(u.id, b.date, b.start, b.end);
     const s = await prisma.classSession.create({
       data: { classId: c.id, teacherId: u.id, sessionDate: dateOf(b.date), startTime: timeOf(b.start), endTime: timeOf(b.end), room: b.room ?? c.room, topic: b.topic, note: b.note, status: b.status ?? 'UPCOMING' },
       include: { class: { select: { name: true } } },
@@ -505,6 +518,9 @@ teacherRouter.patch(
     const start = b.start ?? s.startTime.toISOString().slice(11, 16);
     const end = b.end ?? s.endTime.toISOString().slice(11, 16);
     if (end <= start) throw badRequest('Giờ kết thúc phải sau giờ bắt đầu');
+    // chỉ kiểm khi đổi giờ / mở lại buổi đã huỷ — sửa ghi chú, đánh dấu đã dạy không bị chặn bởi dữ liệu cũ
+    if ((b.date || b.start || b.end || (s.status === 'CANCELLED' && b.status && b.status !== 'CANCELLED')) && (b.status ?? s.status) !== 'CANCELLED')
+      await assertNoOverlap(s.teacherId ?? me(req).id, b.date ?? s.sessionDate.toISOString().slice(0, 10), start, end, s.id);
     const updated = await prisma.classSession.update({
       where: { id: s.id },
       data: {
@@ -642,7 +658,7 @@ const matBody = z.object({
   description: z.string().max(2000).nullish(),
   type: z.enum(['VIDEO', 'PDF', 'DOC', 'AUDIO', 'LINK']),
   category: z.string().max(60).nullish(),
-  fileUrl: z.string().url(),
+  fileUrl: httpUrl(),
   sizeBytes: z.number().int().min(0).nullish(),
   pages: z.number().int().min(0).max(30000).nullish(),
   notify: z.boolean().optional(),
@@ -686,9 +702,8 @@ teacherRouter.post(
     if (!ext || !Object.values(MIME_EXT).includes(ext)) throw badRequest('Định dạng tệp không được hỗ trợ (PDF, Word, PowerPoint, Excel, TXT, MP3, MP4, ảnh)');
     const type = q.type ?? (ext === 'pdf' ? 'PDF' : ['mp3', 'm4a', 'wav'].includes(ext) ? 'AUDIO' : ['mp4', 'webm'].includes(ext) ? 'VIDEO' : 'DOC');
     const realMime = mime && mime !== 'application/octet-stream' ? mime : (Object.entries(MIME_EXT).find(([, e]) => e === ext)?.[0] ?? 'application/octet-stream');
-    fs.mkdirSync(MATERIAL_DIR, { recursive: true });
     const key = `${crypto.randomUUID()}.${ext}`;
-    fs.writeFileSync(path.join(MATERIAL_DIR, key), buf);
+    await putFile(`materials/${key}`, buf, realMime);
     const url = `/api/v1/teacher/files/${key}`;
     try {
       const m = await prisma.$transaction(async (tx) => {
@@ -700,7 +715,7 @@ teacherRouter.post(
       if (q.notify !== 'false') await notifyUsers(await activeStudentIds(c.id), { type: 'CLASS', title: `Tài liệu mới — ${c.name}`, message: q.title, link: '/app/classes', refType: 'MATERIAL', refId: m.id });
       return toMaterial(m);
     } catch (e) {
-      fs.rmSync(path.join(MATERIAL_DIR, key), { force: true });
+      await removeFile(`materials/${key}`).catch(() => undefined);
       throw e;
     }
   })
@@ -1940,7 +1955,7 @@ async function setLessonVideo(req: Request, lessonId: string, videoUrl: string |
 teacherRouter.put(
   '/lessons/:id/video',
   handler(async (req) => {
-    const b = parse(z.object({ videoUrl: z.string().trim().url().max(500).nullable() }), req.body ?? {});
+    const b = parse(z.object({ videoUrl: httpUrl(500).nullable() }), req.body ?? {});
     if (b.videoUrl && !/vimeo\.com\/(video\/)?\d+|youtube\.com\/(watch\?v=|embed\/)[\w-]{11}|youtu\.be\/[\w-]{11}|\.(mp4|webm)(\?|$)/i.test(b.videoUrl))
       throw badRequest('Link phải là video Vimeo, YouTube hoặc tệp .mp4/.webm', 'BAD_VIDEO_URL');
     return setLessonVideo(req, String(req.params.id), b.videoUrl);
@@ -1959,13 +1974,12 @@ teacherRouter.post(
     const name = String(req.headers['x-file-name'] ?? '');
     const ext = VIDEO_EXT[mime] ?? (/\.(mp4|webm)$/i.exec(name)?.[1].toLowerCase() ?? '');
     if (!ext) throw badRequest('Chỉ nhận video MP4 hoặc WebM', 'BAD_VIDEO_FILE');
-    fs.mkdirSync(LESSON_VIDEO_DIR, { recursive: true });
     const key = `${crypto.randomUUID()}.${ext}`;
-    fs.writeFileSync(path.join(LESSON_VIDEO_DIR, key), buf);
+    await putFile(`lesson-videos/${key}`, buf, ext === 'webm' ? 'video/webm' : 'video/mp4');
     try {
       return await setLessonVideo(req, String(req.params.id), `${LESSON_VIDEO_URL}${key}`);
     } catch (e) {
-      fs.rmSync(path.join(LESSON_VIDEO_DIR, key), { force: true });
+      await removeFile(`lesson-videos/${key}`).catch(() => undefined);
       throw e;
     }
   })

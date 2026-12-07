@@ -1752,6 +1752,7 @@ export const UI_EN: Record<string, string> = {
   "chưa tiếp nhận": "not yet received",
   "Chưa vào được lớp": "Couldn't join the class",
   "chưa xác thực email": "email not verified",
+  "chờ quản trị viên duyệt": "awaiting admin approval",
   "Chưa xếp lịch": "Not scheduled",
   "Chưa xếp loại": "Not rated",
   "Chưa xếp mục": "Uncategorized",

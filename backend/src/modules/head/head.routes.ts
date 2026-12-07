@@ -8,7 +8,7 @@ import { z } from 'zod';
 import { Prisma, type ContentStatus, type ExamPart, type SkillType } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { allow, auth, forgetLiveUser, refreshLiveAfterWrite } from '../../core/auth';
-import { badRequest, conflict, forbidden, handler, me, notFound, pageQuery, paged, parse } from '../../core/http';
+import { badRequest, conflict, forbidden, handler, me, notFound, pageQuery, paged, parse, httpUrl } from '../../core/http';
 import { audit, notify } from '../admin/audit';
 import {
   classInclude,
@@ -31,6 +31,7 @@ import { CLASS_TRACK, classCourseData, classCourseProgress, classTrackData, enro
 import { bFromDifficulty } from '../admin/question-difficulty';
 import { correctKeyOf, resolveMistakesForNewKey } from '../learner/learner.shared';
 import { KIND_LABEL, afterVideoChange, applyLessonChange, localVideoFile } from '../teacher/lesson-change';
+import { removeFile } from '../../lib/storage';
 import { LIST_CAP, openPlusRecent } from '../../core/list-cap';
 import { withBands } from '../../core/rubric-bands';
 
@@ -400,7 +401,7 @@ const classBody = z.object({
   description: z.string().max(2000).nullish(),
   room: z.string().max(80).nullish(),
   scheduleText: z.string().max(120).nullish(),
-  coverUrl: z.string().url().nullish(),
+  coverUrl: httpUrl().nullish(),
   startDate: z.coerce.date().nullish(),
   endDate: z.coerce.date().nullish(),
   maxStudents: z.number().int().min(1).max(500).nullish(),
@@ -595,7 +596,7 @@ async function summaryOf(type: string, id: string): Promise<string> {
     case 'LESSON':
       return (await prisma.lesson.findUnique({ where: { id }, select: { summary: true, type: true, durationMin: true } }).then((l) => (l ? `${l.type} · ${l.durationMin} phút${l.summary ? ` · ${l.summary}` : ''}` : ''))) ?? '';
     case 'QUESTION':
-      return (await prisma.question.findUnique({ where: { id }, select: { part: true, stem: true } }).then((q) => (q ? `${q.part} · ${q.stem.slice(0, 160)}` : ''))) ?? '';
+      return (await prisma.question.findUnique({ where: { id }, select: { part: true, stem: true } }).then((q) => (q ? `${partName(q.part)} · ${q.stem.slice(0, 160)}` : ''))) ?? '';
     case 'PASSAGE':
       return (await prisma.passage.findUnique({ where: { id }, select: { part: true, _count: { select: { questionPassages: true } } } }).then((p) => (p ? `${p.part ?? ''} · ${p._count.questionPassages} câu hỏi` : ''))) ?? '';
     case 'TEST':
@@ -759,7 +760,7 @@ async function review(req: Request, decision: 'APPROVE' | 'REJECT') {
   if (vc) await afterVideoChange(vc.lessonId, vc.oldUrl, vc.newUrl).catch(() => undefined);
   if (rejectedVideo) {
     const f = localVideoFile(rejectedVideo);
-    if (f) fs.rmSync(f, { force: true });
+    if (f) await removeFile(f).catch(() => undefined);
   }
   return { id, status };
 }
@@ -767,6 +768,13 @@ headRouter.post('/approvals/:type/:id/approve', handler((req) => review(req, 'AP
 headRouter.post('/approvals/:type/:id/reject', handler((req) => review(req, 'REJECT')));
 
 // ======================= Ngân hàng câu hỏi (xem) =======================
+/** VSTEP_R1 → "VSTEP Đọc · phần 1", TOEIC_P5 → "TOEIC Part 5" (thẻ duyệt hiển thị cho người, không hiện mã enum) */
+const partName = (p: string) => {
+  const t = /^TOEIC_P(\d)$/.exec(p);
+  if (t) return `TOEIC Part ${t[1]}`;
+  const v = /^VSTEP_([LRWS])(\d)$/.exec(p);
+  return v ? `VSTEP ${({ L: 'Nghe', R: 'Đọc', W: 'Viết', S: 'Nói' } as const)[v[1] as 'L' | 'R' | 'W' | 'S']} · phần ${v[2]}` : p;
+};
 const EXAM_PARTS = ['TOEIC_P1', 'TOEIC_P2', 'TOEIC_P3', 'TOEIC_P4', 'TOEIC_P5', 'TOEIC_P6', 'TOEIC_P7', 'VSTEP_L1', 'VSTEP_L2', 'VSTEP_L3', 'VSTEP_R1', 'VSTEP_R2', 'VSTEP_R3', 'VSTEP_R4', 'VSTEP_W1', 'VSTEP_W2', 'VSTEP_S1', 'VSTEP_S2', 'VSTEP_S3'] as const;
 const SKILLS = ['LISTENING', 'READING', 'WRITING', 'SPEAKING', 'VOCABULARY', 'GRAMMAR'] as const;
 export const questionFilter = pageQuery.extend({

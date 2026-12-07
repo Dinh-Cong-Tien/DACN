@@ -5,7 +5,8 @@ import { classesRouter } from './classes';
 import { miscRouter } from './misc';
 import { pathRouter } from './path';
 import { placementRouter } from './placement';
-import { AVATAR_DIR, LESSON_VIDEO_DIR, practiceRouter, UPLOAD_DIR } from './practice';
+import { practiceRouter } from './practice';
+import { serveDir } from '../../lib/storage';
 import { progressRouter } from './progress';
 import { studyRouter } from './study';
 import { studyPlanRouter } from './study-plan';
@@ -24,10 +25,10 @@ import { todayRouter } from './today';
 export const learnerRouter = Router();
 
 // File ghi âm phát trong thẻ <audio> (không gửi được header Authorization) → phục vụ công khai theo tên ngẫu nhiên UUID
-learnerRouter.use('/media', express.static(UPLOAD_DIR, { fallthrough: false, maxAge: '7d' }));
-learnerRouter.use('/avatars', express.static(AVATAR_DIR, { fallthrough: false, maxAge: '30d' }));
+learnerRouter.use('/media', serveDir('recordings'));
+learnerRouter.use('/avatars', serveDir('avatars', 'public, max-age=2592000'));
 // Video bài giảng giáo viên tải lên (hỗ trợ Range để tua)
-learnerRouter.use('/lesson-videos', express.static(LESSON_VIDEO_DIR, { fallthrough: false, maxAge: '7d' }));
+learnerRouter.use('/lesson-videos', serveDir('lesson-videos'));
 learnerRouter.use(auth);
 learnerRouter.use(pathRouter);
 learnerRouter.use(placementRouter);

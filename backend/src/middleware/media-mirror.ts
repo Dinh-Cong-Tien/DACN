@@ -8,7 +8,9 @@ import path from 'node:path';
 import type { NextFunction, Request, Response } from 'express';
 
 const HOST = 'cdn.thanhnamnguyen.dev';
-const MAP_FILE = path.resolve(__dirname, '../../uploads/vstep-media/.map.json');
+const MAP_LOCAL = path.resolve(__dirname, '../../uploads/vstep-media/.map.json');
+// Bản sao đi kèm mã nguồn: máy chủ không có thư mục uploads (file media nằm trên S3) vẫn đổi được link
+const MAP_FILE = fs.existsSync(MAP_LOCAL) ? MAP_LOCAL : path.resolve(__dirname, '../../assets/vstep-media-map.json');
 const URL_RE = /https?:\/\/cdn\.thanhnamnguyen\.dev\/[^"\\\s]+/g;
 let cache: { mtime: number; map: Record<string, string> } = { mtime: -1, map: {} };
 
