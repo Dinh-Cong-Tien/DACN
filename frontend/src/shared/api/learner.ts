@@ -248,7 +248,7 @@ export interface ProgressDto {
   };
 }
 /** GET /learner/today — kế hoạch hôm nay + tiến độ tới mục tiêu (backend: today.ts, pace.ts) */
-export type TodayTaskKind = 'REVIEW' | 'SESSION' | 'WEAK' | 'MISTAKES' | 'PATH' | 'TEST';
+export type TodayTaskKind = 'REVIEW' | 'SESSION' | 'WEAK' | 'MISTAKES' | 'PATH' | 'TEST' | 'SKILL';
 export interface TodayTask {
   id: string;
   kind: TodayTaskKind;
@@ -259,6 +259,8 @@ export interface TodayTask {
   to: string;
   done: boolean;
   optional?: boolean;
+  /** kỹ năng mà nhiệm vụ này tính vào */
+  skill?: PlanSkill;
 }
 export type PaceStatus = 'NO_GOAL' | 'NO_DATA' | 'NO_DATE' | 'REACHED' | 'ON_TRACK' | 'BEHIND' | 'AT_RISK';
 export interface TodayPace {
@@ -282,6 +284,7 @@ export interface TodayPace {
 export type GoalPlanStatus = 'REACHED' | 'AHEAD' | 'ON_TRACK' | 'CATCH_UP' | 'AT_RISK' | 'PASSED';
 /** Kế hoạch về đích (backend goal-plan.ts) */
 export interface GoalPlanDto {
+  exam: 'TOEIC' | 'VSTEP';
   status: GoalPlanStatus;
   minutes: number;
   cap: number;
@@ -304,6 +307,25 @@ export interface GoalPlanDto {
   startScore: number;
   /** trình độ xuất phát lấy từ: mục tiêu · đề full gần nhất · điểm dự đoán · mức nền */
   startSource: 'GOAL' | 'FULL' | 'PREDICTED' | 'DEFAULT';
+  /** tốc độ học cá nhân (1 = trung bình) đo từ đề full theo giờ học hiệu quả */
+  efficiency: { factor: number; confidence: number; measuredPerHour: number | null; expectedPerHour: number | null; tests: number; hours: number; basis: 'DEFAULT' | 'MEASURED' };
+  /** mốc kiểm tra định kỳ bằng đề full */
+  checkpoint: { next: string | null; intervalDays: number; index: number; total: number; due: boolean; overdueDays: number; final: boolean };
+  /** giờ hiệu quả tích luỹ: kế hoạch / thực tế */
+  trajectory: { date: string; planned: number; actual: number | null }[];
+  scores: { date: string; score: number }[];
+  todayEffective: number;
+}
+export type PlanSkill = 'LISTENING' | 'READING' | 'WRITING' | 'SPEAKING' | 'VOCAB';
+export interface SkillShareDto {
+  skill: PlanSkill;
+  label: string;
+  minutes: number;
+  doneMinutes: number;
+  pct: number | null;
+  needPct: number | null;
+  source: 'DATA' | 'SELF' | 'NONE';
+  reason: string;
 }
 /** Tóm tắt lúc đặt mục tiêu (PUT /learner/goal) */
 export interface GoalPlanSummary {
@@ -323,6 +345,10 @@ export interface TodayDto {
   /** phút hôm nay: GOAL = bù/giảm để về đích đúng ngày thi · BALANCE = cân đối 7 ngày quanh phút/ngày; null = chưa đặt mục tiêu */
   budget: { mode: 'GOAL' | 'BALANCE'; base: number; minutes: number; delta: number; reason: string | null; balance?: number; plan?: GoalPlanDto; missing?: ('TARGET_DATE' | 'TARGET')[] } | null;
   minutesDone: number;
+  /** phút hôm nay chia theo kỹ năng */
+  skills: SkillShareDto[];
+  /** tuần trước: phút kế hoạch / phút thật / phút hiệu quả */
+  lastWeek: { from: string; to: string; planned: number; actual: number; effective: number; studyDays: number; activeDays: number; pct: number } | null;
   tasks: TodayTask[];
   extra: TodayTask[];
   doneCount: number;

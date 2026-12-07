@@ -63,7 +63,7 @@ export async function sendStudyReminders() {
     WHERE u.role = 'STUDENT' AND u.deleted_at IS NULL AND u.status = 'ACTIVE'
       AND u.last_study_date >= ${shift(today, -14)}::date AND u.last_study_date < ${today}::date
       AND coalesce((u.settings->>'studyReminders')::boolean, true)
-      AND NOT EXISTS (SELECT 1 FROM notifications n WHERE n.user_id = u.id AND n.ref_type = 'REMINDER' AND n.created_at >= ${startUtc})
+      AND NOT EXISTS (SELECT 1 FROM notifications n WHERE n.user_id = u.id AND n.ref_type IN ('REMINDER', 'PLAN_NUDGE') AND n.created_at >= ${startUtc})
     LIMIT 500`;
   const data = rows
     .map((r) => {

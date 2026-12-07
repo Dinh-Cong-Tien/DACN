@@ -83,7 +83,7 @@ pathRouter.put(
       });
       await generatePath(tx, userId, g.id, body.examType, seed);
       const u = await tx.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true } });
-      await tx.user.update({ where: { id: userId }, data: { settings: { ...((u.settings ?? {}) as object), dailyGoalMinutes: body.minutesPerDay } as Prisma.InputJsonObject } });
+      await tx.user.update({ where: { id: userId }, data: { settings: { ...((u.settings ?? {}) as object), dailyGoalMinutes: body.minutesPerDay, ...(body.selfAssessment ? { selfAssessment: body.selfAssessment } : {}) } as Prisma.InputJsonObject } });
       return g;
     });
     return { goal: toGoal(goal), path: await pathOf(userId), plan: planOf(goal) };

@@ -89,8 +89,10 @@ export interface GoalPlanInput {
   startDate: string;
   today: string;
   targetDate: string;
-  /** phút học thật từ ngày đặt mục tiêu tới HẾT HÔM QUA */
+  /** phút học HIỆU QUẢ từ ngày đặt mục tiêu tới HẾT HÔM QUA */
   doneMinutes: number;
+  /** hệ số tốc độ học cá nhân (learningEfficiency) — mặc định 1 */
+  efficiency?: number;
 }
 
 export interface GoalPlan {
@@ -124,12 +126,13 @@ const r5up = (x: number) => Math.ceil(x / 5) * 5;
 const r5 = (x: number) => Math.round(x / 5) * 5;
 
 export function goalPlan(i: GoalPlanInput): GoalPlan {
-  const requiredMinutes = Math.round(studyHoursNeeded(i.exam, i.start, i.target) * 60);
+  const eff = i.efficiency && i.efficiency > 0 ? i.efficiency : 1;
+  const requiredMinutes = Math.round((studyHoursNeeded(i.exam, i.start, i.target) * 60) / eff);
   const totalStudyDays = Math.max(1, countStudyDays(i.startDate, i.targetDate, i.studyDays));
   const studyDaysLeft = countStudyDays(i.today, i.targetDate, i.studyDays);
   const source: GoalPlan['source'] = i.measured !== null ? 'SCORE' : 'TIME';
   const current = i.measured ?? i.start;
-  const remainingMinutes = source === 'SCORE' ? Math.round(studyHoursNeeded(i.exam, current, i.target) * 60) : Math.max(0, requiredMinutes - i.doneMinutes);
+  const remainingMinutes = source === 'SCORE' ? Math.round((studyHoursNeeded(i.exam, current, i.target) * 60) / eff) : Math.max(0, Math.round(requiredMinutes - i.doneMinutes));
   const floor = Math.max(10, r5(i.base * 0.5));
   const cap = Math.min(240, Math.max(60, r5(i.base * 2)));
   const neededPerDay = studyDaysLeft ? Math.ceil(remainingMinutes / studyDaysLeft) : remainingMinutes;
@@ -151,7 +154,7 @@ export function goalPlan(i: GoalPlanInput): GoalPlan {
   let reachableScore: number | null = null;
   if (status === 'AT_RISK') {
     suggestDate = nthStudyDate(i.today, Math.ceil(remainingMinutes / Math.max(10, i.base)), i.studyDays);
-    reachableScore = scoreAfterHours(i.exam, current, (cap * studyDaysLeft) / 60);
+    reachableScore = scoreAfterHours(i.exam, current, ((cap * studyDaysLeft) / 60) * eff);
   }
   return { status, minutes, floor, cap, requiredMinutes, doneMinutes: i.doneMinutes, remainingMinutes, studyDaysLeft, totalStudyDays, neededPerDay, plannedPerDay, progressPct, expectedPct, source, current, suggestDate, reachableScore };
 }
@@ -189,4 +192,223 @@ export function levelToScore(exam: PlanExam, level: string | null | undefined): 
   if (Number.isFinite(n)) return n;
   if (exam === 'VSTEP') return ({ A1: 1.5, A2: 3, B1: 4, B2: 6, C1: 8.5, C2: 9.5 } as Record<string, number>)[level.toUpperCase()] ?? null;
   return null;
+}
+
+// ============================================================================================================
+// (3) Phút HIỆU QUẢ — mỗi phút học có trọng số theo loại hoạt động
+// ============================================================================================================
+/** Trọng số chất lượng: luyện đề / làm bài (truy xuất chủ động) > nghe chép chính tả > bài giảng, dịch > lật thẻ > khác */
+export const QUALITY_WEIGHT: Record<string, number> = { EXAM: 1, PRACTICE: 1, PLACEMENT: 1, DICTATION: 0.9, LESSON: 0.8, TRANSLATION: 0.8, CARDS: 0.7, OTHER: 0.5 };
+/** Ngày trước khi có study_seconds: chỉ có tổng phút → trọng số trung bình */
+export const LEGACY_WEIGHT = 0.9;
+
+/** Phút hiệu quả của 1 ngày (làm tròn 0,1) */
+export function effectiveMinutes(row: { minutes: number; studySeconds?: unknown }): number {
+  const src = (row.studySeconds ?? {}) as Record<string, number>;
+  const keys = Object.keys(src);
+  if (!keys.length) return Math.round(row.minutes * LEGACY_WEIGHT * 10) / 10;
+  const m = keys.reduce((a, k) => a + (Number(src[k]) || 0) / 60 * (QUALITY_WEIGHT[k] ?? QUALITY_WEIGHT.OTHER), 0);
+  return Math.round(m * 10) / 10;
+}
+
+/** Tổng phút thật (không trọng số) của 1 ngày — dùng hiển thị; thẻ ôn có giây ước tính nên có thể > minutes */
+export function rawMinutes(row: { minutes: number; studySeconds?: unknown }): number {
+  const src = (row.studySeconds ?? {}) as Record<string, number>;
+  const sec = Object.values(src).reduce((a, v) => a + (Number(v) || 0), 0);
+  return Math.max(row.minutes, Math.round(sec / 60));
+}
+
+// ============================================================================================================
+// (1) TỐC ĐỘ HỌC CÁ NHÂN — điểm tăng thật so với số giờ học hiệu quả thật
+// ============================================================================================================
+export interface Efficiency {
+  /** hệ số nhân tốc độ: 1 = trung bình; 1,3 = học nhanh hơn 30% → cần ít giờ hơn */
+  factor: number;
+  /** 0–1: độ tin cậy (đủ đề full + đủ giờ học) — hệ số co về 1 khi ít dữ liệu */
+  confidence: number;
+  /** điểm/giờ đo được và điểm/giờ của bảng chuẩn ở cùng dải điểm */
+  measuredPerHour: number | null;
+  expectedPerHour: number | null;
+  tests: number;
+  hours: number;
+  basis: 'DEFAULT' | 'MEASURED';
+}
+const DEFAULT_EFF: Efficiency = { factor: 1, confidence: 0, measuredPerHour: null, expectedPerHour: null, tests: 0, hours: 0, basis: 'DEFAULT' };
+/** cần ít nhất 2 đề cách ≥ 14 ngày, giữa 2 đề học ≥ 10 giờ hiệu quả; tin cậy đầy đủ khi ≥ 30 giờ và ≥ 3 đề */
+export const EFF_MIN_DAYS = 14;
+export const EFF_MIN_HOURS = 10;
+
+/**
+ * Hồi quy điểm đề full theo SỐ GIỜ HỌC TÍCH LUỸ (không theo ngày — nghỉ 2 tuần không làm "tốc độ" giảm).
+ * Hệ số = độ dốc đo được ÷ độ dốc bảng chuẩn tại điểm giữa; co về 1 theo độ tin cậy; giới hạn [0,5; 2].
+ * Điểm đi xuống / đứng yên → hệ số < 1 (cần nhiều giờ hơn), không về 0 (một đề tệ không làm kế hoạch vô hạn).
+ */
+export function learningEfficiency(exam: PlanExam, tests: { date: string; score: number; cumHours: number }[]): Efficiency {
+  const t = [...tests].sort((a, b) => a.date.localeCompare(b.date));
+  if (t.length < 2) return { ...DEFAULT_EFF, tests: t.length };
+  const spanDays = (Date.parse(t.at(-1)!.date) - Date.parse(t[0].date)) / DAY;
+  const hours = t.at(-1)!.cumHours - t[0].cumHours;
+  if (spanDays < EFF_MIN_DAYS || hours < EFF_MIN_HOURS) return { ...DEFAULT_EFF, tests: t.length, hours: Math.round(hours * 10) / 10 };
+  const n = t.length;
+  const mx = t.reduce((a, x) => a + x.cumHours, 0) / n;
+  const my = t.reduce((a, x) => a + x.score, 0) / n;
+  const sxx = t.reduce((a, x) => a + (x.cumHours - mx) ** 2, 0);
+  const slope = sxx ? t.reduce((a, x) => a + (x.cumHours - mx) * (x.score - my), 0) / sxx : 0;
+  // độ dốc chuẩn tại điểm giữa = 1 / (giờ cho mỗi điểm)
+  const mid = Math.min(Math.max(my, 0), exam === 'TOEIC' ? 989 : 9.9);
+  const band = BANDS[exam].find(([a, b]) => mid >= a && mid < b) ?? BANDS[exam].at(-1)!;
+  const expected = 1 / band[2];
+  const raw = Math.max(0.5, Math.min(2, slope / expected));
+  const confidence = Math.min(1, hours / 30) * Math.min(1, (n - 1) / 2);
+  const factor = Math.round(Math.max(0.5, Math.min(2, 1 + confidence * (raw - 1))) * 100) / 100;
+  return { factor, confidence: Math.round(confidence * 100) / 100, measuredPerHour: Math.round(slope * 100) / 100, expectedPerHour: Math.round(expected * 100) / 100, tests: n, hours: Math.round(hours * 10) / 10, basis: 'MEASURED' };
+}
+
+// ============================================================================================================
+// (2) CHIA PHÚT THEO KỸ NĂNG
+// ============================================================================================================
+export type SkillKey = 'LISTENING' | 'READING' | 'WRITING' | 'SPEAKING' | 'VOCAB';
+export const SKILL_LABEL: Record<SkillKey, string> = { LISTENING: 'Nghe', READING: 'Đọc & ngữ pháp', WRITING: 'Viết', SPEAKING: 'Nói', VOCAB: 'Từ vựng & ôn tập' };
+export interface SkillShare {
+  skill: SkillKey;
+  label: string;
+  minutes: number;
+  /** % đúng hiện tại (null = chưa có dữ liệu) và % cần để đạt mục tiêu */
+  pct: number | null;
+  needPct: number | null;
+  source: 'DATA' | 'SELF' | 'NONE';
+  reason: string;
+}
+
+/** % đúng cần ở mỗi kỹ năng để đạt mục tiêu (xấp xỉ bảng quy đổi: Nghe dễ đạt điểm hơn Đọc ở cùng % đúng) */
+export function neededPct(exam: PlanExam, target: number, skill: SkillKey): number {
+  if (exam === 'TOEIC') {
+    const base = (target / 990) * 100;
+    return Math.round(Math.min(97, skill === 'LISTENING' ? base - 3 : base + 3));
+  }
+  return Math.round(Math.min(95, (target / 10) * 100 + 5));
+}
+
+/**
+ * Chia phút hôm nay:
+ *  - Từ vựng & ôn tập: thẻ đến hạn (tối đa 30% ngân sách) + nền 10% (học từ mới), tối thiểu 5 phút
+ *  - Còn lại chia cho kỹ năng thi theo KHOẢNG CÁCH tới % cần (yếu nhiều → nhiều phút), mỗi kỹ năng ≥ 10% để giữ phong độ
+ *  - % hiện tại: dữ liệu 30 ngày (≥ 10 câu) → tự đánh giá → trung tính 50%
+ * Làm tròn 5 phút, tổng đúng bằng ngân sách.
+ */
+export function splitSkills(i: { exam: PlanExam; minutes: number; target: number | null; data: Partial<Record<SkillKey, number>>; self: Partial<Record<SkillKey, number>>; reviewDueMinutes: number }): SkillShare[] {
+  const skills: SkillKey[] = i.exam === 'TOEIC' ? ['LISTENING', 'READING'] : ['LISTENING', 'READING', 'WRITING', 'SPEAKING'];
+  const total = Math.max(10, i.minutes);
+  const vocab0 = Math.min(Math.round(total * 0.4), Math.max(5, Math.round(Math.min(i.reviewDueMinutes, total * 0.3) + total * 0.1)));
+  // phần kỹ năng thi là bội số 5 phút; phần lẻ dồn vào từ vựng & ôn tập
+  const rest = Math.max(5 * (i.exam === 'TOEIC' ? 2 : 4), Math.round((total - vocab0) / 5) * 5);
+  const rows = skills.map((s) => {
+    const pct = i.data[s] ?? i.self[s] ?? null;
+    const source: SkillShare['source'] = i.data[s] !== undefined ? 'DATA' : i.self[s] !== undefined ? 'SELF' : 'NONE';
+    const need = i.target !== null ? neededPct(i.exam, i.target, s) : null;
+    const gap = Math.max(0, (need ?? 75) - (pct ?? 50));
+    return { s, pct, need, source, w: gap + 8 };
+  });
+  const W = rows.reduce((a, r) => a + r.w, 0);
+  const minEach = Math.round(rest * 0.1);
+  let shares = rows.map((r) => Math.max(minEach, (rest * r.w) / W));
+  const k = rest / shares.reduce((a, b) => a + b, 0);
+  shares = shares.map((x) => x * k);
+  // làm tròn 5 phút, dồn phần dư vào kỹ năng yếu nhất
+  const rounded = shares.map((x) => Math.max(5, Math.round(x / 5) * 5));
+  const order = rows.map((r, idx) => ({ idx, w: r.w })).sort((a, b) => b.w - a.w);
+  let diff = rest - rounded.reduce((a, b) => a + b, 0);
+  for (let j = 0; diff !== 0 && j < 50; j++) {
+    const idx = order[j % order.length].idx;
+    const step = diff > 0 ? 5 : -5;
+    if (rounded[idx] + step >= 5) { rounded[idx] += step; diff -= step; }
+  }
+  const out: SkillShare[] = rows.map((r, idx) => ({
+    skill: r.s,
+    label: SKILL_LABEL[r.s],
+    minutes: rounded[idx],
+    pct: r.pct === null ? null : Math.round(r.pct),
+    needPct: r.need,
+    source: r.source,
+    reason:
+      r.pct === null
+        ? 'Chưa có dữ liệu — chia đều, hệ thống điều chỉnh khi bạn làm bài.'
+        : r.need !== null && r.pct < r.need
+          ? `Đang đúng ${Math.round(r.pct)}%${r.source === 'SELF' ? ' (tự đánh giá)' : ''}, cần ~${r.need}% để đạt mục tiêu — thiếu ${Math.round(r.need - r.pct)} điểm %.`
+          : `Đang đúng ${Math.round(r.pct)}% — đã đạt mức cần, giữ phong độ.`,
+  }));
+  out.push({ skill: 'VOCAB', label: SKILL_LABEL.VOCAB, minutes: Math.max(0, total - rounded.reduce((a, b) => a + b, 0)), pct: null, needPct: null, source: 'NONE', reason: i.reviewDueMinutes > 0 ? `Ôn thẻ đến hạn (~${Math.round(i.reviewDueMinutes)} phút) + học từ mới.` : 'Học từ mới đều mỗi ngày — từ vựng là nền của mọi kỹ năng.' });
+  return out;
+}
+
+// ============================================================================================================
+// (4) MỐC KIỂM TRA ĐỊNH KỲ — đề full theo lịch, đủ điểm đo để tính lại kế hoạch + tốc độ cá nhân
+// ============================================================================================================
+export interface Checkpoint {
+  /** ngày đến hạn đề kiểm tra tiếp theo (null = không còn mốc trước ngày thi) */
+  next: string | null;
+  intervalDays: number;
+  /** số thứ tự mốc tiếp theo / tổng số mốc dự kiến */
+  index: number;
+  total: number;
+  due: boolean;
+  overdueDays: number;
+  /** mốc cuối: ~7 ngày trước ngày thi (tổng duyệt) */
+  final: boolean;
+}
+
+/**
+ * Khoảng cách mốc = tổng thời gian ÷ 5, giới hạn 14–28 ngày. Mốc tiếp theo = đề full gần nhất (hoặc ngày bắt đầu) + khoảng;
+ * không muộn hơn ngày thi − 7 (tổng duyệt). Còn < 10 ngày tới ngày thi và đã làm đề trong 7 ngày → hết mốc.
+ */
+export function nextCheckpoint(i: { startDate: string; targetDate: string; today: string; lastFull: string | null; fullsSinceStart: number }): Checkpoint {
+  const total = Math.round((Date.parse(i.targetDate) - Date.parse(i.startDate)) / DAY);
+  const interval = Math.max(14, Math.min(28, Math.round(total / 5)));
+  const totalN = Math.max(1, Math.floor((total - 7) / interval) + 1);
+  const anchor = i.lastFull && i.lastFull >= i.startDate ? i.lastFull : i.startDate;
+  const finalDate = addYmd(i.targetDate, -7);
+  let next: string | null = addYmd(anchor, interval);
+  let final = false;
+  if (next >= finalDate) {
+    next = finalDate;
+    final = true;
+  }
+  // đã làm đề trong 7 ngày trước mốc cuối → không cần thêm
+  if (final && i.lastFull && i.lastFull >= addYmd(finalDate, -7)) next = null;
+  if (next !== null && next < i.startDate) next = i.startDate;
+  const overdue = next ? Math.round((Date.parse(i.today) - Date.parse(next)) / DAY) : 0;
+  return { next, intervalDays: interval, index: Math.min(totalN, i.fullsSinceStart + 1), total: totalN, due: next !== null && i.today >= next, overdueDays: Math.max(0, overdue), final };
+}
+
+// ============================================================================================================
+// (6) QUỸ ĐẠO KẾ HOẠCH / THỰC TẾ — dữ liệu biểu đồ
+// ============================================================================================================
+export interface TrajectoryPoint {
+  date: string;
+  /** giờ hiệu quả tích luỹ theo kế hoạch lý tưởng (chia đều các buổi học) */
+  planned: number;
+  /** giờ hiệu quả tích luỹ thật (chỉ tới hôm nay) */
+  actual: number | null;
+}
+
+/** Điểm theo tuần (+ hôm nay + ngày thi) từ ngày đặt mục tiêu tới ngày thi */
+export function trajectory(i: { startDate: string; targetDate: string; today: string; studyDays: number[]; requiredMinutes: number; daily: { date: string; eff: number }[] }): TrajectoryPoint[] {
+  const totalStudy = Math.max(1, countStudyDays(i.startDate, i.targetDate, i.studyDays));
+  const perDay = i.requiredMinutes / totalStudy;
+  const byDate = new Map(i.daily.map((d) => [d.date, d.eff]));
+  const out: TrajectoryPoint[] = [];
+  const n = Math.round((Date.parse(i.targetDate) - Date.parse(i.startDate)) / DAY);
+  const step = n > 180 ? 14 : 7;
+  let cum = 0;
+  for (let k = 0; k <= n; k++) {
+    // giá trị tại đầu ngày d (chưa gồm ngày d) — cùng quy ước với kế hoạch (countStudyDays không gồm d)
+    const d = addYmd(i.startDate, k);
+    const isMark = k % step === 0 || d === i.today || k === n;
+    if (isMark) {
+      const planned = (perDay * countStudyDays(i.startDate, d, i.studyDays)) / 60;
+      out.push({ date: d, planned: Math.round(planned * 10) / 10, actual: d <= i.today ? Math.round((cum / 60) * 10) / 10 : null });
+    }
+    if (d < i.today) cum += byDate.get(d) ?? 0;
+  }
+  return out;
 }

@@ -4,12 +4,12 @@
  */
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, BookOpen, CalendarClock, Check, ChevronDown, Coffee, FileText, Flame, Info, ListChecks, Map as MapIcon, RotateCcw, Shield, Target, TrendingDown, TrendingUp } from 'lucide-react';
-import type { GoalPlanDto, GoalPlanStatus, PaceStatus, TodayDto, TodayPace, TodayTask, TodayTaskKind } from '@/shared/api/learner';
+import { ArrowRight, BookOpen, Gauge, LineChart, Flag, Layers, CalendarClock, Check, ChevronDown, Coffee, FileText, Flame, Info, ListChecks, Map as MapIcon, RotateCcw, Shield, Target, TrendingDown, TrendingUp } from 'lucide-react';
+import type { GoalPlanDto, GoalPlanStatus, SkillShareDto, PaceStatus, TodayDto, TodayPace, TodayTask, TodayTaskKind } from '@/shared/api/learner';
 import { Sparkline } from '@/shared/components/ui';
 import { cn } from '@/shared/utils';
 
-const KIND_ICON: Record<TodayTaskKind, React.ElementType> = { REVIEW: RotateCcw, SESSION: BookOpen, WEAK: Target, MISTAKES: ListChecks, PATH: MapIcon, TEST: FileText };
+const KIND_ICON: Record<TodayTaskKind, React.ElementType> = { REVIEW: RotateCcw, SESSION: BookOpen, WEAK: Target, MISTAKES: ListChecks, PATH: MapIcon, TEST: FileText, SKILL: Layers };
 
 const PLAN_TONE: Record<GoalPlanStatus, { label: string; cls: string }> = {
   REACHED: { label: 'Đã đạt mục tiêu', cls: 'bg-emerald-500/10 text-emerald-700' },
@@ -19,11 +19,89 @@ const PLAN_TONE: Record<GoalPlanStatus, { label: string; cls: string }> = {
   AT_RISK: { label: 'Khó kịp', cls: 'bg-rose-500/10 text-rose-700' },
   PASSED: { label: 'Đã qua ngày thi', cls: 'bg-slate-500/10 text-slate-600' },
 };
-const hrs = (m: number) => (m >= 600 ? Math.round(m / 60) : Math.round(m / 6) / 10);
+const hrs = (m: number) => (m >= 600 ? Math.round(m / 60) : Math.round(m / 6) / 10).toLocaleString('vi-VN');
+const dm = (s: string) => `${s.slice(8, 10)}/${s.slice(5, 7)}`;
+const dayMs = (s: string) => Date.parse(`${s}T00:00:00Z`);
+
+/** (6) Giờ học hiệu quả tích luỹ: đường kế hoạch (chia đều tới ngày thi) vs thực tế tới hôm nay + điểm các đề full */
+const TrajectoryChart: React.FC<{ p: GoalPlanDto }> = ({ p }) => {
+  const pts = p.trajectory;
+  if (pts.length < 2) return null;
+  const W = 480, H = 150, L = 30, R = 10, T = 20, B = 18;
+  const x0 = dayMs(pts[0].date), x1 = dayMs(pts[pts.length - 1].date);
+  const yMax = Math.max(1, ...pts.map((d) => Math.max(d.planned, d.actual ?? 0))) * 1.05;
+  const X = (d: string) => L + ((dayMs(d) - x0) / Math.max(1, x1 - x0)) * (W - L - R);
+  const Y = (v: number) => T + (1 - v / yMax) * (H - T - B);
+  const line = (k: 'planned' | 'actual') =>
+    pts.filter((d) => d[k] !== null).map((d, i) => `${i ? 'L' : 'M'}${X(d.date).toFixed(1)},${Y(d[k] as number).toFixed(1)}`).join(' ');
+  const last = [...pts].reverse().find((d) => d.actual !== null);
+  // điểm đầu tiên = trình độ xuất phát (mục tiêu / ước lượng), các điểm sau = đề full thật
+  const scores = p.scores.map((s, i) => ({ ...s, start: i === 0 })).filter((s) => dayMs(s.date) >= x0 && dayMs(s.date) <= x1);
+  const fmtS = (v: number) => (p.exam === 'VSTEP' ? v.toLocaleString('vi-VN', { maximumFractionDigits: 1 }) : String(Math.round(v)));
+  return (
+    <figure className="mt-2">
+      <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={`Giờ học hiệu quả: kế hoạch ${last ? last.planned : 0} giờ, thực tế ${last?.actual ?? 0} giờ tới hôm nay`}>
+        {[0, 0.5, 1].map((f) => (
+          <g key={f}>
+            <line x1={L} x2={W - R} y1={Y(yMax * f / 1.05)} y2={Y(yMax * f / 1.05)} stroke="currentColor" className="text-slate-200" strokeWidth={1} />
+            <text x={L - 4} y={Y(yMax * f / 1.05) + 3} textAnchor="end" className="fill-slate-400 text-[9px]">{Math.round(yMax * f / 1.05)}h</text>
+          </g>
+        ))}
+        <path d={line('planned')} fill="none" stroke="currentColor" className="text-slate-400" strokeWidth={1.5} strokeDasharray="4 3" />
+        <path d={line('actual')} fill="none" stroke="currentColor" className="text-indigo-600" strokeWidth={2} strokeLinejoin="round" />
+        {last && <circle cx={X(last.date)} cy={Y(last.actual!)} r={3} className="fill-indigo-600" />}
+        {scores.map((s) => (
+          <g key={`${s.date}-${s.start}`}>
+            <line x1={X(s.date)} x2={X(s.date)} y1={T - 2} y2={H - B} stroke="currentColor" className={s.start ? 'text-slate-300' : 'text-emerald-500/40'} strokeDasharray="2 2" />
+            <text x={X(s.date)} y={T - 8} textAnchor={s.start ? 'start' : 'middle'} className={cn('text-[9px] font-semibold', s.start ? 'fill-slate-500' : 'fill-emerald-700')}>
+              {s.start ? `xuất phát ${fmtS(s.score)}` : fmtS(s.score)}
+            </text>
+          </g>
+        ))}
+        <text x={L} y={H - 4} className="fill-slate-400 text-[9px]">{dm(pts[0].date)}</text>
+        <text x={W - R} y={H - 4} textAnchor="end" className="fill-slate-400 text-[9px]">thi {dm(pts[pts.length - 1].date)}</text>
+      </svg>
+      <figcaption className="flex flex-wrap gap-x-3 gap-y-0.5 text-[11px] text-slate-500">
+        <span className="inline-flex items-center gap-1"><span className="h-0.5 w-3 bg-indigo-600" /> Thực tế {last ? `${last.actual} giờ` : ''}</span>
+        <span className="inline-flex items-center gap-1"><span className="h-0 w-3 border-t border-dashed border-slate-400" /> Kế hoạch {last ? `${last.planned} giờ tới hôm nay` : ''}</span>
+        {scores.some((s) => !s.start) && <span className="inline-flex items-center gap-1"><span className="h-2 w-0.5 bg-emerald-500" /> Điểm đề full</span>}
+      </figcaption>
+    </figure>
+  );
+};
+
+/** (2) Phút hôm nay chia theo kỹ năng: thanh đã học / cần học */
+const SkillSplit: React.FC<{ skills: SkillShareDto[] }> = ({ skills }) => (
+  <div className="mt-3 rounded-xl bg-slate-500/5 px-3 py-2">
+    <p className="text-[12px] font-semibold text-slate-700">Chia thời gian hôm nay theo kỹ năng</p>
+    <ul className="mt-1.5 space-y-1.5">
+      {skills.map((k) => {
+        const pct = k.minutes ? Math.min(100, Math.round((k.doneMinutes / k.minutes) * 100)) : 0;
+        return (
+          <li key={k.skill} title={k.reason} className="text-[11px] text-slate-500">
+            <div className="flex justify-between gap-2">
+              <span className="truncate">
+                <b className="text-slate-700">{k.label}</b>
+                {k.pct !== null && k.needPct !== null && <> · đúng {k.pct}% / cần {k.needPct}%</>}
+              </span>
+              <span className="shrink-0 tabular-nums">{Math.round(k.doneMinutes)}/{k.minutes} phút</span>
+            </div>
+            <span className="mt-0.5 block h-1 overflow-hidden rounded-full bg-slate-500/15" role="progressbar" aria-valuenow={pct} aria-valuemax={100} aria-label={`${k.label}: đã học`}>
+              <span className={cn('block h-full rounded-full', pct >= 100 ? 'bg-emerald-500' : 'bg-indigo-500')} style={{ width: `${pct}%` }} />
+            </span>
+          </li>
+        );
+      })}
+    </ul>
+  </div>
+);
 
 /** Kế hoạch về đích: khối lượng đã học so với thời gian đã trôi qua tới ngày thi (backend goal-plan.ts) */
 const GoalTrack: React.FC<{ p: GoalPlanDto; reason: string | null }> = ({ p, reason }) => {
+  const [chart, setChart] = useState(false);
   const tone = PLAN_TONE[p.status];
+  const eff = p.efficiency;
+  const cp = p.checkpoint;
   const behind = p.progressPct < p.expectedPct;
   return (
     <div className="mt-3 rounded-xl border border-slate-200 px-3 py-2.5">
@@ -66,10 +144,40 @@ const GoalTrack: React.FC<{ p: GoalPlanDto; reason: string | null }> = ({ p, rea
           <b className="block font-display text-base tabular-nums text-slate-900">{p.neededPerDay}</b>phút/buổi cần
         </span>
         <span>
-          <b className="block font-display text-base tabular-nums text-slate-900">{p.plannedPerDay}</b>phút/buổi theo kế hoạch
+          <b className="block font-display text-base tabular-nums text-slate-900">{p.plannedPerDay}</b>phút/buổi nếu chia đều từ đầu
         </span>
       </p>
       {reason && <p className="mt-2 text-[12px] leading-snug text-slate-600">{reason}</p>}
+      {/* (1) tốc độ học cá nhân đo từ đề full */}
+      {eff && (
+        <p className="mt-1.5 flex items-start gap-1.5 text-[11px] leading-snug text-slate-500">
+          <Gauge className="mt-px h-3.5 w-3.5 shrink-0 text-slate-400" />
+          {eff.basis === 'MEASURED' ? (
+            <span>
+              Tốc độ học của bạn: <b className={cn('tabular-nums', eff.factor > 1.05 ? 'text-emerald-700' : eff.factor < 0.95 ? 'text-amber-700' : 'text-slate-700')}>{eff.factor.toLocaleString('vi-VN', { maximumFractionDigits: 2 })}×</b> mức trung bình (đo từ {eff.tests} đề full, {Math.round(eff.hours)} giờ học, tin cậy {Math.round(eff.confidence * 100)}%) — số giờ cần học đã điều chỉnh theo.
+            </span>
+          ) : (
+            <span>Đang dùng tốc độ học trung bình. Làm thêm đề full (cách nhau ≥ 2 tuần, ≥ 10 giờ học) để hệ thống đo tốc độ riêng của bạn.</span>
+          )}
+        </p>
+      )}
+      {/* (4) mốc kiểm tra định kỳ */}
+      {cp?.next && (
+        <p className={cn('mt-1 flex items-start gap-1.5 text-[11px] leading-snug', cp.due ? 'font-semibold text-amber-800' : 'text-slate-500')}>
+          <Flag className="mt-px h-3.5 w-3.5 shrink-0" />
+          {cp.due
+            ? `Đến hạn ${cp.final ? 'tổng duyệt' : 'kiểm tra'} (mốc ${cp.index}/${cp.total}${cp.overdueDays ? `, trễ ${cp.overdueDays} ngày` : ''}): làm 1 đề full để cập nhật kế hoạch.`
+            : `${cp.final ? 'Tổng duyệt' : 'Kiểm tra'} tiếp theo: ${dmy(cp.next)} (mốc ${cp.index}/${cp.total}, mỗi ~${cp.intervalDays} ngày).`}
+        </p>
+      )}
+      {p.trajectory?.length > 1 && (
+        <>
+          <button type="button" onClick={() => setChart((v) => !v)} aria-expanded={chart} className="mt-1.5 inline-flex items-center gap-1 text-[12px] font-semibold text-indigo-600 hover:text-indigo-800">
+            <LineChart className="h-3.5 w-3.5" /> {chart ? 'Ẩn' : 'Xem'} biểu đồ kế hoạch – thực tế
+          </button>
+          {chart && <TrajectoryChart p={p} />}
+        </>
+      )}
       {p.status === 'AT_RISK' && (
         <Link to="/onboarding/target" className="mt-1 inline-flex items-center gap-1 text-[12px] font-semibold text-indigo-600 hover:text-indigo-800">
           Điều chỉnh ngày thi / mục tiêu <ArrowRight className="h-3 w-3" />
@@ -114,7 +222,7 @@ const TaskRow: React.FC<{ t: TodayTask }> = ({ t }) => {
 export const TodayPlanCard: React.FC<{ data?: TodayDto; loading?: boolean }> = ({ data, loading }) => {
   const [more, setMore] = useState(false);
   if (loading || !data) return <section className="h-64 animate-pulse rounded-2xl border border-slate-200 bg-white" aria-busy="true" />;
-  const { tasks, extra, doneCount, totalCount, minutesDone, minutesGoal, restDay, week, streak, budget } = data;
+  const { tasks, extra, doneCount, totalCount, minutesDone, minutesGoal, restDay, week, streak, budget, skills, lastWeek } = data;
   const weekPct = week.goalMinutes ? Math.min(100, Math.round((week.minutes / week.goalMinutes) * 100)) : 0;
   const allDone = totalCount > 0 && doneCount === totalCount;
   const planned = tasks.filter((t) => !t.optional).reduce((a, t) => a + t.minutes, 0);
@@ -156,6 +264,13 @@ export const TodayPlanCard: React.FC<{ data?: TodayDto; loading?: boolean }> = (
       </span>
 
       {budget?.mode === 'GOAL' && budget.plan && <GoalTrack p={budget.plan} reason={budget.reason} />}
+      {!restDay && skills?.length > 1 && <SkillSplit skills={skills} />}
+      {/* (5) báo cáo tuần trước */}
+      {lastWeek && (
+        <p className="mt-2 text-[11px] leading-snug text-slate-500">
+          Tuần trước ({dm(lastWeek.from)}–{dm(lastWeek.to)}): <b className={cn('tabular-nums', lastWeek.pct >= 100 ? 'text-emerald-700' : lastWeek.pct >= 85 ? 'text-slate-700' : 'text-amber-700')}>{lastWeek.pct}%</b> kế hoạch · {lastWeek.effective}/{lastWeek.planned} phút hiệu quả ({lastWeek.actual} phút thực) · {lastWeek.activeDays}/{lastWeek.studyDays} buổi
+        </p>
+      )}
       {/* chưa có mục tiêu / thiếu ngày thi → chưa lập được kế hoạch về đích */}
       {(!budget || budget.missing?.length) && (
         <Link to="/onboarding/goal" className="mt-3 flex items-start gap-2.5 rounded-xl border border-dashed border-indigo-400/60 bg-indigo-500/5 px-3 py-2.5 text-[12px] text-slate-700 hover:border-indigo-500">

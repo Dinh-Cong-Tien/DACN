@@ -11,6 +11,9 @@ import { classInclude, classStats, lastMonths, ticketInclude, toClassRoom, toSup
 import { CLASS_LEVEL, CLASS_TRACK, classCourseData, classTrackData, codeWithLevel, enrollClassCourse, fillJoinCodes, newJoinCode } from '../catalog/class-track';
 import { openPlusRecent } from '../../core/list-cap';
 
+/** Ngày CÓ học thật — Kế hoạch hôm nay ghi dòng daily_activities chỉ để lưu phút kế hoạch (plan_minutes), không phải hoạt động */
+const STUDIED = { OR: [{ minutes: { gt: 0 } }, { questionsAnswered: { gt: 0 } }, { cardsReviewed: { gt: 0 } }, { lessonsCompleted: { gt: 0 } }] };
+
 export const opsRouter = Router();
 const uuid = z.string().uuid();
 const idOf = (req: Request) => parse(uuid, req.params.id);
@@ -480,8 +483,8 @@ opsRouter.get(
     const prevFrom = dayStart(days * 2 - 1);
     const ms = lastMonths(12);
     const [activity, prevActivity, attempts, prevAttempts, signups, attemptsByExam, roles, devicesRaw] = await Promise.all([
-      prisma.dailyActivity.groupBy({ by: ['activityDate'], where: { activityDate: { gte: from } }, _count: { userId: true }, _sum: { minutes: true, questionsAnswered: true } }),
-      prisma.dailyActivity.groupBy({ by: ['activityDate'], where: { activityDate: { gte: prevFrom, lt: from } }, _count: { userId: true }, _sum: { minutes: true } }),
+      prisma.dailyActivity.groupBy({ by: ['activityDate'], where: { activityDate: { gte: from }, ...STUDIED }, _count: { userId: true }, _sum: { minutes: true, questionsAnswered: true } }),
+      prisma.dailyActivity.groupBy({ by: ['activityDate'], where: { activityDate: { gte: prevFrom, lt: from }, ...STUDIED }, _count: { userId: true }, _sum: { minutes: true } }),
       // chỉ tính lượt đã nộp bài
       prisma.examAttempt.count({ where: { status: 'COMPLETED', createdAt: { gte: from } } }),
       prisma.examAttempt.count({ where: { status: 'COMPLETED', createdAt: { gte: prevFrom, lt: from } } }),
@@ -500,8 +503,8 @@ opsRouter.get(
     const sum = (xs: number[]) => xs.reduce((a, b) => a + b, 0);
     // Kỳ trước không có số liệu → null (không bịa 0%)
     const change = (a: number, b: number): number | null => (b ? Math.round(((a - b) / b) * 100) : null);
-    const active = new Set((await prisma.dailyActivity.findMany({ where: { activityDate: { gte: from } }, select: { userId: true } })).map((r) => r.userId)).size;
-    const prevActiveN = new Set((await prisma.dailyActivity.findMany({ where: { activityDate: { gte: prevFrom, lt: from } }, select: { userId: true } })).map((r) => r.userId)).size;
+    const active = new Set((await prisma.dailyActivity.findMany({ where: { activityDate: { gte: from }, ...STUDIED }, select: { userId: true } })).map((r) => r.userId)).size;
+    const prevActiveN = new Set((await prisma.dailyActivity.findMany({ where: { activityDate: { gte: prevFrom, lt: from }, ...STUDIED }, select: { userId: true } })).map((r) => r.userId)).size;
     const minutes = sum(series.map((s) => s.minutes));
     const prevMinutes = sum(prevActivity.map((p) => p._sum.minutes ?? 0));
     const sessions = sum(series.map((s) => s.active));

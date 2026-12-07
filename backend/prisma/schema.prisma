@@ -1507,6 +1507,10 @@ model DailyActivity {
   aiUsage Json @default("{}") @map("ai_usage")
   /// XP trong ngày theo nguồn (giới hạn / nguồn / ngày)
   xpSources Json @default("{}") @map("xp_sources")
+  /// Giây học trong ngày theo nguồn (EXAM / PRACTICE / LESSON / CARDS …) — tính phút hiệu quả cho kế hoạch về đích
+  studySeconds Json @default("{}") @map("study_seconds")
+  /// Phút kế hoạch giao cho ngày (ảnh chụp từ Kế hoạch hôm nay) — đối chiếu kế hoạch / thực tế
+  planMinutes Int? @db.SmallInt @map("plan_minutes")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
 

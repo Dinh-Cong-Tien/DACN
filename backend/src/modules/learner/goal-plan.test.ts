@@ -111,3 +111,93 @@ describe('goalPlanReason', () => {
     expect(r).not.toContain('hôm nay để đạt');
   });
 });
+
+import { effectiveMinutes, learningEfficiency, nextCheckpoint, splitSkills, trajectory } from './goal-plan';
+
+describe('(3) Phút hiệu quả', () => {
+  it('luyện đề tính đủ, lật thẻ 70%, bài giảng 80%', () => {
+    expect(effectiveMinutes({ minutes: 60, studySeconds: { PRACTICE: 1800, CARDS: 600, LESSON: 1200 } })).toBe(30 + 7 + 16);
+  });
+  it('ngày cũ chưa có chi tiết → 90% tổng phút', () => {
+    expect(effectiveMinutes({ minutes: 40, studySeconds: {} })).toBe(36);
+  });
+});
+
+describe('(1) Tốc độ học cá nhân', () => {
+  it('chưa đủ 2 đề / đủ thời gian → mặc định 1', () => {
+    expect(learningEfficiency('TOEIC', [{ date: '2027-01-01', score: 500, cumHours: 0 }]).factor).toBe(1);
+    expect(learningEfficiency('TOEIC', [{ date: '2027-01-01', score: 500, cumHours: 0 }, { date: '2027-01-05', score: 600, cumHours: 20 }]).basis).toBe('DEFAULT');
+  });
+  it('học nhanh gấp đôi chuẩn (đủ dữ liệu) → hệ số 2 (trần)', () => {
+    // dải 400–600: chuẩn 1,25 điểm/giờ; đo được 2,5 điểm/giờ
+    const e = learningEfficiency('TOEIC', [
+      { date: '2027-01-01', score: 450, cumHours: 0 },
+      { date: '2027-01-20', score: 500, cumHours: 20 },
+      { date: '2027-02-10', score: 550, cumHours: 40 },
+    ]);
+    expect(e).toMatchObject({ basis: 'MEASURED', factor: 2, confidence: 1, tests: 3 });
+  });
+  it('ít dữ liệu → co về 1 (2 đề, 15 giờ → tin cậy 25%)', () => {
+    const e = learningEfficiency('TOEIC', [{ date: '2027-01-01', score: 450, cumHours: 0 }, { date: '2027-01-20', score: 487.5, cumHours: 15 }]);
+    // đo 2,5 điểm/giờ = 2× chuẩn → 1 + 0,25 × 1 = 1,25
+    expect(e.factor).toBe(1.25);
+  });
+  it('điểm đi xuống → < 1 nhưng không dưới 0,5', () => {
+    const e = learningEfficiency('TOEIC', [
+      { date: '2027-01-01', score: 600, cumHours: 0 },
+      { date: '2027-01-20', score: 580, cumHours: 20 },
+      { date: '2027-02-10', score: 570, cumHours: 40 },
+    ]);
+    expect(e.factor).toBe(0.5);
+  });
+  it('hệ số áp vào kế hoạch: học nhanh 2× → cần nửa số giờ', () => {
+    expect(goalPlan({ ...base, efficiency: 2 }).requiredMinutes).toBe(3300);
+  });
+});
+
+describe('(2) Chia phút theo kỹ năng', () => {
+  it('tổng đúng ngân sách, kỹ năng yếu nhiều phút hơn', () => {
+    const s = splitSkills({ exam: 'TOEIC', minutes: 90, target: 750, data: { LISTENING: 80, READING: 50 }, self: {}, reviewDueMinutes: 10 });
+    expect(s.reduce((a, x) => a + x.minutes, 0)).toBe(90);
+    const L = s.find((x) => x.skill === 'LISTENING')!, R = s.find((x) => x.skill === 'READING')!;
+    expect(R.minutes).toBeGreaterThan(L.minutes);
+    expect(L.minutes).toBeGreaterThanOrEqual(5);
+  });
+  it('VSTEP 4 kỹ năng + từ vựng, dùng tự đánh giá khi chưa có dữ liệu', () => {
+    const s = splitSkills({ exam: 'VSTEP', minutes: 60, target: 6, data: { LISTENING: 70 }, self: { READING: 30, WRITING: 50, SPEAKING: 50 }, reviewDueMinutes: 0 });
+    expect(s.map((x) => x.skill)).toEqual(['LISTENING', 'READING', 'WRITING', 'SPEAKING', 'VOCAB']);
+    expect(s.reduce((a, x) => a + x.minutes, 0)).toBe(60);
+    expect(s.find((x) => x.skill === 'READING')!.source).toBe('SELF');
+    expect(s.find((x) => x.skill === 'READING')!.minutes).toBeGreaterThan(s.find((x) => x.skill === 'LISTENING')!.minutes);
+  });
+  it('nhiều thẻ đến hạn → ôn tập tối đa ~40%', () => {
+    const s = splitSkills({ exam: 'TOEIC', minutes: 30, target: 600, data: {}, self: {}, reviewDueMinutes: 100 });
+    expect(s.find((x) => x.skill === 'VOCAB')!.minutes).toBeLessThanOrEqual(12);
+  });
+});
+
+describe('(4) Mốc kiểm tra', () => {
+  const cp = { startDate: '2027-01-01', targetDate: '2027-04-11', fullsSinceStart: 0 };
+  it('100 ngày → mốc 20 ngày/lần; chưa tới mốc thì chưa đến hạn', () => {
+    expect(nextCheckpoint({ ...cp, today: '2027-01-10', lastFull: null })).toMatchObject({ next: '2027-01-21', intervalDays: 20, due: false, index: 1 });
+  });
+  it('tới / quá mốc → đến hạn', () => {
+    expect(nextCheckpoint({ ...cp, today: '2027-01-25', lastFull: null })).toMatchObject({ due: true, overdueDays: 4 });
+  });
+  it('làm đề → mốc kế tiếp tính từ ngày làm', () => {
+    expect(nextCheckpoint({ ...cp, today: '2027-01-25', lastFull: '2027-01-22', fullsSinceStart: 1 })).toMatchObject({ next: '2027-02-11', due: false, index: 2 });
+  });
+  it('mốc cuối = 7 ngày trước ngày thi; đã tổng duyệt thì hết mốc', () => {
+    expect(nextCheckpoint({ ...cp, today: '2027-03-30', lastFull: '2027-03-20', fullsSinceStart: 4 })).toMatchObject({ next: '2027-04-04', final: true });
+    expect(nextCheckpoint({ ...cp, today: '2027-04-06', lastFull: '2027-04-04', fullsSinceStart: 5 }).next).toBeNull();
+  });
+});
+
+describe('(6) Quỹ đạo kế hoạch / thực tế', () => {
+  it('kế hoạch tăng đều tới tổng giờ; thực tế dừng ở hôm nay', () => {
+    const t = trajectory({ startDate: '2027-01-01', targetDate: '2027-01-29', today: '2027-01-15', studyDays: [1, 2, 3, 4, 5, 6, 7], requiredMinutes: 28 * 60, daily: Array.from({ length: 14 }, (_, k) => ({ date: `2027-01-${String(k + 1).padStart(2, '0')}`, eff: 30 })) });
+    expect(t[0]).toMatchObject({ date: '2027-01-01', planned: 0, actual: 0 });
+    expect(t.find((p) => p.date === '2027-01-15')).toMatchObject({ planned: 14, actual: 7 });
+    expect(t.at(-1)).toMatchObject({ date: '2027-01-29', planned: 28, actual: null });
+  });
+});

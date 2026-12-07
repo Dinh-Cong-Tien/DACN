@@ -438,6 +438,13 @@ export async function recordActivity(
       RETURNING g.granted::int AS granted`;
     xpGranted = g?.granted ?? 0;
   }
+  // Giây học theo nguồn (phút hiệu quả của kế hoạch về đích): có phút thì dùng phút; thẻ ôn ~15 giây/thẻ, câu quiz không tính giờ ~30 giây/câu
+  const sec = delta.minutes ? delta.minutes * 60 : (delta.cards ?? 0) * 15 + (delta.questions ?? 0) * 30;
+  if (sec > 0) {
+    const src = delta.source ?? 'OTHER';
+    await tx.$executeRaw`UPDATE daily_activities SET study_seconds = jsonb_set(study_seconds, ARRAY[${src}]::text[], to_jsonb(COALESCE((study_seconds->>${src})::int, 0) + ${sec}::int))
+                         WHERE user_id = ${userId}::uuid AND activity_date = ${today}::date`;
+  }
   if (!act.goalMet && act.minutes >= goalMin) await tx.dailyActivity.update({ where: { userId_activityDate: { userId, activityDate: today } }, data: { goalMet: true } });
 
   // Streak: học hôm qua → +1, hôm nay đã tính → giữ, lỡ đúng 1 ngày + còn lượt bảo vệ → +1 (motivation.nextStreak), gián đoạn → 1
