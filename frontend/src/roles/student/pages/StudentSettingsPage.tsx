@@ -1,5 +1,5 @@
 import React, { useRef, useState } from 'react';
-import { User, Target, Bell, Lock, Save, Camera, Trash2, Users, KeyRound } from 'lucide-react';
+import { User, Target, Bell, Lock, Save, Camera, Trash2, Users, KeyRound, LogIn } from 'lucide-react';
 import type { ExamType } from '@/shared/types';
 import { useDocumentTitle, useParamState } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
@@ -179,13 +179,13 @@ export const StudentSettingsPage: React.FC = () => {
                 </Button>
               </div>
             </Card>
-            <Card hard tone="sky">
+            <Card hard>
               <CardHeader title="Tham gia lớp học" subtitle="Nhập mã mời do giáo viên cung cấp" icon={<Users />} />
               <div className="flex flex-col sm:flex-row gap-2">
                 <div className="flex-1">
                   <Input placeholder="K7Q2M9XA" value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} maxLength={8} leftIcon={<KeyRound />} className="font-mono tracking-widest uppercase" />
                 </div>
-                <Button variant="secondary" onClick={joinClass}>
+                <Button leftIcon={<LogIn className="w-4 h-4" />} onClick={joinClass}>
                   Tham gia
                 </Button>
               </div>
