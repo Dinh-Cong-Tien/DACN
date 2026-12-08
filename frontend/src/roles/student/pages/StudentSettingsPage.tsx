@@ -179,7 +179,7 @@ export const StudentSettingsPage: React.FC = () => {
                 </Button>
               </div>
             </Card>
-            <Card hard tone="yellow">
+            <Card hard tone="sky">
               <CardHeader title="Tham gia lớp học" subtitle="Nhập mã mời do giáo viên cung cấp" icon={<Users />} />
               <div className="flex flex-col sm:flex-row gap-2">
                 <div className="flex-1">
