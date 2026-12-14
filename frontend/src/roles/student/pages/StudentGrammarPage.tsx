@@ -1,7 +1,9 @@
 import React, { useMemo, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 import { GraduationCap, ChevronLeft, ChevronRight, Lightbulb, AlertTriangle, Target, CheckCircle2, BookOpen } from 'lucide-react';
-import { useGrammarTopics } from '@/shared/api/learner';
+import { grammarPractice, useGrammarTopics } from '@/shared/api/learner';
+import { errorMessage } from '@/shared/api/client';
+import { toast } from '@/shared/stores/uiStore';
 import type { GrammarTopic } from '@/shared/types';
 import { cn } from '@/shared/utils';
 import { useDocumentTitle } from '@/shared/hooks';
@@ -14,6 +16,20 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
   const idx = GRAMMAR_TOPICS.findIndex((t) => t.id === topic.id);
   const prev = GRAMMAR_TOPICS[idx - 1];
   const next = GRAMMAR_TOPICS[idx + 1];
+  const navigate = useNavigate();
+  const [busy, setBusy] = useState(false);
+  // luyện đúng chủ điểm (câu gắn tag của chủ điểm) — tiến độ chủ điểm tăng theo bài làm
+  const practice = async () => {
+    setBusy(true);
+    try {
+      const r = await grammarPractice(topic.slug);
+      navigate('/app/practice/session/similar', { state: { questionIds: r.questionIds, title: `Ngữ pháp · ${r.title}` } });
+    } catch (e) {
+      toast.error('Chưa mở được bài luyện', errorMessage(e));
+    } finally {
+      setBusy(false);
+    }
+  };
   return (
     <div className="space-y-6">
       <Breadcrumb items={[{ label: 'Luyện bổ trợ', to: '/app/toeic-extras' }, { label: 'Ngữ pháp', to: '/app/grammar' }, { label: topic.category }, { label: topic.title }]} />
@@ -97,8 +113,8 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
             <RingProgress value={topic.progress} size={110} tone={topic.progress === 100 ? 'emerald' : 'indigo'} />
             <p className="font-display text-sm font-bold text-slate-900 mt-3">Tiến độ chủ điểm</p>
             <p className="text-xs text-slate-500">{topic.questionsCount} câu luyện tập</p>
-            <Button to="/app/practice/session/PART_5" fullWidth className="mt-4" variant="gradient" leftIcon={<Target className="w-4 h-4" />}>
-              Luyện 10 câu
+            <Button fullWidth className="mt-4" variant="gradient" leftIcon={<Target className="w-4 h-4" />} loading={busy} disabled={!topic.questionsCount} onClick={() => void practice()}>
+              {topic.questionsCount ? `Luyện ${Math.min(10, topic.questionsCount)} câu` : 'Chưa có câu luyện'}
             </Button>
           </Card>
           <Card hard padding="sm" tone="cream" className="animate-slide-in-right" style={{ animationDelay: '100ms' }}>

@@ -10,6 +10,7 @@ import { audit, notify } from './audit';
 import { classInclude, classStats, lastMonths, ticketInclude, toClassRoom, toSupportTicket } from '../head/shared';
 import { CLASS_LEVEL, CLASS_TRACK, classCourseData, classTrackData, codeWithLevel, enrollClassCourse, fillJoinCodes, newJoinCode } from '../catalog/class-track';
 import { openPlusRecent } from '../../core/list-cap';
+import { VN_OFFSET } from '../learner/learner.shared';
 
 /** Ngày CÓ học thật — Kế hoạch hôm nay ghi dòng daily_activities chỉ để lưu phút kế hoạch (plan_minutes), không phải hoạt động */
 const STUDIED = { OR: [{ minutes: { gt: 0 } }, { questionsAnswered: { gt: 0 } }, { cardsReviewed: { gt: 0 } }, { lessonsCompleted: { gt: 0 } }] };
@@ -477,22 +478,26 @@ opsRouter.get(
   '/analytics',
   handler(async (req) => {
     const { days } = parse(z.object({ days: z.coerce.number().int().min(7).max(90).default(7) }), req.query);
-    const today = new Date();
+    // Ngày theo giờ Việt Nam (daily_activity lưu ngày VN): trước đây lấy ngày UTC → 00:00–07:00 hôm nay rơi khỏi biểu đồ
+    const today = new Date(Date.now() + VN_OFFSET);
     const dayStart = (offset: number) => new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate() - offset));
     const from = dayStart(days - 1);
     const prevFrom = dayStart(days * 2 - 1);
+    // mốc thời điểm (createdAt) tương ứng 00:00 giờ VN
+    const fromTs = new Date(from.getTime() - VN_OFFSET);
+    const prevFromTs = new Date(prevFrom.getTime() - VN_OFFSET);
     const ms = lastMonths(12);
     const [activity, prevActivity, attempts, prevAttempts, signups, attemptsByExam, roles, devicesRaw] = await Promise.all([
       prisma.dailyActivity.groupBy({ by: ['activityDate'], where: { activityDate: { gte: from }, ...STUDIED }, _count: { userId: true }, _sum: { minutes: true, questionsAnswered: true } }),
       prisma.dailyActivity.groupBy({ by: ['activityDate'], where: { activityDate: { gte: prevFrom, lt: from }, ...STUDIED }, _count: { userId: true }, _sum: { minutes: true } }),
       // chỉ tính lượt đã nộp bài
-      prisma.examAttempt.count({ where: { status: 'COMPLETED', createdAt: { gte: from } } }),
-      prisma.examAttempt.count({ where: { status: 'COMPLETED', createdAt: { gte: prevFrom, lt: from } } }),
+      prisma.examAttempt.count({ where: { status: 'COMPLETED', createdAt: { gte: fromTs } } }),
+      prisma.examAttempt.count({ where: { status: 'COMPLETED', createdAt: { gte: prevFromTs, lt: fromTs } } }),
       prisma.user.findMany({ where: { deletedAt: null, createdAt: { gte: ms[0].start } }, select: { createdAt: true } }),
-      prisma.examAttempt.findMany({ where: { status: 'COMPLETED', createdAt: { gte: from }, test: { isNot: null } }, select: { test: { select: { examType: true } } } }),
+      prisma.examAttempt.findMany({ where: { status: 'COMPLETED', createdAt: { gte: fromTs }, test: { isNot: null } }, select: { test: { select: { examType: true } } } }),
       prisma.user.groupBy({ by: ['role'], where: { deletedAt: null }, _count: true }),
       // Thiết bị = user-agent lưu ở mỗi lần đăng nhập (refresh token), không suy đoán
-      prisma.userToken.findMany({ where: { type: 'REFRESH', createdAt: { gte: from }, userAgent: { not: null } }, select: { userAgent: true } }),
+      prisma.userToken.findMany({ where: { type: 'REFRESH', createdAt: { gte: fromTs }, userAgent: { not: null } }, select: { userAgent: true } }),
     ]);
     const series = Array.from({ length: days }, (_, i) => {
       const d = dayStart(days - 1 - i);

@@ -15,7 +15,7 @@ import { Prisma, type ExamPart } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { allow, auth, liveUser } from '../../core/auth';
 import { badRequest, conflict, forbidden, handler, me, notFound, parse, unauthorized, httpUrl } from '../../core/http';
-import { iso, num, ymd } from '../../core/dto';
+import { iso, num, vnYmd, ymd } from '../../core/dto';
 import { pushTestAttempts, recomputeVstep } from '../learner/attempts';
 import { aiDraftFor, fromStored as aiFromStored, teacherAiUsedToday } from '../learner/ai-grading';
 import { geminiEnabled } from '../../lib/gemini';
@@ -636,7 +636,7 @@ function toMaterial(m: { id: string; classId: string | null; title: string; desc
     fileUrl: m.fileUrl ?? undefined,
     size: formatSize(m.sizeBytes),
     pages: m.pages ?? undefined,
-    uploadedAt: ymd(m.createdAt)!,
+    uploadedAt: vnYmd(m.createdAt)!,
     downloads: m.downloadsCount,
   };
 }
@@ -947,9 +947,8 @@ teacherRouter.post(
     if (r.target.kind === 'LESSON' && c.courseId && r.targetId !== c.courseId) throw badRequest('Chỉ giao được bài giảng thuộc khoá học của lớp', 'COURSE_MISMATCH');
     if (r.target.kind === 'FLASHCARD' && c.courseId && r.targetId !== c.courseId) throw badRequest('Chỉ giao được flashcard thuộc khoá học của lớp', 'COURSE_MISMATCH');
     const students = await activeStudentIds(c.id);
-    // giờ mở < 90 giây tới (máy giáo viên lệch giờ / hẹn "1 phút nữa") → mở ngay: bộ hẹn giờ chỉ quét bài có open_at > created_at + 1 phút (dư 30 giây cho độ trễ ghi DB)
+    // giờ mở trong tương lai → bộ hẹn giờ (assignment-schedule.ts) báo khi tới giờ (open_at <= now() AND open_at > created_at); không có / đã qua → mở ngay
     const openAt = b.openAt ? new Date(b.openAt) : b.status === 'OPEN' ? new Date() : null;
-    if (openAt && openAt.getTime() > Date.now() && openAt.getTime() - Date.now() < 90_000) openAt.setTime(Date.now());
     const a = await prisma.$transaction(async (tx) => {
       const created = await tx.assignment.create({
         data: {
@@ -1670,7 +1669,7 @@ teacherRouter.post(
     await assertStudent(u, P(req));
     const b = parse(noteBody, req.body);
     if (b.classId) await assertClass(u, b.classId);
-    const n = await prisma.studentNote.create({ data: { teacherId: u.id, studentId: P(req), classId: b.classId ?? null, kind: b.kind, content: b.text, noteDate: b.date ? dateOf(b.date) : new Date() } });
+    const n = await prisma.studentNote.create({ data: { teacherId: u.id, studentId: P(req), classId: b.classId ?? null, kind: b.kind, content: b.text, noteDate: b.date ? dateOf(b.date) : new Date(`${vnYmd(new Date())}T00:00:00Z`) } });
     return toNote(n);
   })
 );
@@ -1738,7 +1737,7 @@ async function classAnalytics(classIds: string[], examType: 'TOEIC' | 'VSTEP') {
     prisma.$queryRaw<{ part: string; correct: bigint; total: bigint }[]>`
       SELECT q.part::text AS part, count(*) FILTER (WHERE aa.is_correct)::bigint AS correct, count(*)::bigint AS total
       FROM attempt_answers aa JOIN exam_attempts a ON a.id = aa.attempt_id JOIN questions q ON q.id = aa.question_id
-      WHERE a.user_id = ANY(${studentIds}::uuid[]) AND aa.is_correct IS NOT NULL AND q.exam_type = ${examType}::exam_type
+      WHERE a.user_id = ANY(${studentIds}::uuid[]) AND aa.is_correct IS NOT NULL AND aa.selected IS NOT NULL AND q.exam_type = ${examType}::exam_type
       GROUP BY 1`,
     // Điểm thi thử gần nhất của từng học viên (phân bố)
     prisma.$queryRaw<{ user_id: string; score: Prisma.Decimal }[]>`

@@ -3,7 +3,7 @@ import React from 'react';
 import { User, Flame, Zap, Award, Target, Calendar, Pencil, FileText, Trophy } from 'lucide-react';
 import { useAchievements, useAttempts, useProgress } from '@/shared/api/learner';
 type TimelineItem = React.ComponentProps<typeof Timeline>['items'][number];
-import { cn, formatDate, ROLE_LABEL } from '@/shared/utils';
+import { cn, daysUntil, formatDate, ROLE_LABEL } from '@/shared/utils';
 import { useDocumentTitle } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { Avatar, Badge, Button, Card, CardHeader, PageHeader, StatCard, Timeline, ProgressBar } from '@/shared/components/ui';
@@ -35,7 +35,7 @@ export const StudentProfilePage: React.FC = () => {
   ]
     .sort((a, b) => b.at.localeCompare(a.at))
     .slice(0, 6);
-  const daysLeft = user.target?.examDate ? Math.max(0, Math.ceil((new Date(user.target.examDate).getTime() - Date.now()) / 86400000)) : null;
+  const daysLeft = user.target?.examDate ? Math.max(0, daysUntil(user.target.examDate)) : null;
 
   return (
     <div className="space-y-6">

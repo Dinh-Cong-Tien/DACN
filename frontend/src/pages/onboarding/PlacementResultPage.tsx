@@ -8,7 +8,7 @@ import { CountUp } from '@/shared/components/motion';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { useSaveGoal } from '@/shared/api/learner';
 import { authApi } from '@/shared/api/auth';
-import { errorMessage } from '@/shared/api/client';
+import { ApiError, errorMessage } from '@/shared/api/client';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { toast } from '@/shared/stores/uiStore';
 import { cn } from '@/shared/utils';
@@ -43,7 +43,15 @@ export const PlacementResultPage: React.FC = () => {
   // Lưu mục tiêu + lịch học + tự đánh giá → máy chủ ước trình độ và sinh lộ trình 3 chặng (phần yếu luyện trước)
   const saveGoal = useSaveGoal();
   const saved = useRef(false);
-  const save = () => {
+  // Vừa làm bài đầu vào (PlacementTestPage lưu attemptId) → máy chủ lấy điểm bài làm thật làm mức xuất phát, không theo tự đánh giá
+  const placementId = useMemo(() => {
+    try {
+      return (JSON.parse(localStorage.getItem('orbi-placement') ?? 'null') as { attemptId?: string } | null)?.attemptId;
+    } catch {
+      return undefined;
+    }
+  }, []);
+  const save = (withPlacement = !!placementId) => {
     const DAY_NO: Record<string, number> = { T2: 1, T3: 2, T4: 3, T5: 4, T6: 5, T7: 6, CN: 7 };
     saveGoal.mutate(
       {
@@ -54,8 +62,18 @@ export const PlacementResultPage: React.FC = () => {
         studyDays: state.days.map((d) => DAY_NO[d]).filter(Boolean),
         minutesPerDay: Math.min(480, Math.max(10, state.minutesPerDay)),
         selfAssessment: { Listening: sk('Listening'), Reading: sk('Reading'), Writing: sk('Writing'), Speaking: sk('Speaking') },
+        ...(withPlacement ? { placementAttemptId: placementId } : {}),
       } as Parameters<typeof saveGoal.mutate>[0],
-      { onError: (e) => toast.error('Chưa lưu được mục tiêu', errorMessage(e)) }
+      {
+        onError: (e) => {
+          // bài đầu vào khác kỳ thi / không còn → dùng tự đánh giá
+          if (withPlacement && e instanceof ApiError && e.status === 404) {
+            localStorage.removeItem('orbi-placement');
+            return save(false);
+          }
+          toast.error('Chưa lưu được mục tiêu', errorMessage(e));
+        },
+      }
     );
   };
   useEffect(() => {
@@ -74,6 +92,7 @@ export const PlacementResultPage: React.FC = () => {
   // trình độ ước lượng do máy chủ tính từ tự đánh giá
   const level = saveGoal.data?.goal.currentLevel ?? null;
   const estimated = !isVstep && level ? parseInt(level, 10) : null;
+  const fromPlacement = saveGoal.isSuccess && !!(saveGoal.variables as { placementAttemptId?: string } | undefined)?.placementAttemptId;
 
   const start = () => {
     completeOnboarding();
@@ -91,7 +110,7 @@ export const PlacementResultPage: React.FC = () => {
             <p className="text-sm text-slate-600">{errorMessage(saveGoal.error)}</p>
             <div className="flex justify-center gap-2">
               <Button variant="ghost" onClick={() => navigate('/onboarding/skills')}>Quay lại</Button>
-              <Button onClick={save}>Thử lại</Button>
+              <Button onClick={() => save()}>Thử lại</Button>
             </div>
           </>
         )}
@@ -132,13 +151,13 @@ export const PlacementResultPage: React.FC = () => {
                 <div className="pb-1">
                   <p className="text-sm font-bold text-slate-700">{isVstep ? 'bậc VSTEP (ước lượng)' : 'điểm TOEIC (ước lượng)'}</p>
                   <Badge tone="indigo" size="xs">
-                    Theo tự đánh giá
+                    {fromPlacement ? 'Theo bài kiểm tra đầu vào' : 'Theo tự đánh giá'}
                   </Badge>
                 </div>
               </div>
               <p className="text-xs font-bold text-slate-500">Mức xuất phát tạm tính — hệ thống cập nhật theo kết quả luyện tập và đề thi thử thật của bạn.</p>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Mục tiêu của bạn: <b className="text-slate-900">{isVstep ? `VSTEP ${target}` : `TOEIC ${target}`}</b>. Lịch học: {state.minutesPerDay} phút/ngày, {state.days.length} ngày/tuần. Lộ trình 3 chặng bên dưới ưu tiên phần bạn tự đánh giá yếu hơn; mỗi ngày mục Kế hoạch hôm nay tự bù khi bạn học thiếu và giảm khi bạn học vượt.
+                Mục tiêu của bạn: <b className="text-slate-900">{isVstep ? `VSTEP ${target}` : `TOEIC ${target}`}</b>. Lịch học: {state.minutesPerDay} phút/ngày, {state.days.length} ngày/tuần. Lộ trình 3 chặng bên dưới ưu tiên phần {fromPlacement ? 'bài đầu vào cho thấy bạn' : 'bạn tự đánh giá'} yếu hơn; mỗi ngày mục Kế hoạch hôm nay tự bù khi bạn học thiếu và giảm khi bạn học vượt.
               </p>
             </div>
           </div>

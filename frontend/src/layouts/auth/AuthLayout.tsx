@@ -52,8 +52,8 @@ const ScoreCard: React.FC = () => {
     <div className={cn(card, 'w-[244px] p-4')}>
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p className="text-[13px] font-semibold">Kho đề TOEIC</p>
-          <p className="text-[11px] text-slate-500">Full test 200 câu, có lời giải</p>
+          <p className="text-[13px] font-semibold">Kho đề thi thử</p>
+          <p className="text-[11px] text-slate-500">TOEIC & VSTEP · full test và mini test</p>
         </div>
         <p className="text-right leading-none">
           <span className="text-[1.45rem] font-semibold tabular-nums">{fmtN(o?.tests)}</span>

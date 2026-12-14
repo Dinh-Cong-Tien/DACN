@@ -7,7 +7,7 @@ import { z } from 'zod';
 import type { Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { handler, me, notFound, pageQuery, paged, parse } from '../../core/http';
-import { iso, num, planOf, ymd } from '../../core/dto';
+import { iso, num, planOf, vnYmd, ymd } from '../../core/dto';
 import { audit, notify } from '../admin/audit';
 import { classWhere, deptScope } from './shared';
 import { countsForAttendance, marksOf } from '../../core/metrics';
@@ -282,7 +282,7 @@ oversightRouter.get(
         examType: c.examType,
         teacherName: c.teacher.fullName,
         memberStatus: m.status,
-        joinedAt: ymd(m.joinedAt),
+        joinedAt: vnYmd(m.joinedAt),
         // vắng có phép không tính (khớp classMetrics)
         attendanceRate: marks.filter(countsForAttendance).length ? Math.round((marks.filter((k) => k === 'PRESENT' || k === 'LATE').length / marks.filter(countsForAttendance).length) * 100) : null,
         sessionsMarked: marks.length,

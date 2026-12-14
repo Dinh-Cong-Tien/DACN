@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { PenTool, Clock, Play, Send, Save, FileText, CheckCircle2, Pause, Bot } from 'lucide-react';
+import { PenTool, Clock, Play, Send, Save, Pause, Bot } from 'lucide-react';
 import { gradeAssignmentAi, gradeAttemptAi, previewAi, useAiStatus, useRefreshAiStatus, type AiFeedback } from '@/shared/api/aiGrading';
 import { AiFeedbackPanel } from '@/shared/components/ai/AiFeedbackPanel';
 import { AiProgress } from '@/shared/components/ai/AiProgress';
@@ -8,17 +8,19 @@ import { WRITING_CRITERIA } from '@/shared/constants/student';
 import { errorMessage } from '@/shared/api/client';
 import { startAttempt, submitAttempt, usePracticeTasks, useSubmitAssignment, type ApiQuestion } from '@/shared/api/learner';
 
-type WritingTask = { id: string; task: string; minutes: number; minWords: number; prompt: string; examType?: string };
+/** maxWords: đề viết câu ngắn (TOEIC Writing Q1–5 "Viết câu theo tranh", ≤ 40 từ) — không có số từ tối thiểu */
+type WritingTask = { id: string; task: string; minutes: number; minWords: number; maxWords?: number; prompt: string; examType?: string; imageUrl?: string };
 const toTask = (q: ApiQuestion): WritingTask => {
-  const c = (q.taskConfig ?? {}) as { title?: string; minutes?: number; minWords?: number; keywords?: string[] };
+  const c = (q.taskConfig ?? {}) as { title?: string; minutes?: number; minWords?: number; maxWords?: number; keywords?: string[] };
   const prompt = c.keywords?.length ? `${q.stem}\nTừ khoá bắt buộc: ${c.keywords.join(', ')}` : q.stem;
-  return { id: q.id, task: c.title ?? 'Đề Viết', minutes: c.minutes ?? 20, minWords: c.minWords ?? 120, prompt, examType: (q as { examType?: string }).examType };
+  const img = (q as { imageUrl?: string | null; passage?: { imageUrl?: string | null } | null }).imageUrl ?? (q as { passage?: { imageUrl?: string | null } | null }).passage?.imageUrl;
+  return { id: q.id, task: c.title ?? 'Đề Viết', minutes: c.minutes ?? 20, minWords: c.maxWords ? 1 : c.minWords ?? 120, maxWords: c.maxWords, prompt, examType: (q as { examType?: string }).examType, imageUrl: img ?? undefined };
 };
 const EMPTY_TASK: WritingTask = { id: '', task: 'Đề Viết', minutes: 20, minWords: 120, prompt: '' };
 import { cn, formatClock } from '@/shared/utils';
 import { useDocumentTitle, useLocalStorage } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
-import { Badge, Button, Card, CardHeader, Modal, PageHeader, ProgressBar, Switch, Tabs, Textarea } from '@/shared/components/ui';
+import { Badge, Button, Card, CardHeader, Modal, PageHeader, ProgressBar, Select, Switch, Textarea } from '@/shared/components/ui';
 
 /** Cùng bộ tiêu chí giáo viên dùng ở bàn chấm */
 const CRITERIA = WRITING_CRITERIA;
@@ -89,7 +91,10 @@ export const StudentWritingPage: React.FC = () => {
   }, [running, remaining]);
 
   const wordCount = useMemo(() => text.trim().split(/\s+/).filter(Boolean).length, [text]);
-  const pct = Math.min(100, (wordCount / task.minWords) * 100);
+  const short = !!task.maxWords;
+  const goal = task.maxWords ?? task.minWords;
+  const over = short && wordCount > task.maxWords!;
+  const pct = Math.min(100, (wordCount / goal) * 100);
   const elapsed = task.minutes * 60 - remaining;
 
   const setText = (v: string) => setDrafts((d) => ({ ...d, [task.id]: v }));
@@ -121,8 +126,9 @@ export const StudentWritingPage: React.FC = () => {
     }
   };
 
-  const outline =
-    task.minWords < 200
+  const outline = short
+    ? ['Dùng đủ các từ khoá bắt buộc (được đổi dạng từ, thứ tự tuỳ ý)', 'Viết 1 câu hoàn chỉnh mô tả đúng tranh', 'Kiểm tra thì động từ, mạo từ, số ít / số nhiều']
+    : task.minWords < 200
       ? ['Dear + tên người nhận, nêu lý do viết', 'Đoạn 1: mô tả vấn đề đã gặp', 'Đoạn 2: ảnh hưởng tới chuyến đi', 'Đoạn 3: yêu cầu cụ thể', 'Kết thư lịch sự (Yours sincerely)']
       : ['Mở bài: paraphrase + nêu quan điểm', 'Thân 1: luận điểm + giải thích + ví dụ', 'Thân 2: quan điểm đối lập/bổ sung', 'Kết bài: khẳng định lại ý kiến', 'Dành 5 phút kiểm tra lỗi'];
 
@@ -138,11 +144,22 @@ export const StudentWritingPage: React.FC = () => {
         icon={<PenTool />}
         description="Task 1 (thư/email 120 từ) và Task 2 (bài luận 250 từ) theo đúng format Bộ GD&ĐT."
       />
-      <Tabs
-        variant="pill"
-        value={taskId}
-        onChange={setTaskId}
-        items={VSTEP_WRITING_TASKS.map((t) => ({ key: t.id, label: t.task, icon: submitted.includes(t.id) ? <CheckCircle2 className="text-emerald-500" /> : <FileText /> }))}
+      {/* ~200 đề: hộp chọn nhóm theo loại Task (trước đây mỗi đề 1 tab cùng nhãn "Task 1/Task 2" → không phân biệt được) */}
+      <Select
+        label={`Chọn đề (${VSTEP_WRITING_TASKS.length} đề · đã nộp ${VSTEP_WRITING_TASKS.filter((t) => submitted.includes(t.id)).length})`}
+        value={task.id}
+        onChange={(e) => setTaskId(e.target.value)}
+        className="max-w-2xl"
+        options={(() => {
+          const no: Record<string, number> = {};
+          return VSTEP_WRITING_TASKS.map((t) => {
+            // gộp tiêu đề Anh/Việt cùng Task ("Task 1 — Letter / Email" + "Task 1 — Viết thư / email")
+            const group = /^task\s*1/i.test(t.task) ? 'Task 1 — Viết thư / email' : /^task\s*2/i.test(t.task) ? 'Task 2 — Viết bài luận' : t.task;
+            no[group] = (no[group] ?? 0) + 1;
+            const body = t.prompt.replace(/\s+/g, ' ').replace(/^You should spend about \d+ minutes on this task\.\s*/i, '');
+            return { value: t.id, group, label: `${submitted.includes(t.id) ? '✓ ' : ''}Đề ${no[group]} · ${body.slice(0, 70)}${body.length > 70 ? '…' : ''}` };
+          });
+        })()}
       />
 
       <div className="grid grid-cols-1 xl:grid-cols-[1fr_320px] gap-6">
@@ -154,17 +171,18 @@ export const StudentWritingPage: React.FC = () => {
                 {task.minutes} phút
               </Badge>
               <Badge tone="slate" solid>
-                ≥ {task.minWords} từ
+                {short ? `≤ ${task.maxWords} từ` : `≥ ${task.minWords} từ`}
               </Badge>
             </div>
+            {task.imageUrl && <img src={task.imageUrl} alt="" className="mb-3 max-h-72 rounded-xl border-2 border-slate-900 object-contain bg-white" />}
             <p className="font-display text-lg text-slate-900 leading-relaxed font-semibold whitespace-pre-line">{task.prompt}</p>
           </Card>
 
           <div className="rounded-2xl border-2 border-slate-900 shadow-hard bg-paper overflow-hidden animate-fade-up" style={{ animationDelay: '80ms' }}>
             <div className="flex items-center justify-between px-4 h-10 border-b-2 border-slate-900 bg-white">
               <span className="text-[12px] font-bold text-slate-700">Bài làm</span>
-              <span className={cn('text-[12px] font-bold tabular-nums', wordCount >= task.minWords ? 'text-emerald-700' : 'text-slate-500')}>
-                {wordCount} / {task.minWords} từ
+              <span className={cn('text-[12px] font-bold tabular-nums', over ? 'text-rose-700' : wordCount >= task.minWords ? 'text-emerald-700' : 'text-slate-500')}>
+                {wordCount} / {goal} từ
               </span>
             </div>
             <div className="p-3 md:p-4">
@@ -178,7 +196,7 @@ export const StudentWritingPage: React.FC = () => {
             </div>
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-4 py-3 border-t-2 border-slate-900 bg-white">
               <div className="flex-1 max-w-xs">
-                <ProgressBar value={pct} size="sm" tone={pct >= 100 ? 'emerald' : 'indigo'} label={`${wordCount} / ${task.minWords} từ`} />
+                <ProgressBar value={pct} size="sm" tone={pct >= 100 ? 'emerald' : 'indigo'} label={`${wordCount} / ${goal} từ`} />
               </div>
               <div className="flex items-center gap-2">
                 <Button size="sm" variant="ghost" leftIcon={<Save className="w-4 h-4" />} onClick={() => toast.info('Đã lưu nháp', 'Bản nháp được lưu tự động trên thiết bị này.')}>
@@ -189,9 +207,9 @@ export const StudentWritingPage: React.FC = () => {
                     size="sm"
                     variant="outline"
                     leftIcon={<Bot className="w-4 h-4" />}
-                    disabled={wordCount < 30 || ai.left === 0}
+                    disabled={wordCount < (short ? 3 : 30) || ai.left === 0}
                     loading={aiBusy}
-                    title={ai.left === 0 ? 'Đã hết lượt chấm AI hôm nay' : wordCount < 30 ? 'Viết ít nhất 30 từ để AI chấm' : `Còn ${ai.left} lượt hôm nay`}
+                    title={ai.left === 0 ? 'Đã hết lượt chấm AI hôm nay' : wordCount < (short ? 3 : 30) ? `Viết ít nhất ${short ? 3 : 30} từ để AI chấm` : `Còn ${ai.left} lượt hôm nay`}
                     onClick={() => void runAi(() => previewAi(task.id, text), 'AI đã chấm thử')}
                   >
                     Chấm thử bằng AI
@@ -259,6 +277,7 @@ export const StudentWritingPage: React.FC = () => {
         }
       >
         <div className="space-y-4">
+          {over && <p className="p-3 rounded-xl bg-amber-100 border-2 border-slate-900 text-slate-900 text-xs font-semibold">Bài viết dài hơn {task.maxWords} từ — đề chỉ yêu cầu 1 câu ngắn.</p>}
           {wordCount < task.minWords && <p className="p-3 rounded-xl bg-amber-100 border-2 border-slate-900 text-slate-900 text-xs font-semibold">Bài viết chưa đủ {task.minWords} từ tối thiểu. Bạn vẫn có thể nộp nhưng sẽ bị trừ điểm Task Fulfilment.</p>}
           {CRITERIA.map((c) => (
             <Switch key={c.key} checked={!!checks[c.key]} onChange={(v) => setChecks((s) => ({ ...s, [c.key]: v }))} label={c.label} description={c.desc} />

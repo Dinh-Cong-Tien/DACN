@@ -278,6 +278,8 @@ export const headApi = {
   remindTeacher: (studentId: string, classId: string, note?: string) => api.post(`/head/students/${studentId}/remind-teacher`, { classId, note }),
   schedule: (from?: string, to?: string) => api.get<{ from: string; to: string; sessions: SessionRow[]; conflicts: RoomConflict[] }>('/head/schedule', { from, to }),
   approvals: () => api.get<HeadApproval[]>('/head/approvals'),
+  /** nội dung đầy đủ để thẩm định: câu hỏi kèm lựa chọn, đáp án, lời giải (đề → mọi câu trong đề) */
+  approvalDetail: (type: string, id: string) => api.get<{ questions: QuestionRow[] }>(`/head/approvals/${type}/${id}/detail`),
   approve: (type: string, id: string, note?: string) => api.post(`/head/approvals/${type}/${id}/approve`, { note }),
   reject: (type: string, id: string, note: string) => api.post(`/head/approvals/${type}/${id}/reject`, { note }),
   questionBank: (q: QuestionQuery) => api.get<QuestionPage>('/head/question-bank', q),

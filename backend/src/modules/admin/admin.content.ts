@@ -15,8 +15,37 @@ import { byTitleNatural, levelLabel } from '../catalog/mappers';
 import { listQuestions, toQuestionRow } from '../head/head.routes';
 import { bFromDifficulty, priorIrtB } from './question-difficulty';
 import { correctKeyOf, resolveMistakesForNewKey } from '../learner/learner.shared';
+import { vnYmd } from '../../core/dto';
 
 export const contentRouter = Router();
+
+/** Nhật ký cho các học liệu chưa tự ghi audit (chương, bài học, ngữ pháp, từ vựng, FAQ, tài nguyên, sửa bài viết / chép chính tả):
+ *  ghi sau khi thao tác THÀNH CÔNG. Câu hỏi, đề, khoá học, rubric… đã ghi trong handler riêng → không ghi trùng. */
+const AUTO_AUDIT: Record<string, { name: string; methods: string[] }> = {
+  sections: { name: 'SECTION', methods: ['POST', 'PATCH', 'PUT', 'DELETE'] },
+  lessons: { name: 'LESSON', methods: ['POST', 'PATCH', 'PUT', 'DELETE'] },
+  'skill-tags': { name: 'SKILL_TAG', methods: ['POST', 'PATCH', 'PUT', 'DELETE'] },
+  grammar: { name: 'GRAMMAR', methods: ['POST', 'PATCH', 'PUT', 'DELETE'] },
+  'vocab-topics': { name: 'VOCAB_TOPIC', methods: ['POST', 'PATCH', 'PUT', 'DELETE'] },
+  words: { name: 'WORD', methods: ['POST', 'PATCH', 'PUT', 'DELETE'] },
+  faqs: { name: 'FAQ', methods: ['POST', 'PATCH', 'PUT', 'DELETE'] },
+  resources: { name: 'RESOURCE', methods: ['POST', 'PATCH', 'PUT', 'DELETE'] },
+  posts: { name: 'POST', methods: ['PATCH', 'PUT'] },
+  dictation: { name: 'DICTATION', methods: ['PATCH', 'PUT'] },
+};
+const VERB: Record<string, string> = { POST: 'CREATE', PATCH: 'UPDATE', PUT: 'UPDATE', DELETE: 'DELETE' };
+contentRouter.use((req, res, next) => {
+  const [, resource, id] = req.path.split('/');
+  const rule = AUTO_AUDIT[resource ?? ''];
+  if (rule && rule.methods.includes(req.method) && (req.method === 'POST' ? !id : !!id)) {
+    res.on('finish', () => {
+      if (res.statusCode >= 300) return;
+      const title = typeof req.body?.title === 'string' ? req.body.title : typeof req.body?.question === 'string' ? req.body.question : typeof req.body?.word === 'string' ? req.body.word : undefined;
+      void audit(req, `${rule.name}_${VERB[req.method]}`, resource!, id ?? null, { after: { ...(title ? { title: title.slice(0, 80) } : {}), fields: req.method === 'DELETE' ? undefined : Object.keys(req.body ?? {}) } }).catch(() => undefined);
+    });
+  }
+  next();
+});
 
 const uuid = z.string().uuid();
 const idOf = (req: Request) => parse(uuid, req.params.id);
@@ -337,6 +366,12 @@ export const questionBody = z.object({
   difficulty: z.number().int().min(1).max(5).nullish(),
 });
 /** câu trắc nghiệm: đáp án phải là một (hoặc nhiều — MULTIPLE_CHOICE) khoá có trong danh sách lựa chọn, khoá không trùng */
+/** Admin đăng thẳng câu hỏi (mặc định PUBLISHED): lựa chọn trắc nghiệm để trống → câu rỗng lọt vào ngân hàng.
+ *  TOEIC Part 1/2 chỉ nghe đáp án nên được để trống; bản nháp chưa bắt buộc. */
+function assertOptionsFilled(b: Partial<z.infer<typeof questionBody>>) {
+  if (b.status === 'DRAFT' || !b.options?.length || !['SINGLE_CHOICE', 'MULTIPLE_CHOICE', undefined].includes(b.type) || /_P[12]$/.test(b.part ?? '')) return;
+  if (b.options.some((o) => !o.text.trim())) throw badRequest('Nhập nội dung cho tất cả các lựa chọn (A, B, C…)', 'EMPTY_OPTION');
+}
 function assertAnswerInOptions(b: Partial<z.infer<typeof questionBody>>) {
   if (!b.options?.length || b.correctAnswer == null || !['SINGLE_CHOICE', 'MULTIPLE_CHOICE', undefined].includes(b.type)) return;
   const keys = b.options.map((o) => o.key.trim().toUpperCase());
@@ -369,6 +404,7 @@ contentRouter.post(
   '/questions',
   handler(async (req) => {
     const b = parse(questionBody, req.body);
+    assertOptionsFilled(b);
     const q = await prisma.question.create({ data: { irtB: priorIrtB(b), ...toQuestionData(b), authorId: me(req).id, status: b.status ?? 'PUBLISHED' } as Prisma.QuestionUncheckedCreateInput, include: { passage: { select: { id: true, title: true } } } });
     await bumpTagCounts(q.tagIds);
     await audit(req, 'QUESTION_CREATE', 'question', q.id, { after: { title: q.stem.slice(0, 80) } });
@@ -379,6 +415,7 @@ contentRouter.patch(
   '/questions/:id',
   handler(async (req) => {
     const b = parse(questionBody.partial(), req.body);
+    assertOptionsFilled(b);
     const q = await prisma.$transaction(async (tx) => {
       const before = await tx.question.findUniqueOrThrow({ where: { id: idOf(req) }, select: { correctAnswer: true } });
       const u = await tx.question.update({ where: { id: idOf(req) }, data: toQuestionData(b) as Prisma.QuestionUncheckedUpdateInput, include: { passage: { select: { id: true, title: true } } } });
@@ -701,7 +738,7 @@ const postRow = (p: Prisma.PostGetPayload<{ include: { author: { select: { fullN
   categorySlug: p.categorySlug ?? '',
   author: p.author?.fullName ?? 'OrbiLingo',
   authorAvatar: p.author?.avatarUrl ?? undefined,
-  date: (p.publishedAt ?? p.createdAt).toISOString().slice(0, 10),
+  date: vnYmd(p.publishedAt ?? p.createdAt)!,
   readMin: p.readMinutes,
   views: p.viewsCount,
   gradient: gradientOf(p.slug),

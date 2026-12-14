@@ -60,6 +60,12 @@ export const StudentAttemptDrawer: React.FC<{ studentId?: string; attemptId?: st
             </section>
           )}
 
+          {/* Chép chính tả chấm theo từ (không lưu từng câu): không hiện "Câu sai 0 · Tất cả câu 0" trái với điểm ở trên */}
+          {!d.answers.length && d.summary.total > 0 ? (
+            <p className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-[13px] text-slate-600">
+              Bài này chấm theo số từ chép đúng ({d.summary.correct}/{d.summary.total}) — không có danh sách từng câu.
+            </p>
+          ) : (
           <section>
             <TTabs
               value={filter}
@@ -106,6 +112,7 @@ export const StudentAttemptDrawer: React.FC<{ studentId?: string; attemptId?: st
               {!answers.length && <li className="py-6 text-center text-sm text-slate-500">{filter === 'wrong' ? 'Học viên không sai câu nào.' : 'Lượt này chưa có câu trả lời.'}</li>}
             </ol>
           </section>
+          )}
         </div>
       )}
     </Drawer>

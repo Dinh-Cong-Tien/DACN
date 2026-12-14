@@ -292,6 +292,9 @@ export interface VocabWord {
   frontSpeak?: boolean;
   /** Gợi ý dưới mặt trước (vd "Nhớ lại công thức rồi lật thẻ") */
   frontHint?: string;
+  /** File phát âm giọng UK (/api/v1/static/vocab/…) — không có = giọng đọc trình duyệt */
+  audioUrl?: string;
+  imageUrl?: string;
 }
 
 export interface VocabTopic {
@@ -301,6 +304,9 @@ export interface VocabTopic {
   total: number;
   learned: number;
   gradient: string;
+  slug?: string;
+  /** CEFR trung vị của các từ trong bộ (bộ đã xếp dễ → khó) */
+  level?: string;
 }
 
 export interface GrammarTopic {
@@ -492,6 +498,8 @@ export interface MyAssignmentState {
   appeal?: { status: 'OPEN' | 'RESOLVED' | 'REJECTED'; resolution?: string };
   /** nộp sau hạn */
   late?: boolean;
+  /** hạn riêng giáo viên gia hạn cho học viên này (thay hạn chung của bài giao) */
+  extendedDueAt?: string;
 }
 
 /** Tiêu chí chấm bài tự luận: dùng chung cho trang Luyện Viết / Luyện Nói của học viên và bàn chấm của giáo viên */

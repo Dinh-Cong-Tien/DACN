@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useQuery } from '@tanstack/react-query';
 import { CheckSquare, Check, Clock, X, Eye, FileText, Database, Video, Newspaper } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
@@ -17,6 +18,45 @@ const TYPE: Record<ApprovalRequest['type'], { label: string; tone: Tone; icon: R
 };
 
 const EMPTY: HeadApproval[] = [];
+
+/** Nội dung cần thẩm định: lựa chọn, đáp án đúng, lời giải của từng câu (đề → mọi câu) */
+const ApprovalContent: React.FC<{ type: string; id: string }> = ({ type, id }) => {
+  const enabled = ['QUESTION', 'TEST', 'PASSAGE'].includes(type);
+  const { data, isLoading, isError } = useQuery({ queryKey: ['head', 'approval-detail', type, id], queryFn: () => headApi.approvalDetail(type, id), enabled });
+  if (!enabled) return null;
+  if (isLoading) return <p className="text-xs text-slate-500">Đang tải nội dung…</p>;
+  if (isError || !data) return <p className="text-xs text-rose-600">Chưa tải được nội dung câu hỏi.</p>;
+  const noExp = data.questions.filter((q) => !q.hasExplanation && q.options.length > 0).length;
+  return (
+    <div className="space-y-2">
+      <p className="text-xs font-semibold text-slate-700">
+        {data.questions.length} câu{noExp ? ` · ${noExp} câu trắc nghiệm chưa có lời giải` : ' · đủ lời giải'}
+      </p>
+      <ol className="max-h-[50vh] space-y-2 overflow-y-auto pr-1">
+        {data.questions.map((q, i) => (
+          <li key={q.id} className="rounded-xl border border-slate-200 p-3">
+            <p className="text-[12px] text-slate-500">
+              Câu {i + 1} · {q.part.replace(/^TOEIC_P/, 'Part ').replace(/^VSTEP_/, 'VSTEP ').replace(/_/g, ' ')}
+              {q.passageTitle ? ` · ${q.passageTitle}` : ''}
+            </p>
+            <p className="mt-1 whitespace-pre-line text-slate-900">{q.stem}</p>
+            {q.options.length > 0 && (
+              <ul className="mt-1.5 grid gap-1">
+                {q.options.map((o) => (
+                  <li key={o.key} className={cn('flex gap-2 rounded-md px-2 py-1 text-[13px]', o.key === q.correctAnswer ? 'bg-emerald-500/10 font-medium text-emerald-800' : 'text-slate-600')}>
+                    <span className="w-4 font-semibold">{o.key}</span>
+                    <span className="flex-1">{o.text || '—'}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <p className={cn('mt-1.5 border-t border-slate-100 pt-1.5 text-[12px]', q.explanation ? 'text-slate-600' : 'text-amber-700')}>{q.explanation || 'Chưa có lời giải'}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+};
 
 export const HeadApprovalsPage: React.FC = () => {
   useDocumentTitle('Phê duyệt học liệu');
@@ -100,12 +140,15 @@ export const HeadApprovalsPage: React.FC = () => {
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
                       <span className={cn('rounded-md px-2 py-0.5 font-semibold', t.cls)}>{t.label}</span>
-                      <span>
-                        {formatDateTime(a.submittedAt)} · {timeAgo(a.submittedAt)}
-                      </span>
+                      <span title={formatDateTime(a.submittedAt)}>{timeAgo(a.submittedAt)}</span>
                     </div>
                     <h3 className="mt-2 font-display text-[17px] font-bold leading-snug text-slate-900">{a.title}</h3>
                     <p className="mt-1 text-sm leading-relaxed text-slate-600">{a.summary}</p>
+                    {a.status === 'REJECTED' && (a as HeadApproval).note && (
+                      <p className="mt-2 border-l-2 border-rose-300 pl-3 text-[13px] text-slate-700">
+                        <span className="text-slate-500">Lý do từ chối{(a as HeadApproval).reviewer ? ` (${(a as HeadApproval).reviewer})` : ''}:</span> {(a as HeadApproval).note}
+                      </p>
+                    )}
                   </div>
                 </div>
                 <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 bg-slate-50/60 px-5 py-3">
@@ -113,7 +156,7 @@ export const HeadApprovalsPage: React.FC = () => {
                     <Avatar name={a.author} src={authorAvatar(a.author)} size="sm" />
                     <div className="leading-tight">
                       <p className="text-[13px] font-semibold text-slate-800">{a.author}</p>
-                      <p className="text-xs text-slate-500">Giáo viên bộ môn</p>
+                      <p className="text-xs text-slate-500">Người soạn</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-2">
@@ -175,6 +218,7 @@ export const HeadApprovalsPage: React.FC = () => {
                 </div>
               ))}
             </div>
+            {detail.status === 'PENDING' && <ApprovalContent type={typeOf(detail)} id={detail.id} />}
             <p className="text-xs text-slate-600">Checklist thẩm định: đúng format đề thi · không trùng lặp ngân hàng · có lời giải · độ khó phù hợp mục tiêu.</p>
           </div>
         )}

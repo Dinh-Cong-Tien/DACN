@@ -89,6 +89,20 @@ const ghostBtn = 'inline-flex h-9 items-center gap-1.5 rounded-xl border border-
 type RecPhase = 'IDLE' | 'PREP' | 'RECORDING' | 'UPLOADING' | 'DONE';
 
 /** Nói: đề bài + ghi âm (chuẩn bị → ghi → tải lên) — url file ghi âm là đáp án của câu */
+/** Bài nói đang tải lên (cả phòng thi): nộp bài phải chờ xong — nếu không bài nộp mang file cũ / thiếu bài nói */
+let uploading = 0;
+let waiters: (() => void)[] = [];
+export const uploadsInFlight = () => uploading;
+export const waitUploads = () => (uploading ? new Promise<void>((r) => waiters.push(r)) : Promise.resolve());
+const uploadDone = () => {
+  uploading = Math.max(0, uploading - 1);
+  if (!uploading) {
+    const w = waiters;
+    waiters = [];
+    w.forEach((r) => r());
+  }
+};
+
 export const SpeakingTask: React.FC<{ q: IQuestion; index: number; value?: string; onChange: (audioUrl: string) => void }> = ({ q, index, value, onChange }) => {
   const prepSec = q.taskConfig?.prepSec ?? 0;
   const maxSec = q.taskConfig?.responseSec ?? (q.taskConfig?.minutes ?? 3) * 60;
@@ -121,6 +135,7 @@ export const SpeakingTask: React.FC<{ q: IQuestion; index: number; value?: strin
         const blob = new Blob(chunks.current, { type: 'audio/webm' });
         setLocalUrl(URL.createObjectURL(blob));
         setPhase('UPLOADING');
+        uploading++;
         try {
           const up = await http.post<{ data: { url: string } }>('/learner/uploads/recording', blob, { headers: { 'Content-Type': 'audio/webm' } });
           onChange(up.data.data.url);
@@ -128,6 +143,8 @@ export const SpeakingTask: React.FC<{ q: IQuestion; index: number; value?: strin
         } catch (e) {
           toast.error('Chưa lưu được bài nói', errorMessage(e));
           setPhase('IDLE');
+        } finally {
+          uploadDone();
         }
       };
       rec.start();

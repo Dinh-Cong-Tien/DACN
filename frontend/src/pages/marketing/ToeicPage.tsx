@@ -101,7 +101,7 @@ export const ToeicPage: React.FC = () => {
                 <strong>Thang điểm:</strong> 10 – 990
               </>,
               <>
-                <strong>Đề trên OrbiLingo:</strong> {allTests.length} đề full test
+                <strong>Đề trên OrbiLingo:</strong> {allTests.filter((t) => (t as { kind?: string }).kind !== 'MINI').length} đề full test
               </>,
             ]}
           />

@@ -7,6 +7,8 @@ import { fromSm2, fsrsReview, gradeFromQuality, type FsrsCard } from '@toeic-vst
 import { prisma } from '../../lib/prisma';
 import { badRequest, notFound } from '../../core/http';
 import { realTranscript, scriptOf } from './listening-script';
+import { findEvidence } from '../catalog/evidence';
+import { VI_ONLY_PREFIX } from './reading-types';
 import { nextStreak } from './motivation';
 import { difficultyFromB } from '../admin/question-difficulty';
 
@@ -194,6 +196,26 @@ export function selectedKeyOf(sel: unknown): string | undefined {
 const difficultyOf = (b: Prisma.Decimal | number) => difficultyFromB(b);
 
 /**
+ * Câu chưa có lời giải (TOEIC P7 / VSTEP Reading, Listening …): câu then chốt trong bài đọc / transcript (catalog/evidence.ts).
+ * Không áp dụng đoạn chỉ có bản dịch tiếng Việt và câu không phải trắc nghiệm 1 đáp án.
+ */
+function evidenceOf(q: QWithPassage) {
+  if (q.explanationMd && q.explanationMd.trim().length >= 20) return null;
+  if (q.type !== 'SINGLE_CHOICE' && q.type !== 'TRUE_FALSE_NOT_GIVEN') return null;
+  const p = q.passage;
+  const listening = isListeningPart(q.part);
+  const text = listening ? realTranscript((q as { transcript?: string | null }).transcript ?? p?.transcript) : p?.contentMd && !p.contentMd.startsWith(VI_ONLY_PREFIX) ? p.contentMd : null;
+  const key = correctKeyOf(q);
+  if (!text || typeof key !== 'string') return null;
+  const options = ((q.options as { key: string; text: string }[] | null) ?? []).map((o) => ({ key: o.key, text: o.text ?? '' }));
+  try {
+    return findEvidence({ text, stem: q.stem, options, correctKey: key });
+  } catch {
+    return null;
+  }
+}
+
+/**
  * IQuestion (packages/shared). `withKey=false` khi đang làm bài: ẩn đáp án, giải thích, bản dịch.
  */
 export function toIQuestion(q: QWithPassage, withKey: boolean) {
@@ -209,6 +231,7 @@ export function toIQuestion(q: QWithPassage, withKey: boolean) {
     options: ((q.options as { key: string; text: string }[] | null) ?? []).map((o) => ({ key: o.key, text: o.text })),
     correctAnswer: withKey ? (q.type === 'SINGLE_CHOICE' || q.type === 'TRUE_FALSE_NOT_GIVEN' ? { key: correctKeyOf(q) } : correctKeyOf(q)) : '',
     explanation: withKey ? q.explanationMd : null,
+    evidence: withKey ? evidenceOf(q) : undefined,
     translationVi: withKey ? q.translationVi : undefined,
     // Script nghe theo từng câu trong audio — chỉ khi đã có đáp án (xem lại bài / phản hồi luyện tập)
     script: withKey && isListeningPart(q.part) ? scriptOf(q) : undefined,
@@ -398,12 +421,18 @@ export async function resolveDailyGoal(db: Pick<Tx, 'learningGoal'>, userId: str
 export const XP_DAILY_CAP = { EXAM: 600, PRACTICE: 300, LESSON: 200, CARDS: 150, DICTATION: 150, TRANSLATION: 100, PLACEMENT: 100, OTHER: 200 } as const;
 export type XpSource = keyof typeof XP_DAILY_CAP;
 
+/**
+ * `studiedAt`: lúc học thật (mặc định bây giờ). Khác ngày hôm nay (vd. phiên luyện bỏ dở được tự chốt sau nửa đêm)
+ * → phút / câu / XP ghi vào ĐÚNG ngày đã học; chuỗi ngày học không đổi (chỉ hoạt động hôm nay mới nối chuỗi).
+ */
 export async function recordActivity(
   tx: Tx,
   userId: string,
-  delta: { minutes?: number; questions?: number; lessons?: number; cards?: number; xp?: number; source?: XpSource }
+  delta: { minutes?: number; questions?: number; lessons?: number; cards?: number; xp?: number; source?: XpSource },
+  studiedAt?: Date
 ): Promise<{ xpGranted: number }> {
-  const today = vnDate();
+  const today = vnDate(studiedAt);
+  const pastDay = !!studiedAt && vnDateStr(studiedAt) !== vnDateStr();
   const user = await tx.user.findUniqueOrThrow({ where: { id: userId }, select: { lastStudyDate: true, streakCurrent: true, streakLongest: true, settings: true } });
   const goalMin = await resolveDailyGoal(tx, userId, user.settings);
   const act = await tx.dailyActivity.upsert({
@@ -446,11 +475,17 @@ export async function recordActivity(
                          WHERE user_id = ${userId}::uuid AND activity_date = ${today}::date`;
   }
   if (!act.goalMet && act.minutes >= goalMin) await tx.dailyActivity.update({ where: { userId_activityDate: { userId, activityDate: today } }, data: { goalMet: true } });
-
   // Streak: học hôm qua → +1, hôm nay đã tính → giữ, lỡ đúng 1 ngày + còn lượt bảo vệ → +1 (motivation.nextStreak), gián đoạn → 1
   const last = user.lastStudyDate ? vnDateStr(user.lastStudyDate) : null;
+  const day = vnDateStr(studiedAt);
+  // Ghi lùi ngày (phiên bỏ dở được tự chốt sau nửa đêm): ngày đó đã/không thể tính chuỗi → chỉ cộng XP;
+  // ngày đó MỚI hơn lần học cuối (vd học 23:30, máy chủ chốt 00:25) → vẫn tính chuỗi cho chính ngày đã học
+  if (pastDay && last !== null && last >= day) {
+    if (xpGranted) await tx.user.update({ where: { id: userId }, data: { xpTotal: { increment: xpGranted } } });
+    return { xpGranted };
+  }
   const settings = (user.settings ?? {}) as { streakFreezes?: number; frozenDays?: string[] } & Record<string, unknown>;
-  const ns = nextStreak({ last, today: vnDateStr(), streak: user.streakCurrent, freezes: Number(settings.streakFreezes ?? 0) });
+  const ns = nextStreak({ last, today: day, streak: user.streakCurrent, freezes: Number(settings.streakFreezes ?? 0) });
   const streak = ns.streak;
   const settingsChanged = ns.freezes !== Number(settings.streakFreezes ?? 0) || !!ns.frozeDay;
   await tx.user.update({
@@ -463,7 +498,7 @@ export async function recordActivity(
       streakCurrent: streak,
       streakLongest: Math.max(user.streakLongest, streak),
       lastStudyDate: today,
-      lastActiveAt: new Date(),
+      ...(pastDay ? {} : { lastActiveAt: new Date() }),
     },
   });
   return { xpGranted };

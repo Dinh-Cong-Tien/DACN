@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useDocumentTitle, useLocalStorage } from '@/shared/hooks';
 import { Button, Card } from '@/shared/components/ui';
-import { cn } from '@/shared/utils';
+import { cn, daysUntil } from '@/shared/utils';
 import { DEFAULT_ONBOARDING, OnboardingState } from './GoalPage';
 
 const MINUTES = [15, 30, 45, 60, 90];
@@ -14,7 +14,7 @@ export const SchedulePage: React.FC = () => {
   const navigate = useNavigate();
   const [state, setState] = useLocalStorage<OnboardingState>('orbi-onboarding', DEFAULT_ONBOARDING);
 
-  const daysLeft = state.examDate ? Math.max(0, Math.ceil((new Date(state.examDate).getTime() - Date.now()) / 86400000)) : 90;
+  const daysLeft = state.examDate ? Math.max(0, daysUntil(state.examDate)) : 90;
   const weeks = daysLeft / 7;
   const totalHours = Math.round((weeks * state.days.length * state.minutesPerDay) / 60);
   const intensity = state.minutesPerDay * state.days.length;

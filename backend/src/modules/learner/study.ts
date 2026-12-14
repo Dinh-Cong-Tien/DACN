@@ -96,6 +96,30 @@ studyRouter.post(
   })
 );
 
+/** Luyện theo CHỦ ĐIỂM ngữ pháp (trang /app/grammar/:slug): câu gắn tag của chủ điểm, ưu tiên câu chưa làm 14 ngày qua.
+ *  Trước đây nút "Luyện 10 câu" mở phiên Part 5 chung → câu không thuộc chủ điểm, tiến độ chủ điểm không tăng. */
+studyRouter.post(
+  '/grammar/:slug/practice',
+  handler(async (req) => {
+    const userId = me(req).id;
+    const { count } = parse(z.object({ count: z.number().int().min(3).max(20).default(10) }), req.body ?? {});
+    const topic = await prisma.grammarTopic.findFirst({ where: { slug: String(req.params.slug), deletedAt: null }, select: { tagId: true, title: true } });
+    if (!topic) throw notFound('Chủ điểm ngữ pháp');
+    if (!topic.tagId) throw badRequest('Chủ điểm này chưa có câu luyện', 'NO_QUESTIONS');
+    const pool = await prisma.$queryRaw<{ id: string; recent: boolean }[]>`
+      SELECT q.id::text, EXISTS (SELECT 1 FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id
+                                 WHERE e.user_id = ${userId}::uuid AND a.question_id = q.id AND a.answered_at > now() - interval '14 days') AS recent
+      FROM questions q
+      WHERE q.status = 'PUBLISHED' AND q.deleted_at IS NULL AND q.type::text NOT IN ('ESSAY', 'SPEAKING_RESPONSE') AND ${topic.tagId}::uuid = ANY(q.tag_ids)
+      ORDER BY random() LIMIT ${count * 6}`;
+    const locked = await lockedQuestionIds(pool.map((p) => p.id), (await planOf(userId)) === 'VIP', userId);
+    const free = pool.filter((p) => !locked.has(p.id)).sort((a, b) => Number(a.recent) - Number(b.recent));
+    const questionIds = free.slice(0, count).map((p) => p.id);
+    if (!questionIds.length) throw badRequest('Chủ điểm này chưa có câu luyện', 'NO_QUESTIONS');
+    return { questionIds, title: topic.title };
+  })
+);
+
 studyRouter.get(
   '/mistakes',
   handler(async (req) => {
@@ -329,6 +353,8 @@ const reviewBody = z
     mistakeId: z.string().uuid().optional(),
     quality: z.number().int().min(0).max(5),
     responseMs: z.number().int().min(0).max(600_000).optional(),
+    /** Thẻ lỗi sai làm lại SAI: đáp án vừa chọn (cập nhật số lần sai + đáp án sai gần nhất trong Sổ tay) */
+    selectedKey: z.string().max(8).optional(),
   })
   .refine((b) => b.cardId || b.wordId || b.mistakeId, 'Thiếu cardId / wordId / mistakeId');
 
@@ -349,6 +375,9 @@ studyRouter.post(
     if (card.userId !== userId) throw forbidden();
     // Thẻ lỗi sai: mỗi lần trả lời là một lần LÀM LẠI (luật tự gỡ có giãn cách riêng) — tính cả khi ôn trước hạn (luyện lỗi sai)
     if (card.mistakeId) await recordMistakeRetry(prisma, userId, [card.mistakeId], body.quality >= 3);
+    // làm lại vẫn sai (luyện điểm yếu / ôn lỗi sai) → tính thêm 1 lần sai, như khi sai lại trong bài luyện
+    if (card.mistakeId && body.quality < 3 && body.selectedKey)
+      await prisma.mistakeEntry.updateMany({ where: { id: card.mistakeId, userId, isResolved: false }, data: { wrongCount: { increment: 1 }, lastWrongAnswer: { keys: [body.selectedKey] }, lastWrongAt: new Date() } });
     // Ôn TRƯỚC hạn (thẻ đã ôn, còn > 20 phút mới đến hạn): không đổi lịch, không tính lượt ôn, không cộng XP
     // (bấm ôn lại liên tục không farm được XP / không đẩy lịch ôn ra xa sai) — 20 phút cho bước học lại trong phiên
     if (card.lastReviewedAt && card.nextReviewAt.getTime() > Date.now() + 20 * 60_000) {

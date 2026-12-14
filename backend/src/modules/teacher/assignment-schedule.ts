@@ -52,12 +52,11 @@ export function startAssignmentScheduler() {
     if (busy) return;
     busy = true;
     void (async () => {
-      // chỉ bài HẸN GIỜ mở (open_at sau lúc tạo ≥ 1 phút): bài mở ngay đã kích hoạt lúc tạo; bài app gốc (dùng chung DB, không biết
-      // notified_at) tạo xong đã tự thông báo → không thông báo lại
+      // bài HẸN GIỜ mở (open_at sau lúc tạo, kể cả chỉ vài giây): bài mở ngay đã kích hoạt lúc tạo (notified_at đã có) nên không bị quét lại
       const due = await prisma.$queryRaw<{ id: string }[]>`
         SELECT id::text AS id FROM assignments
         WHERE status = 'OPEN' AND deleted_at IS NULL AND notified_at IS NULL
-          AND open_at <= now() AND open_at > created_at + interval '1 minute'
+          AND open_at <= now() AND open_at > created_at
         ORDER BY open_at LIMIT 200`;
       for (const d of due) await activateAssignment(d.id).catch((e) => logger.error({ err: e, id: d.id }, 'activate assignment'));
     })()

@@ -43,7 +43,7 @@ export const OpenClassDialog: React.FC<{ open: boolean; course?: string; onClose
       open={open}
       onClose={onClose}
       title="Mở lớp học"
-      description="Các lớp của một khoá cùng nội dung, chỉ khác lịch học. Mã lớp tạo tự động: chữ đầu khoá + số thứ tự + trình độ, vd T203A1 — vừa là tên lớp, vừa là mã học viên nhập để vào lớp."
+      description="Các lớp của một khoá cùng nội dung, chỉ khác lịch học. Mã lớp tạo tự động: chữ đầu khoá + số thứ tự + trình độ, vd T203A1 (tên lớp). Học viên vào lớp bằng mã mời riêng (8 ký tự) hiện ở trang chi tiết lớp sau khi mở."
       icon={<Users />}
       footer={
         <>

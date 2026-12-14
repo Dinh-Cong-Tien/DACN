@@ -38,6 +38,8 @@ interface PracticeEngineProps {
   splitPassage?: boolean;
   /** Phím tắt: A–D hoặc 1–4 chọn đáp án · Enter / → câu tiếp (mặc định bật) */
   keyboard?: boolean;
+  /** Nhãn riêng cho từng câu cạnh số câu (vd "Ôn lại câu từng sai") */
+  questionTag?: (q: IQuestion) => React.ReactNode;
 }
 
 /** Engine luyện tập: phản hồi tức thì, giải thích, ghi nhận lỗi sai, màn hình tổng kết */
@@ -58,6 +60,7 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({
   wordLookup = false,
   splitPassage = false,
   keyboard = true,
+  questionTag,
 }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedKey, setSelectedKey] = useState<string | undefined>();
@@ -302,6 +305,7 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({
             <Badge tone="indigo">
               Câu {currentIndex + 1}/{total}
             </Badge>
+            {currentQ && questionTag?.(currentQ)}
           </div>
           <div className="flex items-center gap-2">
             {paceSec ? (

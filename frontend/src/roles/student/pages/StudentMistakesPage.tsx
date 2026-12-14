@@ -1,3 +1,4 @@
+import { EvidenceNote } from '@/engines/exam/EvidenceNote';
 import React, { useMemo, useState } from 'react';
 import { AlertTriangle, CheckCircle2, ChevronDown, Target, RotateCcw, XCircle, Lightbulb, Flame } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
@@ -264,6 +265,8 @@ export const StudentMistakesPage: React.FC = () => {
                                 );
                               })}
                             </div>
+                          ) : m.question.evidence ? (
+                            <EvidenceNote evidence={m.question.evidence} />
                           ) : (
                             <p className="text-slate-500">Chưa có lời giải cho câu này.</p>
                           )}

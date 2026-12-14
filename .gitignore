@@ -35,3 +35,6 @@ backend/uploads/
 # bản sao lưu .env (chứa mật khẩu)
 *.env.*.bak
 .env.local-db.bak
+
+# Bản sao lưu dữ liệu DB (có thể chứa dữ liệu người dùng)
+backups/

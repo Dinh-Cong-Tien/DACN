@@ -412,3 +412,80 @@ export function trajectory(i: { startDate: string; targetDate: string; today: st
   }
   return out;
 }
+
+// ============================================================================================================
+// (7) Thẻ "Tiến độ tới mục tiêu" dùng CÙNG mô hình với kế hoạch về đích (trước đây pace.ts tính riêng 1 điểm/giờ → hai thẻ
+// ra số khác nhau: vd "cần 120 phút/ngày" bên này, "181 phút/buổi" bên kia; "Chưa có điểm" dù kế hoạch đã có trình độ xuất phát)
+// ============================================================================================================
+export type PlanPaceStatus = 'REACHED' | 'ON_TRACK' | 'BEHIND' | 'AT_RISK';
+export interface PlanPace {
+  status: PlanPaceStatus;
+  /** điểm hiện tại: đề full sau khi đặt mục tiêu (FULL) hoặc ước từ trình độ xuất phát + giờ học hiệu quả (ESTIMATED) */
+  current: number;
+  currentSource: 'FULL' | 'ESTIMATED';
+  gap: number;
+  weeksLeft: number;
+  needPerWeek: number;
+  ratePerWeek: number;
+  rateSource: 'HISTORY' | 'HOURS';
+  /** điểm dự kiến tới ngày thi nếu giữ nhịp `base` phút/buổi */
+  projected: number;
+  /** phút/BUỔI cần để kịp (= kế hoạch về đích) */
+  minutesPerDayNeeded: number;
+}
+const roundScore = (exam: PlanExam, x: number) => (exam === 'TOEIC' ? Math.round(x / 5) * 5 : Math.round(x * 2) / 2);
+const MAX_SCORE: Record<PlanExam, number> = { TOEIC: 990, VSTEP: 10 };
+const PACE_OF: Record<GoalPlanStatus, PlanPaceStatus | null> = { REACHED: 'REACHED', AHEAD: 'ON_TRACK', ON_TRACK: 'ON_TRACK', CATCH_UP: 'BEHIND', AT_RISK: 'AT_RISK', PASSED: null };
+
+/** null khi kế hoạch đã qua ngày thi (để thẻ Tiến độ dùng cách tính cũ) */
+export function planPace(i: {
+  exam: PlanExam;
+  plan: GoalPlan;
+  start: number;
+  target: number;
+  efficiency: number;
+  base: number;
+  studyDaysPerWeek: number;
+  daysLeft: number;
+  /** điểm/tuần theo các đề full (null = chưa đủ 2 đề cách ≥ 1 tuần) */
+  historyTrend: number | null;
+}): PlanPace | null {
+  const status = PACE_OF[i.plan.status];
+  if (!status) return null;
+  const eff = i.efficiency > 0 ? i.efficiency : 1;
+  const current =
+    i.plan.source === 'SCORE' ? i.plan.current : Math.min(i.target, roundScore(i.exam, scoreAfterHours(i.exam, i.start, (i.plan.doneMinutes / 60) * eff)));
+  const gap = Math.max(0, roundScore(i.exam, i.target - current));
+  const weeksLeft = Math.max(i.daysLeft, 1) / 7;
+  const hoursRate = scoreAfterHours(i.exam, current, ((i.base * i.studyDaysPerWeek) / 60) * eff) - current;
+  const ratePerWeek = i.historyTrend ?? hoursRate;
+  const projected =
+    status === 'REACHED' ? current : Math.min(MAX_SCORE[i.exam], roundScore(i.exam, scoreAfterHours(i.exam, current, ((i.base * i.plan.studyDaysLeft) / 60) * eff)));
+  return {
+    status,
+    current,
+    currentSource: i.plan.source === 'SCORE' ? 'FULL' : 'ESTIMATED',
+    gap,
+    weeksLeft: Math.round(weeksLeft * 10) / 10,
+    needPerWeek: Math.round((gap / weeksLeft) * 10) / 10,
+    ratePerWeek: Math.round(ratePerWeek * 10) / 10,
+    rateSource: i.historyTrend !== null ? 'HISTORY' : 'HOURS',
+    projected,
+    minutesPerDayNeeded: status === 'REACHED' ? 0 : i.plan.neededPerDay,
+  };
+}
+
+/**
+ * (8) Mốc kiểm tra (đề full ~120–160 phút liền) không ép vào ngày chỉ có 30–45 phút:
+ *  - ngày nghỉ theo lịch → mời làm (tuỳ chọn) — ngày rảnh là lúc hợp nhất; phút làm đề trừ vào các buổi sau
+ *  - ngày học không đủ ~75% thời lượng đề → linh hoạt: chọn 1 ngày rảnh trong CHECKPOINT_FLEX_DAYS ngày (tuỳ chọn)
+ *  - đủ thời gian / đã quá hạn linh hoạt / mốc tổng duyệt cuối → bắt buộc
+ */
+export const CHECKPOINT_FLEX_DAYS = 3;
+export type CheckpointMode = 'REQUIRED' | 'FLEX' | 'REST_INVITE';
+export function checkpointMode(i: { cp: Checkpoint; restDay: boolean; minutesGoal: number; testMinutes: number }): CheckpointMode | null {
+  if (!i.cp.due) return null;
+  if (i.restDay) return 'REST_INVITE';
+  if (i.cp.final || i.cp.overdueDays >= CHECKPOINT_FLEX_DAYS) return 'REQUIRED';
+  return i.minutesGoal >= i.testMinutes * 0.75 ? 'REQUIRED' : 'FLEX';
+}

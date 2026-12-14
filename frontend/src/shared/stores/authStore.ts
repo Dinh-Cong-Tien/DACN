@@ -17,6 +17,17 @@ interface AuthState {
   completeOnboarding: () => void;
 }
 
+/** Dữ liệu cá nhân lưu trên trình duyệt (onboarding, kết quả xếp lớp, nháp bài viết): xoá khi đăng xuất —
+ *  không để người dùng kế tiếp trên cùng máy thấy / dùng lại câu trả lời của người trước */
+const PERSONAL_KEYS = ['orbi-onboarding', 'orbi-placement', 'orbi-writing-draft'];
+const clearPersonal = () => {
+  try {
+    PERSONAL_KEYS.forEach((k) => localStorage.removeItem(k));
+  } catch {
+    /* chế độ riêng tư chặn localStorage */
+  }
+};
+
 export const useAuthStore = create<AuthState>()(
   persist(
     (set, get) => ({
@@ -27,6 +38,7 @@ export const useAuthStore = create<AuthState>()(
       login: (user) => set({ user, token: tokenStore.get()?.accessToken ?? null }),
       logout: () => {
         void authApi.logout();
+        clearPersonal();
         set({ user: null, token: null, onboardingDone: false });
       },
       updateUser: (patch) => set((s) => (s.user ? { user: { ...s.user, ...patch } } : s)),

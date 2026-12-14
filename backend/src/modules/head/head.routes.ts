@@ -155,11 +155,14 @@ headRouter.patch(
     const scope = await scopeOf(req);
     if (scope && !scope.includes(id)) throw forbidden('Bộ môn này không thuộc phạm vi bạn phụ trách');
     const { headId, ...body } = parse(subjectBody.partial(), req.body);
-    const before = await prisma.department.findUnique({ where: { id }, select: { examType: true } });
+    const before = await prisma.department.findUnique({ where: { id }, select: { examType: true, headId: true, name: true, code: true } });
     if (me(req).role !== 'ADMIN' && body.examType !== undefined && body.examType !== before?.examType) throw forbidden('Chỉ quản trị viên được đổi kỳ thi của bộ môn');
     const head = await resolveHead(req, headId);
     await prisma.department.update({ where: { id }, data: { ...body, ...(head !== undefined ? { headId: head } : {}) } });
-    if (head !== undefined) await audit(req, 'DEPARTMENT_HEAD_CHANGE', 'department', id, { after: { headId: head } });
+    // chỉ ghi "đổi trưởng bộ môn" khi trưởng bộ môn thật sự đổi (form luôn gửi headId); đổi tên / mã ghi DEPARTMENT_UPDATE
+    if (head !== undefined && head !== before?.headId) await audit(req, 'DEPARTMENT_HEAD_CHANGE', 'department', id, { before: { headId: before?.headId ?? null }, after: { headId: head } });
+    const renamed = (['name', 'code'] as const).filter((k) => body[k] !== undefined && body[k] !== before?.[k]);
+    if (renamed.length) await audit(req, 'DEPARTMENT_UPDATE', 'department', id, { before: Object.fromEntries(renamed.map((k) => [k, before?.[k]])), after: Object.fromEntries(renamed.map((k) => [k, body[k]])) });
     if (body.examType !== undefined && body.examType !== before?.examType) await audit(req, 'DEPARTMENT_EXAM_CHANGE', 'department', id, { severity: 'WARN', before: { examType: before?.examType }, after: { examType: body.examType } });
     return (await toSubjects({ id }))[0];
   })
@@ -196,7 +199,8 @@ headRouter.get(
     const scope = await scopeOf(req);
     const [summary] = await teacherSummaries({ id, ...(scope ? { departmentId: { in: scope } } : {}) });
     if (!summary) throw notFound('Giáo viên');
-    const classes = await prisma.class.findMany({ where: { teacherId: id, deletedAt: null }, include: classInclude, orderBy: { name: 'asc' } });
+    // lớp đã lưu trữ không tính (khớp danh sách giáo viên / tổng quan — trước đây 5 lớp ở đây, 4 lớp ở danh sách)
+    const classes = await prisma.class.findMany({ where: { teacherId: id, deletedAt: null, isArchived: false }, include: classInclude, orderBy: { name: 'asc' } });
     const stats = await classStats(classes);
     const from = startOfWeek();
     const sessions = await prisma.classSession.findMany({
@@ -292,7 +296,8 @@ headRouter.get(
   '/classes',
   handler(async (req) => {
     const scope = await scopeOf(req);
-    const classes = await prisma.class.findMany({ where: classWhere(scope), include: classInclude, orderBy: { createdAt: 'asc' } });
+    // Lớp đã lưu trữ không còn "đang mở" (đếm lệch với tổng quan / báo cáo, thẻ lớp vẫn báo động đỏ)
+    const classes = await prisma.class.findMany({ where: { ...classWhere(scope), isArchived: false }, include: classInclude, orderBy: { createdAt: 'asc' } });
     await fillJoinCodes(classes);
     const stats = await classStats(classes);
     return classes.map((c) => toClassRoom(c, stats.get(c.id)));
@@ -370,7 +375,7 @@ async function classAnalytics(classId: string, examType: 'TOEIC' | 'VSTEP') {
   const rows = await prisma.$queryRaw<{ part: string; total: bigint; correct: bigint }[]>`
     SELECT q.part::text AS part, count(*)::bigint AS total, count(*) FILTER (WHERE a.is_correct)::bigint AS correct
     FROM attempt_answers a JOIN questions q ON q.id = a.question_id JOIN exam_attempts e ON e.id = a.attempt_id
-    WHERE e.user_id = ANY(${ids}::uuid[]) AND a.is_correct IS NOT NULL AND q.exam_type = ${examType}::exam_type
+    WHERE e.user_id = ANY(${ids}::uuid[]) AND a.is_correct IS NOT NULL AND a.selected IS NOT NULL AND q.exam_type = ${examType}::exam_type
     GROUP BY q.part ORDER BY q.part`;
   return { trend, accuracy: rows.map((r) => ({ part: r.part, total: Number(r.total), rate: Math.round((Number(r.correct) / Number(r.total)) * 100) })) };
 }
@@ -764,6 +769,31 @@ async function review(req: Request, decision: 'APPROVE' | 'REJECT') {
   }
   return { id, status };
 }
+/** Nội dung đầy đủ để thẩm định (lựa chọn, đáp án đúng, lời giải; đề → danh sách câu) — checklist yêu cầu xác nhận "có lời giải" */
+headRouter.get(
+  '/approvals/:type/:id/detail',
+  handler(async (req) => {
+    const type = parse(z.enum(RESOURCE_TYPES), String(req.params.type).toUpperCase()) as ResourceType;
+    const id = idParam(req);
+    const row = (await scopedQueue(req, id))[0];
+    if (!row || row.resource_type !== type) throw notFound('Nội dung chờ duyệt');
+    const inc = { passage: { select: { id: true, title: true } } } as const;
+    if (type === 'QUESTION') {
+      const q = await prisma.question.findUnique({ where: { id }, include: inc });
+      return { questions: q ? [toQuestionRow(q)] : [] };
+    }
+    if (type === 'TEST') {
+      const links = await prisma.mockTestQuestion.findMany({ where: { testId: id }, include: { question: { include: inc } }, orderBy: { questionNo: 'asc' }, take: 300 });
+      return { questions: links.filter((l) => !l.question.deletedAt).map((l) => toQuestionRow(l.question)) };
+    }
+    if (type === 'PASSAGE') {
+      const qs = await prisma.question.findMany({ where: { passageId: id, deletedAt: null }, include: inc, orderBy: { orderInPassage: 'asc' } });
+      return { questions: qs.map(toQuestionRow) };
+    }
+    return { questions: [] };
+  })
+);
+
 headRouter.post('/approvals/:type/:id/approve', handler((req) => review(req, 'APPROVE')));
 headRouter.post('/approvals/:type/:id/reject', handler((req) => review(req, 'REJECT')));
 

@@ -22,9 +22,9 @@ import { liveStreak } from './motivation';
 import { buildPlan } from './study-plan';
 import { dueCourseCards } from './course-cards';
 import { buildInsights } from './insights';
-import { adaptiveBudget, computePace, fitBudget, VSTEP_MIN, type AdaptiveBudget, type BudgetDay, type Pace } from './pace';
+import { adaptiveBudget, computePace, fitBudget, trendPerWeek, VSTEP_MIN, type AdaptiveBudget, type BudgetDay, type Pace } from './pace';
 import { replanPath, syncPathProgress } from './path-sync';
-import { effectiveMinutes, goalPlan, goalPlanReason, learningEfficiency, levelToScore, nextCheckpoint, rawMinutes, splitSkills, trajectory, type Checkpoint, type Efficiency, type GoalPlan, type SkillKey, type SkillShare, type TrajectoryPoint } from './goal-plan';
+import { checkpointMode, CHECKPOINT_FLEX_DAYS, effectiveMinutes, goalPlan, planPace, goalPlanReason, learningEfficiency, levelToScore, nextCheckpoint, rawMinutes, splitSkills, trajectory, type Checkpoint, type Efficiency, type GoalPlan, type SkillKey, type SkillShare, type TrajectoryPoint } from './goal-plan';
 import { srsDueWhere } from './learner.shared';
 
 export type TodayTaskKind = 'REVIEW' | 'SESSION' | 'WEAK' | 'MISTAKES' | 'PATH' | 'TEST' | 'SKILL';
@@ -358,6 +358,12 @@ export async function buildToday(userId: string) {
   // phút ĐÃ học hôm nay theo kỹ năng (ước theo số câu đã làm × thời gian trung bình / câu; thẻ ôn ~15 giây)
   const doneBySkill: Record<SkillKey, number> = { LISTENING: 0, READING: 0, WRITING: 0, SPEAKING: 0, VOCAB: Math.round(((act?.cardsReviewed ?? 0) * 15) / 60) };
   for (const [fe, n] of answeredToday) doneBySkill[partSkill(fe)] += Math.round((n * (SEC_PER_Q[fe] ?? 45)) / 60);
+  // Phút đã học hôm nay: "đã học X phút" ở đầu thẻ phải khớp tổng các thanh kỹ năng. Phút thật (daily_activity) chỉ ghi khi phiên
+  // được chốt; phiên đang làm dở chỉ có số câu → lấy số lớn hơn, và chia phút thật theo tỉ lệ ước lượng của từng kỹ năng.
+  const estSum = Object.values(doneBySkill).reduce((a, b) => a + b, 0);
+  const realMin = act?.minutes ?? 0;
+  if (realMin > estSum && estSum > 0) for (const k of Object.keys(doneBySkill) as SkillKey[]) doneBySkill[k] = Math.round((doneBySkill[k] / estSum) * realMin);
+  const minutesDoneToday = Math.max(realMin, Object.values(doneBySkill).reduce((a, b) => a + b, 0));
   // kỹ năng còn thiếu ≥ 10 phút so với phần được chia (sau khi trừ nhiệm vụ đã có) → thêm nhiệm vụ luyện phần yếu nhất của kỹ năng đó
   const topUps: TodayTask[] = [];
   if (!restDay)
@@ -396,19 +402,37 @@ export async function buildToday(userId: string) {
   const cp = budget?.plan?.checkpoint;
   const fullToday = !!lastFull && lastFull >= start;
   if (cp && !pathHas('MOCK_TEST')) {
-    // (4) Mốc kiểm tra theo kế hoạch về đích: đến hạn → nhiệm vụ BẮT BUỘC, xếp ngay sau ôn thẻ (thay buổi luyện của hôm nay)
-    if (cp.due || fullToday) {
+    // (4) Mốc kiểm tra theo kế hoạch về đích, xếp ngay sau ôn thẻ (thay buổi luyện của hôm nay).
+    // (8) Đề full cần ~120–160 phút liền: ngày ít phút → cho chọn ngày rảnh trong 3 ngày; ngày nghỉ → mời làm (goal-plan.checkpointMode)
+    const testMin = exam === 'TOEIC' ? 120 : 160;
+    const mode = fullToday ? 'REQUIRED' : checkpointMode({ cp, restDay, minutesGoal, testMinutes: testMin });
+    if (mode) {
+      const left = CHECKPOINT_FLEX_DAYS - cp.overdueDays;
+      const dl = cp.next ? new Date(Date.parse(`${cp.next}T00:00:00Z`) + CHECKPOINT_FLEX_DAYS * DAY).toISOString().slice(0, 10) : null;
+      const dm = (ymd: string) => `${ymd.slice(8, 10)}/${ymd.slice(5, 7)}`;
       const t: TodayTask = {
         id: 'checkpoint',
         kind: 'TEST',
         title: cp.final ? `Tổng duyệt trước ngày thi: 1 đề ${exam} full` : `Mốc kiểm tra ${cp.index}/${cp.total}: 1 đề ${exam} full`,
-        detail: fullToday ? 'Đã nộp đề hôm nay — kế hoạch đã cập nhật theo điểm mới' : cp.overdueDays ? `Quá hạn ${cp.overdueDays} ngày` : 'Đến hạn hôm nay',
-        reason: cp.final
-          ? 'Một tuần trước ngày thi: làm đề trong điều kiện thật để quen áp lực thời gian và chốt chiến thuật.'
-          : `Cứ ${cp.intervalDays} ngày đo 1 lần bằng đề full: kế hoạch tính lại khối lượng còn lại theo điểm thật và cập nhật tốc độ học riêng của bạn.`,
-        minutes: exam === 'TOEIC' ? 120 : 160,
+        detail: fullToday
+          ? 'Đã nộp đề hôm nay — kế hoạch đã cập nhật theo điểm mới'
+          : mode === 'REST_INVITE'
+            ? 'Hôm nay nghỉ — nếu rảnh, đây là lúc hợp để làm đề'
+            : mode === 'FLEX'
+              ? `Cần ~${testMin} phút liền — chọn 1 ngày rảnh${dl ? ` trước ${dm(dl)}` : ''} (còn ${left} ngày)`
+              : cp.overdueDays
+                ? `Quá hạn ${cp.overdueDays} ngày`
+                : 'Đến hạn hôm nay',
+        reason:
+          (cp.final
+            ? 'Một tuần trước ngày thi: làm đề trong điều kiện thật để quen áp lực thời gian và chốt chiến thuật.'
+            : `Cứ ${cp.intervalDays} ngày đo 1 lần bằng đề full: kế hoạch tính lại khối lượng còn lại theo điểm thật và cập nhật tốc độ học riêng của bạn.`) +
+          (mode === 'FLEX' ? ` Hôm nay kế hoạch chỉ ${minutesGoal} phút nên chưa bắt buộc; sau ${CHECKPOINT_FLEX_DAYS} ngày đề sẽ thành nhiệm vụ chính.` : '') +
+          (mode === 'REST_INVITE' || mode === 'FLEX' ? ' Thời gian làm đề được tính vào kế hoạch — các buổi sau tự giảm tương ứng.' : ''),
+        minutes: testMin,
         to: `/app/mock-tests?exam=${exam}`,
         done: fullToday,
+        ...(mode !== 'REQUIRED' ? { optional: true } : {}),
       };
       const after = tasks.findIndex((x) => x.kind !== 'REVIEW');
       tasks.splice(after < 0 ? tasks.length : after, 0, t);
@@ -462,27 +486,53 @@ export async function buildToday(userId: string) {
   const current = recentOk ? Number(recent!.scoreTotal) : predicted;
   const daysLeft = goal?.targetDate ? Math.round((goal.targetDate.getTime() - Date.parse(`${today}T00:00:00Z`)) / DAY) : null;
   const studyDaysN = goal?.studyDays?.length ?? 7;
-  const pace: Pace & { exam: string; target: number | null; targetLabel: string | null; current: number | null; currentSource: 'FULL' | 'PREDICTED' | null; daysLeft: number | null; targetDate: string | null; history: { date: string; score: number }[] } = {
+  const history = examFulls.slice(-8).map((f) => ({ date: f.submittedAt!.toISOString().slice(0, 10), score: Number(f.scoreTotal) }));
+  const daysLeftOk = daysLeft !== null && daysLeft >= 0 ? daysLeft : null;
+  // Có kế hoạch về đích → thẻ Tiến độ dùng CÙNG mô hình (goal-plan.planPace): cùng điểm hiện tại, cùng trạng thái, cùng phút/buổi
+  const gp = budget?.mode === 'GOAL' && budget.plan && daysLeftOk !== null
+    ? planPace({ exam, plan: budget.plan, start: budget.plan.startScore, target: budget.plan.target, efficiency: budget.plan.efficiency.factor, base: baseMinutes, studyDaysPerWeek: studyDaysN, daysLeft: daysLeftOk, historyTrend: trendPerWeek(history) })
+    : null;
+  const pace: Pace & {
+    exam: string;
+    target: number | null;
+    targetLabel: string | null;
+    current: number | null;
+    currentSource: 'FULL' | 'PREDICTED' | 'ESTIMATED' | null;
+    /** PLAN: số liệu từ kế hoạch về đích (phút/BUỔI) · LEGACY: ước 1 điểm/giờ (phút/ngày) */
+    basis: 'PLAN' | 'LEGACY';
+    /** điểm dự đoán từ các bài luyện (tham khảo khi thẻ dùng số liệu kế hoạch) */
+    predicted: number | null;
+    daysLeft: number | null;
+    targetDate: string | null;
+    history: { date: string; score: number }[];
+  } = {
     exam,
     target,
     targetLabel: !goal ? null : exam === 'TOEIC' ? (goal.targetScore ? String(goal.targetScore) : null) : goal.targetLevel ? `${goal.targetLevel} (≥ ${target})` : null,
     current,
     currentSource: current === null ? null : recentOk ? 'FULL' : 'PREDICTED',
-    daysLeft: daysLeft !== null && daysLeft < 0 ? null : daysLeft,
+    basis: gp ? 'PLAN' : 'LEGACY',
+    predicted: predicted === null ? null : Number(predicted),
+    daysLeft: daysLeftOk,
     targetDate: goal?.targetDate ? goal.targetDate.toISOString().slice(0, 10) : null,
-    history: examFulls.slice(-8).map((f) => ({ date: f.submittedAt!.toISOString().slice(0, 10), score: Number(f.scoreTotal) })),
-    ...computePace({
-      exam,
-      target,
-      current,
-      history: examFulls.slice(-8).map((f) => ({ date: f.submittedAt!.toISOString().slice(0, 10), score: Number(f.scoreTotal) })),
-      daysLeft: daysLeft !== null && daysLeft >= 0 ? daysLeft : null,
-      weeklyMinutes: baseMinutes * studyDaysN,
-    }),
+    history,
+    ...computePace({ exam, target, current, history, daysLeft: daysLeftOk, weeklyMinutes: baseMinutes * studyDaysN }),
+    ...(gp ?? {}),
   };
 
   // ---- Mục tiêu tuần (T2 → CN): phút học + số ngày học so với lịch trong mục tiêu
-  const weekActs = await prisma.dailyActivity.findMany({ where: { userId, activityDate: { gte: vnWeekStart() } }, select: { minutes: true, goalMet: true } });
+  const weekActs = await prisma.dailyActivity.findMany({ where: { userId, activityDate: { gte: vnWeekStart() } }, select: { activityDate: true, minutes: true, goalMet: true, planMinutes: true } });
+  // Mục tiêu tuần = tổng phút KẾ HOẠCH của các buổi học trong tuần (không phải phút/ngày ban đầu × số buổi):
+  // ngày đã qua = ảnh chụp kế hoạch hôm đó · hôm nay = phút hôm nay · ngày tới = phút/buổi hiện tại của kế hoạch về đích
+  const ws0 = vnWeekStart();
+  let weekGoal = 0;
+  for (let k = 0; k < 7; k++) {
+    const d = ymdOf(addDays(ws0, k));
+    if (!isStudyDay(d)) continue;
+    if (d < today) weekGoal += weekActs.find((r) => ymdOf(r.activityDate) === d)?.planMinutes ?? baseMinutes;
+    else if (d === today) weekGoal += minutesGoal;
+    else weekGoal += budget?.mode === 'GOAL' && budget.plan ? budget.plan.minutes : baseMinutes;
+  }
   const settings = (user.settings ?? {}) as { streakFreezes?: number; frozenDays?: string[] };
   const freezes = Number(settings.streakFreezes ?? 0);
   const streakNow = liveStreak({ last: user.lastStudyDate ? vnDateStr(user.lastStudyDate) : null, today, streak: user.streakCurrent, freezes });
@@ -492,7 +542,7 @@ export async function buildToday(userId: string) {
     restDay,
     week: {
       minutes: weekActs.reduce((a, d) => a + d.minutes, 0),
-      goalMinutes: baseMinutes * studyDaysN,
+      goalMinutes: weekGoal || baseMinutes * studyDaysN,
       activeDays: weekActs.filter((d) => d.minutes > 0).length,
       goalDays: studyDaysN,
     },
@@ -506,7 +556,7 @@ export async function buildToday(userId: string) {
     minutesGoal,
     /** mục tiêu ban đầu + phần bù/giảm hôm nay (null = chưa đặt mục tiêu) */
     budget,
-    minutesDone: act?.minutes ?? 0,
+    minutesDone: minutesDoneToday,
     /** phút hôm nay chia theo kỹ năng (đã học / được chia) */
     skills: shares.map((s) => ({ ...s, doneMinutes: doneBySkill[s.skill] })),
     lastWeek,

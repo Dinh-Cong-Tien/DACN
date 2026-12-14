@@ -9,6 +9,7 @@ import { Badge, Button } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { api, errorMessage } from '@/shared/api/client';
+import { EvidenceNote } from './EvidenceNote';
 import './QuestionRenderer.css';
 
 /** Nhãn chủ điểm dạng chữ; bỏ id kỹ thuật (UUID của skill_tags) trả về từ API */
@@ -46,6 +47,10 @@ const PART_LABEL: Record<string, string> = {
   PART_5: 'Part 5 · Hoàn thành câu',
   PART_6: 'Part 6 · Hoàn thành đoạn',
   PART_7: 'Part 7 · Đọc hiểu',
+  VSTEP_READING: 'VSTEP · Đọc hiểu',
+  VSTEP_LISTENING: 'VSTEP · Nghe hiểu',
+  VSTEP_WRITING: 'VSTEP · Viết',
+  VSTEP_SPEAKING: 'VSTEP · Nói',
   READING_PART_1: 'VSTEP Reading',
   LISTENING_PART_1: 'VSTEP Listening 1',
   LISTENING_PART_2: 'VSTEP Listening 2',
@@ -370,6 +375,9 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
       });
   };
 
+  // Phòng thi, Part 1/2 có audio: như đề thật — câu hỏi và 4 lựa chọn chỉ nghe, không in chữ (in ra thành bài đọc)
+  const listenOnly = examMode && !showExplanation && !isReadOnly && /^PART_[12]$/.test(question.partOrSkill) && !!(question.passage?.audioUrl || question.passage?.speakText);
+
   return (
     <div className={cn(bare ? 'space-y-4' : plain ? 'bg-white rounded-xl border border-slate-200 p-5 md:p-6 space-y-5' : 'bg-white rounded-3xl border-2 border-slate-900 p-5 md:p-7 shadow-hard space-y-5', className)} key={question.id}>
       {!hidePassage && question.passage && <PassageBlock passage={question.passage} examMode={examMode} hideAudio={hideAudio} bare={bare} />}
@@ -377,7 +385,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-start gap-3 min-w-0">
           {index !== undefined && (plain ? <span className="pt-1.5 text-base md:text-lg font-semibold tabular-nums text-slate-400 shrink-0">{index + 1}.</span> : <span className="w-9 h-9 rounded-xl bg-slate-900 text-amber-300 font-black text-sm flex items-center justify-center shrink-0 border-2 border-slate-900">{index + 1}</span>)}
-          <h3 className="text-base md:text-lg font-bold text-slate-900 leading-snug pt-1.5">{question.stem}</h3>
+          <h3 className="text-base md:text-lg font-bold text-slate-900 leading-snug pt-1.5">{listenOnly ? 'Nghe và chọn đáp án đúng.' : question.stem}</h3>
         </div>
         {status && <div className="shrink-0 pt-1">{status}</div>}
         {!hideMeta && !status && <div className="flex flex-col items-end gap-1.5 shrink-0">
@@ -429,7 +437,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
             >
               <div className="flex items-center gap-3 min-w-0">
                 <span className={cn('rounded-full flex items-center justify-center text-xs shrink-0 transition-all duration-300', plain ? 'w-7 h-7 font-semibold' : 'w-8 h-8 font-black', circle)}>{opt.key}</span>
-                <span className="leading-snug">{opt.text}</span>
+                <span className="leading-snug">{listenOnly ? `Đáp án ${opt.key}` : opt.text}</span>
               </div>
               {showExplanation && opt.key === correctKey && (
                 <span className="qr-ink flex shrink-0 items-center gap-1.5 text-xs font-semibold">
@@ -464,7 +472,13 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
               </button>
             )}
           </div>
-          <p className="leading-relaxed text-slate-800 whitespace-pre-line">{question.explanation ?? 'Chưa có lời giải cho câu hỏi này.'}</p>
+          {question.explanation ? (
+            <p className="leading-relaxed text-slate-800 whitespace-pre-line">{question.explanation}</p>
+          ) : question.evidence ? (
+            <EvidenceNote evidence={question.evidence} correctKey={correctKey} />
+          ) : (
+            <p className="leading-relaxed text-slate-800">Chưa có lời giải cho câu hỏi này.</p>
+          )}
           {readableTags(question.tags).length > 0 && (
             <div className="flex flex-wrap gap-1.5 mt-3 pt-3 border-t border-black/5">
               {readableTags(question.tags).map((t) => (

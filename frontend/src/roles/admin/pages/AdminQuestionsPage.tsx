@@ -79,7 +79,9 @@ export const AdminQuestionsPage: React.FC = () => {
   const [preview, setPreview] = useState<IQuestion | null>(null);
   const [exam, setExam] = useState<'' | 'TOEIC' | 'VSTEP'>('');
   const [part, setPart] = useState('');
-  const query = useMemo(() => ({ pageSize: 200, examType: exam || undefined, part: part || undefined }), [exam, part]);
+  // Tìm + lọc kỹ năng ở máy chủ (trước đây chỉ lọc trong 200 câu đã nạp)
+  const [srv, setSrv] = useState<{ search: string; filters: Record<string, string> }>({ search: '', filters: {} });
+  const query = useMemo(() => ({ pageSize: 200, examType: exam || undefined, part: part || undefined, q: srv.search || undefined, skill: srv.filters.skill || undefined }), [exam, part, srv]);
   const { data, isLoading } = useAdminQuestions(query);
   const all = useAdminQuestions({ pageSize: 1 });
   const refresh = useAdminInvalidate();
@@ -134,6 +136,7 @@ export const AdminQuestionsPage: React.FC = () => {
         createLabel="Thêm câu hỏi"
         idPrefix="q"
         searchKeys={['stem', 'part']}
+        onQueryChange={setSrv}
         filters={[{ key: 'skill', label: 'Kỹ năng', options: SKILL_OPTIONS }]}
         defaultValues={{ examType: 'TOEIC', type: 'SINGLE_CHOICE', skill: 'READING', part: 'TOEIC_P5', options: [{ key: 'A', text: '' }, { key: 'B', text: '' }, { key: 'C', text: '' }, { key: 'D', text: '' }], correctAnswer: 'A' }}
         toolbarExtra={

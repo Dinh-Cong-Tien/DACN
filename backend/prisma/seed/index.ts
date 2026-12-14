@@ -11,6 +11,7 @@ import { DATA_DIR, exists, log, prisma } from './lib';
 import { importExamEnglish } from './import-examenglish';
 import { applyToeicVocabTopics } from './toeic-vocab-topics';
 import { applyVstepVocabTopics } from './vstep-vocab-topics';
+import { applyVocabOrder } from './vocab-order';
 
 async function truncateAll() {
   const rows = await prisma.$queryRaw<{ tablename: string }[]>`SELECT tablename FROM pg_tables WHERE schemaname = 'public' AND tablename <> '_prisma_migrations'`;
@@ -39,6 +40,7 @@ async function main() {
   await importVocabulary(ctx, examVocab);
   await applyToeicVocabTopics();
   await applyVstepVocabTopics();
+  await applyVocabOrder();
   await importVideoCourse(ctx);
   await importGrammarExercises(ctx, topicTag);
   await importVocabQuiz(ctx);

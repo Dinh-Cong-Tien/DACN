@@ -32,6 +32,8 @@ const goalBody = z
   })
   // TOEIC đo bằng điểm 10–990, VSTEP đo bằng bậc — VSTEP kèm điểm kiểu TOEIC (vd 900) làm lộ trình tính sai mức
   .refine((g) => (g.examType === 'TOEIC' ? !!g.targetScore : !!g.targetLevel && g.targetScore == null), 'TOEIC cần điểm mục tiêu (10–990); VSTEP cần bậc mục tiêu (B1/B2/C1), không dùng điểm');
+// ngày thi đã qua → lộ trình / nhịp học tính sai (số ngày còn lại âm)
+const goalInput = goalBody.refine((g) => !g.targetDate || g.targetDate >= vnDateStr(), { message: 'Ngày thi phải từ hôm nay trở đi', path: ['targetDate'] });
 
 const toGoal = (g: Prisma.LearningGoalGetPayload<object>) => ({
   id: g.id,
@@ -59,7 +61,7 @@ pathRouter.put(
   '/goal',
   handler(async (req) => {
     const userId = me(req).id;
-    const body = parse(goalBody, req.body);
+    const body = parse(goalInput, req.body);
     const placement = body.placementAttemptId ? await latestPlacement(userId, body.examType, body.placementAttemptId) : null;
     if (body.placementAttemptId && !placement) throw notFound('Kết quả bài đầu vào');
     if (placement) body.currentLevel = body.examType === 'VSTEP' ? (placement.level ?? String(placement.score)) : String(placement.score);

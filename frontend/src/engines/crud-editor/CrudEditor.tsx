@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Plus, Pencil, Trash2, Download, Filter, MoreHorizontal } from 'lucide-react';
 import { Button, Card, Column, ConfirmDialog, DataTable, Dropdown, Field, Input, Modal, Pagination, SearchInput, Select, Textarea, Switch, MenuItem } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
@@ -38,6 +38,8 @@ export interface CrudEditorProps<T extends { id: string }> {
   rowActions?: (row: T) => MenuItem[];
   onChange?: (rows: T[]) => void;
   toolbarExtra?: React.ReactNode;
+  /** Lọc / tìm ở MÁY CHỦ (bảng chỉ nạp 1 trang dữ liệu lớn): engine báo ô tìm (đã debounce) + bộ lọc, không lọc lại phía client */
+  onQueryChange?: (q: { search: string; filters: Record<string, string> }) => void;
   idPrefix?: string;
   defaultValues?: Partial<T>;
   readOnly?: boolean;
@@ -77,6 +79,7 @@ export function CrudEditor<T extends { id: string }>({
   rowActions,
   onChange,
   toolbarExtra,
+  onQueryChange,
   idPrefix = 'new',
   defaultValues,
   readOnly,
@@ -112,7 +115,16 @@ export function CrudEditor<T extends { id: string }>({
     onChange?.(next);
   };
 
+  const queryRef = useRef(onQueryChange);
+  queryRef.current = onQueryChange;
+  useEffect(() => {
+    if (!queryRef.current) return;
+    const t = setTimeout(() => queryRef.current?.({ search: search.trim(), filters: filterValues }), 350);
+    return () => clearTimeout(t);
+  }, [search, filterValues]);
+
   const filtered = useMemo(() => {
+    if (onQueryChange) return rows;
     const s = search.trim().toLowerCase();
     return rows.filter((r) => {
       if (s && searchKeys.length) {
@@ -125,7 +137,7 @@ export function CrudEditor<T extends { id: string }>({
       }
       return true;
     });
-  }, [rows, search, searchKeys, filters, filterValues]);
+  }, [rows, search, searchKeys, filters, filterValues, onQueryChange]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
   const pageRows = filtered.slice((page - 1) * pageSize, page * pageSize);

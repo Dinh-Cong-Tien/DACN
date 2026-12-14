@@ -88,6 +88,8 @@ export interface IQuestion {
   options: IQuestionOption[];
   correctAnswer: { key: string } | string | string[];
   explanation?: string | null;
+  /** Câu chưa có lời giải: câu then chốt trong bài đọc / lời thoại chứa ý của đáp án đúng (tự tìm, chỉ khi xem lại bài) */
+  evidence?: { sentences: string[]; keywords: string[]; confidence: number; kind?: 'ANSWER' | 'CONTEXT' } | null;
   difficulty: number;
   tags: string[];
   passageId?: string | null;

@@ -4,6 +4,7 @@ import { Volume2, RotateCw, CheckCircle2, ArrowLeft, ArrowRight, Sparkles, Bookm
 import { fromSm2, fsrsReview, gradeFromQuality, type FsrsCard } from '@toeic-vstep/shared';
 import type { VocabWord } from '@/shared/types';
 import { cn } from '@/shared/utils';
+import { apiUrl } from '@/shared/api/client';
 import { Badge, Button, Card, ProgressBar } from '@/shared/components/ui';
 import { Kbd, ShortcutSettingsModal, keyLabel, normKey, useFlashcardKeymap } from './flashcardKeys';
 import './flashcard-motion.css';
@@ -60,6 +61,20 @@ const fsrsOf = (c: VocabWord): FsrsCard =>
       : fromSm2({ intervalDays: c.intervalDays, easeFactor: c.easeFactor, repetitions: c.repetitions, lapses: c.lapses ?? 0, lastReviewAt: c.lastReviewAt ? new Date(c.lastReviewAt) : null });
 const nextInterval = (c: VocabWord, q: number) => fsrsReview(fsrsOf(c), gradeFromQuality(q)).intervalDays;
 
+/** Giọng đọc trình duyệt */
+const speakTts = (text: string, lang: Accent) => {
+  try {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang === 'US' ? 'en-US' : 'en-GB';
+    const voice = window.speechSynthesis.getVoices().find((v) => v.lang.replace('_', '-') === u.lang);
+    if (voice) u.voice = voice;
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(u);
+  } catch {
+    /* ignore */
+  }
+};
+
 export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ cards, onCompleteSession, onSubmitReview, exitTo = '/app/vocabulary', onExit, isSaved, onToggleSave: toggleSaveProp, canSave }) => {
   const navigate = useNavigate();
   const [index, setIndex] = useState(0);
@@ -94,22 +109,24 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
     return q < 3 ? 'ôn lại ngày mai' : `ôn sau ${d < 30 ? `${d} ngày` : d < 365 ? `${Math.round(d / 30)} tháng` : `${Math.round((d / 365) * 10) / 10} năm`}`;
   };
   const backSpeak = card ? card.speakText !== null : false;
+  const audioRef = useRef<HTMLAudioElement | null>(null);
 
   const speak = useCallback(
     (lang: Accent = accent) => {
       const text = card?.speakText === undefined ? card?.word : card.speakText;
       if (!card || !text) return;
       setAccent(lang);
-      try {
-        const u = new SpeechSynthesisUtterance(text);
-        u.lang = lang === 'US' ? 'en-US' : 'en-GB';
-        const voice = window.speechSynthesis.getVoices().find((v) => v.lang.replace('_', '-') === u.lang);
-        if (voice) u.voice = voice;
-        window.speechSynthesis.cancel();
-        window.speechSynthesis.speak(u);
-      } catch {
-        /* ignore */
+      // Từ có file phát âm thật (giọng UK) → phát file; lỗi tải thì quay về giọng đọc trình duyệt
+      if (lang === 'UK' && card.audioUrl && card.speakText === undefined) {
+        window.speechSynthesis?.cancel();
+        audioRef.current?.pause();
+        const a = new Audio(apiUrl(card.audioUrl));
+        audioRef.current = a;
+        a.play().catch(() => speakTts(text, lang));
+        return;
       }
+      audioRef.current?.pause();
+      speakTts(text, lang);
     },
     [card, accent],
   );

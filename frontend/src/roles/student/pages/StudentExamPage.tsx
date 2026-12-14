@@ -7,11 +7,13 @@ import { EmptyState, Button } from '@/shared/components/ui';
 import { History, RotateCcw, Play } from 'lucide-react';
 import { formatClock, parseExamSetup } from '@/shared/utils';
 import { toast } from '@/shared/stores/uiStore';
-import { ApiError, errorMessage } from '@/shared/api/client';
+import { ApiError, apiUrl, errorMessage, tokenStore } from '@/shared/api/client';
 import { saveAnswers, startAttempt, useSubmitAttempt, useTest, type AttemptPayload, type SaveAnswerItem } from '@/shared/api/learner';
 
 /** Chu kỳ tự lưu đáp án (luồng #4 — 15 giây) */
 const AUTOSAVE_MS = 15_000;
+/** Lưu sớm sau lần trả lời cuối (tải lại / đóng tab ngay sau khi làm câu không mất đáp án) */
+const SOON_MS = 1_500;
 
 export const StudentExamPage: React.FC = () => {
   const { id = '' } = useParams<{ id: string }>();
@@ -38,6 +40,8 @@ export const StudentExamPage: React.FC = () => {
   // Tiến trình phòng thi (khoá chặng, audio đã phát) — gửi kèm mỗi lần lưu; dirty = có thay đổi chưa gửi
   const progress = useRef<{ value: ExamProgress | null; dirty: boolean }>({ value: null, dirty: false });
   const flushRef = useRef<() => void>(() => undefined);
+  const soonRef = useRef<ReturnType<typeof setTimeout>>();
+  const soonFlush = useRef<(now?: boolean) => void>(() => undefined);
   const submit = useSubmitAttempt();
   const [selfStudyOk, setSelfStudyOk] = useState(false);
 
@@ -85,27 +89,57 @@ export const StudentExamPage: React.FC = () => {
     const attemptId = payload?.attempt.id;
     if (!attemptId) return;
     // Lưu cả thời gian đã làm để lần sau vào lại làm tiếp đúng thời gian còn lại
-    const flush = () => {
+    const flush = (beacon = false) => {
+      if (soonRef.current) clearTimeout(soonRef.current);
+      soonRef.current = undefined;
       if (askResume || submittedRef.current || !elapsedRef.current) return;
       const batch = [...pending.current.values()];
       const prog = progress.current.dirty ? progress.current.value : null;
+      if (beacon && !batch.length && !prog) return;
       pending.current.clear();
       progress.current.dirty = false;
+      if (beacon) {
+        // trang đang đóng / tải lại: request thường bị trình duyệt huỷ → keepalive
+        const token = tokenStore.get()?.accessToken;
+        void fetch(apiUrl(`/api/v1/learner/attempts/${attemptId}/answers`), {
+          method: 'PUT',
+          keepalive: true,
+          headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: `Bearer ${token}` } : {}) },
+          body: JSON.stringify({ answers: batch, timeSpentSec: elapsedRef.current, examState: prog ?? undefined }),
+        }).catch(() => undefined);
+        return;
+      }
       saveAnswers(attemptId, batch, elapsedRef.current, prog ?? undefined).catch((e) => {
         // Đã nộp ở tab khác / hết giờ theo máy chủ → không gửi lại mãi (bài được chấm theo các câu đã lưu)
-        if (e instanceof ApiError && e.status === 409) return;
+        if (e instanceof ApiError && e.status === 409) {
+          // tab / máy khác đã nộp bài này → báo rõ và chuyển sang kết quả (không để học viên làm tiếp mà không được lưu)
+          if (e.code === 'ALREADY_SUBMITTED' && !submittedRef.current) {
+            submittedRef.current = true;
+            toast.warning('Bài này đã được nộp', 'Bạn đã nộp bài ở một tab hoặc thiết bị khác — các câu làm thêm ở đây không được tính.');
+            navigate(`/app/mock-tests/${id}/result?attempt=${attemptId}`, { replace: true });
+          }
+          return;
+        }
         batch.forEach((b) => pending.current.set(b.questionId, { ...b, ...pending.current.get(b.questionId) }));
         if (prog) progress.current.dirty = true;
       });
     };
     flushRef.current = flush;
-    const t = setInterval(flush, AUTOSAVE_MS);
-    // Đóng tab / chuyển ứng dụng → lưu ngay
-    const onHide = () => document.visibilityState === 'hidden' && flush();
+    soonFlush.current = (now) => {
+      if (soonRef.current) clearTimeout(soonRef.current);
+      if (now) return flush();
+      soonRef.current = setTimeout(() => flush(), SOON_MS);
+    };
+    const t = setInterval(() => flush(), AUTOSAVE_MS);
+    // Đóng tab / chuyển ứng dụng / tải lại → lưu ngay (keepalive)
+    const onHide = () => document.visibilityState === 'hidden' && flush(true);
+    const onPageHide = () => flush(true);
     document.addEventListener('visibilitychange', onHide);
+    window.addEventListener('pagehide', onPageHide);
     return () => {
       clearInterval(t);
       document.removeEventListener('visibilitychange', onHide);
+      window.removeEventListener('pagehide', onPageHide);
       flush();
     };
   }, [payload?.attempt.id, askResume]);
@@ -224,10 +258,15 @@ export const StudentExamPage: React.FC = () => {
         }
         onProgress={(p, urgent) => {
           progress.current = { value: p, dirty: true };
-          if (urgent) flushRef.current();
+          // khoá nhóm câu Nghe / câu đã phát audio: lưu sớm để tải lại trang không mở lại được
+          soonFlush.current(urgent);
         }}
         onTick={(sec) => (elapsedRef.current = sec)}
-        onSaveAnswer={(questionId, key, timeMs) => pending.current.set(questionId, { ...pending.current.get(questionId), ...itemOf(questionId, key), timeSpentMs: timeMs })}
+        onSaveAnswer={(questionId, key, timeMs) => {
+          pending.current.set(questionId, { ...pending.current.get(questionId), ...itemOf(questionId, key), timeSpentMs: timeMs });
+          // bài nói (file đã tải lên) lưu ngay; câu khác lưu sau 1,5 giây kể từ lần trả lời cuối
+          soonFlush.current(kindOf.get(questionId) === 'audio');
+        }}
         onToggleFlag={(questionId, isFlagged, key) => pending.current.set(questionId, { ...pending.current.get(questionId), ...(key !== undefined ? itemOf(questionId, key) : { questionId }), isFlagged })}
         onSubmitExam={(r) => {
           pending.current.clear();

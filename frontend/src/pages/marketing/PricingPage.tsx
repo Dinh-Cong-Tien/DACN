@@ -62,7 +62,7 @@ export const PricingPage: React.FC = () => {
                     {user.plan === 'VIP' ? 'Xem gói đang dùng' : `Chọn ${p.name}`}
                   </ActionButton>
                 ) : (
-                  <ActionLink to={!user ? '/auth/register' : user.role === 'STUDENT' ? '/app/settings' : ROLE_HOME[user.role]} variant={p.highlight ? 'primary' : 'secondary'} className="mt-5 w-full">
+                  <ActionLink to={!user ? (p.price > 0 ? '/auth/register?next=%2Fpricing' : '/auth/register') : user.role === 'STUDENT' ? '/app/settings' : ROLE_HOME[user.role]} variant={p.highlight ? 'primary' : 'secondary'} className="mt-5 w-full">
                     {p.price === 0 ? (user ? 'Đang dùng gói miễn phí' : 'Tạo tài khoản miễn phí') : user ? 'Dành cho tài khoản học viên' : `Đăng ký để chọn ${p.name}`}
                   </ActionLink>
                 )}

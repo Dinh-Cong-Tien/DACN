@@ -89,7 +89,7 @@ export const PlacementTestPage: React.FC = () => {
       <Card hard padding="none" className="animate-scale-in overflow-hidden max-w-4xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-[1fr_300px]">
           <div className="p-7 md:p-10 space-y-6">
-            <span className="sticker tilt-1">Bước 5 / 6</span>
+            <span className="sticker tilt-1">Bài kiểm tra đầu vào</span>
             <h1 className="font-display text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
               Bài thi xếp lớp <span className="mark">{TOTAL_MIN} phút</span>
             </h1>

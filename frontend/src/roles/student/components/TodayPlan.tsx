@@ -394,7 +394,9 @@ export const GoalPaceCard: React.FC<{ pace?: TodayPace }> = ({ pace: p }) => {
         <>
           <div className="mt-3 flex items-end gap-3">
             <div>
-              <p className="text-[11px] font-bold uppercase tracking-wide text-slate-500">{p.currentSource === 'FULL' ? 'Đề full gần nhất' : 'Dự đoán hiện tại'}</p>
+              <p className="text-[11px] font-bold uppercase tracking-wide text-slate-500" title={p.currentSource === 'ESTIMATED' ? 'Trình độ xuất phát + số giờ học hiệu quả từ khi đặt mục tiêu — làm 1 đề full để có điểm thật' : undefined}>
+                {p.currentSource === 'FULL' ? 'Đề full gần nhất' : p.currentSource === 'ESTIMATED' ? 'Ước theo giờ học' : 'Dự đoán hiện tại'}
+              </p>
               <p className="font-display text-4xl font-extrabold leading-none tabular-nums text-slate-900">{p.current === null ? '—' : fmt(p.exam, p.current)}</p>
             </div>
             <ArrowRight className="mb-1 h-5 w-5 text-slate-400" />
@@ -417,7 +419,7 @@ export const GoalPaceCard: React.FC<{ pace?: TodayPace }> = ({ pace: p }) => {
             {p.needPerWeek !== null && <Row k="Cần tăng" v={`+${fmt(p.exam, p.needPerWeek)} điểm/tuần`} />}
             {p.ratePerWeek !== null && (
               <Row
-                k={p.rateSource === 'HISTORY' ? 'Tốc độ theo các đề full' : 'Tốc độ ước theo giờ học'}
+                k={p.rateSource === 'HISTORY' ? 'Tốc độ theo các đề full' : p.basis === 'PLAN' ? 'Tốc độ nếu giữ nhịp học hiện tại' : 'Tốc độ ước theo giờ học'}
                 v={
                   <span className={cn('inline-flex items-center gap-1', p.ratePerWeek < 0 ? 'text-rose-600' : '')}>
                     {p.ratePerWeek < 0 ? <TrendingDown className="h-3.5 w-3.5" /> : <TrendingUp className="h-3.5 w-3.5" />}
@@ -428,6 +430,8 @@ export const GoalPaceCard: React.FC<{ pace?: TodayPace }> = ({ pace: p }) => {
               />
             )}
             {p.projected !== null && <Row k="Dự kiến tới ngày thi" v={fmt(p.exam, p.projected)} />}
+            {p.basis === 'PLAN' && p.minutesPerDayNeeded ? <Row k="Cần học để kịp" v={`${p.minutesPerDayNeeded} phút/buổi`} /> : null}
+            {p.basis === 'PLAN' && p.currentSource !== 'FULL' && p.predicted != null && <Row k="Dự đoán từ bài luyện" v={<span className="font-medium text-slate-500">{fmt(p.exam, p.predicted)}</span>} />}
           </dl>
 
           {p.history.length > 1 && <Sparkline data={p.history.map((h) => h.score)} width={320} height={48} tone="indigo" className="mt-3 w-full [&>svg]:w-full" />}
@@ -439,9 +443,19 @@ export const GoalPaceCard: React.FC<{ pace?: TodayPace }> = ({ pace: p }) => {
             {p.status === 'REACHED' && 'Bạn đã chạm mục tiêu — giữ phong độ bằng 1 đề full mỗi 2 tuần, hoặc nâng mục tiêu.'}
             {p.status === 'ON_TRACK' && 'Giữ nhịp học hiện tại là kịp. Làm đề full định kỳ để dự phóng chính xác hơn.'}
             {(p.status === 'BEHIND' || p.status === 'AT_RISK') &&
-              (p.minutesPerDayNeeded !== null ? `Theo ước tính, cần khoảng ${p.minutesPerDayNeeded} phút/ngày tới ngày thi — tăng thời lượng, tập trung phần yếu nhất, hoặc cân nhắc lùi ngày thi.` : 'Tập trung vào phần yếu nhất và tăng thời lượng học mỗi ngày.')}
+              (p.minutesPerDayNeeded !== null
+                ? p.basis === 'PLAN'
+                  ? `Theo kế hoạch về đích, cần ${p.minutesPerDayNeeded} phút mỗi buổi học tới ngày thi — Kế hoạch hôm nay đã tự tăng thời lượng; tập trung phần yếu nhất, hoặc cân nhắc lùi ngày thi.`
+                  : `Theo ước tính, cần khoảng ${p.minutesPerDayNeeded} phút/ngày tới ngày thi — tăng thời lượng, tập trung phần yếu nhất, hoặc cân nhắc lùi ngày thi.`
+                : 'Tập trung vào phần yếu nhất và tăng thời lượng học mỗi ngày.')}
           </p>
-          {p.rateSource === 'HOURS' && <p className="mt-1.5 text-[11px] text-slate-400">Ước tính: TOEIC ≈ 1 điểm / giờ học, VSTEP ≈ 0,5 điểm / 50 giờ. Có từ 2 đề full cách nhau ≥ 1 tuần sẽ tính theo tiến bộ thật.</p>}
+          {p.rateSource === 'HOURS' && (
+            <p className="mt-1.5 text-[11px] text-slate-400">
+              {p.basis === 'PLAN'
+                ? 'Cùng số liệu với Kế hoạch về đích: số giờ cần theo dải điểm (điểm càng cao càng cần nhiều giờ), điều chỉnh theo tốc độ học riêng của bạn. Có từ 2 đề full cách nhau ≥ 1 tuần sẽ tính theo tiến bộ thật.'
+                : 'Ước tính: TOEIC ≈ 1 điểm / giờ học, VSTEP ≈ 0,5 điểm / 50 giờ. Có từ 2 đề full cách nhau ≥ 1 tuần sẽ tính theo tiến bộ thật.'}
+            </p>
+          )}
           {(p.status === 'NO_DATE' || p.status === 'NO_DATA') && (
             <Link to={p.status === 'NO_DATE' ? '/onboarding/goal' : `/app/mock-tests?exam=${p.exam}`} className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-indigo-700 hover:gap-2 transition-all">
               {p.status === 'NO_DATE' ? 'Đặt ngày thi' : 'Làm đề thi thử'} <ArrowRight className="h-4 w-4" />

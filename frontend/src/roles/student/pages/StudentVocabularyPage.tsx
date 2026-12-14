@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { BookOpen, BookMarked, CheckCircle2, RotateCcw, Flame, Volume2, Plus, Layers, Headphones, Briefcase, GraduationCap, FileText, NotebookPen, ArrowLeft, FolderOpen } from 'lucide-react';
+import { BookOpen, BookMarked, CheckCircle2, RotateCcw, Flame, Volume2, Plus, Layers, Headphones, Briefcase, GraduationCap, FileText, NotebookPen, ArrowLeft, FolderOpen, Map as MapIcon } from 'lucide-react';
 import './vocab-tiles.css';
 import { useSavedWords } from '@/shared/api/vocabNotes';
 import { api, errorMessage } from '@/shared/api/client';
@@ -26,6 +26,7 @@ const STATUS_META: Record<VocabWord['status'], { label: string; tone: 'amber' | 
 const GROUPS: { key: string; title: string; hint: string; match: (slug: string) => boolean }[] = [
   { key: 'topic', title: 'Từ vựng TOEIC theo chủ đề', hint: 'Từ vựng cốt lõi chia theo ngữ cảnh hay gặp trong đề', match: (s) => s.startsWith('toeic-topic-') },
   { key: 'vstep', title: 'Từ vựng VSTEP theo chủ đề', hint: 'Từ vựng theo đề tài hay gặp trong bài Viết và Nói VSTEP, có IPA, ví dụ và nghĩa tiếng Việt', match: (s) => s.startsWith('vstep-topic-') },
+  { key: 'map', title: 'Từ vựng Listening: Bản đồ & chỉ đường', hint: '200 từ hay gặp trong bài nghe chỉ đường, sơ đồ, hướng dẫn tham quan (TOEIC Part 3–4, VSTEP Listening). Các bộ xếp từ dễ đến khó.', match: (s) => s.startsWith('listening-map-') },
   { key: 'part', title: 'Từ vựng trong đề thi theo Part', hint: 'Từ xuất hiện trong các đề TOEIC, gom theo Part 1–7', match: (s) => s.startsWith('toeic-exam-vocab-part-') },
   { key: 'other', title: 'Bộ từ khác', hint: '', match: () => true },
 ];
@@ -68,6 +69,7 @@ const topicImage = (slug: string, i: number) => {
     const f = LOCAL_TOPIC_IMG[k] ?? k;
     if (LOCAL_TOPIC_FILES.has(f)) return `/img/vocab-topics/${f}.webp`;
   }
+  if (slug.startsWith('listening-map-')) return unsplash('1524661135-423995f22d0b', 600, 340);
   if (UNSPLASH_TOPIC_IMG[slug]) return unsplash(UNSPLASH_TOPIC_IMG[slug], 600, 340);
   const part = /part-(\d)/.exec(slug);
   if (part) return unsplash(PART_IMG[(Number(part[1]) - 1) % PART_IMG.length], 600, 340);
@@ -104,8 +106,8 @@ const VocabTile: React.FC<{ tone: TileTone; icon: React.ReactNode; title: string
 };
 
 /** Khu đang mở trên trang (lưu ở ?view= để nút Back của trình duyệt quay về lưới thẻ) */
-type VocabView = 'topic' | 'vstep' | 'part' | 'other' | 'so-tu';
-const VIEW_KEYS: VocabView[] = ['topic', 'vstep', 'part', 'other', 'so-tu'];
+type VocabView = 'topic' | 'vstep' | 'map' | 'part' | 'other' | 'so-tu';
+const VIEW_KEYS: VocabView[] = ['topic', 'vstep', 'map', 'part', 'other', 'so-tu'];
 
 const speak = (word: string) => {
   try {
@@ -221,6 +223,7 @@ export const StudentVocabularyPage: React.FC = () => {
           <VocabTile tone="sky" icon={<RotateCcw />} title="Flashcard hôm nay" text={due.length ? `Ôn ${due.length} thẻ đến hạn theo lịch SM-2.` : 'Không có thẻ đến hạn. Chọn một bộ từ TOEIC để học.'} to={due.length ? '/app/vocabulary/flashcards' : undefined} onClick={due.length ? undefined : () => openView('topic')} badge={due.length ? String(due.length) : undefined} />
           <VocabTile tone="lime" icon={<Briefcase />} title="Từ vựng TOEIC" text={`${countOf('topic')} bộ từ theo chủ đề hay gặp trong đề TOEIC.`} onClick={() => openView('topic')} delay={50} />
           <VocabTile tone="violet" icon={<GraduationCap />} title="Từ vựng VSTEP" text={`${countOf('vstep')} chủ đề hay gặp trong bài Viết và Nói VSTEP.`} onClick={() => openView('vstep')} delay={100} />
+          <VocabTile tone="lime" icon={<MapIcon />} title="Listening: Bản đồ" text={`${countOf('map')} bộ từ chỉ đường, vị trí, sơ đồ cho bài nghe.`} onClick={() => openView('map')} delay={120} />
           <VocabTile tone="teal" icon={<FileText />} title="Từ trong đề thi" text="Từ xuất hiện trong đề TOEIC, gom theo Part 1–7." onClick={() => openView('part')} delay={150} />
           <VocabTile tone="orange" icon={<BookMarked />} title="Từ cần nhớ" text={saved.length ? `${saved.length} từ bạn đã lưu khi làm bài.` : 'Từ bạn lưu khi làm bài và đọc bài.'} to="/app/vocabulary/saved" delay={200} />
           <VocabTile tone="amber" icon={<NotebookPen />} title="Sổ từ của tôi" text={`${words.length} từ đang học: tra, lọc và nghe lại.`} onClick={() => openView('so-tu')} delay={250} />
@@ -269,7 +272,7 @@ export const StudentVocabularyPage: React.FC = () => {
                     tone={TILE_TONES[i % TILE_TONES.length]}
                     icon={<NamedIcon name={t.icon} />}
                     title={t.name}
-                    text={t.learned === 0 ? `${t.total} từ · Bắt đầu học` : `${t.learned}/${t.total} từ đã học · ${pct}%`}
+                    text={`${t.level ? `${t.level} · ` : ''}${t.learned === 0 ? `${t.total} từ · Bắt đầu học` : `${t.learned}/${t.total} từ đã học · ${pct}%`}`}
                     to={`/app/vocabulary/flashcards/${slugOf(t) || t.id}`}
                     progress={pct}
                     image={topicImage(slugOf(t), i)}

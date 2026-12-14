@@ -3,7 +3,7 @@ import { IMockTest, IQuestion } from '@toeic-vstep/shared';
 import { Clock, Flag, Send, AlertTriangle, Maximize2, Minimize2, Grid3X3, X, ArrowLeft, ArrowRight, Volume2, Play, Lock, ShieldCheck, Headphones, BookOpen, PenLine, Mic } from 'lucide-react';
 import { buildStages, stageAt, type StageKey } from '@/shared/utils/examStages';
 import { QuestionRenderer, PassageBlock } from './QuestionRenderer';
-import { EssayTask, SpeakingTask, isTaskQuestion } from './ExamTaskInput';
+import { EssayTask, SpeakingTask, isTaskQuestion, uploadsInFlight, waitUploads } from './ExamTaskInput';
 import { cn, formatClock } from '@/shared/utils';
 import { Button, Modal, Logo, Badge } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
@@ -85,7 +85,8 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
   const timed = test.durationMinutes > 0;
   const totalSec = test.durationMinutes * 60;
 
-  const [currentIndex, setCurrentIndex] = useState(0);
+  // Thi thật, tải lại trang: mở đúng câu đã tới (câu trước lockBefore đã khoá ở máy chủ), không quay về câu 1
+  const [currentIndex, setCurrentIndex] = useState(() => Math.max(0, Math.min(serverClock?.progress.lockBefore ?? 0, allQuestions.length - 1)));
   const [answers, setAnswers] = useState<Record<string, string>>(() => ({ ...(initialAnswers ?? {}) }));
   const [flagged, setFlagged] = useState<Set<string>>(() => new Set(initialFlagged ?? []));
   // Đồng hồ máy chủ: đã trôi = thời gian thực từ lúc bắt đầu + phần bỏ khi kết thúc chặng sớm
@@ -101,6 +102,9 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
   const [submitted, setSubmitted] = useState(false);
   // Nộp lỗi (mất mạng) → không tự nộp lại liên tục; hiện hộp thoại "Nộp lại"
   const [submitFailed, setSubmitFailed] = useState(false);
+  const waitingUpload = useRef(false);
+  const submittingRef = useRef(false);
+  const finalizeRef = useRef<() => void>(() => undefined);
   const [sending, setSending] = useState(false);
 
   // ---- Chế độ thi thật: chặng theo kỹ năng
@@ -153,7 +157,22 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
   const msOn = (id: string) => (timeRef.current[id] ?? 0) + (id === curIdRef.current ? Date.now() - enterRef.current : 0);
 
   const finalize = useCallback(() => {
-    if (submitted) return;
+    // submittingRef (đồng bộ): setSubmitted(true) là cập nhật ưu tiên thường, còn react-query (useSyncExternalStore) bắt trang cha
+    // render lại NGAY → ExamRunner render với submitted cũ = false, hiệu ứng hết giờ chạy lại → nộp lặp ~50 lần, trang sập
+    if (submitted || submittingRef.current || waitingUpload.current) return;
+    if (uploadsInFlight()) {
+      // bài nói vừa ghi đang tải lên → nộp ngay khi xong (đáp án mới nhất), không nộp file cũ
+      waitingUpload.current = true;
+      toast.info('Đang lưu bài nói…', 'Bài sẽ được nộp ngay khi tải lên xong.');
+      void waitUploads().then(() =>
+        setTimeout(() => {
+          waitingUpload.current = false;
+          finalizeRef.current();
+        }, 0)
+      );
+      return;
+    }
+    submittingRef.current = true;
     setSubmitted(true);
     let correct = 0;
     const bySection = sections.map((s) => {
@@ -174,16 +193,18 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
       setSending(true);
       (r as Promise<unknown>)
         .catch(() => {
+          submittingRef.current = false;
           setSubmitted(false);
           setSubmitFailed(true);
         })
         .finally(() => setSending(false));
     }
   }, [answers, flagged, remaining, elapsed, timed, totalSec, allQuestions.length, sections, onSubmitExam, submitted, staged]);
+  finalizeRef.current = finalize;
 
   // Đồng hồ đếm ngược + tự động nộp
   useEffect(() => {
-    if (submitted) return;
+    if (submitted || submittingRef.current) return;
     if (timed && remaining <= 0) {
       if (submitFailed) return; // chờ học viên bấm "Nộp lại"
       toast.warning('Hết giờ!', 'Hệ thống tự động nộp bài của bạn.');
@@ -208,7 +229,7 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
     if (stageIdx > prevStage.current) toast.info(`Đã khoá phần ${stages[prevStage.current].label}`, `Bắt đầu phần ${stage.label} — ${Math.round(stage.seconds / 60)} phút.`);
     prevStage.current = stageIdx;
     raiseLock(stage.startIndex, true);
-    if (currentIndex < stage.startIndex || currentIndex > stage.endIndex) setCurrentIndex(stage.startIndex);
+    if (currentIndex < Math.max(stage.startIndex, lockRef.current) || currentIndex > stage.endIndex) setCurrentIndex(Math.min(stage.endIndex, Math.max(stage.startIndex, lockRef.current)));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stageIdx]);
 
@@ -255,7 +276,8 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
   // Cảnh báo khi còn 5 phút
   useEffect(() => {
     if (stage) {
-      if (stage.endSec - clock === 300) toast.warning(`Còn 5 phút phần ${stage.label}`, 'Hết giờ phần này sẽ tự chuyển phần và không quay lại được.');
+      if (stage.endSec - clock === 300)
+        toast.warning(`Còn 5 phút phần ${stage.label}`, isLastStage ? 'Hết giờ hệ thống sẽ tự nộp bài.' : 'Hết giờ phần này sẽ tự chuyển phần và không quay lại được.');
     } else if (timed && remaining === 300) toast.warning('Còn 5 phút', 'Hãy kiểm tra lại các câu đã đánh dấu.');
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [remaining, timed]);
@@ -588,7 +610,9 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
             <StageIntro
               stages={stages}
               index={stageIdx}
-              resumed={clock > stage.startSec}
+              // "tiếp tục" chỉ khi đã làm phần này (có câu trả lời) hoặc đã vào quá 1 phút (tải lại trang) — đồng hồ máy chủ
+              // chạy cả lúc đọc hướng dẫn nên clock > startSec ngay cả khi vừa mở phần lần đầu
+              resumed={allQuestions.slice(stage.startIndex, stage.endIndex + 1).some((q) => answers[q.id]) || clock - stage.startSec > 60}
               left={stage.endSec - clock}
               running={synced}
               onStart={beginStage}
@@ -789,7 +813,7 @@ const StageIntro: React.FC<{ stages: ReturnType<typeof buildStages>; index: numb
         {stages.map((s, i) => (
           <li key={s.key} className={cn('inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[12px] font-semibold', i < index ? 'bg-slate-100 text-slate-400 line-through' : i === index ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-600')}>
             {i < index && <Lock className="h-3 w-3" />}
-            {i + 1}. {s.label} · {Math.round(s.seconds / 60)}'
+            {i + 1}. {s.label} · {Math.round(s.seconds / 60)} phút
           </li>
         ))}
       </ol>

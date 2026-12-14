@@ -12,6 +12,7 @@ import { articleTree } from './data/lesson-knowledge/articles';
 import { detectGrammar } from './data/lesson-knowledge/detect-grammar';
 import { TOPIC_PACKS } from './data/lesson-knowledge/topics';
 import { NEW_COURSE_SLUGS } from './new-course-slugs';
+import { applyCourseVocabFixes } from './course-vocab-fix';
 
 const PACKS = [...GRAMMAR_PACKS, ...TOPIC_PACKS];
 
@@ -156,6 +157,8 @@ async function main() {
   }
   console.log(`Đã điền kiến thức cho ${filled}/${lessons.length} video.`);
   if (missed.length) console.log('Chưa khớp chủ đề:\n  ' + missed.join('\n  '));
+  // gói ngữ pháp dùng chung gán cùng bộ từ cho nhiều bài → thay bằng bộ từ riêng của từng bài
+  await applyCourseVocabFixes(true);
 }
 
 main()

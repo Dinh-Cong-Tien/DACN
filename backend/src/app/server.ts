@@ -8,6 +8,7 @@ import { startAssignmentScheduler } from '../modules/teacher/assignment-schedule
 import { startQuestionCalibration } from '../jobs/analytics/question-calibration';
 import { startTicketSla } from '../jobs/review/ticket-sla';
 import { startPlanJobs } from '../modules/learner/plan-jobs';
+import { startStaleAttemptJob } from '../modules/learner/stale-attempts';
 
 startStudyReminders();
 // bài giao hẹn giờ mở → kích hoạt (tạo bài nộp + thông báo) khi tới giờ
@@ -18,6 +19,7 @@ startQuestionCalibration();
 startTicketSla();
 // kế hoạch về đích: nhắc buổi tối khi chậm tiến độ + báo cáo tuần (thứ Hai)
 startPlanJobs();
+startStaleAttemptJob();
 // lớp chưa có mã mời (seed / app cũ dùng chung DB) → cấp mã khi khởi động
 fillJoinCodes().catch((e) => logger.error({ err: e }, 'fillJoinCodes failed'));
 const server = app.listen(env.PORT, () => {

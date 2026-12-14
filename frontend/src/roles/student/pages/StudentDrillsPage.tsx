@@ -84,7 +84,7 @@ export const StudentDrillsPage: React.FC = () => {
   const finish = async () => {
     try {
       // Câu từ sổ lỗi sai: ôn SM-2 (đúng 4, sai 1)
-      for (const [qid, mid] of mistakeOf.current) await api.post('/learner/review', { mistakeId: mid, quality: wrong.current.has(qid) ? 1 : 4 });
+      for (const [qid, mid] of mistakeOf.current) await api.post('/learner/review', { mistakeId: mid, quality: wrong.current.has(qid) ? 1 : 4, selectedKey: wrong.current.get(qid) });
       // Câu bổ sung: nộp lượt luyện để chấm và lưu câu sai mới
       if (extra.current && questions) {
         const ex = extra.current;

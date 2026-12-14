@@ -114,7 +114,16 @@ export interface AttemptDto {
   deadlineAt?: string | null;
   /** Trạng thái phòng thi do máy chủ lưu (chế độ thi thật, khoá chặng, audio đã phát) */
   examState?: ExamState | null;
+  /** Phiên luyện Part: vì sao chọn các câu (backend practice-picker.ts) */
+  selection?: PracticeSelectionDto | null;
   answers: AttemptAnswerDto[];
+}
+export type PickReason = 'NEW' | 'REVIEW' | 'REPEAT';
+export interface PracticeSelectionDto {
+  reasons: Record<string, PickReason>;
+  /** theta: năng lực ở Part (thang Rasch) · thetaN: số câu đã làm dùng để ước lượng · target: độ khó mục tiêu (≈70% đúng) */
+  parts: { part: string; theta: number; thetaN: number; target: number; counts: Record<PickReason, number> }[];
+  prior: { theta: number; source: 'FULL' | 'GOAL' | 'NONE'; score: number | null };
 }
 export interface PartResult {
   part: string;
@@ -269,7 +278,12 @@ export interface TodayPace {
   target: number | null;
   targetLabel: string | null;
   current: number | null;
-  currentSource: 'FULL' | 'PREDICTED' | null;
+  /** ESTIMATED: ước từ trình độ xuất phát + giờ học hiệu quả (cùng số liệu kế hoạch về đích) */
+  currentSource: 'FULL' | 'PREDICTED' | 'ESTIMATED' | null;
+  /** PLAN: số liệu từ kế hoạch về đích (minutesPerDayNeeded = phút/BUỔI) · LEGACY: ước 1 điểm/giờ (phút/ngày) */
+  basis?: 'PLAN' | 'LEGACY';
+  /** điểm dự đoán từ bài luyện (tham khảo) */
+  predicted?: number | null;
   daysLeft: number | null;
   targetDate: string | null;
   history: { date: string; score: number }[];
@@ -484,6 +498,8 @@ export function useCompletePathItem() {
 // ---------- Làm bài ----------
 export const startAttempt = (body: StartAttemptInput) => api.post<AttemptPayload>('/learner/attempts', body);
 /** Câu tương tự lỗi sai (cùng chủ điểm / Part, độ khó gần) → mở phiên luyện bằng startAttempt({ questionIds }) */
+/** Câu luyện của một chủ điểm ngữ pháp (theo tag) → mở phiên /app/practice/session/similar */
+export const grammarPractice = (slug: string, count = 10) => api.post<{ questionIds: string[]; title: string }>(`/learner/grammar/${slug}/practice`, { count });
 export const similarQuestions = (b: { mistakeIds?: string[]; groupKey?: string; count?: number }) =>
   api.post<{ questionIds: string[]; basis: 'TAG' | 'PART'; targetB: number }>('/learner/mistakes/similar', b);
 export const saveAnswers = (id: string, answers: SaveAnswerItem[], timeSpentSec?: number, examState?: ExamStateInput) =>

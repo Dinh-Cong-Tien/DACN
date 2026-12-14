@@ -7,6 +7,7 @@ import { addDays, initials, resolveDailyGoal, isListeningPart, partToFe, vnDate,
 import { buildInsights } from './insights';
 import { streakOf } from './motivation';
 import { srsDueWhere } from './learner.shared';
+import { vnYmd } from '../../core/dto';
 
 export const progressRouter = Router();
 
@@ -157,7 +158,7 @@ progressRouter.get(
         description: d.description,
         icon: d.icon,
         earned: !!r?.earnedAt,
-        earnedAt: r?.earnedAt?.toISOString().slice(0, 10),
+        earnedAt: vnYmd(r?.earnedAt),
         progress: r?.progress ?? 0,
         total: d.total,
         rarity: d.rarity,
@@ -354,13 +355,14 @@ progressRouter.get(
     const vstepHistory = fullAttempts.filter((a) => a.test?.examType === 'VSTEP').map((a) => Number(a.scoreTotal ?? 0));
     const totalMinutes = await prisma.dailyActivity.aggregate({ where: { userId }, _sum: { minutes: true, questionsAnswered: true } });
     const dailyGoalMinutes = await resolveDailyGoal(prisma, userId, user.settings);
-    const goal = await prisma.learningGoal.findFirst({ where: { userId, isActive: true }, select: { examType: true, targetScore: true, targetLevel: true } });
+    const goal = await prisma.learningGoal.findFirst({ where: { userId, isActive: true }, select: { examType: true, targetScore: true, targetLevel: true, studyDays: true } });
     // Điểm dự đoán + gợi ý tuần này
     const insights = await buildInsights(userId, {
       cardsDue,
       mistakesOpen,
       weekMinutes: dailyActivity.reduce((a, d) => a + d.minutes, 0),
       dailyGoal: dailyGoalMinutes,
+      studyDaysInWeek: goal?.studyDays?.length ? goal.studyDays.length : 7,
       target: goal ? { examType: goal.examType, score: String(goal.targetScore ?? goal.targetLevel ?? '') } : null,
     });
     return {

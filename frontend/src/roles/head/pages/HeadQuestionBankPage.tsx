@@ -13,7 +13,7 @@ import { errorMessage } from '@/shared/api/client';
 import { toast } from '@/shared/stores/uiStore';
 import { headApi, useHeadQuestionBank, type QuestionRow } from '@/shared/api/head';
 import { EXAM_PARTS, partLabel, partShort, SKILL_VI, stars, toIQuestion } from '@/shared/constants/staff';
-import type { SkillType } from '@/shared/types';
+import type { ExamType, SkillType } from '@/shared/types';
 import { Stars } from '@/shared/components/ui/named-icon';
 import { appLocale } from '@/shared/i18n';
 
@@ -86,7 +86,19 @@ export const HeadQuestionBankPage: React.FC = () => {
   useDocumentTitle('Ngân hàng câu hỏi');
   const [preview, setPreview] = useState<IQuestion | null>(null);
   const [part, setPart] = useState('');
-  const query = useMemo(() => ({ pageSize: 200, part: part || undefined }), [part]);
+  // Tìm + lọc ở máy chủ (trước đây lọc trong 200 câu đầu đã nạp → không tìm thấy câu mới / câu VSTEP)
+  const [srv, setSrv] = useState<{ search: string; filters: Record<string, string> }>({ search: '', filters: {} });
+  const query = useMemo(
+    () => ({
+      pageSize: 200,
+      part: part || undefined,
+      q: srv.search || undefined,
+      examType: (srv.filters.examType || undefined) as ExamType | undefined,
+      skill: srv.filters.skill || undefined,
+      status: srv.filters.status || undefined,
+    }),
+    [part, srv]
+  );
   const { data, isLoading } = useHeadQuestionBank(query);
   const all = useHeadQuestionBank({ pageSize: 1 }).data;
   const rows = useMemo(() => (data?.items ? data.items.map(toForm) : EMPTY), [data]);
@@ -116,7 +128,7 @@ export const HeadQuestionBankPage: React.FC = () => {
       <TPageHead
         eyebrow="Học liệu bộ môn"
         title="Ngân hàng câu hỏi"
-        sub="Tra cứu, hiệu đính (sửa nội dung, đáp án, giải thích) và lưu trữ câu hỏi thuộc bộ môn; xem trước đúng như học viên làm bài. Nhập đề từ file Word tự chia Part 1–7. Bảng hiển thị tối đa 200 câu theo bộ lọc Part."
+        sub="Tra cứu, hiệu đính (sửa nội dung, đáp án, giải thích) và lưu trữ câu hỏi thuộc bộ môn; xem trước đúng như học viên làm bài. Nhập đề từ file Word tự chia Part 1–7. Bảng hiển thị tối đa 200 câu khớp bộ lọc — thu hẹp bằng ô tìm, Part, kỳ thi, trạng thái."
         actions={<WordImportButton canChooseStatus onDone={() => void refresh()} />}
       />
       <Figures
@@ -155,6 +167,7 @@ export const HeadQuestionBankPage: React.FC = () => {
         idPrefix="q"
         pageSize={10}
         searchKeys={['stem', 'part']}
+        onQueryChange={setSrv}
         filters={[
           { key: 'examType', label: 'Kỳ thi', options: [{ value: 'TOEIC', label: 'TOEIC' }, { value: 'VSTEP', label: 'VSTEP' }] },
           { key: 'skill', label: 'Kỹ năng', options: SKILL_OPTS },

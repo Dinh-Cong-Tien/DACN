@@ -39,18 +39,35 @@ export function useInView<T extends HTMLElement = HTMLDivElement>(options?: Inte
 /** Đếm số tăng dần (animated counter) */
 export function useCountUp(target: number, durationMs = 1200, start = true): number {
   const [value, setValue] = useState(0);
+  const cur = useRef(0);
   useEffect(() => {
     if (!start) return;
+    // đếm từ giá trị đang hiện (không về 0 mỗi khi số liệu đổi); tab ẩn → rAF bị dừng nên đặt thẳng giá trị cuối,
+    // và hẹn giờ chốt giá trị cuối phòng khi rAF không chạy hết (trước đây thẻ thống kê kẹt ở số giữa chừng)
+    const from = cur.current;
+    const set = (v: number) => {
+      cur.current = v;
+      setValue(v);
+    };
+    if (from === target) return;
+    if (typeof document !== 'undefined' && document.hidden) {
+      set(target);
+      return;
+    }
     let raf = 0;
     const t0 = performance.now();
     const tick = (now: number) => {
       const p = Math.min(1, (now - t0) / durationMs);
       const eased = 1 - Math.pow(1 - p, 3);
-      setValue(Math.round(target * eased));
+      set(Math.round(from + (target - from) * eased));
       if (p < 1) raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
+    const done = setTimeout(() => set(target), durationMs + 100);
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(done);
+    };
   }, [target, durationMs, start]);
   return value;
 }

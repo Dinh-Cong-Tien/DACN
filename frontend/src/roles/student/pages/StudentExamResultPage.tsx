@@ -209,10 +209,10 @@ export const StudentExamResultPage: React.FC = () => {
         description={test.title}
         actions={
           <>
-            <Button variant="outline" size="sm" leftIcon={<Share2 className="w-4 h-4" />} onClick={() => { void navigator.clipboard?.writeText(window.location.href); toast.info('Đã sao chép liên kết kết quả'); }}>
+            <Button variant="outline" size="sm" leftIcon={<Share2 className="w-4 h-4" />} onClick={() => { navigator.clipboard?.writeText(window.location.href).then(() => toast.info('Đã sao chép liên kết kết quả'), () => toast.error('Chưa sao chép được', 'Hãy sao chép địa chỉ trên thanh trình duyệt.')) ?? toast.error('Chưa sao chép được', 'Hãy sao chép địa chỉ trên thanh trình duyệt.'); }}>
               Chia sẻ
             </Button>
-            <Button size="sm" leftIcon={<RotateCcw className="w-4 h-4" />} onClick={() => navigate(`/app/exam/${id}${setup ? examSetupQuery(setup) : ''}`)}>
+            <Button size="sm" leftIcon={<RotateCcw className="w-4 h-4" />} onClick={() => navigate(`/app/exam/${id}${setup ? examSetupQuery(setup) : payload.attempt.integrity?.strict ? '?real=1' : ''}`)}>
               Làm lại
             </Button>
           </>

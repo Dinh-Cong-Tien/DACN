@@ -78,6 +78,16 @@ export function percent(part: number, total: number): number {
   return Math.round((part / total) * 100);
 }
 
+/** Hôm nay (YYYY-MM-DD) theo giờ máy người dùng — không dùng toISOString() (UTC: 00:00–07:00 giờ VN ra ngày hôm qua) */
+export function localYmd(d = new Date()): string {
+  return new Date(d.getTime() - d.getTimezoneOffset() * 60_000).toISOString().slice(0, 10);
+}
+
+/** Số ngày từ hôm nay (theo lịch) tới ngày YYYY-MM-DD — khớp cách máy chủ tính "còn N ngày" */
+export function daysUntil(ymd: string): number {
+  return Math.round((Date.parse(`${ymd.slice(0, 10)}T00:00:00Z`) - Date.parse(`${localYmd()}T00:00:00Z`)) / 86_400_000);
+}
+
 export function daysFromNow(days: number): string {
   const d = new Date();
   d.setDate(d.getDate() + days);

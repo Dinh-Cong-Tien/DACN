@@ -12,6 +12,7 @@ import { byTitleNatural, PART_TITLE, partId, partsOf, sortPartIds, toPassage, to
 import { TOEIC_PARTS_INFO, VSTEP_PARTS_INFO } from './parts-info';
 import { isListeningPart } from '../learner/learner.shared';
 import { scriptOf } from '../learner/listening-script';
+import { VI_ONLY_PREFIX } from '../learner/reading-types';
 
 export const testsRouter = Router();
 
@@ -162,10 +163,13 @@ testsRouter.get(
       if (!tag) throw notFound('Chủ điểm');
       tagId = tag.id;
     }
+    // Lọc theo Part mà không chỉ định kỹ năng → chỉ câu ĐÚNG DẠNG ĐỀ (Nghe / Đọc). TOEIC_P5 còn ~14.000 câu từ vựng / ngữ pháp phổ thông
+    // (dạng "Chọn nghĩa đúng của từ…", không lời giải) — trước đây lẫn vào bộ học thử "Part 5 · Hoàn thành câu" của khách.
+    const skill: Prisma.QuestionWhereInput['skill'] = q.skill ?? (parts ? { in: ['LISTENING', 'READING'] } : undefined);
     const base: Prisma.QuestionWhereInput = {
       ...PUBLISHED,
       examType: q.examType,
-      skill: q.skill,
+      skill,
       type: { notIn: ['ESSAY', 'SPEAKING_RESPONSE'] },
       ...(parts ? { part: { in: parts } } : {}),
       ...(tagId ? { tagIds: { has: tagId } } : {}),
@@ -176,9 +180,14 @@ testsRouter.get(
     if (grouped) {
       // Chọn ngẫu nhiên passage rồi lấy tất cả câu của passage tới khi đủ số câu
       const ids = await prisma.$queryRaw<{ passage_id: string; n: bigint }[]>`
-        SELECT passage_id, count(*) AS n FROM questions
-        WHERE passage_id IS NOT NULL AND status = 'PUBLISHED' AND deleted_at IS NULL AND part::text = ANY(${parts as string[]})
-        GROUP BY passage_id ORDER BY random() LIMIT ${q.limit}`;
+        SELECT q.passage_id, count(*) AS n FROM questions q JOIN passages p ON p.id = q.passage_id
+        WHERE q.status = 'PUBLISHED' AND q.deleted_at IS NULL AND q.part::text = ANY(${parts as string[]})
+          AND (${q.skill ?? null}::text IS NULL OR q.skill::text = ${q.skill ?? null}::text)
+          AND (${q.skill ?? null}::text IS NOT NULL OR q.skill::text IN ('LISTENING', 'READING'))
+          AND q.type::text NOT IN ('ESSAY', 'SPEAKING_RESPONSE')
+          -- bỏ đoạn đã xoá và đoạn chỉ có bản dịch tiếng Việt (không có văn bản gốc tiếng Anh)
+          AND p.deleted_at IS NULL AND COALESCE(p.content_md, '') NOT LIKE ${VI_ONLY_PREFIX + '%'}
+        GROUP BY q.passage_id ORDER BY random() LIMIT ${q.limit}`;
       const pick: string[] = [];
       let total = 0;
       for (const r of ids) {

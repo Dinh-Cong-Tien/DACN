@@ -256,7 +256,7 @@ export const HeadClassesPage: React.FC = () => {
         }
       >
         <div className="space-y-4">
-          <p className="text-[13px] text-slate-500">Các lớp của một khoá cùng nội dung, chỉ khác lịch học. Mã lớp tạo tự động: chữ đầu khoá + số thứ tự + trình độ, vd T203A1 — vừa là tên lớp, vừa là mã học viên nhập để vào lớp.</p>
+          <p className="text-[13px] text-slate-500">Các lớp của một khoá cùng nội dung, chỉ khác lịch học. Mã lớp tạo tự động: chữ đầu khoá + số thứ tự + trình độ, vd T203A1 (tên lớp). Học viên vào lớp bằng mã mời riêng (8 ký tự) hiện ở trang chi tiết lớp sau khi mở.</p>
           <div className="grid gap-4 sm:grid-cols-2">
             <Select label="Khoá học" required placeholder="Chọn khoá học của lớp" options={courseOptions(courses)} value={form.course} onChange={(e) => setForm((f) => ({ ...f, course: e.target.value }))} />
             <Select label="Trình độ lớp" required placeholder="Chọn trình độ" options={CLASS_LEVEL_OPTIONS} value={form.level} onChange={(e) => setForm((f) => ({ ...f, level: e.target.value }))} />

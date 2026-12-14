@@ -11,8 +11,14 @@ import { serveDir } from '../lib/storage';
 
 export const app = express();
 
-// Sau reverse proxy (Vite dev / Nginx) lấy IP thật từ X-Forwarded-For của proxy cục bộ
-app.set('trust proxy', 'loopback');
+// IP thật của người dùng (rate limit theo IP, IP phiên đăng nhập, nhật ký): tin X-Forwarded-For do PROXY CỦA HẠ TẦNG gắn vào.
+//  - máy dev: Vite / Nginx cục bộ → chỉ loopback
+//  - Render (biến RENDER do Render đặt): load balancer nằm trong mạng nội bộ 10.x → tin thêm dải nội bộ (uniquelocal).
+//    Trước đây chỉ tin loopback nên req.ip luôn là IP load balancer → MỌI người dùng chung 1 hạn mức
+//    (60 lượt đăng nhập / 5 phút, 8 lượt vào lớp / 10 phút… cho cả hệ thống).
+//  Ghi đè bằng TRUST_PROXY (vd "1", "true", "loopback, uniquelocal") nếu hạ tầng khác.
+const trustProxy = process.env.TRUST_PROXY ?? (process.env.RENDER ? 'loopback, uniquelocal' : 'loopback');
+app.set('trust proxy', trustProxy === 'true' ? true : /^\d+$/.test(trustProxy) ? Number(trustProxy) : trustProxy);
 app.disable('x-powered-by');
 
 app.use(securityMiddleware);
@@ -22,6 +28,8 @@ app.use(express.urlencoded({ extended: false, limit: '100kb' }));
 
 // Audio / ảnh VSTEP tự lưu (scripts/mirror-vstep-media.ts) — nội dung công khai, hỗ trợ Range để tua audio
 app.use('/api/v1/static/vstep', serveDir('vstep-media', 'public, max-age=2592000'));
+// Phát âm từ vựng (scripts tạo mp3 → B2): /api/v1/static/vocab/<wordId>.mp3
+app.use('/api/v1/static/vocab', serveDir('vocab-media', 'public, max-age=2592000'));
 app.use('/api', globalRateLimit);
 
 // Link media VSTEP ngoài → file đã tự lưu (nếu có), không sửa DB dùng chung

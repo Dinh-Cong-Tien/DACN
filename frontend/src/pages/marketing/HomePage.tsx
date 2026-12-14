@@ -173,7 +173,7 @@ export const HomePage: React.FC = () => {
   // Lưới học tập kiểu VSTEP Owl: 6 khu chính ngay dưới hero, 9 công cụ phụ trợ phía dưới
   const HUB = [
     { to: gate('/app/practice', '/auth/register'), icon: <Layers />, tone: 'bg-indigo-500', title: 'Luyện theo kỹ năng', text: 'Luyện từng Part TOEIC và từng kỹ năng VSTEP, có lời giải từng câu.', badge: 'Hot' },
-    { to: isStudent ? '/app/mock-tests' : '/mock-tests', icon: <FileText />, tone: 'bg-violet-500', title: 'Phòng thi thử', text: overview ? `${overview.tests} đề full test, đồng hồ và audio như thi thật.` : 'Đề full test, đồng hồ và audio như thi thật.' },
+    { to: isStudent ? '/app/mock-tests' : '/mock-tests', icon: <FileText />, tone: 'bg-violet-500', title: 'Phòng thi thử', text: overview ? `${overview.tests} đề thi thử (full test & mini test), đồng hồ và audio như thi thật.` : 'Đề full test, đồng hồ và audio như thi thật.' },
     { to: gate('/app/vocabulary', '/auth/register'), icon: <BookOpen />, tone: 'bg-emerald-500', title: 'Từ vựng & Flashcard', text: 'Học từ theo chủ đề, ôn lại bằng thẻ nhớ đúng ngày.' },
     { to: gate('/app/grammar', '/auth/register'), icon: <GraduationCap />, tone: 'bg-sky-500', title: 'Ngữ pháp', text: 'Chủ điểm ngữ pháp cốt lõi, tóm tắt ngắn và bài luyện kèm giải thích.' },
     { to: gate('/app/dictation', '/auth/register'), icon: <Headphones />, tone: 'bg-rose-500', title: 'Nghe chép chính tả', text: 'Nghe từng câu, gõ lại và so sánh để luyện tai nghe chi tiết.' },

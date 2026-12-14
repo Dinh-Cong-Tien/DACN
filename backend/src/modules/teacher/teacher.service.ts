@@ -5,7 +5,7 @@
 import { Prisma, type Assignment, type AssignmentSubmission, type Class, type ClassSession, type User } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { forbidden, notFound, type AuthUser } from '../../core/http';
-import { iso, num, ymd } from '../../core/dto';
+import { iso, num, vnYmd, ymd } from '../../core/dto';
 import { aggregateStudents, classGradient, classMetrics, marksOf, rateOf, riskLevel, round1, syncRiskCache } from '../../core/metrics';
 import { courseOfClass, memberCode, trackOfClass } from '../catalog/class-track';
 import { fillJoinCodes } from '../catalog/class-track';
@@ -143,7 +143,7 @@ export async function toClassRooms(classes: (Class & { teacher: Pick<User, 'full
       completionRate: m.completionRate,
       attendanceRate: m.attendanceRate,
       attendanceMarks: m.attendanceMarks,
-      createdAt: ymd(c.createdAt)!,
+      createdAt: vnYmd(c.createdAt)!,
       startDate: ymd(c.startDate),
       endDate: ymd(c.endDate),
       schedule: c.scheduleText ?? '',
@@ -236,7 +236,7 @@ export async function toAssignments(rows: AssignmentWithClass[]) {
       avgScore: g === null || g === undefined ? undefined : round1(Number(g)),
       maxScore: num(a.maxScore),
       allowLate: a.allowLate,
-      createdAt: ymd(a.createdAt)!,
+      createdAt: vnYmd(a.createdAt)!,
       target: a.targetConfig as Prisma.JsonObject,
       note: a.note ?? undefined,
     };

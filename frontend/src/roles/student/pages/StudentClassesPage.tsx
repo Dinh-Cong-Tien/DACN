@@ -14,7 +14,7 @@ import { Button, Modal, PageHeader, Textarea, OnlineRoom } from '@/shared/compon
 import { fileHref } from '@/shared/api/teacher';
 
 type Row = Assignment & { me: MyAssignmentState };
-type TabKey = 'TODO' | 'SUBMITTED' | 'GRADED';
+type TabKey = 'TODO' | 'SUBMITTED' | 'GRADED' | 'MISSED';
 
 const MAT_ICON: Record<Material['type'], React.ElementType> = { VIDEO: Video, PDF: FileText, DOC: File, AUDIO: Music };
 const MARK: Record<ClassDetailDto['attendance'][number]['mark'], { label: string; cls: string }> = {
@@ -33,12 +33,20 @@ const doneText = (r: Row) => (r.type === 'ESSAY' || r.type === 'SPEAKING' ? 'Đ�
 /** Điểm hiển thị theo thang điểm của bài giao (máy chủ đã quy mọi loại bài về thang này) */
 const scoreText = (r: Row) => (r.me.score === undefined ? '' : r.maxScore ? `${r.me.score}/${r.maxScore}` : String(r.me.score));
 
+/** Thời gian còn lại tới hạn: dưới 1 ngày tính theo giờ / phút (trước đây làm tròn lên → "Còn 1 ngày" khi chỉ còn 4 phút) */
 const dueText = (iso: string) => {
-  const days = Math.ceil((new Date(iso).getTime() - Date.now()) / 86400000);
-  if (days < 0) return { text: `Quá hạn ${-days} ngày`, late: true };
-  if (days === 0) return { text: 'Hết hạn hôm nay', late: true };
+  const ms = new Date(iso).getTime() - Date.now();
+  const h = ms / 3_600_000;
+  if (ms <= 0) {
+    const late = -h;
+    return { text: late < 1 ? 'Vừa quá hạn' : late < 24 ? `Quá hạn ${Math.floor(late)} giờ` : `Quá hạn ${Math.floor(late / 24)} ngày`, late: true };
+  }
+  if (h < 1) return { text: `Còn ${Math.max(1, Math.floor(ms / 60_000))} phút`, late: true };
+  if (h < 24) return { text: `Còn ${Math.floor(h)} giờ`, late: true };
+  const days = Math.floor(h / 24);
   return { text: `Còn ${days} ngày`, late: days <= 1 };
 };
+const dueOf = (r: Row) => r.me.extendedDueAt ?? r.dueDate;
 
 /**
  * Lớp của tôi: lớp đã tham gia bằng mã mời, bài giáo viên giao (bấm là mở đúng bài: phòng thi, bài giảng, đề Viết / Nói…),
@@ -57,9 +65,11 @@ export const StudentClassesPage: React.FC = () => {
   // Tài liệu nằm trong chi tiết từng lớp
   const details = useQueries({ queries: classes.map((c) => ({ queryKey: ['learner', 'classes', c.id], queryFn: () => api.get<ClassDetailDto>(`/learner/classes/${c.id}`) })) });
   const groups: Record<TabKey, Row[]> = {
-    TODO: rows.filter((r) => r.me.status === 'TODO').sort((a, b) => a.dueDate.localeCompare(b.dueDate)),
+    TODO: rows.filter((r) => r.me.status === 'TODO').sort((a, b) => dueOf(a).localeCompare(dueOf(b))),
     SUBMITTED: rows.filter((r) => r.me.status === 'SUBMITTED'),
     GRADED: rows.filter((r) => r.me.status === 'GRADED'),
+    // quá hạn, không cho nộp trễ → trước đây biến mất khỏi mọi tab
+    MISSED: rows.filter((r) => r.me.status === 'MISSED').sort((a, b) => dueOf(b).localeCompare(dueOf(a))),
   };
   const materials = details.flatMap((d) => d.data?.materials ?? []);
   const detailOf = (classId: string) => details[classes.findIndex((c) => c.id === classId)]?.data;
@@ -217,8 +227,9 @@ export const StudentClassesPage: React.FC = () => {
               ['TODO', 'Cần làm'],
               ['SUBMITTED', 'Đã nộp'],
               ['GRADED', 'Đã có điểm'],
+              ['MISSED', 'Đã lỡ hạn'],
             ] as [TabKey, string][]
-          ).map(([k, label]) => (
+          ).filter(([k]) => k !== 'MISSED' || groups.MISSED.length > 0).map(([k, label]) => (
             <button key={k} type="button" role="tab" aria-selected={tab === k} onClick={() => setTab(k)} className={cn('-mb-px shrink-0 border-b-2 pb-2.5 text-sm', tab === k ? 'border-indigo-600 font-medium text-slate-900' : 'border-transparent text-slate-500 hover:text-slate-800')}>
               {label} <span className="ml-1 tabular-nums text-slate-400">{groups[k].length}</span>
             </button>
@@ -230,7 +241,7 @@ export const StudentClassesPage: React.FC = () => {
         ) : (
           <ul className="divide-y divide-slate-200">
             {groups[tab].map((r) => {
-              const due = dueText(r.dueDate);
+              const due = dueText(dueOf(r));
               return (
                 <li key={r.id} className="grid gap-3 py-4 md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:gap-6">
                   <div className="min-w-0">
@@ -255,13 +266,18 @@ export const StudentClassesPage: React.FC = () => {
                     {tab === 'TODO' ? (
                       <>
                         <span className="text-right text-[13px]">
-                          <span className="block tabular-nums text-slate-700">Hạn {formatDateTime(r.dueDate)}</span>
+                          <span className="block tabular-nums text-slate-700">Hạn {formatDateTime(dueOf(r))}{r.me.extendedDueAt ? ' (đã gia hạn)' : ''}</span>
                           <span className={cn('block', due.late ? 'text-rose-600' : 'text-slate-500')}>{due.text}</span>
                         </span>
                         <Link to={hrefOf(r)} className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-md bg-indigo-600 px-3.5 text-sm font-medium text-white hover:bg-indigo-700">
                           Làm bài <ArrowRight className="h-4 w-4" />
                         </Link>
                       </>
+                    ) : tab === 'MISSED' ? (
+                      <span className="text-right text-[13px]">
+                        <span className="block text-rose-600">Không nộp — đã hết hạn</span>
+                        <span className="block tabular-nums text-slate-500">Hạn {formatDateTime(dueOf(r))}</span>
+                      </span>
                     ) : tab === 'SUBMITTED' ? (
                       <span className="text-right text-[13px]">
                         <span className="block text-slate-700">{doneText(r)}</span>

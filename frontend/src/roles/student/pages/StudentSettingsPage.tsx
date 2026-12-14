@@ -7,7 +7,7 @@ import { toast } from '@/shared/stores/uiStore';
 import { authApi } from '@/shared/api/auth';
 import { api, errorMessage } from '@/shared/api/client';
 import { uploadAvatar, useGoal, useJoinClass, useSaveGoal } from '@/shared/api/learner';
-import { ROLE_LABEL, formatDate } from '@/shared/utils';
+import { ROLE_LABEL, formatDate, localYmd } from '@/shared/utils';
 import { Avatar, Badge, Button, Card, CardHeader, ConfirmDialog, Input, PageHeader, PasswordInput, Select, Switch, Tabs } from '@/shared/components/ui';
 
 const SCORES: Record<ExamType, string[]> = {
@@ -78,13 +78,19 @@ export const StudentSettingsPage: React.FC = () => {
 
   const saveTarget = () => {
     const isToeic = examType === 'TOEIC';
+    // kiểm tra như ô nhập hiển thị (15–180 phút, ngày thi từ hôm nay) — trước đây tự kẹp 480 / 10 và nhận ngày đã qua
+    if (!Number.isFinite(minutes) || minutes < 15 || minutes > 180) return toast.error('Thời gian học chưa hợp lệ', 'Nhập từ 15 đến 180 phút mỗi ngày.');
+    if (examDate && examDate < localYmd()) return toast.error('Ngày thi chưa hợp lệ', 'Ngày thi phải từ hôm nay trở đi.');
+    // không đổi gì → không lập lại lộ trình (lưu lại mục tiêu cũ làm mất tiến độ hôm nay)
+    if (goal && goal.examType === examType && String(goal.targetScore ?? goal.targetLevel ?? '') === String(score) && (goal.targetDate ?? '') === examDate && goal.minutesPerDay === minutes)
+      return toast.info('Mục tiêu không thay đổi', 'Lộ trình hiện tại được giữ nguyên.');
     saveGoal.mutate(
       {
         examType,
         targetScore: isToeic ? Math.min(990, parseInt(score, 10) || 750) : null,
         targetLevel: isToeic ? null : score,
         targetDate: examDate || null,
-        minutesPerDay: Math.min(480, Math.max(10, minutes)),
+        minutesPerDay: minutes,
         studyDays: goal?.studyDays ?? [1, 2, 3, 4, 5],
       } as Parameters<typeof saveGoal.mutate>[0],
       {
@@ -212,7 +218,7 @@ export const StudentSettingsPage: React.FC = () => {
               }}
             />
             <Select label="Điểm mục tiêu" value={score} options={SCORES[examType].map((s) => ({ value: s, label: s }))} onChange={(e) => setScore(e.target.value)} />
-            <Input label="Ngày thi dự kiến" type="date" value={examDate} onChange={(e) => setExamDate(e.target.value)} />
+            <Input label="Ngày thi dự kiến" type="date" min={localYmd()} value={examDate} onChange={(e) => setExamDate(e.target.value)} />
             <Input label="Thời gian học mỗi ngày (phút)" type="number" min={15} max={180} step={15} value={minutes} onChange={(e) => setMinutes(Number(e.target.value))} hint="Khuyến nghị 30–60 phút" />
           </div>
           <div className="flex justify-end mt-5">

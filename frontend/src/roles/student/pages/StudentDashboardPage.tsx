@@ -10,7 +10,7 @@ import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { MISTAKE_CAUSE_LABEL } from '@/shared/constants/student';
 import { useAchievements, useAttempts, useLeaderboard, usePath, useProgress, useReviewDue, useTests, useToday } from '@/shared/api/learner';
 import { GoalPaceCard, TodayPlanCard } from '@/roles/student/components/TodayPlan';
-import { cn, formatNumber } from '@/shared/utils';
+import { cn, daysUntil, formatNumber } from '@/shared/utils';
 import { VipBadge } from '@/shared/components/vip/VipBadge';
 import { appLocale } from '@/shared/i18n';
 
@@ -57,7 +57,7 @@ export const StudentDashboardPage: React.FC = () => {
   const activeDays = Object.values(HEATMAP_DATA).filter((m) => m > 0).length;
   // phút hôm nay theo kế hoạch về đích (đã bù / giảm) — trùng con số trong Kế hoạch hôm nay
   const goalMinutes = todayQ.data?.minutesGoal ?? progress?.totals.dailyGoalMinutes ?? 20;
-  const daysLeft = user?.target?.examDate ? Math.max(0, Math.ceil((new Date(user.target.examDate).getTime() - now) / 86400000)) : null;
+  const daysLeft = user?.target?.examDate ? Math.max(0, daysUntil(user.target.examDate)) : null;
   const today = new Date().toLocaleDateString(appLocale(), { weekday: 'long', day: '2-digit', month: '2-digit' });
   const peers = (board?.entries ?? []).filter((p) => !p.isMe).slice(0, 5);
   const totalMin = DAILY_ACTIVITY.reduce((a, d) => a + d.minutes, 0);
@@ -104,7 +104,7 @@ export const StudentDashboardPage: React.FC = () => {
 
         <div className="rounded-3xl bg-white border border-slate-900/10 p-2 grid grid-cols-3 divide-x divide-slate-900/10">
           {[
-            { label: 'Chuỗi ngày học', value: user?.streak ?? 0, suffix: 'ngày', icon: <Flame className="w-4 h-4 text-violet-500 fill-violet-500" />, sub: `Dài nhất ${progress?.totals.longestStreak ?? 0} ngày` },
+            { label: 'Chuỗi ngày học', value: progress?.totals.streak ?? user?.streak ?? 0, suffix: 'ngày', icon: <Flame className="w-4 h-4 text-violet-500 fill-violet-500" />, sub: `Dài nhất ${progress?.totals.longestStreak ?? 0} ngày` },
             { label: 'Điểm gần nhất', value: lastFull?.score ?? null, suffix: goalExam === 'VSTEP' ? '/10' : '/990', icon: <Trophy className="w-4 h-4 text-amber-500" />, sub: lastFull?.testTitle ?? 'Chưa làm đề full' },
             { label: 'Cần ôn hôm nay', value: dueTotal, suffix: 'mục', icon: <RotateCcw className="w-4 h-4 text-indigo-600" />, sub: 'theo lịch FSRS' },
           ].map((s) => (

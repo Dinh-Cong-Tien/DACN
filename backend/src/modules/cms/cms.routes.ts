@@ -5,7 +5,7 @@ import { prisma } from '../../lib/prisma';
 import { optionalAuth } from '../../core/auth';
 import { limits, rateLimit } from '../../middleware/rate-limit';
 import { badRequest, handler, notFound, pageQuery, paged, parse } from '../../core/http';
-import { ymd } from '../../core/dto';
+import { vnYmd, ymd } from '../../core/dto';
 import { gradientAt } from '../catalog/mappers';
 import { streakOf } from '../learner/motivation';
 
@@ -40,7 +40,7 @@ const toBlogPost = (p: PostRow, i: number, withContent = true) => ({
   categorySlug: p.categorySlug ?? 'tin-tuc',
   author: p.author?.fullName ?? 'OrbiLingo',
   authorAvatar: p.author?.avatarUrl ?? undefined,
-  date: ymd(p.publishedAt ?? p.createdAt) as string,
+  date: vnYmd(p.publishedAt ?? p.createdAt) as string,
   readMin: p.readMinutes,
   views: p.viewsCount,
   gradient: gradientAt(i),

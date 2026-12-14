@@ -16,7 +16,8 @@ export function useAfterLogin() {
   return (role: AppRole) => {
     const next = new URLSearchParams(location.search).get('next');
     const from = next ?? (location.state as { from?: string } | null)?.from;
-    navigate(from && from.startsWith('/') ? from : ROLE_HOME[role]);
+    // chỉ đường dẫn nội bộ: "/app/…" — chặn "//host…" và "/\host…" (trình duyệt hiểu là trang ngoài)
+    navigate(from && from.startsWith('/') && !from.startsWith('//') && !from.startsWith('/\\') ? from : ROLE_HOME[role]);
   };
 }
 

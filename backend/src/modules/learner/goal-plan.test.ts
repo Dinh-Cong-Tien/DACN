@@ -201,3 +201,51 @@ describe('(6) Quỹ đạo kế hoạch / thực tế', () => {
     expect(t.at(-1)).toMatchObject({ date: '2027-01-29', planned: 28, actual: null });
   });
 });
+
+import { planPace } from './goal-plan';
+describe('planPace — thẻ Tiến độ dùng chung mô hình kế hoạch', () => {
+  const inp = { exam: 'TOEIC' as const, base: 60, start: 500, measured: null, target: 700, studyDays: [1, 2, 3, 4, 5, 6, 7], startDate: '2027-01-01', targetDate: '2027-04-11', efficiency: 1 };
+  it('chưa có đề full → điểm hiện tại ước từ xuất phát + giờ học; phút/buổi = kế hoạch', () => {
+    const plan = goalPlan({ ...inp, today: '2027-02-20', doneMinutes: 3000 });
+    const p = planPace({ exam: 'TOEIC', plan, start: 500, target: 700, efficiency: 1, base: 60, studyDaysPerWeek: 7, daysLeft: 50, historyTrend: null })!;
+    expect(p.currentSource).toBe('ESTIMATED');
+    // 50 giờ ở dải 400–600 (0,8 giờ/điểm) → +62,5 → 560 (làm tròn 5)
+    expect(p.current).toBe(560);
+    expect(p.gap).toBe(140);
+    expect(p.minutesPerDayNeeded).toBe(plan.neededPerDay);
+    expect(p.status).toBe(plan.status === 'CATCH_UP' ? 'BEHIND' : plan.status === 'AT_RISK' ? 'AT_RISK' : 'ON_TRACK');
+  });
+  it('giữ nhịp cơ bản không kịp → dự kiến < mục tiêu, trạng thái chậm', () => {
+    const plan = goalPlan({ ...inp, today: '2027-02-20', doneMinutes: 1000 });
+    const p = planPace({ exam: 'TOEIC', plan, start: 500, target: 700, efficiency: 1, base: 60, studyDaysPerWeek: 7, daysLeft: 50, historyTrend: null })!;
+    expect(['BEHIND', 'AT_RISK']).toContain(p.status);
+    expect(p.projected).toBeLessThan(700);
+    expect(p.rateSource).toBe('HOURS');
+  });
+  it('có xu hướng từ đề full → dùng xu hướng; đề full sau mục tiêu → điểm FULL', () => {
+    const plan = goalPlan({ ...inp, measured: 650, today: '2027-02-20', doneMinutes: 1000 });
+    const p = planPace({ exam: 'TOEIC', plan, start: 500, target: 700, efficiency: 1, base: 60, studyDaysPerWeek: 7, daysLeft: 50, historyTrend: 12 })!;
+    expect(p).toMatchObject({ currentSource: 'FULL', current: 650, gap: 50, ratePerWeek: 12, rateSource: 'HISTORY' });
+  });
+  it('đã đạt → REACHED, không cần thêm phút; qua ngày thi → null', () => {
+    const reached = goalPlan({ ...inp, measured: 720, today: '2027-02-20', doneMinutes: 1000 });
+    expect(planPace({ exam: 'TOEIC', plan: reached, start: 500, target: 700, efficiency: 1, base: 60, studyDaysPerWeek: 7, daysLeft: 50, historyTrend: null })).toMatchObject({ status: 'REACHED', minutesPerDayNeeded: 0 });
+    const passed = goalPlan({ ...inp, today: '2027-05-01', doneMinutes: 1000 });
+    expect(planPace({ exam: 'TOEIC', plan: passed, start: 500, target: 700, efficiency: 1, base: 60, studyDaysPerWeek: 7, daysLeft: 0, historyTrend: null })).toBeNull();
+  });
+});
+
+import { checkpointMode } from './goal-plan';
+describe('checkpointMode — mốc kiểm tra không ép vào ngày ít phút', () => {
+  const cp = { next: '2027-02-01', intervalDays: 16, index: 2, total: 5, due: true, overdueDays: 0, final: false };
+  it('chưa đến hạn → không có', () => expect(checkpointMode({ cp: { ...cp, due: false }, restDay: false, minutesGoal: 60, testMinutes: 120 })).toBeNull());
+  it('ngày nghỉ → mời làm (tuỳ chọn)', () => expect(checkpointMode({ cp, restDay: true, minutesGoal: 0, testMinutes: 120 })).toBe('REST_INVITE'));
+  it('ngày ít phút → linh hoạt; đủ phút → bắt buộc', () => {
+    expect(checkpointMode({ cp, restDay: false, minutesGoal: 45, testMinutes: 120 })).toBe('FLEX');
+    expect(checkpointMode({ cp, restDay: false, minutesGoal: 90, testMinutes: 120 })).toBe('REQUIRED');
+  });
+  it('quá hạn 3 ngày hoặc mốc tổng duyệt → bắt buộc dù ít phút', () => {
+    expect(checkpointMode({ cp: { ...cp, overdueDays: 3 }, restDay: false, minutesGoal: 30, testMinutes: 120 })).toBe('REQUIRED');
+    expect(checkpointMode({ cp: { ...cp, final: true }, restDay: false, minutesGoal: 30, testMinutes: 120 })).toBe('REQUIRED');
+  });
+});

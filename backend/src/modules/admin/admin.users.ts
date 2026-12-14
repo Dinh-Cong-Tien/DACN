@@ -146,7 +146,9 @@ usersRouter.patch(
     }
     // Lớp của giáo viên chưa thuộc bộ môn nào → về bộ môn vừa gán (để trưởng bộ môn quản lý được)
     if (u.departmentId && u.departmentId !== cur.departmentId) await prisma.class.updateMany({ where: { teacherId: id, departmentId: null, deletedAt: null }, data: { departmentId: u.departmentId } });
-    if (!body.role && !body.status) await audit(req, 'USER_UPDATE', 'user', id, { after: { target: u.fullName, fields: Object.keys(body) } });
+    // Form sửa luôn gửi kèm role / status → trước đây đổi tên, email… không được ghi nhật ký. Ghi các trường thật sự đổi.
+    const changed = (['fullName', 'email', 'phone', 'departmentId', 'avatarUrl'] as const).filter((k) => k in body && (body as Record<string, unknown>)[k] !== (cur as Record<string, unknown>)[k]);
+    if (changed.length) await audit(req, 'USER_UPDATE', 'user', id, { before: Object.fromEntries(changed.map((k) => [k, (cur as Record<string, unknown>)[k] ?? null])), after: { target: u.fullName, fields: changed, ...Object.fromEntries(changed.map((k) => [k, (u as Record<string, unknown>)[k] ?? null])) } });
     return toAppUser(u);
   })
 );

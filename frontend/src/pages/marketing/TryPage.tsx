@@ -134,8 +134,8 @@ export const TryPage: React.FC = () => {
             {
               key: 'VSTEP' as Pack,
               title: 'VSTEP — Đọc hiểu',
-              desc: 'Câu đọc hiểu VSTEP chọn ngẫu nhiên từ ngân hàng câu hỏi: ý chính, từ vựng trong ngữ cảnh và chi tiết.',
-              meta: ['5 câu', '≈ 5 phút', 'Đọc hiểu'],
+              desc: 'Một bài đọc VSTEP chọn ngẫu nhiên từ ngân hàng câu hỏi, làm trọn các câu của bài: ý chính, từ vựng trong ngữ cảnh, chi tiết, chèn câu.',
+              meta: ['1 bài đọc · 10 câu', '≈ 15 phút', 'Đọc hiểu'],
               icon: <PenLine className="w-5 h-5" />,
               photo: PHOTOS.writing,
               tone: 'bg-violet-500',

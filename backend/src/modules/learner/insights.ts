@@ -17,7 +17,7 @@ const conf = (n: number) => (n < 40 ? 'LOW' : n < 150 ? 'MEDIUM' : 'HIGH') as 'L
 const PART_NAME: Record<string, string> = { PART_1: 'Part 1 · Mô tả tranh', PART_2: 'Part 2 · Hỏi đáp', PART_3: 'Part 3 · Hội thoại', PART_4: 'Part 4 · Bài nói', PART_5: 'Part 5 · Câu chưa hoàn chỉnh', PART_6: 'Part 6 · Hoàn thành đoạn', PART_7: 'Part 7 · Đọc hiểu', VSTEP_LISTENING: 'VSTEP Nghe', VSTEP_READING: 'VSTEP Đọc' };
 const PRACTICE_URL = (fe: string) => (fe.startsWith('PART_') ? (['PART_5', 'PART_6', 'PART_7'].includes(fe) ? '/app/reading' : `/app/practice/session/${fe}`) : '/app/practice?exam=VSTEP');
 
-export async function buildInsights(userId: string, opts: { cardsDue: number; mistakesOpen: number; weekMinutes: number; dailyGoal: number; target?: { examType?: string; score?: string } | null }) {
+export async function buildInsights(userId: string, opts: { cardsDue: number; mistakesOpen: number; weekMinutes: number; dailyGoal: number; studyDaysInWeek?: number; target?: { examType?: string; score?: string } | null }) {
   const since = addDays(vnDate(), -30);
   const [rows, allFulls] = await Promise.all([
     prisma.$queryRaw<PartRow[]>`
@@ -90,9 +90,11 @@ export async function buildInsights(userId: string, opts: { cardsDue: number; mi
   const exam = opts.target?.examType === 'VSTEP' ? 'VSTEP' : 'TOEIC';
   if (daysSinceFull === null || daysSinceFull >= 14)
     tips.push({ kind: 'TEST', title: 'Làm 1 đề thi thử full', detail: daysSinceFull === null ? 'Bạn chưa làm đề full nào — một đề sẽ cho điểm dự đoán chính xác hơn nhiều.' : `Đã ${daysSinceFull} ngày từ đề full gần nhất. Nên làm 1 đề mỗi 1–2 tuần để đo tiến bộ.`, to: `/app/mock-tests?exam=${exam}` });
-  const weekGoal = opts.dailyGoal * 7;
+  // chỉ tính NGÀY HỌC trong lịch (như thẻ "Tuần này" ở trang chủ) — trước đây × 7 kể cả ngày nghỉ → 2 trang lệch nhau
+  const days = opts.studyDaysInWeek ?? 7;
+  const weekGoal = opts.dailyGoal * days;
   if (opts.weekMinutes < weekGoal)
-    tips.push({ kind: 'TIME', title: `Học thêm ${weekGoal - opts.weekMinutes} phút để đạt mục tiêu tuần`, detail: `7 ngày qua: ${opts.weekMinutes}/${weekGoal} phút (mục tiêu ${opts.dailyGoal} phút/ngày). Chia nhỏ 2 buổi 10–15 phút mỗi ngày dễ duy trì hơn.`, to: '/app/learning-path' });
+    tips.push({ kind: 'TIME', title: `Học thêm ${weekGoal - opts.weekMinutes} phút để đạt mục tiêu 7 ngày`, detail: `7 ngày qua: ${opts.weekMinutes}/${weekGoal} phút (${opts.dailyGoal} phút × ${days} ngày học). Chia nhỏ 2 buổi 10–15 phút mỗi ngày dễ duy trì hơn.`, to: '/app/learning-path' });
   if (!rows.length) tips.unshift({ kind: 'START', title: 'Bắt đầu với một bài luyện ngắn', detail: 'Chưa có dữ liệu 30 ngày gần đây. Làm 1 lượt luyện Part 10 câu để hệ thống đánh giá trình độ.', to: '/app/practice' });
 
   return { toeic, vstep, tips: tips.slice(0, 4), target: opts.target?.examType ? { examType: opts.target.examType, score: opts.target.score ?? null } : null };

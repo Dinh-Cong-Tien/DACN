@@ -6,7 +6,7 @@ import { onlyStudent } from '../../core/auth';
 import type { Assignment, AssignmentSubmission, Class, Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { badRequest, conflict, forbidden, handler, me, notFound, parse } from '../../core/http';
-import { iso } from '../../core/dto';
+import { iso, vnYmd } from '../../core/dto';
 import { classGradient, classMetrics, syncRiskCache } from '../../core/metrics';
 import { assertActiveMember, assertWorkable, dueOf, openedWhere, visibleAssignmentWhere } from './assignment-rules';
 import { classCourseSelect, courseOfClass, enrollClassCourse, memberCode, trackOfClass } from '../catalog/class-track';
@@ -40,7 +40,7 @@ async function toClassRoom(c: Class & { teacher: { fullName: string }; course?: 
     avgScore: m.avgScore,
     completionRate: m.completionRate,
     attendanceRate: m.attendanceRate,
-    createdAt: c.createdAt.toISOString().slice(0, 10),
+    createdAt: vnYmd(c.createdAt)!,
     schedule: c.scheduleText ?? '',
     room: c.room ?? undefined,
     gradient: classGradient(c.id),
@@ -89,7 +89,7 @@ async function toAssignment(a: AsgRow) {
     total,
     status: a.status as 'OPEN' | 'CLOSED' | 'DRAFT',
     avgScore: avg._avg.score ? Math.round(Number(avg._avg.score) * 10) / 10 : undefined,
-    createdAt: a.createdAt.toISOString().slice(0, 10),
+    createdAt: vnYmd(a.createdAt)!,
     target: targetOf(a),
     note: a.note ?? undefined,
     maxScore: Number(a.maxScore),
@@ -242,7 +242,7 @@ const toMaterial = (m: Prisma.MaterialGetPayload<object>) => ({
   title: m.title,
   type: (m.type === 'LINK' ? 'DOC' : m.type) as 'VIDEO' | 'PDF' | 'DOC' | 'AUDIO',
   size: fmtSize(m.sizeBytes),
-  uploadedAt: m.createdAt.toISOString().slice(0, 10),
+  uploadedAt: vnYmd(m.createdAt)!,
   downloads: m.downloadsCount,
   fileUrl: m.fileUrl ?? undefined,
   description: m.description ?? undefined,

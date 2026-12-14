@@ -9,7 +9,7 @@ import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { usePath, useToday } from '@/shared/api/learner';
 import { GoalPaceCard, TodayPlanCard } from '@/roles/student/components/TodayPlan';
 import type { PathItemType, PathStatus } from '@/shared/types';
-import { cn } from '@/shared/utils';
+import { cn, daysUntil } from '@/shared/utils';
 import { Books3DIcon, OwlMascotIcon, VideoBadgeIcon, BlueCirclePlayIcon } from '@/shared/components/media/EdmicroIcons';
 
 const TYPE_META: Record<PathItemType, { icon: React.ElementType; label: string; subLabel: string; cls: string }> = {
@@ -32,7 +32,7 @@ const PHASE_TONE = ['bg-emerald-400', 'bg-indigo-600', 'bg-violet-500'];
 export const StudentLearningPathPage: React.FC = () => {
   useDocumentTitle('Lộ trình của tôi');
   const user = useAuthStore((s) => s.user);
-  const daysLeft = user?.target?.examDate ? Math.max(0, Math.ceil((new Date(user.target.examDate).getTime() - Date.now()) / 86400000)) : null;
+  const daysLeft = user?.target?.examDate ? Math.max(0, daysUntil(user.target.examDate)) : null;
   const pathQ = usePath();
   const todayQ = useToday();
   const { data: path, isLoading } = pathQ;

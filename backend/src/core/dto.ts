@@ -8,6 +8,9 @@ import { streakOf } from '../modules/learner/motivation';
 
 export const iso = (d: Date | null | undefined) => (d ? d.toISOString() : undefined);
 export const ymd = (d: Date | null | undefined) => (d ? d.toISOString().slice(0, 10) : undefined);
+/** Ngày theo giờ Việt Nam của một MỐC THỜI GIAN (timestamptz). ymd() chỉ dùng cho cột @db.Date — dùng cho mốc thời gian
+ *  thì việc làm lúc 00:00–07:00 bị ghi lùi 1 ngày. */
+export const vnYmd = (d: Date | null | undefined) => (d ? new Date(d.getTime() + 7 * 3600_000).toISOString().slice(0, 10) : undefined);
 export const num = (d: Prisma.Decimal | number | null | undefined) => (d === null || d === undefined ? undefined : Number(d));
 
 /**
