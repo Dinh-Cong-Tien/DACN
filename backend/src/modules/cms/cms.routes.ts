@@ -1,4 +1,5 @@
 import { Router } from 'express';
+import { settingBool, settingNum, settingText } from '../../lib/settings';
 import { z } from 'zod';
 import type { Faq, Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
@@ -222,6 +223,18 @@ cmsRouter.post(
 );
 
 // ---------------- Cấu hình công khai ----------------
+
+// GET /cms/config → cấu hình công khai cho giao diện (tên hệ thống, đăng ký, bảo trì, kỳ thi mặc định, chu kỳ tự lưu bài thi)
+cmsRouter.get(
+  '/config',
+  handler(async () => ({
+    siteName: await settingText('site_name', 'OrbiLingo'),
+    allowRegister: await settingBool('allow_register', true),
+    maintenance: await settingBool('maintenance_mode', false),
+    defaultExam: (await settingText('default_exam', 'TOEIC')) === 'VSTEP' ? 'VSTEP' : 'TOEIC',
+    autosaveSeconds: await settingNum('exam.autosave_seconds', 15, 5, 300),
+  }))
+);
 
 // GET /cms/score-table → ScoreRow[] (system_settings 'score.equivalences')
 cmsRouter.get(

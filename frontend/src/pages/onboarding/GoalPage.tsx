@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ArrowRight, Briefcase, GraduationCap, Check } from 'lucide-react';
 import { useDocumentTitle, useLocalStorage } from '@/shared/hooks';
@@ -6,6 +6,7 @@ import { Button, Card } from '@/shared/components/ui';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { cn } from '@/shared/utils';
 import type { ExamType } from '@/shared/types';
+import { useSiteConfig } from '@/shared/api/cms';
 
 export interface OnboardingState {
   examType: ExamType;
@@ -52,6 +53,12 @@ export const GoalPage: React.FC = () => {
   useDocumentTitle('Chọn mục tiêu');
   const navigate = useNavigate();
   const [state, setState] = useLocalStorage<OnboardingState>('orbi-onboarding', DEFAULT_ONBOARDING);
+  // Kỳ thi chọn sẵn theo Cấu hình hệ thống "Kỳ thi mặc định" — chỉ khi học viên chưa chọn gì
+  const { defaultExam } = useSiteConfig();
+  const fresh = useRef(!localStorage.getItem('orbi-onboarding'));
+  useEffect(() => {
+    if (fresh.current && defaultExam !== state.examType) setState({ ...state, examType: defaultExam, targetScore: '' });
+  }, [defaultExam]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <Card hard padding="lg" className="animate-scale-in">

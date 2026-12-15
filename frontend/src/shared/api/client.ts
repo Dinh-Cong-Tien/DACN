@@ -1,5 +1,6 @@
 import axios, { AxiosError, type AxiosRequestConfig } from 'axios';
 import type { AppUser } from '@/shared/types';
+import { toast } from '@/shared/stores/uiStore';
 
 /**
  * HTTP client gọi backend `/api/v1` (Vite proxy → Express cổng 5000).
@@ -72,6 +73,7 @@ http.interceptors.request.use((cfg) => {
 });
 
 let refreshing: Promise<string | null> | null = null;
+let lastPlanToast = 0;
 /** Các route xác thực không tự làm mới phiên khi gặp 401 (sai mật khẩu, refresh hỏng…) */
 const NO_REFRESH = /^\/auth\/(login|register|refresh|logout)/;
 
@@ -109,6 +111,15 @@ http.interceptors.response.use(
     if (err.response?.status === 403 && body?.code === 'PASSWORD_CHANGE_REQUIRED' && !window.location.pathname.startsWith('/auth/reset-password')) {
       // trang đặt mật khẩu không nằm sau GuestGuard/RoleGuard → tải lại tới đây là dừng, không nhảy qua lại
       window.location.assign('/auth/reset-password');
+    }
+    if (err.response?.status === 503 && body?.code === 'MAINTENANCE' && Date.now() - lastPlanToast > 5000) {
+      lastPlanToast = Date.now();
+      toast.warning('Hệ thống đang bảo trì', body.message);
+    }
+    // Hết lượt theo gói: báo ngay (kể cả nơi gọi tự nuốt lỗi như tra từ) — gộp các lỗi liên tiếp trong 5 giây
+    if (err.response?.status === 403 && body?.code === 'PLAN_LIMIT' && Date.now() - lastPlanToast > 5000) {
+      lastPlanToast = Date.now();
+      toast.warning('Đã hết lượt của gói Miễn phí', `${body.message} Xem các gói tại trang Bảng giá.`);
     }
     const message = body?.message ?? (err.code === 'ERR_NETWORK' ? 'Không kết nối được máy chủ. Hãy kiểm tra backend đã chạy chưa.' : err.message);
     return Promise.reject(new ApiError(err.response?.status ?? 0, body?.code ?? 'NETWORK', message, body?.details));

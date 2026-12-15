@@ -93,12 +93,16 @@ export const AdminBroadcastsPage: React.FC = () => {
               <div>
                 <span className="mb-1.5 block text-[13px] font-medium text-slate-700">Kênh</span>
                 <div className="flex flex-wrap gap-2">
-                  {([['IN_APP', 'Chuông thông báo', Bell], ['EMAIL', 'Email', Mail]] as const).map(([c, l, Icon]) => (
-                    <label key={c} className={cn('inline-flex cursor-pointer items-center gap-2 rounded-xl border px-3 py-2 text-[13px]', channels.includes(c) ? 'border-indigo-500 bg-indigo-500/[0.06] text-indigo-800' : 'border-slate-200 text-slate-700')}>
-                      <input type="checkbox" className="sr-only" checked={channels.includes(c)} onChange={() => toggle(c)} />
-                      <Icon className="h-4 w-4" /> {l}
-                    </label>
-                  ))}
+                  {([['IN_APP', 'Chuông thông báo', Bell], ['EMAIL', 'Email (chưa có dịch vụ gửi)', Mail]] as const).map(([c, l, Icon]) => {
+                    // Email chưa gửi được → khoá lựa chọn, không để admin tưởng đã gửi email
+                    const off = c === 'EMAIL';
+                    return (
+                      <label key={c} title={off ? 'Hệ thống chưa kết nối dịch vụ gửi email' : undefined} className={cn('inline-flex items-center gap-2 rounded-xl border px-3 py-2 text-[13px]', off ? 'cursor-not-allowed border-slate-200 text-slate-400' : 'cursor-pointer', !off && (channels.includes(c) ? 'border-indigo-500 bg-indigo-500/[0.06] text-indigo-800' : 'border-slate-200 text-slate-700'))}>
+                        <input type="checkbox" className="sr-only" checked={!off && channels.includes(c)} disabled={off} onChange={() => toggle(c)} />
+                        <Icon className="h-4 w-4" /> {l}
+                      </label>
+                    );
+                  })}
                 </div>
               </div>
               <div>
@@ -141,7 +145,6 @@ export const AdminBroadcastsPage: React.FC = () => {
               </div>
             </div>
           </div>
-          {channels.includes('EMAIL') && <p className="mt-3 text-[12px] text-slate-500">Email gửi từ thongbao@orbilingo.vn với cùng tiêu đề và nội dung.</p>}
         </Panel>
       </div>
 

@@ -10,7 +10,7 @@ import { useAttempts, usePartsInfo, useTest } from '@/shared/api/learner';
 import { cn, examSetupQuery, formatDate, formatDuration, formatNumber } from '@/shared/utils';
 import type { ExamSetup, MockTestSummary, TestPartInfo } from '@/shared/types';
 import { ActionButton } from '@/pages/marketing/shared/PageKit';
-import { VipBadge, VipNotice } from '@/shared/components/vip/VipBadge';
+import { VipBadge, VipNotice, useVipFor } from '@/shared/components/vip/VipBadge';
 import { openUpgrade } from '@/shared/stores/uiStore';
 
 /** Phần không làm trong phòng thi — hiện mọi phần (cả VSTEP Viết / Nói) đều làm trong phòng thi */
@@ -46,6 +46,7 @@ export const StudentMockTestDetailPage: React.FC = () => {
 const TestDetail: React.FC<{ test: MockTestSummary }> = ({ test }) => {
   const navigate = useNavigate();
   const user = useAuthStore((s) => s.user);
+  const vipFor = useVipFor();
   useDocumentTitle(test.title);
 
   const { data: info = [] } = usePartsInfo(test.examType);
@@ -64,7 +65,7 @@ const TestDetail: React.FC<{ test: MockTestSummary }> = ({ test }) => {
   const selectable = parts.filter((p) => !OUTSIDE_EXAM[p.id]);
   const { data: history } = useAttempts({ testId: test.slug ?? test.id });
   const attempts = history?.items ?? [];
-  const locked = !test.isFree && user?.plan === 'FREE';
+  const locked = !test.isFree && !vipFor(test.examType);
 
   // Mặc định chọn đủ Part làm được trong phòng thi
   const [picked, setPicked] = useState<string[]>([]);

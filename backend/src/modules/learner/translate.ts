@@ -8,6 +8,7 @@ import { z } from 'zod';
 import { prisma } from '../../lib/prisma';
 import { handler, me, parse } from '../../core/http';
 import { limits, rateLimit } from '../../middleware/rate-limit';
+import { useDictionary } from '../../core/entitlements';
 
 export const translateRouter = Router();
 
@@ -79,6 +80,8 @@ translateRouter.get(
     const { q } = parse(z.object({ q: z.string().trim().min(1).max(320) }), req.query);
     const text = q.replace(/[’]/g, "'").replace(/\s+/g, ' ').trim();
     const key = text.toLowerCase();
+    // giới hạn tra từ theo gói (Miễn phí: 50 từ / ngày) — tính trước cả khi có sẵn trong cache
+    await useDictionary(me(req).id, key);
     const hit = cache.get(key);
     if (hit) return hit;
     // câu dài (dịch câu ví dụ trong đề) → dịch máy luôn

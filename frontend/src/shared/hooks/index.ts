@@ -155,10 +155,18 @@ export function useGate() {
   return (appPath: string, fallback = '/auth/login') => (isAuth ? appPath : `${fallback}?next=${encodeURIComponent(appPath)}`);
 }
 
+/** Tên hệ thống trên tab (Cấu hình hệ thống "Tên hệ thống") — cập nhật khi tải cấu hình công khai */
+let siteName = 'OrbiLingo';
+export const setSiteName = (n: string) => {
+  if (!n || n === siteName) return;
+  if (document.title.endsWith(siteName)) document.title = document.title.slice(0, -siteName.length) + n;
+  siteName = n;
+};
+
 export function useDocumentTitle(title: string) {
   useEffect(() => {
     const prev = document.title;
-    document.title = `${title} · OrbiLingo`;
+    document.title = `${title} · ${siteName}`;
     return () => {
       document.title = prev;
     };

@@ -10,7 +10,7 @@ import { evaluateAchievements } from './progress';
 import { dueCourseCards } from './course-cards';
 import { assertActiveMember, assertWorkable, toAssignmentScale } from './assignment-rules';
 import { lockedQuestionIds } from '../catalog/tests';
-import { planOf } from '../../core/dto';
+import { assertSrsRoom, assertWithin, srsWordRoom, vipExams } from '../../core/entitlements';
 
 export const studyRouter = Router();
 
@@ -84,7 +84,7 @@ studyRouter.post(
         AND NOT EXISTS (SELECT 1 FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id
                         WHERE e.user_id = ${userId}::uuid AND a.question_id = q.id AND a.answered_at > now() - interval '14 days')
       ORDER BY abs(q.irt_b::float8 - ${bMean}) LIMIT ${b.count * 4}`;
-    const locked = await lockedQuestionIds(pool.map((p) => p.id), (await planOf(userId)) === 'VIP', userId);
+    const locked = await lockedQuestionIds(pool.map((p) => p.id), await vipExams(userId), userId);
     const free = pool.filter((p) => !locked.has(p.id));
     for (let i = free.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -112,7 +112,7 @@ studyRouter.post(
       FROM questions q
       WHERE q.status = 'PUBLISHED' AND q.deleted_at IS NULL AND q.type::text NOT IN ('ESSAY', 'SPEAKING_RESPONSE') AND ${topic.tagId}::uuid = ANY(q.tag_ids)
       ORDER BY random() LIMIT ${count * 6}`;
-    const locked = await lockedQuestionIds(pool.map((p) => p.id), (await planOf(userId)) === 'VIP', userId);
+    const locked = await lockedQuestionIds(pool.map((p) => p.id), await vipExams(userId), userId);
     const free = pool.filter((p) => !locked.has(p.id)).sort((a, b) => Number(a.recent) - Number(b.recent));
     const questionIds = free.slice(0, count).map((p) => p.id);
     if (!questionIds.length) throw badRequest('Chủ điểm này chưa có câu luyện', 'NO_QUESTIONS');
@@ -275,8 +275,21 @@ studyRouter.post(
       ids = [...ids, ...(await prisma.word.findMany({ where: { topicId: topic.id }, select: { id: true } })).map((w) => w.id)];
     }
     if (!ids.length) throw badRequest('Chưa chọn từ');
-    const r = await prisma.srsCard.createMany({ data: [...new Set(ids)].map((wordId) => ({ userId, wordId })), skipDuplicates: true });
-    return { added: r.count };
+    let fresh = [...new Set(ids)];
+    // giới hạn thẻ từ theo gói: chỉ thêm tới số còn trống (từ đã có thẻ không tính)
+    const room = await srsWordRoom(userId);
+    let limited = false;
+    if (room.room !== null) {
+      const has = new Set((await prisma.srsCard.findMany({ where: { userId, wordId: { in: fresh } }, select: { wordId: true } })).map((c) => c.wordId));
+      fresh = fresh.filter((id) => !has.has(id));
+      if (fresh.length > room.room) {
+        if (!room.room) assertWithin({ limit: room.limit }, room.used, 'từ trong sổ ôn tập (SRS)');
+        fresh = fresh.slice(0, room.room);
+        limited = true;
+      }
+    }
+    const r = await prisma.srsCard.createMany({ data: fresh.map((wordId) => ({ userId, wordId })), skipDuplicates: true });
+    return { added: r.count, limited, limit: room.limit };
   })
 );
 
@@ -295,6 +308,8 @@ studyRouter.post(
     // từ điển chung trước, rồi từ riêng của chính học viên; từ mới tạo thuộc riêng người tạo (không lẫn vào từ điển chung)
     const find = (createdById: string | null) => prisma.word.findFirst({ where: { headword: { equals: body.word, mode: 'insensitive' }, createdById }, orderBy: { topicId: 'asc' } });
     const existing = (await find(null)) ?? (await find(userId));
+    // kiểm tra giới hạn TRƯỚC khi tạo từ mới (không để lại từ mồ côi khi bị chặn)
+    await assertSrsRoom(userId, existing?.id ?? null);
     const word =
       existing ??
       (await prisma.word.create({ data: { headword: body.word, pos: body.pos || 'word', meaningVi: body.meaning, exampleEn: body.example || null, topicId: null, createdById: userId } }));
@@ -370,7 +385,10 @@ studyRouter.post(
         ? await prisma.srsCard.findUnique({ where: { userId_wordId: { userId, wordId: body.wordId } } })
         : await prisma.srsCard.findUnique({ where: { userId_mistakeId: { userId, mistakeId: body.mistakeId! } } });
     // Ôn từ chưa có thẻ (học flashcard lần đầu) → tạo thẻ
-    if (!card && body.wordId) card = await prisma.srsCard.create({ data: { userId, wordId: body.wordId } });
+    if (!card && body.wordId) {
+      await assertSrsRoom(userId, body.wordId);
+      card = await prisma.srsCard.create({ data: { userId, wordId: body.wordId } });
+    }
     if (!card) throw notFound('Thẻ ôn tập');
     if (card.userId !== userId) throw forbidden();
     // Thẻ lỗi sai: mỗi lần trả lời là một lần LÀM LẠI (luật tự gỡ có giãn cách riêng) — tính cả khi ôn trước hạn (luyện lỗi sai)

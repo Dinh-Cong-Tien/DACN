@@ -417,6 +417,7 @@ model User {
   @@index([role])
   @@index([lastActiveAt])
   @@map("users")
+  dictionaryLookups DictionaryLookup[] @relation("DictionaryLookup_user")
 }
 
 model UserToken {
@@ -526,6 +527,7 @@ model UserAbility {
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
 
+  @@unique([userId, tagId])
   @@index([userId, mastery])
   @@map("user_abilities")
 }
@@ -1903,4 +1905,16 @@ model Mindmap {
 
   @@index([status, orderIndex])
   @@map("mindmaps")
+}
+
+/// Lượt tra từ theo ngày (giờ VN) — giới hạn DICTIONARY của gói; mỗi từ khác nhau tính 1 lượt
+model DictionaryLookup {
+  userId String @db.Uuid @map("user_id")
+  user User @relation("DictionaryLookup_user", fields: [userId], references: [id], onDelete: Cascade)
+  day DateTime @db.Date
+  terms String[] @default([])
+  updatedAt DateTime @default(now()) @db.Timestamptz(6) @map("updated_at")
+
+  @@id([userId, day])
+  @@map("dictionary_lookups")
 }

@@ -7,6 +7,7 @@ import { toast } from '@/shared/stores/uiStore';
 import { useDocumentTitle } from '@/shared/hooks';
 import { cn } from '@/shared/utils';
 import { AuthHeading, TextField, SubmitButton, OrDivider, SocialButtons, textLink } from './shared/AuthKit';
+import { useSiteConfig } from '@/shared/api/cms';
 
 /** Độ mạnh mật khẩu 0–4: đủ 8 ký tự, chữ hoa, chữ số, ký tự đặc biệt */
 function strength(pw: string) {
@@ -22,6 +23,7 @@ export const RegisterPage: React.FC = () => {
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [loading, setLoading] = useState(false);
   const st = useMemo(() => strength(form.password), [form.password]);
+  const { allowRegister } = useSiteConfig();
   const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement>) => setForm((f) => ({ ...f, [k]: e.target.value }));
 
   const submit = (e: React.FormEvent) => {
@@ -46,6 +48,19 @@ export const RegisterPage: React.FC = () => {
       })
       .finally(() => setLoading(false));
   };
+
+  if (!allowRegister)
+    return (
+      <>
+        <AuthHeading title="Tạm dừng đăng ký" sub="Hệ thống đang tạm ngừng nhận tài khoản mới. Vui lòng quay lại sau." />
+        <p className="text-center text-sm text-slate-600">
+          Đã có tài khoản?{' '}
+          <Link to="/auth/login" className={textLink}>
+            Đăng nhập
+          </Link>
+        </p>
+      </>
+    );
 
   return (
     <>

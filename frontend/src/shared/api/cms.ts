@@ -3,6 +3,16 @@
  * bảng quy đổi điểm, số liệu trang chủ, chat hỗ trợ. Backend: /api/v1/cms.
  */
 import { useQuery } from '@tanstack/react-query';
+
+/** Cấu hình công khai do admin chỉnh ở trang Cấu hình hệ thống (GET /cms/config) */
+export interface SiteConfig {
+  siteName: string;
+  allowRegister: boolean;
+  maintenance: boolean;
+  defaultExam: 'TOEIC' | 'VSTEP';
+  autosaveSeconds: number;
+}
+export const SITE_CONFIG_DEFAULT: SiteConfig = { siteName: 'OrbiLingo', allowRegister: true, maintenance: false, defaultExam: 'TOEIC', autosaveSeconds: 15 };
 import type { BlogPost, ChatLink, ExamType, FaqItem, LeaderboardEntry, PricingPlan, ResourceDoc, ScoreRow, SupportReply, Testimonial } from '@/shared/types';
 import { api } from './client';
 
@@ -97,3 +107,6 @@ export const limitText = (e: Entitlement | undefined, unit: string) => {
   const per = e.period === 'DAY' ? ' / ngày' : e.period === 'WEEK' ? ' / tuần' : e.period === 'MONTH' ? ' / tháng' : '';
   return `${e.limit} ${unit}${per}`;
 };
+
+export const useSiteConfig = () =>
+  useQuery({ queryKey: ['cms', 'config'] as const, queryFn: () => api.get<SiteConfig>('/cms/config'), staleTime: 60_000, placeholderData: SITE_CONFIG_DEFAULT }).data ?? SITE_CONFIG_DEFAULT;

@@ -5,8 +5,13 @@ import { useAuthStore } from '@/shared/stores/authStore';
 import { openUpgrade, type UpgradeRequest } from '@/shared/stores/uiStore';
 import './vip.css';
 
-/** Tài khoản đang dùng gói VIP? (khách / gói Free → false) */
+/** Có quyền đề VIP: truyền `exam` để xét đúng kỳ thi của gói (VIP TOEIC không mở đề VIP VSTEP) */
 export const useIsVip = () => useAuthStore((s) => s.user?.plan === 'VIP');
+export const useVipFor = () => {
+  const plan = useAuthStore((s) => s.user?.plan);
+  const exams = useAuthStore((s) => s.user?.vipExams);
+  return (exam?: string) => (exams ? (exam ? exams.includes(exam as never) : exams.length > 0) : plan === 'VIP');
+};
 
 /** Nhãn VIP thống nhất toàn site; `locked` = người xem chưa có VIP (hiện ổ khoá thay vương miện) */
 export const VipBadge: React.FC<{ locked?: boolean; className?: string; label?: string }> = ({ locked, className, label = 'VIP' }) => (
@@ -21,8 +26,8 @@ export const VipBadge: React.FC<{ locked?: boolean; className?: string; label?: 
  * Người đã có VIP → không hiện.
  */
 export const VipNotice: React.FC<{ request: UpgradeRequest; title: string; perks?: string[]; className?: string }> = ({ request, title, perks, className }) => {
-  const isVip = useIsVip();
-  if (isVip) return null;
+  const vipFor = useVipFor();
+  if (vipFor(request.exam)) return null;
   return (
     <div className={cn('vip-notice', className)}>
       <span className="vip-notice__icon">

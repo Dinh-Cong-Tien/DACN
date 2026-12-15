@@ -32,3 +32,16 @@ describe('IRT / EAP', () => {
     expect([1, 2, 3]).toContain(got[0].b);
   });
 });
+
+describe('Điểm dự đoán từ θ khi luyện thích ứng (~70% đúng)', () => {
+  // bộ chọn câu cho câu có b ≈ θ − 0,85 → ai cũng đúng ~70%; % thô không phân biệt được trình độ
+  const sim = (theta: number) =>
+    Array.from({ length: 100 }, (_, i) => ({ b: theta - 0.847 + ((i % 5) - 2) * 0.1, correct: i % 10 < 7 }));
+  it('% thô như nhau nhưng θ phân biệt người yếu / khá', () => {
+    const weak = expectedPct(eap(sim(-1)).theta);
+    const strong = expectedPct(eap(sim(1.5)).theta);
+    expect(strong - weak).toBeGreaterThan(0.35);
+    expect(weak).toBeLessThan(0.4);
+    expect(strong).toBeGreaterThan(0.7);
+  });
+});

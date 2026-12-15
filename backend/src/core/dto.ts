@@ -3,6 +3,7 @@
  * Mapper dùng ở nhiều module đặt ở đây; mapper riêng của module đặt trong module đó.
  */
 import type { Prisma, User } from '@prisma/client';
+import { vipExams } from './entitlements';
 import { prisma } from '../lib/prisma';
 import { streakOf } from '../modules/learner/motivation';
 
@@ -39,6 +40,8 @@ export async function toAppUser(u: User) {
     avatarUrl: u.avatarUrl,
     status: u.status,
     plan: await planOf(u.id),
+    /** Kỳ thi được mở đề VIP (gói VIP theo kỳ thi) */
+    vipExams: await vipExams(u.id),
     target: goal
       ? { examType: goal.examType, score: goal.targetScore ? String(goal.targetScore) : (goal.targetLevel ?? ''), examDate: ymd(goal.targetDate) }
       : undefined,

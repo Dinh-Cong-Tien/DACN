@@ -42,8 +42,9 @@ async function priorOf(userId: string, exam: 'TOEIC' | 'VSTEP'): Promise<Practic
   return score === null ? { theta: 0, source: 'NONE', score: null } : { theta: priorThetaFromScore(exam, score), source: 'GOAL', score };
 }
 
-export async function selectPracticeQuestions(o: { userId: string; vip: boolean; parts: ExamPart[]; perPart: number; examType?: ExamType; now?: Date }): Promise<PracticeSelection> {
+export async function selectPracticeQuestions(o: { userId: string; vip: boolean | ExamType[]; parts: ExamPart[]; perPart: number; examType?: ExamType; now?: Date }): Promise<PracticeSelection> {
   const now = o.now ?? new Date();
+  const vipOpen: string[] = o.vip === true ? ['TOEIC', 'VSTEP'] : o.vip === false ? [] : o.vip;
   const exam = (o.examType ?? (o.parts[0]?.startsWith('VSTEP') ? 'VSTEP' : 'TOEIC')) as 'TOEIC' | 'VSTEP';
   const partsTxt = o.parts.map(String);
   const gapFrom = new Date(now.getTime() - MISTAKE_RETRY_GAP_MS);
@@ -58,9 +59,9 @@ export async function selectPracticeQuestions(o: { userId: string; vip: boolean;
         AND q.skill::text IN ('LISTENING', 'READING') AND q.type::text NOT IN ('ESSAY', 'SPEAKING_RESPONSE')
         AND (${o.examType ?? null}::text IS NULL OR q.exam_type::text = ${o.examType ?? null}::text)
         AND (q.passage_id IS NULL OR (p.id IS NOT NULL AND p.deleted_at IS NULL AND COALESCE(p.content_md, '') NOT LIKE ${VI_ONLY_PREFIX + '%'}))
-        AND (${o.vip} OR NOT EXISTS (
+        AND NOT EXISTS (
               SELECT 1 FROM mock_test_questions m JOIN mock_tests t ON t.id = m.test_id
-              WHERE m.question_id = q.id GROUP BY m.question_id HAVING bool_and(NOT t.is_free)))
+              WHERE m.question_id = q.id GROUP BY m.question_id HAVING bool_and(NOT t.is_free AND NOT (t.exam_type::text = ANY(${vipOpen}::text[]))))
         AND NOT EXISTS (
               SELECT 1 FROM exam_attempts a, jsonb_array_elements(a.question_order) e
               WHERE a.user_id = ${o.userId}::uuid AND a.status = 'IN_PROGRESS' AND a.mode NOT IN ('PART_SESSION', 'DICTATION')

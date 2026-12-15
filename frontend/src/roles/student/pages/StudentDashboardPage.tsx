@@ -11,7 +11,7 @@ import { MISTAKE_CAUSE_LABEL } from '@/shared/constants/student';
 import { useAchievements, useAttempts, useLeaderboard, usePath, useProgress, useReviewDue, useTests, useToday } from '@/shared/api/learner';
 import { GoalPaceCard, TodayPlanCard } from '@/roles/student/components/TodayPlan';
 import { cn, daysUntil, formatNumber } from '@/shared/utils';
-import { VipBadge } from '@/shared/components/vip/VipBadge';
+import { VipBadge, useVipFor } from '@/shared/components/vip/VipBadge';
 import { appLocale } from '@/shared/i18n';
 
 const greeting = () => {
@@ -25,6 +25,7 @@ const greeting = () => {
 export const StudentDashboardPage: React.FC = () => {
   useDocumentTitle('Tổng quan');
   const user = useAuthStore((s) => s.user);
+  const vipFor = useVipFor();
   const now = Date.now();
   const dueQ = useReviewDue();
   const pathQ = usePath();
@@ -221,7 +222,7 @@ export const StudentDashboardPage: React.FC = () => {
                   <Badge tone="slate" solid size="xs">
                     {t.examType}
                   </Badge>
-                  {!t.isFree && <VipBadge locked={user?.plan !== 'VIP'} />}
+                  {!t.isFree && <VipBadge locked={!vipFor(t.examType)} />}
                 </div>
               </div>
               <div className="p-5">

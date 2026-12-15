@@ -4,6 +4,7 @@
  * backend tự hỏi lại Google/Facebook để xác minh token đúng là cấp cho ứng dụng của mình
  * (chống dùng token của ứng dụng khác) và lấy hồ sơ (id, email, tên, ảnh).
  */
+import { settingBool } from '../../lib/settings';
 import { prisma } from '../../lib/prisma';
 import { env } from '../../config/env';
 import { badRequest, forbidden, unauthorized } from '../../core/http';
@@ -107,6 +108,7 @@ export async function upsertOAuthUser(p: OAuthProfile): Promise<{ userId: string
     return { userId: byEmail.id, isNew: false };
   }
 
+  if (!(await settingBool('allow_register', true))) throw forbidden('Hệ thống đang tạm dừng đăng ký tài khoản mới.');
   const user = await prisma.user.create({
     data: { email: p.email, fullName: p.fullName.slice(0, 120), avatarUrl: p.avatarUrl, [idField]: p.providerId, role: 'STUDENT', status: 'ACTIVE', emailVerifiedAt: new Date() },
   });

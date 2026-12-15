@@ -8,7 +8,6 @@ import { Prisma } from '@prisma/client';
 import type { AttemptMode, ExamPart, ExamType, MistakeCause, Question } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { badRequest, conflict, forbidden, handler, me, notFound, pageQuery, paged, parse } from '../../core/http';
-import { planOf } from '../../core/dto';
 import { selectPracticeQuestions, type PracticeSelection } from './practice-select';
 import {
   PART_NAME,
@@ -39,6 +38,9 @@ import { refreshPathMeta } from './path-sync';
 import { assertActiveMember, assertWorkable, dueOf, syncAssignmentScore } from './assignment-rules';
 import { aiDraftFor } from './ai-grading';
 import { geminiEnabled } from '../../lib/gemini';
+import { recordTagResults, type TagResult } from './tag-mastery';
+import { assertWithin, entitlementOf, vipExams } from '../../core/entitlements';
+import { settingNum } from '../../lib/settings';
 
 export const attemptsRouter = Router();
 
@@ -365,7 +367,7 @@ attemptsRouter.post(
     const test = body.testId ? await findTest(body.testId) : null;
     if (test && test.status !== 'PUBLISHED') throw forbidden('Đề thi chưa được phát hành');
     // Luồng #3: kiểm tra quyền đề VIP theo gói
-    if (test && !test.isFree && (await planOf(user.id)) !== 'VIP') throw forbidden('Đề này dành cho gói VIP');
+    if (test && !test.isFree && !(await vipExams(user.id)).includes(test.examType)) throw forbidden(`Đề này dành cho gói VIP ${test.examType}`);
 
     // Bài giao: đúng đề được giao, còn trong lớp, đã mở / chưa đóng / chưa quá hạn, chưa nộp; cấu hình theo bài giao (không theo URL)
     if (body.assignmentId) {
@@ -404,6 +406,20 @@ attemptsRouter.post(
       }
     }
 
+    // Giới hạn đề thi thử theo gói: đếm số ĐỀ khác nhau đã làm full (tự luyện) trong 7 ngày — làm lại cùng đề không tốn thêm lượt; bài giao không tính
+    if (test && body.mode === 'FULL' && !body.assignmentId && !body.lessonId) {
+      const ent = await entitlementOf(user.id, 'MOCK_TEST', test.examType);
+      if (ent.limit !== null) {
+        const since = new Date(Date.now() - 7 * 86400_000);
+        const used = await prisma.examAttempt.findMany({
+          where: { userId: user.id, mode: 'FULL', purpose: 'SELF', startedAt: { gte: since }, testId: { not: null } },
+          distinct: ['testId'],
+          select: { testId: true },
+        });
+        if (!used.some((u) => u.testId === test.id)) assertWithin(ent, used.length, 'đề thi thử');
+      }
+    }
+
     let questionIds: string[];
     let parts: ExamPart[];
     let selection: PracticeSelection | null = null;
@@ -419,7 +435,7 @@ attemptsRouter.post(
       const qs = await prisma.question.findMany({ where: { id: { in: body.questionIds }, status: 'PUBLISHED', deletedAt: null }, select: { id: true, part: true } });
       if (qs.length !== new Set(body.questionIds).size) throw badRequest('Có câu hỏi không tồn tại hoặc chưa xuất bản');
       // Phiên luyện (PART_SESSION) trả kèm đáp án → không cho tạo từ câu của đề mình đang thi dở / câu chỉ thuộc đề VIP khi chưa có gói
-      const locked = await lockedQuestionIds(body.questionIds, (await planOf(user.id)) === 'VIP', user.id);
+      const locked = await lockedQuestionIds(body.questionIds, await vipExams(user.id), user.id);
       if (locked.size) throw forbidden('Có câu hỏi đang nằm trong bài thi bạn chưa nộp hoặc thuộc đề VIP');
       questionIds = body.questionIds.filter((id, i, a) => a.indexOf(id) === i);
       parts = [...new Set(qs.map((q) => q.part))];
@@ -428,7 +444,7 @@ attemptsRouter.post(
       parts = body.parts.flatMap(feToParts);
       const perPart = body.questionCount ?? 10;
       // chọn theo năng lực + câu chưa làm + câu sai đến hạn ôn (practice-picker.ts), thay cho chọn ngẫu nhiên
-      selection = await selectPracticeQuestions({ userId: user.id, vip: (await planOf(user.id)) === 'VIP', parts, perPart, examType: body.examType });
+      selection = await selectPracticeQuestions({ userId: user.id, vip: await vipExams(user.id), parts, perPart, examType: body.examType });
       questionIds = selection.ids;
       if (!questionIds.length) throw badRequest('Chưa có câu hỏi cho phần này');
     }
@@ -591,6 +607,7 @@ export async function finalizeAttempt(at: OpenAttempt, userId: string, body: Sub
   const test = at.testId ? await prisma.mockTest.findUnique({ where: { id: at.testId } }) : null;
   // Quá giờ → bỏ đáp án gửi kèm (chỉ chấm các câu đã tự lưu trong giờ); strict → bỏ câu của chặng đã khoá
   const g = await guardAnswers({ ...at, test }, body.answers, body.examState);
+  const xpPerQuestion = await settingNum('effort_points_per_question', 2, 0, 50);
 
   const xpGained = await prisma.$transaction(
     async (tx) => {
@@ -615,6 +632,7 @@ export async function finalizeAttempt(at: OpenAttempt, userId: string, body: Sub
       let pendingManual = false;
       const wrong: { q: Question; selected: string; timeMs: number }[] = [];
       const graded: { id: string; ok: boolean; snap: string }[] = [];
+      const tagResults: TagResult[] = [];
       for (const o of order) {
         const q = qmap.get(o.questionId);
         if (!q) continue;
@@ -636,6 +654,8 @@ export async function finalizeAttempt(at: OpenAttempt, userId: string, body: Sub
         } else if (sel) wrong.push({ q, selected: sel, timeMs: a?.timeSpentMs ?? 0 });
         partAgg.set(q.part, agg);
         graded.push({ id: q.id, ok, snap: JSON.stringify(q.correctAnswer ?? null) });
+        // câu bỏ trống không phản ánh độ thành thạo chủ điểm
+        if (sel && q.tagIds.length) tagResults.push({ tagIds: q.tagIds, examType: q.examType, skill: q.skill, ok });
       }
       // một câu UPDATE cho mọi câu trắc nghiệm (trước: 1 truy vấn / câu — đề TOEIC full 200 câu)
       if (graded.length)
@@ -643,6 +663,7 @@ export async function finalizeAttempt(at: OpenAttempt, userId: string, body: Sub
           UPDATE attempt_answers a SET is_correct = v.ok, score = CASE WHEN v.ok THEN 1 ELSE 0 END, correct_snapshot = v.snap::jsonb
           FROM unnest(${graded.map((g) => g.id)}::uuid[], ${graded.map((g) => g.ok)}::boolean[], ${graded.map((g) => g.snap)}::text[]) AS v(qid, ok, snap)
           WHERE a.attempt_id = ${at.id}::uuid AND a.question_id = v.qid`;
+      await recordTagResults(at.userId, tagResults, tx, opts.studiedAt ?? new Date());
 
       // Quy đổi điểm
       const examType: ExamType = test?.examType ?? qs[0]?.examType ?? 'TOEIC';
@@ -714,8 +735,8 @@ export async function finalizeAttempt(at: OpenAttempt, userId: string, body: Sub
         now
       );
 
-      // XP: 10 điểm hoàn thành + 2 điểm mỗi câu đúng
-      const xp = 10 + correct * 2;
+      // XP: 10 điểm hoàn thành + N điểm mỗi câu đúng (Cấu hình hệ thống "Điểm nỗ lực / câu hỏi", mặc định 2)
+      const xp = 10 + correct * xpPerQuestion;
       const answered = existing.filter((a) => a.selected || a.textAnswer || a.audioUrl).length;
       const { xpGranted } = await recordActivity(tx, user.id, { minutes: Math.max(1, Math.round(timeSpentSec / 60)), questions: answered, xp, source: at.mode === 'FULL' ? 'EXAM' : 'PRACTICE' }, opts.studiedAt);
 

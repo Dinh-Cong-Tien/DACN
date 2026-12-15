@@ -8,13 +8,13 @@ import { Img } from '@/shared/components/media/Img';
 import { useAttempts, useTests } from '@/shared/api/learner';
 import type { AttemptSummary } from '@/shared/types';
 import { cn, formatDate, formatDuration, formatNumber } from '@/shared/utils';
-import { VipBadge, useIsVip } from '@/shared/components/vip/VipBadge';
+import { VipBadge, useVipFor } from '@/shared/components/vip/VipBadge';
 import { ShowMore, VstepTestFilterBar, schoolName, schoolOfTest, skillOfTest, useVstepTestFilter } from '@/shared/components/exam/VstepTestFilter';
 
 type Filter = 'ALL' | 'FULL' | 'MINI' | 'FREE';
 
 export const StudentMockTestsPage: React.FC = () => {
-  const isVip = useIsVip();
+  const vipFor = useVipFor();
   const navigate = useNavigate();
   // kỳ thi chọn từ menu TOEIC / VSTEP → trang chỉ hiện đề và lịch sử của kỳ thi đó
   const [tab] = useParamState('exam', ['TOEIC', 'VSTEP'], 'TOEIC');
@@ -114,7 +114,7 @@ export const StudentMockTestsPage: React.FC = () => {
                     </Badge>
                   ))}
                 </div>
-                {!t.isFree && <VipBadge locked={!isVip} className="absolute top-3 right-3 shadow-sm" />}
+                {!t.isFree && <VipBadge locked={!vipFor(t.examType)} className="absolute top-3 right-3 shadow-sm" />}
               </div>
               <div className="p-4 flex flex-col flex-1">
                 <p className="font-display font-extrabold text-slate-900 leading-snug group-hover:text-indigo-700 transition">{t.title}</p>
@@ -130,8 +130,8 @@ export const StudentMockTestsPage: React.FC = () => {
                     <Users className="w-3.5 h-3.5" /> {formatNumber(t.attempts)}
                   </span>
                 </div>
-                <Button size="sm" variant={t.isFree || isVip ? 'primary' : 'outline'} fullWidth className="mt-3" leftIcon={!t.isFree && !isVip ? <Lock className="w-3.5 h-3.5" /> : undefined} rightIcon={<ArrowRight className="w-4 h-4" />}>
-                  {t.isFree || isVip ? 'Xem chi tiết' : 'Xem đề VIP'}
+                <Button size="sm" variant={t.isFree || vipFor(t.examType) ? 'primary' : 'outline'} fullWidth className="mt-3" leftIcon={!t.isFree && !vipFor(t.examType) ? <Lock className="w-3.5 h-3.5" /> : undefined} rightIcon={<ArrowRight className="w-4 h-4" />}>
+                  {t.isFree || vipFor(t.examType) ? 'Xem chi tiết' : 'Xem đề VIP'}
                 </Button>
               </div>
             </Card>

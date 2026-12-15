@@ -26,6 +26,8 @@ export interface AppUser {
   /** Bộ môn của giáo viên / trưởng bộ môn */
   departmentId?: string | null;
   plan: PlanType;
+  /** Kỳ thi được mở đề VIP (gói VIP theo kỳ thi); thiếu = theo `plan` */
+  vipExams?: ExamType[];
   target?: { examType: ExamType; score: string; examDate?: string };
   streak: number;
   effortPoints: number;

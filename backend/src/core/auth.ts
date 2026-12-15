@@ -1,4 +1,5 @@
 import crypto from 'node:crypto';
+import { settingBool, settingNum } from '../lib/settings';
 import jwt from 'jsonwebtoken';
 import type { NextFunction, Request, Response } from 'express';
 import type { UserRole } from '@prisma/client';
@@ -24,7 +25,8 @@ export async function issueRefreshToken(userId: string, meta: { familyId?: strin
       familyId: meta.familyId ?? crypto.randomUUID(),
       userAgent: meta.userAgent?.slice(0, 500),
       ipAddress: meta.ip && /^[\d.:a-f]+$/i.test(meta.ip) ? meta.ip : null,
-      expiresAt: new Date(Date.now() + env.REFRESH_TOKEN_DAYS * 86400_000),
+      // Cấu hình hệ thống "Thời hạn phiên đăng nhập" (mặc định theo env)
+      expiresAt: new Date(Date.now() + (await settingNum('session_ttl_days', env.REFRESH_TOKEN_DAYS, 1, 365)) * 86400_000),
     },
   });
   return raw;
@@ -146,3 +148,21 @@ export const allow =
     if (req.user.role !== 'ADMIN' && !roles.includes(req.user.role)) return next(forbidden());
     next();
   };
+
+/**
+ * Chế độ bảo trì (Cấu hình hệ thống "maintenance_mode"): chỉ ADMIN dùng được API; còn lại nhận 503 MAINTENANCE.
+ * Vẫn mở: đăng nhập / làm mới phiên / thông tin tài khoản (để admin vào được và người dùng thấy thông báo)
+ * và nội dung công khai chỉ đọc (GET /cms/* — trang giới thiệu, bảng giá, blog vẫn xem được).
+ */
+const MAINT_OPEN = /^\/v1\/auth\/(login|refresh|logout|me)(\/|$)/;
+export function maintenanceGate(req: Request, res: Response, next: NextFunction) {
+  settingBool('maintenance_mode', false)
+    .then(async (on) => {
+      if (!on || MAINT_OPEN.test(req.path) || (req.method === 'GET' && req.path.startsWith('/v1/cms/'))) return next();
+      const token = readBearer(req);
+      const u = token ? await resolveUser(token).catch(() => null) : null;
+      if (u?.role === 'ADMIN') return next();
+      res.status(503).json({ success: false, error: { code: 'MAINTENANCE', message: 'Hệ thống đang bảo trì, vui lòng quay lại sau ít phút.' } });
+    })
+    .catch(next);
+}

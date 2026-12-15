@@ -3,6 +3,7 @@ import os from 'node:os';
 import { Router, type Request } from 'express';
 import { z } from 'zod';
 import { Prisma, type UserRole } from '@prisma/client';
+import { RETIRED_SETTINGS, invalidateSettings } from '../../lib/settings';
 import { prisma } from '../../lib/prisma';
 import { logger } from '../../lib/logger';
 import { badRequest, handler, me, notFound, pageQuery, paged, parse } from '../../core/http';
@@ -360,7 +361,8 @@ const broadcastBody = z.object({
   title: z.string().trim().min(2).max(200),
   body: z.string().trim().min(2).max(5000),
   audience: z.enum(['ALL', 'STUDENT', 'VIP', 'TEACHER', 'HEAD_TEACHER']),
-  channels: z.array(z.enum(['IN_APP', 'EMAIL'])).min(1),
+  // Email chưa có dịch vụ gửi → bắt buộc có kênh chuông (không cho tạo thông báo "gửi email" mà thực tế không ai nhận)
+  channels: z.array(z.enum(['IN_APP', 'EMAIL'])).min(1).refine((c) => c.includes('IN_APP'), 'Email chưa có dịch vụ gửi — hãy chọn kênh Chuông thông báo'),
   mode: z.enum(['NOW', 'SCHEDULE', 'DRAFT']).default('NOW'),
   scheduledAt: z.coerce.date().optional(),
 });
@@ -410,7 +412,15 @@ const toSetting = (s: Prisma.SystemSettingGetPayload<object>) => ({
   group: s.groupName,
   updatedAt: s.updatedAt.toISOString(),
 });
-opsRouter.get('/settings', handler(async () => (await prisma.systemSetting.findMany({ where: { valueType: { not: 'JSON' } }, orderBy: [{ groupName: 'asc' }, { key: 'asc' }] })).map(toSetting)));
+/** Khoảng hợp lệ của tham số số — chặn giá trị làm hỏng hệ thống (vd phiên 0 ngày, tự lưu 0 giây) */
+const NUM_RANGE: Record<string, [number, number]> = {
+  free_mock_per_week: [0, 100],
+  free_daily_dictionary: [0, 10_000],
+  session_ttl_days: [1, 365],
+  effort_points_per_question: [0, 50],
+  'exam.autosave_seconds': [5, 300],
+};
+opsRouter.get('/settings', handler(async () => (await prisma.systemSetting.findMany({ where: { valueType: { not: 'JSON' }, key: { notIn: RETIRED_SETTINGS } }, orderBy: [{ groupName: 'asc' }, { key: 'asc' }] })).map(toSetting)));
 /** Lưu nhiều tham số một lần: { values: { key: value } } */
 opsRouter.put(
   '/settings',
@@ -423,8 +433,11 @@ opsRouter.put(
       const v = values[r.key];
       const ok = r.valueType === 'TOGGLE' ? typeof v === 'boolean' : r.valueType === 'NUMBER' ? typeof v === 'number' && Number.isFinite(v) : r.valueType === 'SELECT' ? (r.options as string[] | null)?.includes(String(v)) : typeof v === 'string';
       if (!ok) throw badRequest(`Giá trị không hợp lệ cho "${r.label}"`);
+      const range = NUM_RANGE[r.key];
+      if (range && ((v as number) < range[0] || (v as number) > range[1] || !Number.isInteger(v))) throw badRequest(`"${r.label}" phải là số nguyên từ ${range[0]} đến ${range[1]}`);
     }
     await prisma.$transaction(rows.map((r) => prisma.systemSetting.update({ where: { key: r.key }, data: { value: values[r.key], updatedById: me(req).id } })));
+    invalidateSettings();
     await audit(req, 'SETTING_UPDATE', 'system_setting', null, { severity: 'WARN', before: Object.fromEntries(rows.map((r) => [r.key, r.value])), after: { ...values, target: keys.join(', ') } });
     return (await prisma.systemSetting.findMany({ where: { key: { in: keys } } })).map(toSetting);
   })

@@ -1,10 +1,10 @@
 import { Router, type Request } from 'express';
 import { z } from 'zod';
-import type { ExamPart, Prisma } from '@prisma/client';
+import type { ExamPart, ExamType, Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { auth, optionalAuth } from '../../core/auth';
 import { forbidden, handler, notFound, parse } from '../../core/http';
-import { planOf } from '../../core/dto';
+import { vipExams } from '../../core/entitlements';
 import { limits, rateLimit } from '../../middleware/rate-limit';
 import { isUuid } from './courses';
 import { completedAttempts } from './counts';
@@ -13,6 +13,7 @@ import { TOEIC_PARTS_INFO, VSTEP_PARTS_INFO } from './parts-info';
 import { isListeningPart } from '../learner/learner.shared';
 import { scriptOf } from '../learner/listening-script';
 import { VI_ONLY_PREFIX } from '../learner/reading-types';
+import { recordTagResults, type TagResult } from '../learner/tag-mastery';
 
 export const testsRouter = Router();
 
@@ -105,7 +106,7 @@ testsRouter.get(
     const q = parse(z.object({ parts: z.string().optional() }), req.query);
     const t = await findTest(String(req.params.idOrSlug));
     if (!t) throw notFound('Đề thi');
-    if (!t.isFree && (await planOf(req.user!.id)) !== 'VIP') throw forbidden('Đề này dành cho gói VIP');
+    if (!t.isFree && !(await vipExams(req.user!.id)).includes(t.examType)) throw forbidden(`Đề này dành cho gói VIP ${t.examType}`);
     const wanted = q.parts ? q.parts.split(',').flatMap((p) => partsOf(p.trim())) : undefined;
     const links = await prisma.mockTestQuestion.findMany({
       where: { testId: t.id, ...(wanted ? { part: { in: wanted } } : {}) },
@@ -230,8 +231,7 @@ const GUEST_CHECK_MAX = 30;
 
 /** Bỏ câu người hỏi không xem được đáp án (đang trong bài thi của chính họ / chỉ có trong đề VIP) — không phát câu luyện mà không chấm được */
 async function withoutLocked<T extends { id: string }>(req: Request, rows: T[]) {
-  const vip = req.user ? (await planOf(req.user.id)) === 'VIP' : false;
-  const locked = await lockedQuestionIds(rows.map((r) => r.id), vip, req.user?.id);
+  const locked = await lockedQuestionIds(rows.map((r) => r.id), await vipExams(req.user?.id), req.user?.id);
   return locked.size ? rows.filter((r) => !locked.has(r.id)) : rows;
 }
 
@@ -241,8 +241,10 @@ async function withoutLocked<T extends { id: string }>(req: Request, rows: T[]) 
  *    của BẤT KỲ ai (`onlyUserId` bỏ trống); luồng đã đăng nhập (tạo phiên luyện, bookmark) → chỉ lượt của chính người đó. Chỉ tính lượt còn "sống" (bắt đầu trong 12 giờ) — lượt bỏ dở lâu không khoá câu mãi.
  *  - chỉ xuất hiện trong đề VIP (không nằm trong đề miễn phí nào) mà người hỏi không có gói VIP.
  */
-export async function lockedQuestionIds(ids: string[], vip: boolean, onlyUserId?: string) {
+export async function lockedQuestionIds(ids: string[], vip: boolean | ExamType[], onlyUserId?: string) {
   if (!ids.length) return new Set<string>();
+  // true = mở VIP mọi kỳ thi (nhân sự / lời gọi cũ); mảng = các kỳ thi được mở (gói VIP theo kỳ thi)
+  const open: string[] = vip === true ? ['TOEIC', 'VSTEP'] : vip === false ? [] : vip;
   const rows = await prisma.$queryRaw<{ id: string }[]>`
     SELECT DISTINCT (e->>'questionId') AS id
     FROM exam_attempts a, jsonb_array_elements(a.question_order) e
@@ -253,9 +255,9 @@ export async function lockedQuestionIds(ids: string[], vip: boolean, onlyUserId?
     UNION
     SELECT m.question_id::text AS id
     FROM mock_test_questions m JOIN mock_tests t ON t.id = m.test_id
-    WHERE ${!vip} AND m.question_id::text = ANY(${ids}::text[])
+    WHERE m.question_id::text = ANY(${ids}::text[])
     GROUP BY m.question_id
-    HAVING bool_and(NOT t.is_free)`;
+    HAVING bool_and(NOT t.is_free AND NOT (t.exam_type::text = ANY(${open}::text[])))`;
   return new Set(rows.map((r) => r.id));
 }
 
@@ -273,11 +275,12 @@ testsRouter.post(
     if (!req.user && body.answers.length > GUEST_CHECK_MAX) throw forbidden('Đăng nhập để luyện tập nhiều câu hơn');
     const rows = await prisma.question.findMany({ where: { id: { in: body.answers.map((a) => a.questionId) }, deletedAt: null, status: 'PUBLISHED' }, include: { passage: { select: { transcript: true } } } });
     const byId = new Map(rows.map((r) => [r.id, r]));
-    const vip = req.user ? (await planOf(req.user.id)) === 'VIP' : false;
+    const vip = await vipExams(req.user?.id);
     // đã đăng nhập: chỉ khoá câu trong bài thi CHÍNH MÌNH đang làm (khoá theo lượt thi của mọi người làm hỏng luyện tập của người khác);
     // khách: xét mọi lượt thi đang diễn ra (người đang thi mở tab ẩn danh tra đáp án)
     const locked = await lockedQuestionIds(rows.map((r) => r.id), vip, req.user?.id);
-    return body.answers.map((a) => {
+    const tagResults: TagResult[] = [];
+    const out = body.answers.map((a) => {
       const qn = byId.get(a.questionId);
       if (!qn || locked.has(qn.id)) return { questionId: a.questionId, isCorrect: false, correctAnswer: null, explanation: null };
       const ans = answerOf(qn.correctAnswer);
@@ -287,6 +290,7 @@ testsRouter.post(
         : ans.text.length
           ? given.some((g) => ans.text.includes(g.toLowerCase()))
           : false;
+      if (given.length && qn.tagIds.length) tagResults.push({ tagIds: qn.tagIds, examType: qn.examType, skill: qn.skill, ok: isCorrect });
       return {
         questionId: qn.id,
         isCorrect,
@@ -297,6 +301,9 @@ testsRouter.post(
         script: isListeningPart(qn.part) ? scriptOf(qn) : null,
       };
     });
+    // luyện tập ngữ pháp / câu lẻ: cập nhật độ thành thạo chủ điểm (khách không lưu)
+    if (req.user) await recordTagResults(req.user.id, tagResults);
+    return out;
   })
 );
 

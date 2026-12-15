@@ -8,14 +8,15 @@ import { History, RotateCcw, Play } from 'lucide-react';
 import { formatClock, parseExamSetup } from '@/shared/utils';
 import { toast } from '@/shared/stores/uiStore';
 import { ApiError, apiUrl, errorMessage, tokenStore } from '@/shared/api/client';
+import { useSiteConfig } from '@/shared/api/cms';
 import { saveAnswers, startAttempt, useSubmitAttempt, useTest, type AttemptPayload, type SaveAnswerItem } from '@/shared/api/learner';
 
-/** Chu kỳ tự lưu đáp án (luồng #4 — 15 giây) */
-const AUTOSAVE_MS = 15_000;
+/** Chu kỳ tự lưu đáp án: Cấu hình hệ thống "Chu kỳ tự lưu bài thi" (mặc định 15 giây) */
 /** Lưu sớm sau lần trả lời cuối (tải lại / đóng tab ngay sau khi làm câu không mất đáp án) */
 const SOON_MS = 1_500;
 
 export const StudentExamPage: React.FC = () => {
+  const autosaveMs = useSiteConfig().autosaveSeconds * 1000;
   const { id = '' } = useParams<{ id: string }>();
   const navigate = useNavigate();
   const { search } = useLocation();
@@ -130,7 +131,7 @@ export const StudentExamPage: React.FC = () => {
       if (now) return flush();
       soonRef.current = setTimeout(() => flush(), SOON_MS);
     };
-    const t = setInterval(() => flush(), AUTOSAVE_MS);
+    const t = setInterval(() => flush(), autosaveMs);
     // Đóng tab / chuyển ứng dụng / tải lại → lưu ngay (keepalive)
     const onHide = () => document.visibilityState === 'hidden' && flush(true);
     const onPageHide = () => flush(true);
@@ -142,7 +143,7 @@ export const StudentExamPage: React.FC = () => {
       window.removeEventListener('pagehide', onPageHide);
       flush();
     };
-  }, [payload?.attempt.id, askResume]);
+  }, [payload?.attempt.id, askResume, autosaveMs]);
 
   const test = payload?.test;
   // Loại câu → trường lưu đáp án: trắc nghiệm = selectedKey, Viết = textAnswer, Nói = audioUrl

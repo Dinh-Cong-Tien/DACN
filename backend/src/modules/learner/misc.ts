@@ -7,7 +7,8 @@ import { onlyStudent } from '../../core/auth';
 import type { Notification } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { badRequest, handler, me, notFound, pageQuery, paged, parse } from '../../core/http';
-import { iso, planOf } from '../../core/dto';
+import { iso } from '../../core/dto';
+import { vipExams } from '../../core/entitlements';
 import { lockedQuestionIds } from '../catalog/tests';
 
 export const miscRouter = Router();
@@ -87,7 +88,7 @@ async function resolveTargets(items: { targetType: string; targetId: string }[],
     prisma.mockTest.findMany({ where: { id: { in: ids('TEST') } }, select: { id: true, title: true, slug: true } }),
   ]);
   // Câu đang nằm trong lượt thi chưa nộp của chính học viên / chỉ thuộc đề VIP mà chưa có gói → không lộ đáp án qua mục đã lưu
-  const locked = qs.length ? await lockedQuestionIds(qs.map((q) => q.id), (await planOf(userId)) === 'VIP', userId) : new Set<string>();
+  const locked = qs.length ? await lockedQuestionIds(qs.map((q) => q.id), await vipExams(userId), userId) : new Set<string>();
   const m = new Map<string, { title: string; subtitle?: string; link: string; detail?: Record<string, unknown> }>();
   // detail: dữ liệu để trang "Đã lưu" hiển thị đầy đủ (phương án + đáp án, IPA, khoá học của bài)
   qs.forEach((q) =>

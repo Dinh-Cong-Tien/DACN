@@ -8,6 +8,7 @@ import { notFoundHandler } from '../middleware/not-found';
 import { globalRateLimit } from '../middleware/rate-limit';
 import { mediaMirror } from '../middleware/media-mirror';
 import { serveDir } from '../lib/storage';
+import { maintenanceGate } from '../core/auth';
 
 export const app = express();
 
@@ -31,6 +32,8 @@ app.use('/api/v1/static/vstep', serveDir('vstep-media', 'public, max-age=2592000
 // Phát âm từ vựng (scripts tạo mp3 → B2): /api/v1/static/vocab/<wordId>.mp3
 app.use('/api/v1/static/vocab', serveDir('vocab-media', 'public, max-age=2592000'));
 app.use('/api', globalRateLimit);
+// Chế độ bảo trì: chỉ admin dùng API (static media vẫn phục vụ)
+app.use('/api', maintenanceGate);
 
 // Link media VSTEP ngoài → file đã tự lưu (nếu có), không sửa DB dùng chung
 app.use('/api', mediaMirror);

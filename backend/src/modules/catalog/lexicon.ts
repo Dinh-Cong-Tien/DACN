@@ -8,6 +8,7 @@ import { handler, notFound, parse } from '../../core/http';
 import { isUuid } from './courses';
 import { gradientAt, toDictionaryEntry, toQuestion, toRules, toVocabWord } from './mappers';
 import { tagSlugMap } from './tests';
+import { useDictionary } from '../../core/entitlements';
 
 /** Từ vựng (flashcard), tra từ và ngữ pháp. */
 export const lexiconRouter = Router();
@@ -78,6 +79,8 @@ lexiconRouter.get(
       ORDER BY (lower(headword) = ${term}) DESC, (lower(headword) LIKE ${term + '%'}) DESC, similarity(headword, ${term}) DESC, length(headword)
       LIMIT ${q.limit * 3}`;
     const words = await prisma.word.findMany({ where: { id: { in: rows.map((r) => r.id) } } });
+    // đăng nhập: tra trúng đúng từ mới tính 1 lượt (thử các dạng gốc không khớp thì không tốn lượt)
+    if (req.user && words.some((w) => w.headword.toLowerCase() === term)) await useDictionary(req.user.id, term);
     const order = new Map(rows.map((r, i) => [r.id, i]));
     // Một từ có thể xuất hiện ở nhiều bộ: giữ bản đầu tiên theo (headword, pos)
     const seen = new Set<string>();

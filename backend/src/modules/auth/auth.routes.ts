@@ -1,4 +1,5 @@
 import { Router } from 'express';
+import { settingBool } from '../../lib/settings';
 import { z } from 'zod';
 import type { Prisma } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
@@ -39,6 +40,7 @@ authRouter.post(
   '/register',
   rateLimit('register', limits.register, { message: 'Bạn đã tạo quá nhiều tài khoản từ thiết bị này. Vui lòng thử lại sau.' }),
   handler(async (req) => {
+    if (!(await settingBool('allow_register', true))) throw forbidden('Hệ thống đang tạm dừng đăng ký tài khoản mới.');
     const body = parse(registerBody, req.body);
     const exists = await prisma.user.findFirst({ where: { email: body.email, deletedAt: null }, select: { id: true } });
     if (exists) throw conflict('Email đã được sử dụng', 'EMAIL_TAKEN');

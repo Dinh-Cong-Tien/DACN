@@ -11,6 +11,7 @@
 import { Router } from 'express';
 import { z } from 'zod';
 import { Prisma, type AttemptMode, type ExamPart } from '@prisma/client';
+import { assertSrsRoom } from '../../core/entitlements';
 import { prisma } from '../../lib/prisma';
 import { badRequest, forbidden, handler, me, notFound, parse } from '../../core/http';
 import { partToFe, toeicScaled } from './learner.shared';
@@ -587,6 +588,7 @@ export async function saveWordToNotes(userId: string, body: { word: string; sent
   const find = (createdById: string | null) =>
     prisma.word.findFirst({ where: { headword: { equals: head, mode: 'insensitive' }, createdById }, orderBy: { topicId: 'asc' }, select: { id: true, headword: true, meaningVi: true } });
   let word = (await find(null)) ?? (await find(userId));
+  await assertSrsRoom(userId, word?.id ?? null);
   if (!word) {
     if (!body.meaning) throw notFound(`Từ "${head}" chưa có trong từ điển — nhập nghĩa để lưu`);
     word = await prisma.word.create({ data: { headword: head, pos: head.includes(' ') ? 'phrase' : 'word', meaningVi: body.meaning, exampleEn: body.sentence || null, topicId: null, createdById: userId }, select: { id: true, headword: true, meaningVi: true } });
