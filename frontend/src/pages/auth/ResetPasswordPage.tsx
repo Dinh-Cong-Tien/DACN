@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { Check } from 'lucide-react';
 import { toast } from '@/shared/stores/uiStore';
 import { useDocumentTitle } from '@/shared/hooks';
@@ -29,8 +29,10 @@ export const ResetPasswordPage: React.FC = () => {
   const [confirm, setConfirm] = useState('');
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [loading, setLoading] = useState(false);
+  /** ?token= từ email đặt lại mật khẩu → không cần đăng nhập / mật khẩu cũ */
+  const token = useSearchParams()[0].get('token') ?? '';
 
-  if (!user) {
+  if (!user && !token) {
     return (
       <>
         <AuthHeading title="Đặt mật khẩu mới" sub="Đăng nhập bằng mật khẩu tạm quản trị viên gửi cho bạn, sau đó đặt mật khẩu mới tại đây." />
@@ -50,28 +52,27 @@ export const ResetPasswordPage: React.FC = () => {
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     const er: Record<string, string> = {};
-    if (!current) er.current = 'Nhập mật khẩu hiện tại (hoặc mật khẩu tạm).';
+    if (!token && !current) er.current = 'Nhập mật khẩu hiện tại (hoặc mật khẩu tạm).';
     if (!RULES.every((r) => r.test(pw))) er.pw = 'Mật khẩu chưa đủ các điều kiện bên dưới.';
     if (confirm !== pw) er.confirm = 'Hai mật khẩu chưa khớp nhau.';
     setErrors(er);
     if (Object.keys(er).length) return;
     setLoading(true);
-    authApi
-      .changePassword(current, pw)
+    (token ? authApi.resetPassword(token, pw) : authApi.changePassword(current, pw))
       .then(() => {
-        toast.success('Đã đổi mật khẩu', 'Đăng nhập lại bằng mật khẩu mới.');
-        logout();
-        navigate('/auth/login');
+        toast.success('Đã đổi mật khẩu', token ? 'Mọi thiết bị đã được đăng xuất. Đăng nhập bằng mật khẩu mới.' : 'Đăng nhập lại bằng mật khẩu mới.');
+        if (user) logout();
+        navigate('/auth/login', { replace: true });
       })
-      .catch((err) => setErrors({ current: errorMessage(err) }))
+      .catch((err) => setErrors(token ? { pw: errorMessage(err) } : { current: errorMessage(err) }))
       .finally(() => setLoading(false));
   };
 
   return (
     <>
-      <AuthHeading title="Đặt mật khẩu mới" sub={`Tài khoản ${user.email}. Sau khi lưu, bạn cần đăng nhập lại.`} />
+      <AuthHeading title="Đặt mật khẩu mới" sub={token ? 'Liên kết trong email có hiệu lực 30 phút và chỉ dùng được một lần.' : `Tài khoản ${user!.email}. Sau khi lưu, bạn cần đăng nhập lại.`} />
       <form onSubmit={submit} className="space-y-4" noValidate>
-        <TextField label="Mật khẩu hiện tại / mật khẩu tạm" type="password" value={current} onChange={(e) => setCurrent(e.target.value)} error={errors.current} autoComplete="current-password" autoFocus />
+        {!token && <TextField label="Mật khẩu hiện tại / mật khẩu tạm" type="password" value={current} onChange={(e) => setCurrent(e.target.value)} error={errors.current} autoComplete="current-password" autoFocus />}
         <div>
           <TextField label="Mật khẩu mới" type="password" value={pw} onChange={(e) => setPw(e.target.value)} error={errors.pw} autoComplete="new-password" />
           <ul className="mt-2.5 space-y-1">

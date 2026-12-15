@@ -187,6 +187,7 @@ export const EXTRA_EN: Record<string, string> = {
   "Chưa gắn khoá học": "No course linked",
   "Tiến độ khoá học": "Course progress",
   "Lớp của tôi": "My classes",
+  "Tài khoản & bảo mật": "Account & security",
   "Lớp của khoá ({v0})": "Classes in this course ({v0})",
   "+ Mở lớp cho khoá này": "+ Open a class for this course",
   "Bạn chưa có lớp nào học khoá này.": "You don't have any class on this course yet.",

@@ -9,6 +9,7 @@ import { uploadAvatar, useRevokeSession, useSessions } from '@/shared/api/learne
 import { useDocumentTitle } from '@/shared/hooks';
 import { Avatar, Badge, Button, Card, CardHeader, Input, PasswordInput, PageHeader, Switch, Tabs, Textarea } from '@/shared/components/ui';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
+import { TwoFactorCard } from './components/TwoFactorCard';
 
 /** Trang cài đặt tài khoản dùng chung cho Teacher / Head Teacher / Admin */
 export const AccountSettingsPage: React.FC = () => {
@@ -159,6 +160,7 @@ export const AccountSettingsPage: React.FC = () => {
               </Button>
             </div>
           </Card>
+          <TwoFactorCard />
           <Card hard tone="cream">
             <CardHeader title="Phiên đăng nhập" subtitle="Thiết bị đang đăng nhập tài khoản này" icon={<Shield />} />
             <div className="space-y-2">

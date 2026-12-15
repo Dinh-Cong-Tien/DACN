@@ -17,6 +17,7 @@ const AdminSystemPage = lazyPage(() => import('@/roles/admin/pages/AdminSystemPa
 const AdminAuditLogsPage = lazyPage(() => import('@/roles/admin/pages/AdminAuditLogsPage'), 'AdminAuditLogsPage');
 const NotificationsPage = lazyPage(() => import('@/roles/common/NotificationsPage'), 'NotificationsPage');
 const AdminSettingsPage = lazyPage(() => import('@/roles/admin/pages/AdminSettingsPage'), 'AdminSettingsPage');
+const AccountSettingsPage = lazyPage(() => import('@/roles/common/AccountSettingsPage'), 'AccountSettingsPage');
 const AdminLearningPage = lazyPage(() => import('@/roles/admin/pages/AdminLearningPage'), 'AdminLearningPage');
 const AdminClassesPage = lazyPage(() => import('@/roles/admin/pages/AdminClassesPage'), 'AdminClassesPage');
 const AdminSupportPage = lazyPage(() => import('@/roles/admin/pages/AdminSupportPage'), 'AdminSupportPage');
@@ -63,6 +64,7 @@ export const adminRoutes: RouteObject[] = [
               { path: 'system', element: <AdminSystemPage /> },
               { path: 'audit-logs', element: <AdminAuditLogsPage /> },
               { path: 'settings', element: <AdminSettingsPage /> },
+              { path: 'account', element: <AccountSettingsPage /> },
               { path: 'notifications', element: <NotificationsPage /> },
               { path: 'learning', element: <AdminLearningPage /> },
               { path: 'learning/:kind', element: <AdminLearningPage /> },

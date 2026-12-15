@@ -18,3 +18,6 @@ export function downloadCsv(filename: string, rows: unknown[][]) {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
+
+/** Lấy mọi email trong văn bản bất kỳ (CSV, Excel dán vào, danh sách tự do) — bỏ trùng, viết thường, giữ thứ tự */
+export const emailsIn = (text: string) => [...new Set((text.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g) ?? []).map((e) => e.toLowerCase()))];

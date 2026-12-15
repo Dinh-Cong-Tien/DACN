@@ -257,6 +257,7 @@ export const adminApi = {
   refundPayment: (id: string, reason: string) => api.post<AdminTxn>(`/admin/billing/${id}/refund`, { reason }),
   failPayment: (id: string) => api.post<AdminTxn>(`/admin/billing/${id}/fail`),
   updatePlan: (code: string, b: Record<string, unknown>) => api.patch<AdminPlan>(`/admin/plans/${code}`, b),
+  resetTwoFactor: (id: string) => api.post<{ ok: true }>(`/admin/users/${id}/reset-2fa`),
   coupons: () => api.get<AdminCoupon[]>('/admin/coupons'),
   createCoupon: (b: Record<string, unknown>) => api.post<AdminCoupon>('/admin/coupons', b),
   updateCoupon: (id: string, b: Record<string, unknown>) => api.patch<AdminCoupon>(`/admin/coupons/${id}`, b),

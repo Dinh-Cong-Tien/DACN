@@ -37,6 +37,7 @@ export async function toAppUser(u: User) {
     email: u.email,
     role: u.role,
     mustChangePassword: u.mustChangePassword || undefined,
+    twoFactorEnabled: !!u.totpEnabledAt || undefined,
     avatarUrl: u.avatarUrl,
     status: u.status,
     plan: await planOf(u.id),

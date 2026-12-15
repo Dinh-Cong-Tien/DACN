@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { Award, ChevronDown, LayoutDashboard, LogOut, Crown, Settings, User, Users } from 'lucide-react';
+import { Award, ChevronDown, LayoutDashboard, LogOut, Crown, Settings, ShieldCheck, User, Users } from 'lucide-react';
 import { VipBadge } from '@/shared/components/vip/VipBadge';
 import { openUpgrade } from '@/shared/stores/uiStore';
 import { Avatar, Badge } from '@/shared/components/ui';
@@ -15,6 +15,9 @@ const PERSONAL = [
   { to: '/app/profile', label: 'Hồ sơ', icon: User },
   { to: '/app/settings', label: 'Cài đặt', icon: Settings },
 ];
+
+/** Trang tài khoản (hồ sơ, mật khẩu, 2 lớp, phiên đăng nhập) của từng vai trò nhân sự */
+const STAFF_ACCOUNT: Partial<Record<AppUser['role'], string>> = { TEACHER: '/teacher/settings', HEAD_TEACHER: '/head/settings', ADMIN: '/admin/account' };
 
 const SectionLabel: React.FC<{ children: React.ReactNode }> = ({ children }) => <p className="px-2 pb-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-400">{children}</p>;
 
@@ -120,6 +123,12 @@ export const UserMenu: React.FC<{ user: AppUser; onLogout: () => void; onDark?: 
                 <LayoutDashboard className="h-4 w-4 shrink-0 text-slate-400" />
                 {t(`Khu ${ROLE_LABEL[user.role].toLowerCase()}`)}
               </NavLink>
+              {STAFF_ACCOUNT[user.role] && (
+                <NavLink to={STAFF_ACCOUNT[user.role]!} role="menuitem" className={rowCls}>
+                  <ShieldCheck className="h-4 w-4 shrink-0 text-slate-400" />
+                  {t('Tài khoản & bảo mật')}
+                </NavLink>
+              )}
             </div>
           )}
 

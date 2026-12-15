@@ -179,6 +179,24 @@ usersRouter.post(
   })
 );
 
+/** Người dùng mất điện thoại → admin gỡ xác thực 2 lớp (đăng xuất mọi thiết bị, ghi nhật ký CRITICAL) */
+usersRouter.post(
+  '/:id/reset-2fa',
+  handler(async (req) => {
+    const id = parse(uuid, req.params.id);
+    if (id === me(req).id) throw badRequest('Tự tắt ở Tài khoản & bảo mật (cần mật khẩu + mã) — không gỡ hộ chính mình');
+    const cur = await prisma.user.findFirst({ where: { id, deletedAt: null }, select: { id: true, fullName: true, totpEnabledAt: true } });
+    if (!cur) throw notFound('Tài khoản');
+    if (!cur.totpEnabledAt) throw badRequest('Tài khoản chưa bật xác thực 2 lớp');
+    await prisma.$transaction([
+      prisma.user.update({ where: { id }, data: { totpSecret: null, totpEnabledAt: null, totpLastStep: null } }),
+      prisma.userToken.updateMany({ where: { userId: id, type: 'REFRESH', revokedAt: null }, data: { revokedAt: new Date() } }),
+    ]);
+    await audit(req, 'MFA_RESET', 'user', id, { severity: 'CRITICAL', after: { target: cur.fullName } });
+    return { ok: true };
+  })
+);
+
 usersRouter.delete(
   '/:id',
   handler(async (req) => {

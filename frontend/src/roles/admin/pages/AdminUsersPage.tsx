@@ -1,6 +1,6 @@
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import React, { useMemo } from 'react';
-import { Users, Lock, Unlock, KeyRound, UserCheck, UserPlus, Crown, GraduationCap, BookUser } from 'lucide-react';
+import { Users, Lock, Unlock, KeyRound, UserCheck, UserPlus, Crown, GraduationCap, BookUser, ShieldOff } from 'lucide-react';
 import { adminApi, useAdminInvalidate, useAdminUsers } from '@/shared/api/admin';
 import { useHeadSubjects } from '@/shared/api/head';
 import { errorMessage } from '@/shared/api/client';
@@ -230,6 +230,9 @@ export const AdminUsersPage: React.FC = () => {
           u.status === 'LOCKED'
             ? { label: 'Mở khoá', icon: <Unlock />, onClick: () => run(() => adminApi.lockUser(u.id, false), 'Đã mở khoá', `${u.fullName} đã được khôi phục quyền truy cập.`) }
             : { label: 'Khoá tài khoản', icon: <Lock />, onClick: () => run(() => adminApi.lockUser(u.id, true, 'Khoá bởi quản trị viên'), 'Đã khoá tài khoản', `${u.fullName} không thể đăng nhập cho tới khi mở khoá.`) },
+          ...(u.twoFactorEnabled
+            ? [{ label: 'Gỡ xác thực 2 lớp', icon: <ShieldOff />, onClick: () => run(() => adminApi.resetTwoFactor(u.id), 'Đã gỡ xác thực 2 lớp', `${u.fullName} đăng nhập lại chỉ bằng mật khẩu và có thể thiết lập lại trên điện thoại mới.`) }]
+            : []),
           {
             label: 'Đặt lại mật khẩu',
             icon: <KeyRound />,

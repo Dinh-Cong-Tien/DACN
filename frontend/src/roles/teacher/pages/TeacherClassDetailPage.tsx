@@ -21,6 +21,7 @@ import { ClassLearningPanel } from '../components/ClassLearningPanel';
 import { CourseLessonList } from '../components/CourseLessonList';
 import { LessonVideoDialog } from '../components/LessonVideoDialog';
 import { LessonTestDialog } from '../components/LessonTestDialog';
+import { downloadCsv, emailsIn } from '@/shared/utils/csv';
 import type { LibLesson } from '@/shared/api/teacher';
 
 const STATUS: Record<ClassStudent['status'], { label: string; tone: StatusTone }> = {
@@ -65,6 +66,8 @@ export const TeacherClassDetailPage: React.FC = () => {
   const [inviteOpen, setInviteOpen] = useState(false);
   const [uploadOpen, setUploadOpen] = useState(false);
   const [emails, setEmails] = useState('');
+  /** email trong lần thêm gần nhất chưa có tài khoản học viên — giữ hộp mở để GV tải danh sách / gửi mã mời */
+  const [missing, setMissing] = useState<string[]>([]);
   const [matForm, setMatForm] = useState({ title: '', type: 'PDF' as MaterialType, url: '' });
   const [videoLesson, setVideoLesson] = useState<(LibLesson & { no: number }) | null>(null);
   const [testLesson, setTestLesson] = useState<(LibLesson & { no: number }) | null>(null);
@@ -130,20 +133,34 @@ export const TeacherClassDetailPage: React.FC = () => {
   };
 
   const invite = () => {
-    const list = [...new Set(emails.split(/[\n,;]/).map((s) => s.trim().toLowerCase()).filter(Boolean))];
-    if (!list.length) return toast.error('Chưa có email nào');
-    const bad = list.filter((e) => !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e));
-    if (bad.length) return toast.error('Email chưa đúng định dạng', bad.join(', '));
+    const list = emailsIn(emails);
+    if (!list.length) return toast.error('Chưa có email nào', 'Dán danh sách email hoặc chọn tệp CSV có cột email.');
+    if (list.length > 200) return toast.error(`Tối đa 200 email mỗi lần (đang có ${list.length})`, 'Hãy chia tệp thành nhiều lần thêm.');
     addStudents.mutate(list, {
       onSuccess: (r) => {
-        setInviteOpen(false);
         setEmails('');
+        setMissing(r.notFound);
+        if (!r.notFound.length) setInviteOpen(false);
         if (r.added) toast.success(`Đã thêm ${r.added} học viên`, r.notFound.length ? `Chưa có tài khoản: ${r.notFound.join(', ')}` : `Học viên nhận thông báo vào lớp ${cls.name}.`);
         else if (r.alreadyInClass && !r.notFound.length) toast.info('Học viên đã có trong lớp', `${r.alreadyInClass} học viên này đang học trong lớp rồi.`);
         else toast.error('Không thêm được học viên nào', r.notFound.length ? `Chưa có tài khoản học viên: ${r.notFound.join(', ')}. Gửi mã mời ${inviteCode} để các bạn tự tham gia sau khi đăng ký.` : undefined);
       },
       onError: (e) => toast.error('Không thêm được học viên', errorMessage(e)),
     });
+  };
+
+  /** Đọc tệp CSV / TXT (Excel: Lưu thành CSV UTF-8) → đổ email vào ô danh sách để GV xem lại trước khi thêm */
+  const readCsv = async (f: File | undefined) => {
+    if (!f) return;
+    if (f.size > 2 * 1024 * 1024) return toast.error('Tệp quá lớn (tối đa 2 MB)');
+    const found = emailsIn(await f.text());
+    if (!found.length) return toast.error('Không tìm thấy email trong tệp', 'Tệp cần có cột email. Với Excel: chọn Lưu thành → CSV UTF-8.');
+    setEmails((cur) => emailsIn(`${cur}\n${found.join('\n')}`).join('\n'));
+    toast.success(`Đã đọc ${found.length} email từ ${f.name}`, 'Kiểm tra danh sách rồi bấm Thêm vào lớp.');
+  };
+  const closeInvite = () => {
+    setInviteOpen(false);
+    setMissing([]);
   };
 
   const closeUpload = () => {
@@ -718,14 +735,14 @@ export const TeacherClassDetailPage: React.FC = () => {
 
       <Modal
         open={inviteOpen}
-        onClose={() => setInviteOpen(false)}
+        onClose={closeInvite}
         title="Thêm học viên bằng email"
         description={`Nhập email tài khoản học viên đã đăng ký. Bạn nào chưa có tài khoản có thể tự tham gia bằng mã mời ${inviteCode}.`}
         icon={<UserPlus />}
         footer={
           <>
-            <TBtn variant="ghost" onClick={() => setInviteOpen(false)}>
-              Huỷ
+            <TBtn variant="ghost" onClick={closeInvite}>
+              {missing.length ? 'Đóng' : 'Huỷ'}
             </TBtn>
             <TBtn variant="primary" onClick={invite} disabled={addStudents.isPending}>
               {addStudents.isPending ? 'Đang thêm…' : 'Thêm vào lớp'}
@@ -733,7 +750,23 @@ export const TeacherClassDetailPage: React.FC = () => {
           </>
         }
       >
-        <Textarea label="Danh sách email" hint="Mỗi email một dòng hoặc cách nhau bằng dấu phẩy" placeholder="hocvien1@gmail.com&#10;hocvien2@gmail.com" value={emails} onChange={(e) => setEmails(e.target.value)} />
+        <div className="space-y-3">
+          <Textarea label="Danh sách email" hint="Mỗi email một dòng, cách nhau bằng dấu phẩy, hoặc dán nguyên bảng từ Excel" placeholder="hocvien1@gmail.com&#10;hocvien2@gmail.com" value={emails} onChange={(e) => setEmails(e.target.value)} />
+          <label className="flex cursor-pointer items-center gap-2 text-[13px] font-medium text-indigo-700 hover:underline">
+            <Upload className="h-4 w-4" /> Chọn tệp CSV danh sách lớp
+            <input type="file" accept=".csv,.txt,text/csv,text/plain" className="sr-only" aria-label="Tệp CSV danh sách học viên" onChange={(e) => { void readCsv(e.target.files?.[0]); e.target.value = ''; }} />
+          </label>
+          {missing.length > 0 && (
+            <div className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-[13px] text-amber-900" role="status">
+              <p className="font-semibold">{missing.length} email chưa có tài khoản học viên</p>
+              <p className="mt-1 max-h-24 overflow-auto break-all text-amber-800">{missing.join(', ')}</p>
+              <p className="mt-1.5">Gửi mã mời <b>{inviteCode}</b> để các bạn đăng ký rồi tự vào lớp.</p>
+              <button type="button" className="mt-2 font-semibold text-amber-900 underline" onClick={() => downloadCsv(`chua-co-tai-khoan-${cls.code}.csv`, [['email', 'ma_moi_lop'], ...missing.map((m) => [m, inviteCode])])}>
+                Tải danh sách (CSV)
+              </button>
+            </div>
+          )}
+        </div>
       </Modal>
 
       <LessonVideoDialog lesson={videoLesson} onClose={() => setVideoLesson(null)} />

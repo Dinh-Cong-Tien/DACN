@@ -334,6 +334,11 @@ model User {
   emailVerifiedAt DateTime? @db.Timestamptz(6) @map("email_verified_at")
   /// Mật khẩu tạm (admin cấp / đặt lại) → bắt đổi ở lần đăng nhập kế tiếp
   mustChangePassword Boolean @default(false) @map("must_change_password")
+  /// 2FA (TOTP): secret mã hoá (lib/totp sealSecret); bật khi totpEnabledAt != null — chỉ có secret = đang thiết lập
+  totpSecret String? @db.VarChar(200) @map("totp_secret")
+  totpEnabledAt DateTime? @db.Timestamptz(6) @map("totp_enabled_at")
+  /// bước 30 s của mã đã dùng gần nhất → không dùng lại cùng một mã
+  totpLastStep BigInt? @map("totp_last_step")
   lockedReason String? @map("locked_reason")
   fullName String @db.VarChar(120) @map("full_name")
   avatarUrl String? @map("avatar_url")

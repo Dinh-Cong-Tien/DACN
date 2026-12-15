@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Checkbox } from '@/shared/components/ui';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { authApi } from '@/shared/api/auth';
-import { errorMessage } from '@/shared/api/client';
+import { ApiError, errorMessage } from '@/shared/api/client';
 import { toast } from '@/shared/stores/uiStore';
 import { useDocumentTitle } from '@/shared/hooks';
 import { AuthHeading, TextField, SubmitButton, FormError, OrDivider, SocialButtons, useAfterLogin, textLink } from './shared/AuthKit';
@@ -17,6 +17,9 @@ export const LoginPage: React.FC = () => {
   const [remember, setRemember] = useState(true);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
+  /** tài khoản bật xác thực 2 lớp → hiện ô mã 6 số, gửi lại cùng email + mật khẩu */
+  const [needOtp, setNeedOtp] = useState(false);
+  const [otp, setOtp] = useState('');
 
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -24,16 +27,28 @@ export const LoginPage: React.FC = () => {
       setError('Nhập email và mật khẩu để đăng nhập.');
       return;
     }
+    if (needOtp && otp.length !== 6) {
+      setError('Nhập đủ 6 số trong ứng dụng xác thực.');
+      return;
+    }
     setError('');
     setLoading(true);
     authApi
-      .login(email.trim(), password)
+      .login(email.trim(), password, needOtp ? otp : undefined)
       .then(({ user }) => {
         login(user);
         toast.success(`Xin chào, ${user.fullName}!`, 'Đăng nhập thành công.');
         afterLogin(user.role);
       })
-      .catch((err) => setError(errorMessage(err)))
+      .catch((err) => {
+        if (err instanceof ApiError && err.code === 'MFA_REQUIRED') {
+          setNeedOtp(true);
+          setError('');
+          return;
+        }
+        if (err instanceof ApiError && err.code === 'MFA_INVALID') setOtp('');
+        setError(errorMessage(err));
+      })
       .finally(() => setLoading(false));
   };
 
@@ -44,7 +59,7 @@ export const LoginPage: React.FC = () => {
       <OrDivider label="hoặc đăng nhập bằng email" />
       {error && <FormError>{error}</FormError>}
       <form onSubmit={submit} className="space-y-4" noValidate>
-        <TextField label="Email" type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="ban@email.com" autoComplete="email" autoFocus />
+        <TextField label="Email" type="email" value={email} onChange={(e) => { setEmail(e.target.value); setNeedOtp(false); setOtp(''); }} placeholder="ban@email.com" autoComplete="email" autoFocus />
         <TextField
           label="Mật khẩu"
           type="password"
@@ -57,6 +72,17 @@ export const LoginPage: React.FC = () => {
             </Link>
           }
         />
+        {needOtp && (
+          <TextField
+            label="Mã xác thực 2 lớp"
+            value={otp}
+            onChange={(e) => setOtp(e.target.value.replace(/\D/g, '').slice(0, 6))}
+            placeholder="6 số trong Google / Microsoft Authenticator"
+            inputMode="numeric"
+            autoComplete="one-time-code"
+            autoFocus
+          />
+        )}
         <Checkbox checked={remember} onChange={setRemember} label="Ghi nhớ trên thiết bị này" />
         <div className="pt-1">
           <SubmitButton loading={loading}>Đăng nhập</SubmitButton>

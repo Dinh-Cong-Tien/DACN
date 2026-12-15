@@ -18,6 +18,8 @@ export interface AppUser {
   id: string;
   /** Mật khẩu tạm do quản trị viên cấp → phải đổi trước khi dùng hệ thống */
   mustChangePassword?: boolean;
+  /** đã bật xác thực 2 lớp (TOTP) */
+  twoFactorEnabled?: boolean;
   fullName: string;
   email: string;
   role: AppRole;

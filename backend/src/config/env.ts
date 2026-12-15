@@ -34,4 +34,12 @@ export const env = {
   S3_REGION: process.env.B2_REGION || process.env.S3_REGION || 'ap-southeast-1',
   S3_ACCESS_KEY_ID: process.env.B2_KEY_ID || process.env.S3_ACCESS_KEY_ID || '',
   S3_SECRET_ACCESS_KEY: process.env.B2_APPLICATION_KEY || process.env.S3_SECRET_ACCESS_KEY || '',
+  // Gửi email (SMTP: Gmail app password / Brevo / SendGrid / Mailgun …) — để trống SMTP_HOST thì quên mật khẩu chuyển thành phiếu hỗ trợ.
+  // SMTP_HOST=log: không gửi thật, ghi nội dung thư vào log (chạy thử ở máy)
+  SMTP_HOST: process.env.SMTP_HOST ?? '',
+  SMTP_PORT: Number(process.env.SMTP_PORT ?? 587),
+  SMTP_USER: process.env.SMTP_USER ?? '',
+  SMTP_PASS: process.env.SMTP_PASS ?? '',
+  /** vd "OrbiLingo <no-reply@orbilingo.vn>" */
+  MAIL_FROM: process.env.MAIL_FROM || process.env.SMTP_USER || '',
 };
