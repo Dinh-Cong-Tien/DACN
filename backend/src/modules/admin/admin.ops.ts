@@ -628,3 +628,97 @@ opsRouter.get(
     };
   })
 );
+
+// ---------------- Mã giảm giá ----------------
+/** Mã giảm giá: PERCENT (1–100 %) hoặc AMOUNT (đồng); planIds rỗng = mọi gói; maxRedemptions null = không giới hạn */
+const couponBody = z
+  .object({
+    code: z.string().trim().min(3).max(30).regex(/^[A-Za-z0-9_-]+$/, 'Mã chỉ gồm chữ, số, - và _').transform((s) => s.toUpperCase()),
+    discountType: z.enum(['PERCENT', 'AMOUNT']),
+    discountValue: z.number().int().min(1),
+    planIds: z.array(z.string().uuid()).default([]),
+    maxRedemptions: z.number().int().min(1).nullable().default(null),
+    validFrom: z.coerce.date().nullable().default(null),
+    validTo: z.coerce.date().nullable().default(null),
+    isActive: z.boolean().default(true),
+  })
+  .refine((c) => c.discountType !== 'PERCENT' || c.discountValue <= 100, { message: 'Giảm theo % tối đa 100', path: ['discountValue'] })
+  .refine((c) => !c.validFrom || !c.validTo || c.validFrom < c.validTo, { message: 'Ngày kết thúc phải sau ngày bắt đầu', path: ['validTo'] });
+type CouponRow = Prisma.CouponGetPayload<object>;
+const toCoupon = (c: CouponRow, used = 0) => ({
+  id: c.id,
+  code: c.code,
+  discountType: c.discountType as 'PERCENT' | 'AMOUNT',
+  discountValue: Number(c.discountValue),
+  planIds: c.planIds,
+  maxRedemptions: c.maxRedemptions,
+  redeemedCount: c.redeemedCount,
+  pendingCount: used,
+  validFrom: c.validFrom?.toISOString() ?? null,
+  validTo: c.validTo?.toISOString() ?? null,
+  isActive: c.isActive,
+  createdAt: c.createdAt.toISOString(),
+});
+
+opsRouter.get(
+  '/coupons',
+  handler(async () => {
+    const [rows, pending] = await Promise.all([
+      prisma.coupon.findMany({ orderBy: { createdAt: 'desc' } }),
+      prisma.paymentTransaction.groupBy({ by: ['couponId'], where: { status: 'PENDING', couponId: { not: null } }, _count: { _all: true } }),
+    ]);
+    const p = new Map(pending.map((x) => [x.couponId, x._count._all]));
+    return rows.map((c) => toCoupon(c, p.get(c.id) ?? 0));
+  })
+);
+
+opsRouter.post(
+  '/coupons',
+  handler(async (req) => {
+    const b = parse(couponBody, req.body);
+    if (await prisma.coupon.findFirst({ where: { code: { equals: b.code, mode: 'insensitive' } } })) throw badRequest('Mã đã tồn tại', 'DUPLICATE_CODE');
+    const c = await prisma.coupon.create({ data: { ...b, discountValue: BigInt(b.discountValue) } });
+    await audit(req, 'COUPON_CREATE', 'coupon', c.id, { after: { target: c.code, discountType: c.discountType, discountValue: b.discountValue } });
+    return toCoupon(c);
+  })
+);
+
+opsRouter.patch(
+  '/coupons/:id',
+  handler(async (req) => {
+    const cur = await prisma.coupon.findUnique({ where: { id: String(req.params.id) } });
+    if (!cur) throw notFound('Mã giảm giá');
+    // mã đã có người dùng: không đổi chữ mã / mức giảm (giữ đúng lịch sử giao dịch) — chỉ đổi hạn, số lượt, bật/tắt
+    const b = parse(couponBody.innerType().innerType().partial(), req.body);
+    if (cur.redeemedCount > 0 && (b.code !== undefined && b.code !== cur.code || b.discountValue !== undefined && BigInt(b.discountValue) !== cur.discountValue || b.discountType !== undefined && b.discountType !== cur.discountType))
+      throw badRequest('Mã đã được dùng — chỉ sửa được hạn dùng, số lượt và trạng thái', 'COUPON_IN_USE');
+    const type = b.discountType ?? cur.discountType;
+    const value = b.discountValue ?? Number(cur.discountValue);
+    if (type === 'PERCENT' && value > 100) throw badRequest('Giảm theo % tối đa 100');
+    const from = b.validFrom !== undefined ? b.validFrom : cur.validFrom;
+    const to = b.validTo !== undefined ? b.validTo : cur.validTo;
+    if (from && to && from >= to) throw badRequest('Ngày kết thúc phải sau ngày bắt đầu');
+    if (b.maxRedemptions != null && b.maxRedemptions < cur.redeemedCount) throw badRequest(`Đã dùng ${cur.redeemedCount} lượt — giới hạn không được nhỏ hơn`);
+    if (b.code && b.code !== cur.code && (await prisma.coupon.findFirst({ where: { code: { equals: b.code, mode: 'insensitive' }, id: { not: cur.id } } }))) throw badRequest('Mã đã tồn tại', 'DUPLICATE_CODE');
+    const c = await prisma.coupon.update({ where: { id: cur.id }, data: { ...b, ...(b.discountValue !== undefined ? { discountValue: BigInt(b.discountValue) } : {}) } });
+    await audit(req, 'COUPON_UPDATE', 'coupon', c.id, { after: { target: c.code, ...req.body } });
+    return toCoupon(c);
+  })
+);
+
+opsRouter.delete(
+  '/coupons/:id',
+  handler(async (req) => {
+    const cur = await prisma.coupon.findUnique({ where: { id: String(req.params.id) }, include: { _count: { select: { paymentTransactionCoupons: true } } } });
+    if (!cur) throw notFound('Mã giảm giá');
+    // đã gắn với giao dịch → chỉ tắt (giữ lịch sử); chưa dùng → xoá hẳn
+    if (cur._count.paymentTransactionCoupons) {
+      await prisma.coupon.update({ where: { id: cur.id }, data: { isActive: false } });
+      await audit(req, 'COUPON_DISABLE', 'coupon', cur.id, { severity: 'WARN', after: { target: cur.code } });
+      return { deleted: false, disabled: true };
+    }
+    await prisma.coupon.delete({ where: { id: cur.id } });
+    await audit(req, 'COUPON_DELETE', 'coupon', cur.id, { severity: 'WARN', after: { target: cur.code } });
+    return { deleted: true };
+  })
+);

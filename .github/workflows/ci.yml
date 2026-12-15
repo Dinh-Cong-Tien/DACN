@@ -46,6 +46,10 @@ jobs:
       - name: Test backend
         working-directory: backend
         run: pnpm exec vitest run
+        # unit test không kết nối DB — chỉ cần biến môi trường bắt buộc có mặt (giá trị giả)
+        env:
+          DATABASE_URL: postgresql://ci:ci@localhost:5432/ci
+          JWT_SECRET: ci-only-secret-not-used-in-production
 
       - name: Test frontend
         working-directory: frontend

@@ -10,6 +10,7 @@ import { LineChart } from '@/shared/components/charts/Charts';
 import { cn, formatCurrency, formatDateTime, formatVnd } from '@/shared/utils';
 import { Figures, Panel, Status, TBtn, TPageHead, inputCls, tbl, type StatusTone } from '@/roles/teacher/components/TeacherKit';
 import { appLocale } from '@/shared/i18n';
+import { CouponsPanel } from '@/roles/admin/components/CouponsPanel';
 
 const TXN_STATUS: Record<PaymentTxn['status'], { label: string; tone: StatusTone }> = { PAID: { label: 'Thành công', tone: 'green' }, PENDING: { label: 'Chờ xác nhận', tone: 'amber' }, REFUNDED: { label: 'Đã hoàn tiền', tone: 'gray' }, FAILED: { label: 'Thất bại', tone: 'red' } };
 const METHOD: Record<PaymentTxn['method'], string> = { MOMO: 'MoMo', VNPAY: 'VNPay', CARD: 'Thẻ quốc tế', BANK: 'Chuyển khoản' };
@@ -116,6 +117,8 @@ export const AdminBillingPage: React.FC = () => {
           ))}
         </div>
       </section>
+
+      <CouponsPanel plans={plans} />
 
       <Panel
         title="Giao dịch"

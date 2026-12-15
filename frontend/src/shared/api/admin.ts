@@ -44,6 +44,23 @@ export interface SystemInfo {
   lastActivityAt?: string;
 }
 export type AdminTxn = PaymentTxn & { orderCode: string; avatarUrl?: string; planCode: string; planName: string; discount: number; paidAt?: string; refundedAt?: string; refundReason?: string };
+export interface AdminCoupon {
+  id: string;
+  code: string;
+  discountType: 'PERCENT' | 'AMOUNT';
+  discountValue: number;
+  /** rỗng = áp dụng mọi gói */
+  planIds: string[];
+  maxRedemptions: number | null;
+  redeemedCount: number;
+  /** đơn đang chờ thanh toán dùng mã */
+  pendingCount: number;
+  validFrom: string | null;
+  validTo: string | null;
+  isActive: boolean;
+  createdAt: string;
+}
+
 export interface AdminPlan {
   id: string;
   dbId: string;
@@ -240,6 +257,10 @@ export const adminApi = {
   refundPayment: (id: string, reason: string) => api.post<AdminTxn>(`/admin/billing/${id}/refund`, { reason }),
   failPayment: (id: string) => api.post<AdminTxn>(`/admin/billing/${id}/fail`),
   updatePlan: (code: string, b: Record<string, unknown>) => api.patch<AdminPlan>(`/admin/plans/${code}`, b),
+  coupons: () => api.get<AdminCoupon[]>('/admin/coupons'),
+  createCoupon: (b: Record<string, unknown>) => api.post<AdminCoupon>('/admin/coupons', b),
+  updateCoupon: (id: string, b: Record<string, unknown>) => api.patch<AdminCoupon>(`/admin/coupons/${id}`, b),
+  deleteCoupon: (id: string) => api.delete<{ deleted: boolean; disabled?: boolean }>(`/admin/coupons/${id}`),
 
   broadcasts: () => api.get<{ items: Broadcast[]; audienceCounts: Record<string, number> }>('/admin/broadcasts'),
   createBroadcast: (b: Record<string, unknown>) => api.post<Broadcast>('/admin/broadcasts', b),
@@ -276,6 +297,7 @@ export const useAdminResources = () => useQuery(q(['resources'], adminApi.resour
 export const useAdminClasses = () => useQuery(q(['classes'], adminApi.classes));
 export const useAdminTickets = () => useQuery(q(['tickets'], adminApi.tickets));
 export const useAdminBilling = () => useQuery(q(['billing'], adminApi.billing));
+export const useAdminCoupons = () => useQuery(q(['coupons'], adminApi.coupons));
 export const useAdminBroadcasts = () => useQuery(q(['broadcasts'], adminApi.broadcasts));
 export const useAdminSettings = () => useQuery(q(['settings'], adminApi.settings));
 export const useAdminAuditLogs = (params: Record<string, unknown> = {}) => useQuery(q(['audit-logs', params], () => adminApi.auditLogs(params)));
