@@ -18,9 +18,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      # phiên bản pnpm lấy từ "packageManager" trong package.json (khai thêm ở đây → action v4 báo lỗi xung đột)
       - uses: pnpm/action-setup@v4
-        with:
-          version: 9
       - uses: actions/setup-node@v4
         with:
           node-version: 20

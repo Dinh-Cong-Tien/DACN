@@ -85,6 +85,20 @@ const PayStep: React.FC<{ order: Order; payTo: PayTo | null | undefined }> = ({ 
         <p className="vip-sub">
           <Landmark aria-hidden /> Chuyển khoản tới
         </p>
+        {payTo.bin && (
+          // VietQR (chuẩn NAPAS): quét bằng app ngân hàng → điền sẵn số tài khoản, số tiền, nội dung
+          <figure className="mb-3 flex flex-col items-center gap-1.5">
+            <img
+              src={`https://img.vietqr.io/image/${payTo.bin}-${encodeURIComponent(payTo.accountNo)}-compact2.png?amount=${order.amount}&addInfo=${encodeURIComponent(order.transferNote ?? order.orderCode)}&accountName=${encodeURIComponent(payTo.accountName)}`}
+              alt={`Mã VietQR chuyển khoản đơn ${order.orderCode}`}
+              width={220}
+              height={260}
+              loading="lazy"
+              className="rounded-xl border border-slate-200 bg-white"
+            />
+            <figcaption className="text-[12px] text-slate-500">Mở app ngân hàng → Quét QR: số tiền và nội dung được điền sẵn</figcaption>
+          </figure>
+        )}
         <dl className="vip-card">
           {payTo.bankName && <Row label="Ngân hàng" value={payTo.bankName} />}
           <Row label="Số tài khoản" value={payTo.accountNo} copyable strong />

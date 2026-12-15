@@ -1,3 +1,4 @@
+import { startBillingJobs } from '../modules/learner/billing-jobs';
 import { app } from './app';
 import { env } from '../config/env';
 import { logger } from '../lib/logger';
@@ -19,6 +20,8 @@ startQuestionCalibration();
 startTicketSla();
 // kế hoạch về đích: nhắc buổi tối khi chậm tiến độ + báo cáo tuần (thứ Hai)
 startPlanJobs();
+// gói trả phí: hết hạn → EXPIRED + thông báo; sắp hết hạn (≤ 3 ngày) → nhắc gia hạn
+startBillingJobs();
 startStaleAttemptJob();
 // lớp chưa có mã mời (seed / app cũ dùng chung DB) → cấp mã khi khởi động
 fillJoinCodes().catch((e) => logger.error({ err: e }, 'fillJoinCodes failed'));

@@ -158,7 +158,21 @@ async function payTo() {
   const rows = await prisma.systemSetting.findMany({ where: { key: { in: ['payment.bank_name', 'payment.account_no', 'payment.account_name'] } } });
   const v = (k: string) => String(rows.find((r) => r.key === k)?.value ?? '').trim();
   const accountNo = v('payment.account_no');
-  return accountNo ? { bankName: v('payment.bank_name'), accountNo, accountName: v('payment.account_name') } : null;
+  const bankName = v('payment.bank_name');
+  return accountNo ? { bankName, accountNo, accountName: v('payment.account_name'), bin: bankBin(bankName) } : null;
+}
+/** Mã BIN ngân hàng (chuẩn NAPAS) theo tên admin nhập → mã VietQR quét bằng app ngân hàng; không nhận ra → null (chỉ hiện thông tin chữ) */
+const BANK_BIN: [RegExp, string][] = [
+  [/vietcombank|\bvcb\b|ngoai thuong/, '970436'], [/vietinbank|\bctg\b|cong thuong/, '970415'], [/\bbidv\b|dau tu/, '970418'],
+  [/agribank|nong nghiep/, '970405'], [/techcombank|\btcb\b|ky thuong/, '970407'], [/\bmb\b|mbbank|quan doi/, '970422'],
+  [/\bacb\b|a chau/, '970416'], [/vpbank|viet nam thinh vuong/, '970432'], [/tpbank|tien phong/, '970423'], [/sacombank|\bstb\b/, '970403'],
+  [/hdbank/, '970437'], [/\bvib\b|quoc te/, '970441'], [/\bshb\b/, '970443'], [/\bocb\b|phuong dong/, '970448'], [/\bmsb\b|hang hai/, '970426'],
+  [/seabank/, '970440'], [/eximbank/, '970431'], [/lpbank|lienvietpostbank|buu dien lien viet/, '970449'], [/cake/, '546034'], [/timo/, '963388'],
+];
+export function bankBin(name: string): string | null {
+  const n = name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase();
+  if (/^\d{6}$/.test(n.trim())) return n.trim();
+  return BANK_BIN.find(([re]) => re.test(n))?.[1] ?? null;
 }
 const transferNote = (orderCode: string, email: string) => `${orderCode} ${email}`;
 

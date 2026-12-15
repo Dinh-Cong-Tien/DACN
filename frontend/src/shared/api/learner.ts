@@ -420,6 +420,8 @@ export interface PayTo {
   bankName: string;
   accountNo: string;
   accountName: string;
+  /** mã BIN ngân hàng → ảnh VietQR (null: không nhận ra ngân hàng) */
+  bin?: string | null;
 }
 export interface DictationResult {
   attemptId: string;
