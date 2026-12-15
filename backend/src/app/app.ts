@@ -1,4 +1,5 @@
 import path from 'node:path';
+import { seoRouter } from '../modules/seo/seo.routes';
 import express from 'express';
 import { corsMiddleware } from '../config/cors';
 import { securityMiddleware } from '../config/security';
@@ -31,6 +32,8 @@ app.use(express.urlencoded({ extended: false, limit: '100kb' }));
 app.use('/api/v1/static/vstep', serveDir('vstep-media', 'public, max-age=2592000'));
 // Phát âm từ vựng (scripts tạo mp3 → B2): /api/v1/static/vocab/<wordId>.mp3
 app.use('/api/v1/static/vocab', serveDir('vocab-media', 'public, max-age=2592000'));
+// sitemap công khai — trước rate limit / chế độ bảo trì (bot tìm kiếm vẫn đọc được)
+app.use('/api/v1/seo', seoRouter);
 app.use('/api', globalRateLimit);
 // Chế độ bảo trì: chỉ admin dùng API (static media vẫn phục vụ)
 app.use('/api', maintenanceGate);

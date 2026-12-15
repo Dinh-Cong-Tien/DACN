@@ -1,9 +1,29 @@
-import { defineConfig } from 'vite';
+import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
 
-export default defineConfig({
-  plugins: [react()],
+/**
+ * SEO lúc build: thay __SITE_URL__ trong index.html (ảnh chia sẻ cần URL tuyệt đối) và sinh robots.txt
+ * trỏ "Sitemap:" về backend (/api/v1/seo/sitemap.xml — sinh động từ bài blog, khoá học).
+ * VITE_SITE_URL = địa chỉ frontend (vd. https://orbilingo.onrender.com); VITE_API_URL tuyệt đối thì dùng làm host sitemap.
+ */
+function seo(mode: string): Plugin {
+  const env = loadEnv(mode, process.cwd(), 'VITE_');
+  const site = (env.VITE_SITE_URL ?? '').replace(/\/+$/, '');
+  const api = (env.VITE_API_URL ?? '').replace(/\/+$/, '');
+  const sitemap = /^https?:\/\//.test(api) ? `${api}/seo/sitemap.xml` : site ? `${site}${api || '/api/v1'}/seo/sitemap.xml` : '';
+  return {
+    name: 'orbi-seo',
+    transformIndexHtml: (html) => html.replace(/__SITE_URL__/g, site),
+    generateBundle() {
+      const lines = ['User-agent: *', 'Allow: /', 'Disallow: /app', 'Disallow: /admin', 'Disallow: /teacher', 'Disallow: /head', 'Disallow: /auth', 'Disallow: /onboarding', ...(sitemap ? ['', `Sitemap: ${sitemap}`] : [])];
+      this.emitFile({ type: 'asset', fileName: 'robots.txt', source: lines.join('\n') + '\n' });
+    },
+  };
+}
+
+export default defineConfig(({ mode }) => ({
+  plugins: [react(), seo(mode)],
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
@@ -32,4 +52,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));

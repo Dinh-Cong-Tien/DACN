@@ -1,17 +1,24 @@
 name: CI
 
+# Kiểm tra mỗi lần đẩy code: typecheck 2 phía, test logic, build frontend.
+# (Bước "lint" cũ luôn lỗi vì dự án chưa cấu hình ESLint → test chưa từng được chạy trên CI.)
 on:
   push:
     branches: [main, develop]
   pull_request:
     branches: [main, develop]
 
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  lint-and-test:
+  check:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v3
+      - uses: pnpm/action-setup@v4
         with:
           version: 9
       - uses: actions/setup-node@v4
@@ -19,5 +26,32 @@ jobs:
           node-version: 20
           cache: 'pnpm'
       - run: pnpm install --frozen-lockfile
-      - run: pnpm run lint
-      - run: pnpm run test
+
+      # Prisma client cần sinh từ schema (không cần kết nối DB)
+      - name: Prisma generate
+        working-directory: backend
+        run: pnpm exec prisma generate
+
+      - name: Typecheck backend
+        working-directory: backend
+        run: pnpm exec tsc --noEmit -p .
+
+      - name: Typecheck frontend
+        working-directory: frontend
+        run: pnpm exec tsc --noEmit -p .
+
+      - name: Test shared
+        working-directory: packages/shared
+        run: pnpm exec vitest run --passWithNoTests
+
+      - name: Test backend
+        working-directory: backend
+        run: pnpm exec vitest run
+
+      - name: Test frontend
+        working-directory: frontend
+        run: pnpm exec vitest run
+
+      - name: Build frontend
+        working-directory: frontend
+        run: pnpm exec vite build

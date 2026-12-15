@@ -167,10 +167,55 @@ export function useDocumentTitle(title: string) {
   useEffect(() => {
     const prev = document.title;
     document.title = `${title} · ${siteName}`;
+    setMeta('property', 'og:title', document.title);
+    // canonical = URL hiện tại không kèm query (tránh trùng lặp ?tab=…)
+    setLink('canonical', location.origin + location.pathname);
+    setMeta('property', 'og:url', location.origin + location.pathname);
     return () => {
       document.title = prev;
     };
   }, [title]);
+}
+
+const DEFAULT_DESC = 'OrbiLingo — Luyện thi TOEIC & VSTEP theo lộ trình cá nhân: thi thử chuẩn ETS, sổ tay lỗi sai, ôn tập ngắt quãng, lớp học với giáo viên.';
+function setMeta(attr: 'name' | 'property', key: string, content: string) {
+  let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
+  if (!el) {
+    el = document.createElement('meta');
+    el.setAttribute(attr, key);
+    document.head.appendChild(el);
+  }
+  el.content = content;
+}
+function setLink(rel: string, href: string) {
+  let el = document.head.querySelector<HTMLLinkElement>(`link[rel="${rel}"]`);
+  if (!el) {
+    el = document.createElement('link');
+    el.rel = rel;
+    document.head.appendChild(el);
+  }
+  el.href = href;
+}
+/** Mô tả + ảnh chia sẻ của trang (bài blog…); rời trang thì trả về mặc định */
+export function usePageMeta(meta: { description?: string | null; image?: string | null; type?: 'article' | 'website' }) {
+  useEffect(() => {
+    const desc = (meta.description ?? '').trim().slice(0, 300) || DEFAULT_DESC;
+    setMeta('name', 'description', desc);
+    setMeta('property', 'og:description', desc);
+    setMeta('name', 'twitter:description', desc);
+    setMeta('property', 'og:type', meta.type ?? 'website');
+    if (meta.image) {
+      const abs = new URL(meta.image, location.origin).href;
+      setMeta('property', 'og:image', abs);
+      setMeta('name', 'twitter:image', abs);
+    }
+    return () => {
+      setMeta('name', 'description', DEFAULT_DESC);
+      setMeta('property', 'og:description', DEFAULT_DESC);
+      setMeta('name', 'twitter:description', DEFAULT_DESC);
+      setMeta('property', 'og:type', 'website');
+    };
+  }, [meta.description, meta.image, meta.type]);
 }
 
 /**

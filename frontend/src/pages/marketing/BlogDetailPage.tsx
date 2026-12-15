@@ -6,7 +6,7 @@ import { Img } from '@/shared/components/media/Img';
 import { usePost, usePosts } from '@/shared/api/cms';
 import { TOEIC_GUIDE_SLUG, VSTEP_GUIDE_SLUG } from '@/shared/constants/public';
 import { EmptyState, SkeletonCard } from '@/shared/components/ui';
-import { useDocumentTitle } from '@/shared/hooks';
+import { useDocumentTitle, usePageMeta } from '@/shared/hooks';
 import { cn, formatDate } from '@/shared/utils';
 import { toast } from '@/shared/stores/uiStore';
 import { useAuthStore } from '@/shared/stores/authStore';
@@ -41,6 +41,7 @@ export const BlogDetailPage: React.FC = () => {
   const { data: post, isLoading, isError } = usePost(slug);
   const { data: same } = usePosts(post ? { category: post.categorySlug, pageSize: 200 } : undefined);
   useDocumentTitle(post?.title ?? 'Bài viết');
+  usePageMeta({ description: post?.excerpt, image: post?.coverUrl, type: 'article' });
   const loggedIn = useAuthStore((s) => !!s.user);
   const addBookmark = useAddBookmark();
   const savePost = () => {
