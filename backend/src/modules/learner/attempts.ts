@@ -109,6 +109,17 @@ export async function recomputeVstep(tx: Tx, attemptId: string) {
       const pt = pskills.length ? half(pskills.reduce((a, b) => a + b, 0) / pskills.length) : null;
       if (pt !== null) provisional = { total: pt, writing: pw, speaking: ps, cefr: vstepCefr(pt), by: 'AI' };
     }
+    // chưa đủ bản AI (không có key Gemini / hết lượt): dùng điểm TỰ CHẤM của học viên nếu đã nhập (giữ qua các lần tính lại)
+    const self = at.provisionalScores as { by?: string; selfWriting?: number | null; selfSpeaking?: number | null } | null;
+    if (!provisional && self?.by === 'SELF') {
+      const pw = waiting.W ? (self.selfWriting ?? null) : W;
+      const ps = waiting.S ? (self.selfSpeaking ?? null) : S;
+      const pskills = [L, R, pw, ps].filter((x): x is number => x !== null);
+      // kỹ năng đang chờ mà chưa tự chấm → chưa đủ để tính điểm tạm
+      const complete = (!waiting.W || pw !== null) && (!waiting.S || ps !== null);
+      const pt = complete && pskills.length ? half(pskills.reduce((a, b) => a + b, 0) / pskills.length) : null;
+      provisional = { by: 'SELF', selfWriting: self.selfWriting ?? null, selfSpeaking: self.selfSpeaking ?? null, ...(pt !== null ? { total: pt, writing: pw, speaking: ps, cefr: vstepCefr(pt) } : {}) };
+    }
   }
   await tx.examAttempt.update({
     where: { id: attemptId },
@@ -580,7 +591,9 @@ attemptsRouter.put(
 );
 
 /** Quy tắc phân loại nguyên nhân lỗi (cause_source = RULE) */
-function causeOf(q: Question, timeMs: number): MistakeCause {
+function causeOf(q: Question, timeMs: number, rushed = false): MistakeCause {
+  // hết giờ và câu nằm ở phần cuối đề (câu Đọc — Nghe đi theo audio nên không bị dồn giờ)
+  if (rushed && !isListeningPart(q.part)) return 'TIME_PRESSURE';
   if (timeMs > 0 && timeMs < 3000) return 'CARELESS';
   if (q.skill === 'GRAMMAR') return 'GRAMMAR';
   if (q.skill === 'VOCABULARY') return 'VOCABULARY';
@@ -608,6 +621,9 @@ export async function finalizeAttempt(at: OpenAttempt, userId: string, body: Sub
   // Quá giờ → bỏ đáp án gửi kèm (chỉ chấm các câu đã tự lưu trong giờ); strict → bỏ câu của chặng đã khoá
   const g = await guardAnswers({ ...at, test }, body.answers, body.examState);
   const xpPerQuestion = await settingNum('effort_points_per_question', 2, 0, 50);
+  // Dùng gần hết giờ (còn < 1 phút, hoặc đã quá giờ) → câu sai ở phần cuối đề tính là "thiếu thời gian"
+  const usedSec = g.clockSec ?? (Date.now() - at.startedAt.getTime()) / 1000;
+  const ranOut = !opts.auto && !!at.timeLimitSec && at.mode === 'FULL' && usedSec >= at.timeLimitSec - 60;
 
   const xpGained = await prisma.$transaction(
     async (tx) => {
@@ -630,7 +646,7 @@ export async function finalizeAttempt(at: OpenAttempt, userId: string, body: Sub
       let correct = 0;
       let objectiveTotal = 0;
       let pendingManual = false;
-      const wrong: { q: Question; selected: string; timeMs: number }[] = [];
+      const wrong: { q: Question; selected: string; timeMs: number; idx: number }[] = [];
       const graded: { id: string; ok: boolean; snap: string }[] = [];
       const tagResults: TagResult[] = [];
       for (const o of order) {
@@ -651,7 +667,7 @@ export async function finalizeAttempt(at: OpenAttempt, userId: string, body: Sub
         if (ok) {
           correct += 1;
           agg.correct += 1;
-        } else if (sel) wrong.push({ q, selected: sel, timeMs: a?.timeSpentMs ?? 0 });
+        } else if (sel) wrong.push({ q, selected: sel, timeMs: a?.timeSpentMs ?? 0, idx: order.indexOf(o) });
         partAgg.set(q.part, agg);
         graded.push({ id: q.id, ok, snap: JSON.stringify(q.correctAnswer ?? null) });
         // câu bỏ trống không phản ánh độ thành thạo chủ điểm
@@ -730,7 +746,7 @@ export async function finalizeAttempt(at: OpenAttempt, userId: string, body: Sub
         user.id,
         at.id,
         at.assignmentId ? 'ASSIGNMENT' : SOURCE_OF[at.mode],
-        wrong.map((w) => ({ questionId: w.q.id, selected: w.selected, cause: causeOf(w.q, w.timeMs), tagId: w.q.tagIds[0] ?? null })),
+        wrong.map((w) => ({ questionId: w.q.id, selected: w.selected, cause: causeOf(w.q, w.timeMs, ranOut && w.idx >= order.length * 0.85), tagId: w.q.tagIds[0] ?? null })),
         graded.filter((g) => g.ok).map((g) => g.id),
         now
       );
@@ -788,6 +804,29 @@ export async function finalizeAttempt(at: OpenAttempt, userId: string, body: Sub
 }
 
 // Luồng #5 + #6: nộp bài
+/**
+ * VSTEP đề full đang chờ chấm Viết/Nói mà chưa có điểm tạm AI: học viên TỰ CHẤM theo tiêu chí (thang 10, bước 0,5)
+ * → điểm tổng + bậc TẠM (ghi rõ "tự chấm"). Không ghi điểm kỹ năng chính thức; giáo viên chấm xong thì thay thế.
+ */
+attemptsRouter.post(
+  '/attempts/:id/self-score',
+  handler(async (req) => {
+    const userId = me(req).id;
+    const step = z.number().min(0).max(10).refine((v) => Number.isInteger(v * 2), 'Điểm theo bước 0,5');
+    const body = parse(z.object({ writing: step.nullable().optional(), speaking: step.nullable().optional() }), req.body);
+    const at = await prisma.examAttempt.findUnique({ where: { id: pid(req) }, include: { test: { select: { examType: true } } } });
+    if (!at || at.userId !== userId) throw notFound('Lượt làm bài');
+    if (at.mode !== 'FULL' || at.test?.examType !== 'VSTEP' || at.status !== 'GRADING') throw badRequest('Chỉ tự chấm được đề VSTEP full đang chờ chấm', 'NOT_SELF_SCORABLE');
+    if ((at.provisionalScores as { by?: string } | null)?.by === 'AI') throw conflict('Bài đã có điểm tạm do AI chấm', 'HAS_AI_SCORE');
+    await prisma.$transaction(async (tx) => {
+      await tx.examAttempt.update({ where: { id: at.id }, data: { provisionalScores: { by: 'SELF', selfWriting: body.writing ?? null, selfSpeaking: body.speaking ?? null } } });
+      await recomputeVstep(tx, at.id);
+    });
+    const after = await prisma.examAttempt.findUniqueOrThrow({ where: { id: at.id }, select: { provisionalScores: true, status: true } });
+    return { status: after.status, provisional: after.provisionalScores };
+  })
+);
+
 attemptsRouter.post(
   '/attempts/:id/submit',
   handler(async (req) => {
@@ -866,7 +905,10 @@ export function toAttemptSummary(a: {
     mode: a.mode,
     status: a.status,
     /** VSTEP đang chờ giáo viên chấm Viết/Nói: điểm TẠM theo AI (không phải điểm chính thức) */
-    provisional: a.status === 'GRADING' && a.provisionalScores ? (a.provisionalScores as { total: number; writing: number | null; speaking: number | null; cefr: string | null }) : undefined,
+    provisional:
+      a.status === 'GRADING' && a.provisionalScores && (a.provisionalScores as { total?: number }).total != null
+        ? (a.provisionalScores as { total: number; writing: number | null; speaking: number | null; cefr: string | null; by?: 'AI' | 'SELF' })
+        : undefined,
   };
 }
 

@@ -1,7 +1,7 @@
 /**
  * Lộ trình tự tiến: mục lộ trình tự hoàn thành theo dữ liệu học THẬT (không cần học viên bấm "xong").
  * Tính lại khi đọc lộ trình / kế hoạch hôm nay (idempotent — gọi nhiều lần cho cùng kết quả, dữ liệu cũ tự đúng ở lần đọc đầu).
- *   LESSON / GRAMMAR: bài học đã hoàn thành
+ *   LESSON / GRAMMAR: bài học đã hoàn thành; GRAMMAR theo chủ điểm (refConfig.tagId): làm thêm ≥ 10 câu của chủ điểm
  *   PRACTICE:         số câu ĐÃ TRẢ LỜI (khác nhau) của các Part trong mục, sau mốc mục trước ≥ số câu yêu cầu
  *   VOCAB:            số thẻ khác nhau của bộ từ đã ôn kể từ khi tạo lộ trình ≥ min(10, số từ của bộ)
  *   REVIEW:           số lần ôn thẻ lỗi sai + số lỗi đã gỡ (sau mốc mục trước) ≥ 5 (chặng 3: 10); hết lỗi sai mà đã luyện ≥ 30 câu → xong
@@ -65,10 +65,16 @@ export async function syncPathProgress(userId: string) {
 
 /** Mốc hoàn thành của mục (null = chưa xong) */
 async function doneAt(userId: string, it: LearningPathItem, since: Date, pathStart: Date): Promise<Date | null> {
-  const cfg = (it.refConfig ?? {}) as { parts?: string[]; questions?: number };
+  const cfg = (it.refConfig ?? {}) as { parts?: string[]; questions?: number; tagId?: string; baseTotal?: number };
   switch (it.itemType) {
-    case 'LESSON':
-    case 'GRAMMAR': {
+    case 'GRAMMAR':
+      if (cfg.tagId) {
+        // trang ngữ pháp chấm qua /practice/check (không tạo attempt) → đo bằng số câu tích luỹ của chủ điểm
+        const ab = await prisma.userAbility.findUnique({ where: { userId_tagId: { userId, tagId: cfg.tagId } }, select: { totalCount: true, updatedAt: true } });
+        return ab && ab.totalCount >= (cfg.baseTotal ?? 0) + (cfg.questions ?? 10) ? ab.updatedAt : null;
+      }
+    // falls through — mục GRAMMAR cũ trỏ tới bài học
+    case 'LESSON': {
       if (!it.refId) return null;
       const lp = await prisma.lessonProgress.findFirst({ where: { userId, lessonId: it.refId, status: 'COMPLETED' }, select: { completedAt: true, updatedAt: true } });
       return lp ? (lp.completedAt ?? lp.updatedAt) : null;
@@ -200,6 +206,14 @@ export async function replanPath(userId: string, now = new Date()) {
     const current = open.find((i) => !skipped.has(i.id))?.phase ?? 3;
     const pending = new Set(open.filter((i) => i.itemType === 'PRACTICE' && !skipped.has(i.id)).map(partOf));
     const weak = [...mastery].filter(([p, m]) => m.n >= WEAK_MIN_N && m.pct < WEAK_PCT && !pending.has(p)).sort((a, b) => a[1].pct - b[1].pct)[0];
+    // 4) chủ điểm ngữ pháp yếu (≥ 8 câu, < 70%) chưa có mục ôn đang chờ → thêm mục "Ôn ngữ pháp" vào chặng hiện tại
+    const pendingTags = open.filter((i) => i.itemType === 'GRAMMAR').map((i) => ((i.refConfig ?? {}) as { tagId?: string }).tagId).filter((x): x is string => !!x);
+    const g = pendingTags.length ? null : await weakestGrammar(userId);
+    if (g) {
+      const max = Math.max(0, ...items.filter((i) => i.phase === current).map((i) => i.orderIndex));
+      await tx.learningPathItem.create({ data: { pathId: path.id, phase: current, orderIndex: max + (weak ? 2 : 1), ...grammarItem(g, 'WEAK_GRAMMAR'), status: 'LOCKED' } });
+      notes.push(`Thêm "Ôn ngữ pháp: ${g.title}" — đúng ${g.c}/${g.t} câu (< 70%)`);
+    }
     if (weak) {
       const [part, m] = weak;
       const max = Math.max(0, ...items.filter((i) => i.phase === current).map((i) => i.orderIndex));
@@ -212,4 +226,79 @@ export async function replanPath(userId: string, now = new Date()) {
     await refreshPathMeta(tx, path.id);
   });
   return claimed ? notes : null;
+}
+
+// ---------------- Thời lượng chặng theo mục tiêu ----------------
+/** Tổng số tuần → số tuần của 3 chặng (≈ 35% / 40% / 25%), mỗi chặng ≥ 1 tuần */
+export function splitWeeks(total: number): [number, number, number] {
+  const t = Math.max(3, Math.round(total));
+  const a = Math.max(1, Math.round(t * 0.35));
+  const c = Math.max(1, Math.round(t * 0.25));
+  return [a, Math.max(1, t - a - c), c];
+}
+
+// ---------------- Điểm ngữ pháp yếu ----------------
+const GRAMMAR_WEAK = 0.7;
+const GRAMMAR_MIN_N = 8;
+/** Chủ điểm ngữ pháp yếu nhất (user_abilities, ≥ 8 câu, < 70% đúng) — null nếu chưa có */
+export async function weakestGrammar(userId: string, exclude: string[] = []) {
+  const [g] = await prisma.$queryRaw<{ slug: string; title: string; tag: string; c: number; t: number }[]>`
+    SELECT g.slug, g.title, a.tag_id::text AS tag, a.correct_count AS c, a.total_count AS t
+    FROM user_abilities a JOIN grammar_topics g ON g.tag_id = a.tag_id AND g.status = 'PUBLISHED' AND g.deleted_at IS NULL
+    WHERE a.user_id = ${userId}::uuid AND a.total_count >= ${GRAMMAR_MIN_N} AND NOT (a.tag_id::text = ANY(${exclude}::text[]))
+    ORDER BY (a.correct_count + 1)::float / (a.total_count + 2) ASC, a.total_count DESC LIMIT 1`;
+  return g && g.c / g.t < GRAMMAR_WEAK ? g : null;
+}
+/** Mục ôn ngữ pháp: xong khi làm thêm ≥ 10 câu của chủ điểm (mốc = tổng số câu lúc tạo mục) */
+export const grammarItem = (g: { slug: string; title: string; tag: string; c: number; t: number }, reason: string) => ({
+  title: `Ôn ngữ pháp: ${g.title}`.slice(0, 160),
+  itemType: 'GRAMMAR' as const,
+  refConfig: { slug: g.slug, tagId: g.tag, baseTotal: g.t, questions: 10, reason, pct: Math.round((g.c / g.t) * 100) },
+  skill: 'GRAMMAR' as const,
+  durationMin: 15,
+});
+
+// ---------------- Vòng luyện tiếp theo ----------------
+/**
+ * Lộ trình đã xong hết → thêm "vòng tiếp theo" vào chặng 3 (không để học viên hết việc):
+ * 2 phần yếu nhất 30 ngày qua (20 câu) · chủ điểm ngữ pháp yếu nhất · 1 đề thi thử chưa làm · ôn lỗi sai.
+ * Khoá advisory theo lộ trình → /path và /today gọi song song chỉ thêm 1 vòng.
+ */
+export async function extendPath(userId: string) {
+  const path = await prisma.learningPath.findFirst({ where: { userId, isActive: true }, select: { id: true, examType: true } });
+  if (!path) return null;
+  return prisma.$transaction(async (tx) => {
+    await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${path.id}))`;
+    const items = await tx.learningPathItem.findMany({ where: { pathId: path.id }, select: { status: true, phase: true, orderIndex: true, refConfig: true } });
+    if (!items.length || items.some((i) => i.status !== 'COMPLETED')) return null;
+    const round = 1 + Math.max(0, ...items.map((i) => Number((i.refConfig as { round?: number } | null)?.round ?? 0)));
+    const toeic = path.examType === 'TOEIC';
+    const family = toeic ? 'PART_' : 'VSTEP_';
+    // thứ tự mặc định khi chưa có dữ liệu: phần nhiều câu / nặng điểm trước (sort ổn định giữ thứ tự này)
+    const all = toeic ? ['PART_5', 'PART_7', 'PART_3', 'PART_4', 'PART_6', 'PART_2', 'PART_1'] : ['VSTEP_READING', 'VSTEP_LISTENING'];
+    const m = await partMastery(userId, new Date(Date.now() - 30 * 24 * 3600_000));
+    const parts = all.sort((a, b) => (m.get(a)?.pct ?? 101) - (m.get(b)?.pct ?? 101)).slice(0, toeic ? 2 : 2);
+    const label = (p: string) => p.replace('PART_', 'Part ').replace('VSTEP_LISTENING', 'Listening').replace('VSTEP_READING', 'Reading');
+    const tag = { round, reason: 'NEXT_ROUND' };
+    const seeds: { title: string; itemType: 'PRACTICE' | 'GRAMMAR' | 'MOCK_TEST' | 'REVIEW'; refId?: string; refConfig: object; skill?: 'LISTENING' | 'READING' | 'GRAMMAR'; durationMin: number }[] = parts
+      .filter((p) => p.startsWith(family))
+      .map((p) => ({ title: `Vòng ${round + 1}: Luyện ${label(p)} — 20 câu`, itemType: 'PRACTICE', refConfig: { parts: [p], questions: 20, ...tag, ...(m.get(p) ? { pct: m.get(p)!.pct } : {}) }, skill: /PART_[1-4]|LISTENING/.test(p) ? 'LISTENING' : 'READING', durationMin: 20 }));
+    const g = await weakestGrammar(userId);
+    if (g) {
+      const gi = grammarItem(g, 'NEXT_ROUND');
+      seeds.push({ ...gi, title: `Vòng ${round + 1}: ${gi.title}`.slice(0, 160), refConfig: { ...gi.refConfig, round } });
+    }
+    const test = await tx.mockTest.findFirst({
+      where: { examType: path.examType, status: 'PUBLISHED', deletedAt: null, kind: { in: ['FULL', 'MINI'] }, examAttemptTests: { none: { userId } } },
+      orderBy: [{ isFree: 'desc' }, { createdAt: 'asc' }],
+    });
+    if (test) seeds.push({ title: `Vòng ${round + 1}: ${test.title}${test.kind === 'FULL' ? ' (Full)' : ''}`.slice(0, 160), itemType: 'MOCK_TEST', refId: test.id, refConfig: { slug: test.slug, ...tag }, durationMin: test.durationMin });
+    seeds.push({ title: `Vòng ${round + 1}: Ôn lỗi sai & thẻ đến hạn`, itemType: 'REVIEW', refConfig: { ...tag }, durationMin: 15 });
+    const max = Math.max(0, ...items.filter((i) => i.phase === 3).map((i) => i.orderIndex));
+    await tx.learningPathItem.createMany({
+      data: seeds.map((s, k) => ({ pathId: path.id, phase: 3, orderIndex: max + 1 + k, title: s.title, itemType: s.itemType, refId: s.refId, refConfig: s.refConfig as never, skill: s.skill, durationMin: s.durationMin, status: k === 0 ? 'AVAILABLE' : 'LOCKED' })),
+    });
+    await refreshPathMeta(tx, path.id);
+    return seeds.length;
+  });
 }

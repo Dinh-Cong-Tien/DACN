@@ -32,6 +32,8 @@ const PART_PHOTO = [PHOTOS.discussion, PHOTOS.meeting, PHOTOS.lecture];
 const PART_TONE: Array<'teal' | 'coral' | 'yellow'> = ['teal', 'coral', 'yellow'];
 const BAR_COUNT = 28;
 
+const formatDur = (sec: number) => (sec % 60 === 0 ? `${sec / 60} phút` : sec < 60 ? `${sec} giây` : `${Math.floor(sec / 60)} phút ${sec % 60} giây`);
+
 export const StudentSpeakingPage: React.FC = () => {
   // Mở từ bài được giao: ?part=<id> vào thẳng phần giáo viên giao
   const [params] = useSearchParams();
@@ -44,8 +46,10 @@ export const StudentSpeakingPage: React.FC = () => {
   const { data: allSpeaking = [] } = usePracticeTasks('speaking', { limit: 500 }, needExtra);
   const VSTEP_SPEAKING_PARTS = useMemo(() => {
     const toPart = (q: (typeof tasks)[number]) => {
-      const c = (q.taskConfig ?? {}) as { title?: string; minutes?: number };
-      return { id: q.id, part: c.title ?? 'Phần thi Nói', minutes: c.minutes ?? 3, prompt: q.stem, imageUrl: q.imageUrl, examType: (q as { examType?: string }).examType };
+      const c = (q.taskConfig ?? {}) as { title?: string; label?: string; minutes?: number; prepSec?: number; responseSec?: number };
+      // thời gian chuẩn bị / trả lời theo từng câu (VSTEP Part 1 không có chuẩn bị; TOEIC Q8 chỉ 3 giây chuẩn bị, 15 giây trả lời)
+      const responseSec = c.responseSec ?? (c.minutes ?? 3) * 60;
+      return { id: q.id, part: c.title ?? c.label ?? 'Phần thi Nói', minutes: Math.max(1, Math.round(responseSec / 60)), prepSec: c.prepSec ?? 60, responseSec, prompt: q.stem, imageUrl: q.imageUrl, examType: (q as { examType?: string }).examType };
     };
     const list = tasks.map(toPart).sort((a, b) => a.part.localeCompare(b.part));
     const extra = needExtra ? allSpeaking.find((q) => q.id === wanted) : undefined;
@@ -122,7 +126,7 @@ export const StudentSpeakingPage: React.FC = () => {
 
   useEffect(() => {
     if (phase !== 'RECORDING') return;
-    const max = (part?.minutes ?? 3) * 60;
+    const max = part?.responseSec ?? 180;
     if (elapsed >= max) {
       stopRecording();
       return;
@@ -244,7 +248,7 @@ export const StudentSpeakingPage: React.FC = () => {
                   <div className="absolute inset-0 bg-slate-900/30" />
                   <span className="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white border-2 border-slate-900 font-display font-extrabold flex items-center justify-center shadow-hard-sm">{i + 1}</span>
                   <Badge tone="slate" solid size="xs" className="absolute top-3 right-3" icon={<Clock className="w-3 h-3" />}>
-                    {p.minutes} phút
+                    {formatDur(p.responseSec)}
                   </Badge>
                 </div>
                 <div className="p-4 border-t-2 border-slate-900 flex-1 flex flex-col">
@@ -287,12 +291,12 @@ export const StudentSpeakingPage: React.FC = () => {
                 <div className="space-y-4">
                   <div className="relative inline-flex">
                     <span className="absolute inset-0 rounded-full bg-violet-400/50 animate-pulse-ring" />
-                    <button onClick={() => setPhase('PREP')} className="relative w-28 h-28 rounded-full bg-violet-500 border-4 border-slate-900 text-white flex items-center justify-center shadow-hard hover:-translate-y-1 transition">
+                    <button onClick={() => (part.prepSec > 0 ? (setPrep(part.prepSec), setPhase('PREP')) : void startRecording())} className="relative w-28 h-28 rounded-full bg-violet-500 border-4 border-slate-900 text-white flex items-center justify-center shadow-hard hover:-translate-y-1 transition">
                       <Mic className="w-12 h-12" />
                     </button>
                   </div>
                   <p className="font-display font-bold text-slate-900 text-lg">Nhấn để bắt đầu</p>
-                  <p className="text-xs text-slate-600">Bạn có 60 giây chuẩn bị, sau đó máy tự động ghi âm tối đa {part.minutes} phút.</p>
+                  <p className="text-xs text-slate-600">{part.prepSec > 0 ? `Bạn có ${part.prepSec} giây chuẩn bị, sau đó máy tự động ghi âm` : 'Phần này không có thời gian chuẩn bị — ghi âm bắt đầu ngay,'} tối đa {formatDur(part.responseSec)}.</p>
                 </div>
               )}
               {phase === 'PREP' && (
@@ -308,7 +312,7 @@ export const StudentSpeakingPage: React.FC = () => {
               {phase === 'RECORDING' && (
                 <div className="space-y-4 animate-scale-in">
                   <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-violet-500 border-2 border-slate-900 text-white font-bold text-sm shadow-hard-sm">
-                    <span className="w-2.5 h-2.5 rounded-full bg-white animate-pulse" /> REC · {formatClock(elapsed)} / {formatClock(part.minutes * 60)}
+                    <span className="w-2.5 h-2.5 rounded-full bg-white animate-pulse" /> REC · {formatClock(elapsed)} / {formatClock(part.responseSec)}
                   </div>
                   <div className="flex items-end justify-center gap-1 h-24">
                     {Array.from({ length: BAR_COUNT }).map((_, i) => (

@@ -23,7 +23,7 @@ import { buildPlan } from './study-plan';
 import { dueCourseCards } from './course-cards';
 import { buildInsights } from './insights';
 import { adaptiveBudget, computePace, fitBudget, trendPerWeek, VSTEP_MIN, type AdaptiveBudget, type BudgetDay, type Pace } from './pace';
-import { replanPath, syncPathProgress } from './path-sync';
+import { extendPath, replanPath, syncPathProgress } from './path-sync';
 import { checkpointMode, CHECKPOINT_FLEX_DAYS, effectiveMinutes, goalPlan, planPace, goalPlanReason, learningEfficiency, levelToScore, nextCheckpoint, rawMinutes, splitSkills, trajectory, type Checkpoint, type Efficiency, type GoalPlan, type SkillKey, type SkillShare, type TrajectoryPoint } from './goal-plan';
 import { srsDueWhere } from './learner.shared';
 
@@ -60,6 +60,7 @@ export async function buildToday(userId: string) {
   const since30 = new Date(Date.now() - 30 * DAY);
   await syncPathProgress(userId).catch(() => undefined);
   await replanPath(userId).catch(() => undefined);
+  await extendPath(userId).catch(() => undefined);
   const [goal, user, act, acts, srsDue, courseDue, mistakesOpen, resolvedToday, partRows, todayRows, fulls, enrolls, path] = await Promise.all([
     prisma.learningGoal.findFirst({ where: { userId, isActive: true } }),
     prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { settings: true, streakCurrent: true, lastStudyDate: true } }),

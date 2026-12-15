@@ -6,7 +6,7 @@ import { Badge, Button, Card, CardHeader, PageHeader, ProgressBar, RingProgress,
 import { Stagger } from '@/shared/components/motion';
 import { cn } from '@/shared/utils';
 import { toast } from '@/shared/stores/uiStore';
-import { submitDictation, useDictationList, useDictationPassage, type DictationPassage } from '@/shared/api/learner';
+import { submitDictation, useDictationList, useDictationPassage, useLearnWords, type DictationPassage } from '@/shared/api/learner';
 import { useQueryClient } from '@tanstack/react-query';
 
 interface DictationItem {
@@ -99,6 +99,8 @@ export const StudentDictationPage: React.FC = () => {
   const [hintsUsed, setHintsUsed] = useState(0);
   const [misses, setMisses] = useState<Record<MissKind, string[]>>({ NUMBER: [], NAME: [], ENDING: [], FUNCTION: [], OTHER: [] });
   const qc = useQueryClient();
+  const learn = useLearnWords();
+  const [savedWords, setSavedWords] = useState<number | null>(null);
   const typedAll = useRef<string[]>([]);
   const started = useRef(Date.now());
   // Bài nghe thật trong ngân hàng (passages DICTATION); mỗi câu của bài là một lượt chép
@@ -267,6 +269,7 @@ export const StudentDictationPage: React.FC = () => {
     setHint(false);
     setHintsUsed(0);
     setMisses({ NUMBER: [], NAME: [], ENDING: [], FUNCTION: [], OTHER: [] });
+    setSavedWords(null);
   };
 
   if (finished) {
@@ -325,6 +328,30 @@ export const StudentDictationPage: React.FC = () => {
                     </p>
                   </div>
                 ))}
+                {(() => {
+                  // Từ nội dung + từ sót âm cuối → thêm vào sổ ôn tập (SRS); số, tên riêng, từ chức năng không đáng ôn như từ vựng
+                  const study = [...new Set([...misses.OTHER, ...misses.ENDING].map((w) => w.toLowerCase()))];
+                  if (!study.length) return null;
+                  return (
+                    <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-indigo-200 bg-indigo-500/[0.05] p-3">
+                      <span className="text-[13px] text-slate-700">{savedWords === null ? `Đưa ${study.length} từ nghe sót vào sổ ôn tập để gặp lại theo lịch` : savedWords ? `Đã thêm ${savedWords} từ vào sổ ôn tập` : 'Các từ này đã có trong sổ ôn tập hoặc chưa có trong từ điển'}</span>
+                      {savedWords === null && (
+                        <Button
+                          size="sm"
+                          loading={learn.isPending}
+                          onClick={() =>
+                            learn.mutate(
+                              { headwords: study },
+                              { onSuccess: (r) => { setSavedWords(r.added); if (r.limited) toast.warning('Sổ ôn tập đã gần đầy', 'Chỉ thêm được một phần — nâng cấp gói để thêm không giới hạn.'); } }
+                            )
+                          }
+                        >
+                          Thêm vào ôn tập
+                        </Button>
+                      )}
+                    </div>
+                  );
+                })()}
               </div>
             );
           })()}

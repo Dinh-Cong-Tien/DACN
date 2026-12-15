@@ -267,8 +267,31 @@ studyRouter.post(
   '/vocab/learn',
   handler(async (req) => {
     const userId = me(req).id;
-    const body = parse(z.object({ wordIds: z.array(z.string().uuid()).max(500).optional(), topicId: z.string().uuid().optional() }), req.body);
+    const body = parse(
+      z.object({ wordIds: z.array(z.string().uuid()).max(500).optional(), topicId: z.string().uuid().optional(), headwords: z.array(z.string().trim().min(1).max(60)).max(100).optional() }),
+      req.body
+    );
     let ids = body.wordIds ?? [];
+    let unknown: string[] = [];
+    // Từ dạng chữ (vd. từ nghe sót khi chép chính tả): khớp headword trong kho từ có nghĩa, thử cả dạng gốc (bỏ -s/-es/-ed/-ing)
+    if (body.headwords?.length) {
+      const norm = [...new Set(body.headwords.map((w) => w.toLowerCase().replace(/[^a-z'-]/g, '')).filter((w) => w.length >= 3))];
+      const forms = (w: string) => [w, w.replace(/'s$/, ''), w.replace(/ies$/, 'y'), w.replace(/es$/, ''), w.replace(/s$/, ''), w.replace(/ed$/, ''), w.replace(/ed$/, 'e'), w.replace(/ing$/, ''), w.replace(/ing$/, 'e')].filter((x) => x.length >= 3);
+      const all = [...new Set(norm.flatMap(forms))];
+      const found = all.length
+        ? await prisma.$queryRaw<{ id: string; hw: string }[]>`
+            SELECT DISTINCT ON (lower(headword)) id::text, lower(headword) AS hw FROM words
+            WHERE lower(headword) = ANY(${all}::text[]) AND coalesce(meaning_vi, '') <> ''
+            ORDER BY lower(headword), (topic_id IS NULL), created_at`
+        : [];
+      const byHw = new Map(found.map((f) => [f.hw, f.id]));
+      for (const w of norm) {
+        const hit = forms(w).map((f) => byHw.get(f)).find(Boolean);
+        if (hit) ids.push(hit);
+        else unknown.push(w);
+      }
+      if (!ids.length) return { added: 0, limited: false, limit: null, matched: 0, unknown };
+    }
     if (body.topicId) {
       const topic = await prisma.vocabTopic.findUnique({ where: { id: body.topicId } });
       if (!topic) throw notFound('Bộ từ vựng');
@@ -289,7 +312,7 @@ studyRouter.post(
       }
     }
     const r = await prisma.srsCard.createMany({ data: fresh.map((wordId) => ({ userId, wordId })), skipDuplicates: true });
-    return { added: r.count, limited, limit: room.limit };
+    return { added: r.count, limited, limit: room.limit, matched: ids.length, unknown };
   })
 );
 

@@ -581,7 +581,7 @@ export const useMyWords = () => useQuery({ queryKey: K.myWords, queryFn: () => a
 export function useLearnWords() {
   const qc = useQueryClient();
   return useMutation({
-    mutationFn: (v: { wordIds?: string[]; topicId?: string }) => api.post<{ added: number }>('/learner/vocab/learn', v),
+    mutationFn: (v: { wordIds?: string[]; topicId?: string; headwords?: string[] }) => api.post<{ added: number; limited?: boolean; matched?: number; unknown?: string[] }>('/learner/vocab/learn', v),
     onSuccess: () => {
       qc.invalidateQueries({ queryKey: ['learner', 'vocab'] });
       qc.invalidateQueries({ queryKey: K.review });

@@ -226,7 +226,7 @@ export interface AttemptSummary {
   status?: string;
   mode?: string;
   /** VSTEP đang chờ giáo viên chấm: điểm TẠM do AI chấm Viết/Nói (không phải điểm chính thức) */
-  provisional?: { total: number; writing: number | null; speaking: number | null; cefr: string | null };
+  provisional?: { total: number; writing: number | null; speaking: number | null; cefr: string | null; by?: 'AI' | 'SELF' };
 }
 
 export interface SkillScore {

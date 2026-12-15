@@ -11,7 +11,8 @@ import { CompareAttempt, TypeBreakdown, VstepBandLadder, StageTimeUsage } from '
 import { useDocumentTitle } from '@/shared/hooks';
 import { Button, PageHeader, RingProgress, EmptyState } from '@/shared/components/ui';
 import { useAttempt, useAttempts } from '@/shared/api/learner';
-import { errorMessage } from '@/shared/api/client';
+import { api, errorMessage } from '@/shared/api/client';
+import { useAiStatus } from '@/shared/api/aiGrading';
 import { toast } from '@/shared/stores/uiStore';
 import { cn, examSetupQuery, formatDuration, getCorrectKey } from '@/shared/utils';
 
@@ -129,7 +130,8 @@ export const StudentExamResultPage: React.FC = () => {
   const pct = result ? Math.round((result.correctCount / Math.max(1, result.total)) * 100) : 0;
   React.useEffect(() => { if (result && pct >= 60) fireConfetti(); }, [pct, result]);
   // VSTEP chờ chấm Viết/Nói: AI chấm tạm chạy nền sau khi nộp → hỏi lại vài lần tới khi có điểm tạm (tối đa ~2 phút)
-  const waitingAi = payload?.result?.summary.status === 'GRADING' && !payload.result.summary.provisional && payload.test.examType === 'VSTEP';
+  const { data: aiStatus } = useAiStatus();
+  const waitingAi = !!aiStatus?.enabled && payload?.result?.summary.status === 'GRADING' && !payload.result.summary.provisional && payload.test.examType === 'VSTEP';
   React.useEffect(() => {
     if (!waitingAi) return;
     let n = 0;
@@ -188,9 +190,11 @@ export const StudentExamResultPage: React.FC = () => {
   const lv = practice && !mixed ? pct : ringPct;
   const tone = lv >= 75 ? 'emerald' : lv >= 50 ? 'amber' : 'rose';
   const level = prov
-    ? { label: 'Điểm tạm (AI chấm)', badge: 'bg-sky-500/10 text-sky-700', dot: 'bg-sky-500', message: 'Viết / Nói do AI chấm tạm theo tiêu chí VSTEP — điểm chính thức có khi giáo viên chấm xong.' }
+    ? prov.by === 'SELF'
+      ? { label: 'Điểm tạm (tự chấm)', badge: 'bg-violet-500/10 text-violet-700', dot: 'bg-violet-500', message: 'Viết / Nói theo điểm bạn tự chấm — chỉ để tham khảo, điểm chính thức có khi giáo viên chấm.' }
+      : { label: 'Điểm tạm (AI chấm)', badge: 'bg-sky-500/10 text-sky-700', dot: 'bg-sky-500', message: 'Viết / Nói do AI chấm tạm theo tiêu chí VSTEP — điểm chính thức có khi giáo viên chấm xong.' }
     : pending
-    ? { label: 'Đang chờ chấm', badge: 'bg-slate-100 text-slate-600', dot: 'bg-slate-400', message: waitingAi ? 'AI đang chấm tạm bài Viết / Nói — điểm tạm sẽ hiện sau ít phút.' : 'Giáo viên đang chấm bài Viết / Nói. Điểm tổng sẽ có khi chấm xong.' }
+    ? { label: 'Đang chờ chấm', badge: 'bg-slate-100 text-slate-600', dot: 'bg-slate-400', message: waitingAi ? 'AI đang chấm tạm bài Viết / Nói — điểm tạm sẽ hiện sau ít phút.' : 'Viết / Nói chờ giáo viên chấm (bài trong lớp). Trong lúc chờ, bạn có thể tự chấm theo tiêu chí ở bên dưới để xem điểm tổng tạm.' }
     : lv >= 75
       ? { label: 'Tốt', badge: 'bg-emerald-500/10 text-emerald-600', dot: 'bg-emerald-500', message: 'Bạn đã vượt mục tiêu chặng. Giữ nhịp luyện đề đều đặn.' }
       : lv >= 50
@@ -313,6 +317,10 @@ export const StudentExamResultPage: React.FC = () => {
         </div>
       </section>
 
+      {isVstep && !practice && pending && !waitingAi && (!prov || prov.by === 'SELF') && attemptId && (
+        <SelfScore attemptId={attemptId} needWriting={summary.writing === undefined} needSpeaking={summary.speaking === undefined} initial={prov} onDone={() => void refetch()} />
+      )}
+
       {/* Phân tích sâu: bậc VSTEP · so với lần trước · theo dạng câu */}
       {!practice && <StageTimeUsage test={test} answers={payload.result!.answers} integrity={payload.attempt.integrity} />}
       {isVstep && !practice && !pending && <VstepBandLadder score={score} skills={skillScores} />}
@@ -328,3 +336,50 @@ export const StudentExamResultPage: React.FC = () => {
     </div>
   );
 };
+
+const HALF_STEPS = Array.from({ length: 21 }, (_, i) => i / 2);
+/** VSTEP chưa có điểm tạm AI (không bật AI / hết lượt): tự chấm Viết, Nói theo tiêu chí → điểm tổng + bậc TẠM */
+function SelfScore({ attemptId, needWriting, needSpeaking, initial, onDone }: { attemptId: string; needWriting: boolean; needSpeaking: boolean; initial?: { writing: number | null; speaking: number | null }; onDone: () => void }) {
+  const [w, setW] = React.useState<string>(initial?.writing != null ? String(initial.writing) : '');
+  const [s, setS] = React.useState<string>(initial?.speaking != null ? String(initial.speaking) : '');
+  const [busy, setBusy] = React.useState(false);
+  const ready = (!needWriting || w !== '') && (!needSpeaking || s !== '');
+  const save = async () => {
+    setBusy(true);
+    try {
+      await api.post(`/learner/attempts/${attemptId}/self-score`, { writing: needWriting ? Number(w) : null, speaking: needSpeaking ? Number(s) : null });
+      toast.success('Đã tính điểm tạm', 'Điểm tổng và bậc tạm đã cập nhật theo điểm bạn tự chấm.');
+      onDone();
+    } catch (e) {
+      toast.error('Chưa lưu được', errorMessage(e));
+    } finally {
+      setBusy(false);
+    }
+  };
+  const pick = (label: string, v: string, set: (x: string) => void) => (
+    <label className="flex items-center gap-2 text-[13px] text-slate-700">
+      <span className="w-10 font-medium">{label}</span>
+      <select value={v} onChange={(e) => set(e.target.value)} className="h-9 rounded-lg border border-slate-300 bg-white px-2 tabular-nums">
+        <option value="">— / 10</option>
+        {HALF_STEPS.map((x) => (
+          <option key={x} value={x}>{x}</option>
+        ))}
+      </select>
+    </label>
+  );
+  return (
+    <section className="mb-6 rounded-xl border border-violet-200 bg-violet-500/[0.04] p-4">
+      <p className="text-sm font-semibold text-slate-900">Tự chấm Viết / Nói để xem điểm tổng tạm</p>
+      <p className="mt-1 text-[13px] text-slate-600">
+        Đối chiếu bài của bạn với tiêu chí VSTEP (hoàn thành nhiệm vụ, tổ chức ý, từ vựng, ngữ pháp — Nói thêm phát âm, độ trôi chảy) và bài mẫu trong phần chữa bài, rồi chọn điểm thang 10. Điểm này chỉ để tham khảo, không thay điểm giáo viên chấm.
+      </p>
+      <div className="mt-3 flex flex-wrap items-center gap-4">
+        {needWriting && pick('Viết', w, setW)}
+        {needSpeaking && pick('Nói', s, setS)}
+        <Button size="sm" disabled={!ready} loading={busy} onClick={() => void save()}>
+          Tính điểm tạm
+        </Button>
+      </div>
+    </section>
+  );
+}

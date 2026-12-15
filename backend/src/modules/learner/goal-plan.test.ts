@@ -249,3 +249,14 @@ describe('checkpointMode — mốc kiểm tra không ép vào ngày ít phút', 
     expect(checkpointMode({ cp: { ...cp, final: true }, restDay: false, minutesGoal: 30, testMinutes: 120 })).toBe('REQUIRED');
   });
 });
+
+import { splitWeeks } from './path-sync';
+describe('splitWeeks — số tuần 3 chặng theo mục tiêu', () => {
+  it('chia ≈ 35/40/25, cộng đúng tổng, mỗi chặng ≥ 1 tuần', () => {
+    expect(splitWeeks(12)).toEqual([4, 5, 3]);
+    expect(splitWeeks(20)).toEqual([7, 8, 5]);
+    expect(splitWeeks(3)).toEqual([1, 1, 1]);
+    expect(splitWeeks(1)).toEqual([1, 1, 1]);
+    for (const n of [4, 7, 13, 30, 52]) expect(splitWeeks(n).reduce((a, b) => a + b, 0)).toBe(n);
+  });
+});

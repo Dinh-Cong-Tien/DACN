@@ -18,9 +18,14 @@ export const placementRouter = Router();
 
 /** Cấu trúc mỗi chặng: phần thi (mã frontend) + số câu */
 const BLUEPRINT: Record<ExamType, { fe: string; n: number }[]> = {
+  // đủ 7 Part (trước chỉ Part 2/5/7 → không biết Part 1/3/4/6 yếu hay mạnh); Part 3/4/6 lấy trọn 1 nhóm câu
   TOEIC: [
+    { fe: 'PART_1', n: 2 },
     { fe: 'PART_2', n: 3 },
+    { fe: 'PART_3', n: 3 },
+    { fe: 'PART_4', n: 3 },
     { fe: 'PART_5', n: 4 },
+    { fe: 'PART_6', n: 4 },
     { fe: 'PART_7', n: 3 },
   ],
   VSTEP: [
@@ -28,7 +33,9 @@ const BLUEPRINT: Record<ExamType, { fe: string; n: number }[]> = {
     { fe: 'VSTEP_READING', n: 5 },
   ],
 };
+/** Thời gian làm bài: TOEIC 2 × 22 câu (có audio Part 3/4) → 35 phút; VSTEP 2 × 9 câu → 20 phút */
 export const PLACEMENT_MINUTES = 20;
+export const placementMinutes = (exam: ExamType) => (exam === 'TOEIC' ? 35 : PLACEMENT_MINUTES);
 /** Bù trễ mạng khi nộp chặng sát giờ */
 const GRACE_SEC = 60;
 
@@ -89,14 +96,14 @@ async function pickStage(examType: ExamType, target: number, exclude: Set<string
 async function stagePayload(at: { id: string; startedAt: Date; timeLimitSec: number | null }, cat: Cat) {
   const ids = cat.stages[cat.stage - 1];
   const qs = await prisma.question.findMany({ where: { id: { in: ids } }, include: { passage: true } });
-  const test = toIMockTest({ id: at.id, slug: at.id, title: 'Bài kiểm tra đầu vào', examType: cat.examType, durationMinutes: PLACEMENT_MINUTES }, ids, qs, false);
+  const test = toIMockTest({ id: at.id, slug: at.id, title: 'Bài kiểm tra đầu vào', examType: cat.examType, durationMinutes: placementMinutes(cat.examType) }, ids, qs, false);
   return {
     attemptId: at.id,
     examType: cat.examType,
     stage: cat.stage,
     stages: 2 as const,
     serverNow: new Date().toISOString(),
-    deadlineAt: new Date(at.startedAt.getTime() + (at.timeLimitSec ?? PLACEMENT_MINUTES * 60) * 1000).toISOString(),
+    deadlineAt: new Date(at.startedAt.getTime() + (at.timeLimitSec ?? placementMinutes(cat.examType) * 60) * 1000).toISOString(),
     questions: test.sections.flatMap((s) => s.questions),
   };
 }
@@ -125,7 +132,7 @@ placementRouter.post(
         mode: 'ADAPTIVE',
         purpose: 'PLACEMENT',
         selectedParts: [...new Set(qs.map((q) => q.part))],
-        timeLimitSec: PLACEMENT_MINUTES * 60,
+        timeLimitSec: placementMinutes(examType) * 60,
         questionOrder: ids.map((id) => ({ questionId: id, version: vmap.get(id) ?? 1 })) as unknown as Prisma.InputJsonValue,
         totalCount: ids.length,
         catState: cat as unknown as Prisma.InputJsonValue,

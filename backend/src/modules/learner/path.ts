@@ -6,7 +6,7 @@ import type { ExamType, LearningPathItem, PathItemType, Prisma, SkillType } from
 import { prisma } from '../../lib/prisma';
 import { handler, me, notFound, parse } from '../../core/http';
 import { ymd } from '../../core/dto';
-import { refreshPathMeta, replanPath, syncPathProgress } from './path-sync';
+import { extendPath, refreshPathMeta, replanPath, splitWeeks, syncPathProgress } from './path-sync';
 import { latestPlacement } from './placement';
 import { goalPlan, levelToScore, studyHoursNeeded } from './goal-plan';
 import { VSTEP_MIN } from './pace';
@@ -227,9 +227,11 @@ function linkOf(it: LearningPathItem): string {
 
 /** Lý do mục có mặt / được bỏ qua (bài đầu vào, điều chỉnh tuần) */
 function noteOf(it: LearningPathItem): string | undefined {
-  const c = (it.refConfig ?? {}) as { reason?: string; skippedReason?: string };
+  const c = (it.refConfig ?? {}) as { reason?: string; skippedReason?: string; pct?: number };
   if (c.skippedReason === 'MASTERED') return 'Bỏ qua — đã thành thạo';
   if (c.reason === 'WEAK') return 'Thêm vì tuần qua phần này còn yếu';
+  if (c.reason === 'WEAK_GRAMMAR') return `Thêm vì chủ điểm này mới đúng ${c.pct ?? 0}% — làm thêm 10 câu trong trang ngữ pháp`;
+  if (c.reason === 'NEXT_ROUND') return c.pct != null ? `Vòng luyện mới theo điểm yếu gần đây (đang đúng ${c.pct}%)` : 'Vòng luyện mới theo điểm yếu gần đây';
   return c.reason;
 }
 
@@ -240,15 +242,19 @@ async function pathOf(userId: string) {
   // mục lộ trình tự hoàn thành theo dữ liệu học thật (bài học, số câu luyện, ôn thẻ…)
   await syncPathProgress(userId).catch(() => undefined);
   await replanPath(userId).catch(() => undefined);
-  const path = await prisma.learningPath.findFirst({ where: { userId, isActive: true }, include: { learningPathItemPaths: { orderBy: [{ phase: 'asc' }, { orderIndex: 'asc' }] } } });
+  // học hết lộ trình → tự thêm vòng luyện tiếp theo theo điểm yếu gần đây
+  await extendPath(userId).catch(() => undefined);
+  const path = await prisma.learningPath.findFirst({ where: { userId, isActive: true }, include: { learningPathItemPaths: { orderBy: [{ phase: 'asc' }, { orderIndex: 'asc' }] }, goal: true } });
   if (!path) return null;
+  const weeks = phaseWeeks(path.goal, path.createdAt);
   // bài học của khoá ngoài lớp học viên đang học (lộ trình sinh trước khi đổi lớp) → ẩn
   const mine = new Set(
     (await prisma.classMember.findMany({ where: { studentId: userId, status: 'ACTIVE', class: { deletedAt: null, isArchived: false, courseId: { not: null } } }, select: { class: { select: { course: { select: { slug: true } } } } } })).map((m) => m.class.course!.slug)
   );
   const items = path.learningPathItemPaths.filter((i) => i.itemType !== 'LESSON' || mine.has((i.refConfig as { courseSlug?: string } | null)?.courseSlug ?? ''));
   const firstOpen = items.find((i) => i.status !== 'COMPLETED');
-  const ms = (path.milestones as { phase: number; title: string; subtitle: string; description: string; weeksLabel: string }[]).map((m) => {
+  const ms = (path.milestones as { phase: number; title: string; subtitle: string; description: string; weeksLabel: string }[]).map((raw) => {
+    const m = weeks ? { ...raw, ...weeks[raw.phase - 1] } : raw;
     const its = items.filter((i) => i.phase === m.phase);
     const done = its.filter((i) => i.status === 'COMPLETED').length;
     const status = its.length && done === its.length ? 'DONE' : its.some((i) => i.id === firstOpen?.id) ? 'CURRENT' : 'LOCKED';
@@ -303,3 +309,30 @@ pathRouter.post(
     return pathOf(userId);
   })
 );
+
+/**
+ * Số tuần của 3 chặng theo mục tiêu (thay mốc cố định "Tuần 1–4 / 5–9 / 10–12"):
+ *  có ngày thi → số tuần từ lúc tạo lộ trình tới ngày thi; chưa có → số giờ cần học ÷ giờ học mỗi tuần; thiếu cả hai → mốc mặc định.
+ */
+function phaseWeeks(goal: Prisma.LearningGoalGetPayload<object> | null, start: Date) {
+  if (!goal) return null;
+  const exam = goal.examType === 'VSTEP' ? 'VSTEP' : 'TOEIC';
+  let total: number | null = null;
+  if (goal.targetDate) total = Math.ceil((goal.targetDate.getTime() - start.getTime()) / (7 * 86400_000));
+  else {
+    const target = exam === 'TOEIC' ? goal.targetScore ?? null : goal.targetLevel ? VSTEP_MIN[goal.targetLevel] ?? null : null;
+    const from = levelToScore(exam, goal.currentLevel);
+    const perWeek = (goal.minutesPerDay * Math.max(1, goal.studyDays.length)) / 60;
+    if (target !== null && from !== null && perWeek > 0) total = Math.ceil(studyHoursNeeded(exam, from, target) / perWeek);
+  }
+  if (total === null || !Number.isFinite(total)) return null;
+  total = Math.min(104, Math.max(3, total));
+  const [a, b, c] = splitWeeks(total);
+  const span = (x: number, y: number) => (x === y ? `Tuần ${x}` : `Tuần ${x}–${y}`);
+  const exam_ = goal.targetDate ? ` · thi ${goal.targetDate.toISOString().slice(8, 10)}/${goal.targetDate.toISOString().slice(5, 7)}` : '';
+  return [
+    { subtitle: span(1, a), weeksLabel: `${a} tuần` },
+    { subtitle: span(a + 1, a + b), weeksLabel: `${b} tuần` },
+    { subtitle: span(a + b + 1, a + b + c) + exam_, weeksLabel: `${c} tuần` },
+  ];
+}

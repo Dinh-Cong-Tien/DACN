@@ -103,6 +103,14 @@ export async function buildInsights(userId: string, opts: { cardsDue: number; mi
   const weak = [...parts.entries()].filter(([fe, v]) => v.t >= 8 && PART_NAME[fe]).sort((a, b) => a[1].c / a[1].t - b[1].c / b[1].t)[0];
   if (weak && weak[1].c / weak[1].t < 0.8)
     tips.push({ kind: 'WEAK', title: `Tập trung ${PART_NAME[weak[0]]}`, detail: `Tỉ lệ đúng 30 ngày qua ${Math.round((weak[1].c / weak[1].t) * 100)}% (${weak[1].c}/${weak[1].t} câu) — thấp nhất trong các phần bạn đã luyện. Mỗi ngày 1 lượt 10–15 câu.`, to: PRACTICE_URL(weak[0]) });
+  // Điểm ngữ pháp yếu nhất (từ user_abilities — ghi khi làm Part 5 / bài tập ngữ pháp), ≥ 8 câu mới đủ tin cậy
+  const [g] = await prisma.$queryRaw<{ slug: string; title: string; c: number; t: number }[]>`
+    SELECT g.slug, g.title, a.correct_count AS c, a.total_count AS t
+    FROM user_abilities a JOIN grammar_topics g ON g.tag_id = a.tag_id AND g.status = 'PUBLISHED' AND g.deleted_at IS NULL
+    WHERE a.user_id = ${userId}::uuid AND a.total_count >= 8
+    ORDER BY (a.correct_count + 1)::float / (a.total_count + 2) ASC, a.total_count DESC LIMIT 1`;
+  if (g && g.c / g.t < 0.7)
+    tips.push({ kind: 'WEAK', title: `Ôn ngữ pháp: ${g.title}`, detail: `Bạn đúng ${g.c}/${g.t} câu thuộc chủ điểm này (${Math.round((g.c / g.t) * 100)}%) — yếu nhất trong các điểm ngữ pháp đã gặp. Xem lại lý thuyết rồi làm bài tập ngay trong trang.`, to: `/app/grammar/${g.slug}` });
   if (opts.mistakesOpen >= 5 || opts.cardsDue >= 10)
     tips.push({ kind: 'REVIEW', title: 'Dọn lịch ôn trước khi học mới', detail: `${opts.cardsDue} mục đến hạn ôn · ${opts.mistakesOpen} câu sai chưa làm lại. Ôn đúng hạn giữ được kiến thức với ít thời gian nhất.`, to: '/app/review' });
   const lastFull = fulls[0]?.submittedAt;

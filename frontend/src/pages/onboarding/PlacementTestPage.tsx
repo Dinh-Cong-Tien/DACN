@@ -12,12 +12,12 @@ import { DEFAULT_ONBOARDING, type OnboardingState } from './GoalPage';
 import { cn, formatClock } from '@/shared/utils';
 import { toast } from '@/shared/stores/uiStore';
 
-const TOTAL_MIN = 20;
-
 export const PlacementTestPage: React.FC = () => {
   useDocumentTitle('Bài thi xếp lớp');
   const navigate = useNavigate();
   const [ob] = useLocalStorage<OnboardingState>('orbi-onboarding', DEFAULT_ONBOARDING);
+  // khớp placementMinutes (backend): TOEIC đủ 7 Part → 35 phút, VSTEP 20 phút
+  const TOTAL_MIN = ob.examType === 'VSTEP' ? 20 : 35;
   // Bài đầu vào THÍCH ỨNG 2 chặng do máy chủ chọn câu + chấm (không gửi đáp án xuống trình duyệt):
   // chặng 1 độ khó trung bình → chặng 2 theo năng lực ước lượng từ chặng 1
   const [session, setSession] = useState<PlacementStage | null>(null);
