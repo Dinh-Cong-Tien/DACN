@@ -575,7 +575,9 @@ export async function importWriting(ctx: SeedCtx) {
       },
       rubricId: ctx.rubrics.get('TOEIC_WRITING'),
       source: 'IMPORT',
-      status: 'PUBLISHED',
+      // chưa có ảnh (link gốc hết hạn) → không xuất bản: "viết câu theo tranh" không làm được khi thiếu tranh
+      status: 'ARCHIVED',
+      reviewNote: 'Thiếu ảnh (link ảnh gốc hết hạn) — gắn ảnh rồi xuất bản lại.',
       authorId: ctx.adminId,
     }));
   await ctx.flushTags();
