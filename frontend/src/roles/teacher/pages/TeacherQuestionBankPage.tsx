@@ -113,7 +113,7 @@ export const TeacherQuestionBankPage: React.FC = () => {
           />
           <div className="flex flex-col gap-2 pb-4 sm:flex-row">
             <div className="sm:w-72">
-              <SearchInput value={q} onChange={(e) => resetPage(setQ)(e.target.value)} inputSize="sm" placeholder="Tìm theo nội dung câu hỏi" />
+              <SearchInput value={q} onChange={(e) => resetPage(setQ)(e.target.value)} inputSize="sm" placeholder="Tìm theo nội dung câu hỏi" fuzzy={!!q.trim() && !!cur.data?.fuzzy} />
             </div>
             <div className="sm:w-48">
               <Select inputSize="sm" placeholder="Tất cả Part" value={part} onChange={(e) => resetPage(setPart)(e.target.value)} options={EXAM_PARTS.map((p) => ({ value: p.value, label: p.label }))} />

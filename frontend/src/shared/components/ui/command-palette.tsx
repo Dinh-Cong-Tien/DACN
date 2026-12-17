@@ -53,6 +53,7 @@ async function loadPaletteData(role: AppRole): Promise<PaletteData> {
   return { ...EMPTY_DATA, tests, courses, grammar };
 }
 import { cn } from '@/shared/utils';
+import { fuzzyScore } from '@toeic-vstep/shared';
 
 interface Cmd {
   id: string;
@@ -276,12 +277,19 @@ export const CommandPalette: React.FC = () => {
   }, [all]);
 
   const n = fold(q.trim());
-  const scored = useMemo(() => {
-    if (!n) return [] as { c: Cmd; s: number }[];
-    return all
+  // không mục nào khớp đúng → tìm gần đúng (gõ sai 1–2 ký tự), điểm thấp hơn mọi mục khớp đúng
+  const { scored, paletteFuzzy } = useMemo(() => {
+    if (!n) return { scored: [] as { c: Cmd; s: number }[], paletteFuzzy: false };
+    const exact = all
       .map((c) => ({ c, s: score(c, n) - (PAGE_GROUPS.has(c.group) ? 5 : 0) }))
       .filter((x) => x.s > 0)
       .sort((a, b) => b.s - a.s);
+    if (exact.length) return { scored: exact, paletteFuzzy: false };
+    const near = all
+      .map((c) => ({ c, s: fuzzyScore(n, `${c.label}\n${c.hint ?? ''}\n${c.keywords ?? ''}`) * 10 }))
+      .filter((x) => x.s > 0)
+      .sort((a, b) => b.s - a.s);
+    return { scored: near, paletteFuzzy: near.length > 0 };
   }, [all, n]);
   const countBy = useMemo(() => {
     const m = new Map<string, number>();
@@ -500,7 +508,13 @@ export const CommandPalette: React.FC = () => {
               )}
             </div>
           ) : (
-            sections.map((s) => (
+            <>
+            {paletteFuzzy && (
+              <p role="status" className="flex items-center gap-1.5 px-3 pb-1 pt-2 text-[12px] font-medium text-amber-700">
+                <Sparkles className="h-3.5 w-3.5 shrink-0" /> Không có kết quả khớp đúng “{q.trim()}” — đang hiện kết quả gần giống
+              </p>
+            )}
+            {sections.map((s) => (
               <div key={s.group} className="mb-1">
                 <p className="px-3 pb-1 pt-2 text-[12px] font-medium text-slate-500">{s.group}</p>
                 {s.items.map((r) => {
@@ -514,7 +528,8 @@ export const CommandPalette: React.FC = () => {
                   </button>
                 )}
               </div>
-            ))
+            ))}
+            </>
           )}
         </div>
 

@@ -5,7 +5,7 @@ import { useDocumentTitle } from '@/shared/hooks';
 import { adminApi, useAdminDictation, useAdminFaqs, useAdminGrammar, useAdminInvalidate, useAdminQuestions, useAdminResources, useAdminRubrics, useAdminVocabTopics, useAdminWords, type AdminDictation, type AdminFaq, type AdminGrammar, type AdminResource, type AdminRubric, type AdminVocabTopic, type AdminWord } from '@/shared/api/admin';
 import type { QuestionRow } from '@/shared/api/head';
 import { partLabel } from '@/shared/constants/staff';
-import { Column } from '@/shared/components/ui';
+import { Column, FuzzyHint } from '@/shared/components/ui';
 import { CrudEditor, type CrudField, type CrudFilter } from '@/engines';
 import { cn, formatNumber } from '@/shared/utils';
 import { TBtn, TPageHead } from '@/roles/teacher/components/TeacherKit';
@@ -401,7 +401,7 @@ const SERVER_KINDS = ['words', 'writing', 'speaking'] as const;
 type ServerKind = (typeof SERVER_KINDS)[number];
 const PAGE = 200;
 
-const ServerPager: React.FC<{ q: string; onQ: (q: string) => void; page: number; total: number; onPage: (p: number) => void; placeholder: string }> = ({ q, onQ, page, total, onPage, placeholder }) => {
+const ServerPager: React.FC<{ q: string; onQ: (q: string) => void; page: number; total: number; onPage: (p: number) => void; placeholder: string; fuzzy?: boolean }> = ({ q, onQ, page, total, onPage, placeholder, fuzzy }) => {
   const [text, setText] = React.useState(q);
   React.useEffect(() => {
     const id = setTimeout(() => text !== q && onQ(text), 350);
@@ -414,6 +414,7 @@ const ServerPager: React.FC<{ q: string; onQ: (q: string) => void; page: number;
       <span className="whitespace-nowrap text-xs tabular-nums text-slate-500">
         {total ? `${(page - 1) * PAGE + 1}–${Math.min(page * PAGE, total)} / ${formatNumber(total)}` : '0 kết quả'}
       </span>
+      <FuzzyHint show={fuzzy && !!q.trim()} query={q} />
       <TBtn variant="ghost" disabled={page <= 1} onClick={() => onPage(page - 1)}>
         Trước
       </TBtn>
@@ -511,6 +512,7 @@ export const AdminLearningPage: React.FC = () => {
               total={counts[kind as Kind]}
               onPage={(page) => setServer(kind as ServerKind, { page })}
               placeholder={kind === 'words' ? 'Tìm từ…' : 'Tìm trong đề…'}
+              fuzzy={(kind === 'words' ? words : kind === 'writing' ? writing : speaking).data?.fuzzy}
             />
           ) : undefined
         }

@@ -4,10 +4,11 @@ import { useAdminAuditLogs, type AdminAuditLog } from '@/shared/api/admin';
 import type { AppRole, AuditLog } from '@/shared/types';
 import { cn, formatDateTime, ROLE_LABEL } from '@/shared/utils';
 import { useDocumentTitle } from '@/shared/hooks';
-import { Avatar, Pagination } from '@/shared/components/ui';
+import { Avatar, Pagination, FuzzyMark } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
 import { Figures, Panel, Status, TBtn, TPageHead, inputCls, tbl, type StatusTone } from '@/roles/teacher/components/TeacherKit';
 import { downloadCsv } from '@/shared/utils/csv';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 const SEVERITY: Record<AuditLog['severity'], { tone: StatusTone; label: string }> = {
   INFO: { tone: 'blue', label: 'Thông tin' },
@@ -34,10 +35,10 @@ export const AdminAuditLogsPage: React.FC = () => {
   const auditLogs = data?.items ?? EMPTY;
   const avatarOf = (name: string) => auditLogs.find((l) => l.actor === name)?.actorAvatar;
 
-  const filtered = useMemo(() => {
-    const s = search.toLowerCase();
-    return auditLogs.filter((l) => (!severity || l.severity === severity) && (!role || l.role === role) && (!s || [l.actor, l.target, l.action].some((v) => v.toLowerCase().includes(s))));
-  }, [severity, role, search, auditLogs]);
+  const { items: filtered, fuzzy } = useMemo(
+    () => fuzzySearch(auditLogs.filter((l) => (!severity || l.severity === severity) && (!role || l.role === role)), search, (l) => `${l.actor}\n${l.target}\n${l.action}`),
+    [severity, role, search, auditLogs]
+  );
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const rows = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
   const count = (s: AuditLog['severity']) => data?.bySeverity[s] ?? 0;
@@ -95,6 +96,7 @@ export const AdminAuditLogsPage: React.FC = () => {
                   setPage(1);
                 }}
               />
+              <FuzzyMark show={fuzzy} />
             </label>
             <select
               className={cn(inputCls, 'sm:w-48')}

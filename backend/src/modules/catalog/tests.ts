@@ -14,6 +14,7 @@ import { isListeningPart } from '../learner/learner.shared';
 import { scriptOf } from '../learner/listening-script';
 import { VI_ONLY_PREFIX } from '../learner/reading-types';
 import { recordTagResults, type TagResult } from '../learner/tag-mastery';
+import { byOrder, fuzzyWhere } from '../../lib/fuzzy';
 
 export const testsRouter = Router();
 
@@ -48,14 +49,17 @@ testsRouter.get(
       z.object({ examType: examTypeQ, kind: z.enum(['FULL', 'MINI', 'PLACEMENT', 'DIAGNOSTIC', 'QUIZ', 'CHECKPOINT']).optional(), year: z.coerce.number().int().optional(), q: z.string().trim().optional() }),
       req.query
     );
-    const where: Prisma.MockTestWhereInput = {
+    const base: Prisma.MockTestWhereInput = {
       ...PUBLISHED,
       examType: q.examType,
       year: q.year,
       kind: q.kind ?? { in: ['FULL', 'MINI'] },
-      ...(q.q ? { title: { contains: q.q, mode: 'insensitive' } } : {}),
     };
-    const tests = (await prisma.mockTest.findMany({ where, orderBy: [{ year: 'desc' }, { createdAt: 'asc' }] })).sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || byTitleNatural(a, b));
+    const s = await fuzzyWhere<Prisma.MockTestWhereInput>(q.q, { from: 'mock_tests', id: 'id', cols: ['title'], where: 'deleted_at IS NULL' }, { title: { contains: q.q, mode: 'insensitive' } }, (w) => prisma.mockTest.count({ where: { ...base, ...w } }));
+    const where: Prisma.MockTestWhereInput = { ...base, ...s.where };
+    const found = (await prisma.mockTest.findMany({ where, orderBy: [{ year: 'desc' }, { createdAt: 'asc' }] })).sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || byTitleNatural(a, b));
+    // kết quả gần đúng: đề giống từ khoá nhất lên trước
+    const tests = byOrder(found, s.order);
     const [parts, attempts] = await Promise.all([partIdsByTest(tests.map((t) => t.id)), completedAttempts(tests.map((t) => t.id))]);
     return tests.map((t) => toTestSummary(t, parts.get(t.id) ?? [], attempts.get(t.id) ?? 0));
   })

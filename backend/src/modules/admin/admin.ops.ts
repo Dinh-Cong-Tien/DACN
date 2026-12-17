@@ -12,6 +12,7 @@ import { classInclude, classStats, lastMonths, ticketInclude, toClassRoom, toSup
 import { CLASS_LEVEL, CLASS_TRACK, classCourseData, classTrackData, codeWithLevel, enrollClassCourse, fillJoinCodes, newJoinCode } from '../catalog/class-track';
 import { openPlusRecent } from '../../core/list-cap';
 import { VN_OFFSET } from '../learner/learner.shared';
+import { byOrder, fuzzyWhere } from '../../lib/fuzzy';
 
 /** Ngày CÓ học thật — Kế hoạch hôm nay ghi dòng daily_activities chỉ để lưu phút kế hoạch (plan_minutes), không phải hoạt động */
 const STUDIED = { OR: [{ minutes: { gt: 0 } }, { questionsAnswered: { gt: 0 } }, { cardsReviewed: { gt: 0 } }, { lessonsCompleted: { gt: 0 } }] };
@@ -180,10 +181,14 @@ opsRouter.get(
   '/billing',
   handler(async (req) => {
     const q = parse(pageQuery.extend({ status: z.enum(['PAID', 'PENDING', 'REFUNDED', 'FAILED']).optional(), pageSize: z.coerce.number().int().min(1).max(500).default(200) }), req.query);
-    const where: Prisma.PaymentTransactionWhereInput = {
-      ...(q.status ? { status: q.status } : {}),
-      ...(q.q ? { OR: [{ orderCode: { contains: q.q, mode: 'insensitive' } }, { user: { email: { contains: q.q, mode: 'insensitive' } } }, { user: { fullName: { contains: q.q, mode: 'insensitive' } } }] } : {}),
-    };
+    const base: Prisma.PaymentTransactionWhereInput = q.status ? { status: q.status } : {};
+    const s = await fuzzyWhere<Prisma.PaymentTransactionWhereInput>(
+      q.q,
+      { from: 'payment_transactions t LEFT JOIN users u ON u.id = t.user_id', id: 't.id', cols: ['t.order_code', 'u.email', 'u.full_name'] },
+      { OR: [{ orderCode: { contains: q.q, mode: 'insensitive' } }, { user: { email: { contains: q.q, mode: 'insensitive' } } }, { user: { fullName: { contains: q.q, mode: 'insensitive' } } }] },
+      (w) => prisma.paymentTransaction.count({ where: { ...base, ...w } })
+    );
+    const where: Prisma.PaymentTransactionWhereInput = { ...base, ...s.where };
     const ms = lastMonths(6);
     const [items, total, plans, paid] = await Promise.all([
       prisma.paymentTransaction.findMany({ where, include: txnInclude, orderBy: { createdAt: 'desc' }, skip: (q.page - 1) * q.pageSize, take: q.pageSize }),
@@ -193,7 +198,8 @@ opsRouter.get(
     ]);
     const paidPlans = plans.filter((p) => Number(p.price) > 0);
     return {
-      ...paged(items.map(toTxn), total, q),
+      ...paged(byOrder(items, s.order).map(toTxn), total, q),
+      fuzzy: s.fuzzy,
       plans: plans.map(planRow),
       revenue: {
         labels: ms.map((m) => m.label),
@@ -448,20 +454,27 @@ opsRouter.get(
   '/audit-logs',
   handler(async (req) => {
     const q = parse(pageQuery.extend({ severity: z.enum(['INFO', 'WARN', 'CRITICAL']).optional(), role: z.enum(['STUDENT', 'TEACHER', 'HEAD_TEACHER', 'ADMIN']).optional(), action: z.string().optional(), pageSize: z.coerce.number().int().min(1).max(500).default(200) }), req.query);
-    const where: Prisma.AuditLogWhereInput = {
+    const base: Prisma.AuditLogWhereInput = {
       ...(q.severity ? { severity: q.severity } : {}),
       ...(q.role ? { actorRole: q.role } : {}),
       ...(q.action ? { action: { contains: q.action, mode: 'insensitive' } } : {}),
-      ...(q.q ? { OR: [{ action: { contains: q.q, mode: 'insensitive' } }, { actor: { fullName: { contains: q.q, mode: 'insensitive' } } }, { resourceType: { contains: q.q, mode: 'insensitive' } }] } : {}),
     };
+    const s = await fuzzyWhere<Prisma.AuditLogWhereInput>(
+      q.q,
+      { from: 'audit_logs a LEFT JOIN users u ON u.id = a.actor_id', id: 'a.id', cols: ['a.action', 'u.full_name', 'a.resource_type'] },
+      { OR: [{ action: { contains: q.q, mode: 'insensitive' } }, { actor: { fullName: { contains: q.q, mode: 'insensitive' } } }, { resourceType: { contains: q.q, mode: 'insensitive' } }] },
+      (w) => prisma.auditLog.count({ where: { ...base, ...w } })
+    );
+    const where: Prisma.AuditLogWhereInput = { ...base, ...s.where };
     const [rows, total, bySeverity] = await Promise.all([
       prisma.auditLog.findMany({ where, include: { actor: { select: { fullName: true, avatarUrl: true } } }, orderBy: { createdAt: 'desc' }, skip: (q.page - 1) * q.pageSize, take: q.pageSize }),
       prisma.auditLog.count({ where }),
       prisma.auditLog.groupBy({ by: ['severity'], _count: true }),
     ]);
     return {
+      fuzzy: s.fuzzy,
       ...paged(
-        rows.map((l) => {
+        byOrder(rows, s.order).map((l) => {
           const after = (l.afterData ?? {}) as Record<string, unknown>;
           return {
             id: l.id,

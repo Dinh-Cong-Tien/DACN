@@ -3,9 +3,10 @@ import { Link } from 'react-router-dom';
 import { AlarmClock, CheckCircle2, ClipboardList, Search, Users } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { useHeadAssignment, useHeadAssignments, useHeadClasses, type OversightAssignment, type OversightSubmission } from '@/shared/api/head';
-import { Avatar, Drawer } from '@/shared/components/ui';
+import { Avatar, Drawer, FuzzyMark } from '@/shared/components/ui';
 import { cn, formatDate, staffPath } from '@/shared/utils';
 import { Figures, Meter, Panel, Status, type StatusTone, TPageHead, TTabs, inputCls, tbl } from '@/roles/teacher/components/TeacherKit';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 export const ASSIGN_TYPE: Record<string, string> = { MOCK_TEST: 'Đề thi thử', PRACTICE: 'Luyện tập', LESSON: 'Bài giảng', GRAMMAR: 'Ngữ pháp', VOCAB: 'Từ vựng', ESSAY: 'Bài Viết', SPEAKING: 'Bài Nói', DICTATION: 'Chép chính tả' };
 export const SUB_STATE: Record<OversightSubmission['state'], { tone: StatusTone; label: string }> = {
@@ -27,7 +28,7 @@ export const HeadAssignmentsPage: React.FC = () => {
   const [open, setOpen] = useState<string>();
   const all = useHeadAssignments({ classId: classId || undefined }).data ?? [];
   const classes = useHeadClasses().data ?? [];
-  const list = all.filter((a) => (status === 'ALL' || (status === 'OVERDUE' ? a.overdue : status === 'OPEN' ? a.status === 'OPEN' && !a.overdue : a.status === 'CLOSED')) && a.title.toLowerCase().includes(q.toLowerCase()));
+  const { items: list, fuzzy } = fuzzySearch(all.filter((a) => (status === 'ALL' || (status === 'OVERDUE' ? a.overdue : status === 'OPEN' ? a.status === 'OPEN' && !a.overdue : a.status === 'CLOSED'))), q, (a) => a.title);
   const totalSubs = all.reduce((s, a) => s + a.total, 0);
   const done = all.reduce((s, a) => s + a.submitted, 0);
   const ungraded = all.reduce((s, a) => s + Math.max(0, a.submitted - a.graded), 0);
@@ -67,7 +68,8 @@ export const HeadAssignmentsPage: React.FC = () => {
             </select>
             <div className="relative sm:w-60">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-              <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm bài tập" className={cn(inputCls, 'w-full pl-9')} />
+              <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm bài tập" className={cn(inputCls, 'w-full pl-9 pr-9')} />
+              <FuzzyMark show={fuzzy} />
             </div>
           </div>
         </div>

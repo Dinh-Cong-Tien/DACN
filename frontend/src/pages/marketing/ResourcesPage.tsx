@@ -7,6 +7,8 @@ import { toast } from '@/shared/stores/uiStore';
 import { cn, formatNumber } from '@/shared/utils';
 import type { ResourceDoc } from '@/shared/types';
 import { Accent, PageHeader, Section, CtaStrip } from './shared/PageKit';
+import { fuzzySearch } from '@toeic-vstep/shared';
+import { FuzzyMark } from '@/shared/components/ui';
 
 /** Ô nhãn loại tệp kiểu trình quản lý tài liệu */
 const TYPE_TAG: Record<ResourceDoc['type'], { label: string; cls: string }> = {
@@ -22,9 +24,9 @@ export const ResourcesPage: React.FC = () => {
   const [q, setQ] = useState('');
   const { data: RESOURCES = [], isLoading, refetch } = useResources();
   const cats = ['Tất cả', ...Array.from(new Set(RESOURCES.map((r) => r.category)))];
-  const list = useMemo(() => {
-    const key = q.trim().toLowerCase();
-    return RESOURCES.filter((r) => (cat === 'Tất cả' || r.category === cat) && (!key || r.title.toLowerCase().includes(key))).sort((a, b) => b.downloads - a.downloads);
+  const { items: list, fuzzy } = useMemo(() => {
+    const r = fuzzySearch(RESOURCES.filter((x) => cat === 'Tất cả' || x.category === cat), q, (x) => x.title);
+    return r.fuzzy ? r : { items: r.items.sort((a, b) => b.downloads - a.downloads), fuzzy: false };
   }, [cat, q, RESOURCES]);
   const total = RESOURCES.reduce((a, r) => a + r.downloads, 0);
   const updated = RESOURCES.map((r) => r.updatedAt ?? '').sort().pop();
@@ -72,7 +74,8 @@ export const ResourcesPage: React.FC = () => {
               <p className="text-[13px] text-slate-500">{list.length} tài liệu · sắp theo lượt tải</p>
               <label className="relative">
                 <Search className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-                <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm tài liệu" className="h-9 w-52 rounded-lg border border-slate-300 bg-white pl-8 pr-3 text-sm placeholder:text-slate-400 focus:border-indigo-600 focus:outline-none" />
+                <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm tài liệu" className="h-9 w-52 rounded-lg border border-slate-300 bg-white pl-8 pr-8 text-sm placeholder:text-slate-400 focus:border-indigo-600 focus:outline-none" />
+                <FuzzyMark show={fuzzy} className="right-2.5" />
               </label>
             </div>
 

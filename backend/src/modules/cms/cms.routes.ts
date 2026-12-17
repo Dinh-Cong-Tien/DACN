@@ -9,6 +9,7 @@ import { badRequest, handler, notFound, pageQuery, paged, parse } from '../../co
 import { vnYmd, ymd } from '../../core/dto';
 import { gradientAt } from '../catalog/mappers';
 import { streakOf } from '../learner/motivation';
+import { byOrder, fuzzyWhere } from '../../lib/fuzzy';
 
 /**
  * /api/v1/cms — nội dung công khai của website: blog & bài giới thiệu kỳ thi, FAQ, bảng giá,
@@ -59,18 +60,20 @@ cmsRouter.get(
   '/posts',
   handler(async (req) => {
     const q = parse(pageQuery.extend({ category: z.string().optional(), kind: z.enum(['BLOG', 'EXAM_GUIDE', 'NEWS']).optional(), tag: z.string().optional() }), req.query);
-    const where: Prisma.PostWhereInput = {
+    const base: Prisma.PostWhereInput = {
       ...PUBLISHED,
       kind: q.kind,
       categorySlug: q.category,
       ...(q.tag ? { tags: { has: q.tag } } : {}),
-      ...(q.q ? { OR: [{ title: { contains: q.q, mode: 'insensitive' } }, { excerpt: { contains: q.q, mode: 'insensitive' } }] } : {}),
     };
+    // gõ sai / thiếu dấu → bài viết có tiêu đề / tóm tắt gần giống
+    const s = await fuzzyWhere<Prisma.PostWhereInput>(q.q, { from: 'posts', id: 'id', cols: ['title', 'excerpt'], where: 'deleted_at IS NULL' }, { OR: [{ title: { contains: q.q, mode: 'insensitive' } }, { excerpt: { contains: q.q, mode: 'insensitive' } }] }, (w) => prisma.post.count({ where: { ...base, ...w } }));
+    const where: Prisma.PostWhereInput = { ...base, ...s.where };
     const [rows, total] = await Promise.all([
       prisma.post.findMany({ where, include: postInclude, orderBy: [{ publishedAt: 'desc' }, { createdAt: 'desc' }], skip: (q.page - 1) * q.pageSize, take: q.pageSize }),
       prisma.post.count({ where }),
     ]);
-    return paged(rows.map((p, i) => toBlogPost(p, i, false)), total, q);
+    return { ...paged(byOrder(rows, s.order).map((p, i) => toBlogPost(p, i, false)), total, q), fuzzy: s.fuzzy };
   })
 );
 

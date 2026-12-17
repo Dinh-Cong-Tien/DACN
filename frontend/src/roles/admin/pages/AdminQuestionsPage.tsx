@@ -137,6 +137,7 @@ export const AdminQuestionsPage: React.FC = () => {
         idPrefix="q"
         searchKeys={['stem', 'part']}
         onQueryChange={setSrv}
+        searchFuzzy={data?.fuzzy}
         filters={[{ key: 'skill', label: 'Kỹ năng', options: SKILL_OPTIONS }]}
         defaultValues={{ examType: 'TOEIC', type: 'SINGLE_CHOICE', skill: 'READING', part: 'TOEIC_P5', options: [{ key: 'A', text: '' }, { key: 'B', text: '' }, { key: 'C', text: '' }, { key: 'D', text: '' }], correctAnswer: 'A' }}
         toolbarExtra={

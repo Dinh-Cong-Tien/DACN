@@ -9,6 +9,7 @@ import { isUuid } from './courses';
 import { gradientAt, toDictionaryEntry, toQuestion, toRules, toVocabWord } from './mappers';
 import { tagSlugMap } from './tests';
 import { useDictionary } from '../../core/entitlements';
+import { editDistance } from '@toeic-vstep/shared';
 
 /** Từ vựng (flashcard), tra từ và ngữ pháp. */
 export const lexiconRouter = Router();
@@ -81,7 +82,18 @@ lexiconRouter.get(
     const words = await prisma.word.findMany({ where: { id: { in: rows.map((r) => r.id) } } });
     // đăng nhập: tra trúng đúng từ mới tính 1 lượt (thử các dạng gốc không khớp thì không tốn lượt)
     if (req.user && words.some((w) => w.headword.toLowerCase() === term)) await useDictionary(req.user.id, term);
-    const order = new Map(rows.map((r, i) => [r.id, i]));
+    // xếp: trùng hẳn → đầu từ → ít lỗi gõ nhất (Damerau) → độ giống pg_trgm ("recieve" → receive trước retrieve / recipe)
+    const rank = new Map(rows.map((r, i) => [r.id, i]));
+    const key = (h: string) => {
+      const w = h.toLowerCase();
+      return [w === term ? 0 : 1, w.startsWith(term) ? 0 : 1, editDistance(term, w, 9)];
+    };
+    const order = new Map(
+      words
+        .map((w) => ({ id: w.id, k: key(w.headword), i: rank.get(w.id) ?? 0 }))
+        .sort((a, b) => a.k[0] - b.k[0] || a.k[1] - b.k[1] || a.k[2] - b.k[2] || a.i - b.i)
+        .map((x, i) => [x.id, i])
+    );
     // Một từ có thể xuất hiện ở nhiều bộ: giữ bản đầu tiên theo (headword, pos)
     const seen = new Set<string>();
     return words

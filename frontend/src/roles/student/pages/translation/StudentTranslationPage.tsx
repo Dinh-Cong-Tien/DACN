@@ -7,9 +7,10 @@ import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Languages, Search } from 'lucide-react';
 import { useDocumentTitle, useParamState } from '@/shared/hooks';
-import { PageHeader, Skeleton } from '@/shared/components/ui';
+import { PageHeader, Skeleton, FuzzyMark } from '@/shared/components/ui';
 import { useTranslationLessons, type TranslationGroup, type TranslationLessonSummary } from '@/shared/api/vstepPractice';
 import { cn } from '@/shared/utils';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 const GROUPS: { v: TranslationGroup; label: string; desc: string }[] = [
   { v: 'GRAMMAR', label: 'Cấu trúc ngữ pháp', desc: 'Dịch câu đơn để luyện thì, từ loại, mệnh đề, cấu trúc nâng cao. Mỗi câu có gợi ý cấu trúc cần dùng.' },
@@ -36,8 +37,10 @@ export const StudentTranslationPage: React.FC = () => {
 
   const inGroup = useMemo(() => all.filter((l) => l.group === group), [all, group]);
   const types = useMemo(() => [...new Set(inGroup.map((l) => l.type).filter(Boolean))] as string[], [inGroup]);
-  const list = inGroup.filter(
-    (l) => (level === 'ALL' || l.level === level) && (type === 'ALL' || l.type === type) && (status === 'ALL' || statusOf(l) === status) && (!q.trim() || l.title.toLowerCase().includes(q.trim().toLowerCase()))
+  const { items: list, fuzzy } = fuzzySearch(
+    inGroup.filter((l) => (level === 'ALL' || l.level === level) && (type === 'ALL' || l.type === type) && (status === 'ALL' || statusOf(l) === status)),
+    q,
+    (l) => l.title
   );
   const done = all.reduce((a, l) => a + l.progress.done, 0);
   const total = all.reduce((a, l) => a + l.progress.total, 0);
@@ -102,7 +105,8 @@ export const StudentTranslationPage: React.FC = () => {
         <div className="flex flex-col gap-2.5 md:flex-row md:items-center md:justify-between">
           <label className="relative md:w-72">
             <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm chủ đề…" className="h-9 w-full rounded-lg border border-slate-300 bg-white pl-9 pr-3 text-sm text-slate-900 outline-none focus:border-indigo-500" />
+            <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm chủ đề…" className="h-9 w-full rounded-lg border border-slate-300 bg-white pl-9 pr-9 text-sm text-slate-900 outline-none focus:border-indigo-500" />
+            <FuzzyMark show={fuzzy} />
           </label>
           <div className="flex flex-wrap gap-1.5">
             {(

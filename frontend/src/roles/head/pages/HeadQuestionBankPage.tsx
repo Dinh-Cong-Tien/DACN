@@ -168,6 +168,7 @@ export const HeadQuestionBankPage: React.FC = () => {
         pageSize={10}
         searchKeys={['stem', 'part']}
         onQueryChange={setSrv}
+        searchFuzzy={data?.fuzzy}
         filters={[
           { key: 'examType', label: 'Kỳ thi', options: [{ value: 'TOEIC', label: 'TOEIC' }, { value: 'VSTEP', label: 'VSTEP' }] },
           { key: 'skill', label: 'Kỹ năng', options: SKILL_OPTS },

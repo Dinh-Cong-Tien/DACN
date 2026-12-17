@@ -16,6 +16,7 @@ import { listQuestions, toQuestionRow } from '../head/head.routes';
 import { bFromDifficulty, priorIrtB } from './question-difficulty';
 import { correctKeyOf, resolveMistakesForNewKey } from '../learner/learner.shared';
 import { vnYmd } from '../../core/dto';
+import { byOrder, fuzzyWhere } from '../../lib/fuzzy';
 
 export const contentRouter = Router();
 
@@ -692,12 +693,14 @@ const wordRow = (w: Prisma.WordGetPayload<{ include: { topic: { select: { name: 
 });
 contentRouter.get('/words', handler(async (req) => {
   const q = parse(z.object({ topicId: uuid.optional(), q: z.string().optional(), page: z.coerce.number().int().min(1).default(1), pageSize: z.coerce.number().int().min(1).max(1000).default(500) }), req.query);
-  const where: Prisma.WordWhereInput = { ...(q.topicId ? { topicId: q.topicId } : {}), ...(q.q ? { headword: { contains: q.q, mode: 'insensitive' } } : {}) };
+  const base: Prisma.WordWhereInput = q.topicId ? { topicId: q.topicId } : {};
+  const s = await fuzzyWhere<Prisma.WordWhereInput>(q.q, { from: 'words', id: 'id', cols: ['headword'] }, { headword: { contains: q.q, mode: 'insensitive' } }, (w) => prisma.word.count({ where: { ...base, ...w } }));
+  const where: Prisma.WordWhereInput = { ...base, ...s.where };
   const [items, total] = await Promise.all([
     prisma.word.findMany({ where, include: { topic: { select: { name: true } } }, orderBy: [{ topicId: 'asc' }, { orderInTopic: 'asc' }, { headword: 'asc' }], skip: (q.page - 1) * q.pageSize, take: q.pageSize }),
     prisma.word.count({ where }),
   ]);
-  return { items: items.map(wordRow), total, page: q.page, pageSize: q.pageSize };
+  return { items: byOrder(items, s.order).map(wordRow), total, page: q.page, pageSize: q.pageSize, fuzzy: s.fuzzy };
 }));
 const wordBody = z.object({ topicId: uuid.nullish(), word: z.string().trim().min(1).max(80), pos: z.string().trim().min(1).max(12), ipaUk: z.string().max(80).nullish(), ipaUs: z.string().max(80).nullish(), ipa: z.string().max(80).nullish(), meaningVi: z.string().min(1), meaningEn: z.string().nullish(), example: z.string().nullish(), exampleVi: z.string().nullish(), audioUrl: z.string().nullish(), imageUrl: z.string().nullish(), level: CEFR.nullish() });
 const wordData = (b: Partial<z.infer<typeof wordBody>>) => {

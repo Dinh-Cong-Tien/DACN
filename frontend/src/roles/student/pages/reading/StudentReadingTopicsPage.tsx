@@ -7,10 +7,11 @@ import React, { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Search } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
-import { Button, PageHeader, Skeleton } from '@/shared/components/ui';
+import { Button, PageHeader, Skeleton, FuzzyMark } from '@/shared/components/ui';
 import { useReadingOverview, type ReadingTopic } from '@/shared/api/reading';
 import { cn } from '@/shared/utils';
 import { AccuracyBar, PaceTag } from './readingUi';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 type Filter = 'ALL' | 'NEW' | 'WEAK' | 'GOOD';
 const FILTERS: { v: Filter; label: string; test: (t: ReadingTopic) => boolean }[] = [
@@ -30,9 +31,13 @@ export const StudentReadingTopicsPage: React.FC = () => {
   const [size, setSize] = useState(10);
 
   const topics = o?.topics ?? [];
-  const groups = useMemo(() => {
+  const searched = useMemo(() => {
     const f = FILTERS.find((x) => x.v === filter)!;
-    const list = topics.filter((t) => f.test(t) && t.title.toLowerCase().includes(q.trim().toLowerCase()));
+    return fuzzySearch(topics.filter((t) => f.test(t)), q, (t) => t.title);
+  }, [topics, filter, q]);
+  const fuzzy = searched.fuzzy;
+  const groups = useMemo(() => {
+    const list = searched.items;
     const out: { name: string; items: ReadingTopic[] }[] = [];
     for (const t of list) {
       const g = out.find((x) => x.name === t.category) ?? (out.push({ name: t.category, items: [] }), out[out.length - 1]);
@@ -83,7 +88,8 @@ export const StudentReadingTopicsPage: React.FC = () => {
         </div>
         <label className="relative sm:w-64">
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm chủ điểm…" className="h-9 w-full rounded-xl border border-slate-200 bg-white pl-9 pr-3 text-sm text-slate-900 outline-none focus:border-slate-400" />
+          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm chủ điểm…" className="h-9 w-full rounded-xl border border-slate-200 bg-white pl-9 pr-9 text-sm text-slate-900 outline-none focus:border-slate-400" />
+          <FuzzyMark show={fuzzy} />
         </label>
       </div>
 

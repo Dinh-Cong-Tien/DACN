@@ -4,7 +4,7 @@ import { Award, FileCheck2, Search, TrendingUp, Users } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { useHeadClasses, useHeadResults, type ResultQuery } from '@/shared/api/head';
 import type { ExamType } from '@/shared/types';
-import { Avatar, Pagination } from '@/shared/components/ui';
+import { Avatar, Pagination, FuzzyMark } from '@/shared/components/ui';
 import { cn, formatDateTime, staffPath } from '@/shared/utils';
 import { Figures, Panel, TPageHead, TTabs, inputCls, tbl } from '@/roles/teacher/components/TeacherKit';
 
@@ -66,7 +66,8 @@ export const HeadResultsPage: React.FC = () => {
             </select>
             <div className="relative sm:w-56">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-              <input value={q} onChange={(e) => reset(setQ)(e.target.value)} placeholder="Tìm học viên" className={cn(inputCls, 'w-full pl-9')} />
+              <input value={q} onChange={(e) => reset(setQ)(e.target.value)} placeholder="Tìm học viên" className={cn(inputCls, 'w-full pl-9 pr-9')} />
+              <FuzzyMark show={!!q.trim() && !!data?.fuzzy} />
             </div>
           </div>
         </div>

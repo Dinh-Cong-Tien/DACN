@@ -13,6 +13,8 @@ import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { TError, TLoading } from '../components/TeacherState';
 import { CLASS_TRACKS, classTrack, classTrackLabel, distinctStudents } from '@/shared/constants/staff';
 import { OpenClassDialog } from '../components/OpenClassDialog';
+import { fuzzySearch } from '@toeic-vstep/shared';
+import { FuzzyMark } from '@/shared/components/ui';
 
 const EMPTY_FORM = { name: '', course: '', schedule: '', room: '' };
 
@@ -36,7 +38,7 @@ export const TeacherClassesPage: React.FC = () => {
 
   const [params, setParams] = useSearchParams();
   const muc = params.get('muc')?.toUpperCase() as CourseTrack | undefined;
-  const list = shown.filter((c) => (!muc || classTrack(c) === muc) && (c.name.toLowerCase().includes(search.toLowerCase()) || c.code.toLowerCase().includes(search.toLowerCase())));
+  const { items: list, fuzzy } = fuzzySearch(shown.filter((c) => !muc || classTrack(c) === muc), search, (c) => `${c.name}\n${c.code}`);
 
   // mở từ khoá học: "Mở lớp cho khoá này"
   useEffect(() => {
@@ -164,7 +166,8 @@ export const TeacherClassesPage: React.FC = () => {
           </div>
           <div className="relative sm:w-72">
             <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Tìm theo tên hoặc mã lớp" className={cn(inputCls, 'w-full pl-9')} />
+            <input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Tìm theo tên hoặc mã lớp" className={cn(inputCls, 'w-full pl-9 pr-9')} />
+            <FuzzyMark show={fuzzy} />
           </div>
         </div>
         <p className="text-[13px] text-slate-500">

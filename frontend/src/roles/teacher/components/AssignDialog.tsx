@@ -8,6 +8,7 @@ import { assignmentHref, cn } from '@/shared/utils';
 import { Modal } from '@/shared/components/ui';
 import { TBtn, TTabs, inputCls } from './TeacherKit';
 import { classTrack, classTrackLabel } from '@/shared/constants/staff';
+import { fuzzyFilter } from '@toeic-vstep/shared';
 
 const TRACKS: [string, string][] = [
   ['TOEIC', 'TOEIC'],
@@ -125,7 +126,7 @@ export const AssignDialog: React.FC<{ open: boolean; onClose: () => void; onSave
   const vocabList = lib.vocab.filter((v) => fitsExam(v.examType));
   const vocab = vocabList.find((v) => v.id === topicId) ?? vocabList[0];
   const prompts: LibPrompt[] = (kind === 'WRITING' ? lib.writing : lib.speaking).filter((p) => p.examType === exam);
-  const shownPrompts = prompts.filter((p) => !promptQ.trim() || p.prompt.toLowerCase().includes(promptQ.trim().toLowerCase())).slice(0, 60);
+  const shownPrompts = fuzzyFilter(prompts, promptQ, (p) => p.prompt).slice(0, 60);
   const writing = lib.writing.find((w) => w.id === taskId) ?? lib.writing.find((w) => w.examType === exam);
   const speaking = lib.speaking.find((w) => w.id === partId) ?? lib.speaking.find((w) => w.examType === exam);
   const dictation = dictations.find((d) => d.id === passageId) ?? dictations[0];

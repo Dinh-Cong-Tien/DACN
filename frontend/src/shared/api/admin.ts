@@ -226,7 +226,7 @@ export const adminApi = {
   createVocabTopic: (b: Record<string, unknown>) => api.post<AdminVocabTopic>('/admin/vocab-topics', b),
   updateVocabTopic: (id: string, b: Record<string, unknown>) => api.patch<AdminVocabTopic>(`/admin/vocab-topics/${id}`, b),
   deleteVocabTopic: (id: string) => api.delete(`/admin/vocab-topics/${id}`),
-  words: (q: Record<string, unknown> = {}) => api.get<{ items: AdminWord[]; total: number }>('/admin/words', q),
+  words: (q: Record<string, unknown> = {}) => api.get<{ items: AdminWord[]; total: number; fuzzy?: boolean }>('/admin/words', q),
   createWord: (b: Record<string, unknown>) => api.post<AdminWord>('/admin/words', b),
   updateWord: (id: string, b: Record<string, unknown>) => api.patch<AdminWord>(`/admin/words/${id}`, b),
   deleteWord: (id: string) => api.delete(`/admin/words/${id}`),

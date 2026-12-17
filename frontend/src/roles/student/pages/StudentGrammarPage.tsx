@@ -9,6 +9,7 @@ import { cn } from '@/shared/utils';
 import { useDocumentTitle } from '@/shared/hooks';
 import { Badge, Button, Card, Chip, PageHeader, ProgressBar, SearchInput, EmptyState, Breadcrumb, RingProgress } from '@/shared/components/ui';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 const CAT_PHOTO: Record<string, string> = { 'Thì động từ': PHOTOS.notes, 'Từ loại': PHOTOS.books, 'Giới từ': PHOTOS.writing, 'Mệnh đề': PHOTOS.library, 'Liên từ': PHOTOS.desk, 'Cấu trúc câu': PHOTOS.flatlay };
 
@@ -154,13 +155,13 @@ export const StudentGrammarPage: React.FC = () => {
     return [...m.entries()];
   }, [GRAMMAR_TOPICS]);
 
-  const grouped = useMemo(() => {
-    const s = search.trim().toLowerCase();
-    const list = GRAMMAR_TOPICS.filter((t) => (cat === 'Tất cả' || t.category === cat) && (level === 'Tất cả' || t.level === level) && (!s || t.title.toLowerCase().includes(s) || t.summary.toLowerCase().includes(s)));
-    return list.reduce<Record<string, GrammarTopic[]>>((acc, t) => {
+  const { grouped, fuzzy } = useMemo(() => {
+    const r = fuzzySearch(GRAMMAR_TOPICS.filter((t) => (cat === 'Tất cả' || t.category === cat) && (level === 'Tất cả' || t.level === level)), search, (t) => `${t.title}\n${t.summary}`);
+    const grouped = r.items.reduce<Record<string, GrammarTopic[]>>((acc, t) => {
       (acc[t.category] ??= []).push(t);
       return acc;
     }, {});
+    return { grouped, fuzzy: r.fuzzy };
   }, [search, level, cat, GRAMMAR_TOPICS]);
 
   if (topic) return <TopicDetail topic={topic} GRAMMAR_TOPICS={GRAMMAR_TOPICS} />;
@@ -217,7 +218,7 @@ export const StudentGrammarPage: React.FC = () => {
         </div>
         <div className="flex flex-col md:flex-row md:items-center gap-3 border-t border-slate-900/5 pt-3">
           <div className="md:w-80">
-            <SearchInput inputSize="sm" placeholder="Tìm chủ điểm, ví dụ: hiện tại đơn" value={search} onChange={(e) => setSearch(e.target.value)} />
+            <SearchInput inputSize="sm" placeholder="Tìm chủ điểm, ví dụ: hiện tại đơn" value={search} onChange={(e) => setSearch(e.target.value)} fuzzy={fuzzy} />
           </div>
           <div className="flex gap-2 flex-wrap items-center">
             <span className="text-xs font-semibold text-slate-500 mr-1">Trình độ:</span>

@@ -7,13 +7,14 @@ import type { ClassRoom, ExamType } from '@/shared/types';
 import { headApi, useHeadClasses, useHeadInvalidate, useHeadSchedule, useHeadTeachers, type HeadClass } from '@/shared/api/head';
 import { errorMessage } from '@/shared/api/client';
 import { addDaysLocal, distinctStudents, pooledAttendance, ymdLocal } from '@/shared/constants/staff';
-import { Avatar, Input, Modal, Select } from '@/shared/components/ui';
+import { Avatar, Input, Modal, Select, FuzzyMark } from '@/shared/components/ui';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { cn, staffPath, roomText } from '@/shared/utils';
 import { Figures, Meter, Panel, TBtn, TPageHead, inputCls } from '@/roles/teacher/components/TeacherKit';
 import type { CourseTrack } from '@/shared/types';
 import { CLASS_LEVEL_OPTIONS, CLASS_TRACKS, classTrack, classTrackLabel, courseOptions } from '@/shared/constants/staff';
 import { useCourses } from '@/shared/api/catalog';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 const COVERS = [PHOTOS.classroom, PHOTOS.discussion, PHOTOS.lecture, PHOTOS.team, PHOTOS.students2];
 const EMPTY: HeadClass[] = [];
@@ -56,12 +57,10 @@ export const HeadClassesPage: React.FC = () => {
   }, [params, setParams]);
   const [error, setError] = useState('');
 
-  const list = classes.filter(
-    (c) =>
-      (exam === 'ALL' || classTrack(c) === exam) &&
-      (teacher === 'ALL' || c.teacherName === teacher) &&
-      (!onlyIssue || classIssue(c, statusOf(c))) &&
-      (c.name.toLowerCase().includes(q.toLowerCase()) || c.code.toLowerCase().includes(q.toLowerCase()))
+  const { items: list, fuzzy } = fuzzySearch(
+    classes.filter((c) => (exam === 'ALL' || classTrack(c) === exam) && (teacher === 'ALL' || c.teacherName === teacher) && (!onlyIssue || classIssue(c, statusOf(c)))),
+    q,
+    (c) => `${c.name}\n${c.code}`
   );
   const issues = classes.filter((c) => classIssue(c, statusOf(c))).length;
   const activeTeachers = teacherList.filter((t) => t.status === 'ACTIVE');
@@ -123,7 +122,8 @@ export const HeadClassesPage: React.FC = () => {
       <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
         <div className="relative lg:w-72">
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm theo tên hoặc mã lớp" className={cn(inputCls, 'w-full pl-9')} />
+          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm theo tên hoặc mã lớp" className={cn(inputCls, 'w-full pl-9 pr-9')} />
+          <FuzzyMark show={fuzzy} />
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <select value={exam} onChange={(e) => setExam(e.target.value as typeof exam)} className={inputCls} aria-label="Lọc theo mục lớp học">

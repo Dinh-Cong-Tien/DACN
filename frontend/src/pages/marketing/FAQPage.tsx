@@ -1,11 +1,12 @@
 import React, { useMemo, useState } from 'react';
 import { Search, MessageCircle, ArrowRight } from 'lucide-react';
-import { Accordion, Input, SectionTitle, Chip, EmptyState, Button } from '@/shared/components/ui';
+import { Accordion, Input, SectionTitle, Chip, EmptyState, Button, FuzzyHint } from '@/shared/components/ui';
 import { Reveal } from '@/shared/components/motion';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { useFaqs } from '@/shared/api/cms';
 import { SkeletonCard } from '@/shared/components/ui';
 import { useDocumentTitle } from '@/shared/hooks';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 export const FAQPage: React.FC = () => {
   useDocumentTitle('Câu hỏi thường gặp');
@@ -13,7 +14,7 @@ export const FAQPage: React.FC = () => {
   const [cat, setCat] = useState('Tất cả');
   const { data: FAQS = [], isLoading } = useFaqs();
   const cats = ['Tất cả', ...Array.from(new Set(FAQS.map((f) => f.category)))];
-  const list = useMemo(() => FAQS.filter((f) => (cat === 'Tất cả' || f.category === cat) && (f.question + f.answer).toLowerCase().includes(q.toLowerCase())), [q, cat, FAQS]);
+  const { items: list, fuzzy } = useMemo(() => fuzzySearch(FAQS.filter((f) => cat === 'Tất cả' || f.category === cat), q, (f) => `${f.question}\n${f.answer}`), [q, cat, FAQS]);
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 grid lg:grid-cols-[1fr_340px] gap-12 items-start">
@@ -21,6 +22,7 @@ export const FAQPage: React.FC = () => {
         <Reveal className="space-y-6">
           <SectionTitle align="left" eyebrow="FAQ" title={<>Hỏi nhanh, <span className="mark">đáp gọn</span>.</>} description="Những câu chúng tôi nhận được nhiều nhất qua email và lớp học." />
           <Input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm câu hỏi... (ví dụ: xếp lớp, VIP, lớp học)" leftIcon={<Search />} inputSize="lg" />
+          <FuzzyHint show={fuzzy} query={q} className="mt-2" />
           <div className="flex gap-2 flex-wrap">
             {cats.map((c) => (
               <Chip key={c} active={cat === c} onClick={() => setCat(c)}>

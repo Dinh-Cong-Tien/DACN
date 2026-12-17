@@ -34,6 +34,7 @@ import { KIND_LABEL, afterVideoChange, applyLessonChange, localVideoFile } from 
 import { removeFile } from '../../lib/storage';
 import { LIST_CAP, openPlusRecent } from '../../core/list-cap';
 import { withBands } from '../../core/rubric-bands';
+import { byOrder, fuzzyWhere } from '../../lib/fuzzy';
 
 export const headRouter = Router();
 headRouter.use(auth, allow('HEAD_TEACHER'), refreshLiveAfterWrite);
@@ -848,7 +849,7 @@ export const toQuestionRow = (q: Prisma.QuestionGetPayload<{ include: { passage:
 
 export async function listQuestions(raw: unknown, extra: Prisma.QuestionWhereInput = {}) {
   const f = parse(questionFilter, raw);
-  const where: Prisma.QuestionWhereInput = {
+  const base: Prisma.QuestionWhereInput = {
     deletedAt: null,
     ...extra,
     ...(f.examType ? { examType: f.examType } : {}),
@@ -856,14 +857,16 @@ export async function listQuestions(raw: unknown, extra: Prisma.QuestionWhereInp
     ...(f.skill ? { skill: f.skill as SkillType } : {}),
     ...(f.status ? { status: f.status } : {}),
     ...(f.type ? { type: f.type } : {}),
-    ...(f.q ? { stem: { contains: f.q, mode: 'insensitive' } } : {}),
   };
+  // gõ sai / thiếu dấu → câu hỏi có nội dung gần giống
+  const s = await fuzzyWhere<Prisma.QuestionWhereInput>(f.q, { from: 'questions', id: 'id', cols: ['stem'], where: 'deleted_at IS NULL' }, { stem: { contains: f.q, mode: 'insensitive' } }, (w) => prisma.question.count({ where: { ...base, ...w } }));
+  const where: Prisma.QuestionWhereInput = { ...base, ...s.where };
   const [items, total, byPart] = await Promise.all([
     prisma.question.findMany({ where, include: { passage: { select: { id: true, title: true } } }, orderBy: [{ part: 'asc' }, { createdAt: 'asc' }], skip: (f.page - 1) * f.pageSize, take: f.pageSize }),
     prisma.question.count({ where }),
     prisma.question.groupBy({ by: ['part'], where, _count: true }),
   ]);
-  return { ...paged(items.map(toQuestionRow), total, f), byPart: byPart.map((b) => ({ part: b.part, count: b._count })) };
+  return { ...paged(byOrder(items, s.order).map(toQuestionRow), total, f), fuzzy: s.fuzzy, byPart: byPart.map((b) => ({ part: b.part, count: b._count })) };
 }
 
 async function scopedQuestion(req: Request) {

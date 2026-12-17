@@ -16,6 +16,7 @@ import { attemptDetailOf, classLeaderboardOf, mistakeSummaryOf, selfStudyOf } fr
 import { periodQuery } from '../teacher/teacher.insights';
 import { streakOf } from '../learner/motivation';
 import { LIST_CAP } from '../../core/list-cap';
+import { byOrder, fuzzyWhere } from '../../lib/fuzzy';
 
 export const oversightRouter = Router();
 
@@ -49,18 +50,23 @@ oversightRouter.get(
     const q = parse(z.object({ classId: uuid.optional(), teacherId: uuid.optional(), status: z.enum(['OPEN', 'OVERDUE', 'CLOSED']).optional(), q: z.string().max(100).optional() }), req.query);
     const classes = (await scopeClasses(req, q.classId)).filter((c) => !q.teacherId || c.teacherId === q.teacherId);
     const now = new Date();
-    const rows = await prisma.assignment.findMany({
-      where: {
-        classId: { in: classes.map((c) => c.id) },
-        deletedAt: null,
-        status: q.status === 'CLOSED' ? 'CLOSED' : q.status ? 'OPEN' : { not: 'DRAFT' },
-        ...(q.status === 'OVERDUE' ? { dueAt: { lt: now } } : q.status === 'OPEN' ? { OR: [{ dueAt: null }, { dueAt: { gte: now } }] } : {}),
-        ...(q.q ? { title: { contains: q.q, mode: 'insensitive' as const } } : {}),
-      },
-      include: { class: { select: { name: true, examType: true } }, createdBy: { select: { fullName: true } } },
-      orderBy: [{ dueAt: 'desc' }, { createdAt: 'desc' }],
-      take: 500,
-    });
+    const base: Prisma.AssignmentWhereInput = {
+      classId: { in: classes.map((c) => c.id) },
+      deletedAt: null,
+      status: q.status === 'CLOSED' ? 'CLOSED' : q.status ? 'OPEN' : { not: 'DRAFT' },
+      ...(q.status === 'OVERDUE' ? { dueAt: { lt: now } } : q.status === 'OPEN' ? { OR: [{ dueAt: null }, { dueAt: { gte: now } }] } : {}),
+    };
+    // gõ sai / thiếu dấu → bài tập có tiêu đề gần giống
+    const s = await fuzzyWhere<Prisma.AssignmentWhereInput>(q.q, { from: 'assignments', id: 'id', cols: ['title'], where: 'deleted_at IS NULL' }, { title: { contains: q.q, mode: 'insensitive' } }, (w) => prisma.assignment.count({ where: { ...base, ...w } }));
+    const rows = byOrder(
+      await prisma.assignment.findMany({
+        where: { ...base, ...s.where },
+        include: { class: { select: { name: true, examType: true } }, createdBy: { select: { fullName: true } } },
+        orderBy: [{ dueAt: 'desc' }, { createdAt: 'desc' }],
+        take: 500,
+      }),
+      s.order
+    );
     const graded = rows.length
       ? await prisma.assignmentSubmission.groupBy({ by: ['assignmentId'], where: { assignmentId: { in: rows.map((r) => r.id) }, status: 'GRADED' }, _count: { _all: true } })
       : [];
@@ -108,13 +114,21 @@ oversightRouter.get(
     const members = await prisma.classMember.findMany({ where: { classId: { in: classes.map((c) => c.id) }, status: 'ACTIVE' }, select: { classId: true, studentId: true } });
     const classOf = new Map<string, string>();
     for (const m of members) if (!classOf.has(m.studentId)) classOf.set(m.studentId, classes.find((c) => c.id === m.classId)?.name ?? '');
-    const where: Prisma.ExamAttemptWhereInput = {
+    const base: Prisma.ExamAttemptWhereInput = {
       userId: { in: [...classOf.keys()] },
       status: { in: [...DONE_ATTEMPT] },
       ...(q.mode === 'FULL' ? { mode: 'FULL' } : q.mode === 'PRACTICE' ? { mode: { in: ['PRACTICE', 'PART_SESSION'] } } : q.mode === 'OTHER' ? { mode: { notIn: ['FULL', 'PRACTICE', 'PART_SESSION'] } } : {}),
       ...(q.examType ? { OR: [{ test: { examType: q.examType } }, { testId: null, user: { classMemberStudents: { some: { class: { examType: q.examType } } } } }] } : {}),
-      ...(q.q ? { user: { fullName: { contains: q.q, mode: 'insensitive' } } } : {}),
     };
+    // tên học viên gõ sai / thiếu dấu → học viên có tên gần giống (giao với phạm vi lớp ở `base` qua AND)
+    const s = await fuzzyWhere<Prisma.ExamAttemptWhereInput>(
+      q.q,
+      { from: 'users', id: 'id', cols: ['full_name'], where: 'deleted_at IS NULL' },
+      { user: { fullName: { contains: q.q, mode: 'insensitive' } } },
+      (w) => prisma.examAttempt.count({ where: { ...base, AND: [w] } }),
+      'userId'
+    );
+    const where: Prisma.ExamAttemptWhereInput = { ...base, AND: [s.where] };
     const [total, rows, full] = await Promise.all([
       prisma.examAttempt.count({ where }),
       prisma.examAttempt.findMany({
@@ -130,6 +144,7 @@ oversightRouter.get(
     const toeic = full.filter((f) => f.test?.examType === 'TOEIC').map((f) => Number(f.scoreTotal));
     const vstep = full.filter((f) => f.test?.examType === 'VSTEP').map((f) => Number(f.scoreTotal));
     return {
+      fuzzy: s.fuzzy,
       ...paged(
         rows.map((a) => ({
           id: a.id,

@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Plus, Pencil, Trash2, Download, Filter, MoreHorizontal } from 'lucide-react';
-import { Button, Card, Column, ConfirmDialog, DataTable, Dropdown, Field, Input, Modal, Pagination, SearchInput, Select, Textarea, Switch, MenuItem } from '@/shared/components/ui';
+import { fuzzySearch } from '@toeic-vstep/shared';
+import { Button, Card, Column, ConfirmDialog, DataTable, Dropdown, Field, FuzzyHint, Input, Modal, Pagination, SearchInput, Select, Textarea, Switch, MenuItem } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
 import { cn } from '@/shared/utils';
 import { downloadCsv } from '@/shared/utils/csv';
@@ -40,6 +41,8 @@ export interface CrudEditorProps<T extends { id: string }> {
   toolbarExtra?: React.ReactNode;
   /** Lọc / tìm ở MÁY CHỦ (bảng chỉ nạp 1 trang dữ liệu lớn): engine báo ô tìm (đã debounce) + bộ lọc, không lọc lại phía client */
   onQueryChange?: (q: { search: string; filters: Record<string, string> }) => void;
+  /** Tìm ở máy chủ: API báo đang trả kết quả gần đúng (cờ `fuzzy`) → hiện ghi chú */
+  searchFuzzy?: boolean;
   idPrefix?: string;
   defaultValues?: Partial<T>;
   readOnly?: boolean;
@@ -73,6 +76,7 @@ export function CrudEditor<T extends { id: string }>({
   fields,
   filters = [],
   searchKeys = [],
+  searchFuzzy,
   pageSize = 8,
   createLabel = 'Thêm mới',
   entityName = 'bản ghi',
@@ -123,20 +127,13 @@ export function CrudEditor<T extends { id: string }>({
     return () => clearTimeout(t);
   }, [search, filterValues]);
 
-  const filtered = useMemo(() => {
-    if (onQueryChange) return rows;
-    const s = search.trim().toLowerCase();
-    return rows.filter((r) => {
-      if (s && searchKeys.length) {
-        const hit = searchKeys.some((k) => String(r[k] ?? '').toLowerCase().includes(s));
-        if (!hit) return false;
-      }
-      for (const f of filters) {
-        const v = filterValues[f.key];
-        if (v && String(r[f.key]) !== v) return false;
-      }
-      return true;
-    });
+  // tìm không dấu + chịu lỗi gõ: không có dòng khớp đúng → hiện dòng gần giống (fuzzy)
+  const { filtered, fuzzy } = useMemo(() => {
+    if (onQueryChange) return { filtered: rows, fuzzy: false };
+    const base = rows.filter((r) => filters.every((f) => !filterValues[f.key] || String(r[f.key]) === filterValues[f.key]));
+    if (!search.trim() || !searchKeys.length) return { filtered: base, fuzzy: false };
+    const r = fuzzySearch(base, search, (row) => searchKeys.map((k) => String(row[k] ?? '')).join('\n'));
+    return { filtered: r.items, fuzzy: r.fuzzy };
   }, [rows, search, searchKeys, filters, filterValues, onQueryChange]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
@@ -311,6 +308,7 @@ export function CrudEditor<T extends { id: string }>({
             {bulkActions(Array.from(selected), () => setSelected(new Set()))}
           </div>
         )}
+        <FuzzyHint show={(fuzzy || !!searchFuzzy) && !!search.trim()} query={search} className="mt-2" />
       </Card>
 
       <DataTable<T>

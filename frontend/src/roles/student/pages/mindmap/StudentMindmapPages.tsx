@@ -9,7 +9,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, BookOpen, Brain, ChevronRight, ChevronsDownUp, ChevronsUpDown, Eye, Flame, Mic, Network, PenLine, RotateCcw, Search } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
-import { Breadcrumb, Button, EmptyState, PageHeader, Skeleton } from '@/shared/components/ui';
+import { Breadcrumb, Button, EmptyState, PageHeader, Skeleton, FuzzyMark } from '@/shared/components/ui';
 import { Img } from '@/shared/components/media/Img';
 import { errorMessage } from '@/shared/api/client';
 import { useMindmap, useMindmaps } from '@/shared/api/vstepPractice';
@@ -18,6 +18,7 @@ import { MindmapCanvas, branchKeys, nodeKeys, type MindmapLang } from './Mindmap
 import { removeWord, saveWord, useInvalidateSavedWords, useSavedWords } from '@/shared/api/vocabNotes';
 import { toast } from '@/shared/stores/uiStore';
 import type { MindmapNode } from '@/shared/api/vstepPractice';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 /** Khung ý → tên + cách dùng khi nói / viết */
 const FRAME: Record<string, { label: string; use: string }> = {
@@ -38,8 +39,7 @@ export const StudentMindmapListPage: React.FC = () => {
   const [frame, setFrame] = useState('ALL');
   const [q, setQ] = useState('');
   const frames = useMemo(() => [...new Set(list.map((m) => m.frame))], [list]);
-  const k = q.trim().toLowerCase();
-  const shown = list.filter((m) => (frame === 'ALL' || m.frame === frame) && (!k || m.title.en.toLowerCase().includes(k) || m.title.vi.toLowerCase().includes(k)));
+  const { items: shown, fuzzy } = fuzzySearch(list.filter((m) => frame === 'ALL' || m.frame === frame), q, (m) => `${m.title.en}\n${m.title.vi}`);
   const chip = (on: boolean) => cn('rounded-full border px-3 py-1 text-xs font-semibold', on ? 'border-slate-900 bg-slate-900 text-white' : 'border-slate-200 text-slate-600 hover:border-slate-400');
 
   return (
@@ -48,7 +48,8 @@ export const StudentMindmapListPage: React.FC = () => {
       <div className="flex flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-4 md:flex-row md:items-center md:justify-between">
         <label className="relative md:w-72">
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm chủ đề, vd: city, môi trường…" className="h-9 w-full rounded-lg border border-slate-300 bg-white pl-9 pr-3 text-sm text-slate-900 outline-none focus:border-indigo-500" />
+          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm chủ đề, vd: city, môi trường…" className="h-9 w-full rounded-lg border border-slate-300 bg-white pl-9 pr-9 text-sm text-slate-900 outline-none focus:border-indigo-500" />
+          <FuzzyMark show={fuzzy} />
         </label>
         <div className="flex flex-wrap gap-1.5">
           {['ALL', ...frames].map((f) => (

@@ -7,9 +7,10 @@ import { toast } from '@/shared/stores/uiStore';
 import { adminApi, useAdminFaqs, useAdminInvalidate, useAdminTickets, useAdminUsers } from '@/shared/api/admin';
 import { errorMessage } from '@/shared/api/client';
 import type { SupportTicket, TicketStatus } from '@/shared/types';
-import { Avatar } from '@/shared/components/ui';
+import { Avatar, FuzzyMark } from '@/shared/components/ui';
 import { cn, formatDateTime, timeAgo } from '@/shared/utils';
 import { Figures, Status, TBtn, TPageHead, TTabs, inputCls, type StatusTone } from '@/roles/teacher/components/TeacherKit';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 const STATUS: Record<TicketStatus, { label: string; tone: StatusTone }> = { OPEN: { label: 'Mới', tone: 'red' }, PENDING: { label: 'Đang xử lý', tone: 'amber' }, RESOLVED: { label: 'Đã xong', tone: 'green' } };
 const CHANNEL: Record<SupportTicket['channel'], { label: string; icon: React.ElementType }> = { CHAT: { label: 'Chat hỗ trợ', icon: MessageCircle }, EMAIL: { label: 'Email', icon: Mail }, PHONE: { label: 'Hotline', icon: Phone } };
@@ -41,9 +42,8 @@ export const AdminSupportPage: React.FC = () => {
   const [activeId, setActiveId] = useState<string | null>(linked);
   const [draft, setDraft] = useState('');
 
-  const list = useMemo(
-    () =>
-      tickets.filter((t) => (tab === 'ALL' || t.status === tab) && (!channel || t.channel === channel) && (!q || `${t.subject} ${t.userName} ${t.email} ${t.id}`.toLowerCase().includes(q.toLowerCase()))),
+  const { items: list, fuzzy } = useMemo(
+    () => fuzzySearch(tickets.filter((t) => (tab === 'ALL' || t.status === tab) && (!channel || t.channel === channel)), q, (t) => `${t.subject}\n${t.userName}\n${t.email}\n${t.id}`),
     [tickets, tab, channel, q]
   );
   const active = tickets.find((t) => t.id === activeId) ?? null;
@@ -107,7 +107,8 @@ export const AdminSupportPage: React.FC = () => {
             <div className="flex gap-2">
               <label className="relative min-w-0 flex-1">
                 <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-                <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm tên, email, mã" className={cn(inputCls, 'w-full pl-9')} />
+                <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm tên, email, mã" className={cn(inputCls, 'w-full pl-9 pr-9')} />
+                <FuzzyMark show={fuzzy} />
               </label>
               <select value={channel} onChange={(e) => setChannel(e.target.value)} className={cn(inputCls, 'w-[118px] shrink-0')} aria-label="Kênh">
                 <option value="">Mọi kênh</option>

@@ -15,6 +15,7 @@ import { Badge, Button, Card, Chip, Input, Modal, PageHeader, SearchInput, StatC
 import { NamedIcon } from '@/shared/components/ui/named-icon';
 import { Img, unsplash } from '@/shared/components/media/Img';
 import { appLocale } from '@/shared/i18n';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 const STATUS_META: Record<VocabWord['status'], { label: string; tone: 'amber' | 'sky' | 'emerald' }> = {
   LEARNING: { label: 'Đang học', tone: 'amber' },
@@ -156,13 +157,8 @@ export const StudentVocabularyPage: React.FC = () => {
   const due = dueData?.words ?? words.filter((w) => new Date(w.nextReviewAt).getTime() <= now);
   const mastered = words.filter((w) => w.status === 'MASTERED');
 
-  const list = useMemo(
-    () =>
-      words.filter((w) => {
-        if (status !== 'ALL' && w.status !== status) return false;
-        const s = search.trim().toLowerCase();
-        return !s || w.word.toLowerCase().includes(s) || w.meaningVi.toLowerCase().includes(s);
-      }),
+  const { items: list, fuzzy } = useMemo(
+    () => fuzzySearch(words.filter((w) => status === 'ALL' || w.status === status), search, (w) => `${w.word}\n${w.meaningVi}`),
     [words, status, search]
   );
 
@@ -244,8 +240,7 @@ export const StudentVocabularyPage: React.FC = () => {
 
       {activeGroup && (() => {
         const g = activeGroup;
-        const q = topicQ.trim().toLowerCase();
-        const topics = q ? g.topics.filter((t) => t.name.toLowerCase().includes(q) || slugOf(t).includes(q)) : g.topics;
+        const { items: topics, fuzzy: topicFuzzy } = fuzzySearch(g.topics, topicQ, (t) => `${t.name}\n${slugOf(t).replace(/-/g, ' ')}`);
         return (
           <section key={g.key} className="space-y-4">
             <div className="flex flex-wrap items-end justify-between gap-2">
@@ -259,7 +254,7 @@ export const StudentVocabularyPage: React.FC = () => {
             </div>
             {g.topics.length > 12 && (
               <div className="sm:w-80">
-                <SearchInput inputSize="sm" placeholder="Tìm chủ đề..." value={topicQ} onChange={(e) => setTopicQ(e.target.value)} />
+                <SearchInput inputSize="sm" placeholder="Tìm chủ đề..." value={topicQ} onChange={(e) => setTopicQ(e.target.value)} fuzzy={topicFuzzy} />
               </div>
             )}
             {/* Mỗi bộ từ là một thẻ pastel: icon chủ đề, tên, số từ đã học, thanh tiến độ */}
@@ -283,7 +278,7 @@ export const StudentVocabularyPage: React.FC = () => {
             </div>
             {topics.length === 0 && (
               <Card hard>
-                <EmptyState title={q ? "Không tìm thấy chủ đề" : "Chưa có bộ từ nào"} description={q ? "Thử từ khoá khác." : "Nhóm này chưa có bộ từ. Hãy chọn cách luyện khác."} />
+                <EmptyState title={topicQ.trim() ? "Không tìm thấy chủ đề" : "Chưa có bộ từ nào"} description={topicQ.trim() ? "Thử từ khoá khác." : "Nhóm này chưa có bộ từ. Hãy chọn cách luyện khác."} />
               </Card>
             )}
           </section>
@@ -298,7 +293,7 @@ export const StudentVocabularyPage: React.FC = () => {
         <Card hard padding="sm" tone="cream">
           <div className="flex flex-col md:flex-row md:items-center gap-3">
             <div className="md:w-72">
-              <SearchInput inputSize="sm" placeholder="Tìm từ hoặc nghĩa..." value={search} onChange={(e) => setSearch(e.target.value)} />
+              <SearchInput inputSize="sm" placeholder="Tìm từ hoặc nghĩa..." value={search} onChange={(e) => setSearch(e.target.value)} fuzzy={fuzzy} />
             </div>
             <div className="flex gap-2 flex-wrap">
               <Chip active={status === 'ALL'} onClick={() => setStatus('ALL')}>

@@ -23,6 +23,7 @@ import { LessonVideoDialog } from '../components/LessonVideoDialog';
 import { LessonTestDialog } from '../components/LessonTestDialog';
 import { downloadCsv, emailsIn } from '@/shared/utils/csv';
 import type { LibLesson } from '@/shared/api/teacher';
+import { fuzzyMatch } from '@toeic-vstep/shared';
 
 const STATUS: Record<ClassStudent['status'], { label: string; tone: StatusTone }> = {
   GOOD: { label: 'Ổn định', tone: 'green' },
@@ -694,7 +695,7 @@ export const TeacherClassDetailPage: React.FC = () => {
                   ? undefined
                   : (l) =>
                       (lessonFilter === 'all' || (lessonFilter === 'test' ? l.type === 'QUIZ' || l.type === 'CHECKPOINT' : (l.type === 'VIDEO' || l.type === 'READING') && (lessonFilter === 'video') === !!l.videoUrl)) &&
-                      l.title.toLowerCase().includes(lessonQ.trim().toLowerCase())
+                      fuzzyMatch(lessonQ, l.title)
               }
             />
           </Panel>

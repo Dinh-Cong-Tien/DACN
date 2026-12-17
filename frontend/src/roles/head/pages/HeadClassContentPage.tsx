@@ -5,9 +5,10 @@ import { useDocumentTitle } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
 import { errorMessage } from '@/shared/api/client';
 import { headApi, useHeadAnnouncements, useHeadClasses, useHeadMaterials, useHeadMutation } from '@/shared/api/head';
-import { Modal, Textarea } from '@/shared/components/ui';
+import { Modal, Textarea, FuzzyMark } from '@/shared/components/ui';
 import { cn, formatDate, staffPath } from '@/shared/utils';
 import { Figures, Panel, TBtn, TPageHead, TTabs, inputCls, tbl } from '@/roles/teacher/components/TeacherKit';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 const TYPE_LABEL: Record<string, string> = { VIDEO: 'Video', PDF: 'PDF', DOC: 'Tài liệu', AUDIO: 'Audio', LINK: 'Liên kết' };
 type Target = { kind: 'material' | 'announcement'; id: string; title: string };
@@ -24,9 +25,11 @@ export const HeadClassContentPage: React.FC = () => {
   const materials = useHeadMaterials();
   const anns = useHeadAnnouncements();
   const classes = useHeadClasses().data ?? [];
-  const match = (r: { classId: string | null; title: string }) => (!classId || r.classId === classId) && r.title.toLowerCase().includes(q.toLowerCase());
-  const mList = (materials.data ?? []).filter(match);
-  const aList = (anns.data ?? []).filter(match);
+  const inClass = (r: { classId: string | null }) => !classId || r.classId === classId;
+  const mRes = fuzzySearch((materials.data ?? []).filter(inClass), q, (r) => r.title);
+  const aRes = fuzzySearch((anns.data ?? []).filter(inClass), q, (r) => r.title);
+  const [mList, aList] = [mRes.items, aRes.items];
+  const fuzzy = mRes.fuzzy || aRes.fuzzy;
   const remove = useHeadMutation((t: Target & { reason: string }) => (t.kind === 'material' ? headApi.removeMaterial(t.id, t.reason) : headApi.removeAnnouncement(t.id, t.reason)));
   const submit = async () => {
     if (!target) return;
@@ -85,7 +88,8 @@ export const HeadClassContentPage: React.FC = () => {
             </select>
             <div className="relative sm:w-60">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-              <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm theo tiêu đề" className={cn(inputCls, 'w-full pl-9')} />
+              <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm theo tiêu đề" className={cn(inputCls, 'w-full pl-9 pr-9')} />
+              <FuzzyMark show={fuzzy} />
             </div>
           </div>
         </div>

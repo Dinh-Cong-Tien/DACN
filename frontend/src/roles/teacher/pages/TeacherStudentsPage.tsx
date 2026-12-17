@@ -7,11 +7,12 @@ import { errorMessage } from '@/shared/api/client';
 import { teacherApi, useStudentProfile, useTeacherClasses, useTeacherMutation, useTeacherStudents } from '@/shared/api/teacher';
 import type { StudentNote } from '@/shared/types';
 import { cn, formatDate, formatDateTime, timeAgo, formatNumber } from '@/shared/utils';
-import { Avatar, ConfirmDialog } from '@/shared/components/ui';
+import { Avatar, ConfirmDialog, FuzzyMark } from '@/shared/components/ui';
 import { Meter, Panel, Status, TBtn, TPageHead, TTabs, inputCls } from '../components/TeacherKit';
 import { TEmpty, TError, TLoading } from '../components/TeacherState';
 import { StudentAttemptDrawer } from '../components/StudentAttemptDrawer';
 import { MistakesPanel, SelfStudyPanel } from '../components/StudentInsights';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 const STATUS = { GOOD: ['green', 'Ổn định'], WARNING: ['amber', 'Cần nhắc'], RISK: ['red', 'Nguy cơ bỏ học'] } as const;
 const NOTE_KIND: Record<StudentNote['kind'], [string, string]> = { NOTE: ['Ghi chú', 'bg-slate-100 text-slate-600'], REMINDER: ['Nhắc nhở', 'bg-amber-500/15 text-amber-700'], CONTACT: ['Đã liên hệ', 'bg-sky-500/10 text-sky-700'] };
@@ -33,7 +34,7 @@ export const TeacherStudentsPage: React.FC = () => {
   const keep = (extra: Record<string, string>) => ({ ...(lop ? { lop: lop.id } : {}), ...extra });
   const crumbs = lop ? [{ label: 'Khoá học & Lớp', to: '/teacher/courses' }, { label: lop.name, to: `/teacher/classes/${lop.id}` }, { label: 'Học viên' }] : undefined;
 
-  const list = all.filter((s) => !lop || s.classIds.includes(lop.id)).filter((s) => (filter === 'all' || s.status !== 'GOOD') && s.name.toLowerCase().includes(q.toLowerCase()));
+  const { items: list, fuzzy } = fuzzySearch(all.filter((s) => (!lop || s.classIds.includes(lop.id)) && (filter === 'all' || s.status !== 'GOOD')), q, (s) => s.name);
   const selected = all.find((s) => s.id === params.get('id')) ?? list[0] ?? (lop ? undefined : all[0]);
   const profile = useStudentProfile(selected?.id);
   const createNote = useTeacherMutation((v: { studentId: string; kind: StudentNote['kind']; text: string }) => teacherApi.addNote(v.studentId, { kind: v.kind, text: v.text }));
@@ -84,7 +85,8 @@ export const TeacherStudentsPage: React.FC = () => {
           <div className="space-y-3 px-5 pt-4">
             <div className="relative">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-              <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm học viên" className={cn(inputCls, 'w-full pl-9')} />
+              <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm học viên" className={cn(inputCls, 'w-full pl-9 pr-9')} />
+              <FuzzyMark show={fuzzy} />
             </div>
             <TTabs
               value={filter}

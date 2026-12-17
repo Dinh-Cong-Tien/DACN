@@ -1,5 +1,5 @@
 import React, { useId } from 'react';
-import { Search, ChevronDown, Eye, EyeOff } from 'lucide-react';
+import { Search, ChevronDown, Eye, EyeOff, Sparkles } from 'lucide-react';
 import { cn } from '@/shared/utils';
 
 interface FieldProps {
@@ -128,9 +128,45 @@ export const Select: React.FC<SelectProps> = ({ label, hint, error, options, pla
   );
 };
 
-export const SearchInput: React.FC<InputProps> = ({ placeholder = 'Tìm kiếm...', className, ...rest }) => (
-  <Input leftIcon={<Search />} placeholder={placeholder} className={className} {...rest} />
+const FUZZY_NOTE = 'Không có kết quả khớp đúng — đang hiện kết quả gần giống';
+/** Icon ✨ cho ô tìm kiếm tự dựng (<input> trong khung `relative`): danh sách đang hiện kết quả gần giống */
+export const FuzzyMark: React.FC<{ show?: boolean; className?: string }> = ({ show, className }) =>
+  show ? (
+    <span role="status" title={FUZZY_NOTE} className={cn('absolute right-3 top-1/2 -translate-y-1/2 text-amber-500', className)}>
+      <Sparkles className="w-4 h-4" />
+      <span className="sr-only">{FUZZY_NOTE}</span>
+    </span>
+  ) : null;
+/** fuzzy: danh sách đang hiện kết quả gần đúng (gõ sai / thiếu dấu) → icon báo trong ô */
+export const SearchInput: React.FC<InputProps & { fuzzy?: boolean }> = ({ placeholder = 'Tìm kiếm...', className, fuzzy, rightIcon, ...rest }) => (
+  <Input
+    leftIcon={<Search />}
+    placeholder={placeholder}
+    className={className}
+    rightIcon={
+      fuzzy ? (
+        <span role="status" title={FUZZY_NOTE} className="text-amber-500">
+          <Sparkles />
+          <span className="sr-only">{FUZZY_NOTE}</span>
+        </span>
+      ) : (
+        rightIcon
+      )
+    }
+    {...rest}
+  />
 );
+
+/** Tìm kiếm gần đúng (lỗi gõ / thiếu dấu): báo người dùng là đang hiện kết quả gần giống — dùng với fuzzySearch (@toeic-vstep/shared) / cờ `fuzzy` của API */
+export const FuzzyHint: React.FC<{ show?: boolean; query?: string; className?: string }> = ({ show, query, className }) =>
+  show ? (
+    <p role="status" className={cn('flex items-center gap-1.5 text-xs font-medium text-amber-700', className)}>
+      <Sparkles className="w-3.5 h-3.5 shrink-0" />
+      <span>
+        Không có kết quả khớp đúng{query?.trim() ? <> “{query.trim()}”</> : null} — đang hiện kết quả gần giống.
+      </span>
+    </p>
+  ) : null;
 
 export const Checkbox: React.FC<{ checked: boolean; onChange: (v: boolean) => void; label?: React.ReactNode; className?: string }> = ({ checked, onChange, label, className }) => (
   <label className={cn('inline-flex items-center gap-2.5 cursor-pointer select-none group', className)}>

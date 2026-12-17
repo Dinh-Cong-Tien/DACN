@@ -7,6 +7,8 @@ import React, { useMemo, useState } from 'react';
 import { Search } from 'lucide-react';
 import type { MockTestSummary } from '@/shared/types';
 import { cn } from '@/shared/utils';
+import { fuzzySearch } from '@toeic-vstep/shared';
+import { FuzzyMark } from '@/shared/components/ui';
 
 /** Mã trường → tên đầy đủ */
 export const VSTEP_SCHOOLS: Record<string, string> = {
@@ -48,17 +50,15 @@ export function useVstepTestFilter(tests: MockTestSummary[]) {
     return [...m.entries()].sort((a, b) => (a[0] === OTHER ? -1 : b[0] === OTHER ? 1 : b[1] - a[1]));
   }, [tests]);
   const skillCount = (s: Skill) => tests.filter((t) => skillOfTest(t) === s && (school === 'ALL' || schoolOfTest(t) === school)).length;
-  const filtered = useMemo(() => {
-    const k = q.trim().toLowerCase();
-    return tests
-      .filter((t) => (skill === 'ALL' || skillOfTest(t) === skill) && (school === 'ALL' || schoolOfTest(t) === school) && (!k || t.title.toLowerCase().includes(k) || schoolName(schoolOfTest(t)).toLowerCase().includes(k)))
-      .sort((a, b) => skillOrder(a) - skillOrder(b) || numOf(b) - numOf(a));
+  const { items: filtered, fuzzy } = useMemo(() => {
+    const r = fuzzySearch(tests.filter((t) => (skill === 'ALL' || skillOfTest(t) === skill) && (school === 'ALL' || schoolOfTest(t) === school)), q, (t) => `${t.title}\n${schoolName(schoolOfTest(t))}`);
+    return r.fuzzy ? r : { items: r.items.sort((a, b) => skillOrder(a) - skillOrder(b) || numOf(b) - numOf(a)), fuzzy: false };
   }, [tests, q, skill, school]);
   const reset = (fn: () => void) => () => {
     fn();
     setLimit(12);
   };
-  return { q, setQ: (v: string) => reset(() => setQ(v))(), skill, setSkill: (v: Skill | 'ALL') => reset(() => setSkill(v))(), school, setSchool: (v: string) => reset(() => setSchool(v))(), schools, skillCount, filtered, shown: filtered.slice(0, limit), more: Math.max(0, filtered.length - limit), showMore: () => setLimit((l) => l + 12) };
+  return { q, setQ: (v: string) => reset(() => setQ(v))(), skill, setSkill: (v: Skill | 'ALL') => reset(() => setSkill(v))(), school, setSchool: (v: string) => reset(() => setSchool(v))(), schools, skillCount, filtered, fuzzy, shown: filtered.slice(0, limit), more: Math.max(0, filtered.length - limit), showMore: () => setLimit((l) => l + 12) };
 }
 /** Đề đủ 4 kỹ năng lên trước, rồi Đọc–Viết–Nói, rồi Viết–Nói */
 const skillOrder = (t: MockTestSummary) => SKILLS.indexOf(skillOfTest(t));
@@ -68,7 +68,8 @@ export const VstepTestFilterBar: React.FC<{ f: ReturnType<typeof useVstepTestFil
     <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
       <label className="relative md:w-72">
         <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-        <input value={f.q} onChange={(e) => f.setQ(e.target.value)} placeholder="Tìm đề, vd: VLU 100, Hà Nội…" className="h-9 w-full rounded-lg border border-slate-300 bg-white pl-9 pr-3 text-sm text-slate-900 outline-none focus:border-indigo-500" />
+        <input value={f.q} onChange={(e) => f.setQ(e.target.value)} placeholder="Tìm đề, vd: VLU 100, Hà Nội…" className="h-9 w-full rounded-lg border border-slate-300 bg-white pl-9 pr-9 text-sm text-slate-900 outline-none focus:border-indigo-500" />
+        <FuzzyMark show={f.fuzzy} />
       </label>
       <div role="radiogroup" aria-label="Kỹ năng trong đề" className="inline-flex flex-wrap self-start rounded-lg border border-slate-300 p-0.5">
         {(['ALL', ...SKILLS] as const).map((s) => (

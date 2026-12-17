@@ -69,6 +69,7 @@ import { analyzeItems, type ItemMeta, type ItemResponse } from './item-analysis'
 import { correctKeyOf, isObjective, partToFe, selectedKeyOf } from '../learner/learner.shared';
 import { configOf, processScores } from './gradebook';
 import { withBands, type CriterionWithBands } from '../../core/rubric-bands';
+import { byOrder, fuzzyWhere } from '../../lib/fuzzy';
 const VIDEO_EXT: Record<string, string> = { 'video/mp4': 'mp4', 'video/webm': 'webm' };
 const MIME_EXT: Record<string, string> = {
   'application/pdf': 'pdf',
@@ -1853,12 +1854,12 @@ teacherRouter.get(
   '/library/tests',
   handler(async (req) => {
     const q = parse(z.object({ examType: z.enum(['TOEIC', 'VSTEP']).optional(), q: z.string().trim().optional() }), req.query);
-    const tests = await prisma.mockTest.findMany({
-      where: { deletedAt: null, status: 'PUBLISHED', examType: q.examType, kind: { in: ['FULL', 'MINI', 'QUIZ'] }, ...(q.q ? { title: { contains: q.q, mode: 'insensitive' } } : {}) },
-      orderBy: [{ examType: 'asc' }, { year: 'desc' }, { title: 'asc' }],
-    });
-    // Test 2 trước Test 10
-    tests.sort((a, b) => a.examType.localeCompare(b.examType) || (b.year ?? 0) - (a.year ?? 0) || byTitleNatural(a, b));
+    const base: Prisma.MockTestWhereInput = { deletedAt: null, status: 'PUBLISHED', examType: q.examType, kind: { in: ['FULL', 'MINI', 'QUIZ'] } };
+    const s = await fuzzyWhere<Prisma.MockTestWhereInput>(q.q, { from: 'mock_tests', id: 'id', cols: ['title'], where: 'deleted_at IS NULL' }, { title: { contains: q.q, mode: 'insensitive' } }, (w) => prisma.mockTest.count({ where: { ...base, ...w } }));
+    const tests = await prisma.mockTest.findMany({ where: { ...base, ...s.where }, orderBy: [{ examType: 'asc' }, { year: 'desc' }, { title: 'asc' }] });
+    // Test 2 trước Test 10; kết quả gần đúng: giống từ khoá nhất trước
+    if (s.order) tests.splice(0, tests.length, ...byOrder(tests, s.order));
+    else tests.sort((a, b) => a.examType.localeCompare(b.examType) || (b.year ?? 0) - (a.year ?? 0) || byTitleNatural(a, b));
     const counts = tests.length ? await prisma.mockTestQuestion.groupBy({ by: ['testId', 'part'], where: { testId: { in: tests.map((t) => t.id) } }, _count: { _all: true } }) : [];
     const [used, attempts] = await Promise.all([usedCounts(), completedAttempts(tests.map((t) => t.id))]);
     /** Gộp Part theo nhóm frontend (TOEIC: PART_n; VSTEP: theo kỹ năng) */
@@ -2107,18 +2108,19 @@ teacherRouter.get(
   handler(async (req) => {
     const q = parse(z.object({ examType: z.enum(['TOEIC', 'VSTEP']).optional(), part: z.string().optional(), q: z.string().trim().optional(), page: z.coerce.number().int().min(1).default(1), pageSize: z.coerce.number().int().min(1).max(100).default(20) }), req.query);
     const parts = q.part ? toDbParts([q.part]) : undefined;
-    const where: Prisma.QuestionWhereInput = {
+    const base: Prisma.QuestionWhereInput = {
       deletedAt: null,
       status: 'PUBLISHED',
       type: { notIn: ['ESSAY', 'SPEAKING_RESPONSE'] },
       examType: q.examType,
       ...(parts?.length ? { part: { in: parts } } : {}),
-      ...(q.q ? { stem: { contains: q.q, mode: 'insensitive' } } : {}),
     };
+    const s = await fuzzyWhere<Prisma.QuestionWhereInput>(q.q, { from: 'questions', id: 'id', cols: ['stem'], where: 'deleted_at IS NULL' }, { stem: { contains: q.q, mode: 'insensitive' } }, (w) => prisma.question.count({ where: { ...base, ...w } }));
+    const where: Prisma.QuestionWhereInput = { ...base, ...s.where };
     const [items, total] = await Promise.all([
       prisma.question.findMany({ where, orderBy: [{ part: 'asc' }, { createdAt: 'asc' }], skip: (q.page - 1) * q.pageSize, take: q.pageSize, select: { id: true, examType: true, part: true, skill: true, stem: true, options: true, correctAnswer: true, explanationMd: true, level: true, audioUrl: true, imageUrl: true } }),
       prisma.question.count({ where }),
     ]);
-    return { items: items.map((i) => ({ ...i, partId: FE_PART[i.part] ?? feGroupOfPart(i.part) })), total, page: q.page, pageSize: q.pageSize };
+    return { items: byOrder(items, s.order).map((i) => ({ ...i, partId: FE_PART[i.part] ?? feGroupOfPart(i.part) })), total, page: q.page, pageSize: q.pageSize, fuzzy: s.fuzzy };
   })
 );

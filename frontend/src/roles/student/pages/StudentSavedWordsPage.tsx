@@ -11,6 +11,7 @@ import { cn, formatDate } from '@/shared/utils';
 import { useDocumentTitle } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
 import { Breadcrumb, Button, Card, Chip, EmptyState, PageHeader, SearchInput, Skeleton } from '@/shared/components/ui';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 type Sort = 'new' | 'az';
 
@@ -46,10 +47,10 @@ export const StudentSavedWordsPage: React.FC = () => {
   const [sort, setSort] = useState<Sort>('new');
   const [busy, setBusy] = useState<string | null>(null);
 
-  const list = useMemo(() => {
-    const s = search.trim().toLowerCase();
-    const hit = words.filter((w) => !s || w.word.toLowerCase().includes(s) || w.meaning.toLowerCase().includes(s));
-    return [...hit].sort((a, b) => (sort === 'az' ? a.word.localeCompare(b.word) : b.savedAt.localeCompare(a.savedAt)));
+  const { items: list, fuzzy } = useMemo(() => {
+    const r = fuzzySearch(words, search, (w) => `${w.word}\n${w.meaning}`);
+    // kết quả gần đúng: giữ thứ tự giống nhất trước
+    return r.fuzzy ? r : { items: [...r.items].sort((a, b) => (sort === 'az' ? a.word.localeCompare(b.word) : b.savedAt.localeCompare(a.savedAt))), fuzzy: false };
   }, [words, search, sort]);
 
   const remove = (w: SavedWord) => {
@@ -75,7 +76,7 @@ export const StudentSavedWordsPage: React.FC = () => {
       {words.length > 0 && (
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
           <div className="sm:w-72">
-            <SearchInput inputSize="sm" placeholder="Tìm từ hoặc nghĩa..." value={search} onChange={(e) => setSearch(e.target.value)} />
+            <SearchInput inputSize="sm" placeholder="Tìm từ hoặc nghĩa..." value={search} onChange={(e) => setSearch(e.target.value)} fuzzy={fuzzy} />
           </div>
           <div className="flex items-center gap-2">
             <Chip active={sort === 'new'} onClick={() => setSort('new')}>

@@ -8,6 +8,7 @@ import { badRequest, conflict, handler, me, notFound, pageQuery, paged, parse, h
 import { toAppUser } from '../../core/dto';
 import { forgetLiveUser, refreshLiveAfterWrite } from '../../core/auth';
 import { audit, notify } from './audit';
+import { byOrder, fuzzyWhere } from '../../lib/fuzzy';
 
 export const usersRouter = Router();
 // Khoá / đổi vai trò / xoá có hiệu lực ngay với phiên đang đăng nhập của người đó
@@ -29,13 +30,15 @@ usersRouter.get(
   handler(async (req) => {
     const q = parse(listQuery, req.query);
     const vipFilter: Prisma.UserWhereInput = { userSubscriptionUsers: { some: { status: 'ACTIVE', plan: { price: { gt: 0 } }, OR: [{ endsAt: null }, { endsAt: { gt: new Date() } }] } } };
-    const where: Prisma.UserWhereInput = {
+    const base: Prisma.UserWhereInput = {
       deletedAt: null,
       ...(q.role ? { role: q.role } : {}),
       ...(q.status ? { status: q.status } : {}),
       ...(q.plan === 'VIP' ? vipFilter : q.plan === 'FREE' ? { NOT: vipFilter } : {}),
-      ...(q.q ? { OR: [{ fullName: { contains: q.q, mode: 'insensitive' } }, { email: { contains: q.q, mode: 'insensitive' } }] } : {}),
     };
+    // không khớp "chứa" → tìm gần đúng (gõ sai / thiếu dấu)
+    const s = await fuzzyWhere<Prisma.UserWhereInput>(q.q, { from: 'users', id: 'id', cols: ['full_name', 'email'], where: 'deleted_at IS NULL' }, { OR: [{ fullName: { contains: q.q, mode: 'insensitive' } }, { email: { contains: q.q, mode: 'insensitive' } }] }, (w) => prisma.user.count({ where: { ...base, ...w } }));
+    const where: Prisma.UserWhereInput = { ...base, ...s.where };
     const [rows, total, byRole, byStatus] = await Promise.all([
       prisma.user.findMany({ where, orderBy: { createdAt: 'desc' }, skip: (q.page - 1) * q.pageSize, take: q.pageSize }),
       prisma.user.count({ where }),
@@ -43,7 +46,8 @@ usersRouter.get(
       prisma.user.groupBy({ by: ['status'], where: { deletedAt: null }, _count: true }),
     ]);
     return {
-      ...paged(await Promise.all(rows.map(toAppUser)), total, q),
+      ...paged(await Promise.all(byOrder(rows, s.order).map(toAppUser)), total, q),
+      fuzzy: s.fuzzy,
       stats: {
         byRole: Object.fromEntries(byRole.map((r) => [r.role, r._count])),
         byStatus: Object.fromEntries(byStatus.map((r) => [r.status, r._count])),

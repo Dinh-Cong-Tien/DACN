@@ -161,6 +161,8 @@ export interface QuestionPage {
   page: number;
   pageSize: number;
   byPart: { part: string; count: number }[];
+  /** không khớp đúng từ khoá → đang trả kết quả gần giống */
+  fuzzy?: boolean;
 }
 export interface OversightAssignment {
   id: string;
@@ -227,6 +229,7 @@ export interface ResultPage {
   page: number;
   pageSize: number;
   summary: { attempts: number; fullTests: number; students: number; avgToeic: number | null; avgVstep: number | null };
+  fuzzy?: boolean;
 }
 export type ResultQuery = { page?: number; pageSize?: number; q?: string; classId?: string; examType?: ExamType; mode?: 'FULL' | 'PRACTICE' | 'OTHER' };
 export interface OversightMaterial { id: string; classId: string; className: string; teacherName: string; title: string; description?: string; type: string; category?: string; url: string; size?: string; downloads: number; createdAt: string }

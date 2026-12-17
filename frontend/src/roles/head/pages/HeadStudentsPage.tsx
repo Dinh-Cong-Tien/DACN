@@ -6,11 +6,12 @@ import { toast } from '@/shared/stores/uiStore';
 import type { ClassStudent, DeptStudent } from '@/shared/types';
 import { headApi, useHeadClasses, useHeadStudents, type HeadClass } from '@/shared/api/head';
 import { errorMessage } from '@/shared/api/client';
-import { Avatar } from '@/shared/components/ui';
+import { Avatar, FuzzyMark } from '@/shared/components/ui';
 import { cn, timeAgo, staffPath, formatNumber } from '@/shared/utils';
 import { pooledAttendance } from '@/shared/constants/staff';
 import { Figures, Panel, Status, TBtn, TPageHead, TTabs, inputCls, tbl, CompletionMeter } from '@/roles/teacher/components/TeacherKit';
 import { STUDENT_STATUS } from './HeadClassDetailPage';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 const EMPTY_S: DeptStudent[] = [];
 const EMPTY_C: HeadClass[] = [];
@@ -29,7 +30,7 @@ export const HeadStudentsPage: React.FC = () => {
   const clsOf = (id: string) => DEPT_CLASSES.find((c) => c.id === id) ?? ({ id, name: '—', teacherName: '—' } as HeadClass);
 
   const scope = DEPT_STUDENTS.filter((s) => classId === 'ALL' || s.classId === classId);
-  const list = scope.filter((s) => (status === 'ALL' || s.status === status) && (s.name.toLowerCase().includes(q.toLowerCase()) || s.email.includes(q.toLowerCase()) || !!s.studentCode?.toLowerCase().includes(q.toLowerCase())));
+  const { items: list, fuzzy } = fuzzySearch(scope.filter((s) => status === 'ALL' || s.status === status), q, (s) => `${s.name}\n${s.email}\n${s.studentCode ?? ''}`);
   const risk = DEPT_STUDENTS.filter((s) => s.status === 'RISK');
   const key = (s: DeptStudent) => `${s.id}:${s.classId}`;
   const remind = async (rows: DeptStudent[]) => {
@@ -91,7 +92,8 @@ export const HeadStudentsPage: React.FC = () => {
             </select>
             <div className="relative sm:w-60">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-              <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm học viên" className={cn(inputCls, 'w-full pl-9')} />
+              <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm học viên" className={cn(inputCls, 'w-full pl-9 pr-9')} />
+              <FuzzyMark show={fuzzy} />
             </div>
           </div>
         </div>

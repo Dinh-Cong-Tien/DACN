@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, Rocket, FileText, AlertTriangle, CreditCard, Users, Settings, ArrowRight, BookOpen } from 'lucide-react';
-import { Input, SectionTitle, Button } from '@/shared/components/ui';
+import { Input, SectionTitle, Button, FuzzyHint } from '@/shared/components/ui';
 import { Reveal, Stagger } from '@/shared/components/motion';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { useDocumentTitle } from '@/shared/hooks';
 import { cn } from '@/shared/utils';
+import { fuzzySearch } from '@toeic-vstep/shared';
 
 const TOPICS = [
   { icon: Rocket, t: 'Bắt đầu', d: 'Tạo tài khoản, thi xếp lớp, đọc lộ trình 3 chặng.', bg: 'bg-amber-200' },
@@ -19,7 +20,7 @@ const TOPICS = [
 export const HelpPage: React.FC = () => {
   useDocumentTitle('Trung tâm trợ giúp');
   const [q, setQ] = useState('');
-  const list = TOPICS.filter((t) => (t.t + t.d).toLowerCase().includes(q.toLowerCase()));
+  const { items: list, fuzzy } = fuzzySearch(TOPICS, q, (t) => `${t.t}\n${t.d}`);
 
   return (
     <div>
@@ -29,6 +30,7 @@ export const HelpPage: React.FC = () => {
             <SectionTitle dark align="left" eyebrow="Trung tâm trợ giúp" title={<>Bạn cần <span className="mark mark-full">giúp gì</span>?</>} description="Giải đáp các thắc mắc thường gặp theo từng nhóm chức năng của phiên bản hiện tại." />
             <div className="max-w-xl">
               <Input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm hướng dẫn... (ví dụ: mã mời lớp)" leftIcon={<Search />} inputSize="lg" />
+              <FuzzyHint show={fuzzy} query={q} className="mt-2" />
             </div>
           </div>
           <div className="photo-frame tilt-2 hidden lg:block">
