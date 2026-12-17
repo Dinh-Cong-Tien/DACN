@@ -5,12 +5,14 @@ import path from 'path';
 /**
  * SEO lúc build: thay __SITE_URL__ trong index.html (ảnh chia sẻ cần URL tuyệt đối) và sinh robots.txt
  * trỏ "Sitemap:" về backend (/api/v1/seo/sitemap.xml — sinh động từ bài blog, khoá học).
- * VITE_SITE_URL = địa chỉ frontend (vd. https://orbilingo.onrender.com); VITE_API_URL tuyệt đối thì dùng làm host sitemap.
+ * VITE_SITE_URL = địa chỉ frontend; VITE_API_BASE_URL (biến app dùng gọi API, xem shared/api/client.ts) tuyệt đối thì dùng làm host sitemap.
  */
 function seo(mode: string): Plugin {
   const env = loadEnv(mode, process.cwd(), 'VITE_');
   const site = (env.VITE_SITE_URL ?? '').replace(/\/+$/, '');
-  const api = (env.VITE_API_URL ?? '').replace(/\/+$/, '');
+  // cùng quy tắc với shared/api/client.ts getBaseUrl(): thiếu đuôi /v1 thì tự thêm
+  const raw = (env.VITE_API_BASE_URL || env.VITE_API_URL || '').replace(/\/+$/, '');
+  const api = raw && !raw.endsWith('/v1') ? `${raw}/v1` : raw;
   const sitemap = /^https?:\/\//.test(api) ? `${api}/seo/sitemap.xml` : site ? `${site}${api || '/api/v1'}/seo/sitemap.xml` : '';
   return {
     name: 'orbi-seo',
