@@ -6,6 +6,7 @@
  *   npx tsx scripts/ai-fill-content.ts --parts TOEIC_P5,TOEIC_P7 --concurrency 6
  *   --thinking low|medium|high   mức suy nghĩ của model (flash-lite mặc định không suy nghĩ → nên dùng high)
  *   npx tsx scripts/ai-fill-content.ts --retry-mismatch --model gemini-3.5-flash   chạy lại các câu bị loại ở lượt trước bằng model mạnh hơn
+ *   npx tsx scripts/ai-fill-content.ts --given-key --model gemini-3.6-flash         câu vẫn lệch: cho biết đáp án, chỉ ghi khi AI xác nhận câu hợp lệ; câu lỗi → flagged-*.jsonl
  *   npx tsx scripts/ai-fill-content.ts --revert backups/ai-fill/run-<thời điểm>.jsonl
  *
  * An toàn:
@@ -38,6 +39,8 @@ const CONC = Math.max(1, Number(arg('concurrency') ?? 5));
 const DRY = flag('dry');
 const EVAL = flag('eval');
 const RETRY = flag('retry-mismatch');
+// các câu AI giải mù vẫn lệch: cho biết đáp án của đề, AI chỉ giải thích khi câu hợp lệ, câu lỗi / đáp án nghi sai → flagged-*.jsonl để người kiểm tra
+const GIVEN = flag('given-key');
 const KEYS = (process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || '')
   .split(',')
   .map((s) => s.trim())
@@ -46,6 +49,7 @@ const OUT_DIR = path.resolve(__dirname, '..', 'backups', 'ai-fill');
 const REVIEW_FILE = path.join(OUT_DIR, 'review.jsonl');
 const STAMP = new Date().toISOString().replace(/[:.]/g, '-');
 const RUN_FILE = path.join(OUT_DIR, `run-${STAMP}.jsonl`);
+const FLAG_FILE = path.join(OUT_DIR, `flagged-${STAMP}.jsonl`);
 
 const VERBOSE = flag('verbose');
 const log = (m: string) => VERBOSE && console.log(m);
@@ -137,16 +141,19 @@ const keyOf = (c: unknown): string | null => {
 const VI_ONLY_PREFIX = '> Bản dịch tiếng Việt'; // = reading-types.ts
 const realTranscript = (t?: string | null) => (t && t.trim() && !t.trimStart().startsWith('[') ? t : null);
 
-function reviewed(): Set<string> {
-  if (!fs.existsSync(REVIEW_FILE)) return new Set();
-  return new Set(
-    fs
-      .readFileSync(REVIEW_FILE, 'utf8')
-      .split('\n')
-      .filter(Boolean)
-      .map((l) => (JSON.parse(l) as { id: string }).id)
-  );
-}
+const idsIn = (file: string): Set<string> =>
+  fs.existsSync(file)
+    ? new Set(
+        fs
+          .readFileSync(file, 'utf8')
+          .split('\n')
+          .filter(Boolean)
+          .map((l) => (JSON.parse(l) as { id: string }).id)
+      )
+    : new Set();
+const reviewed = () => idsIn(REVIEW_FILE);
+// câu dữ liệu hỏng (vd. câu tìm lỗi sai bị lệch phương án khi nhập) — không sinh lời giải ở mọi chế độ, chờ người sửa dữ liệu
+const BROKEN_FILE = path.join(OUT_DIR, 'broken.jsonl');
 
 async function load(): Promise<Unit[]> {
   const filled = `coalesce(btrim(q.explanation_md),'')`;
@@ -165,12 +172,14 @@ async function load(): Promise<Unit[]> {
     PARTS
   );
   const seen = reviewed();
+  const broken = idsIn(BROKEN_FILE);
   const units = new Map<string, Unit>();
   const list: Unit[] = [];
   let n = 0;
   for (const r of rows) {
     if (n >= LIMIT) break;
-    if (!EVAL && (RETRY ? !seen.has(r.id) : seen.has(r.id))) continue;
+    if (broken.has(r.id)) continue;
+    if (!EVAL && (RETRY || GIVEN ? !seen.has(r.id) : seen.has(r.id))) continue;
     const key = keyOf(r.correct_answer);
     const options = (r.options ?? []).filter((o) => o?.key && o.text?.trim());
     if (!key || options.length < 2) continue;
@@ -237,15 +246,24 @@ Câu hỏi ý chính / mục đích / suy luận / NOT (không đúng) / từ v�
 - translation_options: BẢN DỊCH TIẾNG VIỆT của từng phương án (giữ nguyên tên riêng, số liệu).`;
 }
 
+const SYSTEM_GIVEN = `Bạn là giáo viên luyện thi TOEIC / VSTEP người Việt, đang soát ngân hàng câu hỏi. Mỗi câu đã có "Đáp án của đề".
+Trước tiên kiểm tra câu hỏi (field valid):
+- Câu không có chỗ trống mà các phương án là những cụm từ nằm trong câu = dạng TÌM LỖI SAI (các phương án chính là phần được gạch chân): đáp án là cụm bị sai; giải thích lỗi và sửa lại thế nào. Đây là câu hợp lệ.
+- valid=false nếu câu hỏi lỗi: thiếu dữ kiện, phương án không khớp câu hỏi (vd. câu tìm lỗi sai mà các phương án không có trong câu), có từ 2 phương án cùng đúng, hoặc đáp án của đề sai rõ ràng. Khi đó ghi reason (1 câu tiếng Việt, nêu đáp án đúng theo bạn nếu có) và để explanation rỗng.
+- valid=true nếu đáp án của đề đúng và là phương án tốt nhất. Khi đó giải thích vì sao đáp án của đề đúng, answer = đáp án của đề.
+Không bịa thông tin ngoài câu hỏi / bài đọc / lời thoại. Viết tiếng Việt có dấu, ngắn gọn, dễ hiểu.
+Khi trích tiếng Anh thì để trong ngoặc kép "…" và chép nguyên văn. Không dùng markdown (không **, không #), xuống dòng bằng \\n.`;
+
 function prompt(u: Unit) {
   const head = u.text ? `\n[${isListen(u.part) ? 'Lời thoại' : 'Bài đọc'}]\n"""\n${u.text}\n"""\n` : '';
   const qs = u.qs
     .map((q, i) => {
       const need = [q.needExpl && 'lời giải', q.needTr && 'bản dịch'].filter(Boolean).join(' + ');
-      return `n=${i + 1} | cần: ${need}\nCâu hỏi: ${q.stem}\n${q.options.map((o) => `${o.key}. ${o.text}`).join('\n')}`;
+      return `n=${i + 1} | cần: ${need}\nCâu hỏi: ${q.stem}\n${q.options.map((o) => `${o.key}. ${o.text}`).join('\n')}${GIVEN ? `\nĐáp án của đề: ${q.key}` : ''}`;
     })
     .join('\n\n');
-  return `${guide(u.part)}\n${head}\nTrả về mảng items, mỗi câu một phần tử theo đúng số n. Trường không được yêu cầu thì để chuỗi rỗng (riêng answer luôn phải có).\n\n${qs}`;
+  const g = GIVEN ? guide(u.part).replace('(điền từ vào câu)', '(điền từ vào câu; ngân hàng có lẫn câu ngữ pháp tổng hợp)').replace('đã điền đáp án bạn chọn', 'đã điền đáp án của đề') : guide(u.part);
+  return `${g}\n${head}\nTrả về mảng items, mỗi câu một phần tử theo đúng số n. Trường không được yêu cầu thì để chuỗi rỗng (riêng answer luôn phải có).\n\n${qs}`;
 }
 
 const STR = { type: 'STRING' };
@@ -263,8 +281,9 @@ const SCHEMA = {
           explanation: STR,
           translation_stem: STR,
           translation_options: { type: 'OBJECT', properties: { A: STR, B: STR, C: STR, D: STR } },
+          ...(GIVEN ? { valid: { type: 'BOOLEAN' }, reason: STR } : {}),
         },
-        required: ['n', 'answer', 'explanation', 'translation_stem', 'translation_options'],
+        required: ['n', ...(GIVEN ? ['valid', 'reason'] : []), 'answer', 'explanation', 'translation_stem', 'translation_options'],
       },
     },
   },
@@ -272,7 +291,7 @@ const SCHEMA = {
 };
 
 // ---------------------------------------------------------------- Kiểm tra kết quả
-type Item = { n: number; answer: string; quote?: string; explanation?: string; translation_stem?: string; translation_options?: Record<string, string> };
+type Item = { n: number; answer: string; valid?: boolean; reason?: string; quote?: string; explanation?: string; translation_stem?: string; translation_options?: Record<string, string> };
 const norm = (s: string) =>
   s
     .toLowerCase()
@@ -326,13 +345,13 @@ async function write(q: Q, field: 'explanationMd' | 'translationVi', value: stri
   return r.count > 0;
 }
 
-const stat = { units: 0, qs: 0, expl: 0, tr: 0, match: 0, judged: 0, review: 0, failed: 0, reasons: {} as Record<string, number> };
+const stat = { units: 0, qs: 0, expl: 0, tr: 0, match: 0, judged: 0, review: 0, failed: 0, flagged: 0, reasons: {} as Record<string, number> };
 const samples: object[] = [];
 
 async function run(u: Unit) {
   let out: { items?: Item[] };
   try {
-    out = (await gemini(SYSTEM, prompt(u), SCHEMA)) as { items?: Item[] };
+    out = (await gemini(GIVEN ? SYSTEM_GIVEN : SYSTEM, prompt(u), SCHEMA)) as { items?: Item[] };
   } catch (e) {
     stat.failed += u.qs.length;
     console.log(`  ! ${u.part} (${u.qs.length} câu): ${(e as Error).message}`);
@@ -344,7 +363,7 @@ async function run(u: Unit) {
     const it = out.items?.find((x) => x.n === i + 1) ?? out.items?.[i];
     const reason = (r: string) => {
       stat.reasons[r] = (stat.reasons[r] ?? 0) + 1;
-      if (!DRY && !EVAL && !RETRY) append(REVIEW_FILE, { id: q.id, part: q.part, reason: r, ai: it?.answer ?? null, key: q.key, model: MODEL, at: new Date().toISOString() });
+      if (!DRY && !EVAL && !RETRY && !GIVEN) append(REVIEW_FILE, { id: q.id, part: q.part, reason: r, ai: it?.answer ?? null, key: q.key, model: MODEL, at: new Date().toISOString() });
       if (r !== 'TRANSLATION') stat.review++;
     };
     if (!it) {
@@ -352,8 +371,13 @@ async function run(u: Unit) {
       continue;
     }
     stat.judged++;
-    const match = it.answer === q.key;
+    // chế độ cho sẵn đáp án: "trùng" = AI xác nhận câu hợp lệ và đáp án của đề đúng
+    const match = it.answer === q.key && (!GIVEN || it.valid === true);
     if (match) stat.match++;
+    if (GIVEN && !match) {
+      stat.flagged++;
+      if (!DRY && !EVAL) append(FLAG_FILE, { id: q.id, part: q.part, key: q.key, ai: it.answer, valid: it.valid ?? null, reason: clean(it.reason), stem: q.stem, model: MODEL, at: new Date().toISOString() });
+    }
     if (samples.length < 40) samples.push({ id: q.id, part: q.part, stem: q.stem, key: q.key, ...it });
     // bản dịch P5 điền đáp án AI chọn → chỉ nhận khi trùng; các dạng khác dịch câu hỏi / phương án, không phụ thuộc đáp án
     if (q.needTr) {
@@ -394,7 +418,7 @@ async function main() {
   if (!KEYS.length) throw new Error('Thiếu GEMINI_API_KEYS / GEMINI_API_KEY trong backend/.env');
   const units = await load();
   const total = units.reduce((s, u) => s + u.qs.length, 0);
-  console.log(`${EVAL ? 'ĐÁNH GIÁ' : DRY ? 'CHẠY THỬ' : 'GHI DB'} · model ${MODEL}${THINKING ? ` (suy nghĩ ${THINKING})` : ''} · ${KEYS.length} key · ${units.length} lượt gọi · ${total} câu · ${CONC} luồng`);
+  console.log(`${EVAL ? 'ĐÁNH GIÁ' : DRY ? 'CHẠY THỬ' : 'GHI DB'}${GIVEN ? ' (cho sẵn đáp án)' : ''} · model ${MODEL}${THINKING ? ` (suy nghĩ ${THINKING})` : ''} · ${KEYS.length} key · ${units.length} lượt gọi · ${total} câu · ${CONC} luồng`);
   const t0 = Date.now();
   let next = 0;
   let stop = false;
@@ -411,7 +435,7 @@ async function main() {
         const s = (Date.now() - t0) / 1000;
         const eta = (s / stat.units) * (units.length - stat.units);
         console.log(
-          `  ${stat.units}/${units.length} lượt · ${stat.qs} câu · trùng đáp án ${stat.match}/${stat.judged} · ghi lời giải ${stat.expl} · bản dịch ${stat.tr} · cần xem lại ${stat.review} · lỗi ${stat.failed} · ${Math.round(tokens / 1000)}k token · còn ~${Math.round(eta / 60)} phút`
+          `  ${stat.units}/${units.length} lượt · ${stat.qs} câu · trùng đáp án ${stat.match}/${stat.judged} · ghi lời giải ${stat.expl} · bản dịch ${stat.tr} · cần xem lại ${stat.review}${GIVEN ? ` · câu nghi lỗi ${stat.flagged}` : ''} · lỗi ${stat.failed} · ${Math.round(tokens / 1000)}k token · còn ~${Math.round(eta / 60)} phút`
         );
       }
     }
@@ -424,6 +448,7 @@ async function main() {
     fs.writeFileSync(f, JSON.stringify(samples, null, 1));
     console.log(`Mẫu kết quả: ${f}`);
   } else if (fs.existsSync(RUN_FILE)) console.log(`Nhật ký ghi (dùng để hoàn tác): ${RUN_FILE}`);
+  if (fs.existsSync(FLAG_FILE)) console.log(`Câu nghi lỗi / đáp án nghi sai (cần người kiểm tra): ${FLAG_FILE}`);
   if (stop) console.log('DỪNG SỚM: tất cả key đã hết hạn mức ngày — chạy lại lệnh vào ngày mai để làm tiếp (tự bỏ qua câu đã xong).');
 }
 
