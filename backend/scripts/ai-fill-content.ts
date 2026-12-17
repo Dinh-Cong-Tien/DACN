@@ -158,7 +158,9 @@ async function load(): Promise<Unit[]> {
     `SELECT q.id, q.part::text AS part, q.stem, q.options, q.correct_answer, q.passage_id,
             ${filled} = '' AS need_expl, ${tr} = '' AS need_tr, ps.content_md, ps.transcript
        FROM questions q LEFT JOIN passages ps ON ps.id = q.passage_id
-      WHERE q.deleted_at IS NULL AND q.status = 'PUBLISHED' AND q.type = 'SINGLE_CHOICE' AND q.part::text = ANY($1::text[]) AND ${where}
+      WHERE q.deleted_at IS NULL AND q.type = 'SINGLE_CHOICE'
+        -- câu đang hiển thị, hoặc nằm trong đề đã xuất bản (đề VSTEP thật có câu còn "chờ duyệt" nhưng học viên vẫn làm)
+        AND (q.status = 'PUBLISHED' OR EXISTS (SELECT 1 FROM mock_test_questions mq JOIN mock_tests t ON t.id = mq.test_id WHERE mq.question_id = q.id AND t.deleted_at IS NULL AND t.status = 'PUBLISHED')) AND q.part::text = ANY($1::text[]) AND ${where}
       ORDER BY q.part, q.passage_id NULLS FIRST, q.order_in_passage NULLS LAST, q.created_at, q.id`,
     PARTS
   );
