@@ -173,6 +173,8 @@ async function load(): Promise<Unit[]> {
   );
   const seen = reviewed();
   const broken = idsIn(BROKEN_FILE);
+  // câu đã bị AI (chế độ cho sẵn đáp án) đánh dấu lỗi ở lượt trước → không gửi lại, chờ người kiểm tra
+  for (const f of fs.readdirSync(OUT_DIR).filter((f) => /^flagged-.*\.jsonl$/.test(f))) for (const id of idsIn(path.join(OUT_DIR, f))) broken.add(id);
   const units = new Map<string, Unit>();
   const list: Unit[] = [];
   let n = 0;
