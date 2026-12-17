@@ -1,6 +1,6 @@
 /**
  * Gọi Gemini API (Google AI Studio) qua REST, trả JSON theo schema — không cần SDK.
- * Cấu hình: GEMINI_API_KEY (bắt buộc để bật), GEMINI_MODEL (mặc định gemini-2.5-flash).
+ * Cấu hình: GEMINI_API_KEY (bắt buộc để bật), GEMINI_MODEL (mặc định gemini-3.5-flash).
  * Lỗi mạng / hết hạn mức / phản hồi không đúng JSON → ném GeminiError có mã để tầng trên báo lỗi rõ ràng cho người dùng.
  */
 import { env } from '../config/env';

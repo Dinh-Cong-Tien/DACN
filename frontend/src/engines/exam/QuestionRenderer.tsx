@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { createPortal } from 'react-dom';
 import { IQuestion } from '@toeic-vstep/shared';
-import { BookmarkPlus, CheckCircle2, ChevronDown, MinusCircle, XCircle, FileText, Flag, Lightbulb, Image as ImageIcon, Volume2, Headphones } from 'lucide-react';
+import { BookmarkPlus, CheckCircle2, ChevronDown, MinusCircle, XCircle, FileText, Flag, Lightbulb, Image as ImageIcon, Volume2, Headphones, Languages } from 'lucide-react';
 import { cn, getCorrectKey } from '@/shared/utils';
 import { AudioPlayer } from '@/shared/components/media/AudioPlayer';
 import { SpeakPlayer } from '@/shared/components/media/SpeakPlayer';
@@ -478,6 +478,17 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
             <EvidenceNote evidence={question.evidence} correctKey={correctKey} />
           ) : (
             <p className="leading-relaxed text-slate-800">Chưa có lời giải cho câu hỏi này.</p>
+          )}
+          {/* Part 1/2: bản dịch đã nằm trong ScriptPanel (từng dòng script) */}
+          {!!question.translationVi?.trim() && !/^PART_[12]$/.test(question.partOrSkill) && (
+            <details className="group mt-3 pt-3 border-t border-black/5">
+              <summary className="flex w-fit cursor-pointer list-none items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-slate-900 [&::-webkit-details-marker]:hidden">
+                <Languages className="w-3.5 h-3.5" />
+                Bản dịch câu hỏi & phương án
+                <ChevronDown className="w-3.5 h-3.5 transition-transform group-open:rotate-180" />
+              </summary>
+              <p className="mt-2 leading-relaxed text-slate-700 whitespace-pre-line">{question.translationVi.trim().replace(/\n{2,}/g, '\n')}</p>
+            </details>
           )}
           {readableTags(question.tags).length > 0 && (
             <div className="flex flex-wrap gap-1.5 mt-3 pt-3 border-t border-black/5">
