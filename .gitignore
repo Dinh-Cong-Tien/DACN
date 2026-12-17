@@ -38,3 +38,6 @@ backend/uploads/
 
 # Bản sao lưu dữ liệu DB (có thể chứa dữ liệu người dùng)
 backups/
+
+# ghi chú cá nhân / mật khẩu — không đưa lên git
+txt.txt
