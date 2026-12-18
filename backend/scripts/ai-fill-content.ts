@@ -9,6 +9,7 @@
  *   npx tsx scripts/ai-fill-content.ts --given-key --model gemini-3.6-flash         câu vẫn lệch: cho biết đáp án, chỉ ghi khi AI xác nhận câu hợp lệ; câu lỗi → flagged-*.jsonl
  *   npx tsx scripts/ai-fill-content.ts --verify --model gemini-3.1-flash-lite --thinking high   model KHÁC model đã viết thẩm định lại lời giải AI; sai → gỡ khỏi DB (unverified-*.jsonl), đáp án nghi sai → flagged-*.jsonl
  *     --writer gemini-3.1-flash-lite   chỉ chấm lời giải do model này viết (chạy song song nhiều model chấm không trùng nhau)
+ *     --self   cho model tự chấm lời giải của chính nó (tạm thời khi model khác hết hạn mức; câu tự chấm vẫn chờ chấm chéo)
  *   npx tsx scripts/ai-fill-content.ts --restore backups/ai-fill/unverified-<thời điểm>.jsonl   trả lại lời giải đã gỡ
  *   npx tsx scripts/ai-fill-content.ts --revert backups/ai-fill/run-<thời điểm>.jsonl
  *
