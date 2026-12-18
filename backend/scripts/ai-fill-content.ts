@@ -7,6 +7,9 @@
  *   --thinking low|medium|high   mức suy nghĩ của model (flash-lite mặc định không suy nghĩ → nên dùng high)
  *   npx tsx scripts/ai-fill-content.ts --retry-mismatch --model gemini-3.5-flash   chạy lại các câu bị loại ở lượt trước bằng model mạnh hơn
  *   npx tsx scripts/ai-fill-content.ts --given-key --model gemini-3.6-flash         câu vẫn lệch: cho biết đáp án, chỉ ghi khi AI xác nhận câu hợp lệ; câu lỗi → flagged-*.jsonl
+ *   npx tsx scripts/ai-fill-content.ts --verify --model gemini-3.1-flash-lite --thinking high   model KHÁC model đã viết thẩm định lại lời giải AI; sai → gỡ khỏi DB (unverified-*.jsonl), đáp án nghi sai → flagged-*.jsonl
+ *     --writer gemini-3.1-flash-lite   chỉ chấm lời giải do model này viết (chạy song song nhiều model chấm không trùng nhau)
+ *   npx tsx scripts/ai-fill-content.ts --restore backups/ai-fill/unverified-<thời điểm>.jsonl   trả lại lời giải đã gỡ
  *   npx tsx scripts/ai-fill-content.ts --revert backups/ai-fill/run-<thời điểm>.jsonl
  *
  * An toàn:
@@ -20,6 +23,7 @@
 import 'dotenv/config';
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import { PrismaClient } from '@prisma/client';
 
 const prisma = new PrismaClient();
@@ -41,6 +45,10 @@ const EVAL = flag('eval');
 const RETRY = flag('retry-mismatch');
 // các câu AI giải mù vẫn lệch: cho biết đáp án của đề, AI chỉ giải thích khi câu hợp lệ, câu lỗi / đáp án nghi sai → flagged-*.jsonl để người kiểm tra
 const GIVEN = flag('given-key');
+// thẩm định chéo: lời giải do AI ghi (theo run-*.jsonl) được model khác chấm lại; --shuffle (chỉ với --dry) tráo lời giải giữa các câu để đo khả năng bắt lỗi
+const VERIFY = flag('verify');
+const SHUFFLE = VERIFY && DRY && flag('shuffle');
+const WRITER = arg('writer')?.split(','); // chỉ thẩm định lời giải do (các) model này viết
 const KEYS = (process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || '')
   .split(',')
   .map((s) => s.trim())
@@ -50,6 +58,8 @@ const REVIEW_FILE = path.join(OUT_DIR, 'review.jsonl');
 const STAMP = new Date().toISOString().replace(/[:.]/g, '-');
 const RUN_FILE = path.join(OUT_DIR, `run-${STAMP}.jsonl`);
 const FLAG_FILE = path.join(OUT_DIR, `flagged-${STAMP}.jsonl`);
+const VERIFY_FILE = path.join(OUT_DIR, `verify-${STAMP}.jsonl`);
+const UNVERIFIED_FILE = path.join(OUT_DIR, `unverified-${STAMP}.jsonl`);
 
 const VERBOSE = flag('verbose');
 const log = (m: string) => VERBOSE && console.log(m);
@@ -130,7 +140,7 @@ async function gemini(system: string, prompt: string, schema: object, model = MO
 
 // ---------------------------------------------------------------- Dữ liệu
 type Opt = { key: string; text: string };
-type Q = { id: string; part: string; stem: string; options: Opt[]; key: string; passageId: string | null; needExpl: boolean; needTr: boolean };
+type Q = { id: string; part: string; stem: string; options: Opt[]; key: string; passageId: string | null; needExpl: boolean; needTr: boolean; expl?: string; h?: string };
 type Unit = { part: string; text?: string; qs: Q[] };
 
 const keyOf = (c: unknown): string | null => {
@@ -154,6 +164,76 @@ const idsIn = (file: string): Set<string> =>
 const reviewed = () => idsIn(REVIEW_FILE);
 // câu dữ liệu hỏng (vd. câu tìm lỗi sai bị lệch phương án khi nhập) — không sinh lời giải ở mọi chế độ, chờ người sửa dữ liệu
 const BROKEN_FILE = path.join(OUT_DIR, 'broken.jsonl');
+const lines = (re: RegExp) =>
+  fs
+    .readdirSync(OUT_DIR)
+    .filter((f) => re.test(f))
+    .sort()
+    .flatMap((f) =>
+      fs
+        .readFileSync(path.join(OUT_DIR, f), 'utf8')
+        .split('\n')
+        .filter(Boolean)
+        .map((l) => JSON.parse(l))
+    );
+const hash = (s: string) => createHash('sha1').update(s).digest('hex').slice(0, 12);
+// số lần lời giải của câu bị thẩm định loại → câu bị loại 2 lần thì thôi không sinh lại (để trống, chờ người viết)
+const verifyFails = () => {
+  const m = new Map<string, number>();
+  for (const v of lines(/^verify-.*\.jsonl$/)) if (!v.ok && !v.dry) m.set(v.id, (m.get(v.id) ?? 0) + 1);
+  return m;
+};
+
+/** lời giải do công cụ ghi, còn nguyên trong DB, chưa được thẩm định, và không do chính MODEL viết (thẩm định chéo) */
+async function loadVerify(): Promise<Unit[]> {
+  const ai = new Map<string, { value: string; model: string }>();
+  for (const o of lines(/^run-.*\.jsonl$/)) if (o.field === 'explanationMd') ai.set(o.id, { value: o.value, model: o.model });
+  const done = new Set(lines(/^verify-.*\.jsonl$/).filter((v) => !v.dry).map((v) => `${v.id}:${v.h}`));
+  const ids = [...ai].filter(([id, w]) => w.model !== MODEL && (!WRITER || WRITER.includes(w.model)) && !done.has(`${id}:${hash(w.value)}`)).map(([id]) => id);
+  const rows = await prisma.$queryRawUnsafe<
+    { id: string; part: string; stem: string; options: Opt[] | null; correct_answer: unknown; passage_id: string | null; explanation_md: string | null; content_md: string | null; transcript: string | null }[]
+  >(
+    `SELECT q.id, q.part::text AS part, q.stem, q.options, q.correct_answer, q.passage_id, q.explanation_md, ps.content_md, ps.transcript
+       FROM questions q LEFT JOIN passages ps ON ps.id = q.passage_id
+      WHERE q.deleted_at IS NULL AND q.id = ANY($1::uuid[]) AND q.part::text = ANY($2::text[])
+      ORDER BY q.part, q.passage_id NULLS FIRST, q.order_in_passage NULLS LAST, q.created_at, q.id`,
+    ids,
+    PARTS
+  );
+  const units = new Map<string, Unit>();
+  const list: Unit[] = [];
+  let n = 0;
+  for (const r of rows) {
+    if (n >= LIMIT) break;
+    if (r.explanation_md !== ai.get(r.id)!.value) continue; // đã bị sửa tay / hoàn tác
+    const key = keyOf(r.correct_answer);
+    const options = (r.options ?? []).filter((o) => o?.key && o.text?.trim());
+    if (!key || options.length < 2) continue;
+    const text = isListen(r.part) ? realTranscript(r.transcript) : r.content_md?.trim() && !r.content_md.startsWith(VI_ONLY_PREFIX) ? r.content_md.trim() : null;
+    if (r.part !== 'TOEIC_P5' && r.passage_id && !text) continue;
+    n++;
+    const q: Q = { id: r.id, part: r.part, stem: r.stem, options, key, passageId: r.passage_id, needExpl: false, needTr: false, expl: r.explanation_md, h: hash(r.explanation_md) };
+    if (r.part === 'TOEIC_P5' || !r.passage_id) {
+      const last = list[list.length - 1];
+      if (last && last.part === r.part && !last.text && last.qs.length < 10) last.qs.push(q);
+      else list.push({ part: r.part, qs: [q] });
+      continue;
+    }
+    let u = units.get(r.passage_id);
+    if (!u || u.qs.length >= 12) {
+      u = { part: r.part, text: text ?? undefined, qs: [] };
+      units.set(r.passage_id, u);
+      list.push(u);
+    }
+    u.qs.push(q);
+  }
+  if (SHUFFLE)
+    for (const u of list) {
+      const e = u.qs.map((q) => q.expl);
+      if (e.length > 1) u.qs.forEach((q, i) => (q.expl = e[(i + 1) % e.length]));
+    }
+  return list;
+}
 
 async function load(): Promise<Unit[]> {
   const filled = `coalesce(btrim(q.explanation_md),'')`;
@@ -175,6 +255,7 @@ async function load(): Promise<Unit[]> {
   const broken = idsIn(BROKEN_FILE);
   // câu đã bị AI (chế độ cho sẵn đáp án) đánh dấu lỗi ở lượt trước → không gửi lại, chờ người kiểm tra
   for (const f of fs.readdirSync(OUT_DIR).filter((f) => /^flagged-.*\.jsonl$/.test(f))) for (const id of idsIn(path.join(OUT_DIR, f))) broken.add(id);
+  for (const [id, n] of verifyFails()) if (n >= 2) broken.add(id);
   const units = new Map<string, Unit>();
   const list: Unit[] = [];
   let n = 0;
@@ -268,7 +349,35 @@ function prompt(u: Unit) {
   return `${g}\n${head}\nTrả về mảng items, mỗi câu một phần tử theo đúng số n. Trường không được yêu cầu thì để chuỗi rỗng (riêng answer luôn phải có).\n\n${qs}`;
 }
 
+const SYSTEM_VERIFY = `Bạn là chuyên gia tiếng Anh, thẩm định lời giải câu trắc nghiệm TOEIC / VSTEP trước khi đưa cho học viên người Việt. Mỗi câu có "Đáp án của đề" và "Lời giải" do người khác viết.
+Với từng câu: tự giải câu hỏi (answer = phương án bạn cho là đúng), rồi đọc kỹ TỪNG Ý của lời giải.
+ok=false khi có bất kỳ lỗi nào:
+- kind=KEY: đáp án của đề không phải phương án đúng duy nhất (đáp án sai, có từ 2 phương án cùng đúng, câu hỏi thiếu dữ kiện, phương án không khớp câu hỏi).
+- kind=EXPL: lời giải sai ở bất kỳ ý nào: quy tắc ngữ pháp / cấu trúc sai, xác định sai từ loại / thì / thể, nghĩa của từ hoặc bản dịch sai, lý do loại một phương án sai, nhắc nhầm phương án / chữ cái, chọn khác đáp án của đề, thông tin không có hoặc trái với bài đọc / lời thoại, câu trích không đúng nguyên văn, lời giải nói về câu khác, lời giải tự mâu thuẫn.
+ok=true (kind=OK) khi đáp án của đề đúng và mọi ý trong lời giải đều đúng. Diễn đạt chưa hay, ngắn, thiếu ý phụ, trình bày chưa đẹp vẫn là ok=true.
+problem: khi ok=false ghi 1 câu tiếng Việt nêu cụ thể chỗ sai; khi ok=true để rỗng.`;
+
+function promptVerify(u: Unit) {
+  const head = u.text ? `[${isListen(u.part) ? 'Lời thoại' : 'Bài đọc'}]\n"""\n${u.text}\n"""\n\n` : '';
+  const qs = u.qs.map((q, i) => `n=${i + 1}\nCâu hỏi: ${q.stem}\n${q.options.map((o) => `${o.key}. ${o.text}`).join('\n')}\nĐáp án của đề: ${q.key}\nLời giải:\n"""\n${q.expl}\n"""`).join('\n\n');
+  return `Dạng câu hỏi: ${u.part}\n${head}Trả về mảng items, mỗi câu một phần tử theo đúng số n.\n\n${qs}`;
+}
+
 const STR = { type: 'STRING' };
+const SCHEMA_VERIFY = {
+  type: 'OBJECT',
+  properties: {
+    items: {
+      type: 'ARRAY',
+      items: {
+        type: 'OBJECT',
+        properties: { n: { type: 'INTEGER' }, answer: { type: 'STRING', enum: ['A', 'B', 'C', 'D'] }, ok: { type: 'BOOLEAN' }, kind: { type: 'STRING', enum: ['OK', 'KEY', 'EXPL'] }, problem: STR },
+        required: ['n', 'answer', 'ok', 'kind', 'problem'],
+      },
+    },
+  },
+  required: ['items'],
+};
 const SCHEMA = {
   type: 'OBJECT',
   properties: {
@@ -403,6 +512,59 @@ async function run(u: Unit) {
   }
 }
 
+type VItem = { n: number; answer: string; ok: boolean; kind: string; problem?: string };
+
+/** thẩm định chéo: đạt → giữ; sai → gỡ lời giải (lưu unverified-*.jsonl để --restore); đáp án đề nghi sai → thêm vào flagged-*.jsonl */
+async function runVerify(u: Unit) {
+  let out: { items?: VItem[] };
+  try {
+    out = (await gemini(SYSTEM_VERIFY, promptVerify(u), SCHEMA_VERIFY)) as { items?: VItem[] };
+  } catch (e) {
+    stat.failed += u.qs.length;
+    console.log(`  ! ${u.part} (${u.qs.length} câu): ${(e as Error).message}`);
+    if (/hết hạn mức/.test((e as Error).message)) throw e;
+    return;
+  }
+  for (const [i, q] of u.qs.entries()) {
+    stat.qs++;
+    const it = out.items?.find((x) => x.n === i + 1) ?? out.items?.[i];
+    if (!it) {
+      stat.reasons.MISSING = (stat.reasons.MISSING ?? 0) + 1;
+      continue;
+    }
+    stat.judged++;
+    const ok = it.ok === true && it.answer === q.key;
+    // model thẩm định tự giải ra đáp án khác đáp án của đề → coi là đáp án nghi sai (dù nó vẫn chấm ok)
+    const kind = ok ? 'OK' : it.answer !== q.key ? 'KEY' : it.kind === 'KEY' ? 'KEY' : 'EXPL';
+    const problem = clean(it.problem);
+    const at = new Date().toISOString();
+    append(VERIFY_FILE, { id: q.id, part: q.part, h: q.h, ok, kind, ai: it.answer, key: q.key, problem, model: MODEL, at, ...(DRY ? { dry: true } : {}) });
+    if (ok) {
+      stat.match++;
+      continue;
+    }
+    stat.flagged++;
+    stat.reasons[kind] = (stat.reasons[kind] ?? 0) + 1;
+    if (DRY) continue;
+    if (kind === 'KEY') append(FLAG_FILE, { id: q.id, part: q.part, key: q.key, ai: it.answer, valid: false, reason: problem, stem: q.stem, model: MODEL, at });
+    const r = await prisma.question.updateMany({ where: { id: q.id, explanationMd: q.expl }, data: { explanationMd: null } });
+    if (r.count) {
+      stat.expl++;
+      append(UNVERIFIED_FILE, { id: q.id, part: q.part, field: 'explanationMd', value: q.expl, kind, problem, model: MODEL, at });
+    }
+  }
+}
+
+async function restore(file: string) {
+  const rows = fs.readFileSync(file, 'utf8').split('\n').filter(Boolean);
+  let n = 0;
+  for (const l of rows) {
+    const { id, field, value } = JSON.parse(l) as { id: string; field: 'explanationMd' | 'translationVi'; value: string };
+    n += (await prisma.question.updateMany({ where: { id, OR: [{ [field]: null }, { [field]: '' }] }, data: { [field]: value } })).count;
+  }
+  console.log(`Đã trả lại ${n}/${rows.length} ô (ô đã có nội dung mới thì giữ nguyên).`);
+}
+
 async function revert(file: string) {
   const lines = fs.readFileSync(file, 'utf8').split('\n').filter(Boolean);
   let n = 0;
@@ -417,10 +579,12 @@ async function revert(file: string) {
 async function main() {
   const rv = arg('revert');
   if (rv) return revert(path.resolve(rv));
+  const rs = arg("restore");
+  if (rs) return restore(path.resolve(rs));
   if (!KEYS.length) throw new Error('Thiếu GEMINI_API_KEYS / GEMINI_API_KEY trong backend/.env');
-  const units = await load();
+  const units = VERIFY ? await loadVerify() : await load();
   const total = units.reduce((s, u) => s + u.qs.length, 0);
-  console.log(`${EVAL ? 'ĐÁNH GIÁ' : DRY ? 'CHẠY THỬ' : 'GHI DB'}${GIVEN ? ' (cho sẵn đáp án)' : ''} · model ${MODEL}${THINKING ? ` (suy nghĩ ${THINKING})` : ''} · ${KEYS.length} key · ${units.length} lượt gọi · ${total} câu · ${CONC} luồng`);
+  console.log(`${EVAL ? 'ĐÁNH GIÁ' : DRY ? 'CHẠY THỬ' : 'GHI DB'}${GIVEN ? ' (cho sẵn đáp án)' : ''}${VERIFY ? ` · THẨM ĐỊNH lời giải AI${SHUFFLE ? ' (tráo lời giải để đo khả năng bắt lỗi)' : ''}` : ''} · model ${MODEL}${THINKING ? ` (suy nghĩ ${THINKING})` : ''} · ${KEYS.length} key · ${units.length} lượt gọi · ${total} câu · ${CONC} luồng`);
   const t0 = Date.now();
   let next = 0;
   let stop = false;
@@ -428,7 +592,7 @@ async function main() {
     while (!stop && next < units.length) {
       const u = units[next++];
       try {
-        await run(u);
+        await (VERIFY ? runVerify(u) : run(u));
       } catch {
         stop = true;
       }
@@ -437,7 +601,9 @@ async function main() {
         const s = (Date.now() - t0) / 1000;
         const eta = (s / stat.units) * (units.length - stat.units);
         console.log(
-          `  ${stat.units}/${units.length} lượt · ${stat.qs} câu · trùng đáp án ${stat.match}/${stat.judged} · ghi lời giải ${stat.expl} · bản dịch ${stat.tr} · cần xem lại ${stat.review}${GIVEN ? ` · câu nghi lỗi ${stat.flagged}` : ''} · lỗi ${stat.failed} · ${Math.round(tokens / 1000)}k token · còn ~${Math.round(eta / 60)} phút`
+          VERIFY
+            ? `  ${stat.units}/${units.length} lượt · ${stat.qs} câu · đạt ${stat.match}/${stat.judged} · sai ${stat.flagged} ${JSON.stringify(stat.reasons)} · đã gỡ ${stat.expl} · lỗi ${stat.failed} · ${Math.round(tokens / 1000)}k token · còn ~${Math.round(eta / 60)} phút`
+            : `  ${stat.units}/${units.length} lượt · ${stat.qs} câu · trùng đáp án ${stat.match}/${stat.judged} · ghi lời giải ${stat.expl} · bản dịch ${stat.tr} · cần xem lại ${stat.review}${GIVEN ? ` · câu nghi lỗi ${stat.flagged}` : ''} · lỗi ${stat.failed} · ${Math.round(tokens / 1000)}k token · còn ~${Math.round(eta / 60)} phút`
         );
       }
     }
@@ -450,6 +616,8 @@ async function main() {
     fs.writeFileSync(f, JSON.stringify(samples, null, 1));
     console.log(`Mẫu kết quả: ${f}`);
   } else if (fs.existsSync(RUN_FILE)) console.log(`Nhật ký ghi (dùng để hoàn tác): ${RUN_FILE}`);
+  if (fs.existsSync(VERIFY_FILE)) console.log(`Kết quả thẩm định: ${VERIFY_FILE}`);
+  if (fs.existsSync(UNVERIFIED_FILE)) console.log(`Lời giải đã gỡ (--restore để trả lại): ${UNVERIFIED_FILE}`);
   if (fs.existsSync(FLAG_FILE)) console.log(`Câu nghi lỗi / đáp án nghi sai (cần người kiểm tra): ${FLAG_FILE}`);
   if (stop) console.log('DỪNG SỚM: tất cả key đã hết hạn mức ngày — chạy lại lệnh vào ngày mai để làm tiếp (tự bỏ qua câu đã xong).');
 }
