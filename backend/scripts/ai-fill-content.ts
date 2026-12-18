@@ -49,6 +49,7 @@ const GIVEN = flag('given-key');
 const VERIFY = flag('verify');
 const SHUFFLE = VERIFY && DRY && flag('shuffle');
 const WRITER = arg('writer')?.split(','); // chỉ thẩm định lời giải do (các) model này viết
+const SELF = flag('self'); // cho phép model tự chấm lời giải của chính nó (khi hết model khác đủ tốt)
 const KEYS = (process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || '')
   .split(',')
   .map((s) => s.trim())
@@ -188,8 +189,11 @@ const verifyFails = () => {
 async function loadVerify(): Promise<Unit[]> {
   const ai = new Map<string, { value: string; model: string }>();
   for (const o of lines(/^run-.*\.jsonl$/)) if (o.field === 'explanationMd') ai.set(o.id, { value: o.value, model: o.model });
-  const done = new Set(lines(/^verify-.*\.jsonl$/).filter((v) => !v.dry).map((v) => `${v.id}:${v.h}`));
-  const ids = [...ai].filter(([id, w]) => w.model !== MODEL && (!WRITER || WRITER.includes(w.model)) && !done.has(`${id}:${hash(w.value)}`)).map(([id]) => id);
+  // đã chấm xong = đã có lượt chấm CHÉO (model khác model viết), hoặc chính MODEL đã chấm; câu chỉ mới tự chấm vẫn chờ model khác chấm chéo
+  const seenBy = new Map<string, Set<string>>();
+  for (const v of lines(/^verify-.*\.jsonl$/)) if (!v.dry) seenBy.set(`${v.id}:${v.h}`, (seenBy.get(`${v.id}:${v.h}`) ?? new Set<string>()).add(v.model));
+  const done = (id: string, w: { value: string; model: string }) => [...(seenBy.get(`${id}:${hash(w.value)}`) ?? [])].some((m) => m === MODEL || m !== w.model);
+  const ids = [...ai].filter(([id, w]) => (SELF || w.model !== MODEL) && (!WRITER || WRITER.includes(w.model)) && !done(id, w)).map(([id]) => id);
   const rows = await prisma.$queryRawUnsafe<
     { id: string; part: string; stem: string; options: Opt[] | null; correct_answer: unknown; passage_id: string | null; explanation_md: string | null; content_md: string | null; transcript: string | null }[]
   >(
