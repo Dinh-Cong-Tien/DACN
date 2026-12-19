@@ -68,6 +68,8 @@ export const StudentSpeakingPage: React.FC = () => {
   const [prep, setPrep] = useState(60);
   const [elapsed, setElapsed] = useState(0);
   const [audioUrl, setAudioUrl] = useState<string | null>(null);
+  // ghi lại / rời trang → giải phóng bản ghi cũ khỏi RAM (blob: URL không tự thu hồi)
+  useEffect(() => () => void (audioUrl && URL.revokeObjectURL(audioUrl)), [audioUrl]);
   const [micError, setMicError] = useState<string | null>(null);
   const recRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);

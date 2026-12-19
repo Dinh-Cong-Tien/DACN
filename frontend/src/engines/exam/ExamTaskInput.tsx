@@ -110,6 +110,8 @@ export const SpeakingTask: React.FC<{ q: IQuestion; index: number; value?: strin
   const [left, setLeft] = useState(prepSec);
   const [sec, setSec] = useState(0);
   const [localUrl, setLocalUrl] = useState<string | null>(null);
+  // ghi lại / rời câu → giải phóng bản ghi cũ khỏi RAM (blob: URL không tự thu hồi)
+  useEffect(() => () => void (localUrl && URL.revokeObjectURL(localUrl)), [localUrl]);
   const recRef = useRef<MediaRecorder | null>(null);
   const chunks = useRef<Blob[]>([]);
   const streamRef = useRef<MediaStream | null>(null);

@@ -84,6 +84,9 @@ importers:
       '@types/ws':
         specifier: 8.5.12
         version: 8.5.12
+      esbuild:
+        specifier: 0.25.12
+        version: 0.25.12
       prisma:
         specifier: ^6.0.1
         version: 6.19.3(typescript@5.9.3)

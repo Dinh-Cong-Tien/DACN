@@ -204,6 +204,8 @@ export const ThreeBackground: React.FC<ThreeBackgroundProps> = ({ variant = 'glo
         window.removeEventListener('mousemove', onMove);
         disposables.forEach((d) => d.dispose());
         renderer.dispose();
+        // trả WebGL context cho trình duyệt ngay (dispose() không giải phóng context → qua lại nhiều trang bị dồn bộ nhớ GPU)
+        renderer.forceContextLoss();
         renderer.domElement.remove();
       };
     });

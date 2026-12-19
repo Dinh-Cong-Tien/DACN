@@ -17,10 +17,11 @@ export interface LocaleDef {
   name: string;
   /** Nhãn ngắn trên nút chọn */
   short: string;
-  /** Câu gốc tiếng Việt → bản dịch (ngôn ngữ nguồn để trống) */
-  messages: Record<string, string>;
+  /** Tải bảng dịch: câu gốc tiếng Việt → bản dịch (ngôn ngữ nguồn trả {}). Dynamic import → chunk riêng, chỉ tải khi chọn ngôn ngữ đó. */
+  load: () => Promise<Record<string, string>>;
 }
 
+// file ./locales/*.ts chỉ chứa tên + hàm tải (nhẹ) → nạp sẵn để hiện nút chọn; bảng dịch tải sau
 const modules = import.meta.glob<{ default: LocaleDef }>('./locales/*.ts', { eager: true });
 export const LOCALES: LocaleDef[] = Object.values(modules)
   .map((m) => m.default)
@@ -30,17 +31,50 @@ export const SOURCE_LANG = 'vi';
 
 interface LangState {
   lang: string;
+  /** tăng mỗi khi 1 bảng dịch tải xong → component dùng useT() vẽ lại (không lưu localStorage) */
+  ver: number;
   setLang: (lang: string) => void;
 }
 export const useLangStore = create<LangState>()(
   persist(
     (set) => ({
       lang: SOURCE_LANG,
-      setLang: (lang) => set({ lang: BY_CODE.has(lang) ? lang : SOURCE_LANG }),
+      ver: 0,
+      setLang: (lang) => {
+        const next = BY_CODE.has(lang) ? lang : SOURCE_LANG;
+        void ensureLocale(next);
+        set({ lang: next });
+      },
     }),
-    { name: 'orbi-lang' }
+    { name: 'orbi-lang', partialize: (s) => ({ lang: s.lang }) }
   )
 );
+
+// ---------- tải bảng dịch theo nhu cầu ----------
+const MESSAGES = new Map<string, Record<string, string>>([[SOURCE_LANG, {}]]);
+const pending = new Map<string, Promise<void>>();
+/** Tải bảng dịch của ngôn ngữ (1 lần); lỗi mạng → lần gọi sau thử lại, trong lúc đó hiện câu gốc */
+export function ensureLocale(code: string): Promise<void> {
+  const def = BY_CODE.get(code);
+  if (!def || MESSAGES.has(code)) return Promise.resolve();
+  let p = pending.get(code);
+  if (!p) {
+    p = def
+      .load()
+      .then((m) => {
+        MESSAGES.set(code, m);
+        useLangStore.setState((s) => ({ ver: s.ver + 1 }));
+      })
+      .catch((e) => {
+        if (import.meta.env.DEV) console.warn('[i18n] load', code, e);
+      })
+      .finally(() => pending.delete(code));
+    pending.set(code, p);
+  }
+  return p;
+}
+// ngôn ngữ đã lưu từ lần trước (vd. English) → bắt đầu tải ngay khi app khởi động
+void ensureLocale(useLangStore.getState().lang);
 
 // ---------- tra cứu ----------
 type Pattern = { re: RegExp; names: string[]; out: string; literal: number };
@@ -51,7 +85,7 @@ const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function patternsOf(locale: LocaleDef): Pattern[] {
   let list = patternCache.get(locale.code);
   if (list) return list;
-  list = Object.entries(locale.messages)
+  list = Object.entries(MESSAGES.get(locale.code) ?? {})
     .filter(([k]) => /\{\w+\}/.test(k))
     .map(([k, out]) => {
       const names: string[] = [];
@@ -76,8 +110,10 @@ const fill = (s: string, vars?: Record<string, string | number>) => (vars ? s.re
 export function translate(lang: string, text: string | null | undefined, vars?: Record<string, string | number>): string {
   if (!text) return text ?? '';
   const locale = BY_CODE.get(lang);
-  if (!locale || lang === SOURCE_LANG) return fill(text, vars);
-  const hit = locale.messages[text];
+  const messages = MESSAGES.get(lang);
+  // bảng dịch chưa tải xong → hiện câu gốc; tải xong thì ver tăng → useT() vẽ lại
+  if (!locale || lang === SOURCE_LANG || !messages) return fill(text, vars);
+  const hit = messages[text];
   if (hit !== undefined) return fill(hit, vars);
   for (const p of patternsOf(locale)) {
     const m = p.re.exec(text);
@@ -177,10 +213,11 @@ const memoByLang = new Map<string, Map<string, string | null>>();
 /** Tra câu (đã chuẩn hoá khoảng trắng) → bản dịch, hoặc null nếu không cần / chưa dịch được */
 export function lookup(lang: string, text: string): string | null {
   const locale = BY_CODE.get(lang);
-  if (!locale || lang === SOURCE_LANG) return null;
+  const messages = MESSAGES.get(lang);
+  if (!locale || lang === SOURCE_LANG || !messages) return null;
   let dict = normCache.get(lang);
   if (!dict) {
-    dict = new Map(Object.entries(locale.messages).map(([k, v]) => [norm(k), v]));
+    dict = new Map(Object.entries(messages).map(([k, v]) => [norm(k), v]));
     normCache.set(lang, dict);
   }
   let memo = memoByLang.get(lang);
@@ -195,7 +232,9 @@ export const appLocale = () => (useLangStore.getState().lang === 'en' ? 'en-US' 
 /** Hook dịch: const t = useT(); t('Tổng quan') */
 export function useT() {
   const lang = useLangStore((s) => s.lang);
-  return useCallback((text: string | null | undefined, vars?: Record<string, string | number>) => translate(lang, text, vars), [lang]);
+  const ver = useLangStore((s) => s.ver);
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- ver: bảng dịch vừa tải xong → tạo hàm mới để component dịch lại
+  return useCallback((text: string | null | undefined, vars?: Record<string, string | number>) => translate(lang, text, vars), [lang, ver]);
 }
 
 /** Ngôn ngữ hiện tại + đổi ngôn ngữ */
@@ -208,8 +247,11 @@ export function useLang() {
 /** Gắn <html lang>; đặt một lần ở gốc ứng dụng */
 export function useApplyLang() {
   const lang = useLangStore((s) => s.lang);
+  const ver = useLangStore((s) => s.ver);
   useEffect(() => {
     document.documentElement.lang = lang;
-    applyDomLang(lang);
-  }, [lang]);
+    // chưa tải xong bảng dịch → giữ nguyên trang, effect chạy lại khi ver tăng
+    if (lang === SOURCE_LANG || MESSAGES.has(lang)) applyDomLang(lang);
+    else void ensureLocale(lang);
+  }, [lang, ver]);
 }

@@ -5,6 +5,8 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import type { Readable } from 'node:stream';
+import { pipeline } from 'node:stream/promises';
 import type { NextFunction, Request, Response } from 'express';
 import { CopyObjectCommand, DeleteObjectCommand, GetObjectCommand, HeadObjectCommand, PutObjectCommand, S3Client } from '@aws-sdk/client-s3';
 import { getSignedUrl } from '@aws-sdk/s3-request-presigner';
@@ -36,6 +38,22 @@ export async function putFile(key: string, body: Buffer, contentType: string) {
   const p = local(key);
   await fs.promises.mkdir(path.dirname(p), { recursive: true });
   await fs.promises.writeFile(p, body);
+}
+
+/**
+ * Ghi tệp lớn (video) theo luồng: dữ liệu chảy thẳng từ request lên S3/B2 hoặc ra đĩa, không giữ cả tệp trong RAM
+ * (express.raw 500 MB làm máy chủ 512 MB tràn bộ nhớ). size = Content-Length của request (bắt buộc với PutObject dạng luồng).
+ */
+export async function putStream(key: string, body: Readable, contentType: string, size: number) {
+  if (s3) return void (await s3.send(new PutObjectCommand({ Bucket, Key: key, Body: body, ContentLength: size, ContentType: contentType })));
+  const p = local(key);
+  await fs.promises.mkdir(path.dirname(p), { recursive: true });
+  try {
+    await pipeline(body, fs.createWriteStream(p));
+  } catch (e) {
+    await fs.promises.rm(p, { force: true });
+    throw e;
+  }
 }
 
 /** Kích thước tệp (byte) hoặc null nếu không có */

@@ -308,7 +308,11 @@ aiGradingRouter.post(
     const audio = t.kind === 'SPEAKING' ? await audioOf(b.audioUrl, userId) : null;
     const graded = await runGrading({ kind: t.kind, examType: t.q.examType as 'TOEIC' | 'VSTEP', title: t.title, prompt: t.prompt, minWords: t.minWords, text: b.text, rubric: t.rubric, audio });
     const r = lock.assigned ? withoutModel(graded) : graded;
-    previewCount.set(dayKey(userId), (previewCount.get(dayKey(userId)) ?? 0) + 1);
+    const k = dayKey(userId);
+    // bỏ đếm của các ngày trước (Map chỉ giữ hôm nay → không phình theo thời gian chạy)
+    const today = k.slice(k.lastIndexOf('|'));
+    for (const old of previewCount.keys()) if (!old.endsWith(today)) previewCount.delete(old);
+    previewCount.set(k, (previewCount.get(k) ?? 0) + 1);
     return { ...r, transcript: t.kind === 'SPEAKING' ? r.transcript ?? b.text : undefined, stored: false };
   })
 );

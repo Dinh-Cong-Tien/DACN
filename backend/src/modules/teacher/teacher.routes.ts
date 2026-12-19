@@ -14,7 +14,7 @@ import { z } from 'zod';
 import { Prisma, type ExamPart } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { allow, auth, liveUser } from '../../core/auth';
-import { badRequest, conflict, forbidden, handler, me, notFound, parse, unauthorized, httpUrl } from '../../core/http';
+import { badRequest, conflict, forbidden, handler, HttpError, me, notFound, parse, unauthorized, httpUrl } from '../../core/http';
 import { iso, num, vnYmd, ymd } from '../../core/dto';
 import { pushTestAttempts, recomputeVstep } from '../learner/attempts';
 import { aiDraftFor, fromStored as aiFromStored, teacherAiUsedToday } from '../learner/ai-grading';
@@ -61,7 +61,7 @@ export const teacherRouter = Router();
 // FILE TÀI LIỆU LỚP — đặt TRƯỚC middleware vai trò để học viên trong lớp cũng mở được.
 // Thẻ <a>/<iframe> không gửi được header nên nhận access token qua ?token= (hoặc header Bearer).
 // =====================================================================
-import { fileSize, putFile, removeFile, sendStored } from '../../lib/storage';
+import { fileSize, putFile, putStream, removeFile, sendStored } from '../../lib/storage';
 /** Video bài giảng giáo viên tải lên — phát công khai theo tên UUID (thẻ <video> không gửi được header Authorization) */
 import { limits, rateLimit } from '../../middleware/rate-limit';
 import { LESSON_VIDEO_URL, afterVideoChange, applyLessonChange, myPendingChange, proposeLessonChange } from './lesson-change';
@@ -1965,20 +1965,22 @@ teacherRouter.put(
   })
 );
 
-/** Tải tệp video bài giảng lên (MP4/WebM, tối đa 500 MB) — body nhị phân, tên tệp qua header X-File-Name */
+/** Tải tệp video bài giảng lên (MP4/WebM, tối đa 500 MB) — body nhị phân, tên tệp qua header X-File-Name.
+ *  Body được stream thẳng lên kho lưu (putStream), không nạp cả tệp vào RAM. */
+const VIDEO_MAX = 500 * 2 ** 20;
 teacherRouter.post(
   '/lessons/:id/video/upload',
-  express.raw({ type: () => true, limit: '500mb' }),
   handler(async (req) => {
     await assertCourseLesson(req, String(req.params.id));
-    const buf = req.body as Buffer;
-    if (!Buffer.isBuffer(buf) || buf.length === 0) throw badRequest('Tệp tải lên trống');
+    const size = Number(req.headers['content-length'] ?? 0);
+    if (!Number.isSafeInteger(size) || size <= 0) throw badRequest('Tệp tải lên trống');
+    if (size > VIDEO_MAX) throw new HttpError(413, 'PAYLOAD_TOO_LARGE', 'Video tối đa 500 MB');
     const mime = String(req.headers['content-type'] ?? '').split(';')[0].trim().toLowerCase();
     const name = String(req.headers['x-file-name'] ?? '');
     const ext = VIDEO_EXT[mime] ?? (/\.(mp4|webm)$/i.exec(name)?.[1].toLowerCase() ?? '');
     if (!ext) throw badRequest('Chỉ nhận video MP4 hoặc WebM', 'BAD_VIDEO_FILE');
     const key = `${crypto.randomUUID()}.${ext}`;
-    await putFile(`lesson-videos/${key}`, buf, ext === 'webm' ? 'video/webm' : 'video/mp4');
+    await putStream(`lesson-videos/${key}`, req, ext === 'webm' ? 'video/webm' : 'video/mp4', size);
     try {
       return await setLessonVideo(req, String(req.params.id), `${LESSON_VIDEO_URL}${key}`);
     } catch (e) {
