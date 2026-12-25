@@ -17,7 +17,7 @@ export const COURSE_PART_NOTE: Record<string, string> = {
 export const SUPPORT_INFO: SupportInfo = {
   team: 'Hỗ trợ OrbiLingo',
   // Câu trả lời tức thì là của trợ lý tự động (khớp bảng faqs); nhân viên trả lời trong ticket ở trang quản trị
-  agents: [{ id: 'bot', name: 'Trợ lý tự động', role: 'Trả lời theo câu hỏi thường gặp', avatar: '/favicon.svg' }],
+  agents: [{ id: 'bot', name: 'Trợ lý tự động', role: 'Trợ lý AI · hỏi về web hoặc tiếng Anh đều được', avatar: '/favicon.svg' }],
   replyTime: 'Trả lời tự động · nhân viên phản hồi trong giờ làm việc',
   teaser: 'Bạn đang ôn TOEIC hay VSTEP? Hỏi nhanh về gói, đề thi, lớp học tại đây.',
   hotline: '0236 555 0199',

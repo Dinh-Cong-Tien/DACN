@@ -67,7 +67,8 @@ const matchLocal = (replies: SupportReply[], text: string): Reply => {
  * - Đã đăng nhập, hoặc đã có cuộc trò chuyện, hoặc khách để lại email → lưu vào ticket (admin xem ở mục Hỗ trợ học viên), bot trả lời theo FAQ.
  * - Khách chưa để lại email → trả lời theo FAQ tại chỗ; để lại số điện thoại thì xin thêm email để lưu yêu cầu.
  */
-async function pickReply(text: string, history: string[]): Promise<Reply> {
+type Turn = { from: 'user' | 'bot'; text: string };
+async function pickReply(text: string, history: string[], turns: Turn[]): Promise<Reply> {
   const email = text.match(EMAIL)?.[0];
   const phone = PHONE.test(text.replace(/[\s.-]/g, ''));
   const loggedIn = !!tokenStore.get();
@@ -85,6 +86,13 @@ async function pickReply(text: string, history: string[]): Promise<Reply> {
     }
   }
   if (phone) return { texts: ['Dạ mình nhận được số điện thoại rồi ạ.', 'Bạn để lại thêm email để yêu cầu được lưu và chuyển tới đội hỗ trợ nhé.'], agentId: DEFAULT_AGENT };
+  // trợ lý AI trước (không lưu tin nhắn của khách chưa để email); AI tắt / hết lượt / lỗi → FAQ theo từ khoá
+  try {
+    const r = await cmsApi.supportAsk({ text, history: turns.slice(-10) });
+    if (r.reply) return { texts: r.reply.texts, agentId: r.reply.agentId ?? DEFAULT_AGENT, links: r.reply.links };
+  } catch {
+    /* rơi xuống FAQ */
+  }
   return matchLocal(await loadReplies(), text);
 }
 
@@ -101,7 +109,8 @@ const load = (): ChatMessage[] => {
 };
 
 /** Thời gian "gõ" một bóng tin: theo độ dài, có dao động nhẹ cho tự nhiên */
-const typingMs = (text: string) => 600 + Math.min(text.length * 28, 2600) + Math.random() * 400;
+// hiệu ứng "đang soạn" ngắn — câu trả lời đã có sẵn, kéo dài chỉ làm người dùng chờ
+const typingMs = (text: string) => 350 + Math.min(text.length * 6, 900) + Math.random() * 200;
 
 /**
  * State hội thoại hỗ trợ: lưu theo phiên; mỗi câu trả lời gồm nhiều bóng tin gửi lần lượt,
@@ -136,6 +145,7 @@ export function useSupportChat(open: boolean) {
   const later = (ms: number, fn: () => void) => timers.current.push(window.setTimeout(fn, ms));
 
   const history = useRef<string[]>([]);
+  const turns = useRef<Turn[]>([]);
   useEffect(() => {
     void loadReplies();
   }, []);
@@ -145,8 +155,12 @@ export function useSupportChat(open: boolean) {
     if (!text) return;
     setMessages((m) => [...m, makeMsg({ from: 'user', text })]);
     const sentAt = Date.now();
-    const reply = await pickReply(text, history.current);
+    // AI có thể mất vài giây → hiện "đang soạn" ngay (nếu bot không đang trả lời dở)
+    const waiting = Date.now() >= busyUntil.current ? window.setTimeout(() => setTypingAgent(DEFAULT_AGENT), 400) : undefined;
+    const reply = await pickReply(text, history.current, turns.current);
+    clearTimeout(waiting); // trả lời nhanh (FAQ) → không hiện; trả lời chậm (AI) → giữ "đang soạn" tới bong bóng đầu
     history.current.push(text);
+    turns.current.push({ from: 'user', text }, ...reply.texts.map((t) => ({ from: 'bot' as const, text: t })));
     const agent = agentOf(reply.agentId);
     // nối tiếp sau câu trả lời trước nếu đang trả lời dở
     let t = Math.max(Date.now(), busyUntil.current) - Date.now() + Math.max(200, 900 - (Date.now() - sentAt));

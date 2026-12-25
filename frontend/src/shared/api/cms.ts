@@ -77,6 +77,8 @@ export const cmsApi = {
   supportReplies: () => api.get<SupportReply[]>('/cms/support/replies'),
   leaderboard: (p: { period: 'week' | 'month'; exam: 'ALL' | 'TOEIC' | 'VSTEP'; limit?: number }) => api.get<PublicLeaderboard>('/cms/leaderboard', p),
   supportSend: (body: { ticketId?: string; text: string; name?: string; email?: string; phone?: string }) => api.post<SupportSendResult>('/cms/support/messages', body),
+  /** khách chưa để email: AI trả lời, không lưu tin nhắn; reply null = AI tắt / hết lượt */
+  supportAsk: (body: { text: string; history: { from: 'user' | 'bot'; text: string }[] }) => api.post<{ reply: SupportReply | null }>('/cms/support/ask', body),
   supportMessages: (ticketId: string) => api.get<SupportHistoryMessage[]>(`/cms/support/tickets/${ticketId}/messages`),
 };
 

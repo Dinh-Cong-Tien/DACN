@@ -9,6 +9,7 @@ import { badRequest, handler, notFound, pageQuery, paged, parse } from '../../co
 import { vnYmd, ymd } from '../../core/dto';
 import { gradientAt } from '../catalog/mappers';
 import { streakOf } from '../learner/motivation';
+import { aiReply, takeQuota } from './support-ai';
 import { byOrder, fuzzyWhere } from '../../lib/fuzzy';
 
 /**
@@ -358,13 +359,56 @@ cmsRouter.post(
     }
     await prisma.ticketMessage.create({ data: { ticketId: ticket.id, senderType: 'USER', senderId: req.user?.id, text: body.text } });
 
-    const text = normalize(body.text);
-    const faqs = await prisma.faq.findMany({ where: { showInChat: true }, orderBy: { orderIndex: 'asc' } });
-    const hit = faqs.find((f) => f.keywords.some((k) => text.includes(normalize(k))));
-    const reply = hit ? toReply(hit, await liveVars()) : { id: 'fallback', keywords: [], texts: FALLBACK, links: undefined };
+    // 1) trợ lý AI (FAQ + số liệu thật là kiến thức, có ngữ cảnh 10 tin gần nhất); 2) AI tắt / hết lượt / lỗi → khớp FAQ theo từ khoá
+    const prev = await prisma.ticketMessage.findMany({ where: { ticketId: ticket.id }, orderBy: { createdAt: 'desc' }, take: 11, select: { senderType: true, text: true } });
+    const history = prev.slice(1).reverse().map((m) => ({ from: m.senderType === 'USER' ? ('user' as const) : ('bot' as const), text: m.text }));
+    // khách gửi email để nhận hỗ trợ (giao diện tự trả lời xác nhận) → không tốn lượt AI
+    const ai = !body.email && takeQuota(req.user?.id ?? `t:${ticket.id}`, !req.user) ? await aiReply({ text: body.text, history, faqs: await faqKnowledge(), userId: req.user?.id }) : null;
+    let reply: { id: string; keywords: string[]; texts: string[]; links?: { label: string; to: string }[] };
+    let needHuman: boolean;
+    let hit: Faq | undefined;
+    if (ai) {
+      reply = { id: 'ai', keywords: [], texts: ai.handoff ? [...ai.texts, req.user ? 'Câu hỏi đã được lưu và chuyển tới đội hỗ trợ. Phản hồi của nhân viên sẽ hiện ngay trong cuộc trò chuyện này.' : FALLBACK[1]] : ai.texts, links: ai.links };
+      needHuman = ai.handoff;
+    } else {
+      const text = normalize(body.text);
+      const faqs = await prisma.faq.findMany({ where: { showInChat: true }, orderBy: { orderIndex: 'asc' } });
+      hit = faqs.find((f) => f.keywords.some((k) => text.includes(normalize(k))));
+      reply = hit ? toReply(hit, await liveVars()) : { id: 'fallback', keywords: [], texts: FALLBACK, links: undefined };
+      needHuman = !hit;
+    }
     await prisma.ticketMessage.createMany({ data: reply.texts.map((t) => ({ ticketId: ticket.id, senderType: 'BOT', text: t, links: (reply.links ?? undefined) as Prisma.InputJsonValue | undefined })) });
-    if (!hit && ticket.status === 'RESOLVED') await prisma.ticket.update({ where: { id: ticket.id }, data: { status: 'OPEN' } });
-    return { ticketId: ticket.id, reply, matched: !!hit };
+    if (needHuman && ticket.status === 'RESOLVED') await prisma.ticket.update({ where: { id: ticket.id }, data: { status: 'OPEN' } });
+    return { ticketId: ticket.id, reply, matched: !!hit || !!ai };
+  })
+);
+
+/** FAQ (cả mục chỉ hiện ở trang FAQ) đã thay số liệu thật — kiến thức cho trợ lý AI; cache 5 phút */
+let faqCache: { at: number; list: { q: string; a: string }[] } | null = null;
+async function faqKnowledge() {
+  if (faqCache && Date.now() - faqCache.at < 5 * 60_000) return faqCache.list;
+  const [faqs, v] = await Promise.all([prisma.faq.findMany({ where: { OR: [{ showInChat: true }, { showInFaq: true }] }, orderBy: { orderIndex: 'asc' } }), liveVars()]);
+  const list = faqs.map((f) => ({ q: f.question, a: fill(f.chatTexts?.length ? f.chatTexts : [f.answer], v).join(' ') }));
+  faqCache = { at: Date.now(), list };
+  return list;
+}
+
+/**
+ * POST /cms/support/ask { text, history? } — khách chưa để lại email: trả lời (FAQ không khớp → AI) nhưng KHÔNG lưu tin nhắn.
+ * Trả null khi AI tắt / hết lượt → giao diện dùng câu fallback xin email.
+ */
+cmsRouter.post(
+  '/support/ask',
+  optionalAuth,
+  rateLimit('guest-forms', limits.guestForms, { onlyGuest: true }),
+  handler(async (req) => {
+    const body = parse(z.object({ text: z.string().trim().min(1).max(1000), history: z.array(z.object({ from: z.enum(['user', 'bot']), text: z.string().max(2000) })).max(20).default([]) }), req.body);
+    if (!takeQuota(req.user?.id ?? `ip:${req.ip}`, !req.user)) return { reply: null };
+    const ai = await aiReply({ text: body.text, history: body.history, faqs: await faqKnowledge(), userId: req.user?.id });
+    if (!ai) return { reply: null };
+    // khách cần nhân viên: xin email (nếu AI chưa tự nhắc) — có email mới tạo được ticket
+    const texts = ai.handoff && !/email/i.test(ai.texts.join(' ')) ? [...ai.texts, 'Bạn để lại email để câu hỏi được chuyển tới đội hỗ trợ nhé.'] : ai.texts;
+    return { reply: { id: 'ai', keywords: [], texts, links: ai.links } };
   })
 );
 
