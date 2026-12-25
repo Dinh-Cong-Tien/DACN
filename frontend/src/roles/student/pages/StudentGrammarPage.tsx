@@ -53,7 +53,7 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
             <Card key={r.title} hard className="animate-fade-up" style={{ animationDelay: `${(i + 1) * 80}ms` }}>
               <div className="flex items-start gap-4">
                 <span className="w-10 h-10 rounded-xl bg-indigo-600 border-2 border-slate-900 text-white font-display font-extrabold text-base flex items-center justify-center shrink-0 shadow-hard-sm">{i + 1}</span>
-                <div className="flex-1">
+                <div className="min-w-0 flex-1">
                   <h3 className="font-display font-bold text-slate-900 text-lg">{r.title}</h3>
                   <RuleDetail text={r.detail} />
                   {/* Chỉ hiện khối Ví dụ khi quy tắc có ví dụ (tránh khối "Ví dụ:" trống) */}

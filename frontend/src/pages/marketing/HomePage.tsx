@@ -19,7 +19,7 @@ import { CourseTile } from './home/CourseTile';
 import { TestimonialCard } from './home/TestimonialCard';
 import { appLocale, useLang } from '@/shared/i18n';
 
-const MARQUEE_POINTS = ['TOEIC 450 → 990', 'VSTEP B1 · B2 · C1', 'Đề full test 200 câu', 'Audio phát một lần', 'Sổ tay lỗi sai', 'Ôn tập SM-2', 'Giáo viên chấm bài', 'Lớp học có mã mời'];
+const MARQUEE_POINTS = ['TOEIC 450 → 990', 'VSTEP B1 · B2 · C1', 'Đề full test 200 câu', 'Audio phát một lần', 'Sổ tay lỗi sai', 'Ôn tập FSRS', 'Giáo viên chấm bài', 'Lớp học có mã mời'];
 
 const HERO_WORDS = ['BỨT PHÁ', 'CHINH PHỤC', 'LÀM CHỦ'];
 
@@ -44,7 +44,7 @@ const LOOP = [
   { n: '02', title: 'Lộ trình 3 chặng theo ngày thi', text: 'Nền tảng → Chuyên sâu → Thực chiến. Mỗi tuần có mục tiêu cụ thể, tự giãn hoặc nén theo thời gian còn lại.', photo: PHOTOS.desk, tag: 'Cá nhân hoá' },
   { n: '03', title: 'Thi thử như thi thật', text: 'Đề full 200 câu theo format TOEIC và đề mẫu VSTEP. Audio phát một lần, không tua, tự nộp khi hết giờ.', photo: PHOTOS.headphones, tag: 'Luyện đề' },
   { n: '04', title: 'Sổ tay lỗi sai tự động', text: 'Câu sai được lưu kèm lời giải và nguyên nhân: ngữ pháp, từ vựng hay bẫy nghe. Không phải ghi chép tay.', photo: PHOTOS.writing, tag: 'Phân tích' },
-  { n: '05', title: 'Ôn đúng lúc sắp quên', text: 'Thuật toán SM-2 giãn dần khoảng cách ôn theo mức bạn còn nhớ. Mỗi ngày chỉ ôn đúng những thẻ đã đến hạn.', photo: PHOTOS.studying, tag: 'Ghi nhớ' },
+  { n: '05', title: 'Ôn đúng lúc sắp quên', text: 'Thuật toán FSRS giãn dần khoảng cách ôn theo mức bạn còn nhớ. Mỗi ngày chỉ ôn đúng những thẻ đã đến hạn.', photo: PHOTOS.studying, tag: 'Ghi nhớ' },
 ];
 
 /**
@@ -184,7 +184,7 @@ export const HomePage: React.FC = () => {
     { to: gate('/app/speaking', '/auth/register'), icon: <Mic />, tone: 'bg-pink-500', title: 'Luyện Nói', text: 'Ghi âm câu trả lời theo từng phần thi.' },
     { to: gate('/app/reading', '/auth/register'), icon: <BookOpenCheck />, tone: 'bg-indigo-500', title: 'Reading chuyên sâu', text: 'Part 5 theo chủ điểm, Speed Part 5, Part 7.' },
     { to: gate('/app/mistakes', '/auth/register'), icon: <AlertTriangle />, tone: 'bg-amber-500', title: 'Sổ tay lỗi sai', text: 'Câu sai tự lưu, luyện lại đúng chỗ yếu.' },
-    { to: gate('/app/review', '/auth/register'), icon: <RotateCcw />, tone: 'bg-violet-500', title: 'Ôn tập SM-2', text: overview ? `${overview.words.toLocaleString(appLocale())} từ vựng, nhắc ôn đúng ngày.` : 'Nhắc ôn từ vựng đúng ngày.' },
+    { to: gate('/app/review', '/auth/register'), icon: <RotateCcw />, tone: 'bg-violet-500', title: 'Ôn tập FSRS', text: overview ? `${overview.words.toLocaleString(appLocale())} từ vựng, nhắc ôn đúng ngày.` : 'Nhắc ôn từ vựng đúng ngày.' },
     { to: gate('/app/drills', '/auth/register'), icon: <Crosshair />, tone: 'bg-rose-500', title: 'Luyện điểm yếu', text: 'Bài luyện tập trung vào phần đang mất điểm.' },
     { to: isStudent ? '/app/classes' : '/courses', icon: <Users />, tone: 'bg-emerald-500', title: 'Lớp học với giáo viên', text: 'Mã mời, bài tập, chấm theo rubric.' },
     { to: '/score-converter', icon: <Calculator />, tone: 'bg-sky-500', title: 'Quy đổi điểm', text: 'TOEIC, VSTEP, IELTS, CEFR.' },

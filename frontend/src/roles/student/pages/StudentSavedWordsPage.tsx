@@ -10,7 +10,7 @@ import { removeWord, useInvalidateSavedWords, useSavedWords, type SavedWord } fr
 import { cn, formatDate } from '@/shared/utils';
 import { useDocumentTitle } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
-import { Breadcrumb, Button, Card, Chip, EmptyState, PageHeader, SearchInput, Skeleton } from '@/shared/components/ui';
+import { Button, Card, Chip, EmptyState, PageHeader, SearchInput, Skeleton } from '@/shared/components/ui';
 import { fuzzySearch } from '@toeic-vstep/shared';
 
 type Sort = 'new' | 'az';
@@ -66,8 +66,8 @@ export const StudentSavedWordsPage: React.FC = () => {
 
   return (
     <div className="space-y-6">
-      <Breadcrumb items={[{ label: 'Từ vựng', to: '/app/vocabulary' }, { label: 'Từ cần nhớ' }]} />
       <PageHeader
+        crumbs={[{ label: 'Từ vựng', to: '/app/vocabulary' }, { label: 'Từ cần nhớ' }]}
         title="Từ cần nhớ"
         icon={<BookMarked />}
         description="Những từ bạn bôi đen và bấm Lưu khi làm đề, luyện tập hoặc luyện đọc — kèm câu gốc nơi bạn gặp từ đó."

@@ -11,7 +11,7 @@ import { fuzzySearch } from '@toeic-vstep/shared';
 const TOPICS = [
   { icon: Rocket, t: 'Bắt đầu', d: 'Tạo tài khoản, thi xếp lớp, đọc lộ trình 3 chặng.', bg: 'bg-amber-200' },
   { icon: FileText, t: 'Thi thử', d: 'Audio không phát, mất mạng giữa bài, xem lại đáp án.', bg: 'bg-white' },
-  { icon: AlertTriangle, t: 'Sổ tay lỗi sai & ôn tập', d: 'Lịch SM-2 hoạt động thế nào, đánh dấu đã hiểu.', bg: 'bg-indigo-100' },
+  { icon: AlertTriangle, t: 'Sổ tay lỗi sai & ôn tập', d: 'Lịch ôn ngắt quãng hoạt động thế nào, đánh dấu đã hiểu.', bg: 'bg-indigo-100' },
   { icon: CreditCard, t: 'Gói VIP & thanh toán', d: 'Chuyển khoản, kích hoạt, hoàn tiền.', bg: 'bg-white' },
   { icon: Users, t: 'Lớp học', d: 'Nhập mã mời, nộp bài, xem nhận xét giáo viên.', bg: 'bg-violet-100' },
   { icon: Settings, t: 'Tài khoản', d: 'Đổi email, mật khẩu, xoá tài khoản.', bg: 'bg-white' },

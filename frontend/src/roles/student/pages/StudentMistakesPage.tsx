@@ -82,7 +82,7 @@ export const StudentMistakesPage: React.FC = () => {
       <Stagger className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6" step={70}>
         <StatCard label="Tổng lỗi sai" value={items.length} icon={<AlertTriangle />} tone="violet" />
         <StatCard label="Đã giải quyết" value={items.filter((m) => m.isResolved).length} icon={<CheckCircle2 />} tone="emerald" />
-        <StatCard label="Cần ôn hôm nay" value={dueToday} icon={<RotateCcw />} tone="amber" hint="Theo lịch SM-2" />
+        <StatCard label="Cần ôn hôm nay" value={dueToday} icon={<RotateCcw />} tone="amber" hint="Theo lịch ôn ngắt quãng" />
         <StatCard label="Sai lặp lại" value={items.filter((m) => m.count > 1).length} icon={<Flame />} tone="orange" hint="Sai ≥ 2 lần" />
       </Stagger>
 

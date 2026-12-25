@@ -233,7 +233,7 @@ export const StudentSettingsPage: React.FC = () => {
         <Card hard className="animate-fade-up max-w-2xl">
           <CardHeader title="Tuỳ chọn thông báo" icon={<Bell />} />
           <div className="space-y-5">
-            <Switch checked={notif.review} onChange={(v) => setNotif((s) => ({ ...s, review: v }))} label="Nhắc ôn tập ngắt quãng" description="Thông báo khi có thẻ/câu sai đến hạn ôn theo SM-2." />
+            <Switch checked={notif.review} onChange={(v) => setNotif((s) => ({ ...s, review: v }))} label="Nhắc ôn tập ngắt quãng" description="Thông báo khi có thẻ/câu sai đến hạn ôn theo lịch ngắt quãng." />
             <Switch checked={notif.assignment} onChange={(v) => setNotif((s) => ({ ...s, assignment: v }))} label="Bài tập từ giáo viên" description="Khi có bài tập mới hoặc sắp tới hạn nộp." />
             <Switch checked={notif.streak} onChange={(v) => setNotif((s) => ({ ...s, streak: v }))} label="Nhắc giữ chuỗi ngày học" description="Nhắc lúc 20:00 nếu hôm nay chưa học." />
             <Switch checked={notif.marketing} onChange={(v) => setNotif((s) => ({ ...s, marketing: v }))} label="Ưu đãi & tin tức" description="Email về khoá học mới và khuyến mãi." />

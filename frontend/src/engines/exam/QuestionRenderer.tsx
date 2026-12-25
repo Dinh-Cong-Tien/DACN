@@ -247,7 +247,7 @@ export const PassageBlock: React.FC<{ passage: NonNullable<IQuestion['passage']>
     {passage.imageUrl && (
       <div className="relative flex justify-center rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
         {/* Hiện trọn ảnh (không cắt) — Part 1 cần nhìn đủ chi tiết để chọn đáp án */}
-        <img src={passage.imageUrl} alt="Question stimulus" className={cn('block h-auto w-auto', full ? 'max-h-[68vh]' : 'max-h-[520px]', 'max-w-full object-contain')} loading="lazy" />
+        <StimulusImage src={passage.imageUrl} className={cn('block h-auto w-auto', full ? 'max-h-[68vh]' : 'max-h-[520px]', 'max-w-full object-contain')} />
         <span className="absolute top-2 left-2 inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-black/50 text-white text-[10px] font-bold">
           <ImageIcon className="w-3 h-3" /> Hình minh hoạ
         </span>
@@ -344,6 +344,21 @@ const ScriptPanel: React.FC<{ question: IQuestion; correctKey: string; index?: n
       {pop && createPortal(<WordLookup key={pop.word + pop.x} {...pop} onClose={() => setPop(null)} />, document.body)}
     </div>
   );
+};
+
+/** Ảnh đề — ảnh lỗi thì báo rõ thay vì hiện alt "vỡ" */
+const StimulusImage: React.FC<{ src: string; className?: string }> = ({ src, className }) => {
+  const [broken, setBroken] = React.useState(false);
+  React.useEffect(() => setBroken(false), [src]);
+  if (broken)
+    return (
+      <div className="flex h-48 w-full flex-col items-center justify-center gap-2 px-4 text-center text-sm text-slate-500">
+        <ImageIcon className="h-8 w-8 text-slate-400" />
+        <p className="font-semibold text-slate-700">Không tải được hình của câu này</p>
+        <p className="text-xs">Hãy báo lỗi câu hỏi để đội ngũ bổ sung hình.</p>
+      </div>
+    );
+  return <img src={src} alt="Hình minh hoạ của câu hỏi" className={className} loading="lazy" onError={() => setBroken(true)} />;
 };
 
 export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
