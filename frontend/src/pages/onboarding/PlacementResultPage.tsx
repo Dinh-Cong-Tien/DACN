@@ -98,7 +98,8 @@ export const PlacementResultPage: React.FC = () => {
     completeOnboarding();
     authApi.me().then(updateUser).catch(() => updateUser({ target: { examType: state.examType, score: String(target), examDate: state.examDate || undefined } }));
     toast.success('Lộ trình đã sẵn sàng!', 'Chúc bạn học tập hiệu quả cùng OrbiLingo.');
-    navigate('/');
+    // vào thẳng bài đầu tiên của lộ trình (đúng như lời mời "Bài đầu tiên: …"); chưa có thì mở trang lộ trình
+    navigate(LEARNING_PATH[0]?.items[0]?.link || '/app/learning-path');
   };
 
   if (!saveGoal.isSuccess)

@@ -200,7 +200,7 @@ Bản chép lời trình duyệt (có thể sai, chỉ để tham khảo — là
     .join('\n\n');
   let out: { data: Omit<AiResult, 'total' | 'wordCount' | 'minWords' | 'model'>; model: string };
   try {
-    out = await geminiJson({ system: SYSTEM, prompt, schema: audio ? SPEECH_SCHEMA : SCHEMA, temperature: 0.2, timeoutMs: audio ? 120_000 : 90_000, media: audio ? [audio] : undefined });
+    out = await geminiJson({ system: SYSTEM, prompt, schema: audio ? SPEECH_SCHEMA : SCHEMA, temperature: 0.2, timeoutMs: audio ? 90_000 : 60_000, media: audio ? [audio] : undefined });
   } catch (e) {
     if (e instanceof GeminiError) throw badRequest(`Chấm AI chưa thành công: ${e.message}`);
     throw e;

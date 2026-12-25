@@ -3817,7 +3817,7 @@ export const UI_EN: Record<string, string> = {
   "Mình bị lỗi không đăng nhập được": "I can't sign in",
   "Mình muốn kiểm tra trình độ": "I'd like to check my level",
   "Mình nên thi TOEIC hay VSTEP?": "Should I take TOEIC or VSTEP?",
-  "Mình trả lời ngay các câu hỏi thường gặp; câu hỏi khác sẽ được chuyển tới đội hỗ trợ.": "I answer frequently asked questions right away; other questions are passed to the support team.",
+  "Bạn hỏi mình về cách dùng web, gói học hoặc kiến thức tiếng Anh đều được; việc cần nhân viên xử lý mình sẽ chuyển tới đội hỗ trợ.": "Ask me about using the site, plans or English questions; anything that needs staff I will pass to the support team.",
   "Mọi bài giáo viên đã giao: hạn nộp, số học viên đã nộp, số bài chờ chấm và điểm trung bình. Mở từng bài để xem kết quả của từng học viên.": "All assignments teachers have given: due date, number of students submitted, submissions awaiting grading, and average score. Open each assignment to see each student's results.",
   "Mọi bộ môn trên hệ thống, trưởng bộ môn phụ trách, số giáo viên, lớp và câu hỏi của từng bộ môn. Trưởng bộ môn chỉ quản lý lớp, giáo viên, học liệu thuộc bộ môn mình.": "All departments on the platform, the head in charge, and each department's teachers, classes, and questions. Heads manage only the classes, teachers, and materials in their own department.",
   "Mọi câu sai từ luyện tập và thi thử được tự động lưu kèm đáp án đúng, lời giải và phân loại nguyên nhân.": "Every wrong answer from practice and mock tests is saved automatically with the correct answer, explanation and cause classification.",

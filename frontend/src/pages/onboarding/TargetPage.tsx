@@ -64,7 +64,7 @@ export const TargetPage: React.FC = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] gap-4 items-end">
-          <Input type="date" label="Ngày thi dự kiến" leftIcon={<CalendarDays />} value={state.examDate} min={localYmd(new Date(Date.now() + 86_400_000))} onChange={(e) => setState({ ...state, examDate: e.target.value })} hint="Chưa đăng ký thi? Chọn ngày bạn muốn hoàn thành lộ trình." />
+          <Input type="date" label="Ngày thi dự kiến *" leftIcon={<CalendarDays />} value={state.examDate} min={localYmd(new Date(Date.now() + 86_400_000))} onChange={(e) => setState({ ...state, examDate: e.target.value })} hint="Chưa đăng ký thi? Chọn ngày bạn muốn hoàn thành lộ trình." />
           <div className={cn('rounded-2xl border-2 px-6 py-3 text-center min-w-[170px] transition-all', daysLeft !== null && daysLeft > 0 ? 'bg-indigo-600 border-slate-900 text-white shadow-hard animate-pop' : 'bg-slate-100 border-slate-200 text-slate-400')}>
             <p className="font-display text-4xl font-extrabold leading-none">{daysLeft !== null && daysLeft > 0 ? daysLeft : '--'}</p>
             <p className="text-[11px] font-extrabold uppercase tracking-wider mt-1 opacity-80">ngày còn lại</p>

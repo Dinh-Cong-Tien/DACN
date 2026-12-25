@@ -32,7 +32,7 @@ export const SUPPORT_INFO: SupportInfo = {
   ],
 };
 
-export const SUPPORT_GREETING = ['Chào bạn, đây là trợ lý tự động của OrbiLingo.', 'Mình trả lời ngay các câu hỏi thường gặp; câu hỏi khác sẽ được chuyển tới đội hỗ trợ.'];
+export const SUPPORT_GREETING = ['Chào bạn, đây là trợ lý tự động của OrbiLingo.', 'Bạn hỏi mình về cách dùng web, gói học hoặc kiến thức tiếng Anh đều được; việc cần nhân viên xử lý mình sẽ chuyển tới đội hỗ trợ.'];
 export const SUPPORT_FALLBACK = ['Trợ lý tự động chưa có câu trả lời sẵn cho câu hỏi này.', 'Bạn để lại email để câu hỏi được chuyển tới đội hỗ trợ nhé.'];
 export const SUPPORT_CONTACT_ACK = ['Đã lưu thông tin liên hệ của bạn.', 'Đội hỗ trợ sẽ phản hồi trong giờ làm việc (8:00–22:00).'];
 export const SUPPORT_CONTACT_ACK_OFFLINE = ['Đã lưu thông tin liên hệ của bạn.', 'Hiện ngoài giờ làm việc (8:00–22:00), đội hỗ trợ sẽ phản hồi vào ngày làm việc tiếp theo.'];

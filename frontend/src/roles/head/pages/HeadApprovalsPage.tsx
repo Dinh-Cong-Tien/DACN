@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { CheckSquare, Check, Clock, X, Eye, FileText, Database, Video, Newspaper } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
@@ -63,7 +63,12 @@ export const HeadApprovalsPage: React.FC = () => {
   const { data, isLoading } = useHeadApprovals();
   const refresh = useHeadInvalidate();
   const items = data ?? EMPTY;
-  const authorAvatar = (name: string) => items.find((a) => a.author === name)?.authorAvatar;
+  const avatarOf = useMemo(() => {
+    const m = new Map<string, string | undefined>();
+    for (const a of items) if (a.authorAvatar && !m.has(a.author)) m.set(a.author, a.authorAvatar);
+    return m;
+  }, [items]);
+  const authorAvatar = (name: string) => avatarOf.get(name);
   const typeOf = (a: ApprovalRequest) => (a as HeadApproval).resourceType ?? a.type;
   const [busy, setBusy] = useState(false);
   const [tab, setTab] = useState<ApprovalRequest['status']>('PENDING');
@@ -72,6 +77,9 @@ export const HeadApprovalsPage: React.FC = () => {
   const [reason, setReason] = useState('');
 
   const list = items.filter((a) => a.status === tab);
+  // hàng chờ có thể hàng nghìn mục → hiện dần từng trang (vẽ hết làm trang đứng hình)
+  const PAGE = 40;
+  const [shown, setShown] = useState(PAGE);
   const count = (s: ApprovalRequest['status']) => items.filter((a) => a.status === s).length;
 
   const approve = async (a: ApprovalRequest) => {
@@ -117,7 +125,10 @@ export const HeadApprovalsPage: React.FC = () => {
       />
       <TTabs
         value={tab}
-        onChange={(k) => setTab(k as ApprovalRequest['status'])}
+        onChange={(k) => {
+          setTab(k as ApprovalRequest['status']);
+          setShown(PAGE);
+        }}
         items={[
           { key: 'PENDING', label: 'Chờ duyệt', count: count('PENDING') },
           { key: 'APPROVED', label: 'Đã duyệt', count: count('APPROVED') },
@@ -131,7 +142,7 @@ export const HeadApprovalsPage: React.FC = () => {
         </Panel>
       ) : (
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
-          {list.map((a) => {
+          {list.slice(0, shown).map((a) => {
             const t = TYPE[a.type];
             return (
               <section key={`${a.id}-${a.status}-${a.submittedAt}`} className="flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(16,24,40,0.04),0_8px_24px_-16px_rgba(16,24,40,0.12)] transition-shadow hover:shadow-[0_1px_2px_rgba(16,24,40,0.04),0_16px_32px_-16px_rgba(16,24,40,0.2)]">
@@ -180,6 +191,16 @@ export const HeadApprovalsPage: React.FC = () => {
               </section>
             );
           })}
+        </div>
+      )}
+      {list.length > shown && (
+        <div className="flex flex-col items-center gap-2">
+          <p className="text-sm text-slate-500">
+            Đang hiện {shown.toLocaleString('vi-VN')} / {list.length.toLocaleString('vi-VN')} mục
+          </p>
+          <Button variant="outline" onClick={() => setShown((n) => n + PAGE)}>
+            Xem thêm {Math.min(PAGE, list.length - shown)} mục
+          </Button>
         </div>
       )}
 

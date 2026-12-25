@@ -5,7 +5,7 @@ import type { Prisma, UserRole, UserStatus } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { hashPassword, temporaryPassword } from '../../lib/password';
 import { badRequest, conflict, handler, me, notFound, pageQuery, paged, parse, httpUrl } from '../../core/http';
-import { toAppUser } from '../../core/dto';
+import { toAppUser, toAppUsers } from '../../core/dto';
 import { forgetLiveUser, refreshLiveAfterWrite } from '../../core/auth';
 import { audit, notify } from './audit';
 import { byOrder, fuzzyWhere } from '../../lib/fuzzy';
@@ -46,7 +46,7 @@ usersRouter.get(
       prisma.user.groupBy({ by: ['status'], where: { deletedAt: null }, _count: true }),
     ]);
     return {
-      ...paged(await Promise.all(byOrder(rows, s.order).map(toAppUser)), total, q),
+      ...paged(await toAppUsers(byOrder(rows, s.order)), total, q),
       fuzzy: s.fuzzy,
       stats: {
         byRole: Object.fromEntries(byRole.map((r) => [r.role, r._count])),

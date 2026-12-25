@@ -620,10 +620,16 @@ headRouter.get(
   '/approvals',
   handler(async (req) => {
     const rows = await scopedQueue(req);
-    const authors = await prisma.user.findMany({ where: { id: { in: rows.map((r) => r.author_id).filter((x): x is string => !!x) } }, select: { id: true, fullName: true, avatarUrl: true } });
+    const authors = await prisma.user.findMany({ where: { id: { in: [...new Set(rows.map((r) => r.author_id).filter((x): x is string => !!x))] } }, select: { id: true, fullName: true, avatarUrl: true } });
+    const authorOf = new Map(authors.map((a) => [a.id, a]));
+    // tóm tắt câu hỏi lấy 1 lần (hàng chờ có thể hàng nghìn câu — tránh N+1 truy vấn)
+    const qIds = rows.filter((r) => r.resource_type === 'QUESTION').map((r) => r.id);
+    const qSummary = new Map(
+      (qIds.length ? await prisma.question.findMany({ where: { id: { in: qIds } }, select: { id: true, part: true, stem: true } }) : []).map((q) => [q.id, `${partName(q.part)} · ${q.stem.slice(0, 160)}`])
+    );
     const pending = await Promise.all(
       rows.map(async (r) => {
-        const a = authors.find((x) => x.id === r.author_id);
+        const a = r.author_id ? authorOf.get(r.author_id) : undefined;
         return {
           id: r.id,
           resourceType: r.resource_type,
@@ -633,7 +639,7 @@ headRouter.get(
           authorAvatar: a?.avatarUrl ?? undefined,
           submittedAt: r.updated_at.toISOString(),
           status: 'PENDING' as const,
-          summary: await summaryOf(r.resource_type, r.id),
+          summary: r.resource_type === 'QUESTION' ? qSummary.get(r.id) ?? '' : await summaryOf(r.resource_type, r.id),
         };
       })
     );

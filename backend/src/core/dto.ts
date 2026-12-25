@@ -2,8 +2,8 @@
  * Mapper DB → DTO theo hợp đồng frontend (`frontend/src/shared/types/index.ts`).
  * Mapper dùng ở nhiều module đặt ở đây; mapper riêng của module đặt trong module đó.
  */
-import type { Prisma, User } from '@prisma/client';
-import { vipExams } from './entitlements';
+import type { ExamType, LearningGoal, Prisma, User } from '@prisma/client';
+import { vipExams, vipExamsMany } from './entitlements';
 import { prisma } from '../lib/prisma';
 import { streakOf } from '../modules/learner/motivation';
 
@@ -31,6 +31,28 @@ export async function planOf(userId: string): Promise<'FREE' | 'VIP'> {
 /** AppUser */
 export async function toAppUser(u: User) {
   const goal = await prisma.learningGoal.findFirst({ where: { userId: u.id, isActive: true } });
+  return appUserOf(u, goal, await planOf(u.id), await vipExams(u.id));
+}
+
+/** Danh sách người dùng (admin): cùng định dạng toAppUser nhưng truy vấn theo lô — tránh N+1 (~14 truy vấn / người) */
+export async function toAppUsers(users: User[]) {
+  if (!users.length) return [];
+  const ids = users.map((u) => u.id);
+  const [goals, paidSubs, vip] = await Promise.all([
+    prisma.learningGoal.findMany({ where: { userId: { in: ids }, isActive: true }, orderBy: { updatedAt: 'desc' } }),
+    prisma.userSubscription.findMany({
+      where: { userId: { in: ids }, status: 'ACTIVE', OR: [{ endsAt: null }, { endsAt: { gt: new Date() } }], plan: { price: { gt: 0 } } },
+      select: { userId: true },
+    }),
+    vipExamsMany(users),
+  ]);
+  const goalOf = new Map<string, LearningGoal>();
+  for (const g of goals) if (!goalOf.has(g.userId)) goalOf.set(g.userId, g);
+  const paid = new Set(paidSubs.map((s) => s.userId));
+  return users.map((u) => appUserOf(u, goalOf.get(u.id) ?? null, u.role !== 'STUDENT' || paid.has(u.id) ? 'VIP' : 'FREE', vip.get(u.id) ?? []));
+}
+
+function appUserOf(u: User, goal: LearningGoal | null, plan: 'FREE' | 'VIP', vipExamList: ExamType[]) {
   return {
     id: u.id,
     fullName: u.fullName,
@@ -40,9 +62,9 @@ export async function toAppUser(u: User) {
     twoFactorEnabled: !!u.totpEnabledAt || undefined,
     avatarUrl: u.avatarUrl,
     status: u.status,
-    plan: await planOf(u.id),
+    plan,
     /** Kỳ thi được mở đề VIP (gói VIP theo kỳ thi) */
-    vipExams: await vipExams(u.id),
+    vipExams: vipExamList,
     target: goal
       ? { examType: goal.examType, score: goal.targetScore ? String(goal.targetScore) : (goal.targetLevel ?? ''), examDate: ymd(goal.targetDate) }
       : undefined,

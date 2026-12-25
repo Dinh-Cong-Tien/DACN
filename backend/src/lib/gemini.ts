@@ -20,8 +20,24 @@ export const geminiEnabled = () => !!env.GEMINI_API_KEY;
 type Schema = Record<string, unknown>;
 
 /** media: file gửi kèm (inlineData base64, ≤ 20 MB / yêu cầu) — vd. file ghi âm bài Nói để chấm phát âm trực tiếp */
-export async function geminiJson<T>(opts: { system: string; prompt: string; schema: Schema; model?: string; temperature?: number; timeoutMs?: number; media?: { mimeType: string; data: string }[] }): Promise<{ data: T; model: string; tokens?: number }> {
+type GeminiOpts = { system: string; prompt: string; schema: Schema; model?: string; temperature?: number; timeoutMs?: number; media?: { mimeType: string; data: string }[] };
+
+/** Model dự phòng: nhanh, hạn mức lớn — dùng khi model chính quá tải (503) / hết hạn mức / phản hồi quá lâu */
+const FALLBACK_MODEL = process.env.GEMINI_FALLBACK_MODEL || 'gemini-3.1-flash-lite';
+
+export async function geminiJson<T>(opts: GeminiOpts): Promise<{ data: T; model: string; tokens?: number }> {
   if (!env.GEMINI_API_KEY) throw new GeminiError('NOT_CONFIGURED', 'Chưa cấu hình GEMINI_API_KEY');
+  const primary = opts.model ?? env.GEMINI_MODEL;
+  try {
+    return await withKeys<T>({ ...opts, model: primary });
+  } catch (e) {
+    if (!(e instanceof GeminiError) || e.code === 'BLOCKED' || primary === FALLBACK_MODEL) throw e;
+    logger.warn({ model: primary, code: e.code, err: e.message }, 'gemini primary failed → fallback model');
+    return withKeys<T>({ ...opts, model: FALLBACK_MODEL });
+  }
+}
+
+async function withKeys<T>(opts: GeminiOpts): Promise<{ data: T; model: string; tokens?: number }> {
   // nhiều key: bắt đầu từ key đang dùng, hết hạn mức (429) thì thử key kế tiếp
   const keys = env.GEMINI_API_KEYS.length ? env.GEMINI_API_KEYS : [env.GEMINI_API_KEY];
   for (let n = 0; ; n++) {
@@ -38,7 +54,7 @@ export async function geminiJson<T>(opts: { system: string; prompt: string; sche
 
 let keyIdx = 0;
 
-async function callOnce<T>(apiKey: string, opts: Parameters<typeof geminiJson>[0]): Promise<{ data: T; model: string; tokens?: number }> {
+async function callOnce<T>(apiKey: string, opts: GeminiOpts): Promise<{ data: T; model: string; tokens?: number }> {
   const model = opts.model ?? env.GEMINI_MODEL;
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), opts.timeoutMs ?? 60_000);
@@ -55,7 +71,7 @@ async function callOnce<T>(apiKey: string, opts: Parameters<typeof geminiJson>[0
       }),
     });
   } catch (e) {
-    throw new GeminiError('NETWORK', (e as Error).name === 'AbortError' ? 'Gemini phản hồi quá lâu' : 'Không kết nối được Gemini');
+    throw new GeminiError('NETWORK', (e as Error).name === 'AbortError' ? 'AI phản hồi quá lâu, thử lại sau' : 'Không kết nối được AI');
   } finally {
     clearTimeout(timer);
   }
@@ -67,8 +83,9 @@ async function callOnce<T>(apiKey: string, opts: Parameters<typeof geminiJson>[0
   } | null;
   if (!res.ok) {
     logger.warn({ status: res.status, err: body?.error?.message }, 'gemini error');
-    if (res.status === 429) throw new GeminiError('QUOTA', 'Gemini đã hết hạn mức, thử lại sau');
-    throw new GeminiError('BAD_RESPONSE', body?.error?.message ?? `Gemini lỗi ${res.status}`);
+    if (res.status === 429) throw new GeminiError('QUOTA', 'AI đã hết lượt dùng hôm nay, thử lại sau');
+    if (res.status >= 500) throw new GeminiError('BAD_RESPONSE', 'AI đang quá tải, thử lại sau ít phút');
+    throw new GeminiError('BAD_RESPONSE', `AI trả lỗi (${res.status}), thử lại sau`);
   }
   if (body?.promptFeedback?.blockReason) throw new GeminiError('BLOCKED', 'Nội dung bị bộ lọc an toàn của Gemini chặn');
   const text = body?.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';

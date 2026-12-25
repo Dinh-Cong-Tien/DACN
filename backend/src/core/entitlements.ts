@@ -58,7 +58,11 @@ const better = (a: Ent | undefined, b: Ent | undefined): Ent | undefined =>
 
 /** Quyền lợi hiệu lực; exam = kỳ thi của tài nguyên (đề thi), bỏ trống = quyền lợi chung */
 export async function entitlementOf(userId: string, key: EntKey, exam?: ExamType | null): Promise<Ent> {
-  const c = await context(userId);
+  return resolveEnt(await context(userId), key, exam);
+}
+
+type Ctx = Awaited<ReturnType<typeof context>>;
+function resolveEnt(c: Ctx, key: EntKey, exam?: ExamType | null): Ent {
   if (c.staff) return UNLIMITED;
   let best: Ent | undefined = c.free[key] ?? FREE_FALLBACK[key];
   for (const p of c.paid) {
@@ -69,6 +73,32 @@ export async function entitlementOf(userId: string, key: EntKey, exam?: ExamType
     best = better(best, e);
   }
   return best ?? UNLIMITED;
+}
+
+/** vipExams theo lô cho danh sách người dùng (admin) — 2 truy vấn cho cả trang thay vì ~10 truy vấn mỗi người */
+export async function vipExamsMany(users: { id: string; role: string }[]): Promise<Map<string, ExamType[]>> {
+  const all: ExamType[] = ['TOEIC', 'VSTEP'];
+  const ids = users.filter((u) => u.role === 'STUDENT').map((u) => u.id);
+  const [subs, freePlan] = await Promise.all([
+    ids.length
+      ? prisma.userSubscription.findMany({
+          where: { userId: { in: ids }, status: 'ACTIVE', OR: [{ endsAt: null }, { endsAt: { gt: new Date() } }], plan: { price: { gt: 0 } } },
+          select: { userId: true, plan: { select: { examScope: true, entitlements: true } } },
+        })
+      : [],
+    prisma.subscriptionPlan.findFirst({ where: { price: 0, isActive: true }, orderBy: { orderIndex: 'asc' }, select: { entitlements: true } }),
+  ]);
+  const free = await freeEntitlements((freePlan?.entitlements ?? null) as Entitlements | null);
+  const out = new Map<string, ExamType[]>();
+  for (const u of users) {
+    const c: Ctx = {
+      staff: u.role !== 'STUDENT',
+      paid: subs.filter((s) => s.userId === u.id).map((s) => ({ scope: s.plan.examScope, ent: (s.plan.entitlements ?? {}) as Entitlements })),
+      free,
+    };
+    out.set(u.id, all.filter((ex) => { const e = resolveEnt(c, 'MOCK_TEST_VIP', ex); return e.limit === null || e.limit > 0; }));
+  }
+  return out;
 }
 
 /** Kỳ thi mà học viên được mở đề / câu VIP */
