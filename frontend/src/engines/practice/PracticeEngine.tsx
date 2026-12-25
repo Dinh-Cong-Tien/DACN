@@ -320,6 +320,11 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({
             )}
             <Badge tone="emerald">{correctIds.length} đúng</Badge>
             <Badge tone="rose">{mistakes.length} sai</Badge>
+            {(currentIndex > 0 || isAnswered) && (
+              <Button variant="ghost" size="xs" leftIcon={<RotateCcw className="h-3.5 w-3.5" />} onClick={() => window.confirm('Làm lại bài từ câu đầu tiên? Kết quả lượt này sẽ được tính lại từ đầu.') && restart()}>
+                Làm lại từ đầu
+              </Button>
+            )}
           </div>
         </div>
         <ProgressBar value={((currentIndex + (isAnswered ? 1 : 0)) / total) * 100} size="sm" className="mt-3" />

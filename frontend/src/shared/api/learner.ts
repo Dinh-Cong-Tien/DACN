@@ -52,7 +52,24 @@ export interface LearningPathDto {
   /** điều chỉnh hằng tuần theo mức thành thạo gần nhất */
   replan?: { at: string | null; notes: string[] } | null;
   progress: number;
+  /** thống kê học từ ngày bắt đầu lộ trình */
+  stats?: PathStats;
   milestones: Milestone[];
+}
+export interface PathStats {
+  /** hôm nay là ngày thứ mấy của lộ trình / tổng số ngày tới ngày thi (null: chưa đặt ngày thi) */
+  day: number;
+  totalDays: number | null;
+  activeDays: number;
+  minutes: number;
+  questions: number;
+  correctPct: number | null;
+  lessons: number;
+  cardsReviewed: number;
+  wordsLearned: number;
+  wordsMastered: number;
+  wordsTotal: number;
+  mockTests: number;
 }
 
 // ---------- Bài kiểm tra đầu vào thích ứng (máy chủ chấm) ----------
@@ -268,6 +285,8 @@ export interface TodayTask {
   to: string;
   done: boolean;
   optional?: boolean;
+  /** bước lộ trình chưa mở (xong bước trước mới làm được) */
+  locked?: boolean;
   /** kỹ năng mà nhiệm vụ này tính vào */
   skill?: PlanSkill;
 }

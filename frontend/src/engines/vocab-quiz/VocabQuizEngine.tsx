@@ -1,17 +1,20 @@
 /**
  * Engine luyện từ vựng ngoài flashcard (dùng chung mọi bộ từ):
  *   - quiz:   trắc nghiệm 4 lựa chọn, xen kẽ hai chiều (từ → nghĩa, nghĩa → từ); đáp án nhiễu lấy trong cùng bộ, ưu tiên cùng từ loại
- *   - typing: cho nghĩa + phiên âm + câu ví dụ (che từ) → gõ lại từ; gợi ý chữ đầu + số chữ cái
+ *   - typing: cho nghĩa + phiên âm + câu ví dụ (che từ) → gõ lại từ; mỗi lần bấm Gợi ý mở thêm 1 chữ cái
  *   - listen: nghe phát âm (giọng máy US/UK) → gõ lại từ
  * Chấm lịch ôn (FSRS) ở lần trả lời đầu của mỗi từ: đúng ngay = 4, đúng nhờ gợi ý / sai 1 chữ = 3, sai = 1.
- * Từ trả lời sai được hỏi lại ở cuối lượt (tới khi đúng) để nhớ ngay trong buổi học.
- * Phím: 1–4 chọn đáp án · Enter kiểm tra / câu tiếp · Ctrl + Space nghe lại.
+ * Từ trả lời sai hoặc phải dùng gợi ý được hỏi lại ở cuối lượt (tới khi tự làm đúng) để nhớ ngay trong buổi học.
+ * Phím: 1–4 chọn đáp án · Enter kiểm tra / câu tiếp · R (ngoài ô gõ) hoặc Ctrl + Space phát âm.
  */
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, Check, CheckCircle2, Lightbulb, RotateCcw, Volume2, X } from 'lucide-react';
 import type { VocabWord } from '@/shared/types';
 import { Button } from '@/shared/components/ui';
 import { cn } from '@/shared/utils';
+import { speak } from '@/shared/utils/tts';
+import { useVoiceStore } from '@/shared/stores/voiceStore';
+import { VoiceSettings } from '../vocab-flashcard/VoiceSettings';
 
 export type VocabQuizMode = 'quiz' | 'typing' | 'listen';
 export interface VocabQuizStats {
@@ -55,16 +58,7 @@ const blankOut = (example: string, word: string) => {
   const re = new RegExp(`\\b${stem.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]*\\b`, 'gi');
   return example.replace(re, (m) => '_'.repeat(Math.max(3, m.length)));
 };
-const say = (text: string, accent: 'US' | 'UK' = 'US') => {
-  try {
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = accent === 'US' ? 'en-US' : 'en-GB';
-    window.speechSynthesis.cancel();
-    window.speechSynthesis.speak(u);
-  } catch {
-    /* không hỗ trợ */
-  }
-};
+const say = (text: string, accent?: 'US' | 'UK') => speak(text, { accent });
 
 type Q = { card: VocabWord; dir: 'word2meaning' | 'meaning2word'; options: VocabWord[]; retry: boolean };
 
@@ -81,7 +75,8 @@ export const VocabQuizEngine: React.FC<Props> = ({ mode, cards, pool, onAnswer, 
   const [picked, setPicked] = useState<string | null>(null);
   const [typed, setTyped] = useState('');
   const [verdict, setVerdict] = useState<null | 'ok' | 'near' | 'wrong'>(null);
-  const [hint, setHint] = useState(false);
+  /** số chữ cái đã mở bằng Gợi ý (0 = chưa dùng) */
+  const [hint, setHint] = useState(0);
   const answered = useRef(new Set<string>());
   const stats = useRef({ firstTry: 0, retried: 0 });
   const inputRef = useRef<HTMLInputElement>(null);
@@ -92,9 +87,10 @@ export const VocabQuizEngine: React.FC<Props> = ({ mode, cards, pool, onAnswer, 
     setPicked(null);
     setTyped('');
     setVerdict(null);
-    setHint(false);
+    setHint(0);
     if (!q) return;
-    if (mode === 'listen') setTimeout(() => say(q.card.word), 250);
+    const v = useVoiceStore.getState();
+    if (mode === 'listen' ? !v.onlyOnKey : mode === 'quiz' && q.dir === 'word2meaning' && v.autoRead && !v.onlyOnKey) setTimeout(() => say(q.card.word), 250);
     if (mode !== 'quiz') setTimeout(() => inputRef.current?.focus(), 60);
   }, [pos, q?.card.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -110,8 +106,8 @@ export const VocabQuizEngine: React.FC<Props> = ({ mode, cards, pool, onAnswer, 
       onAnswer?.(c, v === 'ok' && !hint ? 4 : v === 'wrong' ? 1 : 3);
       if (v === 'ok' && !hint) stats.current.firstTry += 1;
     }
-    if (v === 'wrong') {
-      // hỏi lại cuối lượt
+    if (v === 'wrong' || hint > 0) {
+      // sai hoặc phải nhờ gợi ý → hỏi lại cuối lượt
       stats.current.retried += q.retry ? 0 : 1;
       setQueue((qs) => [...qs, build(c, qs.length, true)]);
     }
@@ -133,9 +129,13 @@ export const VocabQuizEngine: React.FC<Props> = ({ mode, cards, pool, onAnswer, 
   useEffect(() => {
     if (done) return;
     const onKey = (e: KeyboardEvent) => {
-      if ((e.ctrlKey || e.metaKey) && e.key === ' ') {
+      const el = e.target as HTMLElement | null;
+      const typing = !!el && (el.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName));
+      // R / Ctrl+Space phát âm — không đọc trước khi trả lời nếu đề là nghĩa (lộ đáp án), trừ chế độ nghe
+      const canSay = verdict || mode === 'listen' || (mode === 'quiz' && q.dir === 'word2meaning');
+      if (((e.ctrlKey || e.metaKey) && e.key === ' ') || (!typing && !e.ctrlKey && !e.metaKey && !e.altKey && e.key.toLowerCase() === 'r')) {
         e.preventDefault();
-        say(q.card.word);
+        if (canSay) say(q.card.word);
         return;
       }
       if (e.key === 'Enter') {
@@ -164,12 +164,23 @@ export const VocabQuizEngine: React.FC<Props> = ({ mode, cards, pool, onAnswer, 
 
   return (
     <div className="mx-auto max-w-2xl space-y-4">
-      <div className="flex items-center justify-between text-xs font-semibold text-slate-500">
+      <div className="relative z-20 flex items-center justify-between text-xs font-semibold text-slate-500">
         <span>
           {q.retry ? 'Hỏi lại' : `Từ ${Math.min(answered.current.size + (verdict ? 0 : 1), total)}/${total}`}
-          {queue.length > total && <span className="ml-2 text-amber-600">· {queue.length - pos - 1} câu còn lại (gồm hỏi lại)</span>}
+          {queue.length > total && (() => {
+            const rest = queue.slice(pos + 1);
+            const wrong = rest.filter((x) => x.retry).length;
+            return (
+              <span className="ml-2 text-amber-600">
+                · {rest.length - wrong} câu còn lại{wrong > 0 && <span className="text-rose-600"> + {wrong} câu sai cần làm lại</span>}
+              </span>
+            );
+          })()}
         </span>
-        <span className="tabular-nums">{stats.current.firstTry} đúng ngay</span>
+        <span className="flex items-center gap-3">
+          <span className="tabular-nums">{stats.current.firstTry} đúng ngay</span>
+          <VoiceSettings />
+        </span>
       </div>
       <div className="h-1.5 overflow-hidden rounded-full bg-slate-500/15">
         <div className="h-full rounded-full bg-indigo-500 transition-[width]" style={{ width: `${progress}%` }} />
@@ -183,7 +194,7 @@ export const VocabQuizEngine: React.FC<Props> = ({ mode, cards, pool, onAnswer, 
             <p className="mt-2 font-display text-4xl font-black tracking-tight text-slate-900">{c.word}</p>
             <p className="mt-1 font-mono text-indigo-600">
               {c.ipa} <span className="ml-1 text-xs italic text-slate-400">{c.pos}</span>
-              <button type="button" onClick={() => say(c.word)} className="ml-2 align-middle text-slate-400 hover:text-indigo-600" aria-label="Nghe">
+              <button type="button" onClick={() => say(c.word)} className="ml-2 align-middle text-slate-400 hover:text-indigo-600" aria-label="Nghe (phím R)" title="Nghe (phím R)">
                 <Volume2 className="inline h-4 w-4" />
               </button>
             </p>
@@ -249,11 +260,11 @@ export const VocabQuizEngine: React.FC<Props> = ({ mode, cards, pool, onAnswer, 
           </div>
         ) : (
           <div className="mt-6">
-            {hint && !verdict && (
+            {hint > 0 && !verdict && (
               <p className="mb-2 text-center font-mono text-lg tracking-[0.3em] text-slate-500">
                 {c.word
                   .split('')
-                  .map((ch, i) => (i === 0 || ch === ' ' || ch === '-' ? ch : '_'))
+                  .map((ch, i) => (i < hint || ch === ' ' || ch === '-' ? ch : '_'))
                   .join('')}
               </p>
             )}
@@ -277,7 +288,10 @@ export const VocabQuizEngine: React.FC<Props> = ({ mode, cards, pool, onAnswer, 
         {/* Kết quả */}
         {verdict && (
           <div className={cn('mt-5 rounded-xl px-4 py-3 text-sm', verdict === 'ok' ? 'bg-emerald-500/10 text-emerald-800' : verdict === 'near' ? 'bg-amber-500/10 text-amber-800' : 'bg-rose-500/10 text-rose-800')}>
-            <p className="font-bold">{verdict === 'ok' ? 'Chính xác!' : verdict === 'near' ? 'Gần đúng — sai 1 chữ cái' : 'Chưa đúng — từ này sẽ được hỏi lại cuối lượt'}</p>
+            <p className="font-bold">
+              {verdict === 'ok' ? 'Chính xác!' : verdict === 'near' ? 'Gần đúng — sai 1 chữ cái' : 'Chưa đúng — từ này sẽ được hỏi lại cuối lượt'}
+              {verdict !== 'wrong' && hint > 0 && <span className="font-semibold text-amber-700"> · đã dùng gợi ý nên sẽ được hỏi lại cuối lượt</span>}
+            </p>
             <p className="mt-1 text-slate-700">
               <b className="text-slate-900">{c.word}</b> <span className="font-mono text-indigo-600">{c.ipa}</span> — {c.meaningVi}
             </p>
@@ -287,11 +301,11 @@ export const VocabQuizEngine: React.FC<Props> = ({ mode, cards, pool, onAnswer, 
 
         <div className="mt-5 flex items-center justify-between gap-2">
           {mode !== 'quiz' && !verdict ? (
-            <Button variant="ghost" size="sm" leftIcon={<Lightbulb className="h-4 w-4" />} onClick={() => setHint(true)} disabled={hint}>
-              Gợi ý
+            <Button variant="ghost" size="sm" leftIcon={<Lightbulb className="h-4 w-4" />} onClick={() => { setHint((h) => Math.min(c.word.length - 1, h + 1)); inputRef.current?.focus(); }} disabled={hint >= c.word.length - 1}>
+              {hint ? `Gợi ý thêm 1 chữ (${hint}/${c.word.length})` : 'Gợi ý'}
             </Button>
           ) : (
-            <span className="text-[11px] text-slate-400">{mode === 'quiz' ? 'Phím 1–4 chọn đáp án · Enter câu tiếp' : 'Enter câu tiếp'}</span>
+            <span className="text-[11px] text-slate-400">{mode === 'quiz' ? 'Phím 1–4 chọn đáp án · R phát âm · Enter câu tiếp' : 'R phát âm · Enter câu tiếp'}</span>
           )}
           {verdict ? (
             <Button rightIcon={<ArrowRight className="h-4 w-4" />} onClick={next}>

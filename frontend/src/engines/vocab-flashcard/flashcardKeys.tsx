@@ -4,12 +4,13 @@ import { cn } from '@/shared/utils';
 import { Button, Modal } from '@/shared/components/ui';
 
 /** Các thao tác trong phiên flashcard có thể gán phím */
-export type FlashcardAction = 'flip' | 'save' | 'us' | 'uk' | 'prev' | 'next' | 'exit';
+export type FlashcardAction = 'flip' | 'save' | 'speak' | 'us' | 'uk' | 'prev' | 'next' | 'exit';
 export type FlashcardKeymap = Record<FlashcardAction, string>;
 
 export const FLASHCARD_ACTIONS: { id: FlashcardAction; label: string; needsSave?: boolean }[] = [
   { id: 'flip', label: 'Lật thẻ' },
   { id: 'save', label: 'Lưu/Bỏ từ', needsSave: true },
+  { id: 'speak', label: 'Phát âm' },
   { id: 'us', label: 'Giọng US' },
   { id: 'uk', label: 'Giọng UK' },
   { id: 'prev', label: 'Thẻ trước' },
@@ -17,7 +18,7 @@ export const FLASHCARD_ACTIONS: { id: FlashcardAction; label: string; needsSave?
   { id: 'exit', label: 'Quay lại' },
 ];
 
-export const DEFAULT_KEYMAP: FlashcardKeymap = { flip: ' ', save: 'b', us: 's', uk: 'k', prev: 'ArrowLeft', next: 'ArrowRight', exit: 'Escape' };
+export const DEFAULT_KEYMAP: FlashcardKeymap = { flip: ' ', save: 'b', speak: 'r', us: 's', uk: 'k', prev: 'ArrowLeft', next: 'ArrowRight', exit: 'Escape' };
 
 /** Phím 1–4 luôn dùng để chấm mức nhớ, không cho gán */
 const RESERVED = new Set(['1', '2', '3', '4']);

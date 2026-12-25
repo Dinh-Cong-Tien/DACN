@@ -1,12 +1,12 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Compass, CheckCircle2, Lock, Play, Clock, PlayCircle, Layers, FileText, RotateCcw, BookOpen, Target, CalendarDays, Check } from 'lucide-react';
+import { Compass, CheckCircle2, Lock, Play, Clock, PlayCircle, Layers, FileText, RotateCcw, BookOpen, Target, CalendarDays, Check, Gift, MapPin } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { Badge, Button, Card, LoadErrorBanner, PageHeader, ProgressBar, StatCard } from '@/shared/components/ui';
 import { Stagger } from '@/shared/components/motion';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
-import { usePath, useToday } from '@/shared/api/learner';
+import { usePath, useToday, type PathStats } from '@/shared/api/learner';
 import { GoalPaceCard, TodayPlanCard } from '@/roles/student/components/TodayPlan';
 import type { PathItemType, PathStatus } from '@/shared/types';
 import { cn, daysUntil } from '@/shared/utils';
@@ -24,6 +24,50 @@ const STATUS_META: Record<PathStatus, { tone: 'emerald' | 'indigo' | 'slate'; la
   DONE: { tone: 'emerald', label: 'Hoàn thành' },
   CURRENT: { tone: 'indigo', label: 'Đang học' },
   LOCKED: { tone: 'slate', label: 'Chưa mở' },
+};
+
+/** Bạn đang ở đâu + đã học được gì từ ngày bắt đầu lộ trình */
+const PathProgressPanel: React.FC<{ s: PathStats; where: string; next?: { title: string; progress?: { done: number; need: number; unit: string } } }> = ({ s, where, next }) => {
+  const hrs = Math.round((s.minutes / 60) * 10) / 10;
+  const cells: [string, React.ReactNode, string?][] = [
+    ['Ngày học', <>{s.day}{s.totalDays ? <span className="text-base text-slate-400">/{s.totalDays}</span> : null}</>, s.totalDays ? `còn ${Math.max(0, s.totalDays - s.day)} ngày tới ngày thi · đã học ${s.activeDays} ngày` : `đã học ${s.activeDays} ngày`],
+    ['Từ vựng đã học', <>{s.wordsLearned}<span className="text-base text-slate-400">/{s.wordsTotal}</span></>, `thuộc chắc ${s.wordsMastered} từ · đã ôn ${s.cardsReviewed} lượt thẻ`],
+    ['Câu đã làm', s.questions, s.correctPct !== null ? `đúng ${s.correctPct}%` : 'chưa có câu chấm được'],
+    ['Bài học xong', s.lessons, `${s.mockTests} đề thi thử đã nộp`],
+    ['Thời gian học', <>{hrs}<span className="text-base text-slate-400"> giờ</span></>, 'tính từ ngày bắt đầu lộ trình'],
+  ];
+  return (
+    <Card hard className="mb-8">
+      <div className="flex flex-wrap items-start justify-between gap-3">
+        <div>
+          <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-400">
+            <MapPin className="h-3.5 w-3.5" /> Bạn đang ở đâu
+          </p>
+          <p className="mt-1 font-display text-lg font-extrabold text-slate-900">{where}</p>
+          {next && (
+            <p className="mt-0.5 text-sm text-slate-600">
+              Bước hiện tại: <b className="text-slate-900">{next.title}</b>
+              {next.progress && (
+                <>
+                  {' '}
+                  — đã làm <b className="tabular-nums text-indigo-700">{next.progress.done}/{next.progress.need}</b> {next.progress.unit}, còn {next.progress.need - next.progress.done} {next.progress.unit} nữa là xong
+                </>
+              )}
+            </p>
+          )}
+        </div>
+      </div>
+      <div className="mt-4 grid grid-cols-2 gap-3 md:grid-cols-5">
+        {cells.map(([label, value, sub]) => (
+          <div key={label} className="rounded-2xl border border-slate-200 bg-white p-3">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-slate-400">{label}</p>
+            <p className="mt-1 font-display text-2xl font-extrabold tabular-nums text-slate-900">{value}</p>
+            {sub && <p className="mt-0.5 text-[11px] leading-snug text-slate-500">{sub}</p>}
+          </div>
+        ))}
+      </div>
+    </Card>
+  );
 };
 
 const PHASE_PHOTO = [PHOTOS.notes, PHOTOS.laptop, PHOTOS.graduation];
@@ -108,6 +152,17 @@ export const StudentLearningPathPage: React.FC = () => {
       </Stagger>
       )}
 
+      {path?.stats && (() => {
+        const cur = LEARNING_PATH.find((m) => m.status === 'CURRENT');
+        const curItem = allItems.find((i) => i.status === 'CURRENT');
+        const where = cur
+          ? `${cur.title} · bước ${cur.items.findIndex((i) => i.status === 'CURRENT') + 1}/${cur.items.length} · đã xong ${done}/${allItems.length} mục cả lộ trình`
+          : allItems.length && done === allItems.length
+            ? 'Bạn đã hoàn thành toàn bộ lộ trình'
+            : 'Đang tải…';
+        return <PathProgressPanel s={path.stats} where={where} next={curItem} />;
+      })()}
+
       <div className="space-y-8">
         {LEARNING_PATH.map((m, mi) => {
           const locked = m.status === 'LOCKED';
@@ -136,6 +191,16 @@ export const StudentLearningPathPage: React.FC = () => {
                             <span className="text-xs text-slate-500 font-bold">{m.subtitle}</span>
                           </div>
                           <p className="text-sm text-slate-600">{m.description}</p>
+                          {m.reward && (
+                            <p className={cn('mt-2 inline-flex items-start gap-1.5 rounded-xl px-2.5 py-1.5 text-xs font-semibold', m.status === 'DONE' ? 'bg-emerald-500/10 text-emerald-800' : 'bg-violet-500/10 text-violet-800')}>
+                              <Gift className="mt-px h-3.5 w-3.5 shrink-0" />
+                              <span>
+                                {m.status === 'DONE' ? 'Đã nhận: ' : 'Học xong chặng này: '}
+                                {m.reward}
+                              </span>
+                            </p>
+                          )}
+                          {locked && <p className="mt-1.5 text-xs font-semibold text-slate-500">Hoàn thành hết các mục của chặng trước để mở chặng này.</p>}
                         </div>
                         <div className="md:w-44 shrink-0">
                           <ProgressBar value={m.progress} showValue size="sm" tone={m.status === 'DONE' ? 'emerald' : 'indigo'} label={`${m.items.filter((i) => i.status === 'DONE').length}/${m.items.length} mục`} />
@@ -166,6 +231,16 @@ export const StudentLearningPathPage: React.FC = () => {
                               <div className="flex-1 min-w-0">
                                 <p className={cn('text-sm font-semibold truncate', isCurrent ? 'font-bold text-slate-900' : itemLocked ? 'text-slate-400' : 'text-slate-900')}>{it.title}</p>
                                 {it.note && <p className="text-[11px] font-semibold text-violet-700 mt-0.5">{it.note}</p>}
+                                {it.progress && (
+                                  <div className="mt-1.5 flex items-center gap-2">
+                                    <span className="h-1.5 w-32 overflow-hidden rounded-full bg-slate-500/15">
+                                      <span className="block h-full rounded-full bg-sky-500" style={{ width: `${(it.progress.done / Math.max(1, it.progress.need)) * 100}%` }} />
+                                    </span>
+                                    <span className="text-[11px] font-bold tabular-nums text-sky-700">
+                                      {it.progress.done}/{it.progress.need} {it.progress.unit}
+                                    </span>
+                                  </div>
+                                )}
                                 <div className="flex items-center gap-2 mt-1 text-xs font-semibold text-sky-700 flex-wrap">
                                   <span className="inline-flex items-center gap-1">
                                     <BlueCirclePlayIcon size={13} />
@@ -189,8 +264,11 @@ export const StudentLearningPathPage: React.FC = () => {
                                 </span>
                               )}
                               {isDone && (
-                                <span className="text-xs font-bold text-emerald-600 shrink-0">
-                                  Xong
+                                <span className="flex shrink-0 items-center gap-2">
+                                  <span className="text-xs font-bold text-emerald-600">Xong</span>
+                                  <span className="inline-flex h-8 items-center gap-1 rounded-full border-2 border-slate-900 bg-white px-3 text-xs font-bold text-slate-900 shadow-hard-sm transition hover:-translate-y-0.5">
+                                    <RotateCcw className="h-3 w-3" /> Làm lại
+                                  </span>
                                 </span>
                               )}
                               {itemLocked && (

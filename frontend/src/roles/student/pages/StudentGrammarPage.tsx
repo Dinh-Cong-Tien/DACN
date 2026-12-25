@@ -55,18 +55,7 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
                 <span className="w-10 h-10 rounded-xl bg-indigo-600 border-2 border-slate-900 text-white font-display font-extrabold text-base flex items-center justify-center shrink-0 shadow-hard-sm">{i + 1}</span>
                 <div className="flex-1">
                   <h3 className="font-display font-bold text-slate-900 text-lg">{r.title}</h3>
-                  <p className="text-sm text-slate-700 mt-1 leading-relaxed">
-                    {/* `công thức` → khối công thức */}
-                    {r.detail.split(/`([^`]+)`/).map((part, k) =>
-                      k % 2 ? (
-                        <code key={k} className="mx-0.5 rounded-md [overflow-wrap:anywhere] bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[13px] font-semibold text-slate-900">
-                          {part}
-                        </code>
-                      ) : (
-                        <React.Fragment key={k}>{part}</React.Fragment>
-                      )
-                    )}
-                  </p>
+                  <RuleDetail text={r.detail} />
                   {/* Chỉ hiện khối Ví dụ khi quy tắc có ví dụ (tránh khối "Ví dụ:" trống) */}
                   {r.example?.trim() && (
                     <div className="mt-3 rounded-xl bg-amber-100 border-2 border-slate-900 p-3 text-sm text-slate-900 flex items-start gap-2 shadow-hard-sm">
@@ -133,6 +122,83 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
           </Card>
         </aside>
       </div>
+    </div>
+  );
+};
+
+/** `công thức` → khối công thức · **đậm** */
+const inline = (t: string) =>
+  t.split(/(`[^`]+`|\*\*[^*]+\*\*)/).map((part, k) =>
+    part.startsWith('`') && part.endsWith('`') ? (
+      <code key={k} className="mx-0.5 rounded-md [overflow-wrap:anywhere] bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[13px] font-semibold text-slate-900">
+        {part.slice(1, -1)}
+      </code>
+    ) : part.startsWith('**') && part.endsWith('**') ? (
+      <b key={k} className="font-bold text-slate-900">
+        {part.slice(2, -2)}
+      </b>
+    ) : (
+      <React.Fragment key={k}>{part}</React.Fragment>
+    )
+  );
+
+/** Nội dung quy tắc: đoạn văn, danh sách "- …" và bảng markdown "| a | b |" */
+const RuleDetail: React.FC<{ text: string }> = ({ text }) => {
+  const lines = text.split('\n');
+  const blocks: ({ t: 'p'; v: string } | { t: 'ul'; v: string[] } | { t: 'table'; v: string[][] })[] = [];
+  for (const raw of lines) {
+    const l = raw.trim();
+    if (!l) continue;
+    const last = blocks[blocks.length - 1];
+    if (l.startsWith('|')) {
+      if (/^\|[\s:|-]+\|$/.test(l)) continue; // dòng kẻ |---|
+      const cells = l.replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+      if (last?.t === 'table') last.v.push(cells);
+      else blocks.push({ t: 'table', v: [cells] });
+    } else if (/^[-•]\s+/.test(l)) {
+      const item = l.replace(/^[-•]\s+/, '');
+      if (last?.t === 'ul') last.v.push(item);
+      else blocks.push({ t: 'ul', v: [item] });
+    } else blocks.push({ t: 'p', v: l });
+  }
+  return (
+    <div className="mt-1 space-y-2 text-sm leading-relaxed text-slate-700">
+      {blocks.map((b, i) =>
+        b.t === 'p' ? (
+          <p key={i}>{inline(b.v)}</p>
+        ) : b.t === 'ul' ? (
+          <ul key={i} className="list-disc space-y-1 pl-5">
+            {b.v.map((x, k) => (
+              <li key={k}>{inline(x)}</li>
+            ))}
+          </ul>
+        ) : (
+          <div key={i} className="overflow-x-auto rounded-xl border-2 border-slate-900">
+            <table className="w-full min-w-[520px] border-collapse text-left text-[13px]">
+              <thead>
+                <tr className="bg-slate-900 text-white">
+                  {b.v[0].map((c, k) => (
+                    <th key={k} className="px-3 py-2 font-bold">
+                      {c}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {b.v.slice(1).map((row, r) => (
+                  <tr key={r} className={cn('align-top', r % 2 ? 'bg-slate-500/[0.04]' : 'bg-white')}>
+                    {row.map((c, k) => (
+                      <td key={k} className={cn('border-t border-slate-200 px-3 py-2', k === 0 && 'font-semibold text-slate-900')}>
+                        {inline(c)}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )
+      )}
     </div>
   );
 };

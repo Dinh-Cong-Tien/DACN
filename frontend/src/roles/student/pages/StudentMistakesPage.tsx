@@ -11,14 +11,8 @@ import { errorMessage } from '@/shared/api/client';
 import type { Mistake, MistakeCause } from '@/shared/types';
 import { cn, formatDate, timeAgo } from '@/shared/utils';
 import { toast } from '@/shared/stores/uiStore';
+import { ExplanationText } from '@/engines/exam/ExplanationText';
 import '@/engines/exam/QuestionRenderer.css';
-
-/** Lời giải dạng "Bước 1: … Bước 2: … Mẹo: …" viết liền một đoạn → tách mỗi bước một dòng */
-const explanationSteps = (text: string) =>
-  text
-    .split(/\s*(?=Bước \d+\s*:|Mẹo\s*:|Lưu ý\s*:)/)
-    .map((t) => t.trim())
-    .filter(Boolean);
 
 export const StudentMistakesPage: React.FC = () => {
   useDocumentTitle('Sổ tay lỗi sai');
@@ -248,23 +242,7 @@ export const StudentMistakesPage: React.FC = () => {
                             <Lightbulb className="h-4 w-4 text-slate-500" /> Lời giải
                           </p>
                           {m.question.explanation ? (
-                            <div className="space-y-1">
-                              {explanationSteps(m.question.explanation).map((line, i) => {
-                                const head = line.match(/^(Bước \d+|Mẹo|Lưu ý)\s*:/);
-                                return (
-                                  <p key={i}>
-                                    {head ? (
-                                      <>
-                                        <b className="font-semibold text-slate-900">{head[0]}</b>
-                                        {line.slice(head[0].length)}
-                                      </>
-                                    ) : (
-                                      line
-                                    )}
-                                  </p>
-                                );
-                              })}
-                            </div>
+                            <ExplanationText text={m.question.explanation} className="text-sm" />
                           ) : m.question.evidence ? (
                             <EvidenceNote evidence={m.question.evidence} />
                           ) : (

@@ -39,6 +39,8 @@ export interface TodayTask {
   to: string;
   done: boolean;
   optional?: boolean;
+  /** bước lộ trình chưa mở (phải xong bước trước) — hiện để biết trước, không bấm vào làm được */
+  locked?: boolean;
   /** kỹ năng nhiệm vụ đóng góp (chia phút theo kỹ năng) */
   skill?: SkillKey;
 }
@@ -309,9 +311,12 @@ export async function buildToday(userId: string) {
   };
   let pathMin = tasks.filter((t) => !t.done && !t.optional).reduce((a, t) => a + t.minutes, 0);
   let step = 0;
+  // chỉ hiện các bước của CHẶNG ĐANG HỌC (giống trang lộ trình: xong chặng 1 mới mở chặng 2)
+  const curPhase = pItems.find((i) => i.status !== 'COMPLETED')?.phase;
   for (const it of pItems) {
     const done = it.status === 'COMPLETED';
     if (!done) {
+      if (it.phase !== curPhase) break;
       // lấp đủ phút hôm nay (đã bù/giảm theo kế hoạch về đích) — tối đa 6 bước để danh sách gọn
       if (step >= 6 || (step > 0 && pathMin + it.durationMin > minutesGoal * 1.2)) break;
       step++;
@@ -325,8 +330,9 @@ export async function buildToday(userId: string) {
       id: `path-${it.id}`,
       kind: 'PATH',
       title: it.title,
-      detail: done ? `Đã xong hôm nay · lộ trình chặng ${it.phase}` : `Lộ trình · chặng ${it.phase} · ${step === 1 ? 'bước tiếp theo' : 'làm sau bước trên'}`,
-      reason: step <= 1 ? `Bước kế tiếp trong lộ trình của bạn${why}. Lộ trình mở khoá tuần tự — xong bước này mới tính bước sau.` : `Làm sau bước trước trong lộ trình${why}.`,
+      detail: done ? `Đã xong hôm nay · lộ trình chặng ${it.phase}` : `Lộ trình · chặng ${it.phase} · ${step === 1 ? 'bước tiếp theo' : 'mở khi xong bước trên'}`,
+      reason: step <= 1 ? `Bước kế tiếp trong lộ trình của bạn${why}. Lộ trình mở khoá tuần tự — xong bước này mới tính bước sau.` : `Bước này đang khoá: lộ trình chỉ tính bước sau khi bạn xong bước trước${why}.`,
+      locked: !done && step > 1,
       minutes: it.durationMin,
       to: linkOf(it),
       done,

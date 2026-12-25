@@ -21,7 +21,9 @@ export const env = {
   FACEBOOK_APP_ID: process.env.FACEBOOK_APP_ID ?? '',
   FACEBOOK_APP_SECRET: process.env.FACEBOOK_APP_SECRET ?? '',
   // Chấm sơ bộ Viết / Nói bằng Gemini — để trống key thì tính năng tự ẩn
-  GEMINI_API_KEY: process.env.GEMINI_API_KEY ?? '',
+  GEMINI_API_KEY: process.env.GEMINI_API_KEY || (process.env.GEMINI_API_KEYS ?? '').split(',')[0]?.trim() || '',
+  /** nhiều key (phân cách dấu phẩy) — hết hạn mức key này thì tự chuyển key kế tiếp */
+  GEMINI_API_KEYS: [...new Set([process.env.GEMINI_API_KEY ?? '', ...(process.env.GEMINI_API_KEYS ?? '').split(',')].map((k) => k.trim()).filter(Boolean))],
   // gemini-2.5-* đã khoá với key tạo mới (404) → mặc định dòng 3.5
   GEMINI_MODEL: process.env.GEMINI_MODEL || 'gemini-3.5-flash',
   /** số lần chấm AI tối đa mỗi học viên mỗi ngày (kiểm soát chi phí) */

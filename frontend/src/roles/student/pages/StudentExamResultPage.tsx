@@ -14,6 +14,7 @@ import { useAttempt, useAttempts } from '@/shared/api/learner';
 import { api, errorMessage } from '@/shared/api/client';
 import { useAiStatus } from '@/shared/api/aiGrading';
 import { toast } from '@/shared/stores/uiStore';
+import { ExplanationText } from '@/engines/exam/ExplanationText';
 import { cn, examSetupQuery, formatDuration, getCorrectKey } from '@/shared/utils';
 
 /** Bài Viết / Nói trong đề: bài đã nộp, điểm + nhận xét của giáo viên (khi đã chấm), gợi ý làm bài */
@@ -64,7 +65,7 @@ const TaskResults: React.FC<{ tasks: IQuestion[]; answers: AttemptResult['answer
             {q.explanation && (
               <details className="group text-[13px] text-slate-600">
                 <summary className="cursor-pointer font-semibold text-indigo-700">Xem gợi ý làm bài</summary>
-                <p className="mt-2 whitespace-pre-line leading-relaxed">{q.explanation}</p>
+                <ExplanationText text={q.explanation} className="mt-2" />
               </details>
             )}
           </li>

@@ -6,7 +6,7 @@ import type { ExamType, LearningPathItem, PathItemType, Prisma, SkillType } from
 import { prisma } from '../../lib/prisma';
 import { handler, me, notFound, parse } from '../../core/http';
 import { ymd } from '../../core/dto';
-import { extendPath, refreshPathMeta, replanPath, splitWeeks, syncPathProgress } from './path-sync';
+import { extendPath, itemProgress, refreshPathMeta, replanPath, splitWeeks, syncPathProgress } from './path-sync';
 import { latestPlacement } from './placement';
 import { goalPlan, levelToScore, studyHoursNeeded } from './goal-plan';
 import { VSTEP_MIN } from './pace';
@@ -227,12 +227,68 @@ function linkOf(it: LearningPathItem): string {
 
 /** Lý do mục có mặt / được bỏ qua (bài đầu vào, điều chỉnh tuần) */
 function noteOf(it: LearningPathItem): string | undefined {
-  const c = (it.refConfig ?? {}) as { reason?: string; skippedReason?: string; pct?: number };
+  const c = (it.refConfig ?? {}) as { reason?: string; skippedReason?: string; pct?: number; autoDone?: string };
   if (c.skippedReason === 'MASTERED') return 'Bỏ qua — đã thành thạo';
+  if (c.autoDone === 'NO_MISTAKES') return 'Tự hoàn thành vì bạn chưa có câu sai nào để ôn (đã luyện ≥ 30 câu) — bấm Làm lại để ôn thẻ đến hạn';
   if (c.reason === 'WEAK') return 'Thêm vì tuần qua phần này còn yếu';
   if (c.reason === 'WEAK_GRAMMAR') return `Thêm vì chủ điểm này mới đúng ${c.pct ?? 0}% — làm thêm 10 câu trong trang ngữ pháp`;
   if (c.reason === 'NEXT_ROUND') return c.pct != null ? `Vòng luyện mới theo điểm yếu gần đây (đang đúng ${c.pct}%)` : 'Vòng luyện mới theo điểm yếu gần đây';
   return c.reason;
+}
+
+/** Học xong chặng được gì (hiện ở đầu mỗi chặng) */
+const REWARD: Record<number, string> = {
+  1: 'Mở khoá Chặng 2 — Chuyên sâu · hệ thống đo lại phần yếu từ bài bạn đã làm để xếp thứ tự luyện Chặng 2',
+  2: 'Mở khoá Chặng 3 — Thực chiến · được làm đề thi thử có chấm điểm quy đổi và phân tích lỗi',
+  3: 'Hoàn thành lộ trình · hệ thống tự thêm vòng luyện mới theo điểm yếu gần nhất để bạn không bị hết bài',
+};
+
+/** Tên mục luyện: Part đã có mục luyện ở trước (vd chặng 1 rồi chặng 2) → ghi rõ "lần 2" để không tưởng là trùng */
+function titlesOf(items: LearningPathItem[]) {
+  const seen = new Map<string, number>();
+  return new Map(
+    items.map((i) => {
+      const part = i.itemType === 'PRACTICE' ? ((i.refConfig ?? {}) as { parts?: string[] }).parts?.[0] : undefined;
+      if (!part || /^Vòng \d|^Củng cố/.test(i.title)) return [i.id, i.title];
+      const n = (seen.get(part) ?? 0) + 1;
+      seen.set(part, n);
+      return [i.id, n > 1 ? i.title.replace(/^Luyện /, `Luyện lần ${n}: `) : i.title];
+    })
+  );
+}
+
+/** Thống kê học từ khi bắt đầu lộ trình: ngày thứ mấy / tổng ngày, số từ, số câu, bài học, đề thi, phút học */
+async function pathStats(userId: string, examType: ExamType, start: Date, targetDate: Date | null) {
+  const day0 = new Date(`${vnDateStr(start)}T00:00:00.000Z`);
+  const today = new Date(`${vnDateStr()}T00:00:00.000Z`);
+  const dayIdx = Math.floor((today.getTime() - day0.getTime()) / 86400_000) + 1;
+  const totalDays = targetDate ? Math.max(dayIdx, Math.floor((targetDate.getTime() - day0.getTime()) / 86400_000) + 1) : null;
+  const [act, words, mastered, totalWords, mocks, acc] = await Promise.all([
+    prisma.dailyActivity.aggregate({ where: { userId, activityDate: { gte: day0 } }, _sum: { minutes: true, questionsAnswered: true, lessonsCompleted: true, cardsReviewed: true }, _count: { _all: true } }),
+    prisma.srsCard.count({ where: { userId, wordId: { not: null }, status: { not: 'NEW' } } }),
+    prisma.srsCard.count({ where: { userId, wordId: { not: null }, OR: [{ status: 'MASTERED' }, { intervalDays: { gte: 21 } }] } }),
+    prisma.word.count({ where: { topic: { deletedAt: null, OR: [{ examType }, { examType: null }] } } }),
+    prisma.examAttempt.count({ where: { userId, testId: { not: null }, submittedAt: { gte: start } } }),
+    prisma.$queryRaw<{ n: number; c: number }[]>`
+      SELECT count(*)::int AS n, count(*) FILTER (WHERE a.is_correct)::int AS c
+      FROM attempt_answers a JOIN exam_attempts e ON e.id = a.attempt_id
+      WHERE e.user_id = ${userId}::uuid AND a.is_correct IS NOT NULL AND a.answered_at >= ${start}`,
+  ]);
+  const activeDays = await prisma.dailyActivity.count({ where: { userId, activityDate: { gte: day0 }, minutes: { gt: 0 } } });
+  return {
+    day: dayIdx,
+    totalDays,
+    activeDays,
+    minutes: act._sum.minutes ?? 0,
+    questions: act._sum.questionsAnswered ?? 0,
+    correctPct: acc[0]?.n ? Math.round((acc[0].c / acc[0].n) * 100) : null,
+    lessons: act._sum.lessonsCompleted ?? 0,
+    cardsReviewed: act._sum.cardsReviewed ?? 0,
+    wordsLearned: words,
+    wordsMastered: mastered,
+    wordsTotal: totalWords,
+    mockTests: mocks,
+  };
 }
 
 const SKILL_LABEL: Record<string, string> = { LISTENING: 'Listening', READING: 'Reading', WRITING: 'Writing', SPEAKING: 'Speaking', VOCABULARY: 'Vocabulary', GRAMMAR: 'Grammar' };
@@ -253,6 +309,13 @@ async function pathOf(userId: string) {
   );
   const items = path.learningPathItemPaths.filter((i) => i.itemType !== 'LESSON' || mine.has((i.refConfig as { courseSlug?: string } | null)?.courseSlug ?? ''));
   const firstOpen = items.find((i) => i.status !== 'COMPLETED');
+  // mốc tính tiến độ của mục đang học = lúc xong mục liền trước (giống syncPathProgress)
+  const since = items.filter((i) => i.status === 'COMPLETED' && i.completedAt).reduce((a, i) => (i.completedAt! > a ? i.completedAt! : a), path.createdAt);
+  const [curProgress, stats] = await Promise.all([
+    firstOpen ? itemProgress(userId, firstOpen, since, path.createdAt).catch(() => null) : null,
+    pathStats(userId, path.examType, path.createdAt, path.goal?.targetDate ?? null),
+  ]);
+  const titles = titlesOf(items);
   const ms = (path.milestones as { phase: number; title: string; subtitle: string; description: string; weeksLabel: string }[]).map((raw) => {
     const m = weeks ? { ...raw, ...weeks[raw.phase - 1] } : raw;
     const its = items.filter((i) => i.phase === m.phase);
@@ -265,16 +328,19 @@ async function pathOf(userId: string) {
       subtitle: m.subtitle,
       description: m.description,
       weeks: m.weeksLabel,
+      reward: REWARD[m.phase],
       status,
       progress: its.length ? Math.round((done / its.length) * 100) : 0,
       items: its.map((i) => ({
         id: i.id,
-        title: i.title,
+        title: titles.get(i.id) ?? i.title,
         type: (i.itemType === 'GRAMMAR' ? 'LESSON' : i.itemType) as 'LESSON' | 'PRACTICE' | 'MOCK_TEST' | 'REVIEW' | 'VOCAB',
         durationMin: i.durationMin,
         status: i.status === 'COMPLETED' ? 'DONE' : i.id === firstOpen?.id ? 'CURRENT' : 'LOCKED',
         link: linkOf(i),
         note: noteOf(i),
+        progress: i.id === firstOpen?.id ? curProgress ?? undefined : undefined,
+        completedAt: i.completedAt?.toISOString(),
         skill: i.skill ? SKILL_LABEL[i.skill] : i.itemType === 'REVIEW' ? 'Review' : i.itemType === 'MOCK_TEST' ? 'Full' : undefined,
       })),
     };
@@ -287,7 +353,9 @@ async function pathOf(userId: string) {
     version: path.version,
     generatedBy: path.generatedBy,
     replan: path.replanNotes ? { at: path.replannedAt?.toISOString() ?? null, notes: path.replanNotes as string[] } : null,
-    progress: total ? Math.round((done / total) * 100) : 0, milestones: ms };
+    progress: total ? Math.round((done / total) * 100) : 0,
+    stats,
+    milestones: ms };
 }
 
 pathRouter.get(

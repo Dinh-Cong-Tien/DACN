@@ -4,7 +4,7 @@
  */
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, BookOpen, Gauge, LineChart, Flag, Layers, CalendarClock, Check, ChevronDown, Coffee, FileText, Flame, Info, ListChecks, Map as MapIcon, RotateCcw, Shield, Target, TrendingDown, TrendingUp } from 'lucide-react';
+import { ArrowRight, BookOpen, Gauge, LineChart, Flag, Layers, CalendarClock, Check, ChevronDown, Coffee, FileText, Flame, Info, ListChecks, Lock, Map as MapIcon, RotateCcw, Shield, Target, TrendingDown, TrendingUp } from 'lucide-react';
 import type { GoalPlanDto, GoalPlanStatus, SkillShareDto, PaceStatus, TodayDto, TodayPace, TodayTask, TodayTaskKind } from '@/shared/api/learner';
 import { Sparkline } from '@/shared/components/ui';
 import { cn } from '@/shared/utils';
@@ -170,19 +170,21 @@ const GoalTrack: React.FC<{ p: GoalPlanDto; reason: string | null }> = ({ p, rea
             : `${cp.final ? 'Tổng duyệt' : 'Kiểm tra'} tiếp theo: ${dmy(cp.next)} (mốc ${cp.index}/${cp.total}, mỗi ~${cp.intervalDays} ngày).`}
         </p>
       )}
-      {p.trajectory?.length > 1 && (
-        <>
-          <button type="button" onClick={() => setChart((v) => !v)} aria-expanded={chart} className="mt-1.5 inline-flex items-center gap-1 text-[12px] font-semibold text-indigo-600 hover:text-indigo-800">
-            <LineChart className="h-3.5 w-3.5" /> {chart ? 'Ẩn' : 'Xem'} biểu đồ kế hoạch – thực tế
-          </button>
-          {chart && <TrajectoryChart p={p} />}
-        </>
+      {(p.trajectory?.length > 1 || p.status === 'AT_RISK') && (
+        <div className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-1.5 border-t border-slate-100 pt-2">
+          {p.trajectory?.length > 1 && (
+            <button type="button" onClick={() => setChart((v) => !v)} aria-expanded={chart} className="inline-flex items-center gap-1 text-[12px] font-semibold text-indigo-600 hover:text-indigo-800">
+              <LineChart className="h-3.5 w-3.5" /> {chart ? 'Ẩn' : 'Xem'} biểu đồ kế hoạch – thực tế
+            </button>
+          )}
+          {p.status === 'AT_RISK' && (
+            <Link to="/onboarding/target" className="inline-flex items-center gap-1 text-[12px] font-semibold text-indigo-600 hover:text-indigo-800">
+              Điều chỉnh ngày thi / mục tiêu <ArrowRight className="h-3 w-3" />
+            </Link>
+          )}
+        </div>
       )}
-      {p.status === 'AT_RISK' && (
-        <Link to="/onboarding/target" className="mt-1 inline-flex items-center gap-1 text-[12px] font-semibold text-indigo-600 hover:text-indigo-800">
-          Điều chỉnh ngày thi / mục tiêu <ArrowRight className="h-3 w-3" />
-        </Link>
-      )}
+      {chart && p.trajectory?.length > 1 && <TrajectoryChart p={p} />}
     </div>
   );
 };
@@ -191,14 +193,18 @@ const TaskRow: React.FC<{ t: TodayTask }> = ({ t }) => {
   const [why, setWhy] = useState(false);
   const Icon = KIND_ICON[t.kind];
   return (
-    <li className={cn('rounded-xl border p-3 transition-colors', t.done ? 'border-emerald-500/30 bg-emerald-500/5' : 'border-slate-200 hover:border-slate-400')}>
+    <li className={cn('rounded-xl border p-3 transition-colors', t.done ? 'border-emerald-500/30 bg-emerald-500/5' : t.locked ? 'border-dashed border-slate-200 bg-slate-500/[0.03]' : 'border-slate-200 hover:border-slate-400')}>
       <div className="flex items-start gap-3">
-        <span className={cn('flex h-8 w-8 shrink-0 items-center justify-center rounded-lg', t.done ? 'bg-emerald-500 text-white' : 'bg-indigo-500/10 text-indigo-600')}>{t.done ? <Check className="h-4 w-4" /> : <Icon className="h-4 w-4" />}</span>
+        <span className={cn('flex h-8 w-8 shrink-0 items-center justify-center rounded-lg', t.done ? 'bg-emerald-500 text-white' : t.locked ? 'bg-slate-500/10 text-slate-400' : 'bg-indigo-500/10 text-indigo-600')}>{t.done ? <Check className="h-4 w-4" /> : t.locked ? <Lock className="h-4 w-4" /> : <Icon className="h-4 w-4" />}</span>
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
-            <Link to={t.to} className={cn('text-sm font-semibold hover:text-indigo-700', t.done ? 'text-slate-500 line-through decoration-slate-400' : 'text-slate-900')}>
-              {t.title}
-            </Link>
+            {t.locked ? (
+              <span className="text-sm font-semibold text-slate-400">{t.title}</span>
+            ) : (
+              <Link to={t.to} className={cn('text-sm font-semibold hover:text-indigo-700', t.done ? 'text-slate-500 line-through decoration-slate-400' : 'text-slate-900')}>
+                {t.title}
+              </Link>
+            )}
             {t.optional && <span className="rounded-full bg-slate-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-slate-600">tuỳ chọn</span>}
           </div>
           <p className="text-[12px] leading-snug text-slate-500">
@@ -209,7 +215,7 @@ const TaskRow: React.FC<{ t: TodayTask }> = ({ t }) => {
           </p>
           {why && <p className="mt-1.5 rounded-lg bg-slate-500/5 px-2.5 py-1.5 text-[12px] leading-snug text-slate-600">{t.reason}</p>}
         </div>
-        {!t.done && (
+        {!t.done && !t.locked && (
           <Link to={t.to} aria-label={`Bắt đầu: ${t.title}`} className="mt-1 shrink-0 text-slate-400 hover:text-slate-900">
             <ArrowRight className="h-4 w-4" />
           </Link>

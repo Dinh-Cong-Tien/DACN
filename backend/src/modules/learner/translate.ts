@@ -6,7 +6,8 @@
 import { Router } from 'express';
 import { z } from 'zod';
 import { prisma } from '../../lib/prisma';
-import { handler, me, parse } from '../../core/http';
+import { handler, HttpError, me, parse } from '../../core/http';
+import { geminiEnabled, geminiJson, GeminiError } from '../../lib/gemini';
 import { limits, rateLimit } from '../../middleware/rate-limit';
 import { useDictionary } from '../../core/entitlements';
 
@@ -97,5 +98,61 @@ translateRouter.get(
     const mt = await machine(text);
     const r: Result = { text, meaningVi: mt, source: mt ? 'machine' : 'none' };
     return mt ? remember(key, r) : r;
+  })
+);
+
+// ---------------- Phân tích câu (script nghe / đoạn đọc khi xem lại bài) ----------------
+export interface SentenceAnalysis {
+  text: string;
+  translation: string;
+  tense: string;
+  chunks: { text: string; role: string }[];
+  notes: string[];
+}
+const analysisCache = new Map<string, SentenceAnalysis>();
+
+/** POST /learner/analyze-sentence { text } — cấu trúc câu (chủ ngữ / động từ / tân ngữ / mệnh đề…), thì, điểm ngữ pháp, bản dịch. Cache theo câu. */
+translateRouter.post(
+  '/analyze-sentence',
+  rateLimit('analyze', limits.translate, { key: (req) => me(req).id, message: 'Bạn phân tích câu quá nhanh, thử lại sau ít giây.' }),
+  handler(async (req) => {
+    const { text: raw } = parse(z.object({ text: z.string().trim().min(3).max(400) }), req.body);
+    const text = raw.replace(/[’]/g, "'").replace(/\s+/g, ' ').trim();
+    const key = text.toLowerCase();
+    const hit = analysisCache.get(key);
+    if (hit) return hit;
+    if (!geminiEnabled()) throw new HttpError(503, 'AI_DISABLED', 'Chức năng phân tích câu chưa được bật trên máy chủ');
+    try {
+      const ask = (model?: string) => geminiJson<Omit<SentenceAnalysis, 'text'>>({
+        model,
+        system:
+          'Bạn là giáo viên tiếng Anh luyện thi TOEIC cho người Việt. Phân tích ngữ pháp MỘT câu tiếng Anh thật chính xác, ngắn gọn, viết tiếng Việt. ' +
+          'chunks: chia câu thành các cụm liên tiếp theo đúng thứ tự trong câu, ghép lại phải ra đúng câu gốc; role là vai trò ngữ pháp bằng tiếng Việt ' +
+          '(vd: Chủ ngữ, Động từ chính, Trợ động từ, Tân ngữ, Bổ ngữ, Trạng ngữ thời gian, Trạng ngữ nơi chốn, Mệnh đề quan hệ, Mệnh đề trạng ngữ, Liên từ, Cụm giới từ, Lời chào/Thán từ). ' +
+          'tense: thì của động từ chính (vd "Hiện tại hoàn thành"). notes: tối đa 3 điểm ngữ pháp / cụm từ đáng nhớ trong câu, mỗi ý 1 câu. translation: bản dịch tự nhiên.',
+        prompt: text,
+        temperature: 0.1,
+        timeoutMs: 25_000,
+        schema: {
+          type: 'OBJECT',
+          properties: {
+            translation: { type: 'STRING' },
+            tense: { type: 'STRING' },
+            chunks: { type: 'ARRAY', items: { type: 'OBJECT', properties: { text: { type: 'STRING' }, role: { type: 'STRING' } }, required: ['text', 'role'] } },
+            notes: { type: 'ARRAY', items: { type: 'STRING' } },
+          },
+          required: ['translation', 'tense', 'chunks', 'notes'],
+        },
+      });
+      // model nhẹ (nhanh, hạn mức lớn) trước; lỗi thì dùng model mặc định
+      const { data } = await ask('gemini-3.1-flash-lite').catch(() => ask());
+      const r: SentenceAnalysis = { text, translation: data.translation ?? '', tense: data.tense ?? '', chunks: (data.chunks ?? []).slice(0, 20), notes: (data.notes ?? []).slice(0, 3) };
+      if (analysisCache.size > 3000) analysisCache.delete(analysisCache.keys().next().value as string);
+      analysisCache.set(key, r);
+      return r;
+    } catch (e) {
+      if (e instanceof GeminiError) throw new HttpError(e.code === 'QUOTA' ? 429 : 502, `AI_${e.code}`, e.code === 'QUOTA' ? 'AI đang hết lượt phân tích, thử lại sau' : 'Chưa phân tích được câu này, thử lại sau');
+      throw e;
+    }
   })
 );

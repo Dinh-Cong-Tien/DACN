@@ -339,6 +339,9 @@ export interface PathItem {
   skill?: string;
   /** lý do: theo bài đầu vào / bỏ qua vì đã thành thạo / thêm vì còn yếu */
   note?: string;
+  /** mục đang học: đã làm bao nhiêu / cần bao nhiêu để hoàn thành */
+  progress?: { done: number; need: number; unit: string };
+  completedAt?: string;
 }
 
 export interface Milestone {
@@ -350,6 +353,8 @@ export interface Milestone {
   status: PathStatus;
   progress: number;
   weeks: string;
+  /** học xong chặng được gì */
+  reward?: string;
   items: PathItem[];
 }
 

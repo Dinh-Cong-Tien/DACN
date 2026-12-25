@@ -10,6 +10,8 @@ import { toast } from '@/shared/stores/uiStore';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { api, errorMessage } from '@/shared/api/client';
 import { EvidenceNote } from './EvidenceNote';
+import { ExplanationText } from './ExplanationText';
+import { ScriptLineText, ScriptToolbar } from './ScriptTools';
 import './QuestionRenderer.css';
 
 /** Nhãn chủ điểm dạng chữ; bỏ id kỹ thuật (UUID của skill_tags) trả về từ API */
@@ -102,7 +104,9 @@ const WordLookup: React.FC<{ word: string; sentence: string; x: number; y: numbe
         const hit = hits.find((h) => h.word.toLowerCase() === w);
         if (hit) return hit;
       }
-      return null;
+      // không có trong từ điển (thường là từ chức năng: how, which…) → dịch máy
+      const mt = await api.get<{ meaningVi: string | null; ipa?: string | null; pos?: string | null }>('/learner/translate', { q: word }).catch(() => null);
+      return mt?.meaningVi ? { word, ipa: mt.ipa ?? undefined, pos: mt.pos ?? undefined, meaningVi: mt.meaningVi } : null;
     })().then((hit) => alive && setEntry(hit));
     return () => {
       alive = false;
@@ -279,6 +283,7 @@ const overlap = (a: string, b: string) => {
  */
 const ScriptPanel: React.FC<{ question: IQuestion; correctKey: string; index?: number; open?: boolean }> = ({ question, correctKey, index, open: openProp = false }) => {
   const [open, setOpen] = useState(openProp);
+  const [pop, setPop] = useState<{ word: string; sentence: string; x: number; y: number } | null>(null);
   React.useEffect(() => setOpen(openProp), [openProp]);
   const script = question.script;
   if (!script?.lines.length) return null;
@@ -304,8 +309,7 @@ const ScriptPanel: React.FC<{ question: IQuestion; correctKey: string; index?: n
           <span className="w-6 shrink-0 pt-0.5 text-right text-xs tabular-nums text-slate-400">{i + 1}</span>
         )}
         <span className="min-w-0">
-          <span className="text-slate-800">{l.en}</span>
-          {l.vi && <span className="block text-[13px] text-slate-600">{l.vi}</span>}
+          <ScriptLineText en={l.en} vi={l.vi} onWord={(word, sentence, r) => setPop({ word, sentence, x: r.left, y: r.bottom })} />
           {evidence && <span className="qr-ink mt-0.5 block text-[11px] font-semibold">Căn cứ trong lời giải</span>}
           {current && <span className="qr-ink mt-0.5 block text-[11px] font-semibold">Câu bạn đang xem</span>}
         </span>
@@ -325,6 +329,9 @@ const ScriptPanel: React.FC<{ question: IQuestion; correctKey: string; index?: n
       </div>
       {open && (
         <div className="border-t border-slate-100 px-3 py-3">
+          <div className="mb-2">
+            <ScriptToolbar />
+          </div>
           <ol className="space-y-1">{talk.map((l, i) => row(l, i))}</ol>
           {asks.length > 0 && (
             <>
@@ -334,6 +341,7 @@ const ScriptPanel: React.FC<{ question: IQuestion; correctKey: string; index?: n
           )}
         </div>
       )}
+      {pop && createPortal(<WordLookup key={pop.word + pop.x} {...pop} onClose={() => setPop(null)} />, document.body)}
     </div>
   );
 };
@@ -473,7 +481,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
             )}
           </div>
           {question.explanation ? (
-            <p className="leading-relaxed text-slate-800 whitespace-pre-line">{question.explanation}</p>
+            <ExplanationText text={question.explanation} />
           ) : question.evidence ? (
             <EvidenceNote evidence={question.evidence} correctKey={correctKey} />
           ) : (

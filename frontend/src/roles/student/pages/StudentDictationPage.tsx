@@ -85,6 +85,10 @@ export const StudentDictationPage: React.FC = () => {
   const [input, setInput] = useState('');
   const [checked, setChecked] = useState(false);
   const [showVi, setShowVi] = useState(false);
+  /** lần kiểm tra chưa đúng hết: chỉ báo từ gõ sai + số từ thiếu, CHƯA lộ đáp án (bấm "Giải" mới hiện) */
+  const [attempt, setAttempt] = useState<null | { wrong: boolean[]; missing: number; tries: number }>(null);
+  /** độ chính xác lần kiểm tra đầu của câu — tính vào kết quả (sửa lại sau đó không cộng điểm) */
+  const firstAcc = useRef<number | null>(null);
   const [results, setResults] = useState<number[]>([]);
   const [plays, setPlays] = useState(0);
   const [rate, setRate] = useState(1);
@@ -143,6 +147,8 @@ export const StudentDictationPage: React.FC = () => {
     setFinished(false);
     setInput('');
     setChecked(false);
+    setAttempt(null);
+    firstAcc.current = null;
     typedAll.current = [];
     started.current = Date.now();
   }, [passageId]);
@@ -223,8 +229,21 @@ export const StudentDictationPage: React.FC = () => {
   // dừng đọc khi đổi câu / rời trang
   useEffect(() => stop, [index, passageId]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  /** Kiểm tra: đúng hết → xong câu; còn sai → chỉ đánh dấu từ sai trong bài của bạn, giữ ô nhập để sửa */
   const check = () => {
     if (!input.trim()) return toast.warning('Hãy nhập câu bạn nghe được');
+    if (firstAcc.current === null) firstAcc.current = accuracy;
+    if (accuracy < 100) {
+      const ok = matchWords(typed, target);
+      setAttempt((a) => ({ wrong: ok.map((x) => !x), missing: target.length - diff.filter((d) => d.ok).length - ok.filter((x) => !x).length, tries: (a?.tries ?? 0) + 1 }));
+      return;
+    }
+    reveal();
+  };
+  /** Giải: hiện đáp án + so khớp từng từ */
+  const reveal = () => {
+    if (firstAcc.current === null) firstAcc.current = accuracy;
+    setAttempt(null);
     setChecked(true);
     setMisses((m) => {
       const n = { ...m };
@@ -235,7 +254,9 @@ export const StudentDictationPage: React.FC = () => {
   };
 
   const next = () => {
-    const r = [...results, accuracy];
+    const r = [...results, firstAcc.current ?? accuracy];
+    firstAcc.current = null;
+    setAttempt(null);
     setResults(r);
     typedAll.current.push(input.trim());
     setInput('');
@@ -263,6 +284,8 @@ export const StudentDictationPage: React.FC = () => {
     setIndex(0);
     setInput('');
     setChecked(false);
+    setAttempt(null);
+    firstAcc.current = null;
     setResults([]);
     setFinished(false);
     setPlays(0);
@@ -504,13 +527,29 @@ export const StudentDictationPage: React.FC = () => {
           )}
 
           <div className="mt-4">
-            <Textarea label="Bạn nghe được gì?" placeholder="Gõ lại câu vừa nghe…" hint="Ctrl + Enter để kiểm tra" value={input} onChange={(e) => setInput(e.target.value)}
+            <Textarea label="Bạn nghe được gì?" placeholder="Gõ lại câu vừa nghe…" hint="Ctrl + Enter để kiểm tra" value={input} onChange={(e) => { setInput(e.target.value); setAttempt(null); }}
               onKeyDown={(e) => {
                 if (!e.ctrlKey && !e.metaKey) return;
                 if (e.key === ' ') { e.preventDefault(); speak(); }
                 else if (e.key === 'Enter' && !checked) { e.preventDefault(); check(); }
               }} disabled={checked} className={cn(checked && (accuracy === 100 ? 'border-emerald-500' : 'border-amber-400'))} />
           </div>
+
+          {attempt && !checked && (
+            <div className="mt-4 space-y-2 rounded-xl border border-rose-300/70 bg-rose-500/[0.06] p-4 animate-fade-up">
+              <p className="text-sm font-bold text-rose-700">
+                Chưa đúng{attempt.tries > 1 ? ` (lần ${attempt.tries})` : ''} — {[attempt.wrong.filter(Boolean).length && `${attempt.wrong.filter(Boolean).length} từ gõ sai`, attempt.missing > 0 && `còn thiếu ${attempt.missing} từ`].filter(Boolean).join(', ') || 'thứ tự từ chưa khớp'}
+              </p>
+              <div className="flex flex-wrap gap-1 text-base leading-relaxed">
+                {input.trim().split(/\s+/).filter((w) => normalize(w).length).map((w, i) => (
+                  <span key={i} className={cn('rounded px-1 font-medium', attempt.wrong[i] ? 'bg-rose-500/15 text-rose-600 line-through decoration-rose-400' : 'text-slate-800')}>
+                    {w}
+                  </span>
+                ))}
+              </div>
+              <p className="text-xs text-slate-500">Nghe lại rồi sửa trong ô trên và bấm Kiểm tra. Nản quá thì bấm <b>Giải</b> để xem đáp án.</p>
+            </div>
+          )}
 
           {checked && (
             <div className="mt-4 space-y-3 animate-fade-up">
@@ -552,16 +591,23 @@ export const StudentDictationPage: React.FC = () => {
           )}
 
           <div className="flex items-center justify-between mt-5 pt-4 border-t border-slate-200">
-            <Button variant="ghost" size="sm" leftIcon={<RotateCcw className="w-4 h-4" />} onClick={() => { setInput(''); setChecked(false); }}>
-              Nhập lại
-            </Button>
+            <div className="flex items-center gap-1">
+              <Button variant="ghost" size="sm" leftIcon={<RotateCcw className="w-4 h-4" />} onClick={() => { setInput(''); setChecked(false); setAttempt(null); }}>
+                Nhập lại
+              </Button>
+              {attempt && !checked && (
+                <Button variant="outline" size="sm" leftIcon={<Eye className="w-4 h-4" />} onClick={reveal}>
+                  Giải
+                </Button>
+              )}
+            </div>
             {checked ? (
               <Button variant={index + 1 < ITEMS.length ? 'primary' : 'success'} rightIcon={<ArrowRight className="w-4 h-4" />} onClick={next}>
                 {index + 1 < ITEMS.length ? 'Câu tiếp theo' : 'Xem tổng kết'}
               </Button>
             ) : (
               <Button leftIcon={<Check className="w-4 h-4" />} onClick={check}>
-                Kiểm tra
+                {attempt ? 'Kiểm tra lại' : 'Kiểm tra'}
               </Button>
             )}
           </div>

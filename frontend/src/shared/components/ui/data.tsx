@@ -20,9 +20,9 @@ export const Tabs: React.FC<{ items: TabItem[]; value: string; onChange: (k: str
         {items.map((it) => (
           <button
             key={it.key}
-            onClick={() => onChange(it.key)}
+            onClick={() => { window.getSelection()?.removeAllRanges(); onChange(it.key); }}
             className={cn(
-              'px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap transition-all duration-300 ease-spring flex items-center gap-1.5 [&>svg]:w-4 [&>svg]:h-4',
+              'select-none px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap transition-all duration-300 ease-spring flex items-center gap-1.5 [&>svg]:w-4 [&>svg]:h-4',
               value === it.key ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-900'
             )}
           >
@@ -39,9 +39,9 @@ export const Tabs: React.FC<{ items: TabItem[]; value: string; onChange: (k: str
       {items.map((it) => (
         <button
           key={it.key}
-          onClick={() => onChange(it.key)}
+          onClick={() => { window.getSelection()?.removeAllRanges(); onChange(it.key); }}
           className={cn(
-            'relative px-4 py-3 text-sm font-semibold whitespace-nowrap transition-colors flex items-center gap-2 [&>svg]:w-4 [&>svg]:h-4',
+            'select-none relative px-4 py-3 text-sm font-semibold whitespace-nowrap transition-colors flex items-center gap-2 [&>svg]:w-4 [&>svg]:h-4',
             value === it.key ? 'text-indigo-600' : 'text-slate-500 hover:text-slate-800'
           )}
         >
