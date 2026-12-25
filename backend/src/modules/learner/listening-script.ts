@@ -20,6 +20,7 @@ const ASK = /^Câu hỏi\s*:\s*/;
 /** Mỗi dòng một câu; nhận nhãn: "Man:" / "Question 32:" / "(A)" / "Câu hỏi:" */
 export function transcriptLines(t: string): ScriptLine[] {
   return t
+    .replace(/\b(Mr|Mrs|Ms|Dr|Prof)\.[ \t]*\n\s*/g, '$1. ') // dữ liệu nguồn hay xuống dòng sau danh xưng ("Ms.\nLarkin")
     .split(/\n+/)
     .map((l) => l.trim())
     .filter(Boolean)

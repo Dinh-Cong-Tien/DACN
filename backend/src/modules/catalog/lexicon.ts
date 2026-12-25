@@ -1,4 +1,5 @@
 import { Router } from 'express';
+import { GRAMMAR_ALIASES } from '@toeic-vstep/shared';
 import { z } from 'zod';
 import type { SrsCard } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
@@ -152,7 +153,9 @@ lexiconRouter.get(
   '/grammar/:slug',
   optionalAuth,
   handler(async (req) => {
-    const t = await prisma.grammarTopic.findFirst({ where: { deletedAt: null, status: 'PUBLISHED', ...(isUuid(String(req.params.slug)) ? { id: String(req.params.slug) } : { slug: String(req.params.slug) }) } });
+    const raw = String(req.params.slug);
+    const slug = GRAMMAR_ALIASES[raw] ?? raw; // bài seed cũ đã gộp → mở bài thay thế
+    const t = await prisma.grammarTopic.findFirst({ where: { deletedAt: null, status: 'PUBLISHED', ...(isUuid(slug) ? { id: slug } : { slug }) } });
     if (!t) throw notFound('Chủ điểm ngữ pháp');
     const { counts, mastery } = await grammarStats(t.tagId ? [t.tagId] : [], req.user?.id);
     return {

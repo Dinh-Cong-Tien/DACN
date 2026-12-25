@@ -5,6 +5,7 @@ import { z } from 'zod';
 import type { MistakeCause, Prisma, SrsCard, Word } from '@prisma/client';
 import { prisma } from '../../lib/prisma';
 import { badRequest, forbidden, handler, me, notFound, parse } from '../../core/http';
+import { GRAMMAR_ALIASES } from '@toeic-vstep/shared';
 import { PART_NAME, partToFe, srsDueWhere, MISTAKE_RETRY_TO_RESOLVE, recordMistakeRetry, correctKeyOf, feToParts, fsrsSchedule, recordActivity, reviewStatusOf, vnDate, VN_OFFSET, selectedKeyOf, toIQuestion } from './learner.shared';
 import { evaluateAchievements } from './progress';
 import { dueCourseCards } from './course-cards';
@@ -103,7 +104,8 @@ studyRouter.post(
   handler(async (req) => {
     const userId = me(req).id;
     const { count } = parse(z.object({ count: z.number().int().min(3).max(20).default(10) }), req.body ?? {});
-    const topic = await prisma.grammarTopic.findFirst({ where: { slug: String(req.params.slug), deletedAt: null }, select: { tagId: true, title: true } });
+    const slug = GRAMMAR_ALIASES[String(req.params.slug)] ?? String(req.params.slug);
+    const topic = await prisma.grammarTopic.findFirst({ where: { slug, deletedAt: null }, select: { tagId: true, title: true } });
     if (!topic) throw notFound('Chủ điểm ngữ pháp');
     if (!topic.tagId) throw badRequest('Chủ điểm này chưa có câu luyện', 'NO_QUESTIONS');
     const pool = await prisma.$queryRaw<{ id: string; recent: boolean }[]>`

@@ -138,8 +138,7 @@ async function topicStats(userId: string) {
   });
   const vocab = await prisma.skillTag.findMany({ where: { slug: { in: VOCAB_TAGS.map((v) => v.slug) } }, select: { id: true, slug: true } });
   const list = [
-    // gộp nhóm trùng nghĩa ("Thì" / "Thì động từ")
-    ...grammar.map((g) => ({ key: g.slug, title: g.title, category: g.category === 'Thì' ? 'Thì động từ' : g.category, tagId: g.tagId! })),
+    ...grammar.map((g) => ({ key: g.slug, title: g.title, category: g.category, tagId: g.tagId! })),
     ...vocab.map((v) => ({ key: v.slug, title: VOCAB_TAGS.find((x) => x.slug === v.slug)!.title, category: 'Từ vựng', tagId: v.id })),
   ];
   const tagIds = list.map((t) => t.tagId);

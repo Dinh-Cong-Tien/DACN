@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
+import { GRAMMAR_ALIASES } from '@toeic-vstep/shared';
 import { GraduationCap, ChevronLeft, ChevronRight, Lightbulb, AlertTriangle, Target, CheckCircle2, BookOpen } from 'lucide-react';
 import { grammarPractice, useGrammarTopics } from '@/shared/api/learner';
 import { errorMessage } from '@/shared/api/client';
@@ -231,6 +232,8 @@ export const StudentGrammarPage: React.FC = () => {
   }, [search, level, cat, GRAMMAR_TOPICS]);
 
   if (topic) return <TopicDetail topic={topic} GRAMMAR_TOPICS={GRAMMAR_TOPICS} />;
+  // chủ điểm cũ đã gộp → mở chủ điểm thay thế
+  if (slug && GRAMMAR_ALIASES[slug]) return <Navigate to={`/app/grammar/${GRAMMAR_ALIASES[slug]}`} replace />;
   if (slug && isLoading) return <p className="text-sm text-slate-500">Đang tải chủ điểm…</p>;
 
   const done = GRAMMAR_TOPICS.filter((t) => t.progress === 100).length;

@@ -49,3 +49,13 @@ export const TOEIC_CONVERSION_MAP: Record<number, { listening: number; reading: 
   95: { listening: 495, reading: 475 },
   100: { listening: 495, reading: 495 },
 };
+
+/** Chủ điểm ngữ pháp cũ đã ẩn khi gộp trùng (backend/scripts/grammar-dedupe.cjs) → chủ điểm thay thế; giữ link/bookmark cũ hoạt động */
+export const GRAMMAR_ALIASES: Record<string, string> = {
+  'cau-bi-dong': 'cau-truc-cau-bi-dong-passive-voice',
+  'cau-dieu-kien': 'cau-truc-cau-dieu-kien-conditionals',
+  'gioi-tu': 'gioi-tu-prepositions',
+  'lien-tu': 'lien-tu-conjunctions',
+  'menh-de-quan-he': 'menh-de-tinh-tu',
+  'tu-loai-word-form': 'tu-loai-trong-toeic-parts-of-speech',
+};
