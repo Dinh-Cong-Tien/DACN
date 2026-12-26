@@ -12,7 +12,7 @@ import { buildStages } from '@/shared/utils/examStages';
 import type { AttemptSummary } from '@/shared/types';
 import { useAttempts } from '@/shared/api/learner';
 import { QTYPE, VSTEP_BANDS, questionType, vstepBandOf, type QType } from '@/shared/utils/questionTypes';
-import { cn, formatClock, formatDate, getCorrectKey } from '@/shared/utils';
+import { cn, formatClock, formatDate, getCorrectKey, isAnswerCorrect } from '@/shared/utils';
 
 const pctTone = (p: number) => (p >= 70 ? 'bg-emerald-500' : p >= 50 ? 'bg-amber-500' : 'bg-rose-500');
 
@@ -90,7 +90,7 @@ export const TypeBreakdown: React.FC<{ questions: IQuestion[]; answers: Record<s
       const g = m.get(k) ?? { skill, type, total: 0, correct: 0, blank: 0 };
       g.total++;
       if (!answers[q.id]) g.blank++;
-      else if (correctIds ? correctIds.has(q.id) : answers[q.id] === getCorrectKey(q)) g.correct++;
+      else if (correctIds ? correctIds.has(q.id) : isAnswerCorrect(q, answers[q.id])) g.correct++;
       m.set(k, g);
     }
     return [...m.values()];

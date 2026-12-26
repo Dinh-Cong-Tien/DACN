@@ -1,0 +1,458 @@
+{
+  "id": "listening-46",
+  "title": "Listening 46",
+  "timeLimit": 40,
+  "totalQuestions": 35,
+  "tasks": [
+    {
+      "id": "part1",
+      "instructions": "<b>Directions:</b> There are eight questions in this part. For each question there are four options and a short recording. For each question, choose the correct answer A, B, C or D. You now have 45 seconds to look through the questions and the options in each question.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-03/part1-1.mp3"
+      },
+      "tapescript": "<p><b>1. When is the man’s appointment?</b></p><ul><li><b>A:</b> Good morning. I’d like someone to cut my hair, please. Can I make an appointment?</li><li><b>B:</b> Certainly. Wednesday or Thursday morning or Friday afternoon?</li><li><b>A:</b> On Friday I’m going to go to France. What about Thursday afternoon? I’m afraid I have a meeting all day Wednesday.</li><li><b>B:</b> Well. It’s a little bit difficult but that’s the only afternoon you can come. So we’ll see you then.</li></ul><p><b>2. Which is the aunt’s postcard?</b></p><ul><li><b>A:</b> Look, Sandra. I’ve got this really nice postcard for my aunt.</li><li><b>B:</b> Oh what a pretty village. And it’s right by a river. Isn’t it in the mountain?</li><li><b>A:</b> Yes. But you can’t see them in the picture.</li><li><b>B:</b> Perhaps, they’re behind those tall trees.</li></ul><p><b>3. What time will the plane to Milan leave?</b></p><ul><li><b>A:</b> Excuse me. What time is the next plane to Milan?</li><li><b>B:</b> It should leave at 7:15 but an hour late today.</li><li><b>A:</b> Oh. That’s a problem. If it doesn’t leave until 8:15, I’ll be one hour late for my meeting.</li><li><b>B:</b> I’m sorry, Sir. There’s nothing I can do.</li></ul><p><b>4. Which present has the girl bought her mother?</b></p><ul><li><b>Jane:</b> Hi. It’s me, Jane. I’ve got Mom’s birthday present. I think she’ll like it. ...yes, that’s right, a gold colored one. She’s always writing letters so she’ll find it useful. I thought about a CD but I’m never really sure what music she likes and dad bought her a new pair of earrings for her birthday anyway. I’m sure she’ll like what I’ve got her.</li></ul><p><b>5. What time will the pie be ready?</b></p><ul><li><b>A:</b> What time is it Mom? Do you think the apple pie will be ready yet?</li><li><b>B:</b> It’s 4:35</li><li><b>A:</b> And the pie went into the oven at 4:15</li><li><b>B:</b> That’s right. You could check it at 5:00. And turn the heat down a bit but don’t take out until 20 past. That’s 45 minutes to go.</li><li><b>A:</b> OK. I’m hungry already.</li></ul><p><b>6. What time is the swimming lesson today?</b></p><ul><li><b>A:</b> Hi Chidy. Do you want to play tennis after school? Say about 4:30</li><li><b>B:</b> That’s would be fun but I’ve got a swimming lesson. It’s usually at 5:15 but it’s half an hour earlier this evening, at 4:45. It takes me ages to cycle to the swimming pool so I really don’t think I have time today. Let’s try it tomorrow</li><li><b>A:</b> OK</li></ul><p><b>7. Which subject does the boy like best?</b></p><ul><li><b>Boy:</b> I really like the new IT teacher. Our project for this term is to design a new website. I’ve always wanted to know how to do that. The sports teacher is much more serious. But that’s still my favorite subject. Last year, I usually like geography but the teacher we have now gives us so much homework.</li></ul><p><b>8. Which T-shirt does the boy decide to buy?</b></p><ul><li><b>A:</b> I’d like a buy a black T-shirt with short sleeves, please, large size.</li><li><b>B:</b> I’m afraid the black one has long sleeves. But we’ve got short sleeves in a lighter color. Do you want a round neck or a V-neck?</li><li><b>A:</b> It must be round neck. Let me think ...OK, I’ll take one of the short sleeve ones. The color’s not so important, really.</li></ul>",
+      "questions": [
+        {
+          "id": "L1Q1",
+          "type": "mcq",
+          "question": "When is the man’s appointment?",
+          "options": [
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Tuesday"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q2",
+          "type": "mcq",
+          "question": "Which is the aunt’s postcard?",
+          "options": [
+            "a pretty village right by the sea",
+            "big trees",
+            "a pretty village behind the tall trees",
+            "a pretty village on the hills"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q3",
+          "type": "mcq",
+          "question": "What time will the plane to Milan leave?",
+          "options": [
+            "01:00",
+            "07:15",
+            "08:15",
+            "06:15"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q4",
+          "type": "mcq",
+          "question": "Which present has the girl bought her mother?",
+          "options": [
+            "earrings",
+            "music",
+            "pen",
+            "notebook"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q5",
+          "type": "mcq",
+          "question": "What time will the pie be ready?",
+          "options": [
+            "four fifteen",
+            "five o’clock",
+            "twenty past five",
+            "fifty past four"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q6",
+          "type": "mcq",
+          "question": "What time is the swimming lesson today?",
+          "options": [
+            "half past four",
+            "fifteen to five",
+            "fifteen past five",
+            "four thirty"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q7",
+          "type": "mcq",
+          "question": "Which subject does the boy like best?",
+          "options": [
+            "information technology",
+            "geography",
+            "sports",
+            "design"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q8",
+          "type": "mcq",
+          "question": "Which T-shirt does the boy decide to buy?",
+          "options": [
+            "a short-sleeved T-shirt with round neck",
+            "a V-neck black T-shirt",
+            "a long-sleeved T-shirt",
+            "a sleeveless white T-shirt"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "instructions": "<b>Directions:</b> In this part, you will hear THREE conversations. The conversations will not be repeated. There are four questions for each conversation. For each question, choose the correct answer A, B, C or D.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-23/part1-2.mp3"
+      },
+      "tapescript": "<p><b>Conversation 1 (Q.9-12)</b></p><ul><li><b>W:</b> I’ve been reading your personal statement, Paul. First, let’s talk about your work experience in South America. What took you there? Was it to gain more fluency in Spanish?</li><li><b>M:</b> Well, as I’m combining Spanish with Latin American studies, my main idea was to find out more about the way people lived there. My spoken Spanish was already pretty good in fact.</li><li><b>W:</b> So you weren’t too worried about language barriers?</li><li><b>M:</b> No. In fact, I ended up teaching English there, although that wasn’t my original choice of work.</li><li><b>W:</b> How did you find out about all this?</li><li><b>M:</b> I found an agency that runs all kinds of voluntary projects in South America.</li><li><b>W:</b> What kind of work?</li><li><b>M:</b> Well, there were several possibilities.</li><li><b>W:</b> You mean construction? Engineering work?</li><li><b>M:</b> Yes, getting involved in building projects was an option. Then there was tourism, taking tourists for walks around the volcanoes which I actually chose to do and then there was work with local farmers.</li><li><b>W:</b> But you didn’t continue with that project. Why not?</li><li><b>M:</b> Because I never really knew whether I’d be needed or not. I’d thought it might be difficult physically, but I was certainly fit enough ... no, I wanted to do something that had more of a proper structure to it, I suppose. I get de-motivated otherwise.</li><li><b>W:</b> What do you think you learned from your experience? It must have been a great opportunity to examine community life.</li><li><b>M:</b> Yes, but it was difficult at first to be accepted by the locals. It was a very remote village and some of them were reluctant to speak to me although they were always interested in my clothes and how much I’d had to pay for them.</li><li><b>W:</b> Well, that’s understandable.</li><li><b>M:</b> Yes, but things soon improved. What struck me was that when people became more comfortable with me and less suspicious, we really connected with each other in a meaningful way.</li><li><b>W:</b> You made good friends?</li><li><b>M:</b> Yes, with two of the families in particular.</li><li><b>W:</b> Good. What about management. Did you have a project manager?</li><li><b>M:</b> Yes and he gave me lots of advice and guidance.</li><li><b>W:</b> And was he good at managing too?</li><li><b>M:</b> That wasn’t his strong point! I think he was often more interested in the academic side of things than filing reports. He was a bit of a dreamer.</li><li><b>W:</b> And did you have a contract?</li><li><b>M:</b> I had to stay for a minimum of three months. My parents were surprised when I asked to stay longer - six months in the end. I was so happy there.</li><li><b>W:</b> And did anything on the administration side of things surprise you? What was the food and lodging like?</li><li><b>M:</b> Simple ... but there was plenty to eat and I only paid seven dollars a day for that which was amazing really. And they gave me all the equipment I needed ... even a laptop.</li><li><b>W:</b> You didn’t expect that then?</li><li><b>M:</b> No</li><li><b>W:</b> Well, I’ll look forward to hearing more.</li></ul><p><b>Conversation 2 (Q.13-16)</b></p><ul><li><b>W:</b> Hi Jun. As you know, I’ve asked you here today to discuss the future of our Self-Access Centre. We have to decide what we want to do about this very important resource for our English language students. So, can you tell me what the students think about this?</li><li><b>M:</b> Well, from the students’ point of view, we would like to keep it. The majority of students say they enjoy using it because it provides a variation on the classroom routine and they see it as a pretty major component of their course, but we would like to see some improvements to the equipment, particularly the computers; there aren’t enough for one each at the moment and we always have to share.</li><li><b>W:</b> Well yes, the teachers agree that it is a very valuable resource but one thing we have noticed is that a lot of the students are using it to check their personal emails. We don’t want to stop you students using it, but we think the computers should be used as a learning resource, not for emails. Some of us also think that we could benefit a lot more by relocating the Self-Access Centre to the main University library building. How do you think the students would feel about that, Jun?</li><li><b>M:</b> Well, the library is big enough to incorporate the Self-Access Centre, but it wouldn’t be like a class activity anymore. Our main worry would not be being able to go to a teacher for advice. I’m sure there would be plenty of things to do but we really need teachers to help us choose the best activities.</li><li><b>W:</b> Well, there would still be a teacher present and he or she would guide the activities of the students. We wouldn’t just leave him to get on with it.</li><li><b>M:</b> Yes, but I think the students would be much happier keeping the existing set-up; they really like going to the Self-Access Centre with their teacher and staying together as a group to do activities. If we could just improve the resources and facilities, I think it would be fine. Is the cost going to be a problem?</li><li><b>W:</b> It’s not so much the expense that I’m worried about, and we’ve certainly got room to do it, but it’s the problem of timetabling a teacher to be in there outside class hours. If we’re going to spend a lot of money on equipment and resources, we really need to make sure that everything is looked after properly. Anyway, let’s make some notes to see just what needs doing to improve the Centre.</li></ul><p><b>Conversation 3 (Q.17-20)</b></p><ul><li><b>W:</b> For the second in our series about locally-run businesses, we meet Simon Winridge, co-founder of the hugely-successful Winridge Forest Railway Park. Welcome, Simon. Now, perhaps you can begin by telling us a little bit about how it all started.</li><li><b>M:</b> Well, during the 1970s, my wife, Liz and I had just acquired 80 acres of sheep-farming land, and we decided to settle down and have children. Pretty soon we had a daughter, Sarah, and a son, Duncan. The place was wonderful for the kids: they particularly loved trains and gradually built up an enormous network of miniature railway track. I began to develop larger-scale models of locomotives but we didn’t think anything more of it until I went on a trip to a theme park near Birmingham and decided we could do a much better job! So we set up a small one ourselves based on the miniature railway and we opened to the public for just a month that year. 1984 - in July - our driest month because our children said they didn’t want our guests to have a miserable, wet visit. I dealt with Park business and Liz carried on with the farm work. It soon became clear that we were onto a winner. We began to extend the railway track and lay it among more interesting landscape by planting trees, which in turn attracted more wildlife, and by making cuttings through the rock. Nowadays, we’re open all year round and we’re pleased to say that Winridge is one of the most popular visitor attractions in the area with 50,000 visitors a year - a million and a half people have been through our doors since we opened. All these visitors mean we have had to expand our operation and it’s now a truly family concern I’m near to retirement age so I only concern myself with looking after the mechanical side of things - keeping the trains going. Liz now devotes all her energies to recruiting and supporting the large squadron of workers, which keep the place running smoothly. We're really pleased that after some years away teaching, Sarah has now returned to the park and makes sure the visitors are kept fed and watered, which keeps her pretty busy as you can imagine. Our son Duncan has been a stalwart of the park for the last 10 years, taking over from me and the area of construction and I'll say a little bit more about that in the moment. And his new wife Judith has also joined the team in charge of retail. That’s becoming a tremendous growth area for us a lot of people want to buy souvenirs.</li></ul>",
+      "questions": [
+        {
+          "id": "L2Q9",
+          "type": "mcq",
+          "question": "What was Paul's main purpose in going to South America?",
+          "options": [
+            "To develop his spoken Spanish through daily use",
+            "To gain a better understanding of local life",
+            "To obtain practical experience in teaching",
+            "To explore possible careers in the region"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q10",
+          "type": "mcq",
+          "question": "Which voluntary activity did Paul eventually choose?",
+          "options": [
+            "Taking visitors on local tours",
+            "Helping with construction projects",
+            "Working alongside local farmers",
+            "Teaching English to village residents"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q11",
+          "type": "mcq",
+          "question": "What weakness did Paul notice in his project manager?",
+          "options": [
+            "He gave too little practical guidance",
+            "He struggled to organize the project's paperwork",
+            "He was more interested in theory than administration",
+            "He spent too much time supervising physical work"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q12",
+          "type": "mcq",
+          "question": "What did Paul find particularly unexpected about his living arrangements?",
+          "options": [
+            "The basic conditions were combined with very low costs",
+            "The food was much better than he had expected",
+            "He was provided with more equipment than he needed",
+            "The accommodation was more comfortable than the village"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q13",
+          "type": "mcq",
+          "question": "Why do students regard the Self-Access Centre as important?",
+          "options": [
+            "It allows them to study without teacher supervision",
+            "It provides an alternative to their usual classroom routine",
+            "It gives them regular access to personal online services",
+            "It contains equipment that is unavailable elsewhere"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q14",
+          "type": "mcq",
+          "question": "What change has been proposed by some members of staff?",
+          "options": [
+            "Providing each student with a computer",
+            "Limiting access to students on particular courses",
+            "Replacing independent study with classroom activities",
+            "Moving the centre to another university facility"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L2Q15",
+          "type": "mcq",
+          "question": "What is Jun most concerned about if the centre is relocated?",
+          "options": [
+            "Students may have less access to guidance",
+            "The new location may be too small for everyone",
+            "Students may have fewer learning activities available",
+            "Teachers may no longer be able to use the equipment"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q16",
+          "type": "mcq",
+          "question": "What practical difficulty does the Director of Studies identify?",
+          "options": [
+            "Finding enough money for new equipment",
+            "Providing staff coverage beyond normal class time",
+            "Finding sufficient space within the university library",
+            "Preventing students from using computers for emails"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q17",
+          "type": "mcq",
+          "question": "What prompted Simon to start his own theme park?",
+          "options": [
+            "He wanted to develop the family farm commercially",
+            "He believed an existing park could be improved",
+            "His children wanted to build larger railway models",
+            "He wanted to make better use of the local wildlife"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q18",
+          "type": "mcq",
+          "question": "Why did the family choose July for the park's first opening?",
+          "options": [
+            "The weather was usually suitable for visitors",
+            "The timing fitted around their farming work",
+            "The children were free from school commitments",
+            "They needed the summer to complete the railway"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q19",
+          "type": "mcq",
+          "question": "What does Simon's visitor figure suggest about the park's long-term popularity?",
+          "options": [
+            "It has attracted around 50,000 visitors since opening",
+            "It has received roughly 500,000 visitors altogether",
+            "It has welcomed about one and a half million visitors",
+            "It now attracts around one million visitors every year"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q20",
+          "type": "mcq",
+          "question": "Which member of the family has taken on responsibility for catering for visitors?",
+          "options": [
+            "Simon, after reducing his mechanical duties",
+            "Liz, as part of managing the park's workforce",
+            "Judith, alongside her work in retail",
+            "Sarah, after returning from another career"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "instructions": "<b>Directions:</b> In this part, you will hear THREE talks, lectures or conversations. The talks, lectures, or conversations will not be repeated. There are five questions for each talk, lecture, or conversation. For each question, choose the right answer A, B, C or D.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-12/part1-3.mp3"
+      },
+      "tapescript": "<p><strong>Conversation 1 (Q.21-25)</strong></p><ul><li><b>W:</b> Hi, there. I was looking for information about becoming a political science major.</li><li><b>M:</b> Sure. We have some brochures right here.</li><li><b>W:</b> Thanks, but could I ask you a few questions?</li><li><b>M:</b> No problem. Fire away.</li><li><b>W:</b> Are there many requirements for Political Science?</li><li><b>M:</b> Uh, not really ... Just you must take Political Science 1 and 2, a general history class, and a writing seminar.</li><li><b>W:</b> I thought you had to take economics, too.</li><li><b>M:</b> Not for the general Political Science program. But there are a couple of specialized programs that have additional requirements.</li><li><b>W:</b> Oh, really? What are they?</li><li><b>M:</b> Well, there is the International Relations program. It is more interdisciplinary, so it requires economics and a second history credit; the two history credits have to be in different regions. There is also the honors Political Science program. To get into that, you need to take the same economics class as the International Relations program, and a special Political Science seminar. And you need to maintain over a \"B\" average in all those required courses.</li><li><b>W:</b> Wow, that sounds difficult.</li><li><b>M:</b> Yeah, not many people are qualified for the honors program. That's why it's considered more prestigious, I guess.</li><li><b>W:</b> Is that all?</li><li><b>M:</b> No. You also have to complete this form, listing all the Political Science and related credits you have already taken or plan to take, and get the department chair to sign off on it.</li><li><b>W:</b> Uggh. This is really a lot of work.</li><li><b>M:</b> Yeah, but everyone has to do it. It's not different from any other majors; the department wants to know that you've thought about your major carefully and thoroughly, and that all the students are being realistic in their expectations.</li></ul><p><strong>Conversation 2 (Q.26-30)</strong></p><ul><li><b>M:</b> Hey, Clara. Got a minute?</li><li><b>W:</b> Oh, hi, Will. Sure, I've got plenty of time. What's the matter?</li><li><b>M:</b> Did you see the poster saying that our debate club meeting tonight had been moved?</li><li><b>W:</b> Oh yes, you didn't get the email?</li><li><b>M:</b> My computer hasn't been working these few days, so I can't get access to my mailbox. Anyway, why has it been moved?</li><li><b>W:</b> That whole wing of the Student Union building is getting repainted today, so it's off-limits until the paint dries, vented properly and the workers clean everything up.</li><li><b>M:</b> It's about time. The club offices in the student building have been looking rundown for quite a while now. A new paint-job would do them a world of good.</li><li><b>W:</b> And the rooms are going to be repainted in a lighter color, too. That old paint was too dark and depressing.</li><li><b>M:</b> A lighter color would help everything look bigger, too. Our debate club could use that.</li><li><b>W:</b> Yeah, but we need more than just light paint. We've grown too big for that little room; we really need to move into a bigger place.</li><li><b>M:</b> Any chance of that happening?</li><li><b>W:</b> Not that I know of. Except for tonight, that is, just for this once, we'll be meeting downstairs in Turner Auditorium.</li><li><b>M:</b> That place is huge, way too big for us.</li><li><b>W:</b> I know, but it was the only place available tonight. And it was either there or else cancel the meeting altogether.</li><li><b>M:</b> I guess it's better than canceling. Although, to be honest, I could use another week to prepare for my speech, I've been really busy with my classes lately.</li></ul><p><strong>Conversation 3 (Q.31-35)</strong></p><p>Science fiction is very popular these days - in books, in movies, and on TV. Unfortunately, popular science fiction is often a lot more \"fiction\" and not so much \"science.\" One of the most common problems is science fiction’s fascination with faster-than-light travel. We know that is impossible, as it violates Einstein’s basic theory of space and time, but on Star Trek and other science fiction shows, spaceships jump from star to star and galaxy to galaxy like you or I might want to drive to another city. In truth, the closest star to Earth, Proxima Centauri, is over three light years away. That means traveling at the speed of light, the fastest speed anyone theoretically could travel, it would take three years to make it to our nearest neighbor. Other stars and galaxies are routinely thousands and millions of light years away, making intergalactic travel an impossibility. Even if we grant that such space travel somehow was possible, there is no shortage of other errors in popular science fiction. In Star Wars and other films, spaceships swoop across the screen, with their ... uh ... their engines emitting a great roar. However, since space is a void, sound waves cannot travel. There is no sound in space; it is utterly silent. Gravity is another mystery in these films. Gravity depends mostly on mass. Spaceships are tiny compared to the mass of earth. In space there should be practically no gravity. And yet people in science fiction routinely walk around on their spaceships in space as comfortably as they would on earth. That said, there have been a few, scarce films that bothered to portray the science of space flight somewhat realistically. In 2001: A Space Odyssey, the ship must rotate to create artificial gravity. Outside the spaceship, there is total silence. And the voyage from Earth to Jupiter takes many months. But such films are the exception, not the rule. While science fiction may be enjoyable, you should look elsewhere to learn about science.</p>",
+      "questions": [
+        {
+          "id": "L3Q21",
+          "type": "mcq",
+          "question": "What is the woman mainly trying to find out?",
+          "options": [
+            "Whether her existing credits can be transferred.",
+            "Whether she meets the honors program requirements.",
+            "What she needs to study for a Political Science major.",
+            "How difficult the Political Science courses are."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q22",
+          "type": "mcq",
+          "question": "What misunderstanding does the woman have about the general program?",
+          "options": [
+            "She thinks a history course is optional.",
+            "She thinks an economics course is required.",
+            "She thinks a writing seminar is unnecessary.",
+            "She thinks Political Science 1 is not required."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q23",
+          "type": "mcq",
+          "question": "What makes the history requirement for International Relations more demanding?",
+          "options": [
+            "Students must study two different historical regions.",
+            "Students must replace history with an economics course.",
+            "Students must take history at a more advanced level.",
+            "Students must complete two additional history seminars."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q24",
+          "type": "mcq",
+          "question": "Why does the man associate the honors program with greater prestige?",
+          "options": [
+            "It offers more specialized courses than other programs.",
+            "It attracts students from several different departments.",
+            "Its requirements are difficult for many students to satisfy.",
+            "Its students do not need to complete the usual requirements."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q25",
+          "type": "mcq",
+          "question": "What is the main purpose of the department's detailed registration process?",
+          "options": [
+            "To make Political Science harder to enter than other majors.",
+            "To compare students' academic records with other departments.",
+            "To determine which students qualify for the honors program.",
+            "To ensure students have planned their studies realistically."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q26",
+          "type": "mcq",
+          "question": "Why will the debate club meet in Turner Auditorium tonight?",
+          "options": [
+            "Its usual room is unavailable because of repainting.",
+            "The club expects an unusually large audience.",
+            "The club has permanently moved to a larger venue.",
+            "Its usual room is being used by another organization."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q27",
+          "type": "mcq",
+          "question": "Why did the man miss the email about the meeting change?",
+          "options": [
+            "He had not checked his email recently.",
+            "His computer was not functioning properly.",
+            "He had been away from the university.",
+            "The club had sent the message to the wrong address."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q28",
+          "type": "mcq",
+          "question": "What is the repainting expected to improve besides the appearance of the building?",
+          "options": [
+            "The amount of space available for club activities.",
+            "The number of organizations using the building.",
+            "The condition of the club's office equipment.",
+            "The atmosphere of the rooms used by students."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q29",
+          "type": "mcq",
+          "question": "What problem will remain after the repainting is completed?",
+          "options": [
+            "The club will still need a larger meeting room.",
+            "The building will still require further repairs.",
+            "The club will still lack enough members.",
+            "The rooms will still have poor lighting."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q30",
+          "type": "mcq",
+          "question": "What does the man's final comment suggest about his speech?",
+          "options": [
+            "He has decided not to give the speech tonight.",
+            "He feels he needs more time to prepare it.",
+            "He wants to change the subject of his speech.",
+            "He is confident that the speech is already finished."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q31",
+          "type": "mcq",
+          "question": "What is the main purpose of the professor's talk?",
+          "options": [
+            "To explain why science fiction has become popular.",
+            "To compare different approaches to making science fiction.",
+            "To identify scientific inaccuracies in popular science fiction.",
+            "To introduce several successful science fiction films."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q32",
+          "type": "mcq",
+          "question": "Why does the professor use Proxima Centauri as an example?",
+          "options": [
+            "To show how quickly modern spaceships can travel.",
+            "To explain why galaxies are difficult to observe.",
+            "To demonstrate how far even the nearest star is.",
+            "To prove that light travels differently between stars."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q33",
+          "type": "mcq",
+          "question": "Why does the professor criticize the sound effects in space films?",
+          "options": [
+            "Spacecraft engines would actually be much louder.",
+            "Sound cannot travel through the vacuum of space.",
+            "Astronauts would hear only sounds inside their ships.",
+            "Modern spacecraft use completely different engines."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q34",
+          "type": "mcq",
+          "question": "What does 2001: A Space Odyssey demonstrate that most science fiction films do not?",
+          "options": [
+            "It shows that faster-than-light travel is achievable.",
+            "It focuses mainly on the dangers of artificial gravity.",
+            "It avoids showing long journeys between distant planets.",
+            "It presents space travel using more realistic science."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q35",
+          "type": "mcq",
+          "question": "What conclusion does the professor draw about using science fiction to learn science?",
+          "options": [
+            "Only older science fiction can provide reliable information.",
+            "Popular films are useful if viewers understand their limitations.",
+            "Science fiction is generally entertaining but unreliable as a science source.",
+            "Realistic science fiction can replace more traditional science materials."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}

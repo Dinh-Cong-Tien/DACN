@@ -1,0 +1,458 @@
+{
+  "id": "listening-40",
+  "title": "Listening 40",
+  "timeLimit": 40,
+  "totalQuestions": 35,
+  "tasks": [
+    {
+      "id": "part1",
+      "instructions": "<b>Directions:</b> In this part, you will hear EIGHT short announcements or instructions. There is one question for each announcement or instruction. For each question, choose the right answer A, B, C or D. Then, on the answer sheet, find the number of the question and fill in the space that corresponds to the letter of the answer that you have chosen.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-02/part1-1.mp3"
+      },
+      "tapescript": "<p><b>1. What will the weather be like tomorrow?</b></p><ul><li><b>Announcer:</b> Here is the weather forecast. Today will be very cloudy, although it won’t rain until the evening. The weather tomorrow will be the same as yesterday – sunshine and showers. But the weekend looks good – plenty of sunshine and very little rain.</li></ul><p><b>2. What will the man do first?</b></p><ul><li><b>Woman:</b> Steve, what are you going to do today?</li><li><b>Man:</b> Mmm ... well, I’ve got to have my hair cut, but before I do anything I need to ring Peter and see if he wants to play golf.</li><li><b>Woman:</b> That’s a good idea, you haven’t played for a while, have you?</li></ul><p><b>3. Where is the knife?</b></p><ul><li><b>Woman:</b> I’m glad we decided to stop here for our picnic. Can you find the knife for me, and I’ll cut up the cucumber? I packed it in the bag with the bread ... oh, but I used it to peel some oranges when we stopped in the petrol station so it’ll be with them. I hope it’s big enough to cut up this pie.</li></ul><p><b>4. What happened to the girl this afternoon?</b></p><ul><li><b>Girl:</b> You’ll never guess what happened to me this afternoon! I was cycling over the bridge in town, when there was this really strong wind, and I fell off my bike. I didn’t hurt myself, but my books were thrown onto the pavement and went everywhere. This really nice boy picked them up for me! It’s lucky there were no cars around to drive over my bike, which was still in the road. I thanked the boy, then I picked up my bike and cycled away.</li></ul><p><b>5. Which man is waiting at the bus stop?</b></p><ul><li><b>Boy:</b> Oh look, that’s my new English teacher over there, see – he’s waiting at the bus stop.</li><li><b>Girl:</b> The young one with sunglasses and blond hair? You always told me your teacher was bald and really old and got angry because he kept losing his glasses.</li><li><b>Boy:</b> That was the teacher I had before. This one is really nice.</li></ul><p><b>6. What time does the television programme end?</b></p><ul><li><b>Mum:</b> Go to bed, Luke. It’s already twenty to eleven and you’ve got to be up early in the morning.</li><li><b>Boy:</b> Aw, mum, just another few minutes. I’m watching this brilliant TV programme about American football. It’ll be over at 10 to and I can be in bed by 10 past. Nobody in my class has to go to bed before 11 o’clock. It’s not fair.</li></ul><p><b>7. Which postcard will they send to Mark?</b></p><ul><li><b>Man:</b> I’m getting this postcard of that bridge in the old city for my parents. And this church looks nice – shall we send it to Mark? He likes old buildings.</li><li><b>Woman:</b> But we haven’t actually been there – we should send him a card of something we’ve actually seen. Here’s the beach we went to yesterday.</li><li><b>Man:</b> But it looks horrible and crowded in that picture.</li><li><b>Woman:</b> Oh, just get him the same one as you’re sending to your parents.</li></ul><p><b>8. Which present will the girl take?</b></p><ul><li><b>Girl:</b> I really don’t know what to give Mrs Allemano when I go and stay with her in New York. Do you think she’d like some perfume?</li><li><b>Man:</b> Well, you don’t know her very well, do you, so I’d choose something like a scarf, or just a box of chocolates.</li><li><b>Girl:</b> Umm ... I like your first idea best – it’ll be much easier to carry.</li></ul>",
+      "questions": [
+        {
+          "id": "L1Q1",
+          "type": "mcq",
+          "question": "What will the weather be like tomorrow?",
+          "options": [
+            "Sunny and rainy",
+            "Cloudy",
+            "Cloudy and windy",
+            "Sunny"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L1Q2",
+          "type": "mcq",
+          "question": "What will the man do first?",
+          "options": [
+            "Play golf",
+            "Have his hair cut",
+            "Ring Peter",
+            "Play baseball"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q3",
+          "type": "mcq",
+          "question": "Where is the knife?",
+          "options": [
+            "In the bag with the bread",
+            "In the orange pack",
+            "In the cucumber pack",
+            "In the petrol station"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q4",
+          "type": "mcq",
+          "question": "What happened to the girl this afternoon?",
+          "options": [
+            "She cycled in the strong wind",
+            "Her bike was broken",
+            "She fell off her bike",
+            "She met a boy"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q5",
+          "type": "mcq",
+          "question": "Which man is waiting at the bus stop?",
+          "options": [
+            "An old bald man with glasses",
+            "An old man with glasses and blond hair",
+            "A young bald man with sunglasses",
+            "A young man with sunglasses and blond hair"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L1Q6",
+          "type": "mcq",
+          "question": "What time does the television programme end?",
+          "options": [
+            "10.50 P.m",
+            "10.10 P.m",
+            "11 P.m",
+            "9.50 P.m"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L1Q7",
+          "type": "mcq",
+          "question": "Which postcard will they send to Mark?",
+          "options": [
+            "The bridge of the old city",
+            "The church",
+            "The beach",
+            "The sea"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L1Q8",
+          "type": "mcq",
+          "question": "Which present will the girl take?",
+          "options": [
+            "Some perfume",
+            "A scarf",
+            "A box of chocolate",
+            "A purse"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "instructions": "<b>Directions:</b> In this part, you will hear THREE conversations. The conversations will not be repeated. There are four questions for each conversation. For each question, choose the correct answer A, B, C or D.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-15/part1-2.mp3"
+      },
+      "tapescript": "<p><b>Conversation 1 (Q.9-12)</b></p><ul><li><b>W:</b> Hi, Professor Johnson. Can I talk to you?</li><li><b>M:</b> Why, yes, Carrie.</li><li><b>W:</b> Oh, great! I need some help with my essay. I'm having problems finding good information other than the things from the lessons. And I'm not very good at taking notes.</li><li><b>M:</b> Hmm... OK. Let's talk about finding good information first. Books are the best. But, these days, you can look online too.</li><li><b>W:</b> OK. How do I decide what websites and books to use?</li><li><b>M:</b> Well, with the Internet, you type in a subject and you'll get a list of websites. With books, do a search on the library computer. It will give a list of useful books. It's very easy.</li><li><b>W:</b> Wow. That is easy. OK, then what?</li><li><b>M:</b> Take notes. Don't copy everything. You only need a summary of the information. With books, sometimes reading the introduction and conclusion first will help you to decide if it is useful.</li><li><b>W:</b> Yeah, I've been reading a lot. And I always copy down too much.</li><li><b>M:</b> Just take notes that will give you the evidence you need for your essay paragraphs. Oh, and the organization of your notes is important too. You will have to find your information again easily.</li><li><b>W:</b> Right. Of course. Thanks so much for your help!</li></ul><p><b>Conversation 2 (Q.13-16)</b></p><ul><li><b>W:</b> Hi, Mr. Baker. Could you help me with something?</li><li><b>M:</b> Sure. What can I do for you?</li><li><b>W:</b> Well, I'd like to check out some library books. I have to do some research for an essay.</li><li><b>M:</b> I see. Well, you've got two choices. You can either use the self-service machine, or you can take the books to the front desk.</li><li><b>W:</b> Could you explain them both, please?</li><li><b>M:</b> OK, sure. See that machine that looks like a computer?</li><li><b>W:</b> Yeah.</li><li><b>M:</b> Well, that's the self-service machine. You'll have to scan your student ID card. Wait a second; did you set up a student library account yet?</li><li><b>W:</b> Yes.</li><li><b>M:</b> OK, good. Anyway, then you scan the books, and the machine will print you a receipt. The receipt tells you when the books are due back.</li><li><b>W:</b> Oh, that's great. I always forget when my books are due back.</li><li><b>M:</b> Yeah. Just be sure to press your ID and the books on the scanner; it's sensitive sometimes.</li><li><b>W:</b> OK, so what's my other checkout choice?</li><li><b>M:</b> You can take your books over to the front desk, where the librarian will help you.</li><li><b>W:</b> Oh, that's it? That's easy. Thanks for the help.</li></ul><p><b>Conversation 3 (Q.17-20)</b></p><ul><li><b>W:</b> Hello. Do you need help?</li><li><b>M:</b> Hi. I'm doing research for my history essay and I'm trying to find a book, but I'm not sure where to begin.</li><li><b>W:</b> No problem. Let's see... there are two ways to find books here. You can either use the computer system, or you can use the book lists.</li><li><b>M:</b> How do the book lists work?</li><li><b>W:</b> Well, the lists organize the books by their subjects. You're looking for a book on history. So, first you look under \"History\" on the list. Then you look at the title. Each book is in alphabetical order.</li><li><b>M:</b> OK, I see.</li><li><b>W:</b> Good. Each book has a number next to it, and those numbers tell you where to find that book.</li><li><b>M:</b> I see. And did you mention something about a computer?</li><li><b>W:</b> Oh yeah, I almost forgot. The computer is just as easy. Do a search for your book, and it will tell you where to find it.</li><li><b>M:</b> Great! I should be able to find what I need. Thanks!</li><li><b>W:</b> Oh, and remember if you want to check out any books you need to scan your ID card at the self-service machine. If you have any books due on your account, you won't be able to check out anymore.</li></ul>",
+      "questions": [
+        {
+          "id": "L2Q9",
+          "type": "mcq",
+          "question": "What problem does Carrie mainly need help with?",
+          "options": [
+            "Finding sources and taking useful notes.",
+            "Choosing a topic and planning her essay.",
+            "Improving grammar and sentence structure.",
+            "Preparing slides for an essay presentation."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q10",
+          "type": "mcq",
+          "question": "What does the professor recommend when taking notes?",
+          "options": [
+            "Copy the most important parts word for word.",
+            "Summarize the information needed for the essay.",
+            "Write down information from books only.",
+            "Read every section before taking any notes."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q11",
+          "type": "mcq",
+          "question": "Why should Carrie organize her notes carefully?",
+          "options": [
+            "To make her notes easier to share with classmates.",
+            "To help the professor understand her research.",
+            "To finish taking notes in a shorter time.",
+            "To find useful information again more easily."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L2Q12",
+          "type": "mcq",
+          "question": "What will Carrie probably do differently after the conversation?",
+          "options": [
+            "Use less information when writing her essay.",
+            "Copy more details from the sources she finds.",
+            "Choose and organize information more carefully.",
+            "Spend more time reading without taking notes."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q13",
+          "type": "mcq",
+          "question": "What does the woman want to know?",
+          "options": [
+            "How to find books in the reference section.",
+            "How to check out books from the library.",
+            "How to renew books through the library website.",
+            "How to reserve a place in the library."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q14",
+          "type": "mcq",
+          "question": "What can be understood about Mr. Baker?",
+          "options": [
+            "He helps students with library services.",
+            "He teaches students how to write essays.",
+            "He manages books for the university bookstore.",
+            "He is a student working on his own research."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q15",
+          "type": "mcq",
+          "question": "What does the woman need before using the self-service machine?",
+          "options": [
+            "A special code from the librarian.",
+            "A payment for her library membership.",
+            "A student library account already set up.",
+            "A book previously checked out at the desk."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q16",
+          "type": "mcq",
+          "question": "What information does the machine's receipt provide?",
+          "options": [
+            "The date when previous books were returned.",
+            "The amount of any library fines she owes.",
+            "The status of her student ID card.",
+            "The date when the borrowed books are due."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L2Q17",
+          "type": "mcq",
+          "question": "Why does the man ask the woman for help?",
+          "options": [
+            "He needs to find a book for his essay.",
+            "He wants to renew his library membership.",
+            "He needs somewhere quiet to study.",
+            "He wants to print his research paper."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q18",
+          "type": "mcq",
+          "question": "What are the book lists mainly used for?",
+          "options": [
+            "Checking whether books are available online.",
+            "Recording when books should be returned.",
+            "Showing where books can be found.",
+            "Showing which books students have borrowed."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q19",
+          "type": "mcq",
+          "question": "How are books arranged on the lists?",
+          "options": [
+            "By title, then by publication date.",
+            "By author, then by subject area.",
+            "By subject, then alphabetically by title.",
+            "By location, then alphabetically by author."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q20",
+          "type": "mcq",
+          "question": "What could stop the man from checking out another book?",
+          "options": [
+            "He already has overdue books on his account.",
+            "He does not have enough money with him.",
+            "The book he wants is unavailable.",
+            "He forgets to bring his student ID."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "instructions": "<b>Directions:</b> In this part, you will hear THREE talks, lectures or conversations. The talks, lectures, or conversations will not be repeated. There are five questions for each talk, lecture, or conversation. For each question, choose the right answer A, B, C or D.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-20/part1-3.mp3"
+      },
+      "tapescript": "<p><b>Talks/Lectures 1 (Q.21-25)</b></p><p>Welcome to all of you. Can everybody see and hear me? Good. I’m Sally, your guide for this tour of the Bicentennial Park. I hope that you’re all wearing your most comfortable shoes and that you can keep up the pace. So let’s get under way on our tour around this wonderful park. I’ll start today with some general background information. There used to be a lot of factories in this area until the 1960s. Creating the park required the demolition of lots of derelict buildings on the site so most of the exciting park space all around you was originally warehouses and storehouses.</p><p>The idea of building a public park here was first discussed when a property developer proposed a high rise housing development, but the local community wasn’t happy. If the land was to be cleaned up they wanted to use the site for recreation. Residents wanted open space for outdoor activities rather than housing or even an indoor sports complex. Now to the Bicentennial Park itself. It has two areas, a nature reserve and a formal park with man made features and gardens. The tall blue and white building in front of us is called The Tower and it is the centre point for the formal gardens. It stands twelve metres high so follow me up the stairs to where we can take advantage of the fantastic views. Well here we are at the top of The Tower, and we’re going to look at the view from each direction. Out to the east, the large buildings about a kilometre away are on the Olympic site. There’s an indoor arena for gymnastics, a stadium for track and field and a swimming pool for races and synchronised swimming and also diving. If you look carefully down there, you can see the train lines.</p><p>The Olympic site has its own station to encourage the use of public transport. There is also a car park, but it only holds a limited number of cars. The formal park has some specially created water features. If you look out here to the south you can see a circular ornamental pond. And around to the west, you can relax and sit on a bench to smell the flowers in the rose garden and finally up to the north, if you look in front of you now there’s a lake with a small island in the centre you can hire rowing boats at the boat shed which you can’t see from here but if you look through the trees, you can see the café, which has lovely views across the water. Okay, let’s climb down now</p><p><b>Talks/Lectures 2 (Q.26-30)</b></p><p>Welcome to Green Vale Agricultural Park. As you know, we have only been open a week so you are amongst our first visitors. We have lots of fascinating indoor and outdoor exhibits on our huge complex, spreading hundreds of hectares. Our remit is to give educational opportunities to the wider public as well as to offer research sites for a wide variety of agriculturists and other scientists. Let’s start by seeing what there is to do. As you can see here on our giant wall plan, we are now situated in the Reception block ... here.</p><p>As you walk out of the main door into the park there is a path you can follow. If you follow this route you will immediately come into the Rare Breeds section where we keep a wide variety of animals which I shall be telling you a little more about later. Next to this ... moving east... is the large grazing area for the rare breeds. Then further east... in the largest section of our Park is the Forest Area. South of the grazing area and in fact just next to the Reception block is our Experimental Crop Area. In the middle of the Park ... this circular area is our lake These two small rectangular shapes here are the Fish Farms area we rear fish for sale. To the east of those is the marsh area which attracts a great many migrant birds.</p><p>In the south eastern corner, beyond the marsh, is our Market Garden area, growing vegetables and flowers. All these areas can be visited by the general public for almost all the year... although please take note of the large signs at the entrance to each area which tell which tell you when certain areas are being used for particular controlled experiments and are therefore temporarily out of bounds to the public. You can see for yourself what a huge area the park covers and a key question is always, how can we move around? Well you have a choice of means all environmentally friendly Cars are banned in the park. We have bicycles which you can hire behind the reception block here the healthy ones of you can go on foot and finally there’s our electric tram, powered from solar cells. You can find more information about this at the front entrance.</p><p>A good place to start on your tour is the Rare Breeds section. We keep goats, sheep and hens and other kinds of poultry. We are also thinking of bringing in cows and horses but we do not, as yet, have facilities for these bigger animals. The animals are fed in public twice a day and a short lecture given on their feeding habits and nutritional needs. These are very popular with the public but of course we mustn’t lose sight of the main purpose of having this section not as such to preserve rare animals but to maintain the diversity of breeds to broaden the gene pool for agricultural development.</b></p><p><b>Talks/Lectures 3 (Q.31-35)</b></p><p>Hello. I’m delighted to welcome you to our Wildlife Club and very pleased that you’re interested in the countryside and the plants and creatures of this area. I think you’ll be surprised at the variety we have here, even though we’re not far from London. I’ll start by telling you about some of the parks and open spaces nearby. One very pleasant place is Halland Common. This has been public land for hundreds of years and what you’ll find interesting is that the River Ouse which flows into the sea eighty kilometres away has its source in the Common. There’s an information board about the plants and animals you can see here and by the way, the Common is accessible 24 hours a day. Then there’s Holt Island which is noted for its great range of trees.</p><p>In the past willows were grown here commercially for basket making and this ancient craft has recently been reintroduced. The Island is only open to the public from Friday to Sunday, because it’s quite small and if there were people around every day much of the wildlife would keep away. From there it’s just a short walk across the bridge to Longfield Country Park. Longfield has a modern replica of a farm from over two thousand years ago. Children’s activities are often arranged there like bread making and face painting. The park is only open during daylight hours so bear that in mind if you decide to go there. Longfield Park has a programme of activities throughout the year and to give you a sample this is what’s happening in the next few days</p><p>On Monday you can learn about herbs and how they’ve been used over the centuries. You’ll start with a tour of our herb garden, practise the technique of using them as colour dyes for cloth and listen to an illustrated talk about their use in cooking and medicine. Then on Wednesday you can join local experts to discover the variety of insects and birds that appear in the evening. We keep to a small number of people in the group so if you want to go you’ll need to phone the park ranger a few days ahead.</p><p>There’s a small charge which you should pay when you turn up. I’m sure you’re all keen to help with the practical task of looking after the park so on Saturday you can join a working party. You’ll have a choice of all sorts of activities from planting hedges to picking up litter so you’ll be able to change from one to another when you feel like it. The rangers will be hard at work all day, but do come and join in, even for just a short while. One thing, though, is to make sure you’re wearing something that you don’t mind getting dirty or torn.</p>",
+      "questions": [
+        {
+          "id": "L3Q21",
+          "type": "mcq",
+          "question": "What does Sally's opening advice suggest about the tour?",
+          "options": [
+            "Visitors will be able to choose between walking and cycling at each stage",
+            "Visitors will need to walk at a steady pace and climb some stairs",
+            "Visitors will mainly travel between different areas by public transport",
+            "Visitors will spend most of the tour indoors to avoid the weather"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q22",
+          "type": "mcq",
+          "question": "What can be inferred about the site before the park was created?",
+          "options": [
+            "It had mainly been used for public recreation and indoor sports",
+            "It had mainly been left undeveloped despite being close to the city",
+            "It had mainly been used for industrial purposes and contained derelict buildings",
+            "It had mainly been used for housing and other residential purposes"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q23",
+          "type": "mcq",
+          "question": "Why did local residents oppose the proposed housing development?",
+          "options": [
+            "They wanted the site to provide open space for outdoor activities",
+            "They believed the proposed buildings would be too expensive to maintain",
+            "They were concerned that new housing would increase traffic in the area",
+            "They wanted the site to be used for a new indoor sports complex"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q24",
+          "type": "mcq",
+          "question": "What is significant about The Tower?",
+          "options": [
+            "It provides access to the nature reserve from the formal gardens",
+            "It provides a central viewpoint over the formal gardens",
+            "It provides visitors with information about the park's history",
+            "It provides the main entrance to the formal gardens"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q25",
+          "type": "mcq",
+          "question": "What is the purpose of the limited car parking at the Olympic site?",
+          "options": [
+            "To reduce the amount of traffic passing through the park",
+            "To ensure that enough space remains for public transport facilities",
+            "To prevent visitors from parking close to the sports facilities",
+            "To encourage visitors to use the train instead of driving"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q26",
+          "type": "mcq",
+          "question": "What are the two main purposes of Green Vale Agricultural Park?",
+          "options": [
+            "To conduct scientific experiments and sell agricultural products",
+            "To educate the public and provide facilities for agricultural research",
+            "To entertain visitors and provide training for agricultural students",
+            "To educate farmers and develop commercial agricultural businesses"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q27",
+          "type": "mcq",
+          "question": "What does the wall plan indicate about the Forest Area?",
+          "options": [
+            "It is the main area used for experimental agricultural work",
+            "It covers the area between the lake and the marsh",
+            "It occupies the largest section of the park",
+            "It is located directly beside the Rare Breeds section"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q28",
+          "type": "mcq",
+          "question": "What does the speaker imply about getting around Green Vale?",
+          "options": [
+            "Visitors have several environmentally friendly options for travelling around the park",
+            "Visitors are encouraged to use public transport because private vehicles are restricted",
+            "Visitors can use the electric tram only when travelling between the main exhibits",
+            "Visitors are expected to use bicycles because walking between areas is difficult"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q29",
+          "type": "mcq",
+          "question": "What does the speaker suggest about cows and horses at Green Vale?",
+          "options": [
+            "They will replace some of the smaller animals currently on display",
+            "They have already been introduced but are kept away from visitors",
+            "They are unlikely to be introduced because the park lacks enough space",
+            "They may be introduced later if suitable facilities become available"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q30",
+          "type": "mcq",
+          "question": "Why does Green Vale maintain its Rare Breeds section?",
+          "options": [
+            "To maintain genetic diversity that can support agricultural development",
+            "To give visitors the opportunity to learn about traditional farm animals",
+            "To provide researchers with animals for testing new farming methods",
+            "To protect rare animals that are at risk of disappearing completely"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q31",
+          "type": "mcq",
+          "question": "What is unusual about Halland Common?",
+          "options": [
+            "It contains a large collection of trees that were originally planted commercially",
+            "It can only be visited during certain hours because of its wildlife",
+            "A major river begins there despite the Common being some distance from the sea",
+            "It has remained private land even though people have used it for centuries"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q32",
+          "type": "mcq",
+          "question": "Why is Holt Island only open to the public from Friday to Sunday?",
+          "options": [
+            "Limiting visitors prevents the bridge from becoming overcrowded",
+            "Limiting visitors gives people more opportunities to see the traditional craft",
+            "Limiting visitors allows the island's trees to be managed more effectively",
+            "Limiting visitors helps protect the wildlife on the relatively small island"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q33",
+          "type": "mcq",
+          "question": "Which activity is specifically included in Monday's programme at Longfield Park?",
+          "options": [
+            "Identifying local plants during a guided walk",
+            "Using herbs to produce natural dyes for fabric",
+            "Making medicines from herbs collected in the park",
+            "Preparing traditional dishes using herbs from the garden"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q34",
+          "type": "mcq",
+          "question": "What is required if visitors want to take part in Wednesday's activity?",
+          "options": [
+            "They need to join a group that has already been organised",
+            "They need to register at the park entrance earlier that same day",
+            "They need to pay the activity fee before making a reservation",
+            "They need to contact the park ranger several days beforehand"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q35",
+          "type": "mcq",
+          "question": "What does the speaker imply about taking part in Saturday's working party?",
+          "options": [
+            "Participants should bring suitable equipment because the park cannot provide it",
+            "Participants must select one task in advance and complete it before leaving",
+            "Participants can choose different tasks and do not have to stay all day",
+            "Participants are expected to work all day because the rangers need extra help"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}

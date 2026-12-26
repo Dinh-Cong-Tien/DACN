@@ -1,3 +1,4 @@
+import { typedAnswerMatches } from '@toeic-vstep/shared';
 import type { AssignmentTarget, ExamSetup } from '@/shared/types';
 import { appLocale } from '@/shared/i18n';
 
@@ -99,6 +100,13 @@ export function getCorrectKey(q: { correctAnswer: { key: string } | string | str
   if (typeof c === 'string') return c;
   if (Array.isArray(c)) return c[0] ?? '';
   return c.key;
+}
+
+/** Đáp án học viên có đúng không: câu tự gõ (FILL_IN_BLANK) khớp một trong các đáp án chấp nhận ("a | b"), câu trắc nghiệm so khoá */
+export function isAnswerCorrect(q: { type?: string; correctAnswer: { key: string } | string | string[] }, given: string | undefined | null): boolean {
+  if (!given) return false;
+  if (q.type === 'FILL_IN_BLANK') return typedAnswerMatches(given, Array.isArray(q.correctAnswer) ? q.correctAnswer : getCorrectKey(q));
+  return given === getCorrectKey(q);
 }
 
 export const ROLE_LABEL: Record<string, string> = {

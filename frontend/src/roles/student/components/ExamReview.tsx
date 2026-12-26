@@ -11,7 +11,7 @@ import type { IMockTestSection, IQuestion } from '@toeic-vstep/shared';
 import { BookmarkPlus, ChevronLeft, ChevronRight, Flag, Grid3x3, Headphones, X } from 'lucide-react';
 import { AnswerStatus, PassageBlock, QuestionRenderer } from '@/engines';
 import { Button, EmptyState } from '@/shared/components/ui';
-import { cn, getCorrectKey } from '@/shared/utils';
+import { cn, getCorrectKey, isAnswerCorrect } from '@/shared/utils';
 
 type Filter = 'all' | 'wrong' | 'blank' | 'flag';
 type Status = 'ok' | 'bad' | 'blank';
@@ -44,7 +44,7 @@ export const ExamReview: React.FC<Props> = ({ sections, answers, flagged, onOpen
   const questions = useMemo(() => sections.flatMap((s) => s.questions), [sections]);
   const numberOf = useMemo(() => new Map(questions.map((q, i) => [q.id, i + 1])), [questions]);
   const flagSet = useMemo(() => new Set(flagged), [flagged]);
-  const statusOf = (q: IQuestion): Status => (!answers[q.id] ? 'blank' : (correctIds ? correctIds.has(q.id) : answers[q.id] === getCorrectKey(q)) ? 'ok' : 'bad');
+  const statusOf = (q: IQuestion): Status => (!answers[q.id] ? 'blank' : (correctIds ? correctIds.has(q.id) : isAnswerCorrect(q, answers[q.id])) ? 'ok' : 'bad');
   const counts = useMemo(() => {
     const c = { ok: 0, bad: 0, blank: 0 };
     questions.forEach((q) => c[statusOf(q)]++);

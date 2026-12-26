@@ -1,0 +1,178 @@
+{
+  "id": "ets-2023-test-8-part-1",
+  "title": "A2 Lakes, Canoes and Market Tents",
+  "isPremium": true,
+  "format": "segment-audio",
+  "duration": 0,
+  "total": 24,
+  "segments": [
+    {
+      "id": 1,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-1.mp3",
+      "en": "She’s writing on a document.",
+      "vi": "Cô ấy đang viết vào một tờ tài liệu.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-2.mp3",
+      "en": "She’s looking at some framed artwork.",
+      "vi": "Cô ấy đang nhìn vào vài tác phẩm nghệ thuật được đóng khung.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-3.mp3",
+      "en": "She’s opening a folder.",
+      "vi": "Cô ấy đang mở một bìa hồ sơ.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-4.mp3",
+      "en": "She’s organizing a desk drawer.",
+      "vi": "Cô ấy đang sắp xếp ngăn kéo bàn làm việc.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-5.mp3",
+      "en": "He’s driving a van.",
+      "vi": "Anh ấy đang lái một chiếc xe tải nhỏ.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-6.mp3",
+      "en": "He’s cutting some shrubs.",
+      "vi": "Anh ấy đang cắt tỉa một số bụi cây.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-7.mp3",
+      "en": "He’s moving some garden stones.",
+      "vi": "Anh ấy đang dời một số viên đá trong vườn.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-8.mp3",
+      "en": "He’s operating a machine.",
+      "vi": "Anh ấy đang vận hành một chiếc máy.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-9.mp3",
+      "en": "They’re swimming in the water.",
+      "vi": "Họ đang bơi dưới nước.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-10.mp3",
+      "en": "They’re catching fish from a lake.",
+      "vi": "Họ đang bắt cá ở một cái hồ.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-11.mp3",
+      "en": "They’re waiting at a boat dock.",
+      "vi": "Họ đang chờ ở bến thuyền.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-12.mp3",
+      "en": "They’re paddling a canoe.",
+      "vi": "Họ đang chèo một chiếc xuồng.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-13.mp3",
+      "en": "A walkway is being swept clean.",
+      "vi": "Lối đi đang được quét sạch.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-14.mp3",
+      "en": "Some people are walking through an intersection.",
+      "vi": "Một vài người đang đi qua ngã tư.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-15.mp3",
+      "en": "One of the people is leaning against a wall.",
+      "vi": "Một người trong số họ đang tựa vào tường.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-16.mp3",
+      "en": "One of the people is fixing a bicycle tire.",
+      "vi": "Một người trong số họ đang sửa lốp xe đạp.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-17.mp3",
+      "en": "A customer is loading items into a shopping bag.",
+      "vi": "Một khách hàng đang cho đồ vào túi mua sắm.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-18.mp3",
+      "en": "Some products have been set out under tents.",
+      "vi": "Một số sản phẩm đã được bày ra dưới các mái lều.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-19.mp3",
+      "en": "A bowl has been filled with water.",
+      "vi": "Một cái bát đã được đổ đầy nước.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-20.mp3",
+      "en": "Some baskets are hanging from a post.",
+      "vi": "Một vài chiếc giỏ đang treo trên cột.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-21.mp3",
+      "en": "There’s a campfire underneath some shade trees.",
+      "vi": "Có một đống lửa trại dưới một số cây bóng mát.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-22.mp3",
+      "en": "Some trees are providing shade for a picnic area.",
+      "vi": "Một vài cái cây đang tạo bóng mát cho khu vực dã ngoại.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-23.mp3",
+      "en": "A flower bed has been planted near a park bench.",
+      "vi": "Một luống hoa đã được trồng gần một chiếc ghế dài trong công viên.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-8/part-1/2023-t8-p1-24.mp3",
+      "en": "Fallen branches are stacked next to a brick pathway.",
+      "vi": "Những cành cây gãy được chất đống cạnh lối đi lát gạch.",
+      "canSkip": false
+    }
+  ]
+}

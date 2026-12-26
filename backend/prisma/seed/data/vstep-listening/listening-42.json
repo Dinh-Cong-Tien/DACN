@@ -1,0 +1,458 @@
+{
+  "id": "listening-42",
+  "title": "Listening 42",
+  "timeLimit": 40,
+  "totalQuestions": 35,
+  "tasks": [
+    {
+      "id": "part1",
+      "instructions": "<b>Directions:</b> In this part, you will hear EIGHT short announcements or instructions. There is one question for each announcement or instruction. For each question, choose the right answer A, B, C or D. Then, on the answer sheet, find the number of the question and fill in the space that corresponds to the letter of the answer that you have chosen.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-20/part1-1.mp3"
+      },
+      "tapescript": "<p><b>Question 1.</b></p><ul><li>Hi everyone, and welcome to City Wildlife Park. I’ll explain where things are and then you’re free to go wherever you want. In front of us are some empty cages where the rabbits live. They’re free to run about in the long grass, but come back to their cages when they’re hungry! If you’re interested in ducks, surprisingly they’re not right here in the pond, but over there in one of their favourite places, near the dustbins. And we keep goats in the field here, together with some sheep.</li></ul><p><b>Question 2.</b></p><ul><li>And now for the weather forecast for this Saturday and Sunday. People heading to the music festival starting on Saturday on the South coast should be prepared for different conditions over the next two days. Saturday will bring bright sunshine but cool temperatures for this time of year. Overnight, however, clouds are expected to move in and Sunday will see dull skies bringing a further drop in temperatures, and there will be a good chance of rain later on.</li></ul><p><b>Question 3.</b></p><ul><li>Hello. My name’s John Masters. This is a message for the person I spoke to yesterday in Customer Services. You asked me to return the iron I bought from you in its box. I’ve done this, although as I mentioned to you the box was badly damaged when it arrived. Anyway, that’s not the problem and the iron didn’t look damaged at all. But when I switched it on, it didn’t heat up. My order reference is 01376XB. I hope you’ll replace the iron as soon as possible. Thank you.</li></ul><p><b>Question 4.</b></p><ul><li>In the heart of the City the Arts Centre includes a concert hall, cinema and an art gallery. The cinema is presenting a programme of films by younger film-makers and is attracting larger audiences than ever. The open-air concert area is the new home to the City Orchestra with an exciting concert programme of new composers and guest performers, while the City Art Gallery has a major programme of exhibitions all summer. Guests can enjoy dinner in the popular restaurant and enjoy the wonderful views of the City and river.</li></ul><p><b>Question 5.</b></p><ul><li>On today’s student Cookery programme, I’m going to show you how to make some really cheap and healthy meals. Forget about opening tins and think fresh! You can do wonderful things with tomatoes, potatoes - and I don’t mean chips or fries! even cabbage, yes cabbage rolls, tilled with tasty rice and herbs. And the essential vegetable in all my recipes is the ordinary onion, red or white or brown colour doesn’t matter. First of all, you need a Sharp knife. So, watch carefully and off we go.</li></ul><p><b>Question 6.</b></p><ul><li>You’d think that paying a bill would be easy. On tonight’s Money Today, I’m looking at some of the difficulties there can be. The story starts with my own experience. Thinking it’d be simpler, I made the mistake of trying to pay a hotel bill in cash. Well, amazingly they insisted on me using a credit card. I didn’t have one with me, so had to get onto my internet banking site using my mobile phone to try and get my card details. Nothing’s easy.</li></ul><p><b>Question 7.</b></p><ul><li>Hello, this is Sarah Wright. I arranged to collect a guitar I ordered. I was meant to come this afternoon, but there’s a problem. I had to get a book from the library and I’ve just missed the bus so I won’t be able to get out to the shop before you close. I’ve got an appointment in the town centre to choose some new glasses tomorrow so I could come in and pick it up then. I hope that’s ok.</li></ul><p><b>Question 8.</b></p><ul><li>And now for the weather. What’s it going to be like for the big race tomorrow morning, Mike? Well, it’s been clear and sunny all week, but it looks as if it’s going to turn really cold tonight, and with ice on the track, conditions for racing could be difficult. It doesn’t look like there’ll be any rain until the weekend though, and later in the afternoon there’ll be a bit of sun coming out from behind the clouds.</li></ul>",
+      "questions": [
+        {
+          "id": "L1Q1",
+          "type": "mcq",
+          "question": "Where can visitors see the ducks?",
+          "options": [
+            "in the cages",
+            "in the pond",
+            "near the wastebaskets",
+            "in the field"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q2",
+          "type": "mcq",
+          "question": "What will the weather be like when the festival starts?",
+          "options": [
+            "sunny",
+            "cloudy",
+            "rainy",
+            "rainy and cloudy"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L1Q3",
+          "type": "mcq",
+          "question": "What has the man sent back to the company?",
+          "options": [
+            "an iron in a damaged box",
+            "a damaged iron in a good condition box",
+            "a damaged iron in a damaged box",
+            "an iron in a good condition box"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q4",
+          "type": "mcq",
+          "question": "Which part of the Arts Centre only opened recently?",
+          "options": [
+            "an open-air concert area",
+            "a cinema",
+            "an art gallery",
+            "a restaurant"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L1Q5",
+          "type": "mcq",
+          "question": "Which vegetable is used in all today's recipes?",
+          "options": [
+            "tomatoes",
+            "potatoes",
+            "cabbage",
+            "onion"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L1Q6",
+          "type": "mcq",
+          "question": "How did the man want to pay?",
+          "options": [
+            "in cash",
+            "by credit card",
+            "by cheque",
+            "bank transfer"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L1Q7",
+          "type": "mcq",
+          "question": "What is the woman phoning about?",
+          "options": [
+            "a guitar",
+            "a book",
+            "glasses",
+            "the library"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L1Q8",
+          "type": "mcq",
+          "question": "What will the weather be like for the race?",
+          "options": [
+            "sunny",
+            "snowy",
+            "rainy",
+            "cloudy"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "instructions": "<b>Directions:</b> You will hear three different conversations. In each conversation there are four questions. For each question, choose the correct answer A, B, C or D. You will hear the conversations only once.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-06/part1-2.mp3"
+      },
+      "tapescript": "<p><b>Conversation 1. You will hear a journalist interviewing Geoff Thompson, a British sportsman.</b></p><ul><li><b>Journalist:</b> Good evening, Geoff.</li><li><b>Geoff:</b> Hi.</li><li><b>Journalist:</b> Perhaps you could tell me a bit about your background. Where are you from exactly?</li><li><b>Geoff:</b> Well, I was actually born in 1958, up in the north of England. My parents came to live in Britain after the war.</li><li><b>Journalist:</b> It sounds great.</li><li><b>Geoff:</b> We moved south to London after that. We were completely broke and I did all sorts of odd jobs to try and make money.</li><li><b>Journalist:</b> Goodness, how dramatic! But?...</li><li><b>Geoff:</b> But I was lucky – I discovered karate.</li><li><b>Journalist:</b> Ah! How, exactly?</li><li><b>Geoff:</b> There was a school trip – nothing special really – but we went to this sports center and I just thought “That’s for me!”.</li><li><b>Journalist:</b> Just like that?</li><li><b>Geoff:</b> Yup. Anyway, I started training. I found myself a Japanese coach and things just happened. I found it came naturally to me and I worked my way up till I found myself in Taiwan for the World Championships. That was in 1982.</li><li><b>Journalist:</b> And you won?</li><li><b>Geoff:</b> Yeah, suddenly I was World Heavyweight Champion. It was great.</li><li><b>Journalist:</b> And you were world champion at that weight five times in all?</li><li><b>Geoff:</b> Yeah, that’s right.</li><li><b>Journalist:</b> And then you retired?</li><li><b>Geoff:</b> Well, I didn’t have much choice.</li><li><b>Journalist:</b> And now you’ve got others projects on the go all around the country and even abroad?</li><li><b>Geoff:</b> Mm...yeah...we’re going from strength to strength.</li></ul><p><b>Conversation 2. You will hear a man telephoning to talk about the job in a hotel.</b></p><ul><li><b>Woman:</b> Hello, West Bay Hotel. Can I help you?</li><li><b>Man:</b> Oh, good morning. I’m ringing about your advertisement in the Evening Gazette.</li><li><b>Woman:</b> Is that the one for temporary staff?</li><li><b>Man:</b> That’s right. Could you tell me what kind of staff you are looking for?</li><li><b>Woman:</b> We’re looking for waiters at the moment.</li><li><b>Man:</b> Right. Erm, what are the hours of work?</li><li><b>Woman:</b> There are two different shifts – there’s a day shift from 7 to 2 and a late shift from 4 till 11.</li><li><b>Man:</b> What about time off?</li><li><b>Woman:</b> You get one day off.</li><li><b>Man:</b> Do you know what the rates of pay are?</li><li><b>Woman:</b> Yes, I’ve got them here. You get 5.50 pounds an hour, and that includes a break.</li><li><b>Man:</b> Oh good. Yes, so let’s see. I’d get er, two hundred and twenty one, no, two hundred and thirty one pounds a week?</li><li><b>Woman:</b> You’d also get tips – our guests tend to be quite generous.</li><li><b>Man:</b> Erm, is there a uniform? What about clothes?</li><li><b>Woman:</b> Yes, I forgot to mention that. You need to wear a white shirt, just a plain one, and dark trousers.</li><li><b>Man:</b> Erm, one last thing – I don’t know what the starting date is.</li><li><b>Woman:</b> Just a minute. I think it’s some time around the end of June. Yes, the 28th in time for the summer.</li><li><b>Man:</b> That’s great. I’m available from the 10th. Well, thanks very much for your help.</li><li><b>Woman:</b> You’re welcome. Bye.</li><li><b>Man:</b> Bye.</li></ul><p><b>Conversation 3. Listen to part of a conversation at a university library</b></p><ul><li><b>Man:</b> Hi. May I speak to the...uh, the archives librarian?</li><li><b>Woman:</b> I’m the archives librarian. What can I help you with?</li><li><b>Man:</b> Well, actually, I’m not a student here.</li><li><b>Woman:</b> Are you the...sorry. I don’t remember your name, but the librarian over there asked me about giving someone access to the Jacobson collection. Is that you?</li><li><b>Man:</b> Yes, that’s right. See, my paper is on the development of the coal – mining industry.</li><li><b>Woman:</b> Did your librarian explain what our system is here?</li><li><b>Man:</b> A little. She told me to make sure I brought my college ID so I could get in the door.</li><li><b>Woman:</b> Yes, well, I’ll need to take a copy of it too. Even our own students who look at items from our archive collections have to leave a copy of their ID with us. You’ll also have to sign into the archives room whenever you enter and sign out whenever you leave. There’s a desk. You know, for security.</li><li><b>Man:</b> I’ll be careful.</li><li><b>Woman:</b> Thank you. The other thing is, the things in the Jacobson collection are over 100 years old, so I’ll have to ask you to wear special gloves while handling the books. Also, I’m afraid you won’t be able to photography anything.</li><li><b>Man:</b> I figured that. Can I...I don’t know, take a picture, or something?</li><li><b>Woman:</b> Well, I can’t let you take a picture. But we have scans images of all the pages in the collection.</li><li><b>Man:</b> Well, I guess given how rare these things are...Okay so you want a copy of my ID, and then can you tell me how to get to the archives room so I can get started?</li></ul>",
+      "questions": [
+        {
+          "id": "L2Q9",
+          "type": "mcq",
+          "question": "What was Geoff's family situation like when they moved to London?",
+          "options": [
+            "They had settled comfortably in the north of England.",
+            "They had very little money and took odd jobs.",
+            "They had just returned from the Taiwan championships.",
+            "They had a steady income from his father's job."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q10",
+          "type": "mcq",
+          "question": "What led Geoff to take up karate?",
+          "options": [
+            "A Japanese coach encouraged him to try the sport.",
+            "His interest developed while he was working various jobs.",
+            "A school visit to a sports centre gave him the idea.",
+            "His family suggested that he take up a martial art."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q11",
+          "type": "mcq",
+          "question": "What was the result of Geoff's progress in karate?",
+          "options": [
+            "He became World Heavyweight Champion in 1982.",
+            "He moved to Taiwan to train with a Japanese coach.",
+            "He stopped working and began competing professionally.",
+            "He returned to the north of England to continue training."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q12",
+          "type": "mcq",
+          "question": "How many times was Geoff crowned World Heavyweight Champion?",
+          "options": [
+            "Four times.",
+            "Twice.",
+            "Three times.",
+            "Five times."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L2Q13",
+          "type": "mcq",
+          "question": "What type of worker is the hotel currently trying to recruit?",
+          "options": [
+            "Permanent staff for several different departments.",
+            "Waiters for temporary work during the summer period.",
+            "Full-time waiters who can work both shifts.",
+            "Temporary staff to work only during the daytime."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q14",
+          "type": "mcq",
+          "question": "Which statement correctly describes the working arrangements?",
+          "options": [
+            "Workers can choose their hours and receive two days off.",
+            "Workers have fixed hours and receive one day off each week.",
+            "Workers alternate between morning and evening shifts every day.",
+            "Workers can work either shift but must work seven days a week."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q15",
+          "type": "mcq",
+          "question": "What clothing requirement does the hotel have for its temporary staff?",
+          "options": [
+            "They must wear a hotel uniform during every shift.",
+            "They can wear any shirt as long as their trousers are dark.",
+            "They need to provide a plain white shirt and dark trousers.",
+            "They must wear dark clothing supplied by the hotel."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q16",
+          "type": "mcq",
+          "question": "Why would the man have to wait before starting the hotel job?",
+          "options": [
+            "He is unavailable until the end of June.",
+            "The hotel will not begin recruiting until July.",
+            "His preferred starting date is later than the job's starting date.",
+            "The job begins on the 28th, although he is available from the 10th."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L2Q17",
+          "type": "mcq",
+          "question": "Why does the man want access to the Jacobson collection?",
+          "options": [
+            "He is researching a topic related to the coal-mining industry.",
+            "He wants to study how the university's archive is organised.",
+            "He is interested in the history of the library's security system.",
+            "He needs to examine documents for a university course."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q18",
+          "type": "mcq",
+          "question": "Which combination of security procedures must the man follow?",
+          "options": [
+            "Leave his original ID and sign out only when he finishes.",
+            "Show his ID at the entrance and wear gloves throughout the visit.",
+            "Leave a copy of his ID and record both his arrival and departure.",
+            "Give his ID to the librarian and request permission each time he enters."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q19",
+          "type": "mcq",
+          "question": "Why does the librarian require the man to wear special gloves?",
+          "options": [
+            "The books contain materials that may be harmful to visitors.",
+            "The collection contains documents that are more than a century old.",
+            "The gloves are part of the library's security system for all visitors.",
+            "The man is not a student at the university."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q20",
+          "type": "mcq",
+          "question": "What alternative does the library provide because the man cannot take photographs?",
+          "options": [
+            "It allows him to borrow copies of the original books.",
+            "It provides digital scans of the pages in the collection.",
+            "It allows him to make photocopies during his visit.",
+            "It lets him use his own scanner inside the archives room."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "instructions": "<b>Directions:</b> In this part, you will hear THREE talks, lectures or conversations. The talks, lectures, or conversations will not be repeated. There are five questions for each talk, lecture, or conversation. For each question, choose the right answer A, B, C or D.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-14/part1-3.mp3"
+      },
+      "tapescript": "<p><strong>Conversation 1 / Lecture (Questions 21-25)</strong></p><p>OK class. I want to talk to you about the Cold War today. Now, the Cold War wasn't just one single war. It was actually a long time of aggression. It, um, lasted about fifty years! Anyway, the Cold War was mainly between the US and the USSR. That was Russia's old name. They had different opinions on just about everything. Oh, and Joseph Stalin, who we have talked about before, was the leader of the USSR at the start of the Cold War. Anyway! There was a lot of suspicion during the Cold War. But, the US and the USSR never actually fought each other. This is because both countries had nuclear weapons. So, they were afraid of each other. They didn't want to destroy the whole world. And that might have happened... if they'd fought each other. But, instead of fighting, they showed their different opinions by competing with each other. For example, they made their militaries bigger. And they raced each other to see who could get a person in space first. Stuff like that. But, a lot of the problems were political. The two countries were very different, and so they couldn't get along. This is what caused the Cold War.</p><p><strong>Conversation 2 (Questions 26-30)</strong></p><ul><li><b>M:</b> OK, yesterday we read about Georges Seurat. Now, many people would like to paint like Seurat. But, very few people can. He invented a very precise way of painting. It looks different and is hard to do because it is so exact. There were various styles of painting but Seurat decided to make a different one. The first difference was that Seurat took a lot of time to prepare before he painted. He planned his paintings very carefully. He made many drawings to decide on the best way to reproduce the scene. He worked for many hours before he started to paint. With this style, you have to have a clear purpose. With other styles at this time, they had very little time to prepare. Now, the second difference was that he used pure colors. He understood that the eye would blend the colors. He knew if he painted red next to yellow, the eye would see orange. OK?</li><li><b>W:</b> Why didn't he just mix the paints like other artists? Wouldn't that have been easier?</li><li><b>M:</b> Yes, but using pure colors made the painting very bright. These paintings don't look bright in books. But when you see them in person. Wow! They are great! Now, as you know the biggest difference was that Seurat didn't use brush strokes. He painted tiny dots. One at a time! Millions and millions of dots and some of his paintings were very big! Can you imagine how long this took? One painting took two years! Of course, that didn't mean that Seurat was a better painter. All the well-known painters back then were very good and made beautiful paintings. But, Seurat was very proud of his different way of painting. He felt that this new style represented people and nature very well.</li></ul><p><strong>Conversation 3 (Questions 31-35)</strong></p><p>we're going to talk about snakes. Can you imagine eating a snake? Me neither. But there are creatures that do. This is a problem for snakes. So how do they solve this problem? They have to protect themselves. Let's look at three types of snakes, The rattlesnake, spitting cobra, and hognose snake. They all have unique ways of protecting themselves. The rattlesnake solves this problem in a unique way. You see, rattlesnakes are born with small beads on their tails. As an average snake gets older, it grows more beads. These beads rub together and make a rattling sound. OK, so when does the rattlesnake make this noise? When it thinks an animal might attack it. It cannot shield itself so it tries to scare the creature by rattling its tail. The spitting cobra has another way to protect itself. What does it do? It sprays poison from its mouth. OK? But this snake doesn't just spray it anywhere. No, it sprays it into the eyes of the creature that is attacking it. This is very effective because eyes are sensitive. The spray stops the creature from seeing. And the snake gets away. Next, we have the hognose snake. It's less aggressive. So what does it do? The hognose snake plays dead. That's right! It will twist and roll like it's dying. Then it will lie still on its back. The snake will even hang its tongue out of its mouth! Can you believe that? So, by playing dead, it actually survives.</p>",
+      "questions": [
+        {
+          "id": "L3Q21",
+          "type": "mcq",
+          "question": "How does the professor characterize the Cold War?",
+          "options": [
+            "A prolonged period of tension without direct war.",
+            "A series of short military conflicts between two nations.",
+            "A direct military struggle between two major armies.",
+            "A political disagreement that lasted only a few years."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q22",
+          "type": "mcq",
+          "question": "Why did the US and USSR avoid fighting each other directly?",
+          "options": [
+            "They had reached a permanent peace agreement.",
+            "Neither side had enough troops for a direct attack.",
+            "Both feared the destruction that nuclear war could cause.",
+            "Their political disagreements had already been resolved."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q23",
+          "type": "mcq",
+          "question": "Why does the professor mention the space race and military expansion?",
+          "options": [
+            "To show how the USSR became technologically stronger.",
+            "To illustrate forms of competition that replaced direct warfare.",
+            "To explain why nuclear weapons became less important.",
+            "To describe the military strategy used by Stalin."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q24",
+          "type": "mcq",
+          "question": "What does the lecture suggest about the relationship between political differences and the Cold War?",
+          "options": [
+            "Political differences were mainly caused by military competition.",
+            "Political differences disappeared once the two sides began competing.",
+            "Political differences led mainly to economic competition between them.",
+            "Political differences contributed to an indirect form of rivalry."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q25",
+          "type": "mcq",
+          "question": "What does the professor identify as the underlying cause of the Cold War?",
+          "options": [
+            "The competition to reach space first.",
+            "The buildup of nuclear weapons.",
+            "Deep political differences between the two countries.",
+            "A disagreement between Stalin and US leaders."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q26",
+          "type": "mcq",
+          "question": "What is the lecture mainly about?",
+          "options": [
+            "The development of Seurat's career and education.",
+            "The techniques that made Seurat's painting distinctive.",
+            "The influence of Seurat on later generations of artists.",
+            "The reasons critics rejected Seurat's painting style."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q27",
+          "type": "mcq",
+          "question": "Why was careful preparation especially important to Seurat?",
+          "options": [
+            "His method depended on detailed planning before painting.",
+            "His paintings had to be completed within a short time.",
+            "His materials were difficult to obtain and expensive.",
+            "His paintings were reviewed by other artists first."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q28",
+          "type": "mcq",
+          "question": "How did Seurat's use of pure colors affect the viewer's perception?",
+          "options": [
+            "The colors appeared darker when placed together.",
+            "The colors became physically mixed on the canvas.",
+            "The colors remained completely separate to the eye.",
+            "The eye combined nearby colors into a new color."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q29",
+          "type": "mcq",
+          "question": "What does the professor imply about reproductions of Seurat's paintings?",
+          "options": [
+            "They often make his paintings appear less vivid than they are.",
+            "They show the individual dots more clearly than the originals.",
+            "They make his paintings appear brighter than they are.",
+            "They accurately reproduce the effect of seeing the originals."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q30",
+          "type": "mcq",
+          "question": "What does Seurat's attitude toward his technique suggest?",
+          "options": [
+            "He believed other painters used more effective methods.",
+            "He was proud of how well his method represented people and nature.",
+            "He considered his technique mainly useful for large paintings.",
+            "He was uncertain whether his approach was worth the extra effort."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q31",
+          "type": "mcq",
+          "question": "What common idea connects the three snakes in the lecture?",
+          "options": [
+            "They use similar methods to capture their prey.",
+            "They depend mainly on speed to escape predators.",
+            "They use different strategies to protect themselves.",
+            "They are all dangerous because of their venom."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q32",
+          "type": "mcq",
+          "question": "Why does the rattlesnake rattle its tail?",
+          "options": [
+            "To warn nearby snakes of approaching danger.",
+            "To frighten an animal that may attack it.",
+            "To attract animals that it wants to hunt.",
+            "To communicate with other rattlesnakes nearby."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q33",
+          "type": "mcq",
+          "question": "Why is spraying the attacker's eyes an effective defense for the cobra?",
+          "options": [
+            "It prevents the attacker from seeing clearly enough to continue.",
+            "It causes the attacker to become unconscious immediately.",
+            "It makes the attacker's eyes too painful to move.",
+            "It permanently damages the attacker's eyesight."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q34",
+          "type": "mcq",
+          "question": "What makes the hognose snake's defense strategy different from the others?",
+          "options": [
+            "It uses a physical weapon against the predator.",
+            "It tries to make the predator believe it is harmless.",
+            "It depends on chemical defenses to drive the predator away.",
+            "It warns the predator before attempting to escape."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q35",
+          "type": "mcq",
+          "question": "What broader point does the hognose snake example illustrate?",
+          "options": [
+            "Animals usually survive by attacking their predators first.",
+            "Playing dead is more reliable than other defense strategies.",
+            "Snakes with fewer physical defenses are usually weaker.",
+            "Less aggressive behavior can still provide effective protection."
+          ],
+          "answer": 3
+        }
+      ]
+    }
+  ]
+}

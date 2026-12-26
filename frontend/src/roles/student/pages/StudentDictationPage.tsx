@@ -16,6 +16,7 @@ import {
   Lightbulb,
 } from "lucide-react";
 import { useDocumentTitle, useParamState } from "@/shared/hooks";
+import { useYouTubeClip } from "@/shared/hooks/useYouTubeClip";
 import {
   Badge,
   Button,
@@ -46,6 +47,8 @@ interface DictationItem {
   /** đoạn audio thật của câu (ms) — có thì phát từ file nghe gốc, không thì đọc bằng giọng máy */
   startMs?: number | null;
   endMs?: number | null;
+  /** file nghe riêng của câu (đề ETS) — phát cả file */
+  audioUrl?: string | null;
   level: "Dễ" | "Vừa" | "Khó";
   topic: string;
 }
@@ -122,14 +125,41 @@ const LEVEL_OF = (cefr?: string | null): DictationItem["level"] =>
       ? "Vừa"
       : "Khó";
 
-/** Nhóm bài trong danh sách: bài cắt từ đề VSTEP theo Part, còn lại theo cấp độ */
+/** Tab của bài: video YouTube riêng một tab (không thuộc kỳ thi nào), còn lại theo kỳ thi */
+type DictTab = "TOEIC" | "VSTEP" | "VIDEO";
+const TAB_LABEL: Record<DictTab, string> = { TOEIC: "TOEIC", VSTEP: "VSTEP", VIDEO: "Video" };
+const tabOf = (p: DictationPassage): DictTab =>
+  p.youtubeId ? "VIDEO" : (p.examType ?? "TOEIC");
+
+/** Nhóm bài trong danh sách: bài cắt từ đề (VSTEP / TOEIC ETS) theo Part, video theo kênh, còn lại theo cấp độ */
 const PART_LABEL: Record<string, string> = {
   VSTEP_L1: "Part 1",
   VSTEP_L2: "Part 2",
   VSTEP_L3: "Part 3",
+  TOEIC_P1: "Part 1",
+  TOEIC_P2: "Part 2",
+  TOEIC_P3: "Part 3",
+  TOEIC_P4: "Part 4",
+};
+const PART_NOTE: Record<"TOEIC" | "VSTEP", Record<string, string>> = {
+  VSTEP: {
+    "Part 1": "Bài cắt từ đề VSTEP: thông báo, chỉ dẫn ngắn.",
+    "Part 2": "Bài cắt từ đề VSTEP: hội thoại hai người.",
+    "Part 3": "Bài cắt từ đề VSTEP: bài giảng, bài nói dài.",
+  },
+  TOEIC: {
+    "Part 1": "Đề ETS: câu mô tả tranh — mỗi câu một file nghe riêng.",
+    "Part 2": "Đề ETS: câu hỏi và đáp án hỏi – đáp.",
+    "Part 3": "Đề ETS: hội thoại nơi công sở, từng câu một.",
+    "Part 4": "Đề ETS: bài nói ngắn (thông báo, quảng cáo, tin nhắn).",
+  },
 };
 const groupOf = (p: DictationPassage) =>
-  p.part && PART_LABEL[p.part] ? PART_LABEL[p.part] : (p.level ?? "Khác");
+  p.youtubeId
+    ? (p.channel ?? "YouTube")
+    : p.part && PART_LABEL[p.part]
+      ? PART_LABEL[p.part]
+      : (p.level ?? "Khác");
 const GROUP_ORDER = [
   "A1",
   "A2",
@@ -139,8 +169,14 @@ const GROUP_ORDER = [
   "Part 1",
   "Part 2",
   "Part 3",
+  "Part 4",
   "Khác",
 ];
+/** nhóm ngoài danh sách cố định (kênh video) xếp sau, theo tên */
+const groupRank = (g: string) => {
+  const i = GROUP_ORDER.indexOf(g);
+  return i < 0 ? GROUP_ORDER.length - 1 : i;
+};
 
 const normalize = (s: string) =>
   s
@@ -193,6 +229,7 @@ export const StudentDictationPage: React.FC = () => {
   const [input, setInput] = useState("");
   const [checked, setChecked] = useState(false);
   const [showVi, setShowVi] = useState(false);
+  const [showVideo, setShowVideo] = useState(false);
   /** lần kiểm tra chưa đúng hết: chỉ báo từ gõ sai + số từ thiếu, CHƯA lộ đáp án (bấm "Giải" mới hiện) */
   const [attempt, setAttempt] = useState<null | {
     wrong: boolean[];
@@ -228,9 +265,9 @@ export const StudentDictationPage: React.FC = () => {
   // Bài nghe thật trong ngân hàng (passages DICTATION); mỗi câu của bài là một lượt chép
   const { data: list = [] } = useDictationList();
   // Kỳ thi (?exam=VSTEP) → nhóm (cấp độ / Part) → bài
-  const [exam, setExam] = useParamState<"TOEIC" | "VSTEP">(
+  const [exam, setExam] = useParamState<DictTab>(
     "exam",
-    ["TOEIC", "VSTEP"],
+    ["TOEIC", "VSTEP", "VIDEO"],
     "TOEIC",
   );
   const [group, setGroup] = useState("ALL");
@@ -243,17 +280,17 @@ export const StudentDictationPage: React.FC = () => {
     if (!assignedPassage || !list.length) return;
     const p = list.find((x) => x.id === assignedPassage);
     if (!p) return;
-    setExam(p.examType ?? "TOEIC");
+    setExam(tabOf(p));
     setPickedId(p.id);
   }, [assignedPassage, list]); // eslint-disable-line react-hooks/exhaustive-deps
   const lessons = useMemo(
-    () => list.filter((p) => (p.examType ?? "TOEIC") === exam),
+    () => list.filter((p) => tabOf(p) === exam),
     [list, exam],
   );
   const groups = useMemo(
     () =>
       [...new Set(lessons.map(groupOf))].sort(
-        (a, b) => GROUP_ORDER.indexOf(a) - GROUP_ORDER.indexOf(b),
+        (a, b) => groupRank(a) - groupRank(b) || a.localeCompare(b),
       ),
     [lessons],
   );
@@ -279,6 +316,7 @@ export const StudentDictationPage: React.FC = () => {
           textVi: s.textVi,
           startMs: s.startMs ?? null,
           endMs: s.endMs ?? null,
+          audioUrl: s.audioUrl ?? null,
           level: LEVEL_OF(passage!.level as string | undefined),
           topic: String(passage!.title ?? "").split(" — ")[0] || "Nghe hiểu",
         })),
@@ -327,16 +365,44 @@ export const StudentDictationPage: React.FC = () => {
     [diff, target, typed],
   );
 
-  // Phát đúng đoạn audio của câu trong file nghe gốc (dừng ở mốc kết thúc của câu)
+  // Phát đúng đoạn audio của câu: file nghe riêng của câu (đề ETS, phát hết file) hoặc cắt đoạn trong file nghe gốc (dừng ở mốc kết thúc)
   const audioRef = useRef<HTMLAudioElement | null>(null);
-  const clip =
-    passage?.audioUrl && item.startMs != null && item.endMs != null
-      ? {
-          src: passage.audioUrl,
-          from: item.startMs / 1000,
-          to: item.endMs / 1000,
-        }
+  const clip: { src: string; from: number; to: number | null } | null =
+    item.audioUrl
+      ? { src: item.audioUrl, from: 0, to: null }
+      : passage?.audioUrl &&
+          !passage.youtubeId &&
+          item.startMs != null &&
+          item.endMs != null
+        ? {
+            src: passage.audioUrl,
+            from: item.startMs / 1000,
+            to: item.endMs / 1000,
+          }
+        : null;
+  // Bài video YouTube: IFrame player phát từ startMs tới endMs của câu rồi dừng
+  const yt = useYouTubeClip(passage?.youtubeId);
+  const ytClip =
+    passage?.youtubeId && !yt.failed && item.startMs != null && item.endMs != null
+      ? { from: item.startMs / 1000, to: item.endMs / 1000 }
       : null;
+  const playYt = (): boolean => {
+    if (!ytClip) return false;
+    if (!yt.ready) {
+      toast.info("Video đang tải", "Đợi vài giây rồi bấm nghe lại.");
+      return true;
+    }
+    const ok = yt.play(ytClip.from, ytClip.to + 0.1, rate, () => {
+      setPlaying(false);
+      if (loopRef.current)
+        loopTimer.current = window.setTimeout(() => playYt(), 900);
+    });
+    if (ok) {
+      setPlaying(true);
+      setPlays((p) => p + 1);
+    }
+    return ok;
+  };
   const playClip = () => {
     if (!clip) return false;
     let a = audioRef.current;
@@ -347,16 +413,19 @@ export const StudentDictationPage: React.FC = () => {
       audioRef.current = a;
     }
     const el = a;
-    const stopAt = clip.to + 0.15;
-    el.ontimeupdate = () => {
-      if (el.currentTime >= stopAt) {
-        el.pause();
-        setPlaying(false);
-        if (loopRef.current)
-          loopTimer.current = window.setTimeout(() => playClip(), 900);
-      }
+    const stopAt = clip.to == null ? null : clip.to + 0.15;
+    const done = () => {
+      el.pause();
+      setPlaying(false);
+      if (loopRef.current)
+        loopTimer.current = window.setTimeout(() => playClip(), 900);
     };
-    el.onended = el.onerror = () => setPlaying(false);
+    el.ontimeupdate = () => {
+      if (stopAt != null && el.currentTime >= stopAt) done();
+    };
+    // file riêng của câu: phát hết file là xong câu
+    el.onended = () => (stopAt == null ? done() : setPlaying(false));
+    el.onerror = () => setPlaying(false);
     el.playbackRate = rate;
     el.currentTime = Math.max(0, clip.from - 0.1);
     setPlaying(true);
@@ -372,7 +441,7 @@ export const StudentDictationPage: React.FC = () => {
   };
 
   const speak = () => {
-    if (playClip()) return;
+    if (playYt() || playClip()) return;
     try {
       window.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(item.text);
@@ -396,6 +465,7 @@ export const StudentDictationPage: React.FC = () => {
     window.clearTimeout(loopTimer.current);
     window.speechSynthesis.cancel();
     audioRef.current?.pause();
+    yt.stop();
     setPlaying(false);
   };
   // dừng đọc khi đổi câu / rời trang
@@ -687,7 +757,7 @@ export const StudentDictationPage: React.FC = () => {
             aria-label="Kỳ thi"
             className="inline-flex rounded-lg border border-slate-300 bg-white p-0.5"
           >
-            {(["TOEIC", "VSTEP"] as const).map((x) => (
+            {(["TOEIC", "VSTEP", "VIDEO"] as const).map((x) => (
               <button
                 key={x}
                 type="button"
@@ -701,9 +771,9 @@ export const StudentDictationPage: React.FC = () => {
                     : "text-slate-600 hover:text-slate-900",
                 )}
               >
-                {x}{" "}
+                {TAB_LABEL[x]}{" "}
                 <span className="tabular-nums opacity-60">
-                  {list.filter((p) => (p.examType ?? "TOEIC") === x).length}
+                  {list.filter((p) => tabOf(p) === x).length}
                 </span>
               </button>
             ))}
@@ -747,15 +817,14 @@ export const StudentDictationPage: React.FC = () => {
             ))}
           </div>
         </div>
-        {group !== "ALL" && group.startsWith("Part") && (
+        {exam !== "VIDEO" && PART_NOTE[exam][group] && (
           <p className="mt-2 text-[12px] text-slate-500">
-            Bài cắt từ đề VSTEP:{" "}
-            {group === "Part 1"
-              ? "thông báo, chỉ dẫn ngắn"
-              : group === "Part 2"
-                ? "hội thoại hai người"
-                : "bài giảng, bài nói dài"}
-            .
+            {PART_NOTE[exam][group]}
+          </p>
+        )}
+        {exam === "VIDEO" && group !== "ALL" && (
+          <p className="mt-2 text-[12px] text-slate-500">
+            {lessons.find((p) => groupOf(p) === group)?.description}
           </p>
         )}
         <ul className="mt-3 grid max-h-64 grid-cols-1 gap-1.5 overflow-y-auto pr-1 sm:grid-cols-2 lg:grid-cols-3">
@@ -831,6 +900,48 @@ export const StudentDictationPage: React.FC = () => {
           value={(index / Math.max(1, ITEMS.length)) * 100}
           size="sm"
         />
+        {passage?.youtubeId && (
+          <div className="relative mx-auto max-w-xl overflow-hidden rounded-xl border border-slate-200 bg-black">
+            {/* player nằm ngoài Card (Card đổi key mỗi câu) — do YouTube IFrame API tạo trong div này; chỉ phát qua nút Nghe câu */}
+            <div
+              ref={yt.mountRef}
+              className="pointer-events-none aspect-video w-full [&>iframe]:h-full [&>iframe]:w-full"
+            />
+            {/* nhiều video in sẵn phụ đề trên hình → che mặc định để luyện nghe thật, bấm để xem */}
+            <button
+              type="button"
+              onClick={() => setShowVideo((v) => !v)}
+              className={cn(
+                "absolute inset-0 flex items-center justify-center text-xs font-semibold",
+                showVideo
+                  ? "items-start justify-end p-2"
+                  : "bg-slate-900 text-slate-200",
+              )}
+            >
+              <span
+                className={cn(
+                  "inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5",
+                  showVideo ? "bg-black/60 text-white" : "bg-white/10",
+                )}
+              >
+                {showVideo ? (
+                  <EyeOff className="h-3.5 w-3.5" />
+                ) : (
+                  <Eye className="h-3.5 w-3.5" />
+                )}
+                {showVideo
+                  ? "Ẩn hình"
+                  : "Hình video đang ẩn (có thể lộ phụ đề) — bấm để xem"}
+              </span>
+            </button>
+            {yt.failed && (
+              <p className="bg-amber-50 px-3 py-2 text-xs text-amber-800">
+                Video không phát được ở đây (bị gỡ hoặc chặn nhúng) — chuyển
+                sang giọng đọc máy.
+              </p>
+            )}
+          </div>
+        )}
         <Card key={item.id}>
           <CardHeader
             title={`Câu ${index + 1}`}
@@ -868,7 +979,16 @@ export const StudentDictationPage: React.FC = () => {
               </p>
               <p className="text-xs text-slate-500">
                 {plays ? `Đã nghe ${plays} lần` : "Chưa nghe lần nào"} ·{" "}
-                {clip ? "audio gốc của bài" : "giọng đọc máy"} · Ctrl + Space để
+                {ytClip
+                  ? yt.ready
+                    ? "đoạn video YouTube"
+                    : "đang tải video…"
+                  : clip
+                    ? item.audioUrl
+                      ? "audio gốc của câu"
+                      : "audio gốc của bài"
+                    : "giọng đọc máy"}{" "}
+                · Ctrl + Space để
                 nghe lại
               </p>
             </div>

@@ -1,6 +1,6 @@
 /**
  * Bộ lọc đề VSTEP (dùng ở trang Đề thi thử công khai và trong khu học viên):
- * tìm theo tên / số đề, lọc theo kỹ năng có trong đề (4 kỹ năng · Đọc–Viết–Nói · Viết–Nói) và theo trường ra đề review.
+ * tìm theo tên / số đề, lọc theo kỹ năng có trong đề (4 kỹ năng · Đọc–Viết–Nói · Viết–Nói · Nghe) và theo trường ra đề review.
  * Trường + kỹ năng lấy từ tags của đề (tags[0] = mã trường, tags[1] = nhãn kỹ năng — xem seed vstep-full-tests.ts).
  */
 import React, { useMemo, useState } from 'react';
@@ -24,7 +24,7 @@ export const VSTEP_SCHOOLS: Record<string, string> = {
   Phenikaa: 'ĐH Phenikaa',
 };
 const OTHER = 'Tổng hợp';
-const SKILLS = ['4 kỹ năng', 'Đọc · Viết · Nói', 'Viết · Nói'] as const;
+const SKILLS = ['4 kỹ năng', 'Đọc · Viết · Nói', 'Viết · Nói', 'Nghe'] as const;
 type Skill = (typeof SKILLS)[number];
 
 export const schoolOfTest = (t: MockTestSummary) => (t.tags?.[0] && VSTEP_SCHOOLS[t.tags[0]] ? t.tags[0] : OTHER);
@@ -33,6 +33,7 @@ export const skillOfTest = (t: MockTestSummary): Skill => {
   const tag = t.tags?.find((x) => (SKILLS as readonly string[]).includes(x)) as Skill | undefined;
   if (tag) return tag;
   const p = t.partIds ?? [];
+  if (p.length === 1 && p[0] === 'VSTEP_LISTENING') return 'Nghe'; // đề luyện Nghe riêng (seed vstep-listening-sets.ts)
   return p.length >= 4 ? '4 kỹ năng' : p.includes('VSTEP_READING') ? 'Đọc · Viết · Nói' : 'Viết · Nói';
 };
 /** Số đề trong tên ("VSTEP — Đề VLU 100" → 100) để sắp đề mới trước */

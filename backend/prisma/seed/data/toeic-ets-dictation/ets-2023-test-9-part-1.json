@@ -1,0 +1,178 @@
+{
+  "id": "ets-2023-test-9-part-1",
+  "title": "A2 Clothing Racks and Grocery Bags",
+  "isPremium": true,
+  "format": "segment-audio",
+  "duration": 0,
+  "total": 24,
+  "segments": [
+    {
+      "id": 1,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-1.mp3",
+      "en": "She’s stepping off a curb.",
+      "vi": "Cô ấy đang bước xuống lề đường.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-2.mp3",
+      "en": "She’s walking down a hallway.",
+      "vi": "Cô ấy đang đi dọc theo hành lang.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-3.mp3",
+      "en": "She’s waiting in line for a bus.",
+      "vi": "Cô ấy đang xếp hàng chờ xe buýt.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-4.mp3",
+      "en": "She’s wearing a backpack.",
+      "vi": "Cô ấy đang đeo ba lô.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-5.mp3",
+      "en": "Some clothing has fallen off a counter.",
+      "vi": "Một vài món quần áo đã rơi xuống khỏi quầy.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-6.mp3",
+      "en": "Clothes are on display on a rack.",
+      "vi": "Quần áo đang được trưng bày trên giá.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-7.mp3",
+      "en": "The man is putting an item into a cart.",
+      "vi": "Người đàn ông đang cho một món đồ vào xe đẩy.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-8.mp3",
+      "en": "The man is folding jackets in a store.",
+      "vi": "Người đàn ông đang gấp áo khoác trong cửa hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-9.mp3",
+      "en": "One of the people is putting on sunglasses.",
+      "vi": "Một trong những người đó đang đeo kính râm.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-10.mp3",
+      "en": "One of the people is climbing some stairs.",
+      "vi": "Một trong những người đó đang leo cầu thang.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-11.mp3",
+      "en": "One of the people is posing for a photograph.",
+      "vi": "Một trong những người đó đang tạo dáng để chụp ảnh.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-12.mp3",
+      "en": "One of the people is opening a gate.",
+      "vi": "Một trong những người đó đang mở cổng.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-13.mp3",
+      "en": "A floor is covered with boxes.",
+      "vi": "Sàn nhà được phủ đầy hộp.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-14.mp3",
+      "en": "A sign is leaning against a wall.",
+      "vi": "Một tấm biển đang tựa vào tường.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-15.mp3",
+      "en": "Some pillows are organized on shelves.",
+      "vi": "Một số chiếc gối được sắp xếp trên kệ.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-16.mp3",
+      "en": "Some lamps have been placed on the floor.",
+      "vi": "Một vài chiếc đèn được đặt trên sàn.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-17.mp3",
+      "en": "She’s lifting a bag of groceries.",
+      "vi": "Cô ấy đang nhấc một túi đồ tạp hóa lên.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-18.mp3",
+      "en": "She’s talking on a mobile phone.",
+      "vi": "Cô ấy đang nói chuyện qua điện thoại di động.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-19.mp3",
+      "en": "She’s standing on a stepladder.",
+      "vi": "Cô ấy đang đứng trên thang gấp.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-20.mp3",
+      "en": "She’s reaching for a light switch.",
+      "vi": "Cô ấy đang với tay về phía công tắc đèn.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-21.mp3",
+      "en": "He’s planting some bushes.",
+      "vi": "Anh ấy đang trồng một vài bụi cây.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-22.mp3",
+      "en": "He’s weeding a flowerbed.",
+      "vi": "Anh ấy đang nhổ cỏ trong luống hoa.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-23.mp3",
+      "en": "He’s installing a door.",
+      "vi": "Anh ấy đang lắp một cánh cửa.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-9/part-1/2023-t9-p1-24.mp3",
+      "en": "He’s holding a hammer.",
+      "vi": "Anh ấy đang cầm một cái búa.",
+      "canSkip": false
+    }
+  ]
+}

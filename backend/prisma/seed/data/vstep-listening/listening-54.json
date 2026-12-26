@@ -1,0 +1,458 @@
+{
+  "id": "listening-54",
+  "title": "Listening 54",
+  "timeLimit": 40,
+  "totalQuestions": 35,
+  "tasks": [
+    {
+      "id": "part1",
+      "instructions": "<b>Directions:</b> In this part, you will hear EIGHT short announcements or instructions. There is one question for each announcement or instruction. For each question, choose the right answer A, B, C or D. Then, on the answer sheet, find the number of the question and fill in the space that corresponds to the letter of the answer that you have chosen.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-13/part1-1.mp3"
+      },
+      "tapescript": "<p><b>Q1: Who is probably making talking on the phone?</b></p><ul><li>Hello, this is Gloria with Dr. Baum’s office. This is a reminder of your dental appointment for Thursday, May 22, at 1:00 p.m. Since you have several cavities to fill, please allow yourself at least three hours for the visit.</li></ul><p><b>Q2: Why has the meeting been relocated?</b></p><ul><li>Because the South Tower is undergoing renovations, the design team meeting scheduled for tomorrow morning has been moved to the North Tower conference room on the 12th floor. The meeting will still be held at 10:00.</li></ul><p><b>Q3: What is the main cause of decreased domestic sales?</b></p><ul><li>Unfortunately, I must report that domestic sales have dropped by 17 percent over the last two quarters. Although the sluggish domestic economy is a factor, the primary cause of this worrying development is increasing competition in the retail clothing sector.</li></ul><p><b>Q4: What should the listeners do before they skate?</b></p><ul><li>This weekend is the first outing of the in-line skating club for this season. Remember, you are not allowed to skate with the club unless you wear an approved safety helmet. You can ask Rea, the safety coordinator, if you are unsure about your gear.</li></ul><p><b>Q5: What profession does the speaker work in?</b></p><ul><li>As a woman and sports announcer, I’m often approached about giving speeches on women in sports.</li></ul><p><b>Q6: What is the purpose of Ricardo’s visit?</b></p><ul><li>Ricardo will be here in the U.S. for three months observing some of the managerial techniques and procedures we use at this office.</li></ul><p><b>Q7: What kind of business would be making this announcement?</b></p><ul><li>In order to improve customer service, we will be initiating a customer satisfaction survey. The survey will focus on several different areas, including courtesy and promptness by waiters or waitresses, cleanliness, and food quality and selection.</li></ul><p><b>Q8: Why has confidence increased?</b></p><ul><li>Investor confidence was bolstered by government data indicating inflation rose by barely two tenths of one percent last quarter, meaning that the National Bank is unlikely to raise interest rates.</li></ul>",
+      "questions": [
+        {
+          "id": "L1Q1",
+          "type": "mcq",
+          "question": "Who is probably making talking on the phone?",
+          "options": [
+            "The receptionist at a hotel",
+            "The receptionist at a dentist's",
+            "A travel agent",
+            "A real estate agent"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q2",
+          "type": "mcq",
+          "question": "Why has the meeting been relocated?",
+          "options": [
+            "Because a building is being renovated",
+            "Because the North Tower is being painted",
+            "Because the South Tower is sold",
+            "Because the North Tower is more spacious"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L1Q3",
+          "type": "mcq",
+          "question": "What is the main cause of decreased domestic sales?",
+          "options": [
+            "A weak economy",
+            "Competition",
+            "Retail clothing sector",
+            "Domestic economy"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q4",
+          "type": "mcq",
+          "question": "What should the listeners do before they skate?",
+          "options": [
+            "Get permission from the safety coordinator",
+            "Wear the proper safety equipment",
+            "Pay a nominal fee",
+            "Have membership cards"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q5",
+          "type": "mcq",
+          "question": "What profession does the speaker work in?",
+          "options": [
+            "Sports therapy",
+            "Sports broadcasting",
+            "Physical training",
+            "Sports fashion"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q6",
+          "type": "mcq",
+          "question": "What is the purpose of Ricardo's visit?",
+          "options": [
+            "To train staff members",
+            "To oversee a project",
+            "To learn business methods",
+            "To see a client"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q7",
+          "type": "mcq",
+          "question": "What kind of business would be making this announcement?",
+          "options": [
+            "A gas station",
+            "A hotel",
+            "A restaurant",
+            "A store"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q8",
+          "type": "mcq",
+          "question": "Why has confidence increased?",
+          "options": [
+            "Because of increased investment",
+            "Because of low inflation",
+            "Because of higher production",
+            "Because of government data"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "instructions": "<b>Directions:</b> In this part, you will hear THREE conversations. The conversations will not be repeated. There are four questions for each conversation. For each question, choose the correct answer A, B, C or D.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-12/part1-2.mp3"
+      },
+      "tapescript": "<p><b>Conversation 1 (Q.9-12)</b></p><ul><li><b>W:</b> Mr. Stone, this is Susan White from the Speedy Medical Center. I am calling to remind you that you have an appointment with Dr. Johnson tomorrow at 11.</li><li><b>M:</b> Ah, yes, thank you for reminding me. You know, if you hadn't called, I would've completely forgotten all about it. I've been so busy lately.</li><li><b>W:</b> Well, we call all of our clients a day before their scheduled appointment. Anyway, please get here 10 minutes before your appointment since there are some forms that you have to fill out. Also, don't forget to bring your insurance information.</li><li><b>M:</b> Okay, I will remember to bring it with me. Thanks, and I will see you tomorrow then.</li></ul><p><b>Conversation 2 (Q.13-16)</b></p><ul><li><b>M:</b> I just read an article in the paper about the medical conference being held in the city this weekend. I'm really looking forward to going there.</li><li><b>W:</b> Really? I am thinking of going as well. I really want to listen to the talk on that study about soybeans. A lot of my patients have been mentioning it to me lately.</li><li><b>M:</b> Yes, my patients have been asking me about it, too. Hey, do you want to go together this Saturday?</li><li><b>W:</b> All right. My in-laws are coming for a visit this Sunday, so Saturday will be perfect.</li></ul><p><b>Conversation 3 (Q.17-20)</b></p><ul><li><b>W:</b> I think the customer was quite satisfied with the service we provided.</li><li><b>M:</b> Yes, I think he was especially happy because he thought the warranty had expired. He managed to get the repair done at no cost.</li><li><b>W:</b> Well, I am glad that we were able to help a good customer. You know, it's customers like that who will continue to come back to our store.</li><li><b>M:</b> Yes, I agree with you. I think it's very important that we try to keep all of our customers happy.</li></ul>",
+      "questions": [
+        {
+          "id": "L2Q9",
+          "type": "mcq",
+          "question": "Why is Susan calling Mr. Stone?",
+          "options": [
+            "To inform him about a change to his appointment.",
+            "To remind him about his upcoming appointment.",
+            "To ask whether he still needs to see the doctor.",
+            "To arrange a new appointment for him."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q10",
+          "type": "mcq",
+          "question": "What can be inferred about Mr. Stone?",
+          "options": [
+            "He has been unusually busy recently.",
+            "He often arrives late for appointments.",
+            "He works at the medical center.",
+            "He has decided to see another doctor."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q11",
+          "type": "mcq",
+          "question": "Why should Mr. Stone arrive early?",
+          "options": [
+            "He needs time to speak with the doctor.",
+            "He has to provide his medical history.",
+            "He needs to complete some paperwork.",
+            "He must confirm his insurance first."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q12",
+          "type": "mcq",
+          "question": "What does Susan specifically remind Mr. Stone to bring?",
+          "options": [
+            "His medical records.",
+            "His insurance information.",
+            "His appointment card.",
+            "His completed forms."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q13",
+          "type": "mcq",
+          "question": "What can be inferred about the two speakers?",
+          "options": [
+            "They both organize medical conferences.",
+            "They both work for a newspaper.",
+            "They both study food science.",
+            "They both work in healthcare."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L2Q14",
+          "type": "mcq",
+          "question": "Why is the woman particularly interested in the soybean study?",
+          "options": [
+            "She has been researching soybeans herself.",
+            "Her patients have been asking about it.",
+            "Her colleagues recommended the study to her.",
+            "She recently read about it in a journal."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q15",
+          "type": "mcq",
+          "question": "When do the speakers decide to attend the conference?",
+          "options": [
+            "This Sunday.",
+            "Next Saturday.",
+            "This Saturday.",
+            "Next Sunday."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q16",
+          "type": "mcq",
+          "question": "Why does the woman prefer Saturday?",
+          "options": [
+            "She has family visiting on Sunday.",
+            "She has another conference on Sunday.",
+            "Her husband is working on Sunday.",
+            "The conference ends before Saturday."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q17",
+          "type": "mcq",
+          "question": "What are the speakers mainly discussing?",
+          "options": [
+            "A problem with the store's warranty policy.",
+            "A customer who recently received assistance.",
+            "A new repair service offered by the store.",
+            "A complaint about the quality of a product."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q18",
+          "type": "mcq",
+          "question": "Why was the customer especially pleased with the service?",
+          "options": [
+            "He received a replacement product for free.",
+            "He was given a longer warranty period.",
+            "He got his repair without having to pay.",
+            "He received the repair sooner than expected."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q19",
+          "type": "mcq",
+          "question": "Why does the woman consider the customer valuable to the store?",
+          "options": [
+            "He is likely to continue using the store.",
+            "He regularly recommends the store to others.",
+            "He rarely asks for help with products.",
+            "He usually pays more than other customers."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q20",
+          "type": "mcq",
+          "question": "What do the speakers agree is important for the store?",
+          "options": [
+            "Reducing the cost of repairs.",
+            "Offering longer warranty periods.",
+            "Providing faster service than competitors.",
+            "Keeping loyal customers satisfied."
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "instructions": "<b>Directions:</b> You will hear three different talks or lectures. In each talk or lecture there are five questions. For each question, choose the correct answer A, B, C or D. You will hear the talks or lectures only once.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-10/part1-3.mp3"
+      },
+      "tapescript": "<p><b>Talk 1:</b></p><p>Right, everyone - about the trip to the Jubilee Arts Centre next Wednesday. As you know, we have tickets for the Centre’s two theatres and the concert hall. Those of you with concert tickets will hear piano music by Chopin and Schumann. Those with tickets for the main theatre will see Shakespeare’s Twelfth Night, while people going to the smaller theatre will see The Wild Duck by Ibsen. Although all the theatre and concert tickets have gone, if anyone else would like to join us on the trip I can get tickets for the Arts Centre cinema to see the Australian comedy film, Spider and Rose.</p><p>The shows begin at half past seven, but we’ll leave early so you can spend time looking around the Arts Centre. The coach will leave here at 3:30 and arrive at the Arts Centre at about a quarter to five. Let me tell you what you can do there.</p><p>The Centre has a lot of art- lovers. In the Art Gallery there’s an exhibition of the history of Russian ballet. It has dresses and shoes worn by famous dancers and photos of past performances. With your student card, you can get in very cheaply. There are also some interesting free exhibitions. On the ground floor you can see prize- winning paintings from children’s competition, and gold jewellery made by Scottish artists. On the first floor there’s an exhibition of South American photographs, and there’s no charge for that either.</p><p>I know some of you hope to do some shopping. The Centre has a bookshop on the first floor and there’s a souvenir shop by the ticket office. If you’re more interested in clothes and shoes there’s a large shopping centre five minutes’ walk from the Arts Centre.</p><p>You’ll probably want to eat before the show. The Balcony Restaurant has a menu with a wide range of meals and waiter service, but it is rather expensive. Or there’s the Fountain Restaurant whose special three- course dinner is good value for money. There’s also Charlie’s coffee bar which serves coffee, sandwiches and cakes. You can get fruit juices and ice cream from the cinema kiosk.</p><p>After the shows the coach will pick us up at the Bridge Street exit. Everyone should be there by twenty past ten. The two plays will finish at around 10.10 or 10.15. I’m afraid concert- goers will have to wait, as the concert finishes earlier, at ten to ten.</p><p><b>Talk 2:</b></p><p>Announcer: And now for a few tips of you who are going to go walking this summer. Let’s look first of all at the type of bag that you should take with you. Rod Smith works in a shop that sells camping equipment and he feels he has a bag for every type of walking holiday. Rod, does it really make a difference what type of bag you use?</p><p>Rod: Yes, Jill, it certainly does. Bags come in every shape, colour and size now so it makes sense to pick one that is right for your needs. A backpack, for example, could quite rapidly ruin an otherwise good walking holiday if it doesn’t fit your back. In fact the fit is critical but the choice is so large now that it’s difficult to know how to make the right one. So- here are a few things to look for.</p><p>First of all size. A bag that holds thirty- five litres and has three outside pockets should be plenty big enough for a day- trip. For a four to five- day walking tour I would recommend a bag that holds seventy litres for a man and fifty to sixty litres for a woman. That’s along with a tent and a sleeping bag. An upright bag- that’s one that closes at the top- is better if you intend to climb a lot of hills.</p><p>What about the contents? Well, in order to really avoid the inconvenience of broken containers or crushed clothes, I suggest you go for a bag with a solid bottom. The best ones- but these are probably the most expensive have a leather base that is particularly resistant to wear and tear. A bag that has two compartments inside will allow you to find things more easily and separate out items such as creams that could leak in hot weather. Extra pockets on the outside of the bag are also useful if you want to carry any tools for climbing that are sharp or get dirty when you use them.</p><p>When you have to think about carrying your bag. If it’s a backpack, a wide cushioned belt will ease the strain on your back and hops and leave you with more energy for your walking activities. Shoulder straps also help lighten the load and these should be easy to adjust. There are many different types of strap on the market that can be adjusted in various different ways. Try several and compare them. It’s also a good idea to make sure there’s a horizontal bar that goes across your shoulders and stops the straps from falling off.</p><p>Well, if you choose your bag carefully and think about some of the things I’ve mentioned, you shouldn’t waste your money. Finally, make sure there are plenty of air holes in the padded part of your bag that touches your body. These are essential to allow sweat to escape and to make your walking or climbing holiday a comfortable one.</p><p><b>Talk 3:</b></p><p>Thank you all for coming to my talk this evening. It’s nice to see so many people in the audience. For those of you who don’t know very much about PS Camping let me start by giving some background information about the company.</p><p>The company started twenty-five years ago. It actually opened as a retail chain selling camping equipment, and then twenty years ago, it bought a small number of campsites in the UK, and began offering camping holidays. The company grew rapidly and has been providing holidays in continental Europe for the last fifteen years.</p><p>If you book a camping holiday with us, you’ll have a choice of over 300 sites. In Italy we now have some 64 sites that we either own, or have exclusive use of. France is where we have the majority of sites, and we currently have a project to expand into Switzerland. We also have a number of sites in northern Spain, particularly in the mountainous region of Picos de Europa. We’ve upgraded all these Spanish sites, and improved them considerably from their original three-star rating.</p><p>We believe holidays after superb facilities for the whole family. Parents who want their children to be fully occupied for all or part of the day can take advantage of our children’s activities. These are organized by our well-qualified and enthusiastic staff. Each day kicks off with a sports match, perhaps football, or volleyball, followed by an hour of drama for everyone. This may include singing or dancing, mime or other activities. In the afternoon, there’s a different art activity for each day of the week including a poster competition or modal making. What’s more, our sites are truly child-friendly, and, with this in mind, we operate a no-noise rule in the evenings. Children’s evening activities usually finished at 9:30, or occasionally 10, and from 10:30 holiday-makers are expected to be quiet in the areas where there are tents.</p><p>We want nothing to go wrong on a PS Camping holiday, but if it does, we also want all customers to be insured. If you haven’t organized an annual insurance policy of your own you’ll need to take out the low-cost cover we offer and we require that you arrange this when you make your holiday reservation.</p><p>There are many advantages to choosing PS Camping, and to recommending it to others. As a regular customer, you’ll be kept informed of special offers, and your friends can benefit from ten percent off their holidays, or book a luxury tent for the price of a standard one. In return, we’ll send you a thank-you present, which you can choose from a list of high-quality items.</p>",
+      "questions": [
+        {
+          "id": "L3Q21",
+          "type": "mcq",
+          "question": "What explains why additional students can only join the group for the cinema?",
+          "options": [
+            "Tickets for the other performances have already been sold.",
+            "The theatre performances are restricted to invited students.",
+            "The cinema is the only venue with seats still available.",
+            "Students without tickets cannot enter the concert hall."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q22",
+          "type": "mcq",
+          "question": "What is the main reason for arriving at the Arts Centre so early?",
+          "options": [
+            "The group needs extra time to collect their tickets.",
+            "Participants will have time to explore the Centre beforehand.",
+            "The journey is expected to be delayed by evening traffic.",
+            "The performances require everyone to arrive several hours early."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q23",
+          "type": "mcq",
+          "question": "Which exhibition requires visitors to pay unless they have a student card?",
+          "options": [
+            "The children's prize-winning paintings",
+            "The Scottish gold jewellery",
+            "The South American photography exhibition",
+            "The Russian ballet exhibition"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q24",
+          "type": "mcq",
+          "question": "What shopping option is available outside the Arts Centre itself?",
+          "options": [
+            "A specialist bookshop",
+            "A souvenir shop",
+            "A large clothes and shoe centre",
+            "A market selling local artwork"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q25",
+          "type": "mcq",
+          "question": "Which eating option would best suit someone wanting a relatively inexpensive meal with waiter service?",
+          "options": [
+            "Charlie's coffee bar",
+            "The Balcony Restaurant",
+            "The Fountain Restaurant",
+            "The cinema kiosk"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q26",
+          "type": "mcq",
+          "question": "What does Rod's job suggest about his knowledge of walking equipment?",
+          "options": [
+            "He organizes walking holidays for experienced climbers.",
+            "He sells camping equipment and advises customers about it.",
+            "He designs specialist bags for professional walkers.",
+            "He trains customers to use equipment safely outdoors."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q27",
+          "type": "mcq",
+          "question": "What type of trip is the 35-litre bag mainly intended for?",
+          "options": [
+            "A short day trip",
+            "A four-day trip",
+            "A five-day climbing tour",
+            "A week-long walking holiday"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q28",
+          "type": "mcq",
+          "question": "Why does Rod recommend a bag with two internal compartments?",
+          "options": [
+            "They make the bag easier to carry on steep climbs.",
+            "They help protect clothes from being crushed.",
+            "They make it easier to separate potentially leaking items.",
+            "They provide extra space for sharp climbing equipment."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q29",
+          "type": "mcq",
+          "question": "What does Rod recommend doing when choosing shoulder straps?",
+          "options": [
+            "Choosing the widest straps available",
+            "Trying different types before making a choice",
+            "Selecting straps made from leather",
+            "Using straps that cannot be adjusted"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q30",
+          "type": "mcq",
+          "question": "What problem are the air holes in the padded section designed to prevent?",
+          "options": [
+            "Excessive sweating while carrying the bag",
+            "Damage to the bag's leather base",
+            "Clothing becoming crushed inside the bag",
+            "Sharp tools damaging the outside pockets"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q31",
+          "type": "mcq",
+          "question": "What does the company's history suggest about the development of its business?",
+          "options": [
+            "It moved from selling equipment to providing holidays abroad.",
+            "It gradually stopped selling camping equipment in favour of holidays.",
+            "It began by operating European campsites before expanding into the UK.",
+            "It has focused exclusively on campsites since it was established."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q32",
+          "type": "mcq",
+          "question": "Which country currently represents the company's largest campsite network?",
+          "options": [
+            "Italy",
+            "Switzerland",
+            "Spain",
+            "France"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q33",
+          "type": "mcq",
+          "question": "Which activity forms a regular starting point for the children's daily programme?",
+          "options": [
+            "A sports match",
+            "An hour of drama",
+            "An art competition",
+            "A model-making session"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q34",
+          "type": "mcq",
+          "question": "What does the evening noise policy require campers to do?",
+          "options": [
+            "Stop children's activities before 9:30 pm",
+            "Leave the campsite before 10:00 pm",
+            "Keep quiet in tented areas from 10:30 pm",
+            "Avoid all outdoor activities after 9:30 pm"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q35",
+          "type": "mcq",
+          "question": "How does PS Camping reward existing customers who recommend it?",
+          "options": [
+            "By giving them a discount on their next holiday",
+            "By letting them choose a thank-you gift",
+            "By upgrading their friends to luxury accommodation",
+            "By providing free insurance for future holidays"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

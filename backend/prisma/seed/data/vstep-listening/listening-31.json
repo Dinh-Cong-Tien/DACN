@@ -1,0 +1,458 @@
+{
+  "id": "listening-31",
+  "title": "Listening 31",
+  "timeLimit": 40,
+  "totalQuestions": 35,
+  "tasks": [
+    {
+      "id": "part1",
+      "instructions": "<b>Directions:</b> There are eight questions in this part. For each question there are four options and a short recording. For each question, choose the correct answer A, B, C or D. You now have 45 seconds to look through the questions and the options in each question.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-11/part1-1.mp3"
+      },
+      "tapescript": "<p><b>1. Which box of chocolates do they buy?</b></p><ul><li><b>Speaker 1:</b> Which box of chocolate should we get Mom for her birthday?</li><li><b>Speaker 2:</b> Those round boxes with the flowers are nice.</li><li><b>Speaker 1:</b> Yes. But that square box is cheaper.</li><li><b>Speaker 2:</b> But it’s mom’s birthday. Let’s get the big round one. We’ve got enough money.</li><li><b>Speaker 1:</b> Ok</li></ul><p><b>2. When is Wendy’s birthday?</b></p><ul><li><b>Speaker 1:</b> Wendy, You’re 21 on Saturday, aren’t you?</li><li><b>Speaker 2:</b> No. My birthday is on May 18th</li><li><b>Speaker 1:</b> Well, Saturday isn’t 18th?</li><li><b>Speaker 2:</b> No, it’s not. It’s the 16th</li></ul><p><b>3. How much petrol does the woman want?</b></p><ul><li><b>Speaker 1:</b> Could you put 30 litres of petrol in my car please?</li><li><b>Speaker 2:</b> Did you say 13 litres?</li><li><b>Speaker 1:</b> No, 30 litres. Filling up please.</li></ul><p><b>4. What time is the woman’s hair appointment?</b></p><ul><li><b>Speaker 1:</b> I’d like to make an appointment to have my hair cut, please. This Friday or Saturday in the morning if you manage it.</li><li><b>Speaker 2:</b> Let me see. We can do Friday. At 10 or 11:30 then on Saturday, there’s 9:30 or 12 o’clock</li><li><b>Speaker 1:</b> I’ll take the earlier one on Saturday, please.</li></ul><p><b>5. Where is the TV guide?</b></p><ul><li><b>Speaker 1:</b> Have you seen the TV guide?</li><li><b>Speaker 2:</b> Isn’t it on the top of the television? I had it while I was watching a film last night.</li><li><b>Speaker 1:</b> I expect to have left by the chair then. Here it is, under the cushion when nobody can find it. You should put it back in its place by the telephone then we all know where it is</li></ul><p><b>6. What does the man decide to take Tracy?</b></p><ul><li><b>Speaker 1:</b> I’m going to see Tracy in hospital. But I can’t think of what to take her. People always take flowers.</li><li><b>Speaker 2:</b> So she has lots already for sure. I always think it’s nice to have something to read myself but as Tracy got her Walkman with her. What about something to listen to?</li><li><b>Speaker 1:</b> What a good idea. It’s better than taking sweets certainly because I know she’s on special diet while she’s in hospital.</li></ul><p><b>7. Which sport has the man just started?</b></p><ul><li><b>Speaker 1:</b> Hi. How was your holiday?</li><li><b>Speaker 2:</b> Great. Really good windsurfing and sailing. You know how much I enjoy them and horse riding. I really want to go again. Now I’ve tried it. And the swimming pool was wonderful, too, much warmer than the one I usually swim in. Holidays are just too short.</li></ul><p><b>8. What was damaged in the storm?</b></p><ul><li><b>Speaker 1:</b> Was the roof of your house alright after the storm, Anna? I saw a workman there with a ladder today.</li><li><b>Speaker 2:</b> I had the roof repaired recently so that wasn’t a problem. The workman was putting some new glass in an upstairs window. I think a branch from a tree broke it when it fell off in the wind. I was quite lucky it didn’t damage my car which was parked right under the tree.</li></ul>",
+      "questions": [
+        {
+          "id": "L1Q1",
+          "type": "mcq",
+          "question": "Which box of chocolates do they buy?",
+          "options": [
+            "the small round one",
+            "the big round one",
+            "the square one",
+            "the oval one"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q2",
+          "type": "mcq",
+          "question": "When's Wendy's birthday?",
+          "options": [
+            "16th May",
+            "18th May",
+            "21st May",
+            "26th May"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q3",
+          "type": "mcq",
+          "question": "How much petrol does the woman want?",
+          "options": [
+            "13 litres",
+            "30 litres",
+            "33 litres",
+            "43 litres"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q4",
+          "type": "mcq",
+          "question": "What time is the woman's hair appointment?",
+          "options": [
+            "Saturday at 9.30 am",
+            "Saturday at 12.00",
+            "Friday at 10.00",
+            "Friday at 11.30"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L1Q5",
+          "type": "mcq",
+          "question": "Where's the TV guide?",
+          "options": [
+            "top of the TV",
+            "by the chair",
+            "under the cushion",
+            "by the telephone"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q6",
+          "type": "mcq",
+          "question": "What does the man decide to take Tracy?",
+          "options": [
+            "flowers",
+            "a CD",
+            "sweets",
+            "fruit"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q7",
+          "type": "mcq",
+          "question": "Which sport has the man just started?",
+          "options": [
+            "windsurfing",
+            "sailing",
+            "horse-riding",
+            "swimming"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q8",
+          "type": "mcq",
+          "question": "What was damaged in the storm?",
+          "options": [
+            "the house roof",
+            "window glass",
+            "a car",
+            "a tree"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "instructions": "<b>Directions:</b> In this part, you will hear THREE conversations. The conversations will not be repeated. There are four questions for each conversation. For each question, choose the correct answer A, B, C or D.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-22/part1-2.mp3"
+      },
+      "tapescript": "<p><b>Conversation 1 (Q.9-12)</b></p><ul><li><b>W:</b> Jack Salter is a young Canadian who has just won the young photographer of the year competition. Jack, is that right you started out taking photos of street signs?</li><li><b>M:</b> That’s right. I’ve been serious about photography for about a year, maybe a year and a half but I’ve been taking photos ever since I was little. I probably first picked up a camera when I was about seven and went around taking photos of street signs of all shapes and sizes. My mother tells me it was all down to my being attracted to the bright colours. I guess she’s right.</li><li><b>W:</b> Can you tell me a little about the winning photograph?</li><li><b>M:</b> It was the first day of dry weather for a while and I decided to go out and play around with some new kit for my camera. I started off in my own yard. There wasn’t much to photograph though until this butterfly happened to land on a large flower, and fortunately I was able to get what turned out to be the prizewinning photo.</li><li><b>W:</b> Were you happy with the photograph?</li><li><b>M:</b> I was lucky actually, because on the camera screen the butterfly didn’t look terribly amazing. I could see that it was in a great position and the background scene was nice and clear but you couldn’t see the pattern on its wings because of the size of the screen. It was only when I saw the picture on the computer that I realized how good it was.</li><li><b>W:</b> What do you think of the other photos from the competition?</li><li><b>M:</b> I’ve seen the work on display with mine and the standard is hard to believe. There are photos of animals and plants from all over the world and you can see the work of photographers from places as far apart as Russia and Australia.</li><li><b>W:</b> Has anything changed for you since winning the competition?</li><li><b>M:</b> That’s a hard question. Before winning I’d been concentrating mainly on taking photos of people, although after coming to London for the exhibition and talking to all the other photographers I intend to get more into doing shots of landscapes in different countries.</li><li><b>W:</b> Do you have any advice for young people starting out in photography?</li><li><b>M:</b> Don’t make excuses. My entry was taken with an excellent camera but that’s not everything. My method is just to get out there, and do it and you don’t have to go far to get the shot, you’ll find something. You’ll start to love it.</li></ul><p><b>Conversation 2 (Q.13-16)</b></p><ul><li><b>M:</b> My guest today is Amy Rowntree, who’s a fashion designer. Amy, when did you decide you wanted a career in fashion?</li><li><b>W:</b> Well, I started experimenting with the clothes I wore myself while I was still at school. It wasn’t until I left school and worked as an assistant in a big store though that I knew I wanted a career in fashion. It was after that I got involved in running fashion shows.</li><li><b>M:</b> So, what skills does a fashion designer need?</li><li><b>W:</b> Well, you need to know how to turn your first idea into clothes that are ready for someone to wear. It’s useful to know about materials like wool and cotton. The essential thing though is a knowledge of the techniques used in creating clothes. You also have to be patient, especially at the start of your career.</li><li><b>M:</b> What do you find most enjoyable about working in fashion?</li><li><b>W:</b> It’s pleasing to see an idea come to life when you see the clothes in a show. It’s also great to go from being completely unknown, to fashion stores knowing exactly who you are when you ring up that’s the best thing about it for me it’s hard work selling my designs but it’s good to earn money doing something you love.</li><li><b>M:</b> And what about the current fashion scene?</li><li><b>W:</b> I feel that the main aim now is to make clothes easy for people to wear. I understand that’s important and actually sports clothes are what make the most money for the fashion industry. But I think you need to design really beautiful clothes too. I’d like to see more of fashion as a kind of art.</li><li><b>M:</b> Do you find it easy to think of new designs?</li><li><b>W:</b> Oh, yes. I get ideas all the time, and I draw them so that I don’t forget them. And I take photos too. I often get my ideas from things I see when I’m out in streets and parks. I don’t get many ideas from clothes in museums although I know other designers do.</li><li><b>M:</b> And are you working on any new projects at the moment?</li><li><b>W:</b> Well, my big ambition is to put on a fashion show in New York, but no luck yet! I’ve been asked to design the clothes for a film though, so I’m working on that. It’ll be out next summer. And I’m talking with a big store in London about the possibility of doing a special range of suits for men.</li><li><b>M:</b> Really</li></ul><p><b>Conversation 3 (Q.17-20)</b></p><ul><li><b>M:</b> Right, Sandra. You wanted to see me to get some feedback on your group’s proposal. The one you’re submitting for the Geography Society field trip competition. I’ve had a look through your proposal and I think it’s a really good choice. In fact, I only have a few things to say about it but even in an outline document like this you really have to be careful to avoid typos and problems with layout in the proposal and even in the contents page. So read it through carefully before submitting it, okay?</li><li><b>W:</b> Will do.</li><li><b>M:</b> And I’ve made a few notes on the proposal about things which could have been better sequenced.</li><li><b>W:</b> Okay.</li><li><b>M:</b> As for the writing itself, I’ve annotated the proposal and where I thought it could be improved. Generally speaking, I feel you’ve often used complex structures and long sentences for the sake of it and as a consequence although your paragraphing and inclusion of subheadings help … it’s quite hard to follow your train of thought at times. So cut them down a bit, can you?</li><li><b>W:</b> Really?</li><li><b>M:</b> Yes. And don’t forget simple formatting like numbering.</li><li><b>W:</b> Didn’t I use page numbers?</li><li><b>M:</b> I didn’t mean that. Look, you’ve remembered to include headers and footers, which is good, but listing ideas clearly is important. Number them or use bullet points, which is even clearer. Then you’ll focus the reader on your main points. I thought your suggestion to go to the Navajo Tribal Park was a very good idea.</li><li><b>W:</b> I’ve always wanted to go there. My father was a great fan of cowboy films and the Wild West so I was subjected to seeing all the epics, many of which were shot there. As a consequence, it feels very familiar to me and it’s awesome both geographically and visually, so it’s somewhere I’ve always wanted to visit. The subsequent research I did and the online photographs made me even keener.</li></ul>",
+      "questions": [
+        {
+          "id": "L2Q9",
+          "type": "mcq",
+          "question": "Why did Jack start taking photos in his own yard?",
+          "options": [
+            "He wanted to test some new camera equipment",
+            "He hoped to find an attractive flower",
+            "He wanted to make use of the dry weather",
+            "He was looking for unusual street signs"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q10",
+          "type": "mcq",
+          "question": "What was Jack's first reaction to the winning photograph?",
+          "options": [
+            "He thought it looked more professional than expected",
+            "He was unable to judge its quality properly",
+            "He felt the background reduced its overall quality",
+            "He believed the photograph had not worked at all"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q11",
+          "type": "mcq",
+          "question": "What made the other competition entries particularly impressive to Jack?",
+          "options": [
+            "They showed a remarkable range of wildlife",
+            "They demonstrated exceptionally high-quality work",
+            "They were produced using similar photographic methods",
+            "They represented photographers from many different countries"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q12",
+          "type": "mcq",
+          "question": "How has the competition influenced Jack's future interests?",
+          "options": [
+            "He wants to learn from more experienced photographers",
+            "He plans to exhibit his work in London again",
+            "He intends to continue concentrating on portraits",
+            "He wants to explore landscapes in other countries"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L2Q13",
+          "type": "mcq",
+          "question": "According to Amy, what is particularly important when turning an idea into clothing?",
+          "options": [
+            "Having a detailed knowledge of different fabrics",
+            "Understanding the methods used to make garments",
+            "Being patient while building a successful career",
+            "Knowing how to make an original idea wearable"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q14",
+          "type": "mcq",
+          "question": "What does Amy value most about becoming established in fashion?",
+          "options": [
+            "Being able to earn a living from creative work",
+            "Having her designs recognized by major stores",
+            "Watching her original ideas appear in fashion shows",
+            "Being able to sell more designs to individual customers"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q15",
+          "type": "mcq",
+          "question": "What tends to give Amy ideas for new designs?",
+          "options": [
+            "Observing things during everyday trips outside",
+            "Discussing current trends with other designers",
+            "Examining clothing displayed in museums",
+            "Studying images of traditional fashion"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q16",
+          "type": "mcq",
+          "question": "Which project is Amy actually working on now?",
+          "options": [
+            "Organizing a major fashion event in New York",
+            "Developing a new range of men's suits",
+            "Opening a fashion store in central London",
+            "Creating clothes for a film production"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L2Q17",
+          "type": "mcq",
+          "question": "What does the tutor regard as a problem with the proposal's presentation?",
+          "options": [
+            "Some basic errors have been left in the document",
+            "The contents page contains too much information",
+            "The outline does not provide enough supporting detail",
+            "The proposal does not follow the competition requirements"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q18",
+          "type": "mcq",
+          "question": "Why does the tutor think Sandra's writing is sometimes difficult to follow?",
+          "options": [
+            "She does not divide her ideas into enough sections",
+            "She uses unnecessarily complicated sentence structures",
+            "She provides too little explanation for her main points",
+            "She relies too heavily on headings and bullet points"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q19",
+          "type": "mcq",
+          "question": "What does the tutor suggest Sandra should use to present her ideas more clearly?",
+          "options": [
+            "Shorter paragraphs and additional headings",
+            "Page numbers and more detailed footnotes",
+            "Numbered points or bullet-point lists",
+            "Headers and footers with clearer titles"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q20",
+          "type": "mcq",
+          "question": "Why does Sandra feel a strong connection with the Navajo Tribal Park?",
+          "options": [
+            "Her recent research has made the area more familiar",
+            "She has studied the area's geography in considerable detail",
+            "She has seen the location in many films from her childhood",
+            "She has always been interested in its natural landscape"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "instructions": "<b>Directions:</b> You will hear three different talks or lectures. In each talk or lecture there are five questions. For each question, choose the correct answer A, B, C or D. You will hear the talks or lectures only once.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-03/part1-3.mp3"
+      },
+      "tapescript": "<p><b>Talk/Lecture 1</b></p><p>I was a small child when I left Vietnam and moved with my family to live in America. For me and my little brother, it didn't take long before we felt American, but for my parents and two older sisters, it was a different story. The biggest problem for my mother was the language. We were living in New York and although there were quite a lot of Vietnamese families near us they didn't work in the stores. This meant my mother had to take me with her when she went shopping and I was usually at school.</p><p>For my father the most important thing when we arrived was to find a job. Luckily he had friends who knew us in Vietnam and they helped him get a job in a factory. It was hard for him to do that sort of work. In Saigon he had been a doctor.</p><p>My two older sisters went to high school. They worked hard and did well and the school gave them extra English lessons. Even now, though, they speak with Vietnamese accents. My brother and I are lucky. We may look Vietnamese but we speak with American accents!</p><p>My family found the way of life very different. In Vietnam my mother used to spend a lot of time visiting her sisters and brothers and looking after her mother and father. She feels quite lonely now. She says that in America you live inside your house but in Vietnam you take your house outside onto the street and share your life with everybody. I don't remember that but I do find the winters are quite hard to put up with in New York. It's very cold and snows a lot.</p><p>My mother still wears traditional Vietnamese clothes at home and always cooks us rice and noodles. I must admit I prefer burgers and chips! Although my friends like to visit us I often feel a bit embarrassed by my parents' way of life. They do not understand Americans and I think I am more American than Vietnamese now. I suppose it is sad for them to have such a strange daughter.</p><p><b>Talk/Lecture 2:</b></p><p>In American schools, almost every classroom is a mix of boys and girls. However, it was not always this way. In the past, schools did not teach girls subjects like science and math. In 1972, a law called Title IX was made in America. It gave girls an equal chance at education. Since then, boys and girls have been taught together.</p><p>Recently, though, some schools are reconsidering separating classes. This is different than in the past, however. Girls still learn the same subjects as boys. They just study without boys in the classroom. Why? Well, scientists know that boys and girls learn differently.</p><p>They also behave differently in the classroom. Boys are louder and more confident. They like to talk and show what they know. In general, girls are quieter. They prefer to listen and think carefully before they give their answers. When boys and girls are together, the boys can be too dominant. Also, boys and girls can bother each other. Instead of thinking about the lesson, they think about each other. In a separated classroom, they behave better and can focus on studying.</p><p>Another reason for separated classes is that boys and girls often like different things. For instance, boys prefer stories with action and adventure. In an all-boys English class, the teacher can choose books that will be interesting to boys. This way, they will be more excited about the stories.</p><p>Not all the classes are separated - just the main subjects like English, math, science, and social studies. Still, some teachers think that separate education is not good. They worry that boys and girls will not learn how to work well together. Right now, less than six hundred schools are trying separate classrooms. Time will show if it is a good idea or something that should be left in the past.</p><p><b>Talk/Lecture 3:</b></p><p>Hi! I'd like to welcome all of you to the international student orientation at Norwalk College. I hope that your travels from your home country have been easy and that you all are settling in well. I believe I've met everyone, but just in case, I'm the director for international student affairs - the person you can come to if you are having problems with your classes, your housing, visas... You are always welcome to stop by my office.</p><p>We'll have several short workshops today and will be talking about some common issues that international students face. The first one that I want to deal with is about communication, and in particular, non-verbal communication.</p><p>Now all of you have been studying English for some time. You have a good vocabulary, and you probably know all about verb tenses and modals, and can ask directions, and order from a menu. But communication is not only verbal. That is, talking is not the only language we use to communicate. Another way we communicate is through non-verbal communication, or body language.</p><p>The term body language means the movements we use and the facial expressions we have (like smiling or frowning), the way we sit or stand, the way we touch or look at someone, the distance we stand from another person. Some psychologists say that more than 60% of our communication is actually done through body language. We do it without thinking, or without ever having been specifically taught what the gestures or expressions mean. The problem is that body language is a little bit different in each culture and this can often cause some problems with communication.</p><p>Here's an example. In many places it may be a little rude or disrespectful to look at another person directly in their eyes as you talk with them, so many international students will avoid this eye contact. But in America, we expect it. We think of eye contact as a sign of honesty and straightforwardness. American parents actually encourage their children to look people in the eye when speaking. Just imagine a conversation where an international student was trying to be respectful by not looking into the eyes of her American classmate. The American might wonder why her classmate wouldn't look directly at her, and the international classmate would be wondering why she was being stared at. The end result is an awkward and frustrating interaction.</p><p>Here's another one. Americans shake hands firmly when they greet each other because to Americans, a firm handshake signifies strength and power. But a soft or limp handshake is considered a sign of weakness. In some cultures, handshakes are less common, or a gentle, soft handshake is acceptable. So students need to know that when shaking hands, it's important to be firm.</p><p>In America, a \"thumbs up\" sign.</p>",
+      "questions": [
+        {
+          "id": "L3Q21",
+          "type": "mcq",
+          "question": "What can be inferred about why the speaker had to go shopping with her mother?",
+          "options": [
+            "No Vietnamese families lived in the area.",
+            "No Vietnamese worked in the local stores.",
+            "She was usually busy with school.",
+            "Her mother had never learned English."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q22",
+          "type": "mcq",
+          "question": "What was the deeper difficulty in the father's factory job?",
+          "options": [
+            "He had few friends to help him settle in.",
+            "He struggled to communicate in English at work.",
+            "He found the physical labor unfamiliar and tiring.",
+            "It was a step down from his medical career."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q23",
+          "type": "mcq",
+          "question": "What does the difference between the sisters' and siblings' accents suggest?",
+          "options": [
+            "Age at arrival may affect how easily people acquire a new accent.",
+            "Extra English lessons are ineffective for most immigrant students.",
+            "Older students usually prefer to keep their original accents.",
+            "Younger students receive more language support at school."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q24",
+          "type": "mcq",
+          "question": "What does the contrast between the mother's nostalgia and the speaker's comment on winter mainly reveal?",
+          "options": [
+            "Both mother and daughter miss the same things.",
+            "The mother exaggerates her homesickness on purpose.",
+            "The two generations struggle with change differently.",
+            "The daughter secretly agrees with her mother."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q25",
+          "type": "mcq",
+          "question": "What does the speaker's final comment suggest about her relationship with her parents?",
+          "options": [
+            "She feels completely comfortable with their differences.",
+            "She feels somewhat distant from her parents' way of life.",
+            "She feels proud that her family has kept its traditions.",
+            "She feels responsible for helping her parents fit in."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q26",
+          "type": "mcq",
+          "question": "What can be inferred about US schools before Title IX?",
+          "options": [
+            "Girls couldn't study certain subjects like boys.",
+            "Girls were banned from attending school entirely.",
+            "Girls scored lower than boys on tests.",
+            "Girls needed parental approval to enroll anywhere."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q27",
+          "type": "mcq",
+          "question": "How does today's reason for separate classes differ from the past?",
+          "options": [
+            "It follows an updated version of the same law.",
+            "It still limits which subjects girls may take.",
+            "It only happens in schools without mixed classes.",
+            "It aims to improve learning, not restrict subjects."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q28",
+          "type": "mcq",
+          "question": "What combined effect do boys' behavior and attraction have in mixed classes?",
+          "options": [
+            "Girls dominate discussion while boys lose interest.",
+            "Boys and girls compete, which boosts motivation.",
+            "Boys dominate talk while mutual distraction hurts focus.",
+            "Boys distract others while girls stay focused."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q29",
+          "type": "mcq",
+          "question": "Why does the talk mention boys liking action stories?",
+          "options": [
+            "To argue boys generally read less than girls.",
+            "To show teachers can match books to interests.",
+            "To claim action stories are more educational.",
+            "To prove separate classes raise reading scores."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q30",
+          "type": "mcq",
+          "question": "What is the tone of the speaker's conclusion on separate classes?",
+          "options": [
+            "Confident that it will replace mixed classrooms soon.",
+            "Strongly opposed to allowing it in any school.",
+            "Cautiously uncertain, since the idea is still new.",
+            "Completely neutral, offering no opinion either way."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q31",
+          "type": "mcq",
+          "question": "Why start the workshop with non-verbal communication?",
+          "options": [
+            "Good English skills don't prevent body-language misunderstandings.",
+            "Most students still struggle with basic grammar.",
+            "Non-verbal skills are tested on the entrance exam.",
+            "The college offers no separate speaking classes."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q32",
+          "type": "mcq",
+          "question": "What does the eye-contact example mainly illustrate?",
+          "options": [
+            "International students are often too shy for eye contact.",
+            "Americans consider any eye contact to be aggressive.",
+            "Misunderstandings occur only when nobody has studied culture.",
+            "A polite gesture in one culture may seem odd elsewhere."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q33",
+          "type": "mcq",
+          "question": "What point do both the eye-contact and handshake examples support?",
+          "options": [
+            "Americans are generally less polite than other cultures.",
+            "Body language customs are identical but interpreted differently.",
+            "The same gesture can carry different meanings culturally.",
+            "Physical contact should be avoided while traveling abroad."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q34",
+          "type": "mcq",
+          "question": "Why does the speaker emphasize that people use body language \"without thinking\"?",
+          "options": [
+            "People may use cultural gestures without realizing how others interpret them.",
+            "People usually communicate more clearly through gestures than words.",
+            "People can easily learn body language by memorizing common gestures.",
+            "People naturally understand gestures from other cultures."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q35",
+          "type": "mcq",
+          "question": "What do the eye-contact and handshake examples suggest international students should do?",
+          "options": [
+            "Be aware that familiar gestures may have different meanings in America.",
+            "Avoid physical greetings until they fully understand American culture.",
+            "Replace all of their usual gestures with American ones.",
+            "Ask professors to explain every gesture before using it."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { typedAnswerMatches } from '@toeic-vstep/shared';
 import { Router, type Request } from 'express';
 import { z } from 'zod';
 import type { ExamPart, ExamType, Prisma } from '@prisma/client';
@@ -292,7 +293,7 @@ testsRouter.post(
       const isCorrect = ans.keys.length
         ? given.length === ans.keys.length && given.every((g) => ans.keys.includes(g.toUpperCase()))
         : ans.text.length
-          ? given.some((g) => ans.text.includes(g.toLowerCase()))
+          ? given.some((g) => typedAnswerMatches(g, ans.text))
           : false;
       if (given.length && qn.tagIds.length) tagResults.push({ tagIds: qn.tagIds, examType: qn.examType, skill: qn.skill, ok: isCorrect });
       return {
@@ -337,6 +338,11 @@ for (const [path, type] of [
   );
 }
 
+/** Bài chép chính tả qua video: audio_url là link YouTube → trình phát nhúng IFrame player (segments có startMs/endMs) */
+export const youtubeIdOf = (url?: string | null) => url?.match(/^https?:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/)|youtu\.be\/)([\w-]{11})/)?.[1];
+/** Kênh của bài video: content_md dạng "<Tên kênh> — <mô tả>" (seed youtube-dictation) */
+const channelOf = (p: { audioUrl: string | null; contentMd: string | null }) => (youtubeIdOf(p.audioUrl) ? p.contentMd?.split(' — ')[0]?.trim() || 'YouTube' : undefined);
+
 // GET /catalog/practice/dictation → danh sách bài chép chính tả
 testsRouter.get(
   '/practice/dictation',
@@ -353,6 +359,8 @@ testsRouter.get(
       audioUrl: p.audioUrl ?? undefined,
       sentences: Array.isArray(p.segments) ? p.segments.length : 0,
       isFree: p.isFree,
+      youtubeId: youtubeIdOf(p.audioUrl),
+      channel: channelOf(p),
     }));
   })
 );
@@ -364,6 +372,7 @@ testsRouter.get(
     if (!isUuid(String(req.params.id))) throw notFound('Bài chép chính tả');
     const p = await prisma.passage.findFirst({ where: { id: String(req.params.id), ...PUBLISHED, purpose: 'DICTATION' } });
     if (!p) throw notFound('Bài chép chính tả');
-    return { ...toPassage(p), level: p.level ?? undefined, transcript: p.transcript ?? '', segments: (p.segments as unknown[]) ?? [] };
+    // segments [{ text, textVi, startMs, endMs, audioUrl? }] — audioUrl: file nghe riêng của câu (đề ETS); youtubeId: phát đoạn startMs–endMs của video
+    return { ...toPassage(p), examType: p.examType ?? undefined, part: p.part ?? undefined, level: p.level ?? undefined, transcript: p.transcript ?? '', segments: (p.segments as unknown[]) ?? [], youtubeId: youtubeIdOf(p.audioUrl), channel: channelOf(p) };
   })
 );

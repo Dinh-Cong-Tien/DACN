@@ -1,0 +1,178 @@
+{
+  "id": "ets-2026-test-3-part-1",
+  "title": "A2 Cars, Fuel and Snowy Bushes",
+  "isPremium": true,
+  "format": "segment-audio",
+  "duration": 0,
+  "total": 24,
+  "segments": [
+    {
+      "id": 1,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-1.mp3",
+      "en": "He's fixing a file drawer.",
+      "vi": "Anh ấy đang sửa một ngăn kéo tủ hồ sơ.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-2.mp3",
+      "en": "He's rolling up his sleeves.",
+      "vi": "Anh ấy đang xắn tay áo lên.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-3.mp3",
+      "en": "He's closing a laptop computer.",
+      "vi": "Anh ấy đang gập máy tính xách tay lại.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-4.mp3",
+      "en": "He's drinking from a mug.",
+      "vi": "Anh ấy đang uống bằng một chiếc cốc có quai.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-5.mp3",
+      "en": "Some bushes are covered with snow.",
+      "vi": "Một số bụi cây phủ đầy tuyết.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-6.mp3",
+      "en": "Some flowers are being planted.",
+      "vi": "Một số cây hoa đang được trồng.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-7.mp3",
+      "en": "A person is walking in the road.",
+      "vi": "Một người đang đi bộ trên đường.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-8.mp3",
+      "en": "A person is cleaning some windows.",
+      "vi": "Một người đang lau chùi các cửa sổ.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-9.mp3",
+      "en": "A man is changing a tire on his car.",
+      "vi": "Một người đàn ông đang thay lốp xe ô tô của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-10.mp3",
+      "en": "A man is opening a car door.",
+      "vi": "Một người đàn ông đang mở cửa xe ô tô.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-11.mp3",
+      "en": "A man is putting fuel into his car.",
+      "vi": "Một người đàn ông đang đổ xăng cho xe ô tô của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-12.mp3",
+      "en": "A man is spreading out a map on top of his car.",
+      "vi": "Một người đàn ông đang trải bản đồ lên nóc xe ô tô.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-13.mp3",
+      "en": "They're leaving a restaurant.",
+      "vi": "Họ đang rời khỏi một nhà hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-14.mp3",
+      "en": "They're seated next to each other.",
+      "vi": "Họ đang ngồi cạnh nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-15.mp3",
+      "en": "One of the women is looking in her handbag.",
+      "vi": "Một trong những người phụ nữ đang nhìn vào trong túi xách của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-16.mp3",
+      "en": "One of the women is folding a scarf.",
+      "vi": "Một trong những người phụ nữ đang gấp một chiếc khăn quàng cổ.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-17.mp3",
+      "en": "A selection of luggage is on display.",
+      "vi": "Nhiều loại hành lý đang được trưng bày.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-18.mp3",
+      "en": "A lamp and some papers are on a desk.",
+      "vi": "Một chiếc đèn và một số giấy tờ ở trên bàn làm việc.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-19.mp3",
+      "en": "Some boxes are arranged under some lamps.",
+      "vi": "Một số chiếc hộp được sắp xếp dưới những chiếc đèn.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-20.mp3",
+      "en": "Some wire has been rolled up on the floor.",
+      "vi": "Một số đoạn dây điện đã được cuộn lại trên sàn nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-21.mp3",
+      "en": "A cyclist is riding past a pedestrian.",
+      "vi": "Một người đạp xe đang đi ngang qua một người đi bộ.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-22.mp3",
+      "en": "A tent is set up next to a lake.",
+      "vi": "Một chiếc lều được dựng lên bên cạnh một hồ nước.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-23.mp3",
+      "en": "Some people are resting on a stone wall.",
+      "vi": "Một số người đang ngồi nghỉ trên một bức tường đá.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-3/part-1/2026-t3-p1-24.mp3",
+      "en": "Some people are swimming in a lake.",
+      "vi": "Một số người đang bơi trong hồ.",
+      "canSkip": false
+    }
+  ]
+}

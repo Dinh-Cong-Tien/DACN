@@ -1,0 +1,178 @@
+{
+  "id": "ets-2026-test-7-part-1",
+  "title": "A2 Garages, Mops and Outdoor Dining",
+  "isPremium": true,
+  "format": "segment-audio",
+  "duration": 0,
+  "total": 24,
+  "segments": [
+    {
+      "id": 1,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-1.mp3",
+      "en": "She's holding a water bottle.",
+      "vi": "Cô ấy đang cầm một chai nước.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-2.mp3",
+      "en": "She's looking at a newspaper.",
+      "vi": "Cô ấy đang xem một tờ báo.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-3.mp3",
+      "en": "She's reaching for a book.",
+      "vi": "Cô ấy đang với tay lấy một cuốn sách.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-4.mp3",
+      "en": "She's standing next to a copier.",
+      "vi": "Cô ấy đang đứng cạnh một máy photocopy.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-5.mp3",
+      "en": "A tire is leaning against a car.",
+      "vi": "Một chiếc lốp xe đang tựa vào một chiếc ô tô.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-6.mp3",
+      "en": "A chain has been left on the ground.",
+      "vi": "Một sợi dây xích bị bỏ lại trên mặt đất.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-7.mp3",
+      "en": "A car is backing out of a garage.",
+      "vi": "Một chiếc ô tô đang lùi ra khỏi gara.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-8.mp3",
+      "en": "A box of tools has been set on top of a car.",
+      "vi": "Một hộp dụng cụ đã được đặt trên nóc một chiếc ô tô.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-9.mp3",
+      "en": "He's pushing a cart toward a doorway.",
+      "vi": "Anh ấy đang đẩy một chiếc xe đẩy về phía cửa ra vào.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-10.mp3",
+      "en": "He's spraying cleaning liquid onto a glass door.",
+      "vi": "Anh ấy đang xịt dung dịch tẩy rửa lên một cánh cửa kính.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-11.mp3",
+      "en": "He's mopping up a tiled floor.",
+      "vi": "Anh ấy đang lau một sàn nhà lát gạch.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-12.mp3",
+      "en": "He's setting up a bulletin board.",
+      "vi": "Anh ấy đang lắp đặt một bảng tin.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-13.mp3",
+      "en": "The woman is walking across the street.",
+      "vi": "Người phụ nữ đang đi bộ qua đường.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-14.mp3",
+      "en": "The woman is repairing a bicycle.",
+      "vi": "Người phụ nữ đang sửa một chiếc xe đạp.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-15.mp3",
+      "en": "The woman is wearing a helmet.",
+      "vi": "Người phụ nữ đang đội mũ bảo hiểm.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-16.mp3",
+      "en": "The woman is getting into a vehicle.",
+      "vi": "Người phụ nữ đang lên một chiếc xe.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-17.mp3",
+      "en": "Some umbrellas have been opened in an outdoor dining area.",
+      "vi": "Một số chiếc ô đã được bung ra ở khu vực ăn uống ngoài trời.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-18.mp3",
+      "en": "All the tables are occupied by diners.",
+      "vi": "Tất cả các bàn đều đã có người ngồi ăn.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-19.mp3",
+      "en": "A worker is sweeping a dining area.",
+      "vi": "Một nhân viên đang quét dọn khu vực ăn uống.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-20.mp3",
+      "en": "Flowers have been placed on the tables.",
+      "vi": "Những bông hoa đã được đặt trên bàn.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-21.mp3",
+      "en": "File folders have been arranged on a shelf.",
+      "vi": "Các tập hồ sơ đã được sắp xếp trên kệ.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-22.mp3",
+      "en": "Some window blinds have been raised.",
+      "vi": "Một số rèm cửa sổ đã được kéo lên.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-23.mp3",
+      "en": "Some waste baskets have been turned upside down.",
+      "vi": "Một số sọt rác đã bị lật úp.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-7/part-1/2026-t7-p1-24.mp3",
+      "en": "An office chair has been pushed under a desk.",
+      "vi": "Một chiếc ghế văn phòng đã được đẩy vào dưới bàn làm việc.",
+      "canSkip": false
+    }
+  ]
+}

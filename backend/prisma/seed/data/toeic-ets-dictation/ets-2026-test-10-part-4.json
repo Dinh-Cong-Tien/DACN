@@ -1,0 +1,591 @@
+{
+  "id": "ets-2026-test-10-part-4",
+  "title": "B2 Flight Delays and Cafe Fridges",
+  "isPremium": true,
+  "format": "segment-audio",
+  "duration": 0,
+  "total": 83,
+  "segments": [
+    {
+      "id": 1,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-1.mp3",
+      "en": "Welcome to your first day of work at Schneider Technology.",
+      "vi": "Chào mừng các bạn đến với ngày làm việc đầu tiên tại Schneider Technology.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-2.mp3",
+      "en": "Our navigation devices enable vehicles to direct drivers to their destination",
+      "vi": "Các thiết bị định vị của chúng tôi giúp xe chỉ đường cho tài xế đến đích",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-3.mp3",
+      "en": "by taking into consideration a variety of factors such as distance, weather, and traffic conditions.",
+      "vi": "bằng cách xem xét nhiều yếu tố khác nhau như khoảng cách, thời tiết và tình trạng giao thông.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-4.mp3",
+      "en": "Moritz Schneider, the president of the company,",
+      "vi": "Moritz Schneider, chủ tịch công ty,",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-5.mp3",
+      "en": "will be here in person at ten o'clock to welcome you and tell you all about the company's history.",
+      "vi": "sẽ đích thân có mặt tại đây lúc 10 giờ để chào đón và giới thiệu với các bạn về lịch sử công ty.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-6.mp3",
+      "en": "But first, I'll help you set up your computer accounts.",
+      "vi": "Nhưng trước tiên, tôi sẽ giúp các bạn thiết lập tài khoản máy tính.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-7.mp3",
+      "en": "Cybersecurity is very important to us,",
+      "vi": "An ninh mạng rất quan trọng đối với chúng tôi,",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-8.mp3",
+      "en": "so we've added extra steps to verify your identity.",
+      "vi": "vì vậy chúng tôi đã bổ sung thêm các bước xác minh danh tính.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-9.mp3",
+      "en": "Good afternoon.",
+      "vi": "Chào buổi chiều quý khách.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-10.mp3",
+      "en": "This is Captain Jeong giving you a heads-up on our plane's departure status.",
+      "vi": "Tôi là cơ trưởng Jeong, xin thông báo đến quý khách tình hình cất cánh của chuyến bay.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-11.mp3",
+      "en": "As you can see, there's a light dusting of snow on the ground.",
+      "vi": "Như quý khách có thể thấy, mặt đất đang phủ một lớp tuyết mỏng.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-12.mp3",
+      "en": "Air traffic control is holding us here at the gate while the snowplows clear the runway.",
+      "vi": "Đài kiểm soát không lưu yêu cầu chúng ta chờ tại cổng trong lúc xe dọn tuyết làm sạch đường băng.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-13.mp3",
+      "en": "It should take just a few minutes, then we'll be cleared for takeoff.",
+      "vi": "Việc này chỉ mất vài phút, sau đó chúng ta sẽ được phép cất cánh.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-14.mp3",
+      "en": "I apologize for the delay.",
+      "vi": "Tôi xin lỗi vì sự chậm trễ này.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-15.mp3",
+      "en": "And a reminder: please ensure that children remain seated with their seat belts fastened throughout the flight.",
+      "vi": "Và xin lưu ý: vui lòng đảm bảo trẻ em luôn ngồi tại chỗ và thắt dây an toàn trong suốt chuyến bay.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-16.mp3",
+      "en": "Good morning, and thanks for tuning in to News at Four.",
+      "vi": "Chào buổi sáng, và cảm ơn quý vị đã đón xem Bản tin lúc 4 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-17.mp3",
+      "en": "We've just learned that the Natural Zoological Museum,",
+      "vi": "Chúng tôi vừa nhận được tin rằng Bảo tàng Động vật học Tự nhiên,",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-18.mp3",
+      "en": "one of Springfield's most popular museums,",
+      "vi": "một trong những bảo tàng nổi tiếng nhất của Springfield,",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-19.mp3",
+      "en": "will soon close for a renovation project.",
+      "vi": "sẽ sớm đóng cửa để cải tạo.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-20.mp3",
+      "en": "To those who are planning to visit the exhibits in person,",
+      "vi": "Với những ai đang định đến tham quan trực tiếp các khu trưng bày,",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-21.mp3",
+      "en": "be aware that the workers arrive in six weeks.",
+      "vi": "xin lưu ý rằng sáu tuần nữa công nhân sẽ đến thi công.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-22.mp3",
+      "en": "But if you miss that window, don't worry.",
+      "vi": "Nhưng nếu quý vị lỡ mất khoảng thời gian đó, cũng đừng lo.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-23.mp3",
+      "en": "You can still visit the museum virtually during the renovation period.",
+      "vi": "Quý vị vẫn có thể tham quan bảo tàng trực tuyến trong suốt thời gian cải tạo.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-24.mp3",
+      "en": "Video tours will soon be available on the museum's Web site,",
+      "vi": "Các tour tham quan bằng video sẽ sớm có trên trang web của bảo tàng,",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-25.mp3",
+      "en": "and video showing the progress of the project will also be posted regularly.",
+      "vi": "và các video cho thấy tiến độ dự án cũng sẽ được đăng tải thường xuyên.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-26.mp3",
+      "en": "At Jin-Ah's Jewelers, we create custom-made jewelry that showcases your style",
+      "vi": "Tại Jin-Ah's Jewelers, chúng tôi chế tác trang sức theo yêu cầu, thể hiện phong cách của bạn",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-27.mp3",
+      "en": "and celebrates the most important moments in your life.",
+      "vi": "và tôn vinh những khoảnh khắc quan trọng nhất trong cuộc đời bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-28.mp3",
+      "en": "Meet for a video consultation with one of our talented artists,",
+      "vi": "Hãy đặt lịch tư vấn qua video với một trong những nghệ nhân tài năng của chúng tôi,",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-29.mp3",
+      "en": "who can design earrings, bracelets, and more, just for you.",
+      "vi": "những người có thể thiết kế bông tai, vòng tay và nhiều món khác dành riêng cho bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-30.mp3",
+      "en": "And unlike our competitors, who only send you a sketch,",
+      "vi": "Và khác với các đối thủ chỉ gửi cho bạn một bản phác thảo,",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-31.mp3",
+      "en": "we'll send you a simple metal prototype.",
+      "vi": "chúng tôi sẽ gửi cho bạn một mẫu thử đơn giản bằng kim loại.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-32.mp3",
+      "en": "You can approve or request changes to the sample before your final piece is made.",
+      "vi": "Bạn có thể duyệt mẫu hoặc yêu cầu chỉnh sửa trước khi sản phẩm hoàn chỉnh được chế tác.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-33.mp3",
+      "en": "To get your order started, just enter your information on our Web site,",
+      "vi": "Để bắt đầu đặt hàng, bạn chỉ cần nhập thông tin trên trang web của chúng tôi,",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-34.mp3",
+      "en": "and one of our designers will contact you.",
+      "vi": "và một trong những nhà thiết kế của chúng tôi sẽ liên hệ với bạn.",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-35.mp3",
+      "en": "On today's episode of our podcast, we'll be talking to Rebecca Taylor,",
+      "vi": "Trong tập podcast hôm nay, chúng ta sẽ trò chuyện với Rebecca Taylor,",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-36.mp3",
+      "en": "the chair and founder of Real Estate Investments LLC.",
+      "vi": "chủ tịch kiêm nhà sáng lập công ty Real Estate Investments LLC.",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-37.mp3",
+      "en": "As we know, the housing market has had its ups and downs in recent years.",
+      "vi": "Như chúng ta đã biết, thị trường nhà ở đã có những thăng trầm trong những năm gần đây.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-38.mp3",
+      "en": "Ms. Taylor is widely known for her ability to correctly predict trends in the real estate market.",
+      "vi": "Bà Taylor được biết đến rộng rãi với khả năng dự đoán chính xác các xu hướng của thị trường bất động sản.",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-39.mp3",
+      "en": "Her opinion is highly valued.",
+      "vi": "Ý kiến của bà ấy rất được coi trọng.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-40.mp3",
+      "en": "We are fortunate to be able to interview her today before she travels to the National Real Estate Conference in Chicago,",
+      "vi": "Chúng tôi thật may mắn khi được phỏng vấn bà hôm nay, trước khi bà lên đường tham dự Hội nghị Bất động sản Quốc gia tại Chicago,",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-41.mp3",
+      "en": "where she has been invited to deliver the keynote speech.",
+      "vi": "nơi bà được mời trình bày bài phát biểu chính.",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-42.mp3",
+      "en": "The topic for today's workshop is writing business correspondence.",
+      "vi": "Chủ đề của buổi hội thảo hôm nay là viết thư tín thương mại.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-43.mp3",
+      "en": "Business correspondence has different guidelines than the informal type of writing you use when writing to a friend.",
+      "vi": "Thư tín thương mại có những quy tắc khác với lối viết thân mật mà bạn dùng khi viết cho bạn bè.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-44.mp3",
+      "en": "For example, when writing to a friend you might address them by their first name or perhaps include emojis.",
+      "vi": "Ví dụ, khi viết cho bạn bè, bạn có thể gọi họ bằng tên hoặc chèn thêm biểu tượng cảm xúc.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-45.mp3",
+      "en": "You know—symbols like smiley faces that are commonly used to express feelings.",
+      "vi": "Bạn biết đấy—những ký hiệu như mặt cười thường được dùng để thể hiện cảm xúc.",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-46.mp3",
+      "en": "However, emojis are considered inappropriate in business writing.",
+      "vi": "Tuy nhiên, biểu tượng cảm xúc được coi là không phù hợp trong văn bản kinh doanh.",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-47.mp3",
+      "en": "Also, business correspondence should always include the recipient's title and last name.",
+      "vi": "Ngoài ra, thư tín thương mại luôn phải ghi danh xưng và họ của người nhận.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-48.mp3",
+      "en": "Remember, we don't want to offend our clients.",
+      "vi": "Hãy nhớ rằng chúng ta không muốn làm phật lòng khách hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-49.mp3",
+      "en": "Now, I will project some slides of informally worded e-mails.",
+      "vi": "Bây giờ, tôi sẽ chiếu lên một số slide có các email được viết theo lối thân mật.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-50.mp3",
+      "en": "In your notebooks, rewrite the e-mails using wording and style appropriate for business correspondence.",
+      "vi": "Hãy viết lại các email đó vào vở, dùng từ ngữ và văn phong phù hợp với thư tín thương mại.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-51.mp3",
+      "en": "In the world of business, athletic retailer Clementine Stores has filed a complaint against software firm Stephion.",
+      "vi": "Trong giới kinh doanh, nhà bán lẻ đồ thể thao Clementine Stores đã đệ đơn khiếu nại công ty phần mềm Stephion.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-52.mp3",
+      "en": "Clementine claims that the Stephion logo, which is round and orange, is too similar to its own.",
+      "vi": "Clementine cho rằng logo của Stephion, vốn có hình tròn và màu cam, quá giống với logo của họ.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-53.mp3",
+      "en": "However, a Stephion public relations representative,",
+      "vi": "Tuy nhiên, một đại diện quan hệ công chúng của Stephion,",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-54.mp3",
+      "en": "Friedrich Weber, responded by saying that the two company logos were similar",
+      "vi": "Friedrich Weber, đã đáp lại rằng logo của hai công ty có nét giống nhau",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-55.mp3",
+      "en": "but not similar enough to confuse consumers.",
+      "vi": "nhưng không giống đến mức gây nhầm lẫn cho người tiêu dùng.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-56.mp3",
+      "en": "Furthermore, Weber maintained that the Stephion design was not problematic",
+      "vi": "Hơn nữa, Weber khẳng định rằng thiết kế của Stephion không có vấn đề gì",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-57.mp3",
+      "en": "because the two companies are in completely different markets.",
+      "vi": "vì hai công ty hoạt động trong các thị trường hoàn toàn khác nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-58.mp3",
+      "en": "Our in-house legal analyst will join us next.",
+      "vi": "Ngay sau đây, chuyên gia phân tích pháp lý của đài sẽ cùng tham gia với chúng ta.",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-59.mp3",
+      "en": "Thanks for coming in early this morning.",
+      "vi": "Cảm ơn mọi người đã đến sớm sáng nay.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-60.mp3",
+      "en": "I wanted to update you on the café refrigerators that our customers use.",
+      "vi": "Tôi muốn cập nhật cho các bạn tình hình các tủ mát trong quán mà khách hàng sử dụng.",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-61.mp3",
+      "en": "We recently installed a new temperature monitoring system.",
+      "vi": "Gần đây chúng ta đã lắp đặt một hệ thống giám sát nhiệt độ mới.",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-62.mp3",
+      "en": "I've noticed that every increase in temperature can be traced to the refrigerator doors being left open for extended periods of time.",
+      "vi": "Tôi nhận thấy mỗi lần nhiệt độ tăng đều là do cửa tủ bị mở quá lâu.",
+      "canSkip": false
+    },
+    {
+      "id": 63,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-63.mp3",
+      "en": "This is alarming because it compromises the freshness and safety of our food.",
+      "vi": "Điều này rất đáng lo ngại vì nó ảnh hưởng đến độ tươi và độ an toàn của thực phẩm.",
+      "canSkip": false
+    },
+    {
+      "id": 64,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-64.mp3",
+      "en": "We all know that customers often take a while to make their selection.",
+      "vi": "Chúng ta đều biết khách hàng thường mất khá lâu để chọn đồ.",
+      "canSkip": false
+    },
+    {
+      "id": 65,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-65.mp3",
+      "en": "I'll be meeting with the management team to discuss ways to address this.",
+      "vi": "Tôi sẽ họp với đội ngũ quản lý để thảo luận về các cách giải quyết vấn đề này.",
+      "canSkip": false
+    },
+    {
+      "id": 66,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-66.mp3",
+      "en": "First, I'd like to welcome our new employees.",
+      "vi": "Đầu tiên, tôi muốn chào mừng các nhân viên mới của chúng ta.",
+      "canSkip": false
+    },
+    {
+      "id": 67,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-67.mp3",
+      "en": "Won-Sahng Kwon has joined the human resources department as a junior associate,",
+      "vi": "Won-Sahng Kwon đã gia nhập phòng nhân sự với vị trí chuyên viên sơ cấp,",
+      "canSkip": false
+    },
+    {
+      "id": 68,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-68.mp3",
+      "en": "and So-Jin Cho is our newest chief of building security. Welcome!",
+      "vi": "và So-Jin Cho là tân trưởng bộ phận an ninh tòa nhà của chúng ta. Chào mừng hai bạn!",
+      "canSkip": false
+    },
+    {
+      "id": 69,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-69.mp3",
+      "en": "Next, I want to inform everyone about an upcoming recommended safety workshop.",
+      "vi": "Tiếp theo, tôi muốn thông báo với mọi người về một buổi hội thảo an toàn sắp tới mà mọi người nên tham gia.",
+      "canSkip": false
+    },
+    {
+      "id": 70,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-70.mp3",
+      "en": "Links to the registration form have been e-mailed.",
+      "vi": "Đường link đến mẫu đăng ký đã được gửi qua email.",
+      "canSkip": false
+    },
+    {
+      "id": 71,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-71.mp3",
+      "en": "When filling out the registration form,",
+      "vi": "Khi điền vào mẫu đăng ký,",
+      "canSkip": false
+    },
+    {
+      "id": 72,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-72.mp3",
+      "en": "you do not need to fill in the street address.",
+      "vi": "các bạn không cần điền địa chỉ nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 73,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-73.mp3",
+      "en": "Leave that field blank.",
+      "vi": "Hãy để trống mục đó.",
+      "canSkip": false
+    },
+    {
+      "id": 74,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-74.mp3",
+      "en": "Do enter your work e-mail in the appropriate place.",
+      "vi": "Nhưng nhớ nhập email công việc của các bạn vào đúng ô.",
+      "canSkip": false
+    },
+    {
+      "id": 75,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-75.mp3",
+      "en": "Finally, don't forget that the cafeteria will be closed next week, so you'll need to bring your lunch.",
+      "vi": "Cuối cùng, đừng quên rằng căng tin sẽ đóng cửa vào tuần tới, vì vậy các bạn sẽ cần tự mang theo bữa trưa.",
+      "canSkip": false
+    },
+    {
+      "id": 76,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-76.mp3",
+      "en": "Hi, Marta. This is Oleg from Sola Salon returning your call.",
+      "vi": "Chào Marta. Tôi là Oleg ở Sola Salon, gọi lại cho chị.",
+      "canSkip": false
+    },
+    {
+      "id": 77,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-77.mp3",
+      "en": "You wanted to know about my availability for haircuts",
+      "vi": "Chị muốn biết lịch trống cắt tóc của tôi",
+      "canSkip": false
+    },
+    {
+      "id": 78,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-78.mp3",
+      "en": "yes, I am accepting new clients.",
+      "vi": "thì vâng, tôi vẫn đang nhận khách mới.",
+      "canSkip": false
+    },
+    {
+      "id": 79,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-79.mp3",
+      "en": "This week, I can fit you in on Wednesday at four o'clock.",
+      "vi": "Tuần này, tôi có thể xếp lịch cho chị lúc 4 giờ chiều thứ Tư.",
+      "canSkip": false
+    },
+    {
+      "id": 80,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-80.mp3",
+      "en": "Please let me know whether that day and time work for you.",
+      "vi": "Chị cho tôi biết ngày giờ đó có tiện cho chị không nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 81,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-81.mp3",
+      "en": "And in case you didn't know, there's a parking garage with reasonable rates right under our building.",
+      "vi": "Và nếu chị chưa biết thì ngay dưới tòa nhà của chúng tôi có một bãi đỗ xe với giá phải chăng.",
+      "canSkip": false
+    },
+    {
+      "id": 82,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-82.mp3",
+      "en": "A full styling session takes about one and a half hours,",
+      "vi": "Một buổi làm tóc trọn gói mất khoảng một tiếng rưỡi,",
+      "canSkip": false
+    },
+    {
+      "id": 83,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2026/test-10/part-4/2026-t10-p4-83.mp3",
+      "en": "so you won't need to park for more than two hours in the garage.",
+      "vi": "nên chị sẽ không phải gửi xe ở bãi quá hai tiếng.",
+      "canSkip": false
+    }
+  ]
+}

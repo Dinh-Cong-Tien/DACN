@@ -18,12 +18,12 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { PrismaClient } from '@prisma/client';
 
-const HOST = 'cdn.thanhnamnguyen.dev';
+export const HOST = 'cdn.thanhnamnguyen.dev';
 const ROOT = path.resolve(__dirname, '..');
-const OUT = path.join(ROOT, 'uploads', 'vstep-media');
-const MAP_FILE = path.join(OUT, '.map.json');
+export const OUT = path.join(ROOT, 'uploads', 'vstep-media');
+export const MAP_FILE = path.join(OUT, '.map.json');
 const SEED_DIR = path.join(ROOT, 'prisma', 'seed', 'data');
-const PUBLIC = '/api/v1/static/vstep';
+export const PUBLIC = '/api/v1/static/vstep';
 const URL_RE = /https?:\/\/cdn\.thanhnamnguyen\.dev\/[^\s"'<>)]+/g;
 
 const dry = process.argv.includes('--dry-run');
@@ -31,7 +31,7 @@ const revert = process.argv.includes('--revert');
 const rewrite = process.argv.includes('--rewrite-db');
 const prisma = new PrismaClient();
 
-const localName = (url: string) => {
+export const localName = (url: string) => {
   const base = decodeURIComponent(new URL(url).pathname.split('/').pop() || 'file').replace(/[^\w.-]+/g, '_').slice(-80);
   return `${crypto.createHash('sha1').update(url).digest('hex').slice(0, 10)}-${base}`;
 };
@@ -41,7 +41,7 @@ function walk(dir: string): string[] {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : e.name.endsWith('.json') ? [path.join(dir, e.name)] : []));
 }
 
-async function download(url: string, file: string) {
+export async function download(url: string, file: string) {
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (media mirror)' } });
@@ -128,6 +128,8 @@ async function main() {
         failed.push(`${u} — ${(e as Error).message}`);
       }
       if (++done % 20 === 0) console.log(`  ${done}/${urls.size}…`);
+      // ghi bảng ánh xạ định kỳ: dừng giữa chừng (hàng nghìn file) vẫn giữ được phần đã tải, chạy lại tiếp tục
+      if (done % 250 === 0) fs.writeFileSync(MAP_FILE, JSON.stringify(map, null, 1));
     }
   };
   await Promise.all(Array.from({ length: 4 }, worker));
@@ -146,9 +148,11 @@ async function main() {
   console.log(`Đã đổi đường dẫn: ${db.passages} audio, ${db.questions} ảnh trong DB · ${seeds} file seed.`);
 }
 
-main()
-  .catch((e) => {
-    console.error(e);
-    process.exitCode = 1;
-  })
-  .finally(() => prisma.$disconnect());
+// Chạy trực tiếp mới tải; import (vd seed vstep-listening-sets.ts dùng localName/download) thì không
+if (require.main === module)
+  main()
+    .catch((e) => {
+      console.error(e);
+      process.exitCode = 1;
+    })
+    .finally(() => prisma.$disconnect());

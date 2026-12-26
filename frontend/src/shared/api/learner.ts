@@ -458,8 +458,13 @@ export interface DictationPassage {
   examType?: 'TOEIC' | 'VSTEP';
   transcript: string;
   /** startMs/endMs có giá trị → phát đúng đoạn audio thật của câu; không có → đọc bằng giọng máy */
-  segments?: { text: string; textVi?: string; startMs?: number | null; endMs?: number | null }[];
+  /** audioUrl: file nghe riêng của câu (đề ETS) — ưu tiên hơn cắt đoạn startMs/endMs */
+  segments?: { text: string; textVi?: string; startMs?: number | null; endMs?: number | null; audioUrl?: string | null }[];
   audioUrl?: string | null;
+  /** bài nghe qua video YouTube: phát đoạn startMs–endMs của câu trong IFrame player */
+  youtubeId?: string;
+  /** kênh của bài video (nhóm bài trong danh sách) */
+  channel?: string;
   /** phần thi VSTEP (VSTEP_L1..L3) của bài cắt từ đề; trống = bài theo cấp độ */
   part?: string;
   description?: string;

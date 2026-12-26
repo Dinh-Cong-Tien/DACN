@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { IQuestion } from '@toeic-vstep/shared';
 import { ArrowRight, RotateCcw, AlertCircle, Trophy, Target, Zap, BookmarkPlus, Home, Flame, Timer } from 'lucide-react';
 import { QuestionRenderer, PassageBlock } from '../exam/QuestionRenderer';
-import { cn, getCorrectKey } from '@/shared/utils';
+import { cn, getCorrectKey, isAnswerCorrect } from '@/shared/utils';
 import { Button, Badge, Card, RingProgress, ProgressBar } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
 
@@ -147,7 +147,7 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({
         findMs: Math.max(0, Date.now() - from),
       });
     }
-    const ok = key === getCorrectKey(currentQ);
+    const ok = isAnswerCorrect(currentQ, key);
     if (ok) {
       setCorrectIds((c) => [...c, currentQ.id]);
       setCombo((c) => {
@@ -364,7 +364,7 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({
                   Làm lại câu này
                 </Button>
               ) : (
-                <span className={cn('text-sm font-bold', selectedKey === getCorrectKey(currentQ) ? 'text-emerald-700' : 'text-rose-700')}>{selectedKey === getCorrectKey(currentQ) ? 'Chính xác!' : 'Chưa đúng — xem giải thích bên trên'}</span>
+                <span className={cn('text-sm font-bold', isAnswerCorrect(currentQ, selectedKey) ? 'text-emerald-700' : 'text-rose-700')}>{isAnswerCorrect(currentQ, selectedKey) ? 'Chính xác!' : 'Chưa đúng — xem giải thích bên trên'}</span>
               )}
               <Button size="md" variant={currentIndex + 1 < total ? 'primary' : 'success'} onClick={handleNext} rightIcon={<ArrowRight className="w-4 h-4" />} className={cn('animate-pop')}>
                 {currentIndex + 1 < total ? 'Câu tiếp theo' : 'Xem kết quả'}

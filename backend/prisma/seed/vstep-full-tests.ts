@@ -26,7 +26,7 @@ type Exam = { id: string; title: string; sections: { type: 'listening' | 'readin
 const DIR = path.join(__dirname, 'data', 'vstep-exams');
 const KEYS = ['A', 'B', 'C', 'D'];
 const text = (h?: string | null) => (h ? stripHtml(h) : '');
-const PART_NAME: Record<string, [string, string]> = {
+export const PART_NAME: Record<string, [string, string]> = {
   VSTEP_L1: ['Listening Part 1', 'LISTENING'], VSTEP_L2: ['Listening Part 2', 'LISTENING'], VSTEP_L3: ['Listening Part 3', 'LISTENING'],
   VSTEP_R1: ['Reading Passage 1', 'READING'], VSTEP_R2: ['Reading Passage 2', 'READING'], VSTEP_R3: ['Reading Passage 3', 'READING'], VSTEP_R4: ['Reading Passage 4', 'READING'],
   VSTEP_W1: ['Writing Task 1', 'WRITING'], VSTEP_W2: ['Writing Task 2', 'WRITING'],
@@ -39,6 +39,28 @@ export const schoolOf = (title: string) => title.match(/Đề thi\s+([A-Za-zÀ-�
 /** Có nội dung thật: Nghe/Đọc có câu hỏi, Viết/Nói có bài */
 const hasContent = (s: Exam['sections'][number]) => (s.type === 'listening' || s.type === 'reading' ? s.tasks.some((t) => (t.questions ?? []).length > 0) : s.tasks.length > 0);
 const skillLabel = (types: string[]) => (types.length === 4 ? '4 kỹ năng' : types.includes('reading') ? 'Đọc · Viết · Nói' : 'Viết · Nói');
+
+/**
+ * 1 phần Nghe / 1 bài Đọc → Passage + các câu SINGLE_CHOICE (chưa gắn examType/status/tag — bên gọi tự thêm).
+ * Dùng chung với seed vstep-listening-sets.ts.
+ */
+export function mcqPassage(t: Task, part: ExamPart, skill: 'LISTENING' | 'READING', level: string, authorId: string | null) {
+  const pid = uuid();
+  const listening = skill === 'LISTENING';
+  const passage = {
+    id: pid, purpose: 'EXAM', examType: 'VSTEP', part, level, status: 'PUBLISHED', authorId,
+    title: listening ? `${PART_NAME[part][0]} — ${text(t.instructions).replace(/^Directions:\s*/i, '').slice(0, 150)}` : text(t.passage?.title) || PART_NAME[part][0],
+    contentMd: listening ? text(t.instructions) : text(t.passage?.text),
+    audioUrl: listening ? t.media?.audio ?? null : null,
+    transcript: listening ? text(t.tapescript) || null : null,
+  };
+  const questions = (t.questions ?? []).map((q, k) => ({
+    id: uuid(), passageId: pid, orderInPassage: k + 1, part, skill, type: 'SINGLE_CHOICE', level,
+    stem: text(q.question), options: q.options.map((o, j) => ({ key: KEYS[j], text: text(o) })), correctAnswer: { keys: [KEYS[q.answer]] },
+    explanationMd: k === 0 && t.suggestion ? text(t.suggestion) : null,
+  }));
+  return { passage, questions };
+}
 
 export async function seedVstepFullTests() {
   const admin = await prisma.user.findFirst({ where: { role: 'ADMIN' }, select: { id: true } });
@@ -77,26 +99,13 @@ export async function seedVstepFullTests() {
 
     // Listening & Reading: 1 passage / phần (bài), câu trắc nghiệm 4 lựa chọn
     const mcqParts = [
-      ...sec('listening').map((t, i) => ({ t, part: `VSTEP_L${i + 1}` as ExamPart, skill: 'LISTENING', level: (['B1', 'B2', 'C1'] as const)[i] ?? 'B2' })),
-      ...sec('reading').map((t, i) => ({ t, part: `VSTEP_R${i + 1}` as ExamPart, skill: 'READING', level: READING_LEVEL[i] ?? 'B2' })),
+      ...sec('listening').map((t, i) => ({ t, part: `VSTEP_L${i + 1}` as ExamPart, skill: 'LISTENING' as const, level: (['B1', 'B2', 'C1'] as const)[i] ?? 'B2' })),
+      ...sec('reading').map((t, i) => ({ t, part: `VSTEP_R${i + 1}` as ExamPart, skill: 'READING' as const, level: READING_LEVEL[i] ?? 'B2' })),
     ];
     for (const { t, part, skill, level } of mcqParts) {
-      const pid = uuid();
-      const listening = skill === 'LISTENING';
-      passages.push({
-        id: pid, purpose: 'EXAM', examType: 'VSTEP', part, level, status: 'PUBLISHED', authorId: base.authorId,
-        title: listening ? `${PART_NAME[part][0]} — ${text(t.instructions).replace(/^Directions:\s*/i, '').slice(0, 150)}` : text(t.passage?.title) || PART_NAME[part][0],
-        contentMd: listening ? text(t.instructions) : text(t.passage?.text),
-        audioUrl: listening ? t.media?.audio ?? null : null,
-        transcript: listening ? text(t.tapescript) || null : null,
-      });
-      (t.questions ?? []).forEach((q, k) =>
-        push({
-          id: uuid(), passageId: pid, orderInPassage: k + 1, part, skill, type: 'SINGLE_CHOICE', level,
-          stem: text(q.question), options: q.options.map((o, j) => ({ key: KEYS[j], text: text(o) })), correctAnswer: { keys: [KEYS[q.answer]] },
-          explanationMd: k === 0 && t.suggestion ? text(t.suggestion) : null,
-        })
-      );
+      const built = mcqPassage(t, part, skill, level, base.authorId);
+      passages.push(built.passage);
+      built.questions.forEach(push);
     }
 
     // Writing: Task 1 thư (20 phút, 120 từ), Task 2 bài luận (40 phút, 250 từ)

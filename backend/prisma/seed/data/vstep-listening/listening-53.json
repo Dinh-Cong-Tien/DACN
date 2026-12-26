@@ -1,0 +1,458 @@
+{
+  "id": "listening-53",
+  "title": "Listening 53",
+  "timeLimit": 40,
+  "totalQuestions": 35,
+  "tasks": [
+    {
+      "id": "part1",
+      "instructions": "<b>Directions:</b> In this part, you will hear EIGHT short announcements or instructions. There is one question for each announcement or instruction. For each question, choose the right answer A, B, C or D. Then, on the answer sheet, find the number of the question and fill in the space that corresponds to the letter of the answer that you have chosen.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-17/part1-1.mp3"
+      },
+      "tapescript": "<p><b>Question 1.</b></p><ul><li>And now for tomorrow's weather. Partly cloudy in the morning for London and the south-east but overcast by midday with rain in the afternoon. Temperatures will range from 11-19°C. There'll also be rain in the north which will quickly spread to the rest of the country. Rain will be very heavy in some areas by late afternoon especially in western and central England and there will be strong winds over most of mainland Britain.</li></ul><p><b>Question 2.</b></p><ul><li>Hello. This is the lost property office. There's no one here to take your call at present but if you've lost something please listen carefully to the following message. If you've lost valuables such as jewelry, cash or credit cards you'll need to contact your nearest police station as soon as possible to make a statement. In the case of a credit card you should also contact your bank immediately. For any other items please call in at our office between 9am and 5pm Monday to Friday. Thank you.</li></ul><p><b>Question 3.</b></p><ul><li>Erm ... yeah, hello, yes, it's me. Look, I know I'm supposed to be in the meeting now but something's come up. I feel dreadful about it, but. Oh, what a day this has been! First my train was delayed for half an hour then ... er... Anyway, I could still have got there but would you believe it my engine's packed in and I'm stranded here next to the motorway until the breakdown service turns up. I'm so sorry.</li></ul><p><b>Question 4.</b></p><ul><li>Late last night thieves broke into Mac Hannan Hall where a collection of the late Lady Betty Baldridge's paintings statues and antiques are on display to the public. The thieves, who disabled a sophisticated electronic security system ignored all the less valuable paintings and pieces on display taking only The Lonely Wanderer by Karl van Turbeck. The 1 metre high bronze figure which stands on a marble base is regarded as the jewel of the Baldridge collection and is valued at over 5 pounds million.</li></ul><p><b>Question 5.</b></p><ul><li>This isn't terribly difficult but if you're one of those people who won't even change a light bulb just call a breakdown service. Anyway, make sure you're safely off the road with your hazard triangle in place at least 20 meters behind you. Find the jack, spanner and spare they should all be in the boot and check the spare isn't flat, too. Put the jack in place under your car but before you begin to lift the side of the car. Don't forget to loosen the nuts on the wheel. Then jack the car up undo the nuts & take off the wheel.</li></ul><p><b>Question 6.</b></p><ul><li>Attention, please. We would like to remind you that next Monday at nine o'clock we will be having our yearly staff picnic. All staff and their families are invited to attend. Plenty of food and drink will be provided for everyone and we will be having our famous barbecue. We will also have our annual fun and games. Prizes include a new DVD player and a holiday.</li></ul><p><b>Question 7.</b></p><ul><li>Due to problems with the lighting the concert has to be postponed until Friday the 22. The concert will also be moved from hall A to the larger hall C. A bigger venue means a five hundred tickets will now be available twice the original number. Because of the extra tickets will now be priced at the lower cost of twenty dollars.</li></ul><p><b>Question 8.</b></p><ul><li>In the event of a fire please follow these directions. Stand up and walk towards the nearest exit. Do not run, and do not try to gather your things. When outside, wait for your teacher on the football field. Next week we will have the first of our two annual fire drills. Thank you.</li></ul>",
+      "questions": [
+        {
+          "id": "L1Q1",
+          "type": "mcq",
+          "question": "Which part(s) of England will have the heaviest rainfall?",
+          "options": [
+            "London and south-east",
+            "Northern",
+            "Western and Central",
+            "mainland Britain"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q2",
+          "type": "mcq",
+          "question": "What should you do in case of losing money?",
+          "options": [
+            "call the lost property office",
+            "to contact the police to make a statement",
+            "to contact your bank immediately",
+            "go to the lost property office"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q3",
+          "type": "mcq",
+          "question": "Why can’t she be at the meeting?",
+          "options": [
+            "Her flight was delayed.",
+            "She is feeling unwell.",
+            "Her car has broken down.",
+            "Her train was delayed."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q4",
+          "type": "mcq",
+          "question": "What was stolen in the burglary?",
+          "options": [
+            "a painting",
+            "a statue",
+            "a famous jewel",
+            "antiques"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L1Q5",
+          "type": "mcq",
+          "question": "What are the instructions about?",
+          "options": [
+            "how to change a light bulb",
+            "how to change your car’s hazard lights",
+            "what to do if your car breaks down",
+            "how to change a flat tire"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L1Q6",
+          "type": "mcq",
+          "question": "Which prizes are mentioned?",
+          "options": [
+            "A holiday and a CD player",
+            "A DVD player and a CD player",
+            "A DVD player and a holiday",
+            "A holiday and a television"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L1Q7",
+          "type": "mcq",
+          "question": "How much would five tickets cost?",
+          "options": [
+            "$100",
+            "$50",
+            "$20",
+            "$200"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L1Q8",
+          "type": "mcq",
+          "question": "If there is a fire, what should you do?",
+          "options": [
+            "Run out of the building",
+            "Stay seated",
+            "Walk out of the building",
+            "Jog out of the building"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "instructions": "<b>Directions:</b> You will hear three different conversations. In each conversation there are four questions. For each question, choose the correct answer A, B, C or D. You will hear the conversations only once.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-11/part1-2.mp3"
+      },
+      "tapescript": "<p><b>Conversation 1:</b></p><ul><li><b>Louise:</b> John</li><li><b>John:</b> Oh Louise. Hi.</li><li><b>Louise:</b> I’ve just arrived for my singing lesson with Mrs Thompson. What are you doing here?</li><li><b>John:</b> I’ve come for a singing lesson too.</li><li><b>Louise:</b> Well, if it’s a secret I won’t tell anyone</li><li><b>John:</b> It’s OK, Louise. I’m going to be in a musical show, so everyone will know soon.</li><li><b>Louise:</b> Really! But can you actually sing then?</li><li><b>John:</b> Well, I was taught to sing at school you know, but now I’m in the show I thought I’d better have a few more lessons.</li><li><b>Louise:</b> Good idea. What do you think of Mrs Thompson? She’s really strict, isn’t she?</li><li><b>John:</b> She is, but I think if you want to sing properly, then she’s the best teacher. You don’t have to like her to see that she’s really brilliant.</li><li><b>Louise:</b> Oh, I suppose so, it’s just that she makes me feel so nervous. How did you get chosen for the show?</li><li><b>John:</b> Well, I went to see a few musical shows before Christmas. I don’t know why, because I’d never really liked them before, and I thought I’d like to do that so I tried for a part in the show at The Regent Theatre and got it.</li><li><b>Louise:</b> Well done ... so have you actually done a show yet?</li><li><b>John:</b> Yes, we’ve done a practice show just for family and friends.</li><li><b>Louise:</b> So, how did you feel?</li><li><b>John:</b> Well, when we’d finished I wanted to cry because I was so delighted that I’d actually got through it without making any big mistakes.</li><li><b>Louise:</b> But did people like it?</li><li><b>John:</b> Yes they did, and it was great to have an audience.</li><li><b>Louise:</b> I would love to be able to sing and have everybody listen and clap</li><li><b>John:</b> It’s quite hard to do a musical show, actually. You have to dance as well as sing. It’s hard work to get it right.</li><li><b>Louise:</b> Oh, I wouldn’t be keen on that. I’m only a singer really. When does the show open?</li><li><b>John:</b> On the 9th of October. Would you like a couple of free tickets?</li><li><b>Louise:</b> Oh yes! Thanks!</li></ul><p><b>Conversation 2:</b></p><ul><li><b>Interviewer:</b> I’m talking to Jackie Gould, who’s a very proud mother. Both of her daughters – Olivia, aged 12, and Alicia, seven – are currently appearing on the stage of the world-famous London Palladium theatre, in the musical The Sound of Music. Olivia and Alicia survived six auditions to be picked from 1,000 hopefuls for the group of seven children playing the Von Trapp family in the show. So how did it all come about?</li><li><b>Jackie:</b> Well, until last year, the idea of them appearing at the London Palladium would have been unthinkable for our family. Things started to happen when Olivia auditioned for a production of the show Annie at the local theatre. She auditioned for the chorus and, by chance, got the leading role instead.</li><li><b>Interviewer:</b> That’s a very big role, the leading one in Annie, isn’t it?</li><li><b>Jackie:</b> Yes, for Annie, Olivia had to learn more than 200 lines. She was on stage for most the two-hour show. It was a big script, and I decided that we’d do ten pages a night. After memorizing it, I gave her a random line. She would have to tell me what the next line was. She picked it all up even better than her homework.</li><li><b>Interviewer:</b> And she did well in the part, presumably?</li><li><b>Jackie:</b> She was great in the part. Everyone was astonished by her performance, including us. She had always been very shy, and she suddenly came out of her shell. We found that she could really sing. A member of the stage management team for the show was taking over a local agency and asked her to sign up. So then she had an agent to represent her and try to get roles for her.</li><li><b>Interviewer:</b> OK, so what happened next?</li><li><b>Jackie:</b> Well, Olivia was turned down for a part in the musical Mary Poppins. She reached the last ten for the role of Jane Banks. She didn’t get the part and was distraught. But she quickly picked herself up and then we took both children to the Palladium auditions for The Sound of Music.</li></ul><p><b>Conversation 3:</b></p><ul><li><b>Paul:</b> Hello, Kira, how are you?</li><li><b>Kira:</b> Fine thanks, Paul, how are you?</li><li><b>Paul:</b> Well, thanks. It’s good to see you. It must be twelve months since you did our course?</li><li><b>Kira:</b> That’s right. It’s nice to come back and say hello.</li><li><b>Paul:</b> What course did you enroll in?</li><li><b>Kira:</b> Actually, I went straight into third year Pharmacy. They credited me with two years, which probably made it more difficult for me.</li><li><b>Paul:</b> On the one hand, you were lucky to be granted credits. Is that why you chose the course?</li><li><b>Kira:</b> Yes. And, as I’d already finished a course in it in my country. I thought it would be easier if I studied something I already knew.</li><li><b>Paul:</b> I didn’t realise you went into third year. I thought you started in first year. No wonder it was so hard! And what do you think is one of the big differences between studying at a university here and studying in your country?</li><li><b>Kira:</b> Well, I’ve found it very difficult to write assignments, because I wasn’t familiar with that aspect of the system here. The main problem is that the lecturers expect you to be critical. That made me feel really terrible. I thought ‘How can I possibly do it? How can I comment on someone else’s research when they probably spent five years doing it?’ I think a lot of people who come from overseas countries have similar problems. But after a while it became easier for me. People expect you to have problems with the process of reading and writing but, in fact, it is more a question of altering your viewpoint towards academic study.</li><li><b>Paul:</b> how was the content of the lectures? Was it easy for you?</li><li><b>Kira:</b> I didn’t really have many problems understanding lectures. The content was very similar to what I’d studied before.</li><li><b>Paul:</b> And what about the lecturers themselves? Are they essentially the same as lecturers in your country?</li><li><b>Kira:</b> Well actually, no. Here, they’re much easier to approach. After every lecture you can go and ask them something you didn’t understand. Or you can make an appointment and talk to them about anything in the course.</li></ul>",
+      "questions": [
+        {
+          "id": "L2Q9",
+          "type": "mcq",
+          "question": "Why are John and Louise both at Mrs Thompson's today?",
+          "options": [
+            "Louise has come to support John's audition.",
+            "John has come to teach Louise how to sing.",
+            "They have come to watch a musical performance together.",
+            "They have each come for a singing lesson."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L2Q10",
+          "type": "mcq",
+          "question": "What does John think of Mrs Thompson overall?",
+          "options": [
+            "He thinks she makes lessons feel stressful for him.",
+            "He thinks she has a wonderful singing voice herself.",
+            "He thinks she's a demanding but excellent teacher.",
+            "He thinks she is easy-going and very relaxed."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q11",
+          "type": "mcq",
+          "question": "What can be inferred about how John's practice show went?",
+          "options": [
+            "He felt too nervous to finish the show.",
+            "He got through it without any serious mistakes.",
+            "He forgot several of his lines on stage.",
+            "He performed only for close family members, not friends."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q12",
+          "type": "mcq",
+          "question": "Why wouldn't Louise want to be in a musical show?",
+          "options": [
+            "She isn't keen on the dancing it involves.",
+            "She thinks singing lessons are too expensive.",
+            "She doesn't enjoy performing in front of an audience.",
+            "She finds Mrs Thompson too difficult to work with."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q13",
+          "type": "mcq",
+          "question": "How many young people originally hoped to get one of the roles?",
+          "options": [
+            "A few hundred children took part in the auditions.",
+            "Around one thousand children took part in the auditions.",
+            "Seven children took part in the auditions overall.",
+            "Six children took part in the final audition round."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q14",
+          "type": "mcq",
+          "question": "What marked the beginning of Olivia's success as a performer?",
+          "options": [
+            "She and her sister travelled to London for auditions.",
+            "She was cast in the musical Mary Poppins.",
+            "She won the lead role rather than a chorus part.",
+            "She was chosen for the Von Trapp family in the West End."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q15",
+          "type": "mcq",
+          "question": "How did Olivia practise remembering her lines?",
+          "options": [
+            "She read the whole script aloud each evening.",
+            "Her mother tested her by giving random lines.",
+            "She memorised ten pages during each rehearsal.",
+            "Her teachers helped her practise after school."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q16",
+          "type": "mcq",
+          "question": "How did Jackie react to Olivia's performance in Annie?",
+          "options": [
+            "She was astonished by how well Olivia did.",
+            "She was unimpressed by the whole performance.",
+            "She discovered that Olivia couldn't really sing well.",
+            "She felt embarrassed by some mistakes Olivia made."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L2Q17",
+          "type": "mcq",
+          "question": "What happened when Kira began studying Pharmacy here?",
+          "options": [
+            "She had to restart her Pharmacy course from scratch.",
+            "She returned to her home country after one year.",
+            "She was placed directly into the third year.",
+            "She completed another course before entering Pharmacy."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L2Q18",
+          "type": "mcq",
+          "question": "Why does Kira find the lecture content manageable?",
+          "options": [
+            "Because she has grown used to academic writing.",
+            "Because the lecturers explain everything very simply.",
+            "Because she no longer struggles with assignments.",
+            "Because it closely matches what she had already studied."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L2Q19",
+          "type": "mcq",
+          "question": "What does Kira identify as the main difficulty with assignments?",
+          "options": [
+            "She finds it hard to understand the lecture content.",
+            "She isn't used to critically evaluating other people's research.",
+            "She feels overwhelmed by the amount of work required.",
+            "She finds the academic system difficult to understand generally."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L2Q20",
+          "type": "mcq",
+          "question": "How does Kira imply lecturers in her home country compare to those here?",
+          "options": [
+            "They were far less approachable than lecturers here.",
+            "They liked students asking questions after lectures.",
+            "They were equally easy to approach for extra help.",
+            "They knew much less about their subjects."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "instructions": "<b>Directions:</b> You will hear three different talks or lectures. In each talk or lecture there are five questions. For each question, choose the correct answer A, B, C or D. You will hear the talks or lectures only once.",
+      "media": {
+        "audio": "https://cdn.thanhnamnguyen.dev/vstep/audio/listening/listening-07/part1-3.mp3"
+      },
+      "tapescript": "<p><b>Talk/Lecture 1</b></p><p>Hello everyone, My name’s Sandy Duffy and I’m here to tell you about my career as a video game writer.</p><p>I work with game developers and designers to think of good stories, and I write all the dialogue in the game.</p><p>When I was in secondary school, I never imagined that I would do this job. I played guitar that’s what I planned to do as my job. But I had an accident when I was playing basketball and hurt my hand, so I had to think of another career. My mother wanted me to be a journalist, but I didn’t think it was for me.</p><p>I didn’t know what to study at university. I was good at lots of science subjects, including physics and math, but I also loved entertaining people and I was good at Art. In the end, I went to film school where I studied lighting, special effects, how to use camera...all that! It was there that I started to think about working in the video game industry.</p><p>Now, a question that every always asks me is “How did you get your first job?” Well, I had a friend whose job was organizing conferences, at one of the conferences, she met a man who owned a company that made video games. I wrote to him and sent my CV. He obviously liked what he read because he gave me an interview and offered me a job as a junior.</p><p>People also ask me what I like best about being a video game writer. Well, the money is good and it’s quite exciting, just last night, for example, I was at a big dinner where they were giving prizes for new games. But what I love is the fact that I get on well with everyone in the business. That’s what makes my job so much fun.</p><p>Obviously, no job is perfect though, and there are things I don’t like. I’ve just started a new job and I have to spend a lot of time on the road or at the airport, which I find very hard. I’d really like to be able to spend more time at home.</p><p><b>Talk/Lecture 2</b></p><p>Do you want to take part in a trip of a lifetime? Then join Go4Health India. This amazing five – day trek will take you through one of the world’s most beautiful mountain ranges, the Indian Himalayas.</p><p>You will also be helping raise vital funds for our charity which aims to promote health care all over the world.</p><p>The trip starts in the city of Delhi where you will have the chance to see one of the charity’s health care projects in action. The following day we set off on our incredible journey into the mountains.</p><p>During the trek you will pass colourful towns and villages and enjoy the most magnificent mountain views. You will experience all this before you even reach the peak of our trek to see the stunning DhaulaDahr mountain range. Once at the top you can climb even higher if you want to and experience walking on a glacier to each Lakes cave. You will soon know what it feels like to be on top of the world. And on the way down you will be able to admire the wonderful views across the valley.</p><p>To join Go4Health India all you need to do is pay an entry fee of 250 pounds. You also need to promise to raise a minimum of 2500 pounds before the start of the trip. Fundraising is part of the challenge, but don’t worry our fundraising team is on hand to help you. Once you have signed up you will receive an information pack. This includes details of the trek as well as the work of the charity. It also contains useful tips and advice on fundraising. And you will also get a charity cap to wear with pride. You will also receive a full training guide which will help you reach a reasonable level of fitness. Our top training tips will definitely improve your physical ability so that you can get the most out of the trek!</p><p>The cost of the trip includes your flights, accommodation, food, tour guides and medical support. However, please note that airport and tax is not included. You will have to meet this additional cost yourself.</p><p>Dates for this year’s Go4Health India are 3rd to 13th November. Visit our website www.Go4Health.uk and sign up today!</p><p><b>Talk/Lecture 3</b></p><p>Last year in India, people bought around 1.5 million new cars. This will probably go up to three million a year in the next few years. That’s how the India economy is changing. Many Indians in the big cities are richer than ever and they want to spend money on new products. However, most of the money is still in the big cities. There is still a lot of poverty in the villages and countryside.</p><p>Now the government hopes a new road in India can help to change India’s economy. The golden Quadrilateral road or GQ connects the country’s four biggest cities. Delhi, Mumbai, Chennai and Kolkata. Hopefully, the road will carry business from the giant cities to the smaller and poorer villages and the other half of the India’s population.</p><p>The GQ is nearly 6,000 kilometre long and the most hi – tech high way in the world. At the administration headquarters in Delhi, you can watch thousands of vehicles moving around the country on a computer screen. If there is a problem anywhere with the road, electronic sensors tell the headquarters and engineers instantly drive there.</p><p>When you drive on the high way, there is every kind of transport. There are animals pulling cars, motorcycles, lines of old trucks and fast moving modern cars. Sometimes the road goes right through middle of a city. So there are often traffic jams and pedestrians trying to cross the six lanes. Industry is also growing along the new highway.</p><p>When a large company opens a factory, lots of other smaller factories and offices also open. Trucks then drive and deliver all over India along the new high way. For India, all this is a symbol of the country’s future.</p>",
+      "questions": [
+        {
+          "id": "L3Q21",
+          "type": "mcq",
+          "question": "What does Sandy's career history suggest about how she chose her profession?",
+          "options": [
+            "She followed a plan she had made at school.",
+            "An unexpected setback forced her to reconsider her plans.",
+            "Her university subjects determined her career for her.",
+            "Her mother successfully persuaded her to change direction."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q22",
+          "type": "mcq",
+          "question": "Why was film school particularly important in Sandy's career development?",
+          "options": [
+            "It gave her professional experience in journalism.",
+            "It helped her develop stronger skills in mathematics.",
+            "It exposed her to areas that later connected with game production.",
+            "It allowed her to combine her interest in music with storytelling."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q23",
+          "type": "mcq",
+          "question": "What was the key step that led to Sandy's first job?",
+          "options": [
+            "A friend introduced her directly to the company owner.",
+            "She used a personal connection to contact the company owner.",
+            "She met the owner while attending a gaming conference.",
+            "She was recruited after the company reviewed her university work."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q24",
+          "type": "mcq",
+          "question": "What does Sandy value most about working in the video game industry?",
+          "options": [
+            "The financial rewards it provides.",
+            "The excitement of attending award events.",
+            "The positive relationships she has built there.",
+            "The creative skills she developed at film school."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q25",
+          "type": "mcq",
+          "question": "What can be inferred about Sandy's main difficulty with her new job?",
+          "options": [
+            "It requires more travel than she would prefer.",
+            "It provides less financial security than before.",
+            "It gives her fewer opportunities to work creatively.",
+            "It requires her to spend too much time working alone."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q26",
+          "type": "mcq",
+          "question": "What is the main idea behind the Go4Health India trip?",
+          "options": [
+            "To provide professional training for future guides.",
+            "To combine an adventure with support for a charity.",
+            "To introduce tourists to healthcare projects in India.",
+            "To raise money mainly through the cost of the trip."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q27",
+          "type": "mcq",
+          "question": "What does the fundraising requirement add to the nature of the trip?",
+          "options": [
+            "It makes participants partly responsible for supporting the charity.",
+            "It allows participants to reduce the cost of their own trip.",
+            "It replaces the need to pay the initial entry fee.",
+            "It determines whether participants can complete the trek."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q28",
+          "type": "mcq",
+          "question": "Which statement accurately reflects the financial arrangements?",
+          "options": [
+            "Participants pay for transport but receive free accommodation.",
+            "Participants pay the entry fee but not for the trek itself.",
+            "The main travel costs are covered, but airport taxes are additional.",
+            "The charity covers all expenses once the fundraising target is reached."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q29",
+          "type": "mcq",
+          "question": "Why does the speaker emphasize the support provided by the fundraising team?",
+          "options": [
+            "To suggest that participants can avoid fundraising themselves.",
+            "To reduce concerns about meeting the fundraising requirement.",
+            "To explain why fundraising is more important than fitness.",
+            "To encourage participants to organize charity events."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q30",
+          "type": "mcq",
+          "question": "What can be inferred from the dates and the stated length of the trek?",
+          "options": [
+            "The trek occupies only part of the overall trip.",
+            "The trek continues for the entire period advertised.",
+            "The trip begins several weeks before the trek itself.",
+            "The dates refer only to the fundraising period."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "L3Q31",
+          "type": "mcq",
+          "question": "What does the contrast between the cities and rural areas highlight?",
+          "options": [
+            "Rural areas are becoming more attractive to car buyers.",
+            "Most economic activity has already moved away from cities.",
+            "Government investment is focused mainly on the countryside.",
+            "Economic growth is currently uneven across India."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "L3Q32",
+          "type": "mcq",
+          "question": "What economic change does the government hope the GQ will encourage?",
+          "options": [
+            "A reduction in traffic between the largest cities.",
+            "Greater movement of business into less-developed areas.",
+            "Faster growth of India's automobile manufacturing industry.",
+            "More equal ownership of cars across the country."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q33",
+          "type": "mcq",
+          "question": "Why does the speaker mention the monitoring system at the Delhi headquarters?",
+          "options": [
+            "To demonstrate the scale of traffic on the highway.",
+            "To show how modern technology is used to manage the road.",
+            "To explain why the highway requires so many engineers.",
+            "To illustrate how quickly vehicles can travel between cities."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "L3Q34",
+          "type": "mcq",
+          "question": "What does the description of traffic on the highway reveal?",
+          "options": [
+            "Modern transport has completely replaced traditional methods.",
+            "The highway mainly serves industrial vehicles and factories.",
+            "Different forms of transport reflect a country in transition.",
+            "Traffic problems have prevented the highway from supporting growth."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "L3Q35",
+          "type": "mcq",
+          "question": "Why does the speaker regard the GQ as a symbol of India's future?",
+          "options": [
+            "It demonstrates that India has solved its rural poverty problem.",
+            "It shows that traditional transport will soon disappear completely.",
+            "It proves that India's largest cities no longer need economic investment.",
+            "It represents the link between infrastructure and economic development."
+          ],
+          "answer": 3
+        }
+      ]
+    }
+  ]
+}

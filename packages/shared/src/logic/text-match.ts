@@ -196,3 +196,23 @@ export function matchSentence(model: string, typed: string): SentenceMatch {
   const score = recall + precision ? Math.round(((2 * recall * precision) / (recall + precision)) * 100) : 0;
   return { score, reference, extra };
 }
+
+/** Chuẩn hoá đáp án tự gõ (câu điền / viết lại / sắp xếp): chữ thường, nháy cong → thẳng, gộp khoảng trắng, bỏ dấu câu cuối */
+export function normalizeTypedAnswer(s: string): string {
+  return s
+    .toLowerCase()
+    .replace(/[‘’`´]/g, "'")
+    .replace(/[“”]/g, '"')
+    .replace(/\s+([,.!?;:])/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/[.!?;:,\s]+$/g, '')
+    .trim();
+}
+
+/** Đáp án gõ khớp một trong các đáp án chấp nhận ("a | b" hoặc mảng) */
+export function typedAnswerMatches(given: string | null | undefined, accepted: string | string[]): boolean {
+  if (!given?.trim()) return false;
+  const list = (Array.isArray(accepted) ? accepted : accepted.split(' | ')).map(normalizeTypedAnswer).filter(Boolean);
+  return list.includes(normalizeTypedAnswer(given));
+}

@@ -33,7 +33,7 @@ import { completedAttempts } from '../catalog/counts';
 import { broadcast } from '../../lib/realtime';
 import { assertCourseAccess } from '../catalog/class-track';
 import { lockedQuestionIds } from '../catalog/tests';
-import { EMPTY_EXAM_STATE, canWriteAnswer, examClockSec, mergeExamState, planStages, stageKeyOfPart, type ExamState } from '@toeic-vstep/shared';
+import { EMPTY_EXAM_STATE, canWriteAnswer, examClockSec, mergeExamState, planStages, stageKeyOfPart, type ExamState, typedAnswerMatches } from '@toeic-vstep/shared';
 import { refreshPathMeta } from './path-sync';
 import { assertActiveMember, assertWorkable, dueOf, syncAssignmentScore } from './assignment-rules';
 import { aiDraftFor } from './ai-grading';
@@ -217,7 +217,8 @@ const startBody = z.object({
 
 const answerItem = z.object({
   questionId: z.string().uuid(),
-  selectedKey: z.string().max(20).nullable().optional(),
+  // chữ cái phương án; câu tự gõ (FILL_IN_BLANK) gửi cả câu trả lời
+  selectedKey: z.string().max(500).nullable().optional(),
   textAnswer: z.string().max(20000).nullable().optional(),
   audioUrl: z.string().max(2000).nullable().optional(),
   isFlagged: z.boolean().optional(),
@@ -663,7 +664,8 @@ export async function finalizeAttempt(at: OpenAttempt, userId: string, body: Sub
         objectiveTotal += 1;
         agg.total += 1;
         const sel = selectedKeyOf(a?.selected);
-        const ok = !!sel && sel.toUpperCase() === correctKeyOf(q).toUpperCase();
+        // câu tự gõ (điền / viết lại / sắp xếp): khớp một trong các đáp án chấp nhận, bỏ qua hoa thường & dấu câu cuối
+        const ok = !!sel && (q.type === 'FILL_IN_BLANK' ? typedAnswerMatches(sel, correctKeyOf(q)) : sel.toUpperCase() === correctKeyOf(q).toUpperCase());
         if (ok) {
           correct += 1;
           agg.correct += 1;

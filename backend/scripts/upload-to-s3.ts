@@ -3,6 +3,7 @@
  * Chạy lại an toàn: tệp đã có trên S3 cùng kích thước thì bỏ qua.
  *   npx tsx scripts/upload-to-s3.ts            (cần S3_BUCKET, S3_REGION, S3_ACCESS_KEY_ID, S3_SECRET_ACCESS_KEY trong .env)
  *   npx tsx scripts/upload-to-s3.ts --dry      (chỉ liệt kê)
+ *   npx tsx scripts/upload-to-s3.ts vstep-media   (chỉ một thư mục con của uploads)
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -11,6 +12,7 @@ import { env } from '../src/config/env';
 
 const ROOT = path.resolve(__dirname, '../uploads');
 const DRY = process.argv.includes('--dry');
+const SUB = process.argv.slice(2).find((a) => !a.startsWith('--'));
 const MIME: Record<string, string> = {
   mp3: 'audio/mpeg', m4a: 'audio/mp4', wav: 'audio/wav', ogg: 'audio/ogg', webm: 'audio/webm',
   mp4: 'video/mp4', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', gif: 'image/gif', webp: 'image/webp', bmp: 'image/bmp', svg: 'image/svg+xml',
@@ -30,7 +32,7 @@ const walk = (dir: string): string[] =>
   fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) => (d.isDirectory() ? walk(path.join(dir, d.name)) : d.name.startsWith('.') ? [] : [path.join(dir, d.name)]));
 
 (async () => {
-  const files = walk(ROOT);
+  const files = walk(SUB ? path.join(ROOT, SUB) : ROOT);
   const total = files.reduce((n, f) => n + fs.statSync(f).size, 0);
   console.log(`${files.length} tệp, ${(total / 1048576).toFixed(1)} MB → s3://${env.S3_BUCKET} (${env.S3_REGION})${DRY ? ' [chạy thử]' : ''}`);
   let done = 0, skipped = 0, failed = 0, i = 0;

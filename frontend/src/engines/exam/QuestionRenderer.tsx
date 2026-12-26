@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { IQuestion } from '@toeic-vstep/shared';
 import { BookmarkPlus, CheckCircle2, ChevronDown, MinusCircle, XCircle, FileText, Flag, Lightbulb, Image as ImageIcon, Volume2, Headphones, Languages } from 'lucide-react';
-import { cn, getCorrectKey } from '@/shared/utils';
+import { cn, getCorrectKey, isAnswerCorrect } from '@/shared/utils';
 import { AudioPlayer } from '@/shared/components/media/AudioPlayer';
 import { SpeakPlayer } from '@/shared/components/media/SpeakPlayer';
 import { Badge, Button } from '@/shared/components/ui';
@@ -381,7 +381,11 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   const bare = variant === 'bare';
   const plain = variant === 'plain' || bare;
   const correctKey = getCorrectKey(question);
-  const isCorrect = selectedAnswer === correctKey;
+  const isCorrect = isAnswerCorrect(question, selectedAnswer);
+  // câu tự gõ: điền từ / viết lại câu / sắp xếp câu → ô nhập + nút Kiểm tra (onSelectAnswer nhận cả câu trả lời)
+  const typed = question.type === 'FILL_IN_BLANK' && !question.options?.length;
+  const [draft, setDraft] = useState('');
+  useEffect(() => setDraft(''), [question.id]);
   const [reported, setReported] = useState(false);
   const loggedIn = useAuthStore((s) => !!s.user);
 
@@ -408,7 +412,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-start gap-3 min-w-0">
           {index !== undefined && (plain ? <span className="pt-1.5 text-base md:text-lg font-semibold tabular-nums text-slate-400 shrink-0">{index + 1}.</span> : <span className="w-9 h-9 rounded-xl bg-slate-900 text-amber-300 font-black text-sm flex items-center justify-center shrink-0 border-2 border-slate-900">{index + 1}</span>)}
-          <h3 className="text-base md:text-lg font-bold text-slate-900 leading-snug pt-1.5">{listenOnly ? 'Nghe và chọn đáp án đúng.' : question.stem}</h3>
+          <h3 className="text-base md:text-lg font-bold text-slate-900 leading-snug pt-1.5 whitespace-pre-line">{listenOnly ? 'Nghe và chọn đáp án đúng.' : question.stem}</h3>
         </div>
         {status && <div className="shrink-0 pt-1">{status}</div>}
         {!hideMeta && !status && <div className="flex flex-col items-end gap-1.5 shrink-0">
@@ -422,6 +426,41 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
           )}
         </div>}
       </div>
+
+      {typed && (
+        <form
+          className="space-y-2"
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (!isReadOnly && !showExplanation && draft.trim()) onSelectAnswer(draft.trim());
+          }}
+        >
+          <div className="flex flex-col gap-2 sm:flex-row">
+            <input
+              value={showExplanation || isReadOnly ? selectedAnswer ?? draft : draft}
+              onChange={(e) => setDraft(e.target.value)}
+              disabled={isReadOnly || showExplanation}
+              placeholder="Nhập câu trả lời rồi bấm Enter"
+              autoComplete="off"
+              spellCheck={false}
+              className={cn(
+                'min-w-0 flex-1 rounded-xl border-2 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none focus:border-indigo-500',
+                showExplanation ? (isCorrect ? 'border-emerald-500' : 'border-rose-500') : 'border-slate-300'
+              )}
+            />
+            {!showExplanation && !isReadOnly && (
+              <button type="submit" disabled={!draft.trim()} className="rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-bold text-white disabled:opacity-40">
+                Kiểm tra
+              </button>
+            )}
+          </div>
+          {showExplanation && (
+            <p className="text-sm text-slate-700">
+              <b>Đáp án đúng:</b> {correctKey.split(' | ').join(' · ')}
+            </p>
+          )}
+        </form>
+      )}
 
       {/* phương án của câu chưa trả lời: không cho bôi đen tra nghĩa (tránh lộ đáp án câu từ vựng) */}
       <div className="space-y-2.5" data-vocab-skip={!showExplanation && !isReadOnly ? '' : undefined}>
@@ -486,7 +525,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
           <div className="flex items-center justify-between gap-3 mb-2">
             <p className="qr-ink font-bold flex items-center gap-2">
               <Lightbulb className="w-4 h-4" />
-              {isCorrect ? 'Chính xác · Giải thích' : selectedAnswer ? `Bạn chọn ${selectedAnswer} · Đáp án đúng là ${correctKey}` : `Bạn chưa trả lời · Đáp án đúng là ${correctKey}`}
+              {isCorrect ? 'Chính xác · Giải thích' : typed ? (selectedAnswer ? 'Chưa đúng · Giải thích' : 'Bạn chưa trả lời · Giải thích') : selectedAnswer ? `Bạn chọn ${selectedAnswer} · Đáp án đúng là ${correctKey}` : `Bạn chưa trả lời · Đáp án đúng là ${correctKey}`}
             </p>
             {allowFlagReport && (
               <button onClick={report} disabled={reported} className="inline-flex shrink-0 items-center gap-1 text-[11px] font-semibold text-slate-500 hover:text-rose-600 disabled:opacity-60 transition">

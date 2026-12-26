@@ -12,7 +12,7 @@ import { Badge, Button, Card, Chip, PageHeader, ProgressBar, SearchInput, EmptyS
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { fuzzySearch } from '@toeic-vstep/shared';
 
-const CAT_PHOTO: Record<string, string> = { 'Thì động từ': PHOTOS.notes, 'Từ loại': PHOTOS.books, 'Giới từ': PHOTOS.writing, 'Mệnh đề': PHOTOS.library, 'Liên từ': PHOTOS.desk, 'Cấu trúc câu': PHOTOS.flatlay };
+const CAT_PHOTO: Record<string, string> = { 'Thì động từ': PHOTOS.notes, 'Từ loại': PHOTOS.books, 'Giới từ': PHOTOS.writing, 'Mệnh đề': PHOTOS.library, 'Liên từ': PHOTOS.desk, 'Cấu trúc câu': PHOTOS.flatlay, 'Nâng cao': PHOTOS.library, 'Viết thư & bài luận': PHOTOS.writing, 'Nói': PHOTOS.desk };
 
 const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[] }> = ({ topic, GRAMMAR_TOPICS }) => {
   const idx = GRAMMAR_TOPICS.findIndex((t) => t.id === topic.id);

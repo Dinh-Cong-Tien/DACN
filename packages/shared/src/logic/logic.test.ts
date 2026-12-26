@@ -153,3 +153,14 @@ describe('OrbiLingo Core Algorithmic Logic', () => {
     });
   });
 });
+
+import { typedAnswerMatches } from './text-match';
+describe('typedAnswerMatches', () => {
+  it('bỏ qua hoa thường, dấu câu cuối, khoảng trắng, nháy cong', () => {
+    expect(typedAnswerMatches('  English is spoken in many countries ', 'English is spoken in many countries.')).toBe(true);
+    expect(typedAnswerMatches('I don’t know', ["I don't know."])).toBe(true);
+    expect(typedAnswerMatches('is grown', 'was grown | is grown')).toBe(true);
+    expect(typedAnswerMatches('grows', ['is grown'])).toBe(false);
+    expect(typedAnswerMatches('', ['x'])).toBe(false);
+  });
+});

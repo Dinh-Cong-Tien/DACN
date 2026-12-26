@@ -1,0 +1,178 @@
+{
+  "id": "ets-2023-test-4-part-1",
+  "title": "A2 Roadworks and Home Repairs",
+  "isPremium": true,
+  "format": "segment-audio",
+  "duration": 0,
+  "total": 24,
+  "segments": [
+    {
+      "id": 1,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-1.mp3",
+      "en": "A man is looking out a window.",
+      "vi": "Một người đàn ông đang nhìn ra ngoài cửa sổ.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-2.mp3",
+      "en": "A man is fixing a ceiling tile.",
+      "vi": "Một người đàn ông đang sửa một tấm ốp trần.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-3.mp3",
+      "en": "A man is reaching for a coat.",
+      "vi": "Một người đàn ông đang với lấy một chiếc áo khoác.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-4.mp3",
+      "en": "A man is installing a wooden floor.",
+      "vi": "Một người đàn ông đang lắp sàn gỗ.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-5.mp3",
+      "en": "A wall is covered with vines.",
+      "vi": "Một bức tường được bao phủ bởi dây leo.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-6.mp3",
+      "en": "A tree is near a sign.",
+      "vi": "Một cái cây ở gần một biển báo.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-7.mp3",
+      "en": "There are puddles on the road.",
+      "vi": "Có những vũng nước trên đường.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-8.mp3",
+      "en": "A tree has fallen onto the pavement.",
+      "vi": "Một cái cây đã ngã xuống vỉa hè.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-9.mp3",
+      "en": "A construction worker is repairing a fence.",
+      "vi": "Một công nhân xây dựng đang sửa hàng rào.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-10.mp3",
+      "en": "A set of cones is blocking an entrance.",
+      "vi": "Một dãy nón giao thông đang chặn lối vào.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-11.mp3",
+      "en": "Some lines are being painted on a roadway.",
+      "vi": "Một số vạch kẻ đang được sơn trên mặt đường.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-12.mp3",
+      "en": "A man is working outdoors.",
+      "vi": "Một người đàn ông đang làm việc ngoài trời.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-13.mp3",
+      "en": "A cupboard is filled with kitchen utensils.",
+      "vi": "Một cái tủ chứa đầy dụng cụ nhà bếp.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-14.mp3",
+      "en": "A woman is looking at an electrical outlet.",
+      "vi": "Một người phụ nữ đang nhìn vào ổ cắm điện.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-15.mp3",
+      "en": "Some papers have been placed on a counter.",
+      "vi": "Một số giấy tờ đã được đặt trên quầy.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-16.mp3",
+      "en": "Some shelves are being adjusted.",
+      "vi": "Một số kệ đang được điều chỉnh.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-17.mp3",
+      "en": "Magazines are on a rack on the wall.",
+      "vi": "Các tạp chí được để trên một giá treo tường.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-18.mp3",
+      "en": "A bookcase is next to a sofa.",
+      "vi": "Một giá sách ở cạnh một chiếc ghế sofa.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-19.mp3",
+      "en": "A plant has been placed next to a chair.",
+      "vi": "Một chậu cây đã được đặt cạnh một chiếc ghế.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-20.mp3",
+      "en": "A ceiling lamp hangs over a carpet.",
+      "vi": "Một chiếc đèn trần treo phía trên tấm thảm.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-21.mp3",
+      "en": "A man is crouching down next to a wall.",
+      "vi": "Một người đàn ông đang ngồi xổm cạnh bức tường.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-22.mp3",
+      "en": "A man is taking measurements of a room.",
+      "vi": "Một người đàn ông đang đo kích thước căn phòng.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-23.mp3",
+      "en": "A man is attaching a door to a frame.",
+      "vi": "Một người đàn ông đang gắn cửa vào khung.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-1/2023-t4-p1-24.mp3",
+      "en": "A man is standing on a ladder.",
+      "vi": "Một người đàn ông đang đứng trên thang.",
+      "canSkip": false
+    }
+  ]
+}

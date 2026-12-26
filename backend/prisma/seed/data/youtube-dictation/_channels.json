@@ -1,0 +1,156 @@
+{
+  "channels": [
+    {
+      "id": "listening-time",
+      "label": "Listening Time",
+      "description": "Luyện nghe tiếng Anh với level B1 & B2"
+    },
+    {
+      "id": "vietnam-today",
+      "label": "Vietnam Today",
+      "description": "Luyện nghe tiếng Anh thông qua thời sự trong nước và thế giới!"
+    },
+    {
+      "id": "bbc-learning-english",
+      "label": "BBC Learning English",
+      "description": "Luyện nghe tiếng Anh từ BBC Learning English!"
+    },
+    {
+      "id": "netflix",
+      "label": "Netflix",
+      "description": "Luyện nghe tiếng Anh qua các trailer phim trên Netflix!"
+    },
+    {
+      "id": "pocket-passport",
+      "label": "Pocket Passport",
+      "description": "Luyện nghe tiếng Anh qua các bài học trên Pocket Passport!"
+    }
+  ],
+  "categories": [
+    {
+      "id": "listening-time-b1",
+      "title": "B1 - Intermediate",
+      "channel": "listening-time"
+    },
+    {
+      "id": "listening-time-b2",
+      "title": "B2 - Upper Intermediate",
+      "channel": "listening-time"
+    },
+    {
+      "id": "listening-time-podcast",
+      "title": "Listening Time Podcast",
+      "channel": "listening-time"
+    },
+    {
+      "id": "speak-english-with-class-b1",
+      "title": "B1 English Practice",
+      "channel": "speak-english-with-class"
+    },
+    {
+      "id": "speak-english-with-class-b2",
+      "title": "B2 English Practice",
+      "channel": "speak-english-with-class"
+    },
+    {
+      "id": "reach-english-b1",
+      "title": "B1 - Reach Podcast",
+      "channel": "reach-english"
+    },
+    {
+      "id": "reach-english-b2",
+      "title": "B2 - Reach Podcast",
+      "channel": "reach-english"
+    },
+    {
+      "id": "english-for-work-bbc-learning-english",
+      "title": "English for Work",
+      "channel": "bbc-learning-english"
+    },
+    {
+      "id": "real-easy-english-bbc-learning-english",
+      "title": "Real Easy English",
+      "channel": "bbc-learning-english"
+    },
+    {
+      "id": "improve-vocabulary-bbc-learning-english",
+      "title": "Improve Vocabulary",
+      "channel": "bbc-learning-english"
+    },
+    {
+      "id": "news-bbc-learning-english",
+      "title": "News",
+      "channel": "bbc-learning-english"
+    },
+    {
+      "id": "food-for-thought-ted-ed",
+      "title": "Food for Thought",
+      "channel": "ted-ed"
+    },
+    {
+      "id": "a-bugs-life-ted-ed",
+      "title": "A Bug's Life",
+      "channel": "ted-ed"
+    },
+    {
+      "id": "amazing-animals-ted-ed",
+      "title": "Amazing Animals",
+      "channel": "ted-ed"
+    },
+    {
+      "id": "the-big-questions-ted-ed",
+      "title": "The Big Questions",
+      "channel": "ted-ed"
+    },
+    {
+      "id": "english-tenses-easy-english",
+      "title": "English Tenses",
+      "channel": "easy-english"
+    },
+    {
+      "id": "everyday-life-conversations-easy-english",
+      "title": "Everyday Life Conversations",
+      "channel": "easy-english"
+    },
+    {
+      "id": "english-learning-podcast-english-in-comfort",
+      "title": "English Learning Podcast",
+      "channel": "english-in-comfort"
+    },
+    {
+      "id": "easy-english-conversation-english-in-comfort",
+      "title": "Easy English Conversation",
+      "channel": "english-in-comfort"
+    },
+    {
+      "id": "sea-games-33-thailand-vietnam-today",
+      "title": "SEA Games 33 Thailand",
+      "channel": "vietnam-today"
+    },
+    {
+      "id": "economy-vietnam-today",
+      "title": "Economy",
+      "channel": "vietnam-today"
+    },
+    {
+      "id": "culture-and-people-vietnam-today",
+      "title": "Culture & People",
+      "channel": "vietnam-today"
+    },
+    {
+      "id": "politics-vietnam-today",
+      "title": "Politics",
+      "channel": "vietnam-today"
+    },
+    {
+      "id": "news-vietnam-today",
+      "title": "News",
+      "channel": "vietnam-today"
+    },
+    {
+      "id": "fluent-future-vietnam-a1",
+      "title": "A1 English Podcast",
+      "channel": "fluent-future-vietnam"
+    }
+  ]
+}

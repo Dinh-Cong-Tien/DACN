@@ -1,0 +1,178 @@
+{
+  "id": "ets-2023-test-5-part-1",
+  "title": "A2 Puzzles, Stores and Buffet Meals",
+  "isPremium": true,
+  "format": "segment-audio",
+  "duration": 0,
+  "total": 24,
+  "segments": [
+    {
+      "id": 1,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-1.mp3",
+      "en": "He's working on a puzzle.",
+      "vi": "Anh ấy đang chơi trò ghép hình.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-2.mp3",
+      "en": "He’s lying on a sofa.",
+      "vi": "Anh ấy đang nằm trên ghế sofa.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-3.mp3",
+      "en": "He’s reaching for a book.",
+      "vi": "Anh ấy đang với lấy một quyển sách.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-4.mp3",
+      "en": "He’s putting on a sweater.",
+      "vi": "Anh ấy đang mặc một chiếc áo len.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-5.mp3",
+      "en": "She’s organizing some books.",
+      "vi": "Cô ấy đang sắp xếp một số sách.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-6.mp3",
+      "en": "She’s buying a toothbrush.",
+      "vi": "Cô ấy đang mua một cái bàn chải đánh răng.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-7.mp3",
+      "en": "She’s holding some products.",
+      "vi": "Cô ấy đang cầm một số sản phẩm.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-8.mp3",
+      "en": "She’s talking to a store employee.",
+      "vi": "Cô ấy đang nói chuyện với một nhân viên cửa hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-9.mp3",
+      "en": "He’s wearing safety glasses.",
+      "vi": "Anh ấy đang đeo kính bảo hộ.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-10.mp3",
+      "en": "He’s cleaning some equipment.",
+      "vi": "Anh ấy đang lau chùi một số thiết bị.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-11.mp3",
+      "en": "He’s picking up a hammer.",
+      "vi": "Anh ấy đang nhặt một cái búa lên.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-12.mp3",
+      "en": "He’s laying stones on a driveway.",
+      "vi": "Anh ấy đang lát đá trên lối xe vào nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-13.mp3",
+      "en": "Some flowerpots have been placed along a walkway.",
+      "vi": "Một số chậu hoa đã được đặt dọc lối đi.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-14.mp3",
+      "en": "The gate of a fence was left open.",
+      "vi": "Cánh cổng hàng rào đã bị để mở.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-15.mp3",
+      "en": "Some stairway railings are being installed.",
+      "vi": "Một số lan can cầu thang đang được lắp đặt.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-16.mp3",
+      "en": "The building entrance has columns.",
+      "vi": "Lối vào tòa nhà có các cột.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-17.mp3",
+      "en": "Two people are standing around a buffet counter.",
+      "vi": "Hai người đang đứng quanh quầy buffet.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-18.mp3",
+      "en": "Two people are having a meal together.",
+      "vi": "Hai người đang dùng bữa cùng nhau.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-19.mp3",
+      "en": "A server is bringing dishes to a customer.",
+      "vi": "Một nhân viên phục vụ đang mang món ăn cho khách hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-20.mp3",
+      "en": "A server is pouring water into glasses.",
+      "vi": "Một nhân viên phục vụ đang rót nước vào cốc.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-21.mp3",
+      "en": "Electrical cables have been stacked on the floor.",
+      "vi": "Các dây điện đã được xếp chồng trên sàn.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-22.mp3",
+      "en": "Stools have been placed around the room.",
+      "vi": "Ghế đẩu đã được đặt quanh phòng.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-23.mp3",
+      "en": "Cabinets are being emptied.",
+      "vi": "Các tủ đang được dọn hết đồ ra.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-5/part-1/2023-t5-p1-24.mp3",
+      "en": "The floor of the workshop is being swept.",
+      "vi": "Sàn của xưởng đang được quét dọn.",
+      "canSkip": false
+    }
+  ]
+}

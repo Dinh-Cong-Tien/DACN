@@ -1,0 +1,178 @@
+{
+  "id": "ets-2023-test-6-part-1",
+  "title": "A2 Kitchens, Snowy Paths and Bicycles",
+  "isPremium": true,
+  "format": "segment-audio",
+  "duration": 0,
+  "total": 24,
+  "segments": [
+    {
+      "id": 1,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-1.mp3",
+      "en": "A man is carrying a backpack.",
+      "vi": "Một người đàn ông đang mang một chiếc ba lô.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-2.mp3",
+      "en": "A man is tying his shoelace.",
+      "vi": "Một người đàn ông đang buộc dây giày.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-3.mp3",
+      "en": "A woman is purchasing a snack.",
+      "vi": "Một người phụ nữ đang mua một món ăn nhẹ.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-4.mp3",
+      "en": "A woman is picking up a ticket from the ground.",
+      "vi": "Một người phụ nữ đang nhặt một tấm vé từ dưới đất.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-5.mp3",
+      "en": "She’s wiping off a counter.",
+      "vi": "Cô ấy đang lau quầy.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-6.mp3",
+      "en": "She’s putting dishes in a sink.",
+      "vi": "Cô ấy đang đặt bát đĩa vào bồn rửa.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-7.mp3",
+      "en": "She’s using a microwave oven.",
+      "vi": "Cô ấy đang sử dụng lò vi sóng.",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-8.mp3",
+      "en": "She’s rinsing a cloth under a faucet.",
+      "vi": "Cô ấy đang giũ một chiếc khăn dưới vòi nước.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-9.mp3",
+      "en": "A man is walking behind some parked cars.",
+      "vi": "Một người đàn ông đang đi bộ phía sau vài chiếc ô tô đang đỗ.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-10.mp3",
+      "en": "A woman is cleaning snow off a walkway.",
+      "vi": "Một người phụ nữ đang dọn tuyết khỏi lối đi.",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-11.mp3",
+      "en": "A man is maintaining a fence.",
+      "vi": "Một người đàn ông đang bảo trì hàng rào.",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-12.mp3",
+      "en": "A woman is taking off a snow jacket.",
+      "vi": "Một người phụ nữ đang cởi áo khoác mùa đông.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-13.mp3",
+      "en": "He’s placing a pan in an oven.",
+      "vi": "Anh ấy đang đặt một cái chảo vào trong lò nướng.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-14.mp3",
+      "en": "He’s hanging up an apron.",
+      "vi": "Anh ấy đang treo một cái tạp dề.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-15.mp3",
+      "en": "Some pots are stacked on the floor.",
+      "vi": "Một số nồi được xếp chồng trên sàn.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-16.mp3",
+      "en": "Some jars are arranged on shelves.",
+      "vi": "Một số lọ được sắp xếp trên kệ.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-17.mp3",
+      "en": "A building is under construction.",
+      "vi": "Một tòa nhà đang được xây dựng.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-18.mp3",
+      "en": "A metal bench is unoccupied.",
+      "vi": "Một chiếc ghế dài bằng kim loại đang trống.",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-19.mp3",
+      "en": "A bicycle is propped against a tree.",
+      "vi": "Một chiếc xe đạp đang được dựng tựa vào một cái cây.",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-20.mp3",
+      "en": "A tree has fallen down.",
+      "vi": "Một cái cây đã ngã xuống.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-21.mp3",
+      "en": "A customer is standing near a shopping cart.",
+      "vi": "Một khách hàng đang đứng gần một xe đẩy hàng.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-22.mp3",
+      "en": "Some bags have been left on the floor.",
+      "vi": "Một vài túi đã bị bỏ lại trên sàn.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-23.mp3",
+      "en": "A shopping cart has been left in a parking area.",
+      "vi": "Một xe đẩy hàng đã bị bỏ lại ở bãi đậu xe.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-6/part-1/2023-t6-p1-24.mp3",
+      "en": "A customer is leaning into a freezer.",
+      "vi": "Một khách hàng đang nghiêng người vào trong tủ đông.",
+      "canSkip": false
+    }
+  ]
+}

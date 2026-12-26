@@ -849,7 +849,7 @@ contentRouter.delete('/resources/:id', handler(async (req) => {
 
 // ============================ CHÉP CHÍNH TẢ (passages purpose DICTATION) ============================
 // Học viên luyện ở /app/dictation, giáo viên giao bài, trưởng bộ môn xem ở kho học liệu → admin quản lý nội dung.
-type DictSegment = { index: number; text: string; startMs: number | null; endMs: number | null };
+type DictSegment = { index: number; text: string; textVi?: string; startMs: number | null; endMs: number | null; audioUrl?: string };
 const dictRow = (p: Prisma.PassageGetPayload<object>, use: { assigned: number; attempts: number }) => {
   const segs = (Array.isArray(p.segments) ? p.segments : []) as DictSegment[];
   return {
@@ -890,7 +890,8 @@ function dictData(b: Partial<z.infer<typeof dictBody>>, old?: DictSegment[]) {
   if (segmentsText === undefined) return rest;
   const lines = segmentsText.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
   if (!lines.length) throw badRequest('Nhập ít nhất một câu (mỗi dòng một câu)', 'EMPTY_SEGMENTS');
-  const segments = lines.map((text, index) => ({ index, text, startMs: old?.[index]?.startMs ?? null, endMs: old?.[index]?.endMs ?? null }));
+  // giữ mốc thời gian / file nghe riêng (audioUrl) / nghĩa tiếng Việt của câu cũ cùng vị trí
+  const segments = lines.map((text, index) => ({ ...old?.[index], index, text, startMs: old?.[index]?.startMs ?? null, endMs: old?.[index]?.endMs ?? null }));
   return { ...rest, segments, transcript: lines.join(' ') };
 }
 contentRouter.get('/dictation', handler(async () => {

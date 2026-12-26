@@ -1,0 +1,955 @@
+{
+  "id": "ets-2023-test-4-part-3",
+  "title": "B1 Sculpture Exhibits and Pottery Deliveries",
+  "isPremium": true,
+  "format": "segment-audio",
+  "duration": 0,
+  "total": 135,
+  "segments": [
+    {
+      "id": 1,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-1.mp3",
+      "en": "Hi, Mr. Davies.",
+      "vi": "Xin chào, ông Davies.",
+      "canSkip": false
+    },
+    {
+      "id": 2,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-2.mp3",
+      "en": "This is Becca Griffith.",
+      "vi": "Tôi là Becca Griffith.",
+      "canSkip": false
+    },
+    {
+      "id": 3,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-3.mp3",
+      "en": "Thanks again for retiling our bathrooms.",
+      "vi": "Cảm ơn ông đã lát lại gạch phòng tắm cho chúng tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 4,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-4.mp3",
+      "en": "I noticed a mark or a scratch, though, on a tile near the bottom of the shower.",
+      "vi": "Tuy nhiên, tôi thấy có một vết bẩn hay vết xước gì đó trên một viên gạch ở gần chân buồng tắm.",
+      "canSkip": false
+    },
+    {
+      "id": 5,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-5.mp3",
+      "en": "It’s probably just a mark that one of my tools left. Sorry about that.",
+      "vi": "Chắc chỉ là vết do dụng cụ của tôi để lại thôi. Xin lỗi chị nhé.",
+      "canSkip": false
+    },
+    {
+      "id": 6,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-6.mp3",
+      "en": "I have an industrial-strength cleaning agent that a construction friend of mine told me about.",
+      "vi": "Tôi có một loại chất tẩy rửa công nghiệp mà một người bạn làm xây dựng đã giới thiệu cho tôi.",
+      "canSkip": false
+    },
+    {
+      "id": 7,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-7.mp3",
+      "en": "Can I come on Thursday morning or Friday afternoon?",
+      "vi": "Tôi có thể đến vào sáng thứ Năm hoặc chiều thứ Sáu không?",
+      "canSkip": false
+    },
+    {
+      "id": 8,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-8.mp3",
+      "en": "No extra charge of course.",
+      "vi": "Tất nhiên là không tính thêm phí.",
+      "canSkip": false
+    },
+    {
+      "id": 9,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-9.mp3",
+      "en": "Great! I am home in the mornings.",
+      "vi": "Tuyệt quá! Buổi sáng tôi có ở nhà.",
+      "canSkip": false
+    },
+    {
+      "id": 10,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-10.mp3",
+      "en": "How is the new recycling initiative going?",
+      "vi": "Chương trình tái chế mới đang diễn ra thế nào rồi?",
+      "canSkip": false
+    },
+    {
+      "id": 11,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-11.mp3",
+      "en": "Are people using the new recycling bins we've placed along the forest paths for their bottles?",
+      "vi": "Mọi người có bỏ chai lọ vào các thùng tái chế mới mà chúng ta đặt dọc các lối đi trong rừng không?",
+      "canSkip": false
+    },
+    {
+      "id": 12,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-12.mp3",
+      "en": "It's going OK.",
+      "vi": "Cũng tạm ổn.",
+      "canSkip": false
+    },
+    {
+      "id": 13,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-13.mp3",
+      "en": "I still find recyclable materials mixed in with regular waste, which concerns me.",
+      "vi": "Tôi vẫn thấy có vật liệu có thể tái chế bị lẫn với rác thông thường, điều này làm tôi lo lắng.",
+      "canSkip": false
+    },
+    {
+      "id": 14,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-14.mp3",
+      "en": "I watched a great documentary about the benefits of recycling last night.",
+      "vi": "Tôi đã xem một bộ phim tài liệu rất hay về lợi ích của tái chế vào tối qua.",
+      "canSkip": false
+    },
+    {
+      "id": 15,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-15.mp3",
+      "en": "Maybe we could play it in the visitor center.",
+      "vi": "Có lẽ chúng ta có thể chiếu nó trong trung tâm du khách.",
+      "canSkip": false
+    },
+    {
+      "id": 16,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-16.mp3",
+      "en": "If people see even a little of it before they begin hiking, maybe we'll see different results.",
+      "vi": "Nếu mọi người xem dù chỉ một đoạn ngắn trước khi bắt đầu đi bộ đường dài, có thể chúng ta sẽ thấy kết quả khác.",
+      "canSkip": false
+    },
+    {
+      "id": 17,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-17.mp3",
+      "en": "Audrey, I saw you at the training session this morning.",
+      "vi": "Audrey, tôi thấy bạn trong buổi đào tạo sáng nay.",
+      "canSkip": false
+    },
+    {
+      "id": 18,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-18.mp3",
+      "en": "What did you think?",
+      "vi": "Bạn thấy thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 19,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-19.mp3",
+      "en": "For me and some of the other managers",
+      "vi": "Với tôi và một số quản lý khác",
+      "canSkip": false
+    },
+    {
+      "id": 20,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-20.mp3",
+      "en": "it really didn't apply to the work we do.",
+      "vi": "nó thực sự không phù hợp với công việc chúng tôi làm.",
+      "canSkip": false
+    },
+    {
+      "id": 21,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-21.mp3",
+      "en": "The session stressed working face-to-face with employees in your section.",
+      "vi": "Buổi đào tạo nhấn mạnh việc làm việc trực tiếp với nhân viên trong bộ phận của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 22,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-22.mp3",
+      "en": "Well, I manage a group of salespeople spread across the country.",
+      "vi": "Tôi thì quản lý một nhóm nhân viên bán hàng trải khắp cả nước.",
+      "canSkip": false
+    },
+    {
+      "id": 23,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-23.mp3",
+      "en": "Some salespeople I only see once a year.",
+      "vi": "Có những nhân viên bán hàng mà mỗi năm tôi chỉ gặp một lần.",
+      "canSkip": false
+    },
+    {
+      "id": 24,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-24.mp3",
+      "en": "You know, Takeshi told me the same thing.",
+      "vi": "Bạn biết đấy, Takeshi cũng đã nói với tôi điều tương tự.",
+      "canSkip": false
+    },
+    {
+      "id": 25,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-25.mp3",
+      "en": "All the teams that he oversees need to work independently.",
+      "vi": "Tất cả các nhóm mà anh ấy quản lý đều cần làm việc độc lập.",
+      "canSkip": false
+    },
+    {
+      "id": 26,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-26.mp3",
+      "en": "I'm going to talk to our training coordinators and see if we can arrange some training sessions about management strategies for remote workers.",
+      "vi": "Tôi sẽ nói chuyện với các điều phối viên đào tạo và xem liệu chúng ta có thể tổ chức vài buổi đào tạo về chiến lược quản lý nhân viên từ xa không.",
+      "canSkip": false
+    },
+    {
+      "id": 27,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-27.mp3",
+      "en": "Wow, that meeting was fast.",
+      "vi": "Chà, cuộc họp đó nhanh thật.",
+      "canSkip": false
+    },
+    {
+      "id": 28,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-28.mp3",
+      "en": "Not sure I got all the details of our assignments.",
+      "vi": "Tôi không chắc mình đã nắm hết chi tiết về nhiệm vụ của chúng ta.",
+      "canSkip": false
+    },
+    {
+      "id": 29,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-29.mp3",
+      "en": "I think I am supposed to provide an update on sales of our company's latest nonfiction releases, right?",
+      "vi": "Tôi nghĩ mình được giao cập nhật doanh số các đầu sách phi hư cấu mới nhất của công ty, đúng không?",
+      "canSkip": false
+    },
+    {
+      "id": 30,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-30.mp3",
+      "en": "Actually, I got the nonfiction assignment.",
+      "vi": "Thực ra, tôi mới là người nhận phần sách phi hư cấu.",
+      "canSkip": false
+    },
+    {
+      "id": 31,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-31.mp3",
+      "en": "Anna wants you to prepare a report on sales of our latest hardcover fiction, in bookstores and at regional trade shows.",
+      "vi": "Anna muốn anh chuẩn bị báo cáo doanh số dòng sách hư cấu bìa cứng mới nhất, tại các hiệu sách và các hội chợ thương mại khu vực.",
+      "canSkip": false
+    },
+    {
+      "id": 32,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-32.mp3",
+      "en": "Oh, that's right.",
+      "vi": "Ồ, đúng rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 33,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-33.mp3",
+      "en": "My handwriting is a mess",
+      "vi": "Chữ viết tay của tôi lộn xộn quá",
+      "canSkip": false
+    },
+    {
+      "id": 34,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-34.mp3",
+      "en": "I should take notes on my laptop—",
+      "vi": "Tôi nên ghi chú trên laptop thì hơn—",
+      "canSkip": false
+    },
+    {
+      "id": 35,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-35.mp3",
+      "en": "which reminds me, do you think you could help me create the spreadsheet Anna wants?",
+      "vi": "nhân tiện, chị có thể giúp tôi tạo bảng tính mà Anna yêu cầu không?",
+      "canSkip": false
+    },
+    {
+      "id": 36,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-36.mp3",
+      "en": "I don’t think I have the time",
+      "vi": "Tôi nghĩ mình không có thời gian",
+      "canSkip": false
+    },
+    {
+      "id": 37,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-37.mp3",
+      "en": "I am behind on a few tasks, plus I have my new assignment.",
+      "vi": "Tôi đang chậm tiến độ vài việc, lại còn thêm nhiệm vụ mới nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 38,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-38.mp3",
+      "en": "Support staff should be able to help you!",
+      "vi": "Bộ phận hỗ trợ chắc sẽ giúp được anh!",
+      "canSkip": false
+    },
+    {
+      "id": 39,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-39.mp3",
+      "en": "We got the architectural plans back for the new learning center.",
+      "vi": "Chúng ta đã nhận lại bản thiết kế kiến trúc cho trung tâm học tập mới.",
+      "canSkip": false
+    },
+    {
+      "id": 40,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-40.mp3",
+      "en": "It's going to be in the southern part of our nature preserve.",
+      "vi": "Nó sẽ được xây ở phía nam của khu bảo tồn thiên nhiên.",
+      "canSkip": false
+    },
+    {
+      "id": 41,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-41.mp3",
+      "en": "Isn't that the owl territory?",
+      "vi": "Chẳng phải đó là khu vực của loài cú sao?",
+      "canSkip": false
+    },
+    {
+      "id": 42,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-42.mp3",
+      "en": "I hadn't thought of that.",
+      "vi": "Tôi chưa nghĩ đến điều đó.",
+      "canSkip": false
+    },
+    {
+      "id": 43,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-43.mp3",
+      "en": "I think we can build it somewhere else.",
+      "vi": "Tôi nghĩ chúng ta có thể xây nó ở nơi khác.",
+      "canSkip": false
+    },
+    {
+      "id": 44,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-44.mp3",
+      "en": "I'll set up a meeting with the preserve board.",
+      "vi": "Tôi sẽ sắp xếp một cuộc họp với ban quản lý khu bảo tồn.",
+      "canSkip": false
+    },
+    {
+      "id": 45,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-45.mp3",
+      "en": "Can you book us a meeting room in the community center?",
+      "vi": "Anh có thể đặt cho chúng ta một phòng họp ở trung tâm cộng đồng không?",
+      "canSkip": false
+    },
+    {
+      "id": 46,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-46.mp3",
+      "en": "Why don’t we do it in our offices here instead?",
+      "vi": "Sao chúng ta không tổ chức ngay tại văn phòng ở đây thì hơn?",
+      "canSkip": false
+    },
+    {
+      "id": 47,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-47.mp3",
+      "en": "That way we can walk out to any proposed sites.",
+      "vi": "Như vậy chúng ta có thể đi bộ ra xem ngay các địa điểm được đề xuất.",
+      "canSkip": false
+    },
+    {
+      "id": 48,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-48.mp3",
+      "en": "I wanted to leave a little time at the end of this meeting",
+      "vi": "Tôi muốn dành một chút thời gian cuối buổi họp",
+      "canSkip": false
+    },
+    {
+      "id": 49,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-49.mp3",
+      "en": "to discuss our decision to advertise for and hire a new, full-time data entry assistant.",
+      "vi": "để thảo luận về quyết định đăng tuyển và thuê một trợ lý nhập liệu toàn thời gian mới.",
+      "canSkip": false
+    },
+    {
+      "id": 50,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-50.mp3",
+      "en": "I'm not sure this is the best way to go.",
+      "vi": "Tôi không chắc đây là hướng đi tốt nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 51,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-51.mp3",
+      "en": "The work in that department isn't steady.",
+      "vi": "Khối lượng công việc ở bộ phận đó không ổn định.",
+      "canSkip": false
+    },
+    {
+      "id": 52,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-52.mp3",
+      "en": "Sometimes they're overworked, and other times it's very slow.",
+      "vi": "Đôi khi họ quá tải, còn những lúc khác thì lại rất ít việc.",
+      "canSkip": false
+    },
+    {
+      "id": 53,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-53.mp3",
+      "en": "Maybe we should contact an employment agency that specializes in temporary workers.",
+      "vi": "Có lẽ chúng ta nên liên hệ với một công ty môi giới lao động chuyên về nhân viên tạm thời.",
+      "canSkip": false
+    },
+    {
+      "id": 54,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-54.mp3",
+      "en": "We used one two years ago to get factory help during the summer.",
+      "vi": "Hai năm trước chúng ta từng thuê một công ty như vậy để tìm thêm nhân công cho nhà máy vào mùa hè.",
+      "canSkip": false
+    },
+    {
+      "id": 55,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-55.mp3",
+      "en": "Oh yes. I remember that.",
+      "vi": "Ồ đúng rồi. Tôi nhớ chuyện đó.",
+      "canSkip": false
+    },
+    {
+      "id": 56,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-56.mp3",
+      "en": "Janet Olsen is head of personnel.",
+      "vi": "Janet Olsen là trưởng phòng nhân sự.",
+      "canSkip": false
+    },
+    {
+      "id": 57,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-57.mp3",
+      "en": "Why don't we walk to her office later and see what she thinks?",
+      "vi": "Sao lát nữa chúng ta không qua văn phòng cô ấy để hỏi ý kiến cô ấy nhỉ?",
+      "canSkip": false
+    },
+    {
+      "id": 58,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-58.mp3",
+      "en": "Hello. I purchased tickets online for the sculpture exhibit this Saturday",
+      "vi": "Xin chào. Tôi đã mua vé trực tuyến cho buổi triển lãm điêu khắc vào thứ Bảy này",
+      "canSkip": false
+    },
+    {
+      "id": 59,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-59.mp3",
+      "en": "but the parade is going to make it hard to get to the museum.",
+      "vi": "nhưng cuộc diễu hành sẽ khiến việc đến bảo tàng trở nên khó khăn.",
+      "canSkip": false
+    },
+    {
+      "id": 60,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-60.mp3",
+      "en": "What's your refund policy?",
+      "vi": "Chính sách hoàn tiền của bảo tàng thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 61,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-61.mp3",
+      "en": "The museum will remain open during the parade.",
+      "vi": "Bảo tàng vẫn sẽ mở cửa trong suốt cuộc diễu hành.",
+      "canSkip": false
+    },
+    {
+      "id": 62,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-62.mp3",
+      "en": "We only offer full refunds in the event of a closure.",
+      "vi": "Chúng tôi chỉ hoàn tiền đầy đủ trong trường hợp bảo tàng đóng cửa.",
+      "canSkip": false
+    },
+    {
+      "id": 63,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-63.mp3",
+      "en": "Could I exchange the tickets?",
+      "vi": "Tôi có thể đổi vé không?",
+      "canSkip": false
+    },
+    {
+      "id": 64,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-64.mp3",
+      "en": "You can do that on the Web site.",
+      "vi": "Quý khách có thể đổi vé trên trang web.",
+      "canSkip": false
+    },
+    {
+      "id": 65,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-65.mp3",
+      "en": "But actually, if you plan to visit again in the near future,",
+      "vi": "Nhưng thực ra, nếu quý khách định quay lại tham quan trong thời gian tới,",
+      "canSkip": false
+    },
+    {
+      "id": 66,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-66.mp3",
+      "en": "a membership would save you money over the course of the year.",
+      "vi": "thì thẻ thành viên sẽ giúp quý khách tiết kiệm tiền trong suốt cả năm.",
+      "canSkip": false
+    },
+    {
+      "id": 67,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-67.mp3",
+      "en": "Oh, I have too many financial commitments at the moment.",
+      "vi": "Ồ, hiện giờ tôi có quá nhiều khoản phải chi rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 68,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-68.mp3",
+      "en": "Hi, Shufen.",
+      "vi": "Chào Shufen.",
+      "canSkip": false
+    },
+    {
+      "id": 69,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-69.mp3",
+      "en": "Is that the new brochure we're getting printed?",
+      "vi": "Có phải đó là tờ quảng cáo mới mà chúng ta đặt in không?",
+      "canSkip": false
+    },
+    {
+      "id": 70,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-70.mp3",
+      "en": "Petra just picked it up from the print shop.",
+      "vi": "Petra vừa lấy nó ở tiệm in về.",
+      "canSkip": false
+    },
+    {
+      "id": 71,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-71.mp3",
+      "en": "Yes, I stopped there on my way to the office.",
+      "vi": "Vâng, tôi đã ghé đó trên đường đến văn phòng.",
+      "canSkip": false
+    },
+    {
+      "id": 72,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-72.mp3",
+      "en": "This copy is just for us to review and approve.",
+      "vi": "Bản này chỉ để chúng ta xem và phê duyệt.",
+      "canSkip": false
+    },
+    {
+      "id": 73,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-73.mp3",
+      "en": "I have to give the printers our OK by five o'clock.",
+      "vi": "Tôi phải báo đồng ý cho bên in trước 5 giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 74,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-74.mp3",
+      "en": "I love the way the colors just pop out.",
+      "vi": "Tôi thích cách màu sắc nổi bật hẳn lên.",
+      "canSkip": false
+    },
+    {
+      "id": 75,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-75.mp3",
+      "en": "The last time we printed this kind of information, it looked so boring.",
+      "vi": "Lần trước chúng ta in loại thông tin này, trông nó nhàm chán lắm.",
+      "canSkip": false
+    },
+    {
+      "id": 76,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-76.mp3",
+      "en": "But wait, isn't that our old logo on the brochure?",
+      "vi": "Nhưng khoan, đó chẳng phải logo cũ của chúng ta trên tờ gấp sao?",
+      "canSkip": false
+    },
+    {
+      "id": 77,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-77.mp3",
+      "en": "I know I gave them the new logo.",
+      "vi": "Tôi chắc chắn là đã đưa logo mới cho họ rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 78,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-78.mp3",
+      "en": "I'm going to call them up now and make sure they fix this.",
+      "vi": "Tôi sẽ gọi cho họ ngay bây giờ để yêu cầu họ sửa lại.",
+      "canSkip": false
+    },
+    {
+      "id": 79,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-79.mp3",
+      "en": "Did you have time to order furniture for the new meeting room?",
+      "vi": "Bạn đã có thời gian đặt mua nội thất cho phòng họp mới chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 80,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-80.mp3",
+      "en": "I have the office furniture price list",
+      "vi": "Tôi có bảng giá nội thất văn phòng",
+      "canSkip": false
+    },
+    {
+      "id": 81,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-81.mp3",
+      "en": "but I haven't had a chance to look at it.",
+      "vi": "nhưng chưa có thời gian xem qua.",
+      "canSkip": false
+    },
+    {
+      "id": 82,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-82.mp3",
+      "en": "With the convention next month, I've been so busy working on travel arrangements.",
+      "vi": "Vì tháng tới có hội nghị nên tôi rất bận lo sắp xếp việc đi lại.",
+      "canSkip": false
+    },
+    {
+      "id": 83,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-83.mp3",
+      "en": "Oh, that's right.",
+      "vi": "Ồ, đúng rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 84,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-84.mp3",
+      "en": "That's a lot of work.",
+      "vi": "Việc đó nhiều thật.",
+      "canSkip": false
+    },
+    {
+      "id": 85,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-85.mp3",
+      "en": "When I was hired as office manager",
+      "vi": "Khi tôi được tuyển làm quản lý văn phòng",
+      "canSkip": false
+    },
+    {
+      "id": 86,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-86.mp3",
+      "en": "I was told that was one of my responsibilities.",
+      "vi": "tôi đã được cho biết đó là một trong những nhiệm vụ của mình.",
+      "canSkip": false
+    },
+    {
+      "id": 87,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-87.mp3",
+      "en": "Maybe you should talk to the area director",
+      "vi": "Có lẽ bạn nên nói chuyện với giám đốc khu vực",
+      "canSkip": false
+    },
+    {
+      "id": 88,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-88.mp3",
+      "en": "to see if that can be taken off your plate.",
+      "vi": "để xem có thể giao bớt việc đó cho người khác không.",
+      "canSkip": false
+    },
+    {
+      "id": 89,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-89.mp3",
+      "en": "There's no need.",
+      "vi": "Không cần đâu.",
+      "canSkip": false
+    },
+    {
+      "id": 90,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-90.mp3",
+      "en": "The fact is, I like working on travel plans.",
+      "vi": "Thật ra là tôi thích lo việc sắp xếp các chuyến đi.",
+      "canSkip": false
+    },
+    {
+      "id": 91,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-91.mp3",
+      "en": "Can you please tell my supervisor what we discussed about the pop-up box",
+      "vi": "Bạn có thể nói với quản lý của tôi về điều chúng ta đã thảo luận liên quan đến hộp thoại pop-up",
+      "canSkip": false
+    },
+    {
+      "id": 92,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-92.mp3",
+      "en": "my company would like to add to a Web page we're designing?",
+      "vi": "mà công ty tôi muốn thêm vào trang web chúng tôi đang thiết kế không?",
+      "canSkip": false
+    },
+    {
+      "id": 93,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-93.mp3",
+      "en": "Sure.",
+      "vi": "Được thôi.",
+      "canSkip": false
+    },
+    {
+      "id": 94,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-94.mp3",
+      "en": "Though we're mainly a consulting service",
+      "vi": "Dù chúng tôi chủ yếu là dịch vụ tư vấn",
+      "canSkip": false
+    },
+    {
+      "id": 95,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-95.mp3",
+      "en": "we do have Web developers who can be hired for hourly work.",
+      "vi": "nhưng chúng tôi có các lập trình viên web có thể thuê theo giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 96,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-96.mp3",
+      "en": "Our developers all have the most current certifications.",
+      "vi": "Các lập trình viên của chúng tôi đều có chứng chỉ cập nhật nhất.",
+      "canSkip": false
+    },
+    {
+      "id": 97,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-97.mp3",
+      "en": "OK, well, none of our Web developers have experience with pop-up boxes",
+      "vi": "Vâng, hiện không có lập trình viên web nào của chúng tôi có kinh nghiệm làm hộp thoại pop-up",
+      "canSkip": false
+    },
+    {
+      "id": 98,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-98.mp3",
+      "en": "but if some of yours do, we'd be interested.",
+      "vi": "nhưng nếu bên bạn có thì chúng tôi sẽ quan tâm.",
+      "canSkip": false
+    },
+    {
+      "id": 99,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-99.mp3",
+      "en": "Though, did Felix already explain that we'd like the pop-up box",
+      "vi": "Nhưng mà, Felix đã giải thích là chúng tôi muốn hộp thoại pop-up",
+      "canSkip": false
+    },
+    {
+      "id": 100,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-100.mp3",
+      "en": "to be available when the site goes live next Monday?",
+      "vi": "sẵn sàng khi trang web chính thức hoạt động vào thứ Hai tuần tới chưa?",
+      "canSkip": false
+    },
+    {
+      "id": 101,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-101.mp3",
+      "en": "I'm not sure how long drawing up the contract",
+      "vi": "Tôi không chắc việc soạn hợp đồng",
+      "canSkip": false
+    },
+    {
+      "id": 102,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-102.mp3",
+      "en": "for this arrangement will take.",
+      "vi": "cho thỏa thuận này sẽ mất bao lâu.",
+      "canSkip": false
+    },
+    {
+      "id": 103,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-103.mp3",
+      "en": "Stevenson's Supplies and Distributing, Andy speaking.",
+      "vi": "Stevenson's Supplies and Distributing xin nghe, tôi là Andy.",
+      "canSkip": false
+    },
+    {
+      "id": 104,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-104.mp3",
+      "en": "Hello",
+      "vi": "Xin chào",
+      "canSkip": false
+    },
+    {
+      "id": 105,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-105.mp3",
+      "en": "this is Carolina, from Monarch Pottery.",
+      "vi": "tôi là Carolina, bên Monarch Pottery.",
+      "canSkip": false
+    },
+    {
+      "id": 106,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-106.mp3",
+      "en": "There's an issue with the delivery we received from you this morning.",
+      "vi": "Lô hàng chúng tôi nhận từ bên anh sáng nay có vấn đề.",
+      "canSkip": false
+    },
+    {
+      "id": 107,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-107.mp3",
+      "en": "The invoice shows that we ordered two buckets of clear glaze",
+      "vi": "Hóa đơn ghi rằng chúng tôi đã đặt hai xô men trong suốt",
+      "canSkip": false
+    },
+    {
+      "id": 108,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-108.mp3",
+      "en": "but there was none in our shipment.",
+      "vi": "nhưng trong lô hàng lại không có.",
+      "canSkip": false
+    },
+    {
+      "id": 109,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-109.mp3",
+      "en": "Oh, I noticed that there were two buckets left behind on the loading dock after the delivery truck left!",
+      "vi": "Ồ, tôi thấy còn hai xô bị bỏ lại ở bến bốc dỡ sau khi xe giao hàng đi rồi!",
+      "canSkip": false
+    },
+    {
+      "id": 110,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-110.mp3",
+      "en": "I'll have the glaze delivered to you within an hour.",
+      "vi": "Tôi sẽ cho giao men đến cho chị trong vòng một giờ.",
+      "canSkip": false
+    },
+    {
+      "id": 111,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-111.mp3",
+      "en": "I'd appreciate it.",
+      "vi": "Cảm ơn anh nhiều.",
+      "canSkip": false
+    },
+    {
+      "id": 112,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-112.mp3",
+      "en": "I need that glaze for a demonstration I'm doing in my adult wheel-throwing class this evening.",
+      "vi": "Tôi cần men đó để làm mẫu trong lớp dạy làm gốm bằng bàn xoay cho người lớn tối nay.",
+      "canSkip": false
+    },
+    {
+      "id": 113,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-113.mp3",
+      "en": "I found a place that I think we can use for the conference our company is hosting this summer.",
+      "vi": "Tôi đã tìm được một địa điểm mà tôi nghĩ chúng ta có thể dùng cho hội nghị công ty mình tổ chức vào mùa hè này.",
+      "canSkip": false
+    },
+    {
+      "id": 114,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-114.mp3",
+      "en": "It's a hotel ballroom",
+      "vi": "Đó là phòng tiệc lớn của một khách sạn",
+      "canSkip": false
+    },
+    {
+      "id": 115,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-115.mp3",
+      "en": "but it can be set up for business events.",
+      "vi": "nhưng có thể bố trí để tổ chức các sự kiện doanh nghiệp.",
+      "canSkip": false
+    },
+    {
+      "id": 116,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-116.mp3",
+      "en": "OK. What's their catering like?",
+      "vi": "Được. Dịch vụ ăn uống của họ thế nào?",
+      "canSkip": false
+    },
+    {
+      "id": 117,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-117.mp3",
+      "en": "Well, they don't provide meals",
+      "vi": "À, họ không phục vụ bữa chính",
+      "canSkip": false
+    },
+    {
+      "id": 118,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-118.mp3",
+      "en": "but the hotel will provide snacks and beverages throughout the day.",
+      "vi": "nhưng khách sạn sẽ cung cấp đồ ăn nhẹ và đồ uống cả ngày.",
+      "canSkip": false
+    },
+    {
+      "id": 119,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-119.mp3",
+      "en": "And how many participants are we expecting?",
+      "vi": "Và chúng ta dự kiến có bao nhiêu người tham dự?",
+      "canSkip": false
+    },
+    {
+      "id": 120,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-120.mp3",
+      "en": "Last year's conference was hosted by a different company",
+      "vi": "Hội nghị năm ngoái do một công ty khác tổ chức",
+      "canSkip": false
+    },
+    {
+      "id": 121,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-121.mp3",
+      "en": "and there were about 100 registrants.",
+      "vi": "và có khoảng 100 người đăng ký.",
+      "canSkip": false
+    },
+    {
+      "id": 122,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-122.mp3",
+      "en": "I'd expect about the same this year.",
+      "vi": "Tôi dự kiến năm nay cũng khoảng chừng đó.",
+      "canSkip": false
+    },
+    {
+      "id": 123,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-123.mp3",
+      "en": "Good morning.",
+      "vi": "Chào buổi sáng.",
+      "canSkip": false
+    },
+    {
+      "id": 124,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-124.mp3",
+      "en": "We've just parked our truck and we have a lot of equipment and furniture to move in.",
+      "vi": "Chúng tôi vừa đỗ xe tải và có rất nhiều thiết bị và đồ nội thất cần chuyển vào.",
+      "canSkip": false
+    },
+    {
+      "id": 125,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-125.mp3",
+      "en": "If you let us know the rooms where we can put the boxes",
+      "vi": "Nếu anh cho chúng tôi biết nên đặt các thùng ở những phòng nào",
+      "canSkip": false
+    },
+    {
+      "id": 126,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-126.mp3",
+      "en": "you won't have to move things again.",
+      "vi": "thì anh sẽ không phải chuyển đồ thêm lần nữa.",
+      "canSkip": false
+    },
+    {
+      "id": 127,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-127.mp3",
+      "en": "The furniture will go in the reception area.",
+      "vi": "Đồ nội thất sẽ đặt ở khu lễ tân.",
+      "canSkip": false
+    },
+    {
+      "id": 128,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-128.mp3",
+      "en": "Right near the front door.",
+      "vi": "Ngay gần cửa ra vào.",
+      "canSkip": false
+    },
+    {
+      "id": 129,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-129.mp3",
+      "en": "We also have five very heavy boxes.",
+      "vi": "Chúng tôi cũng có năm thùng rất nặng.",
+      "canSkip": false
+    },
+    {
+      "id": 130,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-130.mp3",
+      "en": "Those are the rowing machines.",
+      "vi": "Đó là các máy tập chèo thuyền.",
+      "canSkip": false
+    },
+    {
+      "id": 131,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-131.mp3",
+      "en": "They go in the exercise area near the pool.",
+      "vi": "Chúng được đặt ở khu tập luyện gần hồ bơi.",
+      "canSkip": false
+    },
+    {
+      "id": 132,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-132.mp3",
+      "en": "This looks like it's going to be a very nice gym.",
+      "vi": "Có vẻ đây sẽ là một phòng gym rất đẹp.",
+      "canSkip": false
+    },
+    {
+      "id": 133,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-133.mp3",
+      "en": "I see you already have the weightlifting equipment set up.",
+      "vi": "Tôi thấy anh đã lắp sẵn các thiết bị tập tạ rồi.",
+      "canSkip": false
+    },
+    {
+      "id": 134,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-134.mp3",
+      "en": "It was delivered yesterday.",
+      "vi": "Chúng được giao hôm qua.",
+      "canSkip": false
+    },
+    {
+      "id": 135,
+      "audio": "https://cdn.thanhnamnguyen.dev/toeic/dictation/ets/2023/test-4/part-3/2023-t4-p3-135.mp3",
+      "en": "We decided to put it right here near the entrance.",
+      "vi": "Chúng tôi quyết định đặt nó ngay tại đây, gần lối vào.",
+      "canSkip": false
+    }
+  ]
+}
