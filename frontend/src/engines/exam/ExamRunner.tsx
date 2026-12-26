@@ -673,11 +673,21 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
               <Flag className={cn('w-4 h-4', current && flagged.has(current.id) && 'fill-amber-500')} />
               <span className="hidden sm:inline">{current && flagged.has(current.id) ? 'Đã đánh dấu' : 'Đánh dấu xem lại'}</span>
             </button>
+            {/* Điện thoại không có phím ← → → thêm nút chuyển câu (máy tính giữ như đề thật: dùng Bảng câu hỏi / phím tắt) */}
+            <div className="flex items-center gap-2 sm:hidden">
+              <button type="button" aria-label="Câu trước" disabled={currentIndex <= minIdx} onClick={() => go(currentIndex - 1)} className="inline-flex h-9 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 disabled:opacity-40">
+                <ArrowLeft className="h-4 w-4" />
+              </button>
+              <button type="button" aria-label="Câu sau" disabled={currentIndex >= maxIdx} onClick={() => go(currentIndex + 1)} className="inline-flex h-9 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 disabled:opacity-40">
+                <ArrowRight className="h-4 w-4" />
+              </button>
+            </div>
             <Button size="sm" variant={currentIndex === maxIdx ? 'success' : 'outline'} onClick={() => (isLastStage ? setConfirmOpen(true) : setEndStageOpen(true))} rightIcon={<Send className="w-4 h-4" />}>
               {isLastStage ? 'Nộp bài' : `Kết thúc phần ${stage!.label}`}
             </Button>
           </div>
-          <p className="text-center text-[11px] text-slate-400">
+          <p className="text-center text-[11px] text-slate-400 sm:hidden">Bấm ← → hoặc chọn số câu ở <b>Bảng câu hỏi</b> để chuyển câu</p>
+          <p className="hidden text-center text-[11px] text-slate-400 sm:block">
             Chọn số câu ở <b>Bảng câu hỏi</b> để chuyển câu · Phím tắt: <ArrowLeft className="inline h-3 w-3 align-[-1px]" aria-label="mũi tên trái" /> <ArrowRight className="inline h-3 w-3 align-[-1px]" aria-label="mũi tên phải" /> · <b>A B C D</b> chọn đáp án · <b>F</b> đánh dấu
           </p>
         </div>

@@ -237,7 +237,7 @@ export const StudentClassesPage: React.FC = () => {
         </div>
 
         {groups[tab].length === 0 ? (
-          <p className="py-12 text-center text-sm text-slate-500">{tab === 'TODO' ? 'Bạn đã làm hết bài được giao.' : 'Chưa có bài nào.'}</p>
+          <p className="py-12 text-center text-sm text-slate-500">{classes.length === 0 ? 'Bạn chưa tham gia lớp nào — nhập mã mời giáo viên gửi ở ô "Vào lớp mới" phía trên.' : tab === 'TODO' ? 'Bạn đã làm hết bài được giao.' : 'Chưa có bài nào.'}</p>
         ) : (
           <ul className="divide-y divide-slate-200">
             {groups[tab].map((r) => {

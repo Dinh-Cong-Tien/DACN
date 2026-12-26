@@ -108,7 +108,7 @@ export const TeacherClassesPage: React.FC = () => {
             <Meter value={c.completionRate} className="flex-1" />
             <span className="w-10 text-right tabular-nums text-slate-700">{c.completionRate}%</span>
           </div>
-          <p className="mt-3 text-[13px] text-slate-600">{next ? `Buổi tới: ${next.date.slice(8, 10)}/${next.date.slice(5, 7)} lúc ${next.start}${next.topic ? ` · ${next.topic}` : ''}` : 'Chưa có buổi sắp tới'}</p>
+          <p className="mt-3 text-[13px] text-slate-600">{next ? `Buổi tới: ${next.date.slice(8, 10)}/${next.date.slice(5, 7)} lúc ${next.start}${next.topic ? ` · ${next.topic}` : ''}` : c.endDate && c.endDate.slice(0, 10) < new Date().toISOString().slice(0, 10) ? `Khoá đã kết thúc ${c.endDate.slice(8, 10)}/${c.endDate.slice(5, 7)}/${c.endDate.slice(0, 4)}` : 'Chưa có buổi sắp tới'}</p>
           <div className="mt-auto flex items-center justify-between gap-2 border-t border-slate-100 pt-3">
             <button type="button" onClick={() => copy(c.inviteCode ?? c.code)} title={`Lớp ${c.code} · sao chép mã mời`} className="group/code inline-flex items-center gap-1.5 font-mono text-[13px] text-slate-600 hover:text-indigo-700">
               {c.inviteCode ?? c.code}

@@ -52,7 +52,7 @@ export const StudentTranslationPage: React.FC = () => {
       <PageHeader crumbs={[{ label: 'Luyện bổ trợ', to: '/app/vstep-extras' }, { label: 'Luyện dịch' }]} title="Luyện dịch Việt → Anh" icon={<Languages />} description="Dịch câu tiếng Việt sang tiếng Anh, hệ thống so với câu mẫu từng từ. Củng cố ngữ pháp, từ vựng và cách diễn đạt cho bài Viết VSTEP." />
 
       {/* Tổng quan + học tiếp */}
-      <div className="grid gap-3 md:grid-cols-[1fr_1fr_1.4fr]">
+      <div className="grid grid-cols-1 gap-3 md:grid-cols-[1fr_1fr_1.4fr]">
         <div className="rounded-2xl border border-slate-200 bg-white px-5 py-4">
           <p className="text-xs text-slate-500">Câu đã dịch đạt (≥ 70 điểm)</p>
           <p className="font-display text-2xl font-bold tabular-nums text-slate-900">
@@ -68,7 +68,7 @@ export const StudentTranslationPage: React.FC = () => {
           </p>
         </div>
         {resume ? (
-          <Link to={`/app/translation/${resume.id}`} className="group flex items-center gap-3 rounded-2xl border border-indigo-500/40 bg-indigo-500/[0.06] px-5 py-4">
+          <Link to={`/app/translation/${resume.id}`} className="group flex min-w-0 items-center gap-3 rounded-2xl border border-indigo-500/40 bg-indigo-500/[0.06] px-5 py-4">
             <span className="min-w-0 flex-1">
               <span className="block text-xs text-slate-500">Học tiếp</span>
               <span className="block truncate font-semibold text-slate-900">{resume.title}</span>

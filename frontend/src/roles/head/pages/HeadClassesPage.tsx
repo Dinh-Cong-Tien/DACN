@@ -211,7 +211,7 @@ export const HeadClassesPage: React.FC = () => {
                       <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" /> {issue}
                     </p>
                   ) : (
-                    <p className="mt-3 text-[13px] text-slate-600">{next ? `Buổi tới: ${next.date.slice(8, 10)}/${next.date.slice(5, 7)} lúc ${next.start} · ${next.topic}` : 'Chưa có buổi sắp tới'}</p>
+                    <p className="mt-3 text-[13px] text-slate-600">{next ? `Buổi tới: ${next.date.slice(8, 10)}/${next.date.slice(5, 7)} lúc ${next.start} · ${next.topic}` : c.endDate && c.endDate.slice(0, 10) < new Date().toISOString().slice(0, 10) ? `Khoá đã kết thúc ${c.endDate.slice(8, 10)}/${c.endDate.slice(5, 7)}/${c.endDate.slice(0, 4)}` : 'Chưa có buổi sắp tới'}</p>
                   )}
                   <div className="mt-auto flex items-center justify-between gap-2 border-t border-slate-100 pt-3">
                     <select

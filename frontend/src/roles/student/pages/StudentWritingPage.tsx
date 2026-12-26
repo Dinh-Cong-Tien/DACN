@@ -227,13 +227,13 @@ export const StudentWritingPage: React.FC = () => {
         "Viết 1 câu hoàn chỉnh mô tả đúng tranh",
         "Kiểm tra thì động từ, mạo từ, số ít / số nhiều",
       ]
-    : task.minWords < 200
+    : /email|thư|letter/i.test(task.task)
       ? [
-          "Dear + tên người nhận, nêu lý do viết",
-          "Đoạn 1: mô tả vấn đề đã gặp",
-          "Đoạn 2: ảnh hưởng tới chuyến đi",
-          "Đoạn 3: yêu cầu cụ thể",
-          "Kết thư lịch sự (Yours sincerely)",
+          "Lời chào (Dear …) + nêu lý do viết",
+          "Trả lời lần lượt TỪNG ý đề yêu cầu, mỗi ý một đoạn ngắn",
+          "Thêm chi tiết / ví dụ cho mỗi ý",
+          "Câu kết: mong hồi âm / cảm ơn",
+          "Ký tên phù hợp (Best regards / Yours sincerely)",
         ]
       : [
           "Mở bài: paraphrase + nêu quan điểm",
@@ -260,7 +260,11 @@ export const StudentWritingPage: React.FC = () => {
           </>
         }
         icon={<PenTool />}
-        description="Task 1 (thư/email 120 từ) và Task 2 (bài luận 250 từ) theo đúng format Bộ GD&ĐT."
+        description={
+          exam === "TOEIC"
+            ? "Đề Viết TOEIC giáo viên giao: trả lời email (Q6–7) và bài luận nêu quan điểm (Q8) theo format ETS."
+            : "Task 1 (thư/email 120 từ) và Task 2 (bài luận 250 từ) theo đúng format Bộ GD&ĐT."
+        }
       />
       {/* ~200 đề: hộp chọn nhóm theo loại Task (trước đây mỗi đề 1 tab cùng nhãn "Task 1/Task 2" → không phân biệt được) */}
       {/* bọc max-w ở ngoài: className của Select chỉ áp vào <select>, mũi tên ▾ canh theo khung bao */}
@@ -273,7 +277,9 @@ export const StudentWritingPage: React.FC = () => {
             const no: Record<string, number> = {};
             return VSTEP_WRITING_TASKS.map((t) => {
               // gộp tiêu đề Anh/Việt cùng Task ("Task 1 — Letter / Email" + "Task 1 — Viết thư / email")
-              const group = /^task\s*1/i.test(t.task)
+              const group = t.examType === "TOEIC"
+                ? `TOEIC · ${t.task.replace(/\s*—\s*Đề \d+$/, "")}`
+                : /^task\s*1/i.test(t.task)
                 ? "Task 1 — Viết thư / email"
                 : /^task\s*2/i.test(t.task)
                   ? "Task 2 — Viết bài luận"
@@ -284,7 +290,8 @@ export const StudentWritingPage: React.FC = () => {
                 .replace(
                   /^You should spend about \d+ minutes on this task\.\s*/i,
                   "",
-                );
+                )
+                .replace(/^Directions:.*?(?:below|opinion)\.\s*/i, "");
               return {
                 value: t.id,
                 group,
