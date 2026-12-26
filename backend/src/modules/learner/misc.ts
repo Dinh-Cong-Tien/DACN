@@ -174,7 +174,8 @@ export function bankBin(name: string): string | null {
   if (/^\d{6}$/.test(n.trim())) return n.trim();
   return BANK_BIN.find(([re]) => re.test(n))?.[1] ?? null;
 }
-const transferNote = (orderCode: string, email: string) => `${orderCode} ${email}`;
+/** Nội dung chuyển khoản = đúng mã đơn (webhook ngân hàng dò mã này để tự kích hoạt gói; ngân hàng hay bỏ ký tự đặc biệt như @) */
+const transferNote = (orderCode: string, _email?: string) => orderCode;
 
 miscRouter.get(
   '/billing',
@@ -220,7 +221,12 @@ miscRouter.post(
     const plan = await prisma.subscriptionPlan.findFirst({ where: { OR: [{ code: body.planCode }, { id: /^[0-9a-f-]{36}$/i.test(body.planCode) ? body.planCode : undefined }], isActive: true } });
     if (!plan) throw notFound('Gói dịch vụ');
     if (Number(plan.price) <= 0) throw badRequest('Gói miễn phí không cần thanh toán');
-    const pending = await prisma.paymentTransaction.findFirst({ where: { userId, planId: plan.id, status: 'PENDING' } });
+    let pending = await prisma.paymentTransaction.findFirst({ where: { userId, planId: plan.id, status: 'PENDING' } });
+    // giá gói đã đổi sau khi tạo đơn → huỷ đơn cũ, tạo đơn theo giá mới (QR / webhook đối soát đúng số tiền)
+    if (pending && pending.amount + pending.discountAmount !== plan.price) {
+      await prisma.paymentTransaction.update({ where: { id: pending.id }, data: { status: 'FAILED' } });
+      pending = null;
+    }
     if (pending) return { orderCode: pending.orderCode, amount: Number(pending.amount), discount: Number(pending.discountAmount), status: pending.status, transferNote: transferNote(pending.orderCode, me(req).email), payTo: await payTo(), reused: true };
 
     let discount = 0n;
@@ -234,7 +240,7 @@ miscRouter.post(
       const used = await prisma.paymentTransaction.count({ where: { userId, couponId: c.id, status: 'PAID' } });
       if (used) throw badRequest('Bạn đã dùng mã này', 'COUPON_USED');
       discount = c.discountType === 'PERCENT' ? (plan.price * c.discountValue) / 100n : c.discountValue;
-      if (discount >= plan.price) discount = plan.price - 1000n;
+      if (discount >= plan.price) discount = plan.price > 1000n ? plan.price - 1000n : 0n;
       couponId = c.id;
     }
     const orderCode = `ORB${Date.now().toString(36).toUpperCase()}${crypto.randomBytes(2).toString('hex').toUpperCase()}`;

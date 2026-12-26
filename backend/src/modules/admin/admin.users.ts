@@ -9,6 +9,7 @@ import { toAppUser, toAppUsers } from '../../core/dto';
 import { forgetLiveUser, refreshLiveAfterWrite } from '../../core/auth';
 import { audit, notify } from './audit';
 import { byOrder, fuzzyWhere } from '../../lib/fuzzy';
+import { grantPlan } from '../billing/billing';
 
 export const usersRouter = Router();
 // Khoá / đổi vai trò / xoá có hiệu lực ngay với phiên đang đăng nhập của người đó
@@ -198,6 +199,21 @@ usersRouter.post(
     ]);
     await audit(req, 'MFA_RESET', 'user', id, { severity: 'CRITICAL', after: { target: cur.fullName } });
     return { ok: true };
+  })
+);
+
+/** Admin đổi gói học viên: FREE = gỡ gói trả phí; gói trả phí = cấp từ bây giờ (days bỏ trống → theo gói) */
+usersRouter.post(
+  '/:id/plan',
+  handler(async (req) => {
+    const id = parse(uuid, req.params.id);
+    const body = parse(z.object({ planCode: z.string().min(2).max(30), days: z.coerce.number().int().min(1).max(3650).nullish() }), req.body);
+    const r = await prisma.$transaction(async (tx) => {
+      const g = await grantPlan(tx, { userId: id, planCode: body.planCode, days: body.days, adminId: me(req).id });
+      await audit(req, 'PLAN_GRANT', 'user', id, { tx, severity: 'CRITICAL', before: { plans: g.before }, after: { plan: g.plan.code, endsAt: g.endsAt?.toISOString() ?? null, target: `${g.user.fullName} · ${g.user.email}` } });
+      return g;
+    });
+    return { planCode: r.plan.code, planName: r.plan.name, endsAt: r.endsAt?.toISOString() ?? null };
   })
 );
 

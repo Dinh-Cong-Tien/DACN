@@ -693,7 +693,7 @@ export function useRemoveBookmark() {
 // ---------- Gói ----------
 export const useBilling = (opts: { poll?: boolean; enabled?: boolean } = {}) => {
   const authed = useAuthed();
-  return useQuery({ queryKey: K.billing, queryFn: () => api.get<BillingDto>('/learner/billing'), enabled: authed && (opts.enabled ?? true), refetchInterval: opts.poll ? 15_000 : false });
+  return useQuery({ queryKey: K.billing, queryFn: () => api.get<BillingDto>('/learner/billing'), enabled: authed && (opts.enabled ?? true), refetchInterval: opts.poll ? 5_000 : false });
 };
 export function useCancelOrder() {
   const qc = useQueryClient();

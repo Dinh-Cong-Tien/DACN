@@ -313,15 +313,22 @@ progressRouter.get(
     ]);
 
     const actMap = new Map(acts.map((a) => [a.activityDate.toISOString().slice(0, 10), a]));
+    /** Phút học thật của ngày: phút làm bài chỉ tính câu hỏi / bài học — cộng cả giây ôn thẻ (study_seconds); có hoạt động thì ≥ 1 phút */
+    const studyMinutes = (a?: (typeof acts)[number]) => {
+      if (!a) return 0;
+      const sec = Object.values((a.studySeconds ?? {}) as Record<string, number>).reduce((x, y) => x + (Number(y) || 0), 0);
+      const m = Math.max(a.minutes, Math.round(sec / 60));
+      return m || (a.cardsReviewed || a.questionsAnswered || a.lessonsCompleted ? 1 : 0);
+    };
     const dailyActivity = Array.from({ length: 7 }, (_, i) => {
       const d = addDays(today, i - 6).toISOString().slice(0, 10);
       const a = actMap.get(d);
-      return { date: d, minutes: a?.minutes ?? 0, questions: a?.questionsAnswered ?? 0 };
+      return { date: d, minutes: studyMinutes(a), questions: a?.questionsAnswered ?? 0 };
     });
     const heatmap: Record<string, number> = {};
     for (let i = 0; i < 16 * 7; i++) {
       const d = addDays(today, -i).toISOString().slice(0, 10);
-      heatmap[d] = actMap.get(d)?.minutes ?? 0;
+      heatmap[d] = studyMinutes(actMap.get(d));
     }
 
     // Accuracy theo Part (SKILL_SCORES) và theo kỹ năng (RADAR)

@@ -8,6 +8,7 @@ import { teacherRouter } from '../modules/teacher/teacher.routes';
 import { headRouter } from '../modules/head/head.routes';
 import { adminRouter } from '../modules/admin/admin.routes';
 import { importRouter } from '../modules/import/import.routes';
+import { billingRouter } from '../modules/billing/billing';
 
 /**
  * Đăng ký router của các module. Mỗi module export `xxxRouter` từ `modules/<tên>/<tên>.routes.ts`
@@ -28,3 +29,5 @@ appRouter.use('/v1/teacher', teacherRouter);
 appRouter.use('/v1/head', headRouter);
 appRouter.use('/v1/admin', adminRouter);
 appRouter.use('/v1/import', importRouter);
+// webhook ngân hàng (không đăng nhập, xác thực bằng SEPAY_API_KEY)
+appRouter.use('/v1/billing', billingRouter);

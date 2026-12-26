@@ -21,7 +21,7 @@ export type PostDetail = BlogPost & { related?: BlogPost[] };
 export type PostCategory = { slug: string; name: string; count: number };
 export type HomeStat = { key: string; label: string; value: number; suffix: string };
 export type Entitlement = { limit?: number | null; period?: 'DAY' | 'WEEK' | 'MONTH' | string; exam?: ExamType };
-export type PlanDto = PricingPlan & { code?: string; entitlements?: Record<string, Entitlement> };
+export type PlanDto = PricingPlan & { code?: string; durationDays?: number | null; entitlements?: Record<string, Entitlement> };
 export type ResourceDto = ResourceDoc & { updatedAt?: string; fileUrl?: string; isVip?: boolean };
 /** Số liệu thật dùng chung cho trang công khai (GET /cms/overview) */
 export type Overview = {

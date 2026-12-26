@@ -307,7 +307,8 @@ export const Heatmap: React.FC<{ weeks?: number; data: Record<string, number>; c
   for (let i = weeks * 7 - 1; i >= 0; i--) {
     const d = new Date(today);
     d.setDate(today.getDate() - i);
-    days.push(d.toISOString().slice(0, 10));
+    // ngày theo giờ máy (VN), không dùng toISOString (UTC) — trước 7h sáng sẽ lệch 1 ngày
+    days.push(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`);
   }
   const level = (v: number) => (v === 0 ? 'bg-slate-200' : v < 15 ? 'bg-indigo-200' : v < 30 ? 'bg-indigo-400' : v < 60 ? 'bg-indigo-600' : 'bg-indigo-900');
   return (

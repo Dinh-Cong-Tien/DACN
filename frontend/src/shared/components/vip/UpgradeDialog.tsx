@@ -106,7 +106,7 @@ const PayStep: React.FC<{ order: Order; payTo: PayTo | null | undefined }> = ({ 
           <Row label="Số tiền" value={String(order.amount)} copyable />
           <Row label="Nội dung" value={order.transferNote ?? order.orderCode} copyable strong />
         </dl>
-        <p className="vip-hint">Ghi đúng nội dung chuyển khoản để hệ thống đối soát. Gói VIP được kích hoạt ngay khi quản trị viên xác nhận giao dịch — trang này tự cập nhật.</p>
+        <p className="vip-hint">Quét mã QR bằng app ngân hàng (đã điền sẵn số tiền và nội dung) hoặc chuyển khoản với đúng nội dung trên. Gói VIP tự kích hoạt trong vài giây sau khi tiền vào tài khoản — trang này tự cập nhật.</p>
       </div>
     ) : (
       <p className="vip-hint vip-hint--warn">

@@ -1,5 +1,5 @@
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import React, { useMemo } from 'react';
+import React, { useMemo, useState } from 'react';
 import { Users, Lock, Unlock, KeyRound, UserCheck, UserPlus, Crown, GraduationCap, BookUser, ShieldOff } from 'lucide-react';
 import { adminApi, useAdminInvalidate, useAdminUsers } from '@/shared/api/admin';
 import { useHeadSubjects } from '@/shared/api/head';
@@ -7,7 +7,8 @@ import { errorMessage } from '@/shared/api/client';
 import type { AppRole, AppUser } from '@/shared/types';
 import { formatDate, timeAgo, ROLE_LABEL } from '@/shared/utils';
 import { useDocumentTitle } from '@/shared/hooks';
-import { Avatar, Button, Column } from '@/shared/components/ui';
+import { Avatar, Button, Column, Modal, Select, Input } from '@/shared/components/ui';
+import { usePlans } from '@/shared/api/cms';
 import { Figures, Status, TBtn, TPageHead, type StatusTone } from '@/roles/teacher/components/TeacherKit';
 import { CrudEditor, CrudField } from '@/engines';
 import { toast } from '@/shared/stores/uiStore';
@@ -126,6 +127,12 @@ export const AdminUsersPage: React.FC = () => {
   const byStatus = data?.stats.byStatus ?? {};
   const total = Object.values(data?.stats.byRole ?? {}).reduce<number>((a, b) => a + (b ?? 0), 0);
 
+  const { data: plans = [] } = usePlans();
+  const [planFor, setPlanFor] = useState<AppUser | null>(null);
+  const [planCode, setPlanCode] = useState('FREE');
+  const [planDays, setPlanDays] = useState('');
+  const openPlan = (u: AppUser) => (setPlanFor(u), setPlanCode(u.plan === 'VIP' ? (plans.find((p) => p.price > 0)?.code ?? 'FREE') : 'FREE'), setPlanDays(''));
+  const chosen = plans.find((p) => p.code === planCode);
   const run = async (fn: () => Promise<unknown>, ok: string, desc?: string) => {
     try {
       await fn();
@@ -233,6 +240,7 @@ export const AdminUsersPage: React.FC = () => {
           ...(u.twoFactorEnabled
             ? [{ label: 'Gỡ xác thực 2 lớp', icon: <ShieldOff />, onClick: () => run(() => adminApi.resetTwoFactor(u.id), 'Đã gỡ xác thực 2 lớp', `${u.fullName} đăng nhập lại chỉ bằng mật khẩu và có thể thiết lập lại trên điện thoại mới.`) }]
             : []),
+          ...(u.role === 'STUDENT' ? [{ label: 'Đổi gói', icon: <Crown />, onClick: () => openPlan(u) }] : []),
           {
             label: 'Đặt lại mật khẩu',
             icon: <KeyRound />,
@@ -243,6 +251,41 @@ export const AdminUsersPage: React.FC = () => {
           },
         ]}
       />
+      <Modal
+        open={!!planFor}
+        onClose={() => setPlanFor(null)}
+        title="Đổi gói tài khoản"
+        description={planFor ? `${planFor.fullName} · ${planFor.email} — gói hiện tại: ${planFor.plan === 'VIP' ? 'VIP' : 'Miễn phí'}` : undefined}
+        footer={
+          <>
+            <Button variant="outline" onClick={() => setPlanFor(null)}>
+              Huỷ
+            </Button>
+            <Button
+              onClick={() => {
+                const u = planFor!;
+                const days = planDays.trim() ? Number(planDays) : null;
+                if (days !== null && (!Number.isInteger(days) || days < 1)) return toast.error('Số ngày không hợp lệ', 'Nhập số nguyên ≥ 1 hoặc để trống.');
+                setPlanFor(null);
+                void run(
+                  () => adminApi.setUserPlan(u.id, { planCode, days }),
+                  'Đã đổi gói',
+                  chosen && chosen.price > 0 ? `${u.fullName} đã được cấp gói ${chosen.name}.` : `${u.fullName} đã về gói Miễn phí.`
+                );
+              }}
+            >
+              Lưu
+            </Button>
+          </>
+        }
+      >
+        <div className="space-y-4">
+          <Select label="Gói" value={planCode} onChange={(e) => setPlanCode(e.target.value)} options={plans.filter((p) => p.code).map((p) => ({ value: p.code!, label: p.price > 0 ? `${p.name} · ${p.durationDays ? `${p.durationDays} ngày` : 'không thời hạn'}` : `${p.name} (gỡ gói trả phí)` }))} />
+          {chosen && chosen.price > 0 && (
+            <Input label="Số ngày sử dụng" type="number" min={1} value={planDays} onChange={(e) => setPlanDays(e.target.value)} placeholder={chosen.durationDays ? `Mặc định ${chosen.durationDays} ngày` : 'Để trống = không thời hạn'} hint="Tính từ bây giờ; gói đang dùng (nếu có) sẽ bị thay thế." />
+          )}
+        </div>
+      </Modal>
     </div>
   );
 };

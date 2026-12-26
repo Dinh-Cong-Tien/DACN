@@ -8,6 +8,7 @@ import { prisma } from '../../lib/prisma';
 import { logger } from '../../lib/logger';
 import { badRequest, handler, me, notFound, pageQuery, paged, parse } from '../../core/http';
 import { audit, notify } from './audit';
+import { activatePayment } from '../billing/billing';
 import { classInclude, classStats, lastMonths, ticketInclude, toClassRoom, toSupportTicket } from '../head/shared';
 import { CLASS_LEVEL, CLASS_TRACK, classCourseData, classTrackData, codeWithLevel, enrollClassCourse, fillJoinCodes, newJoinCode } from '../catalog/class-track';
 import { openPlusRecent } from '../../core/list-cap';
@@ -224,15 +225,7 @@ opsRouter.post(
       const rows = await tx.$queryRaw<{ id: string; status: string }[]>`SELECT id::text, status::text FROM payment_transactions WHERE id = ${id}::uuid FOR UPDATE`;
       if (!rows[0]) throw notFound('Giao dịch');
       if (rows[0].status !== 'PENDING') throw badRequest('Chỉ xác nhận được giao dịch đang chờ', 'INVALID_STATE');
-      const txn = await tx.paymentTransaction.update({ where: { id }, data: { status: 'PAID', paidAt: new Date() }, include: { ...txnInclude, plan: true } });
-      // Gói mới bắt đầu khi gói đang hiệu lực (nếu có) kết thúc, tránh chồng thời gian
-      const active = await tx.userSubscription.findFirst({ where: { userId: txn.userId, status: 'ACTIVE', OR: [{ endsAt: null }, { endsAt: { gt: new Date() } }] }, orderBy: { endsAt: 'desc' } });
-      if (active && !active.endsAt) throw badRequest('Người dùng đang có gói vĩnh viễn', 'HAS_LIFETIME');
-      const startsAt = active?.endsAt && active.endsAt > new Date() ? active.endsAt : new Date();
-      const endsAt = txn.plan.durationDays ? new Date(startsAt.getTime() + txn.plan.durationDays * 86400_000) : null;
-      await tx.userSubscription.create({ data: { userId: txn.userId, planId: txn.planId, status: 'ACTIVE', startsAt, endsAt, paymentId: txn.id } });
-      if (txn.couponId) await tx.coupon.update({ where: { id: txn.couponId }, data: { redeemedCount: { increment: 1 } } });
-      await notify([txn.userId], { type: 'PAYMENT', title: 'Thanh toán thành công', message: `Gói ${txn.plan.name} đã được kích hoạt${endsAt ? ` đến ${endsAt.toISOString().slice(0, 10)}` : ''}.`, link: '/app/settings', refType: 'PAYMENT', refId: txn.id }, tx);
+      const txn = await activatePayment(tx, id);
       await audit(req, 'PAYMENT_CONFIRM', 'payment_transaction', txn.id, { tx, severity: 'CRITICAL', before: { status: 'PENDING' }, after: { status: 'PAID', target: `${txn.orderCode} · ${txn.user.email}` } });
       return txn;
     });
