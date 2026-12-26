@@ -342,6 +342,8 @@ export interface PathItem {
   /** mục đang học: đã làm bao nhiêu / cần bao nhiêu để hoàn thành */
   progress?: { done: number; need: number; unit: string };
   completedAt?: string;
+  /** bài đọc hướng dẫn: học viên tự bấm "Đã học xong" */
+  manual?: boolean;
 }
 
 export interface Milestone {

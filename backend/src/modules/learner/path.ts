@@ -137,11 +137,11 @@ function planOf(g: Prisma.LearningGoalGetPayload<object>) {
 type ItemSeed = { phase: 1 | 2 | 3; title: string; itemType: PathItemType; refId?: string; refConfig?: Prisma.InputJsonValue; skill?: SkillType; durationMin: number };
 
 /** Lộ trình theo quy tắc: Chặng 1 nền tảng · Chặng 2 luyện từng phần · Chặng 3 thi thử. Nội dung lấy từ dữ liệu đã PUBLISHED. */
-async function generatePath(tx: Prisma.TransactionClient, userId: string, goalId: string, examType: ExamType, placement?: PathSeed | null) {
+export async function generatePath(tx: Prisma.TransactionClient, userId: string, goalId: string, examType: ExamType, placement?: PathSeed | null) {
   // % đúng theo phần ở bài đầu vào (chưa có → 60 = trung tính): phần yếu luyện trước
   const pctOf = (fe: string) => placement?.parts.find((p) => p.part === fe)?.pct ?? 60;
   const reasonOf = (fe: string) => (!placement?.parts.find((p) => p.part === fe) ? {} : placement.source === 'SELF' ? { reason: 'Ưu tiên theo phần tự đánh giá' } : { reason: `Bài đầu vào: đúng ${pctOf(fe)}%` });
-  const [course, vocab, tests] = await Promise.all([
+  const [course, vocab, allTests] = await Promise.all([
     tx.course.findFirst({
       // khoá đúng kỳ thi (TOEIC / VSTEP) của lớp học viên đang học — 3 bài đầu; chưa vào lớp nào thì lộ trình không có bài học khoá
       where: { status: 'PUBLISHED', deletedAt: null, track: examType, classes: { some: { deletedAt: null, isArchived: false, classMemberClasss: { some: { studentId: userId, status: 'ACTIVE' } } } } },
@@ -149,26 +149,63 @@ async function generatePath(tx: Prisma.TransactionClient, userId: string, goalId
       include: { courseSectionCourses: { orderBy: { orderIndex: 'asc' }, include: { lessonSections: { where: { status: 'PUBLISHED', deletedAt: null }, orderBy: { orderIndex: 'asc' }, take: 3 } } } },
     }),
     tx.vocabTopic.findMany({ where: { deletedAt: null, OR: [{ examType }, { examType: null }] }, orderBy: { orderIndex: 'asc' }, take: 2 }),
-    tx.mockTest.findMany({ where: { examType, status: 'PUBLISHED', deletedAt: null, kind: { in: ['FULL', 'MINI'] } }, orderBy: [{ isFree: 'desc' }, { createdAt: 'asc' }], take: 3 }),
+    tx.mockTest.findMany({ where: { examType, status: 'PUBLISHED', deletedAt: null, kind: 'FULL', year: { not: null } }, select: { id: true, slug: true, title: true, kind: true, durationMin: true, isFree: true } }),
   ]);
+  const tests = pickRealTests(allTests);
   const lessons = (course?.courseSectionCourses ?? []).flatMap((s) => s.lessonSections).slice(0, 3);
-  const items: ItemSeed[] = [];
-  lessons.forEach((l) => items.push({ phase: 1, title: l.title, itemType: 'LESSON', refId: l.id, refConfig: { courseSlug: course!.slug }, skill: l.skill ?? undefined, durationMin: l.durationMin }));
   const toeic = examType === 'TOEIC';
-  // chặng 1: phần yếu nhất của bài đầu vào (mặc định Part 5 / Reading)
-  const p1 = placement?.weakParts[0] ?? (toeic ? 'PART_5' : 'VSTEP_READING');
-  const p1Label = p1.replace('PART_', 'Part ').replace('VSTEP_LISTENING', 'Listening').replace('VSTEP_READING', 'Reading');
-  const p1Skill: SkillType = p1 === 'PART_5' ? 'GRAMMAR' : /PART_[1-4]|LISTENING/.test(p1) ? 'LISTENING' : 'READING';
-  items.push({ phase: 1, title: `Luyện ${p1Label} — ${toeic ? 20 : 10} câu`, itemType: 'PRACTICE', refConfig: { parts: [p1], questions: toeic ? 20 : 10, ...reasonOf(p1) }, skill: p1Skill, durationMin: 15 });
-  if (vocab[0]) items.push({ phase: 1, title: `Flashcard: ${vocab[0].name}`, itemType: 'VOCAB', refId: vocab[0].id, skill: 'VOCABULARY', durationMin: 10 });
+  const items: ItemSeed[] = [];
+  const isListen = (p: string) => /PART_[1-4]|LISTENING/.test(p);
+  const partLabel = (p: string) => p.replace('PART_', 'Part ').replace('VSTEP_LISTENING', 'Listening').replace('VSTEP_READING', 'Reading');
+  const skillOf = (p: string): SkillType => (p === 'PART_5' ? 'GRAMMAR' : isListen(p) ? 'LISTENING' : 'READING');
 
-  const phase2Parts = (toeic ? ['PART_2', 'PART_3', 'PART_4', 'PART_6', 'PART_7'] : ['VSTEP_LISTENING', 'VSTEP_READING']).sort((a, b) => pctOf(a) - pctOf(b));
-  for (const p of phase2Parts)
-    items.push({ phase: 2, title: `Luyện ${p.replace('PART_', 'Part ').replace('VSTEP_', '').replace(/^(\w)(\w+)$/, (_, a, b) => a + b.toLowerCase())} — 15 câu`, itemType: 'PRACTICE', refConfig: { parts: [p], questions: 15, ...reasonOf(p) }, skill: /PART_[1-4]|LISTENING/.test(p) ? 'LISTENING' : 'READING', durationMin: 15 });
-  items.push({ phase: 2, title: 'Ôn tập lỗi sai tuần này', itemType: 'REVIEW', skill: undefined, durationMin: 10 });
+  // ---- "Học trước, luyện sau": hướng dẫn cách làm (đọc xong bấm hoàn thành) + chủ điểm ngữ pháp (làm 10 câu) trước khi luyện Part ----
+  const guide = (skill: 'L' | 'R', phase: 1 | 2): ItemSeed => {
+    const g = GUIDES[examType][skill];
+    return { phase, title: `Học cách làm: ${g.title}`, itemType: 'LESSON', refConfig: { guide: g.slug, link: `/${examType.toLowerCase()}?bai=${g.slug}`, manual: true }, skill: skill === 'L' ? 'LISTENING' : 'READING', durationMin: g.min };
+  };
+  const slugs = [...new Set([...GRAMMAR_BASE[examType], ...Object.values(GRAMMAR_FOR_PART)])];
+  const topics = await tx.grammarTopic.findMany({ where: { slug: { in: slugs }, status: 'PUBLISHED', deletedAt: null, tagId: { not: null } }, select: { slug: true, title: true, tagId: true } });
+  const abil = await tx.userAbility.findMany({ where: { userId, tagId: { in: topics.map((t) => t.tagId!) } }, select: { tagId: true, totalCount: true } });
+  const usedGrammar = new Set<string>();
+  const grammar = (slug: string | undefined, phase: 1 | 2, why?: string): ItemSeed | null => {
+    const t = slug && !usedGrammar.has(slug) ? topics.find((x) => x.slug === slug) : undefined;
+    if (!t) return null;
+    usedGrammar.add(slug!);
+    const base = abil.find((a) => a.tagId === t.tagId)?.totalCount ?? 0;
+    return { phase, title: `Học ngữ pháp: ${t.title}`, itemType: 'GRAMMAR', refConfig: { slug: t.slug, tagId: t.tagId!, baseTotal: base, questions: 10, ...(why ? { reason: why } : {}) }, skill: 'GRAMMAR', durationMin: 15 };
+  };
+  const push = (...xs: (ItemSeed | null)[]) => xs.forEach((x) => x && items.push(x));
+
+  // CHẶNG 1 — Nền tảng: bài học khoá (học viên trong lớp) · hướng dẫn cách làm 2 kỹ năng (kỹ năng yếu trước) · ngữ pháp nền · flashcard · luyện nhẹ phần yếu nhất
+  lessons.forEach((l) => items.push({ phase: 1, title: l.title, itemType: 'LESSON', refId: l.id, refConfig: { courseSlug: course!.slug }, skill: l.skill ?? undefined, durationMin: l.durationMin }));
+  const p1 = placement?.weakParts[0] ?? (toeic ? 'PART_5' : 'VSTEP_READING');
+  const first: 'L' | 'R' = isListen(p1) ? 'L' : 'R';
+  push(guide(first, 1));
+  push(...GRAMMAR_BASE[examType].map((g) => grammar(g, 1)));
+  if (vocab[0]) items.push({ phase: 1, title: `Flashcard: ${vocab[0].name}`, itemType: 'VOCAB', refId: vocab[0].id, skill: 'VOCABULARY', durationMin: 10 });
+  push(grammar(GRAMMAR_FOR_PART[p1], 1, `Chuẩn bị cho ${partLabel(p1)}`));
+  items.push({ phase: 1, title: `Luyện ${partLabel(p1)} — 10 câu`, itemType: 'PRACTICE', refConfig: { parts: [p1], questions: 10, ...reasonOf(p1) }, skill: skillOf(p1), durationMin: 10 });
+
+  // CHẶNG 2 — Chuyên sâu: từng phần còn lại (yếu trước) · mỗi phần: học (hướng dẫn kỹ năng lần đầu gặp / ngữ pháp liên quan) rồi luyện 15 câu
+  const all = toeic ? ['PART_1', 'PART_2', 'PART_3', 'PART_4', 'PART_5', 'PART_6', 'PART_7'] : ['VSTEP_LISTENING', 'VSTEP_READING'];
+  // TOEIC: 6 Part còn lại · VSTEP chỉ 2 kỹ năng → luyện lại cả kỹ năng đã luyện ở chặng 1
+  const phase2Parts = all.filter((p) => !toeic || p !== p1).sort((a, b) => pctOf(a) - pctOf(b));
+  const seenSkill = new Set<'L' | 'R'>([first]);
+  for (const p of phase2Parts) {
+    const sk: 'L' | 'R' = isListen(p) ? 'L' : 'R';
+    if (!seenSkill.has(sk)) (seenSkill.add(sk), push(guide(sk, 2)));
+    push(grammar(GRAMMAR_FOR_PART[p], 2, `Chuẩn bị cho ${partLabel(p)}`));
+    items.push({ phase: 2, title: `Luyện ${partLabel(p)} — 15 câu`, itemType: 'PRACTICE', refConfig: { parts: [p], questions: 15, ...reasonOf(p) }, skill: skillOf(p), durationMin: 15 });
+  }
+  items.push({ phase: 2, title: 'Ôn tập lỗi sai', itemType: 'REVIEW', skill: undefined, durationMin: 10 });
   if (vocab[1]) items.push({ phase: 2, title: `Flashcard: ${vocab[1].name}`, itemType: 'VOCAB', refId: vocab[1].id, skill: 'VOCABULARY', durationMin: 10 });
 
-  tests.forEach((t) => items.push({ phase: 3, title: `${t.title}${t.kind === 'FULL' ? ' (Full)' : ''}`, itemType: 'MOCK_TEST', refId: t.id, refConfig: { slug: t.slug }, durationMin: t.durationMin }));
+  // CHẶNG 3 — Thực chiến: đề thật trong ngân hàng đề (dễ → khó), xen ôn lỗi sai
+  tests.forEach((t, i) => {
+    items.push({ phase: 3, title: `${t.title}${t.kind === 'FULL' ? ' (Full)' : ''}`, itemType: 'MOCK_TEST', refId: t.id, refConfig: { slug: t.slug }, durationMin: t.durationMin });
+    if (i < tests.length - 1) items.push({ phase: 3, title: 'Xem lại lỗi sai của đề vừa làm', itemType: 'REVIEW', refConfig: { link: '/app/mistakes' }, durationMin: 15 });
+  });
   items.push({ phase: 3, title: 'Phân tích lỗi & luyện điểm yếu', itemType: 'REVIEW', refConfig: { link: '/app/drills' }, durationMin: 30 });
 
   await tx.learningPath.updateMany({ where: { userId, isActive: true }, data: { isActive: false } });
@@ -201,6 +238,33 @@ async function generatePath(tx: Prisma.TransactionClient, userId: string, goalId
   });
 }
 
+/** Hướng dẫn cách làm theo kỹ năng (trang /toeic?bai=… · /vstep?bai=…, nội dung ở frontend skillGuides.ts) */
+const GUIDES: Record<ExamType, Record<'L' | 'R', { slug: string; title: string; min: number }>> = {
+  TOEIC: { L: { slug: 'on-ky-nang-listening', title: 'Listening TOEIC (Part 1–4)', min: 8 }, R: { slug: 'on-ky-nang-reading', title: 'Reading TOEIC (Part 5–7)', min: 8 } },
+  VSTEP: { L: { slug: 'on-ky-nang-nghe', title: 'Nghe VSTEP', min: 8 }, R: { slug: 'on-ky-nang-doc', title: 'Đọc VSTEP', min: 8 } },
+} as Record<ExamType, Record<'L' | 'R', { slug: string; title: string; min: number }>>;
+/** Ngữ pháp nền của chặng 1 (chủ điểm có nhiều câu luyện trong ngân hàng) */
+const GRAMMAR_BASE: Record<string, string[]> = {
+  TOEIC: ['tu-loai-trong-toeic-parts-of-speech', 'thi-hien-tai-don'],
+  VSTEP: ['thi-hien-tai-don', 'hien-tai-hoan-thanh'],
+};
+/** Ngữ pháp cần trước khi luyện từng phần */
+const GRAMMAR_FOR_PART: Record<string, string> = {
+  PART_1: 'thi-hien-tai-tiep-dien-present-continuous',
+  PART_5: 'gioi-tu-prepositions',
+  PART_6: 'menh-de-tinh-tu',
+  PART_7: 'cau-truc-cau-so-sanh-comparison',
+  VSTEP_READING: 'menh-de-tinh-tu',
+  VSTEP_LISTENING: 'cau-truc-cau-so-sanh-comparison',
+};
+
+/** 3 đề thật cho chặng thực chiến: đề miễn phí trước; bộ cơ bản (Pass TOEIC) trước bộ nâng cao; trong bộ theo số đề */
+function pickRealTests<T extends { slug: string; isFree: boolean }>(tests: T[]) {
+  const series = (s: string) => (/^pass-/.test(s) ? 0 : /vol-1/.test(s) ? 1 : /vol-2/.test(s) ? 2 : 3);
+  const num = (s: string) => Number(s.match(/(\d+)$/)?.[1] ?? 999);
+  return [...tests].sort((a, b) => Number(b.isFree) - Number(a.isFree) || series(a.slug) - series(b.slug) || num(a.slug) - num(b.slug)).slice(0, 3);
+}
+
 const MILESTONES = [
   { phase: 1, title: 'Chặng 1 — Nền tảng', subtitle: 'Tuần 1–4', weeksLabel: '4 tuần', description: 'Củng cố ngữ pháp cốt lõi, từ vựng thông dụng và làm quen cấu trúc đề.' },
   { phase: 2, title: 'Chặng 2 — Chuyên sâu', subtitle: 'Tuần 5–9', weeksLabel: '5 tuần', description: 'Luyện chiến thuật từng phần thi, ôn lỗi sai và mở rộng vốn từ.' },
@@ -211,7 +275,7 @@ function linkOf(it: LearningPathItem): string {
   const cfg = (it.refConfig ?? {}) as { courseSlug?: string; parts?: string[]; slug?: string; link?: string; questions?: number };
   switch (it.itemType) {
     case 'LESSON':
-      return `/app/courses/${cfg.courseSlug ?? ''}/lessons/${it.refId}`;
+      return cfg.link ?? `/app/courses/${cfg.courseSlug ?? ''}/lessons/${it.refId}`;
     case 'PRACTICE':
       return `/app/practice/session/${cfg.parts?.[0] ?? 'PART_5'}`;
     case 'MOCK_TEST':
@@ -307,7 +371,10 @@ async function pathOf(userId: string) {
   const mine = new Set(
     (await prisma.classMember.findMany({ where: { studentId: userId, status: 'ACTIVE', class: { deletedAt: null, isArchived: false, courseId: { not: null } } }, select: { class: { select: { course: { select: { slug: true } } } } } })).map((m) => m.class.course!.slug)
   );
-  const items = path.learningPathItemPaths.filter((i) => i.itemType !== 'LESSON' || mine.has((i.refConfig as { courseSlug?: string } | null)?.courseSlug ?? ''));
+  const items = path.learningPathItemPaths.filter((i) => {
+    const slug = (i.refConfig as { courseSlug?: string } | null)?.courseSlug;
+    return i.itemType !== 'LESSON' || !slug || mine.has(slug);
+  });
   const firstOpen = items.find((i) => i.status !== 'COMPLETED');
   // mốc tính tiến độ của mục đang học = lúc xong mục liền trước (giống syncPathProgress)
   const since = items.filter((i) => i.status === 'COMPLETED' && i.completedAt).reduce((a, i) => (i.completedAt! > a ? i.completedAt! : a), path.createdAt);
@@ -340,6 +407,8 @@ async function pathOf(userId: string) {
         link: linkOf(i),
         note: noteOf(i),
         progress: i.id === firstOpen?.id ? curProgress ?? undefined : undefined,
+        // bài hướng dẫn đọc: không đo được → học viên tự bấm "Đã học xong"
+        manual: (i.refConfig as { manual?: boolean } | null)?.manual || undefined,
         completedAt: i.completedAt?.toISOString(),
         skill: i.skill ? SKILL_LABEL[i.skill] : i.itemType === 'REVIEW' ? 'Review' : i.itemType === 'MOCK_TEST' ? 'Full' : undefined,
       })),

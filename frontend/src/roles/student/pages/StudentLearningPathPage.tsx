@@ -6,7 +6,8 @@ import { useAuthStore } from '@/shared/stores/authStore';
 import { Badge, Button, Card, LoadErrorBanner, PageHeader, ProgressBar, StatCard } from '@/shared/components/ui';
 import { Stagger } from '@/shared/components/motion';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
-import { usePath, useToday, type PathStats } from '@/shared/api/learner';
+import { useCompletePathItem, usePath, useToday, type PathStats } from '@/shared/api/learner';
+import { toast } from '@/shared/stores/uiStore';
 import { GoalPaceCard, TodayPlanCard } from '@/roles/student/components/TodayPlan';
 import type { PathItemType, PathStatus } from '@/shared/types';
 import { cn, daysUntil } from '@/shared/utils';
@@ -14,10 +15,10 @@ import { Books3DIcon, OwlMascotIcon, VideoBadgeIcon, BlueCirclePlayIcon } from '
 
 const TYPE_META: Record<PathItemType, { icon: React.ElementType; label: string; subLabel: string; cls: string }> = {
   LESSON: { icon: PlayCircle, label: 'Bài giảng', subLabel: 'Video', cls: 'bg-indigo-100 text-indigo-800' },
-  PRACTICE: { icon: Layers, label: 'Luyện tập', subLabel: 'Practice', cls: 'bg-sky-100 text-sky-800' },
-  MOCK_TEST: { icon: FileText, label: 'Thi thử', subLabel: 'Quiz', cls: 'bg-violet-100 text-violet-800' },
-  REVIEW: { icon: RotateCcw, label: 'Ôn tập', subLabel: 'Dictation', cls: 'bg-amber-100 text-amber-800' },
-  VOCAB: { icon: BookOpen, label: 'Từ vựng', subLabel: 'Document', cls: 'bg-emerald-100 text-emerald-800' },
+  PRACTICE: { icon: Layers, label: 'Luyện tập', subLabel: 'Luyện tập', cls: 'bg-sky-100 text-sky-800' },
+  MOCK_TEST: { icon: FileText, label: 'Thi thử', subLabel: 'Đề thi', cls: 'bg-violet-100 text-violet-800' },
+  REVIEW: { icon: RotateCcw, label: 'Ôn tập', subLabel: 'Ôn tập', cls: 'bg-amber-100 text-amber-800' },
+  VOCAB: { icon: BookOpen, label: 'Từ vựng', subLabel: 'Flashcard', cls: 'bg-emerald-100 text-emerald-800' },
 };
 
 const STATUS_META: Record<PathStatus, { tone: 'emerald' | 'indigo' | 'slate'; label: string }> = {
@@ -78,6 +79,7 @@ export const StudentLearningPathPage: React.FC = () => {
   const user = useAuthStore((s) => s.user);
   const daysLeft = user?.target?.examDate ? Math.max(0, daysUntil(user.target.examDate)) : null;
   const pathQ = usePath();
+  const complete = useCompletePathItem();
   const todayQ = useToday();
   const { data: path, isLoading } = pathQ;
   const { data: today, isLoading: todayLoading } = todayQ;
@@ -214,6 +216,8 @@ export const StudentLearningPathPage: React.FC = () => {
                       <ul className="relative space-y-3">
                         {m.items.map((it, ii) => {
                           const meta = TYPE_META[it.type];
+                          // mục LESSON gồm: bài giảng khoá học (video) · bài đọc hướng dẫn · chủ điểm ngữ pháp
+                          const sub = it.manual ? 'Bài đọc' : it.link.startsWith('/app/grammar') ? 'Ngữ pháp' : meta.subLabel;
                           const itemLocked = it.status === 'LOCKED';
                           const isDone = it.status === 'DONE';
                           const isCurrent = it.status === 'CURRENT';
@@ -221,7 +225,7 @@ export const StudentLearningPathPage: React.FC = () => {
                             <div className={cn('flex items-center gap-3.5 sm:gap-4 px-3 sm:px-4 py-3 rounded-2xl transition-all', !itemLocked && 'hover:bg-sky-500/[0.06] hover:translate-x-0.5', isCurrent && 'bg-sky-500/10 ring-1 ring-inset ring-sky-500/30')}>
                               {/* Mascot / Video Node */}
                               <div className="relative shrink-0">
-                                {meta.subLabel === 'Video' ? <VideoBadgeIcon size={44} /> : <OwlMascotIcon size={44} />}
+                                {sub === 'Video' ? <VideoBadgeIcon size={44} /> : <OwlMascotIcon size={44} />}
                                 {isDone && (
                                   <span className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full border-2 border-white bg-[#00d284] text-white shadow-sm">
                                     <Check className="h-3 w-3 stroke-[3]" />
@@ -244,7 +248,7 @@ export const StudentLearningPathPage: React.FC = () => {
                                 <div className="flex items-center gap-2 mt-1 text-xs font-semibold text-sky-700 flex-wrap">
                                   <span className="inline-flex items-center gap-1">
                                     <BlueCirclePlayIcon size={13} />
-                                    {meta.subLabel}
+                                    {sub}
                                   </span>
                                   {it.skill && (
                                     <>
@@ -279,6 +283,19 @@ export const StudentLearningPathPage: React.FC = () => {
                           return (
                             <li key={it.id} className="animate-fade-in relative z-10" style={{ animationDelay: `${mi * 120 + ii * 40}ms` }}>
                               {itemLocked ? <div className="cursor-not-allowed">{inner}</div> : <Link to={it.link}>{inner}</Link>}
+                              {isCurrent && it.manual && (
+                                <div className="mt-1.5 flex flex-wrap items-center gap-2 pl-[60px] sm:pl-[64px] text-xs text-slate-500">
+                                  <span>Đọc xong bài hướng dẫn thì bấm để mở bước tiếp theo.</span>
+                                  <Button
+                                    size="xs"
+                                    leftIcon={<Check className="h-3.5 w-3.5" />}
+                                    loading={complete.isPending}
+                                    onClick={() => complete.mutate(it.id, { onSuccess: () => toast.success('Đã học xong', it.title), onError: () => toast.error('Chưa lưu được', 'Thử lại sau ít phút.') })}
+                                  >
+                                    Đã học xong
+                                  </Button>
+                                </div>
+                              )}
                             </li>
                           );
                         })}

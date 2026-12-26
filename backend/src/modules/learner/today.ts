@@ -302,7 +302,7 @@ export async function buildToday(userId: string) {
   const pathTasks: TodayTask[] = [];
   const linkOf = (it: (typeof pItems)[number]) => {
     const cfg = (it.refConfig ?? {}) as { courseSlug?: string; parts?: string[]; slug?: string; link?: string };
-    if (it.itemType === 'LESSON') return `/app/courses/${cfg.courseSlug ?? ''}/lessons/${it.refId}`;
+    if (it.itemType === 'LESSON') return cfg.link ?? `/app/courses/${cfg.courseSlug ?? ''}/lessons/${it.refId}`;
     if (it.itemType === 'PRACTICE') return practiceUrl(cfg.parts?.[0] ?? 'PART_5');
     if (it.itemType === 'VOCAB') return it.refId ? `/app/vocabulary/flashcards/${it.refId}` : '/app/vocabulary';
     if (it.itemType === 'MOCK_TEST') return `/app/mock-tests/${cfg.slug ?? it.refId}`;
