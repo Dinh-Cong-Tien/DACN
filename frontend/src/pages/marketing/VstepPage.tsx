@@ -199,7 +199,7 @@ export const VstepPage: React.FC = () => {
               <strong>Biết mình đang ở đâu:</strong> làm <DocLink to={gate('/onboarding/goal', '/try')}>bài xếp lớp</DocLink> khoảng 15 phút.
             </>,
             <>
-              <strong>Nắm từ vựng theo chủ đề:</strong> <DocLink to={gate('/app/vocabulary?view=vstep', '/auth/register')}>39 chủ đề từ vựng VSTEP</DocLink> có IPA và câu ví dụ.
+              <strong>Nắm từ vựng theo chủ đề:</strong> <DocLink to={gate('/app/vocabulary?view=vstep', '/auth/register')}>49 chủ đề từ vựng VSTEP</DocLink> có IPA và câu ví dụ.
             </>,
             <>
               <strong>Luyện từng kỹ năng:</strong> <DocLink to="/practice">Nghe & Đọc</DocLink>, <DocLink to={gate('/app/writing', '/auth/register')}>Viết</DocLink>,{' '}

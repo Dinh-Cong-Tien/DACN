@@ -103,7 +103,7 @@ export const PUBLIC_NAV: PublicNavItem[] = [
       { to: '/vstep', label: 'Giới thiệu kỳ thi VSTEP', icon: GraduationCap, desc: 'Bậc 3–5, cấu trúc 4 kỹ năng' },
       { to: '/practice', appTo: '/app/practice?exam=VSTEP', label: 'Luyện Nghe & Đọc', icon: PencilLine, desc: 'Theo dạng bài của đề VSTEP' },
       { to: '/app/writing-speaking', label: 'Luyện Viết & Nói', icon: PenLine, desc: 'Thư, bài luận · 3 phần thi Nói — giáo viên chấm' },
-      { to: '/app/vocabulary?view=vstep', label: 'Từ vựng VSTEP', icon: BookOpen, desc: '39 chủ đề: flashcard, trắc nghiệm, gõ từ, nghe – viết' },
+      { to: '/app/vocabulary?view=vstep', label: 'Từ vựng VSTEP', icon: BookOpen, desc: '49 chủ đề: flashcard, trắc nghiệm, gõ từ, nghe – viết' },
       { to: '/app/vstep-extras', label: 'Luyện bổ trợ', icon: Network, desc: 'Nghe chép chính tả · Luyện dịch · Mindmap chủ đề' },
       { to: '/mock-tests?exam=VSTEP', appTo: '/app/mock-tests?exam=VSTEP', label: 'Đề thi thử VSTEP', icon: FileText, desc: '98 đề, lọc theo trường và kỹ năng' },
     ],

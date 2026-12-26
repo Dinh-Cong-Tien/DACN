@@ -141,10 +141,16 @@ export async function audioOf(url: string | null | undefined, ownerId: string): 
   const media = await prisma.mediaFile.findFirst({ where: { url: url!, ownerId }, select: { mimeType: true } });
   if (!media) return null;
   const key = `recordings/${name}`;
-  const size = await fileSize(key);
-  if (size === null || size > 15 * 1024 * 1024) return null;
-  const buf = await readFile(key);
-  return buf ? { mimeType: media.mimeType, data: buf.toString('base64') } : null;
+  try {
+    const size = await fileSize(key);
+    if (size === null || size > 15 * 1024 * 1024) return null;
+    const buf = await readFile(key);
+    return buf ? { mimeType: media.mimeType, data: buf.toString('base64') } : null;
+  } catch (e) {
+    // storage tạm không đọc được (vd. B2 hết hạn mức tải trong ngày) → chấm theo bản chép lời thay vì lỗi 500
+    console.warn('[ai-grading] không đọc được file ghi âm', key, (e as Error).message);
+    return null;
+  }
 }
 
 const SYSTEM = `Bạn là giám khảo chấm thi VSTEP (Khung năng lực ngoại ngữ 6 bậc Việt Nam) giàu kinh nghiệm, chấm khách quan và nhất quán.
