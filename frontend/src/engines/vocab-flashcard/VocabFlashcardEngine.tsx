@@ -26,10 +26,11 @@ interface VocabFlashcardEngineProps {
 }
 
 const RATINGS = [
-  { q: 1, label: 'Quên', cls: 'bg-rose-500 text-white hover:bg-rose-600' },
-  { q: 3, label: 'Khó', cls: 'bg-amber-400 text-slate-900 hover:bg-amber-500' },
-  { q: 4, label: 'Nhớ', cls: 'bg-emerald-500 text-white hover:bg-emerald-600' },
-  { q: 5, label: 'Dễ', cls: 'bg-sky-500 text-white hover:bg-sky-600' },
+  // tông sẫm, bớt bão hoà để đỡ chói (chữ trắng đủ tương phản)
+  { q: 1, label: 'Quên', cls: 'bg-[#b8475b] text-white hover:bg-[#a33d50]' },
+  { q: 3, label: 'Khó', cls: 'bg-[#b7832f] text-white hover:bg-[#a37329]' },
+  { q: 4, label: 'Nhớ', cls: 'bg-[#2f8a6b] text-white hover:bg-[#287a5e]' },
+  { q: 5, label: 'Dễ', cls: 'bg-[#3a7bb0] text-white hover:bg-[#326c9c]' },
 ];
 
 /** Trạng thái FSRS của thẻ (thẻ cũ chỉ có SM-2 → chuyển đổi giống máy chủ) */
@@ -58,6 +59,10 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
   const [keysOpen, setKeysOpen] = useState(false);
   /** Mức đã chấm cho từng thẻ (để đi lại thẻ cũ vẫn thấy mình đã chọn gì, không cộng trùng thống kê) */
   const [rated, setRated] = useState<Record<string, number>>({});
+  /** Vuốt trên màn hình cảm ứng: trái = thẻ sau, phải = thẻ trước; thẻ đi theo ngón tay */
+  const touch = useRef<{ x: number; y: number; horiz: boolean | null } | null>(null);
+  const swiped = useRef(false);
+  const [dragX, setDragX] = useState(0);
 
   const card = cards[index];
   const total = cards.length;
@@ -218,7 +223,37 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
           <ArrowLeft className="h-5 w-5" />
         </button>
 
-        <div className="h-[420px] md:h-[480px] min-w-0 flex-1 cursor-pointer select-none" onClick={flip}>
+        <div
+          className={cn('h-[420px] md:h-[480px] min-w-0 flex-1 cursor-pointer select-none touch-pan-y', !dragX && 'transition-transform duration-200')}
+          style={dragX ? { transform: `translateX(${dragX}px) rotate(${dragX / 25}deg)` } : undefined}
+          onClick={() => (swiped.current ? (swiped.current = false) : flip())}
+          onTouchStart={(e) => {
+            const t = e.touches[0];
+            touch.current = { x: t.clientX, y: t.clientY, horiz: null };
+          }}
+          onTouchMove={(e) => {
+            const s = touch.current;
+            if (!s) return;
+            const dx = e.touches[0].clientX - s.x;
+            const dy = e.touches[0].clientY - s.y;
+            if (s.horiz === null && Math.abs(dx) + Math.abs(dy) > 8) s.horiz = Math.abs(dx) > Math.abs(dy);
+            if (s.horiz) setDragX(index === 0 && dx > 0 ? dx / 4 : dx);
+          }}
+          onTouchEnd={(e) => {
+            const s = touch.current;
+            touch.current = null;
+            setDragX(0);
+            if (!s?.horiz) return;
+            const dx = e.changedTouches[0].clientX - s.x;
+            swiped.current = true;
+            setTimeout(() => (swiped.current = false), 400);
+            if (Math.abs(dx) > 60) go(dx < 0 ? 1 : -1);
+          }}
+          onTouchCancel={() => {
+            touch.current = null;
+            setDragX(0);
+          }}
+        >
           {/* key theo thẻ: thẻ mới mount lại ở mặt trước (không lộ nghĩa khi lật ngược về) */}
           <div key={card.id} className={cn('h-full', leaving ? `fc-out-${leaving}` : enterDir && `fc-in-${enterDir}`)}>
             {!flipped ? (
@@ -258,35 +293,36 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
                   ))}
                 </div>
                 <p className="absolute bottom-5 text-xs font-semibold text-slate-400 flex items-center gap-1">
-                  <MousePointerClick className="w-3.5 h-3.5" /> Nhấn vào thẻ hoặc phím {keyLabel(keymap.flip)} để xem nghĩa · {keyLabel(keymap.speak)} phát âm
+                  <MousePointerClick className="w-3.5 h-3.5" /> <span className="hidden md:inline">Nhấn vào thẻ hoặc phím {keyLabel(keymap.flip)} để xem nghĩa · {keyLabel(keymap.speak)} phát âm</span>
+                  <span className="md:hidden">Chạm để lật · vuốt trái/phải để chuyển thẻ</span>
                 </p>
               </div>
             ) : (
               /* Mặt sau */
-              <div className="relative flex h-full flex-col justify-center rounded-3xl border-2 border-slate-900 bg-slate-900 p-8 text-white shadow-hard md:p-12">
+              <div className="relative flex h-full flex-col justify-center rounded-3xl border-2 border-slate-900 bg-slate-900 p-8 text-white shadow-hard md:p-12 light:bg-indigo-50 light:text-slate-900">
                 <div aria-hidden className="absolute inset-0 bg-grid opacity-10 rounded-3xl" />
                 <div className="relative space-y-4">
                   <div className="flex flex-wrap items-center gap-3">
                     <p className="text-3xl md:text-4xl font-black">{card.word}</p>
                     {backSpeak && (
-                      <button type="button" onClick={stop(() => speak())} className="p-2 rounded-lg bg-white/15 hover:bg-white/25" aria-label={card.speakText ? 'Đọc câu ví dụ' : 'Phát âm'} title={`${card.speakText ? 'Đọc câu ví dụ' : 'Phát âm'} (${keyLabel(keymap.speak)})`}>
+                      <button type="button" onClick={stop(() => speak())} className="p-2 rounded-lg bg-white/15 hover:bg-white/25 light:bg-slate-900/10 light:hover:bg-slate-900/15" aria-label={card.speakText ? 'Đọc câu ví dụ' : 'Phát âm'} title={`${card.speakText ? 'Đọc câu ví dụ' : 'Phát âm'} (${keyLabel(keymap.speak)})`}>
                         <Volume2 className="w-5 h-5" />
                       </button>
                     )}
-                    {card.ipa && <span className="font-mono text-base text-indigo-200">{card.ipa}</span>}
-                    {card.pos && <span className="text-sm italic text-slate-400">{card.pos}</span>}
+                    {card.ipa && <span className="font-mono text-base text-indigo-200 light:text-indigo-600">{card.ipa}</span>}
+                    {card.pos && <span className="text-sm italic text-slate-400 light:text-slate-500">{card.pos}</span>}
                   </div>
-                  <p className="text-2xl md:text-3xl font-bold text-amber-200">{card.meaningVi}</p>
-                  {card.meaningEn && <p className="text-base text-indigo-100">{card.meaningEn}</p>}
+                  <p className="text-2xl md:text-3xl font-bold text-amber-200 light:text-amber-700">{card.meaningVi}</p>
+                  {card.meaningEn && <p className="text-base text-indigo-100 light:text-slate-600">{card.meaningEn}</p>}
                   {card.example && (
-                    <div className="pt-4 border-t border-white/15">
+                    <div className="pt-4 border-t border-white/15 light:border-slate-900/15">
                       <p className="flex items-start gap-2 text-base md:text-lg italic leading-relaxed">
                         <span>"{card.example}"</span>
-                        <button type="button" onClick={stop(() => speakTts(card.example!))} className="mt-0.5 shrink-0 rounded-md p-1 text-indigo-200 hover:bg-white/15" aria-label="Đọc câu ví dụ" title="Đọc câu ví dụ">
+                        <button type="button" onClick={stop(() => speakTts(card.example!))} className="mt-0.5 shrink-0 rounded-md p-1 text-indigo-200 hover:bg-white/15 light:text-indigo-600 light:hover:bg-slate-900/10" aria-label="Đọc câu ví dụ" title="Đọc câu ví dụ">
                           <Volume2 className="h-4 w-4" />
                         </button>
                       </p>
-                      {card.exampleVi && <p className="text-sm text-indigo-200 mt-1">{card.exampleVi}</p>}
+                      {card.exampleVi && <p className="text-sm text-indigo-200 mt-1 light:text-indigo-700">{card.exampleVi}</p>}
                     </div>
                   )}
                 </div>
