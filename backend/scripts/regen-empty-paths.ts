@@ -5,7 +5,8 @@ import { generatePath, selfSeed } from '../src/modules/learner/path';
 
 (async () => {
   const ps = await prisma.learningPath.findMany({ where: { isActive: true, user: { deletedAt: null } }, include: { learningPathItemPaths: true, user: { select: { email: true, settings: true } } } });
-  const targets = ps.filter((p) => p.goalId && !p.learningPathItemPaths.some((i) => i.status === 'COMPLETED') && !p.learningPathItemPaths.some((i) => (i.refConfig as { guide?: string } | null)?.guide));
+  const ALL = process.argv.includes("--all");
+  const targets = ps.filter((p) => p.goalId && (ALL || !p.learningPathItemPaths.some((i) => i.status === "COMPLETED")) && !p.learningPathItemPaths.some((i) => (i.refConfig as { guide?: string } | null)?.guide));
   fs.mkdirSync('backups/path', { recursive: true });
   const f = `backups/path/regen-before-${new Date().toISOString().replace(/[:.]/g, '-')}.json`;
   fs.writeFileSync(f, JSON.stringify(targets, null, 2));
