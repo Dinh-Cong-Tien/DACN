@@ -50,7 +50,7 @@ const overview = () => {
     `| Tương lai | ${ORDER.slice(8, 12).map(cell).join(' | ')} |`,
   ].join('\n');
   const group = (from, to) =>
-    ['| Thì | Công thức (+) | Dùng khi | Dấu hiệu nhận biết |', '|---|---|---|---|', ...ORDER.slice(from, to).map((s) => `| ${n(s).name} (${n(s).en}) | ${codeCells(n(s).f[0])} | ${n(s).uses[0]} | ${n(s).signs} |`)].join('\n');
+    ['| Thì | Công thức (+) | Dùng khi | Dấu hiệu nhận biết |', '|---|---|---|---|', ...ORDER.slice(from, to).map((s) => `| ${n(s).name} | ${codeCells(n(s).f[0])} | ${n(s).uses[0]} | ${n(s).signs} |`)].join('\n');
   return [
     { title: 'Bảng 12 thì theo công thức', detailMd: `Mỗi thì = **mốc thời gian** (hiện tại / quá khứ / tương lai) × **kiểu** (đơn / tiếp diễn / hoàn thành / hoàn thành tiếp diễn).\n${grid}\n- **Tiếp diễn** luôn có \`be + V-ing\`; **hoàn thành** luôn có \`have + V3/ed\`; **hoàn thành tiếp diễn** = \`have + been + V-ing\`.\n- Đổi mốc thời gian chỉ đổi trợ động từ: am/is/are → was/were → will be; have/has → had → will have.`, example: '', commonErrors: [] },
     { title: 'Nhóm hiện tại', detailMd: group(0, 4), example: 'She works here, she is working on a report now, she has written three reports this week, and she has been working since 8 a.m.', commonErrors: [] },
@@ -63,20 +63,20 @@ const overview = () => {
 const RENAME = {
   'thi-hien-tai-don': ['So sánh hiện tại đơn và hiện tại tiếp diễn', 'So sánh hiện tại đơn và hiện tại tiếp diễn: công thức, công dụng, dấu hiệu nhận biết, quy tắc chia động từ, động từ trạng thái và bẫy Part 5, kèm bảng tổng hợp 4 thì hiện tại.'],
   'hien-tai-hoan-thanh': ['So sánh hiện tại hoàn thành và quá khứ đơn', 'Hiện tại hoàn thành nói về kết quả còn liên quan tới hiện tại; quá khứ đơn nói về hành động đã kết thúc tại thời điểm xác định trong quá khứ.'],
-  'su-phoi-hop-thi-trong-tieng-anh-sequence-of-tenses': ['Sự phối hợp thì (Sequence of Tenses)'],
-  'cau-truc-cau-so-sanh-comparison': ['Câu so sánh (Comparison)'],
-  'cau-truc-cau-dieu-kien-conditionals': ['Câu điều kiện (Conditionals)'],
-  'cau-truc-cau-bi-dong-passive-voice': ['Câu bị động (Passive Voice)'],
-  'cau-truc-cau-gian-tiep-reported-speech': ['Câu gián tiếp (Reported Speech)'],
-  'cau-truc-cau-uoc-wish': ['Câu ước (Wish)'],
-  'cau-truc-cau-gia-dinh-subjunctive-mood': ['Câu giả định (Subjunctive Mood)'],
-  'cau-truc-cau-dao-ngu-inversion': ['Câu đảo ngữ (Inversion)'],
+  'su-phoi-hop-thi-trong-tieng-anh-sequence-of-tenses': ['Sự phối hợp thì'],
+  'cau-truc-cau-so-sanh-comparison': ['Câu so sánh'],
+  'cau-truc-cau-dieu-kien-conditionals': ['Câu điều kiện'],
+  'cau-truc-cau-bi-dong-passive-voice': ['Câu bị động'],
+  'cau-truc-cau-gian-tiep-reported-speech': ['Câu gián tiếp'],
+  'cau-truc-cau-uoc-wish': ['Câu ước'],
+  'cau-truc-cau-gia-dinh-subjunctive-mood': ['Câu giả định'],
+  'cau-truc-cau-dao-ngu-inversion': ['Câu đảo ngữ'],
   'cau-truc-menh-lenh-yeu-cau': ['Câu mệnh lệnh và yêu cầu'],
-  'cau-truc-cau-hoi-questions': ['Câu hỏi (Questions)'],
+  'cau-truc-cau-hoi-questions': ['Câu hỏi'],
   'cau-truc-cau-nguyen-nhan-ket-qua': ['Câu nguyên nhân – kết quả'],
   'cau-truc-cau-muc-dich': ['Câu chỉ mục đích'],
-  'cau-truc-cau-nhuong-bo-clause-sentence-of-concession': ['Câu nhượng bộ (Concession)'],
-  'cau-truc-cau-song-song-parallel-structure': ['Cấu trúc song song (Parallel Structure)'],
+  'cau-truc-cau-nhuong-bo-clause-sentence-of-concession': ['Câu nhượng bộ'],
+  'cau-truc-cau-song-song-parallel-structure': ['Cấu trúc song song'],
 };
 
 (async () => {
@@ -109,7 +109,7 @@ const RENAME = {
       { title: 'Dấu hiệu nhận biết', detailMd: signsMd(t), example: sg?.example ?? '', commonErrors: sg?.commonErrors ?? [] },
       ...rest,
     ];
-    ops.push(p.grammarTopic.update({ where: { slug }, data: { title: `Thì ${t.name.toLowerCase()} (${t.en})`, category: CAT, orderIndex: i + 1, rules: next, ...(SUMMARY[slug] ? { summary: SUMMARY[slug] } : {}) } }));
+    ops.push(p.grammarTopic.update({ where: { slug }, data: { title: `Thì ${t.name.toLowerCase()}`, category: CAT, orderIndex: i + 1, rules: next, ...(SUMMARY[slug] ? { summary: SUMMARY[slug] } : {}) } }));
   });
 
   // 3) So sánh + phối hợp thì: cuối nhóm; tên chuẩn hoá
