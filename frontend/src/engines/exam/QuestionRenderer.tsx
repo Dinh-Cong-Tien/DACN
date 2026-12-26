@@ -105,13 +105,13 @@ const WordLookup: React.FC<{ word: string; sentence: string; x: number; y: numbe
         if (hit) return hit;
       }
       // không có trong từ điển (thường là từ chức năng: how, which…) → dịch máy
-      const mt = await api.get<{ meaningVi: string | null; ipa?: string | null; pos?: string | null }>('/learner/translate', { q: word }).catch(() => null);
+      const mt = await api.get<{ meaningVi: string | null; ipa?: string | null; pos?: string | null }>('/learner/translate', { q: word, ctx: sentence.slice(0, 400) }).catch(() => null);
       return mt?.meaningVi ? { word, ipa: mt.ipa ?? undefined, pos: mt.pos ?? undefined, meaningVi: mt.meaningVi } : null;
     })().then((hit) => alive && setEntry(hit));
     return () => {
       alive = false;
     };
-  }, [word]);
+  }, [word, sentence]);
   const save = () => {
     setSaving(true);
     api

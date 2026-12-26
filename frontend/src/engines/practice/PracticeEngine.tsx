@@ -297,7 +297,7 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({
   const split = splitPassage && !!passageNode;
 
   return (
-    <div className={cn('mx-auto space-y-4', splitPassage ? 'max-w-6xl' : 'max-w-3xl')}>
+    <div className="mx-auto max-w-6xl space-y-4">
       <Card padding="sm" className="animate-fade-down">
         <div className="flex items-center justify-between gap-3 flex-wrap">
           <div className="flex items-center gap-2">

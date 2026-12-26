@@ -185,7 +185,7 @@ export const StudentPracticeSessionPage: React.FC = () => {
         <>
         {/* Cách chọn câu của phiên (practice-picker.ts): câu mới vừa sức + câu sai đến hạn ôn */}
         {sel && cnt && (
-          <p className="mx-auto flex max-w-3xl flex-wrap items-center gap-x-3 gap-y-1 rounded-xl bg-indigo-500/5 px-3 py-2 text-[12px] text-slate-600">
+          <p className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-3 gap-y-1 rounded-xl bg-indigo-500/5 px-3 py-2 text-[12px] text-slate-600">
             <Sparkles className="h-3.5 w-3.5 shrink-0 text-indigo-600" />
             {cnt.NEW > 0 && (
               <span>
@@ -207,7 +207,7 @@ export const StudentPracticeSessionPage: React.FC = () => {
             </span>
           </p>
         )}
-        <VocabCapture barClassName="mx-auto max-w-3xl">
+        <VocabCapture barClassName="mx-auto max-w-6xl">
         <PracticeEngine
           key={session.attempt.id}
           title={title}

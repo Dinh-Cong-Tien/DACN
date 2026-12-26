@@ -104,7 +104,7 @@ export const StudentDrillsPage: React.FC = () => {
         <Button variant="ghost" size="sm" leftIcon={<ArrowLeft className="w-4 h-4" />} onClick={() => setQuestions(null)}>
           Tạo bộ khác
         </Button>
-        <VocabCapture barClassName="mx-auto max-w-3xl">
+        <VocabCapture barClassName="mx-auto max-w-6xl">
         <PracticeEngine
           title="Luyện điểm yếu"
           questions={questions}

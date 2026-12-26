@@ -72,7 +72,7 @@ export const StudentReviewPage: React.FC = () => {
         <Button variant="ghost" size="sm" leftIcon={<ArrowLeft className="w-4 h-4" />} onClick={() => setReviewing(false)}>
           Về lịch ôn
         </Button>
-        <VocabCapture barClassName="mx-auto max-w-3xl">
+        <VocabCapture barClassName="mx-auto max-w-6xl">
         <PracticeEngine
           title="Ôn tập câu sai hôm nay"
           questions={dueMistakes.map((m) => m.question)}

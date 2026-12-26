@@ -78,14 +78,15 @@ export interface Translation {
   pos?: string | null;
   meaningVi: string | null;
   meaningEn?: string | null;
-  source: 'dictionary' | 'machine' | 'none';
+  source: 'dictionary' | 'builtin' | 'machine' | 'ai' | 'none';
 }
 const trCache = new Map<string, Translation>();
-export async function translateText(text: string): Promise<Translation | null> {
+/** ctx: câu chứa từ — máy chủ dùng để chọn nghĩa đúng ngữ cảnh khi phải nhờ AI */
+export async function translateText(text: string, ctx?: string): Promise<Translation | null> {
   const k = text.toLowerCase();
   const hit = trCache.get(k);
   if (hit) return hit;
-  const r = await api.get<Translation>('/learner/translate', { q: text }).catch(() => null);
+  const r = await api.get<Translation>('/learner/translate', { q: text, ...(ctx && ctx !== text ? { ctx: ctx.slice(0, 400) } : {}) }).catch(() => null);
   if (r?.meaningVi) trCache.set(k, r);
   return r;
 }

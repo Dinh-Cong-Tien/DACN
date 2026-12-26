@@ -1,7 +1,8 @@
 /**
  * GET /learner/translate?q=… — nghĩa tiếng Việt của từ / cụm từ học viên bôi đen khi xem lại bài (và dịch câu ví dụ ≤ 320 ký tự).
  *   1) Từ điển OrbiLingo (khớp đúng, rồi dạng gốc: elevators → elevator) — có phiên âm, từ loại
- *   2) Không có trong từ điển → dịch máy (Google dict-chrome, dự phòng MyMemory); cache trong bộ nhớ
+ *   2) Từ chức năng (your, the, which…) — bảng có sẵn, không gọi mạng
+ *   3) Dịch máy (Google dict-chrome, dự phòng MyMemory) → 4) Gemini theo ngữ cảnh câu (dịch máy hay bị chặn khi gọi từ server); cache trong bộ nhớ
  */
 import { Router } from 'express';
 import { z } from 'zod';
@@ -40,7 +41,46 @@ export function lemmas(w: string): string[] {
 }
 
 
-type Result = { text: string; word?: string; ipa?: string | null; pos?: string | null; meaningVi: string | null; meaningEn?: string | null; source: 'dictionary' | 'machine' | 'none' };
+/** Từ chức năng hay gặp: từ điển học không có, dịch máy từ server Render thường bị chặn */
+const FUNC: Record<string, [string, string]> = {
+  i: ['pron', 'tôi'], you: ['pron', 'bạn'], he: ['pron', 'anh ấy, ông ấy'], she: ['pron', 'cô ấy, bà ấy'], it: ['pron', 'nó'], we: ['pron', 'chúng tôi, chúng ta'], they: ['pron', 'họ, chúng'],
+  me: ['pron', 'tôi (tân ngữ)'], him: ['pron', 'anh ấy (tân ngữ)'], her: ['pron/det', 'cô ấy; của cô ấy'], us: ['pron', 'chúng tôi (tân ngữ)'], them: ['pron', 'họ (tân ngữ)'],
+  my: ['det', 'của tôi'], your: ['det', 'của bạn'], his: ['det', 'của anh ấy'], its: ['det', 'của nó'], our: ['det', 'của chúng tôi'], their: ['det', 'của họ'],
+  mine: ['pron', 'của tôi'], yours: ['pron', 'của bạn'], ours: ['pron', 'của chúng tôi'], theirs: ['pron', 'của họ'],
+  myself: ['pron', 'chính tôi'], yourself: ['pron', 'chính bạn'], himself: ['pron', 'chính anh ấy'], herself: ['pron', 'chính cô ấy'], itself: ['pron', 'chính nó'], ourselves: ['pron', 'chính chúng tôi'], themselves: ['pron', 'chính họ'],
+  the: ['det', 'mạo từ xác định (cái/con/người… đã biết)'], a: ['det', 'một (mạo từ không xác định)'], an: ['det', 'một (trước nguyên âm)'],
+  this: ['det/pron', 'này, cái này'], that: ['det/pron/conj', 'đó, cái đó; rằng'], these: ['det/pron', 'những… này'], those: ['det/pron', 'những… đó'],
+  who: ['pron', 'ai; người mà'], whom: ['pron', 'người mà (tân ngữ)'], whose: ['det', 'của ai; mà… của người đó'], which: ['pron/det', 'cái nào; cái mà'], what: ['pron', 'cái gì'], where: ['adv', 'ở đâu; nơi mà'], when: ['adv/conj', 'khi nào; khi'], why: ['adv', 'tại sao'], how: ['adv', 'như thế nào, bằng cách nào'],
+  is: ['v', 'là, thì (to be)'], am: ['v', 'là (to be, với I)'], are: ['v', 'là (to be)'], was: ['v', 'đã là (to be, quá khứ)'], were: ['v', 'đã là (to be, quá khứ)'], be: ['v', 'là, thì, ở'], been: ['v', 'quá khứ phân từ của be'], being: ['v', 'đang là'],
+  do: ['v', 'làm; trợ động từ'], does: ['v', 'làm; trợ động từ (ngôi 3 số ít)'], did: ['v', 'đã làm; trợ động từ quá khứ'], have: ['v', 'có; trợ động từ hoàn thành'], has: ['v', 'có; trợ động từ (ngôi 3 số ít)'], had: ['v', 'đã có; trợ động từ quá khứ hoàn thành'],
+  will: ['modal', 'sẽ'], would: ['modal', 'sẽ (quá khứ / lịch sự)'], can: ['modal', 'có thể'], could: ['modal', 'có thể (quá khứ / lịch sự)'], may: ['modal', 'có thể, có lẽ'], might: ['modal', 'có lẽ'], must: ['modal', 'phải'], shall: ['modal', 'sẽ'], should: ['modal', 'nên'],
+  and: ['conj', 'và'], or: ['conj', 'hoặc'], but: ['conj', 'nhưng'], so: ['conj/adv', 'vì vậy; rất'], because: ['conj', 'bởi vì'], if: ['conj', 'nếu'], although: ['conj', 'mặc dù'], while: ['conj', 'trong khi'], than: ['conj', 'hơn'], unless: ['conj', 'trừ khi'],
+  in: ['prep', 'trong, ở'], on: ['prep', 'trên, vào (ngày)'], at: ['prep', 'tại, lúc'], to: ['prep', 'đến, tới; để'], for: ['prep', 'cho, dành cho; trong (khoảng thời gian)'], of: ['prep', 'của'], from: ['prep', 'từ'], with: ['prep', 'với'], by: ['prep', 'bởi; trước (thời hạn)'],
+  about: ['prep', 'về; khoảng'], into: ['prep', 'vào trong'], over: ['prep', 'trên; hơn'], under: ['prep', 'dưới'], after: ['prep/conj', 'sau, sau khi'], before: ['prep/conj', 'trước, trước khi'], during: ['prep', 'trong suốt'], until: ['prep/conj', 'cho đến khi'], since: ['prep/conj', 'từ khi; vì'],
+  not: ['adv', 'không'], no: ['det', 'không'], yes: ['adv', 'vâng, có'], very: ['adv', 'rất'], too: ['adv', 'quá; cũng'], also: ['adv', 'cũng'], just: ['adv', 'vừa mới; chỉ'], already: ['adv', 'đã… rồi'], yet: ['adv', 'chưa; tuy nhiên'], there: ['adv', 'ở đó; có (there is/are)'], here: ['adv', 'ở đây'],
+  some: ['det', 'một vài, một ít'], any: ['det', 'bất kỳ; nào'], all: ['det', 'tất cả'], each: ['det', 'mỗi'], every: ['det', 'mọi'], many: ['det', 'nhiều (đếm được)'], much: ['det', 'nhiều (không đếm được)'], more: ['det/adv', 'nhiều hơn'], most: ['det/adv', 'nhiều nhất; hầu hết'], other: ['det', 'khác'], another: ['det', 'một… khác'],
+};
+
+/** Nghĩa theo ngữ cảnh câu bằng Gemini (model nhẹ) — khi từ điển + dịch máy đều không có */
+async function aiMeaning(word: string, ctx?: string): Promise<{ meaningVi: string; pos?: string; ipa?: string } | null> {
+  if (!geminiEnabled()) return null;
+  try {
+    const { data } = await geminiJson<{ meaningVi?: string; pos?: string; ipa?: string }>({
+      model: 'gemini-3.1-flash-lite',
+      system: 'Bạn là từ điển Anh – Việt cho người học TOEIC. Cho nghĩa tiếng Việt ngắn gọn (tối đa 12 từ) của từ/cụm từ, đúng với ngữ cảnh câu nếu có; pos là từ loại viết tắt tiếng Anh (n, v, adj, adv, prep, pron, det, conj, phrase); ipa là phiên âm Anh – Mỹ dạng /…/.',
+      prompt: ctx ? `Từ: ${word}
+Câu: ${ctx}` : `Từ: ${word}`,
+      temperature: 0.1,
+      timeoutMs: 8000,
+      schema: { type: 'OBJECT', properties: { meaningVi: { type: 'STRING' }, pos: { type: 'STRING' }, ipa: { type: 'STRING' } }, required: ['meaningVi'] },
+    });
+    return data.meaningVi?.trim() ? { meaningVi: data.meaningVi.trim(), pos: data.pos, ipa: data.ipa } : null;
+  } catch {
+    return null;
+  }
+}
+
+type Result = { text: string; word?: string; ipa?: string | null; pos?: string | null; meaningVi: string | null; meaningEn?: string | null; source: 'dictionary' | 'builtin' | 'machine' | 'ai' | 'none' };
 
 const cache = new Map<string, Result>();
 const remember = (k: string, r: Result) => {
@@ -78,7 +118,7 @@ translateRouter.get(
   '/translate',
   rateLimit('translate', limits.translate, { key: (req) => me(req).id, message: 'Bạn tra nghĩa quá nhanh, thử lại sau ít giây.' }),
   handler(async (req) => {
-    const { q } = parse(z.object({ q: z.string().trim().min(1).max(320) }), req.query);
+    const { q, ctx } = parse(z.object({ q: z.string().trim().min(1).max(320), ctx: z.string().trim().max(400).optional() }), req.query);
     const text = q.replace(/[’]/g, "'").replace(/\s+/g, ' ').trim();
     const key = text.toLowerCase();
     // giới hạn tra từ theo gói (Miễn phí: 50 từ / ngày) — tính trước cả khi có sẵn trong cache
@@ -95,9 +135,14 @@ translateRouter.get(
         return remember(key, { text, word: rows[0].headword, ipa: rows[0].ipaUs ?? rows[0].ipaUk, pos: [...new Set(rows.map((r) => r.pos))].join('/'), meaningVi: meaning, meaningEn: rows[0].meaningEn, source: 'dictionary' });
       }
     }
+    const fw = FUNC[key];
+    if (fw) return remember(key, { text, word: key, pos: fw[0], meaningVi: fw[1], source: 'builtin' });
     const mt = await machine(text);
-    const r: Result = { text, meaningVi: mt, source: mt ? 'machine' : 'none' };
-    return mt ? remember(key, r) : r;
+    if (mt) return remember(key, { text, meaningVi: mt, source: 'machine' });
+    // câu dài không dịch bằng AI ở đây (đã có Dịch tiếng Việt / Phân tích câu)
+    const ai = key.split(' ').length <= 6 ? await aiMeaning(text, ctx) : null;
+    if (ai) return remember(key, { text, word: text, ipa: ai.ipa ?? null, pos: ai.pos ?? null, meaningVi: ai.meaningVi, source: 'ai' });
+    return { text, meaningVi: null, source: 'none' } satisfies Result;
   })
 );
 

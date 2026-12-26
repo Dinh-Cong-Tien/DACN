@@ -84,7 +84,7 @@ const MeaningPopover: React.FC<{ pick: Pick; saved?: SavedWord; onClose: () => v
   const [busy, setBusy] = useState(false);
   useEffect(() => {
     let alive = true;
-    translateText(pick.text).then((r) => alive && setTr(r));
+    translateText(pick.text, pick.sentence).then((r) => alive && setTr(r));
     return () => {
       alive = false;
     };
@@ -166,7 +166,7 @@ const MeaningPopover: React.FC<{ pick: Pick; saved?: SavedWord; onClose: () => v
           <>
             <p className="text-[15px] font-semibold leading-snug text-slate-900">{tr.meaningVi}</p>
             {tr.meaningEn && <p className="mt-0.5 text-xs text-slate-500">{tr.meaningEn}</p>}
-            {tr.source === 'machine' && (
+            {(tr.source === 'machine' || tr.source === 'ai') && (
               <p className="mt-1 flex items-center gap-1 text-[11px] text-slate-400">
                 <Languages className="h-3 w-3" /> Dịch tự động
               </p>
