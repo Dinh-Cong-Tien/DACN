@@ -131,8 +131,17 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
 const inline = (t: string) =>
   t.split(/(`[^`]+`|\*\*[^*]+\*\*)/).map((part, k) =>
     part.startsWith('`') && part.endsWith('`') ? (
-      <code key={k} className="mx-0.5 rounded-md [overflow-wrap:anywhere] bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[13px] font-semibold text-slate-900">
-        {part.slice(1, -1)}
+      <code key={k} className="mx-0.5 rounded-md break-words bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[13px] font-semibold text-slate-900">
+        {/* chỉ xuống dòng ở dấu cách, không ngắt giữa "V-ing" / "V3/ed" */}
+        {part
+          .slice(1, -1)
+          .split(' ')
+          .map((w, j) => (
+            <React.Fragment key={j}>
+              {j > 0 && ' '}
+              <span className="whitespace-nowrap">{w}</span>
+            </React.Fragment>
+          ))}
       </code>
     ) : part.startsWith('**') && part.endsWith('**') ? (
       <b key={k} className="font-bold text-slate-900">
@@ -174,7 +183,31 @@ const RuleDetail: React.FC<{ text: string }> = ({ text }) => {
             ))}
           </ul>
         ) : (
-          <div key={i} className="overflow-x-auto rounded-xl border-2 border-slate-900">
+          <React.Fragment key={i}>
+            {/* Điện thoại: mỗi dòng bảng thành một khối dọc (bảng nhiều cột bị bóp hẹp, phải kéo ngang) */}
+            <div className="space-y-2 md:hidden">
+              {b.v.slice(1).map((row, r) =>
+                row.length <= 2 ? (
+                  <div key={r} className="flex gap-3 rounded-xl border border-slate-200 bg-slate-500/[0.04] px-3 py-2">
+                    <span className="shrink-0 font-semibold text-slate-900">{inline(row[0])}</span>
+                    <span className="min-w-0 break-words">{inline(row[1] ?? '')}</span>
+                  </div>
+                ) : (
+                  <div key={r} className="rounded-xl border border-slate-200 bg-slate-500/[0.04] px-3 py-2">
+                    <p className="font-bold text-slate-900">{inline(row[0])}</p>
+                    <dl className="mt-1 space-y-1">
+                      {row.slice(1).map((c, k) => (
+                        <div key={k}>
+                          <dt className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{b.v[0][k + 1]}</dt>
+                          <dd className="break-words">{inline(c)}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  </div>
+                )
+              )}
+            </div>
+          <div className="hidden overflow-x-auto rounded-xl border-2 border-slate-900 md:block">
             <table className="w-full min-w-[520px] border-collapse text-left text-[13px]">
               <thead>
                 <tr className="bg-slate-900 text-white">
@@ -198,6 +231,7 @@ const RuleDetail: React.FC<{ text: string }> = ({ text }) => {
               </tbody>
             </table>
           </div>
+          </React.Fragment>
         )
       )}
     </div>
