@@ -26,7 +26,7 @@ const STATUS_META: Record<VocabWord['status'], { label: string; tone: 'amber' | 
 /** Nhóm bộ từ trên trang: chủ đề TOEIC · từ đề thi theo Part · bộ khác (VSTEP, giáo viên tạo…) */
 const GROUPS: { key: string; title: string; hint: string; match: (slug: string) => boolean }[] = [
   { key: 'topic', title: 'Từ vựng TOEIC theo chủ đề', hint: 'Từ vựng cốt lõi chia theo ngữ cảnh hay gặp trong đề', match: (s) => s.startsWith('toeic-topic-') },
-  { key: 'vstep', title: 'Từ vựng VSTEP theo chủ đề', hint: 'Từ vựng theo đề tài hay gặp trong bài Viết và Nói VSTEP, có IPA, ví dụ và nghĩa tiếng Việt', match: (s) => s.startsWith('vstep-topic-') },
+  { key: 'vstep', title: 'Từ vựng VSTEP theo chủ đề', hint: 'Từ vựng theo đề tài hay gặp trong bài Viết và Nói VSTEP, có IPA, ví dụ và nghĩa tiếng Việt', match: (s) => s.startsWith('vstep-topic-') || s.startsWith('vstep-b1-') },
   { key: 'map', title: 'Từ vựng Listening: Bản đồ & chỉ đường', hint: '200 từ hay gặp trong bài nghe chỉ đường, sơ đồ, hướng dẫn tham quan (TOEIC Part 3–4, VSTEP Listening). Các bộ xếp từ dễ đến khó.', match: (s) => s.startsWith('listening-map-') },
   { key: 'part', title: 'Từ vựng trong đề thi theo Part', hint: 'Từ xuất hiện trong các đề TOEIC, gom theo Part 1–7', match: (s) => s.startsWith('toeic-exam-vocab-part-') },
   { key: 'other', title: 'Bộ từ khác', hint: '', match: () => true },
@@ -39,6 +39,9 @@ type TileTone = (typeof TILE_TONES)[number];
 /** Ảnh bìa theo chủ đề: VSTEP dùng ảnh trong public/img/vocab-topics (lấy từ bộ dữ liệu VSTEP), TOEIC dùng ảnh Unsplash */
 const LOCAL_TOPIC_IMG: Record<string, string> = {
   'travel-and-transport': 'travel-transport',
+  'job-and-career': 'job-and-study',
+  hobby: 'entertainment-and-media',
+  relationship: 'psychology-and-personality',
 };
 const LOCAL_TOPIC_FILES = new Set('accidents appearance art-and-culture city communication count-and-time countryside crime-and-law culture-and-religion daily-routine-and-time-management economy-and-money education energy-and-resources entertainment-and-media environment fashion-and-clothing festivals-and-traditions food-and-nutrition global-issues health holiday house job-and-study learning-foreign-languages modern-lifestyle-and-stress psychology-and-personality public-services shopping-and-consumerism size-and-shape sports-and-fitness technology tourism-and-over-tourism travel-transport weather work'.split(' '));
 const UNSPLASH_TOPIC_IMG: Record<string, string> = {
@@ -65,8 +68,9 @@ const PART_IMG = ['1515378791036-0648a3ef77b2', '1543269865-cbf427effbad', '1552
 const FALLBACK_IMG = ['1529070538774-1843cb3265df', '1497633762265-9d179a990aa6', '1513258496099-48168024aec0'];
 
 const topicImage = (slug: string, i: number) => {
-  if (slug.startsWith('vstep-topic-')) {
-    const k = slug.slice('vstep-topic-'.length);
+  const vstepKey = /^vstep-(?:topic|b1)-(.+)$/.exec(slug)?.[1];
+  if (vstepKey) {
+    const k = vstepKey;
     const f = LOCAL_TOPIC_IMG[k] ?? k;
     if (LOCAL_TOPIC_FILES.has(f)) return `/img/vocab-topics/${f}.webp`;
   }

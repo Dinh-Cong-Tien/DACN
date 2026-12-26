@@ -12,7 +12,7 @@ const MAP_LOCAL = path.resolve(__dirname, '../../uploads/vstep-media/.map.json')
 // Bản sao đi kèm mã nguồn: máy chủ không có thư mục uploads (file media nằm trên S3) vẫn đổi được link
 const MAP_FILE = fs.existsSync(MAP_LOCAL) ? MAP_LOCAL : path.resolve(__dirname, '../../assets/vstep-media-map.json');
 const URL_RE = /https?:\/\/cdn\.thanhnamnguyen\.dev\/[^"\\\s]+/g;
-let cache: { mtime: number; map: Record<string, string> } = { mtime: -1, map: {} };
+let cache: { mtime: number; map: Record<string, string>; back?: Map<string, string> } = { mtime: -1, map: {} };
 
 export function mediaMap(): Record<string, string> {
   try {
@@ -38,4 +38,11 @@ export function mediaMirror(_req: Request, res: Response, next: NextFunction) {
     return res.send(rewriteMediaJson(s, map));
   };
   next();
+}
+
+/** Link gốc trên CDN của một tệp đã tự lưu (tên tệp trong /api/v1/static/vstep/<name>) — nguồn dự phòng khi kho S3 lỗi */
+export function originalMediaOf(name: string): string | undefined {
+  const map = mediaMap();
+  if (!cache.back) cache.back = new Map(Object.entries(map).map(([orig, local]) => [local.slice(local.lastIndexOf('/') + 1), orig]));
+  return cache.back.get(name);
 }

@@ -129,13 +129,34 @@ export async function sendStored(res: Response, key: string, o: { contentType?: 
   });
 }
 
+/** B2 hết hạn mức ngày (403 "cap exceeded") → mọi link ký đều lỗi. Thử 1 request 1 byte, tối đa mỗi 10 phút một lần */
+const PROBE_MS = 10 * 60_000;
+const probe = { ok: true, at: 0 };
+async function storageReachable(key: string) {
+  if (!s3 || Date.now() - probe.at < PROBE_MS) return probe.ok;
+  probe.at = Date.now();
+  try {
+    const r = await fetch(await signedUrl(key, {}), { headers: { Range: 'bytes=0-0' }, signal: AbortSignal.timeout(5000) });
+    probe.ok = r.status !== 403;
+  } catch {
+    probe.ok = true; // lỗi mạng tạm thời: vẫn dùng S3
+  }
+  return probe.ok;
+}
+
 const SAFE_NAME = /^[\w.-]+$/;
-/** Thay express.static cho một thư mục: GET /<tên tệp> → tệp "<dir>/<tên tệp>" */
-export const serveDir = (dir: string, cache = 'public, max-age=604800') => async (req: Request, res: Response, next: NextFunction) => {
+/** Thay express.static cho một thư mục: GET /<tên tệp> → tệp "<dir>/<tên tệp>".
+ *  `fallback(name)` = link gốc của tệp (nếu có): dùng khi kho S3 đang bị khoá do vượt hạn mức */
+export const serveDir = (dir: string, cache = 'public, max-age=604800', fallback?: (name: string) => string | undefined) => async (req: Request, res: Response, next: NextFunction) => {
   try {
     const name = decodeURIComponent(req.path.replace(/^\//, ''));
     if (!SAFE_NAME.test(name) || name.startsWith('.')) return res.status(404).json({ success: false, error: { code: 'NOT_FOUND', message: 'Không tìm thấy tệp' } });
     const key = `${dir}/${name}`;
+    const alt = s3 && fallback ? fallback(name) : undefined;
+    if (alt && !(await storageReachable(key))) {
+      res.setHeader('Cache-Control', 'no-store');
+      return res.redirect(302, alt);
+    }
     if (!s3 && (await fileSize(key)) === null) return res.status(404).json({ success: false, error: { code: 'NOT_FOUND', message: 'Không tìm thấy tệp' } });
     await sendStored(res, key, { cache });
   } catch (e) {

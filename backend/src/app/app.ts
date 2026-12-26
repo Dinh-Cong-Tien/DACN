@@ -7,7 +7,7 @@ import { appRouter } from './routes';
 import { errorHandler } from '../middleware/error-handler';
 import { notFoundHandler } from '../middleware/not-found';
 import { globalRateLimit } from '../middleware/rate-limit';
-import { mediaMirror } from '../middleware/media-mirror';
+import { mediaMirror, originalMediaOf } from '../middleware/media-mirror';
 import { serveDir } from '../lib/storage';
 import { maintenanceGate } from '../core/auth';
 
@@ -29,7 +29,7 @@ app.use(express.json({ limit: '1mb' }));
 app.use(express.urlencoded({ extended: false, limit: '100kb' }));
 
 // Audio / ảnh VSTEP tự lưu (scripts/mirror-vstep-media.ts) — nội dung công khai, hỗ trợ Range để tua audio
-app.use('/api/v1/static/vstep', serveDir('vstep-media', 'public, max-age=2592000'));
+app.use('/api/v1/static/vstep', serveDir('vstep-media', 'public, max-age=2592000', originalMediaOf));
 // Phát âm từ vựng (scripts tạo mp3 → B2): /api/v1/static/vocab/<wordId>.mp3
 app.use('/api/v1/static/vocab', serveDir('vocab-media', 'public, max-age=2592000'));
 // sitemap công khai — trước rate limit / chế độ bảo trì (bot tìm kiếm vẫn đọc được)
