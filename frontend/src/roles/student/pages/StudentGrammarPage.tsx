@@ -35,7 +35,7 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
   return (
     <div className="space-y-6">
       <Breadcrumb items={[{ label: 'Luyện bổ trợ', to: '/app/toeic-extras' }, { label: 'Ngữ pháp', to: '/app/grammar' }, { label: topic.category }, { label: topic.title }]} />
-      <div className="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_300px] gap-6">
         <div className="space-y-5">
           <Card hard tone="ink" className="animate-fade-up relative overflow-hidden">
             <div aria-hidden className="absolute inset-0 bg-dots opacity-10" />
@@ -131,8 +131,8 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
 const inline = (t: string) =>
   t.split(/(`[^`]+`|\*\*[^*]+\*\*)/).map((part, k) =>
     part.startsWith('`') && part.endsWith('`') ? (
-      <code key={k} className="mx-0.5 rounded-md break-words bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[13px] font-semibold text-slate-900">
-        {/* chỉ xuống dòng ở dấu cách, không ngắt giữa "V-ing" / "V3/ed" */}
+      <code key={k} className="mx-0.5 rounded-md break-words md:whitespace-nowrap bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[13px] font-semibold text-slate-900">
+        {/* máy tính: công thức nằm trọn 1 dòng; điện thoại: chỉ xuống dòng ở dấu cách, không ngắt giữa "V-ing" / "V3/ed" */}
         {part
           .slice(1, -1)
           .split(' ')
@@ -208,11 +208,11 @@ const RuleDetail: React.FC<{ text: string }> = ({ text }) => {
               )}
             </div>
           <div className="hidden overflow-x-auto rounded-xl border-2 border-slate-900 md:block">
-            <table className="w-full min-w-[520px] border-collapse text-left text-[13px]">
+            <table className="w-full min-w-[520px] border-collapse text-left text-[13px] [&_code]:mx-0 [&_code]:px-1 [&_code]:text-[12px]">
               <thead>
                 <tr className="bg-slate-900 text-white">
                   {b.v[0].map((c, k) => (
-                    <th key={k} className="px-3 py-2 font-bold">
+                    <th key={k} className="px-2.5 py-2 font-bold">
                       {c}
                     </th>
                   ))}
@@ -222,7 +222,7 @@ const RuleDetail: React.FC<{ text: string }> = ({ text }) => {
                 {b.v.slice(1).map((row, r) => (
                   <tr key={r} className={cn('align-top', r % 2 ? 'bg-slate-500/[0.04]' : 'bg-white')}>
                     {row.map((c, k) => (
-                      <td key={k} className={cn('border-t border-slate-200 px-3 py-2', k === 0 && 'font-semibold text-slate-900')}>
+                      <td key={k} className={cn('border-t border-slate-200 px-2.5 py-2', k === 0 && 'font-semibold text-slate-900', k === 0 && c.length <= 14 && 'md:whitespace-nowrap')}>
                         {inline(c)}
                       </td>
                     ))}
