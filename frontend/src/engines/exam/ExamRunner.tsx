@@ -333,16 +333,17 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
     onSaveAnswer?.(q.id, value, Math.round(msOn(q.id)));
   };
 
-  const toggleFlag = () => {
-    if (!current) return;
-    const on = !flagged.has(current.id);
+  /** Đánh dấu / bỏ đánh dấu một câu (mặc định câu đang xem) — nút trên từng câu, nút thanh dưới, phím F */
+  const toggleFlag = (q: IQuestion | undefined = current) => {
+    if (!q) return;
+    const on = !flagged.has(q.id);
     setFlagged((prev) => {
       const next = new Set(prev);
-      if (on) next.add(current.id);
-      else next.delete(current.id);
+      if (on) next.add(q.id);
+      else next.delete(q.id);
       return next;
     });
-    onToggleFlag?.(current.id, on, answers[current.id]);
+    onToggleFlag?.(q.id, on, answers[q.id]);
   };
 
   const toggleFullscreen = async () => {
@@ -536,7 +537,7 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
     <div className="min-h-screen bg-paper flex flex-col">
       {/* Top bar */}
       <header className="bg-cream/90 backdrop-blur-xl border-b-2 border-slate-900 sticky top-0 z-40">
-        <div className="max-w-[1440px] mx-auto px-3 sm:px-4 md:px-6 h-16 flex items-center justify-between gap-2 sm:gap-4">
+        <div className="max-w-[1800px] mx-auto px-3 sm:px-4 md:px-6 2xl:px-8 h-16 flex items-center justify-between gap-2 sm:gap-4">
           {/* Điện thoại: ẩn logo để đồng hồ + Nộp bài không bị chèn */}
           <div className="hidden sm:flex items-center gap-3 min-w-0">
             <Logo size="sm" to="#" />
@@ -587,7 +588,8 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
       </header>
 
       {/* Body */}
-      <div className="flex-1 max-w-[1440px] w-full mx-auto p-4 md:p-6 grid grid-cols-1 lg:grid-cols-[1fr_280px] gap-6">
+      {/* rộng tới 1800px: màn 1920 không còn thừa 2 bên, đoạn văn + câu hỏi có đủ chỗ */}
+      <div className="flex-1 max-w-[1800px] w-full mx-auto p-4 md:p-6 2xl:px-8 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_300px] gap-5 xl:gap-6">
         <div className="space-y-4 min-w-0">
           {currentSection && (
             <div className="flex items-center justify-between animate-fade-down">
@@ -627,7 +629,7 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
             </div>
           ) : current && passage ? (
             // Bố cục chia đôi: trái = ảnh/audio/đoạn văn (cuộn riêng), phải = các câu hỏi dùng chung đề đó
-            <div key={passage.id} className="grid grid-cols-1 gap-4 lg:grid-cols-2 animate-fade-in">
+            <div key={passage.id} className="grid grid-cols-1 gap-4 lg:grid-cols-2 xl:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] xl:gap-5 animate-fade-in">
               <div className="min-w-0 lg:sticky lg:top-24 lg:max-h-[calc(100vh-13rem)] lg:self-start lg:overflow-y-auto lg:pr-1">
                 <PassageBlock passage={passage} examMode full hideAudio className="bg-white" />
               </div>
@@ -646,7 +648,9 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
                         hideMeta
                         variant="plain"
                         allowFlagReport={false}
-                        className={cn('transition-colors', group.length > 1 && q.id === current.id && 'border-slate-400 ring-1 ring-slate-300')}
+                        flagged={flagged.has(q.id)}
+                        onToggleFlag={() => toggleFlag(q)}
+                        className={cn('transition-colors', group.length > 1 && q.id === current.id && 'border-slate-400 ring-1 ring-slate-300', flagged.has(q.id) && 'border-amber-300')}
                       />
                     </div>
                   );
@@ -656,7 +660,7 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
           ) : (
             current && (
               <div key={current.id} className="animate-fade-in">
-                <QuestionRenderer question={current} index={currentIndex} selectedAnswer={answers[current.id]} onSelectAnswer={select} examMode hideMeta variant="plain" allowFlagReport={false} />
+                <QuestionRenderer question={current} index={currentIndex} selectedAnswer={answers[current.id]} onSelectAnswer={select} examMode hideMeta variant="plain" allowFlagReport={false} flagged={flagged.has(current.id)} onToggleFlag={() => toggleFlag(current)} className={cn(flagged.has(current.id) && 'border-amber-300')} />
               </div>
             )
           )}
@@ -664,7 +668,7 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
           {/* Như đề thi thật: chuyển câu bằng Bảng câu hỏi (bấm số câu), không có nút Câu trước / Câu tiếp */}
           <div hidden={showIntro} className="flex items-center justify-between gap-3 bg-white p-3 rounded-xl border border-slate-200 shadow-[0_8px_24px_-12px_rgba(16,24,40,0.25)] sticky bottom-4 z-10">
             <button
-              onClick={toggleFlag}
+              onClick={() => toggleFlag()}
               className={cn(
                 'inline-flex items-center gap-1.5 h-9 px-3.5 rounded-xl text-xs font-bold border transition-all',
                 current && flagged.has(current.id) ? 'bg-amber-100 text-amber-800 border-amber-300 animate-wiggle' : 'bg-white border-slate-200 text-slate-600 hover:border-amber-300 hover:text-amber-700'

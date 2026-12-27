@@ -193,6 +193,8 @@ export interface MockTestSummary {
   attempts: number;
   isFree: boolean;
   year: number;
+  /** FULL = đề đủ format, MINI = đề luyện theo Part / mini test */
+  kind?: 'FULL' | 'MINI';
   tags?: string[];
   coverUrl?: string;
 }

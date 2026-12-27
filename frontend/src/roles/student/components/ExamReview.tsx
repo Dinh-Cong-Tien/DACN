@@ -40,6 +40,18 @@ interface Group {
   items: IQuestion[];
 }
 
+/** Part 6: chỗ trống "-- (131) --" của đoạn văn → chữ của đáp án đúng câu "blank (131)" (hiện trong ô trống + dịch câu tự nhiên) */
+const blankFills = (items: IQuestion[], content?: string | null) => {
+  const out: Record<string, string> = {};
+  if (!content) return out;
+  for (const q of items) {
+    const n = /\((\d{1,3})\)/.exec(q.stem)?.[1];
+    const opt = n && new RegExp(`-- \\(${n}\\) --|-{3,}\\s*\\(${n}\\)`).test(content) ? q.options.find((o) => o.key === getCorrectKey(q)) : undefined;
+    if (n && opt?.text) out[n] = opt.text;
+  }
+  return out;
+};
+
 export const ExamReview: React.FC<Props> = ({ sections, answers, flagged, onOpenMistakes, correctIds, revised }) => {
   const questions = useMemo(() => sections.flatMap((s) => s.questions), [sections]);
   const numberOf = useMemo(() => new Map(questions.map((q, i) => [q.id, i + 1])), [questions]);
@@ -302,7 +314,7 @@ export const ExamReview: React.FC<Props> = ({ sections, answers, flagged, onOpen
               </div>
               {showPassage && (
                 <div className="border-b border-slate-200 p-4 md:p-5">
-                  <PassageBlock key={group.key} passage={group.passage!} hideAudio bare full />
+                  <PassageBlock key={group.key} passage={group.passage!} hideAudio bare full tools fills={blankFills(group.items, group.passage!.content)} />
                 </div>
               )}
               {group.items.map((q) => (

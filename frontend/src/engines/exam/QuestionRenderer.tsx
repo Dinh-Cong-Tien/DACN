@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { lemmasOf } from '@toeic-vstep/shared';
 import { createPortal } from 'react-dom';
 import { IQuestion } from '@toeic-vstep/shared';
-import { BookmarkPlus, CheckCircle2, ChevronDown, MinusCircle, XCircle, FileText, Flag, Lightbulb, Image as ImageIcon, Volume2, Headphones, Languages } from 'lucide-react';
+import { BookmarkPlus, CheckCircle2, ChevronDown, MinusCircle, XCircle, FileText, Flag, Lightbulb, Image as ImageIcon, Volume2, Headphones, Languages, Square } from 'lucide-react';
 import { cn, getCorrectKey, isAnswerCorrect } from '@/shared/utils';
 import { AudioPlayer } from '@/shared/components/media/AudioPlayer';
 import { SpeakPlayer } from '@/shared/components/media/SpeakPlayer';
@@ -13,6 +13,7 @@ import { api, errorMessage } from '@/shared/api/client';
 import { EvidenceNote } from './EvidenceNote';
 import { ExplanationText } from './ExplanationText';
 import { ScriptLineText, ScriptToolbar } from './ScriptTools';
+import { BLANK_SPLIT, HoverText, ReadingText, blankNo, parseQuestionTranslation, speak, speakSupported } from './ReadingTools';
 import './QuestionRenderer.css';
 
 /** Nhãn chủ điểm dạng chữ; bỏ id kỹ thuật (UUID của skill_tags) trả về từ API */
@@ -39,6 +40,9 @@ export interface QuestionRendererProps {
   hideAudio?: boolean;
   /** Khung Script nghe (khi hiện lời giải) mở sẵn — trang xem lại có nút Ẩn/Hiện tất cả */
   scriptOpen?: boolean;
+  /** Phòng thi: nút cờ "đánh dấu xem lại" ngay trên câu (đồng bộ với Bảng câu hỏi) */
+  flagged?: boolean;
+  onToggleFlag?: () => void;
   className?: string;
 }
 
@@ -143,7 +147,35 @@ const sentenceAt = (text: string, offset: number) => {
   return text.slice(start, end).replace(/\s+/g, ' ').trim().slice(0, 300);
 };
 
-const PassageText: React.FC<{ content: string; full?: boolean; lookup?: boolean }> = ({ content, full, lookup }) => {
+/** Nghe cả đoạn (máy đọc) — bấm lần nữa để dừng */
+const SpeakAllButton: React.FC<{ text: string }> = ({ text }) => {
+  const [on, setOn] = useState(false);
+  useEffect(() => () => void (speakSupported() && window.speechSynthesis.cancel()), []);
+  useEffect(() => {
+    if (speakSupported()) window.speechSynthesis.cancel();
+    setOn(false);
+  }, [text]);
+  if (!speakSupported()) return null;
+  return (
+    <button
+      type="button"
+      onClick={() => {
+        if (on) {
+          window.speechSynthesis.cancel();
+          return setOn(false);
+        }
+        setOn(true);
+        speak(text, () => setOn(false));
+      }}
+      className={cn('inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-xs font-semibold transition-colors', on ? 'border-indigo-600 bg-indigo-600 text-white' : 'border-slate-300 bg-white text-slate-700 hover:border-slate-400')}
+    >
+      {on ? <Square className="h-3 w-3" /> : <Volume2 className="h-3.5 w-3.5" />} {on ? 'Dừng đọc' : 'Nghe cả đoạn'}
+    </button>
+  );
+};
+
+/** tools: xem lại bài — đoạn văn theo câu (rê chuột: dịch / phân tích / tra từ, bấm: đọc); fills: chỗ trống Part 6 → đáp án đúng */
+const PassageText: React.FC<{ content: string; full?: boolean; lookup?: boolean; tools?: boolean; title?: string | null; fills?: Record<string, string> }> = ({ content, full, lookup, tools, title, fills }) => {
   const [pop, setPop] = useState<{ word: string; sentence: string; x: number; y: number } | null>(null);
   const onPick = () => {
     if (!lookup) return;
@@ -163,21 +195,33 @@ const PassageText: React.FC<{ content: string; full?: boolean; lookup?: boolean 
   const [tab, setTab] = useState(0);
   const cur = docs[Math.min(tab, docs.length - 1)];
   const render = (t: string) =>
-    t.split(/(-- \(\d+\) --)/).map((part, i) => {
-      const m = /-- \((\d+)\) --/.exec(part);
-      return m ? (
+    t.split(BLANK_SPLIT).map((part, i) => {
+      const n = i % 2 === 1 ? blankNo(part) : undefined;
+      return n ? (
         <span key={i} className="mx-0.5 inline-flex min-w-[2.5rem] items-center justify-center rounded-md border border-dashed border-indigo-500/60 bg-indigo-500/10 px-1.5 text-xs font-bold text-indigo-700">
-          ({m[1]})
+          ({n})
         </span>
       ) : (
         <React.Fragment key={i}>{part}</React.Fragment>
       );
     });
-  const body = (t: string) => (
-    <div onMouseUp={onPick} onDoubleClick={onPick} className={cn('text-sm text-slate-700 leading-relaxed whitespace-pre-line font-medium', !full && 'max-h-72 overflow-y-auto pr-2', lookup && 'selection:bg-amber-200 selection:text-slate-900')}>
-      {render(t)}
-    </div>
-  );
+  const body = (t: string) =>
+    tools ? (
+      <>
+        <ScriptToolbar target="text" extra={<SpeakAllButton text={t} />} />
+        <ReadingText
+          body={t}
+          title={title ?? undefined}
+          fills={fills}
+          onWord={(word, sentence, r) => setPop({ word, sentence, x: r.left, y: r.bottom })}
+          className={cn('mt-3 text-sm text-slate-700 leading-relaxed font-medium', !full && 'max-h-72 overflow-y-auto pr-2')}
+        />
+      </>
+    ) : (
+      <div onMouseUp={onPick} onDoubleClick={onPick} className={cn('text-sm text-slate-700 leading-relaxed whitespace-pre-line font-medium', !full && 'max-h-72 overflow-y-auto pr-2', lookup && 'selection:bg-amber-200 selection:text-slate-900')}>
+        {render(t)}
+      </div>
+    );
   // portal ra body: khung đoạn văn có cuộn + hiệu ứng (transform) làm ô nghĩa bị cắt
   const popup = pop && createPortal(<WordLookup {...pop} onClose={() => setPop(null)} />, document.body);
   if (docs.length < 2)
@@ -208,7 +252,7 @@ const PassageText: React.FC<{ content: string; full?: boolean; lookup?: boolean 
   );
 };
 
-export const PassageBlock: React.FC<{ passage: NonNullable<IQuestion['passage']>; examMode?: boolean; className?: string; full?: boolean; hideAudio?: boolean; lookup?: boolean; bare?: boolean }> = ({ passage, examMode, className, full, hideAudio, lookup, bare }) => (
+export const PassageBlock: React.FC<{ passage: NonNullable<IQuestion['passage']>; examMode?: boolean; className?: string; full?: boolean; hideAudio?: boolean; lookup?: boolean; bare?: boolean; tools?: boolean; fills?: Record<string, string> }> = ({ passage, examMode, className, full, hideAudio, lookup, bare, tools, fills }) => (
   <div className={cn(bare ? 'space-y-3' : 'rounded-2xl border border-slate-200 bg-slate-50/70 p-4 md:p-5 space-y-3 animate-fade-in', className)}>
     {passage.title && (
       <h4 className="font-bold text-slate-800 text-sm flex items-center gap-2">
@@ -232,7 +276,7 @@ export const PassageBlock: React.FC<{ passage: NonNullable<IQuestion['passage']>
         </span>
       </div>
     )}
-    {passage.content && <PassageText key={passage.id} content={passage.content} full={full} lookup={lookup} />}
+    {passage.content && <PassageText key={passage.id} content={passage.content} full={full} lookup={lookup} tools={tools} title={passage.title} fills={fills} />}
   </div>
 );
 
@@ -355,6 +399,8 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   hideAudio = false,
   scriptOpen = false,
   status,
+  flagged,
+  onToggleFlag,
   className,
 }) => {
   const bare = variant === 'bare';
@@ -383,17 +429,42 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
 
   // Phòng thi, Part 1/2 có audio: như đề thật — câu hỏi và 4 lựa chọn chỉ nghe, không in chữ (in ra thành bài đọc)
   const listenOnly = examMode && !showExplanation && !isReadOnly && /^PART_[12]$/.test(question.partOrSkill) && !!(question.passage?.audioUrl || question.passage?.speakText);
+  // xem lại / đã trả lời: câu hỏi + phương án rê chuột là dịch (bản dịch có sẵn, thiếu thì tự dịch); Part 1/2 đã có trong script
+  const tools = showExplanation && !typed && !/^PART_[12]$/.test(question.partOrSkill);
+  const tr = React.useMemo(() => parseQuestionTranslation(question.translationVi, question.options.map((o) => o.key)), [question.translationVi, question.options]);
+  const [qPop, setQPop] = useState<{ word: string; sentence: string; x: number; y: number } | null>(null);
+  const onWord = (word: string, sentence: string, r: DOMRect) => setQPop({ word, sentence, x: r.left, y: r.bottom });
 
   return (
     <div className={cn(bare ? 'space-y-4' : plain ? 'bg-white rounded-xl border border-slate-200 p-5 md:p-6 space-y-5' : 'bg-white rounded-3xl border-2 border-slate-900 p-5 md:p-7 shadow-hard space-y-5', className)} key={question.id}>
-      {!hidePassage && question.passage && <PassageBlock passage={question.passage} examMode={examMode} hideAudio={hideAudio} bare={bare} />}
+      {!hidePassage && question.passage && <PassageBlock passage={question.passage} examMode={examMode} hideAudio={hideAudio} bare={bare} tools={tools} />}
+      {/* câu không có đoạn đọc / script (Part 5…): công tắc đặt ngay trên câu hỏi */}
+      {tools && !question.passage?.content && !question.script?.lines?.length && <ScriptToolbar target="text" />}
 
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-start gap-3 min-w-0">
           {index !== undefined && (plain ? <span className="pt-1.5 text-base md:text-lg font-semibold tabular-nums text-slate-400 shrink-0">{index + 1}.</span> : <span className="w-9 h-9 rounded-xl bg-slate-900 text-amber-300 font-black text-sm flex items-center justify-center shrink-0 border-2 border-slate-900">{index + 1}</span>)}
-          <h3 className="text-base md:text-lg font-bold text-slate-900 leading-snug pt-1.5 whitespace-pre-line">{listenOnly ? 'Mark your answer on your answer sheet.' : question.stem}</h3>
+          <h3 className="text-base md:text-lg font-bold text-slate-900 leading-snug pt-1.5 whitespace-pre-line">{listenOnly ? 'Mark your answer on your answer sheet.' : tools ? <HoverText text={question.stem} vi={tr.stem} onWord={onWord} /> : question.stem}</h3>
         </div>
         {status && <div className="shrink-0 pt-1">{status}</div>}
+        {onToggleFlag && (
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              onToggleFlag();
+            }}
+            aria-pressed={!!flagged}
+            title={flagged ? 'Bỏ đánh dấu (phím F)' : 'Đánh dấu để xem lại (phím F)'}
+            className={cn(
+              'mt-0.5 inline-flex h-8 shrink-0 items-center gap-1.5 rounded-lg border px-2.5 text-xs font-semibold transition-colors',
+              flagged ? 'border-amber-300 bg-amber-100 text-amber-800' : 'border-slate-200 bg-white text-slate-500 hover:border-amber-300 hover:text-amber-700'
+            )}
+          >
+            <Flag className={cn('h-3.5 w-3.5', flagged && 'fill-amber-500')} />
+            <span className="max-sm:hidden">{flagged ? 'Đã đánh dấu' : 'Đánh dấu'}</span>
+          </button>
+        )}
         {!hideMeta && !status && <div className="flex flex-col items-end gap-1.5 shrink-0">
           <Badge tone="indigo" size="xs">
             {PART_LABEL[question.partOrSkill] ?? question.partOrSkill}
@@ -478,7 +549,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
             >
               <div className="flex items-center gap-3 min-w-0">
                 <span className={cn('rounded-full flex items-center justify-center text-xs shrink-0 transition-all duration-300', plain ? 'w-7 h-7 font-semibold' : 'w-8 h-8 font-black', circle)}>{opt.key}</span>
-                <span className="leading-snug">{listenOnly ? null : opt.text}</span>
+                <span className="leading-snug">{listenOnly ? null : tools ? <HoverText text={opt.text} vi={tr.options[opt.key]} onWord={onWord} /> : opt.text}</span>
               </div>
               {showExplanation && opt.key === correctKey && (
                 <span className="qr-ink flex shrink-0 items-center gap-1.5 text-xs font-semibold">
@@ -497,6 +568,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
         })}
       </div>
 
+      {qPop && createPortal(<WordLookup key={qPop.word + qPop.x} {...qPop} onClose={() => setQPop(null)} />, document.body)}
       {showExplanation && !!question.script?.lines?.length && <ScriptPanel question={question} correctKey={correctKey} index={index} open={scriptOpen} />}
 
       {showExplanation && (

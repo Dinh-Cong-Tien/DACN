@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { FileText, Clock, Users, Lock, ArrowRight, History, Trophy } from 'lucide-react';
+import { FileText, Clock, Users, Lock, ArrowRight, History, Trophy, ChevronDown, CalendarDays, Layers } from 'lucide-react';
 import { useDocumentTitle, useParamState } from '@/shared/hooks';
 import { Badge, Button, Card, CardHeader, Chip, Column, DataTable, PageHeader } from '@/shared/components/ui';
 import { TestCover } from '@/shared/components/media/TestCover';
@@ -12,6 +12,40 @@ import { VipBadge, useVipFor } from '@/shared/components/vip/VipBadge';
 import { ShowMore, VstepTestFilterBar, schoolName, schoolOfTest, skillOfTest, useVstepTestFilter } from '@/shared/components/exam/VstepTestFilter';
 
 type Filter = 'ALL' | 'FULL' | 'MINI' | 'FREE';
+type TestItem = NonNullable<ReturnType<typeof useTests>['data']>[number];
+
+/** Tag chung (không phải tên bộ đề) — bỏ qua khi lấy tên bộ từ tags */
+const GENERIC_TAGS = /^(full test|mini|easy|medium|hard|có audio|luyện theo part|examenglish|zenlish)$/i;
+/** Tên bộ đề: tag đầu tiên mang tên bộ, không có thì lấy phần trước " — Test n" của tiêu đề */
+const seriesOf = (t: Pick<TestItem, 'title' | 'tags'>) =>
+  (t.tags ?? []).find((g) => !GENERIC_TAGS.test(g.trim())) ?? t.title.split(/\s+[—–-]\s+/)[0] ?? t.title;
+
+interface SeriesGroup { name: string; tests: TestItem[] }
+interface YearGroup { key: string; year: number | null; series: SeriesGroup[]; count: number }
+
+/** Chia đề theo năm (mới → cũ, đề không ghi năm xuống cuối) rồi theo bộ đề; "Test 2" đứng trước "Test 10" */
+function groupTestsByYear(list: TestItem[]): YearGroup[] {
+  const years = new Map<string, YearGroup>();
+  for (const t of list) {
+    const key = t.year ? String(t.year) : 'other';
+    let y = years.get(key);
+    if (!y) years.set(key, (y = { key, year: t.year ?? null, series: [], count: 0 }));
+    const name = seriesOf(t);
+    let s = y.series.find((x) => x.name === name);
+    if (!s) y.series.push((s = { name, tests: [] }));
+    s.tests.push(t);
+    y.count++;
+  }
+  const byNum = (a: TestItem, b: TestItem) => a.title.localeCompare(b.title, 'vi', { numeric: true });
+  const out = [...years.values()].sort((a, b) => (b.year ?? -1) - (a.year ?? -1));
+  for (const y of out) {
+    y.series.forEach((s) => s.tests.sort(byNum));
+    // bộ Full Test lên trước, bộ luyện theo Part / mini xuống cuối
+    const mini = (g: SeriesGroup) => (g.tests.every((t) => t.kind === 'MINI' || (t.totalQuestions < 150 && t.parts.length < 4)) ? 1 : 0);
+    y.series.sort((a, b) => mini(a) - mini(b) || a.name.localeCompare(b.name, 'vi', { numeric: true }));
+  }
+  return out;
+}
 
 export const StudentMockTestsPage: React.FC = () => {
   const vipFor = useVipFor();
@@ -42,6 +76,59 @@ export const StudentMockTestsPage: React.FC = () => {
   const vstepAll = useMemo(() => testList.filter((t) => t.examType === 'VSTEP'), [testList]);
   const vf = useVstepTestFilter(vstepAll);
   const shown = tab === 'VSTEP' ? vf.shown : tests;
+
+  const renderCard = (t: TestItem, i: number) => (
+          <Link key={t.id} to={`/app/mock-tests/${t.id}`} className="group block animate-fade-up" style={{ animationDelay: `${i * 50}ms` }}>
+            <Card hard hover padding="none" className="h-full flex flex-col overflow-hidden">
+              <div className="relative">
+                <Img src={t.coverUrl} ratio="video" alt={t.title} fallbackClass="bg-slate-900" className="group-hover:scale-105 transition-transform duration-700" fallback={<TestCover examType={t.examType} title={t.title} totalQuestions={t.totalQuestions} durationMinutes={t.durationMinutes} year={t.year} className="transition-transform duration-700 group-hover:scale-[1.03]" />} />
+                <div className="absolute top-3 left-3 flex gap-1.5 flex-wrap">
+                  <Badge tone={t.examType === 'TOEIC' ? 'indigo' : 'emerald'} solid size="xs">
+                    {t.examType}
+                  </Badge>
+                  {(t.examType === 'VSTEP' ? [schoolName(schoolOfTest(t)), skillOfTest(t)] : (t.tags ?? []).slice(0, 2)).map((tag) => (
+                    <Badge key={tag} tone="slate" solid size="xs">
+                      {tag}
+                    </Badge>
+                  ))}
+                </div>
+                {!t.isFree && <VipBadge locked={!vipFor(t.examType)} className="absolute top-3 right-3 shadow-sm" />}
+              </div>
+              <div className="p-4 flex flex-col flex-1">
+                <p className="font-display font-extrabold text-slate-900 leading-snug group-hover:text-indigo-700 transition">{t.title}</p>
+                <p className="text-xs text-slate-500 font-semibold mt-1">
+                  {t.level} · {t.parts.join(', ')}
+                </p>
+                <div className="mt-auto pt-3 flex items-center justify-between text-[11px] text-slate-600 font-bold">
+                  <span className="flex items-center gap-1">
+                    <Clock className="w-3.5 h-3.5" /> {t.durationMinutes}'
+                  </span>
+                  <span>{t.totalQuestions} câu</span>
+                  <span className="flex items-center gap-1">
+                    <Users className="w-3.5 h-3.5" /> {formatNumber(t.attempts)}
+                  </span>
+                </div>
+                <Button size="sm" variant={t.isFree || vipFor(t.examType) ? 'primary' : 'outline'} fullWidth className="mt-3" leftIcon={!t.isFree && !vipFor(t.examType) ? <Lock className="w-3.5 h-3.5" /> : undefined} rightIcon={<ArrowRight className="w-4 h-4" />}>
+                  {t.isFree || vipFor(t.examType) ? 'Xem chi tiết' : 'Xem đề VIP'}
+                </Button>
+              </div>
+            </Card>
+          </Link>
+  );
+
+  // TOEIC: chia đề theo năm → bộ đề (accordion). Năm mới nhất mở sẵn; bộ đầu tiên của năm mở sẵn
+  const yearGroups = useMemo(() => (tab === 'TOEIC' ? groupTestsByYear(tests) : []), [tab, tests]);
+  const [openKeys, setOpenKeys] = useState<Set<string> | null>(null);
+  const isOpen = (k: string) => (openKeys ? openKeys.has(k) : yearGroups[0] && (k === yearGroups[0].key || k === `${yearGroups[0].key}/${yearGroups[0].series[0]?.name}`));
+  const toggle = (k: string) =>
+    setOpenKeys((prev) => {
+      const base = prev ?? new Set(yearGroups[0] ? [yearGroups[0].key, `${yearGroups[0].key}/${yearGroups[0].series[0]?.name}`] : []);
+      const next = new Set(base);
+      if (next.has(k)) next.delete(k);
+      else next.add(k);
+      return next;
+    });
+  const newestYear = yearGroups.find((y) => y.year)?.year;
 
   const columns: Column<AttemptSummary>[] = [
     { key: 'testTitle', header: 'Đề thi', render: (r) => <span className="font-bold text-slate-900">{r.testTitle}</span> },
@@ -98,46 +185,52 @@ export const StudentMockTestsPage: React.FC = () => {
       )}
 
       {isLoading && <p className="text-sm text-slate-500 mb-6">Đang tải đề thi…</p>}
-      <div key={`${tab}-${filter}-${vf.school}-${vf.skill}`} data-tour="mock-list" className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 mb-4">
-        {shown.map((t, i) => (
-          <Link key={t.id} to={`/app/mock-tests/${t.id}`} className="group block animate-fade-up" style={{ animationDelay: `${i * 50}ms` }}>
-            <Card hard hover padding="none" className="h-full flex flex-col overflow-hidden">
-              <div className="relative">
-                <Img src={t.coverUrl} ratio="video" alt={t.title} fallbackClass="bg-slate-900" className="group-hover:scale-105 transition-transform duration-700" fallback={<TestCover examType={t.examType} title={t.title} totalQuestions={t.totalQuestions} durationMinutes={t.durationMinutes} year={t.year} className="transition-transform duration-700 group-hover:scale-[1.03]" />} />
-                <div className="absolute top-3 left-3 flex gap-1.5 flex-wrap">
-                  <Badge tone={t.examType === 'TOEIC' ? 'indigo' : 'emerald'} solid size="xs">
-                    {t.examType}
-                  </Badge>
-                  {(t.examType === 'VSTEP' ? [schoolName(schoolOfTest(t)), skillOfTest(t)] : (t.tags ?? []).slice(0, 2)).map((tag) => (
-                    <Badge key={tag} tone="slate" solid size="xs">
-                      {tag}
-                    </Badge>
-                  ))}
-                </div>
-                {!t.isFree && <VipBadge locked={!vipFor(t.examType)} className="absolute top-3 right-3 shadow-sm" />}
-              </div>
-              <div className="p-4 flex flex-col flex-1">
-                <p className="font-display font-extrabold text-slate-900 leading-snug group-hover:text-indigo-700 transition">{t.title}</p>
-                <p className="text-xs text-slate-500 font-semibold mt-1">
-                  {t.level} · {t.parts.join(', ')}
-                </p>
-                <div className="mt-auto pt-3 flex items-center justify-between text-[11px] text-slate-600 font-bold">
-                  <span className="flex items-center gap-1">
-                    <Clock className="w-3.5 h-3.5" /> {t.durationMinutes}'
+      {tab === 'TOEIC' ? (
+        <div data-tour="mock-list" className="mb-4 space-y-3">
+          {!isLoading && yearGroups.length === 0 && <p className="rounded-xl border border-dashed border-slate-300 px-6 py-10 text-center text-sm text-slate-500">Không có đề phù hợp bộ lọc.</p>}
+          {yearGroups.map((y) => {
+            const open = !!isOpen(y.key);
+            return (
+              <section key={y.key} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+                <button type="button" onClick={() => toggle(y.key)} aria-expanded={open} className={cn('flex w-full items-center gap-3 px-5 py-4 text-left transition-colors hover:bg-slate-50', open && 'border-b border-slate-200 bg-slate-50/60')}>
+                  <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-700">
+                    <CalendarDays className="h-[18px] w-[18px]" />
                   </span>
-                  <span>{t.totalQuestions} câu</span>
-                  <span className="flex items-center gap-1">
-                    <Users className="w-3.5 h-3.5" /> {formatNumber(t.attempts)}
+                  <span className="font-display text-lg font-extrabold text-slate-900">{y.year ?? 'Luyện tập khác'}</span>
+                  {y.year && y.year === newestYear && <Badge tone="rose" solid size="xs">MỚI</Badge>}
+                  <span className="text-xs font-semibold text-slate-500">
+                    {`${y.count} đề · ${y.series.length} bộ`}
                   </span>
-                </div>
-                <Button size="sm" variant={t.isFree || vipFor(t.examType) ? 'primary' : 'outline'} fullWidth className="mt-3" leftIcon={!t.isFree && !vipFor(t.examType) ? <Lock className="w-3.5 h-3.5" /> : undefined} rightIcon={<ArrowRight className="w-4 h-4" />}>
-                  {t.isFree || vipFor(t.examType) ? 'Xem chi tiết' : 'Xem đề VIP'}
-                </Button>
-              </div>
-            </Card>
-          </Link>
-        ))}
-      </div>
+                  <ChevronDown className={cn('ml-auto h-5 w-5 text-slate-400 transition-transform', open && 'rotate-180')} />
+                </button>
+                {open && (
+                  <div className="divide-y divide-slate-100">
+                    {y.series.map((sr) => {
+                      const k = `${y.key}/${sr.name}`;
+                      const so = !!isOpen(k);
+                      return (
+                        <div key={k}>
+                          <button type="button" onClick={() => toggle(k)} aria-expanded={so} className="flex w-full items-center gap-2.5 px-5 py-3 text-left hover:bg-slate-50">
+                            <Layers className="h-4 w-4 text-slate-400" />
+                            <span className="font-bold text-slate-800">{sr.name}</span>
+                            <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-bold text-slate-600">{`${sr.tests.length} đề`}</span>
+                            <ChevronDown className={cn('ml-auto h-4 w-4 text-slate-400 transition-transform', so && 'rotate-180')} />
+                          </button>
+                          {so && <div className="grid grid-cols-1 gap-5 px-5 pb-5 pt-1 md:grid-cols-2 xl:grid-cols-3">{sr.tests.map((t, i) => renderCard(t, i))}</div>}
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </section>
+            );
+          })}
+        </div>
+      ) : (
+        <div key={`${tab}-${filter}-${vf.school}-${vf.skill}`} data-tour="mock-list" className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 mb-4">
+          {shown.map((t, i) => renderCard(t, i))}
+        </div>
+      )}
       {tab === 'VSTEP' && vf.filtered.length === 0 && <p className="mb-6 rounded-xl border border-dashed border-slate-300 px-6 py-10 text-center text-sm text-slate-500">Không có đề phù hợp bộ lọc.</p>}
       {tab === 'VSTEP' && <ShowMore more={vf.more} onClick={vf.showMore} />}
       <div className="mb-10" />

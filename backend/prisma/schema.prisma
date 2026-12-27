@@ -2042,3 +2042,14 @@ model PushSubscription {
   @@index([userId])
   @@map("push_subscriptions")
 }
+
+/// Bản dịch tiếng Việt theo câu (khoá = sha1 câu tiếng Anh đã chuẩn hoá) — đoạn đọc khi xem lại bài, dịch 1 lần dùng chung
+model SentenceTranslation {
+  hash String @id @db.Char(40)
+  en String
+  vi String
+  source String @default("ai") @db.VarChar(10)
+  createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
+
+  @@map("sentence_translations")
+}

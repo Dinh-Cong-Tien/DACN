@@ -4,6 +4,7 @@
  *   2) Từ chức năng (your, the, which…) — bảng có sẵn, không gọi mạng
  *   3) Dịch máy (Google dict-chrome, dự phòng MyMemory) → 4) Gemini theo ngữ cảnh câu (dịch máy hay bị chặn khi gọi từ server); cache trong bộ nhớ
  */
+import crypto from 'node:crypto';
 import { Router } from 'express';
 import { z } from 'zod';
 import { prisma } from '../../lib/prisma';
@@ -199,5 +200,63 @@ translateRouter.post(
       if (e instanceof GeminiError) throw new HttpError(e.code === 'QUOTA' ? 429 : 502, `AI_${e.code}`, e.code === 'QUOTA' ? 'AI đang hết lượt phân tích, thử lại sau' : 'Chưa phân tích được câu này, thử lại sau');
       throw e;
     }
+  })
+);
+
+// ---------------- Dịch theo lô (đoạn đọc / câu hỏi khi xem lại bài) ----------------
+const normEn = (s: string) => s.replace(/[’]/g, "'").replace(/\s+/g, ' ').trim();
+const hashEn = (s: string) => crypto.createHash('sha1').update(normEn(s).toLowerCase()).digest('hex');
+
+/** Gemini dịch cả danh sách câu (giữ ngữ cảnh đoạn văn) — trả đúng số phần tử, sai số lượng → null */
+async function aiBatch(sentences: string[], title?: string): Promise<string[] | null> {
+  if (!geminiEnabled()) return null;
+  const ask = (model?: string) =>
+    geminiJson<{ translations: string[] }>({
+      model,
+      system:
+        'Bạn là biên dịch viên Anh–Việt cho học viên luyện thi TOEIC/VSTEP. Dịch TỪNG phần tử của mảng JSON sang tiếng Việt tự nhiên, chính xác, giữ ngữ cảnh của cả đoạn. ' +
+        'Trả về mảng translations có ĐÚNG số phần tử và đúng thứ tự như đầu vào. Giữ nguyên tên riêng, số, email, giờ, địa chỉ. Chỗ trống "___" giữ nguyên là "___". ' +
+        'Dòng tiêu đề kiểu "From:", "To:", "Subject:", "Date:" dịch nhãn (Từ:, Đến:, Tiêu đề:, Ngày:) và giữ nội dung.',
+      prompt: `${title ? `Tiêu đề đoạn: ${title}\n` : ''}${JSON.stringify(sentences)}`,
+      temperature: 0.1,
+      timeoutMs: 40_000,
+      schema: { type: 'OBJECT', properties: { translations: { type: 'ARRAY', items: { type: 'STRING' } } }, required: ['translations'] },
+    });
+  try {
+    const { data } = await ask('gemini-3.1-flash-lite').catch(() => ask());
+    const t = data.translations ?? [];
+    return t.length === sentences.length ? t.map((x) => String(x ?? '').trim()) : null;
+  } catch {
+    return null;
+  }
+}
+
+/** POST /learner/translate-batch { sentences, title? } → { vi: (string|null)[] } (cùng thứ tự). Cache DB theo câu, không tính hạn mức tra từ. */
+translateRouter.post(
+  '/translate-batch',
+  rateLimit('translate-batch', { max: 30, windowMs: 60_000 }, { key: (req) => me(req).id, message: 'Bạn dịch quá nhanh, thử lại sau ít giây.' }),
+  handler(async (req) => {
+    const { sentences, title } = parse(z.object({ sentences: z.array(z.string().max(600)).min(1).max(150), title: z.string().max(200).optional() }), req.body);
+    const items = sentences.map((s) => ({ en: normEn(s), hash: hashEn(s) }));
+    const valid = items.filter((x) => /[a-z]{2}/i.test(x.en));
+    const cached = valid.length ? await prisma.sentenceTranslation.findMany({ where: { hash: { in: [...new Set(valid.map((x) => x.hash))] } } }) : [];
+    const byHash = new Map(cached.map((c) => [c.hash, c.vi]));
+    // câu chưa có bản dịch (bỏ trùng), dịch theo cụm 60 câu để giữ ngữ cảnh
+    const missing = [...new Map(valid.filter((x) => !byHash.has(x.hash)).map((x) => [x.hash, x])).values()];
+    for (let i = 0; i < missing.length; i += 60) {
+      const chunk = missing.slice(i, i + 60);
+      let vi = await aiBatch(chunk.map((c) => c.en), title);
+      let source = 'ai';
+      if (!vi) {
+        // AI lỗi / hết lượt → dịch máy từng câu (song song tối đa 6)
+        source = 'machine';
+        vi = [];
+        for (let j = 0; j < chunk.length; j += 6) vi.push(...(await Promise.all(chunk.slice(j, j + 6).map((c) => machine(c.en.slice(0, 500)).then((t) => t ?? '')))));
+      }
+      const rows = chunk.map((c, k) => ({ hash: c.hash, en: c.en, vi: vi![k] ?? '', source })).filter((r) => r.vi);
+      if (rows.length) await prisma.sentenceTranslation.createMany({ data: rows, skipDuplicates: true });
+      rows.forEach((r) => byHash.set(r.hash, r.vi));
+    }
+    return { vi: items.map((x) => byHash.get(x.hash) ?? null) };
   })
 );

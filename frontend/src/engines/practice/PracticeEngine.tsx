@@ -107,6 +107,8 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({
   const skimPassage = skim || wordLookup ? (currentQ?.passage ?? null) : null;
   const skimHidden = skim && !!skimPassage?.id && !revealed[skimPassage.id];
   const reveal = () => skimPassage?.id && setRevealed((r) => ({ ...r, [skimPassage.id!]: Date.now() }));
+  // công cụ dịch / phân tích đoạn văn: chỉ khi đã trả lời hết các câu của đoạn (không lộ gợi ý cho câu chưa làm)
+  const passageDone = (id?: string | null) => !!id && questions.filter((q) => q.passage?.id === id).every((q) => correctIds.includes(q.id) || mistakes.includes(q.id));
   const groupedPassage = useMemo(() => (currentQ?.passage && questions.filter((q) => q.passage?.id === currentQ.passage?.id).length > 1 ? currentQ.passage : null), [currentQ, questions]);
 
   // Phím tắt: gọi qua ref để luôn dùng state mới nhất (handler khai báo sau early return)
@@ -289,10 +291,10 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({
         </Button>
       </div>
     ) : (
-      <PassageBlock passage={skimPassage} lookup={wordLookup} />
+      <PassageBlock passage={skimPassage} lookup={wordLookup} tools={passageDone(skimPassage.id)} />
     )
   ) : groupedPassage ? (
-    <PassageBlock passage={groupedPassage} lookup={wordLookup} />
+    <PassageBlock passage={groupedPassage} lookup={wordLookup} tools={passageDone(groupedPassage.id)} />
   ) : null;
   const split = splitPassage && !!passageNode;
 

@@ -10,13 +10,13 @@ import React, { useEffect, useRef, useState } from 'react';
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { useQuery } from '@tanstack/react-query';
-import { Languages, Loader2, Microscope, Search } from 'lucide-react';
+import { Languages, Loader2, Microscope, Search, Volume2 } from 'lucide-react';
 import { api } from '@/shared/api/client';
 import { cn } from '@/shared/utils';
 
-type Tools = { lookup: boolean; analyze: boolean; translate: boolean };
+type Tools = { lookup: boolean; analyze: boolean; translate: boolean; speak: boolean };
 export const useScriptTools = create<Tools & { toggle: (k: keyof Tools) => void }>()(
-  persist((set) => ({ lookup: false, analyze: false, translate: true, toggle: (k) => set((s) => ({ [k]: !s[k] }) as Partial<Tools>) }), {
+  persist((set) => ({ lookup: false, analyze: false, translate: true, speak: false, toggle: (k) => set((s) => ({ [k]: !s[k] }) as Partial<Tools>) }), {
     name: 'orbi.script-tools',
     partialize: ({ toggle: _t, ...rest }) => rest,
   }),
@@ -33,15 +33,22 @@ const Toggle: React.FC<{ on: boolean; onClick: () => void; icon: React.ReactNode
   </button>
 );
 
-export const ScriptToolbar: React.FC = () => {
+/** target: 'script' (lời nghe) / 'text' (đoạn đọc, câu hỏi, đáp án) — chỉ đổi câu hướng dẫn; extra: nút thêm (vd. Nghe cả đoạn) */
+export const ScriptToolbar: React.FC<{ target?: 'script' | 'text'; extra?: React.ReactNode }> = ({ target = 'script', extra }) => {
   const t = useScriptTools();
   const active = [t.lookup && 'tra nghĩa từ', t.analyze && 'phân tích câu', t.translate && 'xem bản dịch'].filter(Boolean);
+  const where = target === 'script' ? 'script' : 'câu trong bài';
   return (
     <div className="flex flex-wrap items-center gap-x-5 gap-y-2 rounded-lg bg-slate-500/[0.05] px-3 py-2">
       <Toggle on={t.lookup} onClick={() => t.toggle('lookup')} icon={<Search className="h-3.5 w-3.5" />} label="Tra từ" hint="Rê chuột vào một từ để xem nghĩa" />
       <Toggle on={t.analyze} onClick={() => t.toggle('analyze')} icon={<Microscope className="h-3.5 w-3.5" />} label="Phân tích câu" hint="Rê chuột vào một câu để xem cấu trúc ngữ pháp" />
       <Toggle on={t.translate} onClick={() => t.toggle('translate')} icon={<Languages className="h-3.5 w-3.5" />} label="Dịch tiếng Việt" hint="Rê chuột vào một câu để xem bản dịch" />
-      <span className="text-[11px] text-slate-400">{active.length ? `Rê chuột vào script để ${active.join(', ')}` : 'Bật một công tắc rồi rê chuột vào script'}</span>
+      {target === 'text' && <Toggle on={t.speak} onClick={() => t.toggle('speak')} icon={<Volume2 className="h-3.5 w-3.5" />} label="Đọc" hint="Bấm vào một câu để nghe phát âm" />}
+      {extra}
+      <span className="text-[11px] text-slate-400">
+        {active.length ? `Rê chuột vào ${where} để ${active.join(', ')}` : `Bật một công tắc rồi rê chuột vào ${where}`}
+        {target === 'text' && t.speak ? ' · bấm vào câu để nghe' : ''}
+      </span>
     </div>
   );
 };
@@ -63,7 +70,7 @@ const ROLE_TONE: [RegExp, string][] = [
 ];
 const toneOf = (role: string) => ROLE_TONE.find(([re]) => re.test(role))?.[1] ?? 'bg-slate-500/10 text-slate-700 border-slate-300';
 
-const AnalysisCard: React.FC<{ text: string }> = ({ text }) => {
+export const AnalysisCard: React.FC<{ text: string }> = ({ text }) => {
   const q = useQuery({
     queryKey: ['analyze-sentence', text],
     queryFn: () => api.post<SentenceAnalysis>('/learner/analyze-sentence', { text }),
