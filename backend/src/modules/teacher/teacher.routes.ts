@@ -45,6 +45,9 @@ import {
 } from './teacher.service';
 
 import { contentRouter } from './teacher.content';
+import { classJoinRouter } from './class-join.routes';
+import { announceNewClass } from '../catalog/class-join';
+import { logger } from '../../lib/logger';
 import { insightsRouter } from './teacher.insights';
 import { MODE_LABEL, mistakeSummaryOf, selfStudyOf } from './insights.service';
 import { completedAttempts } from '../catalog/counts';
@@ -135,6 +138,7 @@ teacherRouter.use(auth, allow('TEACHER', 'HEAD_TEACHER'));
 /** Học liệu giáo viên tự soạn, gửi trưởng bộ môn duyệt */
 teacherRouter.use('/content', contentRouter);
 teacherRouter.use(insightsRouter);
+teacherRouter.use(classJoinRouter);
 
 // Id trên URL phải là UUID (bài tự luyện dùng dạng `ans:<uuid>`), sai định dạng → 404 thay vì lỗi Prisma
 for (const name of ['id', 'studentId']) {
@@ -330,6 +334,8 @@ teacherRouter.post(
       data: { ...classData(body), ...cc, name: code, examType: cc.examType, code, joinCode: await newJoinCode(), teacherId: u.id, departmentId: teacher.departmentId },
       include: classInclude,
     });
+    // báo học viên đã đăng ký khoá mà chưa có lớp → họ bấm "Xin vào lớp" (giáo viên duyệt)
+    void announceNewClass(c).catch((e) => logger.warn({ classId: c.id, err: (e as Error).message }, 'announce new class failed'));
     return (await toClassRooms([c]))[0];
   })
 );
@@ -413,6 +419,8 @@ teacherRouter.post(
     // Bài đang mở & chưa quá hạn: tạo sẵn bài nộp TODO cho học viên mới (bài hết hạn trước khi vào lớp không tính "chưa nộp")
     const open = await prisma.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: 'OPEN', OR: [{ dueAt: null }, { dueAt: { gt: new Date() } }] }, select: { id: true } });
     if (open.length) await prisma.assignmentSubmission.createMany({ data: open.flatMap((a) => users.map((s) => ({ assignmentId: a.id, studentId: s.id }))), skipDuplicates: true });
+    // giáo viên tự thêm → yêu cầu đang chờ của các học viên này coi như đã duyệt
+    if (users.length) await prisma.classJoinRequest.updateMany({ where: { classId: c.id, studentId: { in: users.map((s) => s.id) }, status: 'PENDING' }, data: { status: 'APPROVED', decidedById: me(req).id, decidedAt: new Date() } });
     if (users.length) await notifyUsers(users.map((s) => s.id), { type: 'CLASS', title: `Bạn đã được thêm vào lớp ${c.name}`, message: `Mã lớp ${c.code}. Xem bảng tin và bài tập trong mục Lớp của tôi.`, link: '/app/classes', refType: 'CLASS', refId: c.id });
     return { added: users.length, alreadyInClass: already - users.length, notFound: notFoundEmails, students: await toClassStudents([c.id], c.examType) };
   })
@@ -532,6 +540,8 @@ teacherRouter.patch(
         topic: b.topic,
         note: b.note,
         status: b.status,
+        // đổi ngày / giờ → nhắc lại theo giờ mới
+        ...(b.date || b.start ? { remindedAt: null } : {}),
       },
       include: { class: { select: { name: true } } },
     });

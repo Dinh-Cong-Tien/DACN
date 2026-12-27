@@ -4,7 +4,7 @@ import { Archive, Ban, CalendarDays, CalendarPlus, ChevronRight, ClipboardCheck,
 import { useDocumentTitle } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
 import { errorMessage } from '@/shared/api/client';
-import { fileHref, teacherApi, useClassAnalytics, useClassDetail, useTeacherLibrary, useTeacherMutation, type ClassInput, type MaterialType, type SessionInput } from '@/shared/api/teacher';
+import { fileHref, teacherApi, useClassAnalytics, useClassDetail, useClassJoinRequests, useTeacherLibrary, useTeacherMutation, type ClassInput, type MaterialType, type SessionInput } from '@/shared/api/teacher';
 import { ASSIGNMENT_TYPE_LABEL, describeTarget } from '@/shared/constants/teacher';
 import type { ClassStudent } from '@/shared/types';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
@@ -12,6 +12,7 @@ import { BarChart } from '@/shared/components/charts/Charts';
 import { presentRate } from './TeacherSchedulePage';
 import { assignmentKindLabel, cn, formatDate, formatDateTime, sessionState, timeAgo, formatNumber } from '@/shared/utils';
 import { Avatar, ConfirmDialog, Input, Modal, Select, Textarea, OnlineRoom } from '@/shared/components/ui';
+import { JoinRequestsPanel } from '../components/JoinRequestsPanel';
 import { Figures, IconTile, Meter, Panel, Status, TBtn, TTabs, inputCls, tbl, type StatusTone, CompletionMeter } from '../components/TeacherKit';
 import { TEmpty, TError, TLoading } from '../components/TeacherState';
 import { ClassLeaderboardPanel } from '../components/ClassLeaderboard';
@@ -47,6 +48,7 @@ export const TeacherClassDetailPage: React.FC = () => {
   const analytics = useClassAnalytics(id);
   // tab lưu trên URL (?tab=) — tải lại trang / quay lại vẫn đúng tab, link mở thẳng tab được
   const [params, setParams] = useSearchParams();
+  const { data: joinRequests = [] } = useClassJoinRequests(id);
   const tab = params.get('tab') ?? 'news';
   const setTab = (k: string) =>
     setParams(
@@ -144,7 +146,7 @@ export const TeacherClassDetailPage: React.FC = () => {
         if (!r.notFound.length) setInviteOpen(false);
         if (r.added) toast.success(`Đã thêm ${r.added} học viên`, r.notFound.length ? `Chưa có tài khoản: ${r.notFound.join(', ')}` : `Học viên nhận thông báo vào lớp ${cls.name}.`);
         else if (r.alreadyInClass && !r.notFound.length) toast.info('Học viên đã có trong lớp', `${r.alreadyInClass} học viên này đang học trong lớp rồi.`);
-        else toast.error('Không thêm được học viên nào', r.notFound.length ? `Chưa có tài khoản học viên: ${r.notFound.join(', ')}. Gửi mã mời ${inviteCode} để các bạn tự tham gia sau khi đăng ký.` : undefined);
+        else toast.error('Không thêm được học viên nào', r.notFound.length ? `Chưa có tài khoản học viên: ${r.notFound.join(', ')}. Các bạn đăng ký tài khoản rồi nhập mã mời ${inviteCode} — bạn duyệt ở tab “Yêu cầu vào lớp”.` : undefined);
       },
       onError: (e) => toast.error('Không thêm được học viên', errorMessage(e)),
     });
@@ -360,6 +362,7 @@ export const TeacherClassDetailPage: React.FC = () => {
           { key: 'lessons', label: 'Bài giảng', ...(cls.courseProgress ? { count: cls.courseProgress.lessonsTotal } : {}) },
           { key: 'course', label: 'Tiến độ khoá học' },
           { key: 'students', label: 'Học viên', count: students.length },
+          { key: 'requests', label: 'Yêu cầu vào lớp', count: joinRequests.length },
           { key: 'sessions', label: 'Buổi học & điểm danh', count: sessions.length },
           { key: 'assignments', label: 'Bài tập', count: assignments.length },
           { key: 'materials', label: 'Tài liệu', count: materials.length },
@@ -659,6 +662,7 @@ export const TeacherClassDetailPage: React.FC = () => {
         </Panel>
       )}
 
+      {tab === 'requests' && <JoinRequestsPanel classId={cls.id} hasCourse={!!cls.course} />}
       {tab === 'ranking' && <ClassLeaderboardPanel classId={cls.id} />}
       {tab === 'learning' && <ClassLearningPanel classId={cls.id} />}
 
@@ -738,7 +742,7 @@ export const TeacherClassDetailPage: React.FC = () => {
         open={inviteOpen}
         onClose={closeInvite}
         title="Thêm học viên bằng email"
-        description={`Nhập email tài khoản học viên đã đăng ký. Bạn nào chưa có tài khoản có thể tự tham gia bằng mã mời ${inviteCode}.`}
+        description={`Nhập email tài khoản học viên đã đăng ký — thêm vào lớp ngay. Học viên nhập mã mời ${inviteCode} sẽ gửi yêu cầu, bạn duyệt ở tab “Yêu cầu vào lớp”.`}
         icon={<UserPlus />}
         footer={
           <>
@@ -761,7 +765,7 @@ export const TeacherClassDetailPage: React.FC = () => {
             <div className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-[13px] text-amber-900" role="status">
               <p className="font-semibold">{missing.length} email chưa có tài khoản học viên</p>
               <p className="mt-1 max-h-24 overflow-auto break-all text-amber-800">{missing.join(', ')}</p>
-              <p className="mt-1.5">Gửi mã mời <b>{inviteCode}</b> để các bạn đăng ký rồi tự vào lớp.</p>
+              <p className="mt-1.5">Gửi mã mời <b>{inviteCode}</b>: các bạn đăng ký tài khoản, nhập mã rồi chờ bạn duyệt.</p>
               <button type="button" className="mt-2 font-semibold text-amber-900 underline" onClick={() => downloadCsv(`chua-co-tai-khoan-${cls.code}.csv`, [['email', 'ma_moi_lop'], ...missing.map((m) => [m, inviteCode])])}>
                 Tải danh sách (CSV)
               </button>

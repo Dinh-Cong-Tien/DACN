@@ -31,6 +31,9 @@ export const authApi = {
   changePassword: (currentPassword: string, newPassword: string) => api.post<{ ok: true }>('/auth/change-password', { currentPassword, newPassword }),
   logout: async () => {
     const t = tokenStore.get();
+    // gỡ nhắc lịch học (Web Push) của tài khoản này khỏi trình duyệt — người dùng sau không nhận nhắc của người trước
+    const sub = t && typeof navigator !== 'undefined' && 'serviceWorker' in navigator ? await navigator.serviceWorker.getRegistration().then((r) => r?.pushManager?.getSubscription()).catch(() => null) : null;
+    if (sub) await api.post('/learner/push/unsubscribe', { endpoint: sub.endpoint }).catch(() => undefined);
     tokenStore.set(null);
     if (t?.refreshToken) await api.post('/auth/logout', { refreshToken: t.refreshToken }).catch(() => undefined);
   },

@@ -10,6 +10,7 @@ import { startQuestionCalibration } from '../jobs/analytics/question-calibration
 import { startTicketSla } from '../jobs/review/ticket-sla';
 import { startPlanJobs } from '../modules/learner/plan-jobs';
 import { startStaleAttemptJob } from '../modules/learner/stale-attempts';
+import { startSessionReminders } from '../modules/catalog/session-reminders';
 
 startStudyReminders();
 // bài giao hẹn giờ mở → kích hoạt (tạo bài nộp + thông báo) khi tới giờ
@@ -23,6 +24,8 @@ startPlanJobs();
 // gói trả phí: hết hạn → EXPIRED + thông báo; sắp hết hạn (≤ 3 ngày) → nhắc gia hạn
 startBillingJobs();
 startStaleAttemptJob();
+// buổi học sắp bắt đầu → nhắc giáo viên + học viên (thông báo trong app + Web Push)
+startSessionReminders();
 // lớp chưa có mã mời (seed / app cũ dùng chung DB) → cấp mã khi khởi động
 fillJoinCodes().catch((e) => logger.error({ err: e }, 'fillJoinCodes failed'));
 const server = app.listen(env.PORT, () => {

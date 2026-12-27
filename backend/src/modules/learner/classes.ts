@@ -9,7 +9,9 @@ import { badRequest, conflict, forbidden, handler, me, notFound, parse } from '.
 import { iso, vnYmd } from '../../core/dto';
 import { classGradient, classMetrics, syncRiskCache } from '../../core/metrics';
 import { assertActiveMember, assertWorkable, dueOf, openedWhere, visibleAssignmentWhere } from './assignment-rules';
-import { classCourseSelect, courseOfClass, enrollClassCourse, memberCode, trackOfClass } from '../catalog/class-track';
+import { classCourseSelect, courseOfClass, memberCode, trackOfClass } from '../catalog/class-track';
+import { activeCount, createJoinRequest, myJoinRequests, openClassesFor } from '../catalog/class-join';
+import type { JoinClassResult } from '@toeic-vstep/shared';
 import { limits, rateLimit } from '../../middleware/rate-limit';
 
 export const classesRouter = Router();
@@ -138,34 +140,56 @@ classesRouter.post(
   onlyStudent,
   // chống dò mã mời: tối đa vài lần nhập / 10 phút / tài khoản
   rateLimit('join-class', limits.joinClass, { key: (req) => me(req).id, message: 'Bạn nhập mã lớp quá nhiều lần. Hỏi lại giáo viên mã mời rồi thử lại sau ít phút.' }),
-  handler(async (req) => {
+  handler(async (req): Promise<JoinClassResult> => {
     const userId = me(req).id;
-    const { code } = parse(z.object({ code: z.string().trim().min(3).max(16) }), req.body);
+    const { code, note } = parse(z.object({ code: z.string().trim().min(3).max(16), note: z.string().trim().max(500).optional() }), req.body);
     // chỉ nhận MÃ MỜI (ngẫu nhiên) — mã lớp T203A1… đoán được nên không dùng để vào lớp
-    const c = await prisma.class.findFirst({ where: { joinCode: code.toUpperCase(), deletedAt: null }, include: { teacher: { select: { fullName: true } }, course: classCourseSelect } });
+    const c = await prisma.class.findFirst({ where: { joinCode: code.toUpperCase(), deletedAt: null } });
     if (!c || c.isArchived) throw notFound('Lớp với mã này');
-    const existing = await prisma.classMember.findUnique({ where: { classId_studentId: { classId: c.id, studentId: userId } } });
-    if (existing?.status === 'ACTIVE') throw conflict('Bạn đã ở trong lớp này', 'ALREADY_MEMBER');
-    if (c.maxStudents) {
-      const n = await prisma.classMember.count({ where: { classId: c.id, status: 'ACTIVE' } });
-      if (n >= c.maxStudents) throw badRequest('Lớp đã đủ sĩ số', 'CLASS_FULL');
-    }
-    const joined = await prisma.$transaction(async (tx) => {
-      const member = await tx.classMember.upsert({
-        include: { student: { select: { fullName: true } } },
-        where: { classId_studentId: { classId: c.id, studentId: userId } },
-        create: { classId: c.id, studentId: userId },
-        update: { status: 'ACTIVE', joinedAt: new Date() },
-      });
-      // vào lớp = học theo khoá của lớp
-      await enrollClassCourse(tx, c.courseId, [userId]);
-      // Bài đang mở & CHƯA quá hạn → tạo sẵn submission TODO cho học viên mới (bài hết hạn trước khi vào lớp không tính là "chưa nộp")
-      const open = await tx.assignment.findMany({ where: { classId: c.id, deletedAt: null, status: 'OPEN', OR: [{ dueAt: null }, { dueAt: { gt: new Date() } }] }, select: { id: true } });
-      if (open.length) await tx.assignmentSubmission.createMany({ data: open.map((a) => ({ assignmentId: a.id, studentId: userId })), skipDuplicates: true });
-      await tx.notification.create({ data: { userId: c.teacherId, type: 'CLASS', title: `Học viên mới vào lớp ${c.name}`, message: `${(await tx.user.findUniqueOrThrow({ where: { id: userId } })).fullName} đã tham gia bằng mã mời.`, link: `/teacher/classes/${c.id}` } });
-      return member;
-    });
-    return toClassRoom(c, { memberNo: joined.memberNo, fullName: joined.student.fullName });
+    await assertCanRequest(c, userId);
+    // mã mời chỉ gửi YÊU CẦU — giáo viên duyệt mới vào lớp (mã bị chia sẻ cho người ngoài cũng không tự vào được)
+    const { request } = await createJoinRequest(c, userId, 'CODE', note);
+    return { status: 'PENDING', request };
+  })
+);
+
+/** Đã là thành viên / lớp đủ sĩ số → chặn trước khi tạo yêu cầu */
+async function assertCanRequest(c: Class, userId: string) {
+  const existing = await prisma.classMember.findUnique({ where: { classId_studentId: { classId: c.id, studentId: userId } } });
+  if (existing?.status === 'ACTIVE') throw conflict('Bạn đã ở trong lớp này', 'ALREADY_MEMBER');
+  if (c.maxStudents && (await activeCount(c.id)) >= c.maxStudents) throw badRequest('Lớp đã đủ sĩ số', 'CLASS_FULL');
+}
+
+/** Lớp đang mở của các khoá tôi đã đăng ký (chưa có lớp) — xin vào không cần mã */
+classesRouter.get('/classes/open', onlyStudent, handler((req) => openClassesFor(me(req).id)));
+/** Yêu cầu vào lớp của tôi: đang chờ + kết quả 30 ngày gần đây */
+classesRouter.get('/classes/requests', onlyStudent, handler((req) => myJoinRequests(me(req).id)));
+
+classesRouter.post(
+  '/classes/:id/request',
+  onlyStudent,
+  rateLimit('join-class', limits.joinClass, { key: (req) => me(req).id, message: 'Bạn gửi yêu cầu quá nhiều lần. Thử lại sau ít phút.' }),
+  handler(async (req): Promise<JoinClassResult> => {
+    const userId = me(req).id;
+    const { note } = parse(z.object({ note: z.string().trim().max(500).optional() }), req.body ?? {});
+    const c = await prisma.class.findFirst({ where: { id: pid(req), deletedAt: null, isArchived: false } });
+    if (!c) throw notFound('Lớp học');
+    // xin vào không cần mã: chỉ lớp thuộc khoá học viên đã đăng ký (lớp khác phải có mã mời của giáo viên)
+    const enrolled = c.courseId ? await prisma.courseEnrollment.findFirst({ where: { courseId: c.courseId, userId }, select: { id: true } }) : null;
+    if (!enrolled) throw forbidden('Lớp này chỉ dành cho học viên đã đăng ký khoá — hãy xin mã mời từ giáo viên');
+    await assertCanRequest(c, userId);
+    const { request } = await createJoinRequest(c, userId, 'BROWSE', note);
+    return { status: 'PENDING', request };
+  })
+);
+
+classesRouter.delete(
+  '/classes/requests/:id',
+  onlyStudent,
+  handler(async (req) => {
+    const r = await prisma.classJoinRequest.updateMany({ where: { id: pid(req), studentId: me(req).id, status: 'PENDING' }, data: { status: 'CANCELLED', decidedAt: new Date() } });
+    if (!r.count) throw notFound('Yêu cầu đang chờ');
+    return { ok: true };
   })
 );
 

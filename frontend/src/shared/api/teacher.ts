@@ -4,6 +4,7 @@
  */
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import type { AiFeedback } from './aiGrading';
+import type { ClassCandidateDto, TeacherJoinRequestDto } from '@toeic-vstep/shared';
 import type { Assignment, AssignmentTarget, AssignmentType, AttendanceMark, ClassAnnouncement, ClassRoom, ClassSession, ClassStudent, CourseCategory, ExamType, StudentNote, Submission, CourseTrack, ClassCourseProgress } from '@/shared/types';
 import { api, apiUrl, http, tokenStore } from './client';
 import type { QuestionPage, QuestionQuery, QuestionRow } from './head';
@@ -701,3 +702,28 @@ export const authoringApi = {
 export const useAuthorQuestions = (q: QuestionQuery) => useQuery({ queryKey: [...tKeys.all, 'content', 'questions', q], queryFn: () => authoringApi.questions(q), placeholderData: (p) => p });
 export const useAuthorBank = (q: QuestionQuery) => useQuery({ queryKey: [...tKeys.all, 'content', 'bank', q], queryFn: () => authoringApi.bank(q), placeholderData: (p) => p });
 export const useAuthorTests = () => useQuery({ queryKey: [...tKeys.all, 'content', 'tests'], queryFn: authoringApi.tests });
+
+// ---------------------------------------------------------------- Yêu cầu vào lớp (giáo viên duyệt)
+export const joinKeys = { requests: (id: string) => ['teacher', 'class', id, 'join-requests'] as const, candidates: (id: string) => ['teacher', 'class', id, 'candidates'] as const };
+/** Yêu cầu chờ duyệt của lớp — tự làm mới để thấy yêu cầu mới */
+export const useClassJoinRequests = (classId?: string) =>
+  useQuery({ queryKey: joinKeys.requests(classId ?? ''), queryFn: () => api.get<TeacherJoinRequestDto[]>(`${T}/classes/${classId}/requests`), enabled: !!classId, refetchInterval: 60_000 });
+/** Học viên đã đăng ký khoá của lớp nhưng chưa có lớp */
+export const useClassCandidates = (classId: string | undefined, enabled: boolean) =>
+  useQuery({ queryKey: joinKeys.candidates(classId ?? ''), queryFn: () => api.get<ClassCandidateDto[]>(`${T}/classes/${classId}/candidates`), enabled: !!classId && enabled });
+export function useDecideJoinRequest(classId?: string) {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (v: { requestId: string; approve: boolean; reason?: string }) =>
+      api.post<{ ok: true }>(`${T}/classes/${classId}/requests/${v.requestId}/${v.approve ? 'approve' : 'reject'}`, v.approve ? {} : { reason: v.reason }),
+    onSettled: () => qc.invalidateQueries({ queryKey: ['teacher'] }),
+  });
+}
+/** Mời trực tiếp học viên đã đăng ký khoá (thêm vào lớp ngay) */
+export function useInviteCandidates(classId?: string) {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (studentIds: string[]) => api.post<{ added: number }>(`${T}/classes/${classId}/students`, { studentIds }),
+    onSettled: () => qc.invalidateQueries({ queryKey: ['teacher'] }),
+  });
+}

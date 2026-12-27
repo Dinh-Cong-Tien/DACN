@@ -11,6 +11,7 @@ import { CLASS_BAR, Panel, Status, TBtn, TPageHead, classTone, inputCls } from '
 import { TError } from '../components/TeacherState';
 import { appLocale } from '@/shared/i18n';
 import { OnlineRoom } from '@/shared/components/ui';
+import { SessionReminderBanner } from '@/shared/notify/SessionReminderControls';
 
 const WEEKDAYS = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ nhật'];
 const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -70,6 +71,7 @@ export const TeacherSchedulePage: React.FC = () => {
 
   return (
     <div className="space-y-6">
+      <SessionReminderBanner />
       <TPageHead
         eyebrow="Giảng dạy"
         title="Lịch dạy"

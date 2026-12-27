@@ -2,6 +2,7 @@ import React from 'react';
 import { BarChart3, FolderOpen, Sheet, Plus, LayoutDashboard, Users, ClipboardList, CalendarDays, PenTool, FileText, FilePen, Briefcase, GraduationCap, School, PenLine, BookMarked, Headphones, Database } from 'lucide-react';
 import { AppShell, NavGroup } from '@/shared/components/layout/AppShell';
 import { TeacherNav, usePendingGradingCount } from './TeacherNav';
+import { useSessionReminders } from '@/shared/notify/sessionReminders';
 
 /** Menu ngăn kéo (điện thoại) và thanh đáy; header máy tính dùng TeacherNav */
 const groupsOf = (toGrade: number): NavGroup[] => [
@@ -58,6 +59,7 @@ const ACCOUNT_LINKS = [{ to: '/teacher/schedule', label: 'Lịch dạy', icon: C
 
 export const TeacherLayout: React.FC = () => {
   const toGrade = usePendingGradingCount();
+  useSessionReminders();
   const groups = React.useMemo(() => groupsOf(toGrade), [toGrade]);
   return (
   <AppShell groups={groups} brandTagline="Khu vực giáo viên" headerLabel="Khu vực giáo viên" accent="emerald" settingsTo="/teacher/settings" profileTo="/teacher/settings" accountLinks={ACCOUNT_LINKS} notificationsTo="/teacher/notifications" workspace headerNav={<TeacherNav />} />

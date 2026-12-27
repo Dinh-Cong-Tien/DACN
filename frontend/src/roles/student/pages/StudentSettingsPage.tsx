@@ -9,6 +9,7 @@ import { api, errorMessage } from '@/shared/api/client';
 import { uploadAvatar, useGoal, useJoinClass, useSaveGoal } from '@/shared/api/learner';
 import { ROLE_LABEL, formatDate, localYmd } from '@/shared/utils';
 import { Avatar, Badge, Button, Card, CardHeader, ConfirmDialog, Input, PageHeader, PasswordInput, Select, Switch, Tabs } from '@/shared/components/ui';
+import { SessionReminderSetting } from '@/shared/notify/SessionReminderControls';
 
 const SCORES: Record<ExamType, string[]> = {
   TOEIC: ['450', '550', '650', '750', '850', '900+'],
@@ -118,11 +119,11 @@ export const StudentSettingsPage: React.FC = () => {
   const joinClass = () => {
     if (code.trim().length < 6) return toast.error('Mã mời không hợp lệ', 'Mã mời gồm 8 ký tự (vd. K7Q2M9XA), giáo viên gửi cho bạn.');
     join.mutate(code.trim().toUpperCase(), {
-      onSuccess: (c) => {
-        toast.success('Đã vào lớp', c.name);
+      onSuccess: (r) => {
+        toast.success(`Đã gửi yêu cầu vào lớp ${r.request.className}`, 'Giáo viên duyệt xong bạn sẽ nhận thông báo.');
         setCode('');
       },
-      onError: (e) => toast.error('Chưa vào được lớp', errorMessage(e)),
+      onError: (e) => toast.error('Chưa gửi được yêu cầu', errorMessage(e)),
     });
   };
 
@@ -233,6 +234,7 @@ export const StudentSettingsPage: React.FC = () => {
         <Card hard className="animate-fade-up max-w-2xl">
           <CardHeader title="Tuỳ chọn thông báo" icon={<Bell />} />
           <div className="space-y-5">
+            <SessionReminderSetting />
             <Switch checked={notif.review} onChange={(v) => setNotif((s) => ({ ...s, review: v }))} label="Nhắc ôn tập ngắt quãng" description="Thông báo khi có thẻ/câu sai đến hạn ôn theo lịch ngắt quãng." />
             <Switch checked={notif.assignment} onChange={(v) => setNotif((s) => ({ ...s, assignment: v }))} label="Bài tập từ giáo viên" description="Khi có bài tập mới hoặc sắp tới hạn nộp." />
             <Switch checked={notif.streak} onChange={(v) => setNotif((s) => ({ ...s, streak: v }))} label="Nhắc giữ chuỗi ngày học" description="Nhắc lúc 20:00 nếu hôm nay chưa học." />

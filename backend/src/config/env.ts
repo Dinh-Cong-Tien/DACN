@@ -46,4 +46,12 @@ export const env = {
   SMTP_PASS: process.env.SMTP_PASS ?? '',
   /** vd "OrbiLingo <no-reply@orbilingo.vn>" */
   MAIL_FROM: process.env.MAIL_FROM || process.env.SMTP_USER || '',
+  // Web Push nhắc lịch học (tạo bằng `npx web-push generate-vapid-keys`) — để trống thì chỉ còn thông báo trong app + nhắc trên app Android
+  VAPID_PUBLIC_KEY: process.env.VAPID_PUBLIC_KEY ?? '',
+  VAPID_PRIVATE_KEY: process.env.VAPID_PRIVATE_KEY ?? '',
+  VAPID_SUBJECT: process.env.VAPID_SUBJECT || 'mailto:support@orbilingo.vn',
+  /** nhắc trước giờ học bao nhiêu phút (giáo viên + học viên) */
+  SESSION_REMINDER_MINUTES: Number(process.env.SESSION_REMINDER_MINUTES ?? 30),
+  /** SESSION_REMINDERS=false để tắt job nhắc lịch học */
+  SESSION_REMINDERS: process.env.SESSION_REMINDERS !== 'false',
 };

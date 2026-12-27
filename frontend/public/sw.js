@@ -49,3 +49,37 @@ self.addEventListener('fetch', (e) => {
     );
   }
 });
+
+/* ---- Nhắc lịch học (Web Push): hiện thông báo hệ thống (toast Windows / thanh thông báo điện thoại) kể cả khi đã đóng tab.
+ * Cùng tag với thông báo đặt sẵn trong tab → hệ điều hành gộp, không báo trùng. */
+self.addEventListener('push', (e) => {
+  let d = {};
+  try {
+    d = e.data ? e.data.json() : {};
+  } catch {
+    d = { title: 'OrbiLingo', body: e.data ? e.data.text() : '' };
+  }
+  e.waitUntil(
+    self.registration.showNotification(d.title || 'OrbiLingo', {
+      body: d.body || '',
+      tag: d.tag,
+      renotify: !!d.tag,
+      requireInteraction: true,
+      icon: '/icons/icon-192.png',
+      badge: '/icons/icon-192.png',
+      data: { url: d.url || '/' },
+    })
+  );
+});
+
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || '/', self.location.origin).href;
+  e.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
+      const same = list.find((c) => c.url.startsWith(self.location.origin));
+      if (same) return same.focus().then((c) => (c && 'navigate' in c ? c.navigate(url) : undefined));
+      return self.clients.openWindow(url);
+    })
+  );
+});

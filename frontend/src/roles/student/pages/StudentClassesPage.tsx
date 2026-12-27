@@ -12,6 +12,8 @@ import type { Assignment, Material, MyAssignmentState } from '@/shared/types';
 import { assignmentHref, assignmentKindLabel, cn, formatDate, formatDateTime } from '@/shared/utils';
 import { Button, Modal, PageHeader, Textarea, OnlineRoom } from '@/shared/components/ui';
 import { fileHref } from '@/shared/api/teacher';
+import { MyJoinRequests, OpenClasses } from '../components/ClassJoinSections';
+import { SessionReminderBanner } from '@/shared/notify/SessionReminderControls';
 
 type Row = Assignment & { me: MyAssignmentState };
 type TabKey = 'TODO' | 'SUBMITTED' | 'GRADED' | 'MISSED';
@@ -112,17 +114,18 @@ export const StudentClassesPage: React.FC = () => {
   const join = () => {
     if (!CLASS_CODE_RE.test(code.trim())) return toast.error('Mã mời chưa đúng', 'Mã mời gồm 8 ký tự (vd. K7Q2M9XA), giáo viên gửi cho bạn — không phải tên lớp.');
     joinClass.mutate(code.trim(), {
-      onSuccess: (c) => {
-        toast.success('Đã vào lớp', c.name);
+      onSuccess: (r) => {
+        toast.success(`Đã gửi yêu cầu vào lớp ${r.request.className}`, 'Giáo viên duyệt xong bạn sẽ nhận thông báo và thấy lớp ở đây.');
         setCode('');
       },
-      onError: (e) => toast.error('Chưa vào được lớp', errorMessage(e)),
+      onError: (e) => toast.error('Chưa gửi được yêu cầu', errorMessage(e)),
     });
   };
 
   return (
     <div className="space-y-8">
       <PageHeader title="Lớp của tôi" description="Bài tập giáo viên giao, điểm và nhận xét, tài liệu của lớp." />
+      {classes.length > 0 && <SessionReminderBanner />}
 
       <section className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         {classes.map((c) => (
@@ -190,15 +193,18 @@ export const StudentClassesPage: React.FC = () => {
         ))}
         {isStudent && <div className="rounded-xl border border-dashed border-slate-300 p-4">
           <h2 className="text-[15px] font-semibold text-slate-900">Vào lớp mới</h2>
-          <p className="mt-1 text-[13px] text-slate-500">Nhập mã mời giáo viên gửi cho bạn.</p>
+          <p className="mt-1 text-[13px] text-slate-500">Nhập mã mời giáo viên gửi cho bạn. Giáo viên duyệt yêu cầu xong bạn mới vào lớp.</p>
           <div className="mt-3 flex gap-2">
             <input value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} maxLength={16} placeholder="K7Q2M9XA" className="h-9 min-w-0 flex-1 rounded-md border border-slate-300 bg-white px-3 font-mono text-sm uppercase tracking-wider text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20" />
-            <button type="button" onClick={join} className="h-9 rounded-md bg-indigo-600 px-3.5 text-sm font-medium text-white hover:bg-indigo-700">
-              Vào lớp
+            <button type="button" onClick={join} disabled={joinClass.isPending} className="h-9 rounded-md bg-indigo-600 px-3.5 text-sm font-medium text-white hover:bg-indigo-700 disabled:opacity-60">
+              Gửi yêu cầu
             </button>
           </div>
         </div>}
       </section>
+
+      {isStudent && <MyJoinRequests classIds={classes.map((c) => c.id)} />}
+      {isStudent && <OpenClasses />}
 
       {news.length > 0 && (
         <section>
@@ -237,7 +243,7 @@ export const StudentClassesPage: React.FC = () => {
         </div>
 
         {groups[tab].length === 0 ? (
-          <p className="py-12 text-center text-sm text-slate-500">{classes.length === 0 ? 'Bạn chưa tham gia lớp nào — nhập mã mời giáo viên gửi ở ô "Vào lớp mới" phía trên.' : tab === 'TODO' ? 'Bạn đã làm hết bài được giao.' : 'Chưa có bài nào.'}</p>
+          <p className="py-12 text-center text-sm text-slate-500">{classes.length === 0 ? 'Bạn chưa tham gia lớp nào — nhập mã mời giáo viên gửi ở ô "Vào lớp mới", hoặc chọn lớp đang mở của khoá bạn học.' : tab === 'TODO' ? 'Bạn đã làm hết bài được giao.' : 'Chưa có bài nào.'}</p>
         ) : (
           <ul className="divide-y divide-slate-200">
             {groups[tab].map((r) => {

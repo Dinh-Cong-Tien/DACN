@@ -430,6 +430,7 @@ model User {
   shadowProgress ShadowProgress[] @relation("ShadowProgress_user")
   classJoinRequests ClassJoinRequest[] @relation("ClassJoinRequest_student")
   classJoinDecisions ClassJoinRequest[] @relation("ClassJoinRequest_decidedBy")
+  pushSubscriptions PushSubscription[] @relation("PushSubscription_user")
 }
 
 model UserToken {
@@ -1384,6 +1385,8 @@ model ClassSession {
   observerId String? @db.Uuid @map("observer_id")
   observer User? @relation("ClassSession_observer", fields: [observerId], references: [id], onDelete: SetNull)
   observation Json?
+  /// đã gửi nhắc "sắp tới giờ học" (null = chưa) — đổi ngày/giờ buổi học thì đặt lại null
+  remindedAt DateTime? @db.Timestamptz(6) @map("reminded_at")
   createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
 
@@ -2022,4 +2025,20 @@ model ClassJoinRequest {
   @@index([classId, status])
   @@index([studentId])
   @@map("class_join_requests")
+}
+
+/// Đăng ký Web Push của 1 trình duyệt (endpoint duy nhất) — gửi nhắc lịch học khi đã đóng tab
+model PushSubscription {
+  id String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId String @db.Uuid @map("user_id")
+  user User @relation("PushSubscription_user", fields: [userId], references: [id], onDelete: Cascade)
+  endpoint String @unique
+  p256dh String @db.VarChar(200)
+  auth String @db.VarChar(100)
+  userAgent String? @db.VarChar(300) @map("user_agent")
+  createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
+  lastUsedAt DateTime? @db.Timestamptz(6) @map("last_used_at")
+
+  @@index([userId])
+  @@map("push_subscriptions")
 }

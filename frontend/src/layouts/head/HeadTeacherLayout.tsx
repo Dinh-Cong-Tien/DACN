@@ -3,6 +3,7 @@ import { LayoutDashboard, Library, Database, Users, School, CheckSquare, BarChar
 import { AppShell, NavGroup } from '@/shared/components/layout/AppShell';
 import { StaffNav, type StaffMenu } from '@/shared/components/layout/StaffNav';
 import { useHeadDashboard, useHeadStudents, useHeadSubjects } from '@/shared/api/head';
+import { useSessionReminders } from '@/shared/notify/sessionReminders';
 
 const badge = (n?: number) => (n ? String(n) : undefined);
 type Counts = { pending?: string; openComplaints?: string; toReview?: string; quality?: string; riskStudents: number; subjects: number; teachers: number; classes: number };
@@ -96,6 +97,7 @@ const buildGroups = ({ pending, openComplaints, toReview }: Counts): NavGroup[] 
 
 export const HeadTeacherLayout: React.FC = () => {
   const dash = useHeadDashboard().data;
+  useSessionReminders();
   const students = useHeadStudents().data;
   const subjects = useHeadSubjects().data;
   const c: Counts = {

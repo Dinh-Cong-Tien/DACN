@@ -3,7 +3,7 @@
  * Hook TanStack Query; mutation tự invalidate các truy vấn liên quan.
  */
 import { useMutation, useQuery, useQueryClient, type QueryKey } from '@tanstack/react-query';
-import type { ExamState, IMockTest, IQuestion } from '@toeic-vstep/shared';
+import type { ClassJoinRequestDto, ExamState, IMockTest, IQuestion, JoinClassResult, OpenClassDto } from '@toeic-vstep/shared';
 import type {
   Achievement,
   AppNotification,
@@ -642,14 +642,38 @@ export function useAppealAssignment() {
   });
 }
 
+/** Nhập mã mời → gửi YÊU CẦU vào lớp (giáo viên duyệt mới vào) */
 export function useJoinClass() {
   const qc = useQueryClient();
   return useMutation({
-    mutationFn: (code: string) => api.post<ClassRoomDto>('/learner/classes/join', { code }),
-    onSuccess: () => {
-      qc.invalidateQueries({ queryKey: K.classes });
-      qc.invalidateQueries({ queryKey: K.assignments });
-    },
+    mutationFn: (code: string) => api.post<JoinClassResult>('/learner/classes/join', { code }),
+    onSuccess: () => qc.invalidateQueries({ queryKey: JOIN_KEYS.all }),
+  });
+}
+
+const JOIN_KEYS = { all: ['learner', 'class-join'] as const, open: ['learner', 'class-join', 'open'] as const, mine: ['learner', 'class-join', 'mine'] as const };
+/** Lớp đang mở của khoá tôi đã đăng ký (chưa có lớp) */
+export const useOpenClasses = (enabled = true) => useQuery({ queryKey: JOIN_KEYS.open, queryFn: () => api.get<OpenClassDto[]>('/learner/classes/open'), enabled });
+/** Yêu cầu vào lớp của tôi (đang chờ + kết quả gần đây) — tự làm mới để thấy khi giáo viên duyệt */
+export const useMyJoinRequests = (enabled = true) =>
+  useQuery({
+    queryKey: JOIN_KEYS.mine,
+    queryFn: () => api.get<ClassJoinRequestDto[]>('/learner/classes/requests'),
+    enabled,
+    refetchInterval: (q) => ((q.state.data ?? []).some((r) => r.status === 'PENDING') ? 30_000 : false),
+  });
+export function useRequestJoinClass() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (v: { classId: string; note?: string }) => api.post<JoinClassResult>(`/learner/classes/${v.classId}/request`, { note: v.note }),
+    onSuccess: () => qc.invalidateQueries({ queryKey: JOIN_KEYS.all }),
+  });
+}
+export function useCancelJoinRequest() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (id: string) => api.delete<{ ok: true }>(`/learner/classes/requests/${id}`),
+    onSuccess: () => qc.invalidateQueries({ queryKey: JOIN_KEYS.all }),
   });
 }
 export function useSubmitAssignment() {

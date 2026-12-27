@@ -10,6 +10,7 @@ import { useDocumentTitle } from '@/shared/hooks';
 import { Avatar, Badge, Button, Card, CardHeader, Input, PasswordInput, PageHeader, Switch, Tabs, Textarea } from '@/shared/components/ui';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { TwoFactorCard } from './components/TwoFactorCard';
+import { SessionReminderSetting } from '@/shared/notify/SessionReminderControls';
 
 /** Trang cài đặt tài khoản dùng chung cho Teacher / Head Teacher / Admin */
 export const AccountSettingsPage: React.FC = () => {
@@ -200,6 +201,7 @@ export const AccountSettingsPage: React.FC = () => {
         <Card hard className="animate-fade-up max-w-2xl">
           <CardHeader title="Tuỳ chọn thông báo" subtitle="Chọn kênh và loại thông báo bạn muốn nhận" icon={<Bell />} />
           <div className="space-y-5">
+            <SessionReminderSetting />
             <Switch checked={notif.email} onChange={(v) => setNotif((s) => ({ ...s, email: v }))} label="Nhận thông báo qua email" description="Gửi tới địa chỉ email đăng ký tài khoản." />
             <Switch checked={notif.assignment} onChange={(v) => setNotif((s) => ({ ...s, assignment: v }))} label="Bài nộp mới cần chấm" description="Thông báo khi học viên nộp bài tự luận." />
             <Switch checked={notif.weekly} onChange={(v) => setNotif((s) => ({ ...s, weekly: v }))} label="Báo cáo tuần" description="Tổng hợp tiến độ lớp học mỗi thứ Hai." />

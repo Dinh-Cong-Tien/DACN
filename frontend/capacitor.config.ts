@@ -15,6 +15,10 @@ const config: CapacitorConfig = {
   server: {
     androidScheme: 'https',
   },
+  plugins: {
+    // nhắc lịch học/dạy đặt sẵn trên máy (báo cả khi tắt app / mất mạng)
+    LocalNotifications: { smallIcon: 'ic_stat_orbi', iconColor: '#0F8A6C' },
+  },
 };
 
 export default config;

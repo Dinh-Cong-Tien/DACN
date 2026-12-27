@@ -11,6 +11,7 @@ import { PageBackdrop } from '@/shared/components/layout/PageBackdrop';
 import { SiteHeader } from '@/shared/components/layout/SiteHeader';
 import { SiteFooter } from '@/shared/components/layout/SiteFooter';
 import { PageTourHost } from '@/shared/components/tour/PageTour';
+import { useSessionReminders } from '@/shared/notify/sessionReminders';
 
 interface GuestLayoutProps {
   /** Bọc nội dung trong container (dùng cho các trang học viên /app/*) */
@@ -29,6 +30,7 @@ export const GuestLayout: React.FC<GuestLayoutProps> = ({ contained }) => {
   const location = useLocation();
   const user = useAuthStore((s) => s.user);
   const isStudent = useAuthStore((s) => s.isAuthenticated()) && user?.role === 'STUDENT';
+  useSessionReminders();
   const overHero = location.pathname === '/';
 
   return (

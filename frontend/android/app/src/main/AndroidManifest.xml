@@ -38,6 +38,8 @@
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Nhắc lịch học: thông báo đặt lịch ngay trên máy (Android 13+ cần xin quyền) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- Thu âm bài Nói / Chép chính tả (getUserMedia trong WebView) -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
