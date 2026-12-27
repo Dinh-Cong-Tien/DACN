@@ -197,7 +197,7 @@ export const RegisterPage: React.FC = () => {
         </div>
 
         {/* Độ mạnh + checklist yêu cầu, cập nhật theo từng ký tự gõ */}
-        <div className="rounded-lg border border-slate-200 bg-white/70 px-3.5 py-3">
+        <div className="rounded-lg border border-slate-200 bg-white px-3.5 py-3">
           <div className="flex items-center gap-3">
             <div className="grid flex-1 grid-cols-4 gap-1" aria-hidden>
               {[1, 2, 3, 4].map((i) => (
@@ -208,7 +208,7 @@ export const RegisterPage: React.FC = () => {
           </div>
           <ul className="mt-2.5 grid grid-cols-2 gap-x-3 gap-y-1 text-[12px]">
             {PW_RULES.map((r, i) => (
-              <li key={r.label} className={cn('flex items-center gap-1.5', passed[i] ? 'text-emerald-700' : 'text-slate-500')}>
+              <li key={r.label} className={cn('flex items-center gap-1.5', passed[i] ? 'text-emerald-700 dark:text-emerald-400' : 'text-slate-500')}>
                 {passed[i] ? <Check className="h-3.5 w-3.5 shrink-0" /> : <Circle className="h-3 w-3 shrink-0" />}
                 {r.label}
                 {i === 0 && !passed[i] && <span className="sr-only"> (bắt buộc)</span>}
