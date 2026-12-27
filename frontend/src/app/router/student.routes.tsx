@@ -90,9 +90,9 @@ export const studentRoutes: RouteObject[] = [
               { path: 'reading/part-7', element: <StudentReadingPart7Page /> },
               { path: 'reading/mo-phong', element: <StudentReadingSimPage /> },
               { path: 'dictation', element: <StudentDictationPage /> },
-              // Nghe & shadowing qua video YouTube có phụ đề theo câu
-              { path: 'shadowing', element: <StudentShadowingPage /> },
-              { path: 'shadowing/:id', element: <StudentShadowingPlayerPage /> },
+              // Nghe & nói theo qua video YouTube có phụ đề theo câu
+              { path: 'listen-repeat', element: <StudentShadowingPage /> },
+              { path: 'listen-repeat/:id', element: <StudentShadowingPlayerPage /> },
               // Luyện bổ trợ VSTEP: luyện dịch Việt → Anh, mindmap chủ đề Nói / Viết
               { path: 'translation', element: <StudentTranslationPage /> },
               { path: 'translation/:id', element: <StudentTranslationLessonPage /> },

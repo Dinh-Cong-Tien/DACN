@@ -15,10 +15,10 @@ import { cn } from '@/shared/utils';
 import { useShadowVideos } from '@/shared/api/shadowing';
 
 const shadowTool = (count: number) => ({
-  to: '/app/shadowing',
+  to: '/app/listen-repeat',
   icon: Mic,
   accent: 'text-indigo-600 bg-indigo-500/10',
-  title: 'Nghe & shadowing',
+  title: 'Nghe & nói theo',
   skill: 'Bổ trợ Nghe & Nói',
   text: 'Nghe video YouTube có phụ đề theo từng câu rồi nói đuổi theo người bản xứ; máy nhận giọng và chấm khớp từng từ. Tự thêm video bạn thích.',
   facts: [`${count} video`, 'A2 → C1', 'Phụ đề Anh – Việt'],

@@ -1,5 +1,5 @@
 /**
- * Nghe & shadowing — danh sách video YouTube có phụ đề theo câu (kho + video tự thêm).
+ * Nghe & nói theo — danh sách video YouTube có phụ đề theo câu (kho + video tự thêm).
  * Bấm thẻ → trang luyện (StudentShadowingPlayerPage). "Thêm video YouTube": dán link, AI chép phụ đề chạy nền.
  */
 import React, { useMemo, useState } from 'react';
@@ -73,7 +73,7 @@ const VideoCard: React.FC<{ v: ShadowVideoCard; onDelete: () => void; onRetry: (
                 )}
               </div>
               <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-indigo-50 px-3 py-1.5 text-[13px] font-semibold text-indigo-700 transition-colors group-hover:bg-indigo-600 group-hover:text-white">
-                <Mic className="h-3.5 w-3.5" /> {done ? 'Luyện tiếp' : 'Luyện shadowing'}
+                <Mic className="h-3.5 w-3.5" /> {done ? 'Luyện tiếp' : 'Luyện nói theo'}
               </span>
             </div>
           )}
@@ -84,7 +84,7 @@ const VideoCard: React.FC<{ v: ShadowVideoCard; onDelete: () => void; onRetry: (
   return (
     <div className="group relative flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-lg animate-fade-up" style={{ animationDelay: `${delay}ms` }}>
       {ready ? (
-        <Link to={`/app/shadowing/${v.id}`} className="flex flex-1 flex-col">
+        <Link to={`/app/listen-repeat/${v.id}`} className="flex flex-1 flex-col">
           {body}
         </Link>
       ) : (
@@ -117,7 +117,7 @@ const AddVideoDialog: React.FC<{ open: boolean; onClose: () => void }> = ({ open
       onSuccess: (v) => {
         setUrl('');
         onClose();
-        if (v.status === 'READY') navigate(`/app/shadowing/${v.id}`);
+        if (v.status === 'READY') navigate(`/app/listen-repeat/${v.id}`);
         else toast.success('Đã thêm video', 'AI đang chép phụ đề — video sẽ sẵn sàng sau ít phút.');
       },
     });
@@ -152,7 +152,7 @@ const AddVideoDialog: React.FC<{ open: boolean; onClose: () => void }> = ({ open
 };
 
 export const StudentShadowingPage: React.FC = () => {
-  useDocumentTitle('Nghe & shadowing');
+  useDocumentTitle('Nghe & nói theo');
   const { data, isLoading, error, refetch } = useShadowVideos();
   const del = useDeleteShadowVideo();
   const retry = useAddShadowVideo();
@@ -184,11 +184,11 @@ export const StudentShadowingPage: React.FC = () => {
         icon={<Mic />}
         title={
           <>
-            Nghe & <span className="mark">shadowing</span>
+            Nghe & <span className="mark">nói theo</span>
           </>
         }
         description="Chọn video có phụ đề, nghe từng câu rồi nói đuổi theo người bản xứ. Máy nhận giọng nói và chấm độ khớp từng từ."
-        crumbs={[{ label: 'Trang chủ', to: '/' }, { label: 'Nghe & shadowing' }]}
+        crumbs={[{ label: 'Trang chủ', to: '/' }, { label: 'Nghe & nói theo' }]}
         actions={
           <span data-tour="shadow-add" className="inline-flex">
             <Button variant="gradient" leftIcon={<Plus className="h-4 w-4" />} onClick={() => setAdding(true)}>

@@ -1,5 +1,5 @@
 /**
- * Nghe & shadowing qua video YouTube — contract: @toeic-vstep/shared (types/shadowing.ts).
+ * Nghe & nói theo qua video YouTube — contract: @toeic-vstep/shared (types/shadowing.ts).
  */
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import type { ShadowProgress, ShadowProgressInput, ShadowVideoCard, ShadowVideoDetail, ShadowVideoList } from '@toeic-vstep/shared';

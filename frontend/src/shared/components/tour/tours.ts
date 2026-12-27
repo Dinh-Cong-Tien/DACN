@@ -99,7 +99,7 @@ export const TOURS: TourDef[] = [
   },
   {
     key: 'shadowing',
-    match: (p) => p === '/app/shadowing',
+    match: (p) => p === '/app/listen-repeat',
     steps: [
       { target: 'shadow-filter', title: 'Chọn video', body: 'Lọc theo trình độ A2 → C1, theo kênh, hoặc xem video bạn tự thêm và video đang luyện dở.' },
       { target: 'shadow-list', title: 'Bấm một video để luyện', body: 'Mỗi video đã có phụ đề theo câu kèm bản dịch. Thanh xanh cho biết bạn đã nói theo được bao nhiêu câu.' },
@@ -108,7 +108,7 @@ export const TOURS: TourDef[] = [
   },
   {
     key: 'shadowing-player',
-    match: (p) => /^\/app\/shadowing\/[^/]+$/.test(p),
+    match: (p) => /^\/app\/listen-repeat\/[^/]+$/.test(p),
     steps: [
       { target: 'shadow-sentence', title: 'Câu đang luyện', body: 'Nghe câu mẫu, rồi bấm "Nói theo" và nói đuổi. Từ nói đúng hiện xanh, từ sai hoặc sót hiện đỏ, kèm điểm khớp.' },
       { target: 'shadow-controls', title: 'Nghe – nói – đổi câu', body: 'Phím tắt: Space nghe câu, M nói theo / dừng, ← → đổi câu. Nghe lại giọng mình để so với mẫu.' },

@@ -1,5 +1,5 @@
 /**
- * Trang luyện Nghe & shadowing một video: nghe từng câu → nói đuổi theo → máy nhận giọng (Web Speech API) chấm khớp từng từ.
+ * Trang luyện Nghe & nói theo một video: nghe từng câu → nói đuổi theo → máy nhận giọng (Web Speech API) chấm khớp từng từ.
  * Chế độ tự động: nghe câu → tự ghi âm → chấm → sang câu tiếp. Phát liên tục: phụ đề sáng theo video.
  * Phím tắt: Space nghe câu · M nói theo / dừng · ← → đổi câu · L lặp câu.
  */
@@ -27,7 +27,7 @@ const toneBg = (s: number) => (s >= 85 ? 'bg-emerald-50 text-emerald-700' : s >=
 export const StudentShadowingPlayerPage: React.FC = () => {
   const { id = '' } = useParams();
   const { data: video, isLoading, error } = useShadowVideo(id);
-  useDocumentTitle(video?.title ?? 'Nghe & shadowing');
+  useDocumentTitle(video?.title ?? 'Nghe & nói theo');
   const segs: ShadowSegment[] = useMemo(() => video?.segments ?? [], [video]);
   const save = useSaveShadowProgress(id);
   const clip = useYouTubeClip(video?.status === 'READY' ? video.youtubeId : null);
@@ -224,14 +224,14 @@ export const StudentShadowingPlayerPage: React.FC = () => {
       </div>
     );
   if (error || !video)
-    return <EmptyState icon={<Headphones />} title="Không tìm thấy video" description="Video có thể đã bị xoá." action={<Button to="/app/shadowing">Về danh sách video</Button>} />;
+    return <EmptyState icon={<Headphones />} title="Không tìm thấy video" description="Video có thể đã bị xoá." action={<Button to="/app/listen-repeat">Về danh sách video</Button>} />;
   if (video.status !== 'READY')
     return (
       <EmptyState
         icon={video.status === 'PROCESSING' ? <Loader2 className="animate-spin" /> : <Headphones />}
         title={video.status === 'PROCESSING' ? 'AI đang chép phụ đề video…' : 'Chưa xử lý được video này'}
         description={video.status === 'PROCESSING' ? 'Trang tự mở khi xong, thường mất 15–60 giây.' : video.error}
-        action={<Button to="/app/shadowing">Về danh sách video</Button>}
+        action={<Button to="/app/listen-repeat">Về danh sách video</Button>}
       />
     );
 
@@ -247,11 +247,11 @@ export const StudentShadowingPlayerPage: React.FC = () => {
     <div className="space-y-5">
       {/* Tiêu đề */}
       <div className="flex flex-wrap items-start gap-3">
-        <Link to="/app/shadowing" className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 hover:border-slate-400 hover:text-slate-900" aria-label="Về danh sách video">
+        <Link to="/app/listen-repeat" className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 hover:border-slate-400 hover:text-slate-900" aria-label="Về danh sách video">
           <ArrowLeft className="h-4 w-4" />
         </Link>
         <div className="min-w-0 flex-1">
-          <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-indigo-700">Nghe & shadowing</p>
+          <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-indigo-700">Nghe & nói theo</p>
           <h1 className="font-display text-xl font-extrabold leading-snug text-slate-900 md:text-2xl">{video.title}</h1>
           <div className="mt-1 flex flex-wrap items-center gap-2 text-[13px] text-slate-500">
             {video.channel && <span>{video.channel}</span>}
