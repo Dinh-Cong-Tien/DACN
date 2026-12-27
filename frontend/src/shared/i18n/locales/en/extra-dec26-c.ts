@@ -271,4 +271,7 @@ export const EXTRA_DEC26_C: Record<string, string> = {
   'cụm từ': 'phrase',
   'thán từ': 'interjection',
   'hạn định từ': 'determiner',
+  'AI đang đọc và chấm bài theo 4 tiêu chí {exam}… (khoảng 20–40 giây)': 'AI is reading and grading against the 4 {exam} criteria… (about 20–40 seconds)',
+  'AI đang nghe file ghi âm và chấm theo 4 tiêu chí {exam}… (khoảng 20–40 giây)': 'AI is listening to your recording and grading against the 4 {exam} criteria… (about 20–40 seconds)',
+  'Điểm tham khảo theo rubric {exam}': 'Reference score on the {exam} rubric',
 };

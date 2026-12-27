@@ -82,14 +82,18 @@ const viRows = (term: string) =>
 
 /** Từ ngoài kho words: đã có mục soạn sẵn (dict_entries) hoặc Free Dictionary có → 1 kết quả tra */
 async function externalHit(w: string): Promise<DictHit | null> {
+  return (await externalLookup(w))?.hit ?? null;
+}
+/** common = từ thông dụng: đã soạn sẵn, hoặc Free Dictionary có file phát âm (từ cổ / hiếm như "fone" thường không có) */
+async function externalLookup(w: string): Promise<{ hit: DictHit; common: boolean } | null> {
   const cached = await prisma.dictEntry.findUnique({ where: { headword: w } }).catch(() => null);
   if (cached?.status === 'READY') {
     const d = cached.data as unknown as DictDetail;
-    return { word: d.word, pos: d.senses[0]?.pos ?? '', ipa: d.ipaUs ?? d.ipaUk ?? '', meaningVi: d.senses.map((x) => x.defVi).filter(Boolean).slice(0, 2).join('; '), imageUrl: cached.imageUrl ?? undefined };
+    return { common: true, hit: { word: d.word, pos: d.senses[0]?.pos ?? '', ipa: d.ipaUs ?? d.ipaUk ?? '', meaningVi: d.senses.map((x) => x.defVi).filter(Boolean).slice(0, 2).join('; '), imageUrl: cached.imageUrl ?? undefined } };
   }
   const fd = await freeDictionary(w);
   if (!fd?.meanings.length) return null;
-  return { word: w, pos: fd.meanings[0].pos, ipa: fd.ipaUs ?? fd.ipaUk ?? '', meaningVi: '' };
+  return { common: !!(fd.audioUs || fd.audioUk), hit: { word: w, pos: fd.meanings[0].pos, ipa: fd.ipaUs ?? fd.ipaUk ?? '', meaningVi: '' } };
 }
 
 /** Gemini đoán từ định gõ khi ứng viên trong kho đều quá xa ("hapiness" → happiness). Cache trong bộ nhớ. */
@@ -118,8 +122,8 @@ async function aiSpell(term: string): Promise<string | null> {
 }
 
 /**
- * Thứ tự (giống Google): khớp đúng trong kho → dạng gốc (cả bất quy tắc) → gõ theo âm khớp hẳn từ trong kho (fone → phone)
- * → từ có thật ngoài kho (Free Dictionary) → đang gõ dở → lỗi gõ gần (≤ 1 lỗi / đọc giống) → AI đoán (kiểm lại từ có thật) → nghĩa tiếng Việt.
+ * Thứ tự (giống Google): khớp đúng trong kho → dạng gốc (cả bất quy tắc) → từ có thật ngoài kho (Free Dictionary)
+ * → gõ theo âm khớp hẳn từ trong kho (fone → phone) → đang gõ dở → lỗi gõ gần (≤ 1 lỗi / đọc giống) → AI đoán (kiểm lại từ có thật) → nghĩa tiếng Việt.
  */
 export async function searchDictionary(q: string): Promise<DictSearchResult> {
   const term = normalizeLookup(q).slice(0, 80);
@@ -158,11 +162,13 @@ export async function searchDictionary(q: string): Promise<DictSearchResult> {
       return { query: term, mode: 'fuzzy', corrected: best, items, alternatives: rest.filter((w) => w !== best).slice(0, 5) };
     };
     const alts = ranked.map((r) => r.word);
-    const samePhonetic = ranked.find((r) => phoneticKey(r.word) === phoneticKey(term));
-    if (samePhonetic && term.length >= 3) return fuzzy(samePhonetic.word, alts);
-
-    const ext = await externalHit(term);
-    if (ext) return { query: term, mode: 'exact', items: [ext], alternatives: alts.slice(0, 3) };
+    // từ có thật (ngoài kho words: hello, banana…) phải ra đúng từ đó — kiểm tra TRƯỚC khi đoán lỗi gõ theo âm,
+    // nếu không "hello" bị coi là gõ sai của "heal" (cùng mã phát âm)
+    const ext = await externalLookup(term);
+    const samePhonetic = ranked.find((r) => r.word !== term && phoneticKey(r.word) === phoneticKey(term));
+    if (ext && (ext.common || !samePhonetic)) return { query: term, mode: 'exact', items: [ext.hit], alternatives: ext.common ? [] : alts.filter((w) => w !== term).slice(0, 3) };
+    // từ hiếm trùng âm với từ trong kho ("fone" → phone): gợi ý từ trong kho, vẫn cho bấm xem từ gốc
+    if (samePhonetic && term.length >= 3) return fuzzy(samePhonetic.word, ext ? [term, ...alts] : alts);
     for (const w of lemmas) {
       const e = await externalHit(w);
       if (e) return { query: term, mode: 'lemma', corrected: w, items: [e] };
@@ -294,7 +300,8 @@ async function examSentences(word: string) {
 }
 
 const inflight = new Map<string, Promise<void>>();
-const RETRY_FAILED_MS = 6 * 3600_000;
+/** soạn lỗi (hết hạn mức / AI trả sai) → thử lại sau 15 phút; lỗi mạng thoáng qua không đánh dấu FAILED */
+const RETRY_FAILED_MS = 15 * 60_000;
 
 export async function getEntry(word: string): Promise<DictDetail | null> {
   const term = normalizeLookup(word);
@@ -542,6 +549,8 @@ export async function enrichWord(term: string, base?: DictDetail, opts: { model?
   try {
     rich = await writeRich(term, base, fd, opts.model);
   } catch (e) {
+    const code = (e as { code?: string }).code;
+    if (code === 'NETWORK' || code === 'TIMEOUT') throw e;
     await prisma.dictEntry
       .upsert({ where: { headword: term }, create: { headword: term, data: {}, status: 'FAILED', source: 'gemini' }, update: { status: 'FAILED' } })
       .catch(() => undefined);

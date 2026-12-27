@@ -317,7 +317,7 @@ export const StudentClassesPage: React.FC = () => {
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-sm font-medium text-slate-900">{m.title}</span>
                   <span className="block text-[12px] text-slate-500">
-                    {classes.find((c) => c.id === m.classId)?.name} · {m.size} · {formatDate(m.uploadedAt)}
+                    {[classes.find((c) => c.id === m.classId)?.name, m.size, formatDate(m.uploadedAt)].filter(Boolean).join(' · ')}
                   </span>
                 </span>
                 <button type="button" onClick={() => (m.fileUrl ? window.open(fileHref(m.fileUrl), '_blank', 'noopener') : toast.info('Tài liệu chưa có tệp đính kèm', m.title))} className="inline-flex h-8 items-center gap-1.5 rounded-md px-2.5 text-[13px] text-slate-600 hover:bg-slate-900/[0.05] hover:text-slate-900">

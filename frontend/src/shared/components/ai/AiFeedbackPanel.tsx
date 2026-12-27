@@ -142,7 +142,9 @@ export const AiFeedbackPanel: React.FC<{
   title?: string;
   /** bài Viết đã chấm — để đánh dấu lỗi ngay trong bài (bài Nói dùng bản chép lời) */
   text?: string;
-}> = ({ data, compact, title, text }) => {
+  /** kỳ thi của đề — quyết định tên rubric và có quy ra bậc CEFR hay không (TOEIC không dùng bậc CEFR) */
+  exam?: 'TOEIC' | 'VSTEP';
+}> = ({ data, compact, title, text, exam = 'VSTEP' }) => {
   const source = (text ?? data.transcript ?? '').trim();
   const [open, setOpen] = useState(!compact);
   return (
@@ -154,7 +156,7 @@ export const AiFeedbackPanel: React.FC<{
         <div className="min-w-0 flex-1">
           <p className="font-semibold text-slate-900">{title ?? 'AI chấm sơ bộ'}</p>
           <p className="text-[12px] text-slate-500">
-            Điểm tham khảo theo rubric VSTEP{data.fromAudio ? ' · chấm từ file ghi âm' : ''} · {data.wordCount} từ{data.minWords ? ` / tối thiểu ${data.minWords}` : ''} · giáo viên sẽ chấm chính thức
+            {`Điểm tham khảo theo rubric ${exam}`}{data.fromAudio ? ' · chấm từ file ghi âm' : ''} · {data.wordCount} từ{data.minWords ? ` / tối thiểu ${data.minWords}` : ''} · giáo viên sẽ chấm chính thức
           </p>
         </div>
         <div className="text-right">
@@ -162,7 +164,7 @@ export const AiFeedbackPanel: React.FC<{
             {data.total}
             <span className="text-base font-semibold text-slate-400">/10</span>
           </p>
-          <p className="text-[11px] font-semibold text-indigo-700">≈ {band(data.total)}</p>
+          {exam === 'VSTEP' && <p className="text-[11px] font-semibold text-indigo-700">≈ {band(data.total)}</p>}
         </div>
       </header>
 

@@ -193,7 +193,7 @@ export interface OversightSubmission {
   submittedAt: string;
   score?: number;
   maxScore: number;
-  state: 'TODO' | 'SUBMITTED' | 'LATE' | 'GRADED' | 'MISSING';
+  state: 'TODO' | 'SUBMITTED' | 'LATE' | 'GRADED' | 'MISSING' | 'MISSED';
   feedback?: string;
   className?: string;
   assignmentTitle?: string;

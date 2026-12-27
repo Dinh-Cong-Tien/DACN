@@ -425,11 +425,12 @@ export const StudentWritingPage: React.FC = () => {
           </div>
           {aiBusy && !shownAi && (
             <p className="rounded-xl border border-indigo-500/30 bg-indigo-500/[0.05] px-4 py-3 text-sm text-indigo-800">
-              AI đang đọc và chấm bài theo 4 tiêu chí VSTEP… (khoảng 20–40 giây)
+              {`AI đang đọc và chấm bài theo 4 tiêu chí ${exam}… (khoảng 20–40 giây)`}
             </p>
           )}
           {shownAi && (
             <AiFeedbackPanel
+              exam={exam}
               data={shownAi}
               text={shownText}
               title={

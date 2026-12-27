@@ -12,6 +12,7 @@ export const ASSIGN_TYPE: Record<string, string> = { MOCK_TEST: 'Đề thi thử
 export const SUB_STATE: Record<OversightSubmission['state'], { tone: StatusTone; label: string }> = {
   TODO: { tone: 'gray', label: 'Chưa nộp' },
   MISSING: { tone: 'red', label: 'Quá hạn chưa nộp' },
+  MISSED: { tone: 'red', label: 'Quá hạn chưa nộp' },
   SUBMITTED: { tone: 'blue', label: 'Đã nộp · chờ chấm' },
   LATE: { tone: 'amber', label: 'Nộp muộn' },
   GRADED: { tone: 'green', label: 'Đã chấm' },

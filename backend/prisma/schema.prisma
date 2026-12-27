@@ -428,6 +428,8 @@ model User {
   courseViews CourseView[] @relation("CourseView_user")
   shadowVideos ShadowVideo[] @relation("ShadowVideo_owner")
   shadowProgress ShadowProgress[] @relation("ShadowProgress_user")
+  classJoinRequests ClassJoinRequest[] @relation("ClassJoinRequest_student")
+  classJoinDecisions ClassJoinRequest[] @relation("ClassJoinRequest_decidedBy")
 }
 
 model UserToken {
@@ -1331,6 +1333,7 @@ model Class {
   updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
   deletedAt DateTime? @db.Timestamptz(6) @map("deleted_at")
   classMemberClasss ClassMember[] @relation("ClassMember_class")
+  joinRequests ClassJoinRequest[] @relation("ClassJoinRequest_class")
   classSessionClasss ClassSession[] @relation("ClassSession_class")
   classAnnouncementClasss ClassAnnouncement[] @relation("ClassAnnouncement_class")
   materialClasss Material[] @relation("Material_class")
@@ -1995,4 +1998,28 @@ model ShadowProgress {
 
   @@id([userId, videoId])
   @@map("shadow_progress")
+}
+
+/// Yêu cầu vào lớp (mã mời / xin vào từ danh sách lớp đang mở) — giáo viên duyệt mới thành ClassMember
+model ClassJoinRequest {
+  id String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  classId String @db.Uuid @map("class_id")
+  class Class @relation("ClassJoinRequest_class", fields: [classId], references: [id], onDelete: Cascade)
+  studentId String @db.Uuid @map("student_id")
+  student User @relation("ClassJoinRequest_student", fields: [studentId], references: [id], onDelete: Cascade)
+  /// PENDING · APPROVED · REJECTED · CANCELLED
+  status String @default("PENDING") @db.VarChar(10)
+  /// CODE · BROWSE
+  via String @default("CODE") @db.VarChar(8)
+  note String? @db.VarChar(500)
+  reason String? @db.VarChar(500)
+  decidedById String? @db.Uuid @map("decided_by_id")
+  decidedBy User? @relation("ClassJoinRequest_decidedBy", fields: [decidedById], references: [id], onDelete: SetNull)
+  decidedAt DateTime? @db.Timestamptz(6) @map("decided_at")
+  createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
+  updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
+
+  @@index([classId, status])
+  @@index([studentId])
+  @@map("class_join_requests")
 }

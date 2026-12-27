@@ -82,7 +82,7 @@ summaryRouter.get(
     const now = new Date();
     const subState = { GRADED: 0, SUBMITTED: 0, LATE: 0, MISSING: 0, TODO: 0 } as Record<string, number>;
     for (const s of subs) {
-      const k = s.status === 'TODO' && s.assignment.dueAt && s.assignment.dueAt < now ? 'MISSING' : s.status;
+      const k = s.status === 'MISSED' || (s.status === 'TODO' && s.assignment.dueAt && s.assignment.dueAt < now) ? 'MISSING' : s.status;
       subState[k] = (subState[k] ?? 0) + 1;
     }
     const byType = new Map<string, number>();

@@ -200,7 +200,7 @@ export const TeacherGradingPage: React.FC = () => {
 
             {selected.ai && (
               <div className="space-y-2">
-                <AiFeedbackPanel data={selected.ai} compact text={selected.type === 'ESSAY' ? selected.content ?? undefined : undefined} title="Gợi ý chấm của AI (Gemini)" />
+                <AiFeedbackPanel data={selected.ai} exam={selected.rubric?.name?.startsWith('TOEIC') ? 'TOEIC' : 'VSTEP'} compact text={selected.type === 'ESSAY' ? selected.content ?? undefined : undefined} title="Gợi ý chấm của AI (Gemini)" />
                 {criteria.length > 0 && (
                   <button
                     type="button"

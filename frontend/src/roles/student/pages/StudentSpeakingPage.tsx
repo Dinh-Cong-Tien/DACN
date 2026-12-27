@@ -378,8 +378,8 @@ export const StudentSpeakingPage: React.FC = () => {
                 </div>
               )}
             </div>
-            {aiBusy && <p className="rounded-xl border border-indigo-500/30 bg-indigo-500/[0.05] px-4 py-3 text-sm text-indigo-800">AI đang nghe file ghi âm và chấm theo 4 tiêu chí VSTEP… (khoảng 20–40 giây)</p>}
-            {aiResult && <AiFeedbackPanel data={aiResult} title={aiResult.stored ? 'AI chấm sơ bộ bài đã nộp' : 'AI chấm thử bài nói'} />}
+            {aiBusy && <p className="rounded-xl border border-indigo-500/30 bg-indigo-500/[0.05] px-4 py-3 text-sm text-indigo-800">{`AI đang nghe file ghi âm và chấm theo 4 tiêu chí ${exam}… (khoảng 20–40 giây)`}</p>}
+            {aiResult && <AiFeedbackPanel data={aiResult} exam={exam} title={aiResult.stored ? 'AI chấm sơ bộ bài đã nộp' : 'AI chấm thử bài nói'} />}
             <AiProgress kind="SPEAKING" />
           </div>
           <aside className="space-y-4">
