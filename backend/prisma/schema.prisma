@@ -11,6 +11,8 @@ generator client {
 datasource db {
   provider   = "postgresql"
   url        = env("DATABASE_URL")
+  // migrate deploy phải đi kết nối trực tiếp (host không có "-pooler"): qua pgbouncer, advisory lock của Prisma bị kẹt lại trên kết nối trong pool
+  directUrl  = env("DIRECT_URL")
   extensions = [pgcrypto, pg_trgm, citext, unaccent, btree_gist]
 }
 
