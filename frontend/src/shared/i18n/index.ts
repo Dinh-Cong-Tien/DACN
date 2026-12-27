@@ -135,7 +135,11 @@ const SEPS = [' · ', ' — ', ' – ', ', ', ': ', ' / ', ' | '];
  * Thứ tự: khớp nguyên câu → mẫu {biến} dài → tách câu ghép trọn vẹn → mẫu ngắn → tách câu ghép dịch từng phần.
  */
 /** Trông như tên riêng: mọi từ bắt đầu bằng chữ hoa / số (Nguyễn Minh Anh, TOEIC 500+ Tối) */
-const NAME_LIKE = (v: string) => v.split(/\s+/).every((w) => /^[\p{Lu}\d(+#]/u.test(w));
+// một từ đơn có dấu tiếng Việt viết hoa đầu câu (Phụ, Lặp, Họ…) không phải tên riêng → tránh dịch nửa vời "Phụ tests"
+const NAME_LIKE = (v: string) => {
+  const ws = v.split(/\s+/);
+  return ws.every((w) => /^[\p{Lu}\d(+#]/u.test(w)) && (ws.length > 1 || !VI_CHAR.test(v));
+};
 const partialOf = new WeakMap<Map<string, string | null>, Set<string>>();
 function resolve(locale: LocaleDef, dict: Map<string, string>, memo: Map<string, string | null>, text: string): string | null {
   let partial = partialOf.get(memo);

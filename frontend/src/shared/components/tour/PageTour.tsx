@@ -234,9 +234,7 @@ const Spotlight: React.FC<NavProps & { step: TourStep }> = ({ step, ...nav }) =>
           <div className="flex items-start gap-3">
             <OwlMascotIcon size={36} className="shrink-0" />
             <div className="min-w-0 flex-1">
-              <p className="text-[11px] font-semibold text-indigo-700">
-                Hướng dẫn · {nav.idx + 1}/{nav.total}
-              </p>
+              <p className="text-[11px] font-semibold text-indigo-700">{`Hướng dẫn · ${nav.idx + 1}/${nav.total}`}</p>
               <h3 id="tour-step-title" className="font-display text-base font-bold text-slate-900">
                 {step.title}
               </h3>

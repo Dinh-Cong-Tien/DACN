@@ -146,7 +146,7 @@ const SearchBox: React.FC<{ initial?: string; autoFocus?: boolean; onSubmit: (q:
                 {s.recent ? <Clock className="h-4 w-4 shrink-0 text-slate-400" /> : <Search className="h-4 w-4 shrink-0 text-slate-300" />}
                 <span className="font-semibold text-slate-900">{s.word}</span>
                 {s.pos && <span className="text-xs italic text-slate-400">{s.pos}</span>}
-                {s.sub && <span className="min-w-0 flex-1 truncate text-right text-sm text-slate-500">{s.sub}</span>}
+                {s.sub && <span className="min-w-0 flex-1 truncate text-right text-sm text-slate-500" data-no-i18n>{s.sub}</span>}
               </button>
             </li>
           ))}
@@ -170,7 +170,7 @@ const HitList: React.FC<{ items: DictHit[] }> = ({ items }) => (
               {h.pos && <span className="text-xs italic text-slate-400">{h.pos}</span>}
               {h.ipa && <span className="hidden truncate font-mono text-xs text-indigo-600 sm:inline">{h.ipa}</span>}
             </span>
-            <span className="block truncate text-sm text-slate-600">{h.meaningVi || 'Xem nghĩa và cách dùng'}</span>
+            <span className="block truncate text-sm text-slate-600" data-no-i18n={h.meaningVi ? '' : undefined}>{h.meaningVi || 'Xem nghĩa và cách dùng'}</span>
           </span>
           <ArrowRight className="h-4 w-4 shrink-0 text-slate-300" />
         </Link>
@@ -220,7 +220,7 @@ const ExampleRow: React.FC<{ ex: DictExample; word: string }> = ({ ex, word }) =
           <Volume2 className="h-4 w-4" />
         </button>
       </p>
-      {ex.vi && <p className="text-sm text-slate-500">{ex.vi}</p>}
+      {ex.vi && <p className="text-sm text-slate-500" data-no-i18n>{ex.vi}</p>}
     </div>
   </li>
 );
@@ -312,7 +312,7 @@ const Entry: React.FC<{ d: DictDetail }> = ({ d }) => {
                 })}
                 <SaveButton d={d} />
               </div>
-              {d.senses[0]?.defVi && <p className="mt-4 text-xl font-semibold leading-snug text-indigo-700">{d.senses.map((s) => s.defVi).filter(Boolean).slice(0, 3).join('; ')}</p>}
+              {d.senses[0]?.defVi && <p className="mt-4 text-xl font-semibold leading-snug text-indigo-700" data-no-i18n>{d.senses.map((s) => s.defVi).filter(Boolean).slice(0, 3).join('; ')}</p>}
             </div>
             {d.image ? (
               <figure className="w-full shrink-0 md:w-64">
@@ -354,7 +354,7 @@ const Entry: React.FC<{ d: DictDetail }> = ({ d }) => {
               <span className="rounded-lg bg-slate-900 px-2 py-0.5 text-xs font-bold uppercase tracking-wide text-white">{posLabel(s.pos)}</span>
               {s.level && <span className={cn('rounded-md px-1.5 py-0.5 text-xs font-bold', LEVEL_TONE[s.level] ?? 'bg-slate-100 text-slate-600')}>{s.level}</span>}
             </div>
-            {s.defVi && <p className="text-lg font-semibold text-slate-900">{s.defVi}</p>}
+            {s.defVi && <p className="text-lg font-semibold text-slate-900" data-no-i18n>{s.defVi}</p>}
             {s.defEn && <p className="mt-0.5 text-[15px] text-slate-600">{s.defEn}</p>}
             {!!s.patterns?.length && (
               <div className="mt-3 flex flex-wrap gap-2">
@@ -384,7 +384,7 @@ const Entry: React.FC<{ d: DictDetail }> = ({ d }) => {
 
         {d.usage && (
           <Block icon={Lightbulb} title="Cách dùng" tone="amber">
-            <p className="leading-relaxed text-slate-700">{d.usage}</p>
+            <p className="leading-relaxed text-slate-700" data-no-i18n>{d.usage}</p>
           </Block>
         )}
 
@@ -396,7 +396,7 @@ const Entry: React.FC<{ d: DictDetail }> = ({ d }) => {
                   <span className="font-medium text-slate-900">
                     <Highlight text={c.phrase} word={d.word} />
                   </span>
-                  <span className="text-right text-sm text-slate-500">{c.vi}</span>
+                  <span className="text-right text-sm text-slate-500" data-no-i18n>{c.vi}</span>
                 </li>
               ))}
             </ul>
@@ -407,7 +407,7 @@ const Entry: React.FC<{ d: DictDetail }> = ({ d }) => {
           <Block icon={AlertTriangle} title="Lỗi thường gặp" tone="rose">
             <ul className="space-y-3">
               {d.mistakes.map((m) => (
-                <li key={m.wrong} className="rounded-xl bg-slate-50 p-3">
+                <li key={m.wrong} className="rounded-xl bg-slate-50 p-3" data-no-i18n>
                   <p className="flex items-start gap-2 text-slate-500">
                     <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-rose-500" />
                     <span className="line-through decoration-rose-400">{m.wrong}</span>
@@ -425,7 +425,7 @@ const Entry: React.FC<{ d: DictDetail }> = ({ d }) => {
 
         {(d.examTip || !!d.examSentences?.length) && (
           <Block icon={GraduationCap} title="Trong đề TOEIC / VSTEP">
-            {d.examTip && <p className="leading-relaxed text-slate-700">{d.examTip}</p>}
+            {d.examTip && <p className="leading-relaxed text-slate-700" data-no-i18n>{d.examTip}</p>}
             {!!d.examSentences?.length && (
               <>
                 <p className={cn('text-xs font-semibold uppercase tracking-wider text-slate-400', d.examTip && 'mt-4')}>Câu thật trong ngân hàng đề</p>
@@ -457,7 +457,7 @@ const Entry: React.FC<{ d: DictDetail }> = ({ d }) => {
                     {f.word}
                   </Link>
                   <span className="text-right text-sm text-slate-500">
-                    <i className="text-slate-400">{f.pos}</i> · {f.vi}
+                    <i className="text-slate-400">{f.pos}</i> · <span data-no-i18n>{f.vi}</span>
                   </span>
                 </li>
               ))}

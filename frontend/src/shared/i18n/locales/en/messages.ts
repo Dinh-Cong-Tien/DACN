@@ -2,6 +2,7 @@ import { UI_EN } from './ui';
 import { EXTRA_EN } from './extra';
 import { THPT_EXAM_EN } from './thpt-exam';
 import { LESSONS_EN } from './lessons';
+import { EXTRA_DEC26_C } from './extra-dec26-c';
 
 /**
  * English — khoá là câu tiếng Việt gốc. Câu có phần động dùng {tên}.
@@ -12,6 +13,8 @@ const messages: Record<string, string> = {
   ...EXTRA_EN,
   ...THPT_EXAM_EN,
   ...LESSONS_EN,
+  // bổ sung 12/2026: câu còn sót khi duyệt từng trang ở chế độ English
+  ...EXTRA_DEC26_C,
   // ---------- Website: menu chính ----------
   'Trang chủ': 'Home',
   'Học tập': 'Learning',

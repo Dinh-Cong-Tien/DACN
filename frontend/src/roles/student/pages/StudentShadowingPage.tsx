@@ -258,7 +258,7 @@ export const StudentShadowingPage: React.FC = () => {
           {shown.length > limit && (
             <div className="flex justify-center">
               <Button variant="outline" onClick={() => setLimit(limit + PAGE)}>
-                Xem thêm {Math.min(PAGE, shown.length - limit)} video
+                {`Xem thêm ${Math.min(PAGE, shown.length - limit)} video`}
               </Button>
             </div>
           )}

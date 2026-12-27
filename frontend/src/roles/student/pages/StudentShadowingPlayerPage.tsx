@@ -260,7 +260,7 @@ export const StudentShadowingPlayerPage: React.FC = () => {
                 {video.level}
               </Badge>
             )}
-            <span>· {segs.length} câu</span>
+            <span>{`· ${segs.length} câu`}</span>
             <a href={`https://www.youtube.com/watch?v=${video.youtubeId}`} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 hover:text-slate-800">
               · Mở trên YouTube <ExternalLink className="h-3.5 w-3.5" />
             </a>
@@ -285,10 +285,8 @@ export const StudentShadowingPlayerPage: React.FC = () => {
 
           <div data-tour="shadow-sentence" className="rounded-2xl border border-slate-200 bg-white p-5">
             <div className="flex items-center justify-between gap-3 text-[12px] font-semibold text-slate-500">
-              <span>
-                Câu {idx + 1}/{segs.length}
-              </span>
-              {best[idx] !== undefined && <span className={cn('rounded-full px-2 py-0.5', toneBg(best[idx]))}>Tốt nhất {best[idx]}%</span>}
+              <span>{`Câu ${idx + 1}/${segs.length}`}</span>
+              {best[idx] !== undefined && <span className={cn('rounded-full px-2 py-0.5', toneBg(best[idx]))}>{`Tốt nhất ${best[idx]}%`}</span>}
             </div>
 
             {/* câu tiếng Anh: tô màu theo kết quả chấm */}
@@ -302,7 +300,7 @@ export const StudentShadowingPlayerPage: React.FC = () => {
                 </button>
               )}
             </div>
-            {sub === 'BOTH' && seg?.textVi && !hideText && <p className="mt-2 text-[15px] text-slate-500">{seg.textVi}</p>}
+            {sub === 'BOTH' && seg?.textVi && !hideText && <p className="mt-2 text-[15px] text-slate-500" data-no-i18n>{seg.textVi}</p>}
 
             {/* kết quả lần nói */}
             {att && (att.words.length > 0 || att.audioUrl) && phase !== 'recording' && (
@@ -317,7 +315,9 @@ export const StudentShadowingPlayerPage: React.FC = () => {
                   {att.words.length > 0 ? (
                     <>
                       <p className="font-semibold text-slate-800">{att.score >= 85 ? 'Rất tốt — gần như khớp hoàn toàn!' : att.score >= 60 ? 'Khá ổn — chú ý các từ tô đỏ.' : 'Nghe lại mẫu rồi nói chậm, rõ từng từ.'}</p>
-                      <p className="truncate">Máy nghe được: “{att.spoken || '…'}”</p>
+                      <p className="truncate">
+                        Máy nghe được: <span data-no-i18n>“{att.spoken || '…'}”</span>
+                      </p>
                     </>
                   ) : (
                     <p>Trình duyệt này chưa nhận giọng nói — hãy tự so giọng bạn với mẫu.</p>
@@ -359,7 +359,11 @@ export const StudentShadowingPlayerPage: React.FC = () => {
                 <ChevronRight className="h-5 w-5" />
               </button>
             </div>
-            {phase === 'recording' && <p className="mt-3 text-center text-[13px] text-rose-600">Đang ghi âm… nói to, rõ theo câu mẫu{speech.interim ? `: “${speech.interim}”` : ''}</p>}
+            {phase === 'recording' && (
+              <p className="mt-3 text-center text-[13px] text-rose-600">
+                Đang ghi âm… nói to, rõ theo câu mẫu{speech.interim && <span data-no-i18n>{`: “${speech.interim}”`}</span>}
+              </p>
+            )}
             {!speech.supported && <p className="mt-3 text-center text-[12px] text-slate-400">Dùng Chrome hoặc Edge để máy chấm độ khớp phát âm.</p>}
           </div>
 
@@ -413,9 +417,7 @@ export const StudentShadowingPlayerPage: React.FC = () => {
               <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-100">
                 <div className="h-full rounded-full bg-emerald-500 transition-all" style={{ width: `${segs.length ? (doneCount / segs.length) * 100 : 0}%` }} />
               </div>
-              <span>
-                {doneCount}/{segs.length} câu{avg !== null && ` · TB ${avg}%`}
-              </span>
+              <span>{`${doneCount}/${segs.length} câu${avg !== null ? ` · TB ${avg}%` : ''}`}</span>
             </div>
           </div>
           <div ref={listRef} className="relative max-h-[60vh] flex-1 overflow-y-auto p-2 lg:max-h-none">
@@ -427,7 +429,7 @@ export const StudentShadowingPlayerPage: React.FC = () => {
                   <span className={cn('mt-0.5 w-6 shrink-0 text-right text-[12px] font-semibold tabular-nums', on ? 'text-indigo-700' : 'text-slate-400')}>{i + 1}</span>
                   <span className="min-w-0 flex-1">
                     <span className={cn('block text-[14px] leading-snug', on ? 'font-semibold text-slate-900' : 'text-slate-700', sub === 'HIDE' && !on && b === undefined && 'select-none blur-[5px]')}>{s.text}</span>
-                    {sub === 'BOTH' && s.textVi && on && <span className="mt-0.5 block text-[13px] text-slate-500">{s.textVi}</span>}
+                    {sub === 'BOTH' && s.textVi && on && <span className="mt-0.5 block text-[13px] text-slate-500" data-no-i18n>{s.textVi}</span>}
                   </span>
                   {b !== undefined ? (
                     <span className={cn('shrink-0 rounded-full px-1.5 py-0.5 text-[11px] font-bold', toneBg(b))}>{b}</span>
