@@ -184,6 +184,7 @@ export const CoursesPage: React.FC = () => {
       />
       <Section innerClassName="py-10 md:py-14">
         {isStudent && (
+          <div data-tour="courses-reco">
           <CourseRecoList
             className="mb-12"
             eyebrow="Gợi ý cho bạn"
@@ -199,8 +200,9 @@ export const CoursesPage: React.FC = () => {
               )
             }
           />
+          </div>
         )}
-        <div role="tablist" aria-label="Mục khoá học" className="grid gap-2 sm:grid-cols-3">
+        <div role="tablist" aria-label="Mục khoá học" data-tour="courses-tracks" className="grid gap-2 sm:grid-cols-3">
           {TRACKS.map((t) => {
             const on = t.key === track.key;
             const n = courseList.filter((c) => c.track === t.key).length;
@@ -223,7 +225,7 @@ export const CoursesPage: React.FC = () => {
           })}
         </div>
 
-        <div className="mt-12 space-y-14">
+        <div data-tour="courses-list" className="mt-12 space-y-14">
           {isLoading && <SkeletonGrid count={3} cols="grid-cols-1" />}
           {groups.map((g, gi) => (
             <section key={g.name} aria-labelledby={`g-${gi}`}>

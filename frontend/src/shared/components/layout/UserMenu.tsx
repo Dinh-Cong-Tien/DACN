@@ -1,12 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { Award, ChevronDown, LayoutDashboard, LogOut, Crown, Settings, ShieldCheck, User, Users } from 'lucide-react';
+import { Award, ChevronDown, Compass, LayoutDashboard, LogOut, Crown, Settings, ShieldCheck, User, Users } from 'lucide-react';
 import { VipBadge } from '@/shared/components/vip/VipBadge';
 import { openUpgrade } from '@/shared/stores/uiStore';
 import { Avatar, Badge } from '@/shared/components/ui';
 import { useT } from '@/shared/i18n';
 import { cn, ROLE_HOME, ROLE_LABEL } from '@/shared/utils';
 import type { AppUser } from '@/shared/types';
+import { hasPageTour, startPageTour } from '@/shared/components/tour/PageTour';
 
 /** Mục cá nhân (các mục học tập đã nằm trong menu chính) */
 const PERSONAL = [
@@ -50,7 +51,7 @@ export const UserMenu: React.FC<{ user: AppUser; onLogout: () => void; onDark?: 
     cn('flex items-center gap-3 rounded-lg px-2 py-[7px] text-sm transition-colors', isActive ? 'bg-slate-900/[0.06] font-semibold text-indigo-700' : 'text-slate-700 hover:bg-slate-900/[0.04] hover:text-slate-900');
 
   return (
-    <div ref={ref} className="relative">
+    <div ref={ref} data-tour="user-menu" className="relative">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
@@ -134,6 +135,20 @@ export const UserMenu: React.FC<{ user: AppUser; onLogout: () => void; onDark?: 
 
           {/* Đăng xuất */}
           <div className="mt-3 border-t border-slate-200 p-2">
+            {user.role === 'STUDENT' && hasPageTour(pathname) && (
+              <button
+                type="button"
+                role="menuitem"
+                onClick={() => {
+                  setOpen(false);
+                  setTimeout(startPageTour, 150);
+                }}
+                className="flex w-full items-center gap-3 rounded-lg px-2 py-2 text-sm text-slate-700 transition-colors hover:bg-slate-900/[0.04] hover:text-slate-900"
+              >
+                <Compass className="h-4 w-4 text-slate-400" />
+                {t('Xem hướng dẫn trang này')}
+              </button>
+            )}
             <button type="button" role="menuitem" onClick={onLogout} className="flex w-full items-center gap-3 rounded-lg px-2 py-2 text-sm text-rose-600 transition-colors hover:bg-rose-500/10">
               <LogOut className="h-4 w-4" />
               {t('Đăng xuất')}

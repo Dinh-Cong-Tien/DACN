@@ -62,7 +62,7 @@ export const SiteHeader: React.FC = () => {
   };
 
   const dropdown = (label: string, icon: React.ElementType | undefined, items: MenuLink[], active = false, className?: string) => (
-    <div key={label} className={cn('relative shrink-0 group/menu', className)}>
+    <div key={label} data-tour={`nav:${label}`} className={cn('relative shrink-0 group/menu', className)}>
       <button className={cn('px-2 py-2 rounded-xl text-sm font-bold flex items-center gap-1 transition whitespace-nowrap', active ? (onDarkHero ? 'bg-white/10 text-amber-300' : 'bg-slate-900/[0.06] text-indigo-700') : onDarkHero ? 'text-slate-200 hover:bg-white/10 hover:text-white' : 'text-slate-700 hover:bg-slate-900/5 hover:text-slate-900')}>
         <NavTopIcon icon={icon} />
         {t(label)}
@@ -167,16 +167,21 @@ export const SiteHeader: React.FC = () => {
                     'hidden 2xl:inline-flex h-9 w-44 items-center gap-2 rounded-lg border px-3 text-left text-[13px] transition',
                     onDarkHero ? 'border-white/15 bg-transparent text-slate-300 hover:border-white/30 hover:bg-white/10 hover:text-white' : 'border-slate-900/15 bg-transparent text-slate-500 hover:border-slate-900/30 hover:bg-slate-900/5 hover:text-slate-700',
                   )}
+                  data-tour="search"
                   aria-label={t('Tìm kiếm')}
                 >
                   <Search className="h-4 w-4 shrink-0" />
                   <span className="flex-1 truncate">{t('Tìm kiếm...')}</span>
                   <kbd className={cn('rounded border px-1.5 py-px font-sans text-[10px] font-semibold', onDarkHero ? 'border-white/15 text-slate-400' : 'border-slate-900/10 text-slate-400')}>Ctrl K</kbd>
                 </button>
-                <button onClick={() => setPalette(true)} className={cn('hidden sm:inline-flex 2xl:hidden p-2 rounded-xl transition', onDarkHero ? 'text-slate-200 hover:bg-white/10' : 'text-slate-700 hover:bg-slate-900/5')} aria-label={t('Tìm kiếm (Ctrl K)')} title={t('Tìm kiếm (Ctrl K)')}>
+                <button data-tour="search" onClick={() => setPalette(true)} className={cn('hidden sm:inline-flex 2xl:hidden p-2 rounded-xl transition', onDarkHero ? 'text-slate-200 hover:bg-white/10' : 'text-slate-700 hover:bg-slate-900/5')} aria-label={t('Tìm kiếm (Ctrl K)')} title={t('Tìm kiếm (Ctrl K)')}>
                   <Search className="w-5 h-5" />
                 </button>
-                {isStudent && <NotificationBell allTo="/app/notifications" onDark={onDarkHero} />}
+                {isStudent && (
+                  <span data-tour="bell" className="inline-flex">
+                    <NotificationBell allTo="/app/notifications" onDark={onDarkHero} />
+                  </span>
+                )}
                 <UserMenu user={user} onLogout={handleLogout} onDark={onDarkHero} />
                 {/* Cùng vị trí nút cam "Học thử miễn phí" của khách */}
                 <Button to={isStudent ? '/#goc-hoc-tap' : ROLE_HOME[user.role]} variant="gradient" size="sm" rightIcon={<ArrowRight className="w-4 h-4" />} className="hidden xl:inline-flex">

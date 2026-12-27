@@ -212,7 +212,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
       <div className="space-y-5 min-w-0">
         {/* Bước học: Video bài giảng → Bài tập → Flashcard */}
         {!lesson.isLocked && lesson.type !== 'QUIZ' && (exercises.length > 0 || cardCount > 0) && (
-          <div className="lesson-steps" role="tablist" aria-label="Các bước của bài học">
+          <div data-tour="lesson-steps" className="lesson-steps" role="tablist" aria-label="Các bước của bài học">
             <button type="button" role="tab" aria-selected={step === 'video'} className={cn('lesson-step', step === 'video' && 'is-current')} onClick={() => setStep('video')}>
               <span className="lesson-step__no">1</span>
               {noVideo ? <FileText className="h-4 w-4" /> : <Video className="h-4 w-4" />} {noVideo ? 'Bài giảng' : 'Video bài giảng'}
@@ -304,7 +304,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
         )}
 
         {/* Player */}
-        <Card padding="none" className={cn('overflow-hidden animate-scale-in', (hideVideo || lesson.isLocked) && 'hidden')}>
+        <Card padding="none" data-tour="lesson-player" className={cn('overflow-hidden animate-scale-in', (hideVideo || lesson.isLocked) && 'hidden')}>
           {source && source.kind !== 'file' ? (
             <div className="relative bg-black aspect-video">
               <iframe ref={iframeRef} src={embedSrc(source, resumeAt)} title={lesson.title} className="w-full h-full" allow="autoplay; fullscreen; picture-in-picture" allowFullScreen />
@@ -390,7 +390,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
       </div>
 
       {/* Mục lục khoá: dính theo màn hình, cuộn riêng; chỉ mở chương đang học (bấm tên chương để mở/gập) */}
-      <aside className="xl:sticky xl:top-24 xl:self-start">
+      <aside data-tour="lesson-outline" className="xl:sticky xl:top-24 xl:self-start">
         <Card padding="none" className="overflow-hidden animate-slide-in-right">
           <div className="border-b border-slate-100 px-4 py-3">
             <div className="mb-2 flex items-center justify-between">

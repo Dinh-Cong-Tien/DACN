@@ -366,6 +366,7 @@ export const ChatWidget: React.FC<{ raised?: 'md' | 'lg'; preferChat?: boolean }
 
       {/* Nút chính: đóng khung chat nếu đang mở, nếu không thì bung/thu menu kênh */}
       <button
+        data-tour="chat"
         onClick={() => (open ? setOpen(false) : setMenu((m) => !m))}
         aria-label={open ? 'Thu nhỏ khung chat' : menu ? 'Đóng menu liên hệ' : 'Liên hệ tư vấn'}
         aria-haspopup="menu"

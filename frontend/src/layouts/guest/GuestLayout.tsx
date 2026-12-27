@@ -10,6 +10,7 @@ import { ChatWidget } from '@/shared/components/support';
 import { PageBackdrop } from '@/shared/components/layout/PageBackdrop';
 import { SiteHeader } from '@/shared/components/layout/SiteHeader';
 import { SiteFooter } from '@/shared/components/layout/SiteFooter';
+import { PageTourHost } from '@/shared/components/tour/PageTour';
 
 interface GuestLayoutProps {
   /** Bọc nội dung trong container (dùng cho các trang học viên /app/*) */
@@ -43,6 +44,7 @@ export const GuestLayout: React.FC<GuestLayoutProps> = ({ contained }) => {
       <BackToTop className={isStudent ? 'bottom-[10.25rem] lg:bottom-[5.75rem]' : undefined} />
       <ChatWidget raised={isStudent ? 'lg' : undefined} preferChat={isStudent} />
       <CommandPalette />
+      {isStudent && <PageTourHost />}
       <UpgradeDialog />
 
       <main className={cn('flex-1', contained && 'w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-10 pb-24 lg:pb-12')}>

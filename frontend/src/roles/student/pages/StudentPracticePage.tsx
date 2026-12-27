@@ -39,19 +39,25 @@ export const StudentPracticePage: React.FC = () => {
           </>
         }
         description="Làm từng Part với phản hồi tức thì và giải thích chi tiết. Mọi câu sai tự động được lưu vào Sổ tay lỗi sai."
-        actions={<Tabs variant="pill" value={tab} onChange={setTab} items={[{ key: 'TOEIC', label: 'TOEIC' }, { key: 'VSTEP', label: 'VSTEP' }]} />}
+        actions={
+          <div data-tour="practice-tabs">
+            <Tabs variant="pill" value={tab} onChange={setTab} items={[{ key: 'TOEIC', label: 'TOEIC' }, { key: 'VSTEP', label: 'VSTEP' }]} />
+          </div>
+        }
       />
 
+      <div data-tour="practice-stats">
       <Stagger className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8" step={70}>
         <StatCard label="Câu hỏi có sẵn" value={totalQ} icon={<Layers />} tone="indigo" />
         <StatCard label="Độ chính xác TB" value={avg} suffix="%" icon={<Target />} tone="emerald" />
         <StatCard label="Câu đã luyện" value={progress?.totals.questions ?? 0} icon={<CheckCircle2 />} tone="violet" />
         <StatCard label="Lỗi sai cần ôn" value={progress?.totals.mistakesOpen ?? 0} icon={<Zap />} tone="amber" />
       </Stagger>
+      </div>
 
       {/* Lối vào Luyện Reading chuyên sâu (Part 5 / 6 / 7) */}
       {tab === 'TOEIC' && (
-        <Link to="/app/reading" className="group mb-6 flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-400">
+        <Link to="/app/reading" data-tour="practice-reading" className="group mb-6 flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-400">
           <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-600/10 text-indigo-700">
             <BookOpenCheck className="h-5 w-5" />
           </span>
@@ -64,7 +70,7 @@ export const StudentPracticePage: React.FC = () => {
       )}
 
       <div className="grid grid-cols-1 xl:grid-cols-[1fr_320px] gap-6">
-        <div>
+        <div data-tour="practice-parts">
           {tab === 'TOEIC' ? (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {TOEIC_PARTS_INFO.map((p, i) => {

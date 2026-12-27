@@ -76,12 +76,12 @@ export const StudentMockTestsPage: React.FC = () => {
       />
 
       {tab === 'VSTEP' ? (
-        <div className="mb-5 animate-fade-down">
+        <div data-tour="mock-filter" className="mb-5 animate-fade-down">
           <VstepTestFilterBar f={vf} total={vstepAll.length} />
           <p className="mt-3 text-[13px] text-slate-500">Hiển thị {vf.shown.length}/{vf.filtered.length} đề · đề đủ 4 kỹ năng trước, đề mới trước</p>
         </div>
       ) : (
-      <div className="flex gap-2 flex-wrap mb-5 animate-fade-down">
+      <div data-tour="mock-filter" className="flex gap-2 flex-wrap mb-5 animate-fade-down">
         {(
           [
             ['ALL', 'Tất cả'],
@@ -98,7 +98,7 @@ export const StudentMockTestsPage: React.FC = () => {
       )}
 
       {isLoading && <p className="text-sm text-slate-500 mb-6">Đang tải đề thi…</p>}
-      <div key={`${tab}-${filter}-${vf.school}-${vf.skill}`} className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 mb-4">
+      <div key={`${tab}-${filter}-${vf.school}-${vf.skill}`} data-tour="mock-list" className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 mb-4">
         {shown.map((t, i) => (
           <Link key={t.id} to={`/app/mock-tests/${t.id}`} className="group block animate-fade-up" style={{ animationDelay: `${i * 50}ms` }}>
             <Card hard hover padding="none" className="h-full flex flex-col overflow-hidden">

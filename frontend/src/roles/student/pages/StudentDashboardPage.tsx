@@ -97,7 +97,7 @@ export const StudentDashboardPage: React.FC = () => {
               'Bạn chưa đặt mục tiêu. Đặt mục tiêu để nhận lộ trình học riêng.'
             )}
           </p>
-          <div className="flex flex-wrap gap-3 pt-1">
+          <div data-tour="dash-continue" className="flex flex-wrap gap-3 pt-1">
             <Button variant="gradient" size="lg" to={item.link} leftIcon={<Play className="w-4 h-4" />}>
               Học tiếp: {item.title}
             </Button>
@@ -107,7 +107,7 @@ export const StudentDashboardPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="rounded-3xl bg-white border border-slate-900/10 p-2 grid grid-cols-3 divide-x divide-slate-900/10">
+        <div data-tour="dash-stats" className="rounded-3xl bg-white border border-slate-900/10 p-2 grid grid-cols-3 divide-x divide-slate-900/10">
           {[
             { label: 'Chuỗi ngày học', value: progress?.totals.streak ?? user?.streak ?? 0, suffix: 'ngày', icon: <Flame className="w-4 h-4 text-violet-500 fill-violet-500" />, sub: `Dài nhất ${progress?.totals.longestStreak ?? 0} ngày` },
             { label: 'Điểm gần nhất', value: lastFull?.score ?? null, suffix: goalExam === 'VSTEP' ? '/10' : '/990', icon: <Trophy className="w-4 h-4 text-amber-500" />, sub: lastFull?.testTitle ?? 'Chưa làm đề full' },
@@ -129,7 +129,7 @@ export const StudentDashboardPage: React.FC = () => {
       </section>
 
       {/* ===== Kế hoạch hôm nay (tự sinh) + tiến độ tới mục tiêu ===== */}
-      <section className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-6">
+      <section data-tour="dash-plan" className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-6">
         <TodayPlanCard data={todayPlan} loading={todayLoading} />
         <GoalPaceCard pace={todayPlan?.pace} />
       </section>
@@ -207,7 +207,7 @@ export const StudentDashboardPage: React.FC = () => {
       </section>
 
       {/* ===== Đề thi gợi ý (card ảnh như trang chủ) ===== */}
-      <section className="space-y-5">
+      <section data-tour="dash-tests" className="space-y-5">
         <div className="flex items-end justify-between">
           <div>
             <p className="text-[11px] font-extrabold uppercase tracking-[0.14em] text-indigo-700">{user?.target ? `Mục tiêu ${user.target.examType} ${user.target.score}` : 'Đề mới trong kho'}</p>
@@ -241,6 +241,7 @@ export const StudentDashboardPage: React.FC = () => {
       </section>
 
       {/* ===== Khoá học gợi ý (theo khoá đã xem / đang học / tham gia / theo dõi) ===== */}
+      <div data-tour="dash-courses">
       <CourseRecoList
         eyebrow="Dành riêng cho bạn"
         title="Khoá học gợi ý"
@@ -252,6 +253,7 @@ export const StudentDashboardPage: React.FC = () => {
           </Link>
         }
       />
+      </div>
 
       {/* ===== Hoạt động · Cần ôn · Huy hiệu ===== */}
       <section className="grid grid-cols-1 lg:grid-cols-3 gap-6">

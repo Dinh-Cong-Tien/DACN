@@ -537,7 +537,7 @@ export const DictionaryPage: React.FC = () => {
       />
       <div className="relative bg-page">
         <div className="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
-          <div className="-mt-4 mb-6 max-w-3xl">
+          <div data-tour="dict-search" className="-mt-4 mb-6 max-w-3xl">
             <SearchBox initial={q} autoFocus={!q} onSubmit={submit} />
           </div>
 
@@ -555,7 +555,7 @@ export const DictionaryPage: React.FC = () => {
                   </div>
                 </section>
               )}
-              <section>
+              <section data-tour="dict-try">
                 <h2 className="mb-2 text-sm font-semibold text-slate-500">Thử tra</h2>
                 <div className="flex flex-wrap gap-2">
                   {['accomplish', 'warehouse', 'recieve', 'went', 'thành tựu', 'look forward to', 'enviroment', 'reimburse'].map((w) => (

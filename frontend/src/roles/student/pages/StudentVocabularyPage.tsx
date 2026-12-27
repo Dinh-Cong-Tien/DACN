@@ -196,15 +196,17 @@ export const StudentVocabularyPage: React.FC = () => {
         icon={<BookOpen />}
         description="Học từ theo chủ đề, ôn tập bằng flashcard với thuật toán ôn ngắt quãng FSRS."
         actions={
-          <Button variant="gradient" leftIcon={<RotateCcw className="w-4 h-4" />} to="/app/vocabulary/flashcards" disabled={due.length === 0}>
-            Ôn {due.length} thẻ đến hạn
-          </Button>
+          <span data-tour="vocab-review" className="inline-flex">
+            <Button variant="gradient" leftIcon={<RotateCcw className="w-4 h-4" />} to="/app/vocabulary/flashcards" disabled={due.length === 0}>
+              Ôn {due.length} thẻ đến hạn
+            </Button>
+          </span>
         }
       />
 
       {!view && (
       <>
-      <div className="grid grid-cols-2 xl:grid-cols-4 gap-4">
+      <div data-tour="vocab-stats" className="grid grid-cols-2 xl:grid-cols-4 gap-4">
         <StatCard label="Tổng số từ" value={words.length} icon={<BookOpen />} tone="indigo" />
         <StatCard label="Đã thuộc" value={mastered.length} icon={<CheckCircle2 />} tone="emerald" hint={`${Math.round((mastered.length / Math.max(1, words.length)) * 100)}% sổ từ`} />
         <StatCard label="Cần ôn hôm nay" value={due.length} icon={<RotateCcw />} tone="amber" hint="Theo lịch FSRS" />
@@ -219,7 +221,7 @@ export const StudentVocabularyPage: React.FC = () => {
           </h2>
           <p className="mt-0.5 text-sm text-slate-500">Bấm vào một thẻ để bắt đầu.</p>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pr-1.5 pb-1.5">
+        <div data-tour="vocab-modes" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pr-1.5 pb-1.5">
           <VocabTile tone="sky" icon={<RotateCcw />} title="Flashcard hôm nay" text={due.length ? `Ôn ${due.length} thẻ đến hạn theo lịch FSRS.` : 'Không có thẻ đến hạn. Chọn một bộ từ TOEIC để học.'} to={due.length ? '/app/vocabulary/flashcards' : undefined} onClick={due.length ? undefined : () => openView('topic')} badge={due.length ? String(due.length) : undefined} />
           <VocabTile tone="lime" icon={<Briefcase />} title="Từ vựng TOEIC" text={`${countOf('topic')} bộ từ theo chủ đề hay gặp trong đề TOEIC.`} onClick={() => openView('topic')} delay={50} />
           <VocabTile tone="violet" icon={<GraduationCap />} title="Từ vựng VSTEP" text={`${countOf('vstep')} chủ đề hay gặp trong bài Viết và Nói VSTEP.`} onClick={() => openView('vstep')} delay={100} />
