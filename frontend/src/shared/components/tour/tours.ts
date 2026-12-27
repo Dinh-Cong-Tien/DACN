@@ -97,6 +97,25 @@ export const TOURS: TourDef[] = [
       { target: 'lesson-outline', title: 'Nội dung khoá học', body: 'Toàn bộ bài theo từng chương, kèm tiến độ. Bấm một bài để chuyển nhanh.' },
     ],
   },
+  {
+    key: 'shadowing',
+    match: (p) => p === '/app/shadowing',
+    steps: [
+      { target: 'shadow-filter', title: 'Chọn video', body: 'Lọc theo trình độ A2 → C1, theo kênh, hoặc xem video bạn tự thêm và video đang luyện dở.' },
+      { target: 'shadow-list', title: 'Bấm một video để luyện', body: 'Mỗi video đã có phụ đề theo câu kèm bản dịch. Thanh xanh cho biết bạn đã nói theo được bao nhiêu câu.' },
+      { target: 'shadow-add', title: 'Thêm video bạn thích', body: 'Dán link YouTube tiếng Anh bất kỳ — AI nghe và chép phụ đề theo câu trong khoảng 1 phút.' },
+    ],
+  },
+  {
+    key: 'shadowing-player',
+    match: (p) => /^\/app\/shadowing\/[^/]+$/.test(p),
+    steps: [
+      { target: 'shadow-sentence', title: 'Câu đang luyện', body: 'Nghe câu mẫu, rồi bấm "Nói theo" và nói đuổi. Từ nói đúng hiện xanh, từ sai hoặc sót hiện đỏ, kèm điểm khớp.' },
+      { target: 'shadow-controls', title: 'Nghe – nói – đổi câu', body: 'Phím tắt: Space nghe câu, M nói theo / dừng, ← → đổi câu. Nghe lại giọng mình để so với mẫu.' },
+      { target: 'shadow-options', title: 'Tuỳ chỉnh cách luyện', body: 'Chậm lại 0.5×–0.75×, ẩn phụ đề để nghe chay, lặp một câu, hoặc bật Tự động: nghe → nói → chấm → sang câu tiếp.' },
+      { target: 'shadow-transcript', title: 'Toàn bộ phụ đề', body: 'Bấm câu bất kỳ để nghe ngay. "Phát liên tục" cho video chạy và phụ đề sáng theo. Điểm tốt nhất từng câu được lưu lại.' },
+    ],
+  },
 ];
 
 export const tourFor = (pathname: string) => TOURS.find((t) => t.match(pathname));

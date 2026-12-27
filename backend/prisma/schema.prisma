@@ -426,6 +426,8 @@ model User {
   @@map("users")
   dictionaryLookups DictionaryLookup[] @relation("DictionaryLookup_user")
   courseViews CourseView[] @relation("CourseView_user")
+  shadowVideos ShadowVideo[] @relation("ShadowVideo_owner")
+  shadowProgress ShadowProgress[] @relation("ShadowProgress_user")
 }
 
 model UserToken {
@@ -1959,4 +1961,38 @@ model CourseView {
   @@id([userId, courseId])
   @@index([courseId])
   @@map("course_views")
+}
+
+/// Video YouTube học viên tự thêm để luyện nghe & shadowing (AI chép phụ đề theo câu)
+model ShadowVideo {
+  id String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  ownerId String @db.Uuid @map("owner_id")
+  owner User @relation("ShadowVideo_owner", fields: [ownerId], references: [id], onDelete: Cascade)
+  youtubeId String @db.VarChar(11) @map("youtube_id")
+  title String
+  channel String?
+  durationSec Int? @map("duration_sec")
+  level String? @db.VarChar(4)
+  segments Json @default("[]")
+  status String @default("PROCESSING") @db.VarChar(12)
+  error String?
+  createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
+  updatedAt DateTime @default(now()) @updatedAt @db.Timestamptz(6) @map("updated_at")
+
+  @@unique([ownerId, youtubeId], map: "shadow_videos_owner_youtube_key")
+  @@map("shadow_videos")
+}
+
+/// Tiến độ shadowing theo video (video kho = passages.id, video tự thêm = shadow_videos.id)
+model ShadowProgress {
+  userId String @db.Uuid @map("user_id")
+  user User @relation("ShadowProgress_user", fields: [userId], references: [id], onDelete: Cascade)
+  videoId String @db.Uuid @map("video_id")
+  done Json @default("[]")
+  scores Json @default("{}")
+  lastIndex Int @default(0) @map("last_index")
+  updatedAt DateTime @default(now()) @updatedAt @db.Timestamptz(6) @map("updated_at")
+
+  @@id([userId, videoId])
+  @@map("shadow_progress")
 }

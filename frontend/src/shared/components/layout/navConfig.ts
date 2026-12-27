@@ -21,6 +21,7 @@ export const STUDENT_NAV: NavGroup[] = [
       { to: '/app/reading', label: 'Luyện Reading TOEIC', icon: BookOpenCheck },
       { to: '/app/drills', label: 'Luyện điểm yếu', icon: Target },
       { to: '/app/dictation', label: 'Nghe chép chính tả', icon: Headphones },
+      { to: '/app/shadowing', label: 'Nghe & shadowing', icon: Mic },
       { to: '/app/vocabulary', label: 'Từ vựng & Flashcard', icon: BookOpen },
       { to: '/app/grammar', label: 'Chủ điểm ngữ pháp', icon: GraduationCap },
       { to: '/app/writing', label: 'Luyện Viết', icon: PenTool },
@@ -123,6 +124,7 @@ export const PUBLIC_NAV: PublicNavItem[] = [
     icon: Wrench,
     withStudentTools: true,
     children: [
+      { to: '/app/shadowing', label: 'Nghe & shadowing', icon: Mic, desc: 'Nghe video có phụ đề, nói đuổi theo, máy chấm từng từ', studentOnly: true },
       { to: '/dictionary', label: 'Từ điển Anh – Việt', icon: BookA, desc: 'Nghĩa, ví dụ, hình ảnh, cách dùng · gõ sai vẫn tra được' },
       { to: '/score-converter', label: 'Quy đổi điểm', icon: Calculator, desc: 'TOEIC ↔ VSTEP ↔ CEFR theo bảng ETS' },
       { to: '/resources', label: 'Kho tài liệu mở', icon: FolderOpen, desc: 'Từ vựng, ngữ pháp, đề Viết/Nói' },

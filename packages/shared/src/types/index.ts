@@ -220,3 +220,4 @@ export interface ISrsCalculateResult {
 }
 export * from './dictionary';
 export * from './course-reco';
+export * from './shadowing';

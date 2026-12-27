@@ -7,6 +7,8 @@ import { lazyPage } from './lazyPage';
 // Trang tải theo nhu cầu (mỗi trang một chunk) — xem lazyPage.tsx
 const StudentLearningPathPage = lazyPage(() => import('@/roles/student/pages/StudentLearningPathPage'), 'StudentLearningPathPage');
 const StudentLessonPage = lazyPage(() => import('@/roles/student/pages/StudentLessonPage'), 'StudentLessonPage');
+const StudentShadowingPage = lazyPage(() => import('@/roles/student/pages/StudentShadowingPage'), 'StudentShadowingPage');
+const StudentShadowingPlayerPage = lazyPage(() => import('@/roles/student/pages/StudentShadowingPlayerPage'), 'StudentShadowingPlayerPage');
 const StudentPracticePage = lazyPage(() => import('@/roles/student/pages/StudentPracticePage'), 'StudentPracticePage');
 const StudentPracticeSessionPage = lazyPage(() => import('@/roles/student/pages/StudentPracticeSessionPage'), 'StudentPracticeSessionPage');
 const StudentMockTestsPage = lazyPage(() => import('@/roles/student/pages/StudentMockTestsPage'), 'StudentMockTestsPage');
@@ -88,6 +90,9 @@ export const studentRoutes: RouteObject[] = [
               { path: 'reading/part-7', element: <StudentReadingPart7Page /> },
               { path: 'reading/mo-phong', element: <StudentReadingSimPage /> },
               { path: 'dictation', element: <StudentDictationPage /> },
+              // Nghe & shadowing qua video YouTube có phụ đề theo câu
+              { path: 'shadowing', element: <StudentShadowingPage /> },
+              { path: 'shadowing/:id', element: <StudentShadowingPlayerPage /> },
               // Luyện bổ trợ VSTEP: luyện dịch Việt → Anh, mindmap chủ đề Nói / Viết
               { path: 'translation', element: <StudentTranslationPage /> },
               { path: 'translation/:id', element: <StudentTranslationLessonPage /> },

@@ -126,5 +126,14 @@ export function useYouTubeClip(videoId?: string | null) {
     }
   }, []);
 
-  return { mountRef, ready, failed, play, stop };
+  /** Thời điểm đang phát (giây) — để tô sáng câu đang nghe khi phát liên tục */
+  const now = useCallback(() => {
+    try {
+      return player.current?.getCurrentTime() ?? 0;
+    } catch {
+      return 0;
+    }
+  }, []);
+
+  return { mountRef, ready, failed, play, stop, now };
 }

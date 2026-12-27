@@ -19,8 +19,15 @@ export const geminiEnabled = () => !!env.GEMINI_API_KEY;
 
 type Schema = Record<string, unknown>;
 
-/** media: file gửi kèm (inlineData base64, ≤ 20 MB / yêu cầu) — vd. file ghi âm bài Nói để chấm phát âm trực tiếp */
-type GeminiOpts = { system: string; prompt: string; schema: Schema; model?: string; temperature?: number; timeoutMs?: number; media?: { mimeType: string; data: string }[] };
+/**
+ * media: file gửi kèm — inlineData base64 (≤ 20 MB / yêu cầu, vd. file ghi âm bài Nói)
+ * hoặc fileUri (vd. link video YouTube công khai; endSec = chỉ xử lý tới giây này cho đỡ tốn token).
+ * lowRes: giảm độ phân giải hình của video/ảnh (~100 token/giây video) khi chỉ cần âm thanh.
+ */
+type GeminiMedia = { mimeType: string; data: string } | { fileUri: string; endSec?: number };
+type GeminiOpts = { system: string; prompt: string; schema: Schema; model?: string; temperature?: number; timeoutMs?: number; media?: GeminiMedia[]; lowRes?: boolean };
+const mediaPart = (m: GeminiMedia) =>
+  'fileUri' in m ? { fileData: { fileUri: m.fileUri }, ...(m.endSec ? { videoMetadata: { startOffset: '0s', endOffset: `${Math.round(m.endSec)}s` } } : {}) } : { inlineData: m };
 
 /** Model dự phòng: nhanh, hạn mức lớn — dùng khi model chính quá tải (503) / hết hạn mức / phản hồi quá lâu */
 const FALLBACK_MODEL = process.env.GEMINI_FALLBACK_MODEL || 'gemini-3.1-flash-lite';
@@ -66,8 +73,8 @@ async function callOnce<T>(apiKey: string, opts: GeminiOpts): Promise<{ data: T;
       signal: ctrl.signal,
       body: JSON.stringify({
         systemInstruction: { parts: [{ text: opts.system }] },
-        contents: [{ role: 'user', parts: [{ text: opts.prompt }, ...(opts.media ?? []).map((m) => ({ inlineData: m }))] }],
-        generationConfig: { temperature: opts.temperature ?? 0.2, responseMimeType: 'application/json', responseSchema: opts.schema },
+        contents: [{ role: 'user', parts: [...(opts.media ?? []).map(mediaPart), { text: opts.prompt }] }],
+        generationConfig: { temperature: opts.temperature ?? 0.2, responseMimeType: 'application/json', responseSchema: opts.schema, ...(opts.lowRes ? { mediaResolution: 'MEDIA_RESOLUTION_LOW' } : {}) },
       }),
     });
   } catch (e) {

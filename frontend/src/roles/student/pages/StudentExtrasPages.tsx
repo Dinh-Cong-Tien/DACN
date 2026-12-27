@@ -6,12 +6,23 @@
  */
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, BookMarked, Headphones, Languages, Network, Target } from 'lucide-react';
+import { ArrowRight, BookMarked, Headphones, Languages, Mic, Network, Target } from 'lucide-react';
 import { useDocumentTitle } from '@/shared/hooks';
 import { PageHeader } from '@/shared/components/ui';
 import { useDictationList, useGrammarTopics, useMistakes } from '@/shared/api/learner';
 import { useMindmaps, useTranslationLessons } from '@/shared/api/vstepPractice';
 import { cn } from '@/shared/utils';
+import { useShadowVideos } from '@/shared/api/shadowing';
+
+const shadowTool = (count: number) => ({
+  to: '/app/shadowing',
+  icon: Mic,
+  accent: 'text-indigo-600 bg-indigo-500/10',
+  title: 'Nghe & shadowing',
+  skill: 'Bổ trợ Nghe & Nói',
+  text: 'Nghe video YouTube có phụ đề theo từng câu rồi nói đuổi theo người bản xứ; máy nhận giọng và chấm khớp từng từ. Tự thêm video bạn thích.',
+  facts: [`${count} video`, 'A2 → C1', 'Phụ đề Anh – Việt'],
+});
 
 interface ExtraTool {
   to: string;
@@ -29,7 +40,7 @@ const n = (v: number) => (v ? v.toLocaleString('vi-VN') : '…');
 const ExtrasHub: React.FC<{ exam: 'TOEIC' | 'VSTEP'; description: string; tools: ExtraTool[] }> = ({ exam, description, tools }) => (
   <div className="space-y-6">
     <PageHeader crumbs={[{ label: exam, to: exam === 'VSTEP' ? '/vstep' : '/toeic' }, { label: 'Luyện bổ trợ' }]} title={`Luyện bổ trợ ${exam}`} icon={<Network />} description={description} />
-    <div className="grid gap-5 lg:grid-cols-3">
+    <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
       {tools.map((t) => (
         <Link key={t.to} to={t.to} className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-6 transition-colors hover:border-slate-400">
           <div className="flex items-start justify-between gap-3">
@@ -59,6 +70,7 @@ const ExtrasHub: React.FC<{ exam: 'TOEIC' | 'VSTEP'; description: string; tools:
 
 export const StudentVstepExtrasPage: React.FC = () => {
   useDocumentTitle('Luyện bổ trợ VSTEP');
+  const { data: shadow } = useShadowVideos();
   const { data: dict = [] } = useDictationList();
   const { data: trans = [] } = useTranslationLessons();
   const { data: maps = [] } = useMindmaps();
@@ -79,6 +91,7 @@ export const StudentVstepExtrasPage: React.FC = () => {
           text: 'Nghe từng câu bằng audio gốc rồi gõ lại; hệ thống chỉ ra từ nghe sót. Luyện bắt âm cuối, nối âm, từ chức năng.',
           facts: [`${n(dict.filter((d) => d.examType === 'VSTEP').length)} bài`, 'A1 → C1', 'Part 1–3 của đề'],
         },
+        shadowTool(shadow?.items.length ?? 0),
         {
           to: '/app/translation',
           icon: Languages,
@@ -105,6 +118,7 @@ export const StudentVstepExtrasPage: React.FC = () => {
 
 export const StudentToeicExtrasPage: React.FC = () => {
   useDocumentTitle('Luyện bổ trợ TOEIC');
+  const { data: shadow } = useShadowVideos();
   const { data: dict = [] } = useDictationList();
   const { data: grammar = [] } = useGrammarTopics();
   const { data: mistakes = [] } = useMistakes({ resolved: false });
@@ -124,6 +138,7 @@ export const StudentToeicExtrasPage: React.FC = () => {
           text: 'Nghe từng câu hội thoại, bài nói rồi gõ lại; hệ thống chỉ ra từ nghe sót. Luyện bắt âm cuối, nối âm, số liệu, tên riêng.',
           facts: [`${n(toeicDict.length)} bài`, 'Part 2–4'],
         },
+        shadowTool(shadow?.items.length ?? 0),
         {
           to: '/app/grammar',
           icon: BookMarked,
