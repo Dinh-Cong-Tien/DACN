@@ -11,7 +11,8 @@ const keep = (s: Session) => {
 export const authApi = {
   /** otp: mã 6 số khi tài khoản bật xác thực 2 lớp (thiếu → lỗi MFA_REQUIRED, sai → MFA_INVALID) */
   login: (email: string, password: string, otp?: string) => api.post<Session>('/auth/login', { email, password, ...(otp ? { otp } : {}) }).then(keep),
-  register: (fullName: string, email: string, password: string) => api.post<Session>('/auth/register', { fullName, email, password }).then(keep),
+  register: (fullName: string, email: string, password: string, extra?: { phone?: string; marketingOptIn?: boolean }) =>
+    api.post<Session>('/auth/register', { fullName, email, password, ...extra }).then(keep),
   /** Đăng nhập một chạm: gửi access token nhận từ cửa sổ Google/Facebook; isNew = tài khoản vừa được tạo */
   oauthConfig: () => api.get<{ googleClientId: string | null; facebookAppId: string | null }>('/auth/oauth/config'),
   oauth: (provider: 'google' | 'facebook', accessToken: string) => api.post<Session & { isNew: boolean }>(`/auth/oauth/${provider}`, { accessToken }).then((s) => ({ ...keep(s), isNew: s.isNew })),

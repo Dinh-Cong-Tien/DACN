@@ -75,6 +75,27 @@ export const TextField: React.FC<TextFieldProps> = ({ label, labelAside, hint, e
   );
 };
 
+/** Ô tick dùng trong form tài khoản (đồng ý điều khoản, nhận tin…) */
+export const CheckField: React.FC<{ checked: boolean; onChange: (v: boolean) => void; error?: string; children: React.ReactNode }> = ({ checked, onChange, error, children }) => {
+  const id = useId();
+  return (
+    <div>
+      <label htmlFor={id} className="flex cursor-pointer items-start gap-2.5 text-[13px] leading-relaxed text-slate-600">
+        <input
+          id={id}
+          type="checkbox"
+          checked={checked}
+          onChange={(e) => onChange(e.target.checked)}
+          aria-invalid={!!error}
+          className={cn('mt-[3px] h-4 w-4 shrink-0 cursor-pointer rounded border-slate-300 accent-indigo-600', error && 'outline outline-2 outline-offset-1 outline-red-400')}
+        />
+        <span>{children}</span>
+      </label>
+      {error && <p className="ml-[26px] mt-1 text-[13px] text-red-600">{error}</p>}
+    </div>
+  );
+};
+
 export const SubmitButton: React.FC<{ loading?: boolean; children: React.ReactNode; onClick?: () => void; type?: 'submit' | 'button' }> = ({ loading, children, onClick, type = 'submit' }) => (
   <button
     type={type}

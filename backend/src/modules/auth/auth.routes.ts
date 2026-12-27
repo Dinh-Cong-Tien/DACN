@@ -23,6 +23,15 @@ const registerBody = z.object({
   fullName: z.string().trim().min(2).max(120),
   email: z.string().trim().toLowerCase().email(),
   password: z.string().min(8, 'Mật khẩu cần ít nhất 8 ký tự').max(100),
+  /** Tuỳ chọn: SĐT di động VN (0xxxxxxxxx / +84xxxxxxxxx, cho phép khoảng trắng/dấu chấm) → lưu dạng 0xxxxxxxxx */
+  phone: z
+    .string()
+    .trim()
+    .transform((v) => v.replace(/[\s.-]/g, '').replace(/^\+84/, '0'))
+    .refine((v) => v === '' || /^0[35789]\d{8}$/.test(v), 'Số điện thoại chưa đúng định dạng')
+    .optional(),
+  /** Tuỳ chọn: đồng ý nhận email ưu đãi & tin tức (= settings.notifyTypes.marketing) */
+  marketingOptIn: z.boolean().optional(),
 });
 const loginBody = z.object({ email: z.string().trim().toLowerCase().email(), password: z.string().min(1), otp: z.string().trim().max(10).optional() });
 
@@ -58,7 +67,16 @@ authRouter.post(
     const exists = await prisma.user.findFirst({ where: { email: body.email, deletedAt: null }, select: { id: true } });
     if (exists) throw conflict('Email đã được sử dụng', 'EMAIL_TAKEN');
     const user = await prisma.user.create({
-      data: { email: body.email, fullName: body.fullName, passwordHash: await hashPassword(body.password), role: 'STUDENT', status: 'ACTIVE', emailVerifiedAt: null }, // chưa xác minh email (chưa có gửi mail) — xem oauth.ts upsertOAuthUser
+      data: {
+        email: body.email,
+        fullName: body.fullName,
+        passwordHash: await hashPassword(body.password),
+        role: 'STUDENT',
+        status: 'ACTIVE',
+        emailVerifiedAt: null,
+        phone: body.phone || null,
+        ...(body.marketingOptIn !== undefined && { settings: { notifyTypes: { marketing: body.marketingOptIn } } }),
+      }, // chưa xác minh email (chưa có gửi mail) — xem oauth.ts upsertOAuthUser
     });
     return session(user.id, req);
   })

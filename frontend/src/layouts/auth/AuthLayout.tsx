@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useOutlet } from 'react-router-dom';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Check } from 'lucide-react';
 import { Logo } from '@/shared/components/ui';
 import { SUPPORT_INFO } from '@/shared/constants/public';
 import { useOverview, useTestimonials } from '@/shared/api/cms';
@@ -113,11 +113,27 @@ const MiniCard: React.FC<{ variant: AsideVariant }> = ({ variant }) => {
   );
 };
 
+const PERKS: Record<AsideVariant, string[]> = {
+  login: ['Lộ trình tự điều chỉnh theo bài làm', 'Câu sai tự lưu vào Sổ tay lỗi sai', 'Đề thi thử TOEIC & VSTEP'],
+  register: ['Miễn phí, không cần thẻ thanh toán', 'Lộ trình riêng từ bài xếp lớp', 'Luyện TOEIC & VSTEP trên một tài khoản'],
+};
+
 /** Cảm nhận học viên gọn ở chân khối */
 const Quote: React.FC<{ variant: AsideVariant }> = ({ variant }) => {
   const { data } = useTestimonials();
   const t = data?.length ? data[(variant === 'register' ? 2 : 0) % data.length] : undefined;
-  if (!t) return null;
+  // Chưa có cảm nhận nào được duyệt → hiện điểm mạnh sản phẩm thay vì để trống chân khối
+  if (!t)
+    return (
+      <ul className="grid gap-2 text-[13px] text-white/80 sm:grid-cols-3">
+        {PERKS[variant].map((p) => (
+          <li key={p} className="flex items-start gap-2">
+            <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" />
+            {p}
+          </li>
+        ))}
+      </ul>
+    );
   return (
     <figure className="flex items-start gap-3.5">
       <img src={t.avatar} alt="" className="h-10 w-10 shrink-0 rounded-full bg-white/15 object-cover object-top ring-2 ring-white/20" />
@@ -259,7 +275,7 @@ export const AuthLayout: React.FC = () => {
 
         <main className="flex flex-1 items-center justify-center px-5 py-10 sm:px-10 [@media(max-height:800px)]:py-3">
           {/* Các trang chồng cùng một ô lưới: trang cũ mờ đi, trang mới hiện lên đúng chỗ */}
-          <div className="grid w-full max-w-[420px]">
+          <div className="grid w-full max-w-[420px] grid-cols-[minmax(0,1fr)]">
             {views.map((v) =>
               v.leaving ? (
                 <div key={v.key} aria-hidden className="auth-leave [grid-area:1/1]">
