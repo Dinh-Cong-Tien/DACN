@@ -130,7 +130,7 @@ export const VstepPage: React.FC = () => {
                   <strong>Thời gian:</strong> {p.minutes} phút
                 </>,
                 <>
-                  <strong>Số {p.skill === 'Writing' || p.skill === 'Speaking' ? 'phần' : 'câu hỏi'}:</strong> {p.questions}
+                  <strong>{p.skill === 'Writing' || p.skill === 'Speaking' ? 'Số phần:' : 'Số câu hỏi:'}</strong> {p.questions}
                 </>,
                 <>
                   <strong>Cách chấm trên OrbiLingo:</strong> {GRADING[p.skill]}
@@ -196,7 +196,7 @@ export const VstepPage: React.FC = () => {
           ordered
           items={[
             <>
-              <strong>Biết mình đang ở đâu:</strong> làm <DocLink to={gate('/onboarding/goal', '/try')}>bài xếp lớp</DocLink> khoảng 15 phút.
+              <strong>Biết mình đang ở đâu:</strong> <DocLink to={gate('/onboarding/goal', '/try')}>Làm bài xếp lớp</DocLink> khoảng 15 phút.
             </>,
             <>
               <strong>Nắm từ vựng theo chủ đề:</strong> <DocLink to={gate('/app/vocabulary?view=vstep', '/auth/register')}>49 chủ đề từ vựng VSTEP</DocLink> có IPA và câu ví dụ.
@@ -206,7 +206,7 @@ export const VstepPage: React.FC = () => {
               <DocLink to={gate('/app/speaking', '/auth/register')}>Nói</DocLink>.
             </>,
             <>
-              <strong>Thi thử đủ 4 kỹ năng:</strong> vào <DocLink to="/mock-tests?exam=VSTEP">phòng thi thử</DocLink> để làm quen áp lực thời gian.
+              <strong>Thi thử đủ 4 kỹ năng:</strong> <DocLink to="/mock-tests?exam=VSTEP">Vào phòng thi thử</DocLink> để làm quen áp lực thời gian.
             </>,
           ]}
         />

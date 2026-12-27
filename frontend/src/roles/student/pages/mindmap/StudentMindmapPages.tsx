@@ -80,7 +80,7 @@ export const StudentMindmapListPage: React.FC = () => {
                   <p className="mt-2 line-clamp-2 flex-1 text-[13px] text-slate-600">{m.description.vi}</p>
                   <p className="mt-3 flex items-center justify-between text-xs text-slate-500">
                     <span className="rounded bg-slate-500/10 px-1.5 py-0.5 font-semibold text-slate-600">{frameOf(m.frame).label}</span>
-                    <span className="tabular-nums">{m.nodes} ý</span>
+                    <span className="tabular-nums">{`${m.nodes} ý tưởng`}</span>
                   </p>
                 </div>
               </Link>
@@ -159,7 +159,7 @@ export const StudentMindmapDetailPage: React.FC = () => {
           <p className="flex flex-wrap items-center gap-1.5 text-[12px] font-semibold">
             <span className="rounded bg-slate-500/10 px-1.5 py-0.5 text-slate-600">{f.label}</span>
             {m.isHot && <span className="rounded bg-rose-500/10 px-1.5 py-0.5 text-rose-600">Hay ra thi</span>}
-            <span className="text-slate-400">{m.nodes} ý</span>
+            <span className="text-slate-400">{`${m.nodes} ý tưởng`}</span>
           </p>
           <h1 className="mt-1 font-display text-2xl font-extrabold tracking-tight text-slate-900">
             {m.title.en} <span className="text-lg font-semibold text-slate-500">· {m.title.vi}</span>
@@ -200,7 +200,7 @@ export const StudentMindmapDetailPage: React.FC = () => {
         {recall ? (
           <div className="flex flex-wrap items-center gap-2">
             <span className="rounded-full bg-violet-500/10 px-3 py-1 text-[13px] font-semibold tabular-nums text-violet-700">
-              Luyện nhớ · đã lật {recallTotal - recall.size}/{recallTotal} ý
+              {`Luyện nhớ · đã lật ${recallTotal - recall.size}/${recallTotal} ý`}
             </span>
             <Button size="sm" variant="ghost" leftIcon={<Eye className="h-4 w-4" />} onClick={() => setRecall(new Set())}>
               Hiện hết

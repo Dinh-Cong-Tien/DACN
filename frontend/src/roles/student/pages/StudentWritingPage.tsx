@@ -295,7 +295,7 @@ export const StudentWritingPage: React.FC = () => {
               return {
                 value: t.id,
                 group,
-                label: `${submitted.includes(t.id) ? "✓ " : ""}Đề ${no[group]} · ${body.slice(0, 70)}${body.length > 70 ? "…" : ""}`,
+                label: `${submitted.includes(t.id) ? "✓ " : ""}Đề số ${no[group]} · ${body.slice(0, 70)}${body.length > 70 ? "…" : ""}`,
               };
             });
           })()}

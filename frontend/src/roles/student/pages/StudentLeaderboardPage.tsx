@@ -44,7 +44,7 @@ export const StudentLeaderboardPage: React.FC = () => {
       <PageHeader
         title={
           <>
-            Bảng <span className="mark">vinh danh</span>
+            <span className="mark">Bảng vinh danh</span>
           </>
         }
         icon={<Trophy />}
@@ -56,7 +56,7 @@ export const StudentLeaderboardPage: React.FC = () => {
         <Card hard className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="font-display font-extrabold text-slate-900">
-              Giải {league.label} <span className="text-sm font-semibold text-slate-500">· tuần này {formatNumber(league.weekPoints)} XP</span>
+              {`Giải ${league.label}`} <span className="text-sm font-semibold text-slate-500">· tuần này {formatNumber(league.weekPoints)} XP</span>
             </p>
             <p className="text-xs text-slate-600 mt-0.5">
               {league.next ? (league.next.need > 0 ? `Thêm ${formatNumber(league.next.need)} XP tuần này để tuần sau lên giải ${league.next.label}.` : `Đã đủ XP để tuần sau lên giải ${league.next.label}!`) : 'Bạn đang ở giải cao nhất.'}
@@ -93,7 +93,7 @@ export const StudentLeaderboardPage: React.FC = () => {
                               </span>
                             </div>
                             <p className="w-full truncate text-center font-display text-sm font-bold leading-tight text-slate-900">{e.name}</p>
-                            <p className="mb-2 text-[12px] font-semibold tabular-nums text-slate-500">{formatNumber(e.points)} điểm</p>
+                            <p className="mb-2 text-[12px] font-semibold tabular-nums text-slate-500">{`${formatNumber(e.points)} điểm`}</p>
                           </>
                         ) : (
                           <p className="mb-2 text-[12px] text-slate-400">Còn trống</p>

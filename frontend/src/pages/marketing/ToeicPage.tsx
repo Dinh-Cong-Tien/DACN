@@ -197,7 +197,7 @@ export const ToeicPage: React.FC = () => {
           ordered
           items={[
             <>
-              <strong>Biết mình đang ở đâu:</strong> làm <DocLink to={gate('/onboarding/goal', '/try')}>bài xếp lớp</DocLink> khoảng 15 phút.
+              <strong>Biết mình đang ở đâu:</strong> <DocLink to={gate('/onboarding/goal', '/try')}>Làm bài xếp lớp</DocLink> khoảng 15 phút.
             </>,
             <>
               <strong>Học từ vựng theo chủ đề:</strong> <DocLink to={gate('/app/vocabulary?view=topic', '/auth/register')}>từ vựng TOEIC</DocLink> theo ngữ cảnh hay gặp trong đề.
@@ -207,7 +207,7 @@ export const ToeicPage: React.FC = () => {
               <DocLink to={gate('/app/reading', '/auth/register')}>Reading</DocLink> cho Part 5–7.
             </>,
             <>
-              <strong>Thi thử full test:</strong> vào <DocLink to="/mock-tests?exam=TOEIC">phòng thi thử</DocLink> để làm quen 120 phút.
+              <strong>Thi thử full test:</strong> <DocLink to="/mock-tests?exam=TOEIC">Vào phòng thi thử</DocLink> để làm quen 120 phút.
             </>,
           ]}
         />

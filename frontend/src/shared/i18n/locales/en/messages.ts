@@ -2,6 +2,8 @@ import { UI_EN } from './ui';
 import { EXTRA_EN } from './extra';
 import { THPT_EXAM_EN } from './thpt-exam';
 import { LESSONS_EN } from './lessons';
+import { EXTRA_DEC26_A } from './extra-dec26-a';
+import { EXTRA_DEC26_B } from './extra-dec26-b';
 import { EXTRA_DEC26_C } from './extra-dec26-c';
 
 /**
@@ -14,6 +16,8 @@ const messages: Record<string, string> = {
   ...THPT_EXAM_EN,
   ...LESSONS_EN,
   // bổ sung 12/2026: câu còn sót khi duyệt từng trang ở chế độ English
+  ...EXTRA_DEC26_A,
+  ...EXTRA_DEC26_B,
   ...EXTRA_DEC26_C,
   // ---------- Website: menu chính ----------
   'Trang chủ': 'Home',

@@ -34,7 +34,7 @@ const skipped = (el: Element | null): boolean => {
 
 /** Dịch giữ nguyên khoảng trắng đầu / cuối của đoạn chữ */
 /** Chữ tiếng Việt không dấu cần dịch (viết tắt, placeholder) — ngoài bộ lọc nhanh theo dấu */
-const ASCII_VI = new Set(['STT', 'HV', 'GV', 'ban@email.com']);
+const ASCII_VI = new Set(['STT', 'HV', 'GV', 'ban@email.com', 'Nghe chay']);
 const tr = (s: string): string | null => {
   const core = s.replace(/\s+/g, ' ').trim();
   if (!VI.test(s) && !ASCII_VI.has(core)) return null;

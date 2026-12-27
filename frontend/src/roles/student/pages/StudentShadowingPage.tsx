@@ -182,11 +182,7 @@ export const StudentShadowingPage: React.FC = () => {
     <div className="space-y-6">
       <PageHeader
         icon={<Mic />}
-        title={
-          <>
-            Nghe & <span className="mark">nói theo</span>
-          </>
-        }
+        title={<span className="mark">Nghe & nói theo</span>}
         description="Chọn video có phụ đề, nghe từng câu rồi nói đuổi theo người bản xứ. Máy nhận giọng nói và chấm độ khớp từng từ."
         crumbs={[{ label: 'Trang chủ', to: '/' }, { label: 'Nghe & nói theo' }]}
         actions={

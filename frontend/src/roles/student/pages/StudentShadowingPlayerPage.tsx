@@ -398,7 +398,7 @@ export const StudentShadowingPlayerPage: React.FC = () => {
               <Wand2 className="h-4 w-4" /> {auto ? 'Đang tự động — bấm để dừng' : 'Tự động nghe → nói'}
             </button>
             <span className="hidden items-center gap-1 text-slate-400 xl:inline-flex">
-              <Kbd>Space</Kbd> nghe · <Kbd>M</Kbd> nói · <Kbd>←</Kbd>
+              <Kbd>Space</Kbd> nghe câu · <Kbd>M</Kbd> nói theo · <Kbd>←</Kbd>
               <Kbd>→</Kbd> đổi câu
             </span>
           </div>
