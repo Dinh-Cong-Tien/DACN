@@ -441,7 +441,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
                                 <span className={cn('block truncate text-sm', isActive ? 'font-bold text-indigo-900' : 'font-medium text-slate-700')}>{l.title}</span>
                                 <span className="flex items-center gap-1 text-[11px] font-semibold text-sky-700 mt-0.5">
                                   <BlueCirclePlayIcon size={12} />
-                                  <span>{l.type === 'QUIZ' ? 'Quiz' : l.type === 'READING' ? 'Document' : l.exerciseCount && !l.videoUrl ? 'Practice' : 'Video'}</span>
+                                  <span>{l.type === 'QUIZ' ? 'Quiz' : l.type === 'READING' && !l.videoUrl ? 'Document' : l.exerciseCount && !l.videoUrl ? 'Practice' : 'Video'}</span>
                                   <span className="font-normal text-slate-400">· {l.type === 'QUIZ' && l.exerciseCount ? `${l.exerciseCount} câu` : `${l.durationMin} phút`}</span>
                                 </span>
                               </span>
