@@ -17,6 +17,7 @@ import { translationRouter } from './translation';
 import { readingRouter } from './reading';
 import { translateRouter } from './translate';
 import { todayRouter } from './today';
+import { courseRecoRouter } from './course-reco';
 
 /**
  * /api/v1/learner — chức năng cơ bản phía học viên (mọi route cần đăng nhập).
@@ -30,6 +31,7 @@ learnerRouter.use('/avatars', serveDir('avatars', 'public, max-age=2592000'));
 // Video bài giảng giáo viên tải lên (hỗ trợ Range để tua)
 learnerRouter.use('/lesson-videos', serveDir('lesson-videos'));
 learnerRouter.use(auth);
+learnerRouter.use(courseRecoRouter);
 learnerRouter.use(pathRouter);
 learnerRouter.use(placementRouter);
 learnerRouter.use(todayRouter);

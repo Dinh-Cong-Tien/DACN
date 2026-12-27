@@ -5,6 +5,8 @@ import { RevealPhoto } from '@/shared/components/motion';
 import { Img } from '@/shared/components/media/Img';
 import { CourseCover } from '@/shared/components/media/CourseCover';
 import { courseHref, useCourses } from '@/shared/api/catalog';
+import { useCourseRecommendations } from '@/shared/api/courseReco';
+import { CourseRecoList } from '@/shared/components/course/CourseRecoList';
 import { SkeletonGrid } from '@/shared/components/ui';
 import { useDocumentTitle, useGate, useParamState } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
@@ -157,6 +159,11 @@ export const CoursesPage: React.FC = () => {
   }, []);
   const lessons = inTrack.reduce((a, c) => a + c.lessonsCount, 0);
   const hours = Math.round(inTrack.reduce((a, c) => a + c.durationHours, 0));
+  // Gợi ý theo khoá học viên đã xem / đang học / tham gia / theo dõi
+  const reco = useCourseRecommendations(8);
+  const basis = reco.data?.basedOn ?? [];
+  const [moreReco, setMoreReco] = React.useState(false);
+  const recoItems = reco.data?.items ?? [];
 
   return (
     <div className="bg-page">
@@ -176,6 +183,23 @@ export const CoursesPage: React.FC = () => {
         ]}
       />
       <Section innerClassName="py-10 md:py-14">
+        {isStudent && (
+          <CourseRecoList
+            className="mb-12"
+            eyebrow="Gợi ý cho bạn"
+            title="Khoá học bạn có thể thích"
+            lead={basis.length ? `Dựa trên khoá bạn đã xem, đang học và theo dõi: ${basis.slice(0, 2).map((b) => `«${b.title}»`).join(', ')}${basis.length > 2 ? '…' : ''}` : 'Theo mục tiêu học tập và khoá được nhiều học viên chọn.'}
+            items={moreReco ? recoItems : recoItems.slice(0, 4)}
+            loading={reco.isLoading}
+            action={
+              recoItems.length > 4 && (
+                <button type="button" onClick={() => setMoreReco((v) => !v)} className="text-sm font-semibold text-indigo-700 hover:underline underline-offset-4">
+                  {moreReco ? 'Thu gọn' : `Xem thêm ${recoItems.length - 4} gợi ý`}
+                </button>
+              )
+            }
+          />
+        )}
         <div role="tablist" aria-label="Mục khoá học" className="grid gap-2 sm:grid-cols-3">
           {TRACKS.map((t) => {
             const on = t.key === track.key;

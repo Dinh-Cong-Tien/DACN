@@ -24,6 +24,7 @@ const LegalPage = lazyPage(() => import('@/pages/marketing/LegalPage'), 'LegalPa
 const ScoreConverterPage = lazyPage(() => import('@/pages/marketing/ScoreConverterPage'), 'ScoreConverterPage');
 const ResourcesPage = lazyPage(() => import('@/pages/marketing/ResourcesPage'), 'ResourcesPage');
 const NotFoundPage = lazyPage(() => import('@/pages/marketing/NotFoundPage'), 'NotFoundPage');
+const DictionaryPage = lazyPage(() => import('@/pages/marketing/DictionaryPage'), 'DictionaryPage');
 const TryPage = lazyPage(() => import('@/pages/marketing/TryPage'), 'TryPage');
 
 export const publicRoutes: RouteObject[] = [
@@ -43,6 +44,8 @@ export const publicRoutes: RouteObject[] = [
       { path: 'question-bank', element: <QuestionBankPage /> },
       { path: 'leaderboard', element: <LeaderboardPage /> },
       { path: 'score-converter', element: <ScoreConverterPage /> },
+      { path: 'dictionary', element: <DictionaryPage /> },
+      { path: 'dictionary/:word', element: <DictionaryPage /> },
       { path: 'resources', element: <ResourcesPage /> },
       { path: 'pricing', element: <PricingPage /> },
       { path: 'blog', element: <BlogPage /> },

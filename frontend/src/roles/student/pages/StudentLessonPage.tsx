@@ -9,6 +9,7 @@ import { LessonEngine } from '@/engines';
 import { toast } from '@/shared/stores/uiStore';
 import { errorMessage } from '@/shared/api/client';
 import { NotInClassNotice, isNotInClass } from '@/shared/components/course/NotInClassNotice';
+import { useRecordCourseView } from '@/shared/api/courseReco';
 
 const TYPE_LABEL = { VIDEO: { label: 'Video bài giảng', Icon: Video }, READING: { label: 'Video bài giảng', Icon: Video }, QUIZ: { label: 'Kiểm tra chặng', Icon: HelpCircle } } as const;
 
@@ -17,6 +18,8 @@ export const StudentLessonPage: React.FC = () => {
   const navigate = useNavigate();
   const qc = useQueryClient();
   const { data: course, isLoading, error } = useCourse(id);
+  // lượt xem khoá (tín hiệu gợi ý khoá học)
+  useRecordCourseView(id);
   const all = course?.sections.flatMap((s) => s.lessons) ?? [];
   // Không chỉ định bài → bài đang học dở / bài đầu tiên chưa hoàn thành
   const target = all.find((l) => l.id === lessonId) ?? all.find((l) => l.id === course?.currentLessonId) ?? all.find((l) => !l.isLocked && !l.isCompleted) ?? all[0];

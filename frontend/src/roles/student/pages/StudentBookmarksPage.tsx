@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Bookmark, BookmarkX, FileQuestion, BookOpen, PlayCircle, Volume2, Play } from 'lucide-react';
+import { Bookmark, BookmarkX, FileQuestion, BookOpen, PlayCircle, Volume2, Play, GraduationCap, BellOff } from 'lucide-react';
 import { useBookmarks, useRemoveBookmark, type BookmarkDto } from '@/shared/api/learner';
 import { errorMessage } from '@/shared/api/client';
 import { cn } from '@/shared/utils';
@@ -8,9 +8,12 @@ import { useDocumentTitle } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
 import { Badge, Button, Card, EmptyState, PageHeader, Tabs } from '@/shared/components/ui';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
+import { CourseCover } from '@/shared/components/media/CourseCover';
+import type { CourseTrack } from '@/shared/types';
 
 type QDetail = { stem: string; part: string; examType: string; options: { key: string; text: string }[]; correctKey: string };
 type LDetail = { courseTitle: string; coverUrl?: string | null; type: string; durationMin: number };
+type CDetail = { slug: string; coverUrl?: string | null; track?: CourseTrack | null; trackGroup?: string | null; level?: string | null; lessonsCount: number };
 const detailOf = <T,>(b: BookmarkDto) => (b as BookmarkDto & { detail?: T }).detail;
 
 export const StudentBookmarksPage: React.FC = () => {
@@ -20,6 +23,8 @@ export const StudentBookmarksPage: React.FC = () => {
   const remove = useRemoveBookmark();
   const questions = all.filter((b) => b.targetType === 'QUESTION').map((b) => ({ id: b.targetId, ...(detailOf<QDetail>(b) ?? { stem: b.title, part: b.subtitle ?? '', examType: '', options: [], correctKey: '' }) }));
   const words = all.filter((b) => b.targetType === 'WORD').map((b) => ({ id: b.targetId, word: b.title, meaningVi: b.subtitle ?? '', ipa: detailOf<{ ipa: string }>(b)?.ipa ?? '' }));
+  // khoá học đang theo dõi (nút "Theo dõi" ở trang khoá)
+  const courses = all.filter((b) => b.targetType === 'COURSE').map((b) => ({ id: b.targetId, title: b.title, subtitle: b.subtitle, link: b.link ?? '/courses', ...(detailOf<CDetail>(b) ?? { slug: '', lessonsCount: 0 }) }));
   const lessons = all.filter((b) => b.targetType === 'LESSON').map((b) => ({ id: b.targetId, title: b.title, link: b.link ?? '#', ...(detailOf<LDetail>(b) ?? { courseTitle: b.subtitle ?? '', type: '', durationMin: 0 }) }));
 
   const unsave = (label: string, targetId: string) =>
@@ -47,7 +52,7 @@ export const StudentBookmarksPage: React.FC = () => {
           </>
         }
         icon={<Bookmark />}
-        description="Câu hỏi, từ vựng và bài học bạn đánh dấu để xem lại sau."
+        description="Câu hỏi, từ vựng, bài học bạn đánh dấu và khoá học bạn đang theo dõi."
       />
       <Tabs
         variant="pill"
@@ -57,6 +62,7 @@ export const StudentBookmarksPage: React.FC = () => {
           { key: 'questions', label: 'Câu hỏi', icon: <FileQuestion />, count: questions.length },
           { key: 'words', label: 'Từ vựng', icon: <BookOpen />, count: words.length },
           { key: 'lessons', label: 'Bài học', icon: <PlayCircle />, count: lessons.length },
+          { key: 'courses', label: 'Khoá học', icon: <GraduationCap />, count: courses.length },
         ]}
       />
 
@@ -150,6 +156,35 @@ export const StudentBookmarksPage: React.FC = () => {
                     <span className="text-[11px] text-slate-600 font-bold">{lesson.durationMin} phút</span>
                     <Button size="xs" variant="ghost" leftIcon={<BookmarkX className="w-3.5 h-3.5" />} onClick={() => unsave('Bài học đã được gỡ.', lesson.id)}>
                       Bỏ lưu
+                    </Button>
+                  </div>
+                </div>
+              </Card>
+            ))}
+          </div>
+        ))}
+
+      {tab === 'courses' &&
+        (courses.length === 0 ? (
+          <Card hard>
+            <EmptyState icon={<GraduationCap />} title="Chưa theo dõi khoá học nào" description="Bấm Theo dõi ở trang khoá học để lưu khoá vào đây và nhận gợi ý khoá phù hợp hơn." action={<Button to="/courses">Xem khoá học</Button>} />
+          </Card>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {courses.map((c) => (
+              <Card key={c.id} padding="none" className="overflow-hidden flex flex-col">
+                <Link to={c.link} className="block">
+                  <Img src={c.coverUrl ?? undefined} alt={c.title} ratio="video" fallbackClass="bg-slate-200" fallback={<CourseCover course={{ title: c.title, track: c.track ?? undefined, trackGroup: c.trackGroup ?? undefined, lessonsCount: c.lessonsCount }} className="!p-4 [&_.course-cover__title]:text-lg" />} />
+                </Link>
+                <div className="p-4 flex flex-1 flex-col">
+                  {c.subtitle && <p className="text-[11px] text-slate-500 truncate font-semibold">{c.subtitle}</p>}
+                  <Link to={c.link} className="font-display font-bold text-slate-900 hover:text-indigo-700 line-clamp-2">
+                    {c.title}
+                  </Link>
+                  <div className="flex items-center justify-between mt-auto pt-3">
+                    <span className="text-[11px] text-slate-600 font-bold">{c.lessonsCount} bài</span>
+                    <Button size="xs" variant="ghost" leftIcon={<BellOff className="w-3.5 h-3.5" />} onClick={() => unsave('Đã bỏ theo dõi khoá học.', c.id)}>
+                      Bỏ theo dõi
                     </Button>
                   </div>
                 </div>

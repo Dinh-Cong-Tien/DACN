@@ -20,9 +20,9 @@ import { withFlashcards } from '../learner/course-cards';
 export const coursesRouter = Router();
 
 export const isUuid = (s: string) => /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(s);
-const PUBLISHED = { status: 'PUBLISHED' as const, deletedAt: null };
+export const PUBLISHED = { status: 'PUBLISHED' as const, deletedAt: null };
 
-const courseInclude = {
+export const courseInclude = {
   author: { select: { fullName: true } },
   _count: { select: { courseEnrollmentCourses: true } },
   courseSectionCourses: {
@@ -66,7 +66,7 @@ function toLesson(l: DbLesson, state: { completed: boolean; locked: boolean; pos
  * Trạng thái khoá/mở của từng bài: khoá tuần tự (is_sequential) → bài sau mở khi bài trước xong.
  * Khách chưa đăng nhập: chỉ bài đầu và bài học thử mở.
  */
-function lessonStates(c: CourseRow, progress: Map<string, LessonProgress>, loggedIn: boolean) {
+export function lessonStates(c: CourseRow, progress: Map<string, LessonProgress>, loggedIn: boolean) {
   const flat = c.courseSectionCourses.flatMap((s) => s.lessonSections);
   const states = new Map<string, { completed: boolean; locked: boolean; positionSec?: number }>();
   let prevDone = true;
@@ -80,13 +80,13 @@ function lessonStates(c: CourseRow, progress: Map<string, LessonProgress>, logge
   return states;
 }
 
-async function progressMap(userId: string | undefined, lessonIds: string[]) {
+export async function progressMap(userId: string | undefined, lessonIds: string[]) {
   if (!userId || !lessonIds.length) return new Map<string, LessonProgress>();
   const rows = await prisma.lessonProgress.findMany({ where: { userId, lessonId: { in: lessonIds } } });
   return new Map(rows.map((r) => [r.lessonId, r]));
 }
 
-function toCourse(c: CourseRow, i: number, states: Map<string, { completed: boolean; locked: boolean }>, enrolledPct?: number) {
+export function toCourse(c: CourseRow, i: number, states: Map<string, { completed: boolean; locked: boolean }>, enrolledPct?: number) {
   const lessons = c.courseSectionCourses.flatMap((s) => s.lessonSections);
   const done = lessons.filter((l) => states.get(l.id)?.completed).length;
   return {
@@ -145,7 +145,7 @@ async function myClassesOf(userId: string | undefined, courseIds: string[]) {
 /** Đường dẫn khoá cũ → khoá hiện tại (khoá nhỏ theo phần thi đã gộp thành khoá trọn gói TOEIC / VSTEP) */
 const TOEIC_ALL = 'luyen-thi-toeic';
 const VSTEP_ALL = 'luyen-thi-vstep';
-const OLD_SLUG: Record<string, string> = {
+export const OLD_SLUG: Record<string, string> = {
   ...Object.fromEntries(['nen-tang-toeic', 'toeic-phat-am', 'toeic-part-1-2', 'toeic-part-3-4', 'toeic-part-5-6', 'toeic-part-7', 'tieng-anh-cong-so', 'luyen-thi-toeic-video'].map((s) => [s, TOEIC_ALL])),
   ...Object.fromEntries(['nen-tang-vstep', 'vstep-ngu-phap', 'vstep-listening', 'vstep-reading', 'vstep-writing', 'vstep-speaking', 'ngu-phap', 'luyen-nghe', 'viet-tieng-anh', 'giao-tiep-hang-ngay', 'tu-vung-phat-am'].map((s) => [s, VSTEP_ALL])),
 };

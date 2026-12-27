@@ -10,6 +10,7 @@ import { badRequest, handler, me, notFound, pageQuery, paged, parse } from '../.
 import { iso } from '../../core/dto';
 import { vipExams } from '../../core/entitlements';
 import { lockedQuestionIds } from '../catalog/tests';
+import { TRACK_NAME } from './course-reco.score';
 
 export const miscRouter = Router();
 
@@ -73,19 +74,24 @@ miscRouter.delete(
 );
 
 // ---------------- Mục đã lưu ----------------
-const TARGETS = ['QUESTION', 'LESSON', 'WORD', 'GRAMMAR_TOPIC', 'POST', 'TEST'] as const;
+// COURSE = theo dõi khoá học (nút "Theo dõi" ở trang khoá; dùng làm tín hiệu gợi ý khoá)
+const TARGETS = ['QUESTION', 'LESSON', 'WORD', 'GRAMMAR_TOPIC', 'POST', 'TEST', 'COURSE'] as const;
 type Target = (typeof TARGETS)[number];
 
 /** Tên + đường dẫn của đối tượng được lưu */
 async function resolveTargets(items: { targetType: string; targetId: string }[], userId: string) {
   const ids = (t: Target) => items.filter((i) => i.targetType === t).map((i) => i.targetId);
-  const [qs, ls, ws, gs, ps, ts] = await Promise.all([
+  const [qs, ls, ws, gs, ps, ts, cs] = await Promise.all([
     prisma.question.findMany({ where: { id: { in: ids('QUESTION') } }, select: { id: true, stem: true, part: true, examType: true, options: true, correctAnswer: true } }),
     prisma.lesson.findMany({ where: { id: { in: ids('LESSON') } }, select: { id: true, title: true, type: true, durationMin: true, section: { select: { course: { select: { slug: true, title: true, coverUrl: true } } } } } }),
     prisma.word.findMany({ where: { id: { in: ids('WORD') } }, select: { id: true, headword: true, meaningVi: true, ipaUs: true, ipaUk: true } }),
     prisma.grammarTopic.findMany({ where: { id: { in: ids('GRAMMAR_TOPIC') } }, select: { id: true, title: true, slug: true } }),
     prisma.post.findMany({ where: { id: { in: ids('POST') } }, select: { id: true, title: true, slug: true } }),
     prisma.mockTest.findMany({ where: { id: { in: ids('TEST') } }, select: { id: true, title: true, slug: true } }),
+    prisma.course.findMany({
+      where: { id: { in: ids('COURSE') }, status: 'PUBLISHED', deletedAt: null },
+      select: { id: true, title: true, slug: true, coverUrl: true, track: true, trackGroup: true, level: true, lessonsCount: true },
+    }),
   ]);
   // Câu đang nằm trong lượt thi chưa nộp của chính học viên / chỉ thuộc đề VIP mà chưa có gói → không lộ đáp án qua mục đã lưu
   const locked = qs.length ? await lockedQuestionIds(qs.map((q) => q.id), await vipExams(userId), userId) : new Set<string>();
@@ -111,6 +117,14 @@ async function resolveTargets(items: { targetType: string; targetId: string }[],
   gs.forEach((g) => m.set(g.id, { title: g.title, link: `/app/grammar/${g.slug}` }));
   ps.forEach((p) => m.set(p.id, { title: p.title, link: `/blog/${p.slug}` }));
   ts.forEach((t) => m.set(t.id, { title: t.title, link: `/app/mock-tests/${t.slug}` }));
+  cs.forEach((c) =>
+    m.set(c.id, {
+      title: c.title,
+      subtitle: [c.track && TRACK_NAME[c.track], c.trackGroup, c.level].filter(Boolean).join(' · ') || undefined,
+      link: `/courses/${c.slug}`,
+      detail: { slug: c.slug, coverUrl: c.coverUrl, track: c.track, trackGroup: c.trackGroup, level: c.level, lessonsCount: c.lessonsCount },
+    })
+  );
   return m;
 }
 

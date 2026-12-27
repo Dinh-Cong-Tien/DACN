@@ -218,3 +218,5 @@ export interface ISrsCalculateResult {
   easeFactor: number;
   nextReviewAt: Date;
 }
+export * from './dictionary';
+export * from './course-reco';

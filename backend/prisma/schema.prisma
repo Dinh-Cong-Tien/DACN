@@ -423,6 +423,7 @@ model User {
   @@index([lastActiveAt])
   @@map("users")
   dictionaryLookups DictionaryLookup[] @relation("DictionaryLookup_user")
+  courseViews CourseView[] @relation("CourseView_user")
 }
 
 model UserToken {
@@ -641,6 +642,7 @@ model Course {
   deletedAt DateTime? @db.Timestamptz(6) @map("deleted_at")
   courseSectionCourses CourseSection[] @relation("CourseSection_course")
   courseEnrollmentCourses CourseEnrollment[] @relation("CourseEnrollment_course")
+  courseViews CourseView[] @relation("CourseView_course")
   certificateCourses Certificate[] @relation("Certificate_course")
 
   classes Class[] @relation("Class_course")
@@ -1922,4 +1924,37 @@ model DictionaryLookup {
 
   @@id([userId, day])
   @@map("dictionary_lookups")
+}
+
+/// Mục từ điển đầy đủ theo từ (gộp mọi dòng words cùng headword): nghĩa theo từ loại, ví dụ song ngữ, cách dùng,
+/// cụm từ, họ từ, lỗi hay gặp, ảnh minh hoạ (kèm tác giả/giấy phép). data = DictDetail (@toeic-vstep/shared)
+model DictEntry {
+  /// lower(headword)
+  headword String @id @db.VarChar(80)
+  data Json
+  imageUrl String? @map("image_url")
+  /// { creator, license, sourceUrl, provider }
+  imageCredit Json? @map("image_credit")
+  /// READY | FAILED (lỗi tạm: thử lại sau)
+  status String @default("READY") @db.VarChar(10)
+  /// Nguồn: "dictionaryapi+gemini" …
+  source String @db.VarChar(60)
+  createdAt DateTime @default(now()) @db.Timestamptz(6) @map("created_at")
+  updatedAt DateTime @updatedAt @db.Timestamptz(6) @map("updated_at")
+
+  @@map("dict_entries")
+}
+
+/// Lượt xem trang khoá học của học viên — tín hiệu "đã xem" cho gợi ý khoá học
+model CourseView {
+  userId String @db.Uuid @map("user_id")
+  user User @relation("CourseView_user", fields: [userId], references: [id], onDelete: Cascade)
+  courseId String @db.Uuid @map("course_id")
+  course Course @relation("CourseView_course", fields: [courseId], references: [id], onDelete: Cascade)
+  viewCount Int @default(1) @map("view_count")
+  lastViewedAt DateTime @default(now()) @db.Timestamptz(6) @map("last_viewed_at")
+
+  @@id([userId, courseId])
+  @@index([courseId])
+  @@map("course_views")
 }

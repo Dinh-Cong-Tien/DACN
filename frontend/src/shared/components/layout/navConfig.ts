@@ -1,4 +1,4 @@
-import { Home, BookOpenCheck, Compass, Layers, FileText, AlertTriangle, RotateCcw, BookOpen, GraduationCap, PlayCircle, Headphones, Target, TrendingUp, Bookmark, Trophy, Award, PenTool, Mic, Calculator, FolderOpen, Newspaper, Tag, Briefcase, Wrench, Database, CalendarClock, NotebookPen, PenLine, PencilLine, School, Network } from 'lucide-react';
+import { Home, BookOpenCheck, Compass, Layers, FileText, AlertTriangle, RotateCcw, BookOpen, GraduationCap, PlayCircle, Headphones, Target, TrendingUp, Bookmark, Trophy, Award, PenTool, Mic, Calculator, FolderOpen, Newspaper, Tag, Briefcase, Wrench, Database, CalendarClock, NotebookPen, PenLine, PencilLine, School, Network, BookA } from 'lucide-react';
 import type React from 'react';
 import type { NavGroup } from './AppShell';
 
@@ -123,6 +123,7 @@ export const PUBLIC_NAV: PublicNavItem[] = [
     icon: Wrench,
     withStudentTools: true,
     children: [
+      { to: '/dictionary', label: 'Từ điển Anh – Việt', icon: BookA, desc: 'Nghĩa, ví dụ, hình ảnh, cách dùng · gõ sai vẫn tra được' },
       { to: '/score-converter', label: 'Quy đổi điểm', icon: Calculator, desc: 'TOEIC ↔ VSTEP ↔ CEFR theo bảng ETS' },
       { to: '/resources', label: 'Kho tài liệu mở', icon: FolderOpen, desc: 'Từ vựng, ngữ pháp, đề Viết/Nói' },
       { to: '/question-bank', label: 'Ngân hàng câu hỏi', icon: Database, desc: 'Câu hỏi theo từng Part, có giải thích' },

@@ -3,6 +3,7 @@ import { coursesRouter } from './courses';
 import { testsRouter } from './tests';
 import { mindmapsRouter } from './mindmaps';
 import { lexiconRouter } from './lexicon';
+import { courseRelatedRouter } from '../learner/course-reco';
 
 /**
  * /api/v1/catalog — nội dung học (công khai; kèm tiến độ cá nhân khi có token):
@@ -11,6 +12,7 @@ import { lexiconRouter } from './lexicon';
 export const catalogRouter = Router();
 
 catalogRouter.use(coursesRouter);
+catalogRouter.use(courseRelatedRouter);
 catalogRouter.use(testsRouter);
 catalogRouter.use(mindmapsRouter);
 catalogRouter.use(lexiconRouter);

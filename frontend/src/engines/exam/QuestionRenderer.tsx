@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { lemmasOf } from '@toeic-vstep/shared';
 import { createPortal } from 'react-dom';
 import { IQuestion } from '@toeic-vstep/shared';
 import { BookmarkPlus, CheckCircle2, ChevronDown, MinusCircle, XCircle, FileText, Flag, Lightbulb, Image as ImageIcon, Volume2, Headphones, Languages } from 'lucide-react';
@@ -67,29 +68,6 @@ const DOC_SPLIT = /\n\s*---\s*\n/;
  * Tra từ trong đoạn văn Reading: bôi đen / nhấp đúp một từ → nghĩa (từ điển OrbiLingo) → lưu vào sổ từ kèm câu chứa từ.
  * Từ chưa có trong từ điển: học viên nhập nghĩa để lưu.
  */
-/** Các dạng gốc có thể của một từ (số nhiều, quá khứ, V-ing, so sánh) để tra từ điển: elevators → elevator */
-export const lemmasOf = (w: string) => {
-  const out = [w];
-  const add = (x: string) => x.length > 1 && !out.includes(x) && out.push(x);
-  if (w.endsWith('ies')) add(w.slice(0, -3) + 'y');
-  if (w.endsWith('es')) add(w.slice(0, -2));
-  if (w.endsWith('s') && !w.endsWith('ss')) add(w.slice(0, -1));
-  if (w.endsWith('ied')) add(w.slice(0, -3) + 'y');
-  if (w.endsWith('ed')) {
-    add(w.slice(0, -2));
-    add(w.slice(0, -1));
-    if (/(.)\1ed$/.test(w)) add(w.slice(0, -3));
-  }
-  if (w.endsWith('ing')) {
-    add(w.slice(0, -3));
-    add(w.slice(0, -3) + 'e');
-    if (/(.)\1ing$/.test(w)) add(w.slice(0, -4));
-  }
-  if (w.endsWith('er')) add(w.slice(0, -2));
-  if (w.endsWith('est')) add(w.slice(0, -3));
-  if (w.endsWith('ly')) add(w.slice(0, -2));
-  return out;
-};
 
 const WordLookup: React.FC<{ word: string; sentence: string; x: number; y: number; onClose: () => void }> = ({ word, sentence, x, y, onClose }) => {
   const [entry, setEntry] = useState<{ word: string; ipa?: string; pos?: string; meaningVi?: string; meaningEn?: string } | null | undefined>(undefined);
@@ -144,6 +122,7 @@ const WordLookup: React.FC<{ word: string; sentence: string; x: number; y: numbe
         <>
           <p className="mt-2 text-sm font-semibold text-slate-800">{entry.meaningVi}</p>
           {entry.meaningEn && <p className="text-xs text-slate-500">{entry.meaningEn}</p>}
+          <a href={`/dictionary/${encodeURIComponent((entry.word).toLowerCase())}`} target="_blank" rel="noreferrer" className="mt-1.5 inline-flex items-center gap-1 text-xs font-semibold text-indigo-700 hover:underline">Xem đầy đủ trong Từ điển →</a>
         </>
       ) : (
         <input autoFocus value={meaning} onChange={(e) => setMeaning(e.target.value)} placeholder="Chưa có trong từ điển — nhập nghĩa để lưu" className="mt-2 h-9 w-full rounded-lg border border-slate-200 bg-white px-2.5 text-sm text-slate-900 outline-none focus:border-slate-400" />

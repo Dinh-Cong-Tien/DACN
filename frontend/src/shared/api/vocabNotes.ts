@@ -3,6 +3,7 @@
  *   GET/POST/DELETE /learner/reading/words  — sổ từ (kèm câu chứa từ), dùng để tô sáng
  */
 import { useQuery, useQueryClient } from '@tanstack/react-query';
+import { lemmasOf } from '@toeic-vstep/shared';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { api } from './client';
 
@@ -34,29 +35,8 @@ export const useInvalidateSavedWords = () => {
 export const saveWord = (body: { word: string; sentence?: string; meaning?: string }) => api.post<SavedWord>('/learner/reading/words', body);
 export const removeWord = (wordId: string) => api.delete<{ ok: true }>(`/learner/reading/words/${wordId}`);
 
-/** Dạng gốc có thể của một từ để tra từ điển: elevators → elevator, scheduled → schedule */
-export const lemmasOf = (w: string) => {
-  const out = [w];
-  const add = (x: string) => x.length > 1 && !out.includes(x) && out.push(x);
-  if (w.endsWith('ies')) add(w.slice(0, -3) + 'y');
-  if (w.endsWith('es')) add(w.slice(0, -2));
-  if (w.endsWith('s') && !w.endsWith('ss')) add(w.slice(0, -1));
-  if (w.endsWith('ied')) add(w.slice(0, -3) + 'y');
-  if (w.endsWith('ed')) {
-    add(w.slice(0, -2));
-    add(w.slice(0, -1));
-    if (/(.)\1ed$/.test(w)) add(w.slice(0, -3));
-  }
-  if (w.endsWith('ing')) {
-    add(w.slice(0, -3));
-    add(w.slice(0, -3) + 'e');
-    if (/(.)\1ing$/.test(w)) add(w.slice(0, -4));
-  }
-  if (w.endsWith('er')) add(w.slice(0, -2));
-  if (w.endsWith('est')) add(w.slice(0, -3));
-  if (w.endsWith('ly')) add(w.slice(0, -2));
-  return out;
-};
+/** Dạng gốc của từ (dùng chung FE/BE, có động từ bất quy tắc) */
+export { lemmasOf } from '@toeic-vstep/shared';
 
 /** Tra từ / cụm từ trong từ điển OrbiLingo (thử dạng gốc với từ đơn); null = chưa có */
 export async function lookupWord(text: string): Promise<DictEntry | null> {

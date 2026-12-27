@@ -190,3 +190,4 @@ export * from './fsrs';
 export * from './exam-clock';
 export * from './text-match';
 export * from './fuzzy-search';
+export * from './dictionary';

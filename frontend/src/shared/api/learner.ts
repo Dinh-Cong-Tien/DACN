@@ -420,7 +420,7 @@ export interface MyAssignmentsDto {
 
 export interface BookmarkDto {
   id: string;
-  targetType: 'QUESTION' | 'LESSON' | 'WORD' | 'GRAMMAR_TOPIC' | 'POST' | 'TEST';
+  targetType: 'QUESTION' | 'LESSON' | 'WORD' | 'GRAMMAR_TOPIC' | 'POST' | 'TEST' | 'COURSE';
   targetId: string;
   note?: string;
   createdAt: string;

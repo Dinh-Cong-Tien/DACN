@@ -61,7 +61,8 @@ async function profileOf(userId?: string) {
 
 export async function aiReply(opts: { text: string; history: ChatTurn[]; faqs: { q: string; a: string }[]; userId?: string }): Promise<AiReply | null> {
   if (!geminiEnabled()) return null;
-  const today = new Date().toISOString().slice(0, 10);
+  // Giờ Việt Nam lúc nhận tin (để AI trả lời đúng "mấy giờ / hôm nay thứ mấy")
+  const now = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', weekday: 'long', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
   const system = [
     'Bạn là "Orbi" — trợ lý chat của OrbiLingo, nền tảng luyện thi TOEIC & VSTEP cho người Việt. Trả lời bằng tiếng Việt, thân thiện, xưng "mình" – gọi "bạn", ngắn gọn (tối đa ~120 từ), đi thẳng vào ý.',
     'Bạn được trả lời 2 loại câu hỏi: (1) về OrbiLingo: chức năng, gói, cách học, cách dùng web — CHỈ dựa vào KIẾN THỨC bên dưới, không bịa giá/số liệu/chính sách; (2) về tiếng Anh và kỳ thi TOEIC/VSTEP: ngữ pháp, nghĩa từ, giải thích câu, mẹo làm bài, lên kế hoạch ôn — trả lời chính xác như giáo viên, có ví dụ ngắn.',
@@ -72,7 +73,7 @@ export async function aiReply(opts: { text: string; history: ChatTurn[]; faqs: {
     opts.userId
       ? 'Người hỏi đã đăng nhập: đội hỗ trợ đã có thông tin tài khoản — KHÔNG xin email/số điện thoại.'
       : 'Người hỏi là khách: khi cần nhân viên hỗ trợ, nhắc để lại email.',
-    `Hôm nay: ${today}.`,
+    `Thời gian hiện tại (giờ Việt Nam, GMT+7): ${now}. Hỏi giờ / ngày / thứ → trả lời đúng theo mốc này (nêu cả giờ:phút), rồi có thể gợi ý việc học.`,
     '',
     'KIẾN THỨC (FAQ):',
     ...opts.faqs.map((f) => `- H: ${f.q}\n  Đ: ${f.a}`),

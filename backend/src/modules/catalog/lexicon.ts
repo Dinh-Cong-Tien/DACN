@@ -11,9 +11,12 @@ import { gradientAt, toDictionaryEntry, toQuestion, toRules, toVocabWord } from 
 import { tagSlugMap } from './tests';
 import { useDictionary } from '../../core/entitlements';
 import { editDistance } from '@toeic-vstep/shared';
+import { dictionaryRouter } from './dictionary';
 
 /** Từ vựng (flashcard), tra từ và ngữ pháp. */
 export const lexiconRouter = Router();
+/** Từ điển đầy đủ + tra chịu lỗi gõ: /dictionary/search, /dictionary/entry/:word */
+lexiconRouter.use(dictionaryRouter);
 
 const topicWhere = (idOrSlug: string) => ({ deletedAt: null, ...(isUuid(idOrSlug) ? { id: idOrSlug } : { slug: idOrSlug }) });
 

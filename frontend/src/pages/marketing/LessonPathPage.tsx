@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
-import { ArrowRight, CalendarDays, Check, ChevronDown, ChevronRight, Layers, Lock } from 'lucide-react';
+import { ArrowRight, BellPlus, BellRing, CalendarDays, Check, ChevronDown, ChevronRight, Layers, Lock } from 'lucide-react';
 import { courseHref, useCourse, useCourses } from '@/shared/api/catalog';
 import { COURSE_PART_NOTE } from '@/shared/constants/public';
 import { SkeletonCard } from '@/shared/components/ui';
@@ -8,7 +8,9 @@ import { useDocumentTitle, useGate } from '@/shared/hooks';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { cn, stageOf } from '@/shared/utils';
 import { TRACK_LABEL, type Course, type Lesson } from '@/shared/types';
-import { ActionLink } from './shared/PageKit';
+import { ActionButton, ActionLink } from './shared/PageKit';
+import { useCourseFollow, useRecordCourseView, useRelatedCourses } from '@/shared/api/courseReco';
+import { CourseRecoList } from '@/shared/components/course/CourseRecoList';
 import { useReschedulePlan, useStudyPlan } from '@/shared/api/learner';
 import { errorMessage } from '@/shared/api/client';
 import { toast } from '@/shared/stores/uiStore';
@@ -44,6 +46,9 @@ const STEPS = ['Học bài: xem video bài giảng, ôn ý chính và kiến th�
 export const LessonPathPage: React.FC = () => {
   const { slug } = useParams();
   const { data: course, isLoading, isError, error } = useCourse(slug);
+  // học viên mở trang khoá → ghi lượt xem (tín hiệu gợi ý khoá học), kể cả khi khoá chưa thuộc lớp
+  useRecordCourseView(slug);
+  const related = useRelatedCourses(isNotInClass(error) ? slug : undefined);
   if (isLoading)
     return (
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-6">
@@ -56,10 +61,42 @@ export const LessonPathPage: React.FC = () => {
     return (
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-14">
         <NotInClassNotice />
+        {related.data && <FollowLockedCourse course={related.data.course} />}
+        <CourseRecoList className="mt-12" eyebrow="Khám phá thêm" title="Khoá học liên quan" items={related.data?.items ?? []} cols={3} />
       </div>
     );
   return course && !isError ? <PathView key={course.id} course={course} /> : <Navigate to="/courses" replace />;
 };
+
+/** Khoá chưa thuộc lớp: học viên vẫn theo dõi được để lưu lại + nhận gợi ý khoá tương tự */
+const FollowLockedCourse: React.FC<{ course: { id: string; title: string } }> = ({ course }) => {
+  const follow = useCourseFollow(course.id);
+  if (!follow.enabled) return null;
+  return (
+    <div className="mt-6 flex flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-4 sm:flex-row sm:items-center">
+      <p className="min-w-0 flex-1 text-[14px] text-slate-600">
+        Quan tâm khoá <b className="text-slate-900">{course.title}</b>? Theo dõi để lưu vào mục Đã lưu và nhận gợi ý khoá học phù hợp.
+      </p>
+      <FollowButton follow={follow} />
+    </div>
+  );
+};
+
+/** Nút Theo dõi / Đang theo dõi khoá học */
+const FollowButton: React.FC<{ follow: ReturnType<typeof useCourseFollow> }> = ({ follow }) => (
+  <ActionButton
+    type="button"
+    variant="secondary"
+    aria-pressed={follow.following}
+    disabled={follow.pending}
+    onClick={follow.toggle}
+    title={follow.following ? 'Bỏ theo dõi khoá học' : 'Theo dõi để nhận gợi ý khoá học phù hợp'}
+    className="shrink-0"
+  >
+    {follow.following ? <BellRing className="h-4 w-4 text-amber-500" /> : <BellPlus className="h-4 w-4" />}
+    {follow.following ? 'Đang theo dõi' : 'Theo dõi'}
+  </ActionButton>
+);
 
 const PathView: React.FC<{ course: Course }> = ({ course }) => {
   const copy = copyOf(course);
@@ -69,6 +106,8 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
   useDocumentTitle(course.title);
   const gate = useGate();
   const isStudent = useAuthStore((s) => s.user?.role === 'STUDENT');
+  const follow = useCourseFollow(course.id);
+  const related = useRelatedCourses(course.slug);
 
   const all = course.sections.flatMap((s) => s.lessons);
   const doneCount = all.filter((l) => l.isCompleted).length;
@@ -177,7 +216,7 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
             </p>
           </div>
           {isStudent ? (
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-center lg:w-[420px]">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center lg:w-[540px]">
               <div className="flex-1">
                 <div className="flex justify-between text-xs">
                   <span className="text-slate-500">Đã học</span>
@@ -189,7 +228,10 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
                   <div className="h-full rounded-full bg-emerald-500" style={{ width: `${(doneCount / Math.max(1, all.length)) * 100}%` }} />
                 </div>
               </div>
-              {primary}
+              <div className="flex items-center gap-2">
+                {primary}
+                {follow.enabled && <FollowButton follow={follow} />}
+              </div>
             </div>
           ) : (
             <div className="flex flex-wrap gap-2">
@@ -361,6 +403,7 @@ const PathView: React.FC<{ course: Course }> = ({ course }) => {
           </aside>
         </div>
         </div>
+        <CourseRecoList className="mt-14" eyebrow="Khám phá thêm" title="Khoá học liên quan" lead="Cùng lộ trình, trình độ kế tiếp hoặc được học viên của khoá này chọn học thêm." items={related.data?.items ?? []} cols={3} />
       </div>
     </div>
   );

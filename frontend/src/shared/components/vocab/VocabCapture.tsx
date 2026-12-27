@@ -166,6 +166,7 @@ const MeaningPopover: React.FC<{ pick: Pick; saved?: SavedWord; onClose: () => v
           <>
             <p className="text-[15px] font-semibold leading-snug text-slate-900">{tr.meaningVi}</p>
             {tr.meaningEn && <p className="mt-0.5 text-xs text-slate-500">{tr.meaningEn}</p>}
+            {tr.word && !tr.word.includes(' ') && <a href={`/dictionary/${encodeURIComponent((tr.word).toLowerCase())}`} target="_blank" rel="noreferrer" className="mt-1.5 inline-flex items-center gap-1 text-xs font-semibold text-indigo-700 hover:underline">Xem đầy đủ trong Từ điển →</a>}
             {(tr.source === 'machine' || tr.source === 'ai') && (
               <p className="mt-1 flex items-center gap-1 text-[11px] text-slate-400">
                 <Languages className="h-3 w-3" /> Dịch tự động

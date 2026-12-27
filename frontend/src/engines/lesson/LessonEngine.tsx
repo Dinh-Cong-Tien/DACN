@@ -71,6 +71,7 @@ const DictionaryPopover: React.FC<{ entry: WordEntry; x: number; y: number; onCl
       <p className="text-sm font-semibold text-slate-800 mt-2">{entry.meaningVi}</p>
       <p className="text-xs text-slate-500 mt-0.5">{entry.meaningEn}</p>
       {entry.example && <p className="text-xs text-slate-600 italic mt-2 pl-2 border-l-2 border-indigo-200">"{entry.example}"</p>}
+      {entry.meaningVi && <a href={`/dictionary/${encodeURIComponent((entry.word).toLowerCase())}`} target="_blank" rel="noreferrer" className="mt-1.5 inline-flex items-center gap-1 text-xs font-semibold text-indigo-700 hover:underline">Xem đầy đủ trong Từ điển →</a>}
       <Button
         size="xs"
         variant="soft"

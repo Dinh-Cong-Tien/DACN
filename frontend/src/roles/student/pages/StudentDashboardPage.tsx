@@ -13,6 +13,8 @@ import { GoalPaceCard, TodayPlanCard } from '@/roles/student/components/TodayPla
 import { cn, daysUntil, formatNumber } from '@/shared/utils';
 import { VipBadge, useVipFor } from '@/shared/components/vip/VipBadge';
 import { appLocale } from '@/shared/i18n';
+import { useCourseRecommendations } from '@/shared/api/courseReco';
+import { CourseRecoList } from '@/shared/components/course/CourseRecoList';
 
 const greeting = () => {
   const h = new Date().getHours();
@@ -26,6 +28,8 @@ export const StudentDashboardPage: React.FC = () => {
   useDocumentTitle('Tổng quan');
   const user = useAuthStore((s) => s.user);
   const vipFor = useVipFor();
+  // cùng cache với trang Khoá học (limit 8), ở đây hiện 4 khoá đầu
+  const reco = useCourseRecommendations(8);
   const now = Date.now();
   const dueQ = useReviewDue();
   const pathQ = usePath();
@@ -235,6 +239,19 @@ export const StudentDashboardPage: React.FC = () => {
           ))}
         </Stagger>
       </section>
+
+      {/* ===== Khoá học gợi ý (theo khoá đã xem / đang học / tham gia / theo dõi) ===== */}
+      <CourseRecoList
+        eyebrow="Dành riêng cho bạn"
+        title="Khoá học gợi ý"
+        items={(reco.data?.items ?? []).slice(0, 4)}
+        loading={reco.isLoading}
+        action={
+          <Link to="/courses" className="text-sm font-bold text-slate-700 hover:text-indigo-700 inline-flex items-center gap-1">
+            Tất cả khoá học <ChevronRight className="w-4 h-4" />
+          </Link>
+        }
+      />
 
       {/* ===== Hoạt động · Cần ôn · Huy hiệu ===== */}
       <section className="grid grid-cols-1 lg:grid-cols-3 gap-6">

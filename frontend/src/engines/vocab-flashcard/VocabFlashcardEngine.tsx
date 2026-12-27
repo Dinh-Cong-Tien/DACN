@@ -298,34 +298,70 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
                 </p>
               </div>
             ) : (
-              /* Mặt sau */
-              <div className="relative flex h-full flex-col justify-center rounded-3xl border-2 border-slate-900 bg-slate-900 p-8 text-white shadow-hard md:p-12 light:bg-indigo-50 light:text-slate-900">
-                <div aria-hidden className="absolute inset-0 bg-grid opacity-10 rounded-3xl" />
-                <div className="relative space-y-4">
-                  <div className="flex flex-wrap items-center gap-3">
-                    <p className="text-3xl md:text-4xl font-black">{card.word}</p>
-                    {backSpeak && (
-                      <button type="button" onClick={stop(() => speak())} className="p-2 rounded-lg bg-white/15 hover:bg-white/25 light:bg-slate-900/10 light:hover:bg-slate-900/15" aria-label={card.speakText ? 'Đọc câu ví dụ' : 'Phát âm'} title={`${card.speakText ? 'Đọc câu ví dụ' : 'Phát âm'} (${keyLabel(keymap.speak)})`}>
-                        <Volume2 className="w-5 h-5" />
-                      </button>
+              /* Mặt sau — cùng khung, nền, bố cục căn giữa như mặt trước: ảnh (nếu có) → từ + phiên âm → nghĩa → ví dụ */
+              <div className="relative flex h-full flex-col items-center rounded-3xl border-2 border-slate-900 bg-white p-6 text-center shadow-hard md:px-12 md:py-8">
+                <Sparkles className="absolute left-5 top-5 h-5 w-5 text-indigo-300" />
+                {onToggleSave && (
+                  <button
+                    type="button"
+                    onClick={stop(() => onToggleSave(card))}
+                    className={cn('absolute right-4 top-4 rounded-xl p-2 transition', saved ? 'bg-amber-100 text-amber-600' : 'text-slate-400 hover:bg-slate-100 hover:text-slate-700')}
+                    aria-label={`${saved ? 'Bỏ lưu từ' : 'Lưu từ'} (${keyLabel(keymap.save)})`}
+                    title={`${saved ? 'Bỏ lưu từ' : 'Lưu từ'} (${keyLabel(keymap.save)})`}
+                  >
+                    {saved ? <BookmarkCheck className="h-5 w-5" /> : <Bookmark className="h-5 w-5" />}
+                  </button>
+                )}
+
+                <div className="flex w-full max-w-xl flex-1 flex-col items-center justify-center gap-4 overflow-y-auto no-scrollbar py-4">
+                  {card.imageUrl && <img src={card.imageUrl} alt={card.word} loading="lazy" className="h-24 w-36 shrink-0 rounded-2xl border border-slate-200 object-cover md:h-32 md:w-48" />}
+
+                  <div>
+                    <div className="flex items-center justify-center gap-2">
+                      <p className={cn('font-black tracking-tight text-slate-900', card.word.length > 18 ? 'text-2xl md:text-3xl' : 'text-3xl md:text-4xl')}>{card.word}</p>
+                      {backSpeak && (
+                        <button
+                          type="button"
+                          onClick={stop(() => speak())}
+                          className="rounded-full p-2 text-indigo-600 transition hover:bg-indigo-50"
+                          aria-label={card.speakText ? 'Đọc câu ví dụ' : 'Phát âm'}
+                          title={`${card.speakText ? 'Đọc câu ví dụ' : 'Phát âm'} (${keyLabel(keymap.speak)})`}
+                        >
+                          <Volume2 className="h-5 w-5" />
+                        </button>
+                      )}
+                    </div>
+                    {(card.ipa || card.pos) && (
+                      <p className="mt-1 flex items-center justify-center gap-2 text-sm">
+                        {card.ipa && <span className="font-mono text-indigo-600">{card.ipa}</span>}
+                        {card.pos && <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-semibold italic text-slate-500">{card.pos}</span>}
+                      </p>
                     )}
-                    {card.ipa && <span className="font-mono text-base text-indigo-200 light:text-indigo-600">{card.ipa}</span>}
-                    {card.pos && <span className="text-sm italic text-slate-400 light:text-slate-500">{card.pos}</span>}
                   </div>
-                  <p className="text-2xl md:text-3xl font-bold text-amber-200 light:text-amber-700">{card.meaningVi}</p>
-                  {card.meaningEn && <p className="text-base text-indigo-100 light:text-slate-600">{card.meaningEn}</p>}
+
+                  <div className="w-full">
+                    <p className="text-2xl font-bold leading-snug text-indigo-700 md:text-3xl">{card.meaningVi}</p>
+                    {card.meaningEn && <p className="mt-1 text-sm text-slate-500 md:text-base">{card.meaningEn}</p>}
+                  </div>
+
                   {card.example && (
-                    <div className="pt-4 border-t border-white/15 light:border-slate-900/15">
-                      <p className="flex items-start gap-2 text-base md:text-lg italic leading-relaxed">
-                        <span>"{card.example}"</span>
-                        <button type="button" onClick={stop(() => speakTts(card.example!))} className="mt-0.5 shrink-0 rounded-md p-1 text-indigo-200 hover:bg-white/15 light:text-indigo-600 light:hover:bg-slate-900/10" aria-label="Đọc câu ví dụ" title="Đọc câu ví dụ">
+                    <div className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-left md:px-5">
+                      <div className="flex items-start gap-2">
+                        <p className="flex-1 text-[15px] italic leading-relaxed text-slate-800 md:text-base">{card.example}</p>
+                        <button type="button" onClick={stop(() => speakTts(card.example!))} className="shrink-0 rounded-md p-1 text-indigo-600 hover:bg-indigo-50" aria-label="Đọc câu ví dụ" title="Đọc câu ví dụ">
                           <Volume2 className="h-4 w-4" />
                         </button>
-                      </p>
-                      {card.exampleVi && <p className="text-sm text-indigo-200 mt-1 light:text-indigo-700">{card.exampleVi}</p>}
+                      </div>
+                      {card.exampleVi && <p className="mt-1 text-sm text-slate-500">{card.exampleVi}</p>}
                     </div>
                   )}
                 </div>
+
+                <p className="flex shrink-0 items-center gap-1 text-xs font-semibold text-slate-400">
+                  <MousePointerClick className="h-3.5 w-3.5" />
+                  <span className="hidden md:inline">Chọn mức nhớ bên dưới (phím 1–4) · {keyLabel(keymap.flip)} để lật lại</span>
+                  <span className="md:hidden">Chạm để lật lại · chọn mức nhớ bên dưới</span>
+                </p>
               </div>
             )}
           </div>
