@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import { Video, HelpCircle } from 'lucide-react';
+import { Video, HelpCircle, FileText } from 'lucide-react';
 import { courseHref, useCourse, useLesson, useLessonProgress } from '@/shared/api/catalog';
 import { useQueryClient } from '@tanstack/react-query';
 import { useDocumentTitle } from '@/shared/hooks';
@@ -11,7 +11,7 @@ import { errorMessage } from '@/shared/api/client';
 import { NotInClassNotice, isNotInClass } from '@/shared/components/course/NotInClassNotice';
 import { useRecordCourseView } from '@/shared/api/courseReco';
 
-const TYPE_LABEL = { VIDEO: { label: 'Video bài giảng', Icon: Video }, READING: { label: 'Video bài giảng', Icon: Video }, QUIZ: { label: 'Kiểm tra chặng', Icon: HelpCircle } } as const;
+const TYPE_LABEL = { VIDEO: { label: 'Video bài giảng', Icon: Video }, READING: { label: 'Bài giảng', Icon: FileText }, QUIZ: { label: 'Kiểm tra chặng', Icon: HelpCircle } } as const;
 
 export const StudentLessonPage: React.FC = () => {
   const { id = '', lessonId } = useParams<{ id: string; lessonId: string }>();
@@ -43,7 +43,7 @@ export const StudentLessonPage: React.FC = () => {
     );
 
   const idx = all.findIndex((l) => l.id === lesson.id);
-  const t = TYPE_LABEL[lesson.type] ?? TYPE_LABEL.VIDEO;
+  const t = lesson.type === 'READING' && lesson.videoUrl ? TYPE_LABEL.VIDEO : (TYPE_LABEL[lesson.type] ?? TYPE_LABEL.VIDEO);
 
   return (
     <div className="space-y-5">

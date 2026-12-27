@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Award, CheckCircle2, ChevronRight, ClipboardCheck, Layers, History, Lock, RotateCcw, Volume2, X, BookmarkPlus, HelpCircle, Video, NotebookText, ChevronDown } from 'lucide-react';
+import { Award, CheckCircle2, ChevronRight, ClipboardCheck, Layers, History, Lock, RotateCcw, Volume2, X, BookmarkPlus, HelpCircle, Video, NotebookText, ChevronDown, FileText } from 'lucide-react';
 import type { Course, DictionaryEntry, Lesson } from '@/shared/types';
 import { LessonKnowledge } from './LessonKnowledge';
 import { LessonTranscript } from './LessonTranscript';
@@ -169,6 +169,8 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
   const showExercise = isQuiz || (step === 'exercise' && exercises.length > 0);
   const showFlash = !isQuiz && !lesson.isLocked && step === 'flashcard' && cardCount > 0;
   const hideVideo = showExercise || showFlash;
+  // bài lý thuyết (READING) chưa có video → học bằng nội dung bài, không hiện khung video trống
+  const noVideo = !source && lesson.type === 'READING';
 
   // sang phần bài tập → tạm dừng video (player chỉ bị ẩn, không bị gỡ)
   useEffect(() => {
@@ -213,7 +215,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
           <div className="lesson-steps" role="tablist" aria-label="Các bước của bài học">
             <button type="button" role="tab" aria-selected={step === 'video'} className={cn('lesson-step', step === 'video' && 'is-current')} onClick={() => setStep('video')}>
               <span className="lesson-step__no">1</span>
-              <Video className="h-4 w-4" /> Video bài giảng
+              {noVideo ? <FileText className="h-4 w-4" /> : <Video className="h-4 w-4" />} {noVideo ? 'Bài giảng' : 'Video bài giảng'}
             </button>
             {exercises.length > 0 && (
               <>
@@ -311,7 +313,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
             <div className="relative bg-black aspect-video">
               <video ref={videoRef} src={source.url} controls className="w-full h-full" controlsList="nodownload" {...watch.videoProps} />
             </div>
-          ) : lesson.type !== 'QUIZ' ? (
+          ) : noVideo ? null : lesson.type !== 'QUIZ' ? (
             <div className="relative flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 px-6 py-10 text-center sm:aspect-video sm:py-0">
               <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white/10 text-white ring-1 ring-white/20">
                 <Video className="h-7 w-7" />
@@ -339,11 +341,11 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ course, lesson, onSe
               </button>
             </div>
           )}
-          <div className="p-5 flex flex-col md:flex-row md:items-center justify-between gap-3 border-t border-slate-100">
+          <div className={cn('p-5 flex flex-col md:flex-row md:items-center justify-between gap-3', !noVideo && 'border-t border-slate-100')}>
             <div>
               <div className="flex items-center gap-2 mb-1">
                 <Badge tone="indigo" size="xs">
-                  {lesson.type === 'QUIZ' ? 'Kiểm tra' : 'Video'}
+                  {lesson.type === 'QUIZ' ? 'Kiểm tra' : noVideo ? 'Bài giảng' : 'Video'}
                 </Badge>
                 <span className="text-[11px] text-slate-400">{lesson.durationMin} phút</span>
                 {done && (
