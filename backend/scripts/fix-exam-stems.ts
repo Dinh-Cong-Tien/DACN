@@ -14,9 +14,9 @@ const RULES: { re: RegExp; to: (m: RegExpMatchArray) => string }[] = [
 ];
 
 (async () => {
-  const rows = await prisma.question.findMany({ where: { examType: 'TOEIC', deletedAt: null, stem: { startsWith: 'Chọn' } }, select: { id: true, stem: true } });
+  const rows = await prisma.question.findMany({ where: { examType: 'TOEIC', deletedAt: null, OR: [{ stem: { startsWith: 'Chọn' } }, { stem: { startsWith: 'Nghe' } }] }, select: { id: true, stem: true } });
   const ups = rows.flatMap((r) => {
-    const s = (r.stem ?? '').trim();
+    const s = (r.stem ?? '').normalize('NFC').replace(/\s+/g, ' ').trim();
     for (const { re, to } of RULES) {
       const m = s.match(re);
       if (m) return [{ id: r.id, old: r.stem, next: to(m) }];

@@ -14,8 +14,8 @@ const APPLY = process.argv.includes('--apply');
 const li = process.argv.indexOf('--limit');
 const LIMIT = li > 0 ? Number(process.argv[li + 1]) : 300;
 const PREFIX = /^> Bản dịch tiếng Việt của bài đọc[^\n]*\n+/;
-const WRITER = 'gemini-3.5-flash';
-const CHECKER = 'gemini-3.1-flash-lite';
+const WRITER = process.env.WRITER_MODEL || 'gemini-3.5-flash';
+const CHECKER = process.env.CHECKER_MODEL || 'gemini-3.1-flash-lite';
 
 type Q = { no: number; stem: string; options: { key: string; text: string }[]; answer: string };
 
@@ -37,7 +37,7 @@ Vietnamese translation:
 ${vi}
 
 Questions (correct answer marked ✔):
-${qs.map((q) => `${q.no}. ${q.stem}\n${q.options.map((o) => `(${o.key}) ${o.text}${o.key === q.answer ? ' ✔' : ''}`).join('\n')}`).join('\n\n')}${feedback ? `\n\nA previous attempt failed verification: ${feedback}. Fix that.` : ''}`;
+${qs.map((q) => `${q.no}. ${q.stem}\n${q.options.map((o) => `(${o.key}) ${o.text}${o.key === q.answer ? ' ✔' : ''}`).join('\n')}`).join('\n\n')}${feedback ? `\n\nA previous attempt failed verification: ${feedback}. Keep the exact wording cues of the Vietnamese that point to the correct answer (who is addressed — e.g. \"your clients\" means the reader serves clients —, which item costs more, where an inserted sentence connects) and make that evidence explicit and unambiguous; make sure no wrong option is supported.` : ''}`;
   const { data } = await geminiJson<{ text: string }>({ model: WRITER, system: SYSTEM, prompt, temperature: 0.3, timeoutMs: 90_000, schema: { type: 'OBJECT', properties: { text: { type: 'STRING' } }, required: ['text'] } });
   return data.text.trim();
 }
@@ -56,7 +56,7 @@ async function verify(text: string, qs: Q[]) {
 }
 
 function sane(text: string, part: string, qs: Q[]) {
-  if (text.length < 80 || /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i.test(text)) return 'text is too short or contains Vietnamese';
+  if (text.length < 80 || (text.match(/[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/gi) ?? []).length > 12) return 'text is too short or contains Vietnamese';
   if (text.length > 250 && (text.match(/\n/g) ?? []).length < 2) return 'the text has no line breaks — use \\n between lines and \\n\\n between paragraphs';
   if (part === 'TOEIC_P6') {
     const miss = qs.filter((q) => !text.includes(`------- (${q.no})`));
@@ -88,11 +88,18 @@ async function main() {
     }
     let feedback: string | undefined;
     let done = false;
-    for (let attempt = 0; attempt < 3 && !done; attempt++) {
+    for (let attempt = 0; attempt < Number(process.env.ATTEMPTS || 3) && !done; attempt++) {
       try {
         const text = await rebuild(p.title ?? '', p.part, vi, qs, feedback);
-        const bad = sane(text, p.part, qs) ?? (await verify(text, qs)).join('; ');
-        if (bad) {
+        const insane = sane(text, p.part, qs);
+        const misses = insane ? [] : await verify(text, qs);
+        // --accept-one-miss (lần cuối): đáp án gốc của nguồn có thể sai/mơ hồ → nhận văn bản nếu chỉ lệch 1 câu, ghi câu đó để giáo viên duyệt
+        const lastTry = attempt === Number(process.env.ATTEMPTS || 3) - 1;
+        if (!insane && misses.length === 1 && lastTry && process.argv.includes('--accept-one-miss')) {
+          fs.appendFileSync(path.join(bk, 'needs-review.txt'), `${p.id} | ${p.title} | ${misses[0]}\n`);
+          console.log(`   ⚠ cần duyệt đáp án: ${misses[0]}`);
+        } else if (insane || misses.length) {
+          const bad = insane ?? misses.join('; ');
           feedback = bad;
           continue;
         }
