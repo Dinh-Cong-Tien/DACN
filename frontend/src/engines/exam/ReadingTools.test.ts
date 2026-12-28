@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { BLANK, BLANK_SPLIT, blankNo, parseQuestionTranslation, splitSentences } from './ReadingTools';
+import { BLANK, BLANK_SPLIT, blankNo, isVietnamese, parseQuestionTranslation, splitSentences } from './ReadingTools';
 
 describe('splitSentences', () => {
   it('ghép lại ra đúng dòng gốc', () => {
@@ -34,5 +34,13 @@ describe('chỗ trống Part 6', () => {
     const t = 'He is a respected ------- (131) in the field. Mr. Lee -- (132) -- as Head.';
     expect(t.split(BLANK_SPLIT).filter((_, i) => i % 2 === 1).map(blankNo)).toEqual(['131', '132']);
     expect(t.replace(BLANK, '___')).toBe('He is a respected ___ in the field. Mr. Lee ___ as Head.');
+  });
+});
+
+describe('isVietnamese', () => {
+  it('nhận câu tiếng Việt, bỏ qua tiếng Anh', () => {
+    expect(isVietnamese('Chọn đáp án đúng cho chỗ trống -- (1) --.')).toBe(true);
+    expect(isVietnamese('The flight arrives in Tokyo in three hours.')).toBe(false);
+    expect(isVietnamese('Café prices rose.')).toBe(false);
   });
 });

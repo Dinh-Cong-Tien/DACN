@@ -28,6 +28,8 @@ export interface QuestionRendererProps {
   isReadOnly?: boolean;
   examMode?: boolean; // audio chỉ phát 1 lần, không tua
   hidePassage?: boolean; // khi passage đã render ở ngoài (nhóm câu)
+  /** hiện thanh công cụ đọc (Tra từ / Dịch / Phân tích) trên câu hỏi — mặc định chỉ khi câu không có đoạn văn / script */
+  showToolbar?: boolean;
   allowFlagReport?: boolean;
   /** plain: viền mảnh, không bóng cứng (trang marketing); bare: không khung (đặt trong khung có sẵn — trang xem lại bài);
    *  mặc định giữ kiểu của khu luyện tập */
@@ -384,6 +386,21 @@ const StimulusImage: React.FC<{ src: string; className?: string }> = ({ src, cla
   return <img src={src} alt="Hình minh hoạ của câu hỏi" className={className} loading="lazy" onError={() => setBroken(true)} />;
 };
 
+/** "-- (1) --" / "------- (1)" trong câu hỏi Part 6 → ô số giống trong đoạn văn */
+const withBlanks = (t: string): React.ReactNode =>
+  BLANK_SPLIT.test(t)
+    ? t.split(BLANK_SPLIT).map((part, i) => {
+        const n = i % 2 === 1 ? blankNo(part) : undefined;
+        return n ? (
+          <span key={i} className="mx-0.5 inline-flex min-w-[2.5rem] items-center justify-center rounded-md border border-dashed border-indigo-500/60 bg-indigo-500/10 px-1.5 text-sm font-bold text-indigo-700">
+            ({n})
+          </span>
+        ) : (
+          <React.Fragment key={i}>{part}</React.Fragment>
+        );
+      })
+    : t;
+
 export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   question,
   index,
@@ -393,6 +410,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   isReadOnly = false,
   examMode = false,
   hidePassage = false,
+  showToolbar,
   allowFlagReport = true,
   variant = 'default',
   hideMeta = false,
@@ -439,12 +457,12 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
     <div className={cn(bare ? 'space-y-4' : plain ? 'bg-white rounded-xl border border-slate-200 p-5 md:p-6 space-y-5' : 'bg-white rounded-3xl border-2 border-slate-900 p-5 md:p-7 shadow-hard space-y-5', className)} key={question.id}>
       {!hidePassage && question.passage && <PassageBlock passage={question.passage} examMode={examMode} hideAudio={hideAudio} bare={bare} tools={tools} />}
       {/* câu không có đoạn đọc / script (Part 5…): công tắc đặt ngay trên câu hỏi */}
-      {tools && !question.passage?.content && !question.script?.lines?.length && <ScriptToolbar target="text" />}
+      {tools && (showToolbar ?? (!question.passage?.content && !question.script?.lines?.length)) && <ScriptToolbar target="text" />}
 
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-start gap-3 min-w-0">
           {index !== undefined && (plain ? <span className="pt-1.5 text-base md:text-lg font-semibold tabular-nums text-slate-400 shrink-0">{index + 1}.</span> : <span className="w-9 h-9 rounded-xl bg-slate-900 text-amber-300 font-black text-sm flex items-center justify-center shrink-0 border-2 border-slate-900">{index + 1}</span>)}
-          <h3 className="text-base md:text-lg font-bold text-slate-900 leading-snug pt-1.5 whitespace-pre-line">{listenOnly ? 'Mark your answer on your answer sheet.' : tools ? <HoverText text={question.stem} vi={tr.stem} onWord={onWord} /> : question.stem}</h3>
+          <h3 className="text-base md:text-lg font-bold text-slate-900 leading-snug pt-1.5 whitespace-pre-line">{listenOnly ? 'Mark your answer on your answer sheet.' : tools ? <HoverText text={question.stem} vi={tr.stem} onWord={onWord} render={withBlanks} /> : withBlanks(question.stem)}</h3>
         </div>
         {status && <div className="shrink-0 pt-1">{status}</div>}
         {onToggleFlag && (

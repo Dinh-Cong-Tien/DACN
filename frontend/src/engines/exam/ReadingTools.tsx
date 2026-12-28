@@ -40,6 +40,8 @@ export const blankNo = (part: string) => /\((\d+)\)/.exec(part)?.[1];
 /** Câu để dịch: chỗ trống Part 6 → đáp án đúng (khi xem lại) hoặc ___ */
 const forTranslate = (s: string, fills?: Record<string, string>) => s.replace(BLANK, (_, a?: string, b?: string) => fills?.[a ?? b ?? ''] ?? '___').replace(/\s+/g, ' ').trim();
 const hasWords = (s: string) => /[a-z]{2}/i.test(s);
+/** Câu tiếng Việt (đề tự sinh: "Chọn đáp án đúng cho chỗ trống…") → không dịch / tra từ / phân tích */
+export const isVietnamese = (s: string) => /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i.test(s);
 
 // ---------------------------------------------------------------- bản dịch theo lô
 /** Dịch nhiều câu một lần (cache DB phía máy chủ) → Map câu → bản dịch */
@@ -82,11 +84,12 @@ export function speak(text: string, onEnd?: () => void) {
 
 // ---------------------------------------------------------------- khung nổi
 type Anchor = { left: number; top: number; bottom: number };
-const Popover: React.FC<{ at: Anchor; children: React.ReactNode }> = ({ at, children }) => {
+/** above: ưu tiên đặt trên câu (khi bật Tra từ, khung nghĩa của từ mở bên dưới → không chồng nhau) */
+const Popover: React.FC<{ at: Anchor; above?: boolean; children: React.ReactNode }> = ({ at, above, children }) => {
   const w = Math.min(440, window.innerWidth - 16);
   const left = Math.max(8, Math.min(at.left, window.innerWidth - w - 8));
   // đủ chỗ thì đặt dưới câu, không thì đặt trên
-  const below = at.bottom + 8 + 160 < window.innerHeight || at.top < 200;
+  const below = above ? at.top < 120 : at.bottom + 8 + 160 < window.innerHeight || at.top < 200;
   return createPortal(
     <div
       role="tooltip"
@@ -121,7 +124,8 @@ export const HoverText: React.FC<{ text: string; vi?: string | null; loading?: b
   const wordTimer = useRef<number>();
   useEffect(() => () => (window.clearTimeout(timer.current), window.clearTimeout(wordTimer.current)), []);
   const sentence = plain ?? text.replace(/\s+/g, ' ').trim();
-  const active = (t.translate || t.analyze) && hasWords(sentence);
+  const vn = isVietnamese(sentence);
+  const active = (t.translate || t.analyze) && hasWords(sentence) && !vn;
   const enter = (e: React.MouseEvent<HTMLSpanElement>) => {
     if (!active) return;
     const rects = e.currentTarget.getClientRects();
@@ -145,7 +149,7 @@ export const HoverText: React.FC<{ text: string; vi?: string | null; loading?: b
   }, [at]);
 
   const body = (seg: string): React.ReactNode =>
-    t.lookup && onWord
+    t.lookup && onWord && !vn
       ? seg.split(/(\s+)/).map((tok, i) => {
           const w = tok.toLowerCase().replace(/[^a-z'-]/g, '').replace(/^'+|'+$/g, '');
           if (!w || w.length < 2) return <React.Fragment key={i}>{render ? render(tok) : tok}</React.Fragment>;
@@ -170,14 +174,14 @@ export const HoverText: React.FC<{ text: string; vi?: string | null; loading?: b
 
   return (
     <span
-      className={cn('rounded transition-colors', active && at && 'bg-indigo-500/10', t.speak && hasWords(sentence) && 'cursor-pointer', className)}
+      className={cn('rounded transition-colors', active && at && 'bg-indigo-500/10', t.speak && hasWords(sentence) && !vn && 'cursor-pointer', className)}
       onMouseEnter={enter}
       onMouseLeave={leave}
-      onClick={t.speak && hasWords(sentence) ? (e) => (e.stopPropagation(), speak(sentence)) : undefined}
+      onClick={t.speak && hasWords(sentence) && !vn ? (e) => (e.stopPropagation(), speak(sentence)) : undefined}
     >
       {body(text)}
       {at && active && (
-        <Popover at={at}>
+        <Popover at={at} above={t.lookup && !!onWord}>
           {t.translate && (
             <span className="block">
               {vi ? vi : vi === null || loading ? 'Đang dịch…' : vi === undefined ? <LoneTranslation en={sentence} /> : 'Chưa dịch được câu này.'}

@@ -346,6 +346,8 @@ export const PracticeEngine: React.FC<PracticeEngineProps> = ({
                 showExplanation={isAnswered}
                 isReadOnly={isAnswered}
                 hidePassage={skimPassage ? true : !!groupedPassage}
+                // đoạn văn chưa làm hết thì chưa bật công cụ ở đoạn văn → đặt thanh công cụ ngay trên câu đã trả lời
+                showToolbar={skimPassage || groupedPassage ? !passageDone((skimPassage ?? groupedPassage)!.id) : undefined}
                 allowFlagReport={allowFlagReport}
               />
             </div>
