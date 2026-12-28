@@ -9,6 +9,7 @@ import { seedCourses, seedGrammar, seedVstep } from './content';
 import { importDictation, importGrammarExercises, importVocabQuiz, importReading, importSpeaking, importToeicTests, importVideoCourse, importVocabulary, importWriting } from './import-data';
 import { DATA_DIR, exists, log, prisma } from './lib';
 import { importZenlish } from './import-zenlish';
+import { importZenlish2027 } from './import-zenlish-2027';
 import { applyToeicVocabTopics } from './toeic-vocab-topics';
 import { applyVstepVocabTopics } from './vstep-vocab-topics';
 import { applyVocabOrder } from './vocab-order';
@@ -49,6 +50,7 @@ async function main() {
   await importWriting(ctx);
   await importSpeaking(ctx);
   await importZenlish(ctx);
+  await importZenlish2027(ctx);
   await seedVstep(ctx);
   await ctx.flushTags();
   await refreshCaches();
