@@ -334,16 +334,21 @@ export const ExamRunner: React.FC<ExamRunnerProps> = ({ test, onSubmitExam, onEx
   };
 
   /** Đánh dấu / bỏ đánh dấu một câu (mặc định câu đang xem) — nút trên từng câu, nút thanh dưới, phím F */
+  // phím tắt F chạy trong listener đăng ký 1 lần theo câu → đọc cờ / đáp án mới nhất qua ref (tránh state cũ)
+  const flaggedRef = useRef(flagged);
+  flaggedRef.current = flagged;
+  const answersRef = useRef(answers);
+  answersRef.current = answers;
   const toggleFlag = (q: IQuestion | undefined = current) => {
     if (!q) return;
-    const on = !flagged.has(q.id);
+    const on = !flaggedRef.current.has(q.id);
     setFlagged((prev) => {
       const next = new Set(prev);
       if (on) next.add(q.id);
       else next.delete(q.id);
       return next;
     });
-    onToggleFlag?.(q.id, on, answers[q.id]);
+    onToggleFlag?.(q.id, on, answersRef.current[q.id]);
   };
 
   const toggleFullscreen = async () => {

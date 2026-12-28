@@ -31,7 +31,7 @@ const PART_MIN: Record<string, number> = {
   TOEIC_P7: 57,
 };
 
-export async function importZenlish2027(ctx: SeedCtx) {
+export async function importZenlish2027(ctx: Pick<SeedCtx, 'adminId' | 'headId'>) {
   const file = PARSED();
   if (!exists(file)) {
     log('Bỏ qua zenlish_2027_full: không tìm thấy', file);
@@ -126,12 +126,8 @@ export async function importZenlish2027(ctx: SeedCtx) {
 if (require.main === module) {
   (async () => {
     const admin = await prisma.user.findFirst({ where: { role: 'ADMIN' }, select: { id: true } });
-    const ctx: SeedCtx = {
-      adminId: admin?.id ?? null,
-      headId: admin?.id ?? null,
-      tagBySlug: new Map(),
-      flushTags: async () => {},
-    };
+    if (!admin) throw new Error('Chưa có tài khoản ADMIN — chạy seed base trước');
+    const ctx = { adminId: admin.id, headId: admin.id };
     await importZenlish2027(ctx);
     await prisma.$disconnect();
   })().catch((e) => {

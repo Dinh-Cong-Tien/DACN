@@ -43,7 +43,7 @@ function mapPart(termName: string, termType: string): { part: ExamPart; skill: S
     : { part: 'TOEIC_P5', skill: 'READING' };
 }
 
-export async function importZenlish(ctx: SeedCtx) {
+export async function importZenlish(ctx: Pick<SeedCtx, 'adminId' | 'headId'>) {
   const dir = DIR();
   if (!exists(dir)) {
     log('Bỏ qua zenlish: không tìm thấy', dir);
@@ -160,12 +160,8 @@ export async function importZenlish(ctx: SeedCtx) {
 if (require.main === module) {
   (async () => {
     const admin = await prisma.user.findFirst({ where: { role: 'ADMIN' }, select: { id: true } });
-    const ctx: SeedCtx = {
-      adminId: admin?.id ?? null,
-      headId: admin?.id ?? null,
-      tagBySlug: new Map(),
-      flushTags: async () => {},
-    };
+    if (!admin) throw new Error('Chưa có tài khoản ADMIN — chạy seed base trước');
+    const ctx = { adminId: admin.id, headId: admin.id };
     await importZenlish(ctx);
     await prisma.$disconnect();
   })().catch((e) => {

@@ -105,7 +105,7 @@ function parseTxtFile(filePath: string, fallbackTitle: string): ParsedQuiz[] {
   return quizzes;
 }
 
-export async function importEnglishTestStore(ctx: SeedCtx) {
+export async function importEnglishTestStore(ctx: Pick<SeedCtx, 'adminId' | 'headId'>) {
   const base = BASE();
   if (!exists(base)) {
     log('Bỏ qua englishteststore: không tìm thấy', base);
@@ -193,12 +193,8 @@ export async function importEnglishTestStore(ctx: SeedCtx) {
 if (require.main === module) {
   (async () => {
     const admin = await prisma.user.findFirst({ where: { role: 'ADMIN' }, select: { id: true } });
-    const ctx: SeedCtx = {
-      adminId: admin?.id ?? null,
-      headId: admin?.id ?? null,
-      tagBySlug: new Map(),
-      flushTags: async () => {},
-    };
+    if (!admin) throw new Error('Chưa có tài khoản ADMIN — chạy seed base trước');
+    const ctx = { adminId: admin.id, headId: admin.id };
     await importEnglishTestStore(ctx);
     await prisma.$disconnect();
   })().catch((e) => {
