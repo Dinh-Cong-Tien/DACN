@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { FileText, Clock, Users, Lock, ArrowRight, History, Trophy, ChevronDown, CalendarDays, Layers, ClipboardCheck, Flame, Route } from 'lucide-react';
+import { FileText, Clock, Users, Lock, ArrowRight, History, Trophy, ChevronDown, CalendarDays, Layers, ClipboardCheck, Flame, Route, BookOpenText } from 'lucide-react';
 import { useDocumentTitle, useParamState } from '@/shared/hooks';
 import { Badge, Button, Card, CardHeader, Chip, Column, DataTable, PageHeader } from '@/shared/components/ui';
 import { TestCover } from '@/shared/components/media/TestCover';
@@ -28,7 +28,7 @@ interface YearGroup {
   label?: string;
   /** nhóm chỉ 1 bộ → hiện thẳng các đề, không cần tầng bộ đề */
   flat?: boolean;
-  icon?: 'year' | 'entry' | 'hacker' | 'path';
+  icon?: 'year' | 'entry' | 'hacker' | 'path' | 'practice';
   /** thứ tự nhóm không theo năm (nhỏ → trước), các năm luôn đứng đầu */
   order?: number;
   series: SeriesGroup[];
@@ -36,10 +36,18 @@ interface YearGroup {
 }
 
 /** Nhóm theo bộ đề (không theo năm), giống Zenlish: tag đầu của đề → nhóm; series = thứ tự bộ trong nhóm */
-const SECTIONS: { key: string; label: string; icon: YearGroup['icon']; flat?: boolean; series: string[] }[] = [
+const SECTIONS: { key: string; label: string; icon: YearGroup['icon']; flat?: boolean; series: string[]; names?: Record<string, string> }[] = [
   { key: 'entry', label: 'TEST ĐẦU VÀO', icon: 'entry', flat: true, series: ['TEST ĐẦU VÀO'] },
   { key: 'hacker', label: 'HACKER TOEIC & Sub', icon: 'hacker', series: ['HACKER TOEIC 2', 'HACKER TOEIC 3', 'Sub'] },
   { key: 'path', label: 'Lộ trình Beginner · Foundation · Camp', icon: 'path', series: ['Beginner', 'Foundation', 'Camp'] },
+  {
+    key: 'practice',
+    label: 'Luyện theo Part & Đọc hiểu',
+    icon: 'practice',
+    // examenglish (tag đầu là nguồn) + Đọc hiểu EnglishTestStore, xếp từ dễ → khó
+    series: ['examenglish', 'Đọc hiểu Lớp 6', 'Đọc hiểu Lớp 6 (Đúng / Sai)', 'Đọc hiểu Elementary', 'Đọc hiểu Lớp 9', 'Đọc hiểu Pre-Intermediate', 'Đọc hiểu Lớp 10', 'Đọc hiểu Intermediate', 'Đọc hiểu Lớp 12', 'Đọc hiểu Advanced'],
+    names: { examenglish: 'Luyện TOEIC theo Part (có audio)' },
+  },
 ];
 /** Năm của đề: tag dạng năm ("2018", đề Zenlish) ưu tiên hơn cột year (API tự điền năm tạo đề khi trống) */
 const YEAR_TAG = /^(19|20)\d{2}$/;
@@ -60,7 +68,7 @@ function groupTestsByYear(list: TestItem[]): YearGroup[] {
     let y = years.get(key);
     if (!y) years.set(key, (y = sec ? { key, year: null, label: sec.label, flat: sec.flat, icon: sec.icon, order: si, series: [], count: 0 } : { key, year: yr, icon: 'year', order: yr ? undefined : 99, series: [], count: 0 }));
     const own = seriesOf(t);
-    const name = sec ? t.tags![0] : YEAR_TAG.test(own) ? `Đề thi ${own}` : own;
+    const name = sec ? sec.names?.[t.tags![0]] ?? t.tags![0] : YEAR_TAG.test(own) ? `Đề thi ${own}` : own;
     let s = y.series.find((x) => x.name === name);
     if (!s) y.series.push((s = { name, tests: [] }));
     s.tests.push(t);
@@ -73,7 +81,8 @@ function groupTestsByYear(list: TestItem[]): YearGroup[] {
     // bộ Full Test lên trước, bộ luyện theo Part / mini xuống cuối
     const mini = (g: SeriesGroup) => (g.tests.every((t) => t.kind === 'MINI' || (t.totalQuestions < 150 && t.parts.length < 4)) ? 1 : 0);
     const sec = SECTIONS.find((x) => x.key === y.key);
-    y.series.sort((a, b) => (sec ? sec.series.indexOf(a.name) - sec.series.indexOf(b.name) : mini(a) - mini(b) || a.name.localeCompare(b.name, 'vi', { numeric: true })));
+    const rank = (n: string) => sec!.series.findIndex((x) => x === n || sec!.names?.[x] === n);
+    y.series.sort((a, b) => (sec ? rank(a.name) - rank(b.name) : mini(a) - mini(b) || a.name.localeCompare(b.name, 'vi', { numeric: true })));
   }
   return out;
 }
@@ -224,8 +233,8 @@ export const StudentMockTestsPage: React.FC = () => {
             return (
               <section key={y.key} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
                 <button type="button" onClick={() => toggle(y.key)} aria-expanded={open} className={cn('flex w-full items-center gap-3 px-5 py-4 text-left transition-colors hover:bg-slate-50', open && 'border-b border-slate-200 bg-slate-50/60')}>
-                  <span className={cn('inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl', y.icon === 'entry' ? 'bg-emerald-50 text-emerald-700' : y.icon === 'hacker' ? 'bg-rose-50 text-rose-600' : y.icon === 'path' ? 'bg-amber-50 text-amber-700' : 'bg-indigo-50 text-indigo-700')}>
-                    {y.icon === 'entry' ? <ClipboardCheck className="h-[18px] w-[18px]" /> : y.icon === 'hacker' ? <Flame className="h-[18px] w-[18px]" /> : y.icon === 'path' ? <Route className="h-[18px] w-[18px]" /> : <CalendarDays className="h-[18px] w-[18px]" />}
+                  <span className={cn('inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl', y.icon === 'entry' ? 'bg-emerald-50 text-emerald-700' : y.icon === 'hacker' ? 'bg-rose-50 text-rose-600' : y.icon === 'path' ? 'bg-amber-50 text-amber-700' : y.icon === 'practice' ? 'bg-sky-50 text-sky-700' : 'bg-indigo-50 text-indigo-700')}>
+                    {y.icon === 'entry' ? <ClipboardCheck className="h-[18px] w-[18px]" /> : y.icon === 'hacker' ? <Flame className="h-[18px] w-[18px]" /> : y.icon === 'path' ? <Route className="h-[18px] w-[18px]" /> : y.icon === 'practice' ? <BookOpenText className="h-[18px] w-[18px]" /> : <CalendarDays className="h-[18px] w-[18px]" />}
                   </span>
                   <span className="font-display text-lg font-extrabold text-slate-900">{y.label ?? y.year ?? 'Luyện tập khác'}</span>
                   {y.year && y.year === newestYear && <Badge tone="rose" solid size="xs">MỚI</Badge>}
