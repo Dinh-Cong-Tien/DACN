@@ -192,6 +192,12 @@ export async function importExamEnglish(ctx: SeedCtx) {
       add('TOEIC_P5', { stem: q.stem.replace(/_{3,}/g, '_______'), options: opts(q), correctAnswer: { keys: [single(q, 'P5')] } });
     }
   }
+  {
+    const dir = dirOf('Part_6');
+    for (const q of parseTxt(path.join(dir, 'noi_dung_cau_hoi.txt')).flatMap((g) => g.questions)) {
+      add('TOEIC_P6', { stem: q.stem, options: opts(q), correctAnswer: { keys: [single(q, 'P6')] } });
+    }
+  }
 
   // ---------- Part 7: đọc hiểu đoạn đơn + đoạn kép (đáp án từ XML) ----------
   for (const [prefix, keyFile, title] of [
@@ -231,11 +237,11 @@ export async function importExamEnglish(ctx: SeedCtx) {
   await insertMany(prisma.question, questions, 500);
 
   // Một đề luyện theo Part (MINI) gồm toàn bộ câu, đánh số liên tục như đề thật
-  const order: ExamPart[] = ['TOEIC_P1', 'TOEIC_P2', 'TOEIC_P3', 'TOEIC_P4', 'TOEIC_P5', 'TOEIC_P7'];
+  const order: ExamPart[] = ['TOEIC_P1', 'TOEIC_P2', 'TOEIC_P3', 'TOEIC_P4', 'TOEIC_P5', 'TOEIC_P6', 'TOEIC_P7'];
   const testId = uuid();
   const count = (p: ExamPart) => links.filter((l) => l.part === p).length;
-  const MIN: Record<string, number> = { TOEIC_P1: 4, TOEIC_P2: 9, TOEIC_P3: 13, TOEIC_P4: 13, TOEIC_P5: 8, TOEIC_P7: 40 };
-  const TITLE: Record<string, string> = { TOEIC_P1: 'Part 1 — Mô tả tranh', TOEIC_P2: 'Part 2 — Hỏi đáp', TOEIC_P3: 'Part 3 — Hội thoại', TOEIC_P4: 'Part 4 — Bài nói ngắn', TOEIC_P5: 'Part 5 — Hoàn thành câu', TOEIC_P7: 'Part 7 — Đọc hiểu' };
+  const MIN: Record<string, number> = { TOEIC_P1: 4, TOEIC_P2: 9, TOEIC_P3: 13, TOEIC_P4: 13, TOEIC_P5: 8, TOEIC_P6: 8, TOEIC_P7: 40 };
+  const TITLE: Record<string, string> = { TOEIC_P1: 'Part 1 — Mô tả tranh', TOEIC_P2: 'Part 2 — Hỏi đáp', TOEIC_P3: 'Part 3 — Hội thoại', TOEIC_P4: 'Part 4 — Bài nói ngắn', TOEIC_P5: 'Part 5 — Hoàn thành câu', TOEIC_P6: 'Part 6 — Tìm lỗi sai', TOEIC_P7: 'Part 7 — Đọc hiểu' };
   await prisma.mockTest.create({
     data: {
       id: testId,

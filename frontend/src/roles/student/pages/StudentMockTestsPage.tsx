@@ -23,13 +23,17 @@ const seriesOf = (t: Pick<TestItem, 'title' | 'tags'>) =>
 interface SeriesGroup { name: string; tests: TestItem[] }
 interface YearGroup { key: string; year: number | null; series: SeriesGroup[]; count: number }
 
+const TOP_SECTIONS = new Set(['Beginner', 'Camp', 'Foundation', 'Sub', 'HACKER TOEIC 2', 'HACKER TOEIC 3', 'TEST ĐẦU VÀO']);
+
 /** Chia đề theo năm (mới → cũ, đề không ghi năm xuống cuối) rồi theo bộ đề; "Test 2" đứng trước "Test 10" */
 function groupTestsByYear(list: TestItem[]): YearGroup[] {
   const years = new Map<string, YearGroup>();
   for (const t of list) {
-    const key = t.year ? String(t.year) : 'other';
+    const tag0 = t.tags?.[0];
+    const isTopSection = tag0 && TOP_SECTIONS.has(tag0);
+    const key = isTopSection ? tag0 : t.year ? String(t.year) : 'other';
     let y = years.get(key);
-    if (!y) years.set(key, (y = { key, year: t.year ?? null, series: [], count: 0 }));
+    if (!y) years.set(key, (y = { key, year: isTopSection ? null : (t.year ?? null), series: [], count: 0 }));
     const name = seriesOf(t);
     let s = y.series.find((x) => x.name === name);
     if (!s) y.series.push((s = { name, tests: [] }));

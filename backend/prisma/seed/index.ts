@@ -8,7 +8,7 @@ import { DEMO_PASSWORD, seedBase } from './base';
 import { seedCourses, seedGrammar, seedVstep } from './content';
 import { importDictation, importGrammarExercises, importVocabQuiz, importReading, importSpeaking, importToeicTests, importVideoCourse, importVocabulary, importWriting } from './import-data';
 import { DATA_DIR, exists, log, prisma } from './lib';
-import { importExamEnglish } from './import-examenglish';
+import { importZenlish } from './import-zenlish';
 import { applyToeicVocabTopics } from './toeic-vocab-topics';
 import { applyVstepVocabTopics } from './vstep-vocab-topics';
 import { applyVocabOrder } from './vocab-order';
@@ -48,7 +48,7 @@ async function main() {
   await importDictation(ctx);
   await importWriting(ctx);
   await importSpeaking(ctx);
-  await importExamEnglish(ctx);
+  await importZenlish(ctx);
   await seedVstep(ctx);
   await ctx.flushTags();
   await refreshCaches();

@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
+    "build:mobile": "tsc && vite build --mode mobile",
+    "cap:android": "npm run build:mobile && npx cap sync android && npx cap open android",
     "preview": "vite preview",
     "lint": "eslint .",
     "test": "vitest run"
