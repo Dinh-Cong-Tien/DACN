@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { FileText, Clock, Users, Lock, ArrowRight, History, Trophy, ChevronDown, CalendarDays, Layers } from 'lucide-react';
+import { FileText, Clock, Users, Lock, ArrowRight, History, Trophy, ChevronDown, CalendarDays, Layers, ClipboardCheck, Flame, Route } from 'lucide-react';
 import { useDocumentTitle, useParamState } from '@/shared/hooks';
 import { Badge, Button, Card, CardHeader, Chip, Column, DataTable, PageHeader } from '@/shared/components/ui';
 import { TestCover } from '@/shared/components/media/TestCover';
@@ -21,32 +21,59 @@ const seriesOf = (t: Pick<TestItem, 'title' | 'tags'>) =>
   (t.tags ?? []).find((g) => !GENERIC_TAGS.test(g.trim())) ?? t.title.split(/\s+[—–-]\s+/)[0] ?? t.title;
 
 interface SeriesGroup { name: string; tests: TestItem[] }
-interface YearGroup { key: string; year: number | null; series: SeriesGroup[]; count: number }
+interface YearGroup {
+  key: string;
+  year: number | null;
+  /** tên nhóm không theo năm (vd. "TEST ĐẦU VÀO") */
+  label?: string;
+  /** nhóm chỉ 1 bộ → hiện thẳng các đề, không cần tầng bộ đề */
+  flat?: boolean;
+  icon?: 'year' | 'entry' | 'hacker' | 'path';
+  /** thứ tự nhóm không theo năm (nhỏ → trước), các năm luôn đứng đầu */
+  order?: number;
+  series: SeriesGroup[];
+  count: number;
+}
 
-const TOP_SECTIONS = new Set(['Beginner', 'Camp', 'Foundation', 'Sub', 'HACKER TOEIC 2', 'HACKER TOEIC 3', 'TEST ĐẦU VÀO']);
+/** Nhóm theo bộ đề (không theo năm), giống Zenlish: tag đầu của đề → nhóm; series = thứ tự bộ trong nhóm */
+const SECTIONS: { key: string; label: string; icon: YearGroup['icon']; flat?: boolean; series: string[] }[] = [
+  { key: 'entry', label: 'TEST ĐẦU VÀO', icon: 'entry', flat: true, series: ['TEST ĐẦU VÀO'] },
+  { key: 'hacker', label: 'HACKER TOEIC & Sub', icon: 'hacker', series: ['HACKER TOEIC 2', 'HACKER TOEIC 3', 'Sub'] },
+  { key: 'path', label: 'Lộ trình Beginner · Foundation · Camp', icon: 'path', series: ['Beginner', 'Foundation', 'Camp'] },
+];
+/** Năm của đề: tag dạng năm ("2018", đề Zenlish) ưu tiên hơn cột year (API tự điền năm tạo đề khi trống) */
+const YEAR_TAG = /^(19|20)\d{2}$/;
+const yearOf = (t: TestItem) => {
+  const tag = (t.tags ?? []).find((g) => YEAR_TAG.test(g.trim()));
+  return tag ? Number(tag) : t.year ?? null;
+};
+const sectionOf = (tag?: string) => (tag ? SECTIONS.findIndex((x) => x.series.includes(tag)) : -1);
 
-/** Chia đề theo năm (mới → cũ, đề không ghi năm xuống cuối) rồi theo bộ đề; "Test 2" đứng trước "Test 10" */
+/** Chia đề theo năm (mới → cũ) rồi các nhóm bộ đề (TEST ĐẦU VÀO, HACKER, Lộ trình), đề không ghi năm xuống cuối; "Test 2" đứng trước "Test 10" */
 function groupTestsByYear(list: TestItem[]): YearGroup[] {
   const years = new Map<string, YearGroup>();
   for (const t of list) {
-    const tag0 = t.tags?.[0];
-    const isTopSection = tag0 && TOP_SECTIONS.has(tag0);
-    const key = isTopSection ? tag0 : t.year ? String(t.year) : 'other';
+    const si = sectionOf(t.tags?.[0]);
+    const sec = si >= 0 ? SECTIONS[si] : undefined;
+    const yr = yearOf(t);
+    const key = sec ? sec.key : yr ? String(yr) : 'other';
     let y = years.get(key);
-    if (!y) years.set(key, (y = { key, year: isTopSection ? null : (t.year ?? null), series: [], count: 0 }));
-    const name = seriesOf(t);
+    if (!y) years.set(key, (y = sec ? { key, year: null, label: sec.label, flat: sec.flat, icon: sec.icon, order: si, series: [], count: 0 } : { key, year: yr, icon: 'year', order: yr ? undefined : 99, series: [], count: 0 }));
+    const own = seriesOf(t);
+    const name = sec ? t.tags![0] : YEAR_TAG.test(own) ? `Đề thi ${own}` : own;
     let s = y.series.find((x) => x.name === name);
     if (!s) y.series.push((s = { name, tests: [] }));
     s.tests.push(t);
     y.count++;
   }
   const byNum = (a: TestItem, b: TestItem) => a.title.localeCompare(b.title, 'vi', { numeric: true });
-  const out = [...years.values()].sort((a, b) => (b.year ?? -1) - (a.year ?? -1));
+  const out = [...years.values()].sort((a, b) => (a.year && b.year ? b.year - a.year : a.year ? -1 : b.year ? 1 : (a.order ?? 0) - (b.order ?? 0)));
   for (const y of out) {
     y.series.forEach((s) => s.tests.sort(byNum));
     // bộ Full Test lên trước, bộ luyện theo Part / mini xuống cuối
     const mini = (g: SeriesGroup) => (g.tests.every((t) => t.kind === 'MINI' || (t.totalQuestions < 150 && t.parts.length < 4)) ? 1 : 0);
-    y.series.sort((a, b) => mini(a) - mini(b) || a.name.localeCompare(b.name, 'vi', { numeric: true }));
+    const sec = SECTIONS.find((x) => x.key === y.key);
+    y.series.sort((a, b) => (sec ? sec.series.indexOf(a.name) - sec.series.indexOf(b.name) : mini(a) - mini(b) || a.name.localeCompare(b.name, 'vi', { numeric: true })));
   }
   return out;
 }
@@ -85,7 +112,7 @@ export const StudentMockTestsPage: React.FC = () => {
           <Link key={t.id} to={`/app/mock-tests/${t.id}`} className="group block animate-fade-up" style={{ animationDelay: `${i * 50}ms` }}>
             <Card hard hover padding="none" className="h-full flex flex-col overflow-hidden">
               <div className="relative">
-                <Img src={t.coverUrl} ratio="video" alt={t.title} fallbackClass="bg-slate-900" className="group-hover:scale-105 transition-transform duration-700" fallback={<TestCover examType={t.examType} title={t.title} totalQuestions={t.totalQuestions} durationMinutes={t.durationMinutes} year={t.year} className="transition-transform duration-700 group-hover:scale-[1.03]" />} />
+                <Img src={t.coverUrl} ratio="video" alt={t.title} fallbackClass="bg-slate-900" className="group-hover:scale-105 transition-transform duration-700" fallback={<TestCover examType={t.examType} title={t.title} totalQuestions={t.totalQuestions} durationMinutes={t.durationMinutes} year={yearOf(t) ?? t.year} className="transition-transform duration-700 group-hover:scale-[1.03]" />} />
                 <div className="absolute top-3 left-3 flex gap-1.5 flex-wrap">
                   <Badge tone={t.examType === 'TOEIC' ? 'indigo' : 'emerald'} solid size="xs">
                     {t.examType}
@@ -197,17 +224,19 @@ export const StudentMockTestsPage: React.FC = () => {
             return (
               <section key={y.key} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
                 <button type="button" onClick={() => toggle(y.key)} aria-expanded={open} className={cn('flex w-full items-center gap-3 px-5 py-4 text-left transition-colors hover:bg-slate-50', open && 'border-b border-slate-200 bg-slate-50/60')}>
-                  <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-700">
-                    <CalendarDays className="h-[18px] w-[18px]" />
+                  <span className={cn('inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl', y.icon === 'entry' ? 'bg-emerald-50 text-emerald-700' : y.icon === 'hacker' ? 'bg-rose-50 text-rose-600' : y.icon === 'path' ? 'bg-amber-50 text-amber-700' : 'bg-indigo-50 text-indigo-700')}>
+                    {y.icon === 'entry' ? <ClipboardCheck className="h-[18px] w-[18px]" /> : y.icon === 'hacker' ? <Flame className="h-[18px] w-[18px]" /> : y.icon === 'path' ? <Route className="h-[18px] w-[18px]" /> : <CalendarDays className="h-[18px] w-[18px]" />}
                   </span>
-                  <span className="font-display text-lg font-extrabold text-slate-900">{y.year ?? 'Luyện tập khác'}</span>
+                  <span className="font-display text-lg font-extrabold text-slate-900">{y.label ?? y.year ?? 'Luyện tập khác'}</span>
                   {y.year && y.year === newestYear && <Badge tone="rose" solid size="xs">MỚI</Badge>}
                   <span className="text-xs font-semibold text-slate-500">
-                    {`${y.count} đề · ${y.series.length} bộ`}
+                    {y.flat || y.series.length === 1 ? `${y.count} đề` : `${y.count} đề · ${y.series.length} bộ`}
                   </span>
                   <ChevronDown className={cn('ml-auto h-5 w-5 text-slate-400 transition-transform', open && 'rotate-180')} />
                 </button>
-                {open && (
+                {open && (y.flat || y.series.length === 1) ? (
+                  <div className="grid grid-cols-1 gap-5 p-5 md:grid-cols-2 xl:grid-cols-3">{y.series.flatMap((sr) => sr.tests).map((t, i) => renderCard(t, i))}</div>
+                ) : open && (
                   <div className="divide-y divide-slate-100">
                     {y.series.map((sr) => {
                       const k = `${y.key}/${sr.name}`;
