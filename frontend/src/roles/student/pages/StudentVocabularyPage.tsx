@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { BookOpen, BookMarked, CheckCircle2, RotateCcw, Flame, Volume2, Plus, Layers, Headphones, Briefcase, GraduationCap, FileText, NotebookPen, ArrowLeft, FolderOpen, Map as MapIcon } from 'lucide-react';
+import { BookOpen, BookMarked, CheckCircle2, RotateCcw, Flame, Volume2, Plus, Layers, Headphones, Briefcase, GraduationCap, FileText, NotebookPen, ArrowLeft, FolderOpen, Map as MapIcon, Target } from 'lucide-react';
 import './vocab-tiles.css';
 import { useSavedWords } from '@/shared/api/vocabNotes';
 import { api, errorMessage } from '@/shared/api/client';
@@ -28,6 +28,8 @@ const GROUPS: { key: string; title: string; hint: string; match: (slug: string) 
   { key: 'topic', title: 'Từ vựng TOEIC theo chủ đề', hint: 'Từ vựng cốt lõi chia theo ngữ cảnh hay gặp trong đề', match: (s) => s.startsWith('toeic-topic-') },
   { key: 'vstep', title: 'Từ vựng VSTEP theo chủ đề', hint: 'Từ vựng theo đề tài hay gặp trong bài Viết và Nói VSTEP, có IPA, ví dụ và nghĩa tiếng Việt', match: (s) => s.startsWith('vstep-topic-') || s.startsWith('vstep-b1-') },
   { key: 'map', title: 'Từ vựng Listening: Bản đồ & chỉ đường', hint: '200 từ hay gặp trong bài nghe chỉ đường, sơ đồ, hướng dẫn tham quan (TOEIC Part 3–4, VSTEP Listening). Các bộ xếp từ dễ đến khó.', match: (s) => s.startsWith('listening-map-') },
+  { key: 'kw-toeic', title: 'Từ khoá TOEIC theo Part', hint: 'Tổng hợp từ tất cả đề TOEIC: từ và cụm từ hay ra nhất ở từng Part, ví dụ lấy từ chính câu trong đề', match: (s) => s.startsWith('kw-toeic-') },
+  { key: 'kw-vstep', title: 'Từ khoá VSTEP theo Part', hint: 'Tổng hợp từ tất cả đề VSTEP: từ khoá hay gặp ở từng phần Nghe, Đọc, Viết, Nói, ví dụ lấy từ chính đề thi', match: (s) => s.startsWith('kw-vstep-') },
   { key: 'part', title: 'Từ vựng trong đề thi theo Part', hint: 'Từ xuất hiện trong các đề TOEIC, gom theo Part 1–7', match: (s) => s.startsWith('toeic-exam-vocab-part-') },
   { key: 'other', title: 'Bộ từ khác', hint: '', match: () => true },
 ];
@@ -76,6 +78,9 @@ const topicImage = (slug: string, i: number) => {
   }
   if (slug.startsWith('listening-map-')) return unsplash('1524661135-423995f22d0b', 600, 340);
   if (UNSPLASH_TOPIC_IMG[slug]) return unsplash(UNSPLASH_TOPIC_IMG[slug], 600, 340);
+  // từ khoá VSTEP theo kỹ năng: nghe / đọc / viết / nói
+  const skill = /^kw-vstep-(listening|reading|writing|speaking)/.exec(slug)?.[1];
+  if (skill) return unsplash(PART_IMG[{ listening: 3, reading: 6, writing: 5, speaking: 1 }[skill as 'listening']], 600, 340);
   const part = /part-(\d)/.exec(slug);
   if (part) return unsplash(PART_IMG[(Number(part[1]) - 1) % PART_IMG.length], 600, 340);
   return unsplash(FALLBACK_IMG[i % FALLBACK_IMG.length], 600, 340);
@@ -111,8 +116,8 @@ const VocabTile: React.FC<{ tone: TileTone; icon: React.ReactNode; title: string
 };
 
 /** Khu đang mở trên trang (lưu ở ?view= để nút Back của trình duyệt quay về lưới thẻ) */
-type VocabView = 'topic' | 'vstep' | 'map' | 'part' | 'other' | 'so-tu';
-const VIEW_KEYS: VocabView[] = ['topic', 'vstep', 'map', 'part', 'other', 'so-tu'];
+type VocabView = 'topic' | 'vstep' | 'map' | 'kw-toeic' | 'kw-vstep' | 'part' | 'other' | 'so-tu';
+const VIEW_KEYS: VocabView[] = ['topic', 'vstep', 'map', 'kw-toeic', 'kw-vstep', 'part', 'other', 'so-tu'];
 
 const speak = (word: string) => {
   try {
@@ -226,6 +231,8 @@ export const StudentVocabularyPage: React.FC = () => {
           <VocabTile tone="lime" icon={<Briefcase />} title="Từ vựng TOEIC" text={`${countOf('topic')} bộ từ theo chủ đề hay gặp trong đề TOEIC.`} onClick={() => openView('topic')} delay={50} />
           <VocabTile tone="violet" icon={<GraduationCap />} title="Từ vựng VSTEP" text={`${countOf('vstep')} chủ đề hay gặp trong bài Viết và Nói VSTEP.`} onClick={() => openView('vstep')} delay={100} />
           <VocabTile tone="lime" icon={<MapIcon />} title="Listening: Bản đồ" text={`${countOf('map')} bộ từ chỉ đường, vị trí, sơ đồ cho bài nghe.`} onClick={() => openView('map')} delay={120} />
+          <VocabTile tone="sky" icon={<Target />} title="Từ khoá TOEIC theo Part" text={`${countOf('kw-toeic')} bộ từ khoá tổng hợp từ tất cả đề TOEIC, Part 1–7.`} onClick={() => openView('kw-toeic')} delay={130} />
+          <VocabTile tone="violet" icon={<Target />} title="Từ khoá VSTEP theo Part" text={`${countOf('kw-vstep')} bộ từ khoá tổng hợp từ đề VSTEP: Nghe, Đọc, Viết, Nói.`} onClick={() => openView('kw-vstep')} delay={140} />
           <VocabTile tone="teal" icon={<FileText />} title="Từ trong đề thi" text="Từ xuất hiện trong đề TOEIC, gom theo Part 1–7." onClick={() => openView('part')} delay={150} />
           <VocabTile tone="orange" icon={<BookMarked />} title="Từ cần nhớ" text={saved.length ? `${saved.length} từ bạn đã lưu khi làm bài.` : 'Từ bạn lưu khi làm bài và đọc bài.'} to="/app/vocabulary/saved" delay={200} />
           <VocabTile tone="amber" icon={<NotebookPen />} title="Sổ từ của tôi" text={`${words.length} từ đang học: tra, lọc và nghe lại.`} onClick={() => openView('so-tu')} delay={250} />

@@ -1,7 +1,7 @@
 import React from 'react';
 import {
   Award, BookMarked, BookOpen, Briefcase, Building2, Factory, Flame, Gem, GraduationCap, Headphones, HeartPulse, Landmark, Languages, Laptop, Library, Leaf, Lightbulb, Medal, Megaphone, Mic, Moon, NotebookPen,
-  PenTool, Plane, Presentation, Rocket, ShoppingBag, Star, Target, Trophy, Users, Utensils, Wrench, Zap, Ambulance, Brain, Building, Bus, CalendarClock, Clock, CloudSun, Coins, Cpu, Dumbbell, Globe, Hospital, House, Map as MapIcon, MessageCircle, Palette, PartyPopper, Ruler, Salad, Scale, Shirt, ShoppingCart, Smile, Sprout, Sun, Trees, Tv, type LucideIcon,
+  PenTool, Plane, Presentation, Rocket, ShoppingBag, Star, Target, Trophy, Users, Utensils, Wrench, Zap, Ambulance, Brain, Building, Bus, CalendarClock, Clock, CloudSun, Coins, Cpu, Dumbbell, Globe, Hospital, House, Map as MapIcon, MessageCircle, Palette, PartyPopper, Ruler, Salad, Scale, Shirt, ShoppingCart, Smile, Sprout, Sun, Trees, Tv, Image, MessagesSquare, PencilLine, FileText, Mail, PenLine, type LucideIcon,
 } from 'lucide-react';
 
 /**
@@ -11,7 +11,7 @@ import {
 export const ICONS: Record<string, LucideIcon> = {
   Award, BookMarked, BookOpen, Briefcase, Building2, Factory, Flame, Gem, GraduationCap, Headphones, HeartPulse, Landmark, Languages, Laptop, Library, Leaf, Lightbulb, Medal, Megaphone, Mic, Moon, NotebookPen,
   PenTool, Plane, Presentation, Rocket, ShoppingBag, Star, Target, Trophy, Users, Utensils, Wrench, Zap,
-  Ambulance, Brain, Building, Bus, CalendarClock, Clock, CloudSun, Coins, Cpu, Dumbbell, Globe, Hospital, House, Map: MapIcon, MessageCircle, Palette, PartyPopper, Ruler, Salad, Scale, Shirt, ShoppingCart, Smile, Sprout, Sun, Trees, Tv,
+  Ambulance, Brain, Building, Bus, CalendarClock, Clock, CloudSun, Coins, Cpu, Dumbbell, Globe, Hospital, House, Map: MapIcon, MessageCircle, Palette, PartyPopper, Ruler, Salad, Scale, Shirt, ShoppingCart, Smile, Sprout, Sun, Trees, Tv, Image, MessagesSquare, PencilLine, FileText, Mail, PenLine,
 };
 
 /** Danh sách lựa chọn cho form quản trị (chọn icon chủ đề) */
