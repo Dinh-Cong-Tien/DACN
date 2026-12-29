@@ -23,6 +23,18 @@ import { PageHeader } from './shared/PageKit';
 
 const POS_FULL: Record<string, string> = { n: 'danh từ', v: 'động từ', adj: 'tính từ', adv: 'trạng từ', prep: 'giới từ', conj: 'liên từ', pron: 'đại từ', phrase: 'cụm từ', phr: 'cụm từ', interj: 'thán từ', det: 'hạn định từ' };
 const posLabel = (p: string) => POS_FULL[p.toLowerCase()] ?? p;
+/** Nghĩa tóm tắt: gộp nghĩa của các từ loại, bỏ trùng ("tiến hành, thực hiện; tiến hành" → "tiến hành, thực hiện") */
+const viSummary = (senses: { defVi?: string }[], max: number) => {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const s of senses)
+    for (const part of (s.defVi ?? '').split(/[;,]\s*/)) {
+      const p = part.trim();
+      if (p && !seen.has(p.toLowerCase())) (seen.add(p.toLowerCase()), out.push(p));
+    }
+  return out.slice(0, max).join(', ');
+};
+
 const LEVEL_TONE: Record<string, string> = { A1: 'bg-emerald-50 text-emerald-700', A2: 'bg-emerald-50 text-emerald-700', B1: 'bg-sky-50 text-sky-700', B2: 'bg-sky-50 text-sky-700', C1: 'bg-violet-50 text-violet-700', C2: 'bg-violet-50 text-violet-700' };
 const wordHref = (w: string) => `/dictionary/${encodeURIComponent(w.toLowerCase())}`;
 const card = 'rounded-2xl border border-slate-200 bg-white';
@@ -259,7 +271,7 @@ const SaveButton: React.FC<{ d: DictDetail }> = ({ d }) => {
       onClick={() => {
         if (!user) return navigate(`/auth/login?next=${encodeURIComponent(wordHref(d.word))}`);
         setBusy(true);
-        saveWord({ word: d.word, meaning: d.senses.map((s) => s.defVi).filter(Boolean).slice(0, 2).join('; '), sentence: d.senses[0]?.examples[0]?.en })
+        saveWord({ word: d.word, meaning: viSummary(d.senses, 3), sentence: d.senses[0]?.examples[0]?.en })
           .then(() => {
             invalidate();
             toast.success('Đã lưu vào sổ từ', 'Ôn lại trong Từ vựng → Từ đã lưu.');
@@ -312,7 +324,7 @@ const Entry: React.FC<{ d: DictDetail }> = ({ d }) => {
                 })}
                 <SaveButton d={d} />
               </div>
-              {d.senses[0]?.defVi && <p className="mt-4 text-xl font-semibold leading-snug text-indigo-700" data-no-i18n>{d.senses.map((s) => s.defVi).filter(Boolean).slice(0, 3).join('; ')}</p>}
+              {d.senses[0]?.defVi && <p className="mt-4 text-xl font-semibold leading-snug text-indigo-700" data-no-i18n>{viSummary(d.senses, 4)}</p>}
             </div>
             {d.image ? (
               <figure className="w-full shrink-0 md:w-64">

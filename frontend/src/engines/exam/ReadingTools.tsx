@@ -5,7 +5,7 @@
  *   Tra từ          — rê vào một từ → nghĩa, lưu sổ từ
  *   Đọc             — bấm vào câu để nghe phát âm (giọng Anh-Mỹ của trình duyệt)
  */
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '@/shared/api/client';
@@ -85,16 +85,45 @@ export function speak(text: string, onEnd?: () => void) {
 // ---------------------------------------------------------------- khung nổi
 type Anchor = { left: number; top: number; bottom: number };
 /** above: ưu tiên đặt trên câu (khi bật Tra từ, khung nghĩa của từ mở bên dưới → không chồng nhau) */
-const Popover: React.FC<{ at: Anchor; above?: boolean; children: React.ReactNode }> = ({ at, above, children }) => {
+/**
+ * Khung nổi cạnh câu. Đo chiều cao thật rồi đặt bên còn đủ chỗ (dưới / trên); nội dung dài hơn chỗ trống
+ * (vd. phân tích câu dài) → giới hạn chiều cao trong màn hình và cuộn bên trong khung.
+ * Rê chuột từ câu sang khung không bị đóng (onEnter / onLeave) để cuộn đọc phần dưới.
+ */
+const Popover: React.FC<{ at: Anchor; above?: boolean; children: React.ReactNode; boxRef?: React.RefObject<HTMLDivElement>; onEnter?: () => void; onLeave?: () => void }> = ({ at, above, children, boxRef, onEnter, onLeave }) => {
+  const own = useRef<HTMLDivElement>(null);
+  const ref = boxRef ?? own;
+  const [h, setH] = useState(0);
   const w = Math.min(600, window.innerWidth - 16);
   const left = Math.max(8, Math.min(at.left, window.innerWidth - w - 8));
-  // đủ chỗ thì đặt dưới câu, không thì đặt trên
-  const below = above ? at.top < 120 : at.bottom + 8 + 160 < window.innerHeight || at.top < 200;
+  const M = 8;
+  const spaceBelow = window.innerHeight - at.bottom - M * 2;
+  const spaceAbove = at.top - M * 2;
+  // đo lại mỗi khi nội dung đổi (bản dịch / phân tích tải xong)
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const measure = () => setH(el.scrollHeight);
+    measure();
+    const ro = new ResizeObserver(measure);
+    Array.from(el.children).forEach((c) => ro.observe(c));
+    return () => ro.disconnect();
+  });
+  // Tra từ bật → ưu tiên đặt trên (khung tra từ hiện dưới từ); không thì ưu tiên dưới
+  const fitsBelow = h <= spaceBelow;
+  const fitsAbove = h <= spaceAbove;
+  const below = above ? !fitsAbove && (fitsBelow || spaceBelow > spaceAbove) : fitsBelow || (!fitsAbove && spaceBelow >= spaceAbove);
+  const maxHeight = Math.max(160, below ? spaceBelow : spaceAbove);
   return createPortal(
     <div
+      ref={ref}
       role="tooltip"
-      className="pointer-events-none fixed z-[130] rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-[15px] leading-relaxed text-slate-700 shadow-xl"
-      style={{ width: w, left, ...(below ? { top: at.bottom + 8 } : { bottom: window.innerHeight - at.top + 8 }) }}
+      onMouseEnter={onEnter}
+      onMouseLeave={onLeave}
+      // portal vẫn nổi bọt sự kiện lên câu gốc trong cây React → bấm trong khung không được kích hoạt "Đọc" của câu
+      onClick={(e) => e.stopPropagation()}
+      className="fixed z-[130] overflow-y-auto overscroll-contain rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-[15px] leading-relaxed text-slate-700 shadow-xl"
+      style={{ width: w, left, maxHeight, ...(below ? { top: at.bottom + M } : { bottom: window.innerHeight - at.top + M }) }}
     >
       {children}
     </div>,
@@ -122,28 +151,42 @@ export const HoverText: React.FC<{ text: string; vi?: string | null; loading?: b
   const [dwell, setDwell] = useState(false);
   const timer = useRef<number>();
   const wordTimer = useRef<number>();
-  useEffect(() => () => (window.clearTimeout(timer.current), window.clearTimeout(wordTimer.current)), []);
+  const closeTimer = useRef<number>();
+  const boxRef = useRef<HTMLDivElement>(null);
+  useEffect(() => () => (window.clearTimeout(timer.current), window.clearTimeout(wordTimer.current), window.clearTimeout(closeTimer.current)), []);
   const sentence = plain ?? text.replace(/\s+/g, ' ').trim();
   const vn = isVietnamese(sentence);
   const active = (t.translate || t.analyze) && hasWords(sentence) && !vn;
   const enter = (e: React.MouseEvent<HTMLSpanElement>) => {
     if (!active) return;
+    window.clearTimeout(closeTimer.current);
     const rects = e.currentTarget.getClientRects();
     const first = rects[0] ?? e.currentTarget.getBoundingClientRect();
     const last = rects[rects.length - 1] ?? first;
     setAt({ left: first.left, top: first.top, bottom: last.bottom });
     timer.current = window.setTimeout(() => setDwell(true), 500);
   };
-  const leave = () => {
+  const close = () => {
     window.clearTimeout(timer.current);
     window.clearTimeout(wordTimer.current);
+    window.clearTimeout(closeTimer.current);
     setAt(null);
     setDwell(false);
   };
-  // cuộn trang → khung nổi lệch chỗ → đóng
+  // rời câu → chờ chút: chuột đang đi sang khung nổi thì giữ khung (để cuộn đọc phần dưới)
+  const leave = () => {
+    window.clearTimeout(wordTimer.current);
+    window.clearTimeout(closeTimer.current);
+    closeTimer.current = window.setTimeout(close, 220);
+  };
+  const keep = () => window.clearTimeout(closeTimer.current);
+  // cuộn trang → khung nổi lệch chỗ → đóng (cuộn bên trong khung thì không)
   useEffect(() => {
     if (!at) return;
-    const off = () => leave();
+    const off = (e: Event) => {
+      if (boxRef.current && e.target instanceof Node && boxRef.current.contains(e.target)) return;
+      close();
+    };
     window.addEventListener('scroll', off, true);
     return () => window.removeEventListener('scroll', off, true);
   }, [at]);
@@ -181,7 +224,7 @@ export const HoverText: React.FC<{ text: string; vi?: string | null; loading?: b
     >
       {body(text)}
       {at && active && (
-        <Popover at={at} above={t.lookup && !!onWord}>
+        <Popover at={at} above={t.lookup && !!onWord} boxRef={boxRef} onEnter={keep} onLeave={leave}>
           {t.translate && (
             <span className="block text-[16px] font-medium leading-relaxed text-slate-900">
               {vi ? vi : vi === null || loading ? 'Đang dịch…' : vi === undefined ? <LoneTranslation en={sentence} /> : 'Chưa dịch được câu này.'}
