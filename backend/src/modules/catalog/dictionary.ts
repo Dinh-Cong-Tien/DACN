@@ -370,7 +370,7 @@ async function fetchJson<T>(url: string, init: RequestInit = {}, ms = 8000): Pro
 }
 
 /** Free Dictionary API (dữ liệu Wiktionary, CC BY-SA) — định nghĩa EN, phiên âm + file phát âm UK/US */
-async function freeDictionary(word: string): Promise<FreeDict | null> {
+export async function freeDictionary(word: string): Promise<FreeDict | null> {
   type R = { phonetics?: { text?: string; audio?: string }[]; meanings?: { partOfSpeech: string; definitions: { definition: string; example?: string }[]; synonyms?: string[]; antonyms?: string[] }[] }[];
   const data = await fetchJson<R>(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`);
   if (!Array.isArray(data) || !data.length) return null;
@@ -390,7 +390,7 @@ async function freeDictionary(word: string): Promise<FreeDict | null> {
   };
 }
 
-type Rich = {
+export type Rich = {
   senses: { pos: string; level: string; defEn: string; defVi: string; patterns: string[]; examples: { en: string; vi: string }[] }[];
   usage: string;
   collocations: { phrase: string; vi: string }[];
@@ -404,7 +404,7 @@ type Rich = {
 };
 
 const S = { type: 'STRING' } as const;
-const RICH_SCHEMA = {
+export const RICH_SCHEMA = {
   type: 'OBJECT',
   properties: {
     senses: {
@@ -428,7 +428,7 @@ const RICH_SCHEMA = {
   required: ['senses', 'usage', 'collocations', 'wordFamily', 'synonyms', 'antonyms', 'mistakes', 'examTip', 'imageQuery', 'depictable'],
 };
 
-const RICH_SYSTEM = `Bạn là biên tập viên từ điển Anh – Việt cho người Việt luyện thi TOEIC / VSTEP (giống Cambridge Dictionary + Study4).
+export const RICH_SYSTEM = `Bạn là biên tập viên từ điển Anh – Việt cho người Việt luyện thi TOEIC / VSTEP (giống Cambridge Dictionary + Study4).
 Viết CHÍNH XÁC, tự nhiên, ngắn gọn. Phần giải thích bằng tiếng Việt; ví dụ bằng tiếng Anh chuẩn kèm bản dịch tiếng Việt tự nhiên.
 Quy tắc:
 - TUYỆT ĐỐI không bịa cấu trúc / cụm từ / lỗi sai: chỉ viết điều có trong từ điển uy tín (Cambridge, Oxford). Không chắc thì bỏ trống.
@@ -444,7 +444,7 @@ Quy tắc:
 - imageQuery: 2–5 từ tiếng Anh mô tả MỘT CẢNH ẢNH CHỤP minh hoạ rõ nghĩa chính (vd "warehouse shelves boxes", "business team celebrating"); tránh chữ, logo, người nổi tiếng.
 - depictable: true nếu nghĩa chính minh hoạ được bằng ảnh chụp dễ hiểu; false với từ chức năng / quá trừu tượng (vd "although", "the", "however").`;
 
-const REVIEW_SYSTEM = `Bạn là biên tập viên KIỂM DUYỆT từ điển Anh – Việt cho người Việt luyện TOEIC / VSTEP. Nhận một mục từ dạng JSON, trả lại JSON cùng cấu trúc đã sửa.
+export const REVIEW_SYSTEM = `Bạn là biên tập viên KIỂM DUYỆT từ điển Anh – Việt cho người Việt luyện TOEIC / VSTEP. Nhận một mục từ dạng JSON, trả lại JSON cùng cấu trúc đã sửa.
 Soát kỹ và SỬA / XOÁ mọi chỗ sai hoặc không chắc chắn:
 - patterns: chỉ giữ cấu trúc đúng ngữ pháp chuẩn có trong từ điển uy tín (vd KHÔNG có "accomplish + V-ing", "suggest sb to V"). Sai → xoá.
 - mistakes: lỗi phải là lỗi thật người học hay mắc và phần "right" phải đúng 100%; nghi ngờ → xoá mục đó.
@@ -480,9 +480,31 @@ async function writeRich(word: string, base: DictDetail, fd: FreeDict | null, mo
   return reviewRich(word, data, used);
 }
 
-type ImgCand = { thumb: string; url: string; creator?: string; license?: string; sourceUrl?: string; provider: DictImage['provider'] };
+export type ImgCand = { thumb: string; url: string; creator?: string; license?: string; sourceUrl?: string; provider: DictImage['provider'] };
 
-async function imageCandidates(query: string, word: string): Promise<ImgCand[]> {
+/**
+ * Wikimedia Commons (miễn phí, không cần key; ảnh CC / Public Domain). Openverse khách ẩn danh chỉ 10 lượt tìm / ngày
+ * nên Commons là nguồn chính khi chưa có PEXELS_API_KEY. Search đôi lúc "too busy" → thử lại 1 lần.
+ */
+async function commonsImages(query: string): Promise<ImgCand[]> {
+  type C = { error?: { code: string }; query?: { pages?: Record<string, { index: number; title: string; imageinfo?: { thumburl?: string; url: string; mime: string; width: number; height: number; descriptionurl: string; extmetadata?: Record<string, { value: string }> }[] }> } };
+  const url = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&gsrsearch=${encodeURIComponent(`${query} filetype:bitmap`)}&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiurlwidth=640&iiextmetadatafilter=LicenseShortName|Artist`;
+  let r = await fetchJson<C>(url, {}, 10_000);
+  if (r?.error) {
+    await new Promise((ok) => setTimeout(ok, 2500));
+    r = await fetchJson<C>(url, {}, 10_000);
+  }
+  const strip = (h?: string) => h?.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim().slice(0, 80) || undefined;
+  return Object.values(r?.query?.pages ?? {})
+    .sort((a, b) => a.index - b.index)
+    .map((p) => ({ p, i: p.imageinfo?.[0] }))
+    .filter(({ i }) => i?.thumburl && /image\/(jpeg|png|webp)/.test(i.mime) && i.width >= 400 && i.width >= i.height * 0.9)
+    .filter(({ i }) => !/^(CC BY-NC|CC BY-ND)/i.test(i!.extmetadata?.LicenseShortName?.value ?? ''))
+    .slice(0, 6)
+    .map(({ i }) => ({ thumb: i!.thumburl!, url: i!.thumburl!, creator: strip(i!.extmetadata?.Artist?.value), license: strip(i!.extmetadata?.LicenseShortName?.value), sourceUrl: i!.descriptionurl, provider: 'WIKIMEDIA' as const }));
+}
+
+export async function imageCandidates(query: string, word: string): Promise<ImgCand[]> {
   const key = process.env.PEXELS_API_KEY;
   if (key) {
     type P = { photos?: { src: { medium: string; large: string }; photographer: string; url: string }[] };
@@ -490,6 +512,8 @@ async function imageCandidates(query: string, word: string): Promise<ImgCand[]> 
     const c = (r?.photos ?? []).map((p) => ({ thumb: p.src.medium, url: p.src.large, creator: p.photographer, license: 'Pexels License', sourceUrl: p.url, provider: 'PEXELS' as const }));
     if (c.length) return c;
   }
+  const wm = await commonsImages(query);
+  if (wm.length >= 3) return wm;
   type O = { results?: { id: string; thumbnail: string; creator?: string; license: string; license_version?: string; foreign_landing_url?: string }[] };
   const ov = (q: string) => fetchJson<O>(`https://api.openverse.org/v1/images/?q=${encodeURIComponent(q)}&page_size=5&license_type=commercial&mature=false&category=photograph&aspect_ratio=wide`);
   const [a, b] = await Promise.all([ov(query), query.toLowerCase() === word ? Promise.resolve(null) : ov(word)]);
@@ -503,7 +527,7 @@ async function imageCandidates(query: string, word: string): Promise<ImgCand[]> 
   }));
 }
 
-async function download(url: string): Promise<{ mimeType: string; data: string } | null> {
+export async function download(url: string): Promise<{ mimeType: string; data: string } | null> {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), 8000);
   try {
@@ -536,15 +560,43 @@ async function pickImage(word: string, meaning: string, cands: ImgCand[], model?
   return chosen ? { url: chosen.url, provider: chosen.provider, creator: chosen.creator, license: chosen.license, sourceUrl: chosen.sourceUrl } : null;
 }
 
+/** Dữ liệu gốc của 1 từ (kho OrbiLingo, không có thì Free Dictionary) + Free Dictionary để lấy phiên âm / audio */
+export async function prepareBase(term: string): Promise<{ base: DictDetail; fd: FreeDict | null } | null> {
+  const rows = await prisma.word.findMany({ where: { createdById: null, headword: { equals: term, mode: 'insensitive' } }, include: { topic: { select: { slug: true, name: true, deletedAt: true } } } });
+  const fd = await freeDictionary(term);
+  if (!rows.length && !fd?.meanings.length) return null;
+  return { base: rows.length ? baseDetail(rows) : baseFromFree(term, fd!), fd };
+}
+
+/** Ghép bản soạn + ảnh rồi lưu dict_entries (READY) */
+export async function saveRich(term: string, base: DictDetail, fd: FreeDict | null, rich: Rich, image: DictImage | null) {
+  const data: DictDetail = {
+    word: base.word,
+    ipaUk: fd?.ipaUk,
+    ipaUs: fd?.ipaUs,
+    audioUk: fd?.audioUk,
+    audioUs: fd?.audioUs,
+    senses: rich.senses.map((s) => ({ pos: s.pos, level: s.level || undefined, defEn: s.defEn, defVi: s.defVi, patterns: s.patterns, examples: s.examples.map((e) => ({ ...e, source: 'AI' as const })) })),
+    usage: rich.usage,
+    collocations: rich.collocations,
+    wordFamily: rich.wordFamily.filter((f) => f.word.toLowerCase() !== term || !base.senses.some((s) => s.pos === f.pos)),
+    synonyms: uniq([...rich.synonyms, ...(fd?.meanings.flatMap((m) => m.syn) ?? [])]).slice(0, 8),
+    antonyms: uniq([...rich.antonyms, ...(fd?.meanings.flatMap((m) => m.ant) ?? [])]).slice(0, 5),
+    mistakes: rich.mistakes,
+    examTip: rich.examTip,
+    status: 'READY',
+  };
+  const img = image as unknown as object | null;
+  const row = { data: data as unknown as object, imageUrl: image?.url ?? null, imageCredit: img ?? undefined, status: 'READY' as const, source: fd ? 'freedict+gemini' : 'gemini' };
+  await prisma.dictEntry.upsert({ where: { headword: term }, create: { headword: term, ...row }, update: row });
+}
+
 /** Soạn nội dung đầy đủ cho 1 từ và lưu dict_entries. model: ép model (script chạy hàng loạt dùng model hạn mức lớn). */
 export async function enrichWord(term: string, base?: DictDetail, opts: { model?: string; withImage?: boolean } = {}) {
-  if (!base) {
-    const rows = await prisma.word.findMany({ where: { createdById: null, headword: { equals: term, mode: 'insensitive' } }, include: { topic: { select: { slug: true, name: true, deletedAt: true } } } });
-    const f0 = rows.length ? null : await freeDictionary(term);
-    if (!rows.length && !f0?.meanings.length) return;
-    base = rows.length ? baseDetail(rows) : baseFromFree(term, f0!);
-  }
-  const fd = await freeDictionary(term);
+  const prep = await prepareBase(term);
+  if (!prep && !base) return;
+  base = base ?? prep!.base;
+  const fd = prep?.fd ?? null;
   let rich: Rich;
   try {
     rich = await writeRich(term, base, fd, opts.model);
@@ -561,26 +613,5 @@ export async function enrichWord(term: string, base?: DictDetail, opts: { model?
     const main = rich.senses[0];
     image = await pickImage(term, main ? `${main.defEn} (${main.defVi})` : base.senses[0]?.defVi ?? term, await imageCandidates(rich.imageQuery, term), opts.model).catch(() => null);
   }
-  const data: DictDetail = {
-    word: base.word,
-    ipaUk: fd?.ipaUk,
-    ipaUs: fd?.ipaUs,
-    audioUk: fd?.audioUk,
-    audioUs: fd?.audioUs,
-    senses: rich.senses.map((s) => ({ pos: s.pos, level: s.level || undefined, defEn: s.defEn, defVi: s.defVi, patterns: s.patterns, examples: s.examples.map((e) => ({ ...e, source: 'AI' as const })) })),
-    usage: rich.usage,
-    collocations: rich.collocations,
-    wordFamily: rich.wordFamily.filter((f) => f.word.toLowerCase() !== term || !base!.senses.some((s) => s.pos === f.pos)),
-    synonyms: uniq([...rich.synonyms, ...(fd?.meanings.flatMap((m) => m.syn) ?? [])]).slice(0, 8),
-    antonyms: uniq([...rich.antonyms, ...(fd?.meanings.flatMap((m) => m.ant) ?? [])]).slice(0, 5),
-    mistakes: rich.mistakes,
-    examTip: rich.examTip,
-    status: 'READY',
-  };
-  const img = image as unknown as object | null;
-  await prisma.dictEntry.upsert({
-    where: { headword: term },
-    create: { headword: term, data: data as unknown as object, imageUrl: image?.url ?? null, imageCredit: img ?? undefined, status: 'READY', source: fd ? 'freedict+gemini' : 'gemini' },
-    update: { data: data as unknown as object, imageUrl: image?.url ?? null, imageCredit: img ?? undefined, status: 'READY', source: fd ? 'freedict+gemini' : 'gemini' },
-  });
+  await saveRich(term, base, fd, rich, image);
 }

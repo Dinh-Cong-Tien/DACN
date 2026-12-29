@@ -24,7 +24,7 @@ export interface DictSense {
 
 export interface DictImage {
   url: string;
-  provider: 'ORBI' | 'OPENVERSE' | 'PEXELS';
+  provider: 'ORBI' | 'OPENVERSE' | 'PEXELS' | 'WIKIMEDIA';
   creator?: string;
   license?: string;
   sourceUrl?: string;

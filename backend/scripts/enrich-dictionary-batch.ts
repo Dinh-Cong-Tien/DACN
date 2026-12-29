@@ -1,0 +1,192 @@
+/**
+ * Soạn sẵn từ điển HÀNG LOẠT — nhanh hơn enrich-dictionary.ts nhiều lần:
+ *   - mỗi lượt Gemini soạn cả lô N từ (mặc định 6), 1 lượt rà soát cho cả lô, 1 lượt chọn ảnh cho cả lô
+ *   - nhiều lô chạy song song (--concurrency), xoay vòng các key Gemini
+ * Từ thông dụng (xuất hiện ở nhiều bộ từ vựng) trước; bỏ qua từ đã READY.
+ *
+ *   npx tsx scripts/enrich-dictionary-batch.ts [--limit 8000] [--batch 6] [--concurrency 3] [--model gemini-3.1-flash-lite] [--no-image]
+ *   npx tsx scripts/enrich-dictionary-batch.ts --images-only     # chỉ bổ sung ảnh cho mục READY chưa có ảnh
+ *
+ * Hết hạn mức Gemini ở mọi key → dừng; chạy lại sau 15:00 giờ VN (tự tiếp tục từ chỗ dừng).
+ */
+import { prisma } from '../src/lib/prisma';
+import { geminiJson } from '../src/lib/gemini';
+import { download, imageCandidates, prepareBase, saveRich, REVIEW_SYSTEM, RICH_SCHEMA, RICH_SYSTEM, type ImgCand, type Rich } from '../src/modules/catalog/dictionary';
+import type { DictImage } from '@toeic-vstep/shared';
+
+const arg = (k: string, d?: string) => {
+  const i = process.argv.indexOf(`--${k}`);
+  return i > 0 ? process.argv[i + 1] : d;
+};
+const limit = Number(arg('limit', '8000'));
+const batch = Number(arg('batch', '6'));
+const concurrency = Number(arg('concurrency', '3'));
+const model = arg('model', process.env.GEMINI_FALLBACK_MODEL || 'gemini-3.1-flash-lite');
+const withImage = !process.argv.includes('--no-image');
+const imagesOnly = process.argv.includes('--images-only');
+// --words a,b,c: soạn lại đúng các từ này (kể cả đã READY)
+const only = arg('words')?.split(',').map((w) => w.trim().toLowerCase()).filter(Boolean);
+
+let stop = false;
+const isQuota = (e: unknown) => (e as { code?: string }).code === 'QUOTA';
+const BATCH_SCHEMA = (item: object) => ({ type: 'OBJECT', properties: { entries: { type: 'ARRAY', items: item } }, required: ['entries'] });
+const RICH_ITEM = { ...RICH_SCHEMA, properties: { word: { type: 'STRING' }, ...RICH_SCHEMA.properties }, required: ['word', ...RICH_SCHEMA.required] };
+
+/** gọi Gemini, lỗi quá tải / mạng thì thử lại tối đa 3 lần; hết hạn mức → dừng cả script */
+async function ask<T>(opts: Parameters<typeof geminiJson>[0]): Promise<T> {
+  for (let n = 0; ; n++) {
+    try {
+      return (await geminiJson<T>(opts)).data;
+    } catch (e) {
+      if (isQuota(e)) {
+        stop = true;
+        throw e;
+      }
+      if (n >= 2) throw e;
+      await new Promise((r) => setTimeout(r, 4000 * (n + 1)));
+    }
+  }
+}
+
+type Prep = { term: string; base: NonNullable<Awaited<ReturnType<typeof prepareBase>>>['base']; fd: NonNullable<Awaited<ReturnType<typeof prepareBase>>>['fd'] };
+
+const khoOf = (p: Prep) =>
+  !p.base.senses.some((s) => s.defVi)
+    ? '(chưa có trong kho — hãy soạn đầy đủ nghĩa tiếng Việt)'
+    : p.base.senses.map((s) => `- (${s.pos}) ${s.defVi}${s.defEn ? ` | EN: ${s.defEn}` : ''}`).join('\n');
+const wikOf = (p: Prep) => p.fd?.meanings.map((m) => `- (${m.pos}) ${m.defs.slice(0, 2).map((d) => d.d).join(' / ')}`).join('\n') ?? '(không có)';
+
+async function writeBatch(items: Prep[]): Promise<Map<string, Rich>> {
+  const prompt =
+    `Soạn mục từ điển cho ${items.length} từ dưới đây. Trả về JSON { entries: [...] } — mỗi từ đúng 1 phần tử, trường "word" ghi đúng từ.\n` +
+    `QUAN TRỌNG: soạn MỖI từ đầy đủ như khi soạn riêng 1 từ, KHÔNG rút gọn vì soạn nhiều từ: đủ các nghĩa thông dụng (từ có nhiều từ loại / nghĩa thì ghi đủ, tối đa 4), mỗi nghĩa 2 ví dụ + 1–3 patterns; usage 2–4 câu; collocations 3–6; wordFamily đủ các từ cùng họ có thật; mistakes / examTip đúng quy tắc.\n\n` +
+    items.map((p, i) => `### ${i + 1}. Từ: "${p.term}"\nNghĩa trong kho OrbiLingo (đã duyệt):\n${khoOf(p)}\nĐịnh nghĩa tham khảo (Wiktionary):\n${wikOf(p)}`).join('\n\n');
+  const draft = await ask<{ entries: (Rich & { word: string })[] }>({ system: RICH_SYSTEM, prompt, schema: BATCH_SCHEMA(RICH_ITEM), model, temperature: 0.3, timeoutMs: 180_000 });
+  // rà soát cả lô (loại cấu trúc sai / lỗi bịa) — lỗi rà soát thì giữ bản nháp
+  let final = draft.entries;
+  try {
+    const rv = await ask<{ entries: (Rich & { word: string })[] }>({ system: REVIEW_SYSTEM, prompt: `Soát lần lượt từng mục, trả về { entries: [...] } cùng số phần tử, giữ trường "word". Chỉ sửa / xoá chỗ SAI — giữ nguyên độ đầy đủ của các phần đúng, không rút gọn.\n\n${JSON.stringify(draft)}`, schema: BATCH_SCHEMA(RICH_ITEM), model, temperature: 0, timeoutMs: 180_000 });
+    if (rv.entries.length >= draft.entries.length * 0.8) final = rv.entries;
+  } catch (e) {
+    if (isQuota(e)) throw e;
+  }
+  const out = new Map<string, Rich>();
+  for (const e of final) if (e.word && e.senses?.length) out.set(e.word.toLowerCase().trim(), e);
+  return out;
+}
+
+/** 1 lượt Gemini chọn ảnh cho cả lô: ảnh của từng từ được đánh số theo thứ tự, trả {word, index} (-1 = không tấm nào đạt) */
+async function pickBatch(reqs: { term: string; meaning: string; cands: ImgCand[] }[]): Promise<Map<string, DictImage>> {
+  const groups: { term: string; meaning: string; files: { c: ImgCand; f: { mimeType: string; data: string } }[] }[] = [];
+  for (const r of reqs) {
+    const files = (await Promise.all(r.cands.slice(0, 4).map(async (c) => ({ c, f: await download(c.thumb) })))).filter((x): x is { c: ImgCand; f: { mimeType: string; data: string } } => !!x.f);
+    if (files.length) groups.push({ term: r.term, meaning: r.meaning, files });
+  }
+  const out = new Map<string, DictImage>();
+  if (!groups.length) return out;
+  let n = 0;
+  const legend = groups.map((g) => `- "${g.term}" (${g.meaning}): images ${n}..${(n += g.files.length) - 1}`).join('\n');
+  const data = await ask<{ picks: { word: string; index: number }[] }>({
+    system: 'You choose illustration photos for an English learners dictionary. Be strict.',
+    prompt: `Images are numbered globally from 0 in the order given. Each word owns a range of images:\n${legend}\n\nFor EACH word pick the ONE image (global number, inside its own range) that most clearly illustrates that meaning for a learner. Reject images that are unrelated or ambiguous, mainly text / logos / signs / watermarks / maps / diagrams, show recognizable celebrities or politicians, contain violence, nudity, alcohol or drugs, or are low quality. Return {"picks":[{"word":"...","index":n}]} with index -1 if none is good enough.`,
+    schema: { type: 'OBJECT', properties: { picks: { type: 'ARRAY', items: { type: 'OBJECT', properties: { word: { type: 'STRING' }, index: { type: 'INTEGER' } }, required: ['word', 'index'] } } }, required: ['picks'] },
+    media: groups.flatMap((g) => g.files.map((x) => x.f)),
+    lowRes: true,
+    model,
+    temperature: 0,
+    timeoutMs: 120_000,
+  });
+  let start = 0;
+  const ranges = groups.map((g) => ({ g, start: (start += g.files.length) - g.files.length }));
+  for (const p of data.picks) {
+    const r = ranges.find((x) => x.g.term === p.word.toLowerCase().trim());
+    const c = r && p.index >= r.start && p.index < r.start + r.g.files.length ? r.g.files[p.index - r.start].c : null;
+    if (c) out.set(r!.g.term, { url: c.url, provider: c.provider, creator: c.creator, license: c.license, sourceUrl: c.sourceUrl });
+  }
+  return out;
+}
+
+let ok = 0;
+let fail = 0;
+let imgs = 0;
+
+async function runTextBatch(words: string[], tag: string) {
+  const preps = (await Promise.all(words.map(async (term) => ({ term, p: await prepareBase(term).catch(() => null) })))).filter((x) => x.p).map((x) => ({ term: x.term, ...x.p! }));
+  if (!preps.length) return;
+  const rich = await writeBatch(preps);
+  // ảnh: chỉ từ chưa có ảnh trong kho và minh hoạ được
+  let images = new Map<string, DictImage>();
+  if (withImage) {
+    const need = preps.filter((p) => !p.base.image && rich.get(p.term)?.depictable && rich.get(p.term)?.imageQuery);
+    const reqs = await Promise.all(need.map(async (p) => ({ term: p.term, meaning: `${rich.get(p.term)!.senses[0]?.defEn ?? ''} (${rich.get(p.term)!.senses[0]?.defVi ?? ''})`, cands: await imageCandidates(rich.get(p.term)!.imageQuery, p.term).catch(() => []) })));
+    images = await pickBatch(reqs.filter((r) => r.cands.length)).catch((e) => {
+      if (isQuota(e)) throw e;
+      return new Map();
+    });
+  }
+  for (const p of preps) {
+    const r = rich.get(p.term);
+    if (!r) {
+      fail++;
+      continue;
+    }
+    await saveRich(p.term, p.base, p.fd, r, images.get(p.term) ?? null);
+    ok++;
+    if (images.has(p.term)) imgs++;
+  }
+  console.log(`${tag} ✓ ${preps.filter((p) => rich.has(p.term)).map((p) => p.term + (images.has(p.term) ? '🖼' : '')).join(', ')}${preps.some((p) => !rich.has(p.term)) ? ` · thiếu: ${preps.filter((p) => !rich.has(p.term)).map((p) => p.term).join(', ')}` : ''}`);
+}
+
+/** chỉ ảnh: mục READY chưa có ảnh, từ trong kho cũng chưa có ảnh */
+async function runImageBatch(rows: { w: string; defEn: string; defVi: string }[], tag: string) {
+  const reqs = await Promise.all(rows.map(async (r) => ({ term: r.w, meaning: `${r.defEn} (${r.defVi})`, cands: await imageCandidates(`${r.w} ${r.defEn.split(' ').slice(0, 4).join(' ')}`, r.w).catch(() => []) })));
+  const images = await pickBatch(reqs.filter((r) => r.cands.length));
+  for (const [term, img] of images) {
+    await prisma.dictEntry.update({ where: { headword: term }, data: { imageUrl: img.url, imageCredit: img as unknown as object } });
+    imgs++;
+  }
+  console.log(`${tag} 🖼 ${[...images.keys()].join(', ') || '(không có ảnh đạt)'}`);
+}
+
+async function pool<T>(chunks: T[], fn: (c: T, tag: string) => Promise<void>) {
+  let next = 0;
+  await Promise.all(
+    Array.from({ length: concurrency }, async () => {
+      while (!stop && next < chunks.length) {
+        const i = next++;
+        try {
+          await fn(chunks[i], `[${i + 1}/${chunks.length}]`);
+        } catch (e) {
+          console.log(`[${i + 1}/${chunks.length}] ✗ ${(e as Error).message}`);
+          if (!isQuota(e)) fail += batch;
+        }
+      }
+    })
+  );
+}
+
+async function main() {
+  const t0 = Date.now();
+  if (imagesOnly) {
+    const rows = await prisma.$queryRaw<{ w: string; defEn: string; defVi: string }[]>`
+      SELECT d.headword AS w, coalesce(d.data->'senses'->0->>'defEn','') AS "defEn", coalesce(d.data->'senses'->0->>'defVi','') AS "defVi"
+      FROM dict_entries d WHERE d.status = 'READY' AND d.image_url IS NULL
+        AND NOT EXISTS (SELECT 1 FROM words w WHERE lower(w.headword) = d.headword AND w.image_url IS NOT NULL)
+      ORDER BY d.headword LIMIT ${limit}`;
+    console.log(`Bổ sung ảnh cho ${rows.length} mục · lô ${batch} · song song ${concurrency}`);
+    const chunks = Array.from({ length: Math.ceil(rows.length / batch) }, (_, i) => rows.slice(i * batch, (i + 1) * batch));
+    await pool(chunks, runImageBatch);
+  } else {
+    const words = await prisma.$queryRaw<{ w: string }[]>`
+      SELECT lower(w.headword) AS w FROM words w
+      LEFT JOIN dict_entries d ON d.headword = lower(w.headword)
+      WHERE w.created_by_id IS NULL AND (d.headword IS NULL OR d.status <> 'READY') AND lower(w.headword) ~ '^[a-z][a-z'' -]*$'
+      GROUP BY 1 ORDER BY count(*) DESC, length(lower(w.headword)), 1 LIMIT ${limit}`;
+    console.log(`Soạn ${only?.length ?? words.length} từ · lô ${batch} · song song ${concurrency} · model ${model} · ảnh ${withImage ? 'có' : 'không'}`);
+    const list = only ?? words.map((x) => x.w);
+    const chunks = Array.from({ length: Math.ceil(list.length / batch) }, (_, i) => list.slice(i * batch, (i + 1) * batch));
+    await pool(chunks, runTextBatch);
+  }
+  console.log(`${stop ? 'DỪNG (hết hạn mức Gemini). ' : ''}Xong: ${ok} từ soạn, ${imgs} ảnh, ${fail} lỗi · ${Math.round((Date.now() - t0) / 1000)}s`);
+}
+main().finally(() => prisma.$disconnect());
