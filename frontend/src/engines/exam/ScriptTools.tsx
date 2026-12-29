@@ -61,14 +61,16 @@ export interface SentenceAnalysis {
   notes: string[];
 }
 
-const ROLE_TONE: [RegExp, string][] = [
-  [/chủ ngữ/i, 'bg-sky-500/15 text-sky-800 border-sky-400/50'],
-  [/động từ|trợ động/i, 'bg-rose-500/15 text-rose-800 border-rose-400/50'],
-  [/tân ngữ|bổ ngữ/i, 'bg-emerald-500/15 text-emerald-800 border-emerald-400/50'],
-  [/mệnh đề/i, 'bg-violet-500/15 text-violet-800 border-violet-400/50'],
-  [/trạng|giới từ/i, 'bg-amber-500/15 text-amber-800 border-amber-400/50'],
+// màu theo vai trò: vạch trái của khối + màu nhãn (nền khối trung tính để dễ đọc, không loè loẹt)
+const ROLE_TONE: [RegExp, string, string][] = [
+  [/chủ ngữ/i, 'border-l-sky-500', 'text-sky-700 dark:text-sky-300'],
+  [/động từ|trợ động/i, 'border-l-rose-500', 'text-rose-700 dark:text-rose-300'],
+  [/tân ngữ|bổ ngữ/i, 'border-l-emerald-500', 'text-emerald-700 dark:text-emerald-300'],
+  [/mệnh đề/i, 'border-l-violet-500', 'text-violet-700 dark:text-violet-300'],
+  [/trạng|giới từ/i, 'border-l-amber-500', 'text-amber-700 dark:text-amber-300'],
 ];
-const toneOf = (role: string) => ROLE_TONE.find(([re]) => re.test(role))?.[1] ?? 'bg-slate-500/10 text-slate-700 border-slate-300';
+const toneOf = (role: string) => ROLE_TONE.find(([re]) => re.test(role)) ?? [null, 'border-l-slate-400', 'text-slate-500'];
+const sentenceCase = (s: string) => (s ? s.charAt(0).toUpperCase() + s.slice(1).toLowerCase() : s);
 
 export const AnalysisCard: React.FC<{ text: string }> = ({ text }) => {
   const q = useQuery({
@@ -87,26 +89,36 @@ export const AnalysisCard: React.FC<{ text: string }> = ({ text }) => {
   if (q.isError || !q.data) return <p className="mt-2 text-xs text-rose-600">{(q.error as Error)?.message || 'Chưa phân tích được câu này.'}</p>;
   const a = q.data;
   return (
-    <div className="mt-2 space-y-2 rounded-lg border border-violet-300/60 bg-violet-500/[0.04] p-2.5">
-      <div className="flex flex-wrap gap-1.5">
-        {a.chunks.map((c, i) => (
-          <span key={i} className={cn('inline-flex flex-col rounded-md border px-1.5 py-0.5', toneOf(c.role))}>
-            <span className="text-[13px] font-semibold">{c.text}</span>
-            <span className="text-[10px] font-bold uppercase tracking-wide opacity-80">{c.role}</span>
-          </span>
-        ))}
+    <div className="mt-2.5 space-y-3 border-t border-slate-200 pt-2.5">
+      <div>
+        <p className="mb-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Cấu trúc câu</p>
+        <div className="flex flex-wrap gap-1.5">
+          {a.chunks.map((c, i) => {
+            const [, bar, label] = toneOf(c.role);
+            return (
+              <span key={i} className={cn('inline-flex flex-col rounded-md border border-l-[3px] border-slate-200 bg-slate-50 px-2 py-1', bar)}>
+                <span className="text-[15px] font-semibold leading-snug text-slate-900">{c.text}</span>
+                <span className={cn('text-[12px] font-medium leading-tight', label)}>{sentenceCase(c.role)}</span>
+              </span>
+            );
+          })}
+        </div>
       </div>
       {a.tense && (
-        <p className="text-xs text-slate-700">
-          <b className="text-slate-900">Thì:</b> {a.tense}
+        <p className="flex items-center gap-2 text-[14px] text-slate-700">
+          <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Thì</span>
+          <span className="rounded-full bg-slate-100 px-2.5 py-0.5 font-semibold text-slate-900">{a.tense}</span>
         </p>
       )}
       {a.notes.length > 0 && (
-        <ul className="list-disc space-y-0.5 pl-4 text-xs text-slate-700">
-          {a.notes.map((n, i) => (
-            <li key={i}>{n}</li>
-          ))}
-        </ul>
+        <div>
+          <p className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Ghi chú ngữ pháp</p>
+          <ul className="list-disc space-y-1 pl-4 text-[14.5px] leading-relaxed text-slate-700 marker:text-slate-400">
+            {a.notes.map((n, i) => (
+              <li key={i}>{n}</li>
+            ))}
+          </ul>
+        </div>
       )}
     </div>
   );

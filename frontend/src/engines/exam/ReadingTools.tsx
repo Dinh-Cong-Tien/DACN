@@ -86,14 +86,14 @@ export function speak(text: string, onEnd?: () => void) {
 type Anchor = { left: number; top: number; bottom: number };
 /** above: ưu tiên đặt trên câu (khi bật Tra từ, khung nghĩa của từ mở bên dưới → không chồng nhau) */
 const Popover: React.FC<{ at: Anchor; above?: boolean; children: React.ReactNode }> = ({ at, above, children }) => {
-  const w = Math.min(440, window.innerWidth - 16);
+  const w = Math.min(600, window.innerWidth - 16);
   const left = Math.max(8, Math.min(at.left, window.innerWidth - w - 8));
   // đủ chỗ thì đặt dưới câu, không thì đặt trên
   const below = above ? at.top < 120 : at.bottom + 8 + 160 < window.innerHeight || at.top < 200;
   return createPortal(
     <div
       role="tooltip"
-      className="pointer-events-none fixed z-[130] rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-[13px] leading-relaxed text-slate-700 shadow-xl"
+      className="pointer-events-none fixed z-[130] rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-[15px] leading-relaxed text-slate-700 shadow-xl"
       style={{ width: w, left, ...(below ? { top: at.bottom + 8 } : { bottom: window.innerHeight - at.top + 8 }) }}
     >
       {children}
@@ -183,7 +183,7 @@ export const HoverText: React.FC<{ text: string; vi?: string | null; loading?: b
       {at && active && (
         <Popover at={at} above={t.lookup && !!onWord}>
           {t.translate && (
-            <span className="block">
+            <span className="block text-[16px] font-medium leading-relaxed text-slate-900">
               {vi ? vi : vi === null || loading ? 'Đang dịch…' : vi === undefined ? <LoneTranslation en={sentence} /> : 'Chưa dịch được câu này.'}
             </span>
           )}
