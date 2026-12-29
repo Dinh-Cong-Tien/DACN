@@ -32,6 +32,8 @@ export const GuestLayout: React.FC<GuestLayoutProps> = ({ contained }) => {
   const isStudent = useAuthStore((s) => s.isAuthenticated()) && user?.role === 'STUDENT';
   useSessionReminders();
   const overHero = location.pathname === '/';
+  // Trang xem lại bài làm (kết quả đề thi) cần rộng để đọc đề / đoạn văn — bớt khoảng trống 2 bên
+  const wide = /^\/app\/mock-tests\/[^/]+\/result/.test(location.pathname);
 
   return (
     <div className={cn('relative min-h-screen flex flex-col font-sans text-slate-800', contained && 'portal')}>
@@ -49,7 +51,7 @@ export const GuestLayout: React.FC<GuestLayoutProps> = ({ contained }) => {
       {isStudent && <PageTourHost />}
       <UpgradeDialog />
 
-      <main className={cn('flex-1', contained && 'w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-10 pb-24 lg:pb-12')}>
+      <main className={cn('flex-1', contained && 'w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-10 pb-24 lg:pb-12', contained && (wide ? 'max-w-[1600px]' : 'max-w-7xl'))}>
         <PageTransition>
           <Outlet />
         </PageTransition>

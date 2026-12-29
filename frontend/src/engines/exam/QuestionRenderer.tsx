@@ -216,11 +216,11 @@ const PassageText: React.FC<{ content: string; full?: boolean; lookup?: boolean;
           title={title ?? undefined}
           fills={fills}
           onWord={(word, sentence, r) => setPop({ word, sentence, x: r.left, y: r.bottom })}
-          className={cn('mt-3 text-sm text-slate-700 leading-relaxed font-medium', !full && 'max-h-72 overflow-y-auto pr-2')}
+          className={cn('mt-3 text-[15px] md:text-base text-slate-700 leading-relaxed font-medium', !full && 'max-h-72 overflow-y-auto pr-2')}
         />
       </>
     ) : (
-      <div onMouseUp={onPick} onDoubleClick={onPick} className={cn('text-sm text-slate-700 leading-relaxed whitespace-pre-line font-medium', !full && 'max-h-72 overflow-y-auto pr-2', lookup && 'selection:bg-amber-200 selection:text-slate-900')}>
+      <div onMouseUp={onPick} onDoubleClick={onPick} className={cn('text-[15px] md:text-base text-slate-700 leading-relaxed whitespace-pre-line font-medium', !full && 'max-h-72 overflow-y-auto pr-2', lookup && 'selection:bg-amber-200 selection:text-slate-900')}>
         {render(t)}
       </div>
     );
@@ -461,8 +461,8 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
 
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-start gap-3 min-w-0">
-          {index !== undefined && (plain ? <span className="pt-1.5 text-base md:text-lg font-semibold tabular-nums text-slate-400 shrink-0">{index + 1}.</span> : <span className="w-9 h-9 rounded-xl bg-slate-900 text-amber-300 font-black text-sm flex items-center justify-center shrink-0 border-2 border-slate-900">{index + 1}</span>)}
-          <h3 className="text-base md:text-lg font-bold text-slate-900 leading-snug pt-1.5 whitespace-pre-line">{listenOnly ? 'Mark your answer on your answer sheet.' : tools ? <HoverText text={question.stem} vi={tr.stem} onWord={onWord} render={withBlanks} /> : withBlanks(question.stem)}</h3>
+          {index !== undefined && (plain ? <span className="pt-1.5 text-[17px] md:text-xl font-semibold tabular-nums text-slate-400 shrink-0">{index + 1}.</span> : <span className="w-9 h-9 rounded-xl bg-slate-900 text-amber-300 font-black text-sm flex items-center justify-center shrink-0 border-2 border-slate-900">{index + 1}</span>)}
+          <h3 className="text-[17px] md:text-xl font-bold text-slate-900 leading-snug pt-1.5 whitespace-pre-line">{listenOnly ? 'Mark your answer on your answer sheet.' : tools ? <HoverText text={question.stem} vi={tr.stem} onWord={onWord} render={withBlanks} /> : withBlanks(question.stem)}</h3>
         </div>
         {status && <div className="shrink-0 pt-1">{status}</div>}
         {onToggleFlag && (
@@ -562,7 +562,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
               key={opt.key}
               disabled={isReadOnly}
               onClick={() => onSelectAnswer(opt.key)}
-              className={cn('group w-full flex items-center justify-between gap-3 text-sm text-left transition-all duration-300 ease-spring animate-fade-up disabled:cursor-default', plain ? 'px-3.5 py-3 rounded-lg border' : 'p-3.5 md:p-4 rounded-2xl border-2', style)}
+              className={cn('group w-full flex items-center justify-between gap-3 text-[15px] md:text-base text-left transition-all duration-300 ease-spring animate-fade-up disabled:cursor-default', plain ? 'px-3.5 py-3 rounded-lg border' : 'p-3.5 md:p-4 rounded-2xl border-2', style)}
               style={{ animationDelay: `${i * 50}ms` }}
             >
               <div className="flex items-center gap-3 min-w-0">

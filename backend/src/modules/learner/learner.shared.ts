@@ -59,8 +59,9 @@ export async function applyMistakeOutcomes(
   if (wrong.length) {
     const rows = await tx.$queryRaw<{ id: string }[]>`
       INSERT INTO mistake_entries (user_id, question_id, last_wrong_answer, source, last_attempt_id, cause, tag_id, first_wrong_at, last_wrong_at, updated_at)
-      SELECT ${userId}::uuid, v.qid, jsonb_build_object('keys', jsonb_build_array(v.sel)), ${source}, ${attemptId}::uuid, v.cause::mistake_cause, v.tag, ${now}, ${now}, now()
-      FROM unnest(${wrong.map((w) => w.questionId)}::uuid[], ${wrong.map((w) => w.selected)}::text[], ${wrong.map((w) => w.cause)}::text[], ${wrong.map((w) => w.tagId)}::uuid[]) AS v(qid, sel, cause, tag)
+      -- tag_id có thể toàn NULL (đề import chưa gắn tag) → Prisma suy ra int[]; đi qua text[] rồi ép uuid
+      SELECT ${userId}::uuid, v.qid, jsonb_build_object('keys', jsonb_build_array(v.sel)), ${source}, ${attemptId}::uuid, v.cause::mistake_cause, v.tag::uuid, ${now}, ${now}, now()
+      FROM unnest(${wrong.map((w) => w.questionId)}::uuid[], ${wrong.map((w) => w.selected)}::text[], ${wrong.map((w) => w.cause)}::text[], ${wrong.map((w) => w.tagId)}::text[]) AS v(qid, sel, cause, tag)
       ON CONFLICT (user_id, question_id) DO UPDATE SET
         last_wrong_answer = EXCLUDED.last_wrong_answer, wrong_count = LEAST(mistake_entries.wrong_count + 1, 32000),
         last_attempt_id = EXCLUDED.last_attempt_id, last_wrong_at = EXCLUDED.last_wrong_at,
