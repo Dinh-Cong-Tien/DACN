@@ -253,6 +253,9 @@ html:not(.dark) body {
 .dark .text-indigo-800 { color: #73d6b9; }
 .dark .hover\:text-indigo-700:hover, .dark .hover\:text-indigo-800:hover { color: #73d6b9; }
 .dark .keep-palette .text-indigo-700 { color: #0e6f5d; }
+/* Nền pastel indigo vẫn giữ màu sáng ở chế độ tối → chữ indigo trên nó phải giữ màu đậm (không thì chữ sáng trên nền sáng, hoà màu) */
+.dark :is([class~="bg-indigo-50"], [class~="bg-indigo-100"]):is(.text-indigo-700, .text-indigo-800),
+.dark :is([class~="bg-indigo-50"], [class~="bg-indigo-100"]) :is(.text-indigo-700, .text-indigo-800) { color: #0b5a4c; }
 
 /* Dải dạ quang dưới chữ: ở chế độ tối dùng màu trong mờ để chữ sáng vẫn đọc rõ */
 .dark .mark { background: linear-gradient(transparent 62%, rgba(255, 210, 77, 0.38) 62%, rgba(255, 210, 77, 0.38) 92%, transparent 92%); }
