@@ -32,18 +32,28 @@ const isQuota = (e: unknown) => (e as { code?: string }).code === 'QUOTA';
 const BATCH_SCHEMA = (item: object) => ({ type: 'OBJECT', properties: { entries: { type: 'ARRAY', items: item } }, required: ['entries'] });
 const RICH_ITEM = { ...RICH_SCHEMA, properties: { word: { type: 'STRING' }, ...RICH_SCHEMA.properties }, required: ['word', ...RICH_SCHEMA.required] };
 
-/** gọi Gemini, lỗi quá tải / mạng thì thử lại tối đa 3 lần; hết hạn mức → dừng cả script */
+/**
+ * Gọi Gemini. Lỗi quá tải / mạng → thử lại tối đa 3 lần.
+ * 429 có 2 loại: giới hạn theo PHÚT (15 lượt/phút/key, hết sau ~1 phút) và hạn mức NGÀY. Không phân biệt được qua lỗi
+ * → chờ 65s rồi thử lại; 429 liên tiếp 4 lần (≈ 4 phút, mọi key) mới coi là hết hạn mức ngày → dừng cả script.
+ */
 async function ask<T>(opts: Parameters<typeof geminiJson>[0]): Promise<T> {
-  for (let n = 0; ; n++) {
+  let quota = 0;
+  for (let n = 0; ; ) {
+    if (stop) throw Object.assign(new Error('Đã dừng (hết hạn mức Gemini)'), { code: 'QUOTA' });
     try {
       return (await geminiJson<T>(opts)).data;
     } catch (e) {
       if (isQuota(e)) {
-        stop = true;
-        throw e;
+        if (++quota >= 4) {
+          stop = true;
+          throw e;
+        }
+        await new Promise((r) => setTimeout(r, 65_000));
+        continue;
       }
-      if (n >= 2) throw e;
-      await new Promise((r) => setTimeout(r, 4000 * (n + 1)));
+      if (++n >= 3) throw e;
+      await new Promise((r) => setTimeout(r, 4000 * n));
     }
   }
 }
