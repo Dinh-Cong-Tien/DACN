@@ -341,7 +341,7 @@ const Entry: React.FC<{ d: DictDetail }> = ({ d }) => {
             )}
           </div>
           {d.enriching && (
-            <p className="flex items-center gap-2 border-t border-slate-100 bg-indigo-50 px-5 py-2.5 text-sm text-indigo-700 md:px-7">
+            <p className="flex items-center gap-2 border-t border-slate-100 bg-indigo-50 px-5 py-2.5 text-sm text-indigo-700 md:px-7 dark:!bg-[#12352f] dark:!text-[#a7ecd6]">
               <Loader2 className="h-4 w-4 animate-spin" /> Đang soạn thêm cách dùng, ví dụ và hình ảnh cho từ này (lần đầu tra, khoảng 10–30 giây)…
             </p>
           )}
@@ -359,7 +359,7 @@ const Entry: React.FC<{ d: DictDetail }> = ({ d }) => {
             {!!s.patterns?.length && (
               <div className="mt-3 flex flex-wrap gap-2">
                 {s.patterns.map((p) => (
-                  <code key={p} className="rounded-lg border border-indigo-100 bg-indigo-50 px-2 py-1 font-mono text-[13px] text-indigo-800">
+                  <code key={p} className="rounded-lg border border-indigo-100 bg-indigo-50 px-2 py-1 font-mono text-[13px] text-indigo-800 dark:!border-[#2b6e60] dark:!bg-[#12352f] dark:!text-[#a7ecd6]">
                     {p}
                   </code>
                 ))}
