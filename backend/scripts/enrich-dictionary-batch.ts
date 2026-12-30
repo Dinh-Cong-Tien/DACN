@@ -8,11 +8,18 @@
  *   npx tsx scripts/enrich-dictionary-batch.ts --images-only     # chỉ bổ sung ảnh cho mục READY chưa có ảnh
  *
  * Hết hạn mức Gemini ở mọi key → dừng; chạy lại sau 15:00 giờ VN (tự tiếp tục từ chỗ dừng).
+ *
+ * Khi CSDL không kết nối được (vd Neon hết hạn mức) — soạn ra file, nạp sau:
+ *   npx tsx scripts/enrich-dictionary-batch.ts --offline out.jsonl --wordlist words.txt [--meanings m.json]
+ *     words.txt: mỗi dòng 1 từ · m.json: { headword: [{pos, meaningVi, meaningEn?}] } (nghĩa trong kho, nếu có)
+ *     chạy lại: bỏ qua từ đã có trong out.jsonl
+ *   npx tsx scripts/enrich-dictionary-batch.ts --import out.jsonl   # nạp vào dict_entries (bỏ qua từ đã READY)
  */
+import fs from 'node:fs';
 import { prisma } from '../src/lib/prisma';
 import { geminiJson } from '../src/lib/gemini';
-import { download, imageCandidates, prepareBase, saveRich, REVIEW_SYSTEM, RICH_SCHEMA, RICH_SYSTEM, type ImgCand, type Rich } from '../src/modules/catalog/dictionary';
-import type { DictImage } from '@toeic-vstep/shared';
+import { baseFromFree, download, freeDictionary, imageCandidates, prepareBase, saveRich, REVIEW_SYSTEM, RICH_SCHEMA, RICH_SYSTEM, type ImgCand, type Rich } from '../src/modules/catalog/dictionary';
+import type { DictDetail, DictImage } from '@toeic-vstep/shared';
 
 const arg = (k: string, d?: string) => {
   const i = process.argv.indexOf(`--${k}`);
@@ -120,8 +127,27 @@ let ok = 0;
 let fail = 0;
 let imgs = 0;
 
+// --- chế độ offline: nghĩa trong kho lấy từ file, kết quả ghi JSONL thay vì dict_entries ---
+const offlineOut = arg('offline');
+const localMeanings: Record<string, { pos: string; meaningVi: string; meaningEn?: string }[]> = arg('meanings') ? JSON.parse(fs.readFileSync(arg('meanings')!, 'utf8')) : {};
+async function prepOffline(term: string) {
+  const fd = await freeDictionary(term).catch(() => null);
+  const rows = localMeanings[term];
+  if (rows?.length) {
+    const senses = new Map<string, DictDetail['senses'][number]>();
+    for (const r of rows) {
+      const s = senses.get(r.pos) ?? { pos: r.pos, defEn: r.meaningEn ?? '', defVi: '', examples: [] };
+      s.defVi = [...new Set([...s.defVi.split('; ').filter(Boolean), ...r.meaningVi.split(/;\s*/)])].join('; ');
+      senses.set(r.pos, s);
+    }
+    return { base: { word: term, senses: [...senses.values()], image: null, topics: [], status: 'BASIC' } as DictDetail, fd };
+  }
+  return fd?.meanings.length ? { base: baseFromFree(term, fd), fd } : null;
+}
+
 async function runTextBatch(words: string[], tag: string) {
-  const preps = (await Promise.all(words.map(async (term) => ({ term, p: await prepareBase(term).catch(() => null) })))).filter((x) => x.p).map((x) => ({ term: x.term, ...x.p! }));
+  const prep = offlineOut ? prepOffline : prepareBase;
+  const preps = (await Promise.all(words.map(async (term) => ({ term, p: await prep(term).catch(() => null) })))).filter((x) => x.p).map((x) => ({ term: x.term, ...x.p! }));
   if (!preps.length) return;
   const rich = await writeBatch(preps);
   // ảnh: chỉ từ chưa có ảnh trong kho và minh hoạ được
@@ -140,7 +166,8 @@ async function runTextBatch(words: string[], tag: string) {
       fail++;
       continue;
     }
-    await saveRich(p.term, p.base, p.fd, r, images.get(p.term) ?? null);
+    if (offlineOut) fs.appendFileSync(offlineOut, JSON.stringify({ term: p.term, rich: r, image: images.get(p.term) ?? null }) + '\n');
+    else await saveRich(p.term, p.base, p.fd, r, images.get(p.term) ?? null);
     ok++;
     if (images.has(p.term)) imgs++;
   }
@@ -177,7 +204,30 @@ async function pool<T>(chunks: T[], fn: (c: T, tag: string) => Promise<void>) {
 
 async function main() {
   const t0 = Date.now();
-  if (imagesOnly) {
+  const importFile = arg('import');
+  if (importFile) {
+    const lines = fs.readFileSync(importFile, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l) as { term: string; rich: Rich; image: DictImage | null });
+    const ready = new Set((await prisma.dictEntry.findMany({ where: { status: 'READY', headword: { in: lines.map((l) => l.term) } }, select: { headword: true } })).map((r) => r.headword));
+    let n = 0, skip = 0, miss = 0;
+    for (const l of lines) {
+      if (ready.has(l.term)) { skip++; continue; }
+      const p = await prepareBase(l.term).catch(() => null);
+      if (!p) { miss++; continue; }
+      // kho đã có ảnh thì giữ ảnh kho (saveRich ghi ảnh truyền vào)
+      await saveRich(l.term, p.base, p.fd, l.rich, p.base.image ? null : l.image);
+      ready.add(l.term);
+      n++;
+    }
+    console.log(`Nạp ${n} mục · bỏ qua ${skip} đã READY · ${miss} không dựng được base`);
+    return;
+  }
+  if (offlineOut) {
+    const done = new Set(fs.existsSync(offlineOut) ? fs.readFileSync(offlineOut, 'utf8').split('\n').filter(Boolean).map((l) => (JSON.parse(l) as { term: string }).term) : []);
+    const list = fs.readFileSync(arg('wordlist')!, 'utf8').split(/\r?\n/).map((w) => w.trim().toLowerCase()).filter((w) => w && !done.has(w)).slice(0, limit);
+    console.log(`[offline] Soạn ${list.length} từ (đã có ${done.size} trong file) · lô ${batch} · song song ${concurrency} · model ${model}`);
+    const chunks = Array.from({ length: Math.ceil(list.length / batch) }, (_, i) => list.slice(i * batch, (i + 1) * batch));
+    await pool(chunks, runTextBatch);
+  } else if (imagesOnly) {
     const rows = await prisma.$queryRaw<{ w: string; defEn: string; defVi: string }[]>`
       SELECT d.headword AS w, coalesce(d.data->'senses'->0->>'defEn','') AS "defEn", coalesce(d.data->'senses'->0->>'defVi','') AS "defVi"
       FROM dict_entries d WHERE d.status = 'READY' AND d.image_url IS NULL

@@ -246,7 +246,7 @@ function baseDetail(rows: (Word & { topic: { slug: string; name: string; deleted
 }
 
 /** Mục từ dựng từ Free Dictionary khi từ chưa có trong kho (chưa có nghĩa tiếng Việt — Gemini soạn bổ sung) */
-function baseFromFree(word: string, fd: FreeDict): DictDetail {
+export function baseFromFree(word: string, fd: FreeDict): DictDetail {
   const senses = new Map<string, DictSense>();
   for (const m of fd.meanings) {
     if (senses.has(m.pos)) continue;
