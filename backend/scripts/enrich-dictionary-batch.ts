@@ -142,7 +142,9 @@ async function prepOffline(term: string) {
     }
     return { base: { word: term, senses: [...senses.values()], image: null, topics: [], status: 'BASIC' } as DictDetail, fd };
   }
-  return fd?.meanings.length ? { base: baseFromFree(term, fd), fd } : null;
+  if (fd?.meanings.length) return { base: baseFromFree(term, fd), fd };
+  // cụm từ trong danh sách bộ từ vựng nhưng không có ở Wiktionary / file nghĩa → Gemini soạn từ đầu (khi --import, base lấy lại từ kho)
+  return { base: { word: term, senses: [], image: null, topics: [], status: 'BASIC' } as DictDetail, fd: null };
 }
 
 async function runTextBatch(words: string[], tag: string) {
