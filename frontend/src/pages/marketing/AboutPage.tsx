@@ -5,6 +5,7 @@ import { Reveal, Stagger, CountUp, Doodles } from '@/shared/components/motion';
 import { Img, PHOTOS } from '@/shared/components/media/Img';
 import { Avatar } from '@/shared/components/ui';
 import { useOverview, useTeam } from '@/shared/api/cms';
+import { apiUrl } from '@/shared/api/client';
 import { useDocumentTitle } from '@/shared/hooks';
 import { cn } from '@/shared/utils';
 import { appLocale } from '@/shared/i18n';
@@ -102,7 +103,7 @@ export const AboutPage: React.FC = () => {
           {team.map((m, i) => (
             <Card key={m.id} hard padding="none" className={cn('overflow-hidden', i % 2 ? 'tilt-2' : 'tilt-3')}>
               {m.avatarUrl ? (
-                <img src={m.avatarUrl} alt={m.name} className="w-full aspect-square object-cover border-b-2 border-slate-900" />
+                <img src={apiUrl(m.avatarUrl)} alt={m.name} className="w-full aspect-square object-cover border-b-2 border-slate-900" />
               ) : (
                 <div className="flex aspect-square items-center justify-center border-b-2 border-slate-900 bg-indigo-100">
                   <Avatar name={m.name} size="xl" />

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Loader2, AlertCircle, CheckCircle2, Info, AlertTriangle, X } from 'lucide-react';
 import { cn, initials as toInitials } from '@/shared/utils';
 import { BrandMark } from './brand-mark';
+import { apiUrl } from '@/shared/api/client';
 
 // ============ BUTTON ============
 export type ButtonVariant = 'primary' | 'secondary' | 'outline' | 'ghost' | 'danger' | 'success' | 'gradient' | 'soft' | 'ink' | 'white';
@@ -175,7 +176,7 @@ export const Avatar: React.FC<AvatarProps> = ({ name, src, size = 'md', classNam
   return (
     <div className={cn('relative shrink-0', className)}>
       {src && !err ? (
-        <img src={src} alt={name} onError={() => setErr(true)} className={cn('rounded-full object-cover bg-slate-200', avatarSize[size], ring && 'ring-2 ring-white shadow-md')} />
+        <img src={apiUrl(src)} alt={name} onError={() => setErr(true)} className={cn('rounded-full object-cover bg-slate-200', avatarSize[size], ring && 'ring-2 ring-white shadow-md')} />
       ) : (
         <div className={cn('rounded-full text-white font-extrabold flex items-center justify-center select-none', avatarSize[size], avatarTones[idx], ring && 'ring-2 ring-white shadow-md')}>{toInitials(name)}</div>
       )}
