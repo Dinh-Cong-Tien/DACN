@@ -282,10 +282,10 @@ export const RadarChart: React.FC<{ data: { label: string; value: number }[]; si
           const [x, y] = point(i, 1);
           return <line key={i} x1={c} y1={c} x2={x} y2={y} className="stroke-slate-200" strokeWidth="1" />;
         })}
-        <polygon points={dataPoly} fill={colors[tone]} fillOpacity="0.25" stroke={colors[tone]} strokeWidth="2.5" strokeLinejoin="round" style={{ transition: 'all 1s cubic-bezier(0.16,1,0.3,1)' }} />
+        <polygon points={dataPoly} fill={colors[tone]} fillOpacity="0.25" stroke={colors[tone]} strokeWidth="2.5" strokeLinejoin="round" className="radar-ease" />
         {data.map((d, i) => {
           const [x, y] = point(i, inView ? d.value / 100 : 0);
-          return <circle key={i} cx={x} cy={y} r="4" fill="#fff" stroke={colors[tone]} strokeWidth="2.5" style={{ transition: 'all 1s cubic-bezier(0.16,1,0.3,1)' }} />;
+          return <circle key={i} cx={x} cy={y} r="4" fill="#fff" stroke={colors[tone]} strokeWidth="2.5" className="radar-ease" />;
         })}
         {data.map((d, i) => {
           const [x, y] = point(i, 1.12);

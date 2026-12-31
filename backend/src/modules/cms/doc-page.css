@@ -1,0 +1,9 @@
+/* Trang tài liệu in được (GET /cms/resources/:slug) — sinh từ dữ liệu CSDL, Ctrl+P để lưu PDF */
+body { font-family: system-ui, Segoe UI, Arial, sans-serif; max-width: 900px; margin: 32px auto; padding: 0 16px; color: #1e293b; line-height: 1.55; }
+h1 { font-size: 26px; }
+h2 { font-size: 19px; margin-top: 28px; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+td, th { border: 1px solid #e2e8f0; padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: #f8fafc; }
+.muted { color: #64748b; font-size: 13px; }
+@media print { body { margin: 0; } }

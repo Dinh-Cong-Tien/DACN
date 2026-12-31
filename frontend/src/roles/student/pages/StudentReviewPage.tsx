@@ -132,7 +132,7 @@ export const StudentReviewPage: React.FC = () => {
             </div>
           </Card>
 
-          <Card hard className="animate-fade-up" style={{ animationDelay: '100ms' }}>
+          <Card hard className="animate-fade-up anim-delay-100">
             <CardHeader title="Danh sách ôn hôm nay" icon={<AlertTriangle />} />
             <div className="space-y-2">
               {dueMistakes.length + dueVocab.length + courseRows.length === 0 && <p className="text-sm text-slate-500">Hôm nay không có mục nào cần ôn. Câu sai và từ đang học sẽ xuất hiện ở đây đúng ngày đến hạn.</p>}
@@ -193,7 +193,7 @@ export const StudentReviewPage: React.FC = () => {
               }))}
             />
           </Card>
-          <Card hard tone="cream" className="animate-slide-in-right" style={{ animationDelay: '100ms' }}>
+          <Card hard tone="cream" className="animate-slide-in-right anim-delay-100">
             <CardHeader title="FSRS hoạt động thế nào?" icon={<Brain />} />
             <ol className="space-y-2">
               {FSRS_STEPS.map((s, i) => (

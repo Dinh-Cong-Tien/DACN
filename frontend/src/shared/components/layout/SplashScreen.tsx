@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { cn } from '@/shared/utils';
 import { BrandMark } from '@/shared/components/ui/brand-mark';
+import './SplashScreen.css';
 
 /** Màn chào khi khởi động: chờ font tải xong (tối thiểu 500ms) rồi mờ dần */
 export const SplashScreen: React.FC = () => {
@@ -19,10 +20,9 @@ export const SplashScreen: React.FC = () => {
       <div className="flex flex-col items-center gap-4">
         <BrandMark className="h-16 w-16 animate-heartbeat" />
         <div className="h-1.5 w-40 rounded-full bg-slate-200 overflow-hidden border border-slate-900/10">
-          <div className="h-full w-1/2 bg-violet-500 rounded-full animate-[marquee_1.1s_linear_infinite]" style={{ animationName: 'splash-bar' }} />
+          <div className="splash-bar h-full w-1/2 bg-violet-500 rounded-full" />
         </div>
       </div>
-      <style>{`@keyframes splash-bar { from { transform: translateX(-100%); } to { transform: translateX(300%); } }`}</style>
     </div>
   );
 };

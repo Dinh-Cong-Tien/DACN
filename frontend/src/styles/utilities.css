@@ -56,4 +56,17 @@
   .tilt-2 { --tilt: 2deg; transform: rotate(2deg); }
   .tilt-3 { --tilt: -1deg; transform: rotate(-1deg); }
   .text-balance { text-wrap: balance; }
+  /* Độ trễ animation cố định (thay cho style={{ animationDelay }} trong TSX) */
+  .anim-delay-80 { animation-delay: 80ms; }
+  .anim-delay-100 { animation-delay: 100ms; }
+  .anim-delay-120 { animation-delay: 120ms; }
+  .anim-delay-160 { animation-delay: 160ms; }
+  .anim-delay-200 { animation-delay: 200ms; }
+  .anim-delay-250 { animation-delay: 250ms; }
+  .anim-delay-300 { animation-delay: 300ms; }
+  .anim-delay-3s { animation-delay: 3s; }
+  .anim-delay-6s { animation-delay: 6s; }
+  .perspective-600 { perspective: 600px; }
+  /* Biểu đồ radar: điểm/đa giác trượt mượt khi giá trị đổi */
+  .radar-ease { transition: all 1s cubic-bezier(0.16, 1, 0.3, 1); }
 }

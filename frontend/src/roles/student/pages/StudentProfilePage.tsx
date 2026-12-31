@@ -101,7 +101,7 @@ export const StudentProfilePage: React.FC = () => {
       </div>
 
       <div className="grid grid-cols-1 xl:grid-cols-2 gap-5">
-        <Card hard className="animate-fade-up" style={{ animationDelay: '100ms' }}>
+        <Card hard className="animate-fade-up anim-delay-100">
           <CardHeader
             title="Huy hiệu đã đạt"
             subtitle={`${earned.length} huy hiệu`}
@@ -128,7 +128,7 @@ export const StudentProfilePage: React.FC = () => {
             <ProgressBar value={(earned.length / Math.max(1, achievements.length)) * 100} label="Tiến độ sưu tập" showValue tone="violet" size="sm" />
           </div>
         </Card>
-        <Card hard className="animate-fade-up" style={{ animationDelay: '160ms' }}>
+        <Card hard className="animate-fade-up anim-delay-160">
           <CardHeader title="Hoạt động gần đây" subtitle="Dòng thời gian học tập" icon={<Calendar />} />
           {timeline.length ? <Timeline items={timeline} /> : <p className="text-sm text-slate-500">Chưa có hoạt động. Bài làm và huy hiệu sẽ hiện ở đây.</p>}
         </Card>

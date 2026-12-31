@@ -52,10 +52,10 @@ export const TestCover: React.FC<{ examType: string; title: string; totalQuestio
   const meta = [totalQuestions && `${totalQuestions} câu`, durationMinutes && `${durationMinutes} phút`, level, year].filter(Boolean).join(' · ');
 
   return (
-    <div className={cn('absolute inset-0 overflow-hidden text-white', className)} style={{ background: '#1e293b' }}>
+    <div className={cn('test-cover absolute inset-0 overflow-hidden text-white', className)}>
       {!failed && <img src={photo} alt="" loading="lazy" onError={() => setFailed(true)} className="absolute inset-0 h-full w-full object-cover" />}
       {/* Lớp phủ: tối dần xuống dưới để chữ luôn đọc được trên mọi ảnh */}
-      <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(2,6,23,.9) 0%, rgba(2,6,23,.45) 55%, rgba(2,6,23,.1) 100%)' }} />
+      <div className="test-cover__shade absolute inset-0" />
       {/* Dải màu gáy sách */}
       <span className="absolute inset-y-0 left-0 w-1.5" style={{ background: accent }} />
 

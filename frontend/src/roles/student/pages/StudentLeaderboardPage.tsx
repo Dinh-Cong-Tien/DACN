@@ -5,6 +5,7 @@ import type { LeaderboardEntry } from '@/shared/types';
 import { cn, formatNumber } from '@/shared/utils';
 import { useDocumentTitle } from '@/shared/hooks';
 import { Avatar, Badge, Card, PageHeader, Segmented } from '@/shared/components/ui';
+import './leaderboard.css';
 
 const Delta: React.FC<{ d: number }> = ({ d }) =>
   d === 0 ? (
@@ -115,7 +116,7 @@ export const StudentLeaderboardPage: React.FC = () => {
                   })}
                 </div>
                 {/* Sàn đặt bục */}
-                <div className="h-2 rounded-b-md" style={{ background: 'linear-gradient(180deg, rgba(100,116,139,.55), rgba(100,116,139,.25))' }} />
+                <div className="podium-floor h-2 rounded-b-md" />
               </div>
             )}
           </Card>

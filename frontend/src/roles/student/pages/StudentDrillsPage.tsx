@@ -194,7 +194,7 @@ export const StudentDrillsPage: React.FC = () => {
             </div>
           </Card>
 
-          <Card className="animate-fade-up" style={{ animationDelay: '100ms' }}>
+          <Card className="animate-fade-up anim-delay-100">
             <CardHeader title="Câu sẽ xuất hiện" subtitle={`${openMistakes.length} câu đang chờ luyện lại`} />
             <div className="space-y-2">
               {openMistakes.slice(0, 6).map((m, i) => (
@@ -221,7 +221,7 @@ export const StudentDrillsPage: React.FC = () => {
             <RadarChart data={RADAR_SKILLS} size={230} tone="violet" />
             {RADAR_SKILLS.some((s) => s.hasData === false) && <p className="self-stretch text-xs text-slate-500 border-t border-slate-900/10 pt-3">Chưa có dữ liệu: {RADAR_SKILLS.filter((s) => s.hasData === false).map((s) => s.label).join(', ')}</p>}
           </Card>
-          <Card className="animate-slide-in-right" style={{ animationDelay: '100ms' }}>
+          <Card className="animate-slide-in-right anim-delay-100">
             <CardHeader title="3 Part yếu nhất" />
             <div className="space-y-3">
               {weakest.length === 0 && <p className="text-xs text-slate-500">Chưa có dữ liệu luyện tập.</p>}

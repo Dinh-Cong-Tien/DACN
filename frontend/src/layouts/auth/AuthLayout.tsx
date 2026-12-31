@@ -171,7 +171,7 @@ const AuthVisual: React.FC<{ variant: AsideVariant; swap: string }> = ({ variant
       <div className="absolute inset-y-0 left-[14%] right-[2%] flex justify-center">
         <div className="relative aspect-[4/5] h-full max-w-full">
           {/* Vòm tỉ lệ 4:5: góc trên = nửa chiều rộng (50% ngang / 40% dọc), góc dưới 28px */}
-          <div className="auth-visual__img absolute inset-0 overflow-hidden bg-[#165247] ring-1 ring-white/10" style={{ borderRadius: '50% 50% 28px 28px / 40% 40% 28px 28px' }}>
+          <div className="auth-visual__img absolute inset-0 overflow-hidden bg-[#165247] ring-1 ring-white/10">
             {VARIANTS.map((k) => (
               <div key={k} className={cn('auth-photo', `auth-photo--${k}`, k === variant && 'is-on')}>
                 <img src={VISUAL[k].src} alt="" className="auth-photo__img" style={{ objectPosition: VISUAL[k].pos }} />

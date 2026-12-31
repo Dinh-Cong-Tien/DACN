@@ -195,12 +195,12 @@ export const PlacementResultPage: React.FC = () => {
       )}
 
       <div className="grid grid-cols-1 lg:grid-cols-[auto_1fr] gap-5">
-        <Card hard tone="sky" className="flex flex-col items-center animate-fade-up" style={{ animationDelay: '120ms' }}>
+        <Card hard tone="sky" className="flex flex-col items-center animate-fade-up anim-delay-120">
           <p className="font-display font-bold text-slate-900 text-sm self-start mb-1">Bản đồ năng lực</p>
           <RadarChart data={RADAR_SKILLS} size={230} />
           <p className="text-[11px] text-slate-700 font-bold -mt-2">Cần cải thiện nhất: {weakest.label} ({weakest.value / 20}/5)</p>
         </Card>
-        <Card hard className="animate-fade-up" style={{ animationDelay: '200ms' }}>
+        <Card hard className="animate-fade-up anim-delay-200">
           <div className="flex items-center gap-2 mb-4">
             <span className="w-9 h-9 rounded-xl bg-indigo-600 border-2 border-slate-900 text-white flex items-center justify-center">
               <Compass className="w-4 h-4" />
@@ -225,7 +225,7 @@ export const PlacementResultPage: React.FC = () => {
         </Card>
       </div>
 
-      <Card hard tone="ink" className="animate-fade-up" style={{ animationDelay: '300ms' }}>
+      <Card hard tone="ink" className="animate-fade-up anim-delay-300">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
             <p className="font-display text-xl font-extrabold flex items-center gap-2">

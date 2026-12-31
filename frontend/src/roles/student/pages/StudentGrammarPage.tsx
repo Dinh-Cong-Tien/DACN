@@ -108,7 +108,7 @@ const TopicDetail: React.FC<{ topic: GrammarTopic; GRAMMAR_TOPICS: GrammarTopic[
               {topic.questionsCount ? `Luyện ${Math.min(10, topic.questionsCount)} câu` : 'Chưa có câu luyện'}
             </Button>
           </Card>
-          <Card hard padding="sm" tone="cream" className="animate-slide-in-right" style={{ animationDelay: '100ms' }}>
+          <Card hard padding="sm" tone="cream" className="animate-slide-in-right anim-delay-100">
             <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2">Cùng nhóm</p>
             <ul className="space-y-1">
               {GRAMMAR_TOPICS.filter((t) => t.category === topic.category).map((t) => (

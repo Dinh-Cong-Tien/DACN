@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import './confetti.css';
 
 const COLORS = ['#118A72', '#FA5330', '#FFD24D', '#0ea5e9', '#8F7BFF', '#ffffff'];
 
@@ -8,7 +9,7 @@ export function fireConfetti(opts: { count?: number; originY?: number; spread?: 
   if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
   const { count = 110, originY = 0.35, spread = 1 } = opts;
   const layer = document.createElement('div');
-  layer.style.cssText = 'position:fixed;inset:0;pointer-events:none;z-index:9999;overflow:hidden';
+  layer.className = 'confetti-layer';
   document.body.appendChild(layer);
   const W = window.innerWidth;
   const H = window.innerHeight;
@@ -21,7 +22,8 @@ export function fireConfetti(opts: { count?: number; originY?: number; spread?: 
     const dy = H * (0.5 + Math.random() * 0.6);
     const rot = Math.random() * 720 - 360;
     const dur = 1400 + Math.random() * 1200;
-    el.style.cssText = `position:absolute;left:${x}px;top:${y}px;width:${size}px;height:${size * (Math.random() > 0.5 ? 0.5 : 1)}px;background:${COLORS[i % COLORS.length]};border-radius:${Math.random() > 0.6 ? '50%' : '2px'};opacity:1;will-change:transform,opacity`;
+    el.className = 'confetti-piece';
+    Object.assign(el.style, { left: `${x}px`, top: `${y}px`, width: `${size}px`, height: `${size * (Math.random() > 0.5 ? 0.5 : 1)}px`, background: COLORS[i % COLORS.length], borderRadius: Math.random() > 0.6 ? '50%' : '2px' });
     layer.appendChild(el);
     el.animate(
       [

@@ -133,7 +133,7 @@ export const StudentPracticePage: React.FC = () => {
                   </Link>
                 );
               })}
-              <Card hard tone="cream" className="md:col-span-2 animate-fade-up" style={{ animationDelay: '200ms' }}>
+              <Card hard tone="cream" className="md:col-span-2 animate-fade-up anim-delay-200">
                 <p className="font-display text-sm font-extrabold text-slate-900">Writing & Speaking</p>
                 <p className="text-xs text-slate-600 mt-1">Hai kỹ năng tự luận có không gian luyện riêng với đề mẫu và nộp bài cho giáo viên.</p>
                 <div className="flex gap-3 mt-3">

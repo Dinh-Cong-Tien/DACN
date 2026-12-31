@@ -92,7 +92,7 @@ export const RotatingWords: React.FC<{ words: string[]; interval?: number; class
   }, [words.length, interval]);
   const longest = words.reduce((a, b) => (a.length >= b.length ? a : b), '');
   return (
-    <span className={cn('relative inline-grid align-baseline', className)} style={{ perspective: '600px' }}>
+    <span className={cn('relative inline-grid align-baseline perspective-600', className)}>
       <span className="invisible col-start-1 row-start-1 whitespace-nowrap">{longest}</span>
       <span key={i} className="col-start-1 row-start-1 whitespace-nowrap animate-word-in">
         {words[i]}
@@ -189,8 +189,8 @@ export const FloatingBlobs: React.FC<{ className?: string; tone?: 'indigo' | 'em
   return (
     <div aria-hidden className={cn('pointer-events-none absolute inset-0 overflow-hidden', className)}>
       <div className={cn('absolute -top-24 -left-24 w-96 h-96 rounded-full blur-3xl animate-float-slow', tones[0])} />
-      <div className={cn('absolute top-1/3 -right-32 w-[28rem] h-[28rem] rounded-full blur-3xl animate-float', tones[1])} style={{ animationDelay: '3s' }} />
-      <div className={cn('absolute -bottom-32 left-1/3 w-80 h-80 rounded-full blur-3xl animate-float-slow', tones[2])} style={{ animationDelay: '6s' }} />
+      <div className={cn('absolute top-1/3 -right-32 w-[28rem] h-[28rem] rounded-full blur-3xl animate-float anim-delay-3s', tones[1])} />
+      <div className={cn('absolute -bottom-32 left-1/3 w-80 h-80 rounded-full blur-3xl animate-float-slow anim-delay-6s', tones[2])} />
     </div>
   );
 };

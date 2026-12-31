@@ -127,3 +127,8 @@
   from { opacity: 0; transform: translateY(14px); }
   to { opacity: 1; transform: translateY(0); }
 }
+
+/* Vòm ảnh tỉ lệ 4:5: góc trên = nửa chiều rộng (50% ngang / 40% dọc), góc dưới 28px */
+.auth-visual__img {
+  border-radius: 50% 50% 28px 28px / 40% 40% 28px 28px;
+}

@@ -263,7 +263,7 @@ export const StudentSpeakingPage: React.FC = () => {
               </Card>
             ))}
           </div>
-          <Card hard className="animate-fade-up" style={{ animationDelay: '250ms' }}>
+          <Card hard className="animate-fade-up anim-delay-250">
             <CardHeader title="Lịch sử bài nộp" subtitle="Các bản ghi âm gần đây" icon={<MessageSquare />} />
             <DataTable columns={cols} rows={HISTORY} dense emptyTitle="Chưa nộp bài nói nào" emptyDescription="Chọn một phần thi ở trên để ghi âm và nộp bài." />
           </Card>
@@ -288,7 +288,7 @@ export const StudentSpeakingPage: React.FC = () => {
               </Alert>
             )}
 
-            <div className="rounded-2xl border-2 border-slate-900 shadow-hard bg-paper text-center p-8 md:p-10 animate-fade-up" style={{ animationDelay: '80ms' }}>
+            <div className="rounded-2xl border-2 border-slate-900 shadow-hard bg-paper text-center p-8 md:p-10 animate-fade-up anim-delay-80">
               {phase === 'IDLE' && (
                 <div className="space-y-4">
                   <div className="relative inline-flex">
@@ -394,7 +394,7 @@ export const StudentSpeakingPage: React.FC = () => {
                 ))}
               </ul>
             </Card>
-            <Card hard tone="yellow" padding="sm" className="animate-slide-in-right" style={{ animationDelay: '100ms' }}>
+            <Card hard tone="yellow" padding="sm" className="animate-slide-in-right anim-delay-100">
               <p className="text-xs font-extrabold uppercase tracking-wide mb-1">Mẹo nhanh</p>
               <p className="text-xs leading-relaxed">Mỗi ý trả lời theo công thức: Nêu ý → Giải thích → Ví dụ cá nhân. Đừng im lặng quá 3 giây; dùng "Well, let me think…" để nối ý.</p>
             </Card>

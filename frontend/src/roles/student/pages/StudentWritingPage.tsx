@@ -327,8 +327,7 @@ export const StudentWritingPage: React.FC = () => {
           </Card>
 
           <div
-            className="rounded-2xl border-2 border-slate-900 shadow-hard bg-paper overflow-hidden animate-fade-up"
-            style={{ animationDelay: "80ms" }}
+            className="rounded-2xl border-2 border-slate-900 shadow-hard bg-paper overflow-hidden animate-fade-up anim-delay-80"
           >
             <div className="flex items-center justify-between px-4 h-10 border-b-2 border-slate-900 bg-white">
               <span className="text-[12px] font-bold text-slate-700">
@@ -495,8 +494,7 @@ export const StudentWritingPage: React.FC = () => {
           <Card
             hard
             padding="sm"
-            className="animate-slide-in-right"
-            style={{ animationDelay: "100ms" }}
+            className="animate-slide-in-right anim-delay-100"
           >
             <CardHeader title="Gợi ý bố cục" className="mb-2" />
             <ol className="space-y-2 text-xs text-slate-700">

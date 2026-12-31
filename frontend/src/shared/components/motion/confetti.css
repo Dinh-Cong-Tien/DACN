@@ -1,0 +1,13 @@
+/* Lớp phủ + mảnh confetti (vị trí, kích thước, màu từng mảnh do JS tính lúc bắn) */
+.confetti-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  overflow: hidden;
+}
+.confetti-piece {
+  position: absolute;
+  opacity: 1;
+  will-change: transform, opacity;
+}

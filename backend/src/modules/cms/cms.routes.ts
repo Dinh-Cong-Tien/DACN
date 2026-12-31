@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { Router } from 'express';
 import { settingBool, settingNum, settingText } from '../../lib/settings';
 import { z } from 'zod';
@@ -663,9 +665,11 @@ cmsRouter.post(
 
 // ---------------- Tài liệu sinh trực tiếp từ dữ liệu trong CSDL ----------------
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c] as string);
+// CSS tách riêng ở doc-page.css (nhúng vào trang để file HTML tải về/in ra vẫn đủ định dạng)
+const DOC_CSS = fs.readFileSync(path.join(__dirname, 'doc-page.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').trim();
 const docPage = (title: string, body: string) =>
   `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title>` +
-  '<style>body{font-family:system-ui,Segoe UI,Arial,sans-serif;max-width:900px;margin:32px auto;padding:0 16px;color:#1e293b;line-height:1.55}h1{font-size:26px}h2{font-size:19px;margin-top:28px;border-bottom:1px solid #e2e8f0;padding-bottom:4px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #e2e8f0;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f8fafc}.muted{color:#64748b;font-size:13px}@media print{body{margin:0}}</style></head>' +
+  `<style>${DOC_CSS}</style></head>` +
   `<body><h1>${esc(title)}</h1><p class="muted">OrbiLingo · tạo lúc ${new Date().toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' })} từ dữ liệu hệ thống. Dùng Ctrl+P để lưu PDF.</p>${body}</body></html>`;
 
 const RESOURCE_BUILDERS: Record<string, () => Promise<{ title: string; html: string }>> = {

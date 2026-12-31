@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { cn, isLowPowerDevice } from '@/shared/utils';
+import './ThreeBackground.css';
 
 export interface ThreeBackgroundProps {
   /** globe: quả cầu điểm + vành quỹ đạo + vệ tinh (tinh thần "Orbi"); particles: hạt lơ lửng + khối đa diện wireframe */
@@ -42,7 +43,7 @@ export const ThreeBackground: React.FC<ThreeBackgroundProps> = ({ variant = 'glo
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
       renderer.setClearColor(0x000000, 0);
       host.appendChild(renderer.domElement);
-      renderer.domElement.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;display:block';
+      renderer.domElement.classList.add('three-bg__canvas');
 
       const scene = new THREE.Scene();
       const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 100);

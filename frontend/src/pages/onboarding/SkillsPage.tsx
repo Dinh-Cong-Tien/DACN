@@ -63,7 +63,7 @@ export const SkillsPage: React.FC = () => {
             );
           })}
         </div>
-        <div className="flex flex-col items-center rounded-3xl border-2 border-slate-900 bg-amber-100 p-4 shadow-hard animate-scale-in" style={{ animationDelay: '200ms' }}>
+        <div className="flex flex-col items-center rounded-3xl border-2 border-slate-900 bg-amber-100 p-4 shadow-hard animate-scale-in anim-delay-200">
           <RadarChart data={SKILLS.map((s) => ({ label: s.label, value: ((state.skills[s.key] ?? 3) / 5) * 100 }))} size={240} />
           <p className="text-[11px] text-slate-700 font-bold -mt-2">Bản đồ năng lực tự đánh giá</p>
         </div>
