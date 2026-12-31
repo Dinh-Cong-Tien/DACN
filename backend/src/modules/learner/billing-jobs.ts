@@ -4,7 +4,7 @@
  *  - Gói còn ≤ 3 ngày → nhắc gia hạn 1 lần / gói.
  */
 import { prisma } from '../../lib/prisma';
-import { logger } from '../../lib/logger';
+import { scheduleJob } from '../../lib/idle-gate';
 
 /** Đã gia hạn = còn gói ACTIVE khác của cùng người kéo dài quá thời điểm gói này hết (gói mới xếp nối tiếp khi mua sớm) */
 const RENEWED = (alias: string) =>
@@ -47,12 +47,9 @@ export async function remindExpiring(now = new Date(), days = 3) {
 }
 
 export function startBillingJobs() {
-  if (process.env.NODE_ENV === 'test' || process.env.PLAN_JOBS_ENABLED === 'false') return;
-  const tick = () =>
-    void (async () => {
-      await expireSubscriptions();
-      await remindExpiring();
-    })().catch((e) => logger.error({ err: e }, 'billing jobs'));
-  setTimeout(tick, 45_000).unref();
-  setInterval(tick, 15 * 60_000).unref();
+  if (process.env.PLAN_JOBS_ENABLED === 'false') return;
+  scheduleJob('billing jobs', async () => {
+    await expireSubscriptions();
+    await remindExpiring();
+  }, 15 * 60_000, 45_000);
 }

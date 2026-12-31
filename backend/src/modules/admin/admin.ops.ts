@@ -5,7 +5,6 @@ import { z } from 'zod';
 import { Prisma, type UserRole } from '@prisma/client';
 import { RETIRED_SETTINGS, invalidateSettings } from '../../lib/settings';
 import { prisma } from '../../lib/prisma';
-import { logger } from '../../lib/logger';
 import { badRequest, handler, me, notFound, pageQuery, paged, parse } from '../../core/http';
 import { audit, notify } from './audit';
 import { activatePayment } from '../billing/billing';
@@ -14,6 +13,7 @@ import { CLASS_LEVEL, CLASS_TRACK, classCourseData, classTrackData, codeWithLeve
 import { openPlusRecent } from '../../core/list-cap';
 import { VN_OFFSET } from '../learner/learner.shared';
 import { byOrder, fuzzyWhere } from '../../lib/fuzzy';
+import { scheduleJob } from '../../lib/idle-gate';
 
 /** Ngày CÓ học thật — Kế hoạch hôm nay ghi dòng daily_activities chỉ để lưu phút kế hoạch (plan_minutes), không phải hoạt động */
 const STUDIED = { OR: [{ minutes: { gt: 0 } }, { questionsAnswered: { gt: 0 } }, { cardsReviewed: { gt: 0 } }, { lessonsCompleted: { gt: 0 } }] };
@@ -334,11 +334,8 @@ async function flushScheduled() {
   const due = await prisma.broadcast.findMany({ where: { status: 'SCHEDULED', scheduledAt: { lte: new Date() } }, select: { id: true } });
   for (const d of due) await sendBroadcast(d.id);
 }
-if (process.env.NODE_ENV !== 'test') {
-  const tick = () => void flushScheduled().catch((e) => logger.error({ err: e }, 'flushScheduled'));
-  setTimeout(tick, 5_000).unref(); // gửi bù ngay khi server khởi động lại
-  setInterval(tick, 30_000).unref();
-}
+// 5 phút/lần (trước 30 giây) để Neon được ngủ; admin mở danh sách thông báo thì gửi ngay các bản tới hạn
+scheduleJob('flush scheduled broadcasts', flushScheduled, 5 * 60_000, 5_000);
 async function refreshOpenCounts() {
   await prisma.$executeRaw`UPDATE broadcasts b SET open_count = s.n FROM (SELECT ref_id, count(*) FILTER (WHERE read_at IS NOT NULL)::int AS n FROM notifications WHERE ref_type = 'BROADCAST' GROUP BY ref_id) s WHERE s.ref_id = b.id`;
 }

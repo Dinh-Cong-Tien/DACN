@@ -8,6 +8,7 @@ import { prisma } from '../../lib/prisma';
 import { logger } from '../../lib/logger';
 import { env } from '../../config/env';
 import { pushToUsers } from '../../lib/push';
+import { scheduleJob } from '../../lib/idle-gate';
 
 const TZ = 'Asia/Ho_Chi_Minh';
 const hhmm = (t: Date) => t.toISOString().slice(11, 16);
@@ -66,17 +67,9 @@ async function remindSession(id: string) {
 }
 
 export function startSessionReminders() {
-  if (process.env.NODE_ENV === 'test' || !env.SESSION_REMINDERS) return;
-  let busy = false;
-  const tick = () => {
-    if (busy) return;
-    busy = true;
-    remindDueSessions()
-      .catch((e) => logger.warn({ err: (e as Error).message }, 'session reminders tick failed'))
-      .finally(() => (busy = false));
-  };
-  setTimeout(tick, 15_000);
-  setInterval(tick, 60_000).unref();
+  if (!env.SESSION_REMINDERS) return;
+  // 5 phút/lần (trước 60 giây): cửa sổ "sắp bắt đầu trong N phút" + reminded_at nên không lỡ buổi nào
+  scheduleJob('session reminders', remindDueSessions, 5 * 60_000, 15_000);
 }
 
 export type UpcomingSession = { id: string; className: string; role: 'TEACHER' | 'STUDENT'; startsAt: string; endsAt: string; where?: string; topic?: string; url: string };

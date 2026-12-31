@@ -6,9 +6,9 @@
  * Chống gửi trùng (nhiều tiến trình / khởi động lại): mốc ngày đã gửi lưu ở users.settings, ghi bằng UPDATE có điều kiện.
  */
 import { prisma } from '../../lib/prisma';
-import { logger } from '../../lib/logger';
 import { buildToday } from './today';
 import { vnDateStr, vnWeekStart } from './learner.shared';
+import { scheduleJob } from '../../lib/idle-gate';
 
 const VN_HOUR = () => new Date(Date.now() + 7 * 3600_000).getUTCHours();
 const dmy = (ymd: string) => `${ymd.slice(8, 10)}/${ymd.slice(5, 7)}`;
@@ -105,21 +105,12 @@ export async function runWeeklyReports(now = new Date(), onlyUserIds?: string[])
 
 /** Bật mặc định; tắt bằng PLAN_JOBS_ENABLED=false */
 export function startPlanJobs() {
-  if (process.env.NODE_ENV === 'test' || process.env.PLAN_JOBS_ENABLED === 'false') return;
-  let busy = false;
-  const tick = () => {
-    if (busy) return;
-    busy = true;
-    void (async () => {
-      const h = VN_HOUR();
-      const dow = new Date(Date.now() + 7 * 3600_000).getUTCDay(); // 1 = thứ Hai
-      if (dow === 1 && h >= 7) await runWeeklyReports();
-      // cùng khung giờ nhắc học chung (19–21h); nhắc theo kế hoạch chạy trước nên được ưu tiên
-      if (h >= 19 && h <= 21) await runEveningNudges();
-    })()
-      .catch((e) => logger.error({ err: e }, 'plan jobs'))
-      .finally(() => (busy = false));
-  };
-  setTimeout(tick, 30_000).unref();
-  setInterval(tick, 15 * 60_000).unref();
+  if (process.env.PLAN_JOBS_ENABLED === 'false') return;
+  scheduleJob('plan jobs', async () => {
+    const h = VN_HOUR();
+    const dow = new Date(Date.now() + 7 * 3600_000).getUTCDay(); // 1 = thứ Hai
+    if (dow === 1 && h >= 7) await runWeeklyReports();
+    // cùng khung giờ nhắc học chung (19–21h); nhắc theo kế hoạch chạy trước nên được ưu tiên
+    if (h >= 19 && h <= 21) await runEveningNudges();
+  }, 15 * 60_000, 30_000);
 }

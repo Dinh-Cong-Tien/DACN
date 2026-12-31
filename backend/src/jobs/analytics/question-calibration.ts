@@ -9,6 +9,7 @@
  */
 import { prisma } from '../../lib/prisma';
 import { logger } from '../../lib/logger';
+import { scheduleJob } from '../../lib/idle-gate';
 
 export const CALIBRATION_MIN_N = 20;
 
@@ -59,11 +60,8 @@ async function calibrateDifficulty(minN: number) {
 }
 
 export function startQuestionCalibration() {
-  if (process.env.NODE_ENV === 'test') return;
-  const tick = () =>
-    void calibrateQuestions()
-      .then((n) => n && logger.info({ n }, 'question calibration'))
-      .catch((e) => logger.error({ err: e }, 'question calibration'));
-  setTimeout(tick, 60_000).unref();
-  setInterval(tick, 6 * 3600_000).unref();
+  scheduleJob('question calibration', async () => {
+    const n = await calibrateQuestions();
+    if (n) logger.info({ n }, 'question calibration');
+  }, 6 * 3600_000, 60_000);
 }

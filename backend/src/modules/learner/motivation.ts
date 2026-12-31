@@ -8,6 +8,7 @@
  */
 import { prisma } from '../../lib/prisma';
 import { logger } from '../../lib/logger';
+import { scheduleJob } from '../../lib/idle-gate';
 
 export const MAX_FREEZES = 2;
 const DAY = 86400_000;
@@ -85,8 +86,9 @@ export async function sendStudyReminders() {
 }
 
 export function startStudyReminders() {
-  if (process.env.REMINDERS_ENABLED !== 'true' || process.env.NODE_ENV === 'test') return;
-  const tick = () => void sendStudyReminders().then((n) => n && logger.info({ n }, 'study reminders sent')).catch((e) => logger.error({ err: e }, 'study reminders'));
-  setTimeout(tick, 15_000).unref();
-  setInterval(tick, 30 * 60_000).unref();
+  if (process.env.REMINDERS_ENABLED !== 'true') return;
+  scheduleJob('study reminders', async () => {
+    const n = await sendStudyReminders();
+    if (n) logger.info({ n }, 'study reminders sent');
+  }, 30 * 60_000, 15_000);
 }

@@ -12,6 +12,7 @@
 import { prisma } from '../../lib/prisma';
 import { logger } from '../../lib/logger';
 import { finalizeAttempt } from './attempts';
+import { scheduleJob } from '../../lib/idle-gate';
 
 export const STALE_IDLE_MIN = 30;
 const PER_ANSWER_CAP_SEC = 180;
@@ -68,16 +69,9 @@ export async function finalizeStaleAttempts(now = new Date(), onlyUserIds?: stri
 }
 
 export function startStaleAttemptJob() {
-  if (process.env.NODE_ENV === 'test' || process.env.STALE_ATTEMPTS_ENABLED === 'false') return;
-  let busy = false;
-  const tick = () => {
-    if (busy) return;
-    busy = true;
-    finalizeStaleAttempts()
-      .then((r) => (r.finalized || r.abandoned) && logger.info(r, 'stale attempts'))
-      .catch((e) => logger.error({ err: e }, 'stale attempts'))
-      .finally(() => (busy = false));
-  };
-  setTimeout(tick, 45_000).unref();
-  setInterval(tick, 10 * 60_000).unref();
+  if (process.env.STALE_ATTEMPTS_ENABLED === 'false') return;
+  scheduleJob('stale attempts', async () => {
+    const r = await finalizeStaleAttempts();
+    if (r.finalized || r.abandoned) logger.info(r, 'stale attempts');
+  }, 15 * 60_000, 45_000);
 }

@@ -6,6 +6,7 @@ import { prisma } from '../../lib/prisma';
 import { logger } from '../../lib/logger';
 import { gradeLessonAssignments } from '../catalog/lesson-assignments';
 import { activeStudentIds, notifyUsers } from './teacher.service';
+import { scheduleJob } from '../../lib/idle-gate';
 
 /** Tạo bài nộp TODO cho học viên ACTIVE chưa có (bỏ qua người đã có) */
 export async function ensureSubmissions(assignmentId: string, classId: string) {
@@ -46,23 +47,14 @@ export async function activateAssignment(id: string) {
 }
 
 export function startAssignmentScheduler() {
-  if (process.env.NODE_ENV === 'test') return;
-  let busy = false;
-  const tick = () => {
-    if (busy) return;
-    busy = true;
-    void (async () => {
-      // bài HẸN GIỜ mở (open_at sau lúc tạo, kể cả chỉ vài giây): bài mở ngay đã kích hoạt lúc tạo (notified_at đã có) nên không bị quét lại
-      const due = await prisma.$queryRaw<{ id: string }[]>`
-        SELECT id::text AS id FROM assignments
-        WHERE status = 'OPEN' AND deleted_at IS NULL AND notified_at IS NULL
-          AND open_at <= now() AND open_at > created_at
-        ORDER BY open_at LIMIT 200`;
-      for (const d of due) await activateAssignment(d.id).catch((e) => logger.error({ err: e, id: d.id }, 'activate assignment'));
-    })()
-      .catch((e) => logger.error({ err: e }, 'assignment scheduler'))
-      .finally(() => (busy = false));
-  };
-  setTimeout(tick, 5_000).unref();
-  setInterval(tick, 60_000).unref();
+  // 5 phút/lần (trước 60 giây) để Neon được ngủ; bài hẹn giờ mở trễ tối đa ~5 phút
+  scheduleJob('assignment scheduler', async () => {
+    // bài HẸN GIỜ mở (open_at sau lúc tạo, kể cả chỉ vài giây): bài mở ngay đã kích hoạt lúc tạo (notified_at đã có) nên không bị quét lại
+    const due = await prisma.$queryRaw<{ id: string }[]>`
+      SELECT id::text AS id FROM assignments
+      WHERE status = 'OPEN' AND deleted_at IS NULL AND notified_at IS NULL
+        AND open_at <= now() AND open_at > created_at
+      ORDER BY open_at LIMIT 200`;
+    for (const d of due) await activateAssignment(d.id).catch((e) => logger.error({ err: e, id: d.id }, 'activate assignment'));
+  }, 5 * 60_000, 5_000);
 }

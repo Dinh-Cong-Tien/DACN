@@ -9,6 +9,7 @@ import { notFoundHandler } from '../middleware/not-found';
 import { globalRateLimit } from '../middleware/rate-limit';
 import { mediaMirror, originalMediaOf } from '../middleware/media-mirror';
 import { serveDir } from '../lib/storage';
+import { trackActivity } from '../lib/idle-gate';
 import { maintenanceGate } from '../core/auth';
 
 export const app = express();
@@ -34,9 +35,11 @@ app.use('/api/v1/static/vstep', serveDir('vstep-media', 'public, max-age=2592000
 app.use('/api/v1/static/vocab', serveDir('vocab-media', 'public, max-age=2592000'));
 // sitemap công khai — trước rate limit / chế độ bảo trì (bot tìm kiếm vẫn đọc được)
 app.use('/api/v1/seo', seoRouter);
+// Ghi nhận người dùng đang hoạt động (tác vụ nền + kết nối CSDL chỉ chạy khi có người dùng) — không tính /health, media tĩnh
+app.use('/api', (req, res, next) => (req.path === '/health' ? next() : trackActivity(req, res, next)));
 app.use('/api', globalRateLimit);
 // Chế độ bảo trì: chỉ admin dùng API (static media vẫn phục vụ)
-app.use('/api', maintenanceGate);
+app.use('/api', (req, res, next) => (req.path === '/health' ? next() : maintenanceGate(req, res, next)));
 
 // Link media VSTEP ngoài → file đã tự lưu (nếu có), không sửa DB dùng chung
 app.use('/api', mediaMirror);

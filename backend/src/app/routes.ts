@@ -16,7 +16,9 @@ import { billingRouter } from '../modules/billing/billing';
  */
 export const appRouter = Router();
 
-appRouter.get('/health', async (_req, res) => {
+// Mặc định không truy vấn CSDL (máy giám sát gọi liên tục sẽ giữ Neon thức); ?db=1 mới kiểm tra CSDL
+appRouter.get('/health', async (req, res) => {
+  if (req.query.db !== '1') return res.json({ status: 'ok', service: 'OrbiLingo API', time: new Date().toISOString() });
   const db = await prisma.$queryRaw`SELECT 1`.then(() => 'up').catch(() => 'down');
   res.json({ status: db === 'up' ? 'ok' : 'degraded', db, service: 'OrbiLingo API', time: new Date().toISOString() });
 });

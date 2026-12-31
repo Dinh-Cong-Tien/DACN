@@ -8,6 +8,7 @@
 import { prisma } from '../../lib/prisma';
 import { logger } from '../../lib/logger';
 import { notify } from '../../modules/admin/audit';
+import { scheduleJob } from '../../lib/idle-gate';
 
 export const SLA_HOURS = { HIGH: 24, ACADEMIC: 72, DEFAULT: 48 } as const;
 /** Chỉ tự leo thang phiếu tạo từ ngày bật SLA — tồn đọng cũ (DB dùng chung với app cũ) chỉ hiện nhãn quá hạn, không tự đổi ưu tiên / báo hàng loạt */
@@ -52,11 +53,8 @@ export async function escalateOverdueTickets() {
 }
 
 export function startTicketSla() {
-  if (process.env.NODE_ENV === 'test') return;
-  const tick = () =>
-    void escalateOverdueTickets()
-      .then((n) => n && logger.info({ n }, 'ticket SLA escalation'))
-      .catch((e) => logger.error({ err: e }, 'ticket SLA escalation'));
-  setTimeout(tick, 90_000).unref();
-  setInterval(tick, 15 * 60_000).unref();
+  scheduleJob('ticket SLA escalation', async () => {
+    const n = await escalateOverdueTickets();
+    if (n) logger.info({ n }, 'ticket SLA escalation');
+  }, 15 * 60_000, 90_000);
 }
