@@ -33,6 +33,8 @@ app.use(express.urlencoded({ extended: false, limit: '100kb' }));
 app.use('/api/v1/static/vstep', serveDir('vstep-media', 'public, max-age=2592000', originalMediaOf));
 // Phát âm từ vựng (scripts tạo mp3 → B2): /api/v1/static/vocab/<wordId>.mp3
 app.use('/api/v1/static/vocab', serveDir('vocab-media', 'public, max-age=2592000'));
+// Bản sao lưu audio Listening (gốc ở Supabase bên thứ ba — scripts/mirror-external-audio.ts); dùng khi link gốc hỏng
+app.use('/api/v1/static/listening', serveDir('listening-media', 'public, max-age=2592000'));
 // sitemap công khai — trước rate limit / chế độ bảo trì (bot tìm kiếm vẫn đọc được)
 app.use('/api/v1/seo', seoRouter);
 // Ghi nhận người dùng đang hoạt động (tác vụ nền + kết nối CSDL chỉ chạy khi có người dùng) — không tính /health, media tĩnh
