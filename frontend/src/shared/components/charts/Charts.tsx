@@ -38,7 +38,7 @@ function niceTicks(max: number, count = 4, opts: { exact?: boolean; integer?: bo
 }
 
 const Tooltip: React.FC<{ x: number; y: number; w: number; children: React.ReactNode }> = ({ x, y, w, children }) => (
-  <div className="pointer-events-none absolute z-10 -translate-y-full rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[12px] shadow-lg" style={{ left: Math.min(Math.max(x, 70), w - 70), top: y - 8, transform: 'translate(-50%, -100%)' }}>
+  <div className="pointer-events-none absolute z-10 -translate-x-1/2 -translate-y-full rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[12px] shadow-lg" style={{ left: Math.min(Math.max(x, 70), w - 70), top: y - 8 }}>
     {children}
   </div>
 );
@@ -118,7 +118,7 @@ export const HBarChart: React.FC<{ data: { label: string; value: number; note?: 
           <li key={d.label} className="group grid items-center gap-3 text-sm" style={{ gridTemplateColumns: `${labelWidth}px 1fr 52px${action ? ' auto' : ''}` }} title={`${d.label}: ${format(d.value)}${unit}`}>
             <span className="truncate text-slate-700">{d.label}</span>
             <span className="relative h-5 rounded bg-slate-100">
-              <span className="absolute inset-y-0 left-0 rounded transition-opacity group-hover:opacity-80" style={{ width: `${(d.value / top) * 100}%`, background: 'var(--viz-series-1)' }} />
+              <span className="chart-bar absolute inset-y-0 left-0 rounded transition-opacity group-hover:opacity-80" style={{ width: `${(d.value / top) * 100}%` }} />
             </span>
             <span className="text-right font-semibold tabular-nums text-slate-900">
               {format(d.value)}

@@ -1,0 +1,4 @@
+/* Khung sáng quanh phần tử đang giới thiệu: bóng đổ rất rộng làm tối phần còn lại của trang */
+.tour-spotlight {
+  box-shadow: 0 0 0 9999px rgba(15, 23, 42, 0.62);
+}

@@ -52,7 +52,7 @@ export const AchievementMedal: React.FC<{ icon?: string | null; rarity?: Achieve
         {/* Ánh sáng phản chiếu góc trên */}
         <path d="M14 22 A20 20 0 0 1 36 10.4" fill="none" stroke="rgba(255,255,255,0.55)" strokeWidth="1.6" strokeLinecap="round" />
       </svg>
-      <span className="absolute inset-x-0 flex items-center justify-center" style={{ top: 0, height: (size * 60) / 64 }}>
+      <span className="absolute inset-x-0 top-0 flex items-center justify-center" style={{ height: (size * 60) / 64 }}>
         <span style={{ width: size * 0.36, height: size * 0.36 }}>
           <NamedIcon name={icon} fallback="Award" className="h-full w-full text-white drop-shadow-[0_1px_1px_rgba(0,0,0,0.45)]" />
         </span>

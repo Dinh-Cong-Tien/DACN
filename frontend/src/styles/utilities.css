@@ -69,4 +69,8 @@
   .perspective-600 { perspective: 600px; }
   /* Biểu đồ radar: điểm/đa giác trượt mượt khi giá trị đổi */
   .radar-ease { transition: all 1s cubic-bezier(0.16, 1, 0.3, 1); }
+  /* Đường biểu đồ tự vẽ khi cuộn tới (strokeDashoffset do JS đổi 1000 → 0) */
+  .line-draw { stroke-dasharray: 1000; transition: stroke-dashoffset 1.6s cubic-bezier(0.16, 1, 0.3, 1); }
+  /* Khoá cuộn trang khi mở hộp thoại */
+  .scroll-locked { overflow: hidden; }
 }

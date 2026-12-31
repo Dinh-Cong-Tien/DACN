@@ -249,7 +249,8 @@ export const Sparkline: React.FC<{ data: number[]; width?: number; height?: numb
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          style={{ strokeDasharray: 1000, strokeDashoffset: inView ? 0 : 1000, transition: 'stroke-dashoffset 1.6s cubic-bezier(0.16,1,0.3,1)' }}
+          className="line-draw"
+          style={{ strokeDashoffset: inView ? 0 : 1000 }}
         />
         {pts.length > 0 && <circle cx={pts[pts.length - 1][0]} cy={pts[pts.length - 1][1]} r="3.5" fill={colors[tone]} className={cn(inView ? 'animate-pop' : 'opacity-0')} />}
       </svg>

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { cn } from '@/shared/utils';
 import { unsplash } from './Img';
+import './TestCover.css';
 
 /** Ảnh bìa kiểu sách đề thật: TOEIC = môi trường công sở (đúng ngữ cảnh đề), VSTEP = học đường */
 const PHOTO_IDS = {

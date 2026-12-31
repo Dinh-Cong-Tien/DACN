@@ -26,18 +26,18 @@ export const Modal: React.FC<ModalProps> = ({ open, onClose, title, description,
     if (open) {
       setMounted(true);
       setClosing(false);
-      document.body.style.overflow = 'hidden';
+      document.body.classList.add('scroll-locked');
     } else if (mounted) {
       setClosing(true);
       const t = setTimeout(() => {
         setMounted(false);
         setClosing(false);
       }, 200);
-      document.body.style.overflow = '';
+      document.body.classList.remove('scroll-locked');
       return () => clearTimeout(t);
     }
     return () => {
-      document.body.style.overflow = '';
+      document.body.classList.remove('scroll-locked');
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open]);

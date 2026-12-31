@@ -14,6 +14,7 @@ import { cn } from '@/shared/utils';
 import { OwlMascotIcon } from '@/shared/components/media/EdmicroIcons';
 import { tourFor } from './tours';
 import type { TourDef, TourStep } from './types';
+import './PageTour.css';
 
 const EVENT = 'orbi:tour';
 const NEW_ACCOUNT_DAYS = 30;
@@ -224,8 +225,8 @@ const Spotlight: React.FC<NavProps & { step: TourStep }> = ({ step, ...nav }) =>
       <div className="absolute inset-0" onClick={(e) => e.stopPropagation()} />
       {rect && (
         <div
-          className="pointer-events-none absolute rounded-2xl ring-2 ring-indigo-400 transition-all duration-300 ease-out"
-          style={{ top: rect.top - PAD, left: rect.left - PAD, width: rect.width + PAD * 2, height: rect.height + PAD * 2, boxShadow: '0 0 0 9999px rgba(15, 23, 42, 0.62)' }}
+          className="tour-spotlight pointer-events-none absolute rounded-2xl transition-all duration-300 ease-out"
+          style={{ top: rect.top - PAD, left: rect.left - PAD, width: rect.width + PAD * 2, height: rect.height + PAD * 2 }}
         />
       )}
       {pos && (

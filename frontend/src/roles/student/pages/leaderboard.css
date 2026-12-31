@@ -2,3 +2,18 @@
 .podium-floor {
   background: linear-gradient(180deg, rgba(100, 116, 139, 0.55), rgba(100, 116, 139, 0.25));
 }
+
+/* Bục vinh danh: huy hiệu hạng, mặt trên nghiêng, khối bục, số hạng (màu kim loại do JS gán theo hạng) */
+.podium-medal {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+.podium-top {
+  transform: perspective(60px) rotateX(35deg);
+  transform-origin: bottom;
+}
+.podium-block {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), inset 0 -12px 18px rgba(0, 0, 0, 0.12);
+}
+.podium-rank {
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
+}

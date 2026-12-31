@@ -25,3 +25,8 @@
   --viz-axis: rgba(255, 255, 255, 0.22);
   --viz-surface: #151a2c;
 }
+
+/* Thanh ngang (độ rộng theo giá trị do JS gán) */
+.chart-bar {
+  background: var(--viz-series-1);
+}

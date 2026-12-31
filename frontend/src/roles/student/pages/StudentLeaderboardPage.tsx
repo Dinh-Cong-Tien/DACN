@@ -89,7 +89,7 @@ export const StudentLeaderboardPage: React.FC = () => {
                                 </div>
                               </div>
                               {/* Huy chương số hạng gắn ở chân ảnh */}
-                              <span className="absolute -bottom-2 left-1/2 flex h-6 w-6 -translate-x-1/2 items-center justify-center rounded-full text-[11px] font-extrabold shadow" style={{ background: `linear-gradient(135deg, ${p.metal.top}, ${p.metal.front[0]})`, color: p.metal.text, boxShadow: '0 1px 2px rgba(0,0,0,.35)' }}>
+                              <span className="absolute -bottom-2 left-1/2 flex h-6 w-6 -translate-x-1/2 items-center justify-center rounded-full text-[11px] font-extrabold podium-medal" style={{ background: `linear-gradient(135deg, ${p.metal.top}, ${p.metal.front[0]})`, color: p.metal.text }}>
                                 {p.rank}
                               </span>
                             </div>
@@ -101,12 +101,12 @@ export const StudentLeaderboardPage: React.FC = () => {
                         )}
                         {/* Khối bục: mặt trên (nghiêng) + mặt trước */}
                         <div className="w-full">
-                          <div className="mx-[6px] h-2.5 rounded-t-[3px]" style={{ background: p.metal.top, transform: 'perspective(60px) rotateX(35deg)', transformOrigin: 'bottom' }} />
-                          <div className="flex w-full flex-col items-center justify-start pt-3" style={{ height: p.h, background: `linear-gradient(180deg, ${p.metal.front[0]}, ${p.metal.front[1]})`, boxShadow: 'inset 0 1px 0 rgba(255,255,255,.45), inset 0 -12px 18px rgba(0,0,0,.12)' }}>
-                            <span className="font-display text-4xl font-extrabold leading-none" style={{ color: p.metal.text, textShadow: '0 1px 0 rgba(255,255,255,.45)' }}>
+                          <div className="podium-top mx-[6px] h-2.5 rounded-t-[3px]" style={{ background: p.metal.top }} />
+                          <div className="podium-block flex w-full flex-col items-center justify-start pt-3" style={{ height: p.h, background: `linear-gradient(180deg, ${p.metal.front[0]}, ${p.metal.front[1]})` }}>
+                            <span className="podium-rank font-display text-4xl font-extrabold leading-none" style={{ color: p.metal.text }}>
                               {p.rank}
                             </span>
-                            <span className="mt-1.5 text-[10px] font-bold uppercase tracking-[0.14em]" style={{ color: p.metal.text, opacity: 0.75 }}>
+                            <span className="mt-1.5 text-[10px] font-bold uppercase tracking-[0.14em] opacity-75" style={{ color: p.metal.text }}>
                               {p.label}
                             </span>
                           </div>

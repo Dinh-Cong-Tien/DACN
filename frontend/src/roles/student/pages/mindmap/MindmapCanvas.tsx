@@ -206,8 +206,7 @@ export const MindmapCanvas: React.FC<{
   return (
     <div
       ref={wrap}
-      className={cn('relative select-none overflow-hidden rounded-2xl border border-slate-200 bg-slate-500/[0.03] [background-image:radial-gradient(rgba(100,116,139,0.18)_1px,transparent_1px)] [background-size:22px_22px]', full ? 'h-screen' : 'h-[72vh] min-h-[460px]')}
-      style={{ cursor: drag.current ? 'grabbing' : 'grab', touchAction: 'none' }}
+      className={cn('relative select-none overflow-hidden rounded-2xl border border-slate-200 bg-slate-500/[0.03] [background-image:radial-gradient(rgba(100,116,139,0.18)_1px,transparent_1px)] [background-size:22px_22px] touch-none', full ? 'h-screen' : 'h-[72vh] min-h-[460px]', drag.current ? 'cursor-grabbing' : 'cursor-grab')}
       onPointerDown={(e) => {
         if ((e.target as HTMLElement).closest('button')) return;
         drag.current = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y };
