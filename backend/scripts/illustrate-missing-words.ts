@@ -104,7 +104,16 @@ async function main() {
       const svg = artSvg(em, pal);
       const name = `${crypto.createHash('sha1').update(svg).digest('hex').slice(0, 16)}.svg`;
       if (!uploaded.has(name)) {
-        await putFile(`dict-art/${name}`, Buffer.from(svg), 'image/svg+xml');
+        // mạng chập chờn (B2 ETIMEDOUT) → thử lại 3 lần
+        for (let t = 1; ; t++) {
+          try {
+            await putFile(`dict-art/${name}`, Buffer.from(svg), 'image/svg+xml');
+            break;
+          } catch (err) {
+            if (t >= 3) throw err;
+            await new Promise((ok) => setTimeout(ok, 5000 * t));
+          }
+        }
         uploaded.add(name);
       }
       const url = `/api/v1/static/dict-art/${name}`;

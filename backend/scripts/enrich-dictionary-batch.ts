@@ -186,6 +186,8 @@ async function runImageBatch(rows: { w: string; defEn: string; defVi: string }[]
   const images = await pickBatch(reqs.filter((r) => r.cands.length));
   for (const [term, img] of images) {
     await prisma.dictEntry.update({ where: { headword: term }, data: { imageUrl: img.url, imageCredit: img as unknown as object } });
+    // ảnh chụp thay ảnh minh hoạ emoji (dict-art) ở kho từ vựng
+    await prisma.$executeRaw`UPDATE words SET image_url = ${img.url} WHERE lower(headword) = ${term} AND (image_url IS NULL OR image_url LIKE '/api/v1/static/dict-art/%')`;
     imgs++;
   }
   console.log(`${tag} 🖼 ${[...images.keys()].join(', ') || '(không có ảnh đạt)'}`);
@@ -267,8 +269,9 @@ async function main() {
   } else if (imagesOnly) {
     const rows = await prisma.$queryRaw<{ w: string; defEn: string; defVi: string }[]>`
       SELECT d.headword AS w, coalesce(d.data->'senses'->0->>'defEn','') AS "defEn", coalesce(d.data->'senses'->0->>'defVi','') AS "defVi"
-      FROM dict_entries d WHERE d.status = 'READY' AND d.image_url IS NULL
-        AND NOT EXISTS (SELECT 1 FROM words w WHERE lower(w.headword) = d.headword AND w.image_url IS NOT NULL)
+      FROM dict_entries d WHERE d.status = 'READY' AND (d.image_url IS NULL OR d.image_url LIKE '/api/v1/static/dict-art/%')
+        AND NOT EXISTS (SELECT 1 FROM words w WHERE lower(w.headword) = d.headword AND w.image_url IS NOT NULL AND w.image_url NOT LIKE '/api/v1/static/dict-art/%')
+        AND d.headword > ${arg('from', '')}
       ORDER BY d.headword LIMIT ${limit}`;
     console.log(`Bổ sung ảnh cho ${rows.length} mục · lô ${batch} · song song ${concurrency}`);
     const chunks = Array.from({ length: Math.ceil(rows.length / batch) }, (_, i) => rows.slice(i * batch, (i + 1) * batch));
