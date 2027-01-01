@@ -369,6 +369,36 @@ async function fetchJson<T>(url: string, init: RequestInit = {}, ms = 8000): Pro
   }
 }
 
+/** API Wikimedia: xếp hàng tuần tự, cách nhau ≥1,5s; 429 → chờ 60s thử lại 1 lần (tránh bị chặn khi chạy hàng loạt) */
+let wikiQueue: Promise<unknown> = Promise.resolve();
+function wikiJson<T>(url: string, ms = 10_000): Promise<T | null> {
+  const run = wikiQueue.then(async () => {
+    const once = async () => {
+      const ctrl = new AbortController();
+      const t = setTimeout(() => ctrl.abort(), ms);
+      try {
+        const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: ctrl.signal });
+        return { status: r.status, body: r.ok ? ((await r.json()) as T) : null };
+      } catch {
+        return { status: 0, body: null };
+      } finally {
+        clearTimeout(t);
+      }
+    };
+    let r = await once();
+    if (r.status === 429) {
+      await new Promise((ok) => setTimeout(ok, 60_000));
+      r = await once();
+    }
+    await new Promise((ok) => setTimeout(ok, 1500));
+    return r.body;
+  });
+  wikiQueue = run.catch(() => null);
+  return run;
+}
+/** Commons search báo "too busy" → bỏ qua Commons 15 phút */
+let commonsBusyUntil = 0;
+
 /** Free Dictionary API (dữ liệu Wiktionary, CC BY-SA) — định nghĩa EN, phiên âm + file phát âm UK/US */
 export async function freeDictionary(word: string): Promise<FreeDict | null> {
   type R = { phonetics?: { text?: string; audio?: string }[]; meanings?: { partOfSpeech: string; definitions: { definition: string; example?: string }[]; synonyms?: string[]; antonyms?: string[] }[] }[];
@@ -489,10 +519,12 @@ export type ImgCand = { thumb: string; url: string; creator?: string; license?: 
 async function commonsImages(query: string): Promise<ImgCand[]> {
   type C = { error?: { code: string }; query?: { pages?: Record<string, { index: number; title: string; imageinfo?: { thumburl?: string; url: string; mime: string; width: number; height: number; descriptionurl: string; extmetadata?: Record<string, { value: string }> }[] }> } };
   const url = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&gsrsearch=${encodeURIComponent(`${query} filetype:bitmap`)}&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiurlwidth=640&iiextmetadatafilter=LicenseShortName|Artist`;
-  let r = await fetchJson<C>(url, {}, 10_000);
+  if (Date.now() < commonsBusyUntil) return [];
+  let r = await wikiJson<C>(url);
   if (r?.error) {
     await new Promise((ok) => setTimeout(ok, 2500));
-    r = await fetchJson<C>(url, {}, 10_000);
+    r = await wikiJson<C>(url);
+    if (r?.error) commonsBusyUntil = Date.now() + 15 * 60_000;
   }
   const strip = (h?: string) => h?.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim().slice(0, 80) || undefined;
   return Object.values(r?.query?.pages ?? {})
@@ -502,6 +534,17 @@ async function commonsImages(query: string): Promise<ImgCand[]> {
     .filter(({ i }) => !/^(CC BY-NC|CC BY-ND)/i.test(i!.extmetadata?.LicenseShortName?.value ?? ''))
     .slice(0, 6)
     .map(({ i }) => ({ thumb: i!.thumburl!, url: i!.thumburl!, creator: strip(i!.extmetadata?.Artist?.value), license: strip(i!.extmetadata?.LicenseShortName?.value), sourceUrl: i!.descriptionurl, provider: 'WIKIMEDIA' as const }));
+}
+
+/** Ảnh đại diện bài Wikipedia (PageImages chỉ trả ảnh giấy phép tự do) — dự phòng khi Commons search "too busy" */
+async function wikipediaImages(query: string, word: string): Promise<ImgCand[]> {
+  type W = { query?: { pages?: Record<string, { index?: number; title: string; thumbnail?: { source: string; width: number; height: number } }> } };
+  const q = (s: string) => wikiJson<W>(`https://en.wikipedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=0&gsrlimit=5&gsrsearch=${encodeURIComponent(s)}&prop=pageimages&piprop=thumbnail&pithumbsize=640`);
+  const [a, b] = await Promise.all([q(query), query.toLowerCase() === word ? Promise.resolve(null) : q(word)]);
+  const pages = [...Object.values(a?.query?.pages ?? {}), ...Object.values(b?.query?.pages ?? {})].sort((x, y) => (x.index ?? 0) - (y.index ?? 0));
+  return uniq(pages.filter((p) => p.thumbnail && p.thumbnail.width >= 400 && p.thumbnail.width >= p.thumbnail.height * 0.9 && /\.(jpe?g|png|webp)/i.test(p.thumbnail.source)), (p) => p.thumbnail!.source)
+    .slice(0, 6)
+    .map((p) => ({ thumb: p.thumbnail!.source, url: p.thumbnail!.source, sourceUrl: `https://en.wikipedia.org/wiki/${encodeURIComponent(p.title.replace(/ /g, '_'))}`, license: 'Wikimedia Commons', provider: 'WIKIMEDIA' as const }));
 }
 
 export async function imageCandidates(query: string, word: string): Promise<ImgCand[]> {
@@ -514,6 +557,8 @@ export async function imageCandidates(query: string, word: string): Promise<ImgC
   }
   const wm = await commonsImages(query);
   if (wm.length >= 3) return wm;
+  const wp = await wikipediaImages(query, word);
+  if (wp.length >= 2) return wp;
   type O = { results?: { id: string; thumbnail: string; creator?: string; license: string; license_version?: string; foreign_landing_url?: string }[] };
   const ov = (q: string) => fetchJson<O>(`https://api.openverse.org/v1/images/?q=${encodeURIComponent(q)}&page_size=5&license_type=commercial&mature=false&category=photograph&aspect_ratio=wide`);
   const [a, b] = await Promise.all([ov(query), query.toLowerCase() === word ? Promise.resolve(null) : ov(word)]);
