@@ -236,7 +236,8 @@ function baseDetail(rows: (Word & { topic: { slug: string; name: string; deleted
     ipaUs: rows.find((r) => r.ipaUs)?.ipaUs ?? undefined,
     audioUs: rows.find((r) => r.audioUrl)?.audioUrl ?? undefined,
     senses: [...byPos.values()].map((s) => ({ ...s, examples: s.examples.slice(0, 3) })),
-    image: img ? { url: img, provider: 'ORBI' } : null,
+    // ảnh minh hoạ emoji (scripts/illustrate-missing-words.ts) → ghi nguồn Twemoji (CC-BY bắt buộc ghi công)
+    image: img ? (img.startsWith('/api/v1/static/dict-art/') ? { url: img, provider: 'TWEMOJI', creator: 'Twemoji', license: 'CC-BY 4.0', sourceUrl: 'https://github.com/jdecked/twemoji' } : { url: img, provider: 'ORBI' }) : null,
     topics: uniq(
       rows.filter((r) => r.topic && !r.topic.deletedAt).map((r) => ({ slug: r.topic!.slug, name: r.topic!.name })),
       (t) => t.slug
@@ -518,7 +519,7 @@ export type ImgCand = { thumb: string; url: string; creator?: string; license?: 
  */
 async function commonsImages(query: string): Promise<ImgCand[]> {
   type C = { error?: { code: string }; query?: { pages?: Record<string, { index: number; title: string; imageinfo?: { thumburl?: string; url: string; mime: string; width: number; height: number; descriptionurl: string; extmetadata?: Record<string, { value: string }> }[] }> } };
-  const url = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&gsrsearch=${encodeURIComponent(`${query} filetype:bitmap`)}&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiurlwidth=640&iiextmetadatafilter=LicenseShortName|Artist`;
+  const url = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&gsrsearch=${encodeURIComponent(`${query} filetype:bitmap`)}&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiurlwidth=500&iiextmetadatafilter=LicenseShortName|Artist`;
   if (Date.now() < commonsBusyUntil) return [];
   let r = await wikiJson<C>(url);
   if (r?.error) {
@@ -539,7 +540,7 @@ async function commonsImages(query: string): Promise<ImgCand[]> {
 /** Ảnh đại diện bài Wikipedia (PageImages chỉ trả ảnh giấy phép tự do) — dự phòng khi Commons search "too busy" */
 async function wikipediaImages(query: string, word: string): Promise<ImgCand[]> {
   type W = { query?: { pages?: Record<string, { index?: number; title: string; thumbnail?: { source: string; width: number; height: number } }> } };
-  const q = (s: string) => wikiJson<W>(`https://en.wikipedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=0&gsrlimit=5&gsrsearch=${encodeURIComponent(s)}&prop=pageimages&piprop=thumbnail&pithumbsize=640`);
+  const q = (s: string) => wikiJson<W>(`https://en.wikipedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=0&gsrlimit=5&gsrsearch=${encodeURIComponent(s)}&prop=pageimages&piprop=thumbnail&pithumbsize=500`);
   const [a, b] = await Promise.all([q(query), query.toLowerCase() === word ? Promise.resolve(null) : q(word)]);
   const pages = [...Object.values(a?.query?.pages ?? {}), ...Object.values(b?.query?.pages ?? {})].sort((x, y) => (x.index ?? 0) - (y.index ?? 0));
   return uniq(pages.filter((p) => p.thumbnail && p.thumbnail.width >= 400 && p.thumbnail.width >= p.thumbnail.height * 0.9 && /\.(jpe?g|png|webp)/i.test(p.thumbnail.source)), (p) => p.thumbnail!.source)
