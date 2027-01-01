@@ -1,7 +1,7 @@
 /**
  * Ảnh minh hoạ cho MỌI từ chưa có ảnh (từ trừu tượng / không tìm được ảnh chụp): Gemini chọn 1 emoji đúng nghĩa →
  * ghép emoji Twemoji (CC-BY 4.0) lên nền màu → SVG lên B2 `dict-art/<hash>.svg` → dict_entries.image_url + words.image_url
- * = `/api/v1/static/dict-art/<hash>.svg`. Neon chỉ lưu đường link, không lưu ảnh.
+ * = `<PUBLIC_API_ORIGIN>/api/v1/static/dict-art/<hash>.svg` (link tuyệt đối — app Android / bản web nào cũng tải được). Neon chỉ lưu đường link.
  *
  *   npx tsx scripts/illustrate-missing-words.ts [--dry] [--limit 20000] [--batch 50] [--model gemini-3.1-flash-lite]
  *
@@ -21,6 +21,8 @@ const dry = process.argv.includes('--dry');
 const limit = Number(arg('limit', '20000'));
 const batch = Number(arg('batch', '50'));
 const model = arg('model', process.env.GEMINI_FALLBACK_MODEL || 'gemini-3.1-flash-lite');
+// gốc backend công khai: link ảnh lưu tuyệt đối
+const ORIGIN = (process.env.PUBLIC_API_ORIGIN || 'https://toeic-backend-sg.onrender.com').replace(/\/$/, '');
 const TWEMOJI = 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/svg';
 const CREDIT = { provider: 'TWEMOJI', creator: 'Twemoji', license: 'CC-BY 4.0', sourceUrl: 'https://github.com/jdecked/twemoji' };
 // nền gradient (đồng bộ tông màu sáng của app)
@@ -120,7 +122,7 @@ async function main() {
     for (let k = 0; k < fresh.length; k += 10) await Promise.all(fresh.slice(k, k + 10).map(([n, svg]) => put(n, svg)));
     fresh.forEach(([n]) => uploaded.add(n));
     const ws = items.map((x) => x.w);
-    const urls = items.map((x) => `/api/v1/static/dict-art/${x.name}`);
+    const urls = items.map((x) => `${ORIGIN}/api/v1/static/dict-art/${x.name}`);
     const credits = urls.map((url) => JSON.stringify({ url, ...CREDIT }));
     await prisma.$executeRaw`UPDATE dict_entries d SET image_url = v.u, image_credit = v.c::jsonb FROM unnest(${ws}::text[], ${urls}::text[], ${credits}::text[]) AS v(w, u, c) WHERE d.headword = v.w AND d.image_url IS NULL`;
     await prisma.$executeRaw`UPDATE words x SET image_url = v.u FROM unnest(${ws}::text[], ${urls}::text[]) AS v(w, u) WHERE lower(x.headword) = v.w AND x.image_url IS NULL`;

@@ -237,7 +237,7 @@ function baseDetail(rows: (Word & { topic: { slug: string; name: string; deleted
     audioUs: rows.find((r) => r.audioUrl)?.audioUrl ?? undefined,
     senses: [...byPos.values()].map((s) => ({ ...s, examples: s.examples.slice(0, 3) })),
     // ảnh minh hoạ emoji (scripts/illustrate-missing-words.ts) → ghi nguồn Twemoji (CC-BY bắt buộc ghi công)
-    image: img ? (img.startsWith('/api/v1/static/dict-art/') ? { url: img, provider: 'TWEMOJI', creator: 'Twemoji', license: 'CC-BY 4.0', sourceUrl: 'https://github.com/jdecked/twemoji' } : { url: img, provider: 'ORBI' }) : null,
+    image: img ? (img.includes('/api/v1/static/dict-art/') ? { url: img, provider: 'TWEMOJI', creator: 'Twemoji', license: 'CC-BY 4.0', sourceUrl: 'https://github.com/jdecked/twemoji' } : { url: img, provider: 'ORBI' }) : null,
     topics: uniq(
       rows.filter((r) => r.topic && !r.topic.deletedAt).map((r) => ({ slug: r.topic!.slug, name: r.topic!.name })),
       (t) => t.slug
