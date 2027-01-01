@@ -372,8 +372,11 @@ async function fetchJson<T>(url: string, init: RequestInit = {}, ms = 8000): Pro
 
 /** API Wikimedia: xếp hàng tuần tự, cách nhau ≥1,5s; 429 → chờ 60s thử lại 1 lần (tránh bị chặn khi chạy hàng loạt) */
 let wikiQueue: Promise<unknown> = Promise.resolve();
+let wikiLast = 0;
 function wikiJson<T>(url: string, ms = 10_000): Promise<T | null> {
   const run = wikiQueue.then(async () => {
+    const wait = wikiLast + 1500 - Date.now();
+    if (wait > 0) await new Promise((ok) => setTimeout(ok, wait));
     const once = async () => {
       const ctrl = new AbortController();
       const t = setTimeout(() => ctrl.abort(), ms);
@@ -391,10 +394,24 @@ function wikiJson<T>(url: string, ms = 10_000): Promise<T | null> {
       await new Promise((ok) => setTimeout(ok, 60_000));
       r = await once();
     }
-    await new Promise((ok) => setTimeout(ok, 1500));
+    wikiLast = Date.now();
     return r.body;
   });
   wikiQueue = run.catch(() => null);
+  return run;
+}
+/** Pexels: tối đa 200 lượt / giờ → xếp hàng, cách nhau ≥18,5s khi chạy hàng loạt (PEXELS_GAP_MS=0 để tắt) */
+let pexelsQueue: Promise<unknown> = Promise.resolve();
+let pexelsLast = 0;
+function pexelsJson<T>(url: string, key: string): Promise<T | null> {
+  const gap = Number(process.env.PEXELS_GAP_MS ?? 18_500);
+  const run = pexelsQueue.then(async () => {
+    const wait = pexelsLast + gap - Date.now();
+    if (wait > 0) await new Promise((ok) => setTimeout(ok, wait));
+    pexelsLast = Date.now();
+    return fetchJson<T>(url, { headers: { Authorization: key } }, 10_000);
+  });
+  pexelsQueue = run.catch(() => null);
   return run;
 }
 /** Commons search báo "too busy" → bỏ qua Commons 15 phút */
@@ -552,7 +569,7 @@ export async function imageCandidates(query: string, word: string): Promise<ImgC
   const key = process.env.PEXELS_API_KEY;
   if (key) {
     type P = { photos?: { src: { medium: string; large: string }; photographer: string; url: string }[] };
-    const r = await fetchJson<P>(`https://api.pexels.com/v1/search?query=${encodeURIComponent(query)}&per_page=6&orientation=landscape`, { headers: { Authorization: key } });
+    const r = await pexelsJson<P>(`https://api.pexels.com/v1/search?query=${encodeURIComponent(query)}&per_page=6&orientation=landscape`, key);
     const c = (r?.photos ?? []).map((p) => ({ thumb: p.src.medium, url: p.src.large, creator: p.photographer, license: 'Pexels License', sourceUrl: p.url, provider: 'PEXELS' as const }));
     if (c.length) return c;
   }

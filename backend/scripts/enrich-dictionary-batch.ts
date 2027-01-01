@@ -207,7 +207,8 @@ async function runSceneBatch(rows: { w: string; defEn: string; defVi: string }[]
   const reqs = await Promise.all(rows.map(async (r) => ({ term: r.w, meaning: `${r.defEn} (${r.defVi})`, cands: scene.get(r.w) ? await imageCandidates(scene.get(r.w)!, scene.get(r.w)!.toLowerCase()).catch(() => []) : [] })));
   const images = await pickBatch(reqs.filter((r) => r.cands.length), true);
   for (const [term, img] of images) {
-    await prisma.dictEntry.update({ where: { headword: term }, data: { imageUrl: img.url, imageCredit: img as unknown as object } });
+    await prisma.$executeRaw`UPDATE dict_entries SET image_url = ${img.url}, image_credit = ${JSON.stringify(img)}::jsonb WHERE headword = ${term}`;
+    await prisma.$executeRaw`UPDATE words SET image_url = ${img.url} WHERE lower(headword) = ${term} AND (image_url IS NULL OR image_url LIKE '%/api/v1/static/dict-art/%')`;
     imgs++;
   }
   for (const r of rows) sceneTried.add(r.w);
@@ -259,10 +260,13 @@ async function main() {
     await pool(chunks, runTextBatch);
   } else if (imagesScene) {
     const rows = (await prisma.$queryRaw<{ w: string; defEn: string; defVi: string }[]>`
-      SELECT d.headword AS w, coalesce(d.data->'senses'->0->>'defEn','') AS "defEn", coalesce(d.data->'senses'->0->>'defVi','') AS "defVi"
-      FROM dict_entries d WHERE d.status = 'READY' AND d.image_url IS NULL
-        AND NOT EXISTS (SELECT 1 FROM words w WHERE lower(w.headword) = d.headword AND w.image_url IS NOT NULL)
-      ORDER BY d.headword`).filter((r) => !sceneTried.has(r.w)).slice(0, limit);
+      WITH need AS (
+        SELECT d.headword AS w, coalesce(d.data->'senses'->0->>'defEn','') AS "defEn", coalesce(d.data->'senses'->0->>'defVi','') AS "defVi", 0 AS pri
+        FROM dict_entries d WHERE d.image_url IS NULL OR d.image_url LIKE '%/api/v1/static/dict-art/%'
+        UNION ALL
+        SELECT lower(w.headword), '', w.meaning_vi, 1 FROM words w WHERE w.image_url IS NULL OR w.image_url LIKE '%/api/v1/static/dict-art/%'
+      )
+      SELECT DISTINCT ON (w) w, "defEn", "defVi" FROM need ORDER BY w, pri`).filter((r) => !sceneTried.has(r.w)).slice(0, limit);
     console.log(`Lượt 2 (cảnh ảnh) cho ${rows.length} mục · lô ${batch} · song song ${concurrency}`);
     const chunks = Array.from({ length: Math.ceil(rows.length / batch) }, (_, i) => rows.slice(i * batch, (i + 1) * batch));
     await pool(chunks, runSceneBatch);
