@@ -228,7 +228,8 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
         <div
           className={cn('h-[420px] md:h-[480px] min-w-0 flex-1 cursor-pointer select-none touch-pan-y', !dragX && 'transition-transform duration-200')}
           style={dragX ? { transform: `translateX(${dragX}px) rotate(${dragX / 25}deg)` } : undefined}
-          onClick={() => (swiped.current ? (swiped.current = false) : flip())}
+          // đang bôi đen chữ (để copy nghĩa / câu ví dụ) thì không lật thẻ
+          onClick={() => (swiped.current ? (swiped.current = false) : window.getSelection()?.toString().trim() ? undefined : flip())}
           onTouchStart={(e) => {
             const t = e.touches[0];
             touch.current = { x: t.clientX, y: t.clientY, horiz: null };
@@ -349,13 +350,13 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
                     )}
                   </div>
 
-                  <div className="w-full">
+                  <div className="w-full cursor-text select-text">
                     <p className="text-2xl font-bold leading-snug text-indigo-700 md:text-3xl">{card.meaningVi}</p>
                     {card.meaningEn && <p className="mt-1 text-sm text-slate-500 md:text-base">{card.meaningEn}</p>}
                   </div>
 
                   {card.example && (
-                    <div className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-left md:px-5">
+                    <div className="w-full cursor-text select-text rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-left md:px-5">
                       <div className="flex items-start gap-2">
                         <p className="flex-1 text-[15px] italic leading-relaxed text-slate-800 md:text-base">{card.example}</p>
                         <button type="button" onClick={stop(() => speakTts(card.example!))} className="shrink-0 rounded-md p-1 text-indigo-600 hover:bg-indigo-50" aria-label="Đọc câu ví dụ" title="Đọc câu ví dụ">

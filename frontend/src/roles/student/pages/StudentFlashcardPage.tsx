@@ -33,6 +33,9 @@ export const StudentFlashcardPage: React.FC = () => {
     ? (topicData?.words ?? []).filter((w) => !w.isLearning || new Date(w.nextReviewAt).getTime() <= now)
     : (dueData?.words ?? []);
   const loading = topicId ? loadingTopic : loadingDue;
+  // bộ thẻ cố định cho cả phiên: chấm xong 1 thẻ thì dữ liệu tải lại và thẻ đó rời danh sách "đến hạn" —
+  // dùng danh sách sống sẽ làm mọi thẻ sau dịch lên 1 chỗ (bấm Quên ở thẻ 1 nhảy sang thẻ 3)
+  const deck = React.useMemo(() => cards, [topicId, loading]); // eslint-disable-line react-hooks/exhaustive-deps
   const [mode, setMode] = useParamState<Mode>('che-do', ['flashcard', 'quiz', 'typing', 'listen'], 'flashcard');
   // lượt luyện chủ động: giữ danh sách từ lúc bắt đầu (không đổi khi số liệu ôn tập làm mới) — round tăng để làm lượt mới
   const [round, setRound] = React.useState(0);
@@ -62,7 +65,7 @@ export const StudentFlashcardPage: React.FC = () => {
     <div className="relative space-y-6">
       <Doodles className="opacity-50" />
       <div className="relative">
-        <Breadcrumb items={[{ label: 'Từ vựng', to: '/app/vocabulary' }, { label: 'Flashcard' }, { label: title }]} />
+        <Breadcrumb items={[{ label: 'Từ vựng', to: '/app/vocabulary' }, { label: 'Flashcard', to: topicId ? '/app/vocabulary/flashcards' : undefined }, { label: title }]} />
       </div>
       <div className="relative text-center space-y-3 animate-fade-down">
         <span className="sticker tilt-2 !bg-amber-300">
@@ -71,7 +74,7 @@ export const StudentFlashcardPage: React.FC = () => {
         <h1 className="font-display text-3xl font-extrabold text-slate-900">{title}</h1>
         <div className="flex items-center justify-center gap-2">
           <Badge tone="indigo" icon={<Layers className="w-3 h-3" />}>
-            {cards.length} thẻ
+            {deck.length} thẻ
           </Badge>
           <Badge tone="slate">Lật thẻ · đánh giá · lặp lại</Badge>
         </div>
@@ -117,18 +120,18 @@ export const StudentFlashcardPage: React.FC = () => {
               }}
             />
           )
-        ) : cards.length === 0 ? (
+        ) : deck.length === 0 ? (
           <p className="text-center text-sm text-slate-500">{loading ? 'Đang tải thẻ…' : topicId ? 'Bạn đã ôn hết các thẻ đến hạn của bộ này.' : 'Hôm nay không có thẻ nào đến hạn. Chọn một chủ đề để học từ mới.'}</p>
         ) : (
         <VocabFlashcardEngine
           key={topicId ?? 'due'}
-          cards={cards}
+          cards={deck}
           exitTo="/app/vocabulary"
           isSaved={(c) => !!findSaved(c)}
           onToggleSave={toggleSave}
           // Mỗi lần đánh giá thẻ → cập nhật FSRS trên máy chủ (tạo thẻ nếu từ chưa học)
           onSubmitReview={(wordId, quality) => review.mutate({ wordId, quality }, { onError: (e) => toast.error('Chưa lưu được kết quả ôn', errorMessage(e)) })}
-          onCompleteSession={(s) => toast.success('Phiên ôn hoàn tất', `Nhớ tốt ${s.good + s.easy}/${cards.length} thẻ.`)}
+          onCompleteSession={(s) => toast.success('Phiên ôn hoàn tất', `Nhớ tốt ${s.good + s.easy}/${deck.length} thẻ.`)}
         />
         )}
       </div>
