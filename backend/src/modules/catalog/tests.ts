@@ -343,12 +343,16 @@ export const youtubeIdOf = (url?: string | null) => url?.match(/^https?:\/\/(?:w
 /** Kênh của bài video: content_md dạng "<Tên kênh> — <mô tả>" (seed youtube-dictation) */
 const channelOf = (p: { audioUrl: string | null; contentMd: string | null }) => (youtubeIdOf(p.audioUrl) ? p.contentMd?.split(' — ')[0]?.trim() || 'YouTube' : undefined);
 
+/** Bài chép chính tả có âm thanh gốc (file nghe của bài / video / file riêng từng câu) — bài chỉ có chữ thì ẩn, không đọc bằng giọng máy */
+const hasRealAudio = (p: { audioUrl: string | null; segments: unknown }) =>
+  !!p.audioUrl || (Array.isArray(p.segments) && p.segments.some((s) => !!(s as { audioUrl?: string }).audioUrl));
+
 // GET /catalog/practice/dictation → danh sách bài chép chính tả
 testsRouter.get(
   '/practice/dictation',
   handler(async () => {
     const rows = await prisma.passage.findMany({ where: { ...PUBLISHED, purpose: 'DICTATION' }, orderBy: { createdAt: 'asc' } });
-    return rows.map((p) => ({
+    return rows.filter(hasRealAudio).map((p) => ({
       id: p.id,
       title: p.title ?? 'Bài nghe',
       level: p.level ?? undefined,
@@ -371,7 +375,7 @@ testsRouter.get(
   handler(async (req) => {
     if (!isUuid(String(req.params.id))) throw notFound('Bài chép chính tả');
     const p = await prisma.passage.findFirst({ where: { id: String(req.params.id), ...PUBLISHED, purpose: 'DICTATION' } });
-    if (!p) throw notFound('Bài chép chính tả');
+    if (!p || !hasRealAudio(p)) throw notFound('Bài chép chính tả');
     // segments [{ text, textVi, startMs, endMs, audioUrl? }] — audioUrl: file nghe riêng của câu (đề ETS); youtubeId: phát đoạn startMs–endMs của video
     return { ...toPassage(p), examType: p.examType ?? undefined, part: p.part ?? undefined, level: p.level ?? undefined, transcript: p.transcript ?? '', segments: (p.segments as unknown[]) ?? [], youtubeId: youtubeIdOf(p.audioUrl), channel: channelOf(p) };
   })

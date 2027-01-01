@@ -9,7 +9,7 @@ import { SpeakPlayer } from '@/shared/components/media/SpeakPlayer';
 import { Badge, Button } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
 import { useAuthStore } from '@/shared/stores/authStore';
-import { api, errorMessage } from '@/shared/api/client';
+import { api, apiUrl, errorMessage } from '@/shared/api/client';
 import { EvidenceNote } from './EvidenceNote';
 import { ExplanationText } from './ExplanationText';
 import { ScriptLineText, ScriptToolbar } from './ScriptTools';
@@ -383,7 +383,7 @@ const StimulusImage: React.FC<{ src: string; className?: string }> = ({ src, cla
         <p className="text-xs">Hãy báo lỗi câu hỏi để đội ngũ bổ sung hình.</p>
       </div>
     );
-  return <img src={src} alt="Hình minh hoạ của câu hỏi" className={className} loading="lazy" onError={() => setBroken(true)} />;
+  return <img src={apiUrl(src)} alt="Hình minh hoạ của câu hỏi" className={className} loading="lazy" onError={() => setBroken(true)} />;
 };
 
 /** "-- (1) --" / "------- (1)" trong câu hỏi Part 6 → ô số giống trong đoạn văn */
@@ -445,8 +445,8 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
       });
   };
 
-  // Phòng thi, Part 1/2 có audio: như đề thật — câu hỏi và 4 lựa chọn chỉ nghe, không in chữ (in ra thành bài đọc)
-  const listenOnly = examMode && !showExplanation && !isReadOnly && /^PART_[12]$/.test(question.partOrSkill) && !!(question.passage?.audioUrl || question.passage?.speakText);
+  // Part 1/2 có audio (phòng thi lẫn luyện tập): như đề thật — câu hỏi và các lựa chọn chỉ nghe, không in chữ; chọn xong mới hiện script
+  const listenOnly = !showExplanation && !isReadOnly && /^PART_[12]$/.test(question.partOrSkill) && !!(question.passage?.audioUrl || question.passage?.speakText || (question as { audioUrl?: string | null }).audioUrl);
   // xem lại / đã trả lời: câu hỏi + phương án rê chuột là dịch (bản dịch có sẵn, thiếu thì tự dịch); Part 1/2 đã có trong script
   const tools = showExplanation && !typed && !/^PART_[12]$/.test(question.partOrSkill);
   const tr = React.useMemo(() => parseQuestionTranslation(question.translationVi, question.options.map((o) => o.key)), [question.translationVi, question.options]);

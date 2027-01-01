@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Pause, Play, Volume2, Lock, RotateCcw } from 'lucide-react';
 import { cn, formatClock } from '@/shared/utils';
+import { apiUrl } from '@/shared/api/client';
 
 interface AudioPlayerProps {
   src: string;
@@ -79,7 +80,7 @@ export const AudioPlayer: React.FC<AudioPlayerProps> = ({ src, examMode, autoPla
 
   return (
     <div className={cn('flex items-center gap-3 rounded-2xl border bg-white px-3 py-2.5', locked ? 'border-slate-300 bg-slate-50' : 'border-slate-900', className)}>
-      <audio ref={ref} src={src} preload="metadata" />
+      <audio ref={ref} src={apiUrl(src)} preload="metadata" />
       <button
         onClick={toggle}
         disabled={locked || error}

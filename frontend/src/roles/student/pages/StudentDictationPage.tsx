@@ -39,6 +39,7 @@ import {
   type DictationPassage,
 } from "@/shared/api/learner";
 import { useQueryClient } from "@tanstack/react-query";
+import { apiUrl } from "@/shared/api/client";
 
 interface DictationItem {
   id: string;
@@ -406,9 +407,9 @@ export const StudentDictationPage: React.FC = () => {
   const playClip = () => {
     if (!clip) return false;
     let a = audioRef.current;
-    if (!a || a.src !== clip.src) {
+    if (!a || a.src !== apiUrl(clip.src)) {
       a?.pause();
-      a = new Audio(clip.src);
+      a = new Audio(apiUrl(clip.src));
       a.preload = "auto";
       audioRef.current = a;
     }
