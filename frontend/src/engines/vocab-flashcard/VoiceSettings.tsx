@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Settings2, Volume2 } from 'lucide-react';
 import { Segmented } from '@/shared/components/ui';
 import { useVoiceStore, type BackRead } from '@/shared/stores/voiceStore';
-import { NEURAL_VOICE, speak } from '@/shared/utils/tts';
+import { NEURAL_VOICE, pickVoice, speak } from '@/shared/utils/tts';
 import { cn } from '@/shared/utils';
 
 const Check: React.FC<{ checked: boolean; onChange: (v: boolean) => void; label: string }> = ({ checked, onChange, label }) => (
@@ -26,6 +26,8 @@ export const VoiceSettings: React.FC<{ flashcard?: boolean; className?: string }
     document.addEventListener('mousedown', close);
     return () => document.removeEventListener('mousedown', close);
   }, [open]);
+  // UK giữ giọng trình duyệt như cũ; US dùng giọng neural
+  const { voice, exact } = open && v.accent === 'UK' ? pickVoice(v.accent, v.gender) : { voice: undefined, exact: true };
   const label = 'mb-1.5 block text-[11px] font-bold uppercase tracking-wider text-slate-400';
 
   return (
@@ -48,7 +50,14 @@ export const VoiceSettings: React.FC<{ flashcard?: boolean; className?: string }
               <Segmented size="sm" value={v.gender} onChange={(g) => v.set({ gender: g as 'female' | 'male' })} options={[{ value: 'female', label: 'Nữ' }, { value: 'male', label: 'Nam' }]} />
             </div>
             <p className="mt-1.5 text-[11px] text-slate-400">
-              Giọng {NEURAL_VOICE[v.accent][v.gender]} · giọng đọc tự nhiên
+              {v.accent === 'US' ? (
+                <>Giọng {NEURAL_VOICE[v.gender]} · giọng đọc tự nhiên</>
+              ) : (
+                <>
+                  {voice ? voice.name : 'Giọng mặc định của trình duyệt'}
+                  {!exact && ' · máy chưa có giọng đúng giới tính, đã chỉnh cao độ'}
+                </>
+              )}
             </p>
           </div>
           <div>

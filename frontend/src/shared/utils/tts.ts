@@ -1,17 +1,15 @@
 /**
  * Giọng đọc tiếng Anh kiểu từ điển Cambridge: chọn được giọng UK / US và Nam / Nữ.
- * Chính: giọng neural Microsoft (Ava · Andrew · Sonia · Ryan) do backend tạo + lưu sẵn (GET /catalog/tts) — nghe tự nhiên,
- * đúng giới tính trên mọi máy. Tốc độ chỉnh bằng playbackRate (giữ cao độ, không méo tiếng).
- * Dự phòng khi mất mạng / backend lỗi: giọng có sẵn của trình duyệt (KHÔNG ép cao độ — ép pitch làm giọng chói, méo).
+ * - US: giọng neural Microsoft (Ava nữ · Andrew nam) do backend tạo + lưu sẵn (GET /catalog/tts) — giọng US của trình duyệt
+ *   (Google US English, ép cao độ khi thiếu giọng nam) nghe chói. Tốc độ chỉnh bằng playbackRate (không méo tiếng).
+ * - UK: giữ nguyên giọng có sẵn của trình duyệt như trước (người dùng hài lòng với giọng UK cũ).
+ * Giọng neural lỗi (mất mạng / backend) → dự phòng giọng trình duyệt.
  */
 import { API_BASE_URL, apiUrl } from '@/shared/api/client';
 import { useVoiceStore, type Accent, type VoiceGender } from '@/shared/stores/voiceStore';
 
 /** Tên giọng neural hiển thị trong cài đặt — khớp backend/src/lib/tts.ts */
-export const NEURAL_VOICE: Record<Accent, Record<VoiceGender, string>> = {
-  US: { female: 'Ava (US)', male: 'Andrew (US)' },
-  UK: { female: 'Sonia (UK)', male: 'Ryan (UK)' },
-};
+export const NEURAL_VOICE: Record<VoiceGender, string> = { female: 'Ava (US)', male: 'Andrew (US)' };
 
 const FEMALE = /aria|jenny|ava|emma|michelle|ana\b|zira|samantha|allison|susan|sonia|libby|maisie|hazel|serena|kate|stephanie|female|woman/i;
 const MALE = /guy|andrew|brian|christopher|eric|roger|steffan|david|mark|alex\b|fred|tom\b|ryan|thomas|george|daniel|oliver|arthur|\bmale|man\b/i;
@@ -47,8 +45,10 @@ function speakBrowser(text: string, accent: Accent, gender: VoiceGender, rate: n
   try {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = accent === 'US' ? 'en-US' : 'en-GB';
-    const { voice } = pickVoice(accent, gender);
+    const { voice, exact } = pickVoice(accent, gender);
     if (voice) u.voice = voice;
+    // giữ hành vi cũ cho UK; US (chỉ dùng khi giọng neural lỗi) không ép cao độ vì nghe chói
+    if (!exact && accent === 'UK') u.pitch = gender === 'male' ? 0.7 : 1.25;
     u.rate = rate;
     window.speechSynthesis.cancel();
     window.speechSynthesis.speak(u);
@@ -75,7 +75,7 @@ export function speak(text: string, opts: { accent?: Accent; gender?: VoiceGende
   const rate = opts.rate ?? s.rate;
   stopSpeaking();
   // câu quá dài (đoạn văn) → giọng trình duyệt, tránh tạo file lớn
-  if (clean.length > 300 || typeof Audio === 'undefined') return speakBrowser(clean, accent, gender, rate);
+  if (accent === 'UK' || clean.length > 300 || typeof Audio === 'undefined') return speakBrowser(clean, accent, gender, rate);
   const my = ++seq;
   player ??= new Audio();
   player.preload = 'auto';
