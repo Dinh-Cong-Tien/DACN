@@ -15,6 +15,7 @@ import './lesson-engine.css';
 import { Badge, Button, Card, ProgressBar } from '@/shared/components/ui';
 import { toast } from '@/shared/stores/uiStore';
 import { BlueCirclePlayIcon } from '@/shared/components/media/EdmicroIcons';
+import { speak as speakTts } from '@/shared/utils/tts';
 
 interface LessonEngineProps {
   course: Course;
@@ -37,15 +38,7 @@ const lookupWord = async (word: string): Promise<WordEntry> => {
 
 /** Popover từ điển 1 chạm */
 const DictionaryPopover: React.FC<{ entry: WordEntry; x: number; y: number; onClose: () => void }> = ({ entry, x, y, onClose }) => {
-  const speak = () => {
-    try {
-      const u = new SpeechSynthesisUtterance(entry.word);
-      u.lang = 'en-US';
-      window.speechSynthesis.speak(u);
-    } catch {
-      /* ignore */
-    }
-  };
+  const speak = () => speakTts(entry.word);
   return (
     <div className="fixed z-[90] w-72 bg-white rounded-2xl border-2 border-slate-900 shadow-hard p-4 animate-scale-in" style={{ left: Math.min(x, window.innerWidth - 300), top: y + 12 }}>
       <div className="flex items-start justify-between gap-2">

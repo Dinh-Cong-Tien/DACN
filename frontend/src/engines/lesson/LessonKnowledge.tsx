@@ -5,6 +5,7 @@ import type { KnowledgePoint, LessonKnowledge as Knowledge } from '@/shared/type
 import { Card, Tabs } from '@/shared/components/ui';
 import { cn } from '@/shared/utils';
 import { ArticleGraph } from './ArticleGraph';
+import { speak as speakTts } from '@/shared/utils/tts';
 
 type Key = keyof Knowledge;
 const TABS: { key: Key; label: string; icon: React.ReactNode }[] = [
@@ -18,15 +19,7 @@ const TABS: { key: Key; label: string; icon: React.ReactNode }[] = [
 ];
 const POINT_TABS: Key[] = ['grammar', 'pronunciation', 'phrases', 'tips'];
 
-const speak = (text: string) => {
-  try {
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'en-US';
-    window.speechSynthesis.speak(u);
-  } catch {
-    /* trình duyệt không hỗ trợ */
-  }
-};
+const speak = (text: string) => speakTts(text);
 
 /** Số mục của từng tab — tab Mạo từ lấy từ đồ thị GraphRAG (số cụm khác nhau trong bài) */
 const sizeOf = (k: Knowledge | undefined, graph: ArticleGraphIndex | undefined, key: Key) =>

@@ -3,6 +3,7 @@ import { coursesRouter } from './courses';
 import { testsRouter } from './tests';
 import { mindmapsRouter } from './mindmaps';
 import { lexiconRouter } from './lexicon';
+import { ttsRouter } from './tts';
 import { courseRelatedRouter } from '../learner/course-reco';
 
 /**
@@ -16,3 +17,4 @@ catalogRouter.use(courseRelatedRouter);
 catalogRouter.use(testsRouter);
 catalogRouter.use(mindmapsRouter);
 catalogRouter.use(lexiconRouter);
+catalogRouter.use(ttsRouter);

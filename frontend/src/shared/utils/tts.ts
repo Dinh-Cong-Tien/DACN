@@ -1,9 +1,17 @@
 /**
  * Giọng đọc tiếng Anh kiểu từ điển Cambridge: chọn được giọng UK / US và Nam / Nữ.
- * Ưu tiên giọng "Natural/Online" (Edge) và giọng Google (Chrome) vì tự nhiên hơn giọng hệ điều hành;
- * máy không có giọng đúng giới tính thì dùng giọng cùng accent và chỉnh cao độ cho gần giống.
+ * Chính: giọng neural Microsoft (Ava · Andrew · Sonia · Ryan) do backend tạo + lưu sẵn (GET /catalog/tts) — nghe tự nhiên,
+ * đúng giới tính trên mọi máy. Tốc độ chỉnh bằng playbackRate (giữ cao độ, không méo tiếng).
+ * Dự phòng khi mất mạng / backend lỗi: giọng có sẵn của trình duyệt (KHÔNG ép cao độ — ép pitch làm giọng chói, méo).
  */
+import { API_BASE_URL, apiUrl } from '@/shared/api/client';
 import { useVoiceStore, type Accent, type VoiceGender } from '@/shared/stores/voiceStore';
+
+/** Tên giọng neural hiển thị trong cài đặt — khớp backend/src/lib/tts.ts */
+export const NEURAL_VOICE: Record<Accent, Record<VoiceGender, string>> = {
+  US: { female: 'Ava (US)', male: 'Andrew (US)' },
+  UK: { female: 'Sonia (UK)', male: 'Ryan (UK)' },
+};
 
 const FEMALE = /aria|jenny|ava|emma|michelle|ana\b|zira|samantha|allison|susan|sonia|libby|maisie|hazel|serena|kate|stephanie|female|woman/i;
 const MALE = /guy|andrew|brian|christopher|eric|roger|steffan|david|mark|alex\b|fred|tom\b|ryan|thomas|george|daniel|oliver|arthur|\bmale|man\b/i;
@@ -19,7 +27,7 @@ if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
   window.speechSynthesis.addEventListener?.('voiceschanged', loadVoices);
 }
 
-/** Giọng tốt nhất cho accent + giới tính; exact=false nghĩa là không có giọng đúng giới tính */
+/** Giọng trình duyệt tốt nhất cho accent + giới tính (chỉ dùng khi không phát được giọng neural) */
 export function pickVoice(accent: Accent, gender: VoiceGender): { voice?: SpeechSynthesisVoice; exact: boolean } {
   const lang = accent === 'US' ? 'en-us' : 'en-gb';
   const voices = (cache.length ? cache : loadVoices()).filter((v) => v.lang.replace('_', '-').toLowerCase() === lang);
@@ -34,19 +42,14 @@ export function pickVoice(accent: Accent, gender: VoiceGender): { voice?: Speech
   return { voice: best(voices), exact: false };
 }
 
-/** Đọc một đoạn tiếng Anh theo cài đặt giọng của người dùng (có thể ghi đè accent) */
-export function speak(text: string, opts: { accent?: Accent; gender?: VoiceGender; rate?: number } = {}) {
-  if (!text || typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-  const s = useVoiceStore.getState();
-  const accent = opts.accent ?? s.accent;
-  const gender = opts.gender ?? s.gender;
+function speakBrowser(text: string, accent: Accent, gender: VoiceGender, rate: number) {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
   try {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = accent === 'US' ? 'en-US' : 'en-GB';
-    const { voice, exact } = pickVoice(accent, gender);
+    const { voice } = pickVoice(accent, gender);
     if (voice) u.voice = voice;
-    if (!exact) u.pitch = gender === 'male' ? 0.7 : 1.25;
-    u.rate = opts.rate ?? s.rate;
+    u.rate = rate;
     window.speechSynthesis.cancel();
     window.speechSynthesis.speak(u);
   } catch {
@@ -54,8 +57,43 @@ export function speak(text: string, opts: { accent?: Accent; gender?: VoiceGende
   }
 }
 
+/** 1 thẻ <audio> dùng chung: đọc câu mới thì dừng câu cũ */
+let player: HTMLAudioElement | null = null;
+let seq = 0;
+
+/** URL mp3 giọng neural cho câu + giọng (backend lưu sẵn, lần sau tải từ kho) */
+export const ttsUrl = (text: string, accent: Accent, gender: VoiceGender) =>
+  apiUrl(`${API_BASE_URL}/catalog/tts?voice=${accent === 'US' ? 'us' : 'uk'}-${gender === 'female' ? 'f' : 'm'}&text=${encodeURIComponent(text)}`);
+
+/** Đọc một đoạn tiếng Anh theo cài đặt giọng của người dùng (có thể ghi đè accent / giới tính / tốc độ) */
+export function speak(text: string, opts: { accent?: Accent; gender?: VoiceGender; rate?: number } = {}) {
+  const clean = text?.replace(/\s+/g, ' ').trim();
+  if (!clean || typeof window === 'undefined') return;
+  const s = useVoiceStore.getState();
+  const accent = opts.accent ?? s.accent;
+  const gender = opts.gender ?? s.gender;
+  const rate = opts.rate ?? s.rate;
+  stopSpeaking();
+  // câu quá dài (đoạn văn) → giọng trình duyệt, tránh tạo file lớn
+  if (clean.length > 300 || typeof Audio === 'undefined') return speakBrowser(clean, accent, gender, rate);
+  const my = ++seq;
+  player ??= new Audio();
+  player.preload = 'auto';
+  player.src = ttsUrl(clean, accent, gender);
+  player.playbackRate = rate;
+  player.onerror = () => my === seq && speakBrowser(clean, accent, gender, rate);
+  player.play().catch((e: DOMException) => {
+    // bị huỷ do đọc câu khác / trình duyệt chặn tự phát → không đọc bù
+    if (my === seq && e.name !== 'AbortError' && e.name !== 'NotAllowedError') speakBrowser(clean, accent, gender, rate);
+  });
+}
+
 export const stopSpeaking = () => {
   try {
+    if (player) {
+      player.onerror = null;
+      player.pause();
+    }
     window.speechSynthesis?.cancel();
   } catch {
     /* ignore */
