@@ -187,7 +187,7 @@ studyRouter.delete(
 );
 
 // ---------------- VocabWord DTO ----------------
-function toVocabWord(w: Word & { topic?: { name: string } | null }, card?: SrsCard | null) {
+function toVocabWord(w: Word & { topic?: { name: string } | null }, card?: SrsCard | null, lastQuality?: number) {
   return {
     id: w.id,
     word: w.headword,
@@ -209,7 +209,18 @@ function toVocabWord(w: Word & { topic?: { name: string } | null }, card?: SrsCa
     intervalDays: card?.intervalDays ?? 0,
     repetitions: card?.repetitions ?? 0,
     cardId: card?.id,
+    /** Mức chấm gần nhất (1 Quên · 3 Khó · 4 Nhớ · 5 Dễ) — để chia sổ từ theo mức nhớ */
+    lastQuality,
   };
+}
+
+/** Mức chấm gần nhất của từng thẻ (từ nhật ký ôn) */
+async function lastQualities(cardIds: string[]) {
+  if (!cardIds.length) return new Map<string, number>();
+  const rows = await prisma.$queryRaw<{ card_id: string; quality: number }[]>`
+    SELECT DISTINCT ON (card_id) card_id::text, quality FROM srs_review_logs
+    WHERE card_id = ANY(${cardIds}::uuid[]) ORDER BY card_id, created_at DESC`;
+  return new Map(rows.map((r) => [r.card_id, Number(r.quality)]));
 }
 
 /** VocabTopic kèm số từ đã học của tôi */
@@ -260,7 +271,8 @@ studyRouter.get(
       orderBy: { nextReviewAt: 'asc' },
       take: 1000,
     });
-    return cards.filter((c) => c.word).map((c) => toVocabWord(c.word!, c));
+    const lq = await lastQualities(cards.map((c) => c.id));
+    return cards.filter((c) => c.word).map((c) => toVocabWord(c.word!, c, lq.get(c.id)));
   })
 );
 
@@ -423,7 +435,8 @@ studyRouter.post(
       await prisma.mistakeEntry.updateMany({ where: { id: card.mistakeId, userId, isResolved: false }, data: { wrongCount: { increment: 1 }, lastWrongAnswer: { keys: [body.selectedKey] }, lastWrongAt: new Date() } });
     // Ôn TRƯỚC hạn (thẻ đã ôn, còn > 20 phút mới đến hạn): không đổi lịch, không tính lượt ôn, không cộng XP
     // (bấm ôn lại liên tục không farm được XP / không đẩy lịch ôn ra xa sai) — 20 phút cho bước học lại trong phiên
-    if (card.lastReviewedAt && card.nextReviewAt.getTime() > Date.now() + 20 * 60_000) {
+    // Riêng thẻ từ bấm Quên khi ôn trước hạn (ôn nhóm trong sổ từ) vẫn ghi nhận: quên là thật → học lại
+    if (card.lastReviewedAt && card.nextReviewAt.getTime() > Date.now() + 20 * 60_000 && !(card.wordId && body.quality < 3)) {
       const fresh = card.mistakeId ? await prisma.srsCard.findUniqueOrThrow({ where: { id: card.id } }) : card;
       return { cardId: card.id, status: reviewStatusOf(card.status), intervalDays: card.intervalDays, easeFactor: Number(card.easeFactor), repetitions: card.repetitions, nextReviewAt: card.nextReviewAt.toISOString(), early: true as const, ...(fresh.status === 'MASTERED' ? { status: reviewStatusOf(fresh.status) } : {}) };
     }
@@ -433,6 +446,9 @@ studyRouter.post(
       { stability: card.fsrsStability, difficulty: card.fsrsDifficulty, state: card.fsrsState, easeFactor: Number(card.easeFactor), intervalDays: card.intervalDays, repetitions: card.repetitions, lapses: card.lapses, lastReviewAt: card.lastReviewedAt },
       body.quality
     );
+    // Thẻ từ bấm Quên: bước học lại 10 phút (không phải ngày mai) — chấm lại ngay trong phiên vẫn được tính
+    // (cửa sổ 20 phút ở trên) và từ quay lại danh sách đến hạn sau 10 phút; intervalDays vẫn 1 cho FSRS
+    if (card.wordId && body.quality < 3) next.nextReviewAt = new Date(Date.now() + 10 * 60_000);
     const updated = await prisma.$transaction(async (tx) => {
       const c = await tx.srsCard.update({
         where: { id: card!.id },

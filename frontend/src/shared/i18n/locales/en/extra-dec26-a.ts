@@ -194,6 +194,7 @@ export const EXTRA_DEC26_A: Record<string, string> = {
   "Chạm để lật · vuốt trái/phải để chuyển thẻ": "Tap to flip · swipe left/right to change cards",
   "Bạn nhớ từ này tới mức nào? (phím 1–4)": "How well do you remember this word? (keys 1–4)",
   "ôn lại ngày mai": "review tomorrow",
+  "ôn lại ngay": "review again now",
   "ôn sau 1 ngày": "review in 1 day",
   "ôn sau {n} ngày": "review in {n} days",
   "Lật thẻ": "Flip card",

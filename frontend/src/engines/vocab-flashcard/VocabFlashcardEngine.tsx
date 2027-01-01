@@ -44,8 +44,13 @@ const fsrsOf = (c: VocabWord): FsrsCard =>
       : fromSm2({ intervalDays: c.intervalDays, easeFactor: c.easeFactor, repetitions: c.repetitions, lapses: c.lapses ?? 0, lastReviewAt: c.lastReviewAt ? new Date(c.lastReviewAt) : null });
 const nextInterval = (c: VocabWord, q: number) => fsrsReview(fsrsOf(c), gradeFromQuality(q)).intervalDays;
 
-export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ cards, onCompleteSession, onSubmitReview, exitTo = '/app/vocabulary', onExit, isSaved, onToggleSave: toggleSaveProp, canSave }) => {
+/** Bấm Quên: thẻ quay lại sau ngần này thẻ trong cùng phiên (lặp tới khi chấm Khó trở lên) */
+const RELEARN_GAP = 3;
+
+export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ cards: initialCards, onCompleteSession, onSubmitReview, exitTo = '/app/vocabulary', onExit, isSaved, onToggleSave: toggleSaveProp, canSave }) => {
   const navigate = useNavigate();
+  /** Hàng đợi của phiên: thẻ bấm Quên được chèn lại phía sau để ôn liên tục */
+  const [cards, setCards] = useState(initialCards);
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [leaving, setLeaving] = useState<false | 'left' | 'right'>(false);
@@ -78,7 +83,7 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
   const nextHint = (q: number) => {
     if (!card) return '';
     const d = nextInterval(card, q);
-    return q < 3 ? 'ôn lại ngày mai' : `ôn sau ${d < 30 ? `${d} ngày` : d < 365 ? `${Math.round(d / 30)} tháng` : `${Math.round((d / 365) * 10) / 10} năm`}`;
+    return q < 3 ? 'ôn lại ngay' : `ôn sau ${d < 30 ? `${d} ngày` : d < 365 ? `${Math.round(d / 30)} tháng` : `${Math.round((d / 365) * 10) / 10} năm`}`;
   };
   const backSpeak = card ? card.speakText !== null : false;
 
@@ -149,6 +154,21 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
     nextStats[keyOf(q)] += 1;
     setStats(nextStats);
     setRated((r) => ({ ...r, [card.id]: q }));
+    if (q < 3) {
+      // chèn lại thẻ sau RELEARN_GAP thẻ (bỏ bản sao chưa tới lượt để không lặp 2 lần); hàng đợi dài thêm nên chưa kết thúc phiên
+      const rest = cards.slice(index + 1).filter((c) => c.id !== card.id);
+      const at = Math.min(RELEARN_GAP, rest.length);
+      setCards([...cards.slice(0, index + 1), ...rest.slice(0, at), card, ...rest.slice(at)]);
+      if (leaving) return;
+      setLeaving('left');
+      setTimeout(() => {
+        setLeaving(false);
+        setFlipped(false);
+        setEnterDir('right');
+        setIndex((i) => i + 1);
+      }, 260);
+      return;
+    }
     go(1, nextStats);
   };
 
@@ -186,7 +206,7 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
         <div>
           <h3 className="text-2xl font-black text-slate-900">Hoàn thành phiên ôn!</h3>
           <p className="text-sm text-slate-500 mt-1">
-            Bạn đã ôn {total} thẻ · nhớ tốt {learned} thẻ. Lịch ôn tiếp theo đã được FSRS tính tự động.
+            Bạn đã ôn {initialCards.length} thẻ{total > initialCards.length ? ` (${total - initialCards.length} lượt ôn lại từ quên)` : ''} · nhớ tốt {learned} thẻ. Lịch ôn tiếp theo đã được FSRS tính tự động.
           </p>
         </div>
         <div className="grid grid-cols-4 gap-2 text-center">
@@ -295,7 +315,7 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
           }}
         >
           {/* key theo thẻ: thẻ mới mount lại ở mặt trước (không lộ nghĩa khi lật ngược về) */}
-          <div key={card.id} className={cn('h-full', leaving ? `fc-out-${leaving}` : enterDir && `fc-in-${enterDir}`)}>
+          <div key={`${card.id}-${index}`} className={cn('h-full', leaving ? `fc-out-${leaving}` : enterDir && `fc-in-${enterDir}`)}>
             {!flipped ? (
               /* Mặt trước */
               <div className="relative flex h-full flex-col items-center justify-center rounded-3xl border-2 border-slate-900 bg-white p-8 text-center shadow-hard md:p-12">

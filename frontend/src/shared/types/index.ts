@@ -301,6 +301,8 @@ export interface VocabWord {
   /** File phát âm giọng UK (/api/v1/static/vocab/…) — không có = giọng đọc trình duyệt */
   audioUrl?: string;
   imageUrl?: string;
+  /** Mức chấm gần nhất: 1 Quên · 3 Khó · 4 Nhớ · 5 Dễ (chưa chấm = undefined) */
+  lastQuality?: number;
 }
 
 export interface VocabTopic {

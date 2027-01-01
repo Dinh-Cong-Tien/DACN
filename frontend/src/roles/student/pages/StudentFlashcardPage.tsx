@@ -1,7 +1,8 @@
 import React from 'react';
-import { useParams } from 'react-router-dom';
+import { useParams, useSearchParams } from 'react-router-dom';
 import { Headphones, Keyboard as KeyboardIcon, Layers, ListChecks, RotateCcw } from 'lucide-react';
-import { useReview, useReviewDue, useVocabWords } from '@/shared/api/learner';
+import { useMyWords, useReview, useReviewDue, useVocabWords } from '@/shared/api/learner';
+import { inRatingGroup, ratingGroupOf } from '@/engines/vocab-flashcard/ratingGroups';
 import { errorMessage } from '@/shared/api/client';
 import { removeWord, saveWord, useInvalidateSavedWords, useSavedWords } from '@/shared/api/vocabNotes';
 import type { VocabWord } from '@/shared/types';
@@ -25,26 +26,32 @@ export const StudentFlashcardPage: React.FC = () => {
   const { topicId } = useParams<{ topicId: string }>();
   const { data: topicData, isLoading: loadingTopic } = useVocabWords(topicId);
   const { data: dueData, isLoading: loadingDue } = useReviewDue();
+  // ?muc=quen|kho|nho|de → ôn nhóm từ theo mức chấm gần nhất (sổ từ), ôn bất cứ lúc nào không cần đến hạn
+  const group = ratingGroupOf(useSearchParams()[0].get('muc'));
+  const { data: myWords, isLoading: loadingMine } = useMyWords();
+  const groupWords = group ? (myWords ?? []).filter((w) => inRatingGroup(w, group.slug)) : [];
   const review = useReview();
   const topic = topicData?.topic;
   // Bộ từ: toàn bộ từ đến hạn hoặc chưa học của chủ đề
   const now = Date.now();
   const cards = topicId
     ? (topicData?.words ?? []).filter((w) => !w.isLearning || new Date(w.nextReviewAt).getTime() <= now)
-    : (dueData?.words ?? []);
-  const loading = topicId ? loadingTopic : loadingDue;
+    : group
+      ? groupWords
+      : (dueData?.words ?? []);
+  const loading = topicId ? loadingTopic : group ? loadingMine : loadingDue;
   // bộ thẻ cố định cho cả phiên: chấm xong 1 thẻ thì dữ liệu tải lại và thẻ đó rời danh sách "đến hạn" —
   // dùng danh sách sống sẽ làm mọi thẻ sau dịch lên 1 chỗ (bấm Quên ở thẻ 1 nhảy sang thẻ 3)
-  const deck = React.useMemo(() => cards, [topicId, loading]); // eslint-disable-line react-hooks/exhaustive-deps
+  const deck = React.useMemo(() => cards, [topicId, group?.slug, loading]); // eslint-disable-line react-hooks/exhaustive-deps
   const [mode, setMode] = useParamState<Mode>('che-do', ['flashcard', 'quiz', 'typing', 'listen'], 'flashcard');
   // lượt luyện chủ động: giữ danh sách từ lúc bắt đầu (không đổi khi số liệu ôn tập làm mới) — round tăng để làm lượt mới
   const [round, setRound] = React.useState(0);
   const [quizDone, setQuizDone] = React.useState<VocabQuizStats | null>(null);
-  const pool = topicId ? (topicData?.words ?? []) : (dueData?.words ?? []);
+  const pool = topicId ? (topicData?.words ?? []) : group ? groupWords : (dueData?.words ?? []);
   // ưu tiên từ đến hạn / chưa học; đã ôn hết thì xáo toàn bộ từ của bộ để luyện thêm
-  const roundCards = React.useMemo(() => (cards.length ? cards : [...pool].sort(() => Math.random() - 0.5)), [mode, round, topicId, loading]); // eslint-disable-line react-hooks/exhaustive-deps
+  const roundCards = React.useMemo(() => (cards.length ? cards : [...pool].sort(() => Math.random() - 0.5)), [mode, round, topicId, group?.slug, loading]); // eslint-disable-line react-hooks/exhaustive-deps
   React.useEffect(() => setQuizDone(null), [mode, topicId]);
-  const title = topic ? topic.name : 'Thẻ đến hạn ôn hôm nay';
+  const title = topic ? topic.name : group ? `Từ đã chấm "${group.label}"` : 'Thẻ đến hạn ôn hôm nay';
   useDocumentTitle(`Flashcard · ${title}`);
 
   // Lưu/Bỏ từ vào "Từ cần nhớ" (phím B trong phiên flashcard)
@@ -109,7 +116,7 @@ export const StudentFlashcardPage: React.FC = () => {
             />
           ) : (
             <VocabQuizEngine
-              key={`${mode}-${round}-${topicId ?? 'due'}`}
+              key={`${mode}-${round}-${topicId ?? group?.slug ?? 'due'}`}
               mode={mode}
               cards={roundCards}
               pool={pool}
@@ -121,10 +128,10 @@ export const StudentFlashcardPage: React.FC = () => {
             />
           )
         ) : deck.length === 0 ? (
-          <p className="text-center text-sm text-slate-500">{loading ? 'Đang tải thẻ…' : topicId ? 'Bạn đã ôn hết các thẻ đến hạn của bộ này.' : 'Hôm nay không có thẻ nào đến hạn. Chọn một chủ đề để học từ mới.'}</p>
+          <p className="text-center text-sm text-slate-500">{loading ? 'Đang tải thẻ…' : topicId ? 'Bạn đã ôn hết các thẻ đến hạn của bộ này.' : group ? `Chưa có từ nào ở mức "${group.label}".` : 'Hôm nay không có thẻ nào đến hạn. Chọn một chủ đề để học từ mới.'}</p>
         ) : (
         <VocabFlashcardEngine
-          key={topicId ?? 'due'}
+          key={topicId ?? group?.slug ?? 'due'}
           cards={deck}
           exitTo="/app/vocabulary"
           isSaved={(c) => !!findSaved(c)}

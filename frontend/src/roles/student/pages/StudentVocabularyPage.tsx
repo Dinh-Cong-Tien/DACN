@@ -16,6 +16,7 @@ import { NamedIcon } from '@/shared/components/ui/named-icon';
 import { Img, unsplash } from '@/shared/components/media/Img';
 import { appLocale } from '@/shared/i18n';
 import { fuzzySearch } from '@toeic-vstep/shared';
+import { RATING_GROUPS, inRatingGroup, type RatingSlug } from '@/engines/vocab-flashcard/ratingGroups';
 
 const STATUS_META: Record<VocabWord['status'], { label: string; tone: 'amber' | 'sky' | 'emerald' }> = {
   LEARNING: { label: 'Đang học', tone: 'amber' },
@@ -141,6 +142,8 @@ export const StudentVocabularyPage: React.FC = () => {
   const [saving, setSaving] = useState(false);
   const [search, setSearch] = useState('');
   const [status, setStatus] = useState<string>('ALL');
+  /** Lọc sổ từ theo mức chấm gần nhất ở flashcard (Quên / Khó / Nhớ / Dễ) */
+  const [rating, setRating] = useState<RatingSlug | 'ALL'>('ALL');
   const [addOpen, setAddOpen] = useState(false);
   const [form, setForm] = useState({ word: '', meaning: '', example: '' });
   const [topicQ, setTopicQ] = useState('');
@@ -165,10 +168,11 @@ export const StudentVocabularyPage: React.FC = () => {
   const now = Date.now();
   const due = dueData?.words ?? words.filter((w) => new Date(w.nextReviewAt).getTime() <= now);
   const mastered = words.filter((w) => w.status === 'MASTERED');
+  const forgotten = words.filter((w) => inRatingGroup(w, 'quen'));
 
   const { items: list, fuzzy } = useMemo(
-    () => fuzzySearch(words.filter((w) => status === 'ALL' || w.status === status), search, (w) => `${w.word}\n${w.meaningVi}`),
-    [words, status, search]
+    () => fuzzySearch(words.filter((w) => (status === 'ALL' || w.status === status) && (rating === 'ALL' || inRatingGroup(w, rating))), search, (w) => `${w.word}\n${w.meaningVi}`),
+    [words, status, rating, search]
   );
 
   const addWord = () => {
@@ -234,6 +238,7 @@ export const StudentVocabularyPage: React.FC = () => {
           <VocabTile tone="sky" icon={<Target />} title="Từ khoá TOEIC theo Part" text={`${countOf('kw-toeic')} bộ từ khoá tổng hợp từ tất cả đề TOEIC, Part 1–7.`} onClick={() => openView('kw-toeic')} delay={130} />
           <VocabTile tone="violet" icon={<Target />} title="Từ khoá VSTEP theo Part" text={`${countOf('kw-vstep')} bộ từ khoá tổng hợp từ đề VSTEP: Nghe, Đọc, Viết, Nói.`} onClick={() => openView('kw-vstep')} delay={140} />
           <VocabTile tone="teal" icon={<FileText />} title="Từ trong đề thi" text="Từ xuất hiện trong đề TOEIC, gom theo Part 1–7." onClick={() => openView('part')} delay={150} />
+          {forgotten.length > 0 && <VocabTile tone="rose" icon={<RotateCcw />} title="Từ hay quên" text={`${forgotten.length} từ bạn bấm Quên gần nhất: ôn lại liên tục tới khi nhớ.`} to="/app/vocabulary/flashcards?muc=quen" badge={String(forgotten.length)} delay={180} />}
           <VocabTile tone="orange" icon={<BookMarked />} title="Từ cần nhớ" text={saved.length ? `${saved.length} từ bạn đã lưu khi làm bài.` : 'Từ bạn lưu khi làm bài và đọc bài.'} to="/app/vocabulary/saved" delay={200} />
           <VocabTile tone="amber" icon={<NotebookPen />} title="Sổ từ của tôi" text={`${words.length} từ đang học: tra, lọc và nghe lại.`} onClick={() => openView('so-tu')} delay={250} />
           <VocabTile tone="rose" icon={<Plus />} title="Thêm từ mới" text="Tự thêm từ, đưa vào lịch ôn ngay hôm nay." onClick={() => setAddOpen(true)} delay={300} />
@@ -318,6 +323,23 @@ export const StudentVocabularyPage: React.FC = () => {
                 </Chip>
               ))}
             </div>
+          </div>
+          {/* Mức nhớ gần nhất — mỗi nhóm ôn riêng được bằng flashcard */}
+          <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-3">
+            <span className="text-xs font-bold text-slate-500">Mức nhớ gần nhất:</span>
+            <Chip active={rating === 'ALL'} onClick={() => setRating('ALL')}>
+              Tất cả
+            </Chip>
+            {RATING_GROUPS.map((g) => (
+              <Chip key={g.slug} active={rating === g.slug} onClick={() => setRating(g.slug)} tone={g.tone}>
+                {g.label} ({words.filter((w) => inRatingGroup(w, g.slug)).length})
+              </Chip>
+            ))}
+            {rating !== 'ALL' && list.length > 0 && (
+              <Button size="sm" variant="outline" className="ml-auto" leftIcon={<Layers className="h-4 w-4" />} to={`/app/vocabulary/flashcards?muc=${rating}`}>
+                Ôn {list.length} từ này
+              </Button>
+            )}
           </div>
         </Card>
         {list.length === 0 ? (
