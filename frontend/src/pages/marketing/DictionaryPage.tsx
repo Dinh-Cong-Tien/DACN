@@ -12,7 +12,7 @@ import { AlertTriangle, ArrowRight, BookmarkCheck, BookmarkPlus, CheckCircle2, C
 import type { DictDetail, DictExample, DictHit, DictSearchResult } from '@toeic-vstep/shared';
 import { pushRecentLookup, recentLookups, useDictEntry, useDictSearch, useDictSuggest } from '@/shared/api/dictionary';
 import { saveWord, useInvalidateSavedWords, useSavedWords } from '@/shared/api/vocabNotes';
-import { errorMessage } from '@/shared/api/client';
+import { apiUrl, errorMessage } from '@/shared/api/client';
 import { useAuthStore } from '@/shared/stores/authStore';
 import { toast } from '@/shared/stores/uiStore';
 import { useDocumentTitle } from '@/shared/hooks';
@@ -175,7 +175,7 @@ const HitList: React.FC<{ items: DictHit[] }> = ({ items }) => (
     {items.map((h) => (
       <li key={h.word + h.pos}>
         <Link to={wordHref(h.word)} className={cn(card, 'flex items-center gap-3 p-3 transition hover:border-indigo-300 hover:shadow-sm')}>
-          {h.imageUrl ? <img src={h.imageUrl} alt="" loading="lazy" className="h-12 w-12 shrink-0 rounded-xl object-cover" /> : <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-indigo-50 font-display text-lg font-bold text-indigo-700">{h.word[0]?.toUpperCase()}</span>}
+          {h.imageUrl ? <img src={apiUrl(h.imageUrl)} alt="" loading="lazy" className="h-12 w-12 shrink-0 rounded-xl object-cover" /> : <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-indigo-50 font-display text-lg font-bold text-indigo-700">{h.word[0]?.toUpperCase()}</span>}
           <span className="min-w-0 flex-1">
             <span className="flex items-baseline gap-2">
               <span className="truncate font-semibold text-slate-900">{h.word}</span>
@@ -328,7 +328,7 @@ const Entry: React.FC<{ d: DictDetail }> = ({ d }) => {
             </div>
             {d.image ? (
               <figure className="w-full shrink-0 md:w-64">
-                <img src={d.image.url} alt={`Minh hoạ: ${d.word}`} className="aspect-[4/3] w-full rounded-xl border border-slate-200 object-cover" />
+                <img src={apiUrl(d.image.url)} alt={`Minh hoạ: ${d.word}`} className="aspect-[4/3] w-full rounded-xl border border-slate-200 object-cover" />
                 {d.image.provider !== 'ORBI' && (
                   <figcaption className="mt-1 truncate text-[11px] text-slate-400">
                     Ảnh:{' '}

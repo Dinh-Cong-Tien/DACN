@@ -35,6 +35,8 @@ app.use('/api/v1/static/vstep', serveDir('vstep-media', 'public, max-age=2592000
 app.use('/api/v1/static/vocab', serveDir('vocab-media', 'public, max-age=2592000'));
 // Bản sao lưu audio Listening (gốc ở Supabase bên thứ ba — scripts/mirror-external-audio.ts); dùng khi link gốc hỏng
 app.use('/api/v1/static/listening', serveDir('listening-media', 'public, max-age=2592000'));
+// Ảnh minh hoạ từ vựng tự tạo (emoji Twemoji trên nền màu — scripts/illustrate-missing-words.ts) cho từ không có ảnh chụp
+app.use('/api/v1/static/dict-art', serveDir('dict-art', 'public, max-age=31536000, immutable'));
 // sitemap công khai — trước rate limit / chế độ bảo trì (bot tìm kiếm vẫn đọc được)
 app.use('/api/v1/seo', seoRouter);
 // Ghi nhận người dùng đang hoạt động (tác vụ nền + kết nối CSDL chỉ chạy khi có người dùng) — không tính /health, media tĩnh
