@@ -314,7 +314,14 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
                 )}
 
                 <div className="flex w-full max-w-xl flex-1 flex-col items-center justify-center gap-4 overflow-y-auto no-scrollbar py-4">
-                  {card.imageUrl && <img src={card.imageUrl} alt={card.word} loading="lazy" className="h-24 w-36 shrink-0 rounded-2xl border border-slate-200 object-cover md:h-32 md:w-48" />}
+                  {card.imageUrl ? (
+                    <img src={card.imageUrl} alt={card.word} loading="lazy" className="h-24 w-36 shrink-0 rounded-2xl border border-slate-200 object-cover md:h-32 md:w-48" />
+                  ) : (
+                    // chưa có ảnh (từ trừu tượng / chưa tìm được ảnh) → ô minh hoạ chữ cái đầu
+                    <div aria-hidden className="flex h-24 w-36 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 to-violet-500 font-display text-5xl font-black text-white/90 md:h-32 md:w-48">
+                      {card.word[0]?.toUpperCase()}
+                    </div>
+                  )}
 
                   <div>
                     <div className="flex items-center justify-center gap-2">

@@ -6,6 +6,7 @@
  *
  *   npx tsx scripts/enrich-dictionary-batch.ts [--limit 8000] [--batch 6] [--concurrency 3] [--model gemini-3.1-flash-lite] [--no-image]
  *   npx tsx scripts/enrich-dictionary-batch.ts --images-only     # chỉ bổ sung ảnh cho mục READY chưa có ảnh
+ *   npx tsx scripts/enrich-dictionary-batch.ts --images-scene    # lượt 2: cảnh ảnh do Gemini viết, cho mục vẫn chưa có ảnh
  *
  * Hết hạn mức Gemini ở mọi key → dừng; chạy lại sau 15:00 giờ VN (tự tiếp tục từ chỗ dừng).
  *
@@ -31,6 +32,9 @@ const concurrency = Number(arg('concurrency', '3'));
 const model = arg('model', process.env.GEMINI_FALLBACK_MODEL || 'gemini-3.1-flash-lite');
 const withImage = !process.argv.includes('--no-image');
 const imagesOnly = process.argv.includes('--images-only');
+// --images-scene: lượt 2 cho mục vẫn chưa có ảnh — Gemini viết cảnh ảnh cụ thể rồi tìm ảnh theo cảnh, chọn nới tay hơn
+const imagesScene = process.argv.includes('--images-scene');
+const SCENE_TRIED = 'backups/images/scene-tried.json';
 // --words a,b,c: soạn lại đúng các từ này (kể cả đã READY)
 const only = arg('words')?.split(',').map((w) => w.trim().toLowerCase()).filter(Boolean);
 
@@ -93,7 +97,7 @@ async function writeBatch(items: Prep[]): Promise<Map<string, Rich>> {
 }
 
 /** 1 lượt Gemini chọn ảnh cho cả lô: ảnh của từng từ được đánh số theo thứ tự, trả {word, index} (-1 = không tấm nào đạt) */
-async function pickBatch(reqs: { term: string; meaning: string; cands: ImgCand[] }[]): Promise<Map<string, DictImage>> {
+async function pickBatch(reqs: { term: string; meaning: string; cands: ImgCand[] }[], lenient = false): Promise<Map<string, DictImage>> {
   const groups: { term: string; meaning: string; files: { c: ImgCand; f: { mimeType: string; data: string } }[] }[] = [];
   for (const r of reqs) {
     const files = (await Promise.all(r.cands.slice(0, 4).map(async (c) => ({ c, f: await download(c.thumb) })))).filter((x): x is { c: ImgCand; f: { mimeType: string; data: string } } => !!x.f);
@@ -105,7 +109,7 @@ async function pickBatch(reqs: { term: string; meaning: string; cands: ImgCand[]
   const legend = groups.map((g) => `- "${g.term}" (${g.meaning}): images ${n}..${(n += g.files.length) - 1}`).join('\n');
   const data = await ask<{ picks: { word: string; index: number }[] }>({
     system: 'You choose illustration photos for an English learners dictionary. Be strict.',
-    prompt: `Images are numbered globally from 0 in the order given. Each word owns a range of images:\n${legend}\n\nFor EACH word pick the ONE image (global number, inside its own range) that most clearly illustrates that meaning for a learner. Reject images that are unrelated or ambiguous, mainly text / logos / signs / watermarks / maps / diagrams, show recognizable celebrities or politicians, contain violence, nudity, alcohol or drugs, or are low quality. Return {"picks":[{"word":"...","index":n}]} with index -1 if none is good enough.`,
+    prompt: `Images are numbered globally from 0 in the order given. Each word owns a range of images:\n${legend}\n\nFor EACH word pick the ONE image (global number, inside its own range) that most clearly illustrates that meaning for a learner${lenient ? " (for abstract words a photo of a typical situation that evokes the meaning is fine)" : ""}. Reject images that are unrelated${lenient ? "" : " or ambiguous"}, mainly text / logos / signs / watermarks / maps / diagrams, show recognizable celebrities or politicians, contain violence, nudity, alcohol or drugs, or are low quality. Return {"picks":[{"word":"...","index":n}]} with index -1 if none is good enough.`,
     schema: { type: 'OBJECT', properties: { picks: { type: 'ARRAY', items: { type: 'OBJECT', properties: { word: { type: 'STRING' }, index: { type: 'INTEGER' } }, required: ['word', 'index'] } } }, required: ['picks'] },
     media: groups.flatMap((g) => g.files.map((x) => x.f)),
     lowRes: true,
@@ -187,6 +191,28 @@ async function runImageBatch(rows: { w: string; defEn: string; defVi: string }[]
   console.log(`${tag} 🖼 ${[...images.keys()].join(', ') || '(không có ảnh đạt)'}`);
 }
 
+/** lượt 2: 1 lượt Gemini viết cảnh ảnh cho cả lô → tìm ảnh theo cảnh → chọn (nới tay); ghi từ đã thử vào SCENE_TRIED */
+const sceneTried = new Set<string>(fs.existsSync(SCENE_TRIED) ? (JSON.parse(fs.readFileSync(SCENE_TRIED, 'utf8')) as string[]) : []);
+async function runSceneBatch(rows: { w: string; defEn: string; defVi: string }[], tag: string) {
+  const data = await ask<{ entries: { word: string; scene: string }[] }>({
+    system: 'You write stock-photo search queries for an English learners dictionary.',
+    prompt: `For EACH word write ONE short English photo search query (2–4 common nouns/verbs, no abstract words) describing a concrete everyday scene that a learner would associate with the meaning. Example: "abundance" → "market stall full of fruit"; "although" → "person smiling in rain".\n${rows.map((r) => `- "${r.w}": ${r.defEn} (${r.defVi})`).join('\n')}\nReturn {"entries":[{"word":"...","scene":"..."}]}.`,
+    schema: BATCH_SCHEMA({ type: 'OBJECT', properties: { word: { type: 'STRING' }, scene: { type: 'STRING' } }, required: ['word', 'scene'] }),
+    model,
+    temperature: 0.3,
+  });
+  const scene = new Map(data.entries.map((e) => [e.word.toLowerCase().trim(), e.scene]));
+  const reqs = await Promise.all(rows.map(async (r) => ({ term: r.w, meaning: `${r.defEn} (${r.defVi})`, cands: scene.get(r.w) ? await imageCandidates(scene.get(r.w)!, scene.get(r.w)!.toLowerCase()).catch(() => []) : [] })));
+  const images = await pickBatch(reqs.filter((r) => r.cands.length), true);
+  for (const [term, img] of images) {
+    await prisma.dictEntry.update({ where: { headword: term }, data: { imageUrl: img.url, imageCredit: img as unknown as object } });
+    imgs++;
+  }
+  for (const r of rows) sceneTried.add(r.w);
+  fs.writeFileSync(SCENE_TRIED, JSON.stringify([...sceneTried]));
+  console.log(`${tag} 🖼 ${[...images.keys()].join(', ') || '(không có ảnh đạt)'}`);
+}
+
 async function pool<T>(chunks: T[], fn: (c: T, tag: string) => Promise<void>) {
   let next = 0;
   await Promise.all(
@@ -229,6 +255,15 @@ async function main() {
     console.log(`[offline] Soạn ${list.length} từ (đã có ${done.size} trong file) · lô ${batch} · song song ${concurrency} · model ${model}`);
     const chunks = Array.from({ length: Math.ceil(list.length / batch) }, (_, i) => list.slice(i * batch, (i + 1) * batch));
     await pool(chunks, runTextBatch);
+  } else if (imagesScene) {
+    const rows = (await prisma.$queryRaw<{ w: string; defEn: string; defVi: string }[]>`
+      SELECT d.headword AS w, coalesce(d.data->'senses'->0->>'defEn','') AS "defEn", coalesce(d.data->'senses'->0->>'defVi','') AS "defVi"
+      FROM dict_entries d WHERE d.status = 'READY' AND d.image_url IS NULL
+        AND NOT EXISTS (SELECT 1 FROM words w WHERE lower(w.headword) = d.headword AND w.image_url IS NOT NULL)
+      ORDER BY d.headword`).filter((r) => !sceneTried.has(r.w)).slice(0, limit);
+    console.log(`Lượt 2 (cảnh ảnh) cho ${rows.length} mục · lô ${batch} · song song ${concurrency}`);
+    const chunks = Array.from({ length: Math.ceil(rows.length / batch) }, (_, i) => rows.slice(i * batch, (i + 1) * batch));
+    await pool(chunks, runSceneBatch);
   } else if (imagesOnly) {
     const rows = await prisma.$queryRaw<{ w: string; defEn: string; defVi: string }[]>`
       SELECT d.headword AS w, coalesce(d.data->'senses'->0->>'defEn','') AS "defEn", coalesce(d.data->'senses'->0->>'defVi','') AS "defVi"
