@@ -21,8 +21,8 @@ const dry = process.argv.includes('--dry');
 const limit = Number(arg('limit', '20000'));
 const batch = Number(arg('batch', '50'));
 const model = arg('model', process.env.GEMINI_FALLBACK_MODEL || 'gemini-3.1-flash-lite');
-// gốc backend công khai: link ảnh lưu tuyệt đối
-const ORIGIN = (process.env.PUBLIC_API_ORIGIN || 'https://toeic-backend-sg.onrender.com').replace(/\/$/, '');
+// gốc backend: mặc định link tương đối /api/... (web đi qua rewrite cùng origin; app dùng apiUrl()) — PUBLIC_API_ORIGIN để ghi tuyệt đối
+const ORIGIN = (process.env.PUBLIC_API_ORIGIN || '').replace(/\/$/, '');
 const TWEMOJI = 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/svg';
 const CREDIT = { provider: 'TWEMOJI', creator: 'Twemoji', license: 'CC-BY 4.0', sourceUrl: 'https://github.com/jdecked/twemoji' };
 // nền gradient (đồng bộ tông màu sáng của app)
