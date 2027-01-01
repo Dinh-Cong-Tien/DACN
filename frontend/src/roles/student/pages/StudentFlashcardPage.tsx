@@ -27,10 +27,10 @@ export const StudentFlashcardPage: React.FC = () => {
   const { data: dueData, isLoading: loadingDue } = useReviewDue();
   const review = useReview();
   const topic = topicData?.topic;
-  // Bộ từ: ưu tiên từ đến hạn hoặc chưa học, tối đa 20 thẻ mỗi phiên
+  // Bộ từ: toàn bộ từ đến hạn hoặc chưa học của chủ đề
   const now = Date.now();
   const cards = topicId
-    ? (topicData?.words ?? []).filter((w) => !w.isLearning || new Date(w.nextReviewAt).getTime() <= now).slice(0, 20)
+    ? (topicData?.words ?? []).filter((w) => !w.isLearning || new Date(w.nextReviewAt).getTime() <= now)
     : (dueData?.words ?? []);
   const loading = topicId ? loadingTopic : loadingDue;
   const [mode, setMode] = useParamState<Mode>('che-do', ['flashcard', 'quiz', 'typing', 'listen'], 'flashcard');
@@ -38,8 +38,8 @@ export const StudentFlashcardPage: React.FC = () => {
   const [round, setRound] = React.useState(0);
   const [quizDone, setQuizDone] = React.useState<VocabQuizStats | null>(null);
   const pool = topicId ? (topicData?.words ?? []) : (dueData?.words ?? []);
-  // ưu tiên từ đến hạn / chưa học; đã ôn hết thì lấy ngẫu nhiên 20 từ của bộ để luyện thêm
-  const roundCards = React.useMemo(() => (cards.length ? cards.slice(0, 20) : [...pool].sort(() => Math.random() - 0.5).slice(0, 20)), [mode, round, topicId, loading]); // eslint-disable-line react-hooks/exhaustive-deps
+  // ưu tiên từ đến hạn / chưa học; đã ôn hết thì xáo toàn bộ từ của bộ để luyện thêm
+  const roundCards = React.useMemo(() => (cards.length ? cards : [...pool].sort(() => Math.random() - 0.5)), [mode, round, topicId, loading]); // eslint-disable-line react-hooks/exhaustive-deps
   React.useEffect(() => setQuizDone(null), [mode, topicId]);
   const title = topic ? topic.name : 'Thẻ đến hạn ôn hôm nay';
   useDocumentTitle(`Flashcard · ${title}`);
