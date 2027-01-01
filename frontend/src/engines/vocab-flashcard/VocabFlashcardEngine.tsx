@@ -11,6 +11,7 @@ import { Badge, Button, Card, ProgressBar } from '@/shared/components/ui';
 import { Kbd, ShortcutSettingsModal, keyLabel, normKey, useFlashcardKeymap } from './flashcardKeys';
 import './flashcard-motion.css';
 import { apiUrl } from '@/shared/api/client';
+import { Img } from '@/shared/components/media/Img';
 
 interface VocabFlashcardEngineProps {
   cards: VocabWord[];
@@ -315,14 +316,15 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
                 )}
 
                 <div className="flex w-full max-w-xl flex-1 flex-col items-center justify-center gap-4 overflow-y-auto no-scrollbar py-4">
-                  {card.imageUrl ? (
-                    <img src={apiUrl(card.imageUrl)} alt={card.word} loading="lazy" className="h-24 w-36 shrink-0 rounded-2xl border border-slate-200 object-cover md:h-32 md:w-48" />
-                  ) : (
-                    // chưa có ảnh (từ trừu tượng / chưa tìm được ảnh) → ô minh hoạ chữ cái đầu
-                    <div aria-hidden className="flex h-24 w-36 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 to-violet-500 font-display text-5xl font-black text-white/90 md:h-32 md:w-48">
-                      {card.word[0]?.toUpperCase()}
-                    </div>
-                  )}
+                  {/* không có ảnh / ảnh tải lỗi → ô minh hoạ chữ cái đầu (không bao giờ hiện icon ảnh vỡ) */}
+                  <Img
+                    key={card.imageUrl ?? card.word}
+                    src={card.imageUrl ? apiUrl(card.imageUrl) : undefined}
+                    alt={card.word}
+                    wrapperClass="h-24 w-36 shrink-0 rounded-2xl border border-slate-200 md:h-32 md:w-48"
+                    fallbackClass="bg-gradient-to-br from-indigo-500 to-violet-500"
+                    fallback={<span aria-hidden className="absolute inset-0 flex items-center justify-center font-display text-5xl font-black text-white/90">{card.word[0]?.toUpperCase()}</span>}
+                  />
 
                   <div>
                     <div className="flex items-center justify-center gap-2">
