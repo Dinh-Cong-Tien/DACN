@@ -65,6 +65,8 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
   const touch = useRef<{ x: number; y: number; horiz: boolean | null } | null>(null);
   const swiped = useRef(false);
   const [dragX, setDragX] = useState(0);
+  /** Bấm "Thẻ x/y" để gõ số thẻ muốn nhảy tới */
+  const [jumping, setJumping] = useState(false);
 
   const card = cards[index];
   const total = cards.length;
@@ -125,6 +127,17 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
     },
     [leaving, index, total, finish, stats],
   );
+
+  /** Nhảy thẳng tới thẻ số n (1..total) */
+  const jumpTo = (n: number) => {
+    setJumping(false);
+    if (!Number.isFinite(n)) return;
+    const i = Math.min(total, Math.max(1, Math.round(n))) - 1;
+    if (i === index) return;
+    setFlipped(false);
+    setEnterDir(i > index ? 'right' : 'left');
+    setIndex(i);
+  };
 
   const rate = (q: number) => {
     if (!card || leaving) return;
@@ -208,9 +221,33 @@ export const VocabFlashcardEngine: React.FC<VocabFlashcardEngineProps> = ({ card
     <div className="max-w-4xl mx-auto space-y-5">
       <div className="max-w-3xl mx-auto space-y-5">
         <div className="relative z-20 flex items-center justify-between animate-fade-down">
-          <Badge tone="indigo" size="md">
-            Thẻ {index + 1}/{total}
-          </Badge>
+          {jumping ? (
+            <label className="inline-flex items-center gap-1 rounded-full bg-indigo-50 px-3 py-1 text-sm font-bold text-indigo-700">
+              Thẻ
+              <input
+                type="number"
+                min={1}
+                max={total}
+                autoFocus
+                defaultValue={index + 1}
+                aria-label={`Nhảy tới thẻ số (1–${total})`}
+                onFocus={(e) => e.currentTarget.select()}
+                onBlur={(e) => jumpTo(Number(e.currentTarget.value))}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') jumpTo(Number(e.currentTarget.value));
+                  else if (e.key === 'Escape') setJumping(false);
+                }}
+                className="w-16 rounded-md border border-indigo-300 bg-white px-1.5 py-0.5 text-center text-sm font-bold text-indigo-700 outline-none focus:ring-2 focus:ring-indigo-400"
+              />
+              /{total}
+            </label>
+          ) : (
+            <button type="button" onClick={() => setJumping(true)} title="Bấm để nhảy tới thẻ số…" className="rounded-full transition hover:ring-2 hover:ring-indigo-300">
+              <Badge tone="indigo" size="md">
+                Thẻ {index + 1}/{total}
+              </Badge>
+            </button>
+          )}
           <div className="flex items-center gap-2">
             <Badge tone="slate">{card.topic}</Badge>
             <VoiceSettings flashcard />
