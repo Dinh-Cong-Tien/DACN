@@ -30,8 +30,8 @@ async function upload(name: string, file: string) {
       await putFile(key, fs.readFileSync(file), type);
       return true;
     } catch (e) {
-      if (i >= 3) throw e;
-      await new Promise((r) => setTimeout(r, 2000 * i));
+      if (i >= 6) throw e; // mạng chập chờn (ECONNABORTED) → thử lại, chờ tăng dần
+      await new Promise((r) => setTimeout(r, 3000 * i));
     }
   }
 }
