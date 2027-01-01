@@ -73,10 +73,24 @@ async function main() {
   console.log(`Sao lưu → ${bk}`);
 
   const uploaded = new Set<string>();
-  let done = 0, miss = 0;
-  for (let i = 0; i < rows.length; i += batch) {
-    const chunk = rows.slice(i, i + batch);
-    let picks: { word: string; emoji: string }[] = [];
+  let done = 0, miss = 0, stop = false;
+  const put = async (name: string, svg: string) => {
+    // mạng chập chờn (B2 ETIMEDOUT) → thử lại 3 lần
+    for (let t = 1; ; t++) {
+      try {
+        return await putFile(`dict-art/${name}`, Buffer.from(svg), 'image/svg+xml');
+      } catch (err) {
+        if (t >= 3) throw err;
+        await new Promise((ok) => setTimeout(ok, 5000 * t));
+      }
+    }
+  };
+  const chunks = Array.from({ length: Math.ceil(rows.length / batch) }, (_, i) => rows.slice(i * batch, (i + 1) * batch));
+  const total = chunks.length;
+  let next = 0;
+  // 1 lô = 1 lượt Gemini + tải file song song + 2 câu UPDATE gộp (unnest) — nhiều lô chạy song song
+  const runChunk = async (chunk: typeof rows, no: number) => {
+    let picks: { word: string; emoji: string }[];
     try {
       picks = (
         await geminiJson<{ entries: { word: string; emoji: string }[] }>({
@@ -88,42 +102,40 @@ async function main() {
         })
       ).data.entries;
     } catch (e) {
-      console.log(`[${i / batch + 1}] ✗ ${(e as Error).message}`);
-      if ((e as { code?: string }).code === 'QUOTA') {
-        console.log('DỪNG (hết hạn mức Gemini)');
-        break;
-      }
-      continue;
+      console.log(`[${no}/${total}] ✗ ${(e as Error).message}`);
+      if ((e as { code?: string }).code === 'QUOTA') stop = true;
+      return;
     }
     const pick = new Map(picks.map((p) => [p.word.toLowerCase().trim(), p.emoji.trim()]));
-    for (const r of chunk) {
-      const e = pick.get(r.w);
-      const em = (e && (await twemoji(e))) || (await twemoji('📘'))!;
-      if (!e) miss++;
-      const pal = PALETTES[crypto.createHash('md5').update(r.w).digest()[0] % PALETTES.length];
-      const svg = artSvg(em, pal);
-      const name = `${crypto.createHash('sha1').update(svg).digest('hex').slice(0, 16)}.svg`;
-      if (!uploaded.has(name)) {
-        // mạng chập chờn (B2 ETIMEDOUT) → thử lại 3 lần
-        for (let t = 1; ; t++) {
-          try {
-            await putFile(`dict-art/${name}`, Buffer.from(svg), 'image/svg+xml');
-            break;
-          } catch (err) {
-            if (t >= 3) throw err;
-            await new Promise((ok) => setTimeout(ok, 5000 * t));
-          }
-        }
-        uploaded.add(name);
+    const items = await Promise.all(
+      chunk.map(async (r) => {
+        const e = pick.get(r.w);
+        if (!e) miss++;
+        const em = (e && (await twemoji(e))) || (await twemoji('📘'))!;
+        const svg = artSvg(em, PALETTES[crypto.createHash('md5').update(r.w).digest()[0] % PALETTES.length]);
+        return { w: r.w, svg, name: `${crypto.createHash('sha1').update(svg).digest('hex').slice(0, 16)}.svg` };
+      })
+    );
+    const fresh = [...new Map(items.filter((x) => !uploaded.has(x.name)).map((x) => [x.name, x.svg])).entries()];
+    for (let k = 0; k < fresh.length; k += 10) await Promise.all(fresh.slice(k, k + 10).map(([n, svg]) => put(n, svg)));
+    fresh.forEach(([n]) => uploaded.add(n));
+    const ws = items.map((x) => x.w);
+    const urls = items.map((x) => `/api/v1/static/dict-art/${x.name}`);
+    const credits = urls.map((url) => JSON.stringify({ url, ...CREDIT }));
+    await prisma.$executeRaw`UPDATE dict_entries d SET image_url = v.u, image_credit = v.c::jsonb FROM unnest(${ws}::text[], ${urls}::text[], ${credits}::text[]) AS v(w, u, c) WHERE d.headword = v.w AND d.image_url IS NULL`;
+    await prisma.$executeRaw`UPDATE words x SET image_url = v.u FROM unnest(${ws}::text[], ${urls}::text[]) AS v(w, u) WHERE lower(x.headword) = v.w AND x.image_url IS NULL`;
+    done += chunk.length;
+    console.log(`[${no}/${total}] ✓ ${chunk.map((r) => `${r.w}${pick.get(r.w) ?? '·'}`).join(' ')}`);
+  };
+  await Promise.all(
+    Array.from({ length: Number(arg('concurrency', '3')) }, async () => {
+      while (!stop && next < total) {
+        const i = next++;
+        await runChunk(chunks[i], i + 1);
       }
-      const url = `/api/v1/static/dict-art/${name}`;
-      const credit = { url, ...CREDIT };
-      await prisma.$executeRaw`UPDATE dict_entries SET image_url = ${url}, image_credit = ${JSON.stringify(credit)}::jsonb WHERE headword = ${r.w} AND image_url IS NULL`;
-      await prisma.$executeRaw`UPDATE words SET image_url = ${url} WHERE lower(headword) = ${r.w} AND image_url IS NULL`;
-      done++;
-    }
-    console.log(`[${i / batch + 1}/${Math.ceil(rows.length / batch)}] ✓ ${chunk.map((r) => `${r.w}${pick.get(r.w) ?? '·'}`).join(' ')}`);
-  }
+    })
+  );
+  if (stop) console.log('DỪNG (hết hạn mức Gemini)');
   console.log(`Xong: ${done} từ có ảnh minh hoạ · ${uploaded.size} file SVG · ${miss} từ Gemini không chọn (dùng 📘)`);
 }
 
