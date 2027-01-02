@@ -33,8 +33,10 @@ export async function resolveMistakesForNewKey(tx: Pick<Tx, 'mistakeEntry' | 'sr
 }
 // ---------------- Thẻ ôn đến hạn ----------------
 /** Điều kiện "thẻ đến hạn" DUY NHẤT (Ôn tập, Tổng quan, Tiến độ, Kế hoạch hôm nay, giáo viên): bỏ thẻ tạm dừng + thẻ của lỗi sai đã gỡ */
+/** Học trước tối đa 20 phút (như Anki): thẻ vừa bấm Quên (hẹn 10 phút) tính là đến hạn luôn — khớp cửa sổ 20 phút của POST /review */
+export const SRS_LEARN_AHEAD_MS = 20 * 60_000;
 export const srsDueWhere = (userId: string, now = new Date()) =>
-  ({ userId, status: { not: 'SUSPENDED' }, nextReviewAt: { lte: now }, OR: [{ mistakeId: null }, { mistake: { isResolved: false } }] }) satisfies Prisma.SrsCardWhereInput;
+  ({ userId, status: { not: 'SUSPENDED' }, nextReviewAt: { lte: new Date(now.getTime() + SRS_LEARN_AHEAD_MS) }, OR: [{ mistakeId: null }, { mistake: { isResolved: false } }] }) satisfies Prisma.SrsCardWhereInput;
 
 // ---------------- Sổ lỗi sai ----------------
 /** Làm lại đúng cách nhau ≥ 20 giờ mới tính lần mới (đúng 2 lần liền trong 1 phiên chưa chứng tỏ đã nhớ) */

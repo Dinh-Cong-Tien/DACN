@@ -166,7 +166,7 @@ export const StudentVocabularyPage: React.FC = () => {
   const activeGroup = grouped.find((g) => g.key === view);
 
   const now = Date.now();
-  const due = dueData?.words ?? words.filter((w) => new Date(w.nextReviewAt).getTime() <= now);
+  const due = dueData?.words ?? words.filter((w) => new Date(w.nextReviewAt).getTime() <= now + 20 * 60_000);
   const mastered = words.filter((w) => w.status === 'MASTERED');
   const forgotten = words.filter((w) => inRatingGroup(w, 'quen'));
 
@@ -206,8 +206,15 @@ export const StudentVocabularyPage: React.FC = () => {
         description="Học từ theo chủ đề, ôn tập bằng flashcard với thuật toán ôn ngắt quãng FSRS."
         actions={
           <span data-tour="vocab-review" className="inline-flex">
-            <Button variant="gradient" leftIcon={<RotateCcw className="w-4 h-4" />} to="/app/vocabulary/flashcards" disabled={due.length === 0}>
-              Ôn {due.length} thẻ đến hạn
+            {/* Ôn các từ đã tới ngày ôn theo lịch FSRS (không phải nút lưu từ) */}
+            <Button
+              variant="gradient"
+              leftIcon={<RotateCcw className="w-4 h-4" />}
+              to="/app/vocabulary/flashcards"
+              disabled={due.length === 0}
+              title={due.length ? 'Ôn các từ đã tới ngày ôn theo lịch FSRS' : `Chưa có từ nào tới ngày ôn${dueData?.upcoming7d ? ` · ${dueData.upcoming7d} thẻ đến hạn trong 7 ngày tới` : ''}`}
+            >
+              {due.length ? `Ôn ${due.length} thẻ đến hạn` : 'Chưa có thẻ cần ôn'}
             </Button>
           </span>
         }
@@ -349,7 +356,7 @@ export const StudentVocabularyPage: React.FC = () => {
         ) : (
           <div key={status + search} className="grid grid-cols-1 md:grid-cols-2 gap-3">
             {list.map((w, i) => {
-              const isDue = new Date(w.nextReviewAt).getTime() <= now;
+              const isDue = new Date(w.nextReviewAt).getTime() <= now + 20 * 60_000;
               return (
                 <Card key={w.id} padding="sm" className={cn('animate-fade-up flex items-start gap-3 border-2', isDue ? 'border-slate-900 bg-amber-50' : 'border-slate-900/10')} style={{ animationDelay: `${i * 40}ms` }}>
                   <button onClick={() => speak(w.word)} className="w-11 h-11 rounded-xl bg-indigo-600 border-2 border-slate-900 text-white flex items-center justify-center shrink-0 shadow-hard-sm hover:-translate-y-0.5 transition" aria-label="Phát âm">

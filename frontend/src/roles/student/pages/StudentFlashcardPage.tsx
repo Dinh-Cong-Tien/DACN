@@ -33,7 +33,8 @@ export const StudentFlashcardPage: React.FC = () => {
   const review = useReview();
   const topic = topicData?.topic;
   // Bộ từ: toàn bộ từ đến hạn hoặc chưa học của chủ đề
-  const now = Date.now();
+  // +20 phút học trước: thẻ vừa bấm Quên (hẹn 10 phút) vẫn ôn lại được ngay — khớp máy chủ
+  const now = Date.now() + 20 * 60_000;
   const cards = topicId
     ? (topicData?.words ?? []).filter((w) => !w.isLearning || new Date(w.nextReviewAt).getTime() <= now)
     : group
