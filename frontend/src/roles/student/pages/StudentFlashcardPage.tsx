@@ -1,8 +1,8 @@
 import React from 'react';
-import { useParams, useSearchParams } from 'react-router-dom';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { Headphones, Keyboard as KeyboardIcon, Layers, ListChecks, RotateCcw } from 'lucide-react';
 import { useMyWords, useReview, useReviewDue, useVocabWords } from '@/shared/api/learner';
-import { inRatingGroup, ratingGroupOf } from '@/engines/vocab-flashcard/ratingGroups';
+import { RATING_GROUPS, inRatingGroup, ratingGroupOf } from '@/engines/vocab-flashcard/ratingGroups';
 import { errorMessage } from '@/shared/api/client';
 import { removeWord, saveWord, useInvalidateSavedWords, useSavedWords } from '@/shared/api/vocabNotes';
 import type { VocabWord } from '@/shared/types';
@@ -21,6 +21,14 @@ const MODES = [
   { v: 'listen', label: 'Nghe – viết', icon: Headphones, desc: 'Nghe phát âm, gõ lại từ' },
 ] as const;
 type Mode = (typeof MODES)[number]['v'];
+
+const GROUP_LINK = 'rounded-full border px-3 py-1 text-xs font-bold transition-colors';
+const GROUP_ACTIVE: Record<string, string> = {
+  quen: 'border-rose-500 bg-rose-500/10 text-rose-600',
+  kho: 'border-amber-500 bg-amber-500/10 text-amber-600',
+  nho: 'border-emerald-500 bg-emerald-500/10 text-emerald-600',
+  de: 'border-sky-500 bg-sky-500/10 text-sky-600',
+};
 
 export const StudentFlashcardPage: React.FC = () => {
   const { topicId } = useParams<{ topicId: string }>();
@@ -88,6 +96,23 @@ export const StudentFlashcardPage: React.FC = () => {
           </Badge>
           <Badge tone="slate">Lật thẻ · đánh giá · lặp lại</Badge>
         </div>
+        {/* Từ đã chấm được lưu theo 4 mức nhớ — bấm để ôn riêng nhóm đó (không cần đến hạn) */}
+        {!topicId && (
+          <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
+            <span className="text-xs font-bold text-slate-500">Từ đã lưu theo mức nhớ:</span>
+            <Link to="/app/vocabulary/flashcards" className={cn(GROUP_LINK, !group ? 'border-indigo-500 bg-indigo-500/10 text-indigo-700' : 'border-slate-200 text-slate-600 hover:border-slate-400')}>
+              Đến hạn hôm nay
+            </Link>
+            {RATING_GROUPS.map((g) => {
+              const n = (myWords ?? []).filter((w) => inRatingGroup(w, g.slug)).length;
+              return (
+                <Link key={g.slug} to={`/app/vocabulary/flashcards?muc=${g.slug}`} className={cn(GROUP_LINK, group?.slug === g.slug ? GROUP_ACTIVE[g.slug] : 'border-slate-200 text-slate-600 hover:border-slate-400')}>
+                  {g.label} ({n})
+                </Link>
+              );
+            })}
+          </div>
+        )}
       </div>
       {/* Chế độ luyện */}
       <div className="relative mx-auto grid max-w-3xl grid-cols-2 gap-2 sm:grid-cols-4" role="tablist" aria-label="Chế độ luyện">
@@ -131,7 +156,7 @@ export const StudentFlashcardPage: React.FC = () => {
             />
           )
         ) : deck.length === 0 ? (
-          <p className="text-center text-sm text-slate-500">{loading ? 'Đang tải thẻ…' : topicId ? 'Bạn đã ôn hết các thẻ đến hạn của bộ này.' : group ? `Chưa có từ nào ở mức "${group.label}".` : 'Hôm nay không có thẻ nào đến hạn. Chọn một chủ đề để học từ mới.'}</p>
+          <p className="text-center text-sm text-slate-500">{loading ? 'Đang tải thẻ…' : topicId ? 'Bạn đã ôn hết các thẻ đến hạn của bộ này.' : group ? `Chưa có từ nào ở mức "${group.label}".` : 'Hôm nay không có thẻ nào đến hạn. Bấm một nhóm mức nhớ ở trên để ôn lại từ đã lưu, hoặc chọn một chủ đề để học từ mới.'}</p>
         ) : (
         <VocabFlashcardEngine
           key={topicId ?? group?.slug ?? 'due'}
