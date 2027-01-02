@@ -276,6 +276,18 @@ studyRouter.get(
   })
 );
 
+/**
+ * Học viên tự đặt lại tiến độ từ vựng của CHÍNH MÌNH: xoá thẻ SRS của từ (nhật ký ôn xoá theo CASCADE)
+ * → mọi từ về "chưa học", nhóm Quên/Khó/Nhớ/Dễ trống. Không đụng thẻ câu sai, flashcard khoá học, XP/chuỗi ngày.
+ */
+studyRouter.post(
+  '/vocab/reset',
+  handler(async (req) => {
+    const r = await prisma.srsCard.deleteMany({ where: { userId: me(req).id, wordId: { not: null } } });
+    return { removed: r.count };
+  })
+);
+
 /** Thêm từ vào ôn tập (tạo thẻ SRS); body.wordIds hoặc topicId (cả bộ) */
 studyRouter.post(
   '/vocab/learn',

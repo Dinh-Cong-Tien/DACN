@@ -595,6 +595,16 @@ export function useReview() {
   });
 }
 
+/** Đặt lại toàn bộ tiến độ từ vựng của tôi (xoá thẻ SRS của từ) */
+export function useResetVocab() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: () => api.post<{ removed: number }>('/learner/vocab/reset', {}),
+    // chờ dữ liệu tải lại xong rồi mới gọi onSuccess của nơi dùng (để trang chốt bộ thẻ từ dữ liệu mới)
+    onSuccess: () => Promise.all(['progress', 'vocab', 'path', 'today', 'review'].map((k) => qc.invalidateQueries({ queryKey: ['learner', k] }))),
+  });
+}
+
 // ---------- Từ vựng ----------
 export const useVocabTopics = () => useQuery({ queryKey: K.vocabTopics, queryFn: () => api.get<VocabTopic[]>('/learner/vocab/topics') , enabled: useAuthed() });
 export const useVocabWords = (topic?: string) => {

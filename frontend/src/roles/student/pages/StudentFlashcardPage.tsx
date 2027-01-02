@@ -1,14 +1,14 @@
 import React from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { Headphones, Keyboard as KeyboardIcon, Layers, ListChecks, RotateCcw } from 'lucide-react';
-import { useMyWords, useReview, useReviewDue, useVocabWords, type VocabWordDto } from '@/shared/api/learner';
+import { Headphones, Keyboard as KeyboardIcon, Layers, ListChecks, RotateCcw, RefreshCcw } from 'lucide-react';
+import { useMyWords, useResetVocab, useReview, useReviewDue, useVocabWords, type VocabWordDto } from '@/shared/api/learner';
 import { RATING_GROUPS, inRatingGroup, ratingGroupOf } from '@/engines/vocab-flashcard/ratingGroups';
 import { errorMessage } from '@/shared/api/client';
 import { removeWord, saveWord, useInvalidateSavedWords, useSavedWords } from '@/shared/api/vocabNotes';
 import type { VocabWord } from '@/shared/types';
 import { useDocumentTitle, useParamState } from '@/shared/hooks';
 import { toast } from '@/shared/stores/uiStore';
-import { Breadcrumb, Badge } from '@/shared/components/ui';
+import { Breadcrumb, Badge, Button, Modal } from '@/shared/components/ui';
 import { Doodles } from '@/shared/components/motion';
 import { VocabFlashcardEngine, VocabQuizEngine, VocabQuizSummary, type VocabQuizStats } from '@/engines';
 import { cn } from '@/shared/utils';
@@ -39,6 +39,10 @@ export const StudentFlashcardPage: React.FC = () => {
   const { data: myWords, isLoading: loadingMine, isFetchedAfterMount: freshMine } = useMyWords();
   const groupWords = group ? (myWords ?? []).filter((w) => inRatingGroup(w, group.slug)) : [];
   const review = useReview();
+  const resetVocab = useResetVocab();
+  const [resetOpen, setResetOpen] = React.useState(false);
+  /** tăng sau khi đặt lại tiến độ → chốt lại bộ thẻ từ dữ liệu mới */
+  const [resetTick, setResetTick] = React.useState(0);
   const topic = topicData?.topic;
   // Bộ từ: toàn bộ từ đến hạn hoặc chưa học của chủ đề
   // +20 phút học trước: thẻ vừa bấm Quên (hẹn 10 phút) vẫn ôn lại được ngay — khớp máy chủ
@@ -55,14 +59,14 @@ export const StudentFlashcardPage: React.FC = () => {
   const fresh = topicId ? freshTopic : group ? freshMine : freshDue;
   // bộ thẻ cố định cho cả phiên: chấm xong 1 thẻ thì dữ liệu tải lại và thẻ đó rời danh sách "đến hạn" —
   // dùng danh sách sống sẽ làm mọi thẻ sau dịch lên 1 chỗ (bấm Quên ở thẻ 1 nhảy sang thẻ 3)
-  const deck = React.useMemo(() => cards, [topicId, group?.slug, loading, fresh]); // eslint-disable-line react-hooks/exhaustive-deps
+  const deck = React.useMemo(() => cards, [topicId, group?.slug, loading, fresh, resetTick]); // eslint-disable-line react-hooks/exhaustive-deps
   const [mode, setMode] = useParamState<Mode>('che-do', ['flashcard', 'quiz', 'typing', 'listen'], 'flashcard');
   // lượt luyện chủ động: giữ danh sách từ lúc bắt đầu (không đổi khi số liệu ôn tập làm mới) — round tăng để làm lượt mới
   const [round, setRound] = React.useState(0);
   const [quizDone, setQuizDone] = React.useState<VocabQuizStats | null>(null);
   const pool = topicId ? (topicData?.words ?? []) : group ? groupWords : (dueData?.words ?? []);
   // ưu tiên từ đến hạn / chưa học; đã ôn hết thì xáo toàn bộ từ của bộ để luyện thêm
-  const roundCards = React.useMemo(() => (cards.length ? cards : [...pool].sort(() => Math.random() - 0.5)), [mode, round, topicId, group?.slug, loading, fresh]); // eslint-disable-line react-hooks/exhaustive-deps
+  const roundCards = React.useMemo(() => (cards.length ? cards : [...pool].sort(() => Math.random() - 0.5)), [mode, round, topicId, group?.slug, loading, fresh, resetTick]); // eslint-disable-line react-hooks/exhaustive-deps
   React.useEffect(() => setQuizDone(null), [mode, topicId]);
   const title = topic ? topic.name : group ? `Từ đã chấm "${group.label}"` : 'Thẻ đến hạn ôn hôm nay';
   useDocumentTitle(`Flashcard · ${title}`);
@@ -113,8 +117,45 @@ export const StudentFlashcardPage: React.FC = () => {
                 </Link>
               );
             })}
+            {(myWords?.length ?? 0) > 0 && (
+              <button type="button" onClick={() => setResetOpen(true)} className={cn(GROUP_LINK, 'inline-flex items-center gap-1 border-slate-200 text-slate-500 hover:border-rose-400 hover:text-rose-600')} title="Đưa mọi từ về trạng thái chưa học">
+                <RefreshCcw className="h-3 w-3" /> Đặt lại tiến độ
+              </button>
+            )}
           </div>
         )}
+        <Modal
+          open={resetOpen}
+          onClose={() => setResetOpen(false)}
+          title="Đặt lại tiến độ từ vựng?"
+          description={`${myWords?.length ?? 0} từ đã học sẽ trở về "chưa học": lịch ôn và các nhóm Quên / Khó / Nhớ / Dễ được làm trống để học lại từ đầu. Không thể hoàn tác.`}
+          icon={<RefreshCcw />}
+          footer={
+            <>
+              <Button variant="ghost" onClick={() => setResetOpen(false)}>
+                Huỷ
+              </Button>
+              <Button
+                variant="danger"
+                loading={resetVocab.isPending}
+                onClick={() =>
+                  resetVocab.mutate(undefined, {
+                    onSuccess: (r) => {
+                      setResetOpen(false);
+                      setResetTick((t) => t + 1);
+                      toast.success('Đã đặt lại tiến độ từ vựng', `${r.removed} từ đã về trạng thái chưa học.`);
+                    },
+                    onError: (e) => toast.error('Chưa đặt lại được', errorMessage(e)),
+                  })
+                }
+              >
+                Đặt lại
+              </Button>
+            </>
+          }
+        >
+          <p className="text-sm text-slate-600">Sổ lỗi sai, flashcard khoá học, XP và chuỗi ngày học vẫn giữ nguyên.</p>
+        </Modal>
       </div>
       {/* Chế độ luyện */}
       <div className="relative mx-auto grid max-w-3xl grid-cols-2 gap-2 sm:grid-cols-4" role="tablist" aria-label="Chế độ luyện">
@@ -161,7 +202,7 @@ export const StudentFlashcardPage: React.FC = () => {
           <p className="text-center text-sm text-slate-500">{loading ? 'Đang tải thẻ…' : topicId ? 'Bạn đã ôn hết các thẻ đến hạn của bộ này.' : group ? `Chưa có từ nào ở mức "${group.label}".` : 'Hôm nay không có thẻ nào đến hạn. Bấm một nhóm mức nhớ ở trên để ôn lại từ đã lưu, hoặc chọn một chủ đề để học từ mới.'}</p>
         ) : (
         <VocabFlashcardEngine
-          key={topicId ?? group?.slug ?? 'due'}
+          key={`${topicId ?? group?.slug ?? 'due'}-${resetTick}`}
           cards={deck}
           exitTo="/app/vocabulary"
           isSaved={(c) => !!findSaved(c)}
