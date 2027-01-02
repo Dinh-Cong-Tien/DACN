@@ -62,8 +62,9 @@ let player: HTMLAudioElement | null = null;
 let seq = 0;
 
 /** URL mp3 giọng neural cho câu + giọng (backend lưu sẵn, lần sau tải từ kho) */
+// v=2: từ vựng US dùng file phát âm thu sẵn — đổi URL để trình duyệt không phát lại bản tổng hợp cũ đã cache 30 ngày
 export const ttsUrl = (text: string, accent: Accent, gender: VoiceGender) =>
-  apiUrl(`${API_BASE_URL}/catalog/tts?voice=${accent === 'US' ? 'us' : 'uk'}-${gender === 'female' ? 'f' : 'm'}&text=${encodeURIComponent(text)}`);
+  apiUrl(`${API_BASE_URL}/catalog/tts?voice=${accent === 'US' ? 'us' : 'uk'}-${gender === 'female' ? 'f' : 'm'}&text=${encodeURIComponent(text)}&v=2`);
 
 /** Đọc một đoạn tiếng Anh theo cài đặt giọng của người dùng (có thể ghi đè accent / giới tính / tốc độ) */
 export function speak(text: string, opts: { accent?: Accent; gender?: VoiceGender; rate?: number } = {}) {
