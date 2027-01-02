@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { Headphones, Keyboard as KeyboardIcon, Layers, ListChecks, RotateCcw } from 'lucide-react';
-import { useMyWords, useReview, useReviewDue, useVocabWords } from '@/shared/api/learner';
+import { useMyWords, useReview, useReviewDue, useVocabWords, type VocabWordDto } from '@/shared/api/learner';
 import { RATING_GROUPS, inRatingGroup, ratingGroupOf } from '@/engines/vocab-flashcard/ratingGroups';
 import { errorMessage } from '@/shared/api/client';
 import { removeWord, saveWord, useInvalidateSavedWords, useSavedWords } from '@/shared/api/vocabNotes';
@@ -43,8 +43,10 @@ export const StudentFlashcardPage: React.FC = () => {
   // Bộ từ: toàn bộ từ đến hạn hoặc chưa học của chủ đề
   // +20 phút học trước: thẻ vừa bấm Quên (hẹn 10 phút) vẫn ôn lại được ngay — khớp máy chủ
   const now = Date.now() + 20 * 60_000;
+  // Bộ từ luôn hiện ĐỦ mọi từ: từ mới + từ đến hạn lên trước (giữ thứ tự bộ), từ đã học chưa tới hạn xếp sau
+  const isDueOrNew = (w: VocabWordDto) => !w.isLearning || new Date(w.nextReviewAt).getTime() <= now;
   const cards = topicId
-    ? (topicData?.words ?? []).filter((w) => !w.isLearning || new Date(w.nextReviewAt).getTime() <= now)
+    ? [...(topicData?.words ?? []).filter(isDueOrNew), ...(topicData?.words ?? []).filter((w) => !isDueOrNew(w))]
     : group
       ? groupWords
       : (dueData?.words ?? []);
