@@ -582,13 +582,15 @@ export function useDeleteMistake() {
 }
 
 // ---------- Ôn tập SM-2 ----------
-export const useReviewDue = () => useQuery({ queryKey: K.review, queryFn: () => api.get<ReviewDue>('/learner/review/due', { limit: 100 }), enabled: useAuthed() });
+// luôn tải lại khi mở trang (lịch ôn đổi theo phút: thẻ Quên hẹn 10 phút) — không dùng bản cache 5 phút
+export const useReviewDue = () => useQuery({ queryKey: K.review, queryFn: () => api.get<ReviewDue>('/learner/review/due', { limit: 100 }), enabled: useAuthed(), refetchOnMount: 'always', staleTime: 0 });
 export function useReview() {
   const qc = useQueryClient();
   return useMutation({
     mutationFn: (v: { cardId?: string; wordId?: string; mistakeId?: string; quality: number; responseMs?: number }) => api.post<ReviewResult>('/learner/review', v),
     onSuccess: () => {
-      ['progress', 'mistakes', 'vocab', 'path', 'today'].forEach((k) => qc.invalidateQueries({ queryKey: ['learner', k] }));
+      // 'review' = danh sách thẻ đến hạn: bấm Quên (hẹn 10 phút) phải hiện ngay ở "Ôn N thẻ đến hạn"
+      ['progress', 'mistakes', 'vocab', 'path', 'today', 'review'].forEach((k) => qc.invalidateQueries({ queryKey: ['learner', k] }));
     },
   });
 }

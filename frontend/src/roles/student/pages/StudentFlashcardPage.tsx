@@ -24,11 +24,11 @@ type Mode = (typeof MODES)[number]['v'];
 
 export const StudentFlashcardPage: React.FC = () => {
   const { topicId } = useParams<{ topicId: string }>();
-  const { data: topicData, isLoading: loadingTopic } = useVocabWords(topicId);
-  const { data: dueData, isLoading: loadingDue } = useReviewDue();
+  const { data: topicData, isLoading: loadingTopic, isFetchedAfterMount: freshTopic } = useVocabWords(topicId);
+  const { data: dueData, isLoading: loadingDue, isFetchedAfterMount: freshDue } = useReviewDue();
   // ?muc=quen|kho|nho|de → ôn nhóm từ theo mức chấm gần nhất (sổ từ), ôn bất cứ lúc nào không cần đến hạn
   const group = ratingGroupOf(useSearchParams()[0].get('muc'));
-  const { data: myWords, isLoading: loadingMine } = useMyWords();
+  const { data: myWords, isLoading: loadingMine, isFetchedAfterMount: freshMine } = useMyWords();
   const groupWords = group ? (myWords ?? []).filter((w) => inRatingGroup(w, group.slug)) : [];
   const review = useReview();
   const topic = topicData?.topic;
@@ -41,16 +41,18 @@ export const StudentFlashcardPage: React.FC = () => {
       ? groupWords
       : (dueData?.words ?? []);
   const loading = topicId ? loadingTopic : group ? loadingMine : loadingDue;
+  // bộ thẻ chốt khi đã có dữ liệu MỚI tải lúc mở trang (bản cache cũ có thể thiếu thẻ vừa bấm Quên)
+  const fresh = topicId ? freshTopic : group ? freshMine : freshDue;
   // bộ thẻ cố định cho cả phiên: chấm xong 1 thẻ thì dữ liệu tải lại và thẻ đó rời danh sách "đến hạn" —
   // dùng danh sách sống sẽ làm mọi thẻ sau dịch lên 1 chỗ (bấm Quên ở thẻ 1 nhảy sang thẻ 3)
-  const deck = React.useMemo(() => cards, [topicId, group?.slug, loading]); // eslint-disable-line react-hooks/exhaustive-deps
+  const deck = React.useMemo(() => cards, [topicId, group?.slug, loading, fresh]); // eslint-disable-line react-hooks/exhaustive-deps
   const [mode, setMode] = useParamState<Mode>('che-do', ['flashcard', 'quiz', 'typing', 'listen'], 'flashcard');
   // lượt luyện chủ động: giữ danh sách từ lúc bắt đầu (không đổi khi số liệu ôn tập làm mới) — round tăng để làm lượt mới
   const [round, setRound] = React.useState(0);
   const [quizDone, setQuizDone] = React.useState<VocabQuizStats | null>(null);
   const pool = topicId ? (topicData?.words ?? []) : group ? groupWords : (dueData?.words ?? []);
   // ưu tiên từ đến hạn / chưa học; đã ôn hết thì xáo toàn bộ từ của bộ để luyện thêm
-  const roundCards = React.useMemo(() => (cards.length ? cards : [...pool].sort(() => Math.random() - 0.5)), [mode, round, topicId, group?.slug, loading]); // eslint-disable-line react-hooks/exhaustive-deps
+  const roundCards = React.useMemo(() => (cards.length ? cards : [...pool].sort(() => Math.random() - 0.5)), [mode, round, topicId, group?.slug, loading, fresh]); // eslint-disable-line react-hooks/exhaustive-deps
   React.useEffect(() => setQuizDone(null), [mode, topicId]);
   const title = topic ? topic.name : group ? `Từ đã chấm "${group.label}"` : 'Thẻ đến hạn ôn hôm nay';
   useDocumentTitle(`Flashcard · ${title}`);
